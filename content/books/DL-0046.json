@@ -12,7 +12,8 @@
   "country": [
     "미얀마"
   ],
-  "trad_hide": [],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "happyforest",
   "press": false,
   "provider_chip": false,
@@ -49,11 +50,13 @@
     {
       "lang": "영어",
       "mode": "file",
-      "url": "orig/DL-0046/DL-0046_원서_영어.pdf"
+      "url": "orig/DL-0046/DL-0046_원서_영어.pdf",
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
-  "series": "12연기 시리즈",
+  "series": "12연기 시리즈 1",
   "main": [],
   "topics": [
     "업과 윤회",
@@ -197,5 +200,6 @@
   "order": null,
   "hidden": false,
   "no_copy": false,
-  "hide_update": false
+  "hide_update": false,
+  "trad_hide": []
 }
