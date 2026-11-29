@@ -97,5 +97,15 @@
   "added": "2026-11-09",
   "order": null,
   "hidden": false,
-  "hide_update": false
+  "hide_update": false,
+  "parallel_editions": [
+    {
+      "lang": "pi",
+      "title": "Suttanipātapāḷi",
+      "by": "Chaṭṭha Saṅgāyana Tipiṭaka",
+      "edition": "VRI 6차 결집본 (Vipassana Research Institute) — tipitaka-xml romn/s0505m.mul.xml",
+      "url": "https://github.com/VipassanaTech/tipitaka-xml/tree/main/romn",
+      "note": "한국어판 게송 모두. 한국어판의 게송 번호는 PTS 판 번호라 SuttaCentral 분절(쪽·번호 표)로 VRI 게송을 찾아 짝지음, 경 이름 줄 ↔ VRI 경 제목. 원서 쪽은 PTS 판 쪽."
+    }
+  ]
 }

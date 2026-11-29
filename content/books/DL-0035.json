@@ -29,7 +29,16 @@
   "original_language": [],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "pi",
+      "title": "Dīghanikāya · Majjhimanikāya · Saṃyuttanikāya · Aṅguttaranikāya · Suttanipāta (경마다)",
+      "by": "Chaṭṭha Saṅgāyana Tipiṭaka",
+      "edition": "VRI 6차 결집본 (Vipassana Research Institute) — tipitaka-xml romn/*.mul.xml",
+      "url": "https://github.com/VipassanaTech/tipitaka-xml/tree/main/romn",
+      "note": "대념처경(DN 22)과 경전에 있는 보호경·경 17개(축복경·보배경·자애경 Sn, 몸의 보호경 AN 4.67, 깃발 꼭대기경 SN 11.3, 아따나띠야경 DN 32 일부, 앙굴리말라경 MN 86 일부, 초전법륜경 SN 56.11, 깔라마경 AN 3.65, 무아상경 SN 22.59, 파멸의 경·천한 사람의 경 Sn, 싱갈라 경 DN 31, 현선일야경 MN 131 게송, 랏타빨라경 MN 82 게송, 불타는 경 SN 35.28). 문장 짝은 SuttaCentral 분절(Bhikkhu Sujato 영역)을 다리로 대략 맞춤. 예불문·독송문처럼 경전에 없는 글과 공작경·메추라기경·깨달음의 요인 경 등 미얀마 독송본 글은 짝 없음. 원서 쪽은 PTS 판 쪽."
+    }
+  ],
   "series": "위빠사나 문고 경전 읽기 1",
   "main": [
     "예불 독송집",

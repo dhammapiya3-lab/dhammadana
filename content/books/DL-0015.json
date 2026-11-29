@@ -157,6 +157,14 @@
       "edition": "Buddhist Publication Society, Kandy, Ceylon · 14판(1967년 12월 서문)을 스캔·글자 인식해 다시 짠 전자판 PDF (110쪽)",
       "url": "https://www.urbandharma.org/pdf/wordofbuddha.pdf",
       "note": "한국어판은 16판(1981)을 옮긴 것이라 몇 곳 글이 다를 수 있음. 전자판은 원래 각주를 쪽 여백의 출처 표시로 바꿈(전자판 서문)."
+    },
+    {
+      "lang": "pi",
+      "title": "Tipiṭaka — 『붓다의 말씀』이 인용한 경마다 (Dīgha · Majjhima · Saṃyutta · Aṅguttara · Dhammapada · Udāna · Suttanipāta)",
+      "by": "Chaṭṭha Saṅgāyana Tipiṭaka",
+      "edition": "VRI 6차 결집본 (Vipassana Research Institute) — tipitaka-xml romn/*.mul.xml",
+      "url": "https://github.com/VipassanaTech/tipitaka-xml/tree/main/romn",
+      "note": "영어 원서에 적힌 경전 출처(M. 26 · S. XXII. 59 등 113곳)로 인용 문단마다 경을 정하고, 문장 짝은 SuttaCentral 분절(Bhikkhu Sujato 영역)과 이 책의 영어 원서 대조를 다리로 대략 맞춤 — 인용이 짧고 경이 길어 어긋난 짝이 꽤 있음. 편자 풀이 문단과 어느 경과도 잘 맞지 않는 문단은 짝 없음. 원서 쪽은 PTS 판 쪽."
     }
   ],
   "originals": [
