@@ -1688,3 +1688,11 @@ nav.main a .ext{font-size:.92em;opacity:.75}
 .zoomer .lb-wrap{width:100%;max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);text-align:center}
 .zoomer .zoom-in{transform:none;zoom:var(--z);text-align:left}
 .zoomer .zoom-in img{max-width:min(90vw,1000px);max-height:calc(100dvh - 140px);width:auto}
+/* ‹ › 아래 지금 넘기는 단위 · 길게 눌러 단위 고르기 (2026-11-30) */
+#rPrev,#rNext{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+#rPrev .rstep-u,#rNext .rstep-u{display:block;font-size:10.5px;line-height:1.1;margin-top:2px;color:var(--ink-soft);white-space:nowrap;font-weight:400}
+#rStepPop{position:absolute;bottom:calc(100% + 6px);z-index:20;display:flex;flex-direction:column;min-width:120px;padding:6px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+#rStepPop .rsp-h{font-size:12px;color:var(--ink-soft);padding:4px 10px 6px}
+#rStepPop button{font:inherit;font-size:16px;text-align:left;padding:10px 14px;border:0;border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+#rStepPop button.on{background:var(--leaf-soft,#eef3ea);font-weight:600}
+#rStepPop button:hover,#rStepPop button:focus-visible{background:var(--line)}

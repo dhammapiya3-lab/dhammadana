@@ -1154,9 +1154,9 @@ function renderReader() {
     </div></div>
     ${R.hl.length ? `<div class="variant-note" style="border-radius:0">찾은 말을 표시하고 있습니다. <button id="hlOff">표시 끄기</button></div>` : ''}
     <div class="r-body" id="rBody">${R.view === 'page' ? pageHtml(p) : reflowHtml()}</div>
-    <div class="r-bottom"><button class="tbtn" id="rPrev" ${(R.view === 'text' ? chapterOf(n) === 0 && !chHasSubs(n) && stepUnit() !== 'sent' && stepUnit() !== 'para' && stepUnit() !== 'page' : R.i === 0) ? 'disabled' : ''} aria-label="${R.view === 'text' ? stepName(-1) : '이전 쪽'}">‹</button>
+    <div class="r-bottom"><button class="tbtn" id="rPrev" ${(R.view === 'text' ? chapterOf(n) === 0 && !chHasSubs(n) && stepUnit() !== 'sent' && stepUnit() !== 'para' && stepUnit() !== 'page' : R.i === 0) ? 'disabled' : ''} aria-label="${R.view === 'text' ? stepName(-1) : '이전 쪽'}">‹${R.view === 'text' ? stepU() : ''}</button>
       <label for="rRange" class="sr">쪽 이동</label><input type="range" id="rRange" min="1" max="${N}" value="${n}">
-      <span class="pg">${p.label ? esc(p.label) + '쪽 · ' : ''}${n} / ${N}</span><button class="tbtn" id="rNext" ${(R.view === 'text' ? chapterOf(n) >= chapters().length - 1 && !chHasSubs(n) && stepUnit() !== 'sent' && stepUnit() !== 'para' && stepUnit() !== 'page' : R.i === N - 1) ? 'disabled' : ''} aria-label="${R.view === 'text' ? stepName(1) : '다음 쪽'}">›</button></div>
+      <span class="pg">${p.label ? esc(p.label) + '쪽 · ' : ''}${n} / ${N}</span><button class="tbtn" id="rNext" ${(R.view === 'text' ? chapterOf(n) >= chapters().length - 1 && !chHasSubs(n) && stepUnit() !== 'sent' && stepUnit() !== 'para' && stepUnit() !== 'page' : R.i === N - 1) ? 'disabled' : ''} aria-label="${R.view === 'text' ? stepName(1) : '다음 쪽'}">›${R.view === 'text' ? stepU() : ''}</button></div>
     <div class="panel" id="p-find"><h5>이 책에서 찾기</h5>
       <form id="findForm" class="row" style="gap:6px"><input id="findQ" placeholder="찾을 말" aria-label="찾을 말" value="${esc(R.findQ || '')}" style="flex:1;height:36px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--paper)"><button class="tbtn" type="submit">찾기</button></form>
       <div id="findRes">${R.findRes || '<p class="note">낱말을 넣으면 이 책의 모든 쪽에서 찾습니다. 위빳사나·vipassanā처럼 다른 표기도 함께 찾습니다.</p>'}</div></div>
@@ -1343,8 +1343,17 @@ function bindReader() {
     }
   };
   el._stepBy = stepBy;
-  $('#rPrev').onclick = () => stepBy(-1); $('#rNext').onclick = () => stepBy(1);
-  $$('[data-rstep]', el).forEach(b => b.onclick = () => { store.set('rstep', b.dataset.rstep); $$('[data-rstep]', el).forEach(x => x.classList.toggle('on', x === b)); const a = $('#rPrev'), z = $('#rNext'); if (a) a.setAttribute('aria-label', stepName(-1)); if (z) z.setAttribute('aria-label', stepName(1)); markSent(null); R.sentAt = null; toast(`‹ › 넘기는 단위: ${b.textContent}`); });   // 화면 단추는 알림 글만 — 소리 알림은 단축키(Alt+Shift+U)에서만
+  // ‹ › 를 길게 누르면 넘기는 단위 고르기 창 (운영자 요청, 2026-11-30) — 길게 누른 뒤의 click 은 넘기지 않음
+  const lp = { t: 0, fired: false };
+  const stepClick = d => { if (lp.fired) { lp.fired = false; return; } stepBy(d); stepHint(); };
+  ['#rPrev', '#rNext'].forEach((sel, i) => { const b = $(sel); if (!b) return;
+    b.onclick = () => stepClick(i ? 1 : -1);
+    if (R.view !== 'text') return;
+    b.addEventListener('contextmenu', e => e.preventDefault());
+    b.addEventListener('pointerdown', e => { if (e.button > 0) return; lp.fired = false; clearTimeout(lp.t); lp.t = setTimeout(() => { lp.fired = true; try { navigator.vibrate && navigator.vibrate(20); } catch (_) {} stepPop(el, b); }, 500); });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach(ev => b.addEventListener(ev, () => clearTimeout(lp.t)));
+  });
+  $$('[data-rstep]', el).forEach(b => b.onclick = () => { stepSet(el, b.dataset.rstep); markSent(null); R.sentAt = null; toast(`‹ › 넘기는 단위: ${b.textContent}`); });   // 화면 단추는 알림 글만 — 소리 알림은 단축키(Alt+Shift+U)에서만
   $('#rRange').onchange = e => go(+e.target.value);
   const ff = $('#findForm'); if (ff) ff.onsubmit = async ev => {
     ev.preventDefault(); const q = $('#findQ').value.trim(); R.findQ = q; if (!q) return;
@@ -3229,6 +3238,31 @@ function copyNow(root) {
 var STEP_UNITS = [['sent', '문장'], ['para', '문단'], ['page', '쪽'], ['sub', '소제목'], ['ch', '장']];
 function stepUnit() { const u = store.get('rstep', 'sub'); return STEP_UNITS.some(x => x[0] === u) ? u : 'sub'; }
 function stepName(d) { const u = stepUnit(); return d > 0 ? ({ sent: '다음 문장', para: '다음 문단', page: '다음 쪽', sub: '다음 소제목', ch: '다음 장' })[u] : ({ sent: '앞 문장', para: '앞 문단', page: '앞 쪽', sub: '앞 소제목', ch: '앞 장' })[u]; }
+function stepU() { const u = STEP_UNITS.find(x => x[0] === stepUnit()); return `<small class="rstep-u" aria-hidden="true">${u ? u[1] : ''}</small>`; }
+// 넘기는 단위 바꾸기 — 화면 창 단추·Alt+Shift+U·길게 누르기 창이 함께 씀
+function stepSet(el, k) {
+  store.set('rstep', k);
+  $$('[data-rstep]', el).forEach(x => x.classList.toggle('on', x.dataset.rstep === k));
+  const nm = (STEP_UNITS.find(x => x[0] === k) || [, ''])[1];
+  [['#rPrev', -1], ['#rNext', 1]].forEach(([sel, d]) => { const b = $(sel, el); if (!b) return; b.setAttribute('aria-label', stepName(d)); const s = $('.rstep-u', b); if (s) s.textContent = nm; if (k === 'sent' || k === 'para' || k === 'page') b.disabled = false; });
+}
+function stepPopClose() { const p = $('#rStepPop'); if (p) p.remove(); document.removeEventListener('pointerdown', stepPopOut, true); document.removeEventListener('keydown', stepPopKey, true); }
+function stepPopOut(e) { const p = $('#rStepPop'); if (p && !p.contains(e.target)) stepPopClose(); }
+function stepPopKey(e) { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); const r = $('#rStepPop')?._from; stepPopClose(); r && r.focus(); } }
+function stepPop(el, from) {
+  stepPopClose();
+  const bar = from.closest('.r-bottom'); if (!bar) return;
+  const p = document.createElement('div'); p.id = 'rStepPop'; p.setAttribute('role', 'menu'); p.setAttribute('aria-label', '‹ › 넘기는 단위'); p._from = from;
+  p.innerHTML = `<div class="rsp-h" aria-hidden="true">‹ › 넘기는 단위</div>` + STEP_UNITS.map(([k, v]) => `<button role="menuitemradio" aria-checked="${stepUnit() === k}" data-k="${k}" class="${stepUnit() === k ? 'on' : ''}">${stepUnit() === k ? '✓ ' : ''}${v}</button>`).join('');
+  bar.appendChild(p);
+  const br = bar.getBoundingClientRect(), fr = from.getBoundingClientRect(), w = p.offsetWidth;
+  p.style.left = Math.max(8, Math.min(br.width - w - 8, fr.left - br.left + fr.width / 2 - w / 2)) + 'px';
+  $$('button', p).forEach(b => b.onclick = () => { const k = b.dataset.k; stepSet(el, k); try { CSS.highlights && CSS.highlights.delete('rsent'); } catch (_) {} R.sentAt = null; stepPopClose(); toast(`‹ › 넘기는 단위: ${b.textContent.replace('✓ ', '')}`); store.set('rstep-hint', 1); from.focus(); });
+  setTimeout(() => { document.addEventListener('pointerdown', stepPopOut, true); document.addEventListener('keydown', stepPopKey, true); }, 0);
+  const on = $('button.on', p) || $('button', p); on && on.focus({ preventScroll: true });
+}
+// 처음 몇 번 ‹ › 를 누를 때 한 번 알림
+function stepHint() { if (store.get('rstep-hint', 0) || R.view !== 'text') return; store.set('rstep-hint', 1); setTimeout(() => toast('‹ › 를 길게 누르면 넘기는 단위를 바꿀 수 있습니다'), 2900); }
 function kbFocus(t) { if (!t) return; if (!t.hasAttribute('tabindex')) t.tabIndex = -1; try { t.focus({ preventScroll: true }); } catch (e) {} }
 function kbPage(d) {
   const n = R.i + 1 + d; if (n < 1 || n > R.pages.length) { toast(d > 0 ? '책의 끝입니다' : '책의 처음입니다'); return; }
@@ -3280,7 +3314,7 @@ function readerKey(e) {
   const say = m => sayKey(m);
   switch (k) {
     case 'A': abFocus(); return true;
-    case 'U': { if (R.view !== 'text') { say('이 화면에서는 쪽 단위로만 넘어갑니다'); return true; } const i = STEP_UNITS.findIndex(x => x[0] === stepUnit()), u = STEP_UNITS[(i + 1) % STEP_UNITS.length]; store.set('rstep', u[0]); $$('[data-rstep]', el).forEach(x => x.classList.toggle('on', x.dataset.rstep === u[0])); const a = $('#rPrev'), z = $('#rNext'); if (a) a.setAttribute('aria-label', stepName(-1)); if (z) z.setAttribute('aria-label', stepName(1)); say(`‹ › 넘기는 단위: ${u[1]}`); return true; }  // 누를 때마다 문장 → 문단 → 쪽 → 소제목 → 장 (2026-11-19)
+    case 'U': { if (R.view !== 'text') { say('이 화면에서는 쪽 단위로만 넘어갑니다'); return true; } const i = STEP_UNITS.findIndex(x => x[0] === stepUnit()), u = STEP_UNITS[(i + 1) % STEP_UNITS.length]; stepSet(el, u[0]); say(`‹ › 넘기는 단위: ${u[1]}`); return true; }  // 누를 때마다 문장 → 문단 → 쪽 → 소제목 → 장 (2026-11-19)
     case 'M': sayKey('메뉴'); el.classList.remove('chrome-off'); $$('.panel', el).forEach(x => x.classList.remove('open')); setTimeout(() => { const b = $('#rClose'); if (b) b.focus(); }, 30); return true;
     case 'P': { const b = $('#rSpeak'); if (!b) { say('이 화면에서는 듣기를 쓸 수 없습니다'); return true; } if (R.ttsLocked) { say('듣기가 잠겨 있습니다'); return true; } if (R.speaking) { stopSpeak(true); say('듣기 멈춤'); } else speak(); return true; }
     // 창 단축키는 켜고 끄기: 한 번 더 누르면 창을 닫고 연 단추로 커서가 돌아감 (운영자 요청, 2026-11-18 — Esc 도 그대로)
