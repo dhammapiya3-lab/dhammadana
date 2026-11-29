@@ -45,7 +45,13 @@
       "note": "영어로 된 판권 면에는 펴낸 해가 적혀 있지 않음(같은 쪽 미얀마어 줄은 확인하지 않음). 인쇄 쪽 = PDF 쪽 − 26 (서문 i~vii = PDF 19~25)"
     }
   ],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0046/DL-0046_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "12연기 시리즈",
   "main": [],
