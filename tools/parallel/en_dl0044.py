@@ -142,6 +142,8 @@ flush()
 TOCT = {re.sub(r'\W', '', re.sub(r'\s*\d+$', '', p['t'])).lower() for p in paras if p['k'] == 'toc'}
 for p in paras:
     p.pop('_x1', None)
+    if p['k'] == 'p' and re.match(r'Motto\b', p['t']):   # 'Motto' 머리말은 굵게 (운영자 요청, 2026-11-29 — 글자는 그대로)
+        p['t'] = '**Motto**' + p['t'][5:]
     if p['k'] == 'p' and len(p['t']) < 90 and not p['t'].endswith(('.', ',')) and re.sub(r'\W', '', p['t']).lower() in TOCT:
         p['k'] = 'h'
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
