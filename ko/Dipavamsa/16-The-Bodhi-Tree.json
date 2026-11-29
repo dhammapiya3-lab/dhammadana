@@ -1,0 +1,667 @@
+[
+ {
+  "img": "images/16-The-Bodhi-Tree-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     352,
+     700,
+     382
+    ],
+    "ko": "거룩한 보리수의 여정",
+    "cover": [
+     241,
+     232,
+     207
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     100,
+     382,
+     700,
+     446
+    ],
+    "ko": "여래의 거룩한 가지가 놀랍게 건너와 땀바빤니에 뿌리내린 기록. 디빠왕사 제16장에서 옮김.",
+    "cover": [
+     242,
+     234,
+     213
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     42,
+     620,
+     70
+    ],
+    "ko": "인도를 떠나는 큰 행렬",
+    "cover": [
+     231,
+     218,
+     185
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     236,
+     70,
+     620,
+     140
+    ],
+    "ko": "아소까 황제는 네 갈래 군대를 갖추어 거룩한 가지를 호송했습니다. 세 나라와 윈자 산맥과 큰 숲을 지나, 비구니 승가를 앞세운 행렬이 바다에 이르렀습니다.",
+    "cover": [
+     236,
+     221,
+     190
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     470,
+     52,
+     780,
+     84
+    ],
+    "ko": "황제의 작별",
+    "cover": [
+     235,
+     228,
+     203
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     470,
+     84,
+     780,
+     172
+    ],
+    "ko": "삐야닷사나 황제는 깊이 절하며 보리수를 찬탄했습니다. 가지를 실은 배가 바다로 떠나자 아소까는 바닷가에서 울다가 궁으로 돌아갔습니다.",
+    "cover": [
+     234,
+     227,
+     203
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     20,
+     30,
+     300,
+     62
+    ],
+    "ko": "놀라운 호위",
+    "cover": [
+     238,
+     229,
+     200
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     20,
+     62,
+     300,
+     128
+    ],
+    "ko": "배가 물을 건널 때 땅과 하늘과 바다의 수많은 존재가 모여 거룩한 가지를 지켰습니다.",
+    "cover": [
+     238,
+     229,
+     200
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     196,
+     552,
+     230
+    ],
+    "ko": "하늘의 축하",
+    "cover": [
+     233,
+     226,
+     198
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     256,
+     230,
+     552,
+     340
+    ],
+    "ko": "하늘이 기쁨으로 들끓었습니다. 인다(삭까)가 이끄는 삼십삼천의 신들이 웃으며 손가락을 튕겼고, 사대천왕이 배를 둘러싸 사방을 굳게 지켰습니다.",
+    "cover": [
+     226,
+     219,
+     190
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     130,
+     172,
+     670,
+     210
+    ],
+    "ko": "보리수에 바친 거룩한 공양",
+    "cover": [
+     228,
+     221,
+     188
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     130,
+     210,
+     670,
+     300
+    ],
+    "ko": "하늘의 존재들은 하늘에서 꽃을 뿌렸고, 바다에 사는 이들은 물결 위로 솟아오르는 아름다운 꽃을 바쳤습니다.",
+    "cover": [
+     229,
+     222,
+     191
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     54,
+     550,
+     86
+    ],
+    "ko": "이레 동안의 바다 축제",
+    "cover": [
+     231,
+     223,
+     194
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     256,
+     86,
+     550,
+     178
+    ],
+    "ko": "이레 동안 곱게 꾸민 나가 왕들과 처녀들이 보리수 둘레에서 놀았고, 그 아래 바다 밑은 보석과 진주와 수정으로 덮인 아름다운 동산으로 바뀌었습니다.",
+    "cover": [
+     230,
+     223,
+     194
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     520,
+     310,
+     792,
+     342
+    ],
+    "ko": "아누라다뿌라에 이르다",
+    "cover": [
+     230,
+     222,
+     189
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     520,
+     342,
+     792,
+     440
+    ],
+    "ko": "사방에서 하늘 음악이 울렸습니다. 수많은 사람이 아름다운 도성 아누라다뿌라를 나와 향기로운 꽃다발과 향으로 배를 맞았습니다.",
+    "cover": [
+     228,
+     222,
+     190
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     42,
+     760,
+     82
+    ],
+    "ko": "거룩한 뿌리를 내리다",
+    "cover": [
+     242,
+     234,
+     208
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     82,
+     760,
+     150
+    ],
+    "ko": "길을 정성껏 쓸고 공양을 마련했습니다. 가장 뛰어난 보리수를 땅에 굳게 심자, 땅이 알아본 듯 흔들렸습니다.",
+    "cover": [
+     243,
+     234,
+     204
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     322,
+     660,
+     352
+    ],
+    "ko": "왕의 수호자들",
+    "cover": [
+     239,
+     232,
+     203
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     140,
+     352,
+     660,
+     442
+    ],
+    "ko": "왕은 성소를 지키려고 무사 가문 여덟에서 수호자를 뽑았습니다. 깊은 공경으로 땅에 큰 선 열여섯을 긋고 깨끗한 흰 모래로 덮었습니다.",
+    "cover": [
+     237,
+     231,
+     202
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     12,
+     30,
+     788,
+     72
+    ],
+    "ko": "기부와 궁전",
+    "cover": [
+     240,
+     233,
+     204
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     12,
+     72,
+     788,
+     134
+    ],
+    "ko": "왕은 보리수를 섬길 천 가구를 두었습니다. 왕의 즉위식에 쓸 금북을 내리고, 마을의 세입을 바치고, 훌륭한 짠다굿따 궁과 데와굿따 궁을 세웠습니다.",
+    "cover": [
+     241,
+     233,
+     204
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     50,
+     768,
+     92
+    ],
+    "ko": "큰 출가",
+    "cover": [
+     239,
+     229,
+     199
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     32,
+     92,
+     768,
+     136
+    ],
+    "ko": "보리수가 오자 해탈의 물결이 일었습니다. 고귀한 세 무리가 출가하여 아라한과를 얻었습니다.",
+    "cover": [
+     240,
+     229,
+     200
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     406,
+     224,
+     434
+    ],
+    "ko": "왕실 처녀들",
+    "cover": [
+     238,
+     224,
+     195
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     322,
+     406,
+     474,
+     434
+    ],
+    "ko": "아눌라의 무리",
+    "cover": [
+     238,
+     225,
+     196
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     548,
+     406,
+     758,
+     434
+    ],
+    "ko": "아릿타 왕자의 동료들",
+    "cover": [
+     238,
+     226,
+     197
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     334,
+     326,
+     450,
+     356
+    ],
+    "ko": "땀바빤니",
+    "cover": [
+     208,
+     114,
+     53
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     150,
+     358,
+     650,
+     386
+    ],
+    "ko": "“겨울의 꽃”",
+    "cover": [
+     233,
+     224,
+     193
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     150,
+     386,
+     650,
+     446
+    ],
+    "ko": "겨울 첫 달, 큰 보리수는 온통 꽃으로 덮였습니다. 보리수는 땀바빤니섬에 영원히 뿌리내려 온전한 평화를 비추었습니다.",
+    "cover": [
+     235,
+     226,
+     193
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
