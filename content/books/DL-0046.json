@@ -29,7 +29,7 @@
   ],
   "videos": [],
   "book_type": "법문집",
-  "original_title": "The Doctrine Of Paticcasamuppada",
+  "original_title": "The Doctrine of Paṭiccasamuppāda",
   "original_language": [
     "영어"
   ],
@@ -127,10 +127,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0046/DL-0046_1판2쇄.pdf"
+        "url": "pdf/DL-0046/DL-0046_1판2쇄.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
