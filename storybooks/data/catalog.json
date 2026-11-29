@@ -55550,6 +55550,10 @@
     {
      "story": "008-Gamani.htm",
      "label": "08 Gāmaṇi Jātaka"
+    },
+    {
+     "story": "009-Maghadeva.htm",
+     "label": "09 Maghadeva Jātaka"
     }
    ],
    "stories": {
@@ -56271,6 +56275,80 @@
       },
       {
        "img": "images/008-Gamani-31.jpg"
+      }
+     ]
+    },
+    "009-Maghadeva.htm": {
+     "file": "009-Maghadeva.htm",
+     "title": "09 Maghadeva Jātaka",
+     "summary": "",
+     "intro": "",
+     "items": [
+      {
+       "img": "images/009-Maghadeva-01.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-02.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-03.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-04.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-05.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-06.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-07.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-08.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-09.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-10.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-11.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-12.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-13.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-14.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-15.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-16.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-17.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-18.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-19.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-20.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-21.jpg"
+      },
+      {
+       "img": "images/009-Maghadeva-22.jpg"
       }
      ]
     }
