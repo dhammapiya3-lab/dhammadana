@@ -85,7 +85,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#F7F1E5">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Noto+Sans:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/sb.css?v=${V}">
 </head>
 <body data-page="${page}">

@@ -2,7 +2,7 @@
 :root{
   --paper:#FAF7F0; --paper-2:#F3EEE3; --ink:#2B2622; --ink-soft:#6E655C; --line:#E6DFD3;
   --robe:#9C5A2E; --robe-soft:#F1E3D6; --leaf:#5F6B52; --leaf-soft:#E7EADF; --card:#FFFDF8;
-  --serif:'Noto Serif KR',Georgia,serif; --sans:'Noto Sans KR',system-ui,sans-serif; --wrap:1180px;
+  --serif:'Noto Serif','Noto Serif KR',Georgia,serif; --sans:'Noto Sans','Noto Sans KR',system-ui,sans-serif; --wrap:1180px;
 }
 @media (prefers-color-scheme: dark){:root{
   --paper:#1E1A17; --paper-2:#26211D; --ink:#ECE4D8; --ink-soft:#AFA496; --line:#3A332D;
