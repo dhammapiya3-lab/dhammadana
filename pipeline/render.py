@@ -197,10 +197,15 @@ def render(src_path, boxes):
                                 U = ((U > 0) | (cv2.dilate((of > 0).astype(np.uint8), np.ones((max(5, W // 150),) * 2, np.uint8)) > 0)).astype(np.uint8)
                         except Exception:
                             pass
+                    # 둘레 매끈하게 (2026-11-29 운영자: 테두리가 울퉁불퉁) — 흐리게 한 뒤 반으로 잘라 부드러운 곡선
+                    kb_ = max(9, (W // 60) | 1)
+                    U = (cv2.GaussianBlur(U.astype(np.float32), (kb_, kb_), 0) > 0.5).astype(np.uint8)
+                    U = cv2.morphologyEx(U, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (max(5, W // 200),) * 2))
                     out[U > 0] = col
                     b["_umask"] = U
                     cs, _ = cv2.findContours(U, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
-                    cv2.drawContours(out, cs, -1, (30, 30, 30), max(2, int(2 * kk_)), cv2.LINE_AA)
+                    cs = [cv2.approxPolyDP(c_, max(1.0, W / 1600), True) for c_ in cs]
+                    cv2.drawContours(out, cs, -1, (30, 30, 30), max(2, int(2.4 * kk_)), cv2.LINE_AA)
                 else:
                     out[inner > 0] = col
             elif b.get("fill"):  # 단색 이름표: 바탕색으로 칠함 (메우기가 번지는 작은 흰 딱지)
