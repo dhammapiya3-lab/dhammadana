@@ -1,0 +1,677 @@
+[
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     332,
+     702,
+     362
+    ],
+    "ko": "삼붓다께서 땀바빤니를 바라보시다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     100,
+     362,
+     702,
+     436
+    ],
+    "ko": "깨달음을 얻으신 지 다섯 해째, 영광스러운 삼붓다께서는 꼬살라의 제따와나 숲에 머무셨습니다. 세상을 두루 살피시던 빛을 주시는 진리의 왕께서는 아름다운 땀바빤니섬을 보시고, 그곳에 무섭고 사나운 싸움이 일어나려 함을 아셨습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     112,
+     352,
+     690,
+     382
+    ],
+    "ko": "산 뱀과 바다 뱀의 사나운 전쟁",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     112,
+     382,
+     690,
+     448
+    ],
+    "ko": "산과 바다의 나가가 보석 왕좌를 두고 싸웠습니다. 힘센 마호다라와 빛나는 쭐로다라가 군대를 세웠고, 독이 무서운 나가들은 섬의 백 요자나를 사막으로 만들겠다고 울부짖었습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     18,
+     310,
+     782,
+     340
+    ],
+    "ko": "멸망 직전의 세상을 향한 자비",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     18,
+     340,
+     782,
+     444
+    ],
+    "ko": "나가 왕들의 눈먼 분노를 보신 거룩한 유행자께서는 섬이 무너지리라는 것을 아셨습니다. 나가들을 향한 깊은 자비와 그 땅의 앞날의 복을 위해, 그분은 나서서 섬을 지키기로 하셨습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     322,
+     770,
+     352
+    ],
+    "ko": "사밋디 신이 하늘나무를 뽑아 들다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     352,
+     770,
+     420
+    ],
+    "ko": "제따와나의 신들이 함께 가겠다고 했지만 삼붓다께서는 하나만 고르셨습니다. 명을 받고 기뻐한 사밋디 신은 자기가 사는 나무를 뽑아 사람 가운데 가장 높은 분 뒤에 받쳐 들고, 길 내내 하늘 그늘을 드리웠습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     322,
+     772,
+     352
+    ],
+    "ko": "싸움터에 무서운 어둠이 내리다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     28,
+     352,
+     772,
+     420
+    ],
+    "ko": "사나운 나가들이 싸우는 곳에 이르신 자비로운 스승께서는 그들 사이 허공에 머무셨습니다. 큰 신통으로 깊고 무서운 어둠을 일으키시니, 겁에 질린 나가들은 서로를 보지 못하고 무기를 내던졌습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     322,
+     772,
+     352
+    ],
+    "ko": "삼붓다께서 밝은 달처럼 빛나시다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     28,
+     352,
+     772,
+     420
+    ],
+    "ko": "공포에 질린 나가들을 보신 승리자께서는 자애의 마음을 보내시고 따뜻한 빛을 내셨습니다. 여섯 가지 빛깔로 찬란하게 세상의 열 방향을 비추시니, 그들에게 밝은 달처럼 보이셨습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     322,
+     772,
+     352
+    ],
+    "ko": "사람 가운데 가장 높은 분께서 참된 법을 설하시다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     28,
+     352,
+     772,
+     438
+    ],
+    "ko": "삼붓다께서 사나운 왕들에게 말씀하셨습니다. “성냄은 어리석은 이의 마음에서 일어나 작게 시작해 크게 자란다. 작은 왕좌 하나로 서로를 죽이지 마라.” 그분은 지옥의 모습으로 그들을 일깨우시고, 열반(Nibbāna)의 평화로움을 펼쳐 보이셨습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     322,
+     772,
+     352
+    ],
+    "ko": "팔십 꼬띠의 중생이 귀의하다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     28,
+     352,
+     772,
+     438
+    ],
+    "ko": "참된 법에 감동한 팔십 꼬띠의 나가들이 엎드렸습니다. 나가들은 사나운 싸움이 파멸만 부른다는 것을 깨닫고 서로 화해했습니다. 그리고 함께 부처님께 귀의했습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     94,
+     336,
+     706,
+     366
+    ],
+    "ko": "고귀한 웰루리야 왕좌를 바치다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     94,
+     366,
+     706,
+     448
+    ],
+    "ko": "온전한 평화를 되찾으려고 두 나가 왕은 전쟁의 까닭이던 바로 그것을 바쳤습니다. 삼붓다께서는 잠잠히 계심으로 찬란한 웰루리야 왕좌를 받으셨습니다. 기뻐한 팔십 꼬띠의 나가들은 큰 음식과 마실 것을 올렸습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     54,
+     320,
+     746,
+     350
+    ],
+    "ko": "마니악키까가 여래께 다시 오시기를 청하다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     54,
+     350,
+     746,
+     438
+    ],
+    "ko": "깔리야니 강의 의로운 나가 마니악키까는 이 큰 힘과 자비를 보았습니다. 믿음이 차오른 그는 깊이 절하며 여래께 청했습니다. “위대한 성자께서 한 번 더 자비를 베푸소서. 다시 오시면 제가 받들어 모시겠습니다.”",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     320,
+     748,
+     350
+    ],
+    "ko": "오래 갈 평화의 표시를 남기시다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     50,
+     350,
+     748,
+     438
+    ],
+    "ko": "자비로 가득하신 세존께서는 그 청을 받아들이셨습니다. 제따와나로 돌아가시기 전에 승리자께서 이르셨습니다. “이 왕좌를 여기 두고, 이 키라빨라 나무도 여기 서 있게 하라. 나가들이여, 모두 이 나무와 왕좌에 예배하라.”",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     16,
+     328,
+     784,
+     358
+    ],
+    "ko": "깔리야니 강의 보석 누각",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     16,
+     358,
+     784,
+     442
+    ],
+    "ko": "여덟째 해에 나가 왕 마니악키까가 위대한 영웅을 청했습니다. 제따와나에서 허공으로 가신 삼붓다께서는 길들여진 비구 오백 명과 함께 깔리야니 강에 이르셨습니다. 나가들은 그들을 보석으로 된 찬란한 누각으로 맞아들였습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     350,
+     754,
+     380
+    ],
+    "ko": "훗날 마하투빠가 설 자리에서 선정에 드시다",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     46,
+     380,
+     754,
+     448
+    ],
+    "ko": "삼붓다께서는 제자들과 함께 앉아 선정에 드시고, 자애를 사방으로 펼치셨습니다. 부처님과 제자들은 바로 이 자리에서 일곱 번 선정에 드셨습니다. 훗날 가장 뛰어난 마하투빠가 세워질 거룩한 땅입니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     10,
+     346,
+     790,
+     376
+    ],
+    "ko": "허공을 지나 디가와삐로",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     10,
+     376,
+     790,
+     440
+    ],
+    "ko": "마니악키까의 큰 공양을 받으신 삼붓다께서는 다시 허공에 오르셨습니다. 디가와삐 쩨띠야 자리에 내려 선정에 드신 뒤, 언젠가 거룩한 보리수가 설 아름다운 마하메가와나 동산으로 곧장 가셨습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Conquering-of-the-Nagas-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     78,
+     346,
+     722,
+     376
+    ],
+    "ko": "위대한 부처님들의 끊이지 않는 계보",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     78,
+     376,
+     722,
+     448
+    ],
+    "ko": "동산에서 빛을 주시는 분께서 큰 예언을 하셨습니다. 이 자리는 옛 부처님 세 분, 까꾸산다·꼬나가마나·깟사빠 부처님께서 거룩하게 하신 곳입니다. 이제 고따마 삼붓다께서 이곳에서 선정에 드시어, 섬의 영원하고 끊이지 않는 거룩한 계보를 굳히셨습니다.",
+    "cover": [
+     242,
+     234,
+     216
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
