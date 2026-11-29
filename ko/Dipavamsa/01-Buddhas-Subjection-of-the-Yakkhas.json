@@ -1,0 +1,677 @@
+[
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     58,
+     640,
+     116
+    ],
+    "ko": "섬의 상서로운 역사",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     150,
+     334,
+     650,
+     400
+    ],
+    "ko": "기쁨과 즐거움을 일으키고 마음을 고요하고 기쁘게 하는 역사를 들려드리니, 귀 기울여 들으십시오. 성자들로부터 전해 내려온 이 흠 없고 상서로운 이야기를 받아 지니십시오.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     30,
+     650,
+     80
+    ],
+    "ko": "사람 가운데 가장 높은 분은 흔들리지 않으셨습니다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     372,
+     770,
+     446
+    ],
+    "ko": "나무들의 왕 아래 흔들림 없는 자리에 앉으신 두려움 없는 사자께서 마라와 그 군대를 이기셨습니다. 신통한 눈과 존재의 원인을 꿰뚫어 아신 위대한 성자께서는 가장 뛰어난 일체지를 얻으셨습니다. 이렇게 처음으로 '붓다'라는 이름이 생겼습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     20,
+     152,
+     240,
+     216
+    ],
+    "ko": "다섯 가지 눈을 펼치시다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     20,
+     216,
+     240,
+     424
+    ],
+    "ko": "한순간에 부처님께서는 온 세상을 살피십니다. 다섯 가지 눈을 펼치신 사람 가운데 가장 높은 분께서는 거스를 수 없는 지혜의 힘을 보내셨습니다. 티 없는 스승께서는 가장 뛰어난 랑까섬을 보셨습니다. 기름진 땅, 보물의 광산이며 옛 부처님들께서 찾으셨던 곳입니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     180,
+     34,
+     620,
+     76
+    ],
+    "ko": "법이 머물 미래의 안식처",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     36,
+     366,
+     764,
+     436
+    ],
+    "ko": "자비로우신 분께서는 영광스러운 담마아소까 왕이 잠부디빠를 다스릴 때를 미리 보셨습니다. 그의 아들, 지혜로운 마힌다는 랑까섬을 교화하는 학식 높은 스승이 될 것입니다. 이 깊은 인연을 아신 거룩한 부처님께서는 이 섬에 하늘의 보호를 두셨습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     22,
+     34,
+     448,
+     80
+    ],
+    "ko": "피에 굶주린 귀신들의 무리",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     436,
+     326,
+     794,
+     438
+    ],
+    "ko": "그때 랑까 땅은 큰 숲과 무서운 것들로 덮여 있었습니다. 피에 굶주린 무서운 약카와 사나운 삐사짜들이 사악한 생각을 품고 모여 있었습니다. 그들은 부처님들의 가르침을 받아들일 수 없었지만, 성자께서는 그들의 힘을 뿌리 뽑을 수 있음을 아셨습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     46,
+     720,
+     94
+    ],
+    "ko": "고행자는 따르는 이들을 잃을까 두려워했습니다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     196,
+     94,
+     640,
+     244
+    ],
+    "ko": "우루웰라에서 큰 제사가 준비되었습니다. 고행자 깟사빠는 얻을 이익을 생각하며 비천한 마음을 품었습니다. 그는 위대한 사문 고따마께서 모임에서 신통을 보여 자기 몫을 빼앗을까 두려워했습니다. 여래께서는 곧바로 그의 속셈과 바람을 아셨습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     60,
+     392,
+     126
+    ],
+    "ko": "아노땃따 호수에서 하늘로 오르시다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     126,
+     392,
+     268
+    ],
+    "ko": "고행자의 자존심을 아껴 주려고 성자께서는 신통으로 탁발을 가셨습니다. 아노땃따 호숫가에서 선정과 자비로운 생각에 잠기셨습니다. 랑까의 무서운 귀신들을 생각하신 위대한 영웅께서는 하늘로 올라 잠부디빠에서 이리로 날아오셨습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     24,
+     42,
+     364,
+     76
+    ],
+    "ko": "사악한 무리 위 허공에 머무시다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     24,
+     76,
+     364,
+     186
+    ],
+    "ko": "약카들이 모인 한가운데, 그들 머리 위 허공에 위대한 영웅께서 서 계셨습니다. 무리는 삼붓다를 보고도 부처님인 줄 몰랐습니다. 자기들에게 도전하러 온 또 다른 힘센 약카라고 여겼습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     284,
+     400,
+     318
+    ],
+    "ko": "사나운 자연을 일으키시다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     28,
+     318,
+     400,
+     424
+    ],
+    "ko": "영웅께서는 서서 신통을 보이셨습니다. 곧바로 가장 높은 선정에 드시어 수많은 빗방울을 품은 짙은 구름을 모으시고, 사악한 무리 위로 얼어붙는 비와 살을 에는 찬바람, 무서운 어둠을 보내셨습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     22,
+     44,
+     366,
+     78
+    ],
+    "ko": "따뜻함을 건 약속",
+    "cover": [
+     14,
+     14,
+     14
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     22,
+     78,
+     366,
+     184
+    ],
+    "ko": "부처님께서 얼어붙은 약카들에게 말씀하셨습니다. “너희에게 열기를 보내 주겠다. 내가 앉을 자리를 다오. 나에게는 이 어려움을 없앨 불의 힘이 있다.” 따뜻함이 간절한 무리는 그 힘을 보여 보라며 받아들였습니다.",
+    "cover": [
+     14,
+     14,
+     14
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     196,
+     48,
+     608,
+     82
+    ],
+    "ko": "견딜 수 없는 열기의 깔개",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     196,
+     82,
+     608,
+     170
+    ],
+    "ko": "부처님께서 앉으시어 곧 사납게 타오르는 불을 일으키셨습니다. 깔개는 겁(kappa)이 끝날 때의 불처럼 큰 열기를 내뿜어 구름이나 이글거리는 쇠산처럼 보였고, 해 같은 열기가 온 섬에 퍼졌습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     226,
+     302,
+     574,
+     330
+    ],
+    "ko": "열 방향으로 흩어지다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     226,
+     330,
+     574,
+     414
+    ],
+    "ko": "무서운 열기가 무리 속으로 스며들었습니다. “어디로 가야 살까? 이 힘센 약카가 태우면 우리는 겨 한 줌처럼, 바람에 날리는 먼지처럼 죽고 말 것이다.” 겁에 질린 약카들은 열 방향으로 달아났습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     172,
+     112,
+     470,
+     140
+    ],
+    "ko": "겁에 질린 마음에 기쁨을 주시다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     172,
+     140,
+     470,
+     292
+    ],
+    "ko": "괴로워하는 약카들을 보신 행복을 주시는 분은 그들 마음에 기쁨을 줄 길을 생각하셨습니다. 그분이 찾아내신 섬 기리디빠는 푸른 숲과 좋은 먹을거리가 가득하고, 무엇보다 사람이 없어 사나운 귀신들에게 꼭 맞았습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     222,
+     296,
+     578,
+     324
+    ],
+    "ko": "두 섬을 끌어 모으시다",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     222,
+     324,
+     578,
+     436
+    ],
+    "ko": "모두의 행복을 헤아리신 성자께서는 두 섬을 맞바꾸셨습니다. 고따마께서는 신통으로 굵은 밧줄로 황소를 끌듯 기리디빠를 끌어오셨습니다. 약카들은 새 안식처로 달려가 다시는 돌아오지 않았고, 성자께서는 섬을 제자리로 돌려놓으셨습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/01-Buddhas-Subjection-of-the-Yakkhas-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     212,
+     136,
+     594,
+     172
+    ],
+    "ko": "오래 가는 평화를 세우시다",
+    "cover": [
+     250,
+     244,
+     226
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     212,
+     172,
+     594,
+     290
+    ],
+    "ko": "사람 아닌 이들에게 기쁨이 돌아온 것을 보신 승리자(지나)께서는 보호의 주문을 외우셨습니다. 랑까를 세 번 도시며 영원한 안전을 지킬 보호를 세우셨습니다. 모든 괴로움을 가라앉히신 여래께서는 평화로이 우루웰라로 돌아가셨습니다.",
+    "cover": [
+     250,
+     244,
+     226
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
