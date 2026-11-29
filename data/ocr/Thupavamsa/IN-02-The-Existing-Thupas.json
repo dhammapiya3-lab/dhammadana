@@ -1,0 +1,334 @@
+[
+ {
+  "img": "images/IN-02-The-Existing-Thupas-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     183,
+     301
+    ],
+    "bbox": [
+     555,
+     946,
+     2096,
+     1336
+    ],
+    "shape": "box",
+    "en": "The Legend of the Thupas Thipas The Lineage of Awakened Ones, the Fate of their Relics, and the Monuments of Devotion",
+    "conf": 75
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     182,
+     19
+    ],
+    "bbox": [
+     572,
+     56,
+     2076,
+     423
+    ],
+    "shape": "box",
+    "en": "At the dawn of this lineage, Dipankara, He of the Ten Powers, arrived in the city of Ramma. Surrounded by four hundred thousand Arahats, he praised the Bodhisatta. Here, the great prediction was made: the ascetic would one ey become the Awakened One, Gotama.",
+    "conf": 55
+   }
+  ],
+  "loose": [
+   "‘at",
+   "V6,"
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     285,
+     159
+    ],
+    "bbox": [
+     916,
+     506,
+     1732,
+     1038
+    ],
+    "shape": "box",
+    "en": "Across immeasurable aeons, the Bodhisatta sought enlightenment. He served past Buddhas in many forms: As the psychic Naga king Atula Asa mighty lion in an uninhabited forest Asa great universal monarch Through immense gifts and unwavering devotion, his path was forged.",
+    "conf": 54
+   }
+  ],
+  "loose": [
+   "NY,"
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     164,
+     319
+    ],
+    "bbox": [
+     403,
+     1028,
+     2318,
+     1375
+    ],
+    "shape": "box",
+    "en": "When an Awakened One accomplished all duties, they waned out into the Nirvana-state, leaving no substratum for rebirth. Their consciousness emancipated like fire extinguishing upon the exhaustion of its fuel. What remained for the world were their sacred relics",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "VAN"
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     273,
+     35
+    ],
+    "bbox": [
+     704,
+     106,
+     1944,
+     307
+    ],
+    "shape": "box",
+    "en": "The Fate of the Relics Not all sacred remains shared the same destiny",
+    "conf": 85
+   },
+   {
+    "seed": [
+     85,
+     352
+    ],
+    "bbox": [
+     198,
+     1134,
+     1071,
+     1448
+    ],
+    "shape": "box",
+    "en": "Compact as Golden Image Sixteen sages, including Dipankara Mangala, Kassapa, and Sujata, whose relics stood perfectly whole",
+    "conf": 92
+   },
+   {
+    "seed": [
+     490,
+     349
+    ],
+    "bbox": [
+     1594,
+     1134,
+     2466,
+     1445
+    ],
+    "shape": "box",
+    "en": "Scattered in Different Directions: Eight great sages, including Revata Sobhita, Paduma, and Phussa, whose relics spread widely",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     81,
+     30
+    ],
+    "bbox": [
+     36,
+     93,
+     1382,
+     668
+    ],
+    "shape": "box",
+    "en": "Understanding the Seal Scale The ancient texts measure the grand Thipas in immense units of distance Gavuta: quarter of Yojana: Approximately 7 to 8 miles To build Thupa even one Yojana wide was monumental act of devotion by the dwellers of Jambudipa.",
+    "conf": 50
+   }
+  ],
+  "loose": [
+   "INVE"
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     605,
+     288
+    ],
+    "bbox": [
+     1610,
+     949,
+     2559,
+     1458
+    ],
+    "shape": "box",
+    "en": "Monuments of Immense Scale_ For the earliest Buddhas, the people of the Jambu island constructed Thipas of unfathomable size Dipankara: 36 yojanas Mangala: 30 yojanas Anomadassin: 25 yojanas These were cosmic monuments built by assembled multitudes",
+    "conf": 75
+   }
+  ],
+  "loose": [
+   "SS/",
+   "WN)",
+   "Vow",
+   "AY,"
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     44,
+     54
+    ],
+    "bbox": [
+     109,
+     159,
+     1068,
+     1157
+    ],
+    "shape": "box",
+    "en": "The Later Monuments As aeons passed, the scale shifted though the devotion remained absolute Kassapa’s Thupa: 1 yojana Kakusandha’s Thipa: 1 gavuta Sujata’s Thupa: 1 gavuta Though smaller in expanse, they were unmatched in their intricate beauty and the immense wealth of their materials",
+    "conf": 77
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     215,
+     56
+    ],
+    "bbox": [
+     681,
+     159,
+     1967,
+     711
+    ],
+    "shape": "box",
+    "en": "The ‘Mud-Work’ and ‘Water-Work’ 2 The Thupas 1D jar iar} were teal built 3 with miraculous co wealth. Foundations were laid with pounded stones. Mortar was crafted from yellow and red orpiments. The ‘water-work’ utilized fine oil and ghee. precious jewels, each valued at ten million coins.",
+    "conf": 38
+   }
+  ],
+  "loose": [
+   "VAN"
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     212,
+     287
+    ],
+    "bbox": [
+     602,
+     926,
+     2047,
+     1438
+    ],
+    "shape": "box",
+    "en": "Whenever Thupa was consecrated, 6 or an Awakened asf One spoke, the order gathered. Thousands of Arahats eancage assembled. Monks and nuns, pure in mind, offered their reverence. Through aes them, the teaching Pa of the world-lords was oO widespread, saving many from misery.",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     232,
+     26
+    ],
+    "bbox": [
+     512,
+     73,
+     2166,
+     380
+    ],
+    "shape": "box",
+    "en": "The relics of the Awakened Ones The relics of the Awakened Ones, whether scattered across the earth or resting compact as golden images, endure. These great Thipas stand so that faithful persons may adore them reverentially. They were compiled for the serene joy and emotion of all good people.",
+    "conf": 54
+   }
+  ],
+  "loose": []
+ }
+]

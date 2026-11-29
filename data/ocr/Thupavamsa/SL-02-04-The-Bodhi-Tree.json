@@ -1,0 +1,394 @@
+[
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Scroll",
+   "the",
+   "Dhamma",
+   "The",
+   "Arrival",
+   "the",
+   "Bodhi-Tree",
+   "and",
+   "the",
+   "Legend",
+   "the",
+   "Thupas",
+   "Lanka"
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     289,
+     39
+    ],
+    "bbox": [
+     856,
+     99,
+     1792,
+     605
+    ],
+    "shape": "box",
+    "en": "Lady Anula sought to renounce the world. Elder Mahinda declared women must be ordained by women. message spanned the ocean: send the Elder Sanghamitta, and the sacred Bodhi-tree of the Enlightened One.",
+    "conf": 63
+   }
+  ],
+  "loose": [
+   "NOY"
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "King",
+   "Dhammasoka",
+   "made",
+   "solemn",
+   "declaration.",
+   "Marked",
+   "with",
+   "red",
+   "arsenic",
+   "upon",
+   "silver",
+   "seat,",
+   "the",
+   "great",
+   "Bodhi-tree",
+   "severed",
+   "itself",
+   "without",
+   "blade,",
+   "resting",
+   "perfectly",
+   "within",
+   "golden",
+   "vase."
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     511,
+     68
+    ],
+    "bbox": [
+     1561,
+     116,
+     2589,
+     506
+    ],
+    "shape": "bubble",
+    "en": "The golden ship entered the great ocean Waves stilled. Five-colored lotuses blossomed upon the water. Heavenly instruments resounded across sky and sea as the sacred branch traveled to Jambukola",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "King",
+   "Devanampiyatissa",
+   "into",
+   "the",
+   "sea,",
+   "lifting",
+   "the",
+   "Bodhi-tree",
+   "upon",
+   "his",
+   "head",
+   "For",
+   "three",
+   "days",
+   "the",
+   "shore,",
+   "honored",
+   "granting",
+   "the",
+   "absolute",
+   "lordship",
+   "Tambapanni",
+   "Go}",
+   "Aly",
+   "waded",
+   "‘aq"
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     310,
+     200
+    ],
+    "bbox": [
+     985,
+     602,
+     1663,
+     942
+    ],
+    "shape": "box",
+    "en": "The tree was planted in the Mahamegha-grove—the same place where four Enlightened Ones had sat in the trance of cessation, each beneath their own sacred tree",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "ANG",
+   "WF;",
+   "LAS"
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Lady",
+   "women",
+   "Arahatship.",
+   "Arittha",
+   "five",
+   "hundred",
+   "men",
+   "renounced",
+   "under",
+   "Mahinda,",
+   "also",
+   "was",
+   "firmly",
+   "rooted.",
+   "Be.",
+   "established",
+   "Anula",
+   "and",
+   "thousand",
+   "the",
+   "world",
+   "attaining",
+   "Arahatship.",
+   "The",
+   "Living",
+   "Order",
+   "was"
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     215,
+     367
+    ],
+    "bbox": [
+     612,
+     1164,
+     2037,
+     1362
+    ],
+    "shape": "box",
+    "en": "The Ki ngscatte scattered fl flowers. owers The earth fe mbled violently. violently. Elder Mahinda prophesied two architectural marvels: future hall forthe the Order, and ind the incom Great Thiipa of the Blessed Buddha,",
+    "conf": 51
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     82,
+     162
+    ],
+    "bbox": [
+     195,
+     440,
+     674,
+     919
+    ],
+    "shape": "box",
+    "en": "will build it,” the King urged. “No,” Mahinda replied.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     618,
+     190
+    ],
+    "bbox": [
+     1984,
+     618,
+     2463,
+     1283
+    ],
+    "shape": "box",
+    "en": "“Your grandson, Dutthagamani Abhaya, shall build it.” twelve-cubit stone pillar was inscribed to preserve the prophecy for the future.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     268,
+     19
+    ],
+    "bbox": [
+     863,
+     50,
+     1785,
+     301
+    ],
+    "shape": "box",
+    "en": "Placing sacred relics within the Supreme Buddha’s alms bowl upon an elephant, the King constructed magnificent Thipa at the distance of every yojana across the entire island of Tambapanni.",
+    "conf": 86
+   }
+  ],
+  "loose": [
+   "WES"
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "KOA",
+   "Peace",
+   "gave",
+   "way",
+   "turbulence.",
+   "Rightful",
+   "kings",
+   "fell",
+   "sea-faring",
+   "usurpers.",
+   "Yet,",
+   "through",
+   "decades",
+   "capture",
+   "and",
+   "Tamil",
+   "rule,",
+   "the",
+   "lineage",
+   "survived",
+   "fulfill",
+   "the",
+   "ancient",
+   "stone",
+   "prophecy:",
+   "Dutthagamani",
+   "Abhaya",
+   "became",
+   "king."
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "GEN",
+   "The",
+   "Bodhi-tree",
+   "was",
+   "the",
+   "seed.",
+   "The",
+   "Arahats",
+   "were",
+   "the",
+   "living",
+   "breath.",
+   "The",
+   "were",
+   "the",
+   "unshakeable",
+   "foundation.",
+   "Together,",
+   "these",
+   "three",
+   "pillars",
+   "established",
+   "eternal",
+   "Buddhist",
+   "civilization",
+   "Lanka.",
+   "WAS"
+  ]
+ }
+]

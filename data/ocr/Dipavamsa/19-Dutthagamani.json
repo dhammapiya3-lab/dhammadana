@@ -1,0 +1,555 @@
+[
+ {
+  "img": "images/19-Dutthagamani-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     232,
+     305
+    ],
+    "bbox": [
+     595,
+     942,
+     2152,
+     1435
+    ],
+    "shape": "box",
+    "en": "The Ble Chronicle 1 of Merit Kings, Monuments, and the Sangha in the Dipavamsa An architectural and spiritual history of ancient Sri Lanka.",
+    "conf": 53
+   }
+  ],
+  "loose": [
+   "Whe",
+   "LZ,"
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     479,
+     56
+    ],
+    "bbox": [
+     1375,
+     162,
+     2417,
+     413
+    ],
+    "shape": "box",
+    "en": "FOUR ERAS OF PATRONAGE",
+    "conf": 95
+   },
+   {
+    "seed": [
+     238,
+     101
+    ],
+    "bbox": [
+     747,
+     268,
+     1144,
+     427
+    ],
+    "shape": "box",
+    "en": "The Great",
+    "conf": 96
+   },
+   {
+    "seed": [
+     144,
+     262
+    ],
+    "bbox": [
+     347,
+     860,
+     764,
+     992
+    ],
+    "shape": "box",
+    "en": "Lajjitissa: The Generous Provider",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Dutthagamani-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     493,
+     56
+    ],
+    "bbox": [
+     946,
+     162,
+     1706,
+     413
+    ],
+    "shape": "box",
+    "en": "Dutthagamani’s Maste",
+    "conf": 89
+   },
+   {
+    "seed": [
+     164,
+     363
+    ],
+    "bbox": [
+     235,
+     1200,
+     1147,
+     1369
+    ],
+    "shape": "box",
+    "en": "Lohapasada quadrangular palace, nine stories high. Erected at an expense of thirty kotis.",
+    "conf": 69
+   },
+   {
+    "seed": [
+     549,
+     363
+    ],
+    "bbox": [
+     1501,
+     1200,
+     2414,
+     1369
+    ],
+    "shape": "box",
+    "en": "Mahathtpa The most excellent Mahathupa. athiip: Constructed by expending twenty invaluable treasures.",
+    "conf": 72
+   }
+  ],
+  "loose": [
+   "DAG"
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     85,
+     55
+    ],
+    "bbox": [
+     238,
+     169,
+     883,
+     374
+    ],
+    "shape": "box",
+    "en": "Laying the Sacred Foundation",
+    "conf": 96
+   },
+   {
+    "seed": [
+     627,
+     146
+    ],
+    "bbox": [
+     2073,
+     417,
+     2423,
+     1369
+    ],
+    "shape": "box",
+    "en": "Crystal and Silver (12 layers) Stones (8 layers) Small Gravel a5 (Marumba) Plate of Iron Pure Earth, Bricks, and Clay Great Stones and Chunnam",
+    "conf": 68
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Dutthagamani-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     80,
+     64
+    ],
+    "bbox": [
+     185,
+     182,
+     1283,
+     370
+    ],
+    "shape": "box",
+    "en": "The Sangha Assembles",
+    "conf": 96
+   },
+   {
+    "seed": [
+     554,
+     61
+    ],
+    "bbox": [
+     1647,
+     185,
+     2417,
+     565
+    ],
+    "shape": "box",
+    "en": "Three laypeople held the circle describing the Thiipa’s base Nandisena (Father) Sumanadevi (Mother) Suppatitthitabrahma (Son)",
+    "conf": 82
+   },
+   {
+    "seed": [
+     134,
+     367
+    ],
+    "bbox": [
+     288,
+     1190,
+     1170,
+     1375
+    ],
+    "shape": "box",
+    "en": "Fourteen teen wise Theras traveled from Jambudipa (India) to bless the site",
+    "conf": 43
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Dutthagamani-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     82,
+     65
+    ],
+    "bbox": [
+     185,
+     182,
+     1283,
+     370
+    ],
+    "shape": "box",
+    "en": "Lajjitissa’s Generosity",
+    "conf": 91
+   },
+   {
+    "seed": [
+     542,
+     67
+    ],
+    "bbox": [
+     1647,
+     185,
+     2417,
+     506
+    ],
+    "shape": "box",
+    "en": "To Bhikkhunis Listened to their well-spoken speech and granted whatever they desired.",
+    "conf": 91
+   },
+   {
+    "seed": [
+     132,
+     139
+    ],
+    "bbox": [
+     311,
+     440,
+     1045,
+     698
+    ],
+    "shape": "box",
+    "en": "To Itinerant Bhikkhus 5 Provided medicaments for their comfort.",
+    "conf": 70
+   },
+   {
+    "seed": [
+     143,
+     418
+    ],
+    "bbox": [
+     387,
+     1359,
+     2265,
+     1481
+    ],
+    "shape": "box",
+    "en": "Architecture: Constructed the Silathupa and the Jalaka assembly hall.",
+    "conf": 58
+   }
+  ],
+  "loose": [
+   "fil"
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     236,
+     21
+    ],
+    "bbox": [
+     708,
+     50,
+     1941,
+     225
+    ],
+    "shape": "box",
+    "en": "Vattagamani's Triumph",
+    "conf": 38
+   },
+   {
+    "seed": [
+     81,
+     127
+    ],
+    "bbox": [
+     155,
+     400,
+     536,
+     813
+    ],
+    "shape": "box",
+    "en": "The Conquest Defeated Dathika, ending the fourteen-year reign of five previous kings.",
+    "conf": 93
+   },
+   {
+    "seed": [
+     558,
+     337
+    ],
+    "bbox": [
+     1561,
+     1104,
+     2390,
+     1365
+    ],
+    "shape": "box",
+    "en": "The Legacy Reigned twelve years and five months. Erected the Abhayagiri Vihara where the Nigantha Giri once dwelt.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Dutthagamani-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     331,
+     29
+    ],
+    "bbox": [
+     936,
+     89,
+     1716,
+     314
+    ],
+    "shape": "box",
+    "en": "The Seven Champions Vattagamani’s warriors constructed five great monasteries:",
+    "conf": 81
+   },
+   {
+    "seed": [
+     341,
+     300
+    ],
+    "bbox": [
+     889,
+     979,
+     1759,
+     1445
+    ],
+    "shape": "box",
+    "en": "5 Diagnostic Table Uttiya: Dakkhinavihara Saliya: Saliyarama Mula: Mulasaya Pabbata Tissa: Pabbatarama Tissarama Soames Deva Uttara: Devagara",
+    "conf": 33
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Dutthagamani-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     489,
+     31
+    ],
+    "bbox": [
+     1392,
+     89,
+     2457,
+     357
+    ],
+    "shape": "box",
+    "en": "The Laboring King Mahaculi Mahatissa forwent royal privilege, Offering pure physical labor to generate merit",
+    "conf": 71
+   },
+   {
+    "seed": [
+     79,
+     316
+    ],
+    "bbox": [
+     195,
+     1038,
+     1180,
+     1336
+    ],
+    "shape": "box",
+    "en": "“Worked paddy fields to pay Thera Summa Labored three full years at sugar-mill. Donated thousand kotis to the Bhikkhus oe",
+    "conf": 49
+   }
+  ],
+  "loose": [
+   "INS",
+   "Nig"
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     292,
+     31
+    ],
+    "bbox": [
+     932,
+     89,
+     1716,
+     235
+    ],
+    "shape": "box",
+    "en": "pathways to Merit",
+    "conf": 54
+   },
+   {
+    "seed": [
+     72,
+     215
+    ],
+    "bbox": [
+     172,
+     377,
+     757,
+     1322
+    ],
+    "shape": "box",
+    "en": "(Ct Massive Wealth (Dutthagamani) Spent untold kotis and priceless treasures on grand monuments",
+    "conf": 47
+   },
+   {
+    "seed": [
+     471,
+     251
+    ],
+    "bbox": [
+     1032,
+     377,
+     1617,
+     1322
+    ],
+    "shape": "box",
+    "en": "0 Conquest (Vattagamani) Reclaimed the throne to expand the sacred footprint",
+    "conf": 51
+   },
+   {
+    "seed": [
+     661,
+     153
+    ],
+    "bbox": [
+     1891,
+     377,
+     2480,
+     1322
+    ],
+    "shape": "box",
+    "en": "4 Personal Sacrifice (Mahatissa) Traded royal privilege for manual wage labor to fund his donations",
+    "conf": 81
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Dutthagamani-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     95,
+     242
+    ],
+    "bbox": [
+     195,
+     800,
+     1177,
+     1336
+    ],
+    "shape": "box",
+    "en": "The ultimate Reward. Wise, enlightened Abhaya Dutthagamani, after having performed meritorious deeds, entered after the dissolution of his human body, the body of Tusita god. True devotion ensures eternal peace. Ws",
+    "conf": 50
+   }
+  ],
+  "loose": [
+   "ZAKS"
+  ]
+ }
+]

@@ -1,0 +1,583 @@
+[
+ {
+  "img": "images/06-Asokas-Conversion-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     232,
+     356
+    ],
+    "bbox": [
+     555,
+     1151,
+     2093,
+     1438
+    ],
+    "shape": "box",
+    "en": "The Sovereign’s Awakening: The Conversion of Emperor Asoka and the Building of 84,000 Monasteries. Adapted from the Dipavamsa Chronicle.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Asokas-Conversion-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Tributes",
+   "flowed",
+   "daily",
+   "from",
+   "three",
+   "Upon",
+   "his",
+   "coronation,",
+   "realms:",
+   "healing",
+   "waters",
+   "and",
+   "Piyadassana",
+   "Asoka.",
+   "The",
+   "wheel",
+   "miraculous",
+   "majesty",
+   "entered",
+   "garments",
+   "from",
+   "Devas,",
+   "fragrant",
+   "unguents",
+   "from",
+   "Naga",
+   "kings,",
+   "and",
+   "his",
+   "power",
+   "rolled",
+   "across",
+   "the",
+   "great",
+   "empire",
+   "Jambudipa.",
+   "sugar",
+   "cane,",
+   "paddy",
+   "and",
+   "honey",
+   "made",
+   "bees.",
+   "from",
+   "sugar",
+   "cane,",
+   "Tributes"
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "This",
+   "supreme",
+   "power",
+   "was",
+   "with",
+   "blood",
+   "secure",
+   "his",
+   "reign",
+   "over",
+   "Jambudipa,",
+   "Asoka",
+   "put",
+   "death",
+   "his",
+   "one",
+   "hundred",
+   "brothers,",
+   "continuing",
+   "his",
+   "race",
+   "alone.",
+   "Though",
+   "his",
+   "empire",
+   "was",
+   "rich",
+   "and",
+   "his",
+   "worldly",
+   "merits",
+   "vast,",
+   "his",
+   "mind",
+   "remained",
+   "restless",
+   "purchased"
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "For",
+   "three",
+   "years,",
+   "the",
+   "Emperor",
+   "hosted",
+   "the",
+   "ninety-six",
+   "sects",
+   "false",
+   "doctrines.",
+   "Searching",
+   "for",
+   "truth,",
+   "summoned",
+   "them",
+   "his",
+   "palace",
+   "and",
+   "asked",
+   "exceedingly",
+   "difficult",
+   "question.",
+   "They",
+   "could",
+   "not",
+   "answer.",
+   "Like",
+   "man",
+   "asked",
+   "about",
+   "mango",
+   "tree",
+   "who",
+   "concerning",
+   "lakucha",
+   "tree,",
+   "their",
+   "doctrines",
+   "offered",
+   "true",
+   "refuge.",
+   "mperor",
+   "ice",
+   "hey",
+   "heir"
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     102,
+     402
+    ],
+    "bbox": [
+     202,
+     1313,
+     1061,
+     1461
+    ],
+    "shape": "box",
+    "en": "The ninety-six sects, ignorant of the truth, settled for low seats.",
+    "conf": 93
+   },
+   {
+    "seed": [
+     506,
+     397
+    ],
+    "bbox": [
+     1587,
+     1309,
+     2447,
+     1461
+    ],
+    "shape": "box",
+    "en": "Nigrodha, Buddhist novice, entered. Fearless as lion and stainless as the moon, he bypassed the low stools and took his seat upon the royal throne.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "NOD",
+   "We.",
+   "NOY,"
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     54,
+     70
+    ],
+    "bbox": [
+     149,
+     159,
+     711,
+     1385
+    ],
+    "shape": "box",
+    "en": "Looking upon the Samana, Asoka saw man whose every movement was graceful. His mind was peaceful, his passions destroyed, and his senses perfectly guarde The Emperor rejoiced like poor man discovering hidden treasure Without doubt, this excellent person has reached the highest perfection",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Asokas-Conversion-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     516,
+     117
+    ],
+    "bbox": [
+     1706,
+     367,
+     1941,
+     483
+    ],
+    "shape": "box",
+    "en": "Immortality",
+    "conf": 96
+   },
+   {
+    "seed": [
+     182,
+     374
+    ],
+    "bbox": [
+     546,
+     1230,
+     2103,
+     1458
+    ],
+    "shape": "box",
+    "en": "The novice Ear preached the profound und doctrin doctrine of Earnestness ag (Dhammapada amma 21): “Earnestness ess is the way to immortality, aly indifference is the way to death; the earnest arnest est do not die, the indifferent ea are elke like the dead.” Hearing this, Asoka understood the foundation of the omniscient Buddha’s teachings.",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Asokas-Conversion-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "‘Today",
+   "choose",
+   "refuge",
+   "thee,",
+   "the",
+   "Buddha,",
+   "the",
+   "Dhamma,",
+   "and",
+   "the",
+   "Sangha.’",
+   "Abandoning",
+   "his",
+   "former",
+   "violence,",
+   "Asoka",
+   "announced",
+   "his",
+   "discipleship.",
+   "immediately",
+   "offered",
+   "four",
+   "lacs",
+   "silver",
+   "and",
+   "daily",
+   "portions",
+   "rice",
+   "his",
+   "new",
+   "spiritual",
+   "guide,",
+   "asking",
+   "meet",
+   "the",
+   "wider",
+   "Assembly.",
+   "WWY",
+   "Alc",
+   "“Today"
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     31,
+     379
+    ],
+    "bbox": [
+     99,
+     1240,
+     704,
+     1418
+    ],
+    "shape": "box",
+    "en": "To welcome sixty thousand ascetics, the Emperor ordered the total transformation of Pataliputta",
+    "conf": 93
+   },
+   {
+    "seed": [
+     349,
+     379
+    ],
+    "bbox": [
+     1065,
+     1240,
+     1574,
+     1418
+    ],
+    "shape": "box",
+    "en": "Citizens swept the roads scattering white sand and five-colored flowers",
+    "conf": 93
+   },
+   {
+    "seed": [
+     585,
+     380
+    ],
+    "bbox": [
+     1931,
+     1240,
+     2536,
+     1418
+    ],
+    "shape": "box",
+    "en": "Bands of sweet-voiced musicians and dancers prepared to greet the highly meritorious Congregation with burning torches and perfumed garlands",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "age",
+   "NOY"
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     483,
+     326
+    ],
+    "bbox": [
+     1461,
+     1048,
+     2579,
+     1415
+    ],
+    "shape": "box",
+    "en": "The ruler of the earth shone like Sakka entering the Nandana garden. ae le personally one served the monks highly ous food. When hen en they removed ped their ae hands from their bowls, Is, he gifted ted every ascetic suit of robes, slippers, and medicinal requisites.",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Asokas-Conversion-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sutta",
+   "Vedalla",
+   "Geyya",
+   "Jataka",
+   "Gatha",
+   "Udana",
+   "Asoka",
+   "the",
+   "Assembly",
+   "about",
+   "the",
+   "profound",
+   "divisions",
+   "the",
+   "Dhamma.",
+   "They",
+   "explained",
+   "that",
+   "the",
+   "transcendent",
+   "Truth",
+   "consists",
+   "nine",
+   "branches.",
+   "From",
+   "these",
+   "nine",
+   "branches,",
+   "full",
+   "eighty-four",
+   "thousand",
+   "sections",
+   "the",
+   "Doctrine",
+   "were",
+   "taught",
+   "the",
+   "kinsman",
+   "the",
+   "Sun",
+   "out",
+   "compassion",
+   "for",
+   "created",
+   "beings.",
+   "asked"
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Filled",
+   "with",
+   "joy,",
+   "the",
+   "Emperor",
+   "declared:",
+   "will",
+   "build",
+   "eighty-four",
+   "thousand",
+   "monasteries,",
+   "each",
+   "single",
+   "section",
+   "the",
+   "Truth",
+   "one",
+   "monastery.”",
+   "expended",
+   "ninety-six",
+   "kofis",
+   "treasure",
+   "manifest",
+   "the",
+   "abstract",
+   "Dhamma",
+   "into",
+   "the",
+   "physical",
+   "earth.",
+   "Vell"
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Within",
+   "three",
+   "years,",
+   "eighty-four",
+   "thousand",
+   "monasteries",
+   "were",
+   "completed",
+   "across",
+   "the",
+   "eighty-four",
+   "thousand",
+   "towns",
+   "Jambudipa.",
+   "The",
+   "prince",
+   "who",
+   "had",
+   "conquered",
+   "through",
+   "blood",
+   "held",
+   "seven-day",
+   "festival",
+   "offerings,",
+   "leaving",
+   "behind",
+   "eternal",
+   "legacy",
+   "stone",
+   "and",
+   "Truth.",
+   "ithi",
+   "ave"
+  ]
+ }
+]

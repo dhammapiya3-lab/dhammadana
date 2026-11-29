@@ -1,0 +1,568 @@
+[
+ {
+  "img": "images/IN-05-Depositing-the-Relics-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     168,
+     119
+    ],
+    "bbox": [
+     446,
+     327,
+     2202,
+     668
+    ],
+    "shape": "box",
+    "en": "The Secret Vault of the Relics Elder Kassapa and the Underground of King Ajatasattu",
+    "conf": 85
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Perceiving",
+   "danger",
+   "the",
+   "relics",
+   "Elder",
+   "Kassapa",
+   "the",
+   "Great",
+   "approached",
+   "King",
+   "Ajatasattu",
+   "They",
+   "struck",
+   "alliance:",
+   "Kassapa",
+   "would",
+   "take",
+   "the",
+   "sacred",
+   "task",
+   "gathering",
+   "the",
+   "relics",
+   "from",
+   "across",
+   "the",
+   "land,",
+   "while",
+   "the",
+   "King",
+   "would",
+   "engineer",
+   "impenetrable",
+   "vault",
+   "deposit",
+   "them",
+   "safely."
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sapa",
+   "gathered",
+   "the",
+   "relics",
+   "from",
+   "cities.",
+   "fil",
+   "the",
+   "relics",
+   "amagama",
+   "were",
+   "left",
+   "untouched.",
+   "Guarded",
+   "the",
+   "Nagas,",
+   "Kassapa",
+   "foresaw",
+   "these",
+   "specific",
+   "relics",
+   "were",
+   "destined",
+   "for",
+   "the",
+   "future",
+   "Great",
+   "Shrine",
+   "the",
+   "island",
+   "Lanka,",
+   "and",
+   "left",
+   "them",
+   "their",
+   "care.",
+   "Kassapa",
+   "However,",
+   "agama",
+   "Guarded",
+   "relics",
+   "Ramagama",
+   "left"
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     40,
+     202
+    ],
+    "bbox": [
+     116,
+     602,
+     724,
+     1081
+    ],
+    "shape": "box",
+    "en": "To prepare the site in Rajagaha, Kassapa made powerful resolve: rocks vanished, dust was cleansed and groundwater was banished",
+    "conf": 69
+   },
+   {
+    "seed": [
+     607,
+     200
+    ],
+    "bbox": [
+     1924,
+     602,
+     2536,
+     1081
+    ],
+    "shape": "box",
+    "en": "The King excavated eighty cubits deep into the earth. At the bottom, asolidiron solid iron floor was laid, upon which eighty Thipas for the great disciples were built",
+    "conf": 75
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     701,
+     61
+    ],
+    "bbox": [
+     2195,
+     126,
+     2579,
+     1402
+    ],
+    "shape": "box",
+    "en": "Yellow Sandal Red Sandal Ivory All-Jewels Gold Silver Gems Rubies Cat’s Eyes Crystal",
+    "conf": 76
+   }
+  ],
+  "loose": [
+   "The",
+   "Architecture",
+   "Protection",
+   "The",
+   "relics",
+   "were",
+   "secured",
+   "within",
+   "staggering",
+   "sequence",
+   "nested",
+   "caskets.",
+   "Eight",
+   "caskets",
+   "one",
+   "material",
+   "fit",
+   "perfectly",
+   "into",
+   "eight",
+   "Thupas",
+   "the",
+   "same",
+   "material,",
+   "which",
+   "then",
+   "nested",
+   "into",
+   "the",
+   "next",
+   "layer",
+   "The",
+   "topmost",
+   "shrine",
+   "crystal",
+   "was",
+   "large",
+   "monastery"
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     372,
+     116
+    ],
+    "bbox": [
+     1220,
+     384,
+     2295,
+     1164
+    ],
+    "shape": "box",
+    "en": "Wi, Bit 4, ZZ aoe See AN WI ey Ale 4 EO) Uy he Spey ce EOS Mit ut",
+    "conf": 31
+   }
+  ],
+  "loose": [
+   "The",
+   "Vault",
+   "Jewels",
+   "Above",
+   "the",
+   "topmost",
+   "crystal",
+   "shrine,",
+   "the",
+   "King",
+   "constructed",
+   "nested",
+   "architectural",
+   "rooms",
+   "protect",
+   "the",
+   "core.",
+   "The",
+   "innermost",
+   "room",
+   "was",
+   "built",
+   "all",
+   "varieties",
+   "jewels,",
+   "encased",
+   "gold,",
+   "then",
+   "silver,",
+   "and",
+   "finally",
+   "massive",
+   "outer",
+   "room",
+   "solid",
+   "bronze."
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     289,
+     352
+    ],
+    "bbox": [
+     751,
+     1157,
+     1891,
+     1445
+    ],
+    "shape": "box",
+    "en": "The. The Golden Attendants The chamber was populated with thousands of solid gold figures to honor the relics. These included depictions of the five hundred and fifty Jataka stories, the eighty great Elders, Queen Mahamaya, and individuals uals born at the exact same time as the Buddha",
+    "conf": 60
+   }
+  ],
+  "loose": [
+   "WAS",
+   "NY’",
+   "UNS",
+   "alg"
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Unfading",
+   "Offerings",
+   "Why",
+   "Five",
+   "hundred",
+   "golden",
+   "lamps",
+   "filled",
+   "with",
+   "scented",
+   "oil",
+   "were",
+   "lit.",
+   "ensure",
+   "the",
+   "sanctity",
+   "the",
+   "vault",
+   "remained",
+   "eternal,",
+   "Kassapa",
+   "the",
+   "Great",
+   "resolved:",
+   "‘Let",
+   "the",
+   "garlands",
+   "not",
+   "withered,",
+   "the",
+   "perfumes",
+   "not",
+   "destroyed,",
+   "and",
+   "the",
+   "lamps",
+   "not",
+   "extinguished.”"
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     97,
+     162
+    ],
+    "bbox": [
+     228,
+     486,
+     1098,
+     1055
+    ],
+    "shape": "box",
+    "en": "Message for the Future Before departing, Kassapa placed golden plate within the vault bearing prophetic inscription: ‘In the future, prince named Piyadasa unfolding the royal canopy, will become righteous king, Asoka by name. He will make these relics widespread",
+    "conf": 90
+   }
+  ],
+  "loose": [
+   "NAS",
+   "WAS"
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sealing",
+   "the",
+   "Bronze",
+   "Door",
+   "King",
+   "Ajatasattu",
+   "honored",
+   "the",
+   "relics",
+   "with",
+   "ornaments,",
+   "stepped",
+   "out,",
+   "and",
+   "shut",
+   "the",
+   "bronze",
+   "door.",
+   "tied",
+   "seal",
+   "ring",
+   "and",
+   "key",
+   "the",
+   "pulling-rope.",
+   "Beside",
+   "the",
+   "door,",
+   "left",
+   "massive",
+   "pile",
+   "gems",
+   "inscribed",
+   "with",
+   "message:",
+   "‘Let",
+   "needy",
+   "kings",
+   "future",
+   "honour",
+   "the",
+   "relics",
+   "with",
+   "this",
+   "gem.’",
+   "aly,"
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Divine",
+   "Automata",
+   "constructed",
+   "deadly",
+   "contrivance",
+   "Sakka,",
+   "king",
+   "the",
+   "devas,",
+   "sent",
+   "ooden",
+   "figures",
+   "armed",
+   "repel",
+   "wild",
+   "beasts",
+   "Vissakamma",
+   "with",
+   "swords",
+   "crystal",
+   "guard",
+   "the",
+   "site",
+   "color,",
+   "designed",
+   "revolve",
+   "around",
+   "the",
+   "relic-chamber",
+   "swiftly",
+   "the",
+   "wind",
+   "wooden",
+   "SSS"
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Hidden",
+   "Thupa",
+   "The",
+   "spinning",
+   "automata",
+   "were",
+   "encased",
+   "behind",
+   "single",
+   "bolt.",
+   "Above",
+   "ground,",
+   "the",
+   "King",
+   "removed",
+   "all",
+   "massive",
+   "stone",
+   "enclosure,",
+   "fastened",
+   "with",
+   "but",
+   "trace",
+   "the",
+   "dust,",
+   "leveled",
+   "the",
+   "earth",
+   "perfectly,",
+   "the",
+   "wonder",
+   "beneath",
+   "from",
+   "the",
+   "world",
+   "and",
+   "erected",
+   "simple",
+   "stone",
+   "Thiipa",
+   "upon",
+   "it,",
+   "hiding",
+   "hiding"
+  ]
+ }
+]

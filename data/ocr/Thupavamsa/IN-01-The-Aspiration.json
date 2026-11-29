@@ -1,0 +1,592 @@
+[
+ {
+  "img": "images/IN-01-The-Aspiration-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Legend",
+   "the",
+   "Thupas",
+   "The",
+   "Prophecy",
+   "the",
+   "Living",
+   "Bridge"
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Bridging",
+   "Languages",
+   "for",
+   "the",
+   "World’s",
+   "Welfare",
+   "Though",
+   "the",
+   "Legend",
+   "the",
+   "was",
+   "previously",
+   "composed",
+   "saintly",
+   "person",
+   "for",
+   "Ceylon,",
+   "was",
+   "written",
+   "the",
+   "Sinhalese",
+   "language",
+   "and",
+   "could",
+   "not",
+   "serve",
+   "all",
+   "people.",
+   "bring",
+   "joy",
+   "all",
+   "beings,",
+   "this",
+   "translated",
+   "again,",
+   "the",
+   "whole",
+   "world",
+   "may",
+   "understand"
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Supreme",
+   "Sbrine",
+   "What",
+   "Thupa?",
+   "sacred",
+   "shrine",
+   "built",
+   "and",
+   "erected",
+   "after",
+   "depositing",
+   "the",
+   "holy",
+   "relics",
+   "the",
+   "enlightened",
+   "Who",
+   "worthy",
+   "Thupa?",
+   "Only",
+   "the",
+   "most",
+   "spiritually",
+   "supreme",
+   "beings",
+   "deserve",
+   "such",
+   "monument:",
+   "Tathagata,",
+   "Arahat,",
+   "Supreme",
+   "Buddha"
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     525,
+     75
+    ],
+    "bbox": [
+     1435,
+     202,
+     2506,
+     840
+    ],
+    "shape": "box",
+    "en": "Preparing the Road for the Ten Powers The dwellers of the city of Ramma received joyous news: Dipankara, the Blessed One possessing the ten powers, was arriving Knowing the arrival of an Enlightened One required perfect path, the people eagerly began clearing the roads to welcome him with boundless grace",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sumedha",
+   "Chooses",
+   "the",
+   "Path",
+   "Effort.",
+   "Possessing",
+   "great",
+   "psychic",
+   "majesty,",
+   "Sumedha",
+   "pondered",
+   "his",
+   "options.",
+   "thought:",
+   "thought:",
+   "certainly",
+   "able",
+   "make",
+   "this",
+   "space",
+   "fit",
+   "psychic",
+   "means,",
+   "but",
+   "would",
+   "not",
+   "satisfy",
+   "me.",
+   "ought",
+   "render",
+   "service",
+   "with",
+   "physical",
+   "labor",
+   "Seeking",
+   "true",
+   "merit,",
+   "began",
+   "filling",
+   "the",
+   "mire.",
+   "today.’"
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Arrival",
+   "Dipankara",
+   "Like",
+   "lion",
+   "from",
+   "golden",
+   "cave,",
+   "Dipankara",
+   "approached.",
+   "was",
+   "clothed",
+   "red",
+   "robe",
+   "resplendent",
+   "like",
+   "flash",
+   "lightning.",
+   "Surrounded",
+   "four",
+   "hundred",
+   "thousand",
+   "pure",
+   "Arahats,",
+   "the",
+   "Blessed",
+   "One",
+   "emitted",
+   "fathom-long",
+   "halo",
+   "and",
+   "the",
+   "six-coloured",
+   "rays",
+   "Buddha.",
+   "alion",
+   "DY,"
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Living",
+   "Bridge",
+   "Gems",
+   "Time",
+   "ran",
+   "out.",
+   "treacherous",
+   "mire",
+   "blocked",
+   "the",
+   "path.",
+   "Seeing",
+   "the",
+   "Buddha",
+   "approach,",
+   "Sumedha",
+   "made",
+   "the",
+   "ultimate",
+   "sacrifice.",
+   "Loosening",
+   "his",
+   "matted",
+   "hair",
+   "and",
+   "spreading",
+   "his",
+   "cloak",
+   "skin",
+   "and",
+   "bark,",
+   "laid",
+   "down",
+   "the",
+   "mud.",
+   "“Let",
+   "the",
+   "Blessed",
+   "One",
+   "step",
+   "upon",
+   "back",
+   "upon",
+   "bridge",
+   "gems.”"
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Vow",
+   "Steer",
+   "the",
+   "Ship",
+   "lay",
+   "the",
+   "mud,",
+   "Sumedha",
+   "realized",
+   "could",
+   "destroy",
+   "his",
+   "sins",
+   "that",
+   "very",
+   "day",
+   "and",
+   "attain",
+   "Nirvana.",
+   "But",
+   "refused.",
+   "‘What",
+   "attain",
+   "highest",
+   "enlightenment",
+   "and",
+   "get",
+   "ready",
+   "the",
+   "ship",
+   "Dhamma?",
+   "will",
+   "make",
+   "the",
+   "multitude",
+   "cross",
+   "over",
+   "the",
+   "ocean",
+   "existence’",
+   "Dbamma",
+   "ING",
+   "Vow"
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Encounter",
+   "the",
+   "Mire",
+   "Dipankara",
+   "halted.",
+   "Standing",
+   "near",
+   "the",
+   "head",
+   "Sumedha,",
+   "looked",
+   "down",
+   "the",
+   "ascetic",
+   "lying",
+   "the",
+   "mud.",
+   "Seeing",
+   "the",
+   "great",
+   "resolve",
+   "burning",
+   "within",
+   "the",
+   "hermit,",
+   "Dipankara",
+   "turned",
+   "his",
+   "massive",
+   "assembly",
+   "Arahats",
+   "and",
+   "spoke,",
+   "halting",
+   "the",
+   "procession",
+   "reveal",
+   "vision",
+   "the",
+   "distant",
+   "future.",
+   "pankara",
+   "halted.",
+   "edha,"
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     515,
+     149
+    ],
+    "bbox": [
+     1137,
+     427,
+     2460,
+     1121
+    ],
+    "shape": "bubble",
+    "en": "Prophecy Across Aeons “Do you see this hermit of austere ascetic practice lying in the mire?” Dipankara asked the monks. “He lies here making resolve. Countless aeons hence— hundred thousand aeons and four incalculable periods—his aspiration will reach its fulfillment. He will become an Enlightened One named Gotama’",
+    "conf": 53
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Journ",
+   "ure",
+   "Conqueror",
+   "Enlightenment;",
+   "lorious",
+   "Assattha",
+   "Bo-tree",
+   "Sustenance:",
+   "Rice-gruel",
+   "the",
+   "Goat-herd",
+   "tree.",
+   "ossing",
+   "The",
+   "River."
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     313,
+     39
+    ],
+    "bbox": [
+     807,
+     53,
+     1828,
+     231
+    ],
+    "shape": "box",
+    "en": "The Sangha of the Future",
+    "conf": 97
+   },
+   {
+    "seed": [
+     224,
+     101
+    ],
+    "bbox": [
+     589,
+     301,
+     1078,
+     446
+    ],
+    "shape": "box",
+    "en": "Parents: Maya and Suddhodana.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     32,
+     229
+    ],
+    "bbox": [
+     23,
+     625,
+     519,
+     906
+    ],
+    "shape": "bubble",
+    "en": "Chief Disciples: Kolita and Upatissa.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     361,
+     417
+    ],
+    "bbox": [
+     1041,
+     1356,
+     1607,
+     1481
+    ],
+    "shape": "box",
+    "en": "The Attendant: Ananda.",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "Female",
+   "Disciples:",
+   "Khema",
+   "and",
+   "Uppalavanna."
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Aspiration",
+   "Reaches",
+   "Fulfillment",
+   "single",
+   "act",
+   "physical",
+   "sacrifice",
+   "formed",
+   "living",
+   "bridge",
+   "over",
+   "the",
+   "mire",
+   "Through",
+   "countless",
+   "aeons,",
+   "vow",
+   "endured,",
+   "culminating",
+   "the",
+   "enlightenment",
+   "Gotama.",
+   "Today,",
+   "the",
+   "radiant",
+   "Thiipas",
+   "stand",
+   "testaments",
+   "this",
+   "unbroken",
+   "lineage—a",
+   "shining",
+   "heap",
+   "jewels",
+   "bringing",
+   "eternal",
+   "joy",
+   "all",
+   "beings",
+   "Asingle"
+  ]
+ }
+]

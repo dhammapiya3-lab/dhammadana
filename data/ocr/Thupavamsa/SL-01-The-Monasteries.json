@@ -1,0 +1,503 @@
+[
+ {
+  "img": "images/SL-01-The-Monasteries-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     289,
+     160
+    ],
+    "bbox": [
+     787,
+     506,
+     1861,
+     1038
+    ],
+    "shape": "box",
+    "en": "The Legend of the Thupa How King Asoka’s heirs brought the Buddha’s teachings and sacred relics to the island of Ceylon.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "King",
+   "Asoka",
+   "built",
+   "eighty-four",
+   "thousand",
+   "AG)",
+   "monasteries,",
+   "yet",
+   "true",
+   "inheritance",
+   "required",
+   "sacrifice.",
+   "allowing",
+   "his",
+   "son",
+   "Mahinda",
+   "and",
+   "daughter",
+   "Sanghamitta",
+   "renounce",
+   "the",
+   "world,",
+   "Asoka",
+   "heir",
+   "the",
+   "Buddha's",
+   "teaching.",
+   "true"
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     257,
+     307
+    ],
+    "bbox": [
+     691,
+     979,
+     1961,
+     1372
+    ],
+    "shape": "box",
+    "en": "Instructed by Sakka, king of the gods, Elder Mahinda knew it was time. He and six Arahat companions rose into the air, flying from India to alight upon jon Missaka mountain in Tambapanni.",
+    "conf": 40
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "OF,",
+   "Celebrating",
+   "festival,",
+   "King",
+   "Devanampiyatissa",
+   "pursued",
+   "elk",
+   "into",
+   "the",
+   "mountains.",
+   "This",
+   "chase",
+   "was",
+   "illusion",
+   "created",
+   "mountain",
+   "deity,",
+   "leading",
+   "the",
+   "King",
+   "directly",
+   "Elder",
+   "Mahinda.",
+   "ale",
+   "Vig",
+   "CCS"
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     291,
+     197
+    ],
+    "bbox": [
+     843,
+     387,
+     1812,
+     1144
+    ],
+    "shape": "bubble",
+    "en": "The King asked if they were human. Mahinda replied: “Recluses are we, Your majesty, disciples of the King of Righteousness. Out of compassion towards thee, we have come hither from Jambu island.”",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Tambapanni",
+   "produced",
+   "miraculous",
+   "bamboo",
+   "stems",
+   "and",
+   "pearls,",
+   "gifted",
+   "Asoka.",
+   "return,",
+   "Asoka",
+   "sent",
+   "royal",
+   "insignia",
+   "and",
+   "vital",
+   "message:",
+   "seek",
+   "refuge",
+   "the",
+   "Buddha,",
+   "his",
+   "Doctrine,",
+   "and",
+   "his",
+   "Order."
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "THE",
+   "KING",
+   "The",
+   "King",
+   "served",
+   "sumptuous",
+   "food.",
+   "Elder",
+   "Mahinda",
+   "then",
+   "preached",
+   "Queen",
+   "Anula",
+   "and",
+   "five",
+   "hundred",
+   "women.",
+   "Upon",
+   "hearing",
+   "the",
+   "doctrine,",
+   "all",
+   "five",
+   "hundred",
+   "attained",
+   "the",
+   "fruition",
+   "Stream-Winners.",
+   "VAN"
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "teachings",
+   "rippled",
+   "outward",
+   "over",
+   "seven",
+   "days:",
+   "Elephant",
+   "Stable:",
+   "thousand",
+   "Stream-Winners.",
+   "Nandana",
+   "Garden:",
+   "Another",
+   "thousand",
+   "converted.",
+   "GN,",
+   "The",
+   "royal",
+   "Mahamegha",
+   "grove",
+   "was",
+   "gifted",
+   "the",
+   "Order."
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     133,
+     146
+    ],
+    "bbox": [
+     188,
+     354,
+     1336,
+     1180
+    ],
+    "shape": "bubble",
+    "en": "AS THE RAINY SEASON APPROACHED, THE ARAHATS NEEDED PLACE FOR THE VASSA RETREAT. THE KING BUILT SIXTY-EIGHT CELLS ON CETIYA MOUNTAIN, BUT THE ISLAND STILL LACKED SACRED SITE FOR WORSHIP.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "WAS",
+   "build",
+   "sacred",
+   "relics",
+   "were",
+   "required.",
+   "The",
+   "recluse",
+   "Sumana",
+   "traveled",
+   "swiftly.",
+   "From",
+   "King",
+   "Asoka,",
+   "received",
+   "the",
+   "Buddha's",
+   "alms-bowl.",
+   "From",
+   "Sakka,",
+   "received",
+   "the",
+   "right",
+   "collar-bone.",
+   "aly",
+   "ale:"
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "sacred",
+   "collar-bone",
+   "was",
+   "placed",
+   "upon",
+   "magnificent",
+   "state-elephant.",
+   "The",
+   "great",
+   "beast",
+   "trumpeted",
+   "joyfully.",
+   "miraculous",
+   "rain",
+   "showered",
+   "down,",
+   "accompanied",
+   "great",
+   "earthquake,",
+   "signifying",
+   "the",
+   "holy",
+   "establishment."
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "site",
+   "was",
+   "clean",
+   "the",
+   "palm",
+   "hand.",
+   "The",
+   "elephant",
+   "refused",
+   "lower",
+   "the",
+   "relic",
+   "until",
+   "foundation",
+   "was",
+   "built",
+   "using",
+   "clay",
+   "from",
+   "the",
+   "dried",
+   "Abhaya-tank",
+   "tank."
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "multitude",
+   "watched,",
+   "the",
+   "\\NY",
+   "relic",
+   "rose",
+   "the",
+   "height",
+   "seven",
+   "palmyra",
+   "trees.",
+   "displayed",
+   "the",
+   "Twin-miracle",
+   "fire",
+   "and",
+   "water—a",
+   "power",
+   "belonging",
+   "the",
+   "Enlightened",
+   "Ones",
+   "alone."
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     114,
+     183
+    ],
+    "bbox": [
+     360,
+     575,
+     1078,
+     946
+    ],
+    "shape": "box",
+    "en": "The relic finally rested on the King’s head before being enshrined. Upon the completion of the Thipa, the earth quaked again, bringing surprise and joy to all devas and humans.",
+    "conf": 70
+   }
+  ],
+  "loose": [
+   "All"
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Through",
+   "the",
+   "relics",
+   "the",
+   "Conqueror,",
+   "welfare",
+   "and",
+   "happiness",
+   "were",
+   "bestowed",
+   "upon",
+   "Tambapanni.",
+   "Incomprehensible",
+   "are",
+   "the",
+   "Enlightened",
+   "ones,",
+   "and",
+   "incomprehensible",
+   "the",
+   "reward",
+   "those",
+   "who",
+   "have",
+   "absolute",
+   "faith.",
+   "(Ae"
+  ]
+ }
+]

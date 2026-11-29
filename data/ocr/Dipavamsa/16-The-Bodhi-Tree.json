@@ -1,0 +1,431 @@
+[
+ {
+  "img": "images/16-The-Bodhi-Tree-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     214,
+     372
+    ],
+    "bbox": [
+     427,
+     1220,
+     2225,
+     1465
+    ],
+    "shape": "box",
+    "en": "The Journey of the Sacred Bodhi Tree Achronicle chronicle of the miraculous passage and establishment of the Tathagata’s sacred branch in Tambapanni, adapted from Chapter XVI of the Dipavamsa.",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     286,
+     57
+    ],
+    "bbox": [
+     846,
+     179,
+     1832,
+     430
+    ],
+    "shape": "box",
+    "en": "The Great Departure oy from India Emperor 5 Asoka 3 fitted 3 out 3 massive 2 four-fold 5 2 army to escort the sacred ge branch. ge Traversing So three kingdoms, ge the Vinjha range, and ze the great forest, the procession reached the ocean, led proudly by the venerable 2 Bhikkhuni 5 congregation. 2",
+    "conf": 55
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     511,
+     91
+    ],
+    "bbox": [
+     1650,
+     215,
+     2486,
+     509
+    ],
+    "shape": "box",
+    "en": "The Emperor’s Farewell Prin Piyadas: bowed 35 deeply, deeply, prai praising sing thet tree lear, posse se 3 of rat mag pow irtuous. virt the rae Rene ve ites 3 2 bi ae on the shore re bef Dero rer turning rning to his resi residen",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     24,
+     39
+    ],
+    "bbox": [
+     73,
+     122,
+     929,
+     387
+    ],
+    "shape": "box",
+    "en": "The Miraculous sE Escort As the vessel moved across the water, massive host of terrestrial, celestial, and oceanic beings converged to protect the sacred branch.",
+    "conf": 88
+   },
+   {
+    "seed": [
+     415,
+     152
+    ],
+    "bbox": [
+     1041,
+     486,
+     1607,
+     1055
+    ],
+    "shape": "bubble",
+    "en": "Vila 2 1 cA WAN CON AM iy 1 WN",
+    "conf": 41
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     268,
+     205
+    ],
+    "bbox": [
+     860,
+     665,
+     1792,
+     962
+    ],
+    "shape": "box",
+    "en": "Divine Celebration in the Heavens The heavens erupted in joy. The Tettimsa Devaputtas, led by Inda, laughed and snapped their fingers. The four great divine Maharajas surrounded the vessel, strictly guarding the four quarters.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     282,
+     204
+    ],
+    "bbox": [
+     860,
+     622,
+     1792,
+     962
+    ],
+    "shape": "box",
+    "en": "Sacred Offerings Se ce) to the Vv Tree oO Vv Celestial beings showered 3 the branch ee from the sky, while ocean dwellers offered magnificent earthly blossoms rising from the waves.",
+    "conf": 47
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     272,
+     75
+    ],
+    "bbox": [
+     860,
+     222,
+     1792,
+     549
+    ],
+    "shape": "box",
+    "en": "The Seven-Day Oceanic Festival For seven days, brightly adorned Naga kings and virgins sported around the tree. Below them, the ocean floor transformed into magnificent garden covered in gems, pearls, and crystals.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "WAN",
+   "NON"
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     545,
+     355
+    ],
+    "bbox": [
+     1752,
+     1065,
+     2552,
+     1399
+    ],
+    "shape": "box",
+    "en": "Arrival rrival at Anuradhapura Divine music echoed from all four quarters. Great crowds left the delightful town of Anuradhapura to welcome the vessel, offering scented garlands and excellent perfumes",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     280,
+     51
+    ],
+    "bbox": [
+     665,
+     165,
+     1984,
+     443
+    ],
+    "shape": "box",
+    "en": "Establishing the Sacred Root The streets were meticulously swept and offerings prepared As the most excellent Bodhi tree was firmly planted into the soil, the very earth quaked in recognition",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     313,
+     337
+    ],
+    "bbox": [
+     698,
+     1104,
+     1951,
+     1385
+    ],
+    "shape": "box",
+    "en": "The Royal Guardians To ensure the custody of the shrine, the king appointed guards from eight warrior clans. Out of deep reverence, sixteen great lines were traced on the ground and covered in pure white sand.",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "WONG"
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Endowments",
+   "and",
+   "Palaces",
+   "The",
+   "king",
+   "appointed",
+   "one",
+   "thousand",
+   "families",
+   "serve",
+   "the",
+   "tree.",
+   "bestowed",
+   "golden",
+   "drums",
+   "for",
+   "royal",
+   "coronations,",
+   "granted",
+   "village",
+   "revenues,",
+   "and",
+   "erected",
+   "the",
+   "magnificent",
+   "Candagutta",
+   "and",
+   "Devagutta",
+   "palaces"
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     94,
+     410
+    ],
+    "bbox": [
+     264,
+     1356,
+     691,
+     1425
+    ],
+    "shape": "box",
+    "en": "Royal",
+    "conf": 97
+   },
+   {
+    "seed": [
+     336,
+     410
+    ],
+    "bbox": [
+     1094,
+     1356,
+     1554,
+     1425
+    ],
+    "shape": "box",
+    "en": "Anula’s Followers",
+    "conf": 92
+   },
+   {
+    "seed": [
+     556,
+     411
+    ],
+    "bbox": [
+     1835,
+     1356,
+     2503,
+     1425
+    ],
+    "shape": "box",
+    "en": "Prince Arittha’s Companions",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "The",
+   "Great",
+   "Ordinations",
+   "The",
+   "presence",
+   "the",
+   "Bodhi",
+   "tree",
+   "sparked",
+   "wave",
+   "spiritual",
+   "liberation.",
+   "Three",
+   "distinct",
+   "noble",
+   "groups",
+   "received",
+   "the",
+   "Pabbajja",
+   "ordination",
+   "and",
+   "attained",
+   "Arahatship.",
+   "KOS"
+  ]
+ },
+ {
+  "img": "images/16-The-Bodhi-Tree-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     311,
+     368
+    ],
+    "bbox": [
+     843,
+     1213,
+     1809,
+     1435
+    ],
+    "shape": "box",
+    "en": "“The Winter Blossom” In the first month of the winter season, the great tree stood fully covered in blossoms. It was forever established on the island of Tambapanni, radiating perfect peace.",
+    "conf": 86
+   }
+  ],
+  "loose": [
+   "Tambapanni"
+  ]
+ }
+]

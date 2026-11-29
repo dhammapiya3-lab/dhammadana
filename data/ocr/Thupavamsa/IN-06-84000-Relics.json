@@ -1,0 +1,468 @@
+[
+ {
+  "img": "images/IN-06-84000-Relics-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "VAN",
+   "The",
+   "King",
+   "the",
+   "84,000",
+   "The",
+   "Awakening",
+   "ano",
+   "Quest",
+   "Monarch",
+   "Asoka",
+   "Following",
+   "four",
+   "unconsecrated",
+   "years,",
+   "King",
+   "Asoka",
+   "conquered",
+   "all",
+   "Jambu",
+   "island.",
+   "What",
+   "began",
+   "reign",
+   "worldly",
+   "excess",
+   "transformed",
+   "into",
+   "the",
+   "greatest",
+   "architectural",
+   "distribution",
+   "the",
+   "Buddha’s",
+   "relics.",
+   "The"
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     295,
+     370
+    ],
+    "bbox": [
+     913,
+     1174,
+     1739,
+     1455
+    ],
+    "shape": "box",
+    "en": "The Monarc of Tania Island Two centuries after the Enlightened lightened One passed, sed, Asoka was consecrated crated as universal rsal monarch. His majesty commanded the earth and air. Gods brought pristine istine water and medicinal fruits daily. Parrots delivered uncut rice, while honey-bees crafted sweet nectar. In the smithies, bears wielded hammers and panthers shook shields. He ruied an empire of magical excess.",
+    "conf": 38
+   }
+  ],
+  "loose": [
+   "WSs"
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     534,
+     275
+    ],
+    "bbox": [
+     1584,
+     896,
+     2493,
+     1372
+    ],
+    "shape": "box",
+    "en": "The Honour of the Eyes Endowed with psychic powers, Asoka bound great black Naga king with golden chain. Knowing the Naga had lived for an aeon, the king demanded: “Make visible the figure of the Enlightened One? For seven days, Asoka worshipped the brilliantly illuminated illusion of the Buddha, adorned with lotus blossoms and halos of variegated light. Yet, his understanding remained superficial.",
+    "conf": 57
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-06-84000-Relics-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     290,
+     374
+    ],
+    "bbox": [
+     913,
+     1174,
+     1739,
+     1438
+    ],
+    "shape": "box",
+    "en": "The search for True Demeanor For three years, Asoka fed sixty thousand heretics and wanderers. Observing their unrestrained senses and chaotic deportment upon high chairs, the king realized: \"This is worthless.” Looking out his window, beheld the young recluse Nigrodha passing the royal square, Nigrodh possessed tranquil senses, composed mind, and the right way of deportment. Seeing him, the king's heart was immediately calmed.",
+    "conf": 41
+   }
+  ],
+  "loose": [
+   "Sse"
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     593,
+     157
+    ],
+    "bbox": [
+     1888,
+     423,
+     2556,
+     1108
+    ],
+    "shape": "box",
+    "en": "The Banyan Arahat Who was this tranquil boy? He was the son of Asoka's murdered eldest brother, Prince Sumana. His mother, Sumana, fled in disguise and was sheltered by powerful Banyan tree deity, naming her son Nigrodha. At just seven years old, Elder Varuna the Great ordained the prince. Within the Tonsure hall, the young boy attained the supreme state of an Arahat.",
+    "conf": 37
+   }
+  ],
+  "loose": [
+   "Ag:"
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     314,
+     368
+    ],
+    "bbox": [
+     913,
+     1174,
+     1739,
+     1438
+    ],
+    "shape": "box",
+    "en": "The Seat of the Mas ter Summoning the recluse, Asoka gestured to his royal couch beneath the white canopy. Nigrodha ascended the throne, and Asoka realized: “This very ery day this recluse will become master aster ster of this house.” The king personally served him solid and soft foods. When finished, Asoka asked, \"Do you know the exhortation given to you by your teacher?” Nigrodha agreed to share are solitary teaching.",
+    "conf": 79
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-06-84000-Relics-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "GY,",
+   "The",
+   "Doctrine",
+   "Diligence",
+   "Nigrodha",
+   "preached",
+   "the",
+   "division",
+   "diligence:",
+   "“Diligence",
+   "the",
+   "way",
+   "immortality;",
+   "indolence",
+   "the",
+   "way",
+   "death.”",
+   "Moved",
+   "profound",
+   "faith,",
+   "King",
+   "Asoka",
+   "established",
+   "his",
+   "retinue",
+   "the",
+   "Three",
+   "Refuges",
+   "and",
+   "the",
+   "Five",
+   "Precepts.",
+   "immediately",
+   "stopped",
+   "the",
+   "food",
+   "supply",
+   "the",
+   "sixty",
+   "thousand",
+   "wanderers,",
+   "replacing",
+   "them",
+   "with",
+   "continuous,",
+   "daily",
+   "supply",
+   "food",
+   "for",
+   "sixty",
+   "thousand",
+   "Buddhist",
+   "monks",
+   "within",
+   "his",
+   "palace."
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     287,
+     310
+    ],
+    "bbox": [
+     585,
+     1015,
+     2066,
+     1415
+    ],
+    "shape": "box",
+    "en": "Measuring the Doctrine After building the grand Asoka Monastery, the king took his seat amidst the Order of sixty thousand monks. He asked, “Venerable sirs! What is the extent of the doctrine preached by the Blessed One?” The Order replied: “Your majesty, it is ninefold, and there are eighty-four thousand main portions of the doctrine” Hearing this, Asoka resolved to honor every single portion with physical monument.",
+    "conf": 87
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-06-84000-Relics-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     372,
+     215
+    ],
+    "bbox": [
+     886,
+     665,
+     1762,
+     1018
+    ],
+    "shape": "box",
+    "en": "tighty-Four Thousand Connections To honor the teachings, Asoka commanded his ministers to build one monastery in each of the eighty-four thousand cities across Jambu island. Supervised by the great Arahat Indagutta, the monumental work was completed in three years at the cost of ninety-six crores. When letters arrived simultaneously confirming completion, Asoka turned shall ned to the Order with new question: “Where re shall get the relics from?",
+    "conf": 56
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-06-84000-Relics-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     536,
+     67
+    ],
+    "bbox": [
+     1640,
+     162,
+     2543,
+     612
+    ],
+    "shape": "box",
+    "en": "The Empty sires The Order did not know the original relics’ location. Asoka led an expedition to unearth them. He opened shrines in Rajagaha, Vesali, and Kapilavatthu—only to find them broken and empty. At Ramagama, magical Nagas refused to allow the shrine to be broken. Further searches in Allakappa, Rajagaha Pava, and Kusinara yielded nothing. Returning to Rajagaha empt all he convened his retinue, desperate for living memory.",
+    "conf": 36
+   }
+  ],
+  "loose": [
+   "Rajagaha",
+   "Vesali",
+   "Ramagama"
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     476,
+     319
+    ],
+    "bbox": [
+     1392,
+     1002,
+     2572,
+     1428
+    ],
+    "shape": "box",
+    "en": "The Cen Century-Old ury-Old Memory During the great assembly, an Elder, one hundred and twenty years old, stepped forward. “1 do not know the exact deposit place,” he confessed. “But when was seven years old, my father, great Elder, made me take garland to stone Thupa hidden deep within thick bush.” Overjoyed, King Asoka commanded the area be cleared. The earth was about to reveal its secrets.",
+    "conf": 56
+   }
+  ],
+  "loose": [
+   "ED)"
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     589,
+     68
+    ],
+    "bbox": [
+     1689,
+     188,
+     2539,
+     797
+    ],
+    "shape": "box",
+    "en": "“The Hidden Mansion” “Digging past the bush, stone Thipa, dust, plaster, and brick, Asoka gradually descended to an eighty-cubit mansion layered with seven kinds of jewels. However, the entrance was heavily guarded. Fierce wooden figures, driven by complex ancient mechanism, rolled relentlessly around the edges, preventing anyone from approaching the inner chamber. Unable to find the beginning or end of the trap, Asoka made offerings to the devatas.”",
+    "conf": 61
+   }
+  ],
+  "loose": [
+   "Pr,"
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     163,
+     155
+    ],
+    "bbox": [
+     198,
+     489,
+     1101,
+     1180
+    ],
+    "shape": "box",
+    "en": "Shattering the Mechanism Seeing the righteous king's devotion, Sakka, king of devas, commanded Vissakamma to assist. Taking the appearance of village boy with five locks of hair on his crown, Vissakamma appeared before Asoka holding bow. “Let me fetch the relics, Your Majesty,’ the boy said. He fired single arrow, piercing the mechanism exactly at the joint. The wooden figures shattered and scattered.",
+    "conf": 52
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-06-84000-Relics-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     310,
+     67
+    ],
+    "bbox": [
+     714,
+     179,
+     1944,
+     585
+    ],
+    "shape": "box",
+    "en": "The Timeless Chamber Taking the seal ring and key, Asoka opened the final door. Inside, time had stopped. Lamps set up two hundred and eighteen years prior still burned brightly. Blue lotuses appeared as if picked that very instant. The spreading of flowers remained perfectly fresh. Overwhelmed, Asoka recognized the relics sealed by Elder Kassapa the Great. Taking all but few for ongoing worship, he secured the ultimate prize.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/IN-06-84000-Relics-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     297,
+     197
+    ],
+    "bbox": [
+     658,
+     595,
+     1994,
+     946
+    ],
+    "shape": "box",
+    "en": "The 84,000 Shrines Asoka closed the ancient relic-room exactly as he found it. He distributed the sacred relics across Jambu island, successfully establishing them within the eighty-four thousand completed monasteries. All Thtipas in the world are of one luster, and all lead to heaven and emancipation. Those mindful of their duties should pay homage at all times, leaving aside everything else.",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ }
+]

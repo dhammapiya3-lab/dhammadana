@@ -1,0 +1,668 @@
+[
+ {
+  "img": "images/SL-08-The-Beginning-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     232,
+     69
+    ],
+    "bbox": [
+     559,
+     169,
+     2093,
+     546
+    ],
+    "shape": "box",
+    "en": "The Beginning of the Great Thupa The Legendary Account of the Foundation and Assembly",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "AW)",
+   "VO)"
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     447,
+     90
+    ],
+    "bbox": [
+     1445,
+     261,
+     2417,
+     1253
+    ],
+    "shape": "box",
+    "en": "With gold and materials gathered, the King began preparing the ground on the full moon of Vesakha By the bright half of Asalha, the earth was ready. The King declared: “Tomorrow. on the full moon observance day, will lay the foundation stone Let the whole Order assemble",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-08-The-Beginning-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Sacred",
+   "Stratigraphy",
+   "Silver",
+   "Sheet",
+   "(Arsenic",
+   "Sesamum",
+   "Oil)",
+   "Copper",
+   "Bronze",
+   "Sheet",
+   "Stones",
+   "Mountain",
+   "Crystal",
+   "Sweet-Scented",
+   "Sand",
+   "(from",
+   "Himavant)",
+   "Iron",
+   "Network",
+   "Cinnabar",
+   "Stones",
+   "Rough",
+   "Cement",
+   "Bricks",
+   "Butter-Clay",
+   "(Stamped",
+   "Elephants)"
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     312,
+     151
+    ],
+    "bbox": [
+     688,
+     476,
+     1961,
+     1068
+    ],
+    "shape": "box",
+    "en": "Ministers Visakha and Sirideva adorned the site with silver sand, sweet-scented flowers, and gem-coloured bamboo. The city transformed. Citizens received beard-dressing, baths, beautiful clothes, and sweet food to prepare for the great shrine’s festival.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-08-The-Beginning-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     108,
+     52
+    ],
+    "bbox": [
+     96,
+     145,
+     1237,
+     641
+    ],
+    "shape": "box",
+    "en": "Guarded by forty thousand men and attended by gracefully dancing girls, the King journeyed to the site. Over thousand waggon-loads of bundled clothes were arranged. Offerings of oil, honey, sugar, and clarified butter were piled on all four sides.",
+    "conf": 71
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-08-The-Beginning-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     299,
+     55
+    ],
+    "bbox": [
+     569,
+     106,
+     2083,
+     304
+    ],
+    "shape": "box",
+    "en": "Ninety-six crores of Arahats assembled. Key delegations included:",
+    "conf": 92
+   },
+   {
+    "seed": [
+     145,
+     152
+    ],
+    "bbox": [
+     291,
+     460,
+     655,
+     754
+    ],
+    "shape": "box",
+    "en": "Benares: 12,000",
+    "conf": 92
+   },
+   {
+    "seed": [
+     526,
+     150
+    ],
+    "bbox": [
+     1570,
+     460,
+     1944,
+     754
+    ],
+    "shape": "box",
+    "en": "ee jjeni 40,000",
+    "conf": 66
+   },
+   {
+    "seed": [
+     726,
+     152
+    ],
+    "bbox": [
+     2212,
+     456,
+     2589,
+     754
+    ],
+    "shape": "box",
+    "en": "Savatth avatt 60,000",
+    "conf": 91
+   },
+   {
+    "seed": [
+     163,
+     311
+    ],
+    "bbox": [
+     281,
+     992,
+     658,
+     1273
+    ],
+    "shape": "box",
+    "en": "Rajagaha: 80,000",
+    "conf": 59
+   },
+   {
+    "seed": [
+     334,
+     313
+    ],
+    "bbox": [
+     922,
+     992,
+     1303,
+     1273
+    ],
+    "shape": "box",
+    "en": "Pataliputta: 160,000",
+    "conf": 89
+   },
+   {
+    "seed": [
+     555,
+     311
+    ],
+    "bbox": [
+     1564,
+     992,
+     1947,
+     1273
+    ],
+    "shape": "box",
+    "en": "Gandhara: 280,000",
+    "conf": 92
+   },
+   {
+    "seed": [
+     723,
+     311
+    ],
+    "bbox": [
+     2205,
+     992,
+     2589,
+     1273
+    ],
+    "shape": "box",
+    "en": "Pallava: 460,000",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "18,000"
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Inside",
+   "encircling",
+   "coral",
+   "five",
+   "great",
+   "Arahats",
+   "took",
+   "their",
+   "positions,",
+   "each",
+   "leading",
+   "five",
+   "hundred",
+   "Arahats",
+   "East:",
+   "Buddharakkhita",
+   "South:",
+   "Dhammarakkhita",
+   "West:",
+   "Samgharakkhita",
+   "North:",
+   "Ananda",
+   "North-East:",
+   "Piyadassin",
+   "Dhammarakkhita",
+   "ely"
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ye:",
+   "Elder",
+   "Siddhattha",
+   "and",
+   "eleven",
+   "great",
+   "Elders",
+   "faced",
+   "east",
+   "with",
+   "filled",
+   "vessels.",
+   "The",
+   "King",
+   "chose",
+   "minister",
+   "noble",
+   "birth,",
+   "Suppatitthita",
+   "Brahma,",
+   "grasp",
+   "silver",
+   "turning",
+   "staff",
+   "tied",
+   "post.",
+   "the",
+   "guidance.",
+   "drawing",
+   "the",
+   "circumference,",
+   "King",
+   "sought",
+   "King"
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     614,
+     70
+    ],
+    "bbox": [
+     1719,
+     179,
+     2500,
+     1121
+    ],
+    "shape": "box",
+    "en": "Elder Siddhattha prevented the King from building shrine too large to finish or repair. The King asked wise Elder: “Revered sir, of what dimension am to make it? “Make the circumference from wherever shall go,” the Elder replied, pointing out the exact boundary.",
+    "conf": 80
+   }
+  ],
+  "loose": [
+   "LARS",
+   "OOO",
+   "ane"
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     96,
+     68
+    ],
+    "bbox": [
+     179,
+     188,
+     972,
+     403
+    ],
+    "shape": "bubble",
+    "en": "Nandisena",
+    "conf": 90
+   },
+   {
+    "seed": [
+     307,
+     147
+    ],
+    "bbox": [
+     555,
+     463,
+     1332,
+     674
+    ],
+    "shape": "bubble",
+    "en": "Suman adevi",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "The",
+   "King",
+   "verified",
+   "the",
+   "chosen",
+   "minister’s",
+   "lineage.",
+   "Father:",
+   "Nandisena",
+   "Mother:",
+   "Sumanadevi",
+   "“The",
+   "names",
+   "all",
+   "them",
+   "are",
+   "believed",
+   "very",
+   "auspicious;",
+   "the",
+   "work",
+   "the",
+   "shrine...",
+   "will",
+   "surely",
+   "reach",
+   "its",
+   "completion,’",
+   "the",
+   "King",
+   "rejoiced.",
+   "Eight",
+   "gold",
+   "and",
+   "eight",
+   "silver",
+   "vessels",
+   "were",
+   "placed",
+   "the",
+   "center."
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "golden",
+   "and",
+   "eight",
+   "silver",
+   "were",
+   "prepared.",
+   "Minister",
+   "Suppatitthita",
+   "Brahma",
+   "grasped",
+   "one",
+   "golden",
+   "brick,",
+   "while",
+   "seven",
+   "similarly-named",
+   "ministers",
+   "held",
+   "the",
+   "rest.",
+   "prepare",
+   "the",
+   "earth,",
+   "Elder",
+   "Mitta",
+   "placed",
+   "sweet-scented",
+   "clay",
+   "upon",
+   "the",
+   "ground",
+   "marked",
+   "the",
+   "turning",
+   "staff."
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     314,
+     117
+    ],
+    "bbox": [
+     846,
+     212,
+     1802,
+     860
+    ],
+    "shape": "bubble",
+    "en": "Elder Jayasena poured the ceremonial water. With great reverence, Suppatitthita Brahma laid the first foundation brick during the auspicious constellation of Bhadda. Elder Sumana honored it with jasmine flowers. At that exact moment, the great earth quaked.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-08-The-Beginning-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ale",
+   "foundation,",
+   "the",
+   "Kin",
+   "laid",
+   "the",
+   "remaining",
+   "silver",
+   "bricks.",
+   "With",
+   "believing",
+   "heart,",
+   "approached",
+   "the",
+   "great",
+   "Arahats",
+   "standing",
+   "the",
+   "cardinal",
+   "directions.",
+   "honored",
+   "them",
+   "with",
+   "perfumes,",
+   "garlands,",
+   "and",
+   "golden",
+   "flowers,",
+   "bowing",
+   "down",
+   "before",
+   "each",
+   "with",
+   "the",
+   "fivefold",
+   "prostration.”",
+   "the"
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     65,
+     95
+    ],
+    "bbox": [
+     139,
+     185,
+     1389,
+     602
+    ],
+    "shape": "box",
+    "en": "The King finally approached Elder Piyadassin in the north-east. Exalting the foundation ceremony, the great Elder preached the doctrine to the King and the gathered assembly. It was sermon of monumental spiritual power.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-08-The-Beginning-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "ceremony",
+   "immense",
+   "spiritual",
+   "liberation:",
+   "40,000",
+   "lay",
+   "people",
+   "attained",
+   "Arahatship",
+   "0,000",
+   "became",
+   "Stream-Winners",
+   "1,000",
+   "became",
+   "Once-Returners",
+   "1,000",
+   "became",
+   "Non-Returners",
+   "18,000",
+   "monks",
+   "and",
+   "14,000",
+   "nuns",
+   "attained",
+   "Arahatship",
+   "Thus",
+   "began",
+   "the",
+   "Great",
+   "40,000",
+   "foundation",
+   "brought",
+   "Thupa.",
+   "RYAN"
+  ]
+ }
+]

@@ -1,0 +1,465 @@
+[
+ {
+  "img": "images/09-Vijayas-Story-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Lion",
+   "and",
+   "The",
+   "Founding",
+   "Lanka",
+   "According",
+   "the",
+   "Dipavamsa",
+   "Exile",
+   "The"
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     279,
+     391
+    ],
+    "bbox": [
+     764,
+     1233,
+     1878,
+     1451
+    ],
+    "shape": "box",
+    "en": "Mythic thic Lineage Forged in the Wilderness Th The Vanga princess Susima cohabited with forest lion, giving birth to Sihabahu ani Sivali. ivali. At sixteen, Slhabahu departed his cave to build the magnificent town of Sihapura, ruling as powerful king. His lineage produced thirty-two sons. The eldest, Vijaya and Sumitta, were beautiful but profoundly volatile. or",
+    "conf": 51
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-Vijayas-Story-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     265,
+     391
+    ],
+    "bbox": [
+     764,
+     1233,
+     1878,
+     1451
+    ],
+    "shape": "box",
+    "en": "The Plunderer Provokes King’s Wrath Pr rince nce Vijaya was daring but uneducated, committing wicked deeds and piundering his is own people. Desperate merchants and countryfolk assembled before King 7 Sihabahu Ihabaéhu to complain. Pull of anger, the king issued severe decree: remove the boy and all his followers from the kingdom forever.",
+    "conf": 32
+   }
+  ],
+  "loose": [
+   "(9)"
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     261,
+     401
+    ],
+    "bbox": [
+     559,
+     1237,
+     2109,
+     1468
+    ],
+    "shape": "bubble",
+    "en": "wie Three re Ships Cast into the Unknown Vijaya was separated from his relations. His entire retinue was forced onto ships to drift wherever the winds commanded, manded, forbidden from ever returning. Helplessly driven by the sea, the children landed at Naggadipa, the wives Bt Mahilarattha, and the seven hundred men eventually arrived at the port of Suppara.",
+    "conf": 38
+   }
+  ],
+  "loose": [
+   "(700",
+   "Men)",
+   "(Children)",
+   "(Wives)",
+   "Suppara",
+   "adipa",
+   "attha"
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     345,
+     373
+    ],
+    "bbox": [
+     764,
+     1233,
+     1878,
+     1451
+    ],
+    "shape": "box",
+    "en": "Deeds Exhaust the Ports ‘The people ple of Suppira offered lavish hospitality, but Vijaya's men repaid them with theft, drinkin and slander. Indignant, the locals conspired to kifl the rascais. The exiles fle stopping for three months at Bharukaccha. After exasperating jose inhabitants as well, they were driven back to the violent seas.",
+    "conf": 45
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-Vijayas-Story-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     324,
+     396
+    ],
+    "bbox": [
+     764,
+     1233,
+     1878,
+     1455
+    ],
+    "shape": "box",
+    "en": "Mandate at the Parinibbana ibbana As Vij aya wandered the seas, the Sambuddha attained Parinibbana. Foreseeing that Vijaya ya would become king of Lankadipa, the Teacher commanded Sakka, chief of to protect the island. Sakka immediately delegated this divine to the powerful deity Uppalavanna and his attendant demons",
+    "conf": 30
+   }
+  ],
+  "loose": [
+   "‘lh"
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Earth",
+   "Driven",
+   "violent",
+   "winds,",
+   "the",
+   "starving",
+   "men",
+   "washed",
+   "ashore.",
+   "Exhausted",
+   "hunger",
+   "and",
+   "thirst,",
+   "they",
+   "could",
+   "not",
+   "walk,",
+   "crawling",
+   "hands",
+   "and",
+   "knees.",
+   "When",
+   "they",
+   "stood",
+   "upright,",
+   "the",
+   "red",
+   "dust",
+   "the",
+   "ground",
+   "had",
+   "stained",
+   "their",
+   "hands",
+   "resplendent.",
+   "Because",
+   "these",
+   "copper-colored",
+   "hands,",
+   "the",
+   "place",
+   "was",
+   "named",
+   "Copper-Palmed",
+   "Tambapanni.",
+   "-Palmed"
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Uruvela",
+   "jeni",
+   "Tambapa",
+   "mil",
+   "Ministers",
+   "Establish",
+   "the",
+   "First",
+   "Towns",
+   "Crowds",
+   "gathered,",
+   "and",
+   "civilization",
+   "took",
+   "root.",
+   "Vijaya",
+   "huiit",
+   "the",
+   "town",
+   "the",
+   "south",
+   "lovely",
+   "riverbank.",
+   "His",
+   "ministers",
+   "spread",
+   "across",
+   "the",
+   "land",
+   "found",
+   "their",
+   "own",
+   "settlements:",
+   "Vijitapura,",
+   "Uruveld,",
+   "the",
+   "opulent,",
+   "large,",
+   "and",
+   "charming",
+   "market",
+   "Upatissanagara",
+   "Upatissanagara",
+   "jjeni,",
+   "and",
+   "Vijitapura,",
+   "sters",
+   "Towns"
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Enlightenment",
+   "9th",
+   "Month:",
+   "5th",
+   "Year:",
+   "8th",
+   "Year:",
+   "Completing",
+   "Parinibbana",
+   "Conquering",
+   "Nagas",
+   "Samapatti",
+   "Meditations",
+   "Conquering",
+   "The",
+   "Final",
+   "Year",
+   "Divin",
+   "Preparation",
+   "Meets",
+   "Historical",
+   "Destin",
+   "The",
+   "Sambuddha",
+   "prepared",
+   "the",
+   "island",
+   "across",
+   "three",
+   "distinct",
+   "visits:",
+   "destroying",
+   "the",
+   "Yak",
+   "host,",
+   "conquering",
+   "the",
+   "Nagas,",
+   "and",
+   "completing",
+   "meditations.",
+   "The",
+   "Jina",
+   "made",
+   "the",
+   "land",
+   "fit",
+   "for",
+   "residence.",
+   "Exactly",
+   "final",
+   "year,",
+   "the",
+   "exiled",
+   "prince",
+   "arrived",
+   "claim",
+   "it.",
+   "Yakkhas",
+   "his",
+   "the",
+   "The",
+   "Exile",
+   "tin"
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "First",
+   "Delightful",
+   "The",
+   "daring",
+   "plunderer",
+   "Sihapura",
+   "transformed",
+   "into",
+   "the",
+   "first",
+   "ruler",
+   "Tambapanni.",
+   "King",
+   "Vijaya",
+   "governed",
+   "the",
+   "delightful",
+   "island",
+   "Lanka",
+   "for",
+   "thirty-eight",
+   "years.",
+   "Within",
+   "just",
+   "seven",
+   "years",
+   "his",
+   "reign,",
+   "the",
+   "once-wild",
+   "land",
+   "was",
+   "entireiy",
+   "crowded",
+   "with",
+   "prospering",
+   "people.",
+   "eight",
+   "Ruler"
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Securing",
+   "the",
+   "Future",
+   "his",
+   "life",
+   "neared",
+   "its",
+   "end,",
+   "Vijaya",
+   "had",
+   "heir",
+   "govern",
+   "the",
+   "kingdom",
+   "had",
+   "acquired",
+   "his",
+   "own",
+   "exertions.",
+   "dispatched",
+   "messenger",
+   "across",
+   "the",
+   "sea",
+   "back",
+   "Sihapura,",
+   "carrying",
+   "urgent",
+   "plea",
+   "his",
+   "brother,",
+   "\"Come",
+   "quickly",
+   "us,",
+   "the",
+   "most",
+   "excellent",
+   "island",
+   "Lanka.”",
+   "Kingdom’s",
+   "us,",
+   "most",
+   "excellent",
+   "Lanka.”",
+   "Pas",
+   "Lij"
+  ]
+ }
+]

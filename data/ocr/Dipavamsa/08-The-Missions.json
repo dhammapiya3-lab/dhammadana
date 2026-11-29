@@ -1,0 +1,448 @@
+[
+ {
+  "img": "images/08-The-Missions-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     238,
+     342
+    ],
+    "bbox": [
+     496,
+     922,
+     2156,
+     1402
+    ],
+    "shape": "box",
+    "en": "Dipavamsa: The Blueprint of Propagation The Ancient Missions to Establish the Faith",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-The-Missions-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     455,
+     304
+    ],
+    "bbox": [
+     1399,
+     946,
+     2543,
+     1455
+    ],
+    "shape": "box",
+    "en": "Far-seeing Moggaliputta perceived by his supernatural vision the future propagation of the Faith in neighboring countries. Out of compassion ofthe for most created ited beings, religion. he ordered the preaching of the most excellent religion.",
+    "conf": 47
+   }
+  ],
+  "loose": [
+   "ENC"
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     273,
+     37
+    ],
+    "bbox": [
+     579,
+     69,
+     2073,
+     314
+    ],
+    "shape": "box",
+    "en": "The Missionary Unit",
+    "conf": 91
+   },
+   {
+    "seed": [
+     203,
+     372
+    ],
+    "bbox": [
+     635,
+     1174,
+     2020,
+     1481
+    ],
+    "shape": "box",
+    "en": "ie To establish the Faith in foreign countries, Majjhantika and other Theras were dispatched as highly organized teams Each elder Thera was supported by exactly four companions",
+    "conf": 47
+   }
+  ],
+  "loose": [
+   "(NG"
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     294,
+     54
+    ],
+    "bbox": [
+     866,
+     106,
+     1789,
+     380
+    ],
+    "shape": "bubble",
+    "en": "The Dual Path of Conversion",
+    "conf": 94
+   },
+   {
+    "seed": [
+     43,
+     353
+    ],
+    "bbox": [
+     60,
+     1141,
+     1015,
+     1442
+    ],
+    "shape": "bubble",
+    "en": "Ii Magical Feats: Urging the populace through supernatural transformations, visions of hell, and taming mystical beasts.",
+    "conf": 72
+   },
+   {
+    "seed": [
+     550,
+     362
+    ],
+    "bbox": [
+     1610,
+     1141,
+     2605,
+     1442
+    ],
+    "shape": "bubble",
+    "en": "The Power of ae the Word: Converting multitudes through the targeted preaching of specific Suttas and Jatakas.",
+    "conf": 48
+   }
+  ],
+  "loose": [
+   "AG,"
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-05-Original.jpg",
+  "size": [
+   5733,
+   3200
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     230,
+     12
+    ],
+    "bbox": [
+     1139,
+     57,
+     4665,
+     365
+    ],
+    "shape": "box",
+    "en": "lz Taming Beasts and Demons",
+    "conf": 50
+   },
+   {
+    "seed": [
+     283,
+     194
+    ],
+    "bbox": [
+     1648,
+     1376,
+     4085,
+     1734
+    ],
+    "shape": "bubble",
+    "en": "Majjhantika traveled to Gandhara, Gandhara successfully appeasing an enraged Naga",
+    "conf": 83
+   },
+   {
+    "seed": [
+     169,
+     390
+    ],
+    "bbox": [
+     1089,
+     2759,
+     4637,
+     3139
+    ],
+    "shape": "box",
+    "en": "In Suvannabhumi, Sona and Uttara, possessing great reat magical powers conquered multitudes of Pisacas and released many from their fetters",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "vif"
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     254,
+     36
+    ],
+    "bbox": [
+     751,
+     69,
+     1898,
+     281
+    ],
+    "shape": "bubble",
+    "en": "Visions of Realms Beyond",
+    "conf": 96
+   },
+   {
+    "seed": [
+     146,
+     367
+    ],
+    "bbox": [
+     327,
+     1151,
+     2321,
+     1481
+    ],
+    "shape": "box",
+    "en": "Mahadeva traveled to Mahisa, urging the people by revealing the profound sufferings of hell. Meanwhile, Rakkhita, skilled in magical transformations, rose into the air to preach above the country of Vanavasa.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Vy,",
+   "All\\"
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     470,
+     31
+    ],
+    "bbox": [
+     787,
+     53,
+     1865,
+     264
+    ],
+    "shape": "box",
+    "en": "th Word",
+    "conf": 96
+   },
+   {
+    "seed": [
+     102,
+     388
+    ],
+    "bbox": [
+     337,
+     1213,
+     645,
+     1481
+    ],
+    "shape": "box",
+    "en": "4 converted Aparantaka preaching the Aggi handhopama Sutta.",
+    "conf": 58
+   },
+   {
+    "seed": [
+     354,
+     382
+    ],
+    "bbox": [
+     1170,
+     1213,
+     1481,
+     1481
+    ],
+    "shape": "box",
+    "en": "Mahadhammarakkhit: onverted Maharattha preaching the Naradakassapajataka",
+    "conf": 50
+   },
+   {
+    "seed": [
+     622,
+     378
+    ],
+    "bbox": [
+     2007,
+     1213,
+     2314,
+     1481
+    ],
+    "shape": "box",
+    "en": "Maharakkhit converted the Yavana egion preaching the Kalakarama",
+    "conf": 77
+   }
+  ],
+  "loose": [
+   "‘Ye",
+   "ly,"
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     242,
+     34
+    ],
+    "bbox": [
+     674,
+     69,
+     1977,
+     281
+    ],
+    "shape": "bubble",
+    "en": "The Theras in the Himavat",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "collection",
+   "Theras:",
+   "Kassapa,",
+   "Majjhima,",
+   "Durabhisara,",
+   "Sahadeva",
+   "Mulakadeva,",
+   "converted",
+   "the",
+   "multitude",
+   "Yakkhas",
+   "the",
+   "Himavat",
+   "preaching",
+   "the",
+   "Dhammacakkappavattana",
+   "Sutta"
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Thera",
+   "Destination",
+   "Method",
+   "Gandhara",
+   "Majjhantika",
+   "Appeased",
+   "Naga",
+   "Mahadeva",
+   "Mahisa",
+   "Hell",
+   "Visions",
+   "Rakkhita",
+   "Vanavasa",
+   "Air",
+   "Magic",
+   "Yonakadhammarakkhita",
+   "Aparantaka",
+   "Aggikkhandhopama",
+   "Mahadhammarakkhita",
+   "Maharattha",
+   "Naradakassapajataka",
+   "Maharakkhita",
+   "Yavana",
+   "Kalakarama",
+   "Kassapa",
+   "and",
+   "Others",
+   "Himavat",
+   "Dhammacakkappavattana",
+   "Sona",
+   "Uttara",
+   "Suvannabhumi",
+   "Conquered",
+   "Pisacas"
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     277,
+     53
+    ],
+    "bbox": [
+     625,
+     76,
+     2023,
+     446
+    ],
+    "shape": "bubble",
+    "en": "The Culmination ise} 25) in Lanka fas) Fulfilling bo the 2 great vision, Mahinda arrived in the most excellent 3 island of Lanka iss] with his four companions. wa There, te he vo firmly established the Faith and released multitudes titudes from their fetters.",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ }
+]
