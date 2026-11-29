@@ -133,7 +133,8 @@ const CIRC = c => { const u = c.codePointAt(0); return u >= 0x2460 && u <= 0x247
 const circNum = s => s.replace(/(^|\n)\s*([\u2460-\u2473\u2776-\u2793])\s*/g, (m, a, c) => a + CIRC(c) + '. ').replace(/([.,?!:;]?)[,\s]*([\u2460-\u2473\u2776-\u2793])\s*(?=(.{0,2}))/g, (m, p, c, nx) => (p ? p + ' ' : ', ') + CIRC(c) + (!nx || /^[~,.)\]]|^번|^[의과와이가은는을를도](?![가-힣])/.test(nx) ? '' : ', ')).replace(/,(\s*,)+/g, ',').replace(/^, /, '');   // 글 가운데: 앞뒤로 짧게 쉼 ('…그것은, 일, 태어남, 이, 늙음 …'), 바로 뒤에 '번·의' 등이 붙으면 쉬지 않음
 const cite = s => lib.citeSay(s);   // 경전 출처 읽기는 app.js citeSay 를 함께 씀 (사이트 '듣기'와 같게)
 const ROMAN = { 'Ⅰ': '일장', 'Ⅱ': '이장', 'Ⅲ': '삼장', 'Ⅳ': '사장', 'Ⅴ': '오장', 'Ⅵ': '육장', 'Ⅶ': '칠장', 'Ⅷ': '팔장', 'Ⅸ': '구장', 'Ⅹ': '십장' };  // 장 번호 로마 숫자 'Ⅲ. 자애경' → '삼장. 자애경' (운영자 요청, 2026-11-21) (DL-0001, 2026-11-21)
-const sayNum = s => circNum(s.replace(/(^|\n)([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ])(?=[.\s]|$)/g, (m, a, r) => a + ROMAN[r] + '.').replace(/\.\./g, '.')).replace(/(\d)\s?:\s?(?=\d)/g, '$1, ').replace(/\d+(?=(\s?)(개(?!월)|명|마리|살|번째|번|가지)?)/g, (d, sp, unit) => {
+// ꡔ ꡕ(U+A854·A855, 옛 한글 파일의 책 이름 괄호)는 음성 엔진이 그 안 글자까지 소리 없이 건너뜀 → 『 』, 천 단위 쉼표 '10,000,000' 은 한 수로, '×' 는 '곱하기' (2026-11-29 DL-0043 검수에서 찾음)
+const sayNum = s => circNum(s.replace(/\uA854/g, '『').replace(/\uA855/g, '』').replace(/(\d)\s?×\s?(?=\d)/g, '$1 곱하기 ').replace(/\d{1,3}(?:,\d{3})+(?!\d)/g, m => m.replace(/,/g, '')).replace(/(^|\n)([ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ])(?=[.\s]|$)/g, (m, a, r) => a + ROMAN[r] + '.').replace(/\.\./g, '.')).replace(/(\d)\s?:\s?(?=\d)/g, '$1, ').replace(/\d+(?=(\s?)(개(?!월)|명|마리|살|번째|번|가지)?)/g, (d, sp, unit) => {
   if (d.length > 1 && d[0] === '0') return d.split('').map(c => '영일이삼사오육칠팔구'[+c]).join(' ');
   if (unit && unit !== '번' && NATIVE(d)) return NATIVE(d);
   return sino(d); });
