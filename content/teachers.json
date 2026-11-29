@@ -279,7 +279,10 @@
       "id": "mahasi",
       "name": "마하시 사야도",
       "roman": "Mahāsi Sayadaw",
-      "aliases": [],
+      "aliases": [
+        "마하시 악가마하 빤디따",
+        "마하시 악가마하빤디따"
+      ],
       "country": [
         "미얀마"
       ],
