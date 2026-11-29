@@ -4153,18 +4153,19 @@ function sPageInit() {
     G = null; if (!on() || e.touches.length > 2) return;
     if (e.target.closest && e.target.closest('button,a,input,select,textarea,label,.r-sbar,.panel,#fnPop')) return;
     const [x, y] = cx(e.touches), W = innerWidth, H = innerHeight;
-    if (x < W * 0.15 || x > W * 0.85 || y < H * 0.15 || y > H * 0.85) return;  // 가장자리(뒤로 가기 쓸기·메뉴)는 빼고 가운데만
+    if (x < W * 0.08 || x > W * 0.92 || y < H * 0.1 || y > H * 0.9) return;  // 가장자리(뒤로 가기 쓸기·메뉴)는 빼고 가운데만
     G = { n: e.touches.length, t: Date.now(), x0: x, y0: y, ex: x, dir: 0, rev: 0, done: false };
   }, { passive: true, capture: true });
   document.addEventListener('touchmove', e => {
     if (!G || G.done) return; if (e.touches.length > 2) { G = null; return; }
     G.n = Math.max(G.n, e.touches.length);
     const [x, y] = cx(e.touches);
-    if (Date.now() - G.t > 800 || Math.abs(y - G.y0) > 45) { G = null; return; }
+    if (Date.now() - G.t > 1000 || Math.abs(y - G.y0) > 60) { G = null; return; }
     const dx = x - G.ex;
-    if (Math.abs(dx) > 160) { G = null; return; }
-    if (Math.abs(dx) >= 12) { const d = dx > 0 ? 1 : -1; if (G.dir && d !== G.dir) G.rev++; G.dir = d; G.ex = x; }
-    if (G.rev >= 2) { G.done = true; if (R && R.ttsLocked) { toast('듣기가 잠겨 있습니다'); return; }  // 잠가 두면 흔들어도 그대로 (걷는 중 흔들림 막기)
+    if (Math.abs(dx) > 200) { G = null; return; }
+    if (Math.abs(dx) >= 10) { const d = dx > 0 ? 1 : -1; if (G.dir && d !== G.dir) G.rev++; G.dir = d; G.path = (G.path || 0) + Math.abs(dx); G.ex = x; }
+    // 한 번 갔다 돌아오면(방향이 한 번 바뀌고 움직인 거리 40px 넘게) 됨 — 실제 휴대폰에서 두 번 바뀌어야 하던 것은 너무 엄격했음 (2026-11-30)
+    if (G.rev >= 1 && G.path >= 40) { G.done = true; if (R && R.ttsLocked) { toast('듣기가 잠겨 있습니다'); return; }  // 잠가 두면 흔들어도 그대로 (걷는 중 흔들림 막기)
       const m = G.n >= 2 ? 'para' : 'sent'; try { navigator.vibrate && navigator.vibrate(30); } catch (_) {}
       toast(m === 'para' ? '문단 처음부터 다시' : '문장 다시'); if (TT.redo) TT.redo(m); }
   }, { passive: true, capture: true });
