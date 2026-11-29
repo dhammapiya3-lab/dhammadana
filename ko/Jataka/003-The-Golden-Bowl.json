@@ -210,21 +210,18 @@
   "img": "images/003-The-Golden-Bowl-07-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     67,
-     72
-    ],
-    "shape": "bubble",
+    "shape": "box",
     "en": "By agreement, hawkers ulin tions cross into visited Streets. The Bodhisatta isatta arrived, ating",
     "ko": "약속에 따라 행상인들은 서로가 다녀간 거리에 갈 수 있었습니다.\n보살이 와서 부드럽게 외쳤습니다.",
     "rect": [
-     62,
+     48,
      58,
-     328,
+     340,
      104
     ],
     "whole": true,
-    "align": "center"
+    "align": "center",
+    "cover": true
    },
    {
     "seed": [
