@@ -431,6 +431,17 @@
     const t = e.changedTouches[0], dy = t.clientY - t0.clientY, dx = t.clientX - t0.clientX; t0 = null;
     if (Math.abs(dy) > 40 && Math.abs(dy) > Math.abs(dx)) go(base() + (dy < 0 ? 1 : -1));
   }, { passive: true });
+  // 끝 화면에서 손가락으로 왼쪽으로 밀면 다음 이야기, 첫 그림에서 오른쪽으로 밀면 이전 이야기 (운영자 요청, 2026-11-29)
+  // — 가장자리에서는 그림 줄이 더 움직이지 않아 넘기기가 먹히지 않았음
+  let e0 = null;
+  track.addEventListener('touchstart', e => { e0 = (!sv.classList.contains('sv-rot') && e.touches.length === 1 && Z.s <= 1) ? { x: e.touches[0].clientX, y: e.touches[0].clientY, c: cur } : null; }, { passive: true });
+  track.addEventListener('touchend', e => {
+    if (!e0 || e.touches.length || Z.s > 1 || Z.moved) { e0 = null; return; }
+    const t = e.changedTouches[0], dx = t.clientX - e0.x, dy = t.clientY - e0.y, c = e0.c; e0 = null;
+    if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    if (dx < 0 && endCard && c >= pages.length && sv.dataset.next) loadNext();
+    else if (dx > 0 && c <= 0 && sv.dataset.prev) loadNext(true);
+  }, { passive: true });
   // 화면 좌우를 눌러 넘기기 (손가락 화면)
   track.addEventListener('click', e => {
     if (Z.s > 1 || Date.now() - (Z.dbl || 0) < 400) return;  // 확대 중이거나 두 번 톡톡 직후에는 넘기지 않음
