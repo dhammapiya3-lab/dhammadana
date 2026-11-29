@@ -138,6 +138,10 @@
   if (shelfEl) {
     // 이어 읽기 목록은 5개씩 쪽으로 나눠 보여 줌 (운영자 요청, 2026-11-29)
     const PER = 5; let pg = 0;
+    // 쪽 단추: 이전 · 1 2 3 4 5 · 다음 (도서관 내 서재와 같은 모양, 운영자 요청 2026-11-29). 번호는 지금 쪽 둘레로 5개까지
+    const pager = (p, pages, at, label) => { if (pages < 2) return ''; let a = Math.max(0, p - 2), z = Math.min(pages - 1, a + 4); a = Math.max(0, z - 4);
+      const nums = []; for (let i = a; i <= z; i++) nums.push(i === p ? `<span class="pg-now" aria-current="page">${i + 1}</span>` : `<button type="button" ${at}="${i}" aria-label="${i + 1}쪽">${i + 1}</button>`);
+      return `<nav class="sh-pager" aria-label="${label} (전체 ${pages}쪽)"><button type="button" ${at}="${p - 1}"${p ? '' : ' disabled'}>이전</button>${nums.join('')}<button type="button" ${at}="${p + 1}"${p < pages - 1 ? '' : ' disabled'}>다음</button></nav>`; };
     const draw = () => {
       const all = shelfAll(), full = Object.entries(all).filter(([, r]) => !r.del).sort((a, b) => b[1].t - a[1].t);
       const pages = Math.max(1, Math.ceil(full.length / PER)); if (pg >= pages) pg = pages - 1;
@@ -150,9 +154,9 @@
         <p>읽던 이야기: <b>${h(r.story)}</b> · ${r.page} / ${r.n}쪽</p>
         <p class="muted">${new Date(r.t).toLocaleDateString('ko-KR')}에 읽음</p>
         <p class="sh-act"><a class="btn" href="${h(r.url)}">▶ 이어 읽기</a> <button type="button" data-del="${h(id)}">목록에서 빼기</button></p></div></div>`; }).join('')
-        + (pages > 1 ? `<nav class="sh-pager" aria-label="이어 읽기 목록 쪽"><button type="button" data-pg="-1"${pg ? '' : ' disabled'}>‹ 앞 쪽</button><span>${pg + 1} / ${pages}</span><button type="button" data-pg="1"${pg < pages - 1 ? '' : ' disabled'}>다음 쪽 ›</button></nav>` : '');
+        + pager(pg, pages, 'data-pg', '이어 읽기 목록 쪽');
       shelfEl.querySelectorAll('[data-pg]').forEach(b => b.onclick = () => {
-        pg += +b.dataset.pg; draw();
+        pg = +b.dataset.pg; draw();
         const top = shelfEl.getBoundingClientRect().top; if (top < 0) shelfEl.scrollIntoView({ block: 'start' });
       });
       shelfEl.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
@@ -173,9 +177,9 @@
         mk.innerHTML = list.map(([id, r]) => `<figure class="mk-item"><a href="${h(r.url)}#p${r.page}"><img src="${h(r.img)}" alt="" loading="lazy"></a>
           <figcaption><b>${h(r.story)}</b> · ${r.page}쪽<br><span class="muted">${h(r.bookTitle)}</span>
           <button type="button" data-mdel="${h(id)}" title="책갈피 지우기">✕ 지우기</button></figcaption></figure>`).join('')
-          + (pages > 1 ? `<nav class="sh-pager" aria-label="그림 책갈피 쪽"><button type="button" data-mpg="-1"${mpg ? '' : ' disabled'}>‹ 앞 쪽</button><span>${mpg + 1} / ${pages}</span><button type="button" data-mpg="1"${mpg < pages - 1 ? '' : ' disabled'}>다음 쪽 ›</button></nav>` : '');
+          + pager(mpg, pages, 'data-mpg', '그림 책갈피 쪽');
         mk.querySelectorAll('[data-mpg]').forEach(b => b.onclick = () => {
-          mpg += +b.dataset.mpg; drawM();
+          mpg = +b.dataset.mpg; drawM();
           const w = document.getElementById('marksWrap'); if (w.getBoundingClientRect().top < 0) w.scrollIntoView({ block: 'start' });
         });
         mk.querySelectorAll('[data-mdel]').forEach(b => b.onclick = () => { const m = marksAll(); m[b.dataset.mdel] = { del: true, t: Date.now() }; marksPut(m); window.sbSyncSoon(); drawM(); });

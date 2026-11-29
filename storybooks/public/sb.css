@@ -138,7 +138,11 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
 .sh-cover{flex:0 0 120px}.sh-cover img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:6px;display:block}
 .sh-meta h2{font-size:18px;margin:0 0 6px}.sh-meta p{margin:4px 0}
 .sh-act{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px!important}
-.sh-pager{display:flex;justify-content:center;align-items:center;gap:14px;margin:6px 0 2px}.sh-pager button{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer;font:inherit;font-size:15px;color:var(--ink)}.sh-pager button:disabled{opacity:.35;cursor:default}.sh-pager span{color:var(--ink-soft);font-size:14.5px}
+.sh-pager{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:10px 0 4px}
+.sh-pager button,.sh-pager .pg-now{min-width:40px;height:40px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.sh-pager .pg-now{background:var(--robe);border-color:var(--robe);color:#fff;font-weight:600}
+.sh-pager button:disabled{opacity:.4;cursor:default}
+@media (max-width:520px){.sh-pager{gap:4px}.sh-pager button,.sh-pager .pg-now{min-width:36px;height:38px;padding:0 8px;font-size:14px}}
 .sh-act button{background:none;border:1px solid var(--line);border-radius:6px;padding:6px 10px;color:var(--ink-soft);cursor:pointer;font:inherit;font-size:13.5px}
 .resume{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper-2)}
 @media (max-width:560px){.sh-cover{flex-basis:90px}.sh-cover img{width:90px}}
