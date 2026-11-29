@@ -80,6 +80,7 @@ const LAT = /[A-Za-zÀ-ÖØ-öø-žḀ-ỿ][A-Za-zÀ-ÖØ-öø-žḀ-ỿ'’-]*/
 const same = (x, y) => x.replace(/[\s·.,()\[\]]/g, '') === y.replace(/[\s·.,()\[\]]/g, '');
 let n = 0;
 const END = /([.?!…。]|[.?!][”’"」』)\]]*)$|[”’"」』]$/;
+const SPK = new Set();  // 말하는 이 표시(소리 글 + 마침표) — 쪽 끝에 홀로 남으면 다음 쪽 글과 이음
 // 소리로 듣기에 맞지 않는 장(약어 표·차례·광고 목록)은 원고에서 뺌 (--all 이면 모두 넣음)
 const SKIP = /^(빠알리문헌약어|약어|일러두기|차례|목차|찾아보기|색인|참고문헌|활성스님법문집〈소리문고〉)$/;
 const skipped = [];
@@ -183,6 +184,7 @@ top.forEach((c, k) => {
       // 줄 첫머리의 게송 번호 '(1149) 확고부동하고…'는 번호 뒤에 마침표가 있는 것처럼 잠시 쉬고 읽음: '1149. 확고부동하고' (운영자 요청, 2026-11-10)
       pre = pre.replace(/^\((\d+)\)[ \t]*/gm, '$1. ');
       // 꾸밈 기호(⊙ ☞ • ■ § ❦ ●)는 소리 내지 않음 (❦ 는 잠언 사이 구분 — DL-0005, 2026-11-18) — 음성 엔진이 어차피 건너뛰지만 원고에서도 빼 둠
+      pre = pre.replace(/§§([^§]+?)§§[ \t]*/g, (m, x) => { x = x.trim(); if (x) SPK.add(lib.sayable(x, OPT) + '.'); return x ? x + (/[.!?。:：,]$/.test(x) ? ' ' : '. ') : ''; });  // 말하는 이 표시(해설자 1·첫 번째 목소리) 다음에 잠깐 쉼 (운영자 요청, 2026-11-29)
       pre = pre.replace(/[⊙☞•■§❦●]\s*/g, '');  // 판권지는 책 이름·판·사람·펴낸 곳만
       if (!pre.trim()) return;
       const said = lib.sayable(pre, OPT);
@@ -190,7 +192,7 @@ top.forEach((c, k) => {
       if (!said) return;
       // 쪽이 바뀌며 끊긴 문장은 앞 문단에 이어 붙임 (쪽 첫 문단이고, 앞 문단이 문장 끝맺음 없이 끝났을 때)
       //  쪽 끝에서 낱말 가운데가 갈린 곳('괴로움 / 의 소멸', '중 / 요하다')은 빈칸 없이 — 붙인 꼴이 책 안에 띄어 쓴 꼴보다 많으면 붙임 (DL-0015, 2026-11-19)
-      if (first && paras.length && !lastHead && !/^## /.test(par) && !END.test(paras[paras.length - 1])) { const a = (paras[paras.length - 1].match(/[가-힣]+$/) || [''])[0], b = (said.match(/^[가-힣]+/) || [''])[0];
+      if (first && paras.length && !lastHead && !/^## /.test(par) && (!END.test(paras[paras.length - 1]) || SPK.has(paras[paras.length - 1].trim()))) {  // 말하는 이 표시만 쪽 끝에 있으면 다음 쪽 글과 이음 const a = (paras[paras.length - 1].match(/[가-힣]+$/) || [''])[0], b = (said.match(/^[가-힣]+/) || [''])[0];
         const cnt = w => BODY_FLAT.split(w).length - 1;
         paras[paras.length - 1] += (a && b && cnt(a + b) > cnt(a + ' ' + b) ? '' : ' ') + said; }
       else push(said, p, rIdx(pi));

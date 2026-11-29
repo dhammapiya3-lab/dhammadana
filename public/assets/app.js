@@ -1596,7 +1596,7 @@ function bindReader() {
   const onSel = () => {
     const s = window.getSelection(), pop = $('#selPop'); if (!pop) return;
     if (!s || s.isCollapsed || !s.toString().trim()) { if (!pop._hold) pop.classList.remove('show'); return; }
-    const node = s.anchorNode && (s.anchorNode.nodeType === 1 ? s.anchorNode : s.anchorNode.parentElement); const para = node && node.closest('[data-pg]');
+    const node = s.anchorNode && (s.anchorNode.nodeType === 1 ? s.anchorNode : s.anchorNode.parentElement); const sp0 = selParaOf(node), para = sp0 && sp0.el;
     const head = !para && node && node.closest('.ch-head');   // 장 제목을 골라도 창을 띄움 — 듣기만 (운영자 요청, 2026-11-12)
     if (!(para && body.contains(para)) && !(head && body.contains(head))) { pop.classList.remove('show'); return; }
     pop.classList.toggle('on-head', !!head);
@@ -1607,7 +1607,7 @@ function bindReader() {
     if (top < 8) top = r.bottom + 14;
     if (top > window.innerHeight - ph - 70) top = Math.max(8, r.top - ph - 50);
     pop.style.top = top / z + 'px';
-    pop.classList.add('show'); pop._sel = { text: s.toString().replace(/\s+/g, ' ').trim(), p: para ? +para.dataset.pg : (chapters()[chapterOf(R.i + 1)] || {}).from || R.i + 1 };
+    pop.classList.add('show'); pop._sel = { text: s.toString().replace(/\s+/g, ' ').trim(), p: para ? sp0.pg : (chapters()[chapterOf(R.i + 1)] || {}).from || R.i + 1 };
   };
   let selT; window._ddOnSel = () => { clearTimeout(selT); selT = setTimeout(onSel, touch ? 350 : 30); };
   if (!window._ddSelBound) { document.addEventListener('selectionchange', () => window._ddOnSel && window._ddOnSel()); window._ddSelBound = true; }
@@ -1628,12 +1628,11 @@ function bindReader() {
     const rg = sel.getRangeAt(0); const node = rg.startContainer.nodeType === 1 ? rg.startContainer : rg.startContainer.parentElement;
     // 장 제목(.ch-head)을 고르면 그 장 처음부터 — 장 제목부터 읽음 (운영자 요청, 2026-11-12: 장 제목을 골라 '여기부터 듣기'를 누르면 아무 소리가 없던 것)
     if (node && node.closest('.ch-head')) { sel.removeAllRanges(); const c = chapters()[chapterOf(R.i + 1)]; stopSpeak(false); if (c) R.i = c.from - 1; speak(); return; }
-    const para = node && node.closest('[data-pg]'); if (!para) return;
-    const pre = document.createRange(); pre.setStart(para, 0); pre.setEnd(rg.startContainer, rg.startOffset);
-    const pg = +para.dataset.pg, k = +para.dataset.s; sel.removeAllRanges();
+    const sp = selParaOf(node, rg); if (!sp) return;
+    const pg = sp.pg, k = sp.s; sel.removeAllRanges();
     // 화면 글자 위치 → 원래 글(각주 표시 [^1] 등 포함) 위치로 바꿔서, 각주 번호가 '1'이 아니라 '각주 1'로 읽히게
-    const src = (paras((R.pages[pg - 1] || {}).text)[k]) || para.textContent;
-    const rest = src.slice(domToSrc(src, pre.toString().length));
+    const src = (paras((R.pages[pg - 1] || {}).text)[k]) || sp.el.textContent;
+    const rest = src.slice(domToSrc(src, sp.off));
     stopSpeak(false); R.i = pg - 1; speak(k, rest);
   };
   // 고른 곳부터 오디오북 (운영자 요청, 2026-11-10): 그 문단의 소리 시작점에서, 문단 중간이면 글자 위치만큼 앞으로
@@ -1642,10 +1641,9 @@ function bindReader() {
     if (!sel || !sel.rangeCount) return;
     const rg = sel.getRangeAt(0); const node = rg.startContainer.nodeType === 1 ? rg.startContainer : rg.startContainer.parentElement;
     if (node && node.closest('.ch-head')) { sel.removeAllRanges(); const c = chapters()[chapterOf(R.i + 1)]; if (c) abStartAt(c.from, 0, 0); return; }   // 장 제목을 고르면 그 장 처음부터 (2026-11-12)
-    const para = node && node.closest('[data-pg]'); if (!para) return;
-    const pre = document.createRange(); pre.setStart(para, 0); pre.setEnd(rg.startContainer, rg.startOffset);
-    const frac = para.textContent.length ? pre.toString().length / para.textContent.length : 0;
-    sel.removeAllRanges(); abStartAt(+para.dataset.pg, +para.dataset.s, frac);
+    const sp = selParaOf(node, rg); if (!sp) return;
+    const len = sp.el.textContent.length, frac = len ? Math.min(1, sp.off / len) : 0;
+    sel.removeAllRanges(); abStartAt(sp.pg, sp.s, frac);
   };
   if ($('#selCopy')) $('#selCopy').onclick = () => { const d = $('#selPop')._sel; if (d) copy(`“${d.text}” — ${R.by}, 『${R.title}』 ${plabel(d.p) || d.p}쪽 (${SITE})`, '고른 글을 출처와 함께 복사했습니다'); $('#selPop').classList.remove('show'); };
   $('#selShare').onclick = () => { const d = $('#selPop')._sel; $('#selPop').classList.remove('show'); if (d) openShare(d, plabel(d.p)); };
@@ -1912,9 +1910,11 @@ const CITE_RE = new RegExp(`\\b(${CITE_AB})\\.?[ \\u00a0]+(${CITE_NUM}(?:\\s*[,;
 const UROMAN = { 'Ⅰ': '원', 'Ⅱ': '투', 'Ⅲ': '쓰리', 'Ⅳ': '포', 'Ⅴ': '파이브', 'Ⅵ': '식스' };   // 'Ⅰ 129' 처럼 한 글자로 된 로마 숫자
 const citeSay = s => s.replace(/[ⅠⅡⅢⅣⅤⅥ](?=\s*\d)/g, r => UROMAN[r]).replace(CITE_RE, (m, ab, rest) => ab.toUpperCase().split('').map(c => LETTER[c] || '').join('') + ' ' +
   rest.replace(/\b(I{1,3}|IV|V|VI{1,3}|IX|X)(?=\s+\d)/g, r => ROMAN[r]).replace(/\s*;\s*/g, ', '));
+const spkSay = s => String(s || '').replace(/§§([^§]+?)§§[ \t]*/g, (m, x) => { x = x.trim(); return x ? x + (/[.!?。:：,]$/.test(x) ? ' ' : '. ') : ''; });
 function sayable(s, o = ttsOpt(), mark = false) {
   const en = w => mark ? EN_A + w + EN_B : w;
-  let t = citeSay(unB(s).replace(/^## /, ''));
+  // 말하는 이 표시(§§해설자 1§§·§§첫 번째 목소리§§·§§수행자§§ …) 다음에는 잠깐 쉬고 읽음 — 마침표를 붙여 쉼 (운영자 요청, 2026-11-29 — 『붓다의 일생』, 모든 책)
+  let t = citeSay(unB(spkSay(s)).replace(/^## /, ''));
   t = t.replace(/□\s*(?=\d)/g, '');   // 네모 번호 제목의 □ 는 읽지 않음
   // 숫자 사이의 줄표는 '빼기(마이너스)'로 읽지 않음 (운영자 요청, 2026-11-10)
   //  - 범위(앞 수 < 뒤 수: 8-10, 1-2, 3-7, 1885-1910, 238-242쪽)는 물결(~)처럼 '에서': 8에서 10
@@ -2319,12 +2319,40 @@ function abTick() {
 }
 // 지금 문단 안에서 얼마나 읽었는지 (0~1) — 긴 문단은 읽는 만큼 글을 올려 줌
 function abFrac() { const c = R.ab.chapters[AB.ci], sy = c.sync, k = AB.k, t0 = sy[k][0], t1 = k + 1 < sy.length ? sy[k + 1][0] : (c.dur || t0 + 1); return Math.min(1, Math.max(0, (AB.a.currentTime - t0) / Math.max(1, t1 - t0))); }
+// 원서 대조 '문장마다' 보기에서는 한국어 문단([data-pg])이 숨고 문장 줄(.ps[data-k="쪽:문단"] .ps-k)만 보임 (운영자 요청, 2026-11-29 —
+// 글을 골라도 '여기부터 오디오북' 창이 안 뜨고 '📍 듣는 곳으로'가 안 되던 것): 고른 곳·듣는 곳을 문장 줄로도 찾음
+function psRows(p, s) { return $$(`#rBody .ps[data-k~="${p}:${s}"]`).filter(x => x.querySelector('.ps-k')); }   // data-k 는 여러 문단에 걸친 문장이면 '쪽:문단 쪽:문단'
+// 고른 글이 있는 문단 {el(숨은 문단 또는 보이는 문단), pg, s, off(문단 글 안에서 고른 곳까지 글자 수)}
+function selParaOf(node, rg) {
+  if (!node) return null;
+  const para = node.closest('[data-pg]');
+  if (para && !node.closest('.ps')) {
+    let off = 0; if (rg) { const pre = document.createRange(); pre.setStart(para, 0); pre.setEnd(rg.startContainer, rg.startOffset); off = pre.toString().length; }
+    return { el: para, pg: +para.dataset.pg, s: +para.dataset.s, off };
+  }
+  const kd = node.closest('.ps-k'), row = kd && kd.closest('.ps[data-k]'); if (!row) return null;
+  const kt = kd.textContent; let pre = 0;
+  if (rg && kd.contains(rg.startContainer)) { const r2 = document.createRange(); r2.setStart(kd, 0); r2.setEnd(rg.startContainer, rg.startOffset); pre = r2.toString().length; }
+  const keys = [...new Set(row.dataset.k.split(/\s+/).filter(Boolean))]; let first = null;
+  for (const key of keys) {
+    const [pg, s] = key.split(':').map(Number), hid = $(`#rBody [data-pg="${pg}"][data-s="${s}"]`); if (!hid) continue;
+    if (!first) first = { el: hid, pg, s, off: 0 };
+    // 같은 문단의 앞 문장 줄 글을 차례로 찾아 이 줄이 문단 어디쯤인지 정하고(되풀이 글이 많은 경전), 그 뒤에서 고른 글을 찾음
+    const full = hid.textContent; let at = 0;
+    for (const x of psRows(pg, s)) { if (x === row) break; const t = x.querySelector('.ps-k').textContent, i = full.indexOf(t, at); if (i > -1) at = i + t.length; }
+    for (const L of [24, 12, 5, 1]) { const sn = kt.slice(pre, pre + L); if (!sn.trim()) continue; let i = full.indexOf(sn, at); if (i < 0) i = full.indexOf(sn); if (i > -1) return { el: hid, pg, s, off: i }; }
+  }
+  if (first) return first;
+  const [pg, s] = keys[0].split(':').map(Number); return { el: row, pg, s, off: 0 };
+}
 function abMark(follow, keep) {
   if (!AB.on || !R || !R.ab || AB.k < 0) return;
   const c = R.ab.chapters[AB.ci]; if (!c || !c.sync[AB.k]) return;
   const [, p, s] = c.sync[AB.k];
-  const el = s < 0 ? $('#rBody .ch-head h3') : $(`#rBody [data-pg="${p}"][data-s="${s}"]`);
-  if (!keep || !el || !el.classList.contains('ab-now')) { $$('.ab-now').forEach(x => x.classList.remove('ab-now')); if (el) el.classList.add('ab-now'); }
+  let el = s < 0 ? $('#rBody .ch-head h3') : $(`#rBody [data-pg="${p}"][data-s="${s}"]`);
+  const rows = s >= 0 && el && !el.getClientRects().length ? psRows(p, s).map(x => x.querySelector('.ps-k')) : [];   // '문장마다' 보기: 숨은 문단 대신 문장 줄들
+  if (rows.length) el = rows[Math.min(rows.length - 1, Math.floor(abFrac() * rows.length))];
+  if (!keep || !el || !el.classList.contains('ab-now')) { $$('.ab-now').forEach(x => x.classList.remove('ab-now')); if (rows.length) rows.forEach(x => x.classList.add('ab-now')); else if (el) el.classList.add('ab-now'); }
   if (!el) return;
   if (!follow || !el.getClientRects().length) return;
   const body = $('#rBody'), br = body.getBoundingClientRect(), r = el.getBoundingClientRect();
