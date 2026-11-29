@@ -37,7 +37,7 @@
   "parallel_editions": [],
   "originals": [],
   "braille": [],
-  "series": "12연기 시리즈",
+  "series": "12연기 시리즈 2",
   "main": [],
   "topics": [
     "12연기",
@@ -69,10 +69,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0047/DL-0047_1판.pdf"
+        "url": "pdf/DL-0047/DL-0047_1판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
