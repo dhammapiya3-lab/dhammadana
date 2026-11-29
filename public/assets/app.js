@@ -1263,16 +1263,24 @@ function bindReader() {
   const body0 = () => $('#rBody');
   const yOf = e => { const b = body0(); return e.getBoundingClientRect().top - b.getBoundingClientRect().top + b.scrollTop - navOff(); };
   const paraEls = () => $$('#rBody .reflow [data-pg][data-s]').filter(x => x.matches('p,div.r-toc,div.tbl,table,figure,div') && !x.matches('.fn,.ch-dup,.orn,[data-skip]') && !x.closest('.fn,.ch-dup') && x.getClientRects().length && (x.textContent || '').trim());
+  // 원서 대조 '문장마다' 보기: 한국어 문단이 숨고 문장 줄(.ps)만 보임 — ‹ › 문단·문장 단위는 문장 줄로 옮김 (운영자 알림, 2026-11-30 『초전법륜경』)
+  const psKey = r => { const k = ((r && r.dataset && r.dataset.k) || '').split(' ')[0].split(':'); return k.length === 2 ? $(`#rBody .reflow [data-pg="${k[0]}"][data-s="${k[1]}"]`) : null; };
+  const docSort = a => a.sort((x, y) => x === y ? 0 : x.compareDocumentPosition(y) & 4 ? -1 : 1);
+  const stepParas = () => { const rows = $$('#rBody .ps[data-k]').filter(x => x.querySelector('.ps-k') && x.getClientRects().length); if (!rows.length) return paraEls();
+    const out = paraEls(), seen = new Set(); for (const r of rows) { const ks = r.dataset.k.split(' '); if (ks.some(k => !seen.has(k))) out.push(r); ks.forEach(k => seen.add(k)); } return docSort(out); };
+  const stepSents = () => { const ks = $$('#rBody .ps[data-k] .ps-k').filter(x => x.getClientRects().length); return ks.length ? docSort(paraEls().concat(ks)) : paraEls(); };
   const speakFrom = e => {  // 듣는 중이면 옮긴 자리의 문단부터 이어 읽음
+    if (e && e.classList && (e.classList.contains('ps') || e.classList.contains('ps-k'))) e = psKey(e.closest('.ps')) || e;
     if (!e) return; const all = paraEls(); const p = e.matches && e.matches('[data-pg][data-s]') ? e : all.find(x => x === e || (e.compareDocumentPosition(x) & 4));
     if (!p) return; stopSpeak(false); R.i = +p.dataset.pg - 1; speak(+p.dataset.s);
   };
   const flash = e => { if (!e || !e.classList) return; e.classList.add('found'); setTimeout(() => e.classList.remove('found'), 1400); };
   const paraStep = d => {
-    const b = body0(), cur = b.scrollTop, all = paraEls();
+    const b = body0(), cur = b.scrollTop, all = stepParas();
     const sp = R.speaking && $('#rBody .speaking');
     let t = null;
-    if (sp) { const i = all.indexOf(sp); t = i < 0 ? null : all[i + d]; if (t) { speakFrom(t); return; } stepCh(d); setTimeout(() => speak(), 60); return; }  // 듣는 중: 앞·다음 문단부터 읽음, 장 끝·처음이면 다음·앞 장 처음부터
+    if (sp) { const ap = sp.getClientRects().length ? paraEls() : $$('#rBody .reflow [data-pg][data-s]').filter(x => x === sp || x.getClientRects().length || psRows(x.dataset.pg, x.dataset.s).length); const i = ap.indexOf(sp); t = i < 0 ? null : ap[i + d]; if (t) { speakFrom(t); return; } stepCh(d); setTimeout(() => speak(), 60); return; }
+    if (false) { const i = all.indexOf(sp); t = i < 0 ? null : all[i + d]; if (t) { speakFrom(t); return; } stepCh(d); setTimeout(() => speak(), 60); return; }  // 듣는 중: 앞·다음 문단부터 읽음, 장 끝·처음이면 다음·앞 장 처음부터
     const ys = all.map(e => ({ e, y: yOf(e) }));
     if (d > 0) t = ys.find(v => v.y > cur + 6); else t = ys.filter(v => v.y < cur - 6).pop();
     if (!t) { if (d > 0) stepCh(1); else if (cur > 12) b.scrollTop = 0; else stepCh(-1); return; }
@@ -1308,7 +1316,7 @@ function bindReader() {
   const markSent = r => { try { if (window.CSS && CSS.highlights && window.Highlight) { if (r) CSS.highlights.set('rsent', new Highlight(r)); else CSS.highlights.delete('rsent'); } } catch (e) {} };
   const sentStep = d => {
     if (R.speaking && TT.jump) { TT.jump(d); return; }
-    const b = body0(), all = paraEls(), bt = b.getBoundingClientRect().top + navOff();
+    const b = body0(), all = stepSents(), bt = b.getBoundingClientRect().top + navOff();
     let st = R.sentAt && document.contains(R.sentAt.p) && all.includes(R.sentAt.p) ? R.sentAt : null;
     if (st) { const r = sentRanges(st.p)[st.i]; const rc = r && r.getBoundingClientRect(); if (!rc || rc.bottom < bt - 4 || rc.top > b.getBoundingClientRect().bottom) st = null; }  // 화면에서 벗어났으면 지금 화면에서 다시
     let p, i;
