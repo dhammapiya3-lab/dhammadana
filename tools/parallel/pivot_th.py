@@ -190,7 +190,7 @@ for g in EN['groups']:
     pcs = []; cur = None
     for t in allt:
         i, a, b = TU[t]
-        if cur and cur[0] == i: cur[2] = b; cur[3].append(t)
+        if cur and cur[0] == i and cur[2] <= a and not TH[i]['t'][cur[2]:a].strip(): cur[2] = b; cur[3].append(t)   # 이어진 문장만 한 조각으로 (사이에 다른 묶음 문장이 있으면 글이 두 번 나왔음 — 2026-11-30 고침)
         else: cur = [i, a, b, [t]]; pcs.append(cur)
     t2 = {}
     ng = {'ko': g['ko'], 'or': [], 's': []}
