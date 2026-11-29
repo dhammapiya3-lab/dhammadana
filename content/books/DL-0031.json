@@ -10,6 +10,8 @@
   "country": [
     "한국"
   ],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "ariya",
   "press": false,
   "provider_chip": false,
@@ -22,8 +24,9 @@
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=251689917"
     }
   ],
+  "videos": [],
   "book_type": "예불집",
-  "original_title": "",
+  "original_title": "Daily Chants",
   "original_language": [],
   "content_languages": [],
   "original_source": "",
