@@ -1,0 +1,10 @@
+# DL-0044『아홉 요인』 문장 짝 손으로 (한국어 문장 첫머리=원서 문장 첫머리) — run_dl0044.sh 가 줄마다 --spin 으로 씀
+# 한국어판에 없는 원서 문장은 "=원서", 원서에 없는 한국어 문장은 "한국어="
+2. 위빠사나 지혜=
+지금까지 다음과 같이 수행에 힘을=In summary,~2
+1. 알맞은 수행 장소~2=Āvāso - suitable monastery
+=We have completed the subject of the seven
+=Since he finds mental sukha as dukkha
+이것이 무상이다=
+오온을 지닌 채로 열반에 드는 것이다=
+(2) 무여열반=The Anupādisesa Nibbāna

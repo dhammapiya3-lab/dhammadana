@@ -32,7 +32,16 @@
   ],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "The Nine Essential Factors which Strengthen the Indriya of a Vipassanā Yogi",
+      "by": "Sayādaw Ashin Kuṇḍalābhivaṁsa (Saddhammaramsi Meditation Center, Myanmar) · Translated by Khin Mya Mya",
+      "edition": "For free distribution, April 2004 (PDF 196쪽 — Microsoft Word → Acrobat Distiller, 2004-09-14)",
+      "url": "",
+      "note": "'영어 원서 N쪽'은 이 판에 인쇄된 쪽 번호 (PDF 쪽과 같음)"
+    }
+  ],
   "originals": [
     {
       "lang": "영어",
