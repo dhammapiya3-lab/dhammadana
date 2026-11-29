@@ -241,7 +241,8 @@ from sentence_transformers import SentenceTransformer
 cache = os.path.join(REPO, 'tools/out/parallel', f'{A.book}.{A.lang}.emb.npz')
 model = SentenceTransformer('sentence-transformers/LaBSE')
 def enc(xs): return model.encode(xs, batch_size=64, normalize_embeddings=True, show_progress_bar=False)
-key = str(hash(tuple(x[3] for x in KS)) ^ hash(tuple(x[3] for x in ES)))
+import hashlib   # hash() 는 실행할 때마다 값이 바뀌어(PYTHONHASHSEED) 저장해 둔 뜻 벡터를 한 번도 다시 쓰지 못했음 (2026-11-30)
+key = hashlib.md5(('\x00'.join(x[3] for x in KS) + '\x01' + '\x00'.join(x[3] for x in ES)).encode()).hexdigest()
 if os.path.exists(cache) and np.load(cache)['key'] == key:
     z = np.load(cache); KE, EE = z['ko'], z['en']
 else:

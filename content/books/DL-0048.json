@@ -36,7 +36,16 @@
   ],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "A Discourse on the Wheel of Dhamma",
+      "by": "The Venerable Mahāsi Sayādaw (translated by U Ko Lay)",
+      "edition": "New Edition, edited by Bhikkhu Pesala, September 2021 · First printed and published in the Socialist Republic of the Union of Burma, December 1981 · Buddha Sāsanānuggaha Organization, Mahāsi Translation Committee, Rangoon · All rights reserved",
+      "url": "",
+      "note": "'영어 원서 N쪽'은 이 판에 인쇄된 쪽 번호(PDF 쪽 − 10). 이 판은 편집자 머리말대로 빠알리 낱말을 줄이거나 괄호로 옮기고 글을 다듬은 판이라, 속표지에 'The Great Discourse on the wheel of Dhamma'라고 적힌 한국어판의 저본과 글이 다른 곳이 있음"
+    }
+  ],
   "originals": [
     {
       "lang": "영어",

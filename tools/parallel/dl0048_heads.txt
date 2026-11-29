@@ -1,0 +1,184 @@
+# DL-0048 소제목 짝 — 한국어 소제목(본문 ## 글, 각주 번호 뺌)<TAB>원서 제목(원서 h 글). pins_dl0048.py 가 차례대로 찾아 --pin·--seg 로 씀.
+# 처음에는 차례 짝(toc.py)에서 만들고 본문 제목 글로 고침 (2026-11-30)
+제1장	Part One
+서문	Preface to the Discourse
+이 경을 말씀한 시기	The Date of the Discourse
+세 가지 서문	Three Kinds of Introduction
+보살과 세속적 즐거움	The Bodhisatta and Worldly Pleasures
+세간의 길	The Ignoble Search
+출세간의 길	The Noble Search
+위대한 사문 알라라를 찾아가다	Approaching the Sage Āḷāra
+거룩한 선인 알라라에게 배우다	Taking Instructions from Āḷāra
+격려의 말	Reassuring Words
+선인 우다까를 찾아가다	Approaching the Sage Udaka
+우루웰라 숲에서 극단적인 고행을 하다	Extreme Austerities in the Uruvela Forest
+마음으로 생각을 누르는 극단적인 고행	Extreme Austerity of Crushing the Mind
+들숨날숨[出入息]을 억제하는 선정 몰입	Absorption Restraining the Breath
+극단적인 단식 고행	Extreme Austerity of Fasting
+마라의 설득	Māra’s Persuasion
+올바른 추론	Right Reasoning
+어렸을 때 처음 선정에 들다	Absorption While an Infant
+식사를 다시 시작하다	Resumption of Normal Meals
+깨달음	The Enlightenment
+극단적인 고행은 자기 학대다	Extreme Austerity Is a Form of Self-mortification
+첫 설법을 어떻게 펼 것인가 숙고하다	Considering to Whom to Give the First Discourse
+7일 차이로 도과를 놓치다	Missing the Path and Fruition by Seven Days
+하룻밤 차이로 크나큰 기회를 놓치다	Missing the Great Chance by One Night
+첫 법문을 펴기 위해 길을 떠나다	Journey to Give the First Sermon
+나체 수행자 우빠까를 만나다	Meeting Upaka the Naked Ascetic
+그릇된 생각에 가려 진리가 보이지 않는다	Truth Is Not Seen if Blinded by Misconception
+이시빠타나에 도착하다	Arrival at Isipatana
+제2장	Part Two
+감각적 만족을 추구하는 것은 저속하다	Sensual Indulgence Is Inferior and Vulgar
+현법열반론現法涅槃論	The Doctrine of Ultimate Bliss in This Very Life
+저속한 수행	The Practice of Ordinary People
+성자가 행할 바가 아니다	Not the Practice of the Noble Ones
+자신의 행복에 도움이 되지 않는다	Not Leading to One’s True Welfare
+재가자는 감각적 쾌락에 빠져도 되는가	May Householders Indulge in Sensual Pleasures?
+네 가지 세속의 즐거움에 빠지는 것	Four Kinds of Sensual Indulgence
+고행	The Practice of Self-mortification
+고행의 방법	Methods of Self-mortification
+니간다 경전	The Nigaṇṭha Teachings
+육체적인 고통	Physical Suffering
+이익 없는 노력	Effort without Any Benefit
+고행에 대한 잘못된 해석	Wrong Interpretation of Self-mortification
+느낌을 주시하는 것에 대한 잘못된 견해	Misconception about Contemplation on Feeling
+어떤 스승의 견해	The View of a Meditation Teacher
+중도, 그 실천과 이익	The Middle Path
+두 극단은 어떻게 피할 것인가	How to Avoid the Two Extremes
+중도는 소화제와 같다	Antidote for Indigestible Food
+눈과 지혜는 어떻게 계발되는가	How Vision and Knowledge Are Developed
+수행을 통해서 지혜가 깊어지다	Knowledge Deepens through Practice
+주석서의 설명	The Explanation of the Commentary
+『아비담마』에 따라 한 단계씩 시작하다	Starting from Any Stage
+번뇌를 잠재우다	Leading to Peace
+계율과 의식에 집착하는 사견	Wrong Belief in the Practice
+일시적인 제거	Temporarily Putting Away
+최상의 지혜가 생기다	The Arising of Higher Knowledge
+통찰지혜	Penetrative Insight
+열반의 실현	The Realisation of Nibbāna
+제3장	Part Three
+자자自恣	The Invitation Ceremony
+팔정도에 대한 상세한 해설	Elaboration of the Eightfold Path
+바른 말의 도	The Path Factor of Right Speech
+바른 행위의 도	The Path Factor of Right Action
+바른 생계의 도	The Path Factor of Right Livelihood
+부정한 방법으로 부를 추구하는 그릇된 생계	Seeking Wealth Unethically Is Wrong Livelihood
+도덕률과 부합하는 바른 생계	Seeking Wealth Ethically Is Right Livelihood
+바른 노력의 도	The Path Factor of Right Effort
+바른 알아차림의 도	The Path Factor of Right Mindfulness
+부처님은 팔정도를 상세하게 말씀하셨는가	Was the Noble Eightfold Path Taught in Detail?
+위빠사나 찰나집중에 대한 설명	Momentary Concentration for Insight
+바른 통찰지혜는 오직 알아차림으로 얻어진다	Genuine Insight Only by Mindful Noting
+바른 집중의 도	The Path Factor of Right Concentration
+선정이 없으면 위빠사나를 계발할 수 없다는 주장	Insight without Absorption
+바른 견해의 도	The Path Factor of Right View
+업이 자신의 것이라는 바른 견해	Right View About the Ownership of Kamma
+세 가지의 도	The Path in Three Stages
+선정 수행자는 어떻게 통찰지혜를 계발하는가	How Jhāna Attainers Develop Insight
+잡다한 의도적 행위에 대한 알아차림	Contemplating Miscellaneous Mental Formations
+위빠사나 도의 시작	Beginning the Path of Insight
+어떻게 위빠사나 집중의 도를 계발하는가	How the Factors of Concentration Are Developed
+어떻게 위빠사나 지혜의 도를 계발하는가	How the Factors of Wisdom Are Developed
+바른 사유의 도	The Path Factor of Right Thought
+제4장	Part Four
+고성제－괴로움의 진리	The Truth of Suffering
+차이점에 대한 비판적 검토	A Critical Examination of Disparities in the Texts
+고제에 대한 빨리 원전의 정확한 정의	Accurate Definition of the Truth of Suffering
+네 가지 성스러운 진리, 사성제	The Four Noble Truths
+태어남의 괴로움	Suffering of Rebirth
+변화로 인한 괴로움	The Suffering of Change
+행으로 인한 괴로움	Suffering of Conditioned States
+감추어진 괴로움	Concealed and Unconcealed Suffering
+간접적인 괴로움	Direct and Indirect Suffering
+모태에서의 괴로움	Suffering in a Mother’s Womb
+태어날 때의 괴로움	Suffering at Birth
+전 생애를 통해 겪는 괴로움	Suffering Throughout Life
+늙어 가는 괴로움	Suffering Because of Aging
+죽는 괴로움	Death as Suffering
+슬픔의 괴로움	Grief as Suffering
+비탄의 괴로움	Lamentation as Suffering
+육체적인 괴로움	Physical Pain as Suffering
+정신적인 괴로움	Sorrow as Suffering
+절망의 괴로움	Despair as Suffering
+싫어하는 것과 만나는 괴로움	Suffering as Association with the Unloved
+사랑하는 것과 헤어지는 괴로움	Suffering as Separation from the Loved
+원하는 것을 얻지 못하는 괴로움	Suffering as Not Getting What One Wants
+오취온의 괴로움	Suffering as the Five Aggregates
+보는 순간의 오취온	The Aggregates of Attachment on Seeing
+듣는 순간의 오취온	The Aggregates of Attachment on Hearing
+냄새 맡는 순간의 오취온	The Aggregates of Attachment on Smelling
+먹는 순간의 오취온	The Aggregates of Attachment on Tasting
+감촉하는 순간의 오취온	The Aggregates of Attachment on Touching
+생각하는 순간의 오취온	The Aggregates of Attachment on Thinking
+오취온으로 인한 괴로움	Suffering Because of the Five Aggregates
+집착과 집착의 무더기	Attachment and the Aggregates of Attachment
+제5장	Part Five
+집제—괴로움의 원인에 대한 진리	The Truth of the Origin of Suffering
+짬뻬야 용왕 이야기	The Story of Campeyya the Nāga King
+우빠리 왕비 이야기	The Story of Queen Ubbarī
+어떻게 새로운 재생이 일어나는가	How Rebirth Takes Place
+범천계에서 밝게 빛나더니, 돼지우리에서도 즐거워한다	A Brahmā Finds Delight In A Pig’s Pen
+사마나 천인 이야기	The Story of Samaṇa Deva
+아내에 대한 집착으로 뱀, 개, 소로 다시 태어나다	Attachment Leading to Animal Rebirths
+법문을 설하는 사야도	A Dhamma Teaching Sayādaw
+40짜트 때문에 물소로 태어나다	Born as a Buffalo for Forty Kyats
+느가뇨의 쌀 한 줌	Nga Nyo’s Small Measure of Rice
+아귀와 소의 끔찍한 삶	Terrible Life as a Demon and a Cow
+소와 개로 살다가 다시 사람의 생을 받다	Regaining Human Life after Being a Cow and a Dog
+도마뱀으로 재생하는 것도 가능하다	Even Rebirth as a Crowing Lizard Is Possible
+감각적 욕망에 대한 갈애	Sensual Craving
+존재에 대한 갈애	Craving for Existence
+비존재에 대한 갈애	Craving for Non-existence
+제6장	Part Six
+멸제—괴로움의 소멸에 대한 진리	The Truth of the Cessation of Suffering
+갈애는 어떻게 소멸하는가	How Cessation of Craving Is Brought about
+도제—도의 진리	The Truth of the Path
+바른 견해에 대한 해설	Exposition of Right View
+사제에 대한 수행	Meditation on the Four Truths
+들어서 아는 지혜	How Much Learning is Necessary?
+예비단계의 도인 위빠사나 도	Development of Preliminary path
+물질과 구분되는 정신에 대한 부처님의 비유	Simile of a Gem Strung on a Thread
+위빠사나 수행을 하는 동안 자제해야 할 것	Abstention from Immorality during Meditation
+위빠사나 지혜로 얻는 사성제의 지혜	Knowledge of the Four Truths through Insight
+어떻게 성스러운 도를 통해 사성제를 다 이해하는가	Four Truths Comprehended Simultaneously
+위빠사나는 소멸에 이르는 도의 구성 요소	Insight Is Also a Constituent of the Path
+제7장	Part Seven
+고제에 관한, 진리를 아는 지혜	Knowledge Regarding the Truth of Suffering
+고제에 관한, 역할을 아는 지혜	Duty Regarding the Truth of Suffering
+고제에 관한, 완수하였음을 아는 지혜	Achievement Regarding the Truth of Suffering
+집제에 관한, 진리를 아는 지혜	Knowledge Regarding the Origin of Suffering
+집제에 관한, 역할을 아는 지혜	Duty Regarding the Origin of Suffering
+잠재된 번뇌는 실제로 존재한다	Latent Defilements Actually Exist
+집제에 관한, 완수하였음을 아는 지혜	Achievement Regarding the Origin of Suffering
+멸제에 관한, 진리를 아는 지혜	Knowledge Regarding the Truth of Cessation
+멸제에 관한, 역할을 아는 지혜	Duty Regarding the Truth of Cessation
+멸제에 관한, 완수하였음을 아는 지혜	Achievement Regarding the Truth of Cessation
+도제에 관한, 진리를 아는 지혜	Knowledge Regarding the Truth of the Path
+도제에 관한, 역할을 아는 지혜	Duty Regarding the Truth of the Path
+도제에 관한, 완수하였음을 아는 지혜	Achievement Regarding the Truth of the Path
+제8장	Part Eight
+부처님께서 깨달음을 선포하지 않은 시기	Before the Buddha Claimed Enlightenment
+정등각자가 되었음을 선포하시다	After the Buddha Claimed Enlightenment
+끝맺는 말씀	Concluding Statement
+고려해 볼 문제	A Matter for Consideration
+가르침을 받는 이들의 높은 지혜	Higher Knowledge Gained by Listeners
+제1차 결집의 기록	Records of the First Buddhist Council
+꼰단냐 존자는 설법을 들으며 어떻게 높은 지혜를 얻었는가	Venerable Koṇḍañña Attains Higher Knowledge
+도의 지혜는 어떻게 티 없고 때 묻지 않게 되는가	How Path Knowledge Is Stainless
+도의 지혜는 위빠사나 지혜에서 생긴다	Path Knowledge Evolves from Insight
+도의 지혜는 법문을 이해해서 얻어지는 것이 아닌가	Was the Path Not Attained by Appreciating the Discourse?
+천인과 범천들의 찬탄	Acclamation by the Deities and Brahmās
+천지가 진동하고 밝은 빛이 나타나다	The Earthquake and Appearance of Radiance
+부처님의 기쁨에 찬 뜨거운 감탄	Utterance of Joy by the Blessed One
+구족계 요청하는 안냐시 꼰단냐 존자	Venerable Koṇḍañña’s Request for Ordination
+자신의 전통 신앙을 버리기란 쉽지 않다	Difficult to Give up Traditional Beliefs
+찟따 장자와 나따뿟따	Citta the Millionaire and Nigaṇṭha Nāṭaputta
+“오너라, 비구여!”라는 말씀으로 구족계를 주시다	Ordination by the “Come Bhikkhu” Formula
+첫 설법을 들어서 높은 지혜를 얻은 중생들	Other Beings Who Attained Higher Knowledge
+실 수행을 해야만 높은 지혜를 얻을 수 있다	Higher Knowledge Attained Only by Practice
+교법의 시작 단계에서 체계적인 지도와 수행	Systematic Guidance and Practice
+법문을 듣는 것만으로는 부족하고 실 수행을 해야 한다	Listening is not Sufficient, Practice is Needed
+와빠 존자 등은 도과를 얻기 위해 어떻게 정진하였는가	How the Other Four Monks Practised
+부처님을 비롯한 여섯 분의 아라한	Six Arahants Including the Blessed One
+끝맺는 대 축원	A Concluding Prayer

@@ -1,0 +1,181 @@
+# DL-0048『초전법륜경』 문장 손 짝 (한국어 문장 첫머리=원서 문장 첫머리) — run_dl0048.sh 가 줄마다 --spin 으로 씀
+# 1회차 (2026-11-30): 앞뒤 문장이 더 비슷한 짝·뜻 비슷함 낮은 짝을 읽고 정함
+# 제1장 세간의 길·출세간의 길 — 한국어판은 성스러운 추구 문장을 소제목 앞에 실음(원서 문단을 옮김)
+‘스스로 병들고 죽어 가도록 되어 있지만=“Being oneself subject to aging, disease, and death, to go
+# 제1장 우빠까와 만남 — 원서는 빠알리 게송 줄을 먼저 싣고 영어 번역, 한국어판은 번역만
+부처님께서는 이렇게 대답하셨습니다.~1=The Blessed One replied:-
+=sabbesu dhammesu anūpalitto.
+=Sabbañjaho taṇhākkhaye vimutto
+=sayaṃ abhiññāya kamuddiseyyaṃ
+“나는 모든 것을 극복하였고=“I am one who has overcome all
+자유를 얻었다.=Having obtained emancipation
+부처님께서는 이렇게 대답하셨습니다.~2=
+=“Dhammacakkaṃ pavattetuṃ
+=Andhībhūtasmiṃ lokasmiṃ
+“나는 법륜을 굴리러 까시 성으로=“To set in motion the Wheel of Dhamma
+# 제2장 두 가지 극단 — 한국어판이 빠알리 경문을 두 문장으로
+그래서 우리는 먼저 간결하게=Thus it should be noted first
+Katame dwe.=“Katame dve?
+Yo cãyam kãmesu=Yo cāyaṃ kāmesu kāmasukhallikānuyogo
+Yo cãyam attakilamathãnuyogodukkho=Yo cāyaṃ kāmesu kāmasukhallikānuyogo
+“무엇이 둘인가?=
+그것은 저열하고 통속적이고=
+“두 가지 극단 혹은 수련이란=“What are the two extreme practices
+# 제3장 바른 노력 — 한국어판은 불선업을 세 가지로 풀어 씀
+2. 이미 일어난 불선업을 없애고=Regarding the effort to dispel
+이런 불선업에는 세 가지가=Regarding the effort to dispel
+(1) 행동으로 표출되는=Regarding the effort to dispel
+(2) 마음을 속박하는 불선업=Regarding the effort to dispel
+(3) 잠재된 불선업=Regarding the effort to dispel
+이 세 가지의 불선업 중에서=Of these two kinds
+수행자는 또 아직 일어나지 않은 위빠사나 선업을=He or she is also striving
+이렇게 수행자는 항상 수행을 해서=Thus every time one is noting
+이것을 요약하면 다음과 같습니다.=Thus every time one is noting
+(1) 아직 일어나지 않은 불선업이=Thus every time one is noting
+(2) 이미 일어난 불선업을 제거하려는=Thus every time one is noting
+(3) 아직 일어나지 않은 선업을=Thus every time one is noting
+(4) 이미 일어난 선업을=Thus every time one is noting
+# 바른 알아차림
+“비구들이여, 바른 알아차림의 도는=“What, monks, is the path factor of Right Mindfulness
+이 가르침에 따라 비구는 이 몸을=Here, monks, a monk dwells contemplating the body
+# 바른 집중 — 선정의 요소
+1. 초선初禪을 이루는=Five factors accompany the first absorption
+(1) 겨냥vitakka=Five factors accompany the first absorption
+(2) 지속적인 고찰vicāra=Five factors accompany the first absorption
+(3) 희열pīti=Five factors accompany the first absorption
+(4) 행복sukha=Five factors accompany the first absorption
+(5) 집중ekaggatā=Five factors accompany the first absorption
+2. 겨냥과 지속적인 고찰이=In the second absorption
+3. 희열이 사라지고=In the third absorption
+# 세 가지 도
+(1) 근본 도(mūla-magga)=What I have described is the three stages
+(2) 예비단계인 위빠사나 도=What I have described is the three stages
+(3) 성스러운 도(ariya-magga)=What I have described is the three stages
+근본 도, 예비단계의 도, 성스러운 도를 계발해서=Developing them leads to nibbāna~1
+# 제4장 사성제·일곱 가지 괴로움
+(1) 고성제(苦聖諦=These Four Noble Truths are
+(2) 집성제(集聖諦=These Four Noble Truths are
+(3) 멸성제(滅聖諦=These Four Noble Truths are
+(4) 도성제(道聖諦=These Four Noble Truths are
+이러한 사성제를 아는 것이=It is vital to know these Four Noble Truths
+보다 자세한 설명을 하기 위해=For further elucidation
+(1) 고통으로 인한 괴로움=For further elucidation
+(2) 변화로 인한 괴로움=For further elucidation
+(4) 감춰진 괴로움=For further elucidation
+(6) 간접적인 괴로움=For further elucidation
+(3) 행으로 인한 괴로움=For further elucidation
+(5) 드러난 괴로움=For further elucidation
+(7) 직접적인 괴로움=For further elucidation
+이 일곱 가지 괴로움 가운데=Of these seven types~1
+이 두 가지 괴로움이 합쳐져서=The two constitute the suffering of pain
+이것의 성품은 괴로움이며=Its nature is suffering
+그래서 모든 중생들이 두려워하는=Its nature is suffering
+# 제5장 집제 경문
+seyathidaṃ, kāmataṇhā=“Idaṃ kho pana, bhikkhave, dukkhasamudayaṃ
+“비구들이여, 그러면 무엇이 괴로움의 원인의=“This, monks, is the Noble Truth of the Origin
+그것은 바로 갈애이니=“This, monks, is the Noble Truth of the Origin
+즉, 감각적 욕망에 대한 갈애[慾愛]=Namely, craving for sensual pleasures
+“비구들이여, 나는 지금 성자들만이 아는 괴로움의 원인=
+거기에는 다시 태어남을 가져 오게=
+여기저기서 쾌락과 만족을 추구한다.=
+갈애란 무엇인가?=
+그것은 세 가지가 있으니=Craving for existence (bhava taṇhā)
+# 제6장 멸제 — 앙굿따라니까야 인용(한국어판은 연기 고리를 두 번 실음, 원서는 한 문장)
+이는 12연기의 원칙에 따른 것으로=This is in accordance with the doctrine
+그래서 『앙굿따라니까야』에는=Thus, in the Aṅguttaranikāya
+“비구들이여, 괴로움의 소멸에 대한 성스러운 진리란=Thus, in the Aṅguttaranikāya
+무명이 사라지고 남김없이 소멸함으로써=Through the total fading away
+업의 형성력이 소멸함으로써=Through the total fading away
+식이 소멸함으로써 정신과 물질=Through the total fading away
+정신과 물질이 소멸함으로써 육입=Through the total fading away
+육입이 소멸함으로써=Through the total fading away
+감각접촉이 소멸함으로써 느낌[受]=Through the total fading away
+느낌이 소멸함으로써 갈애가 소멸한다.~1=Through the total fading away
+갈애가 소멸함으로써 집착[取]=Through the total fading away
+집착이 소멸함으로써 업의 생성[有]=Through the total fading away
+업의 생성이 소멸함으로써 태어남이 소멸한다.~1=Through the total fading away
+태어남이 소멸함으로써 죽음, 늙음~1=Through the total fading away
+그리하여 영혼이라는 실체도 없고 행복과도=Through the total fading away
+비구들이여, 이를 일러 멸성제滅聖諦라 한다.=Through the total fading away
+여섯 가지 감각기관이 소멸함으로써=Through the total fading away
+감각접촉이 소멸함으로써 느낌이 소멸한다.=Through the total fading away
+느낌이 소멸함으로써 갈애가 소멸한다.~2=Through the total fading away
+갈애가 소멸함으로써 집착이 소멸한다.=Through the total fading away
+집착이 소멸함으로써 업의 생성이 소멸한다.=Through the total fading away
+업의 생성이 소멸함으로써 태어남이 소멸한다.~2=Through the total fading away
+태어남이 소멸함으로써 죽음, 늙음~2=Through the total fading away
+그리하여 영혼이라는 실체도 없고, 행복sukha=Thus this whole mass of suffering
+비구들이여, 이를 일러 멸성제라 한다.”=This, monks, is the noble truth of extinction
+# 제6장 팔정도 계발(대육처경)
+그러한 사람의 생각이 정사유다.=“The view of such a person is right-view
+그러한 사람의 노력이 정정진이다.=“The view of such a person is right-view
+“그러한 사람의 견해가 정견이다.=“The view of such a person is right-view
+그러한 사람의 알아차림이 정념이다.=“The view of such a person is right-view
+그러한 사람의 집중이 정정이다.=“The view of such a person is right-view
+# 제8장 끝맺는 말씀
+“참으로 나에게 지견이 생겼다.=“Indeed, knowledge and vision arose in me
+# 제8장 구족계 — 한국어판은 허락하신 말씀 문장을 소제목 앞에 실음(원서 문단을 옮김)
+꼰단냐 존자가 위와 같은 방식으로=When the Venerable Koṇḍañña made his request
+# 제8장 천인과 범천들의 찬탄
+Pavatti te ca pana Bhagavatā=“Pavattite ca pana Bhagavatā
+‘세존께서 바라나시에 있는=
+여기서 특별히 주목할 만한=
+부처님께서 『초전법륜경』을 설하시자=“When the Blessed One had set in motion
+“세존께서 바라나시에 있는 이시빠따나의 사슴동산에서 위없는 법륜을 굴리셨으니(위없는 『초전법륜경』을 설하셨으니), 어떤 사문이나 바라문도 천인이나=“When the Blessed One had set in motion
+땅의 신들의 이러한 외침을 들은=Having heard this proclamation
+# 제8장 부처님의 감탄
+설법을 마치고 나서 꼰단냐 존자에게=
+Atha kho Bhagavā imaṃ udānaṃ=“Atha kho Bhagavā imaṃ udānaṃ
+Iti hidaṃ āyasamato=Iti hidaṃ āyasmato
+참으로 꼰단냐는 완전하게 알았다.~1=
+참으로 꼰단냐는 완전하게 알았다.~2=
+이로 인해 꼰단냐는 안냐시 꼰단냐라는=
+벗들이여, 실로 꼰단냐는=“Then, just after delivering the discourse
+실로 꼰단냐는 완전하게 알았다.=Indeed Koṇḍañña has understood
+# 2회차 (2026-11-30): 짝 없이 남은 한국어 줄 52개를 읽고 — 원서는 한 문장으로 늘어놓은 목록을 한국어판이 항목마다 줄을 바꿈
+보살이 어떻게 거룩한 선인仙人 알라라의=How the Bodhisatta took instructions
+그런 나는 이와 같이 무엇이 출세간이고=How the Bodhisatta took instructions
+‘슬픔’은 친척 등을 잃은=Grief (soka) is the worrying
+중도를 따름으로써 얻는 이익을=To summarise the benefits
+(1) 감각적 쾌락을 피한다.=To summarise the benefits
+(2) 고행을 하지 않는다.=To summarise the benefits
+(3) 그릇된 길인 두 가지 극단을=To summarise the benefits
+(4) 중도는 바른 길이다.=To summarise the benefits
+(5) 이 바른 도를 따르면=To summarise the benefits
+『맛지마니까야』주석서에 따르면, 다음과 같은=According to the Aṅguttaranikāya Commentary
+(1) 업이 자신의 것이라는 바른 견해~1=According to the Aṅguttaranikāya Commentary
+(2) 선정의 바른 견해~1=According to the Aṅguttaranikāya Commentary
+(3) 위빠사나의 바른 견해~1=According to the Aṅguttaranikāya Commentary
+(4) 도의 바른 견해~1=According to the Aṅguttaranikāya Commentary
+(5) 과의 바른 견해~1=According to the Aṅguttaranikāya Commentary
+우리는 이 두 가지를 합쳐서=Combining the two lists
+(1) 업이 자신의 것이라는 바른 견해~2=Combining the two lists
+(2) 선정의 바른 견해~2=Combining the two lists
+(3) 위빠사나의 바른 견해~2=Combining the two lists
+(4) 도의 바른 견해~2=Combining the two lists
+(5) 과의 바른 견해~2=Combining the two lists
+(6) 반조의 바른 견해=Combining the two lists
+바른 견해는 다음과 같이 여섯 가지가=Of the six kinds of right-views
+(1) 업이 나의 것이라는 바른 견해=Of the six kinds of right-views
+(2) 선정의 바른 견해~3=Of the six kinds of right-views
+(3) 위빠사나의 바른 견해~3=Of the six kinds of right-views
+(4) 도道의 바른 견해=Of the six kinds of right-views
+(5) 과果의 바른 견해=Of the six kinds of right-views
+(6) 반조返照의 바른 견해=Of the six kinds of right-views
+앞서 보았던 첫 번째 진리는 고성제로서=The first truth dealt with
+(1) 태어남jāt)=The first truth dealt with
+(2) 늙음jarā=The first truth dealt with
+(3) 죽음maraṇa=The first truth dealt with
+(4) 슬픔soka=The first truth dealt with
+(5) 비탄parideva=The first truth dealt with
+(6) 육체적 고통dukkha=The first truth dealt with
+(7) 정신적 고통domanassa=The first truth dealt with
+(8) 절망upāyāsa=The first truth dealt with
+(9) 싫어하는 것과 만나는 것=The first truth dealt with
+(10) 사랑하는 것과 헤어지는 것=The first truth dealt with
+(11) 원하는 것을 얻지 못하는 것=The first truth dealt with
+(12) 오취온upādānakkhandha=The first truth dealt with
+1. 절도, 강도, 폭동=Grief (soka) is the worrying
+2. 왕의 행동(정부)이나=Grief (soka) is the worrying
+3. 치명적인 병으로=Grief (soka) is the worrying
+이 중에서 (5) 과의 바른 견해는=Of the six kinds of right-views
