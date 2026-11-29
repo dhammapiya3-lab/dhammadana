@@ -2272,7 +2272,7 @@ function abStart() {
   if (!R || !R.ab) return;
   stopSpeak(true); AB.detached = false; AB.userAt = 0;
   try { const pa = $('#pAudio'); if (pa && !pa.paused) pa.pause(); } catch (e) {}  // 법문 바로 듣기가 나오고 있으면 멈춤
-  const a = abA(), v = abFromView(), sv = store.get('abpos-' + R.id, null);
+  const a = abA(), v = abFromView(), sv = abPosGet(R.id, R.ab.chapters);
   // 같은 문단에서 멈췄던 곳이면 멈춘 그 초부터
   if (AB.on && a.src && AB.ci === v.ci && Math.abs(a.currentTime - v.t) < 600 && abIdx(R.ab.chapters[v.ci].sync, a.currentTime) === v.k) { a.play().catch(abBlocked); return; }
   if (sv && sv.ci === v.ci && abIdx(R.ab.chapters[v.ci].sync, sv.t) === v.k) v.t = sv.t;
@@ -2310,6 +2310,7 @@ function abTick() {
   $('#abCur') && ($('#abCur').textContent = fmtT(a.currentTime));
   const sk = $('#abSeek'); if (sk && !sk._drag && a.duration && document.activeElement !== sk) sk.value = a.currentTime / a.duration * 1000;  // 커서가 막대에 있으면 움직이지 않음 — 화면 낭독기와 소리 겹침 방지 (2026-11-17)
   if (Date.now() - AB.saved > 5000) abSave();
+  if (document.hidden) return;   // 화면이 꺼져 있거나 다른 앱을 쓰는 동안에는 글 따라가기(장 다시 그리기)를 하지 않음 — 돌아오면 다음 timeupdate 에서 따라감
   const k = abIdx(c.sync, a.currentTime), moved = k !== AB.k; AB.k = k;
   const [, p] = c.sync[k];
   // 읽는 분이 직접 넘기지 않았으면 글도 따라감 — 듣는 곳이 다른 장이면 그 장을 열고, 듣는 문단이 화면 밖이면 그리로 (멈췄다가 8초 지나면 다시 따라감)
@@ -2366,7 +2367,17 @@ function abMark(follow, keep) {
   }
   if (keep ? (r.bottom < top0 || r.top > top0 + view - 20) : (r.top < top0 || r.bottom > top0 + view)) body.scrollTo({ top: body.scrollTop + r.top - top0 - Math.max(0, view * 0.15), behavior: 'smooth' });
 }
-function abSave() { if (!AB.on || !R || !AB.a) return; AB.saved = Date.now(); const c = R.ab && R.ab.chapters[AB.ci]; store.set('abpos-' + R.id, { ci: AB.ci, t: Math.round(AB.a.currentTime), b: R.title, ch: c ? c.title : '', d: new Date().toISOString().slice(0, 10), ts: Date.now() }); }  // b·ch·d 는 단순 화면 내 서재 '이어 듣기' 줄에 씀
+// 이어 듣던 자리 — 짧은 장을 이웃 장과 한 파일로 합친 뒤(2026-11-29 tools/audiobook_merge_short.py)에도 맞게: 장 번호 n 으로 찾고, 합친 장이면 그 조각의 시작 초만큼 더함
+function abPosGet(id, chs) {
+  const v = store.get('abpos-' + id, null); if (!v || !chs) return v;
+  const n = v.n || v.ci + 1;   // n 이 없는 기록은 합치기 전 것 (그때는 장 번호 = 순번 + 1)
+  for (let i = 0; i < chs.length; i++) {
+    if (chs[i].n === n) return { ...v, ci: i };
+    const pt = (chs[i].parts || []).find(x => x[0] === n); if (pt) return { ...v, ci: i, t: (v.t || 0) + pt[1] };
+  }
+  return v;
+}
+function abSave() { if (!AB.on || !R || !AB.a) return; AB.saved = Date.now(); const c = R.ab && R.ab.chapters[AB.ci]; store.set('abpos-' + R.id, { ci: AB.ci, n: c && c.n, t: Math.round(AB.a.currentTime), b: R.title, ch: c ? c.title : '', d: new Date().toISOString().slice(0, 10), ts: Date.now() }); }  // b·ch·d 는 단순 화면 내 서재 '이어 듣기' 줄에 씀
 function abStop() { if (!AB.a) return; if (AB.locked) abSetLock(false); abSave(); AB.a.pause(); AB.on = false; AB.k = -1; $$('.ab-now').forEach(x => x.classList.remove('ab-now')); const b = $('#abBar'); if (b) b.remove(); const el = $('#reader'); if (el) el.classList.remove('ab-on'); }
 function abBar() {
   let b = $('#abBar');
@@ -3440,9 +3451,10 @@ function initSimpleTalk() {
 // 장마다 mp3 를 한 목록으로(STALK.list 의 줄에 ab 정보) 틀고, 장 글 화면이면 듣는 문단을 표시하고 글이 따라감(sync [초, 쪽, 문단])
 STALK.abj = {};
 async function sAbData(id, url) { if (STALK.abj[id]) return STALK.abj[id]; const j = await (await fetch(url || `/data/audio/${id}.json`)).json(); return (STALK.abj[id] = j); }
-const sAbList = (id, title, j) => j.chapters.map((c, i) => ({ a: c.url, t: c.title, pl: title, ab: { id, ci: i, page: c.page, to: c.to, sync: c.sync || [] } }));
-function sAbSave(e, t) { store.set('abpos-' + e.ab.id, { ci: e.ab.ci, t: Math.round(t), b: e.pl, ch: e.t, d: today(), ts: Date.now() }); }
+const sAbList = (id, title, j) => j.chapters.map((c, i) => ({ a: c.url, t: c.title, pl: title, ab: { id, ci: i, n: c.n, page: c.page, to: c.to, sync: c.sync || [] } }));
+function sAbSave(e, t) { store.set('abpos-' + e.ab.id, { ci: e.ab.ci, n: e.ab.n, t: Math.round(t), b: e.pl, ch: e.t, d: today(), ts: Date.now() }); }
 function sAbFollow(e, t) {
+  if (document.hidden) return;
   if (!(SR.r && SR.id === e.ab.id && $('#sRead .s-text'))) return;
   const sy = e.ab.sync; let k = -1; for (let i = 0; i < sy.length && sy[i][0] <= t + 0.05; i++) k = i;
   if (k < 0 || (k === STALK.abk && $('.ab-now'))) return;
@@ -3466,7 +3478,7 @@ async function sAbStart() {
   let j; try { j = await sAbData(id, root.dataset.audio); } catch (e) { toast('오디오북을 불러오지 못했습니다'); return; }
   const list = sAbList(id, SR.title, j), first = $('.s-text [data-pg]'), pg = first ? +first.dataset.pg : 1;
   let ci = list.findIndex(x => pg >= x.ab.page && pg <= (x.ab.to || x.ab.page)); if (ci < 0) ci = list.findIndex(x => x.ab.page >= pg); if (ci < 0) ci = 0;
-  const ap = store.get('abpos-' + id, null), from = ap && ap.ci === ci && ap.t > 5 ? ap.t : 0;
+  const ap = abPosGet(id, j.chapters), from = ap && ap.ci === ci && ap.t > 5 ? ap.t : 0;
   STALK.abCi = SR.ci; STALK.abk = -1;
   STALK.play(list, ci, from, `/simple/book/${id}/read/?p=${list[ci].ab.page}`);
 }
@@ -3647,7 +3659,7 @@ async function initSimpleRead() {
   let pp = +q.get('p') || 0, ps = q.has('s') ? +q.get('s') : null;
   if (listen && !c && !pp) { const tp = store.get('ttspos-' + SR.id, null); if (tp && tp.p) { pp = tp.p; ps = tp.s; } else { const h = store.get('hist', []).find(x => x.id === SR.id); pp = h && h.p || 1; } }  // TTS 로 듣던 곳이 있으면 거기부터 (없으면 읽던 곳)
   // 오디오북(?audio=1): 이어 듣던 장(없으면 첫 장)을 열고 커서를 '🎧 오디오북' 단추에 — Enter 한 번이면 재생 (운영자 요청, 2026-11-18)
-  if (audio && !c && !pp) { const ap = store.get('abpos-' + SR.id, null); pp = 1; if (ap) { try { const j = await sAbData(SR.id, root.dataset.audio); const ch = j.chapters[ap.ci]; if (ch) pp = ch.page; } catch (e) {} } }
+  if (audio && !c && !pp) { let ap = store.get('abpos-' + SR.id, null); pp = 1; if (ap) { try { const j = await sAbData(SR.id, root.dataset.audio); ap = abPosGet(SR.id, j.chapters); const ch = j.chapters[ap.ci]; if (ch) pp = ch.page; } catch (e) {} } }
   if (!c && !pp) { SR.ci0 = null; srList(root); return; }
   const ci = c ? Math.min(c, SR.cs.length) - 1 : withR(() => chapterOf(Math.min(pp, pages.length)));
   srChapter(ci, pp && !c ? Math.min(pp, pages.length) : 0, false);
