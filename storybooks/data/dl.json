@@ -94,11 +94,11 @@
 "zip": 5051382
 },
 "Dipavamsa": {
-"n": 112,
-"pdf": 119923271,
-"pdfs": 13696857,
-"stories": 9,
-"zip": 119639699
+"n": 127,
+"pdf": 135197223,
+"pdfs": 15439927,
+"stories": 10,
+"zip": 134907899
 },
 "Dipavamsa/01-Buddhas-Subjection-of-the-Yakkhas": {
 "n": 15,
@@ -144,6 +144,11 @@
 "n": 11,
 "pdf": 13579635,
 "zip": 13320880
+},
+"Dipavamsa/10-Panduvasa": {
+"n": 15,
+"pdf": 15526179,
+"zip": 15268473
 },
 "Foremost-Laymen": {
 "n": 157,
