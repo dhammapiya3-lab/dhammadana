@@ -1,0 +1,712 @@
+[
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     130,
+     328,
+     670,
+     380
+    ],
+    "ko": "법의 횃불",
+    "cover": [
+     212,
+     150,
+     49
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     130,
+     380,
+     670,
+     416
+    ],
+    "ko": "디빠왕사의 비구니 계보",
+    "cover": [
+     213,
+     150,
+     47
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     160,
+     236,
+     314
+    ],
+    "ko": "죽음의 군대를 이기려면 계보를 잇는 이는 세 가지 바탕을 갖춰야 합니다.",
+    "cover": [
+     206,
+     158,
+     91
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     598,
+     124,
+     796,
+     172
+    ],
+    "ko": "3. 거룩한 팔정도와 신통한 눈을 통달함",
+    "cover": [
+     205,
+     158,
+     95
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     598,
+     200,
+     796,
+     270
+    ],
+    "ko": "2. 깨달음의 요소와 열 가지 힘을 꿰뚫음",
+    "cover": [
+     201,
+     152,
+     92
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     598,
+     330,
+     796,
+     372
+    ],
+    "ko": "1. 여래에 대한 굳은 믿음",
+    "cover": [
+     210,
+     162,
+     92
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     438,
+     40,
+     770,
+     192
+    ],
+    "ko": "계보는 잠부디빠에서 여래의 이모 마하빠자빠띠 고따미로부터 시작되었습니다. 그녀는 여섯 신통을 갖추었습니다.",
+    "cover": [
+     197,
+     153,
+     86
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     470,
+     216,
+     766,
+     294
+    ],
+    "ko": "그 뿌리에서 율의 지혜로운 수호자들이 자랐습니다. 케마, 웁빨라완나, 빠따짜라, 담마딘나, 위사카입니다.",
+    "cover": [
+     209,
+     164,
+     94
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     50,
+     660,
+     116
+    ],
+    "ko": "랑까로 건너오다\n상가밋따 장로니가 지혜로운 웃따라, 헤마, 빠사다빨라, 악기밋따와 동료들과 함께 잠부디빠에서 바다 건너 법의 빛을 가져왔습니다.",
+    "cover": [
+     206,
+     162,
+     93
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     60,
+     600,
+     100
+    ],
+    "ko": "아누라다뿌라에 가져온 가르침",
+    "cover": [
+     208,
+     162,
+     91
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     60,
+     340,
+     262,
+     406
+    ],
+    "ko": "율장: 엄한 계율과 규율",
+    "cover": [
+     210,
+     163,
+     90
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     300,
+     340,
+     502,
+     406
+    ],
+    "ko": "경장: 부처님 말씀의 다섯 모음",
+    "cover": [
+     210,
+     163,
+     90
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     540,
+     340,
+     742,
+     406
+    ],
+    "ko": "아비담마: 깊은 가르침의 일곱 논서",
+    "cover": [
+     210,
+     163,
+     90
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     124,
+     146,
+     340
+    ],
+    "ko": "섬의 땅에 뿌리내리다\n\n이 전통을 랑까 여인들이 빠르게 받아들였습니다.",
+    "cover": [
+     206,
+     153,
+     79
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     664,
+     130,
+     764,
+     334
+    ],
+    "ko": "삿담마난디, 소마, 기릿디, 다시야, 마힐라, 소바나 등이 구족계를 받아 율을 굳게 지키는 이가 되었습니다.",
+    "cover": [
+     206,
+     153,
+     79
+    ],
+    "align": "center",
+    "em": 13,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     86,
+     210,
+     244,
+     256
+    ],
+    "ko": "까까완나 왕의 딸들",
+    "cover": [
+     196,
+     153,
+     92
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     326,
+     210,
+     474,
+     256
+    ],
+    "ko": "왕실 사제의 딸",
+    "cover": [
+     197,
+     153,
+     94
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     566,
+     210,
+     714,
+     256
+    ],
+    "ko": "도적의 딸들",
+    "cover": [
+     200,
+     155,
+     88
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     60,
+     370,
+     740,
+     420
+    ],
+    "ko": "모두 흔들림 없는 비구니가 되어 마음이 맑고 거룩한 경전에 똑같이 통달했습니다.",
+    "cover": [
+     203,
+     157,
+     86
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     48,
+     346,
+     126
+    ],
+    "ko": "믿음의 물결\n지도자로 인정받은 그들은 아누라다뿌라에서 율을 가르쳤습니다.",
+    "cover": [
+     196,
+     151,
+     93
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     600,
+     74,
+     772,
+     152
+    ],
+    "ko": "2만 명이 시왈라와 마하루하와 함께 잠부디빠에서 옴",
+    "cover": [
+     198,
+     152,
+     88
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     600,
+     204,
+     772,
+     280
+    ],
+    "ko": "로하나에서 2만 명, 아바야 왕이 공경함",
+    "cover": [
+     196,
+     151,
+     88
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     600,
+     330,
+     772,
+     400
+    ],
+    "ko": "1만 6천 명이 마하데위와 함께 옴, 띳사 왕이 공경함",
+    "cover": [
+     199,
+     152,
+     88
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     344,
+     750,
+     430
+    ],
+    "ko": "횃불 같은 광채\n맑은 마음으로 믿음과 율에 굳게 선 이 뛰어난 여인들은 섬 곳곳에 횃불처럼 빛을 퍼뜨린 뒤 열반에 들었습니다.",
+    "cover": [
+     196,
+     154,
+     89
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     346,
+     740,
+     418
+    ],
+    "ko": "왕의 보호자들\n비구니들이 고요하고 끊이지 않는 계율의 계보를 지키는 동안, 섬의 왕들은 거친 왕위 다툼과 전쟁과 큰 건축 사업을 거치며 교법을 지키고 보호했습니다.",
+    "cover": [
+     195,
+     153,
+     86
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     528,
+     60,
+     764,
+     112
+    ],
+    "ko": "시와 왕자가 나가랑가나의 승원을 세움",
+    "cover": [
+     191,
+     149,
+     90
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     196,
+     228,
+     262
+    ],
+    "ko": "아셀라 왕자가 힘으로 왕위를 빼앗음",
+    "cover": [
+     192,
+     150,
+     80
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     600,
+     192,
+     764,
+     270
+    ],
+    "ko": "수라띳사가 승원 오백 곳을 세움",
+    "cover": [
+     192,
+     149,
+     84
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     528,
+     344,
+     764,
+     410
+    ],
+    "ko": "다밀라 왕자 세나와 굿따가 정복해 바르게 다스림",
+    "cover": [
+     189,
+     147,
+     90
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     436,
+     290,
+     760,
+     436
+    ],
+    "ko": "의로운 찬탈자\n엘라라는 아셀라를 죽였지만 마흔네 해 동안 비할 데 없이 바르게 다스렸습니다. 탐욕·성냄·두려움·어리석음의 나쁜 길을 피하니, 구름이 쉬지 않고 비를 내려 큰 가뭄이 끝났습니다.",
+    "cover": [
+     215,
+     158,
+     69
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     480,
+     62,
+     764,
+     222
+    ],
+    "ko": "위대한 통일자\n까까완나의 아들 아바야 왕자가 갈라진 시대를 끝냈습니다. 이름난 용사 열 명에 둘러싸여 힘센 코끼리 깐둘라를 타고 서른두 왕을 물리쳐 홀로 왕위를 이었습니다.",
+    "cover": [
+     212,
+     156,
+     70
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/18-The-Bhikkhuni-Lineage-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     312,
+     650,
+     400
+    ],
+    "ko": "끊이지 않는 빛\n지금도 늙은 비구니, 중년의 비구니, 젊은 비구니들이 율을 지키고 있습니다. 학식 있고 덕 있는 그들은 이 땅을 계속 밝힙니다.",
+    "cover": [
+     212,
+     156,
+     68
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
