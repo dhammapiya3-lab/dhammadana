@@ -171,6 +171,8 @@ def add(n, s, kind=None, title=None):
 def app(n, s, sep='\n'):
     pages[LASTP[0]][-1] += sep + s
 
+CHART = '/uploads/DL-0046-12yeongi.jpg'
+SAY46 = json.load(open(os.path.join(REPO, 'content/texts/DL-0046.json'))).get('say', {})
 toc_rows, skipped = [], []
 APPX = [False]
 mode = 'body'        # body | note | index | toc | table
@@ -181,7 +183,9 @@ def isempty(q): return not q['t'].strip()
 while i < len(P):
     q = P[i]; n = PGOF[i]
     if i in SKIPI:
-        if q['t'].strip() in SKIPT: skipped.append((n, q['t'].strip()))
+        if q['t'].strip() == '12연기표':   # 그림 자리 — 『어디서 와서 어디로 가는가』(DL-0046)의 모곡 사야도 12연기 도표를 같이 씀 (운영자 요청, 2026-11-29)
+            add(4, '## 12연기표', 'ch'); add(4, '![#12연기표](' + CHART + ')')
+        elif q['t'].strip() in SKIPT: skipped.append((n, q['t'].strip()))
         i += 1; last = None; continue
     if isempty(q):
         last = None; i += 1; continue
@@ -322,7 +326,7 @@ for n in order:
 body = body.rstrip() + '\n'
 body = body.replace('5255｜팩스', '5255 | 팩스')   # 구분 막대는 |
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
-json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [], 'body': body}, open(out, 'w'), ensure_ascii=False, indent=1)
+json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [{'image': CHART, 'caption': '12연기표'}], 'say': {CHART: SAY46[CHART]}, 'body': body}, open(out, 'w'), ensure_ascii=False, indent=1)
 with open(os.path.join(WORK, 'joinlog.tsv'), 'w') as f:
     for r in JOINLOG: f.write('\t'.join(map(str, r)) + '\n')
 print('장', len(chapters), '소제목', len(subs), '쪽', len(order), '→', out)
