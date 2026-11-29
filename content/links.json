@@ -199,6 +199,12 @@
           "lang": "빠알리 삼장 & 번역"
         },
         {
+          "name": "Tipiṭaka.app",
+          "url": "https://tipitaka.app/",
+          "note": "6차 결집본 빠알리 삼장과 주석서·복주서를 22가지 문자로 읽고, 본문 전체 찾기와 사전(DPD 등)을 함께 쓸 수 있는 곳",
+          "lang": "빠알리 삼장 & 번역"
+        },
+        {
           "name": "Digital Pāli Reader",
           "url": "https://www.digitalpalireader.online/",
           "note": "빠알리 삼장을 읽으며 낱말을 눌러 사전 뜻과 문법을 바로 찾아보는 도구",
