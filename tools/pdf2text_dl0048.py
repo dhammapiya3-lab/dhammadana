@@ -350,10 +350,18 @@ for ch in text:
         out.append(ch)
 text = ''.join(out)
 # 글꼴 문제로 ④ 가 '曆' 으로 뽑힌 곳 (쪽 그림으로 확인, 31쪽 대력大曆은 그대로)
-for a, b2 in [('③ 축생, 曆 아수라', '③ 축생, ④ 아수라'), ('曆 있는 그대로의 법을', '④ 있는 그대로의 법을')]:
+for a, b2 in [('③ 축생, 曆 아수라', '③ 축생, ④ 아수라'), ('曆 있는 그대로의 법을', '④ 있는 그대로의 법을'),
+              # 줄 가운데 남은 하이픈 뒤 빈칸 (운영자 요청 2026-11-30)
+              ('suvisudd- haṃ', 'suvisuddhaṃ'), ('sammā- sambodhiṃ', 'sammā-sambodhiṃ'),
+              ('pahāna- paṭivedha', 'pahāna-paṭivedha'), ('bhāvanā- paṭivedha', 'bhāvanā-paṭivedha')]:
     assert text.count(a) == 1, a
     text = text.replace(a, b2)
 text = re.sub(r'\*\*(\d+)\*\*\.', r'**\1.**', text)       # 번호 뒤 마침표만 다른 글꼴인 곳 — 표시만 맞춤
+# 인쇄본에 ā 대신 찍힌 ã 를 ā 로 (운영자 요청 2026-11-30)
+text = text.replace('ã', 'ā')
+# 30쪽 각주 번호 8) 뒤에 조판에서 남은 작은 굵은 '8' 을 뺌 (운영자 요청 2026-11-30)
+assert text.count('이시빠타나[^8]**8**') == 1
+text = text.replace('이시빠타나[^8]**8**', '이시빠타나[^8]')
 text = re.sub(r'[ \t]+\n', '\n', text)
 text = re.sub(r'(?<=\S)  +', ' ', text)
 
