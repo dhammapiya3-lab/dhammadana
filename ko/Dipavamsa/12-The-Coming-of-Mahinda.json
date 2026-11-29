@@ -1,0 +1,757 @@
+[
+ {
+  "img": "images/12-The-Coming-of-Mahinda-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     180,
+     340,
+     620,
+     392
+    ],
+    "ko": "마힌다의 오심",
+    "cover": [
+     158,
+     47,
+     28
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     150,
+     392,
+     650,
+     444
+    ],
+    "ko": "법이 랑까섬에 이른 이야기 · 디빠왕사 제12장에 바탕함",
+    "cover": [
+     158,
+     47,
+     28
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     66,
+     350,
+     156
+    ],
+    "ko": "공덕에 대한 보답",
+    "cover": [
+     163,
+     49,
+     26
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     50,
+     166,
+     306,
+     330
+    ],
+    "ko": "아소까 황제는 랑까의 데와낭삐야띳사 왕에게 훌륭한 선물을 보냈습니다. 왕의 일산, 왕관, 강가 강물, 값진 수건, 앵무새들이 물어 온 향기로운 산벼였습니다. 이 보물은 두 왕의 우정을 나타냈지만, 아소까의 참된 선물은 아직 오지 않았습니다.",
+    "cover": [
+     163,
+     49,
+     26
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     230,
+     48,
+     570,
+     98
+    ],
+    "ko": "으뜸 소식",
+    "cover": [
+     162,
+     54,
+     28
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     30,
+     344,
+     400,
+     410
+    ],
+    "ko": "아소까가 전했습니다. “나는 붓다와 법과 승가에 귀의했습니다. 그대도 이 삼보를 믿는 마음을 지니십시오.”",
+    "cover": [
+     162,
+     54,
+     28
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     414,
+     344,
+     770,
+     410
+    ],
+    "ko": "이를 들은 큰 장로들이 마힌다에게 말했습니다. “때가 되었습니다. 가장 덕 높은 이여, 가서 랑까섬을 교화하십시오.”",
+    "cover": [
+     162,
+     54,
+     28
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     26,
+     30,
+     420,
+     84
+    ],
+    "ko": "어둠에 덮인 섬",
+    "cover": [
+     39,
+     25,
+     24
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     26,
+     88,
+     420,
+     260
+    ],
+    "ko": "신들의 우두머리 삭까가 마힌다에게 떠나기를 권했습니다. 마힌다는 섬이 정신적으로 몹시 지쳐 있음을 보고 그 짐을 맡았습니다.\n\n“땀바빤니는 무명의 짙은 어둠에 덮여 갇혀 있다. 나는 그릇됨의 어둠을 없애고 온 땀바빤니에 빛을 비추리라.”",
+    "cover": [
+     39,
+     25,
+     24
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     50,
+     650,
+     96
+    ],
+    "ko": "웨디사기리에서 떠나다",
+    "cover": [
+     160,
+     52,
+     28
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     90,
+     96,
+     712,
+     152
+    ],
+    "ko": "마힌다는 네 명의 동학과 사미 수마나, 재가 제자 반두까를 모았습니다. 신통을 갖춘 그들은 바다를 건너기로 했습니다. “가장 좋은 섬으로 가자.”",
+    "cover": [
+     168,
+     60,
+     30
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     52,
+     420,
+     100
+    ],
+    "ko": "백조의 왕처럼",
+    "cover": [
+     133,
+     19,
+     19
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     102,
+     380,
+     206
+    ],
+    "ko": "장로들은 보통의 길을 마다하고 큰 신통을 썼습니다. 잠부디빠에서 하늘로 올라, 백조의 왕이 넓은 하늘을 날듯 우아하게 허공을 날아갔습니다.",
+    "cover": [
+     133,
+     19,
+     19
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     446,
+     92,
+     760,
+     136
+    ],
+    "ko": "밋사까산에 이르다",
+    "cover": [
+     234,
+     205,
+     135
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     446,
+     158,
+     784,
+     390
+    ],
+    "ko": "그들은 아누라다뿌라 동쪽의 구름 같은 산에 내렸습니다. 젯타 보름날이었습니다. 아소까 즉위로부터 열여덟 해, 데와낭삐야띳사 왕이 땀바빤니의 왕위에 오른 지 꼭 일곱 달이 지난 때였습니다.",
+    "cover": [
+     234,
+     205,
+     135
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     48,
+     400,
+     100
+    ],
+    "ko": "신이 꾀어내다",
+    "cover": [
+     130,
+     25,
+     22
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     100,
+     770,
+     166
+    ],
+    "ko": "왕이 사냥을 나갔을 때 한 신이 엘크(큰사슴)의 모습으로 나타났습니다. 짐승을 본 왕은 재빨리 뒤쫓아 언덕으로 둘러싸인 곳 깊이 들어갔고, 거기서 약카가 사라져 왕만 홀로 남았습니다.",
+    "cover": [
+     130,
+     25,
+     22
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     282,
+     4,
+     522,
+     46
+    ],
+    "ko": "만남",
+    "cover": [
+     226,
+     207,
+     175
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     126,
+     46,
+     280,
+     80
+    ],
+    "ko": "세속의 힘",
+    "cover": [
+     226,
+     207,
+     175
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     516,
+     46,
+     682,
+     80
+    ],
+    "ko": "정신의 힘",
+    "cover": [
+     226,
+     207,
+     175
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     36,
+     356,
+     370,
+     418
+    ],
+    "ko": "“짝도 없이 홀로 있는 저 머리 깎은 사람은 누구인가?” 왕은 두려워하며 생각했습니다.",
+    "cover": [
+     226,
+     207,
+     175
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     432,
+     352,
+     782,
+     432
+    ],
+    "ko": "마힌다가 이름을 불렀습니다. “띳사여, 이리 오십시오. 우리는 진리의 왕의 제자인 사문입니다. 그대를 가엾이 여겨 잠부디빠에서 왔습니다.”",
+    "cover": [
+     226,
+     207,
+     175
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     46,
+     390,
+     98
+    ],
+    "ko": "지혜를 시험하다",
+    "cover": [
+     223,
+     172,
+     57
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     98,
+     254,
+     394
+    ],
+    "ko": "법을 설하기 전에 마힌다는 암바(망고)의 비유로 왕의 지혜를 시험했습니다. 승리한 왕이 참으로 영리한 사람임을 안 마힌다는 가장 뛰어난 핫티빠다 경을 설했습니다.\n\n이 문답은 세속의 다스림과 정신의 진리 사이에 다리를 놓았습니다.",
+    "cover": [
+     223,
+     172,
+     57
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     50,
+     680,
+     98
+    ],
+    "ko": "사만 명의 귀의",
+    "cover": [
+     220,
+     170,
+     49
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     46,
+     98,
+     754,
+     160
+    ],
+    "ko": "깊은 가르침을 들은 왕은 무기를 내려놓았습니다. 대신들과 군사들이 차츰 모여들었고, 법을 들은 사만 명이 모두 부처님께 귀의했습니다. 마음에 문득 믿음이 일어난 지혜로운 이들 같았습니다.",
+    "cover": [
+     220,
+     170,
+     49
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     46,
+     380,
+     98
+    ],
+    "ko": "수레를 마다하다",
+    "cover": [
+     215,
+     163,
+     45
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     98,
+     262,
+     320
+    ],
+    "ko": "다음 날 아침 왕은 장로들을 도성으로 모시려고 수레를 보냈습니다. 마힌다는 거절했습니다. “수레는 알맞지 않습니다. 여래께서 쓰지 않으신 것입니다.” 장로들은 하늘로 올라, 마부가 돌아오기 전에 왕궁 문에 닿았습니다.",
+    "cover": [
+     215,
+     163,
+     45
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     48,
+     600,
+     100
+    ],
+    "ko": "흰 누각",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     60,
+     100,
+     740,
+     162
+    ],
+    "ko": "왕은 대신들에게 왕궁 안에 누각을 지으라 명했습니다. 누각은 티 없는 흰 천으로 덮이고 흰 모래와 꽃이 깔렸습니다. 수행자들이 앉도록 정갈하게 마련한 눈처럼 흰 자리였습니다.",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     60,
+     290,
+     110
+    ],
+    "ko": "왕의 공양",
+    "cover": [
+     204,
+     154,
+     39
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     112,
+     290,
+     382
+    ],
+    "ko": "문에 이른 장로들의 발우를 왕은 공손히 받아 들었습니다. 왕은 그들을 안채로 모셔 물과 쌀죽과 음식을 바치며, 깨달은 스님들을 손수 시중들었습니다.",
+    "cover": [
+     204,
+     154,
+     39
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/12-The-Coming-of-Mahinda-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     220,
+     48,
+     580,
+     98
+    ],
+    "ko": "첫 깨어남",
+    "cover": [
+     232,
+     196,
+     100
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     60,
+     96,
+     740,
+     188
+    ],
+    "ko": "아눌라 왕비가 여인 오백 명과 함께 장로들께 절했습니다. 마힌다는 무서운 뻬따 이야기, 위마나 이야기, 삿짜 상윳따를 설했습니다. 가르침을 들은 아눌라 왕비와 시녀들은 수다원과를 얻었습니다. 어둠이 걷혔습니다. 랑까에서 처음 얻은 성자의 경지였습니다.",
+    "cover": [
+     232,
+     196,
+     100
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
