@@ -397,7 +397,8 @@
     ],
     "whole": true,
     "cover": true,
-    "align": "center"
+    "align": "center",
+    "outline": true
    }
   ]
  }

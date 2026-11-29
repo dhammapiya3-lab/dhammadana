@@ -208,6 +208,9 @@ def render(src_path, boxes):
                     cv2.drawContours(out, cs, -1, (30, 30, 30), max(2, int(2.4 * kk_)), cv2.LINE_AA)
                 else:
                     out[inner > 0] = col
+                    if b.get("outline") and b.get("rect"):  # 네모 상자를 크게 다시 그림 (2026-11-29 운영자: 작은 상자는 말상자를 다시 그려 글씨 키우기)
+                        kk_ = W / 800; x0_, y0_, x1_, y1_ = [int(round(v * kk_)) for v in b["rect"]]
+                        cv2.rectangle(out, (x0_, y0_), (x1_, y1_), (45, 45, 45), max(2, int(2 * kk_)), cv2.LINE_AA)
             elif b.get("fill"):  # 단색 이름표: 바탕색으로 칠함 (메우기가 번지는 작은 흰 딱지)
                 col = np.median(img[(inner > 0) & (text_px == 0)], axis=0)
                 out[(cv2.dilate(mk, np.ones((3, 3), np.uint8)) > 0) & (inner > 0)] = col
