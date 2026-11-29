@@ -1,0 +1,4 @@
+# DL-0046 문장 짝 손으로 (한국어 문장 첫머리=원서 문장 첫머리)
+범부들은 항상 몸이 있다고=The ordinary wordling
+반면 수행자는 몸이 있다고=What the Yogi should do
+유신견이라는 잘못된 견해가 생기는=It is the mixing of Sakkaya

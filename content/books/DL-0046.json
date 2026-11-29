@@ -35,7 +35,16 @@
   ],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "The Doctrine of Paticcasamuppada (The Law of Dependent Origination) — Exposition and Practical Application to Emancipate From the Round of Rebirths (Samsara)",
+      "by": "U Than Daing · Preface by Ven. U Thittila Sayadaw, Aggamahapandita",
+      "edition": "Published on behalf of the Society for the Propagation of Vipassana (Mogok Sayadaw's way), Printed by Than Htike Yadanar Offset (05131), Pazundaung, Yangon — 저자 서문 1967년 9월 11일, Reviewer's Notes (Second Edition, 1966; 1995) 수록 (dhammadownload.com 스캔 PDF 168쪽, 글자층 없음 — 글자 인식)",
+      "url": "",
+      "note": "영어로 된 판권 면에는 펴낸 해가 적혀 있지 않음(같은 쪽 미얀마어 줄은 확인하지 않음). 인쇄 쪽 = PDF 쪽 − 26 (서문 i~vii = PDF 19~25)"
+    }
+  ],
   "originals": [],
   "braille": [],
   "series": "12연기 시리즈",
