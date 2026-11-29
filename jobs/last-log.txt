@@ -1,15 +1,15 @@
-Dipavamsa 08-The-Missions 10 장
+Dipavamsa 09-Vijayas-Story 11 장
 Jataka 003-The-Golden-Bowl 14 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 95 개 / 한글판 이야기 357 편
+R2 에 올림: 97 개 / 한글판 이야기 358 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1039373바이트
-이야기 Dipavamsa/08-The-Missions {'pdf': 12657240, 'zip': 12399948, 'n': 10}
-책 Dipavamsa {'pdf': 106598593, 'pdfs': 12325825, 'zip': 106319068, 'stories': 8, 'n': 101}
+공개 주소 확인: 200 1113128바이트
+이야기 Dipavamsa/09-Vijayas-Story {'pdf': 13579635, 'zip': 13320880, 'n': 11}
+책 Dipavamsa {'pdf': 119923271, 'pdfs': 13696857, 'zip': 119639699, 'stories': 9, 'n': 112}
 이야기 Jataka/003-The-Golden-Bowl {'pdf': 15733339, 'zip': 15468351, 'n': 14}
 책 Jataka {'pdf': 494033896, 'pdfs': 50568241, 'zip': 493624141, 'stories': 32, 'n': 422}
 내려받기 파일: 4 묶음 새로 만듦
-글로 보기: 357 이야기
+글로 보기: 358 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
