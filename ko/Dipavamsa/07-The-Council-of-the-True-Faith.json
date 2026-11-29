@@ -1,0 +1,652 @@
+[
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     130,
+     352,
+     668,
+     404
+    ],
+    "ko": "참된 법의 결집",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     130,
+     404,
+     668,
+     444
+    ],
+    "ko": "아소까 황제 때의 승가 정화",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     50,
+     286,
+     122
+    ],
+    "ko": "믿음의 경제학",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     552,
+     54,
+     778,
+     120
+    ],
+    "ko": "96꼬띠를 씀: 법에 바친 막대한 왕실 보물",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     34,
+     200,
+     214,
+     262
+    ],
+    "ko": "위하라 8만 4천 곳: 진리를 기려 온 땅에 세운 승원",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     300,
+     336,
+     516,
+     428
+    ],
+    "ko": "날마다 40만: 탑, 설법자, 병자, 승가에 왕실 보시를 나누어, 아소까 왕은 가장 큰 후원자가 되었습니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     34,
+     682,
+     98
+    ],
+    "ko": "두 갈래 헌신의 길\n“필수품을 보시하는 이는 여전히 교법의 손님이다.” – 목갈리뿟따",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     24,
+     108,
+     376,
+     180
+    ],
+    "ko": "물질의 길: 승원 8만 4천 곳을 짓고 끝없이 재물을 베풀어도 보시자일 뿐, 교법의 상속자는 아닙니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     428,
+     108,
+     780,
+     180
+    ],
+    "ko": "정신의 길: 아들이나 딸을 출가시키면 교법의 참된 친족이 됩니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     44,
+     546,
+     102
+    ],
+    "ko": "왕의 혈통",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     38,
+     354,
+     246,
+     418
+    ],
+    "ko": "상속자: 마힌다와 상가밋따가 아버지의 청을 받아들입니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     300,
+     354,
+     508,
+     418
+    ],
+    "ko": "출가: 왕실의 삶을 버리고 출가하여 학습계를 받습니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     560,
+     354,
+     768,
+     430
+    ],
+    "ko": "통달: 목갈리뿟따에게 배운 마힌다는 곧 여섯 신통과 삼장 전체를 익힙니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     86,
+     344,
+     716,
+     446
+    ],
+    "ko": "후원이라는 자석\n황금이 기회를 노리는 이들을 끌어들였습니다. 외도와 아지와까 6만 명이 몰래 승가에 섞여, 날마다 나오는 왕실 보시를 노려 가사를 거짓으로 입고 성스럽고 겸손한 이들을 몰아냈습니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     48,
+     546,
+     108
+    ],
+    "ko": "어둠의 세월",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     36,
+     370,
+     764,
+     446
+    ],
+    "ko": "외도 6만 명이 몰려들어 가르침을 무너뜨렸습니다. 일곱 해 동안 거룩한 빠띠목카 의식이 끊겼습니다. 한 대신이 모자란 대중에게 억지로 의식을 하게 하려다가, 참된 성자들을 죽이는 비극으로 끝났습니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     204,
+     258,
+     610,
+     290
+    ],
+    "ko": "국가와 정신의 연대",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     204,
+     290,
+     610,
+     418
+    ],
+    "ko": "테라와다 가르침을 구하려면 세속의 힘과 정신의 힘이 하나 되어야 했습니다. 아소까 왕은 큰 스승 목갈리뿟따를 찾았습니다. 장로가 신통을 보여 죽은 성자들에 대한 왕의 의심을 풀자, 큰 정화가 시작되었습니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     50,
+     386,
+     104
+    ],
+    "ko": "큰 정화",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     34,
+     118,
+     500,
+     172
+    ],
+    "ko": "“아소까 왕은 교법을 해친 이들의 표지를 순금에 섞인 잡철처럼 없앴습니다.”",
+    "cover": [
+     170,
+     46,
+     30
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     36,
+     206,
+     364,
+     262
+    ],
+    "ko": "참된 승가",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     440,
+     206,
+     766,
+     262
+    ],
+    "ko": "외도 6만 명",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     276,
+     374,
+     428
+    ],
+    "ko": "• 여섯 신통을 지님\n• 포살 의식을 행함\n• 성스럽고 지혜롭고 겸손함",
+    "cover": [
+     236,
+     214,
+     166
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     430,
+     276,
+     774,
+     428
+    ],
+    "ko": "• 그릇된 가르침대로 의식을 행함\n• 빠띠목카를 끊음\n• 날마다 재물에 끌린 방종한 외도",
+    "cover": [
+     236,
+     214,
+     166
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     62,
+     358,
+     200
+    ],
+    "ko": "가르침의 짜임\n목갈리뿟따는 테라와다 가르침을 굳게 다시 세우고, 교법의 온전한 짜임을 마힌다에게 넘겼습니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     80,
+     224,
+     308,
+     274
+    ],
+    "ko": "지붕: 아비담마 일곱 논서",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     80,
+     288,
+     308,
+     338
+    ],
+    "ko": "기둥: 경장의 다섯 니까야",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     66,
+     354,
+     334,
+     406
+    ],
+    "ko": "기초: 율의 두 위방가, 빠리와라, 칸다까",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Council-of-the-True-Faith-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     96,
+     264,
+     704,
+     298
+    ],
+    "ko": "제3차 결집과 까타왓투",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     96,
+     298,
+     704,
+     426
+    ],
+    "ko": "가르침을 지키려면 두 칼이 필요했습니다. 물질의 부패를 없앨 국가의 칼과, 그릇된 사상을 꺾을 장로의 지혜입니다. 아홉 달 동안 아라한 천 명이 모였고, 목갈리뿟따는 까타왓투를 펴내 분열의 주장을 무너뜨리고 참된 법을 영원히 세웠습니다.",
+    "cover": [
+     238,
+     214,
+     160
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
