@@ -1847,12 +1847,14 @@ function speakSents(text, o, pv, si, onend, onerror, onOut, el, whole) {
   const endJump = () => { TT.jump = d => { const f = after || TT.ntf; clearTimeout(TT.nt); TT.nt = 0; TT.ntf = null;
     if (d > 0) { after = null; TT.gen++; if (f) f(); return; }
     try { speechSynthesis.cancel(); } catch (e) {} after = f; i = ss.length - 1; if (el) ttsFocus(el); run(); };
-    TT.redo = m => { const f = after || TT.ntf; clearTimeout(TT.nt); TT.nt = 0; TT.ntf = null; try { speechSynthesis.cancel(); } catch (e) {} after = f; i = m === 'para' ? 0 : ss.length - 1; if (el) ttsFocus(el); run(); }; };
+    TT.redo = m => { const f = after || TT.ntf; clearTimeout(TT.nt); TT.nt = 0; TT.ntf = null; try { speechSynthesis.cancel(); } catch (e) {} after = f; i = m === 'para' ? 0 : ss.length - 1; if (el) ttsFocus(el); run(); }; TT.npara = () => TT.jump(1); };
   const run = () => {
     const g = ++TT.gen; TT.at = Date.now();
     // 흔들어 다시 듣기 (운영자 요청, 2026-11-30): 'sent' 이 문장 처음부터(읽기 시작한 지 2초 안이면 앞 문장), 'para' 이 문단 처음부터
     TT.redo = m => { if (m !== 'para' && Date.now() - TT.at < 2000) { if (i > 0) { TT.jump(-1); return; } if (!after) { TT.jump(-1); return; } }
       try { speechSynthesis.cancel(); } catch (e) {} TT.gen++; if (m === 'para') i = 0; if (el) ttsFocus(el); run(); };
+    // 다음 문단으로 (두 손가락 오른쪽 밀기, 2026-11-30)
+    TT.npara = () => { try { speechSynthesis.cancel(); } catch (e) {} TT.gen++; if (after) { const f = after; after = null; f(); return; } onOut(1); };
     TT.jump = d => { const j = i + d; try { speechSynthesis.cancel(); } catch (e) {} TT.gen++;
       if (j >= ss.length && after) { const f = after; after = null; f(); return; }  // 다시 읽던 마지막 문장에서 → 면 원래 이어 가던 곳으로
       if (j < 0 || j >= ss.length) { after = null; onOut(d); return; } i = j; if (el) ttsFocus(el); run(); };
@@ -1894,7 +1896,7 @@ function ttsPanel() {
     <div class="tts-sub">읽는 방식</div>
     <div class="tts-row"><label>문단 사이 쉼</label>${sel('pause', [[0, '쉬지 않음'], [0.3, '짧게'], [0.8, '보통'], [1.5, '길게']], '문단 사이 쉼')}</div>
     <div class="tts-row"><label>꺼짐 예약</label>${sel('sleep', [[0, '끄지 않음'], [15, '15분 뒤'], [30, '30분 뒤'], [60, '1시간 뒤']], '꺼짐 예약')}</div>
-    ${ck('keySay', '단축키를 누르면 소리로 알려 주기', '화면 바꾸기·쪽 넘기기·지금 위치 등')}${ck('chapterStop', '한 장이 끝나면 멈추기')}${ck('follow', '읽는 곳을 따라 화면 움직이기')}${ck('shake', '흔들어 다시 듣기 (휴대폰)', '듣는 중에 화면 가운데를 손가락 하나로 좌우로 짧게 흔들면 지금 문장을, 두 손가락이면 지금 문단을 처음부터 다시 읽음')}
+    ${ck('keySay', '단축키를 누르면 소리로 알려 주기', '화면 바꾸기·쪽 넘기기·지금 위치 등')}${ck('chapterStop', '한 장이 끝나면 멈추기')}${ck('follow', '읽는 곳을 따라 화면 움직이기')}${ck('shake', '밀어서 다시·다음 듣기 (휴대폰)', '듣는 중에 화면 가운데를 왼쪽으로 밀면 지금 문장 다시, 오른쪽으로 밀면 다음 문장 (두 손가락이면 문단)')}
     <div class="row"><button class="tbtn" id="ttsTry">▶ 미리 듣기</button><button class="tbtn" id="ttsReset">처음 설정으로</button></div>
     <p class="note">목소리는 이 기기에 깔린 한국어 목소리 가운데서 고릅니다. 남성 목소리가 목록에 없으면 ‘낮은 목소리’를 고르거나, 컴퓨터에서는 마이크로소프트 엣지(Edge) 브라우저로 열면 남성 목소리(InJoon, Hyunsu)를 고를 수 있습니다. 설정은 이 기기의 브라우저에 저장되고, 듣는 중에 바꾸면 다음 문단부터 적용됩니다. 빨리어 낱말 목록: Digital Pāḷi Dictionary (CC BY-NC-SA 4.0).</p>
     <div class="tts-apply"><button class="tbtn main" id="ttsApply">✓ 적용하고 닫기</button></div>`;
@@ -4141,34 +4143,37 @@ function sPageInit() {
   document.addEventListener('keydown', e => { if (e.key === 'Backspace' && !e.altKey && !e.ctrlKey && !e.target.matches('input,textarea,select,.s-list,.s-list *')) { const u = $('#sUp'); if (u) { e.preventDefault(); u.click(); } } });
 })();
 
-// 흔들어 다시 듣기 (운영자 요청, 2026-11-30 — 이용자 의견): 'TTS 듣기' 중에 화면 가운데에서 손가락을 좌우로 짧게(1~2cm) 두 번 넘게 흔들면
-// 한 손가락 = 지금 문장 다시(읽기 시작한 지 2초 안이면 앞 문장), 두 손가락 = 지금 문단 처음부터. 끌기(위아래로 넘기기)와는 다름:
-// 가운데에서 시작, 0.8초 안에 좌우 방향이 두 번 넘게 바뀌고, 한 번 움직임 12~160px, 위아래는 거의 그대로. 알림은 글만(운영자 결정).
+// 밀어서 다시·다음 듣기 (운영자 요청, 2026-11-30 — 이용자 의견, 처음엔 '흔들기'였다가 한 방향으로 밀기로 바꿈): 'TTS 듣기' 중에 화면 가운데에서
+// 왼쪽으로 밀면 지금 문장 다시(읽기 시작한 지 2초 안이면 앞 문장), 오른쪽으로 밀면 다음 문장. 두 손가락이면 문단(처음부터 다시 / 다음 문단).
+// 0.7초 안에 옆으로 50px 넘게, 위아래는 옆의 절반 안 — 위아래로 넘기기와 헷갈리지 않게. 알림은 글만(운영자 결정).
 // 화면 낭독기(보이스오버·톡백)가 켜져 있으면 손가락 움직임을 낭독기가 가져가 여기까지 오지 않음.
 (() => {
   let G = null;
   const on = () => ((R && R.speaking) || (typeof SR !== 'undefined' && SR.speaking)) && TT.redo && ttsOpt().shake !== false;
   const cx = ts => { let x = 0, y = 0; for (const t of ts) { x += t.clientX; y += t.clientY; } return [x / ts.length, y / ts.length]; };
   document.addEventListener('touchstart', e => {
+    if (G && e.touches.length === 2 && G.n === 1 && Date.now() - G.t < 250) { const [x, y] = cx(e.touches); Object.assign(G, { n: 2, x0: x, y0: y, lx: x, ly: y }); return; }  // 두 번째 손가락이 조금 늦게 닿음
     G = null; if (!on() || e.touches.length > 2) return;
     if (e.target.closest && e.target.closest('button,a,input,select,textarea,label,.r-sbar,.panel,#fnPop')) return;
     const [x, y] = cx(e.touches), W = innerWidth, H = innerHeight;
     if (x < W * 0.08 || x > W * 0.92 || y < H * 0.1 || y > H * 0.9) return;  // 가장자리(뒤로 가기 쓸기·메뉴)는 빼고 가운데만
-    G = { n: e.touches.length, t: Date.now(), x0: x, y0: y, ex: x, dir: 0, rev: 0, done: false };
+    G = { n: e.touches.length, t: Date.now(), x0: x, y0: y, lx: x, ly: y };
   }, { passive: true, capture: true });
   document.addEventListener('touchmove', e => {
-    if (!G || G.done) return; if (e.touches.length > 2) { G = null; return; }
-    G.n = Math.max(G.n, e.touches.length);
-    const [x, y] = cx(e.touches);
-    if (Date.now() - G.t > 1000 || Math.abs(y - G.y0) > 60) { G = null; return; }
-    const dx = x - G.ex;
-    if (Math.abs(dx) > 200) { G = null; return; }
-    if (Math.abs(dx) >= 10) { const d = dx > 0 ? 1 : -1; if (G.dir && d !== G.dir) G.rev++; G.dir = d; G.path = (G.path || 0) + Math.abs(dx); G.ex = x; }
-    // 한 번 갔다 돌아오면(방향이 한 번 바뀌고 움직인 거리 40px 넘게) 됨 — 실제 휴대폰에서 두 번 바뀌어야 하던 것은 너무 엄격했음 (2026-11-30)
-    if (G.rev >= 1 && G.path >= 40) { G.done = true; if (R && R.ttsLocked) { toast('듣기가 잠겨 있습니다'); return; }  // 잠가 두면 흔들어도 그대로 (걷는 중 흔들림 막기)
-      const m = G.n >= 2 ? 'para' : 'sent'; try { navigator.vibrate && navigator.vibrate(30); } catch (_) {}
-      toast(m === 'para' ? '문단 처음부터 다시' : '문장 다시'); if (TT.redo) TT.redo(m); }
+    if (!G) return; if (e.touches.length > 2) { G = null; return; }
+    if (e.touches.length === G.n) { const [x, y] = cx(e.touches); G.lx = x; G.ly = y; }  // 손가락 하나를 먼저 뗀 뒤의 자리는 쓰지 않음
   }, { passive: true, capture: true });
-  document.addEventListener('touchend', e => { if (G && !e.touches.length) G = null; }, { passive: true, capture: true });
+  document.addEventListener('touchend', e => {
+    if (!G || e.touches.length) return;
+    const g = G; G = null;
+    const dx = g.lx - g.x0, dy = g.ly - g.y0;
+    // 옆으로 한 번 밀기: 0.7초 안, 옆으로 50px 넘게, 위아래는 옆의 절반 안 (위아래로 넘기기와 헷갈리지 않게)
+    if (Date.now() - g.t > 700 || Math.abs(dx) < 50 || Math.abs(dy) > Math.abs(dx) * 0.5 || !on()) return;
+    if (R && R.ttsLocked) { toast('듣기가 잠겨 있습니다'); return; }  // 잠가 두면 밀어도 그대로 (걷는 중 막기)
+    const para = g.n >= 2; try { navigator.vibrate && navigator.vibrate(30); } catch (_) {}
+    if (dx < 0) { toast(para ? '문단 처음부터 다시' : '문장 다시'); if (TT.redo) TT.redo(para ? 'para' : 'sent'); }   // ← 왼쪽으로: 다시 듣기
+    else if (para) { toast('다음 문단'); if (TT.npara) TT.npara(); }                                                   // → 오른쪽으로: 다음
+    else { toast('다음 문장'); if (TT.jump) TT.jump(1); }
+  }, { passive: true, capture: true });
 })();
 })();
