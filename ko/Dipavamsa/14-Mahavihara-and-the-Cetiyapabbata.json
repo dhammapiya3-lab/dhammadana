@@ -1,0 +1,657 @@
+[
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     330,
+     720,
+     378
+    ],
+    "ko": "법의 두 기둥",
+    "cover": [
+     149,
+     33,
+     10
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     80,
+     378,
+     720,
+     404
+    ],
+    "ko": "디빠왕사로 보는 마하위하라와 쩨띠야빱바따의 역사",
+    "cover": [
+     149,
+     33,
+     10
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     20,
+     70,
+     250,
+     156
+    ],
+    "ko": "놀라운 땅 흔들림이 거룩한 사리가 올 것을 알리다",
+    "cover": [
+     168,
+     42,
+     17
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     20,
+     160,
+     236,
+     330
+    ],
+    "ko": "마힌다 장로가 짬빠까 꽃을 뿌리자 여덟 번째로 땅이 흔들렸습니다. 그는 신통 지닌 이들이 여래의 사리 한 도나를 바로 이 자리에 모셔 오리라 예언했습니다. 그 탑은 사람들의 마음을 움직여 많은 이를 귀의시킬 것입니다.",
+    "cover": [
+     168,
+     42,
+     17
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     572,
+     76,
+     790,
+     150
+    ],
+    "ko": "대규모 귀의가 도성을 바꾸다",
+    "cover": [
+     167,
+     37,
+     11
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     572,
+     160,
+     790,
+     330
+    ],
+    "ko": "이레 동안 난다나 동산에서 마힌다 장로가 참된 법을 설했습니다. 처음 천 명, 또 천 명, 마지막으로 팔천오백 명. 모두 만 오백 명의 시민이 죄의 속박에서 벗어나 섬이 정신적으로 깨어났습니다.",
+    "cover": [
+     167,
+     37,
+     11
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     404,
+     136,
+     528,
+     176
+    ],
+    "ko": "천 명",
+    "cover": [
+     222,
+     178,
+     80
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     398,
+     212,
+     532,
+     254
+    ],
+    "ko": "+ 천 명",
+    "cover": [
+     222,
+     178,
+     80
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     396,
+     290,
+     534,
+     332
+    ],
+    "ko": "+ 팔천오백 명",
+    "cover": [
+     222,
+     178,
+     80
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     318,
+     760,
+     352
+    ],
+    "ko": "정신의 깨어남만으로는 승원을 세울 수 없습니다",
+    "cover": [
+     157,
+     41,
+     16
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     352,
+     760,
+     410
+    ],
+    "ko": "왕은 이 귀의로 승원이 굳게 섰다고 여겼습니다. 마힌다가 바로잡았습니다. 승가의 거처에는 법으로 정한 물리적 경계가 있어야 합니다. 여래께서는 승가가 한 공동체로 모일 수 있도록 시마(결계)를 정하셨습니다.",
+    "cover": [
+     157,
+     41,
+     16
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     318,
+     760,
+     352
+    ],
+    "ko": "나라의 코끼리가 거룩한 경계를 긋다",
+    "cover": [
+     154,
+     40,
+     16
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     352,
+     760,
+     410
+    ],
+    "ko": "마하위하라를 세우려고 왕은 나라의 코끼리에 금 쟁기를 맸습니다. 꼿타말라까에서 출발한 왕의 행렬이 땅에 깊은 고랑을 냈고, 이 끊이지 않는 선이 새 승가 공동체의 큰 경계가 되었습니다.",
+    "cover": [
+     154,
+     40,
+     16
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     140,
+     330,
+     196
+    ],
+    "ko": "금빛 고랑을 이어 거룩한 공간을 봉하다",
+    "cover": [
+     152,
+     42,
+     17
+    ],
+    "align": "center",
+    "em": 19,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     60,
+     196,
+     330,
+     330
+    ],
+    "ko": "법의 경계는 닫힌 고리여야 합니다. 금 쟁기가 꼿타말라까로 돌아와 고랑의 두 끝이 만나자, 처음으로 땅이 흔들렸습니다. 이 기적으로 마하위하라가 경계 안에 굳게 세워졌음이 확인되었습니다.",
+    "cover": [
+     152,
+     42,
+     17
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     54,
+     740,
+     90
+    ],
+    "ko": "우기에는 자연으로 물러나 안거해야 합니다",
+    "cover": [
+     166,
+     35,
+     25
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     60,
+     90,
+     740,
+     146
+    ],
+    "ko": "도성이 깨어나자 안거(왓사) 때가 다가왔습니다. 계율에 따라 비구들은 우기에 안에 머물러야 합니다. 마힌다는 왕에게 말하지 않고 붐비는 도성을 떠나 비 내리는 고요한 밋사까산 봉우리로 갔습니다.",
+    "cover": [
+     166,
+     35,
+     25
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     480,
+     96,
+     790,
+     150
+    ],
+    "ko": "왕이 산에 바위 굴방을 바치다",
+    "cover": [
+     154,
+     39,
+     21
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     480,
+     150,
+     790,
+     280
+    ],
+    "ko": "마힌다가 갑자기 떠나자 놀란 왕은 수레를 타고 뒤쫓았습니다. 안거의 엄한 규칙을 안 왕은 곧 봉우리 사이에 바위 굴방을 바쳤습니다. 새로 세운 쩨띠야빱바따에서 비구들은 안전하게 안거를 보낼 수 있었습니다.",
+    "cover": [
+     154,
+     39,
+     21
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     344,
+     700,
+     372
+    ],
+    "ko": "귀한 이들의 출가로 승가의 안이 세워지다",
+    "cover": [
+     135,
+     32,
+     25
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     60,
+     372,
+     740,
+     422
+    ],
+    "ko": "교법이 뿌리내리려면 섬사람이 승가에 들어야 했습니다. 웃따라살하 별자리 아래 마하릿타 왕자와 귀족 쉰다섯 명이 출가와 구족계를 받았고, 아라한 예순두 명이 함께 안거에 들었습니다.",
+    "cover": [
+     135,
+     32,
+     25
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     46,
+     770,
+     100
+    ],
+    "ko": "두 공간이 랑까섬에 법을 뿌리내리다",
+    "cover": [
+     156,
+     36,
+     20
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     90,
+     230,
+     390,
+     262
+    ],
+    "ko": "마하위하라",
+    "cover": [
+     156,
+     36,
+     20
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     410,
+     230,
+     710,
+     262
+    ],
+    "ko": "쩨띠야빱바따",
+    "cover": [
+     156,
+     36,
+     20
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     96,
+     266,
+     392,
+     402
+    ],
+    "ko": "• 도성에 자리함\n• 금 쟁기로 세움\n• 재가자의 대규모 귀의 (시민 만 오백 명)\n• 첫 땅 흔들림으로 봉함",
+    "cover": [
+     156,
+     36,
+     20
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     414,
+     266,
+     714,
+     402
+    ],
+    "ko": "• 밋사까산에 자리함\n• 바위 굴방으로 세움\n• 승가 안의 출가에 힘씀\n• 웃따라살하 별자리 아래 봉함",
+    "cover": [
+     156,
+     36,
+     20
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Mahavihara-and-the-Cetiyapabbata-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     146,
+     296,
+     310,
+     326
+    ],
+    "ko": "정신의 깨어남",
+    "cover": [
+     229,
+     188,
+     122
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     490,
+     296,
+     656,
+     326
+    ],
+    "ko": "법의 경계",
+    "cover": [
+     229,
+     188,
+     122
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     170,
+     330,
+     640,
+     358
+    ],
+    "ko": "오래 가는 교법의 짜임",
+    "cover": [
+     150,
+     36,
+     22
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     358,
+     760,
+     446
+    ],
+    "ko": "불교가 서려면 두 기둥이 필요했습니다. 도성에서 공개 설법으로 이룬 정신의 깨어남, 그리고 시마와 한적한 출가로 세운 법의 경계입니다. 마하위하라와 쩨띠야빱바따가 함께 법의 굳건한 바탕이 되었습니다.",
+    "cover": [
+     150,
+     36,
+     22
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ }
+]
