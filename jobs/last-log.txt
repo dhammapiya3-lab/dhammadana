@@ -1,12 +1,12 @@
-Dipavamsa 18-The-Bhikkhuni-Lineage 14 장
+Dipavamsa 19-Dutthagamani 11 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 75 개 / 한글판 이야기 367 편
+R2 에 올림: 69 개 / 한글판 이야기 368 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 975129바이트
-이야기 Dipavamsa/18-The-Bhikkhuni-Lineage {'pdf': 14491072, 'zip': 14229459, 'n': 14}
-책 Dipavamsa {'pdf': 242318920, 'pdfs': 27650385, 'zip': 241991496, 'stories': 18, 'n': 234}
+공개 주소 확인: 200 1152681바이트
+이야기 Dipavamsa/19-Dutthagamani {'pdf': 11108325, 'zip': 10850024, 'n': 11}
+책 Dipavamsa {'pdf': 253172739, 'pdfs': 28870803, 'zip': 252841208, 'stories': 19, 'n': 245}
 내려받기 파일: 2 묶음 새로 만듦
-글로 보기: 367 이야기
+글로 보기: 368 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
