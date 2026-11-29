@@ -1,0 +1,445 @@
+[
+ {
+  "img": "images/01-Antecedents-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "First",
+   "Unifier",
+   "The",
+   "Antecedents,",
+   "Rise,",
+   "and",
+   "Renunciation",
+   "Candragupta",
+   "Maurya",
+   "Biographical",
+   "Sketch"
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     90,
+     357
+    ],
+    "bbox": [
+     248,
+     1101,
+     1141,
+     1389
+    ],
+    "shape": "bubble",
+    "en": "Western Basin (Udicya): Rooted in traditional Vedic orthodoxy and Brahmanical structures",
+    "conf": 91
+   },
+   {
+    "seed": [
+     435,
+     357
+    ],
+    "bbox": [
+     1435,
+     1098,
+     2457,
+     1389
+    ],
+    "shape": "bubble",
+    "en": "Eastern Basin (Pracya): Home to Magadha. Fostered unorthodox faiths and aggressive imperial expansion (samrajya)",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "The",
+   "Pre-",
+   "Landscape",
+   "ALAN,"
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Paradox",
+   "Nanda",
+   "Power",
+   "vast",
+   "armies",
+   "and",
+   "immense",
+   "However,",
+   "accounts",
+   "reveal",
+   "was",
+   "universally",
+   "detested—an",
+   "oppressive",
+   "usurper",
+   "low",
+   "birth",
+   "leaving",
+   "the",
+   "empire",
+   "deeply",
+   "vulnerable",
+   "revolution.",
+   "Dhanananda",
+   "commanded",
+   "hoarded",
+   "wealth.",
+   "classical"
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     536,
+     128
+    ],
+    "bbox": [
+     1713,
+     403,
+     2483,
+     598
+    ],
+    "shape": "bubble",
+    "en": "Buddhist: Noble warriors from peacock-hued city.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     548,
+     223
+    ],
+    "bbox": [
+     1713,
+     717,
+     2483,
+     909
+    ],
+    "shape": "box",
+    "en": "Paina: Jaina: Grandson of royal village peacock rearer.",
+    "conf": 41
+   },
+   {
+    "seed": [
+     553,
+     319
+    ],
+    "bbox": [
+     1713,
+     1035,
+     2483,
+     1223
+    ],
+    "shape": "box",
+    "en": "Puranic: Derived from Mura, low-status consort.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Roots",
+   "Dynasty",
+   "Consensus:",
+   "Candragupta",
+   "emerged",
+   "from",
+   "total",
+   "political",
+   "obscurity."
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     251,
+     45
+    ],
+    "bbox": [
+     453,
+     136,
+     2199,
+     284
+    ],
+    "shape": "box",
+    "en": "Intersection of Empires",
+    "conf": 96
+   },
+   {
+    "seed": [
+     119,
+     348
+    ],
+    "bbox": [
+     281,
+     1141,
+     2367,
+     1365
+    ],
+    "shape": "box",
+    "en": "Seeking opportunity northwest, youthful Candragupta observed Alexander’s campaign Noting the conqueror’s potential to overthrow the despised Nandas, Candragupta’s bold insolence offended Alexander, forcing perilous flight to save his life.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/01-Antecedents-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     243,
+     46
+    ],
+    "bbox": [
+     453,
+     139,
+     2199,
+     284
+    ],
+    "shape": "box",
+    "en": "The Revolutionary Alliance",
+    "conf": 96
+   },
+   {
+    "seed": [
+     138,
+     356
+    ],
+    "bbox": [
+     450,
+     1170,
+     2199,
+     1405
+    ],
+    "shape": "box",
+    "en": "Candragupta partnered with Canakya, brilliant, vengeful Brahmin strategist from Taxila. Exploiting regional discontent, they utilized local metallurgy to fund formidable revolutionary army aimed at the Nanda capital",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Magadha"
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     263,
+     47
+    ],
+    "bbox": [
+     453,
+     139,
+     2199,
+     281
+    ],
+    "shape": "box",
+    "en": "Capture of Pataliputra",
+    "conf": 92
+   },
+   {
+    "seed": [
+     156,
+     349
+    ],
+    "bbox": [
+     413,
+     1147,
+     2235,
+     1382
+    ],
+    "shape": "box",
+    "en": "The war against the entrenched Nanda establichment establishment was grim and fiercely fought. Candragupta’s strategic brilliance ultimately prevailed, uprooting the old regime, capturing the capital, and claiming the imperial throne",
+    "conf": 47
+   }
+  ],
+  "loose": [
+   "ANS"
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     260,
+     349
+    ],
+    "bbox": [
+     450,
+     1147,
+     2199,
+     1405
+    ],
+    "shape": "box",
+    "en": "Seleucos Nikator yielded historic ric diplomatic settlement. settlement. ment. Gained: Vast northwestern territories Given: 500 highly trained war elephants This pact was firmly cemented by formal marital alliance",
+    "conf": 79
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/01-Antecedents-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     302,
+     21
+    ],
+    "bbox": [
+     846,
+     69,
+     1795,
+     185
+    ],
+    "shape": "box",
+    "en": "Unifying the Subcontinent",
+    "conf": 97
+   },
+   {
+    "seed": [
+     221,
+     392
+    ],
+    "bbox": [
+     671,
+     1289,
+     1971,
+     1422
+    ],
+    "shape": "box",
+    "en": "Backed by 600,000 rap men, Candragupta eradicated foreign garrisons and subdued greater India. His sophisticated administration, guided by the Arthasastra, bound under one cohesive imperial authority.",
+    "conf": 33
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/01-Antecedents-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "From",
+   "Sovereign",
+   "Ascetic",
+   "Facing",
+   "severe",
+   "famine,",
+   "the",
+   "made",
+   "choice.",
+   "his",
+   "secular",
+   "power",
+   "his",
+   "son,",
+   "Bindusara,",
+   "abandoning",
+   "the",
+   "royal",
+   "court",
+   "embrace",
+   "wandering",
+   "ascetic",
+   "life.",
+   "his",
+   "unparalleled",
+   "monumental"
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Final",
+   "Fast",
+   "Journeying",
+   "Shravanabelagola,",
+   "Candragupta",
+   "committed",
+   "absolute",
+   "His",
+   "monumental",
+   "life—from",
+   "political",
+   "obscurity",
+   "imperial",
+   "supremacy—ended",
+   "self-imposed",
+   "spiritual",
+   "renunciation",
+   "through",
+   "the",
+   "ritual",
+   "practice",
+   "religious",
+   "starvation",
+   "meditation.",
+   "gola,"
+  ]
+ }
+]

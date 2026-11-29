@@ -1,0 +1,447 @@
+[
+ {
+  "img": "images/03-Accession-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     343,
+     310
+    ],
+    "bbox": [
+     757,
+     998,
+     1885,
+     1329
+    ],
+    "shape": "box",
+    "en": "The fa rly Years of Aso Asoka ka From fierce viceroy to ruthless emperor, the untold bistory of India’s greatest monarch before his awakening.",
+    "conf": 49
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Accession-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     320,
+     39
+    ],
+    "bbox": [
+     764,
+     89,
+     1878,
+     420
+    ],
+    "shape": "box",
+    "en": "Before the crown, Asoka served as Viceroy of Avanti for decade. Military victories in Taksasila earned him vast prestige, royal experience, and loyal support across the provinces.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "NOY"
+  ]
+ },
+ {
+  "img": "images/03-Accession-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     418,
+     346
+    ],
+    "bbox": [
+     764,
+     1144,
+     1878,
+     1418
+    ],
+    "shape": "box",
+    "en": "In Vedisa, young Asoka married Devi. They welcomed two children, Mahinda and Sanghamitta. When Asoka later marched to seize the empire, his family remained behind.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Accession-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     171,
+     109
+    ],
+    "bbox": [
+     324,
+     324,
+     1263,
+     655
+    ],
+    "shape": "box",
+    "en": "Asoka was not the heir apparent. Hearing of King Bindusara’s failing health, he abandoned his post, marching swiftly to the capital of Pataliputra to intervene.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Accession-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     203,
+     77
+    ],
+    "bbox": [
+     569,
+     248,
+     2099,
+     503
+    ],
+    "shape": "box",
+    "en": "Seizing the capital before his father’s death, Asoka declared himself king. The rightful heir, an elder half-brother, was captured and slain in the struggle for the throne.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Accession-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Capturing",
+   "the",
+   "capital",
+   "was",
+   "not",
+   "enougb.",
+   "For",
+   "four",
+   "long",
+   "years,",
+   "bloody",
+   "war",
+   "succession",
+   "raged.",
+   "Asoka",
+   "decimated",
+   "host",
+   "half-brothers",
+   "and",
+   "enemies",
+   "secure",
+   "absolute",
+   "dominance."
+  ]
+ },
+ {
+  "img": "images/03-Accession-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     218,
+     377
+    ],
+    "bbox": [
+     595,
+     1213,
+     2050,
+     1451
+    ],
+    "shape": "box",
+    "en": "Four years after his violent accession, Asoka was formally consecrated. At age thirty-four, he finally held undisputed sway over the vast Mauryan empire from sea to sea.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Accession-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     141,
+     338
+    ],
+    "bbox": [
+     410,
+     1045,
+     1025,
+     1246
+    ],
+    "shape": "box",
+    "en": "Following his consecration, Asoka appointed his younger brother, Tissa, as sub-king.",
+    "conf": 85
+   },
+   {
+    "seed": [
+     565,
+     328
+    ],
+    "bbox": [
+     1617,
+     1041,
+     2261,
+     1246
+    ],
+    "shape": "box",
+    "en": "Radhagupta, the cunning advisor who helped him secure the throne, was elevated to Prime Minister.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "GES"
+  ]
+ },
+ {
+  "img": "images/03-Accession-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Asoka",
+   "maintained",
+   "vast",
+   "royal",
+   "household.",
+   "reigned",
+   "his",
+   "beloved",
+   "chief",
+   "queen.",
+   "Other",
+   "influential",
+   "consorts",
+   "included",
+   "Padmavati,",
+   "mother",
+   "Kunala,",
+   "and",
+   "Kaluvaki,",
+   "mother",
+   "the",
+   "prince",
+   "Tivala."
+  ]
+ },
+ {
+  "img": "images/03-Accession-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     105,
+     108
+    ],
+    "bbox": [
+     284,
+     264,
+     1190,
+     625
+    ],
+    "shape": "box",
+    "en": "Years later, Tissarakkha became chief queen. Vain and malevolent, she viewed Buddhism as rival for the king’s affection, ultimately plotting to destroy the sacred Bodhi tree.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Accession-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "History",
+   "remembers",
+   "his",
+   "early",
+   "reign",
+   "the",
+   "era",
+   "Candasoka—Asoka",
+   "the",
+   "Cruel.",
+   "Quick",
+   "anger,",
+   "famously",
+   "beheaded",
+   "five",
+   "hundred",
+   "his",
+   "own",
+   "ministers",
+   "for",
+   "questioning",
+   "his",
+   "destructive",
+   "commands"
+  ]
+ },
+ {
+  "img": "images/03-Accession-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     208,
+     46
+    ],
+    "bbox": [
+     536,
+     119,
+     2106,
+     420
+    ],
+    "shape": "box",
+    "en": "His ruthlessness peaked with the construction of notorious torture house. Designed with beautiful, inviting exterior, it was hell from which nobody escaped alive",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Accession-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     297,
+     100
+    ],
+    "bbox": [
+     784,
+     268,
+     2364,
+     942
+    ],
+    "shape": "bubble",
+    "en": "Following tradition, Asoka fed sixty thousand Brahman ascetics daily. Yet, watching their chaotic behavior and lack of self-restraint from his palace window, the emperor grew deeply dissatisfied. Ay",
+    "conf": 52
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Accession-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     302,
+     95
+    ],
+    "bbox": [
+     727,
+     281,
+     1326,
+     774
+    ],
+    "shape": "box",
+    "en": "profound spiritual hunger gripped him. Asoka interviewed countless sectarians, searching for inner essence and true decorum.",
+    "conf": 89
+   }
+  ],
+  "loose": [
+   "found",
+   "their",
+   "teachings",
+   "hollow",
+   "and",
+   "dismissed",
+   "them",
+   "from",
+   "his",
+   "court."
+  ]
+ },
+ {
+  "img": "images/03-Accession-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     223,
+     321
+    ],
+    "bbox": [
+     572,
+     956,
+     2070,
+     1465
+    ],
+    "shape": "bubble",
+    "en": "Finally, Asoka encountered aS) Theravada tS IS AS] monastics. jo) Ss Struck Se by their profound calmness, discipline, and saintly decorum, ees the fierce Ess emperor Ecc 2-2 found his inner essence, 8 paving the way for his great conversion.",
+    "conf": 39
+   }
+  ],
+  "loose": []
+ }
+]

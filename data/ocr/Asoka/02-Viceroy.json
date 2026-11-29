@@ -1,0 +1,558 @@
+[
+ {
+  "img": "images/02-Viceroy-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     234,
+     311
+    ],
+    "bbox": [
+     684,
+     929,
+     1964,
+     1375
+    ],
+    "shape": "bubble",
+    "en": "The Viceroy’s Ascent The brutal path of Prince Asoka to the Mauryan throne.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Viceroy-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     302,
+     19
+    ],
+    "bbox": [
+     817,
+     30,
+     1848,
+     185
+    ],
+    "shape": "box",
+    "en": "Two traditions, one destiny.",
+    "conf": 93
+   },
+   {
+    "seed": [
+     176,
+     90
+    ],
+    "bbox": [
+     572,
+     205,
+     1160,
+     397
+    ],
+    "shape": "bubble",
+    "en": "Sri Lankan Text: Ascetic Janasana decodes Queen Dhamma’s longings.",
+    "conf": 82
+   },
+   {
+    "seed": [
+     498,
+     72
+    ],
+    "bbox": [
+     1488,
+     205,
+     2199,
+     393
+    ],
+    "shape": "box",
+    "en": "Northern Text: Teacher Pingalavatsa hides his royal assessment from Emperor Bindusara.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "The",
+   "shared",
+   "prophecy:",
+   "The",
+   "unborn",
+   "child",
+   "will",
+   "become",
+   "the",
+   "supreme",
+   "sovereign",
+   "Jambudipa."
+  ]
+ },
+ {
+  "img": "images/02-Viceroy-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     353,
+     107
+    ],
+    "bbox": [
+     1151,
+     298,
+     2255,
+     446
+    ],
+    "shape": "bubble",
+    "en": "gaa Given Name: Piyadassana (or Piyadassi).",
+    "conf": 40
+   },
+   {
+    "seed": [
+     365,
+     228
+    ],
+    "bbox": [
+     1200,
+     668,
+     2361,
+     807
+    ],
+    "shape": "bubble",
+    "en": "Royal Moniker: Asoka (meaning sorrowless).",
+    "conf": 36
+   },
+   {
+    "seed": [
+     365,
+     304
+    ],
+    "bbox": [
+     1081,
+     959,
+     2414,
+     1233
+    ],
+    "shape": "bubble",
+    "en": "Northern texts ts claim His mother bestowed Asoka because his birth alleviated her severe anxieties and mistreatment within the sprawling royal harem.",
+    "conf": 86
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Viceroy-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     66,
+     206
+    ],
+    "bbox": [
+     112,
+     165,
+     896,
+     770
+    ],
+    "shape": "box",
+    "en": "rd Susima: Legitimate te prior claim.",
+    "conf": 55
+   },
+   {
+    "seed": [
+     531,
+     195
+    ],
+    "bbox": [
+     1756,
+     575,
+     2539,
+     767
+    ],
+    "shape": "bubble",
+    "en": "ienateath th the council of 500 min isters by slappin Chief Minister ster Khallata.",
+    "conf": 35
+   },
+   {
+    "seed": [
+     74,
+     388
+    ],
+    "bbox": [
+     112,
+     794,
+     896,
+     1382
+    ],
+    "shape": "box",
+    "en": "3 Asoka: Lower birth rank.",
+    "conf": 75
+   },
+   {
+    "seed": [
+     539,
+     393
+    ],
+    "bbox": [
+     1752,
+     1170,
+     2536,
+     1382
+    ],
+    "shape": "bubble",
+    "en": "packed by the ministers who feared Susima’s absolute power.",
+    "conf": 87
+   },
+   {
+    "seed": [
+     368,
+     388
+    ],
+    "bbox": [
+     922,
+     1256,
+     1726,
+     1382
+    ],
+    "shape": "box",
+    "en": "Strategic.",
+    "conf": 97
+   }
+  ],
+  "loose": [
+   "Arrogant.",
+   "44,"
+  ]
+ },
+ {
+  "img": "images/02-Viceroy-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     203,
+     252
+    ],
+    "bbox": [
+     453,
+     622,
+     2123,
+     1382
+    ],
+    "shape": "bubble",
+    "en": "Crisis in the northwest. Citizens of Taksasila rise in open revolt—not against Emperor Bindusara, but against corrupt, tyrannical local administrators. Bindusara dispatches Asoka with fourfold military expedition to pacify the frontier.",
+    "conf": 70
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Viceroy-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     77,
+     317
+    ],
+    "bbox": [
+     192,
+     1032,
+     840,
+     1200
+    ],
+    "shape": "box",
+    "en": "1. High-handed ministers spark revolt.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     345,
+     320
+    ],
+    "bbox": [
+     1068,
+     1032,
+     1580,
+     1200
+    ],
+    "shape": "box",
+    "en": "2. Asoka arrives with forces.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     576,
+     310
+    ],
+    "bbox": [
+     1832,
+     1022,
+     2460,
+     1217
+    ],
+    "shape": "box",
+    "en": "3. Citizens peacefully pledge loyalty, offering purnaghata pitcher.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "capitulation.",
+   "Asoka",
+   "settles",
+   "the",
+   "crisis",
+   "and",
+   "pacifies",
+   "the",
+   "neighboring",
+   "Khasa",
+   "hill",
+   "tribe."
+  ]
+ },
+ {
+  "img": "images/02-Viceroy-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     56,
+     59
+    ],
+    "bbox": [
+     129,
+     182,
+     1412,
+     757
+    ],
+    "shape": "bubble",
+    "en": "The Uj ain Viceroyalty To master statecraft, Maurya princes served as regional governors. Asoka is assigned to the vice-royalty of Avantirattham, establishing his headquarters at Ujjain to prepare for ultimate power.",
+    "conf": 76
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Viceroy-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     307,
+     202
+    ],
+    "bbox": [
+     833,
+     562,
+     1815,
+     979
+    ],
+    "shape": "bubble",
+    "en": "The empire fractures Asecond second rebellion erupts in Taksasila. Susima is dispatched but fails to pacify the rioters Simultaneously, Emperor Bindusara falls fatally ill in Pataliputra, triggering succession crisis",
+    "conf": 89
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Viceroy-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     506,
+     306
+    ],
+    "bbox": [
+     1488,
+     886,
+     2473,
+     1322
+    ],
+    "shape": "bubble",
+    "en": "The Ministerial Coup Bindusara orders Susima enthroned and Asoka exiled to the frontier. Favoring Asoka, Minister Radhagupta and the council concoct ruse: they falsely claim Asoka is too ill to travel, keeping him at the capital.",
+    "conf": 76
+   }
+  ],
+  "loose": [
+   "Taksasila",
+   "Asoka",
+   "Pataliputra",
+   "putra",
+   "NOS",
+   "Pataliputra"
+  ]
+ },
+ {
+  "img": "images/02-Viceroy-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     523,
+     67
+    ],
+    "bbox": [
+     1607,
+     145,
+     2552,
+     635
+    ],
+    "shape": "bubble",
+    "en": "The gates of Pataliputra Bindusara dies. Asoka seizes the vacant throne with ministerial support. Susima rushes back to challenge the claim, but falls into lethal trap set by Asoka’s forces at the capital gates.",
+    "conf": 86
+   }
+  ],
+  "loose": [
+   "Noy"
+  ]
+ },
+ {
+  "img": "images/02-Viceroy-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     321,
+     137
+    ],
+    "bbox": [
+     899,
+     341,
+     1749,
+     1177
+    ],
+    "shape": "bubble",
+    "en": "The annihilation of rivals The victory initiates protracted war of succession According to Sri Lankan Pali traditions, Asoka initiates stark internal purge, executing ninety-nine of his half-brothers to entirely eliminate competing claims to the crown",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Viceroy-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "all",
+   "The",
+   "sole",
+   "survivor.",
+   "Asoka’s",
+   "full",
+   "younger",
+   "brother,",
+   "Tissa,",
+   "initially",
+   "spared.",
+   "Renouncing",
+   "his",
+   "royal",
+   "station",
+   "and",
+   "the",
+   "bloodshed",
+   "the",
+   "court,",
+   "Tissa",
+   "leaves",
+   "the",
+   "palace",
+   "live",
+   "out",
+   "his",
+   "days",
+   "Buddhist",
+   "monk.",
+   "4S)"
+  ]
+ },
+ {
+  "img": "images/02-Viceroy-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "“GN",
+   "Sovereign",
+   "Jambudipa.",
+   "With",
+   "his",
+   "competition",
+   "eliminated",
+   "and",
+   "the",
+   "absolute",
+   "loyalty",
+   "the",
+   "state",
+   "apparatus",
+   "secured,",
+   "Asoka",
+   "consolidates",
+   "his",
+   "authority.",
+   "The",
+   "prophecy",
+   "fulfilled:",
+   "ascends",
+   "the",
+   "singular",
+   "ruler",
+   "the",
+   "Maurya",
+   "Empire."
+  ]
+ }
+]

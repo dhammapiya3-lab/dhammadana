@@ -1,24 +1,27 @@
 자동 검수: 문제 의심 0 곳
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
 R2 에 올림: 47 개 / 한글판 이야기 345 편
-새 그림책: 올린 그림 0 장
+새 그림책 올림: New-Jataka/009-Maghadeva-en 22 장
+새 그림책 올림: New-Jataka/009-Maghadeva 22 장
+새 그림책: 올린 그림 44 장
 공개 주소 확인: 404 27150바이트
-내려받기 파일: 0 묶음 새로 만듦
-글로 보기: 345 이야기
-Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="h2Clqa2'
+이야기 New-Jataka/009-Maghadeva {'pdf': 18220305, 'zip': 18044580, 'n': 22}
+책 New-Jataka {'pdf': 196572400, 'pdfs': 35618769, 'zip': 196345119, 'stories': 9, 'n': 248}
+이야기 New-Jataka/009-Maghadeva-en {'pdf': 18224217, 'zip': 18026239, 'n': 22}
+책 New-Jataka-en {'pdf': 196709372, 'pdfs': 35922184, 'zip': 196449532, 'stories': 9, 'n': 248}
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 347 이야기
 18-Verses-2
-Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="sEa71q0'
 08-Light-of-Asia
-Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="5rA724T'
 04-Kalavaliya-the-Treasurer
-Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="KGxMT38'
 34-Woodpecker
-Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="6yg3wcT'
 20-The-Brahmin-Soma
-Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="PFJyFd2'
 29-30-Escape-from-Samsara
-Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="KnX4SC4'
 13-11
-Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="NcbFHu7'
-Asoka : 세 장 연속 못 받아 이 책 미리보기는 멈춤
-Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="P2Jkok/'
-Sanghamitta : 세 장 연속 못 받아 이 책 미리보기는 멈춤
+08-Last-Years.htm: 그림 15 상자 12 상자밖글 84
+08-Last-Years
+5-The-Complete-Emancipation-of-the-Elders.htm: 그림 15 상자 8 상자밖글 368
+5-The-Complete-Emancipation-of-the-Elders

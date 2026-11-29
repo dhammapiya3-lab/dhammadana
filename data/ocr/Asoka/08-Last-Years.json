@@ -1,0 +1,436 @@
+[
+ {
+  "img": "images/08-Last-Years-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     429,
+     145
+    ],
+    "bbox": [
+     1276,
+     298,
+     2374,
+     1177
+    ],
+    "shape": "bubble",
+    "en": "The Twilight of Emperor Asoka The final years of the Mauryan Emperor Asoka’s reign are steeped in profound legend, chronicled through the vivid narratives of Sri Lankan Pali texts and Northern Buddhist Sanskrit traditions.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "ONS",
+   "ONG"
+  ]
+ },
+ {
+  "img": "images/08-Last-Years-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     255,
+     306
+    ],
+    "bbox": [
+     400,
+     979,
+     2245,
+     1283
+    ],
+    "shape": "bubble",
+    "en": "In his twenty-ninth nty- nl inth regnal fear Agoka 5 fred profound loss. Mis His beloved chief consort, Asandhimitta, passed away. devoted follower of the Bud ha, she had be en true at! rit companion to the aging emperor.",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Last-Years-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Years",
+   "the",
+   "young",
+   "was",
+   "consecrated",
+   "chief",
+   "consort.",
+   "Unlike",
+   "her",
+   "predecessor,",
+   "she",
+   "possessed",
+   "vain",
+   "heart",
+   "and",
+   "grew",
+   "fiercely",
+   "jealous",
+   "deep,",
+   "unwavering",
+   "devotion",
+   "the",
+   "sacred",
+   "Bodhi-tree.",
+   "Tisyaraksita",
+   "grew",
+   "als"
+  ]
+ },
+ {
+  "img": "images/08-Last-Years-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     519,
+     260
+    ],
+    "bbox": [
+     1422,
+     185,
+     2460,
+     1299
+    ],
+    "shape": "bubble",
+    "en": "Consumed by envy, Tisyaraksita conspired to destroy the source of the emperor's devotion. Using poisonous thorn and dark incantations, she caused the hes Bodhi-tree to wither and fade.",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Last-Years-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "was",
+   "heartbroken,",
+   "crying",
+   "would",
+   "die",
+   "the",
+   "tree",
+   "perished.",
+   "Through",
+   "his",
+   "intense",
+   "devotion,",
+   "tears,",
+   "careful",
+   "nurturing,",
+   "the",
+   "recovered,",
+   "sprouting",
+   "vibrant",
+   "new",
+   "branches.",
+   "and",
+   "that"
+  ]
+ },
+ {
+  "img": "images/08-Last-Years-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     143,
+     278
+    ],
+    "bbox": [
+     228,
+     598,
+     1233,
+     1303
+    ],
+    "shape": "bubble",
+    "en": "sca son, Kunal Kundla, possessed breathtakingly beautiful eyes. Tisyaraksita became deeply infatuated with her stepson. When Kunala virtuously rejected her immoral advances, her desire swiftly twisted into vengeful fury.",
+    "conf": 50
+   }
+  ],
+  "loose": [
+   "ACY)"
+  ]
+ },
+ {
+  "img": "images/08-Last-Years-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     490,
+     254
+    ],
+    "bbox": [
+     1180,
+     473,
+     2460,
+     1303
+    ],
+    "shape": "bubble",
+    "en": "Kundla ne was sent to qo govern vern Taksasila When Aéoka fell gravely ill, Tisyaraksita cured him. As reward, the grateful emperor ranted her one week of absolute, unquestioned imperial authority.",
+    "conf": 37
+   }
+  ],
+  "loose": [
+   "ksasi",
+   "ila"
+  ]
+ },
+ {
+  "img": "images/08-Last-Years-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     177,
+     68
+    ],
+    "bbox": [
+     559,
+     205,
+     2113,
+     460
+    ],
+    "shape": "bubble",
+    "en": "Abusing the Kin Sed. Tisyaraksita ee ordered Kundla's ovis eyes fo be plucked out. Embracing the 3 Buddhist truth of impermanence, the dutiful prince submitted eat anger. oe later discovered me treachery and burned the queen.",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Last-Years-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     631,
+     52
+    ],
+    "bbox": [
+     291,
+     142,
+     2483,
+     615
+    ],
+    "shape": "bubble",
+    "en": "tris In his final days, Asoka vowed to donate one hundred crores of gold to the Buddhist Sangha. He successfully gifted ninety-six crores, supporting monasteries and religious works far and wide.",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Last-Years-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Fearing",
+   "the",
+   "vast",
+   "empire’s",
+   "imminent",
+   "bank",
+   "Prince",
+   "Sampadi",
+   "and",
+   "the",
+   "royal",
+   "ministers",
+   "intervened.",
+   "They",
+   "restricted",
+   "the",
+   "ailing",
+   "emperor’s",
+   "access",
+   "the",
+   "state",
+   "treasury,",
+   "halting",
+   "his",
+   "magnificent",
+   "donations.",
+   "Crown"
+  ]
+ },
+ {
+  "img": "images/08-Last-Years-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     246,
+     304
+    ],
+    "bbox": [
+     261,
+     456,
+     2460,
+     1299
+    ],
+    "shape": "bubble",
+    "en": "Stripped of his wealth and power, the sovereign of the earth had only half an amalaka fruit left in his possession. He sent it to the Kukkutarama monastery as his final, humble offering.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "ava"
+  ]
+ },
+ {
+  "img": "images/08-Last-Years-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     186,
+     68
+    ],
+    "bbox": [
+     258,
+     162,
+     2275,
+     519
+    ],
+    "shape": "bubble",
+    "en": "The Sangha received the fruit and used it to meditate on impermanence. They realized that even the mightiest monarchs ultimately lose their earthly glory, wealth, and absolute power.",
+    "conf": 90
+   }
+  ],
+  "loose": [
+   "VAS"
+  ]
+ },
+ {
+  "img": "images/08-Last-Years-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     104,
+     117
+    ],
+    "bbox": [
+     155,
+     162,
+     1286,
+     1227
+    ],
+    "shape": "bubble",
+    "en": "Defying his ministers, Asoka drafted final edict sealed with his own teeth. Unable to give gold, he formally donated his entire empire to the Sangha forcing his ministers to eventually redeem it.",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Last-Years-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     109,
+     70
+    ],
+    "bbox": [
+     222,
+     202,
+     1266,
+     767
+    ],
+    "shape": "box",
+    "en": "Having fulfilled his rina grand vow through this ultimate act of renunciation, Asoka the Righteous passed away peacefully in his thirty- seventh regnal year. The state bought back the empire for four crores.",
+    "conf": 38
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Last-Years-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     258,
+     287
+    ],
+    "bbox": [
+     635,
+     916,
+     2007,
+     1293
+    ],
+    "shape": "box",
+    "en": "Though his material wealth faded and his body succumbed to time, Asoka’s legacy of Dhamma endured forever. His story remains profound testament to devotion, sorrow, and ultimate spiritual detachment.",
+    "conf": 89
+   }
+  ],
+  "loose": []
+ }
+]

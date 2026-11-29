@@ -1,0 +1,270 @@
+[
+ {
+  "img": "images/07-Dharmavijaya-2-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Dharmavijaya:",
+   "The",
+   "Conquest",
+   "Righteousness.",
+   "The",
+   "transformation",
+   "Mauryan",
+   "Emperor",
+   "from",
+   "ruler",
+   "armies",
+   "teacher",
+   "piety."
+  ]
+ },
+ {
+  "img": "images/07-Dharmavijaya-2-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     203,
+     366
+    ],
+    "bbox": [
+     539,
+     1197,
+     2103,
+     1422
+    ],
+    "shape": "box",
+    "en": "Asoka replaced traditional royal pleasure-trips (vihdrayatra) with pilgrimages of piety (dharmayatra). He redirected his joy from hunting to visiting the sacred Bodhi-tree, meeting with elders, recluses, and Brahmanas",
+    "conf": 33
+   }
+  ],
+  "loose": [
+   "Wy,"
+  ]
+ },
+ {
+  "img": "images/07-Dharmavijaya-2-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     473,
+     117
+    ],
+    "bbox": [
+     1511,
+     331,
+     2380,
+     1164
+    ],
+    "shape": "box",
+    "en": "In his twentieth regnal year, the Emperor undertook an extended pilgrimage to Lumbini, the birthplace of the Buddha. He worshipped in person, erected stone pillar and exempted the sacred village from heavy taxes",
+    "conf": 85
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Dharmavijaya-2-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Guided",
+   "Buddhist",
+   "Asoka",
+   "engaged",
+   "deeply",
+   "with",
+   "Through",
+   "profound",
+   "discussions",
+   "refined",
+   "his",
+   "mission,",
+   "supporting",
+   "both",
+   "nks",
+   "and",
+   "nuns",
+   "vital",
+   "pillars",
+   "ethical",
+   "pro",
+   "pagation.",
+   "teachings,",
+   "monks",
+   "monast",
+   "Buddhist"
+  ]
+ },
+ {
+  "img": "images/07-Dharmavijaya-2-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     153,
+     364
+    ],
+    "bbox": [
+     479,
+     1197,
+     2162,
+     1445
+    ],
+    "shape": "box",
+    "en": "Asoka discouraged superstitious ceremonies. Instead, he promoted ‘Rites of Dharma”: proper treatment of slaves and servants, reverence for teachers, restraint toward living beings, and liberality to the devout.",
+    "conf": 89
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Dharmavijaya-2-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Desiring",
+   "all",
+   "religious",
+   "persuasions",
+   "co-exist,",
+   "Asoka",
+   "commanded",
+   "restraint",
+   "speech.",
+   "taught",
+   "that",
+   "honoring",
+   "faith,",
+   "and",
+   "avoiding",
+   "the",
+   "disparagement",
+   "differing",
+   "beliefs,",
+   "increases",
+   "the",
+   "essence",
+   "all",
+   "religions.",
+   "ons"
+  ]
+ },
+ {
+  "img": "images/07-Dharmavijaya-2-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     292,
+     323
+    ],
+    "bbox": [
+     684,
+     1068,
+     1961,
+     1442
+    ],
+    "shape": "box",
+    "en": "To ensure fair governance, ASoka appointed special judicial officers (Nagalaviyohalaka) and Dharmamahamatras. He demanded absolute impartiality in justice, urging officials to prevent arbitrary imprisonment and unjust harassment of the people.",
+    "conf": 85
+   }
+  ],
+  "loose": [
+   "io?"
+  ]
+ },
+ {
+  "img": "images/07-Dharmavijaya-2-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "compassion",
+   "extended",
+   "into",
+   "the",
+   "penal",
+   "system.",
+   "granted",
+   "mandatory",
+   "three-day",
+   "reprieve",
+   "prisoners",
+   "condemned",
+   "death,",
+   "allowing",
+   "their",
+   "relatives",
+   "time",
+   "appeal",
+   "perform",
+   "meritorious",
+   "acts",
+   "for",
+   "the",
+   "next",
+   "world.",
+   "ion"
+  ]
+ },
+ {
+  "img": "images/07-Dharmavijaya-2-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     180,
+     334
+    ],
+    "bbox": [
+     149,
+     1094,
+     1299,
+     1342
+    ],
+    "shape": "box",
+    "en": "Dharmavijaya rea ch ed far beyond India. Asoka dispatched envoys to Hellenistic kings spanning six hundred yojanas to spread his message of medical care, non-violence, and righteous living.",
+    "conf": 33
+   }
+  ],
+  "loose": []
+ }
+]

@@ -1,0 +1,663 @@
+[
+ {
+  "img": "images/Sanghamitta-05-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     187,
+     126
+    ],
+    "bbox": [
+     456,
+     304,
+     2338,
+     770
+    ],
+    "shape": "bubble",
+    "en": "Final Days of Arahat Mahinda and Arahat Sanghamitta Achronicle chronicle written for the faith and invigoration of good people.",
+    "conf": 38
+   }
+  ],
+  "loose": [
+   "The",
+   "the",
+   "Elders"
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     436,
+     195
+    ],
+    "bbox": [
+     846,
+     532,
+     2420,
+     1177
+    ],
+    "shape": "bubble",
+    "en": "Following the passing of the former his younger brother Uttiya, born of Mutasiva, took the throne. He ruled righteously, maintaining the traditions the land. It was during his reign that great lights of the Dispensation would",
+    "conf": 86
+   }
+  ],
+  "loose": [
+   "The",
+   "Righteous",
+   "Reign",
+   "King,",
+   "King",
+   "the"
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     87,
+     188
+    ],
+    "bbox": [
+     218,
+     582,
+     1904,
+     1227
+    ],
+    "shape": "bubble",
+    "en": "the Rains Retreat, the Elder Mahinda—who had propagated the supreme Dispensation and dwelt sixty near the Cetiya mountain—attained Emancipation. On the eighth day of the Assayuja, the passionless Elder who increased the light of the island passed",
+    "conf": 90
+   }
+  ],
+  "loose": [
+   "The",
+   "Light",
+   "Lanka",
+   "Extinguishes",
+   "during",
+   "years",
+   "month",
+   "away."
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     612,
+     302
+    ],
+    "bbox": [
+     1997,
+     889,
+     2225,
+     1203
+    ],
+    "shape": "bubble",
+    "en": "WSS.",
+    "conf": 64
+   }
+  ],
+  "loose": [
+   "Struck",
+   "the",
+   "Dart",
+   "Grief",
+   "Hearing",
+   "the",
+   "news,",
+   "King",
+   "Uttiya",
+   "was",
+   "affected",
+   "the",
+   "dart",
+   "grief.",
+   "worshipped",
+   "and",
+   "lamented",
+   "the",
+   "Elder,",
+   "placing",
+   "the",
+   "body",
+   "golden",
+   "casket",
+   "sprinkled",
+   "with",
+   "perfumed",
+   "oil.",
+   "honor",
+   "the",
+   "passionless",
+   "Elder,",
+   "was",
+   "agreed",
+   "that",
+   "his",
+   "name",
+   "given",
+   "the",
+   "eighth",
+   "day",
+   "the",
+   "month.",
+   "Dart",
+   "orshipped"
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Path",
+   "Decorated",
+   "Men",
+   "and",
+   "Gods",
+   "The",
+   "body",
+   "was",
+   "carried",
+   "through",
+   "the",
+   "city's",
+   "decorated",
+   "path",
+   "the",
+   "Great",
+   "Monastery.",
+   "The",
+   "King",
+   "celebrated",
+   "the",
+   "‘Mango",
+   "Question’",
+   "enclosure",
+   "for",
+   "seven",
+   "days.",
+   "While",
+   "the",
+   "King",
+   "adorned",
+   "the",
+   "land",
+   "for",
+   "three",
+   "leagues,",
+   "the",
+   "whole",
+   "island",
+   "was",
+   "decorated",
+   "through",
+   "the",
+   "power",
+   "the",
+   "gods."
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Seer’s",
+   "Courtyard",
+   "After",
+   "the",
+   "cremation,",
+   "the",
+   "King",
+   "built",
+   "Shrine",
+   "that",
+   "very",
+   "spot,",
+   "now",
+   "called",
+   "the",
+   "Seer’s",
+   "Courtyard.",
+   "deposited",
+   "half",
+   "the",
+   "relics",
+   "Cetiya",
+   "mountain",
+   "and",
+   "the",
+   "rest",
+   "monastic",
+   "sanctuaries,",
+   "making",
+   "offerings",
+   "day",
+   "day."
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Passing",
+   "the",
+   "Great",
+   "Nun",
+   "One",
+   "year",
+   "later,",
+   "the",
+   "ninth",
+   "year",
+   "King",
+   "Uttiya—and",
+   "fifty-nine",
+   "years",
+   "after",
+   "her",
+   "arrival—the",
+   "Great",
+   "Elder",
+   "Sanghamitta,",
+   "the",
+   "‘Light",
+   "the",
+   "World,",
+   "passed",
+   "away",
+   "while",
+   "residing",
+   "the",
+   "Elephant’s",
+   "Measure",
+   "house.",
+   "She",
+   "had",
+   "fulfilled",
+   "all",
+   "duties",
+   "the",
+   "Dispensation",
+   "with",
+   "virtue",
+   "and",
+   "wisdom."
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     319,
+     105
+    ],
+    "bbox": [
+     956,
+     317,
+     1713,
+     446
+    ],
+    "shape": "bubble",
+    "en": "out with his assembly. Just",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "King’s",
+   "Sorrow",
+   "Returns",
+   "Upon",
+   "hearing",
+   "her",
+   "passing,",
+   "affected",
+   "the",
+   "dart",
+   "grief.",
+   "With",
+   "shower",
+   "tears,",
+   "did",
+   "for",
+   "Elder",
+   "Mahinda,",
+   "made",
+   "supreme",
+   "offerings",
+   "and",
+   "paid",
+   "respect",
+   "the",
+   "Elder",
+   "Nun",
+   "for",
+   "week."
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     163,
+     318
+    ],
+    "bbox": [
+     374,
+     1045,
+     2304,
+     1481
+    ],
+    "shape": "box",
+    "en": "ER ng in the Sight of the Bodhi Tree body was led round the delightful city and placed on bier near the Beautiful Hall sight of the Great Bodhi Tree, on the eastern side of the Sanctuary monastery—the specific place indicated by the Elder Nun herself—the cremation was carried out.",
+    "conf": 49
+   }
+  ],
+  "loose": [
+   "Her"
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sanctuary",
+   "for",
+   "the",
+   "Theri",
+   "The",
+   "Lord",
+   "the",
+   "World,",
+   "Uttiya,",
+   "had",
+   "Sanctuary",
+   "built",
+   "the",
+   "cremation",
+   "site",
+   "Taking",
+   "her",
+   "relics,",
+   "deposited",
+   "them",
+   "within",
+   "and",
+   "worshipped",
+   "there",
+   "day",
+   "day",
+   "with",
+   "all",
+   "kinds",
+   "offerings."
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Five",
+   "Who",
+   "Were",
+   "Without",
+   "Pollutants",
+   "was",
+   "not",
+   "only",
+   "the",
+   "leaders",
+   "who",
+   "departed.",
+   "The",
+   "five",
+   "Great",
+   "Uttiya,",
+   "the",
+   "Great",
+   "Elder",
+   "the",
+   "greatly",
+   "intelligent",
+   "Sambala,",
+   "and",
+   "Mahinda—all",
+   "being",
+   "free",
+   "pollutants,",
+   "attained",
+   "Emancipation.",
+   "Uttiya",
+   "Sambala",
+   "Mahinda",
+   "Ittiya"
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     232,
+     234
+    ],
+    "bbox": [
+     671,
+     754,
+     2152,
+     1481
+    ],
+    "shape": "bubble",
+    "en": "of monks and nuns who had destroyed the pollutants—after showing the light, shining forth, and lighting up the earth ry like mass of fire—attained Emancipation. “aN 4",
+    "conf": 60
+   }
+  ],
+  "loose": [
+   "Lighting",
+   "the",
+   "Earth",
+   "Like",
+   "Mass",
+   "Fire"
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Whole",
+   "World",
+   "Heads",
+   "for",
+   "Destruction",
+   "King",
+   "Uttiya",
+   "reigned",
+   "for",
+   "ten",
+   "years.",
+   "Oppressed",
+   "disease,",
+   "too",
+   "attained",
+   "the",
+   "state",
+   "impermanence.",
+   "Just",
+   "the",
+   "saints",
+   "pass,",
+   "the",
+   "whole",
+   "impermanent",
+   "world",
+   "heading",
+   "for",
+   "destruction."
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     382,
+     287
+    ],
+    "bbox": [
+     853,
+     896,
+     1894,
+     1332
+    ],
+    "shape": "bubble",
+    "en": "aS One! oppable Truth that impermanence is very violent, strong because",
+    "conf": 33
+   }
+  ],
+  "loose": [
+   "That",
+   "man",
+   "who,",
+   "knowing",
+   "and",
+   "unstoppable,",
+   "grow",
+   "weary",
+   "his",
+   "great",
+   "delusion,",
+   "one",
+   "who,",
+   "though",
+   "knowing",
+   "the",
+   "truth,",
+   "forgets",
+   "it."
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-05-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "For",
+   "the",
+   "Faith",
+   "and",
+   "Invigoration",
+   "Good",
+   "People",
+   "Thus",
+   "concludes",
+   "the",
+   "Twentieth",
+   "Chapter",
+   "the",
+   "Great",
+   "Lineage:",
+   "The",
+   "Complete",
+   "Emancipation",
+   "the",
+   "Elders.",
+   "May",
+   "this",
+   "account",
+   "serve",
+   "strengthen",
+   "faith",
+   "and",
+   "invigorate",
+   "the",
+   "practice",
+   "all",
+   "good",
+   "people."
+  ]
+ }
+]

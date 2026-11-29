@@ -1,0 +1,462 @@
+[
+ {
+  "img": "images/05-Patron-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Asoka:",
+   "The",
+   "Great",
+   "Patron",
+   "narrative",
+   "imperial",
+   "devotion,",
+   "monumental",
+   "building,",
+   "and",
+   "spiritual",
+   "transformation,",
+   "chronicling",
+   "the",
+   "life",
+   "history’s",
+   "The",
+   "‘Buddhism.",
+   "greatest",
+   "Great"
+  ]
+ },
+ {
+  "img": "images/05-Patron-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     486,
+     76
+    ],
+    "bbox": [
+     1557,
+     225,
+     2427,
+     1012
+    ],
+    "shape": "bubble",
+    "en": "The Buddha foretold righteous king, Cakravartin named Asoka, who would rule from Pataliputra. He prophesied this monarch would unearth sacred bodily relics and diffuse them worldwide for the benefit of all beings. gs",
+    "conf": 56
+   }
+  ],
+  "loose": [
+   "URS"
+  ]
+ },
+ {
+  "img": "images/05-Patron-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Struck",
+   "Samanera",
+   "Nigrodha,",
+   "Emperor",
+   "Asoka",
+   "found",
+   "faith.",
+   "The",
+   "mighty",
+   "ruler",
+   "transformed",
+   "into",
+   "initiating",
+   "lifelong",
+   "journey",
+   "unparalleled",
+   "devotion,",
+   "eventually",
+   "feeding",
+   "tens",
+   "thousands",
+   "monks",
+   "daily",
+   "his",
+   "palace.",
+   "serene",
+   "demeanor",
+   "era"
+  ]
+ },
+ {
+  "img": "images/05-Patron-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "fulfill",
+   "prophecy,",
+   "Asoka",
+   "mobilized",
+   "armies",
+   "open",
+   "ancient",
+   "built",
+   "King",
+   "Ajatasatru.",
+   "collected",
+   "the",
+   "sacred",
+   "relics,",
+   "sparing",
+   "only",
+   "the",
+   "shrine",
+   "Ramagrama",
+   "the",
+   "earnest",
+   "entreaty",
+   "the",
+   "guarding",
+   "Naga",
+   "king."
+  ]
+ },
+ {
+  "img": "images/05-Patron-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     182,
+     291
+    ],
+    "bbox": [
+     539,
+     946,
+     2103,
+     1286
+    ],
+    "shape": "box",
+    "en": "The emperor enshrined relics in caskets of gold, silver, and crystal. He ordered the construction of 84,000 Dharmarajikas across his empire, miraculously inaugurating them all in single moment as Thera YaSas eclipsed the sun.",
+    "conf": 84
+   }
+  ],
+  "loose": [
+   "WAS"
+  ]
+ },
+ {
+  "img": "images/05-Patron-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     219,
+     291
+    ],
+    "bbox": [
+     539,
+     946,
+     2103,
+     1286
+    ],
+    "shape": "box",
+    "en": "Guided by Thera Upagupta, ae undertook grand pilgrimage. He visited Lumbini, the Bodhi-tree at Gaya, Rsipatana, and Kusinagara, constructing magnificent caityas and leaving lavish donations at every site marking the Buddha’s life",
+    "conf": 47
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/05-Patron-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     179,
+     290
+    ],
+    "bbox": [
+     539,
+     946,
+     2103,
+     1286
+    ],
+    "shape": "box",
+    "en": "Asoka’s generosity knew no bounds. Instituting grand five-yearly feasts (oancavarsika), he fed hundreds of thousands. To show ultimate detachment, he ceremonially gifted his wealth, ministers, family to the Sangha, subsequently redeeming them with treasure.",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/05-Patron-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     192,
+     291
+    ],
+    "bbox": [
+     539,
+     946,
+     2103,
+     1286
+    ],
+    "shape": "box",
+    "en": "Not content with material gifts, Asoka sought to become true heir to the Faith. In his seventh regnal year, he joyfully permitted his son, Mahinda, and daughter, Sanghamitta, to be ordained into the Buddhist monastic order.",
+    "conf": 49
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/05-Patron-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     173,
+     290
+    ],
+    "bbox": [
+     493,
+     946,
+     2149,
+     1289
+    ],
+    "shape": "box",
+    "en": "Lavish roval royal patronage inevitably attracted opportunists. Heretics infiltrated the monasteries, refusing traditional discipline and disrupting sacred Uposatha rites for seven years. The Sangha fractured, plunging Asoka into profound spiritual and administrative crisis.",
+    "conf": 44
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/05-Patron-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     161,
+     289
+    ],
+    "bbox": [
+     493,
+     946,
+     2149,
+     1289
+    ],
+    "shape": "box",
+    "en": "Advised by the ae Thera Moggaliputtatissa, puttatissa, Agoka interrogated the monks, expelling dissidents by forcing them to wear white. The purified Theravada Sangha then convened the historic Third Council at Pataliputra to compile and protect the true Dhamma.",
+    "conf": 61
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/05-Patron-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     276,
+     55
+    ],
+    "bbox": [
+     734,
+     145,
+     1108,
+     433
+    ],
+    "shape": "bubble",
+    "en": "Gan andhara. hara Yonarattha 4",
+    "conf": 46
+   },
+   {
+    "seed": [
+     493,
+     105
+    ],
+    "bbox": [
+     1220,
+     145,
+     2496,
+     532
+    ],
+    "shape": "bubble",
+    "en": "fas Ay",
+    "conf": 48
+   },
+   {
+    "seed": [
+     177,
+     290
+    ],
+    "bbox": [
+     493,
+     946,
+     2149,
+     1289
+    ],
+    "shape": "box",
+    "en": "Following the Council, visionary spiritual campaign began. Monastic missions, alongside imperial envoys (Ditas), were dispatched to nine distant realms—from the Himalayas to Greek territories—spreading the Buddha’s message of ethical conduct and",
+    "conf": 61
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/05-Patron-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     189,
+     290
+    ],
+    "bbox": [
+     493,
+     946,
+     2149,
+     1289
+    ],
+    "shape": "box",
+    "en": "Asoka’s devotion reached across oceans. He sent Thera Mahinda to convert Sri Lanka. Later, he tearfully bade farewell as Theri Sanghamitta sailed to the island, carrying sacred sapling of the venerated Bodhi-tree.",
+    "conf": 54
+   }
+  ],
+  "loose": [
+   "Wwe"
+  ]
+ },
+ {
+  "img": "images/05-Patron-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     218,
+     349
+    ],
+    "bbox": [
+     450,
+     1035,
+     2192,
+     1442
+    ],
+    "shape": "bubble",
+    "en": "The emperor’s compassion extended beyond the Sangha to all living beings. He established advanced medical care throughout his empire, planting valuable medicinal herbs, roots, and fruit-bearing trees to heal both humans and animals alike.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/05-Patron-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     196,
+     347
+    ],
+    "bbox": [
+     450,
+     1131,
+     2192,
+     1442
+    ],
+    "shape": "bubble",
+    "en": "In his final days, stripped of imperial power by his grandson, destitute Asoka offered his last earthly possession to the Sangha: half myrobalan fruit. This poignant gesture symbolized his absolute, unwavering surrender to the Faith.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "ats",
+   "Ory"
+  ]
+ },
+ {
+  "img": "images/05-Patron-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     187,
+     345
+    ],
+    "bbox": [
+     450,
+     1131,
+     2192,
+     1442
+    ],
+    "shape": "bubble",
+    "en": "Through stone edicts, brick stiipas, and sweeping missionary zeal, Asoka transformed regional tradition into world religion. He remains history’s Dharmasoka—the righteous monarch who conquered the world not by the sword, but by the Dhamma.",
+    "conf": 59
+   }
+  ],
+  "loose": [
+   "ats"
+  ]
+ }
+]

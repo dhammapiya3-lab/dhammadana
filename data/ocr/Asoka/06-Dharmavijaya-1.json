@@ -1,0 +1,542 @@
+[
+ {
+  "img": "images/06-Dharmavijaya-1-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     561,
+     61
+    ],
+    "bbox": [
+     1313,
+     63,
+     2410,
+     483
+    ],
+    "shape": "box",
+    "en": "Redemption mption on of Asoka. From the ashes of Kalinga to the Conquest uest by Righte OUSNESS.",
+    "conf": 50
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     156,
+     328
+    ],
+    "bbox": [
+     337,
+     1068,
+     2318,
+     1415
+    ],
+    "shape": "box",
+    "en": "Wie his Asoka Kalinga, hoe The (tte cost eight after coronation, Emperor conquered cost was staggering: one hundred thousand slain, and one hundred and fifty thousand deported. This immense bloodshed ‘forever altered the trajectory of the Mauryan Empire.",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     517,
+     101
+    ],
+    "bbox": [
+     1653,
+     248,
+     2331,
+     1365
+    ],
+    "shape": "box",
+    "en": "Witnessing ing the devastation, tion, Asoka was overcome by profound ‘ound remorse (anusocana). musocana). He realized the horrific collateral suffering inflicted upon virtuous elders, rs, Brahmanas, and innocent families, declaring that even thousandth of this slaughter hter was IS now unacceptable. ble.",
+    "conf": 67
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     278,
+     28
+    ],
+    "bbox": [
+     691,
+     56,
+     1951,
+     238
+    ],
+    "shape": "box",
+    "en": "Asoka renounced traditional imperialism, replactn Den the: the terrifying ing sound of war drums with the sound of arma,",
+    "conf": 36
+   },
+   {
+    "seed": [
+     191,
+     209
+    ],
+    "bbox": [
+     522,
+     651,
+     979,
+     956
+    ],
+    "shape": "box",
+    "en": "Asuravijaya (Demonic monic Conquest): Submission through violence and grief.",
+    "conf": 64
+   },
+   {
+    "seed": [
+     584,
+     202
+    ],
+    "bbox": [
+     1686,
+     648,
+     2139,
+     956
+    ],
+    "shape": "box",
+    "en": "Dharmavijaya ijaya (Righteous Conquest): Victory through ethics, bringing joy to both the victor and the vanquished.",
+    "conf": 85
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     632,
+     313
+    ],
+    "bbox": [
+     1653,
+     1015,
+     2334,
+     1412
+    ],
+    "shape": "box",
+    "en": "He universal ethical code. his Dharma demanded no complex rituals, only practical virtues: obedience to parents, unwavering respect for teachers, absolute non-violence towards liv ng beings, and gentle behavior or towa re relatives and servants.",
+    "conf": 41
+   }
+  ],
+  "loose": [
+   "off"
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     444,
+     87
+    ],
+    "bbox": [
+     1399,
+     235,
+     2341,
+     526
+    ],
+    "shape": "box",
+    "en": "True rue reform began within his own palace walls. To demonstrate his commitment to non-injury, Asoka drastically reduced the slaughter of animals in the royal kitchen, eventually abolishing it completely. The emperor's personal sacrifice set the standard for his subjects.",
+    "conf": 45
+   }
+  ],
+  "loose": [
+   "NG)"
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "transformed",
+   "the",
+   "empire’s",
+   "infrastructure",
+   "into",
+   "network",
+   "compassion.",
+   "Roads",
+   "were",
+   "with",
+   "shade-giving",
+   "banyan",
+   "trees",
+   "and",
+   "mango",
+   "groves.",
+   "ordered",
+   "wells",
+   "dug",
+   "every",
+   "half-krosa",
+   "and",
+   "established",
+   "resthouses",
+   "and",
+   "watering",
+   "stations",
+   "comfort",
+   "weary",
+   "travelers",
+   "and",
+   "beasts."
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     133,
+     101
+    ],
+    "bbox": [
+     228,
+     238,
+     1065,
+     1253
+    ],
+    "shape": "box",
+    "en": "aa Thirteen years after his coronation, Asoka instituted the Dharmamahamatras. This entirely new cadre of elite royal officers traveled the empire to enforce ethical governance, protect the vulnerable, and ensure the equitable distribution of royal charity. Pe “et",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Dharmamahamatras",
+   "actively",
+   "mitigated",
+   "human",
+   "suffering.",
+   "They",
+   "were",
+   "explicitly",
+   "instructed",
+   "protect",
+   "the",
+   "destitute,",
+   "provide",
+   "support",
+   "for",
+   "the",
+   "elderly,",
+   "and",
+   "secure",
+   "the",
+   "release",
+   "prisoners",
+   "who",
+   "had",
+   "been",
+   "unjustly",
+   "condemned,",
+   "tricked,",
+   "overwhelmed",
+   "misfortune."
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "kas",
+   "rule,",
+   "was",
+   "imperial",
+   "policy.",
+   "donate",
+   "rock-cut",
+   "caves",
+   "the",
+   "ascetic",
+   "Ajiva",
+   "and",
+   "commanded",
+   "his",
+   "officers",
+   "serve",
+   "the",
+   "welfare",
+   "Buddhist",
+   "Sramanas,",
+   "Brahmanas,",
+   "and",
+   "all",
+   "other",
+   "religious",
+   "sects",
+   "with",
+   "equal",
+   "devotion",
+   "and",
+   "impartiality.",
+   "cut",
+   "VG,",
+   "the"
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     102,
+     268
+    ],
+    "bbox": [
+     195,
+     598,
+     532,
+     1141
+    ],
+    "shape": "bubble",
+    "en": "Yi Antiochus",
+    "conf": 50
+   },
+   {
+    "seed": [
+     458,
+     244
+    ],
+    "bbox": [
+     1316,
+     734,
+     1630,
+     853
+    ],
+    "shape": "bubble",
+    "en": "Mauryan",
+    "conf": 89
+   }
+  ],
+  "loose": [
+   "Hellenistic",
+   "Territories",
+   "((5",
+   "Ptolemy",
+   "kne",
+   "bord",
+   "medical",
+   "supplies,",
+   "beneficial",
+   "herbs,",
+   "and",
+   "emissaries",
+   "peace",
+   "across",
+   "his",
+   "southern",
+   "southern",
+   "kingdoms",
+   "like",
+   "the",
+   "Colas",
+   "and",
+   "Pandyas,",
+   "and",
+   "expanding",
+   "westward",
+   "into",
+   "the",
+   "Hellenistic",
+   "territories",
+   "dispatched",
+   "and",
+   "Ptolemy.",
+   "Rayhwra",
+   "Pandyas"
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "“After",
+   "decades",
+   "concluded",
+   "that",
+   "true",
+   "moral",
+   "progress",
+   "relies",
+   "pillars.",
+   "While",
+   "Dharmaniyama",
+   "(state",
+   "regulations)",
+   "could",
+   "revent",
+   "harm,",
+   "realized",
+   "Nijhatiya",
+   "(inner",
+   "meditation",
+   "and",
+   "personal",
+   "conviction)",
+   "was",
+   "more",
+   "powerful",
+   "for",
+   "achieving",
+   "lasting",
+   "spiritual",
+   "rule,"
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     84,
+     85
+    ],
+    "bbox": [
+     228,
+     205,
+     1174,
+     605
+    ],
+    "shape": "bubble",
+    "en": "He demanded unyielding accessibility to his people. Asoka decreed that royal reporters inform him of public affairs at all hours—whether he was dining, in his private chambers, or walking in the pleasure gardens. The people’s welfare could ot wait,",
+    "conf": 72
+   }
+  ],
+  "loose": [
+   "ay,"
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ensure",
+   "his",
+   "ethical",
+   "vision",
+   "survived",
+   "him,",
+   "his",
+   "Dharmalipis",
+   "(documents",
+   "engraved",
+   "onto",
+   "rock",
+   "faces",
+   "and",
+   "stone",
+   "pillars.",
+   "His",
+   "final",
+   "wish",
+   "was",
+   "that",
+   "his",
+   "descendants",
+   "wou",
+   "maintain",
+   "this",
+   "righteous",
+   "conquest",
+   "long",
+   "the",
+   "sun",
+   "and",
+   "moon",
+   "endure.",
+   "would",
+   "ion"
+  ]
+ }
+]

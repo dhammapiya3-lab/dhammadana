@@ -1,0 +1,362 @@
+[
+ {
+  "img": "images/04-Conversion-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Emperor",
+   "Tale",
+   "Two",
+   "Legends",
+   "bteous",
+   "The",
+   "Origins",
+   "Rig",
+   "Asoka:",
+   "Mythic"
+  ]
+ },
+ {
+  "img": "images/04-Conversion-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Befor",
+   "champion",
+   "legends",
+   "named",
+   "him",
+   "“Asoka",
+   "the",
+   "Wicked.",
+   "Ruling",
+   "with",
+   "ruthless",
+   "hand,",
+   "his",
+   "early",
+   "reign",
+   "was",
+   "marked",
+   "terror,",
+   "bloodshed,",
+   "and",
+   "the",
+   "chaotic",
+   "pursuit",
+   "absolute",
+   "power.",
+   "becoming",
+   "peace,"
+  ]
+ },
+ {
+  "img": "images/04-Conversion-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     318,
+     299
+    ],
+    "bbox": [
+     893,
+     965,
+     2010,
+     1346
+    ],
+    "shape": "box",
+    "en": "Haunted by restlessness, the Emperor sought spiritual guidance. He invited countless sectarians to his palace, but none possessed the inner tranquility his soul craved. His quest for true teacher had just begun.",
+    "conf": 60
+   }
+  ],
+  "loose": [
+   "(4)",
+   "WA)"
+  ]
+ },
+ {
+  "img": "images/04-Conversion-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Northern",
+   "Legend:",
+   "Fire",
+   "and",
+   "Miracles",
+   "The",
+   "Northern",
+   "Buddhist",
+   "tradition",
+   "remembers",
+   "Asoka’s",
+   "conversion",
+   "fiery",
+   "clash",
+   "between",
+   "bsolute",
+   "cruelty",
+   "and",
+   "supernatural",
+   "serenity.",
+   "Yr?"
+  ]
+ },
+ {
+  "img": "images/04-Conversion-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     249,
+     341
+    ],
+    "bbox": [
+     628,
+     1108,
+     2014,
+     1405
+    ],
+    "shape": "box",
+    "en": "Asoka built terrifying prison known as “Hell,” ruled by Girika the Cruel. When the wandering monk Samudra accidentally entered, he was condemned to death. Witnessing brutal executions, Samudra awakened to the impermanence of life.",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Conversion-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     128,
+     81
+    ],
+    "bbox": [
+     241,
+     225,
+     1065,
+     529
+    ],
+    "shape": "box",
+    "en": "Thrown in Bone cauldron, Samudra remained unharmed, resting upon miraculous lotus. Witnessing this supernatural of fire and death, an overwhelmed Asoka fell to his knees and took refuge in the Buddha",
+    "conf": 51
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Conversion-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Southern",
+   "Serenity",
+   "Mind",
+   "contrast,",
+   "the",
+   "Southern",
+   "Pali",
+   "chronicles",
+   "recall",
+   "quiet,",
+   "psychological",
+   "conversion—driven",
+   "not",
+   "impossible",
+   "miracles,",
+   "but",
+   "the",
+   "profound",
+   "power",
+   "disciplined",
+   "mind."
+  ]
+ },
+ {
+  "img": "images/04-Conversion-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     138,
+     346
+    ],
+    "bbox": [
+     248,
+     1058,
+     1084,
+     1389
+    ],
+    "shape": "box",
+    "en": "From his balcony, Asoka observed caren seven- year-old novice monk, Nigrodha, walking the streets. Unlike the chaotic, scattered masses, the young boy moved with perfect restraint, fearless grace, and pacifi ed mi",
+    "conf": 33
+   }
+  ],
+  "loose": [
+   "All"
+  ]
+ },
+ {
+  "img": "images/04-Conversion-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     231,
+     381
+    ],
+    "bbox": [
+     579,
+     1233,
+     2066,
+     1451
+    ],
+    "shape": "box",
+    "en": "Taking the royal throne, Nigrodha preached the path of Heedfulness, He taught that scattered mind leads to death, while mindful awareness is immortality. This simple, profound truth instantly awakened the Emperor.",
+    "conf": 75
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Conversion-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     640,
+     48
+    ],
+    "bbox": [
+     1521,
+     149,
+     2450,
+     284
+    ],
+    "shape": "box",
+    "en": "The Southern Myth",
+    "conf": 93
+   },
+   {
+    "seed": [
+     96,
+     104
+    ],
+    "bbox": [
+     192,
+     288,
+     608,
+     598
+    ],
+    "shape": "bubble",
+    "en": "The Catalyst",
+    "conf": 97
+   },
+   {
+    "seed": [
+     96,
+     295
+    ],
+    "bbox": [
+     192,
+     919,
+     605,
+     1280
+    ],
+    "shape": "bubble",
+    "en": "The Miracle",
+    "conf": 96
+   },
+   {
+    "seed": [
+     230,
+     396
+    ],
+    "bbox": [
+     579,
+     1233,
+     2066,
+     1451
+    ],
+    "shape": "box",
+    "en": "Two distinct legends we the exact si ame truth: the conquest same conquest of cruelty through inner peace. While the North remembers spectacle of fire, the South remembers triumph of mindfulness.",
+    "conf": 56
+   }
+  ],
+  "loose": [
+   "Myth",
+   "Guide"
+  ]
+ },
+ {
+  "img": "images/04-Conversion-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     235,
+     55
+    ],
+    "bbox": [
+     615,
+     149,
+     2037,
+     476
+    ],
+    "shape": "box",
+    "en": "Whether through miraculous fire or quiet mindfulness, the cruel tyrant vanished. In his place stood the Righteous King, dedicating his vast empire to compassion, non-violence, and the construction of eighty-four tho oie monuments. 4 Cass",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ }
+]
