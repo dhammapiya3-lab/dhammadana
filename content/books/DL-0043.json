@@ -30,7 +30,9 @@
   "videos": [],
   "book_type": "법문집",
   "original_title": "",
-  "original_language": [],
+  "original_language": [
+    "미얀마어"
+  ],
   "content_languages": [],
   "original_source": "",
   "parallel_editions": [],
