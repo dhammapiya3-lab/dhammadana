@@ -1,0 +1,667 @@
+[
+ {
+  "img": "images/06-Asokas-Conversion-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     164,
+     344,
+     636,
+     394
+    ],
+    "ko": "군주의 깨어남",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     164,
+     394,
+     636,
+     442
+    ],
+    "ko": "아소까 황제의 귀의와 승원 8만 4천 곳의 건립\n디빠왕사 연대기에서 옮김",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     6,
+     180,
+     196,
+     280
+    ],
+    "ko": "즉위하자 삐야닷사나 아소까에게 놀라운 위엄이 깃들고, 그 힘의 바퀴가 큰 제국 잠부디빠를 굴렀습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     608,
+     180,
+     798,
+     292
+    ],
+    "ko": "날마다 세 세계에서 공물이 왔습니다. 신들의 약수와 옷, 나가 왕들의 향유, 사탕수수와 벼와 꿀이었습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     186,
+     346,
+     632,
+     444
+    ],
+    "ko": "이 최고의 권력은 피로 얻은 것이었습니다.\n잠부디빠의 왕위를 굳히려고 아소까는 형제 백 명을 죽이고 홀로 혈통을 이었습니다. 제국은 넉넉하고 세속의 복은 컸지만 그의 마음은 늘 들떠 있었습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     440,
+     40,
+     776,
+     112
+    ],
+    "ko": "세 해 동안 황제는 그릇된 가르침의 아흔여섯 종파를 대접했습니다. 진리를 찾던 그는 그들을 궁으로 불러 아주 어려운 물음을 던졌습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     280,
+     348,
+     520,
+     428
+    ],
+    "ko": "그들은 답하지 못했습니다. 망고나무를 물었는데 라꾸짜나무를 답하듯, 그 가르침은 의지처가 못 되었습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     400,
+     374,
+     446
+    ],
+    "ko": "진리를 모르는 아흔여섯 종파는 낮은 자리에 앉았습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     450,
+     394,
+     794,
+     448
+    ],
+    "ko": "사미 니그로다가 들어와, 사자처럼 두려움 없이 낮은 자리를 지나 왕의 자리에 앉았습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     46,
+     220,
+     448
+    ],
+    "ko": "사문을 바라본 아소까는 몸가짐 하나하나가 우아한 사람을 보았습니다. 그의 마음은 고요하고 번뇌는 사라졌으며 감각의 문을 온전히 지키고 있었습니다.\n\n황제는 숨은 보물을 찾은 가난한 사람처럼 기뻐했습니다. “틀림없이 이 뛰어난 분은 가장 높은 경지에 이르렀다.”",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     512,
+     110,
+     590,
+     146
+    ],
+    "ko": "불사",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     664,
+     284,
+     740,
+     318
+    ],
+    "ko": "죽음",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     142,
+     364,
+     662,
+     444
+    ],
+    "ko": "사미는 불방일의 깊은 가르침을 설했습니다(법구경 21게). “불방일은 불사의 길, 방일은 죽음의 길. 방일하지 않는 이는 죽지 않고, 방일한 이는 죽은 것과 같다.” 이를 들은 아소까는 일체지를 갖추신 부처님 가르침의 바탕을 깨달았습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     20,
+     4,
+     780,
+     88
+    ],
+    "ko": "“오늘 저는 당신과 부처님과 법과 승가를 의지처로 삼습니다.”\n지난날의 폭력을 버린 아소까는 제자가 되었음을 알렸습니다. 그는 곧 새 스승에게 은 사십만 냥과 날마다 쌀을 바치고, 더 많은 승가 대중을 만나기를 청했습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     8,
+     372,
+     246,
+     444
+    ],
+    "ko": "비구 육만 명을 맞으려고 황제는 빠딸리뿟따를 온통 새로 꾸미게 했습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     296,
+     372,
+     508,
+     444
+    ],
+    "ko": "백성들은 길을 쓸고 흰 모래와 오색 꽃을 뿌렸습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     558,
+     362,
+     794,
+     444
+    ],
+    "ko": "목소리 고운 악사와 춤꾼들이 횃불과 향기로운 꽃다발로 공덕 높은 승가를 맞을 채비를 했습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     440,
+     316,
+     786,
+     432
+    ],
+    "ko": "땅의 주인은 난다나 동산에 들어가는 삭까처럼 빛났습니다.\n그는 몸소 비구들에게 귀한 음식을 올렸습니다. 그들이 발우에서 손을 떼자, 비구마다 가사 한 벌과 신발과 약을 바쳤습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     356,
+     66,
+     444,
+     92
+    ],
+    "ko": "경",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     476,
+     92,
+     562,
+     120
+    ],
+    "ko": "게야",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     238,
+     92,
+     324,
+     120
+    ],
+    "ko": "웨달라",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     524,
+     152,
+     652,
+     180
+    ],
+    "ko": "웨이야까라나",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     168,
+     152,
+     256,
+     180
+    ],
+    "ko": "압부따",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     536,
+     222,
+     626,
+     250
+    ],
+    "ko": "가타",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     176,
+     222,
+     262,
+     250
+    ],
+    "ko": "자따까",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     526,
+     290,
+     612,
+     318
+    ],
+    "ko": "우다나",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     180,
+     290,
+     290,
+     318
+    ],
+    "ko": "이띠웃따까",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     200,
+     362,
+     612,
+     444
+    ],
+    "ko": "아소까가 승가에 법의 깊은 갈래를 묻자, 그들은 출세간의 진리가 아홉 갈래라고 답했습니다. 태양의 후예이신 부처님께서는 중생을 가엾이 여겨 이 아홉 갈래에서 팔만 사천 법문을 가르치셨습니다.",
+    "cover": [
+     240,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     254,
+     304,
+     548,
+     440
+    ],
+    "ko": "기쁨에 찬 황제가 선언했습니다. “팔만 사천 승원을 지어, 법문 하나마다 승원 하나로 공경하리라.” 그는 보물 아흔여섯 꼬띠를 들여 보이지 않는 법을 땅 위에 드러냈습니다.",
+    "cover": [
+     222,
+     182,
+     96
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/06-Asokas-Conversion-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     132,
+     38,
+     668,
+     118
+    ],
+    "ko": "세 해 만에 잠부디빠의 성 8만 4천 곳에 승원 8만 4천 곳이 완성되었습니다.\n피로 정복했던 군주는 이레 동안 공양 축제를 열어, 돌과 진리로 된 영원한 유산을 남겼습니다.",
+    "cover": [
+     222,
+     182,
+     96
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
