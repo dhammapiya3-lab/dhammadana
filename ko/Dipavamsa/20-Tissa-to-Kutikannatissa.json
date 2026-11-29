@@ -1,0 +1,827 @@
+[
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     335,
+     650,
+     380
+    ],
+    "ko": "디빠왕사 연대기",
+    "cover": [
+     142,
+     51,
+     25
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     150,
+     380,
+     650,
+     406
+    ],
+    "ko": "띳사부터 꾸띠깐나띳사까지",
+    "cover": [
+     142,
+     51,
+     25
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     150,
+     406,
+     650,
+     450
+    ],
+    "ko": "큰 건축물을 세운 왕들과 왕위를 빼앗은 이들, 그리고 가르침을 글로 남긴 시대",
+    "cover": [
+     142,
+     51,
+     25
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     35,
+     46,
+     518,
+     98
+    ],
+    "ko": "위대한 건설자들의 시대",
+    "cover": [
+     212,
+     165,
+     59
+    ],
+    "align": "center",
+    "em": 36,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     35,
+     100,
+     505,
+     256
+    ],
+    "ko": "띳사 왕의 뒤를 이은 삿다띳사가 크나큰 신심의 시대를 열었습니다.\n\n그는 훌륭한 깔라깔레나 승원을 세우고, 장엄한 마하투빠 둘레에 코끼리 벽을 둘렀습니다. 법의 팔만사천 법문을 알고 하나하나에 깊이 예경했습니다.",
+    "cover": [
+     212,
+     165,
+     59
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     35,
+     256,
+     205,
+     286
+    ],
+    "ko": " ",
+    "cover": [
+     212,
+     165,
+     59
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     310,
+     256,
+     448,
+     264
+    ],
+    "ko": " ",
+    "cover": [
+     212,
+     165,
+     59
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     62,
+     318,
+     166
+    ],
+    "ko": "로하빠사다 (쇠 궁전)\n삿다띳사의 가장 뛰어난 업적은 쇠판 지붕을 얹은 아름다운 칠 층 로하빠사다입니다.\n지혜로운 왕은 넉넉히 보시하고 승가를 위해 네모난 못을 만들었으며, 뒤에 뚜시따 천상에 태어났습니다.",
+    "cover": [
+     234,
+     208,
+     151
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     228,
+     52,
+     578,
+     124
+    ],
+    "ko": "유산을 잇다\n삿다띳사의 아들들은 다스린 기간은 짧았지만 건축의 전통을 이어 갔습니다.",
+    "cover": [
+     207,
+     160,
+     54
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     358,
+     348,
+     418
+    ],
+    "ko": "• 툴라타나: 한 달 남짓 다스렸지만 큰 알라깐다라 승원을 세웠습니다.",
+    "cover": [
+     167,
+     68,
+     42
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     428,
+     358,
+     772,
+     418
+    ],
+    "ko": "• 랏지띳사: 아홉 해를 다스리며 디가투빠와 꿈빌라 아라마를 짓고, 투빠라마에 돌 그릇들을 만들었습니다.",
+    "cover": [
+     167,
+     69,
+     42
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     288,
+     600,
+     326
+    ],
+    "ko": "배신과 격변",
+    "cover": [
+     160,
+     65,
+     37
+    ],
+    "align": "center",
+    "em": 32,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     90,
+     326,
+     710,
+     424
+    ],
+    "ko": "건설자들의 평화가 깨졌습니다.\n여섯 해 뒤 칼랏따나가 왕이 은혜를 모르는 장군 마하랏따까에게 죽임을 당했고, 장군은 단 하루 다스렸습니다.\n왕의 아우 왓따가마니가 곧바로 장군을 처형하고 왕위에 올랐지만, 그 통치는 다섯 달 만에 끊겼습니다.",
+    "cover": [
+     160,
+     63,
+     39
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     48,
+     640,
+     92
+    ],
+    "ko": "열네 해의 외국인 통치",
+    "cover": [
+     211,
+     163,
+     52
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     110,
+     92,
+     690,
+     134
+    ],
+    "ko": "왓따가마니의 통치는 다밀라 왕 다섯이 서로 죽이며 차례로 다스리는 동안 끊겼습니다.",
+    "cover": [
+     211,
+     163,
+     52
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     383,
+     180,
+     427
+    ],
+    "ko": "1. 뿔라핫타\n(3년)",
+    "cover": [
+     214,
+     163,
+     51
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     182,
+     383,
+     330,
+     427
+    ],
+    "ko": "2. 바히야\n(2년)",
+    "cover": [
+     214,
+     163,
+     51
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     332,
+     383,
+     478,
+     427
+    ],
+    "ko": "3. 빠나야마라\n(7년)",
+    "cover": [
+     214,
+     163,
+     51
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     480,
+     383,
+     628,
+     427
+    ],
+    "ko": "4. 삘라야마라\n(7개월)",
+    "cover": [
+     214,
+     163,
+     51
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     630,
+     383,
+     780,
+     427
+    ],
+    "ko": "5. 다티야\n(2년)",
+    "cover": [
+     214,
+     163,
+     51
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     452,
+     55,
+     762,
+     92
+    ],
+    "ko": "왕관을 되찾다",
+    "cover": [
+     122,
+     52,
+     30
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     452,
+     92,
+     762,
+     174
+    ],
+    "ko": "십사 년 일곱 달의 어지러운 외국인 통치 뒤 영광스러운 왓따가마니 아바야 왕이 돌아왔습니다.\n마지막 다밀라 왕 다티까를 처형하고 섬의 주권을 되찾아 다시 열두 해를 바르게 다스렸습니다.",
+    "cover": [
+     122,
+     52,
+     30
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     88,
+     300,
+     180
+    ],
+    "ko": "법을\n지키다",
+    "cover": [
+     26,
+     28,
+     32
+    ],
+    "align": "center",
+    "em": 36,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     45,
+     190,
+     302,
+     374
+    ],
+    "ko": "옛날에는 지혜로운 비구들이 삼장과 주석서를 입으로 전했습니다.\n\n그러나 어지러운 이 시대에 중생이 쇠퇴하는 것을 보고 비구들이 모였습니다. 가르침이 오래 머물도록 그들은 처음으로 거룩한 경전을 책에 적었습니다.",
+    "cover": [
+     26,
+     28,
+     32
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     66,
+     400,
+     118
+    ],
+    "ko": "바른 왕과",
+    "cover": [
+     240,
+     210,
+     151
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     400,
+     66,
+     640,
+     118
+    ],
+    "ko": "도적 왕",
+    "cover": [
+     63,
+     20,
+     22
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     54,
+     326,
+     374,
+     408
+    ],
+    "ko": "• 마하쭐리 마하띳사: 열네 해를 바르고 의롭게 다스렸습니다. 신심이 가득해 많은 공덕을 짓고 하늘에 올랐습니다.",
+    "cover": [
+     242,
+     220,
+     167
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     422,
+     326,
+     758,
+     408
+    ],
+    "ko": "• 쪼라나가: 왓따가마니의 아들로 열두 해를 다스렸습니다. 도적처럼 살며 다스려 섬에 다시 무법을 불러왔습니다.",
+    "cover": [
+     3,
+     2,
+     2
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     55,
+     362,
+     140
+    ],
+    "ko": "아눌라 왕비의\n피 묻은 통치",
+    "cover": [
+     52,
+     17,
+     9
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     145,
+     362,
+     396
+    ],
+    "ko": "아눌라 왕비가 왕들과 잇따라 함께 살다가 죽이면서 극심한 혼란이 이어졌습니다.\n\n시와 왕, 다밀라 와뚜까, 나무꾼 띳사, 닐리야. 이 왕들을 처형한 뒤 그녀는 넉 달 동안 홀로 땀바빤니를 피로 다스렸습니다.",
+    "cover": [
+     52,
+     17,
+     9
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     66,
+     84,
+     338,
+     150
+    ],
+    "ko": "왕국을\n다시 세우다",
+    "cover": [
+     239,
+     216,
+     158
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     66,
+     150,
+     338,
+     374
+    ],
+    "ko": "꾸띠깐나띳사는 스물두 해 동안 질서를 되찾았습니다. 돌 탑과 방어 해자, 7야드 높이 성벽, 케마 못과 둑가 못, 세뚭빨라 우물, 완나까 둑을 쌓았습니다.\n\n무엇보다 비구니를 위해 따로 목욕장을 짓고 빠두맛사라 동산에 울타리를 둘러 주었습니다.",
+    "cover": [
+     239,
+     216,
+     158
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     175,
+     42,
+     630,
+     82
+    ],
+    "ko": "연대기를 움직인 힘",
+    "cover": [
+     206,
+     157,
+     60
+    ],
+    "align": "center",
+    "em": 32,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     18,
+     160,
+     268,
+     282
+    ],
+    "ko": "건설자들\n삿다띳사, 랏지띳사, 꾸띠깐나띳사\n탑과 승원과 중요한 물 시설 같은 큰 건축물로 나라를 지탱했습니다.",
+    "cover": [
+     225,
+     196,
+     146
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     292,
+     162,
+     514,
+     268
+    ],
+    "ko": "어지럽힌 이들\n마하랏따까, 다밀라 다섯 왕, 아눌라\n잇따른 시해와 짧은 통치, 외국인 통치, 깊은 정치 불안의 시대입니다.",
+    "cover": [
+     227,
+     200,
+     151
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     552,
+     162,
+     764,
+     268
+    ],
+    "ko": "지킨 이들\n지혜로운 비구들\n정치의 혼란을 넘어, 사라지기 쉬운 입으로 전하던 삼장을 글로 적었습니다.",
+    "cover": [
+     227,
+     199,
+     150
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/20-Tissa-to-Kutikannatissa-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     142,
+     174,
+     662,
+     222
+    ],
+    "ko": "혼란 속에 다져진 유산",
+    "cover": [
+     70,
+     34,
+     28
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     165,
+     222,
+     635,
+     314
+    ],
+    "ko": "잇따른 왕위 교체와 외국인 통치와 거친 배신에도, 이 어지러운 시대는 섬의 앞날을 굳혔습니다. 건설자 왕들의 신심과 법을 글로 새긴 비구들의 깊은 혜안으로, 가르침이 오래 머물 굳건한 바탕이 놓였습니다.",
+    "cover": [
+     70,
+     34,
+     28
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ }
+]
