@@ -1,0 +1,617 @@
+[
+ {
+  "img": "images/22-Vasabha-to-Mahasena-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     322,
+     650,
+     364
+    ],
+    "ko": "섬의 연대기",
+    "cover": [
+     156,
+     46,
+     28
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     150,
+     364,
+     650,
+     414
+    ],
+    "ko": "왕과 공덕과 참된 법\n(와사바부터 마하세나까지)",
+    "cover": [
+     156,
+     46,
+     28
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     72,
+     752,
+     142
+    ],
+    "ko": "와사바 왕은 마흔네 해를 다스리며\n큰 번영의 바탕을 놓았습니다.",
+    "cover": [
+     155,
+     51,
+     31
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     212,
+     143,
+     756,
+     208
+    ],
+    "ko": "섬을 더 기름지게 하려고 큰 저수지 열한 곳과 물길 열두 개, 그리고 수도의 연꽃 못에 물을 대는 땅속 물길을 만들었습니다.",
+    "cover": [
+     155,
+     53,
+     28
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     343,
+     750,
+     417
+    ],
+    "ko": "와사바는 나라의 공사와 함께 비할 데 없는 신심을 보였습니다. 웨사카 축제를 마흔네 번 열고, 랑까 곳곳의 허물어진 승원을 고쳤으며, 섬에서 가장 거룩한 세 곳마다 기름 등불 천 개를 밝혔습니다.",
+    "cover": [
+     4,
+     3,
+     3
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     40,
+     760,
+     84
+    ],
+    "ko": "여러 대에 걸쳐 땀바빤니의 왕들은 세 가지 공덕의 기둥으로 통치를 바로 세웠습니다. 큰 종교 건축물을 짓고, 가사와 음식으로 비구 승가를 받들고, 거룩한 사리와 큰 보리수를 장엄했습니다.",
+    "cover": [
+     143,
+     34,
+     24
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     77,
+     100,
+     270,
+     126
+    ],
+    "ko": "건축",
+    "cover": [
+     227,
+     195,
+     152
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     298,
+     100,
+     503,
+     126
+    ],
+    "ko": "받듦",
+    "cover": [
+     227,
+     195,
+     152
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     531,
+     100,
+     724,
+     126
+    ],
+    "ko": "공경",
+    "cover": [
+     227,
+     195,
+     152
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     316,
+     150,
+     482,
+     224
+    ],
+    "ko": "왕들은 네 가지 필수품과 그 밖의 모든 필요한 것으로 승가를 받들었습니다.",
+    "cover": [
+     144,
+     35,
+     22
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     343,
+     754,
+     427
+    ],
+    "ko": "와사바의 뒤를 이은 왕들도 돌로 된 유산을 이어 갔습니다. 띳사는 망갈라 아라마를 세우고, 가자바후까가마니는 아바야라마에 큰 탑을 세웠으며, 마할라나가는 성역을 바깥으로 넓혔습니다. 해마다 섬에는 새 건축물이 꽃피었습니다.",
+    "cover": [
+     139,
+     38,
+     29
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     526,
+     50,
+     757,
+     146
+    ],
+    "ko": "여러 대에 걸쳐 왕들은 수도를 넓게 펼쳐진 신앙의 중심지로 바꾸었습니다. 왕마다 마하위하라와 투빠라마에 새 포살당과 사리실과 값진 금 일산을 더해 끊임없이 꾸몄습니다.",
+    "cover": [
+     135,
+     43,
+     30
+    ],
+    "align": "center",
+    "em": 13,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     132,
+     210,
+     262,
+     238
+    ],
+    "ko": "마하위하라",
+    "cover": [
+     138,
+     39,
+     27
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     344,
+     276,
+     462,
+     302
+    ],
+    "ko": "투빠라마",
+    "cover": [
+     140,
+     41,
+     29
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     600,
+     410,
+     740,
+     438
+    ],
+    "ko": "닥키나라마",
+    "cover": [
+     137,
+     38,
+     27
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     66,
+     346,
+     740,
+     417
+    ],
+    "ko": "공덕의 계보는 때때로 폭력으로 깨졌습니다. 많은 왕이 바르게 다스렸지만, 쿳자나가는 겨우 두 해 왕위에 있다가 아우 꾼자나가에게 죽임을 당하고 왕위를 빼앗겼습니다.",
+    "cover": [
+     60,
+     49,
+     32
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     56,
+     748,
+     150
+    ],
+    "ko": "돌과 물을 넘어, 왕들은 살아 있는 법을 받들었습니다. 거룩한 법문에 감화된 상가보디와 아바야 같은 왕들은 은을 크게 보시하고 약을 베풀었으며, 승가를 위해 우유죽 공양이 끊이지 않게 마련했습니다.",
+    "cover": [
+     126,
+     38,
+     24
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     56,
+     344,
+     258
+    ],
+    "ko": "큰 보리수는 신심의 중심으로 남았습니다. 시리나가와 메가완나 같은 왕들은 돌 난간과 비할 데 없는 제단, 보호 울타리, 아름다운 누각을 지어 거룩한 터를 늘 공경하고 지켰습니다.",
+    "cover": [
+     119,
+     39,
+     25
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     110,
+     84,
+     125,
+     112
+    ],
+    "ko": " ",
+    "cover": [
+     203,
+     52,
+     25
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     124,
+     80,
+     470,
+     162
+    ],
+    "ko": "섬의 신앙의 심장도 타락을 피하지 못했습니다. 띳사까 왕 때 그릇된 교리가 처음으로 승리자의 가르침을 위협했습니다. 왕과 바른 대신 까삘라가 이 사악한 비구들을 누르자 참된 가르침이 다시 빛났습니다.",
+    "cover": [
+     203,
+     52,
+     25
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     72,
+     356,
+     744,
+     427
+    ],
+    "ko": "마하세나 왕은 스물일곱 해를 다스렸습니다. 영적인 진리를 찾던 그는 운명적인 질문을 던졌습니다. “어느 비구들이 바른 교리를 지니고, 어느 비구들이 그릇된 교리를 지니는가? 누가 부끄러움을 알고, 누가 부끄러움을 모르는가?”",
+    "cover": [
+     111,
+     38,
+     24
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     300,
+     770,
+     438
+    ],
+    "ko": "마하세나는 사악한 자들의 손아귀에 들었습니다. 두밋따와 빠빠소나가 몰래 꾀하여 신심 깊은 왕을 그르쳤습니다. 그들은 사문처럼 보였지만 ‘썩은 시체에 꾀는 쉬파리’처럼 구는 부끄러움 모르는 사기꾼이었습니다.",
+    "cover": [
+     33,
+     37,
+     38
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     420,
+     72,
+     660,
+     102
+    ],
+    "ko": "구족계",
+    "cover": [
+     131,
+     32,
+     19
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     442,
+     182,
+     756,
+     398
+    ],
+    "ko": "이 사악한 스승들은 자기 이익을 위해 그릇된 교리를 퍼뜨렸습니다. 구족계에 필요한 스무 살을 잉태한 때부터 셀 수 없다고 거짓으로 주장했습니다. 또 금지된 상아 부채를 쓰는 것도 허락했습니다.",
+    "cover": [
+     131,
+     32,
+     18
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     196,
+     66,
+     744,
+     172
+    ],
+    "ko": "사악한 무리에 휘둘린 마하세나 왕은 평생 악한 일과 선한 일을 함께 했습니다. 마침내 위대한 건설자는 다른 존재로 옮겨 가, 자기 행위의 엄하고 피할 수 없는 결과를 마주해야 했습니다.",
+    "cover": [
+     127,
+     34,
+     18
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Vasabha-to-Mahasena-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     182,
+     290,
+     334
+    ],
+    "ko": "독사를 피하듯\n사악한 자들의\n무리를 멀리\n떠나십시오.",
+    "cover": [
+     140,
+     33,
+     21
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     476,
+     126,
+     756,
+     274
+    ],
+    "ko": "스스로를 다스리고,\n살아 있는 동안\n순수한 선행을\n베푸십시오.",
+    "cover": [
+     142,
+     34,
+     21
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ }
+]
