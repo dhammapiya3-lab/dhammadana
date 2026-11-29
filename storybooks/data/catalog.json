@@ -55554,6 +55554,10 @@
     {
      "story": "009-Maghadeva.htm",
      "label": "09 Maghadeva Jātaka"
+    },
+    {
+     "story": "010-Sukhavihari.htm",
+     "label": "10 Sukhavihāri Jātaka"
     }
    ],
    "stories": {
@@ -56349,6 +56353,80 @@
       },
       {
        "img": "images/009-Maghadeva-22.jpg"
+      }
+     ]
+    },
+    "010-Sukhavihari.htm": {
+     "file": "010-Sukhavihari.htm",
+     "title": "10 Sukhavihāri Jātaka",
+     "summary": "",
+     "intro": "",
+     "items": [
+      {
+       "img": "images/010-Sukhavihari-01.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-02.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-03.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-04.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-05.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-06.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-07.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-08.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-09.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-10.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-11.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-12.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-13.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-14.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-15.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-16.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-17.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-18.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-19.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-20.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-21.jpg"
+      },
+      {
+       "img": "images/010-Sukhavihari-22.jpg"
       }
      ]
     }
