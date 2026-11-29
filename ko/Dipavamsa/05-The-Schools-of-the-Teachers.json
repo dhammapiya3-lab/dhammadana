@@ -1,0 +1,862 @@
+[
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     52,
+     612,
+     98
+    ],
+    "ko": "스승들의 학파",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     124,
+     362,
+     678,
+     414
+    ],
+    "ko": "테라와다의 연대기: 분열과 이단의 가시를 넘어 수백 년 동안 끊이지 않는 계보로 승리자의 순수한 가르침을 지켜 온 이야기",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     52,
+     300,
+     100
+    ],
+    "ko": "라자가하의 제1차 결집",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     96,
+     380,
+     704,
+     446
+    ],
+    "ko": "반열반 뒤 일곱 달, 아라한 오백 명이 승리자의 가르침을 지키려고 삿따빤니 동굴에 모였습니다. 깟사빠 장로가 모임을 이끌고, 아난다 장로가 법을, 우빨리 장로가 율을 외웠습니다. 이 처음의 온전한 가르침이 테라와다가 되었습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     52,
+     300,
+     102
+    ],
+    "ko": "순수했던 백 년",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     120,
+     382,
+     682,
+     446
+    ],
+    "ko": "백 년 동안 뛰어난 테라와다는 흠 없이 순수했습니다. 첫 전승자들은 온전한 이해를 스승에서 제자로 전하며, 더하거나 빼지 않고 가르침을 지켰습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     46,
+     290,
+     96
+    ],
+    "ko": "열 가지 방종",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     396,
+     336,
+     768,
+     420
+    ],
+    "ko": "둘째 세기에 왓지뿟따 비구 만 이천 명이 웨살리에 모여 새 방종 열 가지를 외쳤습니다. 뿔에 소금 담아 두기, 야자술 마시기, 은 받기처럼 금해진 일을 허락해 계율의 참뜻을 갈라놓았습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     258,
+     8,
+     546,
+     60
+    ],
+    "ko": "웨살리의 제2차 결집",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     140,
+     368,
+     664,
+     444
+    ],
+    "ko": "그릇된 가르침을 꺾으려고 신통을 지닌 큰 장로 여덟 명이 비구 백이십만 명을 이끌고 웨살리에 왔습니다. 그들은 열 가지 방종을 없애고, 꾸따가라 강당에서 가르침을 깨끗이 할 아라한 칠백 명을 뽑았습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     258,
+     4,
+     546,
+     62
+    ],
+    "ko": "큰 분열",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     32,
+     98,
+     152,
+     148
+    ],
+    "ko": "본래의 경을 지킴",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     144,
+     70,
+     254,
+     118
+    ],
+    "ko": "깊은 율을 지킴",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     246,
+     94,
+     368,
+     146
+    ],
+    "ko": "문법 규칙을 지킴",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     434,
+     96,
+     550,
+     146
+    ],
+    "ko": "경의 차례를 뒤바꿈",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     544,
+     64,
+     674,
+     120
+    ],
+    "ko": "빠리와라와 아비담마를 버림",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     662,
+     96,
+     770,
+     148
+    ],
+    "ko": "본래 문법을 버림",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     50,
+     240,
+     106
+    ],
+    "ko": "반얀나무와 가시들",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     104,
+     216,
+     238,
+     266
+    ],
+    "ko": "마하상기띠까",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     158,
+     300,
+     258,
+     354
+    ],
+    "ko": "고꿀리까",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     332,
+     246,
+     468,
+     292
+    ],
+    "ko": "테라와다",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     570,
+     204,
+     686,
+     246
+    ],
+    "ko": "삽밧티와다",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     552,
+     284,
+     656,
+     332
+    ],
+    "ko": "헤마와띠까",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     500,
+     336,
+     770,
+     420
+    ],
+    "ko": "정통 테라와다는 승리자의 순수한 가르침인 크고 온전한 반얀나무입니다. 이 줄기에서 이단 학파 열일곱이 날카로운 가시처럼 돋았습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     48,
+     232,
+     118
+    ],
+    "ko": "수호자의 예언",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     446,
+     312,
+     770,
+     420
+    ],
+    "ko": "장로들은 이 분열을 내다보고 구원자 목갈리뿟따 띳사를 예언했습니다. 범천의 세계에서 온 그는 열여섯에 베다를 익히고, 출가해 아홉 갈래 가르침을 배워 아소까 왕 때 그릇된 견해를 무너뜨렸습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     244,
+     6,
+     556,
+     70
+    ],
+    "ko": "율의 금빛 실",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     150,
+     362,
+     650,
+     446
+    ],
+    "ko": "제국은 일어났다 무너졌습니다. 그러나 테라와다의 핵심은 끊이지 않는 전승으로 살아남았습니다. 다섯 큰 스승이 율의 으뜸이 되어, 부처님에게서 랑까섬까지 계율을 온전히 전했습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     46,
+     238,
+     124
+    ],
+    "ko": "계율의 수호자들",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     34,
+     126,
+     230,
+     182
+    ],
+    "ko": "수백 년 동안 끊이지 않고 전해진 율:",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     50,
+     352,
+     228,
+     402
+    ],
+    "ko": "우빨리: 부처님께 받음. 74년 동안 으뜸",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     232,
+     308,
+     396,
+     354
+    ],
+    "ko": "다사까: 우빨리에게 배움. 50년 동안 으뜸",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     398,
+     264,
+     582,
+     316
+    ],
+    "ko": "소나까: 다사까에게 배움. 44년 동안 으뜸",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     574,
+     226,
+     762,
+     280
+    ],
+    "ko": "식가와: 소나까에게 배움. 55년 동안 으뜸",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     52,
+     306,
+     106
+    ],
+    "ko": "마지막 고리",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     136,
+     284,
+     364,
+     332
+    ],
+    "ko": "목갈리뿟따 띳사: 식가와에게 배움. 68년 동안 으뜸",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     42,
+     332,
+     434,
+     414
+    ],
+    "ko": "목갈리뿟따 띳사 장로는 68년 동안 율의 으뜸으로서 교법을 빛냈습니다. 그는 온전한 가르침을 제자 마힌다에게 넘겨, 법이 인도 바다 건너에서도 살아남게 했습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     472,
+     318,
+     702,
+     372
+    ],
+    "ko": "마힌다: 법을 땀바빤니로 가져감",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Schools-of-the-Teachers-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     232,
+     18,
+     568,
+     72
+    ],
+    "ko": "온전한 가르침이 살아남다",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     158,
+     376,
+     642,
+     446
+    ],
+    "ko": "열 가지 방종과 큰 결집, 이단 열일곱 부파가 있었지만 처음의 가르침은 순수하게 남았습니다. 스승들의 계보는 굳게 이어져, 승리자의 온전한 말씀을 빼거나 더하지 않고 미래의 모든 세대에 전했습니다.",
+    "cover": [
+     238,
+     214,
+     164
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
