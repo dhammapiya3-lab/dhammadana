@@ -218,14 +218,13 @@
     "en": "By agreement, hawkers ulin tions cross into visited Streets. The Bodhisatta isatta arrived, ating",
     "ko": "약속에 따라 행상인들은 서로 상대가 다녀간 거리에 들어갈 수 있었습니다. 보살이 와서 부드럽게 외쳤습니다.",
     "rect": [
-     52,
-     56,
-     330,
-     128
+     60,
+     60,
+     328,
+     110
     ],
     "whole": true,
-    "align": "center",
-    "em": 14
+    "align": "center"
    },
    {
     "seed": [
@@ -246,6 +245,19 @@
      222,
      408
     ],
+    "whole": true
+   },
+   {
+    "rect": [
+     45,
+     64,
+     58,
+     92
+    ],
+    "ko": " ",
+    "cover": true,
+    "shape": "box",
+    "manual": true,
     "whole": true
    }
   ]
