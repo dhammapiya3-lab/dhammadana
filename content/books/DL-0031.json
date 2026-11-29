@@ -40,7 +40,13 @@
       "note": ""
     }
   ],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0031/DL-0031_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "",
   "main": [
