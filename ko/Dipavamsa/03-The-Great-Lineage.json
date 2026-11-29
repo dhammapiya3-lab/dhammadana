@@ -1,0 +1,652 @@
+[
+ {
+  "img": "images/03-The-Great-Lineage-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     110,
+     310,
+     690,
+     358
+    ],
+    "ko": "위대한 왕들의 계보",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 36,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     110,
+     358,
+     690,
+     396
+    ],
+    "ko": "디빠왐사에 담긴 우주와 역사의 왕조를 그리다",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     110,
+     300,
+     690,
+     356
+    ],
+    "ko": "땅의 첫 왕으로 즉위한 이는 빛으로 가득한 마하삼마따 왕자였습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     110,
+     356,
+     690,
+     414
+    ],
+    "ko": "지난 시대의 왕들은 접어 두고, 지금 겁의 계보가 여기서 시작됩니다. 그들의 혈통과 이름, 종족, 나이, 다스린 햇수를 사실대로 적었습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     274,
+     680,
+     306
+    ],
+    "ko": "영원의 셈법",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     120,
+     306,
+     680,
+     412
+    ],
+    "ko": "열의 열 배는 백입니다. 십만의 백 배는 한 꼬띠입니다. 나후따, 압부다, 빠두마를 넘어 수는 더욱 커집니다.\n여기까지는 셀 수 있지만, 그 너머는 아상케이야, 곧 셀 수 없는 해라 합니다. 맨 처음 왕들의 시대는 한 아상케이야에 이르렀습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     420,
+     104,
+     764,
+     148
+    ],
+    "ko": "수천 왕의 시대",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     420,
+     148,
+     764,
+     356
+    ],
+    "ko": "옛 세상의 큰 나라들을 셀 수 없는 왕조가 다스렸습니다.\n• 까삘라나가라에서 왕 8만 4천 명\n• 핫티뿌라에서 왕자 36명\n• 에까짝쿠 성에서 32명\n• 와지라에서 왕자 28명\n아들과 손자 대대로 미틸라, 바라나시, 라자가하를 다스렸습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     420,
+     76,
+     766,
+     142
+    ],
+    "ko": "좁혀지는 왕의 혈통",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     420,
+     142,
+     766,
+     366
+    ],
+    "ko": "수많은 왕 가운데서 보살의 계보가 나왔습니다. 이 끊이지 않는 왕위는 지혜롭고 빛나는 왕들이 지켰습니다.\n이 위대한 계승자 가운데 옥까까, 사람들의 왕 웻산따라, 땅의 주인 자야세나가 있었습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     220,
+     136,
+     306,
+     164
+    ],
+    "ko": "옥까까",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     180,
+     280,
+     280,
+     308
+    ],
+    "ko": "웻산따라",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     180,
+     422,
+     274,
+     448
+    ],
+    "ko": "자야세나",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     296,
+     740,
+     328
+    ],
+    "ko": "까삘라왓투의 왕가",
+    "cover": [
+     20,
+     18,
+     16
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     60,
+     328,
+     740,
+     420
+    ],
+    "ko": "자야세나의 아들은 고귀하고 빛나는 시하하누였습니다. 시하하누는 까삘라왓투의 가까운 역사를 이룰 다섯 왕자를 두었습니다. 다섯 모두 이름에 오다나가 들어갑니다. 숫도다나, 도또다나, 삭꼬다나, 숙꼬다나, 아미또다나입니다.",
+    "cover": [
+     20,
+     18,
+     16
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     328,
+     680,
+     422
+    ],
+    "ko": "숫도다나 왕이 까삘라왓투를 다스렸습니다. 그의 아들 싯닷타는 라훌라밧다를 낳은 뒤, 붓다가 되려고 집을 떠났습니다.\n\n그는 세상의 으뜸이 될 것입니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     44,
+     700,
+     84
+    ],
+    "ko": "무상이라는 큰 진리",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     100,
+     84,
+     700,
+     244
+    ],
+    "ko": "이 힘센 왕들을 모두 합하면 사 나후따와 십만 삼백이었습니다.\n그러나 연대기는 우리에게 일깨웁니다.\n아, 있는 것은 모두 덧없어 생기고 사라지기 마련이다. 나타났다가 스러지니, 그것이 다함이 곧 행복이다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     294,
+     700,
+     334
+    ],
+    "ko": "다섯 산 사이의 왕의 우정",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     100,
+     334,
+     700,
+     432
+    ],
+    "ko": "그 무렵 으뜸가는 도시 라자가하는 밧띠야 왕이 다스렸습니다.\n그와 숫도다나 왕은 가까운 벗이었습니다. 두 나라의 이 우정이 다음 세대, 밧띠야의 아들 빔비사라 왕자의 무대를 마련했습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     334,
+     84,
+     766,
+     364
+    ],
+    "ko": "빔비사라 왕자가 겨우 여덟 살 때, 마음속에 깊은 바람 다섯 가지가 일어났습니다.\n1. 아버지께서 나에게 왕도를 가르쳐 주시기를.\n2. 내 나라에 부처님께서 나타나시기를.\n3. 여래께서 나에게 먼저 오시기를.\n4. 그분께서 영원한 진리를 설하시기를.\n5. 내가 그 뛰어난 진리를 꿰뚫기를.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     334,
+     740,
+     360
+    ],
+    "ko": "열다섯 살에 빔비사라는 왕위에 올랐습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     60,
+     360,
+     740,
+     410
+    ],
+    "ko": "곧 그의 아름다운 나라에 세상의 으뜸께서 나타나셨습니다. 여래께서는 빔비사라에게 먼저 오셨고, 부처님께서 영원한 진리를 설하시자 젊은 땅의 주인은 그것을 깨달아 어릴 적 바람을 이루었습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     170,
+     278,
+     630,
+     310
+    ],
+    "ko": "나란한 삶과 다스림",
+    "cover": [
+     20,
+     18,
+     16
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     170,
+     310,
+     630,
+     422
+    ],
+    "ko": "만났을 때 위대한 영웅 고따마께서는 서른다섯, 빔비사라 왕은 서른이었습니다. 고따마께서 꼭 다섯 살 위였습니다.\n빔비사라는 모두 쉰두 해를 다스렸고, 그 가운데 서른일곱 해는 부처님과 깊은 인연을 맺은 뒤였습니다.",
+    "cover": [
+     20,
+     18,
+     16
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     244,
+     146,
+     558,
+     180
+    ],
+    "ko": "다음 세대",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     244,
+     180,
+     558,
+     302
+    ],
+    "ko": "아자따삿뚜 왕자가 아버지를 이어 서른두 해 동안 나라를 다스렸습니다.\n아자따삿뚜가 즉위한 지 여덟째 해에 세상에서 가장 높은 분 삼붓다께서 반열반에 드셨습니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-The-Great-Lineage-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     184,
+     282,
+     616,
+     314
+    ],
+    "ko": "마지막 이어짐",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     184,
+     314,
+     616,
+     416
+    ],
+    "ko": "사람 가운데 으뜸이신 삼붓다께서 반열반에 드신 뒤에도 아자따삿뚜 왕은 스물네 해를 더 다스렸습니다.\n이렇게 셀 수 없는 아득한 옛날부터 영원한 진리가 기록된 새벽까지, 위대한 왕들의 계보가 끝납니다.",
+    "cover": [
+     158,
+     56,
+     38
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ }
+]
