@@ -5,8 +5,11 @@
 묶음 = 한국어 빠알리 문단 + 뒤 번역 문단 ↔ 그 빠알리가 맞은 원서 문단들(빠알리 줄 + 영어 번역).
 문장 짝: 빠알리 줄(소리 줄 포함) ↔ 원서 빠알리 줄, 한국어 번역 ↔ 원서 영어 번역.
 python3 tools/parallel/pair_dl0032.py  (먼저 en_dl0032.py)"""
+sys_path_dir = None
 import json, re, os, sys, unicodedata, datetime
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import transsplit
 ID = 'DL-0032'
 T = json.load(open(os.path.join(REPO, 'content/texts', ID + '.json')))
 O = json.load(open(os.path.join(REPO, 'tools/out/parallel', ID + '.en.paras.json')))
@@ -25,6 +28,7 @@ KO = []
 for n, (lab, _, txt) in enumerate(pages, 1):
     for s, para in enumerate(paras(txt)):
         KO.append({'key': f'{n}:{s}', 'pg': lab, 't': para})
+KO_T = {k['key']: k['t'] for k in KO}
 def norm(s):
     s = s.lower().replace('ṅ', 'ṁ').replace('ṃ', 'ṁ').replace('ṁ', 'm')   # saṅgha = saṁgha
     s = unicodedata.normalize('NFD', s)
@@ -163,6 +167,7 @@ for g in groups:
     en = [[x, len(O[x]['pali']) + 5, len(O[x]['t'])] for x in ors if O[x].get('en')]
     if g['trans'] and en:
         s.append({'ko': [[t['key'], 0, len(t['t'])] for t in g['trans']], 'or': en, 'sc': 0.9, '_ids': None})
+    s = transsplit.split(s, KO_T, O)   # 번역 짝을 원서 문단마다 나누고 원서 차례대로 (2026-11-29)
     for x in s: x.pop('_ids')
     res.append({'ko': g['ko'], 'or': ors, 'ka': '', 's': s})
 # 장·절 제목 짝: 장 첫 묶음 바로 앞의 원서 제목 문단 ↔ 장 첫머리 한국어 제목 문단(## · ::)
