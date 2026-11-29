@@ -1,0 +1,797 @@
+[
+ {
+  "img": "images/19-Dutthagamani-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     298,
+     612,
+     346
+    ],
+    "ko": "공덕의 연대기",
+    "cover": [
+     244,
+     229,
+     196
+    ],
+    "align": "center",
+    "em": 32,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     190,
+     346,
+     612,
+     377
+    ],
+    "ko": "디빠왕사에 담긴 왕과 건축물과 승가",
+    "cover": [
+     244,
+     229,
+     196
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     190,
+     377,
+     612,
+     414
+    ],
+    "ko": "옛 스리랑카의 건축과 신앙의 역사",
+    "cover": [
+     244,
+     228,
+     195
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     418,
+     50,
+     732,
+     124
+    ],
+    "ko": "후원의 네 시대",
+    "cover": [
+     243,
+     228,
+     192
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     220,
+     82,
+     350,
+     132
+    ],
+    "ko": "둣타가마니:\n위대한 건설자",
+    "cover": [
+     242,
+     228,
+     192
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     554,
+     190,
+     688,
+     232
+    ],
+    "ko": "왓따가마니:\n승리한 창건자",
+    "cover": [
+     242,
+     228,
+     192
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     99,
+     256,
+     238,
+     300
+    ],
+    "ko": "랏지띳사:\n너그러운 보시자",
+    "cover": [
+     242,
+     228,
+     192
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     464,
+     374,
+     602,
+     424
+    ],
+    "ko": "마하쭐리 마하띳사:\n겸손한 일꾼",
+    "cover": [
+     242,
+     228,
+     190
+    ],
+    "align": "center",
+    "em": 13,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     287,
+     42,
+     516,
+     124
+    ],
+    "ko": "둣타가마니의\n걸작",
+    "cover": [
+     241,
+     226,
+     186
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     64,
+     362,
+     343,
+     422
+    ],
+    "ko": "로하빠사다\n아홉 층 높이의 네모난 궁전. 삼십 꼬띠를 들여 세웠습니다.",
+    "cover": [
+     239,
+     224,
+     181
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     452,
+     362,
+     736,
+     422
+    ],
+    "ko": "마하투빠\n가장 뛰어난 마하투빠. 값을 매길 수 없는 보물 스무 가지를 들여 세웠습니다.",
+    "cover": [
+     239,
+     224,
+     181
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     74,
+     52,
+     270,
+     114
+    ],
+    "ko": "거룩한 기초 다지기",
+    "cover": [
+     237,
+     224,
+     183
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     140,
+     740,
+     190
+    ],
+    "ko": "수정과 은\n(12겹)",
+    "cover": [
+     238,
+     224,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     192,
+     740,
+     236
+    ],
+    "ko": "돌\n(8겹)",
+    "cover": [
+     238,
+     224,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     238,
+     740,
+     284
+    ],
+    "ko": "잔자갈\n(마룸바)",
+    "cover": [
+     239,
+     224,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     286,
+     740,
+     318
+    ],
+    "ko": "쇠판",
+    "cover": [
+     239,
+     224,
+     185
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     320,
+     740,
+     364
+    ],
+    "ko": "깨끗한 흙,\n벽돌과 진흙",
+    "cover": [
+     239,
+     224,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     366,
+     740,
+     410
+    ],
+    "ko": "큰 돌과\n석회",
+    "cover": [
+     239,
+     225,
+     186
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     58,
+     50,
+     395,
+     117
+    ],
+    "ko": "승가가 모이다",
+    "cover": [
+     243,
+     225,
+     189
+    ],
+    "align": "center",
+    "em": 32,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     494,
+     50,
+     724,
+     172
+    ],
+    "ko": "재가자 세 사람이 탑의 바닥 둘레를 그리는 원을 잡았습니다.\n난디세나 (아버지)\n수마나데위 (어머니)\n숩빠띳티따브라흐마 (아들)",
+    "cover": [
+     243,
+     225,
+     189
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     82,
+     352,
+     362,
+     412
+    ],
+    "ko": "지혜로운 장로 열네 분이 잠부디빠(인도)에서 와서 이 자리를 축복했습니다.",
+    "cover": [
+     242,
+     224,
+     187
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     57,
+     52,
+     384,
+     120
+    ],
+    "ko": "랏지띳사의 보시",
+    "cover": [
+     240,
+     223,
+     185
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     492,
+     50,
+     744,
+     150
+    ],
+    "ko": "비구니에게\n그들의 훌륭한 말을 귀 기울여 듣고, 바라는 것은 무엇이든 주었습니다.",
+    "cover": [
+     240,
+     222,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     94,
+     130,
+     326,
+     212
+    ],
+    "ko": "유행하는 비구에게\n편히 지내도록 약을 보시했습니다.",
+    "cover": [
+     240,
+     222,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     116,
+     410,
+     696,
+     448
+    ],
+    "ko": "건축: 실라투빠와 잘라까 강당을 세웠습니다.",
+    "cover": [
+     240,
+     222,
+     184
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     212,
+     15,
+     594,
+     66
+    ],
+    "ko": "왓따가마니의 승리",
+    "cover": [
+     238,
+     223,
+     187
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     46,
+     110,
+     165,
+     246
+    ],
+    "ko": "정복\n다티까를 물리쳐 앞선 다섯 왕의 열네 해 통치를 끝냈습니다.",
+    "cover": [
+     240,
+     223,
+     187
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     464,
+     332,
+     734,
+     415
+    ],
+    "ko": "남긴 일\n열두 해 다섯 달을 다스렸습니다. 니간타 기리가 살던 곳에 아바야기리 위하라를 세웠습니다.",
+    "cover": [
+     239,
+     223,
+     188
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     274,
+     22,
+     534,
+     100
+    ],
+    "ko": "일곱 용사\n왓따가마니의 용사들이 큰 승원 다섯 곳을 세웠습니다.",
+    "cover": [
+     239,
+     223,
+     188
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     264,
+     292,
+     544,
+     444
+    ],
+    "ko": "세운 승원\n웃띠야: 닥키나위하라\n살리야: 살리야라마\n물라: 물라사야\n빱바따·띳사: 빱바따라마·띳사라마\n데와·웃따라: 데와가라",
+    "cover": [
+     239,
+     224,
+     189
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     406,
+     16,
+     758,
+     110
+    ],
+    "ko": "일하는 왕\n마하쭐리 마하띳사는 왕의 특권을 버리고, 순수한 몸의 노동을 바쳐 공덕을 지었습니다.",
+    "cover": [
+     237,
+     222,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     46,
+     306,
+     364,
+     400
+    ],
+    "ko": "논에서 일해 숨마 장로께 공양했습니다.\n설탕 공장에서 꼬박 세 해를 일했습니다.\n비구들에게 천 꼬띠를 보시했습니다.",
+    "cover": [
+     237,
+     222,
+     183
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     270,
+     20,
+     530,
+     74
+    ],
+    "ko": "공덕에 이르는 길",
+    "cover": [
+     235,
+     221,
+     181
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     52,
+     280,
+     232,
+     405
+    ],
+    "ko": "막대한 재물\n(둣타가마니)\n헤아릴 수 없는 꼬띠와 값진 보물을 큰 건축물에 썼습니다.",
+    "cover": [
+     235,
+     221,
+     181
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     310,
+     280,
+     492,
+     405
+    ],
+    "ko": "정복\n(왓따가마니)\n왕위를 되찾아 거룩한 터를 넓혔습니다.",
+    "cover": [
+     235,
+     221,
+     182
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     568,
+     280,
+     750,
+     405
+    ],
+    "ko": "몸을 바친 희생\n(마하띳사)\n왕의 특권을 버리고 품삯 일을 해서 보시할 재물을 마련했습니다.",
+    "cover": [
+     235,
+     221,
+     181
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/19-Dutthagamani-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     240,
+     364,
+     410
+    ],
+    "ko": "마지막 보상\n지혜롭고 깨달음을 얻은 아바야 둣타가마니는 공덕을 지은 뒤, 사람의 몸이 무너지자 뚜시따 천신의 몸을 얻었습니다.\n\n참된 신심은 영원한 평화를 가져옵니다.",
+    "cover": [
+     233,
+     219,
+     178
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
