@@ -79,8 +79,9 @@ const tradById = id => TRADS.find(t => t.id === id);
 const tradOfTeacher = id => tradById(teacherById(id)?.tradition);
 const tradIdsOf = x => x ? [x.tradition, ...(x.traditions_also || [])].filter(Boolean) : [];  // 수행전통 여럿 (traditions_also — 운영자 요청 2026-11-17, 예: 묘원 법사 = 마하시·쉐우민)
 const tradsOfTeacher = id => tradIdsOf(teacherById(id)).map(tradById).filter(Boolean);
-// 책의 수행전통 = 스승들의 수행전통 − 책 JSON trad_hide [전통 아이디…] (운영자 요청, 2026-11-28: 『대념처경』은 묘원 법사의 쉐우민 전통에서 뺌)
-const bookTradIds = b => [...new Set(tIds(b).flatMap(x => tradIdsOf(teacherById(x))))].filter(t => !(b.trad_hide || []).includes(t));
+// 책의 수행전통 (운영자 요청, 2026-11-29 — 전의 '넣지 않을 수행전통' trad_hide 를 '넣을 수행전통'으로 바꿈): 책 JSON trad_none 이면 없음, trad_set [전통 아이디…] 을 골랐으면 그 전통만, 비었으면 스승들의 수행전통
+const bookTradIds = b => b.trad_none ? [] : (b.trad_set || []).length ? [...new Set(b.trad_set)].filter(tradById) : [...new Set(tIds(b).flatMap(x => tradIdsOf(teacherById(x))))];
+const bookTrad = b => tradById(bookTradIds(b)[0]);  // 책 카드·책 소개 위 길에 보일 전통 하나
 // 국가·지역 (도서관 찾아보기의 따로 된 칸, 스승 목록의 country 로 — 운영자 요청, 2026-11-15)
 const COUNTRIES = ['한국', '서양', '미얀마', '태국', '스리랑카', '인도'];
 const countriesOf = b => [...new Set([...[].concat(b.country || []), ...tIds(b).flatMap(id => [].concat(teacherById(id)?.country || []))])];  // 책에 따로 정한 것(country) + 스승의 것
@@ -619,7 +620,7 @@ function langsOf(b) { const v = b.original_language; return (Array.isArray(v) ? 
 const cardList = (books, cls = '', attrs = '') => `<ul class="grid${cls ? ' ' + cls : ''}" role="list"${attrs}>${books.map(b => `<li class="book-li">${coverCard(b)}</li>`).join('')}</ul>`;
 function coverCard(b) {
   const f = formats(b), fc = fmtsCard(b);
-  const tr = b.teacher && !(b.trad_hide || []).includes(tradOfTeacher(b.teacher)?.id) ? tradOfTeacher(b.teacher) : null;
+  const tr = bookTrad(b);
   const al = [!f.length ? '준비 중' : '', b.title, (b.byline || '') + (b.translator ? ' | ' + b.translator : ''), pubLine(b), fc.map(x => x.k + (x.ext ? ' ↗' : '')).join(' ')].filter(Boolean).join(' ');  // 보이는 글과 같은 순서·글자(음성 조작에도 맞게)  // 화면 낭독기가 카드 하나를 한 번에 읽게 (2026-11-17)
   return `<a class="book" href="/book/${b.id}/" aria-label="${esc(al)}" data-book="${b.id}" data-trad="${esc(bookTradIds(b).join('|'))}" data-teacher="${esc(tIds(b).join('|'))}" data-region="${esc(countriesOf(b).join('|'))}" data-topics="${esc((b.topics || []).join('|'))}" data-main="${esc((b.main || []).join('|'))}" data-fmts="${esc(fc.map(x => x.k).join('|'))}" data-lang="${esc(langsOf(b).join('|'))}" data-btype="${esc(b.book_type || '')}" data-pub="${esc(pubsAll(b).map(x => x.key).join('|'))}" data-person="${esc(peopleOf(b).join('|'))}" data-title="${esc(b.title)}" data-added="${esc(b.added || '')}" data-ord="${LIB_ORD().get(b.id) ?? ''}" data-author="${esc(authorName(b))}">
   <div class="cover">${!f.length ? '<span class="soon">준비 중</span>' : ''}${b.cover ? `<img class="cover-img" src="${esc(b.cover)}" alt="${esc(b.title)} 표지" loading="lazy"${ctrCover(b.cover)}>` : `<div class="cover-ph">${esc(b.title)}</div>`}</div>
@@ -771,7 +772,7 @@ put('library/index.html', layout({ title: '법보시 도서관', nav: 'library',
 
 // 책 상세
 for (const b of BOOKS) {
-  const e = curEd(b), f = formats(b), t = teacherById(b.teacher), tr = b.teacher && !(b.trad_hide || []).includes(tradOfTeacher(b.teacher)?.id) ? tradOfTeacher(b.teacher) : null;
+  const e = curEd(b), f = formats(b), t = teacherById(b.teacher), tr = bookTrad(b);
   const prov = providerById(b.provider);
   const same = LIB().filter(x => x !== b && b.teacher && x.teacher === b.teacher);
   const perms = (e.permissions || []).map(permById).filter(Boolean);
@@ -1300,7 +1301,7 @@ const site = {
   files_base: S.files_base,
   variants: VARIANTS,
   books: LIB().map(b => {
-    const t = teacherById(b.teacher), tr = b.teacher && !(b.trad_hide || []).includes(tradOfTeacher(b.teacher)?.id) ? tradOfTeacher(b.teacher) : null;
+    const t = teacherById(b.teacher), tr = bookTrad(b);
     return { id: b.id, title: b.title, subtitle: b.subtitle || '', orig: b.original_title || '', lang: langsOf(b).join(', '), cover: b.cover || '', byline: b.byline, tr: b.translator || '', teacher: t ? t.name : '', teacherRoman: t ? t.roman : '', teacherAliases: t ? t.aliases : [], tradition: tr ? tr.name : '', topics: b.topics || [], main: b.main || [], isbn: (b.editions || []).flatMap(x => [x.isbn, x.isbn_ebook]).filter(Boolean), manifest: readerManifest(b), desc: (b.description || '').slice(0, 300) };
   }),
   aliases: [...TEACHERS.map(t => [t.name, ...(t.aliases || []), t.roman].filter(Boolean)), ...TRADS.map(t => [t.name])]

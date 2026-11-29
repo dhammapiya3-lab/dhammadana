@@ -64,10 +64,10 @@ collections:
         multiple: true
         required: false
       - { name: country, label: 국가·지역 (책), widget: select, multiple: true, required: false, options: ["한국", "서양", "미얀마", "태국", "스리랑카", "인도"], hint: "스승 목록에 없는 단체·저자의 책 등, 책을 도서관 찾아보기 '국가 · 지역'에 따로 넣을 때 고릅니다. 스승의 국가·지역은 저절로 들어갑니다." }
-      - name: trad_hide
-        label: 이 책을 넣지 않을 수행전통
+      - name: trad_set
+        label: 이 책에 넣을 수행전통
         required: false
-        hint: "스승이 두 전통에 함께 분류되어 있어도 이 책만은 고른 전통의 책 목록에서 뺍니다 (예: 『대념처경』은 쉐우민 전통에서 뺌)."
+        hint: "비워 두면 스승의 수행전통으로 저절로 들어갑니다. 고르면 고른 전통에만 들어갑니다 (스승이 두 전통에 함께 분류되어 있어도)."
         widget: relation
         collection: lists
         file: traditions
@@ -75,6 +75,7 @@ collections:
         value_field: "items.*.id"
         search_fields: ["items.*.name"]
         display_fields: ["items.*.name"]
+      - { name: trad_none, label: 어느 수행전통에도 넣지 않음, widget: boolean, required: false, default: false, hint: "켜면 이 책은 수행전통 목록(도서관 찾아보기·첫 화면 수행전통 칸·책 소개 위 길)에 들어가지 않습니다. 스승 페이지에는 그대로 나옵니다." }
       - name: provider
         label: 자료 제공처
         widget: relation
