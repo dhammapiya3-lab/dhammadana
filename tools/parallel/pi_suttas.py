@@ -897,8 +897,9 @@ if USEMAP:
             try: PREP[sid] = prepare(sid, None, None, {})
             except SystemExit as e: PREP[sid] = None; rep.append(f'  ! {sid}: {e}'); continue
             for q in PREP[sid][2]: KEYSID.setdefault(q[0], sid)
-    ML = []
+    ML = []; FILL = []
     for ln in open(MAPF):
+        if ln.startswith('#fill '): FILL.append(ln.split()[1:3]); continue   # '#fill 124:0 172:2' 이 범위 문단은 모두 짝 목록에
         if not ln.strip() or ln.startswith('#'): continue
         a, _, b = ln.rstrip('\n').partition('\t'); b = b.split('\t')[0].strip()
         k, _, st = a.rpartition(':'); ML.append((k, int(st), b))
@@ -918,6 +919,11 @@ if USEMAP:
     for k, st, b in ML:   # 출처로 찾지 못한 문단도 목록에 적으면 짝지음
         if k not in allk and k in KT and not SKIPK.match(KT[k]): allk.append(k)
     order = {k['key']: i for i, k in enumerate(KO)}
+    for rg in (FILL or []):   # 짝 목록의 이 범위 안 문단은 모두 넣음 (ENTRIES 에 없던 문단도) — 범위 밖은 예전 그대로
+        a0, a1 = order[rg[0]], order[rg[1]]
+        for i in range(a0, a1 + 1):
+            kk = KO[i]['key']
+            if kk not in allk and not SKIPK.match(KT[kk]): allk.append(kk)
     allk.sort(key=order.get)
     ks = [x for kk in allk for x in ksents(kk)]
     pos = {(x[0], x[1]): n for n, x in enumerate(ks)}
