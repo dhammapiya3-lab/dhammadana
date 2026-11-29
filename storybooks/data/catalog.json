@@ -55546,6 +55546,10 @@
     {
      "story": "007-Katthahari.htm",
      "label": "07 Kaṭṭhahāri Jātaka"
+    },
+    {
+     "story": "008-Gamani.htm",
+     "label": "08 Gāmaṇi Jātaka"
     }
    ],
    "stories": {
@@ -56166,6 +56170,107 @@
       },
       {
        "img": "images/007-Katthahari-27.jpg"
+      }
+     ]
+    },
+    "008-Gamani.htm": {
+     "file": "008-Gamani.htm",
+     "title": "08 Gāmaṇi Jātaka",
+     "summary": "",
+     "intro": "",
+     "items": [
+      {
+       "img": "images/008-Gamani-01.jpg"
+      },
+      {
+       "img": "images/008-Gamani-02.jpg"
+      },
+      {
+       "img": "images/008-Gamani-03.jpg"
+      },
+      {
+       "img": "images/008-Gamani-04.jpg"
+      },
+      {
+       "img": "images/008-Gamani-05.jpg"
+      },
+      {
+       "img": "images/008-Gamani-06.jpg"
+      },
+      {
+       "img": "images/008-Gamani-07.jpg"
+      },
+      {
+       "img": "images/008-Gamani-08.jpg"
+      },
+      {
+       "img": "images/008-Gamani-09.jpg"
+      },
+      {
+       "img": "images/008-Gamani-10.jpg"
+      },
+      {
+       "img": "images/008-Gamani-11.jpg"
+      },
+      {
+       "img": "images/008-Gamani-12.jpg"
+      },
+      {
+       "img": "images/008-Gamani-13.jpg"
+      },
+      {
+       "img": "images/008-Gamani-14.jpg"
+      },
+      {
+       "img": "images/008-Gamani-15.jpg"
+      },
+      {
+       "img": "images/008-Gamani-16.jpg"
+      },
+      {
+       "img": "images/008-Gamani-17.jpg"
+      },
+      {
+       "img": "images/008-Gamani-18.jpg"
+      },
+      {
+       "img": "images/008-Gamani-19.jpg"
+      },
+      {
+       "img": "images/008-Gamani-20.jpg"
+      },
+      {
+       "img": "images/008-Gamani-21.jpg"
+      },
+      {
+       "img": "images/008-Gamani-22.jpg"
+      },
+      {
+       "img": "images/008-Gamani-23.jpg"
+      },
+      {
+       "img": "images/008-Gamani-24.jpg"
+      },
+      {
+       "img": "images/008-Gamani-25.jpg"
+      },
+      {
+       "img": "images/008-Gamani-26.jpg"
+      },
+      {
+       "img": "images/008-Gamani-27.jpg"
+      },
+      {
+       "img": "images/008-Gamani-28.jpg"
+      },
+      {
+       "img": "images/008-Gamani-29.jpg"
+      },
+      {
+       "img": "images/008-Gamani-30.jpg"
+      },
+      {
+       "img": "images/008-Gamani-31.jpg"
       }
      ]
     }
