@@ -1,0 +1,672 @@
+[
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     284,
+     176,
+     516,
+     252
+    ],
+    "ko": "섬의 연대기",
+    "cover": [
+     239,
+     216,
+     144
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     282,
+     256,
+     518,
+     380
+    ],
+    "ko": "사리와 부처님들과 아눌라 왕비의 출가. 디빠왕사 제15장을 따라 랑까섬에 법이 놀랍게 뿌리내린 내력을 그림으로 봅니다.",
+    "cover": [
+     239,
+     216,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     326,
+     768,
+     444
+    ],
+    "ko": "깨달음의 뿌리를 내리다 — 세 가지 바탕이 필요했습니다\n1. 사리: 출가자가 예배할 물리적 닻\n2. 계보: 옛 부처님 네 분의 축복\n3. 온전한 승가: 아눌라 왕비의 출가로 여인도 함께함",
+    "cover": [
+     237,
+     224,
+     167
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     206,
+     28,
+     634,
+     72
+    ],
+    "ko": "예배할 자리",
+    "cover": [
+     235,
+     213,
+     156
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     202,
+     72,
+     638,
+     208
+    ],
+    "ko": "산에서 다섯 달을 지낸 마힌다는 안타까워했습니다. 사람들은 교법에 귀의했지만 출가자들이 우러러 절할 대상이 없었던 것입니다.\n띳사 왕은 기꺼이 훌륭한 탑을 짓기로 했지만, 그 안에 모실 삼붓다의 사리가 필요했습니다.",
+    "cover": [
+     235,
+     213,
+     155
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     10,
+     236,
+     252,
+     320
+    ],
+    "ko": "사미의 하늘 여정: 마힌다는 말솜씨 좋고 신통에 능한 사미 수마나를 보냈습니다.",
+    "cover": [
+     236,
+     217,
+     150
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     250,
+     18,
+     480,
+     118
+    ],
+    "ko": "하늘에 오른 수마나는 꼬시야(삭까)를 만났고, 그는 기꺼이 부처님의 오른쪽 쇄골을 내주었습니다.",
+    "cover": [
+     235,
+     215,
+     148
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     430,
+     136,
+     650,
+     224
+    ],
+    "ko": "수마나는 곧 빠딸리뿟따로 날아갔고, 기뻐한 아소까 왕이 발우에 사리를 채워 주었습니다.",
+    "cover": [
+     236,
+     215,
+     148
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     590,
+     376,
+     790,
+     444
+    ],
+    "ko": "귀한 사리를 얻은 수마나는 산으로 내려왔습니다.",
+    "cover": [
+     237,
+     217,
+     150
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     546,
+     30,
+     780,
+     62
+    ],
+    "ko": "땅이 기뻐 흔들리다",
+    "cover": [
+     237,
+     217,
+     160
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     544,
+     62,
+     784,
+     224
+    ],
+    "ko": "깟띠까 보름날, 사리를 나라 코끼리에 얹자 코끼리가 징 울리듯 일어서고 땅이 흔들렸습니다. 북과 소라 소리 속에 코끼리는 동문으로 들어갔고, 백성들은 향과 꽃다발을 바쳤습니다.",
+    "cover": [
+     236,
+     215,
+     160
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     16,
+     238,
+     292,
+     276
+    ],
+    "ko": "떠오르는 해 같은 빛",
+    "cover": [
+     254,
+     254,
+     255
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     16,
+     276,
+     292,
+     440
+    ],
+    "ko": "코끼리는 옛 성자들이 찾았던 바로 그 언덕으로 갔습니다. 사리를 모시자 신들이 기뻐하고 땅이 또 크게 흔들렸습니다. 왕은 벽돌을 굽게 했고, 보석에 싸인 사리는 금빛 일산 아래서 떠오르는 해처럼 사방을 비추었습니다.",
+    "cover": [
+     246,
+     229,
+     162
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     252,
+     172,
+     548,
+     206
+    ],
+    "ko": "섬이 받은 옛 축복",
+    "cover": [
+     240,
+     222,
+     159
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     250,
+     206,
+     550,
+     330
+    ],
+    "ko": "고따마 부처님의 사리가 섬의 첫 축복은 아니었습니다. 마힌다는 깊은 계보를 밝혔습니다. 네 시대에 걸쳐 네 부처님께서 신통한 눈으로 이 섬을 보시고, 연민으로 허공을 건너와 어둠을 밝히셨습니다.",
+    "cover": [
+     240,
+     222,
+     160
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     20,
+     0,
+     780,
+     64
+    ],
+    "ko": "네 시대의 깨어남\n1. 까꾸산다 (오자디빠): 비구 4만 명과 와서 법을 가르치심\n2. 꼬나가마나 (와라디빠): 뿐나까나라까 열병을 그치게 하심",
+    "cover": [
+     238,
+     215,
+     143
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     400,
+     760,
+     446
+    ],
+    "ko": "3. 깟사빠 (만다디빠): 비를 내려 큰 기근을 끝내고 왕들의 전쟁을 멈추심\n4. 고따마 (땀바빤니): 불을 뿜던 두 나가(삼촌과 조카)를 달래고 마힌다의 오심을 예언하심",
+    "cover": [
+     238,
+     216,
+     149
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     354,
+     78,
+     768,
+     132
+    ],
+    "ko": "아눌라 왕비의 깨어남",
+    "cover": [
+     238,
+     219,
+     149
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     354,
+     132,
+     768,
+     332
+    ],
+    "ko": "아눌라 왕비는 붓다와 법과 승가를 깊이 믿게 되었습니다. 존재에 대한 바람을 내려놓고 출가하기를 원했습니다. 그녀는 귀한 집안 처녀 오백 명과 함께 성안에 머물며 열 가지 계를 엄히 지키고 구족계 받을 날을 기다렸습니다.",
+    "cover": [
+     238,
+     219,
+     149
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     220,
+     88,
+     600,
+     132
+    ],
+    "ko": "율의 경계",
+    "cover": [
+     236,
+     216,
+     143
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     216,
+     134,
+     348,
+     336
+    ],
+    "ko": "띳사 왕이 아눌라에게 출가를 주라 청하자, 마힌다는 계율의 엄한 경계를 들어 거절했습니다.",
+    "cover": [
+     233,
+     213,
+     144
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     458,
+     134,
+     604,
+     336
+    ],
+    "ko": "“대왕이여, 비구는 여인에게 출가를 줄 수 없습니다. 지혜로운 아라한인 제 누이 상가밋따가 그녀를 출가시킬 것입니다.”",
+    "cover": [
+     233,
+     213,
+     142
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     4,
+     18,
+     420,
+     60
+    ],
+    "ko": "바다를 건너다",
+    "cover": [
+     241,
+     229,
+     179
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     4,
+     60,
+     420,
+     196
+    ],
+    "ko": "왕은 대신들과 의논해 아릿타 왕자에게 이 중요한 일을 맡겼습니다. 아릿타는 항구에서 큰 배를 타고 거친 바다를 건넜고, 윈자 산맥을 지나 빠딸리뿟따에 이르러 아소까 왕에게 마힌다의 전갈을 전했습니다.",
+    "cover": [
+     241,
+     229,
+     183
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     326,
+     760,
+     358
+    ],
+    "ko": "무거운 명",
+    "cover": [
+     242,
+     223,
+     154
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     36,
+     358,
+     764,
+     444
+    ],
+    "ko": "전갈을 들은 상가밋따는 아버지에게 보내 달라고 청했습니다. 아소까 왕은 울며 말했습니다. “네 오빠와 내 손자도 이미 나를 떠났다. 딸아, 너마저 가지 마라.” 그러나 상가밋따의 뜻은 굳었습니다. “대왕이여, 오라버니의 명이 무겁습니다. 왕실 처녀들과 아눌라 왕비가 제 출가시키기를 기다립니다.”",
+    "cover": [
+     242,
+     224,
+     153
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     316,
+     766,
+     346
+    ],
+    "ko": "스승들이 오다",
+    "cover": [
+     232,
+     214,
+     155
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     346,
+     770,
+     444
+    ],
+    "ko": "상가밋따는 혼자 오지 않았습니다. 웃따라, 헤마, 마사갈라, 악기밋따, 땁빠, 빱바땃친나, 말라, 담마다시야, 이렇게 빛나고 마음 맑은 비구니들을 데려왔습니다. 그들은 욕망에서 벗어나 세 가지 밝은 지혜와 신통을 갖추고 감각을 다스렸으며, 함께 랑까에 비구니 승가를 굳게 세우러 왔습니다.",
+    "cover": [
+     239,
+     220,
+     152
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/15-The-Relics-the-Buddhas-and-Queen-Anula-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     70,
+     360,
+     730,
+     392
+    ],
+    "ko": "새로워진 섬",
+    "cover": [
+     238,
+     225,
+     171
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     392,
+     730,
+     446
+    ],
+    "ko": "믿음과 왕의 노력으로 섬의 정신적 바탕이 완성되었습니다. 사리를 모시고, 옛 부처님들의 계보를 기리고, 비구와 비구니가 갖춰진 승가가 서자, 교법의 찬란한 빛이 마침내 어둠을 뚫고 빛났습니다.",
+    "cover": [
+     240,
+     227,
+     175
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
