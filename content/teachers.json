@@ -299,6 +299,20 @@
       "rank": 180
     },
     {
+      "id": "uthandaing",
+      "name": "우 딴 다잉",
+      "roman": "U Than Daing",
+      "aliases": [],
+      "country": [
+        "미얀마"
+      ],
+      "tradition": "mogok",
+      "lay": true,
+      "bio": "",
+      "photo": "",
+      "rank": 181
+    },
+    {
       "id": "buddhadasa",
       "name": "붓다다사 스님",
       "roman": "Buddhadāsa Bhikkhu",
