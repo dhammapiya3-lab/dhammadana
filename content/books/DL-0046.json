@@ -12,6 +12,7 @@
   "country": [
     "미얀마"
   ],
+  "trad_hide": [],
   "provider": "happyforest",
   "press": false,
   "provider_chip": false,
@@ -37,7 +38,7 @@
   "parallel_editions": [],
   "originals": [],
   "braille": [],
-  "series": "",
+  "series": "12연기 시리즈",
   "main": [],
   "topics": [
     "업과 윤회",
