@@ -1,0 +1,762 @@
+[
+ {
+  "img": "images/11-Devanampiyatissa-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     110,
+     300,
+     690,
+     356
+    ],
+    "ko": "보물의 교환",
+    "cover": [
+     211,
+     53,
+     24
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     100,
+     350,
+     700,
+     396
+    ],
+    "ko": "세속의 재물이 땀바빤니에 정신의 빛을 가져온 이야기",
+    "cover": [
+     211,
+     53,
+     24
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     54,
+     610,
+     102
+    ],
+    "ko": "시간에 뿌리내린 왕권",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     458,
+     188,
+     664,
+     222
+    ],
+    "ko": "데와낭삐야띳사",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     300,
+     284,
+     500,
+     312
+    ],
+    "ko": "무따시와 (60년)",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     296,
+     330,
+     504,
+     358
+    ],
+    "ko": "빠꾼다까 (70년)",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     44,
+     362,
+     756,
+     420
+    ],
+    "ko": "빠꾼다까는 일흔 해 동안 나라를 평온히 다스렸습니다. 그의 아들 무따시와는 예순 해를 다스리며 아들 열과 딸 둘을 두었습니다. 이 깊고 굳건한 혈통에서 데와낭삐야띳사가 땀바빤니의 왕위에 올랐습니다.",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     48,
+     524,
+     104
+    ],
+    "ko": "왕의 공덕이 땅을 움직이다",
+    "cover": [
+     180,
+     40,
+     16
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     46,
+     104,
+     470,
+     190
+    ],
+    "ko": "데와낭삐야띳사가 즉위하자 그 의로움의 광채가 숨은 재물을 끌어냈습니다. 이레 만에 말라야 지방과 차따산과 바닷가에서 비할 데 없는 보물들이 나왔습니다.",
+    "cover": [
+     180,
+     40,
+     16
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     54,
+     752,
+     104
+    ],
+    "ko": "차따산 기슭에서 신비로운 대나무 장대 세 개가 솟아올랐습니다.",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     364,
+     284,
+     418
+    ],
+    "ko": "• 은 장대: 흰빛에 금빛 덩굴이 감김",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     286,
+     364,
+     524,
+     418
+    ],
+    "ko": "• 꽃 장대: 여러 빛깔 꽃이 핌",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     526,
+     364,
+     762,
+     418
+    ],
+    "ko": "• 새 장대: 새와 네발짐승이 그려짐",
+    "cover": [
+     184,
+     40,
+     12
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     52,
+     320,
+     146
+    ],
+    "ko": "기적의 갖가지 모양",
+    "cover": [
+     189,
+     47,
+     25
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     140,
+     320,
+     372
+    ],
+    "ko": "바닷가와 말라야 지방에서 놀라운 것들이 나왔습니다. 찬란한 왕의 보석 셋과 저마다 다른 진주 여덟이었습니다.\n\n진주들은 말, 코끼리, 수레, 아말라까 열매 같은 깊은 뜻의 모양을 띠었습니다.",
+    "cover": [
+     189,
+     47,
+     25
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     50,
+     650,
+     126
+    ],
+    "ko": "보이지 않는 우정",
+    "cover": [
+     214,
+     62,
+     30
+    ],
+    "align": "center",
+    "em": 36,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     72,
+     318,
+     730,
+     412
+    ],
+    "ko": "이 보물을 받을 만한 이는 누구인가? 데와낭삐야띳사는 잠부디빠의 왕 아소까담마를 떠올렸습니다. 두 왕은 만난 적이 없지만 깊은 우정을 나누고 있었습니다. 데와낭삐야띳사는 이 신비로운 재물을 바다 건너로 보내기로 했습니다.",
+    "cover": [
+     60,
+     50,
+     30
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     54,
+     440,
+     104
+    ],
+    "ko": "잠부디빠로 간 사절단",
+    "cover": [
+     157,
+     36,
+     24
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     46,
+     104,
+     752,
+     156
+    ],
+    "ko": "왕은 믿음직한 사절 넷을 뿝파뿌라 성으로 보냈습니다. 조카 마하릿타, 대신 살라, 바라문 빠란따빱바따, 점성가 뿟따띳사였습니다. 그들은 보석과 진주와 신비로운 대나무를 가지고 잠부디빠로 갔습니다.",
+    "cover": [
+     157,
+     36,
+     24
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     220,
+     54,
+     580,
+     102
+    ],
+    "ko": "큰 교환",
+    "cover": [
+     157,
+     36,
+     24
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     110,
+     100,
+     330,
+     150
+    ],
+    "ko": "땀바빤니가 보낸 물질의 재물",
+    "cover": [
+     157,
+     36,
+     24
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     450,
+     100,
+     710,
+     150
+    ],
+    "ko": "잠부디빠가 돌려보낸 왕권과 정신의 빛",
+    "cover": [
+     157,
+     36,
+     24
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     56,
+     362,
+     374,
+     416
+    ],
+    "ko": "보석 셋, 진주 여덟, 대나무 장대 셋, 귀한 소라",
+    "cover": [
+     157,
+     36,
+     24
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     408,
+     362,
+     760,
+     416
+    ],
+    "ko": "일산, 왕관, 강가 강물, 그리고 붓다·법·승가라는 으뜸 소식",
+    "cover": [
+     157,
+     36,
+     24
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     46,
+     432,
+     154
+    ],
+    "ko": "왕권을 위한 답례 선물",
+    "cover": [
+     156,
+     35,
+     20
+    ],
+    "align": "center",
+    "em": 32,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     46,
+     150,
+     436,
+     314
+    ],
+    "ko": "다섯 달 뒤 사절들은 참된 즉위식을 위한 아소까의 선물을 가지고 돌아왔습니다. 일산, 왕관, 강가 강물, 오른쪽으로 감긴 소라, 빨지 않은 옷감과 수건, 노란 전단향, 연지, 아말라까 열매였습니다.",
+    "cover": [
+     156,
+     35,
+     20
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     210,
+     48,
+     600,
+     92
+    ],
+    "ko": "으뜸가는 공양",
+    "cover": [
+     201,
+     45,
+     20
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     150,
+     92,
+     660,
+     118
+    ],
+    "ko": "왕의 선물과 함께 아소까의 으뜸 소식이 왔습니다.",
+    "cover": [
+     201,
+     45,
+     20
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     560,
+     156,
+     792,
+     232
+    ],
+    "ko": "• 붓다: 공양받을 만한 분 가운데 으뜸",
+    "cover": [
+     201,
+     45,
+     20
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     290,
+     244,
+     366
+    ],
+    "ko": "• 법: 번뇌를 끄는 으뜸가는 길",
+    "cover": [
+     201,
+     45,
+     20
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     612,
+     290,
+     792,
+     366
+    ],
+    "ko": "• 승가: 으뜸가는 복밭",
+    "cover": [
+     201,
+     45,
+     20
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     44,
+     420,
+     140
+    ],
+    "ko": "하나로 모이다: 두 번째 즉위식",
+    "cover": [
+     134,
+     23,
+     16
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     136,
+     420,
+     344
+    ],
+    "ko": "참된 왕권에는 세속의 공덕과 정신의 이끎이 함께 있어야 합니다.\n\n웨사카 보름날, 데와낭삐야띳사는 두 번째 즉위식을 올렸습니다. 강가 강물과 아소까의 선물로 관정을 받은 그는 섬이 완전히 새로워질 채비를 했습니다.",
+    "cover": [
+     134,
+     23,
+     16
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Devanampiyatissa-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     52,
+     540,
+     130
+    ],
+    "ko": "법의 새벽",
+    "cover": [
+     160,
+     35,
+     20
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     46,
+     126,
+     424,
+     296
+    ],
+    "ko": "꼭 한 달 뒤 젯타 보름날, 마힌다 장로가 여섯 동료와 함께 잠부디빠에서 왔습니다. 교환은 마무리되었습니다. 물질의 재물이 섬의 영원한 정신의 깨어남을 가져온 것입니다.",
+    "cover": [
+     160,
+     35,
+     20
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ }
+]
