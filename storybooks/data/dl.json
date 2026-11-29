@@ -204,10 +204,10 @@
 },
 "Foremost-Monks": {
 "n": 802,
-"pdf": 1122358673,
-"pdfs": 118348169,
+"pdf": 1122358502,
+"pdfs": 118348282,
 "stories": 38,
-"zip": 1121815824
+"zip": 1121815652
 },
 "Foremost-Monks/01-Kondanna": {
 "n": 38,
@@ -286,8 +286,8 @@
 },
 "Foremost-Monks/18-Sivali": {
 "n": 15,
-"pdf": 22567209,
-"zip": 22302191
+"pdf": 22567025,
+"zip": 22302007
 },
 "Foremost-Monks/19-Vakkali": {
 "n": 11,
@@ -341,8 +341,8 @@
 },
 "Foremost-Monks/30-Ananda": {
 "n": 34,
-"pdf": 44203814,
-"zip": 43931240
+"pdf": 44203826,
+"zip": 43931252
 },
 "Foremost-Monks/31-Uruvela-Kassapa": {
 "n": 15,
@@ -500,20 +500,20 @@
 },
 "Jataka": {
 "n": 422,
-"pdf": 494071698,
-"pdfs": 50568474,
+"pdf": 494063982,
+"pdfs": 50568528,
 "stories": 32,
-"zip": 493661941
+"zip": 493654226
 },
 "Jataka/001-The-Waterless-Desert": {
 "n": 15,
-"pdf": 14219615,
-"zip": 13954252
+"pdf": 14219137,
+"zip": 13953774
 },
 "Jataka/002-The-Well-of-Perseverance": {
 "n": 15,
-"pdf": 17758112,
-"zip": 17489989
+"pdf": 17757575,
+"zip": 17489452
 },
 "Jataka/003-The-Golden-Bowl": {
 "n": 14,
@@ -527,13 +527,13 @@
 },
 "Jataka/005-The-Measure-of-Rice": {
 "n": 14,
-"pdf": 17187899,
-"zip": 16924515
+"pdf": 17187596,
+"zip": 16924212
 },
 "Jataka/006-The-Water-Rakkhasa": {
 "n": 15,
-"pdf": 18956579,
-"zip": 18690158
+"pdf": 18956240,
+"zip": 18689819
 },
 "Jataka/009-The-Kings-Grey-Hair": {
 "n": 14,
@@ -547,13 +547,13 @@
 },
 "Jataka/011-The-Wisdom-of-Lakkhana": {
 "n": 10,
-"pdf": 12183774,
-"zip": 11919805
+"pdf": 12183522,
+"zip": 11919554
 },
 "Jataka/012-The-Golden-Deer": {
 "n": 14,
-"pdf": 18808378,
-"zip": 18544162
+"pdf": 18806410,
+"zip": 18542193
 },
 "Jataka/014-The-Wind-Deer": {
 "n": 9,
@@ -562,13 +562,13 @@
 },
 "Jataka/018-The-Sacrificial-Goat": {
 "n": 14,
-"pdf": 16362190,
-"zip": 16091806
+"pdf": 16361848,
+"zip": 16091465
 },
 "Jataka/022-The-Teaching-of-the-Dog": {
 "n": 14,
-"pdf": 17701187,
-"zip": 17435989
+"pdf": 17700315,
+"zip": 17435117
 },
 "Jataka/023-The-Noble-Warhorse": {
 "n": 14,
@@ -577,18 +577,18 @@
 },
 "Jataka/026-The-State-Elephant": {
 "n": 13,
-"pdf": 16506524,
-"zip": 16240355
+"pdf": 16506290,
+"zip": 16240121
 },
 "Jataka/027-Elephant-and-Dog": {
 "n": 13,
-"pdf": 16821277,
-"zip": 16556445
+"pdf": 16820906,
+"zip": 16556074
 },
 "Jataka/028-Nandivisala": {
 "n": 12,
-"pdf": 14832832,
-"zip": 14564655
+"pdf": 14832989,
+"zip": 14564812
 },
 "Jataka/029-Grannys-Blackie": {
 "n": 12,
@@ -602,8 +602,8 @@
 },
 "Jataka/032-The-Peacocks-Dance": {
 "n": 12,
-"pdf": 16728748,
-"zip": 16464323
+"pdf": 16728169,
+"zip": 16463743
 },
 "Jataka/033-The-Quails-and-the-Net": {
 "n": 14,
@@ -622,8 +622,8 @@
 },
 "Jataka/039-Nanda-and-the-Hoard": {
 "n": 12,
-"pdf": 13800479,
-"zip": 13531061
+"pdf": 13799993,
+"zip": 13530575
 },
 "Jataka/040-The-Fiery-Pit": {
 "n": 12,
@@ -642,18 +642,18 @@
 },
 "Jataka/044-The-Son-and-the-Mosquito": {
 "n": 13,
-"pdf": 14995066,
-"zip": 14725649
+"pdf": 14994469,
+"zip": 14725052
 },
 "Jataka/046-The-Folly-of-the-Monkeys": {
 "n": 13,
-"pdf": 15938903,
-"zip": 15666747
+"pdf": 15938957,
+"zip": 15666801
 },
 "Jataka/048-The-Rain-of-Ruin": {
 "n": 15,
-"pdf": 16687653,
-"zip": 16423173
+"pdf": 16687085,
+"zip": 16422605
 },
 "Jataka/049-The-Lucky-Star": {
 "n": 14,
