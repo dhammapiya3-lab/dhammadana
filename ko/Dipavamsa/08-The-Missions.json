@@ -1,0 +1,552 @@
+[
+ {
+  "img": "images/08-The-Missions-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     152,
+     282,
+     650,
+     336
+    ],
+    "ko": "디빠왕사: 전법의 청사진",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     152,
+     336,
+     650,
+     424
+    ],
+    "ko": "법을 세우러 떠난 옛 전법 여정",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     424,
+     300,
+     776,
+     434
+    ],
+    "ko": "멀리 내다보는 목갈리뿟따 장로는 신통한 눈으로 이웃 나라들에 교법이 퍼질 앞날을 보았습니다.\n\n중생을 가엾이 여긴 그는 가장 뛰어난 가르침을 펴라고 명했습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     164,
+     32,
+     636,
+     94
+    ],
+    "ko": "전법단",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     180,
+     352,
+     622,
+     444
+    ],
+    "ko": "다른 나라에 교법을 세우려고 맛잔띠까 장로와 다른 장로들이 잘 짜인 무리로 파견되었습니다. 장로마다 꼭 네 명의 동료가 함께했습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     18,
+     546,
+     120
+    ],
+    "ko": "귀의로 이끄는 두 길",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     22,
+     346,
+     310,
+     436
+    ],
+    "ko": "신통: 신통한 변화, 지옥의 모습, 신비로운 짐승을 길들이는 일로 사람들을 이끔.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     494,
+     346,
+     782,
+     436
+    ],
+    "ko": "말씀의 힘: 알맞은 경과 자따까를 설해 수많은 사람을 귀의시킴.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     152,
+     16,
+     652,
+     60
+    ],
+    "ko": "짐승과 귀신을 길들이다",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     232,
+     190,
+     570,
+     240
+    ],
+    "ko": "맛잔띠까 장로는 간다라에 가서 성난 나가를 달랬습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     140,
+     376,
+     662,
+     446
+    ],
+    "ko": "수완나부미에서는 큰 신통을 지닌 소나 장로와 웃따라 장로가 수많은 삐사짜를 누르고 많은 이를 속박에서 풀어 주었습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     10,
+     568,
+     74
+    ],
+    "ko": "저 너머 세계의 모습",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     94,
+     362,
+     710,
+     448
+    ],
+    "ko": "마하데와 장로는 마히사에 가서 지옥의 깊은 괴로움을 보여 사람들을 일깨웠습니다. 한편 신통한 변화에 능한 락키따 장로는 허공에 올라 와나와사 땅 위에서 법을 설했습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     220,
+     10,
+     584,
+     74
+    ],
+    "ko": "말씀의 힘",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     90,
+     340,
+     266,
+     448
+    ],
+    "ko": "요나까담마락키따 장로는 악기칸도빠마 경을 설해 아빠란따까를 귀의시켰습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 13,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     346,
+     340,
+     522,
+     448
+    ],
+    "ko": "마하담마락키따 장로는 나라다깟사빠 자따까를 설해 마하랏타를 귀의시켰습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 13,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     598,
+     340,
+     776,
+     448
+    ],
+    "ko": "마하락키따 장로는 깔라까라마 경을 설해 요나 지방을 귀의시켰습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 13,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     22,
+     604,
+     82
+    ],
+    "ko": "히말라야의 장로들",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     54,
+     94,
+     752,
+     166
+    ],
+    "ko": "깟사빠, 맛지마, 두라비사라, 사하데와, 물라까데와 장로들이 담마짝깝빠왓따나 경을 설해 히말라야의 수많은 약카를 귀의시켰습니다.",
+    "cover": [
+     150,
+     36,
+     22
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     220,
+     18,
+     584,
+     84
+    ],
+    "ko": "전법 기록",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     96,
+     98,
+     312,
+     398
+    ],
+    "ko": "장로\n맛잔띠까\n마하데와\n락키따\n요나까담마락키따\n마하담마락키따\n마하락키따\n깟사빠와 장로들\n소나와 웃따라",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     316,
+     98,
+     488,
+     398
+    ],
+    "ko": "간 곳\n간다라\n마히사\n와나와사\n아빠란따까\n마하랏타\n요나\n히말라야\n수완나부미",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     490,
+     98,
+     708,
+     398
+    ],
+    "ko": "방법\n나가를 달램\n지옥의 모습\n허공의 신통\n악기칸도빠마 경\n나라다깟사빠 자따까\n깔라까라마 경\n담마짝깝빠왓따나 경\n삐사짜를 누름",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Missions-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     214,
+     22,
+     586,
+     52
+    ],
+    "ko": "랑까섬에서 이룬 결실",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     214,
+     52,
+     586,
+     128
+    ],
+    "ko": "큰 예견대로 마힌다 장로는 네 동료와 함께 가장 뛰어난 섬 랑까에 이르렀습니다. 그는 그곳에 교법을 굳게 세우고 수많은 이를 속박에서 풀어 주었습니다.",
+    "cover": [
+     244,
+     232,
+     206
+    ],
+    "align": "center",
+    "em": 13,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
