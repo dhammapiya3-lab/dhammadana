@@ -5,12 +5,14 @@
   "cover": "/uploads/12연기와_위빠사나_표지_밝게.jpg",
   "byline": "우 소바나 사야도 지음",
   "translator": "묘원 옮김",
-  "teacher": "",
+  "teacher": "usobhana",
   "co_teachers": [],
   "country": [
     "미얀마"
   ],
-  "trad_set": [],
+  "trad_set": [
+    "mogok"
+  ],
   "trad_none": false,
   "provider": "happyforest",
   "press": false,
