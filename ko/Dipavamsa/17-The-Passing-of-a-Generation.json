@@ -1,0 +1,752 @@
+[
+ {
+  "img": "images/17-The-Passing-of-a-Generation-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     320,
+     660,
+     368
+    ],
+    "ko": "섬의 연대기",
+    "cover": [
+     153,
+     45,
+     19
+    ],
+    "align": "center",
+    "em": 36,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     180,
+     368,
+     620,
+     404
+    ],
+    "ko": "랑까의 거룩한 시대들",
+    "cover": [
+     153,
+     45,
+     19
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     314,
+     680,
+     346
+    ],
+    "ko": "뛰어난 섬 랑까",
+    "cover": [
+     125,
+     38,
+     18
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     100,
+     346,
+     700,
+     404
+    ],
+    "ko": "바다에 둘러싸인 큰 보물 창고입니다. 섬의 운명은 열세 가지 거룩한 대상이 빚어 왔습니다. 다스리는 왕, 도성, 거룩한 탑, 보리수, 가장 뛰어난 부처님 등입니다.",
+    "cover": [
+     125,
+     38,
+     18
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     30,
+     650,
+     64
+    ],
+    "ko": "물리친 재앙들",
+    "cover": [
+     116,
+     44,
+     21
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     120,
+     64,
+     680,
+     94
+    ],
+    "ko": "우리 시대 이전에 세 부처님께서 섬을 깨끗이 하셨습니다.",
+    "cover": [
+     116,
+     44,
+     21
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     96,
+     346,
+     294,
+     412
+    ],
+    "ko": "• 까꾸산다: 오자디빠의 열병을 물리치심",
+    "cover": [
+     131,
+     45,
+     20
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     316,
+     346,
+     500,
+     412
+    ],
+    "ko": "• 꼬나가마나: 와라디빠의 큰 가뭄을 없애심",
+    "cover": [
+     131,
+     45,
+     20
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     542,
+     346,
+     716,
+     412
+    ],
+    "ko": "• 깟사빠: 만다디빠의 왕들의 다툼을 끝내심",
+    "cover": [
+     131,
+     45,
+     20
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     46,
+     740,
+     78
+    ],
+    "ko": "거룩한 가지들",
+    "cover": [
+     98,
+     25,
+     14
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     60,
+     78,
+     740,
+     104
+    ],
+    "ko": "신통을 갖춘 큰 비구니들이 깨달음의 가지를 가져왔습니다.",
+    "cover": [
+     98,
+     25,
+     14
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     60,
+     364,
+     270,
+     410
+    ],
+    "ko": "• 루짜난다: 시리사 가지",
+    "cover": [
+     98,
+     25,
+     14
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     304,
+     364,
+     498,
+     410
+    ],
+    "ko": "• 까나까닷따: 우둠바라 가지",
+    "cover": [
+     98,
+     25,
+     14
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     546,
+     364,
+     740,
+     410
+    ],
+    "ko": "• 수담마: 니그로다 가지",
+    "cover": [
+     98,
+     25,
+     14
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     206,
+     384,
+     412
+    ],
+    "ko": "무서운 열병이 돌 때 일체지를 갖추신 까꾸산다 부처님께서 데와꾸따산 위에 신처럼 빛나며 서셨습니다.\n\n빛으로 타오르는 산을 본 고통받던 사람들이 기뻐했습니다.\n\n왕은 마하띳타 동산을 바쳤고, 땅이 받아들여 흔들렸습니다.",
+    "cover": [
+     136,
+     33,
+     18
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     314,
+     750,
+     348
+    ],
+    "ko": "보리수 가지를 모으다",
+    "cover": [
+     99,
+     26,
+     17
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     50,
+     348,
+     750,
+     414
+    ],
+    "ko": "가지는 사람 손으로 자르지 않았습니다. 비구니들의 순수한 연민과 신통으로 오른쪽 남쪽 가지들이 저절로 떨어져 금 화병에 꼭 맞게 들어갔고, 바다와 산이 흔들렸습니다.",
+    "cover": [
+     99,
+     26,
+     17
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     326,
+     770,
+     364
+    ],
+    "ko": "네 번째 시대: 땀바빤니",
+    "cover": [
+     56,
+     8,
+     4
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     30,
+     364,
+     770,
+     434
+    ],
+    "ko": "영광스러운 고따마 부처님 때 섬은 땀바빤니라 불렸습니다. 부처님께서 반열반에 드신 지 이백삼십육 년 뒤 데와낭삐야띳사 왕이 즉위하여, 순수한 광채와 숨은 보물이 나오는 황금시대를 열었습니다.",
+    "cover": [
+     56,
+     8,
+     4
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     196,
+     34,
+     604,
+     132
+    ],
+    "ko": "띳사 왕이 놀라운 보물을 찾아 아소까 황제에게 보내자, 기뻐한 아소까는 일산, 왕관, 아노땃따 호수의 물, 거룩한 사리 같은 훌륭한 선물을 돌려보내 띳사의 두 번째 즉위식을 열게 했습니다.",
+    "cover": [
+     226,
+     209,
+     181
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     46,
+     460,
+     92
+    ],
+    "ko": "땀바빤니를 교화한 이들",
+    "cover": [
+     144,
+     42,
+     19
+    ],
+    "align": "center",
+    "em": 26,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     40,
+     92,
+     440,
+     190
+    ],
+    "ko": "두 번째 즉위식 서른 밤 뒤, 학식 높은 마힌다 장로가 잠부디빠에서 왔습니다. 큰 신통과 끝없는 지혜를 갖춘 그와 동료들은 땀바빤니의 참된 교화자가 되어 나라 곳곳에 가르침을 폈습니다.",
+    "cover": [
+     144,
+     42,
+     19
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     316,
+     170,
+     510,
+     194
+    ],
+    "ko": "띳사라마 승원",
+    "cover": [
+     136,
+     33,
+     22
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     270,
+     194,
+     520,
+     228
+    ],
+    "ko": "거룩한 지리",
+    "cover": [
+     136,
+     33,
+     22
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     262,
+     228,
+     530,
+     310
+    ],
+    "ko": "데와낭삐야띳사 왕은 도성 아누라다뿌라를 바꾸어, 남쪽에 투빠라마와 띳사라마를 세우고 한 요자나씩 떨어진 거룩한 쉼터들을 정했습니다.",
+    "cover": [
+     136,
+     33,
+     22
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     552,
+     236,
+     706,
+     264
+    ],
+    "ko": "마하메가와나",
+    "cover": [
+     136,
+     33,
+     22
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     336,
+     416,
+     464,
+     442
+    ],
+    "ko": "투빠라마",
+    "cover": [
+     136,
+     33,
+     22
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     90,
+     330,
+     710,
+     364
+    ],
+    "ko": "마지막 가지",
+    "cover": [
+     141,
+     31,
+     16
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     60,
+     364,
+     740,
+     436
+    ],
+    "ko": "여섯 신통을 갖춘 지혜로운 상가밋따 장로니가 가장 뛰어난 앗삿타 나무의 남쪽 가지를 가져왔습니다. 가지는 아름다운 마하메가와나 동산에 심겨, 네 부처님의 거룩한 순환을 완성했습니다.",
+    "cover": [
+     141,
+     31,
+     16
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     46,
+     624,
+     180
+    ],
+    "ko": "웃띠야 왕 여덟째 해, 섬을 일깨운 마힌다 장로가 예순 살에 열반에 들었습니다. 신과 사람과 나가와 다나와가 하나 되어, 랑까를 깨운 큰 스승을 깊이 슬퍼했습니다.",
+    "cover": [
+     140,
+     36,
+     18
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     340,
+     56,
+     580,
+     92
+    ],
+    "ko": "웃띠야 왕",
+    "cover": [
+     131,
+     41,
+     20
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     336,
+     92,
+     590,
+     252
+    ],
+    "ko": "웃띠야 왕은 개선문과 가득 찬 물병과 타오르는 등불을 마련했습니다.\n큰 무리가 마힌다를 훌륭한 상여에 모시고 도성 한가운데를 지나 남문으로 나갔습니다.\n마하위하라에서 사람들은 울며 향나무 장작에 불을 붙였습니다.",
+    "cover": [
+     131,
+     41,
+     20
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-The-Passing-of-a-Generation-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     40,
+     600,
+     80
+    ],
+    "ko": "이시부미 — 성자들의 땅",
+    "cover": [
+     140,
+     40,
+     22
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     210,
+     350,
+     590,
+     428
+    ],
+    "ko": "큰 스승의 재에서 새 생명이 자랐습니다. 그의 사리를 모신 훌륭한 탑들이 곳곳에 세워졌고, 다비한 자리는 성자들의 쉼터, 이시부미라 불렸습니다.",
+    "cover": [
+     146,
+     49,
+     28
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ }
+]
