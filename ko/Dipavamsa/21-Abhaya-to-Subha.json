@@ -1,0 +1,472 @@
+[
+ {
+  "img": "images/21-Abhaya-to-Subha-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     234,
+     296,
+     568,
+     336
+    ],
+    "ko": "공덕의 장부",
+    "cover": [
+     241,
+     220,
+     178
+    ],
+    "align": "center",
+    "em": 30,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     234,
+     336,
+     568,
+     362
+    ],
+    "ko": "옛 랑까의 통치와 신심",
+    "cover": [
+     242,
+     221,
+     178
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     375,
+     760,
+     445
+    ],
+    "ko": "아바야 왕자는 마하투빠에서 법을 외우던 비구들을 찾았지만 찾지 못했습니다. 신들의 왕 삭까가 그들이 숨은 사리실 안에 있다고 알려 주었습니다. 왕의 신심을 지키려고 장로들은 그를 안으로 이끌었습니다. 사리를 뵙자 아바야에게 깊은 지혜가 일어나, 전에 없던 이레 동안의 공양을 올렸습니다.",
+    "cover": [
+     237,
+     218,
+     180
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     528,
+     62,
+     756,
+     435
+    ],
+    "ko": "아바야는 마하투빠에 거룩한 옷을 입히듯 장엄했습니다.\n값진 산호 그물을 만들어 둥근 탑을 덮었습니다.\n바닥에는 등불이 꺼지지 않도록 버터기름 관을 단 튼튼한 기둥을 세웠습니다.\n꼭대기에는 자리를 깔고 푸른 연꽃을 한 움큼씩 뿌렸습니다.",
+    "cover": [
+     235,
+     218,
+     179
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     94,
+     116,
+     188,
+     140
+    ],
+    "ko": "케마 못",
+    "cover": [
+     231,
+     215,
+     177
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     375,
+     760,
+     445
+    ],
+    "ko": "신심에는 정신의 바탕과 물질의 바탕이 함께 필요했습니다. 아바야는 케마 못까지 물길을 파 큰 물 보시를 했습니다. 탑 둘레 한 요자나에 꽃 덤불을 심고, 마하메가와나 동산과 투빠라마 사이에 새 포살당을 지어 거룩한 땅을 하나로 이었습니다.",
+    "cover": [
+     232,
+     214,
+     173
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     375,
+     760,
+     445
+    ],
+    "ko": "나가 왕자가 아바야의 뒤를 이어 열두 해를 다스렸습니다. 그는 암밧탈라 탑에 정성을 쏟아 값진 벽돌을 바치고 법사의 자리를 마련했습니다. 무엇보다 살아 있는 승가를 받들어 큰 기리반다가하나 공양을 열고, 랑까디빠의 지혜로운 비구 모두에게 새 가사를 보시했습니다.",
+    "cover": [
+     229,
+     209,
+     167
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     564,
+     68,
+     746,
+     404
+    ],
+    "ko": "아만다가마니 왕은 왕실의 후원을 더 높였습니다. 투빠라마에 은으로 된 두 겹 일산을 올리고, 라자딸레나 위하라를 짓고 마하위하라에 보물 동굴을 마련했습니다. 건축을 넘어 모든 생명에게 자비를 베풀어, 땀바빤니 온 땅에서 짐승 죽이는 일을 엄하게 금했습니다.",
+    "cover": [
+     225,
+     206,
+     159
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     375,
+     760,
+     445
+    ],
+    "ko": "까니라자누, 쭐라바야, 시왈리 왕비의 짧은 통치 뒤 일라나가가 왕위를 잡았습니다. 까삐 자따까를 듣고 감화된 그는 큰 공공사업에 힘써 띳사 못과 두라 못을 만들었습니다. 이로써 농사가 넉넉해졌고, 백성의 몸의 필요까지 돌보는 왕의 이상을 보여 주었습니다.",
+    "cover": [
+     225,
+     206,
+     163
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     375,
+     760,
+     445
+    ],
+    "ko": "시와 왕 때 다밀라데위 왕비는 자기 마을의 세금을 바쳐 마니까라마를 후원했습니다. 뒤에 수바 왕은 문지기의 아들이라는 낮은 출신이었지만, 수바라마와 윌라위하라, 그리고 자기 이름을 붙인 수행자의 방들을 지어 여섯 해의 통치를 바로 세웠습니다.",
+    "cover": [
+     220,
+     202,
+     158
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     226,
+     56,
+     580,
+     112
+    ],
+    "ko": "왕의 장부",
+    "cover": [
+     235,
+     218,
+     183
+    ],
+    "align": "center",
+    "em": 32,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     254,
+     113,
+     402,
+     152
+    ],
+    "ko": "뿌자\n(거룩한 공양)",
+    "cover": [
+     162,
+     77,
+     45
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     404,
+     113,
+     554,
+     152
+    ],
+    "ko": "위하라\n(승원 건축)",
+    "cover": [
+     162,
+     77,
+     45
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     556,
+     113,
+     706,
+     152
+    ],
+    "ko": "와삐\n(물 시설)",
+    "cover": [
+     162,
+     77,
+     45
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     84,
+     162,
+     248,
+     190
+    ],
+    "ko": "아바야 왕",
+    "cover": [
+     162,
+     77,
+     45
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     84,
+     200,
+     248,
+     228
+    ],
+    "ko": "나가 왕",
+    "cover": [
+     162,
+     77,
+     45
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     84,
+     240,
+     248,
+     268
+    ],
+    "ko": "아만다가마니 왕",
+    "cover": [
+     162,
+     77,
+     45
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     84,
+     280,
+     248,
+     308
+    ],
+    "ko": "일라나가 왕",
+    "cover": [
+     162,
+     77,
+     45
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     84,
+     320,
+     248,
+     348
+    ],
+    "ko": "수바 왕",
+    "cover": [
+     162,
+     77,
+     45
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     104,
+     360,
+     702,
+     404
+    ],
+    "ko": "디빠왕사는 옛 통치의 뚜렷한 설계도를 보여 줍니다. 왕의 정당성과 유산은 거룩한 공양, 승원 건축, 생명을 살리는 물 시설이라는 세 가지 공덕의 바탕에 달려 있었습니다.",
+    "cover": [
+     228,
+     211,
+     176
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/21-Abhaya-to-Subha-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     372,
+     760,
+     445
+    ],
+    "ko": "랑까섬을 지키려면 옛 왕들은 정신과 물질 두 영역을 모두 길러야 했습니다. 탑을 장엄하여 하늘의 정당성을 얻고, 케마·띳사·두라 못을 파서 농사를 살렸습니다. 연대기는 옛 땀바빤니에서 지극한 신심과 나라의 기반 시설이 하나였음을 보여 줍니다.",
+    "cover": [
+     228,
+     211,
+     168
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
