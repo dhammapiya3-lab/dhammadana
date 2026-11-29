@@ -136,8 +136,12 @@
   const h = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const shelfEl = document.getElementById('shelf');
   if (shelfEl) {
+    // 이어 읽기 목록은 5개씩 쪽으로 나눠 보여 줌 (운영자 요청, 2026-11-29)
+    const PER = 5; let pg = 0;
     const draw = () => {
-      const all = shelfAll(), list = Object.entries(all).filter(([, r]) => !r.del).sort((a, b) => b[1].t - a[1].t);
+      const all = shelfAll(), full = Object.entries(all).filter(([, r]) => !r.del).sort((a, b) => b[1].t - a[1].t);
+      const pages = Math.max(1, Math.ceil(full.length / PER)); if (pg >= pages) pg = pages - 1;
+      const list = full.slice(pg * PER, pg * PER + PER);
       const lg = document.getElementById('shelfLogin'); if (lg) lg.hidden = !!acct.token;
       document.getElementById('shelfEmpty').hidden = list.length > 0;
       shelfEl.innerHTML = list.map(([id, r]) => { const slug = id.replace(/\.en$/, ''), en = id !== slug; return `<div class="sh-item">
@@ -145,7 +149,12 @@
         <div class="sh-meta"><h2><a href="/${h(slug)}/">${h(r.book)}</a>${en ? ' <span class="badge en" lang="en">English</span>' : ''}</h2>
         <p>읽던 이야기: <b>${h(r.story)}</b> · ${r.page} / ${r.n}쪽</p>
         <p class="muted">${new Date(r.t).toLocaleDateString('ko-KR')}에 읽음</p>
-        <p class="sh-act"><a class="btn" href="${h(r.url)}">▶ 이어 읽기</a> <button type="button" data-del="${h(id)}">목록에서 빼기</button></p></div></div>`; }).join('');
+        <p class="sh-act"><a class="btn" href="${h(r.url)}">▶ 이어 읽기</a> <button type="button" data-del="${h(id)}">목록에서 빼기</button></p></div></div>`; }).join('')
+        + (pages > 1 ? `<nav class="sh-pager" aria-label="이어 읽기 목록 쪽"><button type="button" data-pg="-1"${pg ? '' : ' disabled'}>‹ 앞 쪽</button><span>${pg + 1} / ${pages}</span><button type="button" data-pg="1"${pg < pages - 1 ? '' : ' disabled'}>다음 쪽 ›</button></nav>` : '');
+      shelfEl.querySelectorAll('[data-pg]').forEach(b => b.onclick = () => {
+        pg += +b.dataset.pg; draw();
+        const top = shelfEl.getBoundingClientRect().top; if (top < 0) shelfEl.scrollIntoView({ block: 'start' });
+      });
       shelfEl.querySelectorAll('[data-del]').forEach(b => b.onclick = () => {
         const a = shelfAll(); a[b.dataset.del] = { del: true, t: Date.now() };
         ls('sb-shelf', JSON.stringify(a)); window.sbSyncSoon();
