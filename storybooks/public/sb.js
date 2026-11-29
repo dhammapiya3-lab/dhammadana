@@ -164,12 +164,20 @@
     draw(); document.addEventListener('sb-shelf', draw);
     const mk = document.getElementById('marks');
     if (mk) {
+      let mpg = 0;  // 그림 책갈피도 5개씩 (운영자 요청, 2026-11-29)
       const drawM = () => {
-        const list = Object.entries(marksAll()).filter(([, r]) => !r.del).sort((a, b) => b[1].t - a[1].t);
-        document.getElementById('marksWrap').hidden = !list.length;
+        const full = Object.entries(marksAll()).filter(([, r]) => !r.del).sort((a, b) => b[1].t - a[1].t);
+        document.getElementById('marksWrap').hidden = !full.length;
+        const pages = Math.max(1, Math.ceil(full.length / PER)); if (mpg >= pages) mpg = pages - 1;
+        const list = full.slice(mpg * PER, mpg * PER + PER);
         mk.innerHTML = list.map(([id, r]) => `<figure class="mk-item"><a href="${h(r.url)}#p${r.page}"><img src="${h(r.img)}" alt="" loading="lazy"></a>
           <figcaption><b>${h(r.story)}</b> · ${r.page}쪽<br><span class="muted">${h(r.bookTitle)}</span>
-          <button type="button" data-mdel="${h(id)}" title="책갈피 지우기">✕ 지우기</button></figcaption></figure>`).join('');
+          <button type="button" data-mdel="${h(id)}" title="책갈피 지우기">✕ 지우기</button></figcaption></figure>`).join('')
+          + (pages > 1 ? `<nav class="sh-pager" aria-label="그림 책갈피 쪽"><button type="button" data-mpg="-1"${mpg ? '' : ' disabled'}>‹ 앞 쪽</button><span>${mpg + 1} / ${pages}</span><button type="button" data-mpg="1"${mpg < pages - 1 ? '' : ' disabled'}>다음 쪽 ›</button></nav>` : '');
+        mk.querySelectorAll('[data-mpg]').forEach(b => b.onclick = () => {
+          mpg += +b.dataset.mpg; drawM();
+          const w = document.getElementById('marksWrap'); if (w.getBoundingClientRect().top < 0) w.scrollIntoView({ block: 'start' });
+        });
         mk.querySelectorAll('[data-mdel]').forEach(b => b.onclick = () => { const m = marksAll(); m[b.dataset.mdel] = { del: true, t: Date.now() }; marksPut(m); window.sbSyncSoon(); drawM(); });
       };
       drawM(); document.addEventListener('sb-marks', drawM);
