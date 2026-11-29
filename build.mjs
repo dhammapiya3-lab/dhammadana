@@ -1132,7 +1132,8 @@ const S_COLS = { 2: 'minmax(0,2fr) minmax(0,3fr)', 3: 'minmax(0,3fr) 190px minma
 const sList = (label, head, rows, cols = S_COLS[head.length]) => `<div class="s-tbl"${cols ? ` style="--cols:${cols}"` : ''}><div class="s-head" aria-hidden="true">${head.map((h, i) => `<span class="s-c s-c${i + 1}">${esc(h)}</span>`).join('')}</div>
 <ul class="s-list" data-label="${esc(label)}">${rows.map(r => `<li class="s-row${r.kind ? ' k-' + r.kind : ''}"${r.data ? Object.entries(r.data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('') : ''}><a href="${esc(r.href)}"${r.dl ? ' download' : ''}${r.ext ? ' target="_blank" rel="noopener"' : ''}><span class="s-ic" aria-hidden="true">${r.ic || '📁'}</span>${sCols(r.cols)}</a></li>`).join('')}</ul></div>`;
 const sBy = b => [b.byline, b.translator].filter(Boolean).join(' | ');
-const sFmt = b => { const k = fmtsCard(b).map(x => x.k); return [...k.filter(x => x === '온라인 읽기'), ...k.filter(x => x !== '온라인 읽기')].join(' · ') || '준비 중'; };
+const sFmt = b => { const k = fmtsCard(b).map(x => x.k).filter(x => x !== '원서 대조');   // 단순 화면에는 '원서 대조' 빼기 (운영자 요청, 2026-11-29)
+ return [...k.filter(x => x === '온라인 읽기'), ...k.filter(x => x !== '온라인 읽기')].join(' · ') || '준비 중'; };
 const sBookRows = books => books.map(b => ({ href: `/simple/book/${b.id}/`, ic: '📕', kind: 'book', cols: [b.title, sBy(b), b.added ? b.added + ' 등록' : '', sFmt(b)] }));
 const S_HEAD_BOOK = ['이름', '지은이 · 옮긴이', '등록일', '형식'];
 const sByAdded = list => [...list].sort((a, b) => String(b.added || '').localeCompare(String(a.added || '')));
