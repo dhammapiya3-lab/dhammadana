@@ -263,7 +263,7 @@ for n in order:
     body += f"=== {lab} ===\n\n" + '\n\n'.join(pages[n]) + '\n\n'
 body = body.rstrip() + '\n'
 # 운영자가 정한 교정 (2026-11-29)
-FIXES = [('위빠사나를 처음 접하는 독자들에게 알려 드립니다.', '위빠사나를 처음 접하는 독자들에게 알려드립니다.')]
+FIXES = [('위빠사나를 처음 접하는 독자들에게 알려 드립니다.', '위빠사나를 처음 접하는 독자들에게 알려드립니다.'), ('Dhamma Discoures', 'Dhamma Discourses')]
 for a, b in FIXES:
     body = body.replace(a, b)
     for t in toc: t['title'] = t['title'].replace(a, b)
