@@ -27,11 +27,11 @@
   "parallel_editions": [
     {
       "lang": "en",
-      "title": "",
-      "by": "",
-      "edition": "",
-      "url": "",
-      "note": ""
+      "title": "Daily Chants (Third Edition)",
+      "by": "Pa-Auk Tawya Meditation Centre",
+      "edition": "3rd edition — Pa-Auk Forest Monastery (Main) · Pa-Auk Tawya Meditation Centre (Pyin Oo Lwin) · Pa-Auk Meditation Centre (Singapore), July 2023 (500 copies), PDF",
+      "url": "https://pamc.org.sg/ebooktawyadailychant",
+      "note": "빠알리 원문(6차 결집본)과 영어 번역. 3판은 Āṭānāṭiya·Girimānanda·Mahāsamaya 경의 영어 번역을 더함"
     }
   ],
   "series": "",
@@ -126,7 +126,10 @@
     {
       "lang": "영어",
       "mode": "file",
-      "url": "orig/DL-0032/DL-0032_원서_영어.pdf"
+      "url": "orig/DL-0032/DL-0032_원서_영어.pdf",
+      "sources": [
+        "https://pamc.org.sg/ebooktawyadailychant"
+      ]
     }
   ]
 }
