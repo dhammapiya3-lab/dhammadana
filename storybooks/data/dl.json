@@ -94,11 +94,11 @@
 "zip": 5051382
 },
 "Dipavamsa": {
-"n": 44,
-"pdf": 42852823,
-"pdfs": 5050440,
-"stories": 3,
-"zip": 42594371
+"n": 56,
+"pdf": 55014958,
+"pdfs": 6450052,
+"stories": 4,
+"zip": 54752160
 },
 "Dipavamsa/01-Buddhas-Subjection-of-the-Yakkhas": {
 "n": 15,
@@ -112,8 +112,13 @@
 },
 "Dipavamsa/03-The-Great-Lineage": {
 "n": 14,
-"pdf": 13890062,
-"zip": 13622131
+"pdf": 13885520,
+"zip": 13622247
+},
+"Dipavamsa/04-The-First-and-Second-Councils": {
+"n": 12,
+"pdf": 12417033,
+"zip": 12157676
 },
 "Foremost-Laymen": {
 "n": 157,
@@ -522,10 +527,10 @@
 },
 "Jataka": {
 "n": 422,
-"pdf": 494063982,
-"pdfs": 50568528,
+"pdf": 494065304,
+"pdfs": 50568597,
 "stories": 32,
-"zip": 493654226
+"zip": 493655548
 },
 "Jataka/001-The-Waterless-Desert": {
 "n": 15,
@@ -539,8 +544,8 @@
 },
 "Jataka/003-The-Golden-Bowl": {
 "n": 14,
-"pdf": 15754666,
-"zip": 15489678
+"pdf": 15755988,
+"zip": 15491000
 },
 "Jataka/004-The-Dead-Mouse": {
 "n": 15,
@@ -1000,17 +1005,17 @@
 },
 "New-Jataka": {
 "n": 248,
-"pdf": 196572400,
-"pdfs": 35618769,
+"pdf": 196758580,
+"pdfs": 35618396,
 "stories": 9,
-"zip": 196345119
+"zip": 196531299
 },
 "New-Jataka-en": {
 "n": 248,
-"pdf": 196709372,
-"pdfs": 35922184,
+"pdf": 196896455,
+"pdfs": 35921796,
 "stories": 9,
-"zip": 196449532
+"zip": 196636615
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
@@ -1094,13 +1099,13 @@
 },
 "New-Jataka/009-Maghadeva": {
 "n": 22,
-"pdf": 18220305,
-"zip": 18044580
+"pdf": 18406485,
+"zip": 18230760
 },
 "New-Jataka/009-Maghadeva-en": {
 "n": 22,
-"pdf": 18224217,
-"zip": 18026239
+"pdf": 18411300,
+"zip": 18213322
 },
 "Pannasa": {
 "n": 803,
