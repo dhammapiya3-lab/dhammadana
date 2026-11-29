@@ -1,0 +1,712 @@
+[
+ {
+  "img": "images/13-The-Earthquakes-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     192,
+     600,
+     240
+    ],
+    "ko": "랑까의 거룩한 설계도",
+    "cover": [
+     230,
+     196,
+     113
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     196,
+     238,
+     604,
+     272
+    ],
+    "ko": "마하메가와나 승원의 시작",
+    "cover": [
+     231,
+     197,
+     113
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     90,
+     64,
+     710,
+     130
+    ],
+    "ko": "궁궐 문 앞에 큰 무리가 모여 마힌다 장로를 뵙고자 크게 외쳤습니다.",
+    "cover": [
+     233,
+     197,
+     115
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     90,
+     130,
+     710,
+     166
+    ],
+    "ko": "궁궐이 좁은 것을 안 띳사 왕은 몰려든 백성을 넓은 코끼리 우리로 옮겼습니다.",
+    "cover": [
+     232,
+     198,
+     119
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     54,
+     290,
+     200
+    ],
+    "ko": "코끼리 우리의 훌륭한 자리에 앉은 마힌다는 데와두따 경을 설했습니다.",
+    "cover": [
+     229,
+     195,
+     109
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     42,
+     200,
+     290,
+     382
+    ],
+    "ko": "지난 업의 무서운 과보를 들은 무리는 두려워했습니다. 마힌다가 사성제를 설하자 천 명이 성자의 경지에 이르렀습니다.",
+    "cover": [
+     229,
+     195,
+     112
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     26,
+     700,
+     134
+    ],
+    "ko": "남쪽 마하난다나 동산으로 옮긴 장로는 발라빤디따 경을 설했습니다. 또 천 명이 성자의 경지에 이르렀습니다.",
+    "cover": [
+     227,
+     194,
+     109
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     150,
+     134,
+     650,
+     200
+    ],
+    "ko": "밤이 나라를 덮을 무렵, 귀한 집안 여인과 처녀들이 그를 맞으려고 몰려들었습니다.",
+    "cover": [
+     228,
+     194,
+     111
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     54,
+     352,
+     128
+    ],
+    "ko": "띳사 왕: 오늘 밤은 여기서 쉬십시오. 산의 거처는 너무 멉니다.",
+    "cover": [
+     232,
+     209,
+     159
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     448,
+     52,
+     776,
+     136
+    ],
+    "ko": "마힌다 장로: 도성은 너무 가깝고 밤에는 시끄럽습니다. 우리는 출가 생활에 알맞은 한적한 곳을 찾습니다.",
+    "cover": [
+     232,
+     209,
+     161
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     92,
+     40,
+     712,
+     82
+    ],
+    "ko": "띳사 왕은 자기 동산인 마하메가와나를 권했습니다.",
+    "cover": [
+     221,
+     187,
+     105
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     88,
+     150,
+     134
+    ],
+    "ko": "가깝지만 조용함",
+    "cover": [
+     219,
+     184,
+     102
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     620,
+     86,
+     786,
+     136
+    ],
+    "ko": "담장과 망루로 둘러쌈",
+    "cover": [
+     218,
+     184,
+     102
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     320,
+     322,
+     476,
+     362
+    ],
+    "ko": "흰·푸른 연꽃 못",
+    "cover": [
+     221,
+     184,
+     101
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     410,
+     352,
+     560,
+     382
+    ],
+    "ko": "과일나무 그늘",
+    "cover": [
+     219,
+     182,
+     99
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     394,
+     770,
+     434
+    ],
+    "ko": "마힌다는 이를 받아들여 왕의 정자에서 편히 밤을 보냈습니다.",
+    "cover": [
+     223,
+     188,
+     101
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     310,
+     776,
+     438
+    ],
+    "ko": "다음 날 띳사 왕은 그 동산을 사방승가에 바쳤습니다.\n\n땅의 주인은 합장한 손을 들고 금 물병으로 물을 부었습니다. 마힌다가 땅을 받으니 띳사라마가 생겨났습니다.",
+    "cover": [
+     223,
+     186,
+     116
+    ],
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     146,
+     48,
+     386,
+     226
+    ],
+    "ko": "동산을 받은 바로 그때 땅이 크게 흔들리고 천둥이 울렸습니다. 사람들은 두려워했습니다.\n\n마힌다가 달랬습니다. “이곳은 랑까의 첫 승원입니다. 교법이 여기 세워졌기에 땅이 흔들리는 것입니다.”",
+    "cover": [
+     219,
+     188,
+     99
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     458,
+     36,
+     782,
+     82
+    ],
+    "ko": "결계된 구역",
+    "cover": [
+     221,
+     190,
+     101
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     458,
+     82,
+     782,
+     136
+    ],
+    "ko": "마힌다는 꽃을 떨어뜨려 승가가 흠 없이 일을 볼 자리를 정했습니다. 땅이 두 번째로 흔들렸습니다.",
+    "cover": [
+     220,
+     190,
+     100
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     20,
+     320,
+     300,
+     352
+    ],
+    "ko": "목욕간",
+    "cover": [
+     222,
+     191,
+     97
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     20,
+     352,
+     300,
+     444
+    ],
+    "ko": "다시 꽃을 뿌리자 세 번째로 흔들려, 훗날 목욕간과 시원한 못이 설 자리가 정해졌습니다.",
+    "cover": [
+     222,
+     192,
+     101
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     326,
+     560,
+     444
+    ],
+    "ko": "띳사 왕이 활짝 핀 재스민 꽃을 올리자 마힌다가 땅에 던졌고, 땅이 네 번째로 흔들렸습니다. 그가 예언했습니다. “위대한 영웅께서 앗삿타 나무 곁에서 붓다가 되셨다. 바로 그 나무가 이 자리에 설 것이다.”",
+    "cover": [
+     222,
+     187,
+     107
+    ],
+    "align": "center",
+    "em": 14,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     50,
+     420,
+     78
+    ],
+    "ko": "포살당",
+    "cover": [
+     209,
+     173,
+     84
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     78,
+     420,
+     124
+    ],
+    "ko": "다섯 번째로 흔들려 보름마다 빠띠목카를 외울 자리가 정해졌습니다.",
+    "cover": [
+     208,
+     172,
+     84
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     126,
+     420,
+     154
+    ],
+    "ko": "공양당",
+    "cover": [
+     208,
+     173,
+     84
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     154,
+     420,
+     228
+    ],
+    "ko": "여섯 번째로 흔들려 훗날 승가가 나눔 공양을 받을 자리가 정해졌습니다. 무리가 기뻐 외쳤습니다. “여기 위하라가 서리라!”",
+    "cover": [
+     204,
+     169,
+     84
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     50,
+     610,
+     182
+    ],
+    "ko": "왕이 가장 아름다운 꽃을 바치자 마힌다가 그것을 뿌렸고, 땅이 일곱 번째이자 마지막으로 흔들렸습니다.\n\n장로가 말했습니다. “학식 있는 이들이 여기 사는 한, 이 자리에 식당과 공양 강당이 서리라.”",
+    "cover": [
+     222,
+     198,
+     121
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     590,
+     96,
+     766,
+     148
+    ],
+    "ko": "예언의 설계도",
+    "cover": [
+     211,
+     182,
+     101
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     590,
+     152,
+     776,
+     380
+    ],
+    "ko": "1. 교법이 세워짐 (띳사라마)\n2. 결계된 구역\n3. 목욕간\n4. 보리수\n5. 포살당\n6. 공양당\n7. 식당",
+    "cover": [
+     213,
+     182,
+     100
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Earthquakes-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     352,
+     660,
+     380
+    ],
+    "ko": "왕의 동산이 바뀌었습니다",
+    "cover": [
+     231,
+     198,
+     125
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     120,
+     380,
+     680,
+     446
+    ],
+    "ko": "왕의 믿음과 장로의 지혜로 마하메가와나는 랑까 법의 심장이 되었습니다. 일곱 번의 땅 흔들림은 땅에 새겨진 거룩한 설계도였습니다.",
+    "cover": [
+     228,
+     196,
+     124
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
