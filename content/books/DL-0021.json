@@ -147,5 +147,15 @@
   "added": "2026-11-11",
   "order": null,
   "hidden": false,
-  "hide_update": false
+  "hide_update": false,
+  "parallel_editions": [
+    {
+      "lang": "pi",
+      "title": "Dhammapadapāḷi (Khuddakanikāya)",
+      "by": "Chaṭṭha Saṅgāyana Tipiṭaka",
+      "edition": "VRI 6차 결집본 (Vipassana Research Institute) — tipitaka-xml romn/s0502m.mul.xml",
+      "url": "https://github.com/VipassanaTech/tipitaka-xml/blob/main/romn/s0502m.mul.xml",
+      "note": "게송만 대조. 원서 쪽은 PTS 판 쪽."
+    }
+  ]
 }
