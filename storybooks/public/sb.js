@@ -275,14 +275,20 @@
   // 받고 풀고 그리는 데 오래 걸림. 전체 화면·확대하면 원본으로 바꾸고, 멀리 떨어진 그림은 다시 800px 로 돌려 휴대폰 메모리를 덜 씀.
   const coarse = matchMedia('(pointer:coarse)').matches || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
   const fullNow = () => document.fullscreenElement === sv || sv.classList.contains('sv-max') || sv.classList.contains('sv-rot');
-  const wantBig = () => !coarse || fullNow() || Z.s > 1;
+  // 2026-11-29 (세 번째 '넘기기 느림'): 휴대폰은 전체 화면·가로 돌림에서도 넘기는 동안은 800px — 원본(약 1MB)을 앞뒤 넉 장씩 받느라 느렸음.
+  // 한 쪽에 0.7초 머물면 그 쪽만 원본으로 바꿈. 데이터 절약을 켜면 늘 800px (전에는 돌림 화면에서 절약 설정이 무시됐음).
+  const saving = () => { try { return !!localStorage.getItem('sb-save'); } catch (e) { return false; } };
+  const wantBig = () => !saving() && (!coarse || Z.s > 1);
+  const sharpen = i => { clearTimeout(sharpen.t); if (!coarse || saving() || !fullNow()) return;
+    sharpen.t = setTimeout(() => { if (cur !== i) return; const im = pages[i]?.querySelector('img'); if (im && im.dataset.big) setSrc(im, im.dataset.big); }, 700); };
   const setSrc = (im, u) => { if (!u || im.getAttribute('src') === u || im.dataset.want === u) return;
     im.dataset.want = u; const n = new Image(); n.src = u;
     (n.decode ? n.decode() : Promise.resolve()).catch(() => {}).then(() => { if (im.dataset.want === u) im.src = u; }); };
   const warm = i => { const big = wantBig();
     pages.forEach((pg, j) => { const im = pg.querySelector('img'); if (!im) return; const d = j - i;
       if (d >= -1 && d <= 3) { im.loading = 'eager'; setSrc(im, big ? im.dataset.big : im.dataset.s); }
-      else if (coarse && Math.abs(d) > 5 && im.getAttribute('src') !== im.dataset.s && im.complete) { im.dataset.want = ''; im.src = im.dataset.s; } }); };
+      else if (coarse && Math.abs(d) > 2 && im.getAttribute('src') !== im.dataset.s && im.complete) { im.dataset.want = ''; im.src = im.dataset.s; } });
+    sharpen(i); };
   new MutationObserver(() => { clearTimeout(warm.t); warm.t = setTimeout(() => cur >= 0 && warm(cur), 120); }).observe(sv, { attributes: true, attributeFilter: ['class'] });
   document.addEventListener('fullscreenchange', () => setTimeout(() => cur >= 0 && warm(cur), 150));
   // 내 서재: 책마다 마지막으로 읽던 이야기와 쪽 (운영자 요청, 2026-11-14)
@@ -756,8 +762,8 @@ const PALI = (() => {
   const saveBtn = sv.querySelector('.sv-save');
   const setSave = on => {
     saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    sv.querySelectorAll('.sv-page img').forEach(im => { const u = on ? im.dataset.s : im.dataset.big; if (im.getAttribute('src') !== u) im.src = u; });
     try { localStorage.setItem('sb-save', on ? '1' : ''); } catch (e) {}
+    if (cur >= 0) warm(cur);  // 모든 쪽을 한꺼번에 다시 받지 않고, 지금 쪽 둘레만
   };
   saveBtn.onclick = () => setSave(saveBtn.getAttribute('aria-pressed') !== 'true');
   try { if (localStorage.getItem('sb-save')) setSave(true); } catch (e) {}
