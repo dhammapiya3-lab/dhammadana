@@ -126,13 +126,18 @@ const vidsOf = b => (b.videos || []).filter(x => x && /^https?:\/\//.test(String
 const origSrcs = b => { const os = (b.originals || []).filter(o => o && o.lang); const many = new Set(os.map(o => o.lang)).size > 1;
   return os.flatMap(o => [...(Array.isArray(o.sources) ? o.sources : []), ...(o.source ? [o.source] : [])].map(u => String(u && u.url || u || '').trim()).filter(u => /^https?:\/\//.test(u)).map(u => ({ url: u, lang: many ? o.lang : '', host: (/^https?:\/\/(?:www\.)?([^/?#]+)/.exec(u) || [, ''])[1] }))); };
 const OLC = { 빠알리어: 'pi', 영어: 'en', 미얀마어: 'my', 태국어: 'th', 싱할라어: 'si', 기타: 'etc' };
-const origsOf = b => (b.originals || []).filter(o => o && o.lang && o.mode !== 'none' && String(o.url || '').trim()).map(o => {
-  const u = String(o.url).trim();
-  if (o.mode === 'link' || /^https?:\/\//.test(u)) return { lang: o.lang, url: fileUrl(u), ext: o.mode === 'link', site: o.site || '' };
-  const kind = 'orig_' + (OLC[o.lang] || 'etc'), x = (/\.(\w+)$/.exec(u) || [, 'pdf'])[1].toLowerCase();
-  (DOWNLOADS[b.id] = DOWNLOADS[b.id] || {})[kind] = { key: u.replace(/^\//, ''), name: safeName(`${b.title}_원서_${o.lang}`) + '.' + x };
-  return { lang: o.lang, url: `/download/${b.id}/${kind}`, ext: false, site: '' };
-});
+// 여러 원서 (운영자 요청, 2026-11-30): 같은 언어의 원서 파일이 여럿이면 originals 에 줄마다 하나씩, name(원서 이름 — 예: 『မဟာဒါန』·1995 초판)을 붙여 단추마다 따로 내려받음
+//   주소는 언어마다 첫 파일 orig_my, 둘째부터 orig_my_2·orig_my_3 … (예전 주소 그대로 살아 있게)
+const origsOf = b => { const L = (b.originals || []).filter(o => o && o.lang && o.mode !== 'none' && String(o.url || '').trim()), seen = {};
+  const many = l => L.filter(o => o.lang === l).length > 1;
+  return L.map(o => {
+  const u = String(o.url).trim(), nm = String(o.name || '').trim(), lab = `원서(${o.lang})${nm ? ' ' + nm : many(o.lang) ? ' ' + ((seen[o.lang] || 0) + 1) : ''}`;
+  const n = seen[o.lang] = (seen[o.lang] || 0) + 1;
+  if (o.mode === 'link' || /^https?:\/\//.test(u)) return { lang: o.lang, name: nm, label: lab, url: fileUrl(u), ext: o.mode === 'link', site: o.site || '' };
+  const kind = 'orig_' + (OLC[o.lang] || 'etc') + (n > 1 ? '_' + n : ''), x = (/\.(\w+)$/.exec(u) || [, 'pdf'])[1].toLowerCase();
+  (DOWNLOADS[b.id] = DOWNLOADS[b.id] || {})[kind] = { key: u.replace(/^\//, ''), name: safeName(`${b.title}_원서_${o.lang}${nm ? '_' + nm : n > 1 ? '_' + n : ''}`) + '.' + x };
+  return { lang: o.lang, name: nm, label: lab, url: `/download/${b.id}/${kind}`, ext: false, site: '' };
+}); };
 // 점자 파일 (운영자 요청, 2026-11-19): 책 JSON braille [{format, mode: file|link, url, site, org, sponsor, year, collection, made, updated, note}] → 일반·단순 화면 '점자 파일 내려받기'
 const brlOf = b => { const L = (b.braille || []).filter(o => o && o.mode !== 'none' && String(o.url || '').trim()); return L.map(o => {
   const u = String(o.url).trim(), x = (/\.(\w+)$/.exec(u) || [, 'brf'])[1].toLowerCase(), F = String(o.format || x).toUpperCase();
@@ -807,7 +812,7 @@ for (const b of BOOKS) {
     ${pl ? `<div style="margin:2px 0 8px"><a class="small" href="/dhammatalk/?pl=${pl.id}">▶ ${esc(t.name)}의 법문 바로 듣기</a></div>` : ''}
     </div><aside class="d-side"><div class="get-box"><div class="gb-title">이 책 읽어보기</div><div class="actions">${e.reader ? `<a class="btn" href="/read/${b.id}/">온라인으로 읽기</a>` : ''}${e.reader && AUDIO[b.id] ? (AUDIO[b.id].human ? `<a class="btn" href="/read/${b.id}/?audio=1" title="화면을 끄거나 다른 앱을 써도 계속 들립니다">🎧 오디오북으로 듣기</a>` : `<a class="btn" href="/read/${b.id}/?audio=1" title="기계 음성(TTS)으로 만든 오디오북입니다. 화면을 끄거나 다른 앱을 써도 계속 들립니다" aria-label="TTS 오디오북으로 듣기 (기계 음성)">🎧 TTS 오디오북으로 듣기</a>`) : ''}
       ${f.filter(x => x.k !== '온라인 읽기').map(x => x.ext ? `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">${x.name} 내려받기 ↗</a>` : `<a class="btn ghost" href="${esc(x.url)}" download>${x.name} 내려받기</a>`).join('')}
-      ${origsOf(b).map(x => x.ext ? `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">원서(${esc(x.lang)}) 내려받기 ↗</a>` : `<a class="btn ghost" href="${esc(x.url)}" download>원서(${esc(x.lang)}) 내려받기</a>`).join('')}
+      ${origsOf(b).map(x => x.ext ? `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} 내려받기 ↗</a>` : `<a class="btn ghost" href="${esc(x.url)}" download>${esc(x.label)} 내려받기</a>`).join('')}
       ${brlOf(b).map(x => `<a class="btn ghost" href="${esc(x.url)}"${x.ext ? ' target="_blank" rel="noopener"' : ' download'}>${esc(x.label)}${x.ext ? ' ↗' : ''}</a>`).join('')}
       ${(b.stores || []).filter(x => x && /^https?:\/\//.test(String(x.url || '').trim())).map(x => `<a class="btn ghost" href="${esc(String(x.url).trim())}" target="_blank" rel="noopener">${esc((x.name || '').trim() ? x.name.trim() + ' 바로가기' : '인터넷 서점 바로가기')} ↗</a>`).join('')}
       ${vidsOf(b).map(x => `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`).join('')}
@@ -1228,7 +1233,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     for (const x of brlOf(b)) rows.push({ href: x.url, ic: '⠿', kind: 'file', dl: !x.ext, ext: x.ext, cols: [x.label + (x.ext ? ' (다른 사이트에서)' : ''), x.info.map(([k, v]) => `${k}: ${v}`).join(', ').replace(/\n/g, ' ')] });
     if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기', '본문 글만 담은 파일 — 점자정보단말기·데이지 플레이어·메모장에서 읽기'] });
     for (const x of f) rows.push({ href: x.url, ic: x.k === 'PDF' ? '📄' : x.k === 'EPUB' ? '📘' : '📝', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.name} ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? x.site : '파일'] });
-    for (const x of origsOf(b)) rows.push({ href: x.url, ic: '🌐', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`원서(${x.lang}) ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? (x.site || '다른 사이트') : '번역의 바탕이 된 원서 파일'] });  // 원서 파일 — 일반 화면처럼 PDF·EPUB·HWP 다음 (2026-11-19 검수: 단순 화면에 빠져 있던 것)
+    for (const x of origsOf(b)) rows.push({ href: x.url, ic: '🌐', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.label} ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? (x.site || '다른 사이트') : '번역의 바탕이 된 원서 파일'] });  // 원서 파일 — 일반 화면처럼 PDF·EPUB·HWP 다음 (2026-11-19 검수: 단순 화면에 빠져 있던 것)
     for (const x of vidsOf(b)) rows.push({ href: x.url, ic: '🎬', kind: 'file', ext: true, cols: [x.label + ' (다른 사이트에서)', (() => { try { return new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) { return ''; } })()] });  // 법문 영상 (2026-11-23)
     rows.push({ href: `/simple/book/${b.id}/about/`, ic: 'ℹ️', kind: 'about', cols: ['책 소개', '지은이·옮긴이·펴낸 곳·소개 글·차례'] });
     rows.push({ href: `/simple/book/${b.id}/license/`, ic: '⚖️', kind: 'license', cols: ['라이선스', b.license ? `이용 조건: ${b.license}` : '이용 조건'] });

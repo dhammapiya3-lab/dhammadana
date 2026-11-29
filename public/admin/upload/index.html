@@ -55,6 +55,11 @@
       <h2>2. 파일 종류</h2>
       <div class="seg2"><label><input type="radio" name="kind" value="pdf" checked>PDF<br><small>화면(온라인)용</small></label><label><input type="radio" name="kind" value="pdf_print">PDF<br><small>인쇄용 (본문)</small></label><label><input type="radio" name="kind" value="pdf_cover">PDF<br><small>인쇄용 표지</small></label><label><input type="radio" name="kind" value="epub">EPUB</label><label><input type="radio" name="kind" value="hwp">HWP<br><small>한글 파일</small></label><label><input type="radio" name="kind" value="orig">원서<br><small>원본 언어 파일</small></label><label><input type="radio" name="kind" value="braille">점자<br><small>점자 파일</small></label></div>
       <div class="row" id="olangRow" hidden style="margin-top:10px"><label for="olang">원서 언어</label><select id="olang"><option>빠알리어</option><option>영어</option><option>미얀마어</option><option>태국어</option><option>싱할라어</option><option>기타</option></select></div>
+      <div id="onameBox" hidden style="margin-top:8px">
+        <div class="row"><label for="oname">원서 이름</label><input id="oname" placeholder="예: 『မဟာဒါန』 · 1995 초판 (같은 언어 원서가 하나뿐이면 비워 두세요)"></div>
+        <p class="note">같은 언어의 원서가 여러 개면 이름을 붙여 주세요 — 책 소개에 '원서(미얀마어) 『မဟာဒါန』 내려받기'처럼 원서마다 단추가 따로 생깁니다. 같은 언어·같은 이름으로 다시 올리면 바뀌고, 다른 이름이면 더해집니다.</p>
+        <div class="row"><span>파일 여러 개</span><label style="font-weight:400"><input type="radio" name="omulti" value="each" checked> 따로따로 올리기 (원서마다 단추, 파일 이름이 원서 이름)</label><label style="font-weight:400"><input type="radio" name="omulti" value="zip"> zip 하나로 묶기 (단추 하나)</label></div>
+      </div>
       <div id="brlBox" hidden style="margin-top:10px">
         <p class="note">책 소개(일반·단순 화면)에 '점자 파일 내려받기' 단추가 생기고, 아래 정보가 함께 보입니다. 판과 상관없이 책에 붙고, 같은 형식(BRF 등)으로 다시 올리면 바뀝니다. BRF·BRL·BBF·DXB·HWP·TXT·PDF·DOCX·ZIP. 여러 파일(권마다 따로 된 점자 파일 등)은 한꺼번에 고르면 zip 하나로 묶어 올립니다. 정보는 비워 두어도 되고, 나중에 관리자 화면 책의 '점자 파일'에서 고칠 수 있습니다.</p>
         <div class="row"><label for="bOrg">제작 기관</label><input id="bOrg" placeholder="예: OO점자도서관"></div>
@@ -65,7 +70,7 @@
         <div class="row"><label for="bUpd">파일 수정한 날짜</label><input id="bUpd" type="date"></div>
         <p class="note">파일을 고르면 '파일 수정한 날짜'에 그 파일의 수정 날짜가 저절로 들어갑니다(처음 올리는 파일이면 '만든 날짜'에도). 다르면 고쳐 주세요.</p>
       </div>
-      <p class="note" id="olangNote" hidden>책 소개에 '원서(미얀마어) 내려받기'처럼 단추가 생깁니다. 판과 상관없이 책에 하나씩(언어마다) 붙고, 같은 언어로 다시 올리면 바뀝니다. PDF·EPUB·HWP·DOCX·ZIP·TXT. <b>원서 파일이 여러 개면</b> 한꺼번에 고르거나 끌어다 놓으세요 — 저절로 zip 파일 하나로 묶어서 올립니다(이미 묶은 zip 을 올려도 됩니다).</p>
+      <p class="note" id="olangNote" hidden>책 소개에 '원서(미얀마어) 내려받기'처럼 단추가 생깁니다. 판과 상관없이 책에 하나씩(언어마다) 붙고, 같은 언어로 다시 올리면 바뀝니다. PDF·EPUB·HWP·DOCX·ZIP·TXT. <b>원서 파일이 여러 개면</b> 한꺼번에 고르거나 끌어다 놓으세요 — 위에서 '따로따로'면 원서마다 내려받기 단추가 따로, 'zip 하나로'면 묶어서 단추 하나로 올립니다(이미 묶은 zip 을 올려도 됩니다).</p>
     </div>
     <div class="card">
       <h2>3. 파일 올리기</h2>
@@ -179,7 +184,7 @@ async function pickBook(){
 }
 const kind=()=>document.querySelector('input[name=kind]:checked').value;
 // 원서 파일 (운영자 요청, 2026-11-18): 책 JSON originals [{lang, mode:'file', url}] → 책 소개 '원서(미얀마어) 내려받기'
-function kindUpd(){ const o=kind()==='orig'; $('#olangRow').hidden=!o; $('#olangNote').hidden=!o; $('#brlBox').hidden=kind()!=='braille'; brlFill(); }
+function kindUpd(){ const o=kind()==='orig'; $('#olangRow').hidden=!o; $('#onameBox').hidden=!o; $('#olangNote').hidden=!o; $('#brlBox').hidden=kind()!=='braille'; brlFill(); }
 // 점자 파일 (운영자 요청, 2026-11-19): 책 JSON braille [{format, mode, url, org, sponsor, year, collection, made, updated, note}] — 형식마다 하나
 const BRL_EXT=['brf','brl','bbf','dxb','pdf','hwp','hwpx','docx','doc','zip','txt'];
 const dstr=t=>{ const d=new Date(t); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
@@ -203,7 +208,7 @@ function setFile(f){
   else if(ext==='hwp'||ext==='hwpx') document.querySelector('input[name=kind][value=hwp]').checked=true;
   else if(kind()==='epub'||kind()==='hwp') document.querySelector('input[name=kind][value=pdf]').checked=true;
   ZINNER=null; if(isB&&ext==='zip') zipNames(f).then(n=>{ if(FILE===f) ZINNER=zipInner(n); });
-  FILE=f; $('#picked').textContent=`고른 파일: ${f.name} (${(f.size/1048576).toFixed(1)}MB)`; $('#out').innerHTML=''; brlFill(); upd();
+  MULTI=null; FILE=f; $('#picked').textContent=`고른 파일: ${f.name} (${(f.size/1048576).toFixed(1)}MB)`; $('#out').innerHTML=''; brlFill(); upd();
 }
 function upd(){ $('#go').disabled=!(BOOK&&FILE&&!$('#ed').disabled); }
 const drop=$('#drop');
@@ -214,7 +219,7 @@ $('#file').onchange=e=>setFiles(e.target.files);
 drop.addEventListener('drop',e=>setFiles(e.dataTransfer.files));
 // 원서 파일이 여러 개면 브라우저에서 zip 하나로 묶음 (운영자 요청, 2026-11-18) — 다른 종류는 첫 파일만
 // zip 안 파일의 실제 형식 (운영자 요청, 2026-11-20 — 책 소개에 'ZIP' 대신 'BBF 2개 파일' 처럼): 점자 zip 을 올리면 책 JSON braille 의 inner·files 에 적음
-let ZINNER=null;
+let ZINNER=null, MULTI=null;  // MULTI: 원서 여러 개를 따로따로 올릴 때 고른 파일들 (운영자 요청, 2026-11-30)
 function zipInner(names){ names=names.filter(n=>!/\/$/.test(n)&&!/(^|\/)(__MACOSX|\.)/.test(n)); const X=[...new Set(names.map(n=>(n.split('.').pop()||'').toUpperCase()).filter(Boolean))]; return names.length?{inner:X.join('·'),files:names.length}:null; }
 async function zipNames(f){ try{ const ff=await loadFflate(), names=[]; ff.unzipSync(new Uint8Array(await f.arrayBuffer()),{filter:x=>{names.push(x.name);return false;}}); return names; }catch(e){ return []; } }
 async function setFiles(list){
@@ -222,6 +227,14 @@ async function setFiles(list){
   if(fs.length===1) return setFile(fs[0]);
   if(kind()!=='orig'&&kind()!=='braille'){ show('err','파일은 하나씩 올려 주세요. (원서·점자 파일 여러 개를 묶어 올리려면 \'원서\'나 \'점자\'를 먼저 고르세요)'); return; }
   if(!BOOK){ show('err','먼저 책을 골라 주세요.'); return; }
+  if(kind()==='orig'&&(document.querySelector('input[name=omulti]:checked')||{}).value==='each'){
+    const bad=fs.find(f=>!['pdf','epub','hwp','hwpx','docx','doc','zip','txt'].includes((f.name.split('.').pop()||'').toLowerCase()));
+    if(bad){ show('err',`원서는 PDF·EPUB·HWP·DOCX·ZIP·TXT 파일만 올릴 수 있습니다: ${esc(bad.name)}`); return; }
+    if(fs.some(f=>f.size>2*1024*1024*1024)){ show('err','2GB보다 큰 파일이 있습니다.'); return; }
+    MULTI=fs; FILE=fs[0]; $('#out').innerHTML='';
+    $('#picked').innerHTML=`고른 원서 ${fs.length}개 — 따로따로 올리고 원서마다 내려받기 단추를 만듭니다 (원서 이름 = 파일 이름):<br>`+fs.map(f=>`· ${esc(oName(f))} (${(f.size/1048576).toFixed(1)}MB)`).join('<br>');
+    upd(); return;
+  }
   const tot=fs.reduce((a,f)=>a+f.size,0);
   if(tot>1024*1024*1024){ show('err','여러 파일을 합친 크기가 1GB보다 큽니다. 나눠서 묶어 올려 주세요.'); return; }
   show('',`파일 ${fs.length}개를 zip 하나로 묶는 중…`);
@@ -234,16 +247,23 @@ async function setFiles(list){
     $('#picked').textContent=`고른 파일 ${fs.length}개를 묶음: ${zf.name} (${(zf.size/1048576).toFixed(1)}MB) — ${fs.map(f=>f.name).join(', ')}`;
   }catch(e){ show('err','zip 으로 묶지 못했습니다: '+e.message); }
 }
+const oName=f=>{ const n=f.name.normalize('NFC'), i=n.lastIndexOf('.'); return (i>0?n.slice(0,i):n).trim(); };
+const oSafe=n=>String(n||'').normalize('NFC').replace(/[\/\\?#%*:|"<>\u0000-\u001f]+/g,'_').replace(/\s+/g,'_').replace(/^_+|_+$/g,'').slice(0,60);
 function show(cls,html){ $('#out').innerHTML=`<div class="msg ${cls}">${html}</div>`; }
 
 $('#go').onclick=async()=>{
   const k=kind(), ei=+$('#ed').value, ed=BOOK.editions[ei], OL=$('#olang').value, ext=(k==='orig'||k==='braille')?(FILE.name.split('.').pop()||'').toLowerCase():k==='epub'?'epub':k==='hwp'?(/\.hwpx$/i.test(FILE.name)?'hwpx':'hwp'):'pdf';
   const KN=k==='braille'?`점자 파일(${ext.toUpperCase()})`:k==='orig'?`원서(${OL})`:{pdf:'화면용 PDF',pdf_print:'인쇄용 PDF (본문)',pdf_cover:'인쇄용 표지 PDF',epub:'EPUB',hwp:'HWP (한글 파일)'}[k];
-  if(!FILE.name.toLowerCase().endsWith('.'+ext)){ show('err',`고른 종류(${KN})와 파일이 다릅니다.`); return; }
+  if(!MULTI&&!FILE.name.toLowerCase().endsWith('.'+ext)){ show('err',`고른 종류(${KN})와 파일이 다릅니다.`); return; }
   const label=(ed.label||('판'+(ei+1))).replace(/[\/\\\s]+/g,'');
-  const key=k==='braille'?`braille/${BOOK.id}/${BOOK.id}_점자.${ext}`:k==='orig'?`orig/${BOOK.id}/${BOOK.id}_원서_${OL}.${ext}`:`${k==='hwp'?'hwp':ext}/${BOOK.id}/${BOOK.id}_${label}${{pdf_print:'_인쇄용',pdf_cover:'_인쇄용표지'}[k]||''}.${ext}`;
+  // 원서: 이름을 붙이면 같은 언어의 다른 원서와 따로 (운영자 요청, 2026-11-30)
+  const okey=(f,nm)=>{ const x=(f.name.split('.').pop()||'').toLowerCase(), sn=oSafe(nm); return `orig/${BOOK.id}/${BOOK.id}_원서_${OL}${sn?'_'+sn:''}.${x}`; };
+  const ONE=k==='orig'?$('#oname').value.trim():'';
+  const JOBS=MULTI?MULTI.map(f=>({f,nm:oName(f),key:okey(f,oName(f))})):[{f:FILE,nm:ONE,key:k==='braille'?`braille/${BOOK.id}/${BOOK.id}_점자.${ext}`:k==='orig'?okey(FILE,ONE):`${k==='hwp'?'hwp':ext}/${BOOK.id}/${BOOK.id}_${label}${{pdf_print:'_인쇄용',pdf_cover:'_인쇄용표지'}[k]||''}.${ext}`}];
+  const key=JOBS[0].key;
   $('#go').disabled=true; $('#prog').hidden=false; $('#prog').value=0; show('', '올리는 중…');
   try{
+   for(const [ji,J] of JOBS.entries()){ const FILE=J.f, key=J.key; if(JOBS.length>1) show('', `올리는 중… (${ji+1}/${JOBS.length}) ${esc(J.nm)}`);
     // 한 번 보내기 (h: 덧붙일 머리글, body: 보낼 것, base·span: 진행 막대 몫)
     const send=(h,body,base=0,span=100)=>new Promise((res,rej)=>{
       const x=new XMLHttpRequest(); x.open('POST','/api/upload');
@@ -269,6 +289,7 @@ $('#go').onclick=async()=>{
         await send({'x-mp':'complete','x-upload-id':uploadId,'content-type':'application/json'},JSON.stringify(parts));
       }catch(e){ try{ await send({'x-mp':'abort','x-upload-id':uploadId},''); }catch(_){} throw e; }
     }
+   }
     $('#prog').value=100; show('', '파일을 올렸습니다. 책 정보에 연결하는 중…');
     // 책 정보 고치기 (최신 내용을 다시 받아서 고침, 겹치면 몇 번 다시 시도)
     let b, e2, done=false;
@@ -279,7 +300,13 @@ $('#go').onclick=async()=>{
       if(k==='braille'){ const F=ext.toUpperCase(), old=(b.braille||[]).find(x=>x&&String(x.format||'').toUpperCase()===F)||{};
         const v=id=>$('#'+id).value.trim();
         b.braille=[...(b.braille||[]).filter(x=>x&&String(x.format||'').toUpperCase()!==F),{note:'',...old,format:F,mode:'file',url:key,site:'',org:v('bOrg'),sponsor:v('bSp'),year:v('bYear'),collection:v('bCol'),made:v('bMade'),updated:v('bUpd'),...(ext==='zip'&&ZINNER?ZINNER:{inner:'',files:''})}]; e2={label:''}; }
-      else if(k==='orig'){ const old=(b.originals||[]).find(x=>x&&x.lang===OL)||{}; b.originals=[...(b.originals||[]).filter(x=>x&&x.lang!==OL),{...old,lang:OL,mode:'file',url:key}]; e2={label:''}; }
+      else if(k==='orig'){ b.originals=(b.originals||[]).filter(Boolean);
+        for(const J of JOBS){ const same=x=>x.lang===OL&&String(x.name||'').trim()===J.nm, i=b.originals.findIndex(same);
+          // 이름 없는 원서를 처음으로 이름 붙여 더할 때, 그 언어에 파일 없이 출처 주소만 있는 줄이 하나뿐이면 그 줄을 씀
+          const j=i>=0?i:b.originals.findIndex(x=>x.lang===OL&&!String(x.name||'').trim()&&(!J.nm||!String(x.url||'').trim()));
+          const row={...(j>=0?b.originals[j]:{}),lang:OL,mode:'file',url:J.key}; if(J.nm) row.name=J.nm; else delete row.name;
+          if(j>=0) b.originals[j]=row; else b.originals.push(row); }
+        e2={label:''}; }
       else { e2[k]={site:'',created:'',...(e2[k]||{}),mode:'file',url:key};
       delete e2.file_created; delete e2.file_created_print; }
       const put=await gh(`/contents/content/books/${bf(BOOK.id)}.json`,{method:'PUT',headers:{'content-type':'application/json'},
@@ -287,8 +314,8 @@ $('#go').onclick=async()=>{
       done=put.ok;
     }
     if(!done) throw new Error('파일은 올렸지만 책 정보 연결에 실패했습니다. 관리자 화면에서 '+KN+' 주소에 '+key+' 를 적어 주세요.');
-    BOOK=b; FILE=null; $('#picked').textContent=''; $('#file').value='';
-    show('ok',`다 됐습니다! 『${esc(b.title)}』 ${esc(e2.label||'')} ${KN}을(를) 올리고 연결했습니다.<br>1~2분 뒤 <a href="/book/${b.id}/" target="_blank" rel="noopener">책 페이지 ↗</a>에 내려받기 단추가 나타납니다.<br><b>관리자 화면이 다른 창에 열려 있다면, 그 책을 고치기 전에 꼭 새로고침(F5)해 주세요.</b> 새로고침 없이 저장하면 방금 연결한 파일이 지워질 수 있습니다.`);
+    BOOK=b; FILE=null; MULTI=null; $('#oname').value=''; $('#picked').textContent=''; $('#file').value='';
+    show('ok',`다 됐습니다! 『${esc(b.title)}』 ${esc(e2.label||'')} ${KN}${JOBS.length>1?` ${JOBS.length}개`:JOBS[0].nm?' '+esc(JOBS[0].nm):''}을(를) 올리고 연결했습니다.<br>1~2분 뒤 <a href="/book/${b.id}/" target="_blank" rel="noopener">책 페이지 ↗</a>에 내려받기 단추가 나타납니다.<br><b>관리자 화면이 다른 창에 열려 있다면, 그 책을 고치기 전에 꼭 새로고침(F5)해 주세요.</b> 새로고침 없이 저장하면 방금 연결한 파일이 지워질 수 있습니다.`);
     pickBook();
   }catch(err){ show('err',esc(err.message)); }
   finally{ $('#prog').hidden=true; upd(); }
