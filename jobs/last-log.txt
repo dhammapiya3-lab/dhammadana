@@ -1,12 +1,47 @@
-자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 343 편
+Foremost-Monks 18-Sivali 15 장
+Foremost-Monks 30-Ananda 34 장
+Jataka 001-The-Waterless-Desert 15 장
+Jataka 002-The-Well-of-Perseverance 15 장
+Jataka 005-The-Measure-of-Rice 14 장
+Jataka 006-The-Water-Rakkhasa 15 장
+Jataka 011-The-Wisdom-of-Lakkhana 10 장
+Jataka 012-The-Golden-Deer 14 장
+Jataka 018-The-Sacrificial-Goat 14 장
+Jataka 022-The-Teaching-of-the-Dog 14 장
+검수 Jataka/026-The-State-Elephant 10번 그림 상자2 [자리] 한글이 원래 글 자리(1178,1205-1275,1254)에서 벗어남 (836,1239)
+Jataka 026-The-State-Elephant 13 장
+Jataka 027-Elephant-and-Dog 13 장
+Jataka 028-Nandivisala 12 장
+Jataka 032-The-Peacocks-Dance 12 장
+Jataka 039-Nanda-and-the-Hoard 12 장
+Jataka 044-The-Son-and-the-Mosquito 13 장
+Jataka 046-The-Folly-of-the-Monkeys 13 장
+Jataka 048-The-Rain-of-Ruin 15 장
+자동 검수: 문제 의심 1 곳
+R2 에 올림: 573 개 / 한글판 이야기 343 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 404 27150바이트
-내려받기 파일: 0 묶음 새로 만듦
+공개 주소 확인: 200 1561113바이트
+이야기 Foremost-Monks/18-Sivali {'pdf': 22567025, 'zip': 22302007, 'n': 15}
+이야기 Foremost-Monks/30-Ananda {'pdf': 44203826, 'zip': 43931252, 'n': 34}
+책 Foremost-Monks {'pdf': 1122358502, 'pdfs': 118348282, 'zip': 1121815652, 'stories': 38, 'n': 802}
+이야기 Jataka/001-The-Waterless-Desert {'pdf': 14219137, 'zip': 13953774, 'n': 15}
+이야기 Jataka/002-The-Well-of-Perseverance {'pdf': 17757575, 'zip': 17489452, 'n': 15}
+이야기 Jataka/005-The-Measure-of-Rice {'pdf': 17187596, 'zip': 16924212, 'n': 14}
+이야기 Jataka/006-The-Water-Rakkhasa {'pdf': 18956240, 'zip': 18689819, 'n': 15}
+이야기 Jataka/011-The-Wisdom-of-Lakkhana {'pdf': 12183522, 'zip': 11919554, 'n': 10}
+이야기 Jataka/012-The-Golden-Deer {'pdf': 18806410, 'zip': 18542193, 'n': 14}
+이야기 Jataka/018-The-Sacrificial-Goat {'pdf': 16361848, 'zip': 16091465, 'n': 14}
+이야기 Jataka/022-The-Teaching-of-the-Dog {'pdf': 17700315, 'zip': 17435117, 'n': 14}
+이야기 Jataka/026-The-State-Elephant {'pdf': 16506290, 'zip': 16240121, 'n': 13}
+이야기 Jataka/027-Elephant-and-Dog {'pdf': 16820906, 'zip': 16556074, 'n': 13}
+이야기 Jataka/028-Nandivisala {'pdf': 14832989, 'zip': 14564812, 'n': 12}
+이야기 Jataka/032-The-Peacocks-Dance {'pdf': 16728169, 'zip': 16463743, 'n': 12}
+이야기 Jataka/046-The-Folly-of-the-Monkeys {'pdf': 15938957, 'zip': 15666801, 'n': 13}
+이야기 Jataka/039-Nanda-and-the-Hoard {'pdf': 13799993, 'zip': 13530575, 'n': 12}
+이야기 Jataka/044-The-Son-and-the-Mosquito {'pdf': 14994469, 'zip': 14725052, 'n': 13}
+이야기 Jataka/048-The-Rain-of-Ruin {'pdf': 16687085, 'zip': 16422605, 'n': 15}
+책 Jataka {'pdf': 494063982, 'pdfs': 50568528, 'zip': 493654226, 'stories': 32, 'n': 422}
+내려받기 파일: 20 묶음 새로 만듦
 글로 보기: 343 이야기
 18-Verses-2
 08-Light-of-Asia
