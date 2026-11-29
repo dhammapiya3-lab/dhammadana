@@ -1,84 +1,31 @@
-Dipavamsa 15-The-Relics-the-Buddhas-and-Queen-Anula 14 장
+Dipavamsa 16-The-Bodhi-Tree 13 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 75 개 / 한글판 이야기 364 편
+R2 에 올림: 73 개 / 한글판 이야기 365 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1407636바이트
-이야기 Dipavamsa/15-The-Relics-the-Buddhas-and-Queen-Anula {'pdf': 13479155, 'zip': 13207707, 'n': 14}
-책 Dipavamsa {'pdf': 199171495, 'pdfs': 22916076, 'zip': 198859038, 'stories': 15, 'n': 193}
+공개 주소 확인: 200 733830바이트
+이야기 Dipavamsa/16-The-Bodhi-Tree {'pdf': 13893172, 'zip': 13636502, 'n': 13}
+책 Dipavamsa {'pdf': 212812638, 'pdfs': 24489684, 'zip': 212495170, 'stories': 16, 'n': 206}
 내려받기 파일: 2 묶음 새로 만듦
-글로 보기: 364 이야기
+글로 보기: 365 이야기
+Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="DEmgbfp'
 18-Verses-2
+Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="tb5flCG'
 08-Light-of-Asia
+Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="9fAfXHp'
 04-Kalavaliya-the-Treasurer
+Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="7fsTXlT'
 34-Woodpecker
+Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="+jYgDll'
 20-The-Brahmin-Soma
+Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="MfJptwe'
 29-30-Escape-from-Samsara
+Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="QJ+cTVv'
 13-11
+Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="xWkOPA/'
 08-Last-Years
+Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="3ilTrmO'
 5-The-Complete-Emancipation-of-the-Elders
+Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="KJNNJIV'
 22-Vasabha-to-Mahasena
-Traceback (most recent call last):
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 95, in <module>
-    main()
-    ~~~~^^
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 76, in main
-    res = list(ex.map(lambda i: one(slug, sf, i, sf in keep), imgs))
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 639, in result_iterator
-    yield _result_or_cancel(fs.pop())
-          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 311, in _result_or_cancel
-    return fut.result(timeout)
-           ~~~~~~~~~~^^^^^^^^^
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
-    return self.__get_result()
-           ~~~~~~~~~~~~~~~~~^^
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
-    raise self._exception
-  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 76, in <lambda>
-    res = list(ex.map(lambda i: one(slug, sf, i, sf in keep), imgs))
-                                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 35, in one
-    data = get(url)
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 21, in get
-    raise err
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 17, in get
-    with urllib.request.urlopen(req, timeout=120) as r:
-         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
-    return opener.open(url, data, timeout)
-           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 487, in open
-    response = self._open(req, data)
-  File "/usr/lib/python3.14/urllib/request.py", line 504, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-                              '_open', req)
-  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
-    result = func(*args)
-  File "/usr/lib/python3.14/urllib/request.py", line 1369, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                        context=self._context)
-                        ^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 1321, in do_open
-    h.request(req.get_method(), req.selector, req.data, headers,
-    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-              encode_chunked=req.has_header('Transfer-encoding'))
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/http/client.py", line 1367, in request
-    self._send_request(method, url, body, headers, encode_chunked)
-    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/http/client.py", line 1378, in _send_request
-    self.putrequest(method, url, **skips)
-    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/http/client.py", line 1212, in putrequest
-    self._validate_path(url)
-    ~~~~~~~~~~~~~~~~~~~^^^^^
-  File "/usr/lib/python3.14/http/client.py", line 1312, in _validate_path
-    raise InvalidURL(f"URL can't contain control characters. {url!r} "
-                     f"(found at least {match.group()!r})")
-http.client.InvalidURL: URL can't contain control characters. '/Thupavamsa/images/SL-09-The Relic-Chamber-01-Original.jpg' (found at least ' ')
+Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="fER7v4d'
 Thupavamsa : 세 장 연속 못 받아 이 책 미리보기는 멈춤
