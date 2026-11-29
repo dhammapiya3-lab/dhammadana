@@ -43,7 +43,13 @@
       "note": "'영어 원서 N쪽'은 이 판에 인쇄된 쪽 번호 (PDF 쪽 = 인쇄 쪽 + 15)"
     }
   ],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0045/DL-0045_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "",
   "main": [],
