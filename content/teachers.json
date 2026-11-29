@@ -302,13 +302,15 @@
       "id": "uthandaing",
       "name": "우 딴 다잉",
       "roman": "U Than Daing",
-      "aliases": [],
+      "aliases": [
+        "우 탄 다잉"
+      ],
       "country": [
         "미얀마"
       ],
       "tradition": "mogok",
       "lay": true,
-      "bio": "",
+      "bio": "우 딴 다잉은 모곡 위빳사나 보급회(Mogok Vipassana Association) 회장을 역임하였으며 미얀마어로 설해진 모곡 사야도의 방대한 법문들을 체계적으로 정리하고 편찬하는 작업을 주도했다. 특히 해외 수행자들을 위해 모곡 위빳사나의 핵심 교리와 수행법을 영어로 저술·출판하여 국제적으로 알리는 데 큰 공헌을 했다.",
       "photo": "",
       "rank": 181
     },
