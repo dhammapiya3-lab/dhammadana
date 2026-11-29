@@ -1,0 +1,837 @@
+[
+ {
+  "img": "images/09-Vijayas-Story-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     108,
+     318,
+     694,
+     378
+    ],
+    "ko": "사자와 쫓겨난 왕자",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 34,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     108,
+     378,
+     694,
+     446
+    ],
+    "ko": "디빠왕사가 전하는 랑까섬의 건국",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     70,
+     336,
+     730,
+     366
+    ],
+    "ko": "황야에서 생겨난 신화의 혈통",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     366,
+     730,
+     448
+    ],
+    "ko": "왕가국 공주 수시마가 숲속 사자와 살아 시하바후와 시왈리를 낳았습니다. 열여섯 살에 시하바후는 동굴을 떠나 시하뿌라를 세우고 왕이 되었습니다. 아들 서른둘 가운데 맏이 위자야와 수밋따는 잘생겼지만 성미가 거칠었습니다.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     70,
+     336,
+     730,
+     366
+    ],
+    "ko": "약탈자가 왕의 노여움을 사다",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     366,
+     730,
+     448
+    ],
+    "ko": "위자야 왕자는 대담했지만 배우지 못해 악행을 저지르고 자기 백성을 약탈했습니다. 상인과 백성이 시하바후 왕 앞에 모여 하소연하자, 노한 왕은 엄한 명을 내렸습니다. 왕자와 따르는 무리를 모두 나라에서 영원히 내쫓으라.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     578,
+     54,
+     704,
+     104
+    ],
+    "ko": "나가디빠\n(아이들)",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     654,
+     152,
+     780,
+     200
+    ],
+    "ko": "마힐라랏타\n(아내들)",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     636,
+     282,
+     742,
+     334
+    ],
+    "ko": "숩빠라\n(남자 칠백 명)",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     340,
+     730,
+     370
+    ],
+    "ko": "알 수 없는 곳으로 내몰린 세 척의 배",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     370,
+     730,
+     448
+    ],
+    "ko": "위자야는 가족과 떨어졌습니다. 무리는 모두 배에 태워져 바람 부는 대로 떠돌며 다시는 돌아오지 못하게 되었습니다. 아이들은 나가디빠에, 아내들은 마힐라랏타에, 남자 칠백 명은 숩빠라 항구에 닿았습니다.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     640,
+     286,
+     792,
+     344
+    ],
+    "ko": "바루깟차\n(석 달)",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     340,
+     730,
+     370
+    ],
+    "ko": "항구마다 저지른 만행",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     370,
+     730,
+     448
+    ],
+    "ko": "숩빠라 사람들은 후히 대접했지만 위자야의 무리는 도둑질과 술주정과 헐뜯기로 갚았습니다. 성난 주민들이 그들을 죽이려 하자 무리는 달아나 바루깟차에서 석 달을 머물렀고, 그곳에서도 미움을 사서 다시 거친 바다로 쫓겨났습니다.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     70,
+     340,
+     730,
+     370
+    ],
+    "ko": "반열반 때 내리신 신성한 명",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     370,
+     730,
+     448
+    ],
+    "ko": "위자야가 바다를 떠돌 때 삼붓다께서 반열반에 드셨습니다. 위자야가 랑까섬의 왕이 될 것을 아신 스승께서는 신들의 우두머리 삭까에게 섬을 지키라 이르셨고, 삭까는 곧 힘센 신 웁빨라완나와 그 권속에게 맡겼습니다.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     110,
+     300,
+     690,
+     326
+    ],
+    "ko": "땀바빤니, 구릿빛 손바닥의 땅",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     110,
+     326,
+     690,
+     412
+    ],
+    "ko": "거센 바람에 떠밀린 굶주린 무리가 바닷가에 닿았습니다. 배고프고 목말라 걷지 못하고 손과 무릎으로 기었습니다. 일어서 보니 붉은 흙이 손을 빛나게 물들였습니다. 이 구릿빛 손 때문에 그곳을 땀바빤니라 불렀습니다.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     70,
+     58,
+     166,
+     92
+    ],
+    "ko": "위지따뿌라",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     246,
+     42,
+     330,
+     76
+    ],
+    "ko": "우루웰라",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     420,
+     42,
+     538,
+     76
+    ],
+    "ko": "아누라다뿌라",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     632,
+     46,
+     722,
+     80
+    ],
+    "ko": "웃제니",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     588,
+     170,
+     724,
+     208
+    ],
+    "ko": "우빠띳사나가라",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     236,
+     198,
+     342,
+     228
+    ],
+    "ko": "땀바빤니",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     340,
+     730,
+     370
+    ],
+    "ko": "대신들이 첫 마을들을 세우다",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     370,
+     730,
+     448
+    ],
+    "ko": "사람들이 모여들고 문명이 뿌리내렸습니다. 위자야는 남쪽 아름다운 강가에 땀바빤니 성을 세웠습니다. 대신들은 땅 곳곳에 흩어져 위지따뿌라, 아누라다뿌라, 우루웰라, 웃제니, 그리고 넉넉하고 아름다운 장터 마을 우빠띳사나가라를 세웠습니다.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     104,
+     136,
+     140
+    ],
+    "ko": "깨달음",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     40,
+     304,
+     136,
+     334
+    ],
+    "ko": "추방",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     116,
+     160,
+     236,
+     206
+    ],
+    "ko": "아홉째 달: 약카를 다스리심",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     270,
+     160,
+     404,
+     206
+    ],
+    "ko": "다섯째 해: 나가를 다스리심",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     436,
+     160,
+     580,
+     206
+    ],
+    "ko": "여덟째 해: 선정을 이루심",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     624,
+     144,
+     724,
+     172
+    ],
+    "ko": "반열반",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     630,
+     206,
+     740,
+     236
+    ],
+    "ko": "마지막 해",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     340,
+     730,
+     370
+    ],
+    "ko": "신성한 준비와 역사적 운명이 만나다",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     70,
+     370,
+     730,
+     448
+    ],
+    "ko": "삼붓다께서는 세 번 오시어 섬을 준비하셨습니다. 약카 무리를 없애시고, 나가를 다스리시고, 선정을 이루셨습니다. 승리자께서 땅을 살 만하게 하셨고, 바로 부처님의 마지막 해에 쫓겨난 왕자가 이 섬에 이르렀습니다.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     336,
+     660,
+     366
+    ],
+    "ko": "기쁨의 섬의 첫 통치자",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     140,
+     366,
+     660,
+     446
+    ],
+    "ko": "시하뿌라의 대담한 약탈자는 땀바빤니의 첫 통치자가 되었습니다. 위자야 왕은 서른여덟 해 동안 기쁨의 섬 랑까를 다스렸고, 일곱 해 만에 거칠던 땅은 번성하는 사람들로 가득 찼습니다.",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/09-Vijayas-Story-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     336,
+     660,
+     366
+    ],
+    "ko": "나라의 앞날을 지키다",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     140,
+     366,
+     660,
+     446
+    ],
+    "ko": "삶이 끝나 갈 무렵, 위자야에게는 몸소 얻은 나라를 다스릴 후계자가 없었습니다. 그는 바다 건너 시하뿌라로 사자를 보내 아우 수밋따에게 간절히 청했습니다. “가장 뛰어난 섬 랑까로 어서 우리에게 오라.”",
+    "cover": [
+     234,
+     216,
+     184
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
