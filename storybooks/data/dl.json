@@ -94,11 +94,11 @@
 "zip": 5051382
 },
 "Dipavamsa": {
-"n": 81,
-"pdf": 85034468,
-"pdfs": 9904892,
-"stories": 6,
-"zip": 84762405
+"n": 91,
+"pdf": 94195249,
+"pdfs": 11007641,
+"stories": 7,
+"zip": 93919516
 },
 "Dipavamsa/01-Buddhas-Subjection-of-the-Yakkhas": {
 "n": 15,
@@ -129,6 +129,11 @@
 "n": 13,
 "pdf": 16541636,
 "zip": 16281557
+},
+"Dipavamsa/07-The-Council-of-the-True-Faith": {
+"n": 10,
+"pdf": 9415970,
+"zip": 9157412
 },
 "Foremost-Laymen": {
 "n": 157,
@@ -537,10 +542,10 @@
 },
 "Jataka": {
 "n": 422,
-"pdf": 494064808,
-"pdfs": 50568522,
+"pdf": 494053848,
+"pdfs": 50569893,
 "stories": 32,
-"zip": 493655052
+"zip": 493644093
 },
 "Jataka/001-The-Waterless-Desert": {
 "n": 15,
@@ -554,8 +559,8 @@
 },
 "Jataka/003-The-Golden-Bowl": {
 "n": 14,
-"pdf": 15755492,
-"zip": 15490504
+"pdf": 15753291,
+"zip": 15488303
 },
 "Jataka/004-The-Dead-Mouse": {
 "n": 15,
@@ -574,8 +579,8 @@
 },
 "Jataka/009-The-Kings-Grey-Hair": {
 "n": 14,
-"pdf": 15452271,
-"zip": 15185405
+"pdf": 15443512,
+"zip": 15176647
 },
 "Jataka/010-Bliss-of-Renunciation": {
 "n": 14,
@@ -1014,18 +1019,18 @@
 "zip": 18436475
 },
 "New-Jataka": {
-"n": 248,
-"pdf": 196758580,
-"pdfs": 35618396,
-"stories": 9,
-"zip": 196531299
+"n": 270,
+"pdf": 215085365,
+"pdfs": 38920313,
+"stories": 10,
+"zip": 214851491
 },
 "New-Jataka-en": {
-"n": 248,
-"pdf": 196896455,
-"pdfs": 35921796,
-"stories": 9,
-"zip": 196636615
+"n": 270,
+"pdf": 215175075,
+"pdfs": 39242248,
+"stories": 10,
+"zip": 214908467
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
@@ -1116,6 +1121,16 @@
 "n": 22,
 "pdf": 18411300,
 "zip": 18213322
+},
+"New-Jataka/010-Sukhavihari": {
+"n": 22,
+"pdf": 18494032,
+"zip": 18318669
+},
+"New-Jataka/010-Sukhavihari-en": {
+"n": 22,
+"pdf": 18468325,
+"zip": 18270419
 },
 "Pannasa": {
 "n": 803,
