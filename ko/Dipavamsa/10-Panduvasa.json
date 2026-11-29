@@ -1,0 +1,957 @@
+[
+ {
+  "img": "images/10-Panduvasa-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     76,
+     62,
+     726,
+     104
+    ],
+    "ko": "빤두와사 왕의 시대와 한 유산의 탄생",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 28,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     176,
+     368,
+     628,
+     446
+    ],
+    "ko": "섬나라를 빚은 옛 왕가를 그림으로 보는 역사.\n디빠왕사 제10장의 기록에서 가져와 대대로 이야기를 전합니다.",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     66,
+     356,
+     156
+    ],
+    "ko": "왕조를 지키려 바다를 건넌 왕비",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     50,
+     156,
+     356,
+     288
+    ],
+    "ko": "고귀한 삭까(사꺄) 왕조를 지키려고 왕비가 될 신부가 바다를 건넜습니다. 삭까 왕자 빤두의 딸 깟짜나 공주가 잠부디빠에서 섬나라로 왔습니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     456,
+     72,
+     758,
+     192
+    ],
+    "ko": "빤두와사 왕과 깟짜나 왕비가 우빠띳사가마에서 다스리다",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     452,
+     188,
+     760,
+     400
+    ],
+    "ko": "깟짜나는 온 그해에 왕비가 되었습니다. 빤두와사 왕과 깟짜나 왕비는 안정된 시대를 열어 우빠띳사가마에서 꼬박 서른 해를 다스렸습니다.",
+    "cover": [
+     150,
+     40,
+     26
+    ],
+    "align": "center",
+    "em": 17,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     352,
+     790,
+     382
+    ],
+    "ko": "왕실 혼인으로 넓어진 혈통",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     30,
+     382,
+     790,
+     440
+    ],
+    "ko": "왕실 혼인으로 자녀 열하나가 태어났습니다. 아바야, 띳사, 웃띠, 띳사, 아셀라, 위바따, 라마, 시와, 맛따, 맛따깔라, 이렇게 굳센 아들 열 명과 운명의 딸 하나였습니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     10,
+     300,
+     318,
+     350
+    ],
+    "ko": "운마다찟따 공주의 넘치는 아름다움",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     10,
+     350,
+     318,
+     444
+    ],
+    "ko": "막내의 이름은 찟따였습니다. 너무나 아름다워 보는 남자마다 마음을 빼앗겼기에 운마다찟따라 불렸습니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     110,
+     352,
+     690,
+     382
+    ],
+    "ko": "바다 건너에서 이어지는 고귀한 사꺄 혈통",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     110,
+     382,
+     690,
+     448
+    ],
+    "ko": "바다 건너 잠부디빠에서도 사꺄 혈통은 번성했습니다. 이 왕자들은 아미또다나의 손자로, 세상의 주인이신 깨달은 분의 집안에서 태어났습니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     110,
+     30,
+     690,
+     60
+    ],
+    "ko": "사꺄 왕자 일곱이 섬나라로 오다",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     110,
+     60,
+     690,
+     130
+    ],
+    "ko": "운명에 이끌려 사꺄 왕자 일곱이 섬나라로 왔습니다. 라마, 띳사, 아누라다, 마할리, 로하나, 디가유, 그리고 영리한 막내 가마니 왕자였습니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     68,
+     404,
+     150,
+     432
+    ],
+    "ko": "라마",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     164,
+     404,
+     248,
+     432
+    ],
+    "ko": "띳사",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     258,
+     404,
+     352,
+     432
+    ],
+    "ko": "아누라다",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     356,
+     404,
+     448,
+     432
+    ],
+    "ko": "마할리",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     456,
+     404,
+     548,
+     432
+    ],
+    "ko": "로하나",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     554,
+     404,
+     646,
+     432
+    ],
+    "ko": "디가유",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     650,
+     404,
+     744,
+     432
+    ],
+    "ko": "가마니",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     354,
+     660,
+     382
+    ],
+    "ko": "아바야 왕자가 왕위에 오르다",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     140,
+     382,
+     660,
+     448
+    ],
+    "ko": "세월이 흘러 빤두와사 왕의 다스림이 끝났습니다. 맏아들 아바야 왕자가 곧바로 아버지를 이어 왕위에 올라 스무 해 동안 나라를 다스렸습니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     130,
+     354,
+     670,
+     382
+    ],
+    "ko": "왕궁에서의 운명적 만남",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     130,
+     382,
+     670,
+     448
+    ],
+    "ko": "왕궁에서 영리한 가마니 왕자는 다스리는 왕을 성실히 섬겼습니다. 바로 그 궁궐 안에서 사꺄 왕자는 매혹적인 운마다찟따 공주와 마주쳤습니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     110,
+     44,
+     690,
+     78
+    ],
+    "ko": "몰래 꽃핀 사랑",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 24,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     110,
+     78,
+     690,
+     148
+    ],
+    "ko": "두 고귀한 가문 사이에 깊은 사랑이 피어났습니다. 열 명의 오빠들 눈을 피해, 디가유의 지혜로운 아들과 빤두와사의 매혹적인 딸이 몰래 맺어졌습니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     410,
+     80,
+     752,
+     160
+    ],
+    "ko": "금지된 결합으로 빤두까 왕자가 태어나다",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     410,
+     160,
+     752,
+     412
+    ],
+    "ko": "금지된 결합의 결과로 왕자가 태어났습니다. 섬나라 왕들과 고귀한 사꺄 혈통의 피를 함께 이은 사내아이였습니다. 사람들은 아기를 빤두까 왕자라 불렀습니다.",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     70,
+     766,
+     150
+    ],
+    "ko": "질투하는 열 외삼촌이 아기를 노리다",
+    "cover": [
+     14,
+     12,
+     10
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     448,
+     150,
+     766,
+     400
+    ],
+    "ko": "탄생은 기쁨이었지만 큰 위험이기도 했습니다. 절대 권력을 위협받을까 두려워한 빤두까의 열 외삼촌이 갓난아기를 해치려 꾀했고, 어린 왕자는 끈질긴 왕실 박해의 표적이 되었습니다.",
+    "cover": [
+     14,
+     12,
+     10
+    ],
+    "align": "center",
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     62,
+     80,
+     358,
+     158
+    ],
+    "ko": "아기 왕자를 몰래 피신시키다",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     60,
+     160,
+     360,
+     306
+    ],
+    "ko": "외삼촌들의 분노에서 아기의 목숨을 구하려고, 어둠을 틈타 아기를 몰래 빼냈습니다. 아기 빤두까는 왕궁을 떠나 외딴 마을 도와리까만달라에 안전히 숨었습니다.",
+    "cover": [
+     14,
+     12,
+     10
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     80,
+     548,
+     132
+    ],
+    "ko": "두 큰 혈통이 얽혀 새 운명을 빚다",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     256,
+     140,
+     550,
+     234
+    ],
+    "ko": "새 운명이 빚어졌습니다. 빤두와사 왕의 섬 혈통과 잠부디빠의 거룩한 사꺄 혈통이 얽혀, 동과 서가 맺은 이 인연으로 나라의 앞날인 빤두까 왕자가 살아남았습니다.",
+    "cover": [
+     14,
+     12,
+     10
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": true
+   },
+   {
+    "rect": [
+     98,
+     120,
+     196,
+     150
+    ],
+    "ko": "빤두",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     98,
+     220,
+     196,
+     250
+    ],
+    "ko": "깟짜나",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     98,
+     318,
+     196,
+     348
+    ],
+    "ko": "찟따",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     120,
+     720,
+     150
+    ],
+    "ko": "아미또다나",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     220,
+     720,
+     250
+    ],
+    "ko": "디가유",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     614,
+     318,
+     720,
+     348
+    ],
+    "ko": "가마니",
+    "cover": [
+     236,
+     206,
+     140
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     348,
+     312,
+     456,
+     360
+    ],
+    "ko": "빤두까\n왕자",
+    "cover": [
+     252,
+     236,
+     196
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ },
+ {
+  "img": "images/10-Panduvasa-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     134,
+     352,
+     666,
+     382
+    ],
+    "ko": "끊이지 않고 이어지는 섬의 연대기",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   },
+   {
+    "rect": [
+     134,
+     382,
+     666,
+     446
+    ],
+    "ko": "사랑과 위험과 몰래 한 피신을 거치며 위대한 왕가의 혈통은 지켜졌습니다. 섬의 연대기는 다가올 세대를 위해 정성껏 기록되고 보존되어 이어집니다.",
+    "cover": [
+     214,
+     160,
+     64
+    ],
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "whole": true,
+    "dark": false
+   }
+  ]
+ }
+]
