@@ -152,7 +152,7 @@ for (const slug of Object.keys(CAT.books).filter(b => PUB.has(b))) {
   <p class="dl-row"><a class="btn" href="${dlUrl(`${slug}/_book.pdf`, `${b.title} (인쇄용).pdf`)}">PDF 인쇄용 <small>${mb(DL[slug].pdf)}</small></a><a class="btn" href="${dlUrl(`${slug}/_book_s.pdf`, `${b.title} (보기용).pdf`)}">PDF 보기용 <small>${mb(DL[slug].pdfs)} · 작은 그림</small></a><a class="btn" href="${dlUrl(`${slug}/_book.zip`, `${b.title} (그림 파일).zip`)}">그림 파일 ZIP <small>${mb(DL[slug].zip)}</small></a></p>${DL[`${slug}-en`] ? `
   <p class="muted">영어판 (English edition) — 이야기 ${DL[`${slug}-en`].stories}편, 그림 ${DL[`${slug}-en`].n}장</p>
   <p class="dl-row" lang="en"><a class="btn" href="${dlUrl(`${slug}/_book-en.pdf`, `${B.title} (print).pdf`)}">PDF for print <small>${mb(DL[`${slug}-en`].pdf)}</small></a><a class="btn" href="${dlUrl(`${slug}/_book_s-en.pdf`, `${B.title} (screen).pdf`)}">PDF for screen <small>${mb(DL[`${slug}-en`].pdfs)}</small></a><a class="btn" href="${dlUrl(`${slug}/_book-en.zip`, `${B.title} (images).zip`)}">Images ZIP <small>${mb(DL[`${slug}-en`].zip)}</small></a></p>` : ''}</aside>` : ''}
-  <h2>차례</h2><ol class="toc">${toc}</ol>
+  <h2>차례</h2>${KO.toc_note?.[slug] ? `<p class="muted toc-note">${esc(KO.toc_note[slug])}</p>` : ''}<ol class="toc">${toc}</ol>
   ${B.own ? '' : `<p class="orig"><a href="${S.orig_url}${slug}/index.htm">${U.en_link} ↗</a></p>`}</div>` }));
 
   list.forEach((s, i) => {
