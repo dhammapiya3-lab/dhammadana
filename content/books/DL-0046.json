@@ -6,7 +6,9 @@
   "byline": "우 탄 다잉 지음",
   "translator": "조영미 옮김, 묘원 주해",
   "teacher": "uthandaing",
-  "co_teachers": [],
+  "co_teachers": [
+    "mogok"
+  ],
   "country": [
     "미얀마"
   ],
