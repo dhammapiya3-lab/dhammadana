@@ -17,6 +17,8 @@ s3 = boto3.client("s3", endpoint_url=os.environ["R2_ENDPOINT"].strip(),
 BUCKET = "dhammadana-files"
 KO = json.load(open(f"{SITE}/storybooks/data/ko.json", encoding="utf-8"))
 CAT = json.load(open(f"{SITE}/storybooks/data/catalog.json", encoding="utf-8"))
+if os.path.exists(f"{SITE}/storybooks/data/own_books.json"):  # 우리가 새로 그린 책 (2026-11-30)
+    CAT["books"].update(json.load(open(f"{SITE}/storybooks/data/own_books.json", encoding="utf-8")))
 READY = json.load(open("data/rendered.json"))
 STAMP = json.load(open("data/rendered_stamp.json"))
 DONE = json.load(open("data/bundles.json")) if os.path.exists("data/bundles.json") else {}
