@@ -29,7 +29,7 @@
   "original_title": "Daily Chants",
   "original_language": [],
   "content_languages": [],
-  "original_source": "",
+  "original_source": "책 중 예경 2 부분이 Daily Chants의 번역임.",
   "parallel_editions": [
     {
       "lang": "en",
@@ -43,8 +43,10 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
       "url": "orig/DL-0031/DL-0031_원서_영어.pdf",
+      "site": "",
       "sources": [
         "https://pamc.org.sg/ebooktawyadailychant"
       ]
