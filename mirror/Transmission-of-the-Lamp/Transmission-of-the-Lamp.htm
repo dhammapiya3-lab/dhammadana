@@ -1,0 +1,2089 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="kiln">
+  <title>The Transmission of the Lamp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/scrollama.min.js" defer></script>
+<style>
+    button {
+    display: inline-block;
+    padding: 8px 8px;
+	text-align:center;
+	margin-left:auto;
+    margin-right:auto;
+    background-color: #76FF76;
+    color: #005174;
+    text-decoration: none;
+    border-radius: 12px;
+    font-family: 'Caudex', 'Gentium Plus', 'Gentium Book Plus', 'EB Garamond', 'Georgia', serif;
+    font-size: medium;
+    font-weight: bold;
+	cursor: pointer;
+}
+button:hover {
+    background-color: #60C5F1;
+}
+.center, div.center, div.center p {text-align:center;}
+
+
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: unbleached linen and river clay */
+      --background: #f4f1ea;
+      --surface-container-low: #ebe6db;
+      --surface-container: #e3ddd0;
+      --surface-container-high: #d9d1c2;
+
+      /* Ink */
+      --on-surface: #1c1b18;
+      --on-surface-variant: #5e5a51;
+
+      /* Rules */
+      --outline: #1c1b18;
+      --outline-variant: #d2cbbd;
+
+      /* Accents */
+      --primary: #1c1b18;
+      --on-primary: #f4f1ea;
+      --primary-container: #ebe6db;
+      --on-primary-container: #1c1b18;
+      --secondary: #4a5d46;
+      --tertiary: #9e3b2b;
+      --error: #9e2a22;
+      --on-error: #f4f1ea;
+
+      /* Data series, in order of use */
+      --data-1: #4a5d46;
+      --data-2: #9e3b2b;
+      --data-3: #1c1b18;
+      --data-4: #8a6f48;
+      --data-context: #c7bfb0;
+
+      /* Semantic & Focus */
+      --positive: #4a5d46;
+      --warning: #8a6f48;
+      --focus: #1c1b18;
+
+      /* Fonts */
+      --font-headline: 'Shippori Mincho', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.5rem, 1.5rem + 4.2vw, 4.5rem);
+      --headline-size: clamp(1.75rem, 1.25rem + 2vw, 2.5rem);
+      --subhead-size: clamp(1.2rem, 1.05rem + 0.5vw, 1.45rem);
+      --body-size: clamp(1.03125rem, 1rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Shape */
+      --rounded: 0.125rem;
+      --rounded-lg: 0.125rem;
+      --rounded-full: 0.125rem;
+
+      /* Style effects */
+      --rule-sumi-left: 2px solid var(--outline);
+      --rule-sumi: 1px solid var(--outline);
+      --rule-linen: 1px solid var(--outline-variant);
+      --rule-moss-left: 2px solid var(--secondary);
+      --rule-cinnabar-left: 2px solid var(--tertiary);
+      --label-tracking: 0.14em;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+
+    /* PIN CORE — sticky scrollytelling layout */
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 var(--space-lg);
+      overflow-x: clip;
+    }
+    .wrap * { min-width: 0; }
+    .scrolly {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .scrolly-graphic {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      display: grid;
+      place-items: center;
+      margin: 0;
+      padding: var(--space-lg) 0;
+    }
+    .steps { padding: 28vh 0; }
+    .step { min-height: 72vh; display: grid; align-content: center; }
+
+    @media (max-width: 900px) {
+      .scrolly { grid-template-columns: 1fr; }
+      .scrolly-graphic {
+        height: auto;
+        min-height: 46vh;
+        background: var(--background);
+        z-index: 2;
+        padding: var(--space-md) 0;
+        border-bottom: var(--rule-linen);
+      }
+      .steps { padding: 8vh 0 12vh; }
+      .step { min-height: 52vh; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* Typography */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    p {
+      margin: 0 0 var(--space-md);
+      max-width: 65ch;
+      color: var(--on-surface);
+    }
+    p:last-child { margin-bottom: 0; }
+
+    .display {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--display-size);
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--headline-size);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      margin-bottom: var(--space-sm);
+    }
+    .subhead-moss {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      line-height: 1.35;
+      color: var(--secondary);
+      margin-top: var(--space-sm);
+    }
+    .label {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+    }
+    .label-muted {
+      font-family: var(--font-label);
+      font-weight: 400;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface-variant);
+    }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Monograph Header */
+    .monograph-header {
+      padding: var(--space-2xl) 0 var(--space-xl);
+      border-bottom: var(--rule-linen);
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-lg);
+    }
+    .header-title-block {
+      max-width: 780px;
+    }
+    .header-lede {
+      margin-top: var(--space-lg);
+      font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.2rem);
+      color: var(--on-surface);
+      line-height: 1.65;
+    }
+    .seal-stamp {
+      border: 1px solid var(--tertiary);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      letter-spacing: var(--label-tracking);
+      padding: 0.5rem 0.4rem;
+      writing-mode: vertical-rl;
+      text-transform: uppercase;
+      flex-shrink: 0;
+      user-select: none;
+      line-height: 1.3;
+    }
+
+    /* Washi spine cards */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-lg);
+      margin-top: var(--space-xl);
+    }
+    .washi-card {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .washi-card .value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.35rem);
+      line-height: 1.15;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+      margin: var(--space-xs) 0;
+    }
+    .washi-card .note {
+      color: var(--secondary);
+      font-size: 0.875rem;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    /* Quick navigation strip */
+    .folio-index {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm) var(--space-lg);
+      padding: var(--space-md) 0;
+      border-bottom: var(--rule-linen);
+      align-items: center;
+    }
+    .folio-link {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface-variant);
+      text-decoration: none;
+      padding: var(--space-xs) 0;
+      border-bottom: 1px solid transparent;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      transition: color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+    }
+    .folio-link:hover {
+      color: var(--on-surface);
+      border-bottom-color: var(--outline);
+    }
+
+    /* Sections */
+    .monograph-section {
+      padding: var(--space-2xl) 0;
+      border-bottom: var(--rule-linen);
+    }
+    .section-header {
+      margin-bottom: var(--space-xl);
+      max-width: 72ch;
+    }
+
+    /* Two-column principle block */
+    .contrast-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: var(--space-xl);
+      margin-top: var(--space-xl);
+    }
+    .four-statements {
+      background: var(--surface-container-low);
+      border-left: var(--rule-moss-left);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+    }
+    .statements-list {
+      list-style: none;
+      padding: 0;
+      margin: var(--space-md) 0 0;
+      display: grid;
+      gap: var(--space-sm);
+    }
+    .statements-list li {
+      display: grid;
+      grid-template-columns: 2.2rem minmax(0, 1fr);
+      gap: var(--space-sm);
+      align-items: baseline;
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--rule-linen);
+    }
+    .statements-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .stmt-num {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--tertiary);
+    }
+
+    /* Scrollytelling visual plate */
+    .plate-frame {
+      width: 100%;
+      background: var(--surface-container-low);
+      border: var(--rule-sumi);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .plate-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--rule-linen);
+    }
+    .plate-svg-wrap {
+      width: 100%;
+      min-height: 360px;
+      background: var(--background);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .plate-svg-wrap svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .plate-caption-bar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: center;
+      padding-top: var(--space-xs);
+    }
+    .plate-caption-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.125rem;
+      color: var(--on-surface);
+    }
+    .plate-caption-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--tertiary);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+    }
+
+    /* Scrollytelling steps */
+    .step-card {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      opacity: 0.42;
+      transform: translateY(8px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out), border-color var(--dur-long) var(--ease-out);
+    }
+    .step.is-active .step-card {
+      opacity: 1;
+      transform: none;
+      border-left-color: var(--tertiary);
+    }
+    .step-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+    }
+    .step-card h3 {
+      font-size: 1.4rem;
+      line-height: 1.25;
+      margin-bottom: var(--space-sm);
+    }
+    .step-verse {
+      margin-top: var(--space-md);
+      padding-top: var(--space-sm);
+      border-top: var(--rule-linen);
+      font-family: var(--font-headline);
+      font-size: 0.98rem;
+      color: var(--on-surface-variant);
+      line-height: 1.55;
+    }
+
+    /* SVG styles inside plate & tree */
+    .svg-land {
+      fill: var(--surface-container);
+      stroke: var(--outline-variant);
+      stroke-width: 1;
+    }
+    .svg-sea-grid {
+      stroke: var(--outline-variant);
+      stroke-width: 0.75;
+      stroke-dasharray: 3 4;
+      fill: none;
+    }
+    .svg-route-base {
+      fill: none;
+      stroke: var(--data-context);
+      stroke-width: 1.5;
+      stroke-dasharray: 4 4;
+    }
+    .svg-route-active {
+      fill: none;
+      stroke: var(--tertiary);
+      stroke-width: 2.25;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: stroke-dashoffset var(--dur-long) var(--ease-out);
+    }
+    .svg-node-inactive {
+      fill: var(--background);
+      stroke: var(--data-context);
+      stroke-width: 1.25;
+    }
+    .svg-node-visited {
+      fill: var(--secondary);
+      stroke: var(--secondary);
+      stroke-width: 1.25;
+    }
+    .svg-node-current {
+      fill: var(--tertiary);
+      stroke: var(--on-surface);
+      stroke-width: 1.5;
+    }
+    .svg-node-halo {
+      fill: none;
+      stroke: var(--tertiary);
+      stroke-width: 1.25;
+    }
+    .svg-place-label {
+      font-family: var(--font-label);
+      font-size: 9px;
+      fill: var(--on-surface-variant);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .svg-place-label-active {
+      font-family: var(--font-label);
+      font-size: 10px;
+      font-weight: 500;
+      fill: var(--on-surface);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .svg-axis-line {
+      stroke: var(--outline);
+      stroke-width: 1;
+    }
+    .svg-era-label {
+      font-family: var(--font-label);
+      font-size: 9.5px;
+      fill: var(--secondary);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    /* Interactive Explorer Controls */
+    .controls-bar {
+      display: grid;
+      grid-template-columns: auto auto minmax(200px, 1fr);
+      gap: var(--space-md) var(--space-lg);
+      align-items: end;
+      padding: var(--space-lg);
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      margin-bottom: var(--space-xl);
+    }
+    .control-group {
+      display: grid;
+      gap: var(--space-xs);
+    }
+    .control-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+      display: block;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .kiln-btn {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--rule-sumi);
+      background: var(--background);
+      color: var(--on-surface);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+    }
+    .kiln-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .kiln-btn.is-selected {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .kiln-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .kiln-input {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--rule-sumi);
+      background: var(--background);
+      color: var(--on-surface);
+      width: 100%;
+    }
+    .kiln-input::placeholder {
+      color: var(--on-surface-variant);
+    }
+
+    /* Master-Detail Lineage Explorer */
+    .explorer-split {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .patriarch-list {
+      display: grid;
+      gap: var(--space-sm);
+      max-height: 680px;
+      overflow-y: auto;
+      padding-right: var(--space-xs);
+    }
+    .patriarch-row {
+      width: 100%;
+      text-align: left;
+      background: var(--surface-container-low);
+      border: none;
+      border-left: 2px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      cursor: pointer;
+      display: grid;
+      grid-template-columns: 3.2rem minmax(0, 1fr) auto;
+      gap: var(--space-sm) var(--space-md);
+      align-items: center;
+      min-height: 54px;
+      font-family: inherit;
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .patriarch-row:hover {
+      background: var(--surface-container);
+    }
+    .patriarch-row.is-active {
+      background: var(--surface-container-high);
+      border-left: 3px solid var(--tertiary);
+    }
+    .row-gen {
+      font-family: var(--font-label);
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--tertiary);
+      font-variant-numeric: tabular-nums;
+    }
+    .row-name {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.08rem;
+      color: var(--on-surface);
+      display: block;
+    }
+    .row-sub {
+      font-size: 0.84rem;
+      color: var(--on-surface-variant);
+      display: block;
+    }
+    .row-tag {
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 0.2rem 0.45rem;
+      border: var(--rule-linen);
+      background: var(--background);
+      color: var(--secondary);
+      border-radius: var(--rounded);
+      white-space: nowrap;
+    }
+
+    /* Dossier Panel */
+    .dossier-panel {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-lg);
+    }
+    .dossier-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--rule-linen);
+    }
+    .dossier-name {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+      line-height: 1.15;
+    }
+    .dossier-alt {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin-top: var(--space-xs);
+    }
+    .dossier-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--rule-linen);
+    }
+    .meta-cell-val {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: 1rem;
+      color: var(--on-surface);
+      margin-top: var(--space-xs);
+    }
+    .dossier-block-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+    }
+    .gatha-box {
+      background: var(--background);
+      border-left: var(--rule-cinnabar-left);
+      padding: var(--space-md) var(--space-lg);
+      font-family: var(--font-headline);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: var(--on-surface);
+    }
+    .dossier-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: var(--rule-linen);
+      flex-wrap: wrap;
+    }
+
+    /* Empty state */
+    .empty-state {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    /* Section 4: Encounters Comparator */
+    .encounter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-xl);
+    }
+    .encounter-stage {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .dialogue-sheet {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .dialogue-turn {
+      display: grid;
+      grid-template-columns: 7.5rem minmax(0, 1fr);
+      gap: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--rule-linen);
+      align-items: baseline;
+    }
+    .dialogue-turn:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .speaker-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--tertiary);
+    }
+    .speaker-tag.is-disciple {
+      color: var(--secondary);
+    }
+    .commentary-panel {
+      background: var(--background);
+      border: var(--rule-linen);
+      border-left: var(--rule-moss-left);
+      padding: var(--space-xl);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    /* Section 5: Branching & Table */
+    .branch-diagram-wrap {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-xl);
+      min-height: 240px;
+    }
+    .branch-diagram-wrap svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .kiln-table-wrap {
+      overflow-x: auto;
+    }
+    .kiln-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    .kiln-table th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+      text-align: left;
+      padding: var(--space-md) var(--space-sm);
+      border-top: var(--rule-sumi);
+      border-bottom: var(--rule-sumi);
+    }
+    .kiln-table td {
+      padding: var(--space-md) var(--space-sm);
+      border-bottom: var(--rule-linen);
+      vertical-align: top;
+      color: var(--on-surface);
+    }
+    .table-house {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+
+    /* Footer / Colophon */
+    .monograph-footer {
+      padding: var(--space-2xl) 0 var(--space-3xl);
+      display: grid;
+      gap: var(--space-md);
+    }
+    .acknowledgment-note {
+      font-family: var(--font-headline);
+      font-size: 1.05rem;
+      color: var(--on-surface);
+      padding-left: var(--space-md);
+      border-left: var(--rule-cinnabar-left);
+    }
+
+    @media (max-width: 900px) {
+      .controls-bar { grid-template-columns: 1fr; }
+      .explorer-split { grid-template-columns: 1fr; }
+      .encounter-stage { grid-template-columns: 1fr; }
+      .patriarch-list { max-height: 360px; }
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 var(--space-md); }
+      .header-top { flex-direction: column; }
+      .seal-stamp { writing-mode: horizontal-tb; padding: 0.35rem 0.6rem; }
+      .dialogue-turn { grid-template-columns: 1fr; gap: var(--space-xs); }
+      .dossier-panel, .dialogue-sheet, .commentary-panel { padding: var(--space-lg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+  
+<p>&#160;</p>
+
+<p class="center"><button onclick="window.location.href='../index.htm';" style="cursor: pointer;" id="navindex">Storybooks Home Page</button></p>
+
+<p class="center"><button onclick="window.location.href='index.htm';" style="cursor: pointer;" id="navindex">The Transmission of the Lamp Home Page</button></p>
+
+
+    <!-- Monograph Header -->
+    <header class="monograph-header">
+      <div class="header-top">
+        <div class="header-title-block">
+          <div class="label">Chronicle of Mind-to-Mind Transmission · Jingde Era (1004 CE)</div>
+          <h1 class="display" style="margin-top: var(--space-sm);">The Transmission of the Lamp</h1>
+          <p class="subhead-moss">Thirty-three generations of the Zen patriarchs from Vulture Peak to Caoxi</p>
+        </div>
+        <div class="seal-stamp" aria-label="Catalog Seal: Lamp Chronicle, 33 Generations">傳燈錄 · 33 PATRIARCHS</div>
+      </div>
+
+      <p class="header-lede">
+        Compiled in 1004 CE by the Song-dynasty monk Daoyuan and presented to the imperial court as the <em>Jingde Chuandenglu</em>, the <em>Records of the Transmission of the Lamp</em> traces an unbroken spiritual genealogy across India and China. Rather than a succession of texts or ecclesiastical offices, each generation marks a direct awakening passed from master to disciple—like one flame kindling another without diminishing the original light.
+      </p>
+
+      <div class="metrics-grid">
+        <div class="washi-card">
+          <div class="label-muted">Total Succession</div>
+          <div class="value">33</div>
+          <div class="note">Generations from Mahākāśyapa to Huineng</div>
+        </div>
+        <div class="washi-card">
+          <div class="label-muted">Indian Lineage</div>
+          <div class="value">28</div>
+          <div class="note">Patriarchs from Magadha to South India</div>
+        </div>
+        <div class="washi-card">
+          <div class="label-muted">Chinese Lineage</div>
+          <div class="value">6</div>
+          <div class="note">Patriarchs with Bodhidharma as the bridge</div>
+        </div>
+        <div class="washi-card">
+          <div class="label-muted">Jingde Chronicle</div>
+          <div class="value">1004 CE</div>
+          <div class="note">Thirty fascicles recording Chan masters</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Folio Navigation -->
+    <nav class="folio-index" aria-label="Sections of the monograph">
+      <span class="label-muted">Folio Index:</span>
+      <a class="folio-link" href="#meaning-of-the-lamp">I. The Lamp &amp; Mind-Seal</a>
+      <a class="folio-link" href="#journey-scroll">II. Journey of the Lamp</a>
+      <a class="folio-link" href="#lineage-catalogue">III. Thirty-Three Patriarchs</a>
+      <a class="folio-link" href="#dialogue-encounters">IV. Testing Encounters</a>
+      <a class="folio-link" href="#five-houses">V. After Caoxi</a>
+    </nav>
+
+    <!-- Section 1: Meaning of the Lamp -->
+    <section class="monograph-section" id="meaning-of-the-lamp">
+      <div class="section-header">
+        <div class="label">Folio I · The Principle of Transmission</div>
+        <h2 class="section-title" style="margin-top: var(--space-xs);">A single flame passed outside written scripture</h2>
+        <p class="subhead-moss">Why Chan Buddhism measured legitimacy by direct encounter rather than textual commentary</p>
+      </div>
+
+      <div class="contrast-grid">
+        <div>
+          <p>
+            In East Asian Buddhist historiography, the image of the <em>inexhaustible lamp</em> derives from the <em>Vimalakīrti Nirdeśa Sūtra</em>: one burning wick lights a hundred thousand others in a darkened hall, yet its own brightness remains undiminished. The compilers of the <em>Transmission of the Lamp</em> adopted this image to define Chan (Zen) not as a sect built upon doctrinal treatises, but as a living stream of insight flowing person to person.
+          </p>
+          <p>
+            According to the chronicle, Śākyamuni Buddha entrusted two legacies: the spoken discourses recorded by his attendant Ānanda, and a silent mind-seal (<em>xin yin</em>) recognised only by Mahākāśyapa. From Mahākāśyapa through twenty-seven Indian successors, and from Bodhidharma through five Chinese heirs ending with Huineng, each patriarch confirmed a single principal successor by verse, dialogue, and—in China—the symbolic robe and alms bowl.
+          </p>
+        </div>
+
+        <aside class="four-statements">
+          <div class="label">The Four Defining Statements</div>
+          <p style="margin-top: var(--space-xs); font-size: 0.94rem; color: var(--on-surface-variant);">
+            Traditionally attributed to Bodhidharma to distinguish patriarchal transmission from scholastic study:
+          </p>
+          <ol class="statements-list">
+            <li>
+              <span class="stmt-num">01</span>
+              <span><strong>A special transmission outside the scriptures</strong> — awakening is not confined to canonical books.</span>
+            </li>
+            <li>
+              <span class="stmt-num">02</span>
+              <span><strong>Not founded upon words and letters</strong> — concepts point toward reality without containing it.</span>
+            </li>
+            <li>
+              <span class="stmt-num">03</span>
+              <span><strong>Pointing directly to the human mind</strong> — the ground of awakening is immediate awareness itself.</span>
+            </li>
+            <li>
+              <span class="stmt-num">04</span>
+              <span><strong>Seeing into one’s nature and attaining Buddhahood</strong> — realisation is sudden recognition, not gradual accumulation.</span>
+            </li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 2: Scrollytelling -->
+    <section class="monograph-section" id="journey-scroll">
+      <div class="section-header">
+        <div class="label">Folio II · Chronological &amp; Geographical Arc</div>
+        <h2 class="section-title" style="margin-top: var(--space-xs);">How the lamp travelled from Vulture Peak to Southern China</h2>
+        <p class="subhead-moss">Scroll through seven turning points as the lineage moves eastward and the 33-generation chain illuminates</p>
+      </div>
+
+      <div class="scrolly">
+        <figure class="scrolly-graphic" aria-label="Interactive geographical route and 33-patriarch lamp sequence">
+          <div class="plate-frame" id="scrollyPlate">
+            <div class="plate-topbar">
+              <span class="label" id="plateStageLabel">Stage 1 of 7 · Magadha, India</span>
+              <span class="label-muted" id="plateGenSpan">Generation 1</span>
+            </div>
+            <div class="plate-svg-wrap" id="plateSvgWrap">
+              <svg id="lampPlateSvg" viewBox="0 0 640 420" role="img" aria-label="Stylised map of India and China paired with the 33-patriarch transmission line"></svg>
+            </div>
+            <div class="plate-caption-bar">
+              <div>
+                <div class="plate-caption-title" id="plateTitle">Vulture Peak: The Flower and the Smile</div>
+                <div style="font-size: 0.875rem; color: var(--on-surface-variant);" id="plateSub">Mahākāśyapa receives the Treasury of the True Dharma Eye</div>
+              </div>
+              <div class="plate-caption-meta" id="plateEraBadge">Indian Era</div>
+            </div>
+          </div>
+        </figure>
+
+        <div class="steps" id="steps"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive 33 Patriarchs Lineage Explorer -->
+    <section class="monograph-section" id="lineage-catalogue">
+      <div class="section-header">
+        <div class="label">Folio III · The Complete Succession</div>
+        <h2 class="section-title" style="margin-top: var(--space-xs);">Catalogue of the thirty-three patriarchs</h2>
+        <p class="subhead-moss">Inspect the sixteen central portraits or browse the full thirty-three-generation chain from India to China</p>
+      </div>
+
+      <div class="controls-bar">
+        <div class="control-group">
+          <span class="control-label">Lineage Era</span>
+          <div class="btn-row" role="group" aria-label="Filter patriarchs by era">
+            <button type="button" class="kiln-btn is-selected" data-era="all" onclick="setEraFilter('all', this)">All</button>
+            <button type="button" class="kiln-btn" data-era="india" onclick="setEraFilter('india', this)">India (1–27)</button>
+            <button type="button" class="kiln-btn" data-era="bridge" onclick="setEraFilter('bridge', this)">Bridge (28)</button>
+            <button type="button" class="kiln-btn" data-era="china" onclick="setEraFilter('china', this)">China (29–33)</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label">Catalogue View</span>
+          <div class="btn-row" role="group" aria-label="Toggle featured portraits or complete roll">
+            <button type="button" class="kiln-btn is-selected" data-scope="featured" onclick="setScopeFilter('featured', this)">Featured (16)</button>
+            <button type="button" class="kiln-btn" data-scope="all" onclick="setScopeFilter('all', this)">Full Roll (33)</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label class="control-label" for="patriarchSearch">Search Name, Region, or Motif</label>
+          <input type="search" id="patriarchSearch" class="kiln-input" placeholder="e.g. Shaolin, lotus, Caoxi, Nāgārjuna" oninput="handleSearchInput(this.value)">
+        </div>
+      </div>
+
+      <div class="explorer-split">
+        <div class="patriarch-list" id="patriarchList" role="listbox" aria-label="Patriarch succession list"></div>
+        <div id="patriarchDossier"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Pivotal Dialogues & Testing Encounters -->
+    <section class="monograph-section" id="dialogue-encounters">
+      <div class="section-header">
+        <div class="label">Folio IV · Chan Pedagogy in Dialogue</div>
+        <h2 class="section-title" style="margin-top: var(--space-xs);">Five encounters that reshaped the transmission</h2>
+        <p class="subhead-moss">Compare how masters severed conceptual attachment across five decisive moments in the chronicle</p>
+      </div>
+
+      <div class="encounter-tabs" id="encounterTabs" role="tablist" aria-label="Select a transmission dialogue"></div>
+
+      <div class="encounter-stage" id="encounterStage"></div>
+    </section>
+
+    <!-- Section 5: After Huineng & The Five Houses -->
+    <section class="monograph-section" id="five-houses">
+      <div class="section-header">
+        <div class="label">Folio V · Beyond the Single Patriarchate</div>
+        <h2 class="section-title" style="margin-top: var(--space-xs);">Why the robe and bowl ended at Caoxi</h2>
+        <p class="subhead-moss">From one unbroken thread to the flowering of the Five Houses of Chan</p>
+      </div>
+
+      <p style="margin-bottom: var(--space-xl);">
+        Before his passing, the Fifth Patriarch Hongren instructed Huineng that the patriarchal robe—carried from Bodhidharma as a token of legitimacy—had become a magnet for rivalry and should no longer be passed down. Following Huineng’s death in 713 CE, no single thirty-fourth patriarch was appointed. Instead, the lamp divided through his principal disciples—most notably Nanyue Huairang and Qingyuan Xingsi—giving rise during the Tang and Five Dynasties periods to the classical Five Houses of Chan recorded across the thirty fascicles of the <em>Transmission of the Lamp</em>.
+      </p>
+
+      <div class="branch-diagram-wrap" aria-label="Lineage branching diagram from Bodhidharma through Huineng to the Five Houses of Chan">
+        <svg id="branchSvg" viewBox="0 0 880 250" role="img" aria-label="Tree diagram showing the single thread from Mahākāśyapa to Huineng branching into Nanyue and Qingyuan and the Five Houses"></svg>
+      </div>
+
+      <div class="kiln-table-wrap">
+        <table class="kiln-table">
+          <thead>
+            <tr>
+              <th>House of Chan</th>
+              <th>Primary Lineage Stem</th>
+              <th>Founding Masters</th>
+              <th>Characteristic Teaching Style</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="table-house">Guiyang</td>
+              <td>Via Nanyue Huairang &amp; Baizhang</td>
+              <td>Guishan Lingyou &amp; Yangshan Huiji</td>
+              <td>Subtle symbolic circles, unspoken gesture, and harmonious master–disciple responsiveness.</td>
+            </tr>
+            <tr>
+              <td class="table-house">Linji</td>
+              <td>Via Nanyue Huairang &amp; Mazu Daoyi</td>
+              <td>Linji Yixuan (d. 866)</td>
+              <td>Direct shouts, staff strikes, and fearless confrontation to shatter intellectual hesitation.</td>
+            </tr>
+            <tr>
+              <td class="table-house">Caodong</td>
+              <td>Via Qingyuan Xingsi &amp; Shitou Xiqian</td>
+              <td>Dongshan Liangjie &amp; Caoshan Benji</td>
+              <td>Five Ranks of relative and absolute, silent illumination, and meticulous attention to everyday form.</td>
+            </tr>
+            <tr>
+              <td class="table-house">Yunmen</td>
+              <td>Via Qingyuan Xingsi &amp; Xuefeng Yicun</td>
+              <td>Yunmen Wenyan (864–949)</td>
+              <td>Single-word barriers (<em>ichijikan</em>) that cut off discursive thought in an instant.</td>
+            </tr>
+            <tr>
+              <td class="table-house">Fayan</td>
+              <td>Via Qingyuan Xingsi &amp; Xuansha Shibei</td>
+              <td>Fayan Wenyi (885–958)</td>
+              <td>Lucid integration of Huayan interdependence with immediate Chan presence; early compiler of Chan histories.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Colophon & Required Acknowledgment -->
+    <footer class="monograph-footer">
+      <div class="label-muted">Colophon</div>
+      <p style="color: var(--on-surface-variant); max-width: 70ch;">
+        Compiled in the Jingde reign of the Northern Song dynasty (1004 CE), the <em>Jingde Chuandenglu</em> preserved the biographies, verses, and testing dialogues of hundreds of masters so that future practitioners might recognise the living source of the Dharma.
+      </p>
+      <p class="acknowledgment-note">
+        Based on Selection from the Records of the Transmission of the Lamp translated by Randolph S. Whitfield (4 Vols).
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    /* ══ DATA: SCROLLYTELLING BEATS ═══════════════════════════════════════════ */
+    const STEPS = [
+      {
+        stage: `Stage 1 of 7 · Magadha, India`,
+        genSpan: `Generation 1`,
+        eraBadge: `Indian Era`,
+        title: `Vulture Peak: The Flower and the Smile`,
+        sub: `Mahākāśyapa receives the Treasury of the True Dharma Eye`,
+        activeNodes: [1],
+        visitedNodes: [],
+        routeSegment: 1,
+        body: `Before a vast gathering on Mount Gṛdhrakūṭa (Vulture Peak), Śākyamuni Buddha holds aloft a golden lotus in silence. The assembly is perplexed; only the elder Mahākāśyapa breaks into a quiet smile. Proclaiming that he possesses the Treasury of the True Dharma Eye and the marvellous mind of nirvāṇa, the Buddha entrusts this wordless transmission to Mahākāśyapa as the First Patriarch.`,
+        verse: `“The Dharma’s original Dharma is no-Dharma; the Dharma of no-Dharma is itself Dharma. Now, as I entrust this no-Dharma, how could Dharma ever be a fixed Dharma?”`
+      },
+      {
+        stage: `Stage 2 of 7 · Rājagṛha to Mathurā`,
+        genSpan: `Generations 2–4`,
+        eraBadge: `Indian Era`,
+        title: `The Retainer of Teaching & the Move Westward`,
+        sub: `Ānanda, Śāṇavāsa, and Upagupta establish the early Indian succession`,
+        activeNodes: [2, 3, 4],
+        visitedNodes: [1],
+        routeSegment: 2,
+        body: `Ānanda, the Buddha’s faithful attendant who memorised every spoken discourse, asks Mahākāśyapa what else the Master transmitted besides the golden robe. Mahākāśyapa calls his name; when Ānanda answers, Mahākāśyapa says: “Take down the flagpole before the monastery gate.” At that instant Ānanda awakens. The lamp passes to Śāṇavāsa and then to Upagupta in Mathurā, who trains disciples with bamboo tallies until a cavern fills.`,
+        verse: `“Originally I transmitted the Dharma of mind; entrusting the mind, I speak of returning to the source.”`
+      },
+      {
+        stage: `Stage 3 of 7 · Central & Northern India`,
+        genSpan: `Generations 12–21`,
+        eraBadge: `Indian Era`,
+        title: `Philosophers of Emptiness and Mind-Only`,
+        sub: `Aśvaghoṣa, Nāgārjuna, and Vasubandhu unite dialectics with direct insight`,
+        activeNodes: [12, 14, 21],
+        visitedNodes: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 19, 20],
+        routeSegment: 3,
+        body: `As Buddhist thought flourishes across India, towering philosophers stand within the patriarchal succession. Aśvaghoṣa (12th), celebrated poet and dialectician; Nāgārjuna (14th), whose moon-like circle embodies the Middle Way of emptiness; and Vasubandhu (21st), master of Yogācāra—all appear in the chronicle not merely as commentators, but as bearers of direct realisation.`,
+        verse: `“Mind and Dharma are alike in essence; neither comes into being nor perishes through speech.”`
+      },
+      {
+        stage: `Stage 4 of 7 · Kashmir to South India`,
+        genSpan: `Generations 24–27`,
+        eraBadge: `Indian Era`,
+        title: `Persecution in Kashmir & the Charge to the East`,
+        sub: `Āryasiṃha, Basiasita, and Prajñātāra prepare the voyage across the sea`,
+        activeNodes: [24, 25, 27],
+        visitedNodes: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,26],
+        routeSegment: 4,
+        body: `In Kashmir, the 24th Patriarch Āryasiṃha seals the transmission to Basiasita shortly before being executed by King Mihirakula—yielding white milk rather than blood, according to the chronicle. Basiasita travels south, and the lineage reaches the 27th Patriarch Prajñātāra in Kāñcī (South India). Recognising the depth of a young prince named Bodhitāra, Prajñātāra renames him Bodhidharma and charges him to carry the lamp to China sixty years after his master’s passing.`,
+        verse: `“Though the way eastward is steep and distant, the true seed will sprout in the land of the Southern Mountains.”`
+      },
+      {
+        stage: `Stage 5 of 7 · Guangzhou, Jiankang & Mount Song`,
+        genSpan: `Generation 28 (1st Chinese)`,
+        eraBadge: `The Bridge`,
+        title: `Bodhidharma: “Vast Emptiness, Nothing Holy”`,
+        sub: `Crossing the Yangtze on a reed to face the wall at Shaolin`,
+        activeNodes: [28],
+        visitedNodes: Array.from({ length: 27 }, (_, idx) => idx + 1),
+        routeSegment: 5,
+        body: `Arriving by sea in southern China around 520 CE, Bodhidharma is summoned to Jiankang by Emperor Wu of Liang, a devout patron of temples and scriptures. Asked how much merit his pious works have earned, Bodhidharma replies: “No merit whatsoever.” Asked the highest meaning of the holy truths: “Vast emptiness, nothing holy.” Uncomprehended, Bodhidharma crosses the Yangtze River and sits in silent wall-gazing (<em>biguan</em>) at Shaolin Monastery on Mount Song for nine years.`,
+        verse: `“One flower opens into five petals, and the fruit ripens of its own accord.”`
+      },
+      {
+        stage: `Stage 6 of 7 · Mount Song to East Mountain`,
+        genSpan: `Generations 29–32`,
+        eraBadge: `Chinese Era`,
+        title: `Pacifying the Mind & Building Community`,
+        sub: `Huike, Sengcan, Daoxin, and Hongren root Chan in Chinese soil`,
+        activeNodes: [29, 30, 31, 32],
+        visitedNodes: Array.from({ length: 28 }, (_, idx) => idx + 1),
+        routeSegment: 6,
+        body: `Huike (29th) stands waist-deep in snow outside Shaolin and severs his left arm to demonstrate his resolve, receiving Bodhidharma’s instruction to pacify his mind. During times of suppression, Sengcan (30th) lives in mountain seclusion and composes the <em>Xinxin Ming</em> (<em>Verses on Faith in Mind</em>). Daoxin (31st) then settles at Mount Shuangfeng, pioneering self-sufficient monastic farming, and Hongren (32nd) expands East Mountain at Huangmei into a vibrant centre for hundreds of practitioners.`,
+        verse: `“The Great Way is not difficult for those who have no preferences.”`
+      },
+      {
+        stage: `Stage 7 of 7 · Huangmei to Caoxi`,
+        genSpan: `Generation 33 (6th Chinese)`,
+        eraBadge: `Chinese Era`,
+        title: `Huineng: Where Could Dust Alight?`,
+        sub: `The unlettered firewood-seller receives the robe and ends the single succession`,
+        activeNodes: [33],
+        visitedNodes: Array.from({ length: 32 }, (_, idx) => idx + 1),
+        routeSegment: 7,
+        body: `An illiterate woodcutter from Lingnan named Huineng hears a single line of the <em>Diamond Sūtra</em>—“Give rise to a mind that abides nowhere”—and journeys north to Huangmei. Responding to the head monk Shenxiu’s verse comparing the mind to a bright mirror that must be wiped continually, Huineng dictates: “Fundamentally there is not a single thing; where could dust alight?” Summoned at midnight, Huineng receives the robe and bowl from Hongren and flees south, later teaching at Caoxi and retiring the robe forever.`,
+        verse: `“Bodhi originally has no tree; the bright mirror also has no stand. Fundamentally there is not a single thing—where could any dust alight?”`
+      }
+    ];
+
+    /* ══ DATA: ALL 33 PATRIARCHS ══════════════════════════════════════════════ */
+    const PATRIARCHS = [
+      {
+        gen: 1, cnGen: null, era: `india`, featured: true,
+        name: `Mahākāśyapa`, alt: `摩訶迦葉 · 1st Indian Patriarch`,
+        region: `Magadha (Vulture Peak)`, period: `5th–4th century BCE (traditional)`,
+        summary: `Foremost among the Buddha’s disciples in ascetic practice (<em>dhuta</em>), Mahākāśyapa became the First Patriarch of the Chan lineage through silent recognition rather than verbal exposition.`,
+        encounter: `At the assembly on Vulture Peak, Śākyamuni held up a golden lotus without speaking. Only Mahākāśyapa smiled, confirming his direct attunement to the wordless mind-seal.`,
+        gatha: `“The Dharma’s original Dharma is no-Dharma; the Dharma of no-Dharma is itself Dharma. Now, as I entrust this no-Dharma, how could Dharma ever be a fixed Dharma?”`
+      },
+      {
+        gen: 2, cnGen: null, era: `india`, featured: true,
+        name: `Ānanda`, alt: `阿難陀 · 2nd Indian Patriarch`,
+        region: `Rājagṛha & Vesālī`, period: `5th–4th century BCE (traditional)`,
+        summary: `Cousin and personal attendant to the Buddha for more than two decades, famed for his unmatched memory of every discourse—yet initially bound by scholarly hearing until awakened by Mahākāśyapa.`,
+        encounter: `Asking Mahākāśyapa what else the Buddha had transmitted beyond the golden robe, Ānanda heard his name called. When he answered “Yes”, Mahākāśyapa commanded: “Take down the flagpole before the monastery gate.” At those words Ānanda shattered his remaining doubts.`,
+        gatha: `“Originally I transmitted the Dharma of mind; entrusting the mind, I speak of returning to the source. What is there to attain in the Dharma itself? Nothing is gained and nothing is lost.”`
+      },
+      {
+        gen: 3, cnGen: null, era: `india`, featured: true,
+        name: `Śāṇavāsa`, alt: `商那和修 · 3rd Indian Patriarch`,
+        region: `Mathurā & Kashmir`, period: `4th century BCE (traditional)`,
+        summary: `Known also as Śāṇakavāsa after the hemp garment he wore from birth, he served Ānanda closely in his youth and carried the lineage westward toward Mathurā.`,
+        encounter: `When Śāṇavāsa asked Ānanda what the original mark of all phenomena was before creation, Ānanda pointed to Śāṇavāsa’s own robe and noted that nature has no before or after—opening his direct insight.`,
+        gatha: `“Non-Dharma is also not mind; there is no mind and no Dharma to grasp. When I speak of this mind-Dharma, this Dharma is itself non-Dharma.”`
+      },
+      {
+        gen: 4, cnGen: null, era: `india`, featured: true,
+        name: `Upagupta`, alt: `優波毱多 · 4th Indian Patriarch`,
+        region: `Mathurā`, period: `3rd century BCE (traditional)`,
+        summary: `Renowned in northern Indian Buddhist chronicles as a “Buddha without the thirty-two marks”, Upagupta converted countless followers in Mathurā and famously humbled Māra, the lord of illusion.`,
+        encounter: `Teaching meditation in a mountain monastery, Upagupta dropped a small bamboo tally into a stone cave each time a student achieved liberation until the chamber overflowed—showing that awakening had become a living practice rather than mere doctrine.`,
+        gatha: `“Mind is originally the mind of all phenomena; when mind arises, all things are clear. Both mind and Dharma are ultimately empty—such is the real nature of things.”`
+      },
+      {
+        gen: 5, cnGen: null, era: `india`, featured: false,
+        name: `Dhṛtaka`, alt: `提多迦 · 5th Indian Patriarch`,
+        region: `Magadha`, period: `Traditional Indian succession`,
+        summary: `Son of a wealthy householder in Magadha, Dhṛtaka sought ordination under Upagupta after dreaming of a golden sun illuminating his home.`,
+        encounter: `Asked by Upagupta whether his body or his mind had come to seek ordination, Dhṛtaka answered that it was his mind—prompting Upagupta to reveal that mind itself is neither internal nor external.`,
+        gatha: `“Understanding the root of mind, one sees there is neither body nor mind to cling to.”`
+      },
+      {
+        gen: 6, cnGen: null, era: `india`, featured: false,
+        name: `Micchaka`, alt: `彌遮迦 · 6th Indian Patriarch`,
+        region: `Central India`, period: `Traditional Indian succession`,
+        summary: `Originally an adept among non-Buddhist ascetics, Micchaka relinquished magical arts to receive the mind-seal from Dhṛtaka.`,
+        encounter: `Meeting Dhṛtaka on the road, Micchaka asked about the source beyond birth and death, and upon hearing that mind has no shape or boundary, bowed and took monastic vows.`,
+        gatha: `“Nothingness has no mind; without mind, there is nothing to dwell upon.”`
+      },
+      {
+        gen: 7, cnGen: null, era: `india`, featured: false,
+        name: `Vasumitra`, alt: `婆須蜜 · 7th Indian Patriarch`,
+        region: `Northern India`, period: `Traditional Indian succession`,
+        summary: `Remembered in the chronicle for walking through market towns carrying a wine jar and singing freely—demonstrating that inner stillness does not fear worldly appearances.`,
+        encounter: `When Micchaka tested whether his outward eccentricities masked attachment, Vasumitra placed his jar on the ground and declared that wisdom neither rejects nor clings to form.`,
+        gatha: `“Mind is identical with the empty sky; the sky cannot be stained by clouds.”`
+      },
+      {
+        gen: 8, cnGen: null, era: `india`, featured: false,
+        name: `Buddhanandi`, alt: `佛陀難提 · 8th Indian Patriarch`,
+        region: `Kāmarūpa`, period: `Traditional Indian succession`,
+        summary: `Born of the Gautama clan, Buddhanandi debated Vasumitra on the nature of emptiness before awakening to the limits of logical disputation.`,
+        encounter: `Arguing that speech and silence were two paths, Buddhanandi heard Vasumitra reply that words are merely echoes in space; ceasing his debate, he entered samādhi.`,
+        gatha: `“Voidness has neither inside nor outside; how could true awareness be split in two?”`
+      },
+      {
+        gen: 9, cnGen: null, era: `india`, featured: false,
+        name: `Buddhamitra`, alt: `伏駄蜜多 · 9th Indian Patriarch`,
+        region: `Tiśa`, period: `Traditional Indian succession`,
+        summary: `Legend relates that Buddhamitra walked silently for fifty years before encountering Buddhanandi, refusing to speak until he met one who knew the unconditioned.`,
+        encounter: `Approached by Buddhanandi with the verse that one’s true parents are not the physical body, Buddhamitra immediately stepped down from his seat and received ordination.`,
+        gatha: `“Truth has no fixed name; once named, it is already a trace.”`
+      },
+      {
+        gen: 10, cnGen: null, era: `india`, featured: false,
+        name: `Pārśva`, alt: `脇尊者 · 10th Indian Patriarch`,
+        region: `Central India`, period: `c. 1st–2nd century CE (traditional)`,
+        summary: `Known as the “Venerable of the Ribs” because he vowed never to lie down on his side until he had mastered the scriptures and attained liberation.`,
+        encounter: `After years of sleepless discipline, Pārśva met Buddhamitra and realised that the Dharma is neither gained by exhaustion nor lost by rest.`,
+        gatha: `“True reality resides in the still clarity of awareness, untouched by striving.”`
+      },
+      {
+        gen: 11, cnGen: null, era: `india`, featured: false,
+        name: `Puṇyayaśas`, alt: `富那夜奢 · 11th Indian Patriarch`,
+        region: `Pāṭaliputra`, period: `c. 1st–2nd century CE (traditional)`,
+        summary: `Successor to Pārśva in eastern India, Puṇyayaśas is remembered for leading the great poet-philosopher Aśvaghoṣa into the Chan succession.`,
+        encounter: `Asked by Pārśva where he had come from, Puṇyayaśas answered “My mind has never moved,” earning immediate recognition as heir to the lamp.`,
+        gatha: `“Delusion and enlightenment are born together and vanish together like waves on water.”`
+      },
+      {
+        gen: 12, cnGen: null, era: `india`, featured: true,
+        name: `Aśvaghoṣa`, alt: `馬鳴 · 12th Indian Patriarch`,
+        region: `Vārāṇasī & Pāṭaliputra`, period: `c. 2nd century CE`,
+        summary: `Poet, dramatist, and author of the <em>Buddhacarita</em>, Aśvaghoṣa entered the lineage after losing a philosophical contest to Puṇyayaśas over the nature of mind and self.`,
+        encounter: `Aśvaghoṣa challenged Puṇyayaśas to know the Buddha without relying on speech. Puṇyayaśas turned the question back upon him, revealing that the knower and the known are non-dual—upon which Aśvaghoṣa shaved his head.`,
+        gatha: `“The hidden and the manifest are alike one Dharma; light and darkness are not separate realities.”`
+      },
+      {
+        gen: 13, cnGen: null, era: `india`, featured: false,
+        name: `Kapimala`, alt: `迦毗摩羅 · 13th Indian Patriarch`,
+        region: `Southern & Central India`, period: `c. 2nd century CE (traditional)`,
+        summary: `Formerly a leader of three thousand non-Buddhist adherents, Kapimala transformed his entire community into students of the Dharma under Aśvaghoṣa.`,
+        encounter: `Seeking to test Aśvaghoṣa with illusions of oceanic serpents, Kapimala saw the master sit undisturbed in space, realising that supernatural displays cannot rival unshakeable mind.`,
+        gatha: `“Neither hiding nor revealing, the true nature shines equally in all realms.”`
+      },
+      {
+        gen: 14, cnGen: null, era: `india`, featured: true,
+        name: `Nāgārjuna`, alt: `龍樹 · 14th Indian Patriarch`,
+        region: `Southern & Central India`, period: `c. 2nd–3rd century CE`,
+        summary: `Founder of the Madhyamaka (Middle Way) philosophy of emptiness (<em>śūnyatā</em>), Nāgārjuna appears in the <em>Transmission of the Lamp</em> as the fourteenth patriarch who demonstrated emptiness in a single luminous gesture.`,
+        encounter: `Sitting on his Dharma seat before an assembly, Nāgārjuna manifested his form as a full moon disk. Only Kāṇadeva understood that this circular brightness signified the empty, ungraspable nature of Buddha-mind.`,
+        gatha: `“To express the teaching of liberation is neither empty nor substantial—beyond all dualities of existence and non-existence.”`
+      },
+      {
+        gen: 15, cnGen: null, era: `india`, featured: false,
+        name: `Kāṇadeva`, alt: `迦那提婆 · 15th Indian Patriarch`,
+        region: `South India & Nālandā`, period: `c. 3rd century CE`,
+        summary: `Known in Indian history as Āryadeva, Kāṇadeva sacrificed one eye to a deity in his youth and became Nāgārjuna’s sharpest dialectician and Dharma heir.`,
+        encounter: `When Nāgārjuna silently presented a bowl filled to the brim with water, Kāṇadeva dropped a single needle into it—demonstrating that subtle insight enters without disturbing stillness.`,
+        gatha: `“When the root of the Dharma is passed down, neither the teacher gives nor the student receives.”`
+      },
+      {
+        gen: 16, cnGen: null, era: `india`, featured: false,
+        name: `Rāhulata`, alt: `羅睺羅多 · 16th Indian Patriarch`,
+        region: `Kapila`, period: `Traditional Indian succession`,
+        summary: `Practising in the northern regions, Rāhulata received transmission from Kāṇadeva after debating the impermanence of physical offerings and spiritual merit.`,
+        encounter: `Seeing a clear stream flowing from the mountains, Rāhulata heard Kāṇadeva say that the mind-source flows continuously without beginning or end.`,
+        gatha: `“Within the Dharma there is neither inside nor outside; yet the light pervades everywhere.”`
+      },
+      {
+        gen: 17, cnGen: null, era: `india`, featured: false,
+        name: `Saṅghanandi`, alt: `僧伽難提 · 17th Indian Patriarch`,
+        region: `Śrāvastī`, period: `Traditional Indian succession`,
+        summary: `A prince of Śrāvastī who spoke verses in childhood and renounced royal succession to dwell in mountain caves before meeting Rāhulata.`,
+        encounter: `Rāhulata asked him what the sound of the wind-bells on the temple eaves was doing—ringing the wind or ringing the mind? Saṅghanandi replied that neither moved; it was mind alone.`,
+        gatha: `“Mind adapts to all appearances without leaving its own quiet centre.”`
+      },
+      {
+        gen: 18, cnGen: null, era: `india`, featured: false,
+        name: `Gayāśata`, alt: `伽耶舍多 · 18th Indian Patriarch`,
+        region: `Yuezhī / Central Asia`, period: `Traditional Indian succession`,
+        summary: `Born in a brahmin family near the northwestern frontiers, Gayāśata awakened through an exchange on reflections in a bronze mirror.`,
+        encounter: `Holding a round mirror, Gayāśata heard Saṅghanandi remark that the mirror reflects every face yet holds none of them—a foretaste of later Chan mirror metaphors.`,
+        gatha: `“Like a bright mirror reflecting myriad forms, nothing adheres to its surface.”`
+      },
+      {
+        gen: 19, cnGen: null, era: `india`, featured: false,
+        name: `Kumārata`, alt: `鳩摩羅多 · 19th Indian Patriarch`,
+        region: `Tokhara`, period: `Traditional Indian succession`,
+        summary: `Master of northwestern India and Central Asia, Kumārata taught that karmic retribution and awakening are both expressions of interdependent mind.`,
+        encounter: `Questioning Gayāśata on why good and bad fortunes arise unevenly, Kumārata realised through the teaching of conditioned co-arising that past and present are one continuum.`,
+        gatha: `“Nature is fundamentally clear and pure; it neither arises nor decays.”`
+      },
+      {
+        gen: 20, cnGen: null, era: `india`, featured: false,
+        name: `Jayata`, alt: `闍夜多 · 20th Indian Patriarch`,
+        region: `Northern India`, period: `Traditional Indian succession`,
+        summary: `Disciple of Kumārata who emphasised that moral purity and deep meditative clarity rest on understanding the emptiness of self-cherishing.`,
+        encounter: `When Jayata expressed distress over worldly suffering, Kumārata showed him that suffering endures only while an ‘I’ claims ownership of sensation.`,
+        gatha: `“Saying there is a mind to seek is already straying from the path.”`
+      },
+      {
+        gen: 21, cnGen: null, era: `india`, featured: true,
+        name: `Vasubandhu`, alt: `婆修盤頭 · 21st Indian Patriarch`,
+        region: `Puruṣapura & Ayodhyā`, period: `c. 4th–5th century CE`,
+        summary: `Celebrated co-founder of the Yogācāra (Mind-Only) school and author of the <em>Abhidharmakośa</em>, Vasubandhu appears in the lamp chronicle for his ascetic restraint and synthesis of consciousness and emptiness.`,
+        encounter: `Eating only one meal a day and sleeping seated, Vasubandhu listened to Jayata’s teaching that “mind is without form; it is neither obtained nor lost”—seeing beyond scholastic categories into non-conceptual awareness.`,
+        gatha: `“Bubble and shadow are unreal; yet within the unreal shines the genuine Dharma-eye.”`
+      },
+      {
+        gen: 22, cnGen: null, era: `india`, featured: false,
+        name: `Manorhita`, alt: `摩拏羅 · 22nd Indian Patriarch`,
+        region: `Western India`, period: `c. 5th century CE (traditional)`,
+        summary: `A royal prince who renounced the throne under Vasubandhu, Manorhita carried the lineage from northern India toward the western kingdoms.`,
+        encounter: `Debating the relationship between mind and external objects, Manorhita realised through Vasubandhu’s silence that subject and object dissolve together.`,
+        gatha: `“The mind turns with myriad conditions; at the turning point lies stillness.”`
+      },
+      {
+        gen: 23, cnGen: null, era: `india`, featured: false,
+        name: `Haklenayaśas`, alt: `鶴勒那 · 23rd Indian Patriarch`,
+        region: `Central India & Kashmir`, period: `c. 5th century CE (traditional)`,
+        summary: `Famed for conversing with birds in his youth before becoming Manorhita’s successor and transmitting the lamp to the martyr-patriarch Āryasiṃha.`,
+        encounter: `Asking Manorhita why a group of white cranes followed him, he learned that shared karmic affinity is simply the mirror of one’s own compassion.`,
+        gatha: `“Recognising the mind-nature, all lands become one quiet sanctuary.”`
+      },
+      {
+        gen: 24, cnGen: null, era: `india`, featured: true,
+        name: `Āryasiṃha`, alt: `師子尊者 · 24th Indian Patriarch`,
+        region: `Kashmir`, period: `c. 5th–6th century CE (traditional)`,
+        summary: `Known as the Lion Patriarch, Āryasiṃha preached in Kashmir during a period of fierce anti-Buddhist persecution under King Mihirakula.`,
+        encounter: `Before facing execution by royal decree, Āryasiṃha refused to flee, entrusting the robe and Dharma-seal secretly to Basiasita. When the sword fell, the chronicle records that pure white milk flowed from his neck.`,
+        gatha: `“Now that I have attained knowledge of the unborn Dharma, there is neither happiness nor grief in life or death.”`
+      },
+      {
+        gen: 25, cnGen: null, era: `india`, featured: true,
+        name: `Basiasita`, alt: `婆舍斯多 · 25th Indian Patriarch`,
+        region: `Kashmir to Southern India`, period: `c. 5th century CE (traditional)`,
+        summary: `Also called Vāsasita, he carried the lineage south out of war-torn Kashmir into the Deccan and South India, keeping the lamp alive after Āryasiṃha’s martyrdom.`,
+        encounter: `Born with his left fist clenched—holding a mysterious jewel in legend—he opened his hand only upon meeting Āryasiṃha, symbolising the readiness of an authentic vessel for the Dharma.`,
+        gatha: `“The sage speaks of knowing and seeing, yet neither knowing nor seeing has a trace.”`
+      },
+      {
+        gen: 26, cnGen: null, era: `india`, featured: false,
+        name: `Puṇyamitra`, alt: `不如蜜多 · 26th Indian Patriarch`,
+        region: `South India`, period: `c. 5th century CE (traditional)`,
+        summary: `A prince of southern India who overcame royal scepticism and received transmission from Basiasita before passing the lamp to Prajñātāra.`,
+        encounter: `Confronting a king who questioned the usefulness of monks, Puṇyamitra demonstrated that inner equilibrium governs a realm more deeply than force.`,
+        gatha: `“True reality is free of dust; in every place it remains unstained.”`
+      },
+      {
+        gen: 27, cnGen: null, era: `india`, featured: true,
+        name: `Prajñātāra`, alt: `般若多羅 · 27th Indian Patriarch`,
+        region: `Kāñcī (South India)`, period: `Late 5th century CE`,
+        summary: `The final purely Indian patriarch, Prajñātāra taught in South India and foresaw that the Dharma’s vitality would soon shift eastward to China.`,
+        encounter: `Testing three royal brothers with a priceless jewel, Prajñātāra asked what was the roundest and brightest object in the world. While the elder brothers named worldly gems, the youngest—Bodhitāra—answered: “Among all treasures, the treasure of Dharma is highest; among all lights, the light of wisdom.” Prajñātāra named him Bodhidharma and instructed him to sail to China after sixty years.`,
+        gatha: `“The mind-ground produces all seeds; when the principle is clear, all blossoms open together.”`
+      },
+      {
+        gen: 28, cnGen: 1, era: `bridge`, featured: true,
+        name: `Bodhidharma`, alt: `菩提達磨 · 28th Indian & 1st Chinese Patriarch`,
+        region: `South India → Jiankang → Mount Song (Shaolin)`, period: `c. 470–543 CE (trad. arrival c. 520 CE)`,
+        summary: `The blue-eyed South Indian master who crossed the southern seas to China, bridging the twenty-eight Indian generations and the six Chinese patriarchs as the foundational ancestor of Chan.`,
+        encounter: `In Jiankang, Emperor Wu of Liang boasted of building temples and copying sūtras, asking what merit he had earned. “No merit whatsoever,” Bodhidharma replied. Asked what the highest holy truth was, he answered: “Vast emptiness, nothing holy.” Crossing the Yangtze on a reed, he sat facing a cliff wall at Shaolin Monastery for nine years.`,
+        gatha: `“I originally came to this land to transmit the Dharma and save deluded beings. One flower opens into five petals, and the fruit ripens of its own accord.”`
+      },
+      {
+        gen: 29, cnGen: 2, era: `china`, featured: true,
+        name: `Dazu Huike`, alt: `大祖慧可 · 2nd Chinese Patriarch`,
+        region: `Luoyang & Mount Song`, period: `487–593 CE`,
+        summary: `Originally a learned scholar of Chinese classics named Shenguang, Huike sought out the silent Indian sage at Shaolin and endured bitter winter cold to win instruction.`,
+        encounter: `Standing waist-deep in snow outside Bodhidharma’s cave and severing his left arm in resolve, Huike begged: “My mind is not yet at peace; please pacify it for me.” Bodhidharma replied: “Bring me your mind and I will pacify it.” Searching within and finding nothing tangible, Huike answered: “I have looked for my mind, and it cannot be found.” Bodhidharma declared: “Then I have already pacified it for you.”`,
+        gatha: `“Because of the ground, the flower grows; because of the flower, the seed forms. Originally there is no seed; from where could the flower ever arise?”`
+      },
+      {
+        gen: 30, cnGen: 3, era: `china`, featured: true,
+        name: `Jianzhi Sengcan`, alt: `鑑智僧璨 · 3rd Chinese Patriarch`,
+        region: `Mount Wan’gong (Anhui)`, period: `d. 606 CE`,
+        summary: `Living quietly among laypeople and mountain retreats during the Northern Zhou Buddhist persecutions, Sengcan authored the enduring Chan poem <em>Xinxin Ming</em> (<em>Verses on Faith in Mind</em>).`,
+        encounter: `Afflicted with a grave skin ailment, Sengcan approached Huike asking to be cleansed of his karmic sins. Huike replied: “Bring me your sins and I will absolve them.” After long silence, Sengcan said: “When I look for my sins, they cannot be found.” Huike responded: “Then I have already absolved you; simply dwell in harmony with Buddha, Dharma, and Saṅgha.”`,
+        gatha: `“Though the seed is sown through the ground, no seed truly exists; when mind and flower are both forgotten, the whole universe is one.”`
+      },
+      {
+        gen: 31, cnGen: 4, era: `china`, featured: true,
+        name: `Dayi Daoxin`, alt: `大醫道信 · 4th Chinese Patriarch`,
+        region: `Mount Shuangfeng (Hubei)`, period: `580–651 CE`,
+        summary: `At fourteen years of age Daoxin met Sengcan and later transformed Chan from a wandering hermit tradition into a settled, self-sustaining monastic community at Mount Shuangfeng.`,
+        encounter: `A teenage Daoxin bowed to Sengcan and asked: “Master, please grant me the Dharma-gate of liberation.” Sengcan asked: “Who is binding you?” “No one binds me.” “Then why ask for liberation?” At that instant, Daoxin awakened completely.`,
+        gatha: `“The myriad seeds all exist within the mind-ground; when watered by wisdom, the flowers blossom everywhere.”`
+      },
+      {
+        gen: 32, cnGen: 5, era: `china`, featured: true,
+        name: `Daman Hongren`, alt: `大滿弘忍 · 5th Chinese Patriarch`,
+        region: `East Mountain, Huangmei (Hubei)`, period: `601–674 CE`,
+        summary: `At East Mountain (Dongshan) in Huangmei, Hongren established what became known as the East Mountain Dharma Gate, attracting seven hundred monks and lay followers.`,
+        encounter: `As a boy of seven, Hongren met Daoxin on the road. Asked his family name (<em>xing</em>), he replied: “I have a nature (<em>xing</em>), yet it is no ordinary surname—it is Buddha-nature!” In his old age, Hongren invited his monastery to compose verses demonstrating insight, leading to the midnight transmission of the robe to the kitchen worker Huineng.`,
+        gatha: `“Sentient beings sow the seeds on the mind-ground; where there is sentiment, the fruit grows; without sentiment and without seed, there is neither birth nor nature.”`
+      },
+      {
+        gen: 33, cnGen: 6, era: `china`, featured: true,
+        name: `Caoxi Huineng`, alt: `曹溪慧能 · 6th Chinese Patriarch`,
+        region: `Lingnan → Huangmei → Caoxi (Guangdong)`, period: `638–713 CE`,
+        summary: `An unlettered firewood-seller from southern China who became the Sixth and final sole Patriarch, Huineng championed direct, sudden awakening accessible to monastics and laypeople alike.`,
+        encounter: `In the Huangmei poetry contest, senior monk Shenxiu wrote: “The body is the Bodhi tree, the mind is like a bright mirror stand; wipe it continually so no dust alights.” Huineng countered: “Bodhi originally has no tree; the bright mirror also has no stand. Fundamentally there is not a single thing; where could dust alight?” Receiving the robe at midnight, he retired the physical token so the Dharma could branch freely across China.`,
+        gatha: `“The mind-ground holds all seeds; when Dharma-rain falls, all flowers bloom. Once one sees the flower-nature clearly, the fruit of Bodhi ripens of itself.”`
+      }
+    ];
+
+    /* ══ DATA: FIVE DIALOGUE ENCOUNTERS ═══════════════════════════════════════ */
+    const ENCOUNTERS = [
+      {
+        id: `ananda-flagpole`,
+        tab: `Mahākāśyapa & Ānanda`,
+        era: `2nd Patriarch · Rājagṛha`,
+        title: `Taking down the flagpole before the gate`,
+        turns: [
+          { role: `Disciple (Ānanda)`, isDisciple: true, text: `“Elder brother Mahākāśyapa, besides the golden-embroidered robe, what else did the World-Honoured One transmit to you?”` },
+          { role: `Master (Mahākāśyapa)`, isDisciple: false, text: `“Ānanda!”` },
+          { role: `Disciple (Ānanda)`, isDisciple: true, text: `“Yes, elder brother!”` },
+          { role: `Master (Mahākāśyapa)`, isDisciple: false, text: `“Take down the flagpole in front of the monastery gate.”` }
+        ],
+        insight: `Ānanda had memorised every sermon of the Buddha, yet remained outside direct patriarchal awakening because he treated the Dharma as a treasured object passed from hand to hand. By calling his name and giving an ordinary instruction at the instant Ānanda responded without calculation, Mahākāśyapa exposed the immediate presence of aware mind—rendering the flagpole of conceptual pride unnecessary.`
+      },
+      {
+        id: `bodhidharma-wu`,
+        tab: `Bodhidharma & Emperor Wu`,
+        era: `28th / 1st Patriarch · Jiankang`,
+        title: `Vast emptiness, nothing holy`,
+        turns: [
+          { role: `Patron (Emperor Wu)`, isDisciple: true, text: `“Since ascending the throne I have built temples, copied scriptures, and supported monks. What merit have I gained?”` },
+          { role: `Master (Bodhidharma)`, isDisciple: false, text: `“No merit whatsoever.”` },
+          { role: `Patron (Emperor Wu)`, isDisciple: true, text: `“Why no merit?”` },
+          { role: `Master (Bodhidharma)`, isDisciple: false, text: `“These are merely small human and heavenly rewards—shadows that follow form, without true substance.”` },
+          { role: `Patron (Emperor Wu)`, isDisciple: true, text: `“What then is the highest meaning of the holy truths?”` },
+          { role: `Master (Bodhidharma)`, isDisciple: false, text: `“Vast emptiness, nothing holy.”` },
+          { role: `Patron (Emperor Wu)`, isDisciple: true, text: `“Who is this standing before me?”` },
+          { role: `Master (Bodhidharma)`, isDisciple: false, text: `“I do not know.”` }
+        ],
+        insight: `This dialogue defines the watershed between transactional piety and Chan realisation. Merit sought as a spiritual balance sheet reinforces the sense of a separate self; true insight is “vast emptiness” where not even the label “holy” can gain a foothold. Bodhidharma’s final “I do not know” refuses to reduce living awareness to a fixed identity.`
+      },
+      {
+        id: `huike-pacify`,
+        tab: `Bodhidharma & Huike`,
+        era: `29th / 2nd Chinese Patriarch · Shaolin`,
+        title: `Bring me your mind and I will pacify it`,
+        turns: [
+          { role: `Disciple (Huike)`, isDisciple: true, text: `“My mind is not yet at peace. Master, I beg you, pacify my mind.”` },
+          { role: `Master (Bodhidharma)`, isDisciple: false, text: `“Bring me your mind, and I will pacify it for you.”` },
+          { role: `Disciple (Huike)`, isDisciple: true, text: `“I have searched for my mind, and it cannot be found.”` },
+          { role: `Master (Bodhidharma)`, isDisciple: false, text: `“Then I have already pacified your mind for you.”` }
+        ],
+        insight: `Rather than prescribing a calming technique to fix an anxious self, Bodhidharma asks Huike to produce the anxious “mind” as a tangible thing. When introspection fails to locate any fixed entity suffering from unrest, peace is revealed not as an achievement added to mind, but as mind’s ungraspable nature.`
+      },
+      {
+        id: `daoxin-bondage`,
+        tab: `Sengcan & Daoxin`,
+        era: `31st / 4th Chinese Patriarch · Mount Wan’gong`,
+        title: `Who is binding you?`,
+        turns: [
+          { role: `Disciple (Daoxin)`, isDisciple: true, text: `“I pray you, Master, grant me the Dharma-gate of liberation.”` },
+          { role: `Master (Sengcan)`, isDisciple: false, text: `“Who is binding you?”` },
+          { role: `Disciple (Daoxin)`, isDisciple: true, text: `“No one binds me.”` },
+          { role: `Master (Sengcan)`, isDisciple: false, text: `“Then why seek liberation?”` }
+        ],
+        insight: `At fourteen years of age, Daoxin discovered the core paradox of Chan: seeking liberation presupposes an imaginary bondage. The moment one checks who is actually bound, the fantasy of imprisonment dissolves—a pattern echoed directly from Huike’s earlier absolution of Sengcan.`
+      },
+      {
+        id: `huangmei-verses`,
+        tab: `Shenxiu & Huineng`,
+        era: `33rd / 6th Chinese Patriarch · Huangmei`,
+        title: `The mirror stand and the dust`,
+        turns: [
+          { role: `Senior Monk (Shenxiu)`, isDisciple: true, text: `“The body is the Bodhi tree, the mind is like a bright mirror stand; at all times diligently wipe it clean, and let no dust alight.”` },
+          { role: `Fifth Patriarch (Hongren)`, isDisciple: false, text: `“This verse shows you have reached the gate, though you have not yet entered inside.”` },
+          { role: `Lay Worker (Huineng)`, isDisciple: true, text: `“Bodhi originally has no tree; the bright mirror also has no stand. Fundamentally there is not a single thing; where could any dust alight?”` },
+          { role: `Fifth Patriarch (Hongren)`, isDisciple: false, text: `“Summon him at the third watch of night to receive the robe, the bowl, and the Diamond Sūtra.”` }
+        ],
+        insight: `Shenxiu’s verse represents careful, gradual cultivation: guarding a pure mind against defiling dust. Huineng’s counter-verse undercuts the dualism between purity and dust altogether. If awakening has no fixed substance (“not a single thing”), there is nowhere for impurity to stick—inaugurating the Southern School’s emphasis on sudden awakening.`
+      }
+    ];
+
+    /* ══ SCROLLYTELLING GRAPHIC BUILDER & MUTATOR ═════════════════════════════ */
+    const ROUTE_COORDS = [
+      { id: 1, label: `Vulture Peak`, x: 142, y: 185, seg: 1 },
+      { id: 2, label: `Mathurā`, x: 102, y: 150, seg: 2 },
+      { id: 3, label: `Central India`, x: 126, y: 168, seg: 3 },
+      { id: 4, label: `Kashmir`, x: 88, y: 112, seg: 4 },
+      { id: 5, label: `Kāñcī (South)`, x: 112, y: 245, seg: 4 },
+      { id: 6, label: `Guangzhou`, x: 472, y: 222, seg: 5 },
+      { id: 7, label: `Jiankang`, x: 515, y: 148, seg: 5 },
+      { id: 8, label: `Mount Song`, x: 468, y: 118, seg: 5 },
+      { id: 9, label: `Huangmei`, x: 475, y: 158, seg: 6 },
+      { id: 10, label: `Caoxi`, x: 474, y: 205, seg: 7 }
+    ];
+
+    const ROUTE_SEGMENTS = [
+      { seg: 1, d: `M 142 185 L 142 185`, len: 1 },
+      { seg: 2, d: `M 142 185 Q 122 166 102 150`, len: 60 },
+      { seg: 3, d: `M 102 150 L 126 168`, len: 40 },
+      { seg: 4, d: `M 126 168 Q 92 142 88 112 Q 86 184 112 245`, len: 190 },
+      { seg: 5, d: `M 112 245 C 220 295 360 285 472 222 L 515 148 L 468 118`, len: 510 },
+      { seg: 6, d: `M 468 118 L 475 158`, len: 45 },
+      { seg: 7, d: `M 475 158 L 474 205`, len: 50 }
+    ];
+
+    function buildGraphic() {
+      const svg = document.getElementById(`lampPlateSvg`);
+      if (!svg) return;
+
+      // Stylised woodblock landmass contours (South, Southeast, East Asia)
+      const landMarkup = `
+        <g aria-hidden="true">
+          <!-- Ocean latitude/longitude hairlines -->
+          <line x1="20" y1="90" x2="620" y2="90" class="svg-sea-grid"></line>
+          <line x1="20" y1="180" x2="620" y2="180" class="svg-sea-grid"></line>
+          <line x1="20" y1="270" x2="620" y2="270" class="svg-sea-grid"></line>
+          <line x1="220" y1="20" x2="220" y2="295" class="svg-sea-grid"></line>
+          <line x1="420" y1="20" x2="420" y2="295" class="svg-sea-grid"></line>
+
+          <!-- Indian Subcontinent -->
+          <path class="svg-land" d="M 65 88 L 118 82 L 166 112 L 195 162 L 154 205 L 124 260 L 100 256 L 78 200 L 58 148 Z"></path>
+          <!-- Himalayan / Southeast Asian Bridge -->
+          <path class="svg-land" d="M 166 112 L 265 95 L 330 135 L 345 210 L 305 245 L 275 215 L 250 175 L 195 162 Z"></path>
+          <!-- East Asia / China -->
+          <path class="svg-land" d="M 330 135 L 385 65 L 495 55 L 555 82 L 542 135 L 558 168 L 520 212 L 468 232 L 405 215 L 365 180 Z"></path>
+
+          <!-- Era Regions -->
+          <text x="68" y="46" class="svg-era-label">India · Patriarchs 1–27</text>
+          <text x="415" y="46" class="svg-era-label">China · Patriarchs 28–33</text>
+          <text x="248" y="255" class="svg-place-label">Maritime &amp; Inland Transmission</text>
+        </g>
+      `;
+
+      // Base dotted full path
+      const fullRouteD = `M 142 185 Q 122 166 102 150 L 126 168 Q 92 142 88 112 Q 86 184 112 245 C 220 295 360 285 472 222 L 515 148 L 468 118 L 475 158 L 474 205`;
+
+      let routeSegMarkup = `<path d="${fullRouteD}" class="svg-route-base"></path>`;
+      ROUTE_SEGMENTS.forEach((s) => {
+        routeSegMarkup += `<path id="routeSeg-${s.seg}" d="${s.d}" class="svg-route-active" stroke-dasharray="${s.len}" stroke-dashoffset="${s.len}"></path>`;
+      });
+
+      let placeDotsMarkup = `<g id="placeMarkers">`;
+      ROUTE_COORDS.forEach((pt) => {
+        const labelX = pt.x + (pt.x > 460 ? 10 : 9);
+        const labelY = pt.y + (pt.id === 1 ? 12 : pt.id === 7 ? -4 : pt.id === 9 ? 4 : 3);
+        placeDotsMarkup += `
+          <circle id="mapDot-${pt.id}" cx="${pt.x}" cy="${pt.y}" r="3.5" class="svg-node-inactive"></circle>
+          <text id="mapLabel-${pt.id}" x="${labelX}" y="${labelY}" class="svg-place-label">${pt.label}</text>
+        `;
+      });
+      placeDotsMarkup += `</g>`;
+
+      // Lower Register: 33 Patriarchs Constellation Bar
+      const startX = 32;
+      const endX = 608;
+      const stepX = (endX - startX) / 32;
+      const lineY = 365;
+
+      let chainMarkup = `
+        <g aria-label="33 Patriarch Generations">
+          <line x1="20" y1="312" x2="620" y2="312" class="svg-axis-line"></line>
+          <text x="24" y="332" class="svg-era-label">Unbroken 33-Generation Lamp Chain (1 → 33)</text>
+          <line x1="${startX}" y1="${lineY}" x2="${endX}" y2="${lineY}" stroke="var(--data-context)" stroke-width="1.5"></line>
+          <!-- Divider between 27 and 28 -->
+          <line x1="${startX + 26.5 * stepX}" y1="${lineY - 20}" x2="${startX + 26.5 * stepX}" y2="${lineY + 20}" stroke="var(--secondary)" stroke-width="1" stroke-dasharray="2 2"></line>
+          <text x="${startX + 26.5 * stepX}" y="${lineY - 24}" text-anchor="middle" class="svg-place-label">Eastward Crossing (28)</text>
+      `;
+
+      for (let g = 1; g <= 33; g++) {
+        const cx = (startX + (g - 1) * stepX).toFixed(1);
+        const showNum = g === 1 || g === 4 || g === 14 || g === 21 || g === 24 || g === 27 || g === 28 || g === 33;
+        chainMarkup += `
+          <circle id="chainHalo-${g}" cx="${cx}" cy="${lineY}" r="9" class="svg-node-halo" opacity="0"></circle>
+          <circle id="chainNode-${g}" cx="${cx}" cy="${lineY}" r="${g === 28 ? 5.5 : 4.2}" class="svg-node-inactive"></circle>
+          ${showNum ? `<text x="${cx}" y="${lineY + 22}" text-anchor="middle" class="svg-place-label">${g}</text>` : ``}
+        `;
+      }
+      chainMarkup += `</g>`;
+
+      svg.innerHTML = landMarkup + routeSegMarkup + placeDotsMarkup + chainMarkup;
+    }
+
+    function renderGraphic(i) {
+      const step = STEPS[i];
+      if (!step) return;
+
+      const stageEl = document.getElementById(`plateStageLabel`);
+      const genEl = document.getElementById(`plateGenSpan`);
+      const titleEl = document.getElementById(`plateTitle`);
+      const subEl = document.getElementById(`plateSub`);
+      const eraEl = document.getElementById(`plateEraBadge`);
+
+      if (stageEl) stageEl.textContent = step.stage;
+      if (genEl) genEl.textContent = step.genSpan;
+      if (titleEl) titleEl.textContent = step.title;
+      if (subEl) subEl.textContent = step.sub;
+      if (eraEl) eraEl.textContent = step.eraBadge;
+
+      // Update route segments up to step.routeSegment
+      ROUTE_SEGMENTS.forEach((s) => {
+        const segEl = document.getElementById(`routeSeg-${s.seg}`);
+        if (!segEl) return;
+        segEl.setAttribute(`stroke-dashoffset`, s.seg <= step.routeSegment ? `0` : String(s.len));
+      });
+
+      // Update map markers
+      ROUTE_COORDS.forEach((pt) => {
+        const dotEl = document.getElementById(`mapDot-${pt.id}`);
+        const lblEl = document.getElementById(`mapLabel-${pt.id}`);
+        if (!dotEl || !lblEl) return;
+        if (pt.seg === step.routeSegment) {
+          dotEl.setAttribute(`class`, `svg-node-current`);
+          dotEl.setAttribute(`r`, `5`);
+          lblEl.setAttribute(`class`, `svg-place-label-active`);
+        } else if (pt.seg < step.routeSegment) {
+          dotEl.setAttribute(`class`, `svg-node-visited`);
+          dotEl.setAttribute(`r`, `3.5`);
+          lblEl.setAttribute(`class`, `svg-place-label`);
+        } else {
+          dotEl.setAttribute(`class`, `svg-node-inactive`);
+          dotEl.setAttribute(`r`, `3.5`);
+          lblEl.setAttribute(`class`, `svg-place-label`);
+        }
+      });
+
+      // Update 33-node chain
+      for (let g = 1; g <= 33; g++) {
+        const nodeEl = document.getElementById(`chainNode-${g}`);
+        const haloEl = document.getElementById(`chainHalo-${g}`);
+        if (!nodeEl || !haloEl) continue;
+
+        if (step.activeNodes.includes(g)) {
+          nodeEl.setAttribute(`class`, `svg-node-current`);
+          nodeEl.setAttribute(`r`, `6`);
+          haloEl.setAttribute(`opacity`, `1`);
+        } else if (step.visitedNodes.includes(g)) {
+          nodeEl.setAttribute(`class`, `svg-node-visited`);
+          nodeEl.setAttribute(`r`, g === 28 ? `5` : `4.2`);
+          haloEl.setAttribute(`opacity`, `0`);
+        } else {
+          nodeEl.setAttribute(`class`, `svg-node-inactive`);
+          nodeEl.setAttribute(`r`, g === 28 ? `5` : `4.2`);
+          haloEl.setAttribute(`opacity`, `0`);
+        }
+      }
+    }
+
+    /* ══ ENGINE — scrollytelling driver ═══════════════════════════════════════ */
+    function initScrollytelling() {
+      const stepsEl = document.getElementById(`steps`);
+      if (!stepsEl) return;
+
+      STEPS.forEach((s, i) => {
+        stepsEl.insertAdjacentHTML(`beforeend`,
+          `<div class="step" data-step="${i}">` +
+            `<div class="step-card">` +
+              `<div class="step-kicker">${s.genSpan} · ${s.stage}</div>` +
+              `<h3>${s.title}</h3>` +
+              `<p>${s.body}</p>` +
+              `<div class="step-verse">${s.verse}</div>` +
+            `</div>` +
+          `</div>`
+        );
+      });
+
+      buildGraphic();
+      renderGraphic(0);
+
+      const nodes = document.querySelectorAll(`.scrolly .step`);
+      function activate(i) {
+        nodes.forEach((n) => n.classList.remove(`is-active`));
+        if (nodes[i]) nodes[i].classList.add(`is-active`);
+        renderGraphic(i);
+      }
+      activate(0);
+
+      if (window.scrollama) {
+        const sc = scrollama();
+        sc.setup({ step: `.scrolly .step`, offset: 0.55 })
+          .onStepEnter(({ index }) => activate(index));
+        window.addEventListener(`resize`, sc.resize);
+      } else {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) activate(Number(e.target.dataset.step));
+          });
+        }, { rootMargin: `-45% 0px -45% 0px`, threshold: 0 });
+        nodes.forEach((n) => io.observe(n));
+      }
+    }
+
+    /* ══ SECTION 3: PATRIARCH EXPLORER STATE & HANDLERS ═══════════════════════ */
+    let currentEra = `all`;
+    let currentScope = `featured`;
+    let currentQuery = ``;
+    let selectedGen = 28; // Default to Bodhidharma as bridge figure
+
+    function getFilteredPatriarchs() {
+      return PATRIARCHS.filter((p) => {
+        if (currentEra !== `all` && p.era !== currentEra) return false;
+        if (currentScope === `featured` && !p.featured) return false;
+        if (currentQuery.trim() !== ``) {
+          const q = currentQuery.trim().toLowerCase();
+          const haystack = `${p.name} ${p.alt} ${p.region} ${p.summary} ${p.encounter} ${p.gatha}`.toLowerCase();
+          if (!haystack.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderPatriarchList() {
+      const listEl = document.getElementById(`patriarchList`);
+      if (!listEl) return;
+
+      const filtered = getFilteredPatriarchs();
+      if (filtered.length === 0) {
+        listEl.innerHTML = `
+          <div class="empty-state">
+            <div class="label">No Matching Patriarchs</div>
+            <p>No lineage entries match your current era, view, or search term. Try switching to “Full Roll (33)” or clearing your search filter.</p>
+            <div>
+              <button type="button" class="kiln-btn" onclick="resetExplorerFilters()">Reset Catalogue Filters</button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      if (!filtered.some((p) => p.gen === selectedGen)) {
+        selectedGen = filtered[0].gen;
+      }
+
+      listEl.innerHTML = filtered.map((p) => {
+        const isActive = p.gen === selectedGen;
+        const badge = p.era === `bridge` ? `Bridge` : p.era === `china` ? `China ${p.cnGen}` : `India ${p.gen}`;
+        return `
+          <button type="button" class="patriarch-row ${isActive ? `is-active` : ``}" role="option" aria-selected="${isActive ? `true` : `false`}" onclick="selectPatriarch(${p.gen})">
+            <span class="row-gen">#${String(p.gen).padStart(2, `0`)}</span>
+            <span>
+              <span class="row-name">${p.name}</span>
+              <span class="row-sub">${p.region}</span>
+            </span>
+            <span class="row-tag">${badge}</span>
+          </button>
+        `;
+      }).join(``);
+
+      renderDossier();
+    }
+
+    function renderDossier() {
+      const dossierEl = document.getElementById(`patriarchDossier`);
+      if (!dossierEl) return;
+
+      const p = PATRIARCHS.find((item) => item.gen === selectedGen) || PATRIARCHS[0];
+      const prevP = PATRIARCHS.find((item) => item.gen === p.gen - 1);
+      const nextP = PATRIARCHS.find((item) => item.gen === p.gen + 1);
+
+      const eraText = p.era === `bridge`
+        ? `28th Indian · 1st Chinese Patriarch`
+        : p.era === `china`
+          ? `${p.cnGen}th Chinese · ${p.gen}th Overall`
+          : `${p.gen}${ordinalSuffix(p.gen)} Indian Patriarch`;
+
+      dossierEl.innerHTML = `
+        <article class="dossier-panel" aria-live="polite">
+          <div class="dossier-top">
+            <div>
+              <div class="label">${eraText}</div>
+              <h3 class="dossier-name" style="margin-top: var(--space-xs);">${p.name}</h3>
+              <div class="dossier-alt">${p.alt}</div>
+            </div>
+            <span class="row-tag">${p.featured ? `Featured Portrait` : `Lineage Roll`}</span>
+          </div>
+
+          <div class="dossier-meta-grid">
+            <div>
+              <div class="label-muted">Principal Seat</div>
+              <div class="meta-cell-val">${p.region}</div>
+            </div>
+            <div>
+              <div class="label-muted">Historical Era</div>
+              <div class="meta-cell-val">${p.period}</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="dossier-block-title">Historical Portrait</div>
+            <p>${p.summary}</p>
+          </div>
+
+          <div>
+            <div class="dossier-block-title">Pivotal Transmission Encounter</div>
+            <p>${p.encounter}</p>
+          </div>
+
+          <div>
+            <div class="dossier-block-title">Transmission Verse (Gāthā)</div>
+            <blockquote class="gatha-box" style="margin: 0;">${p.gatha}</blockquote>
+          </div>
+
+          <div class="dossier-nav">
+            <button type="button" class="kiln-btn" ${prevP ? `onclick="stepPatriarch(${prevP.gen})"` : `disabled`}>
+              ← ${prevP ? `Predecessor: ${prevP.name}` : `Origin (Śākyamuni)`}
+            </button>
+            <button type="button" class="kiln-btn" ${nextP ? `onclick="stepPatriarch(${nextP.gen})"` : `disabled`}>
+              ${nextP ? `Successor: ${nextP.name}` : `Robes Retired (Five Houses)`} →
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function ordinalSuffix(n) {
+      if (n % 100 >= 11 && n % 100 <= 13) return `th`;
+      if (n % 10 === 1) return `st`;
+      if (n % 10 === 2) return `nd`;
+      if (n % 10 === 3) return `rd`;
+      return `th`;
+    }
+
+    function setEraFilter(era, btn) {
+      currentEra = era;
+      document.querySelectorAll(`[data-era]`).forEach((b) => b.classList.remove(`is-selected`));
+      if (btn) btn.classList.add(`is-selected`);
+      renderPatriarchList();
+    }
+
+    function setScopeFilter(scope, btn) {
+      currentScope = scope;
+      document.querySelectorAll(`[data-scope]`).forEach((b) => b.classList.remove(`is-selected`));
+      if (btn) btn.classList.add(`is-selected`);
+      renderPatriarchList();
+    }
+
+    function handleSearchInput(val) {
+      currentQuery = val;
+      renderPatriarchList();
+    }
+
+    function resetExplorerFilters() {
+      currentEra = `all`;
+      currentScope = `all`;
+      currentQuery = ``;
+      const input = document.getElementById(`patriarchSearch`);
+      if (input) input.value = ``;
+      document.querySelectorAll(`[data-era]`).forEach((b) => b.classList.toggle(`is-selected`, b.dataset.era === `all`));
+      document.querySelectorAll(`[data-scope]`).forEach((b) => b.classList.toggle(`is-selected`, b.dataset.scope === `all`));
+      renderPatriarchList();
+    }
+
+    function selectPatriarch(gen) {
+      selectedGen = gen;
+      renderPatriarchList();
+    }
+
+    function stepPatriarch(gen) {
+      const target = PATRIARCHS.find((p) => p.gen === gen);
+      if (!target) return;
+      // Ensure target is visible if current filter would hide it
+      if (currentScope === `featured` && !target.featured) {
+        currentScope = `all`;
+        document.querySelectorAll(`[data-scope]`).forEach((b) => b.classList.toggle(`is-selected`, b.dataset.scope === `all`));
+      }
+      if (currentEra !== `all` && target.era !== currentEra) {
+        currentEra = `all`;
+        document.querySelectorAll(`[data-era]`).forEach((b) => b.classList.toggle(`is-selected`, b.dataset.era === `all`));
+      }
+      selectedGen = gen;
+      renderPatriarchList();
+    }
+
+    /* ══ SECTION 4: DIALOGUE ENCOUNTER EXPLORER ═══════════════════════════════ */
+    let activeEncounterIdx = 1; // Bodhidharma & Emperor Wu default
+
+    function renderEncounterTabs() {
+      const tabsEl = document.getElementById(`encounterTabs`);
+      if (!tabsEl) return;
+
+      tabsEl.innerHTML = ENCOUNTERS.map((enc, idx) => `
+        <button type="button" class="kiln-btn ${idx === activeEncounterIdx ? `is-selected` : ``}" role="tab" aria-selected="${idx === activeEncounterIdx ? `true` : `false`}" onclick="selectEncounter(${idx})">
+          ${enc.tab}
+        </button>
+      `).join(``);
+    }
+
+    function renderEncounterStage() {
+      const stageEl = document.getElementById(`encounterStage`);
+      if (!stageEl) return;
+
+      const enc = ENCOUNTERS[activeEncounterIdx] || ENCOUNTERS[0];
+      const turnsHtml = enc.turns.map((t) => `
+        <div class="dialogue-turn">
+          <div class="speaker-tag ${t.isDisciple ? `is-disciple` : ``}">${t.role}</div>
+          <div>${t.text}</div>
+        </div>
+      `).join(``);
+
+      stageEl.innerHTML = `
+        <div class="dialogue-sheet">
+          <div class="label">${enc.era}</div>
+          <h3 style="font-size: 1.45rem; margin-bottom: var(--space-sm);">${enc.title}</h3>
+          ${turnsHtml}
+        </div>
+        <aside class="commentary-panel">
+          <div class="label">Pedagogical Commentary</div>
+          <h4 style="font-size: 1.2rem;">Why this exchange breaks dualistic thought</h4>
+          <p>${enc.insight}</p>
+        </aside>
+      `;
+    }
+
+    function selectEncounter(idx) {
+      activeEncounterIdx = idx;
+      renderEncounterTabs();
+      renderEncounterStage();
+    }
+
+    /* ══ SECTION 5: BRANCHING SVG DIAGRAM ═════════════════════════════════════ */
+    function renderBranchDiagram() {
+      const svg = document.getElementById(`branchSvg`);
+      if (!svg) return;
+
+      svg.innerHTML = `
+        <g>
+          <!-- Trunk: 1 -> 28 -> 33 -->
+          <line x1="65" y1="125" x2="365" y2="125" stroke="var(--outline)" stroke-width="2"></line>
+
+          <!-- Branching from Huineng (365, 125) to Nanyue (520, 72) and Qingyuan (520, 178) -->
+          <path d="M 365 125 C 430 125 450 72 520 72" fill="none" stroke="var(--secondary)" stroke-width="1.75"></path>
+          <path d="M 365 125 C 430 125 450 178 520 178" fill="none" stroke="var(--secondary)" stroke-width="1.75"></path>
+
+          <!-- Five Houses stems -->
+          <path d="M 520 72 C 600 72 620 42 700 42" fill="none" stroke="var(--tertiary)" stroke-width="1.5"></path>
+          <path d="M 520 72 C 600 72 620 92 700 92" fill="none" stroke="var(--tertiary)" stroke-width="1.5"></path>
+
+          <path d="M 520 178 C 600 178 620 138 700 138" fill="none" stroke="var(--secondary)" stroke-width="1.5"></path>
+          <path d="M 520 178 L 700 178" fill="none" stroke="var(--secondary)" stroke-width="1.5"></path>
+          <path d="M 520 178 C 600 178 620 218 700 218" fill="none" stroke="var(--secondary)" stroke-width="1.5"></path>
+
+          <!-- Trunk Nodes -->
+          <circle cx="65" cy="125" r="6" fill="var(--secondary)"></circle>
+          <text x="65" y="102" text-anchor="middle" class="svg-place-label-active">1st · Mahākāśyapa</text>
+          <text x="65" y="148" text-anchor="middle" class="svg-place-label">India (1–27)</text>
+
+          <circle cx="215" cy="125" r="7" fill="var(--outline)"></circle>
+          <text x="215" y="102" text-anchor="middle" class="svg-place-label-active">28th · Bodhidharma</text>
+          <text x="215" y="148" text-anchor="middle" class="svg-place-label">1st in China</text>
+
+          <circle cx="365" cy="125" r="8" fill="var(--tertiary)" stroke="var(--outline)" stroke-width="1.5"></circle>
+          <text x="365" y="98" text-anchor="middle" class="svg-place-label-active">33rd · Huineng</text>
+          <text x="365" y="150" text-anchor="middle" class="svg-place-label">6th in China · Robe Ends</text>
+
+          <!-- Two Principal Stems -->
+          <circle cx="520" cy="72" r="5.5" fill="var(--secondary)"></circle>
+          <text x="520" y="53" text-anchor="middle" class="svg-place-label-active">Nanyue Huairang</text>
+
+          <circle cx="520" cy="178" r="5.5" fill="var(--secondary)"></circle>
+          <text x="520" y="200" text-anchor="middle" class="svg-place-label-active">Qingyuan Xingsi</text>
+
+          <!-- Five Houses Labels -->
+          <circle cx="700" cy="42" r="4.5" fill="var(--tertiary)"></circle>
+          <text x="714" y="45" class="svg-place-label-active">Guiyang House</text>
+
+          <circle cx="700" cy="92" r="4.5" fill="var(--tertiary)"></circle>
+          <text x="714" y="95" class="svg-place-label-active">Linji House</text>
+
+          <circle cx="700" cy="138" r="4.5" fill="var(--secondary)"></circle>
+          <text x="714" y="141" class="svg-place-label-active">Caodong House</text>
+
+          <circle cx="700" cy="178" r="4.5" fill="var(--secondary)"></circle>
+          <text x="714" y="181" class="svg-place-label-active">Yunmen House</text>
+
+          <circle cx="700" cy="218" r="4.5" fill="var(--secondary)"></circle>
+          <text x="714" y="221" class="svg-place-label-active">Fayan House</text>
+        </g>
+      `;
+    }
+
+    /* ══ INITIALISE ON LOAD ═══════════════════════════════════════════════════ */
+    document.addEventListener(`DOMContentLoaded`, () => {
+      initScrollytelling();
+      renderPatriarchList();
+      renderEncounterTabs();
+      renderEncounterStage();
+      renderBranchDiagram();
+    });
+  </script>
+</body>
+</html>

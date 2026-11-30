@@ -1,0 +1,2277 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="kiln">
+  <title>The Way to the Beyond</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/scrollama.min.js"></script>
+<style>
+    button {
+    display: inline-block;
+    padding: 8px 8px;
+	text-align:center;
+	margin-left:auto;
+    margin-right:auto;
+    background-color: #76FF76;
+    color: #005174;
+    text-decoration: none;
+    border-radius: 12px;
+    font-family: 'Caudex', 'Gentium Plus', 'Gentium Book Plus', 'EB Garamond', 'Georgia', serif;
+    font-size: medium;
+    font-weight: bold;
+	cursor: pointer;
+}
+button:hover {
+    background-color: #60C5F1;
+}
+.center, div.center, div.center p {text-align:center;}
+
+
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces: unbleached linen and river clay */
+      --background: #f4f1ea;
+      --surface-container-low: #ebe6db;
+      --surface-container: #e3ddd0;
+      --surface-container-high: #d9d1c2;
+
+      /* Ink */
+      --on-surface: #1c1b18;
+      --on-surface-variant: #5e5a51;
+
+      /* Rules */
+      --outline: #1c1b18;
+      --outline-variant: #d2cbbd;
+
+      /* Accents */
+      --primary: #1c1b18;
+      --on-primary: #f4f1ea;
+      --primary-container: #ebe6db;
+      --on-primary-container: #1c1b18;
+      --secondary: #4a5d46;
+      --tertiary: #9e3b2b;
+      --error: #9e2a22;
+      --on-error: #f4f1ea;
+
+      /* Data series, in order of use */
+      --data-1: #4a5d46;
+      --data-2: #9e3b2b;
+      --data-3: #1c1b18;
+      --data-4: #8a6f48;
+      --data-context: #c7bfb0;
+
+      /* Semantic & focus */
+      --positive: #4a5d46;
+      --warning: #8a6f48;
+      --focus: #1c1b18;
+
+      /* Fonts */
+      --font-headline: 'Shippori Mincho', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', monospace;
+
+      /* Shape */
+      --rounded: 0.125rem;
+      --rounded-lg: 0.125rem;
+      --rounded-full: 0.125rem;
+
+      /* Style effects */
+      --rule-sumi-left: 2px solid var(--outline);
+      --rule-sumi: 1px solid var(--outline);
+      --rule-linen: 1px solid var(--outline-variant);
+      --rule-moss-left: 2px solid var(--secondary);
+      --rule-cinnabar: 1px solid var(--tertiary);
+      --label-tracking: 0.14em;
+
+      /* Narrative type scale */
+      --display-size: clamp(2.6rem, 1.5rem + 4vw, 4.5rem);
+      --headline-size: clamp(1.75rem, 1.2rem + 2vw, 2.5rem);
+      --subhead-size: clamp(1.1875rem, 1.05rem + 0.5vw, 1.4375rem);
+      --body-size: clamp(1.03125rem, 1rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Typography helpers */
+    h1, h2, h3, h4 {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-style: normal;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    p {
+      margin: 0 0 var(--space-md) 0;
+      max-width: 65ch;
+    }
+    .label {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+    }
+
+    /* Page layout */
+    .page-shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 var(--space-lg);
+      overflow-x: clip;
+    }
+    .page-shell * { min-width: 0; }
+
+    /* Top Navigation Strip */
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+      padding: var(--space-lg) 0 var(--space-md) 0;
+      border-bottom: var(--rule-linen);
+    }
+    .top-bar-brand {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+    }
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+    }
+    .top-nav a {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface);
+      text-decoration: none;
+      padding: var(--space-xs) 0;
+      border-bottom: 1px solid transparent;
+      transition: border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
+    }
+    .top-nav a:hover {
+      color: var(--secondary);
+      border-bottom-color: var(--secondary);
+    }
+
+    /* Monograph Title Block */
+    .monograph-header {
+      padding: var(--space-2xl) 0 var(--space-xl) 0;
+      border-bottom: var(--rule-linen);
+    }
+    .title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-xl);
+    }
+    .title-col {
+      flex: 1 1 auto;
+    }
+    .display {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--display-size);
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+      color: var(--on-surface);
+      margin-top: var(--space-sm);
+    }
+    .subhead-moss {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      line-height: 1.35;
+      color: var(--secondary);
+      margin-top: var(--space-md);
+      max-width: 52ch;
+    }
+    .hero-lede {
+      margin-top: var(--space-lg);
+      color: var(--on-surface-variant);
+      max-width: 62ch;
+    }
+    .seal-stamp {
+      flex: 0 0 auto;
+      border: var(--rule-cinnabar);
+      color: var(--tertiary);
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      letter-spacing: var(--label-tracking);
+      padding: var(--space-sm) var(--space-xs);
+      writing-mode: vertical-rl;
+      text-transform: uppercase;
+      user-select: none;
+    }
+
+    /* Key Figures Grid */
+    .figures-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-lg);
+      margin-top: var(--space-xl);
+    }
+    .washi-card {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .washi-card .value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      line-height: 1.15;
+      color: var(--on-surface);
+      font-variant-numeric: lining-nums tabular-nums;
+      margin: var(--space-xs) 0;
+    }
+    .washi-card .note {
+      color: var(--secondary);
+      font-size: 0.875rem;
+      font-weight: 500;
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    /* Section Architecture */
+    .section-block {
+      padding: var(--space-2xl) 0;
+      border-bottom: var(--rule-linen);
+    }
+    .section-header {
+      margin-bottom: var(--space-xl);
+      max-width: 68ch;
+    }
+    .section-heading {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--headline-size);
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      margin-top: var(--space-xs);
+    }
+    .section-subhead {
+      font-family: var(--font-headline);
+      font-weight: 500;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin-top: var(--space-sm);
+      line-height: 1.35;
+    }
+    .section-intro {
+      margin-top: var(--space-md);
+      color: var(--on-surface-variant);
+    }
+
+    /* ══ PIN CORE — sticky scrollytelling mechanism ══════════════════════════ */
+    .scrolly {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .scrolly-graphic {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      display: grid;
+      place-items: center;
+      margin: 0;
+      padding: var(--space-md) 0;
+    }
+    .steps {
+      padding: 18vh 0 24vh 0;
+    }
+    .step {
+      min-height: 68vh;
+      display: grid;
+      align-content: center;
+    }
+    @media (max-width: 820px) {
+      .scrolly { grid-template-columns: 1fr; }
+      .scrolly-graphic { height: 52vh; }
+      .steps { padding: var(--space-lg) 0; }
+      .step { min-height: 54vh; }
+    }
+    /* ══ end PIN CORE ════════════════════════════════════════════════════════ */
+
+    .step-card {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      opacity: 0.45;
+      transform: translateY(8px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+    .step.is-active .step-card {
+      opacity: 1;
+      transform: none;
+      background: var(--surface-container-low);
+    }
+    .step-card h3 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      line-height: 1.25;
+      margin: var(--space-xs) 0 var(--space-sm) 0;
+    }
+    .step-card p {
+      font-size: 0.975rem;
+      line-height: 1.6;
+      margin-bottom: var(--space-sm);
+    }
+    .step-card p:last-child { margin-bottom: 0; }
+    .step-verse {
+      font-size: 0.9375rem;
+      color: var(--on-surface-variant);
+      border-left: 1px solid var(--outline-variant);
+      padding-left: var(--space-md);
+      margin-top: var(--space-sm);
+    }
+
+    /* Scrollytelling Graphic Panel */
+    .pilgrimage-panel {
+      width: 100%;
+      background: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .panel-meta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      padding-bottom: var(--space-sm);
+      border-bottom: var(--rule-linen);
+    }
+    .panel-stage-readout {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      color: var(--on-surface);
+    }
+    .pilgrimage-svg-wrap {
+      width: 100%;
+      min-height: 360px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pilgrimage-svg {
+      width: 100%;
+      height: auto;
+      max-height: 430px;
+      display: block;
+    }
+    .panel-caption-bar {
+      padding-top: var(--space-sm);
+      border-top: var(--rule-linen);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+    .panel-caption-text {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+    .panel-progress-track {
+      width: 100%;
+      height: 3px;
+      background: var(--outline-variant);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .panel-progress-fill {
+      height: 100%;
+      width: 16.66%;
+      background: var(--secondary);
+      transition: width var(--dur-long) var(--ease-out);
+    }
+
+    /* SVG styles inside pilgrimage graphic */
+    .route-base {
+      fill: none;
+      stroke: var(--outline-variant);
+      stroke-width: 1.5;
+      stroke-dasharray: 4 4;
+    }
+    .route-active {
+      fill: none;
+      stroke: var(--secondary);
+      stroke-width: 2.5;
+      stroke-linecap: square;
+      transition: stroke-dashoffset var(--dur-long) var(--ease-out);
+    }
+    .stop-dot {
+      fill: var(--surface-container-low);
+      stroke: var(--outline-variant);
+      stroke-width: 1.5;
+      transition: fill var(--dur-short) var(--ease-out), stroke var(--dur-short) var(--ease-out), r var(--dur-short) var(--ease-out);
+    }
+    .stop-dot.is-visited {
+      fill: var(--secondary);
+      stroke: var(--secondary);
+    }
+    .stop-dot.is-current {
+      fill: var(--tertiary);
+      stroke: var(--on-surface);
+      stroke-width: 2;
+    }
+    .stop-label {
+      font-family: var(--font-label);
+      font-size: 10px;
+      fill: var(--on-surface-variant);
+      letter-spacing: 0.06em;
+      transition: fill var(--dur-short) var(--ease-out);
+    }
+    .stop-label.is-current {
+      fill: var(--on-surface);
+      font-weight: 500;
+    }
+    .svg-region-label {
+      font-family: var(--font-headline);
+      font-size: 13px;
+      fill: var(--secondary);
+      font-weight: 600;
+    }
+    .svg-note-box {
+      fill: var(--background);
+      stroke: var(--outline);
+      stroke-width: 1;
+    }
+
+    /* Controls & Inputs */
+    .controls-panel {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-xl);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+    .controls-top-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
+      gap: var(--space-md);
+      align-items: end;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--on-surface);
+    }
+    .text-input, .select-input {
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+      background: var(--background);
+      border: var(--rule-linen);
+      border-bottom: var(--rule-sumi);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      width: 100%;
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .select-input {
+      padding-right: var(--space-xl);
+    }
+    .text-input:focus-visible, .select-input:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+      background: var(--background);
+    }
+
+    /* Buttons (Kiln: 2px radius, Geist Mono uppercase) */
+    .btn {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      min-height: 44px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      border: var(--rule-sumi);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .btn:hover {
+      background: var(--surface-container-high);
+    }
+    .btn:active {
+      background: var(--surface-container);
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border: var(--rule-sumi);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+    .btn[aria-pressed="true"] {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .filter-status {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--secondary);
+      letter-spacing: 0.08em;
+      margin-left: auto;
+    }
+
+    /* Quick Jump Index Strip */
+    .pupil-index-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(130px, 100%), 1fr));
+      gap: var(--space-xs);
+      margin-bottom: var(--space-xl);
+    }
+    .pupil-jump-btn {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      text-align: left;
+      padding: var(--space-sm);
+      min-height: 44px;
+      background: var(--surface-container-low);
+      border: var(--rule-linen);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-xs);
+      transition: background-color var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .pupil-jump-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .pupil-jump-btn.is-highlighted {
+      border-left: var(--rule-sumi-left);
+      background: var(--surface-container);
+    }
+    .pupil-jump-num {
+      color: var(--secondary);
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+    }
+
+    /* Sixteen Dialogues List */
+    .dialogues-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xl);
+    }
+    .dialogue-entry {
+      background: var(--background);
+      border-top: var(--rule-sumi);
+      border-bottom: var(--rule-linen);
+      padding: var(--space-xl) 0;
+      display: grid;
+      grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .dialogue-entry.is-flash {
+      background: var(--surface-container-low);
+      padding: var(--space-xl) var(--space-md);
+      transition: background-color var(--dur-long) var(--ease-out);
+    }
+    .dialogue-aside {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .dialogue-num {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 2rem;
+      line-height: 1;
+      color: var(--secondary);
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .dialogue-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      line-height: 1.25;
+      color: var(--on-surface);
+    }
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-top: var(--space-xs);
+    }
+    .kiln-tag {
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: var(--space-xs) var(--space-sm);
+      border-radius: var(--rounded);
+      border: var(--rule-linen);
+      background: var(--surface-container-low);
+      color: var(--secondary);
+    }
+    .kiln-tag-outcome {
+      color: var(--on-surface);
+      border-color: var(--outline);
+    }
+    .dialogue-summary-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.5;
+      margin: var(--space-xs) 0 0 0;
+    }
+
+    .dialogue-exchanges {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .exchange-pair {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--rule-linen);
+    }
+    .exchange-pair:last-of-type {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .exchange-q {
+      border-left: var(--rule-moss-left);
+      padding-left: var(--space-md);
+    }
+    .exchange-a {
+      border-left: var(--rule-sumi-left);
+      padding-left: var(--space-md);
+    }
+    .speaker-label {
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      text-transform: uppercase;
+      letter-spacing: var(--label-tracking);
+      color: var(--secondary);
+      margin-bottom: var(--space-xs);
+      display: block;
+    }
+    .exchange-a .speaker-label {
+      color: var(--on-surface);
+    }
+    .verse-prose {
+      font-size: 0.96875rem;
+      line-height: 1.65;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .exchange-q .verse-prose {
+      color: var(--on-surface-variant);
+    }
+    .commentary-box {
+      background: var(--surface-container-low);
+      border-left: var(--rule-moss-left);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.55;
+    }
+    .commentary-box strong {
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 500;
+      margin-right: var(--space-sm);
+    }
+    .commentary-box.is-hidden {
+      display: none;
+    }
+
+    .empty-state {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      padding: var(--space-xl);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-md);
+    }
+
+    /* Section III: Doctrinal Matrix & Metaphor Distribution */
+    .matrix-shell {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xl);
+    }
+    .matrix-table-wrap {
+      overflow-x: auto;
+      border-top: var(--rule-sumi);
+      border-bottom: var(--rule-sumi);
+      padding-bottom: var(--space-xs);
+    }
+    .concept-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 740px;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .concept-table th {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--on-surface);
+      padding: var(--space-sm) var(--space-xs);
+      border-bottom: var(--rule-sumi);
+      text-align: center;
+    }
+    .concept-table th:first-child {
+      text-align: left;
+      padding-left: var(--space-sm);
+      min-width: 210px;
+    }
+    .concept-table th:last-child {
+      text-align: right;
+      padding-right: var(--space-sm);
+      min-width: 72px;
+    }
+    .concept-table td {
+      padding: var(--space-sm) var(--space-xs);
+      border-bottom: var(--rule-linen);
+      text-align: center;
+      vertical-align: middle;
+    }
+    .concept-table td:first-child {
+      text-align: left;
+      padding-left: var(--space-sm);
+      font-weight: 500;
+      font-size: 0.9375rem;
+    }
+    .concept-table td:last-child {
+      text-align: right;
+      padding-right: var(--space-sm);
+      font-family: var(--font-label);
+      font-size: 0.8125rem;
+      color: var(--secondary);
+    }
+    .concept-row {
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .concept-row:hover, .concept-row.is-selected {
+      background: var(--surface-container-low);
+    }
+    .cell-mark {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: var(--rounded);
+      background: var(--outline-variant);
+    }
+    .cell-mark.is-present {
+      background: var(--data-1);
+    }
+    .cell-mark.is-focal {
+      background: var(--data-2);
+    }
+    .matrix-inspector {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      padding: var(--space-lg);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .bar-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .bar-item {
+      display: grid;
+      grid-template-columns: minmax(0, 180px) minmax(0, 1fr) 44px;
+      gap: var(--space-sm);
+      align-items: center;
+      font-size: 0.875rem;
+    }
+    .bar-track {
+      height: 10px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--data-1);
+      border-radius: var(--rounded);
+    }
+    .bar-fill.is-focal {
+      background: var(--data-2);
+    }
+    .bar-count {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      text-align: right;
+      color: var(--on-surface-variant);
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+
+    /* Section IV: Epilogue & Lexicon */
+    .epilogue-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .recital-voice-switcher {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+    .recital-card {
+      background: var(--surface-container-low);
+      border-left: var(--rule-sumi-left);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+    }
+    .recital-card h3 {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      margin: var(--space-xs) 0 var(--space-md) 0;
+    }
+    .recital-card p {
+      font-size: 0.96875rem;
+    }
+    .inspector-title-text {
+      margin-top: var(--space-xs);
+      color: var(--on-surface);
+    }
+    .inspector-desc-text {
+      margin-top: var(--space-sm);
+      color: var(--on-surface-variant);
+    }
+    .inspector-pupils-row,
+    .matrix-bars-wrap {
+      margin-top: var(--space-md);
+    }
+    .btn-compact {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+    }
+    .empty-state-msg {
+      margin: 0;
+    }
+    .outcome-card-heading {
+      margin-top: var(--space-xs);
+      color: var(--on-surface);
+    }
+    .outcome-card-copy {
+      margin-top: var(--space-sm);
+      font-size: 0.9375rem;
+    }
+    .lexicon-section {
+      margin-top: var(--space-2xl);
+    }
+    .lexicon-heading {
+      margin-top: var(--space-xs);
+      margin-bottom: var(--space-lg);
+      color: var(--on-surface);
+    }
+    .lexicon-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .lexicon-item {
+      background: var(--surface-container-low);
+      border-left: var(--rule-moss-left);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+    .lexicon-term {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.125rem;
+      color: var(--on-surface);
+      margin-bottom: var(--space-xs);
+    }
+    .lexicon-def {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: var(--space-xl) 0 var(--space-2xl) 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-md);
+      color: var(--on-surface-variant);
+      font-size: 0.875rem;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .controls-top-row {
+        grid-template-columns: 1fr;
+      }
+      .dialogue-entry {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+      }
+      .exchange-pair {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+      }
+      .matrix-inspector {
+        grid-template-columns: 1fr;
+      }
+      .epilogue-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-shell {
+        padding: 0 var(--space-md);
+      }
+      .title-row {
+        flex-direction: column-reverse;
+        gap: var(--space-md);
+      }
+      .seal-stamp {
+        writing-mode: horizontal-tb;
+        padding: var(--space-xs) var(--space-sm);
+      }
+      .monograph-header {
+        padding: var(--space-xl) 0;
+      }
+      .section-block {
+        padding: var(--space-xl) 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+	  
+	  <p>&#160;</p>
+	  
+	  <p class="center"><button onclick="window.location.href='../index.htm';" style="cursor: pointer;" id="navindex">Storybooks Home Page</button></p>
+	  
+	  <p class="center"><button onclick="window.location.href='index.htm';" style="cursor: pointer;" id="navindex">The Way to the Beyond Home Page</button></p>
+	  
+	  <nav class="top-bar" aria-label="Primary sections">
+      <span class="top-bar-brand">Sutta Nipāta V · Monograph &amp; Dialogue Explorer</span>
+      <div class="top-nav">
+        <a href="#pilgrimage">I. The Pilgrimage</a>
+        <a href="#dialogues">II. Sixteen Questions</a>
+        <a href="#architecture">III. Doctrinal Matrix</a>
+        <a href="#epilogue">IV. Piṅgiya’s Return</a>
+      </div>
+    </nav>
+
+    <header class="monograph-header">
+      <div class="title-row">
+        <div class="title-col">
+          <span class="label">Pārāyanavagga · Complete Verse Collection</span>
+          <h1 class="display">The Way to the Beyond</h1>
+          <p class="subhead-moss">Sixteen enquiries on crossing the flood of old age and death, answered by the Buddha at the Pāsāṇaka Shrine in Magadha</p>
+          <p class="hero-lede">
+            Set in the earliest strata of the Pāḷi Canon, this collection chronicles how sixteen brahmin teachers—sent north by their aged preceptor Bāvari from the banks of the Godhāvarī—walked roughly 1,500 kilometres across ancient India to test a newly awakened teacher and ask how human beings might pass beyond clinging, ignorance, and death.
+          </p>
+        </div>
+        <div class="seal-stamp" aria-hidden="true">PĀRĀYANA · XVI</div>
+      </div>
+
+      <div class="figures-grid">
+        <div class="washi-card">
+          <span class="label">Envoys Dispatched</span>
+          <div class="value">16</div>
+          <p class="note">Master meditators, each accompanied by a thousand pupils</p>
+        </div>
+        <div class="washi-card">
+          <span class="label">Journey on Foot</span>
+          <div class="value">~1,500 km</div>
+          <p class="note">From Assaka in the south to Rājagaha in Magadha</p>
+        </div>
+        <div class="washi-card">
+          <span class="label">Named Waypoints</span>
+          <div class="value">18</div>
+          <p class="note">Towns, capitals, and river crossings recorded in verse</p>
+        </div>
+        <div class="washi-card">
+          <span class="label">Attainments</span>
+          <div class="value">15 + 1</div>
+          <p class="note">Fifteen realised Arahatta; aged Piṅgiya attained Non-Return</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- SECTION I: STICKY SCROLLYTELLING PILGRIMAGE -->
+      <section class="section-block" id="pilgrimage">
+        <div class="section-header">
+          <span class="label">Part I · Introductory Verses</span>
+          <h2 class="section-heading">From a Curse on the Godhāvarī to the Pāsāṇaka Shrine</h2>
+          <p class="section-subhead">How an unfulfilled alms-request set sixteen meditative lineages in motion across the subcontinent</p>
+          <p class="section-intro">
+            Before the first philosophical question is spoken aloud, the prologue establishes both the geographical scale of the journey and a silent mental test devised by Bāvari to verify whether Gotama was truly an awakened Buddha. Scroll through the six stages below to trace the pilgrimage on the schematic route map.
+          </p>
+        </div>
+
+        <div class="scrolly">
+          <figure class="scrolly-graphic" aria-label="Interactive schematic of the sixteen brahmins' pilgrimage from the Godhāvarī River to Pāsāṇaka Shrine">
+            <div class="pilgrimage-panel">
+              <div class="panel-meta-bar">
+                <span class="label" id="scrolly-stage-kicker">Stage 01 / 06</span>
+                <span class="panel-stage-readout" id="scrolly-stage-title">The Godhāvarī Hermitage</span>
+              </div>
+
+              <div class="pilgrimage-svg-wrap">
+                <svg class="pilgrimage-svg" viewBox="0 0 540 420" role="img" aria-labelledby="pilgrimage-svg-title">
+                  <title id="pilgrimage-svg-title">Schematic itinerary of the Way to the Beyond across eighteen named ancient Indian sites</title>
+                  <!-- Subtle meridian / compass lines -->
+                  <line x1="40" y1="60" x2="500" y2="60" stroke="var(--outline-variant)" stroke-width="0.75" />
+                  <line x1="40" y1="180" x2="500" y2="180" stroke="var(--outline-variant)" stroke-width="0.75" />
+                  <line x1="40" y1="300" x2="500" y2="300" stroke="var(--outline-variant)" stroke-width="0.75" />
+                  <text x="48" y="52" class="stop-label">NORTHERN PLAINS · KOSALA &amp; VAJJI</text>
+                  <text x="48" y="172" class="stop-label">CENTRAL PASSAGE · AVANTĪ &amp; VATSA</text>
+                  <text x="48" y="292" class="stop-label">SOUTHERN REACH · ASSAKA &amp; GODHĀVARĪ</text>
+
+                  <!-- Full faint route guide -->
+                  <path id="route-guide" class="route-base" d="M 92 365 L 122 332 L 146 276 L 160 228 L 194 214 L 228 196 L 260 176 L 306 142 L 298 112 L 284 82 L 318 76 L 348 74 L 386 84 L 414 96 L 434 114 L 456 138 L 468 194 L 468 232" />
+
+                  <!-- Active animated route stroke -->
+                  <path id="route-progress" class="route-active" d="M 92 365 L 122 332 L 146 276 L 160 228 L 194 214 L 228 196 L 260 176 L 306 142 L 298 112 L 284 82 L 318 76 L 348 74 L 386 84 L 414 96 L 434 114 L 456 138 L 468 194 L 468 232" />
+
+                  <!-- Waypoint nodes (18 named locations in sequence) -->
+                  <g id="waypoint-nodes">
+                    <!-- 0: Assaka / Mūḷaka (Godhāvarī) -->
+                    <circle class="stop-dot" data-stop="0" cx="92" cy="365" r="5.5" />
+                    <text class="stop-label" data-label="0" x="104" y="370">1. Mūḷaka (Godhāvarī)</text>
+                    <!-- 1: Patiṭṭhāna -->
+                    <circle class="stop-dot" data-stop="1" cx="122" cy="332" r="4" />
+                    <text class="stop-label" data-label="1" x="132" y="336">2. Patiṭṭhāna</text>
+                    <!-- 2: Mahissati -->
+                    <circle class="stop-dot" data-stop="2" cx="146" cy="276" r="4" />
+                    <text class="stop-label" data-label="2" x="156" y="279">3. Mahissati</text>
+                    <!-- 3: Ujjenī -->
+                    <circle class="stop-dot" data-stop="3" cx="160" cy="228" r="4" />
+                    <text class="stop-label" data-label="3" x="98" y="226">4. Ujjenī</text>
+                    <!-- 4: Gonaddha -->
+                    <circle class="stop-dot" data-stop="4" cx="194" cy="214" r="3.5" />
+                    <!-- 5: Vedisa -->
+                    <circle class="stop-dot" data-stop="5" cx="228" cy="196" r="4" />
+                    <text class="stop-label" data-label="5" x="236" y="206">6. Vedisa</text>
+                    <!-- 6: Vanasa -->
+                    <circle class="stop-dot" data-stop="6" cx="260" cy="176" r="3.5" />
+                    <!-- 7: Kosambī -->
+                    <circle class="stop-dot" data-stop="7" cx="306" cy="142" r="4" />
+                    <text class="stop-label" data-label="7" x="316" y="147">8. Kosambī</text>
+                    <!-- 8: Sāketa -->
+                    <circle class="stop-dot" data-stop="8" cx="298" cy="112" r="4" />
+                    <text class="stop-label" data-label="8" x="242" y="114">9. Sāketa</text>
+                    <!-- 9: Sāvatthī -->
+                    <circle class="stop-dot" data-stop="9" cx="284" cy="82" r="5" />
+                    <text class="stop-label" data-label="9" x="218" y="84">10. Sāvatthī</text>
+                    <!-- 10: Setabya -->
+                    <circle class="stop-dot" data-stop="10" cx="318" cy="76" r="3.5" />
+                    <!-- 11: Kapilavatthu -->
+                    <circle class="stop-dot" data-stop="11" cx="348" cy="74" r="4" />
+                    <text class="stop-label" data-label="11" x="328" y="64">12. Kapilavatthu</text>
+                    <!-- 12: Kusinārā -->
+                    <circle class="stop-dot" data-stop="12" cx="386" cy="84" r="4" />
+                    <text class="stop-label" data-label="12" x="386" y="75">13. Kusinārā</text>
+                    <!-- 13: Pāvā -->
+                    <circle class="stop-dot" data-stop="13" cx="414" cy="96" r="3.5" />
+                    <!-- 14: Bhoganagara -->
+                    <circle class="stop-dot" data-stop="14" cx="434" cy="114" r="3.5" />
+                    <!-- 15: Vesālī -->
+                    <circle class="stop-dot" data-stop="15" cx="456" cy="138" r="4" />
+                    <text class="stop-label" data-label="15" x="466" y="141">16. Vesālī</text>
+                    <!-- 16: Rājagaha -->
+                    <circle class="stop-dot" data-stop="16" cx="468" cy="194" r="4" />
+                    <text class="stop-label" data-label="16" x="404" y="198">17. Rājagaha</text>
+                    <!-- 17: Pāsāṇaka Shrine -->
+                    <circle class="stop-dot" data-stop="17" cx="468" cy="232" r="6" />
+                    <text class="stop-label" data-label="17" x="374" y="252">18. Pāsāṇaka Shrine</text>
+                  </g>
+
+                  <!-- Contextual Callout Box rendered dynamically inside SVG -->
+                  <g id="svg-callout">
+                    <rect class="svg-note-box" x="44" y="294" width="234" height="58" rx="2" />
+                    <text id="svg-callout-kicker" x="56" y="314" class="svg-region-label">Bāvari’s Hermitage</text>
+                    <text id="svg-callout-line1" x="56" y="331" class="stop-label">120 years old · 3 Vedic marks</text>
+                    <text id="svg-callout-line2" x="56" y="344" class="stop-label">Curse: “head split in seven”</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="panel-progress-track" aria-hidden="true">
+                <div class="panel-progress-fill" id="scrolly-progress-fill"></div>
+              </div>
+
+              <div class="panel-caption-bar">
+                <p class="panel-caption-text" id="scrolly-caption">Assaka &amp; Mūḷaka · Southernmost Aryan settlement on the Godhāvarī River</p>
+                <span class="label" id="scrolly-stops-count">Stop 1 of 18</span>
+              </div>
+            </div>
+          </figure>
+
+          <div class="steps" id="scrolly-steps"></div>
+        </div>
+      </section>
+
+      <!-- SECTION II: THE SIXTEEN DIALOGUES EXPLORER -->
+      <section class="section-block" id="dialogues">
+        <div class="section-header">
+          <span class="label">Part II · The Sixteen Enquiries</span>
+          <h2 class="section-heading">Sixteen Questions Answered Without Speculation</h2>
+          <p class="section-subhead">Each pupil asks from his own practice and doubt; each reply points to the relinquishment of craving and clinging</p>
+          <p class="section-intro">
+            Having verified the Buddha’s awakening through the silent mind-test, Ajita and his fifteen companions came forward in turn. Browse the full sequence below, filter by philosophical theme, search for specific terms such as “flood”, “emptiness”, or “Māra”, and toggle the translator’s Pāḷi commentary notes.
+          </p>
+        </div>
+
+        <div class="controls-panel" role="region" aria-label="Filter and search the sixteen dialogues">
+          <div class="controls-top-row">
+            <div class="field-group">
+              <label class="field-label" for="dialogue-search">Filter by pupil, concept, or verse text</label>
+              <input type="search" id="dialogue-search" class="text-input" placeholder="Try: island, Māra, empty, consciousness, sacrifice…" autocomplete="off">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="outcome-filter">Recorded Attainment</label>
+              <select id="outcome-filter" class="select-input">
+                <option value="all">All Sixteen Pupils</option>
+                <option value="Arahatta">Arahatta (Dialogues 1–15)</option>
+                <option value="Anāgāmī">Non-Returner / Anāgāmī (Piṅgiya, 16)</option>
+              </select>
+            </div>
+            <div>
+              <button type="button" class="btn" id="toggle-commentary" aria-pressed="true">Hide Commentary Notes</button>
+            </div>
+          </div>
+
+          <div class="filter-row" role="group" aria-label="Thematic categories">
+            <button type="button" class="btn btn-primary" data-theme="all" aria-pressed="true">All Sixteen</button>
+            <button type="button" class="btn" data-theme="craving" aria-pressed="false">Craving &amp; The Flood</button>
+            <button type="button" class="btn" data-theme="clinging" aria-pressed="false">Clinging &amp; Suffering</button>
+            <button type="button" class="btn" data-theme="emptiness" aria-pressed="false">Nothingness &amp; Emptiness</button>
+            <button type="button" class="btn" data-theme="sage" aria-pressed="false">The Sage &amp; Nibbāna</button>
+            <span class="filter-status" id="dialogue-count-status">Showing 16 of 16 dialogues</span>
+          </div>
+        </div>
+
+        <div class="pupil-index-grid" id="pupil-index-grid" aria-label="Quick jump to any of the sixteen pupils"></div>
+
+        <div class="dialogues-list" id="dialogues-list"></div>
+      </section>
+
+      <!-- SECTION III: DOCTRINAL ARCHITECTURE MATRIX -->
+      <section class="section-block" id="architecture">
+        <div class="section-header">
+          <span class="label">Part III · Structural Synthesis</span>
+          <h2 class="section-heading">Six Doctrinal Threads Running Through All Sixteen Replies</h2>
+          <p class="section-subhead">Though the questions span ritual sacrifice, the formless meditative spheres, and old age, the Buddha’s answers converge on a tight set of principles</p>
+          <p class="section-intro">
+            Select any doctrinal thread in the table below to inspect where it appears across the sixteen dialogues and read how different questioners approach the same release from distinct angles.
+          </p>
+        </div>
+
+        <div class="matrix-shell">
+          <div class="matrix-table-wrap">
+            <table class="concept-table" id="concept-matrix">
+              <thead>
+                <tr>
+                  <th>Doctrinal Thread</th>
+                  <th>01</th><th>02</th><th>03</th><th>04</th><th>05</th><th>06</th><th>07</th><th>08</th>
+                  <th>09</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th>
+                  <th>Total</th>
+                </tr>
+              </thead>
+              <tbody id="concept-matrix-body"></tbody>
+            </table>
+          </div>
+
+          <div class="matrix-inspector" id="matrix-inspector">
+            <div>
+              <span class="label" id="inspector-kicker">Selected Thread</span>
+              <h3 class="section-subhead inspector-title-text" id="inspector-title"></h3>
+              <p class="inspector-desc-text" id="inspector-desc"></p>
+              <div class="tag-row inspector-pupils-row" id="inspector-pupils"></div>
+            </div>
+            <div>
+              <span class="label">Distribution Across the 16 Enquiries</span>
+              <div class="bar-list matrix-bars-wrap" id="metaphor-bars"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION IV: EPILOGUE & LEXICON -->
+      <section class="section-block" id="epilogue">
+        <div class="section-header">
+          <span class="label">Part IV · Praise &amp; Final Recital</span>
+          <h2 class="section-heading">Piṅgiya’s Return and the Sight of the Mind</h2>
+          <p class="section-subhead">Why the oldest pupil travelled back to Bāvari as a Non-Returner and never felt parted from the Teacher</p>
+          <p class="section-intro">
+            The collection closes with two short appendices: the Verses in Praise of the Way to the Beyond, naming the entire assembly at the Pāsāṇaka Shrine, and the Verses on the Recital, in which 120-year-old Piṅgiya returns to the south to share the Teaching with Bāvari.
+          </p>
+        </div>
+
+        <div class="epilogue-grid">
+          <div>
+            <div class="recital-voice-switcher" role="group" aria-label="Select epilogue passage">
+              <button type="button" class="btn btn-primary" data-recital="praise" aria-pressed="true">I. Praise of the Way</button>
+              <button type="button" class="btn" data-recital="bavari" aria-pressed="false">II. Bāvari’s Question</button>
+              <button type="button" class="btn" data-recital="pingiya" aria-pressed="false">III. Piṅgiya’s Reply</button>
+              <button type="button" class="btn" data-recital="buddha" aria-pressed="false">IV. The Buddha’s Counsel</button>
+            </div>
+            <div class="recital-card" id="recital-display"></div>
+          </div>
+
+          <div class="washi-card">
+            <span class="label">Outcome Comparison</span>
+            <h3 class="section-subhead outcome-card-heading">Fifteen Attain Arahatta; Piṅgiya Attains Non-Return</h3>
+            <p class="outcome-card-copy">
+              According to the commentary preserved alongside the verses, Ajita and each of the first fifteen brahmin leaders—together with their respective groups of a thousand students—attained full liberation (Arahatta) at the end of their exchanges, while countless others gained the Vision of the Teaching (Stream-Entry).
+            </p>
+            <p class="outcome-card-copy">
+              Piṅgiya alone, aged 120 and physically frail, remained at the stage of Non-Returner (Anāgāmī) at the shrine—so that he might carry the verses back to Bāvari. Later, recalling those teachings aloud in the south, he receives the Buddha’s direct encouragement to release confidence just as Vakkali, Bhadrāvudha, and Āḷavi-Gotama did, and pass beyond the realm of Death.
+            </p>
+            <div class="tag-row">
+              <span class="kiln-tag">15 Groups · Arahatta</span>
+              <span class="kiln-tag">Piṅgiya · Anāgāmī</span>
+              <span class="kiln-tag">Assembly · Dhammacakkhu</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lexicon-section">
+          <span class="label">Pāḷi Terms &amp; Commentary Glossary</span>
+          <h3 class="section-subhead lexicon-heading">Key Concepts Noted in the Translation</h3>
+          <div class="lexicon-grid" id="lexicon-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Sources &amp; Attribution:</strong> Grounded in <em>The Way to the Beyond</em> (<em>Pārāyanavagga</em>, Sutta Nipāta V), Introductory Verses, Sixteen Questions, Verses in Praise, and Verses on the Recital, translated by Ānandajoti Bhikkhu (Ancient Buddhist Texts).
+      </div>
+      <div class="label">Kiln Monograph Edition · UK English</div>
+    </footer>
+  </div>
+
+  <script>
+    const SCROLLY_BEATS = [
+      {
+        kicker: `Stage 01 / 06`,
+        title: `The Godhāvarī Hermitage & the Curse`,
+        caption: `Assaka & Mūḷaka · Bāvari’s hermitage on the bank of the Godhāvarī River`,
+        stopIndex: 0,
+        dashOffset: 940,
+        calloutKicker: `Bāvari’s Hermitage`,
+        calloutLine1: `120 years old · 3 Vedic marks`,
+        calloutLine2: `Curse: “head split in seven”`
+      },
+      {
+        kicker: `Stage 02 / 06`,
+        title: `The Deva’s Counsel & Silent Mind-Test`,
+        caption: `Mūḷaka · A Deva reveals that a Sambuddha has arisen in Kosala`,
+        stopIndex: 0,
+        dashOffset: 940,
+        calloutKicker: `The Silent Test`,
+        calloutLine1: `Ask in your mind alone:`,
+        calloutLine2: `birth, family, marks & head-splitting`
+      },
+      {
+        kicker: `Stage 03 / 06`,
+        title: `North Through the Deccan & Central Lands`,
+        caption: `Mūḷaka → Patiṭṭhāna → Mahissati → Ujjenī → Gonaddha → Vedisa → Vanasa`,
+        stopIndex: 6,
+        dashOffset: 650,
+        calloutKicker: `Seven Southern Stops`,
+        calloutLine1: `Sixteen pupils, 1,000 each`,
+        calloutLine2: `Matted hair & deer-skin robes`
+      },
+      {
+        kicker: `Stage 04 / 06`,
+        title: `Reaching Sāvatthī — The City Supreme`,
+        caption: `Kosambī → Sāketa → Sāvatthī · The Buddha withdraws to test their readiness`,
+        stopIndex: 9,
+        dashOffset: 470,
+        calloutKicker: `Withdrawal to Magadha`,
+        calloutLine1: `Seeing they needed maturity,`,
+        calloutLine2: `the Buddha moved on to Rājagaha`
+      },
+      {
+        kicker: `Stage 05 / 06`,
+        title: `Across the Plains to the Pāsāṇaka Shrine`,
+        caption: `Setabya → Kapilavatthu → Kusinārā → Pāvā → Bhoganagara → Vesālī → Rājagaha`,
+        stopIndex: 17,
+        dashOffset: 0,
+        calloutKicker: `1,500 km Completed`,
+        calloutLine1: `“Like a thirsty man to cool water,”`,
+        calloutLine2: `they climbed the mountain shrine`
+      },
+      {
+        kicker: `Stage 06 / 06`,
+        title: `Ignorance Is the Head; Wisdom Splits It`,
+        caption: `Pāsāṇaka Shrine · Ajita’s silent questions answered aloud before the assembly`,
+        stopIndex: 17,
+        dashOffset: 0,
+        calloutKicker: `The Mind-Read Answer`,
+        calloutLine1: `Head = ignorance (avijjā)`,
+        calloutLine2: `Splitter = understanding & mindfulness`
+      }
+    ];
+
+    const SCROLLY_BODY = [
+      {
+        title: `A Great Sacrifice and a Brahmin’s Curse`,
+        p1: `From Sāvatthī, a brahmin named Bāvari—perfect in the Vedas and wishing to hold no possessions—settled in Assaka near Mūḷaka on the bank of the Godhāvarī River, living on gleanings and fruit. Using income from a nearby village, he offered a great sacrifice.`,
+        p2: `When he re-entered his hermitage empty-handed, a dust-covered, sore-footed wanderer arrived demanding five hundred coins. Told nothing remained, the dishonest visitor pronounced a fearful curse: that within seven days Bāvari’s head would split into seven pieces. Distressed and refusing food, Bāvari could no longer delight in meditation.`
+      },
+      {
+        title: `A Deva Points to the Sakyan Sambuddha`,
+        p1: `A local Deva who wished Bāvari well appeared and explained that the beggar knew nothing of heads or head-splitting—only Buddhas truly understand that matter. A Sakyan prince of King Okkāka’s line, a Light-Maker and Sambuddha, was now dwelling in Sāvatthī.`,
+        p2: `Elated, Bāvari summoned his sixteen senior brahmin pupils—Ajita, Tissa Metteyya, Puṇṇaka, Mettagū, Dhotaka, Upasīva, Nanda, Hemaka, Todeyya, Kappa, Jatukaṇṇī, Bhadrāvudha, Udaya, Posāla, Mogharāja, and Piṅgiya—and instructed them to verify the thirty-two marks of a Great Man and pose four silent questions in their minds.`
+      },
+      {
+        title: `Sixteen Lineages Set Out in Deer-Skins`,
+        p1: `Each of the sixteen masters led a thousand disciples, and all made the arduous 1,500-kilometre trek on foot. Wearing traditional matted hair and deer-skins, they circumambulated Bāvari in reverence and turned north.`,
+        p2: `Their itinerary first crossed the southern and central regions: from Mūḷaka to Patiṭṭhāna, onward to Mahissati, Ujjenī, Gonaddha, Vedisa, and the place called Vanasa.`
+      },
+      {
+        title: `The Empty Seat at Sāvatthī`,
+        p1: `Continuing through Kosambī and Sāketa, the company arrived at Sāvatthī, the city supreme. Yet the Buddha was no longer there.`,
+        p2: `As the commentary explains, the Buddha had perceived their approach from Sāvatthī and discerned that they were not yet sufficiently mature to grasp the Teaching; he therefore withdrew southeast towards Rājagaha, drawing them further along the road.`
+      },
+      {
+        title: `Through the Sakyan and Magadhan Lands`,
+        p1: `Undeterred, the brahmins pressed onward past Setabya, Kapilavatthu, Kusinārā, Pāvā, Bhoganagara, and Vesālī, entering Magadha and reaching Rājagaha and the delightful Pāsāṇaka Shrine.`,
+        p2: `Like a thirsty traveller reaching cool water, a merchant finding great gain, or one scorched by heat stepping into shade, they climbed the mountain quickly to where the Buddha sat roaring like a lion before the community of monks.`
+      },
+      {
+        title: `The Silent Questions Answered Aloud`,
+        p1: `Standing to one side, Ajita observed the thirty-two marks in their fullness and silently asked in his mind about Bāvari’s age, family, marks, Vedic mastery, and the meaning of head-splitting. Without a spoken word from Ajita, the Buddha replied aloud: Bāvari was 120 years old, bore three marks on his limbs, and taught five hundred pupils.`,
+        p2: `When Ajita finally spoke to ask about the curse itself, the Buddha answered: “Know ignorance is called the head, and understanding is the head-splitter, joined with confidence, mindfulness, concentration, desire, and energy.” Falling at the Buddha’s feet, Ajita asked the first of the sixteen public enquiries.`
+      }
+    ];
+
+    const DIALOGUES = [
+      {
+        num: `01`,
+        pupil: `Ajita`,
+        themes: [`craving`, `emptiness`],
+        outcome: `Arahatta`,
+        focusTag: `Streams & Cessation`,
+        summary: `Opens the dialogue by asking what shrouds the world, how the streams of craving are checked, and where mind and body cease.`,
+        exchanges: [
+          {
+            q: `“By what is the world enveloped? Why does it not become clear? What do you say is its defilement? What is the world’s great fear?”`,
+            a: `“The world is enveloped by ignorance, because of heedlessness and meanness it does not become clear. Hunger is its defilement, I say; suffering is the world’s great fear.”`
+          },
+          {
+            q: `“Streams are flowing everywhere, what is the constraint for streams? Tell me the restraint for streams; by what are the streams shut off?”`,
+            a: `“Whatever streams there are in the world, mindfulness is the constraint for them. That is the restraint for streams, I say; by wisdom they are shut off.”`
+          },
+          {
+            q: `“Wisdom and mindfulness, and mind and body, dear Sir, please tell me this when asked: where do these things cease?”`,
+            a: `“This question that was asked, Ajita, I can answer it! As to where mind and body ceases without remainder: with the cessation of consciousness, in this place it ceases.”`
+          },
+          {
+            q: `“Those who have discerned the Teaching, and the many in training here, when I ask the prudent one, please tell me their conduct, dear Sir.”`,
+            a: `“He should not be greedy for sense pleasures, or be disturbed in mind. Being skilful in all things, mindfully the monk should wander.”`
+          }
+        ],
+        commentary: `“Hunger” (jappa) stands for craving (taṇhā), and “streams” likewise denote cravings. Consciousness here refers to relinking or rebirth-consciousness (paṭisandhiviññāṇaṁ). Trainees are those who have attained Stream-Entry (sotāpatti) but not yet Arahatta. After this exchange, Ajita and his thousand students attained Arahatta.`
+      },
+      {
+        num: `02`,
+        pupil: `Tissa Metteyya`,
+        themes: [`craving`, `sage`],
+        outcome: `Arahatta`,
+        focusTag: `The Seamstress`,
+        summary: `Enquires who truly lives satisfied without turmoil and who has passed beyond “the seamstress” that stitches beings to existence.`,
+        exchanges: [
+          {
+            q: `“Who is satisfied here in the world? For whom is there no turmoil? Who is the wise man, who has known both ends, and is undefiled in the middle? Who do you say is a Great Man? Who has gone beyond the seamstress here?”`,
+            a: `“He who is chaste in regard to sense pleasures, free from craving, always mindful, having discernment the monk is emancipated, for him there is no turmoil. He is the wise man, who has known both ends, and is undefiled in the middle. He, I say, is a Great Man, he has gone beyond the seamstress here.”`
+          }
+        ],
+        commentary: `“The seamstress” personifies craving (taṇhā), which stitches a person to continued existence. “Having discernment” refers to directly seeing the truth of impermanence and conditioned things.`
+      },
+      {
+        num: `03`,
+        pupil: `Puṇṇaka`,
+        themes: [`clinging`, `sage`],
+        outcome: `Arahatta`,
+        focusTag: `Beyond Sacrifice`,
+        summary: `Questions why Vedic seers, nobles, and brahmins offered elaborate sacrifices to the Gods, and whether ritual ever crosses birth and old age.`,
+        exchanges: [
+          {
+            q: `“To the one who is unmoved, who sees the root, I have come in need with a question: on account of what did the seers and men, nobles, and brahmins, here in the world offer many sacrifices to the Gods? I ask you, Fortunate One, please tell this to me.”`,
+            a: `“Whoever of those seers and men, nobles, and brahmins, here in the world, offered many sacrifices to the Gods, they did so yearning, Puṇṇaka, for mundane existence, on account of old age, they offered sacrifices.”`
+          },
+          {
+            q: `“Whoever of those seers and men, nobles, and brahmins, here in the world offered many sacrifices to the Gods, Fortunate One, perhaps those heedful of the path of sacrifice have crossed over birth and old age, dear Sir?”`,
+            a: `“They yearn and they praise, they hunger, and they offer, they hunger for sense pleasures, because of gain they engage in sacrifice, excited by the passion for existence. They have not crossed over birth and old age, I say.”`
+          },
+          {
+            q: `“If those engaged in sacrifice have not crossed over birth and old age by their sacrifices, dear Sir, then just who in the world of the Gods and men have crossed over birth and old age, dear Sir?”`,
+            a: `“The one who has discerned far and near in the world, who has no turmoil anywhere in the world, who is peaceful, not incensed, troubled, or yearning, he has crossed over birth and old age, I say.”`
+          }
+        ],
+        commentary: `“The root” signifies the root of unwholesomeness. Sacrifices performed “on account of old age” are motivated by fear of decay and death combined with yearning for renewed worldly gain.`
+      },
+      {
+        num: `04`,
+        pupil: `Mettagū`,
+        themes: [`clinging`, `emptiness`],
+        outcome: `Arahatta`,
+        focusTag: `Clinging to a Basis`,
+        summary: `Asks how countless kinds of suffering originate in the world and how the wise cross the flood of grief and lamentation.`,
+        exchanges: [
+          {
+            q: `“I ask you, Fortunate One, please tell this to me, I think you have true understanding, and a developed self—how have these countless kinds of suffering arisen for those who are in the world?”`,
+            a: `“You asked me about the origin of suffering, as I know it I will declare it to you: because of clinging to a basis countless kinds of suffering originate for those who are in the world. The foolish one without wisdom clings to a basis, and comes to suffering again, the fool. Therefore knowing this, do not cling to a basis, seeing the birth and origin of suffering.”`
+          },
+          {
+            q: `“You have proclaimed to us what we asked you about, another thing we ask please answer: how do the wise ones cross over the flood of birth, old age, grief, and lamentation?”`,
+            a: `“I shall proclaim the Teaching to you, which is not hearsay in this world, which, having understood, and living mindfully, one can cross over clinging to the world.”`
+          },
+          {
+            q: `“I greatly rejoice in that supreme Teaching, Great Seer, which, having understood, and living mindfully, one can cross over clinging to the world.”`,
+            a: `“Whatever you know, above, below, and across the middle, dispel the enjoyment of, and settling on, these things, and consciousness, and one will not remain in existence. Living in this way, mindful, and heedful, the monk who lives on after giving up loved things, can, being wise, give up birth, old age, grief, lamentation, and suffering right here.”`
+          },
+          {
+            q: `“I greatly rejoice in this, the Great Seer’s word, O Gotama, well-proclaimed is freedom from clinging… therefore having met with the Strong One, I revere him, perhaps the Fortunate One could always advise me!”`,
+            a: `“You should know the brahmin who has true understanding, who has nothing, and is not clinging to sense-existence, for he has surely crossed over the flood, without hindrance or doubt, he has crossed beyond. That man here who is wise, and has true understanding, who has released the shackle of repeated existence, he is craving-free, not troubled, not yearning—he has crossed over birth and old age, I say.”`
+          }
+        ],
+        commentary: `“Clinging to a basis” renders the single Pāḷi word upadhi, which carries both the sense of clinging and of forming a substrate for further clinging. “Consciousness” here denotes result-producing kammic consciousness.`
+      },
+      {
+        num: `05`,
+        pupil: `Dhotaka`,
+        themes: [`clinging`, `sage`],
+        outcome: `Arahatta`,
+        focusTag: `Undisturbed Like Sky`,
+        summary: `Pleads to be freed from his doubts directly, only to learn that the Buddha points out the path while each practitioner must make the effort.`,
+        exchanges: [
+          {
+            q: `“I ask you, Fortunate One, please tell this to me, I am waiting for a word of yours, Great Seer, having heard your utterance I could train for my own Nibbāna.”`,
+            a: `“Then you must become ardent, being prudent and mindful right here, henceforth, after hearing this utterance you should train for your own Nibbāna.”`
+          },
+          {
+            q: `“I see in the world with its Gods and men, a brahmin who moves about having nothing, therefore I revere you, Visionary One, O Sakyan, please free me from my doubts.”`,
+            a: `“I am unable to free anyone in the world who is having doubts, Dhotaka, but knowing the best Teaching, in this way you can cross over the flood.”`
+          },
+          {
+            q: `“Brahmin! Being compassionate teach the state of detachment that I should know, then I, being undisturbed, just like the sky, may live peaceful and independent right here.”`,
+            a: `“I shall proclaim the peace to you, which is not hearsay here in the world, which, having understood, and living mindfully, one can cross over clinging to the world.”`
+          },
+          {
+            q: `“I greatly rejoice in that supreme peace, Great Seer, which, having understood, and living mindfully, one can cross over clinging to the world.”`,
+            a: `“Whatever you know, above, below, and across the middle, having understood this is called a shackle in the world, you must not have craving for repeated existence.”`
+          }
+        ],
+        commentary: `The Buddha cannot arbitrarily dissolve another person’s doubts; rather, confidence (saddhā) in the Teaching serves as the ground upon which personal effort is made.`
+      },
+      {
+        num: `06`,
+        pupil: `Upasīva`,
+        themes: [`emptiness`, `sage`],
+        outcome: `Arahatta`,
+        focusTag: `Flame Gone to Rest`,
+        summary: `Seeks a meditative support to cross the flood, probes the destiny of one abiding in nothingness, and receives the simile of the extinguished flame.`,
+        exchanges: [
+          {
+            q: `“Alone, Sakyan, with nothing to depend on, I am unable to cross over the great flood. Please tell me of a support, Visionary One, depending on which I can cross over this flood.”`,
+            a: `“Looking to nothingness, and being mindful, depending on nothing, cross over the flood. Having given up sense pleasures, abstaining from talk, day and night you must look for the end of suffering.”`
+          },
+          {
+            q: `“He who is passionless regarding all sense pleasures, who is depending on nothingness, having given up all else, intent on the highest freedom which still has perception—will he remain there without going away?”`,
+            a: `“He who is passionless regarding all sense pleasures, who is depending on nothingness, having given up all else, intent on the highest freedom which still has perception—he will remain there without going away.”`
+          },
+          {
+            q: `“If he remains there without going away for a great number of years, Visionary One, will he become cool and free right there, or will the consciousness of such a one fall away?”`,
+            a: `“As a flame overthrown by the force of the wind, goes to rest and can no longer be discerned, just so the sage free from the mental body goes to rest and can no longer be discerned.”`
+          },
+          {
+            q: `“The one who has come to rest, is he then nothing? Or is he eternally healthy? Please explain this to me, Sage, for this Teaching has been understood by you.”`,
+            a: `“There is no measure of the one who has come to rest, there is nothing by which they can speak of him, when everything has been completely removed, all the pathways for speech are also completely removed.”`
+          }
+        ],
+        commentary: `“Looking to nothingness” refers to developing the sphere of nothingness (ākiñcaññāyatanaṁ) and gaining insight into impermanence. Upasīva first asks about a Non-Returner (Anāgāmī) reborn in that realm, then about the Arahat, still thinking in terms of annihilation (uccheda) or eternal life (sassata). The Buddha shows that awakened truth lies outside conditioned reality and language.`
+      },
+      {
+        num: `07`,
+        pupil: `Nanda`,
+        themes: [`sage`, `craving`],
+        outcome: `Arahatta`,
+        focusTag: `What Makes a Sage`,
+        summary: `Challenges conventional claims that purity is achieved through auspicious sights, sounds, or ritual vows and observances.`,
+        exchanges: [
+          {
+            q: `“‘There are sages in the world’, that is what people say—how is this so? Do they say he is a sage because he has knowledge or because of the life he leads?”`,
+            a: `“Not by view, tradition, or knowledge, do the skilful say one is a sage, Nanda, whoever lives without company, not troubled, not yearning, they are sages, I say.”`
+          },
+          {
+            q: `“Whoever among these ascetics and brahmins, say that purity is through what is seen or heard, say that purity is through virtue and practices, say that purity is through countless other ways, Fortunate One, perhaps those living restrained in this way have crossed over birth and old age, dear Sir?”`,
+            a: `“Whoever among these ascetics and brahmins, say that purity is through what is seen or heard, say that purity is through virtue and practices, say that purity is through countless other ways, although they are living restrained in this way, they have not crossed over birth and old age, I say.”`
+          },
+          {
+            q: `“If you say these sages have not crossed the flood, then just who in the world of the Gods and men have crossed over birth and old age, dear Sir?”`,
+            a: `“I do not say that all ascetics and brahmins, are enveloped in birth and old age: whoever here has given up reliance on what is seen, heard, or sensed, and virtue and practices, and has also given up all the countless other ways, who, by fully knowing craving, are pollutant-free—I say those men have crossed over the flood.”`
+          },
+          {
+            q: `“I greatly rejoice in the Great Seer’s word, Gotama, well-proclaimed is freedom from clinging! Whoever has given up reliance on what is seen, heard, or sensed… who, by fully knowing craving, are pollutant-free—I also say they have crossed over the flood.”`,
+            a: `(Nanda affirms the Teaching directly in the assembly.)`
+          }
+        ],
+        commentary: `“What is seen or heard” refers to auspicious sights and sounds; “virtue and practices” (sīlabbata) may be wholesome or unwholesome as rules, yet remain insufficient without the destruction of craving.`
+      },
+      {
+        num: `08`,
+        pupil: `Hemaka`,
+        themes: [`clinging`, `sage`],
+        outcome: `Arahatta`,
+        focusTag: `Undying Nibbāna`,
+        summary: `Contrasts speculative hearsay from earlier teachers (“it was so, and so it will be”) with direct emancipation in this very life.`,
+        exchanges: [
+          {
+            q: `“Those who explained things to me in the past, before Gotama’s teaching, saying ‘it was so, and so it will be’, all that was just hearsay, all that just increased my thoughts, and I did not find delight therein. You must explain the Teaching to me, Sage, and the destruction of craving, which, having understood, and living mindfully, one can cross over clinging to the world.”`,
+            a: `“In regard to likeable forms seen, heard, sensed, and cognized, Hemaka, the dispelling of desire and passion for them—this is the undying Nibbāna. Knowing this, those who are mindful, who are Emancipated in this very life, those who are always peaceful, have crossed over clinging to the world.”`
+          }
+        ],
+        commentary: `“Emancipated” translates abhinibbutā—completely cooled and liberated here and now, rather than merely promised in speculative accounts of past and future.`
+      },
+      {
+        num: `09`,
+        pupil: `Todeyya`,
+        themes: [`sage`],
+        outcome: `Arahatta`,
+        focusTag: `No Further Freedom`,
+        summary: `Tests whether the sage who has abandoned all desires still yearns for a higher liberation or still has wisdom left to acquire.`,
+        exchanges: [
+          {
+            q: `“He who has no sense desires, he in whom no craving is found, he who crossed beyond doubts, what kind of freedom is there for him?”`,
+            a: `“He who has no sense desires, he in whom no craving is found, he who has crossed beyond doubts, there is no further freedom for him.”`
+          },
+          {
+            q: `“Is he without yearning, or is he still yearning? Is he wise, or still acquiring wisdom? I would know just what the sage is like, Sakyan: explain that to me, Visionary One.”`,
+            a: `“He is without yearning, he is not still yearning. He is wise, he is not still acquiring wisdom. Know that the sage is just like this, Todeyya: he has nothing, and is not clinging to sense-existence.”`
+          }
+        ],
+        commentary: `Todeyya’s dialogue clarifies the completeness of Arahatta: liberation is not an unfinished quest leaving subtle yearning behind, nor an ongoing accumulation of speculative learning.`
+      },
+      {
+        num: `10`,
+        pupil: `Kappa`,
+        themes: [`craving`, `sage`],
+        outcome: `Arahatta`,
+        focusTag: `The Island in the Flood`,
+        summary: `Paints a stark image of beings stranded mid-lake as a fearful flood rises, begging for an island beyond old age and death.`,
+        exchanges: [
+          {
+            q: `“For those standing in the middle of a lake, when a fearful flood has arisen, for those overcome by old age and death, speak about an island, dear Sir, you must explain an island to me, so there will be no more after this.”`,
+            a: `“For those standing in the middle of a lake, when a fearful flood has arisen, for those overcome by old age and death, I speak about an island, Kappa: Having nothing, no attachment, this is the island with nothing beyond, this is called Nibbāna, I say, the end of old age and death. Knowing this, those who are mindful, who are emancipated in this very life, come not under Māra’s control, they are not servants to Māra.”`
+          }
+        ],
+        commentary: `In one of the most celebrated metaphors of the collection, the “island with nothing beyond” (akiñcanaṁ anādānaṁ) defines Nibbāna not as a geographic refuge, but as having nothing and clinging to nothing.`
+      },
+      {
+        num: `11`,
+        pupil: `Jatukaṇṇī`,
+        themes: [`clinging`, `sage`],
+        outcome: `Arahatta`,
+        focusTag: `Past, Future, Present`,
+        summary: `Praises the Buddha as a desireless hero shining like the sun and asks how one of little wisdom may abandon birth and old age.`,
+        exchanges: [
+          {
+            q: `“Having heard of a hero who has no desire for pleasure, I came to ask that desireless one who is beyond the flood, please speak of the state of peace, as it really is, Fortunate One, please tell me this. The Fortunate One moves about having vanquished sense desires, as the splendid sun vanquishes the earth with its splendour. To me of little wisdom, One of Great Wisdom, explain the Teaching so that I may know the complete giving up of birth and old age here.”`,
+            a: `“Remove the greed for sense pleasures, having seen there is safety in renunciation; let there be nothing found in you that has been taken up or is still to be put down. You should erase that which is past, and have nothing for the future, if you take up nothing in the present you will live peacefully. For one altogether without greed for mind and body, O brahmin, no pollutants are found whereby he can come under Death’s control.”`
+          }
+        ],
+        commentary: `Liberation unfolds across all three divisions of time: erasing attachment to the past, harbouring no expectations for the future, and grasping nothing in the present.`
+      },
+      {
+        num: `12`,
+        pupil: `Bhadrāvudha`,
+        themes: [`craving`, `clinging`],
+        outcome: `Arahatta`,
+        focusTag: `Māra’s Follow-Through`,
+        summary: `Speaks on behalf of the crowds assembled from many countries, receiving a concise warning on how Māra tracks every attachment.`,
+        exchanges: [
+          {
+            q: `“The one who left home, the craving-cutter, the unmoved one, the enjoyment-leaver, the flood-crosser, the one who is free, the one who left off speculation, the intelligent one—him I beg, after hearing the Strong One, they will go away from here. Various people have come from the Countries, and are waiting for your saying, Heroic One, you must explain the Teaching to them properly, for this Teaching has been understood by you.”`,
+            a: `“You must remove all attachment to craving, above, below, and across the middle, for with whatever they are attached to in the world, with just that Māra follows a man. Therefore knowing this, the mindful monk should not be attached to anything in the world, seeing that with what is called attachment and clinging, these people are clinging to the realm of Death.”`
+          }
+        ],
+        commentary: `Māra does not overpower people from outside; rather, whatever object or state a person attaches to becomes the very handle by which Death follows them.`
+      },
+      {
+        num: `13`,
+        pupil: `Udaya`,
+        themes: [`emptiness`, `craving`],
+        outcome: `Arahatta`,
+        focusTag: `Fourth Jhāna & Cessation`,
+        summary: `Asks three distinct questions: how ignorance is broken through knowledge, what fetters the world, and how consciousness ceases.`,
+        exchanges: [
+          {
+            q: `“To the meditator who sits dust-free, with duty-done, pollutant-free, who is perfect in all things, I have come in need with a question: please tell of freedom through knowledge, the breaking up of ignorance.”`,
+            a: `“The giving up of sensual desire, and of sorrow, these two, the dispelling of sloth, and constraint of worry about wrong-doing, purity through equanimity and mindfulness, preceded by thought of impermanent things, this I call freedom through knowledge, the breaking up of ignorance.”`
+          },
+          {
+            q: `“By what is the world fettered? By what does it roam about? By completely giving up what, is there that thing called Nibbāna?”`,
+            a: `“The world is fettered by enjoyment, it roams about through reflections. By completely giving up craving there is that thing called Nibbāna.”`
+          },
+          {
+            q: `“For he who lives mindfully, how is it consciousness ceases? We have come to ask the Fortunate One, therefore may we hear a word of yours.”`,
+            a: `“Without rejoicing over feeling on the inside or outside—for he who lives mindfully in this way, consciousness surely ceases.”`
+          }
+        ],
+        commentary: `“Purity through equanimity and mindfulness” (upekkhāsatipārisuddhiṁ) alludes to the fourth absorption (jhāna), preceded by contemplating the passing away of the factors of absorption (jhānaṅgāni). As in Ajita’s enquiry, consciousness here means rebirth-consciousness (paṭisandhiviññāṇaṁ).`
+      },
+      {
+        num: `14`,
+        pupil: `Posāla`,
+        themes: [`emptiness`],
+        outcome: `Arahatta`,
+        focusTag: `Beyond Nothingness`,
+        summary: `Asks how a meditator who has transcended perception of form and abides in the sphere of nothingness can be guided any further.`,
+        exchanges: [
+          {
+            q: `“To the one who points out the past, the unmoved one, who has cut off doubt, who is perfect in everything, I have come in need with a question: For the one in whom perception of form has ended, who, on the inside and outside is seeing: ‘There is nothing whatsoever’, I ask about his knowledge, Sakyan, how is such a one led further?”`,
+            a: `“All the stations of consciousness the Realised One knows, he knows where that one stands, what he is intent on, what he is going towards. Having known the origin of nothingness, and that enjoyment is called a fetter, knowing deeply that it is so, and then having insight into this: this is real knowledge for him, for the brahmin who is accomplished.”`
+          }
+        ],
+        commentary: `Posāla refers to the sphere of nothingness (ākiñcaññāyatanaṁ). Even this rarefied meditative attainment becomes a fetter if one delights in it; liberating insight arises by knowing how that state originates and seeing through delight itself.`
+      },
+      {
+        num: `15`,
+        pupil: `Mogharāja`,
+        themes: [`emptiness`],
+        outcome: `Arahatta`,
+        focusTag: `Look on the World as Empty`,
+        summary: `Having been passed over twice until he matured, Mogharāja asks on the third occasion how to view the world so that Death cannot see one.`,
+        exchanges: [
+          {
+            q: `“Twice I asked the Sakyan, but the Visionary did not reply, if asked up to a third time the Divine Seer will answer, so I have heard. This world, the other world, the Brahmā world with its Gods: One does not know what view of this the reputable Gotama has. So, to the One with Excellent Sight, I have come in need with a question: looking on the world in what way does the king of Death not see one?”`,
+            a: `“Look on the world as empty, Mogharāja, being always mindful. Having removed wrong view of self, in this way one will cross beyond Death. When looking on the world in this way the king of Death does not see one.”`
+          }
+        ],
+        commentary: `The Buddha had deferred Mogharāja’s turn twice earlier so that he would gain maturity while listening to others. This reply contains one of the earliest canonical teachings on emptiness (suññatā), later foundational across Buddhist traditions.`
+      },
+      {
+        num: `16`,
+        pupil: `Piṅgiya`,
+        themes: [`craving`],
+        outcome: `Anāgāmī`,
+        focusTag: `Frail at 120 Years`,
+        summary: `Concluding the sixteen dialogues, the 120-year-old sage fears perishing mid-way in old age and is told to abandon both form and craving.`,
+        exchanges: [
+          {
+            q: `“I am old, without strength, with poor complexion, my eyes are unclear, and hearing is difficult—may I indeed not perish a fool mid-way! Explain the Teaching so that I may know how to give up birth and old age.”`,
+            a: `“Having seen people struck down amid forms, and that the heedless are pained amid forms—being heedful, Piṅgiya, must give up form, and not come into existence again.”`
+          },
+          {
+            q: `“The four directions, the four intermediate directions, above and below: in these ten directions, there is nothing for you that is unseen, unheard, unsensed, or uncognized in the world! Explain the Teaching so that I may know the complete giving up of birth and old age.”`,
+            a: `“Seeing human beings, victims of craving, are tormented, and overcome by decay—being heedful, Piṅgiya, you must give up craving and not come into existence again.”`
+          }
+        ],
+        commentary: `The commentary explains that Piṅgiya was 120 years old, and “mid-way” refers to stopping short of Arahatta. Unlike the first fifteen pupils, Piṅgiya attains the stage of Non-Returner (Anāgāmī) at the shrine and returns south to instruct Bāvari.`
+      }
+    ];
+
+    const CONCEPT_THREADS = [
+      {
+        id: `craving`,
+        label: `Craving & Enjoyment (Taṇhā / Nandi)`,
+        desc: `Identified across eleven dialogues as the defilement, seamstress, stream, or fetter that binds beings to existence and drives the cycle of ageing and death.`,
+        cells: [1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1],
+        focalIndices: [0, 1, 11, 12]
+      },
+      {
+        id: `mindfulness`,
+        label: `Mindfulness & Heedfulness (Sati / Appamāda)`,
+        desc: `Prescribed explicitly as the dam or constraint on the streams of craving, the support for crossing the flood, and the stance in which Death cannot track a sage.`,
+        cells: [1, 1, 0, 1, 1, 1, 0, 1, 0, 1, 0, 1, 1, 0, 1, 1],
+        focalIndices: [0, 9, 12, 14]
+      },
+      {
+        id: `flood`,
+        label: `The Flood, Island & Crossing Beyond`,
+        desc: `Water and crossing imagery anchors the collection’s very title (Pārāyana): beings stand amid a rising flood of old age and death seeking dry ground or an island with nothing beyond.`,
+        cells: [1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 0, 1, 0],
+        focalIndices: [5, 9]
+      },
+      {
+        id: `clinging`,
+        label: `Having Nothing & No Clinging (Upadhi / Akiñcana)`,
+        desc: `Rather than outward ritual or asceticism, safety lies in taking up nothing in past, future, or present—removing the substrate (upadhi) upon which suffering grows.`,
+        cells: [0, 0, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0],
+        focalIndices: [3, 9, 10]
+      },
+      {
+        id: `consciousness`,
+        label: `Consciousness & Formless Spheres`,
+        desc: `Addresses how rebirth-consciousness (paṭisandhiviññāṇaṁ) ceases and how even the refined sphere of nothingness (ākiñcaññāyatana) must be seen through rather than delighted in.`,
+        cells: [1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0],
+        focalIndices: [0, 5, 12, 13]
+      },
+      {
+        id: `emptiness`,
+        label: `Emptiness, Selflessness & Beyond Speech`,
+        desc: `Culminates in the simile of the wind-blown flame leaving all pathways of speech behind, and the direct instruction to Mogharāja to look upon the world as empty (suññatā).`,
+        cells: [0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0],
+        focalIndices: [5, 14]
+      }
+    ];
+
+    const RECITAL_PASSAGES = {
+      praise: {
+        kicker: `Verses in Praise of the Way to the Beyond`,
+        title: `Why These Teachings Are Called Pārāyana`,
+        paragraphs: [
+          `This was said by the Fortunate One while living among the Magadhans at the Pāsāṇaka Shrine. The sixteen attendant brahmins requested and asked, and he answered their questions. If, knowing the meaning of each question, knowing the Teaching, one would practise in conformity with the Teaching, one would surely go beyond old age and death. It is said these teachings go to the beyond, therefore this presentation of the Teaching is indeed called The Way to the Beyond.`,
+          `Ajita, Tissa Metteyya, Puṇṇaka, Mettagū, Dhotaka, Upasīva, Nanda, Hemaka, Todeyya, Kappa, Jatukaṇṇī, Bhadrāvudha, Udaya, Posāla, Mogharāja, and the Great Seer Piṅgiya—these went to the Buddha asking subtle questions, and by answering as it truly is, the sage satisfied those brahmins.`,
+          `They, being satisfied by the Visionary, the Buddha, the Kinsman of the Sun, lived the spiritual life under the One with Excellent Wisdom. He who develops the supreme path taught in response to these questions one by one can go from here to the beyond.`
+        ]
+      },
+      bavari: {
+        kicker: `Verses on the Recital · Piṅgiya & Bāvari`,
+        title: `Piṅgiya’s Praise and Bāvari’s Question`,
+        paragraphs: [
+          `Returning to his teacher, Piṅgiya declares: “I will recite the Way to the Beyond: as he saw it, so he explained—unstained, with great intelligence, the One Free from Sense Desire. Just as a bird who has given up a barren woodland might live in a forest which has much fruit, so too I have given up those of little wisdom, like a swan who has arrived at the great sea.”`,
+          `Recalling the hearsay of past teachers—“It was so, and so it will be”—Piṅgiya contrasts it with Gotama’s visible, timeless Teaching that ends craving.`,
+          `Hearing this, Bāvari asks: “Then why do you dwell apart from him, even for a second, Piṅgiya, from Gotama of Great Knowledge, he who taught the Teaching to you, which is visible, not subject to time, the end of craving, beyond calamity, for which there is nowhere a likeness?”`
+        ]
+      },
+      pingiya: {
+        kicker: `Verses on the Recital · Piṅgiya’s Reply`,
+        title: `“I See Him in My Mind as Though with the Eye”`,
+        paragraphs: [
+          `“I would not dwell apart from him even for a second, brahmin, from Gotama of Great Knowledge, Gotama of Great Intelligence. I see him in my mind as though with the eye, as I dwell heedful night and day, brahmin. Revering him I make the night pass, for that reason I think there is no dwelling apart.”`,
+          `“My confidence, happiness, mind, and mindfulness do not depart from Gotama’s teaching; whatever direction the One of Great Wisdom goes to, it is that very place that I incline.”`,
+          `“I am old, without strength and feeble, because of that my body does not go there, but by an effort of thought I always go, for my mind, brahmin, is joined to him. Lying down in a quagmire I was trembling, I drifted from island to island, then I saw the Sambuddha, the Flood-Crosser, the One Pollutant-Free.”`
+        ]
+      },
+      buddha: {
+        kicker: `Verses on the Recital · Final Encouragement`,
+        title: `Releasing Confidence Beyond the Realm of Death`,
+        paragraphs: [
+          `Even from afar, the Buddha addresses Piṅgiya’s devotion: “Just as Vakkali released his confidence—and Bhadrāvudha, and Āḷavi-Gotama—just like that you must release your confidence, and you will go, Piṅgiya, beyond the realm of Death.”`,
+          `Piṅgiya replies in assurance: “I am more and more sure about this, having heard the sage’s word, the Cover-Remover, the Sambuddha, who is unhindered, assured in speech, who knows the great Gods, who has understood everything far and near, the Teacher who makes an end to questions in those who have doubts.”`,
+          `“The indestructible, the unagitated, for which there is nowhere a likeness, surely I will go there, about this I have no doubt; thus bear me in mind as one whose heart is intent on Nibbāna.”`
+        ]
+      }
+    };
+
+    const GLOSSARY_TERMS = [
+      { term: `Taṇhā / Jappa`, def: `Craving or “hunger”; likened in Tissa Metteyya’s dialogue to a seamstress who stitches beings to continued existence, and in Ajita’s to streams flowing everywhere.` },
+      { term: `Upadhi`, def: `“Clinging to a basis”; a single Pāḷi term meaning both the act of clinging and the substrate or possession that serves as a basis for further clinging (Mettagū).` },
+      { term: `Paṭisandhiviññāṇaṁ`, def: `Relinking or rebirth-consciousness; its cessation—through mindfulness and not rejoicing over feeling—brings mind and body to cease without remainder (Ajita, Udaya).` },
+      { term: `Ākiñcaññāyatanaṁ`, def: `The meditative sphere of nothingness (“there is nothing whatsoever”), refined from the fourth absorption; still a conditioned station that must be penetrated by insight (Upasīva, Posāla).` },
+      { term: `Upekkhāsatipārisuddhiṁ`, def: `Complete purity through equanimity and mindfulness, characteristic of the fourth absorption (jhāna) when joined with reflection on impermanence (Udaya).` },
+      { term: `Suññatā`, def: `Emptiness; the Buddha’s instruction to Mogharāja to look on the world as empty and remove wrong view of self so that the king of Death cannot see one.` },
+      { term: `Sīlabbata`, def: `Reliance on external rules, virtue, and ritual practices; insufficient on its own to cross over birth and old age without fully knowing and abandoning craving (Nanda).` },
+      { term: `Uccheda & Sassata`, def: `Annihilationism and eternalism; the two speculative extremes Upasīva still thought within when asking whether an awakened sage becomes nothing or lives eternally.` },
+      { term: `Abhinibbutā`, def: `Emancipated or completely cooled in this very life, through dispelling desire and passion for likeable sights, sounds, senses, and thoughts (Hemaka).` },
+      { term: `Arahatta & Anāgāmī`, def: `Full liberation (Arahatta), attained at the shrine by fifteen brahmins and their followers, versus Non-Return (Anāgāmī), attained by 120-year-old Piṅgiya.` }
+    ];
+
+    /* ── SECTION I: SCROLLYTELLING ENGINE ─────────────────────────────────── */
+    const stepsContainer = document.getElementById('scrolly-steps');
+    const routeProgressPath = document.getElementById('route-progress');
+    let totalRouteLength = 940;
+
+    function buildScrollySteps() {
+      if (!stepsContainer) return;
+      SCROLLY_BODY.forEach((b, idx) => {
+        stepsContainer.insertAdjacentHTML('beforeend',
+          `<div class="step" data-step="${idx}">
+            <div class="step-card">
+              <span class="label">Stage 0${idx + 1} / 06</span>
+              <h3>${b.title}</h3>
+              <p>${b.p1}</p>
+              <p class="step-verse">${b.p2}</p>
+            </div>
+          </div>`
+        );
+      });
+
+      if (routeProgressPath && typeof routeProgressPath.getTotalLength === 'function') {
+        totalRouteLength = routeProgressPath.getTotalLength();
+        routeProgressPath.style.strokeDasharray = `${totalRouteLength}`;
+        routeProgressPath.style.strokeDashoffset = `${totalRouteLength}`;
+      }
+    }
+
+    function renderScrollyBeat(i) {
+      const beat = SCROLLY_BEATS[i];
+      if (!beat) return;
+
+      const kickerEl = document.getElementById('scrolly-stage-kicker');
+      const titleEl = document.getElementById('scrolly-stage-title');
+      const capEl = document.getElementById('scrolly-caption');
+      const countEl = document.getElementById('scrolly-stops-count');
+      const fillEl = document.getElementById('scrolly-progress-fill');
+
+      if (kickerEl) kickerEl.textContent = beat.kicker;
+      if (titleEl) titleEl.textContent = beat.title;
+      if (capEl) capEl.textContent = beat.caption;
+      if (countEl) countEl.textContent = `Stop ${beat.stopIndex + 1} of 18`;
+      if (fillEl) fillEl.style.width = `${((i + 1) / SCROLLY_BEATS.length) * 100}%`;
+
+      if (routeProgressPath) {
+        const fraction = beat.stopIndex / 17;
+        const offset = totalRouteLength * (1 - fraction);
+        routeProgressPath.style.strokeDashoffset = `${offset}`;
+      }
+
+      document.querySelectorAll('.stop-dot').forEach(dot => {
+        const sIdx = Number(dot.dataset.stop);
+        dot.classList.remove('is-visited', 'is-current');
+        if (sIdx < beat.stopIndex) dot.classList.add('is-visited');
+        if (sIdx === beat.stopIndex) dot.classList.add('is-current');
+      });
+
+      document.querySelectorAll('.stop-label[data-label]').forEach(lbl => {
+        const lIdx = Number(lbl.dataset.label);
+        lbl.classList.toggle('is-current', lIdx === beat.stopIndex);
+      });
+
+      const ck = document.getElementById('svg-callout-kicker');
+      const cl1 = document.getElementById('svg-callout-line1');
+      const cl2 = document.getElementById('svg-callout-line2');
+      if (ck) ck.textContent = beat.calloutKicker;
+      if (cl1) cl1.textContent = beat.calloutLine1;
+      if (cl2) cl2.textContent = beat.calloutLine2;
+    }
+
+    /* ── SECTION II: DIALOGUES EXPLORER ───────────────────────────────────── */
+    const state = {
+      theme: `all`,
+      outcome: `all`,
+      query: ``,
+      showCommentary: true
+    };
+
+    const THEME_LABELS = {
+      craving: `Craving & Flood`,
+      clinging: `Clinging & Suffering`,
+      emptiness: `Nothingness & Emptiness`,
+      sage: `The Sage & Nibbāna`
+    };
+
+    function buildPupilIndex() {
+      const grid = document.getElementById('pupil-index-grid');
+      if (!grid) return;
+      grid.innerHTML = DIALOGUES.map(d =>
+        `<button type="button" class="pupil-jump-btn" onclick="jumpToDialogue('${d.num}')">
+          <span class="pupil-jump-num">${d.num} · ${d.outcome}</span>
+          <span>${d.pupil}</span>
+        </button>`
+      ).join('');
+    }
+
+    function jumpToDialogue(num) {
+      const el = document.getElementById(`dialogue-${num}`);
+      if (!el) {
+        state.theme = `all`;
+        state.outcome = `all`;
+        state.query = ``;
+        const searchEl = document.getElementById('dialogue-search');
+        const outcomeEl = document.getElementById('outcome-filter');
+        if (searchEl) searchEl.value = ``;
+        if (outcomeEl) outcomeEl.value = `all`;
+        syncThemeButtons();
+        renderDialogues();
+      }
+      const target = document.getElementById(`dialogue-${num}`);
+      if (!target) return;
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      target.classList.add('is-flash');
+      setTimeout(() => target.classList.remove('is-flash'), 1200);
+    }
+
+    function renderDialogues() {
+      const listEl = document.getElementById('dialogues-list');
+      const statusEl = document.getElementById('dialogue-count-status');
+      if (!listEl) return;
+
+      const q = state.query.trim().toLowerCase();
+      const filtered = DIALOGUES.filter(d => {
+        if (state.theme !== `all` && !d.themes.includes(state.theme)) return false;
+        if (state.outcome !== `all` && d.outcome !== state.outcome) return false;
+        if (q) {
+          const hay = [
+            d.pupil,
+            d.focusTag,
+            d.summary,
+            d.commentary,
+            ...d.exchanges.map(ex => `${ex.q} ${ex.a}`)
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (statusEl) {
+        statusEl.textContent = `Showing ${filtered.length} of ${DIALOGUES.length} dialogues`;
+      }
+
+      if (filtered.length === 0) {
+        listEl.innerHTML =
+          `<div class="empty-state">
+            <span class="label">No Matching Dialogues</span>
+            <p class="empty-state-msg">No enquiry matched your current filter or search term.</p>
+            <button type="button" class="btn btn-primary" onclick="resetDialogueFilters()">Reset All Filters</button>
+          </div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(d => {
+        const themeTags = d.themes.map(t => `<span class="kiln-tag">${THEME_LABELS[t] || t}</span>`).join('');
+        const exchangesHtml = d.exchanges.map(ex =>
+          `<div class="exchange-pair">
+            <div class="exchange-q">
+              <span class="speaker-label">${d.pupil} Asks</span>
+              <p class="verse-prose">${ex.q}</p>
+            </div>
+            <div class="exchange-a">
+              <span class="speaker-label">The Buddha Replies</span>
+              <p class="verse-prose">${ex.a}</p>
+            </div>
+          </div>`
+        ).join('');
+
+        return `<article class="dialogue-entry" id="dialogue-${d.num}">
+          <div class="dialogue-aside">
+            <span class="dialogue-num">${d.num}</span>
+            <h3 class="dialogue-title">${d.pupil}’s Questions</h3>
+            <div class="tag-row">
+              <span class="kiln-tag kiln-tag-outcome">${d.outcome}</span>
+              <span class="kiln-tag">${d.focusTag}</span>
+              ${themeTags}
+            </div>
+            <p class="dialogue-summary-note">${d.summary}</p>
+          </div>
+          <div class="dialogue-exchanges">
+            ${exchangesHtml}
+            <div class="commentary-box ${state.showCommentary ? '' : 'is-hidden'}">
+              <strong>Commentary Note</strong>${d.commentary}
+            </div>
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    function syncThemeButtons() {
+      document.querySelectorAll('.filter-row [data-theme]').forEach(btn => {
+        const active = btn.dataset.theme === state.theme;
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        btn.classList.toggle('btn-primary', active);
+      });
+    }
+
+    function resetDialogueFilters() {
+      state.theme = `all`;
+      state.outcome = `all`;
+      state.query = ``;
+      const searchEl = document.getElementById('dialogue-search');
+      const outcomeEl = document.getElementById('outcome-filter');
+      if (searchEl) searchEl.value = ``;
+      if (outcomeEl) outcomeEl.value = `all`;
+      syncThemeButtons();
+      renderDialogues();
+    }
+
+    /* ── SECTION III: DOCTRINAL ARCHITECTURE MATRIX ───────────────────────── */
+    let selectedThreadId = `craving`;
+
+    function renderMatrix() {
+      const tbody = document.getElementById('concept-matrix-body');
+      if (!tbody) return;
+
+      tbody.innerHTML = CONCEPT_THREADS.map(t => {
+        const count = t.cells.reduce((acc, v) => acc + v, 0);
+        const cellsHtml = t.cells.map((v, idx) => {
+          const isFocal = t.focalIndices.includes(idx);
+          const cls = v ? (isFocal ? 'cell-mark is-focal' : 'cell-mark is-present') : 'cell-mark';
+          const title = v ? `${DIALOGUES[idx].pupil} (${DIALOGUES[idx].num})` : `Not central`;
+          return `<td><span class="${cls}" title="${title}"></span></td>`;
+        }).join('');
+
+        return `<tr class="concept-row ${t.id === selectedThreadId ? 'is-selected' : ''}" onclick="selectThread('${t.id}')" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectThread('${t.id}');}">
+          <td>${t.label}</td>
+          ${cellsHtml}
+          <td>${count} / 16</td>
+        </tr>`;
+      }).join('');
+
+      renderMatrixInspector();
+      renderMetaphorBars();
+    }
+
+    function selectThread(id) {
+      selectedThreadId = id;
+      renderMatrix();
+    }
+
+    function renderMatrixInspector() {
+      const t = CONCEPT_THREADS.find(x => x.id === selectedThreadId) || CONCEPT_THREADS[0];
+      if (!t) return;
+      const kickerEl = document.getElementById('inspector-kicker');
+      const titleEl = document.getElementById('inspector-title');
+      const descEl = document.getElementById('inspector-desc');
+      const pupilsEl = document.getElementById('inspector-pupils');
+
+      const count = t.cells.reduce((a, b) => a + b, 0);
+      if (kickerEl) kickerEl.textContent = `Selected Thread · Present in ${count} of 16 Enquiries`;
+      if (titleEl) titleEl.textContent = t.label;
+      if (descEl) descEl.textContent = t.desc;
+
+      if (pupilsEl) {
+        pupilsEl.innerHTML = t.cells.map((v, idx) => {
+          if (!v) return '';
+          const d = DIALOGUES[idx];
+          const isFocal = t.focalIndices.includes(idx);
+          return `<button type="button" class="btn btn-compact ${isFocal ? 'btn-primary' : ''}" onclick="jumpToDialogue('${d.num}')">${d.num} ${d.pupil}</button>`;
+        }).join('');
+      }
+    }
+
+    function renderMetaphorBars() {
+      const barsEl = document.getElementById('metaphor-bars');
+      if (!barsEl) return;
+
+      barsEl.innerHTML = CONCEPT_THREADS.map(t => {
+        const count = t.cells.reduce((a, b) => a + b, 0);
+        const pct = (count / 16) * 100;
+        const isSelected = t.id === selectedThreadId;
+        return `<div class="bar-item">
+          <span>${t.label.split(' (')[0]}</span>
+          <div class="bar-track"><div class="bar-fill ${isSelected ? 'is-focal' : ''}" style="width: ${pct}%;"></div></div>
+          <span class="bar-count">${count}/16</span>
+        </div>`;
+      }).join('');
+    }
+
+    /* ── SECTION IV: EPILOGUE & LEXICON ───────────────────────────────────── */
+    function renderRecital(key) {
+      const passage = RECITAL_PASSAGES[key];
+      const card = document.getElementById('recital-display');
+      if (!passage || !card) return;
+
+      card.innerHTML =
+        `<span class="label">${passage.kicker}</span>
+        <h3>${passage.title}</h3>
+        ${passage.paragraphs.map(p => `<p>${p}</p>`).join('')}`;
+
+      document.querySelectorAll('.recital-voice-switcher [data-recital]').forEach(btn => {
+        const active = btn.dataset.recital === key;
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        btn.classList.toggle('btn-primary', active);
+      });
+    }
+
+    function renderLexicon() {
+      const grid = document.getElementById('lexicon-grid');
+      if (!grid) return;
+      grid.innerHTML = GLOSSARY_TERMS.map(item =>
+        `<div class="lexicon-item">
+          <div class="lexicon-term">${item.term}</div>
+          <p class="lexicon-def">${item.def}</p>
+        </div>`
+      ).join('');
+    }
+
+    /* ── INIT & EVENT WIRING ──────────────────────────────────────────────── */
+    buildScrollySteps();
+    renderScrollyBeat(0);
+
+    const stepNodes = document.querySelectorAll('.scrolly .step');
+    function activateScrollyStep(i) {
+      stepNodes.forEach(n => n.classList.remove('is-active'));
+      if (stepNodes[i]) stepNodes[i].classList.add('is-active');
+      renderScrollyBeat(i);
+    }
+    activateScrollyStep(0);
+
+    if (window.scrollama) {
+      const scroller = window.scrollama();
+      scroller.setup({ step: '.scrolly .step', offset: 0.55 }).onStepEnter(({ index }) => activateScrollyStep(index));
+      window.addEventListener('resize', scroller.resize);
+    } else {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) activateScrollyStep(Number(e.target.dataset.step));
+        });
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      stepNodes.forEach(n => io.observe(n));
+    }
+
+    buildPupilIndex();
+    renderDialogues();
+    renderMatrix();
+    renderRecital('praise');
+    renderLexicon();
+
+    const searchInput = document.getElementById('dialogue-search');
+    if (searchInput) {
+      searchInput.addEventListener('input', e => {
+        state.query = e.target.value;
+        renderDialogues();
+      });
+    }
+
+    const outcomeSelect = document.getElementById('outcome-filter');
+    if (outcomeSelect) {
+      outcomeSelect.addEventListener('change', e => {
+        state.outcome = e.target.value;
+        renderDialogues();
+      });
+    }
+
+    const commentaryBtn = document.getElementById('toggle-commentary');
+    if (commentaryBtn) {
+      commentaryBtn.addEventListener('click', () => {
+        state.showCommentary = !state.showCommentary;
+        commentaryBtn.setAttribute('aria-pressed', state.showCommentary ? 'true' : 'false');
+        commentaryBtn.textContent = state.showCommentary ? 'Hide Commentary Notes' : 'Show Commentary Notes';
+        document.querySelectorAll('.commentary-box').forEach(box => {
+          box.classList.toggle('is-hidden', !state.showCommentary);
+        });
+      });
+    }
+
+    document.querySelectorAll('.filter-row [data-theme]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.theme = btn.dataset.theme;
+        syncThemeButtons();
+        renderDialogues();
+      });
+    });
+
+    document.querySelectorAll('.recital-voice-switcher [data-recital]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        renderRecital(btn.dataset.recital);
+      });
+    });
+  </script>
+</body>
+</html>

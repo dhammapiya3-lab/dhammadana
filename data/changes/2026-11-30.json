@@ -1,0 +1,71 @@
+{
+ "date": "2026-11-30",
+ "new_books": [
+  {
+   "book": "Siddhartha",
+   "title": "Siddhartha by Hermann Hesse",
+   "stories": 12
+  },
+  {
+   "book": "Bhante-G",
+   "title": "Journey to Mindfulness\nThe Autobiography of Bhante G.",
+   "stories": 31
+  }
+ ],
+ "removed_books": [],
+ "new_stories": [
+  {
+   "book": "Way-Beyond",
+   "story": "Way-Beyond",
+   "title": ""
+  },
+  {
+   "book": "Transmission-of-the-Lamp",
+   "story": "Transmission-of-the-Lamp",
+   "title": ""
+  },
+  {
+   "book": "Basho",
+   "story": "Matsuo-Bashos-Walking-Trips",
+   "title": ""
+  },
+  {
+   "book": "Issa",
+   "story": "The-Spring-of-My-Life",
+   "title": ""
+  }
+ ],
+ "removed_stories": [],
+ "changed_text": [
+  {
+   "book": "Vinaya-Stories",
+   "story": "01-Intercourse",
+   "field": "intro"
+  },
+  {
+   "book": "Jungle",
+   "field": "title"
+  }
+ ],
+ "changed_images": [
+  "Way-Beyond/images/02-Tissa-Metteyya-01-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-02-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-03-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-04-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-05-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-06-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-07-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-08-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-09-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-10-Original.jpg",
+  "Way-Beyond/images/02-Tissa-Metteyya-11-Original.jpg",
+  "Way-Beyond/images/04-Mettagu-07-Original.jpg"
+ ],
+ "added_images": [],
+ "removed_images": [],
+ "needs_review": [
+  "Vinaya-Stories/01-Intercourse",
+  "Way-Beyond/02-Tissa-Metteyya",
+  "Way-Beyond/04-Mettagu"
+ ]
+}

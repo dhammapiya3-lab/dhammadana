@@ -1,0 +1,1827 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="nocturne">
+  <title>The Spring of My Life</title>
+<link rel="shortcut icon" href="../favicon.gif" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400;1,700&family=Gentium+Plus:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+
+  <style>
+
+    :root {
+      color-scheme: dark;
+
+      /* Page & surfaces */
+      --background: #005174;
+      --surface-ocean: #003b55;
+      --surface-land-neighbor: #002f4d;
+      --surface-container-low: #003e5c;
+      --surface-container: #002774;
+      --surface-container-high: #00338d;
+      --surface-well: #001c52;
+
+      /* Text */
+      --on-surface: #ffffff;
+      --on-surface-variant: #dce9f0;
+
+      /* Borders & accents */
+      --outline: #e6c065;
+      --outline-variant: rgba(230, 192, 101, 0.45);
+      --outline-faint: rgba(230, 192, 101, 0.22);
+      --outline-medium: rgba(230, 192, 101, 0.55);
+      --outline-subtle: rgba(230, 192, 101, 0.35);
+      --attribution-bg: rgba(0, 39, 116, 0.88);
+      --grid-line: rgba(230, 192, 101, 0.1);
+      --primary: #76ff76;
+      --primary-hover: #60c5f1;
+      --on-primary: #005174;
+      --primary-container: #002774;
+      --on-primary-container: #ffffff;
+      --secondary: #e6c065;
+      --tertiary: #76ff76;
+      --heading-color: #ffff00;
+      --heading-edge: #ffa500;
+      --link-shadow-color: #000000;
+      --positive: #76ff76;
+      --warning: #e6c065;
+      --error: #ff8f8f;
+      --focus: #ffff00;
+
+      /* Data & map series */
+      --data-1: #76ff76;
+      --data-2: #e6c065;
+      --data-3: #60c5f1;
+      --data-4: #ffff00;
+      --data-context: rgba(230, 192, 101, 0.45);
+
+      /* Fonts */
+      --font-headline: 'Caudex', 'Gentium Plus', 'Gentium Book Plus', 'EB Garamond', Georgia, serif;
+      --font-body: 'Caudex', 'Gentium Plus', 'Gentium Book Plus', 'EB Garamond', Georgia, serif;
+      --font-label: 'Caudex', 'Gentium Plus', 'Gentium Book Plus', 'EB Garamond', Georgia, serif;
+
+      /* Type scale */
+      --display-size: clamp(2.15rem, 1.4rem + 2.6vw, 3.25rem);
+      --headline-size: clamp(1.55rem, 1.2rem + 1.2vw, 2.05rem);
+      --subhead-size: clamp(1.22rem, 1.08rem + 0.5vw, 1.45rem);
+      --body-size: 20px;
+      --label-size: 0.9rem;
+
+      /* Shape & shadows */
+      --rounded: 12px;
+      --rounded-lg: 14px;
+      --rounded-full: 9999px;
+      --hairline: 1px solid var(--outline-variant);
+      --hairline-strong: 2px solid var(--outline);
+      --heading-shadow: -0.3px 0 var(--heading-edge), 0 0.3px var(--heading-edge), 0.3px 0 var(--heading-edge), 0 -0.3px var(--heading-edge);
+      --link-shadow: -0.5px 0 var(--link-shadow-color), 0 0.5px var(--link-shadow-color), 0.5px 0 var(--link-shadow-color), 0 -0.5px var(--link-shadow-color);
+      --card-shadow: 0 8px 24px rgba(0, 16, 40, 0.35);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 140ms;
+      --dur-short: 240ms;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Main centered container: 85% desktop up to 860px, 95% under 720px */
+    .spring-shell {
+      width: 85%;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: var(--space-2xl) 0 var(--space-3xl);
+    }
+
+    .spring-shell * {
+      min-width: 0;
+    }
+
+    /* Headings: centered, #ffff00, bold, subtle orange edge, small-caps on h1 & h3 */
+    .spring-shell h1,
+    .spring-shell h2,
+    .spring-shell h3,
+    .spring-shell h4 {
+      text-align: center;
+      color: var(--heading-color);
+      font-family: var(--font-headline);
+      font-weight: 700;
+      text-shadow: var(--heading-shadow);
+      margin-top: 0;
+      margin-bottom: var(--space-md);
+      line-height: 1.18;
+    }
+
+    .spring-shell h1 {
+      font-size: var(--display-size);
+      font-variant: small-caps;
+      letter-spacing: 0.03em;
+      margin-bottom: var(--space-sm);
+    }
+
+    .spring-shell h2 {
+      font-size: var(--headline-size);
+      margin-bottom: var(--space-md);
+    }
+
+    .spring-shell h3 {
+      font-size: var(--subhead-size);
+      font-variant: small-caps;
+      letter-spacing: 0.03em;
+      margin-bottom: var(--space-sm);
+    }
+
+    .spring-shell p,
+    .spring-shell li {
+      font-size: var(--body-size);
+      line-height: 1.5;
+      color: var(--on-surface);
+    }
+
+    .spring-shell p {
+      margin-top: 0;
+      margin-bottom: var(--space-md);
+    }
+
+    .spring-shell ul,
+    .spring-shell ol {
+      margin-top: 0;
+      margin-bottom: var(--space-md);
+      padding-left: var(--space-lg);
+    }
+
+    .spring-shell li + li {
+      margin-top: var(--space-xs);
+    }
+
+    /* Links: bright green #76ff76, dark shadow, bold, no default underline, #ffffff on hover */
+    .spring-shell a {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+      text-shadow: var(--link-shadow);
+      transition: color var(--dur-micro) var(--ease-out);
+    }
+
+    .spring-shell a:hover,
+    .spring-shell a:focus-visible {
+      color: var(--on-surface);
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Header & navigation */
+    .spring-header {
+      position: static;
+      text-align: center;
+      padding-bottom: var(--space-xl);
+      margin-bottom: var(--space-xl);
+      border-bottom: 2px solid var(--outline);
+    }
+
+    .spring-eyebrow {
+      font-size: var(--label-size);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--secondary);
+      margin-bottom: var(--space-sm);
+      font-weight: 700;
+    }
+
+    .spring-subtitle {
+      font-size: 1.25rem;
+      line-height: 1.5;
+      color: var(--on-surface-variant);
+      max-width: 62ch;
+      margin: 0 auto var(--space-lg);
+      font-style: italic;
+    }
+
+    .spring-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--space-sm) var(--space-lg);
+      padding: var(--space-md);
+      background-color: var(--surface-container);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      box-shadow: var(--card-shadow);
+    }
+
+    .spring-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-sm);
+      font-size: 1.05rem;
+    }
+
+    /* Sections & breathing room */
+    .spring-section {
+      padding: var(--space-xl) 0;
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    .spring-section:last-of-type {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .spring-section-lede {
+      text-align: center;
+      color: var(--on-surface-variant);
+      max-width: 64ch;
+      margin: 0 auto var(--space-lg);
+    }
+
+    /* Slate-blue cards with gold #e6c065 accents */
+    .spring-card {
+      background-color: var(--surface-container);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--card-shadow);
+    }
+
+    .spring-card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-lg);
+      margin: var(--space-lg) 0;
+    }
+
+    .spring-stat-value {
+      display: block;
+      text-align: center;
+      font-size: 1.95rem;
+      font-weight: 700;
+      color: var(--heading-color);
+      text-shadow: var(--heading-shadow);
+      margin-bottom: var(--space-xs);
+    }
+
+    .spring-stat-label {
+      display: block;
+      text-align: center;
+      font-size: 0.95rem;
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      margin-bottom: var(--space-sm);
+    }
+
+    .spring-stat-note {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.45;
+      color: var(--on-surface-variant);
+      text-align: center;
+    }
+
+    /* Buttons & Interactive Controls */
+    .spring-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      background-color: var(--primary);
+      color: var(--on-primary);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1.2;
+      border: none;
+      border-radius: var(--rounded);
+      padding: 10px 16px;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+
+    .spring-btn:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .spring-btn:active {
+      transform: translateY(0);
+    }
+
+    .spring-btn.is-active {
+      background-color: var(--primary-hover);
+      box-shadow: 0 0 0 2px var(--heading-color), 0 4px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    .spring-controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+
+    /* Interactive Map 1 (Leaflet Vector Map) */
+    .spring-map-frame {
+      background-color: var(--surface-container);
+      border: 2px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      box-shadow: var(--card-shadow);
+    }
+
+    .spring-map-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: stretch;
+    }
+
+    #japan-map {
+      width: 100%;
+      height: 470px;
+      min-height: 470px;
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline);
+      background-color: var(--surface-ocean);
+      overflow: hidden;
+    }
+
+    .leaflet-container {
+      background-color: var(--surface-ocean);
+      font-family: var(--font-body);
+    }
+
+    .leaflet-popup-content-wrapper,
+    .leaflet-popup-tip {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+      border: 1px solid var(--outline);
+      box-shadow: var(--card-shadow);
+    }
+
+    .leaflet-popup-content {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.45;
+      margin: 12px 14px;
+    }
+
+    .leaflet-popup-content strong {
+      color: var(--heading-color);
+    }
+
+    .leaflet-container a.leaflet-popup-close-button {
+      color: var(--primary);
+    }
+
+    .leaflet-control-attribution {
+      background-color: var(--attribution-bg) !important;
+      color: var(--on-surface-variant) !important;
+      font-size: 0.78rem !important;
+    }
+
+    .spring-detail-panel {
+      background-color: var(--surface-well);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    .spring-tag {
+      display: inline-block;
+      align-self: center;
+      padding: 4px 12px;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--outline);
+      color: var(--secondary);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .spring-meta-list {
+      list-style: none;
+      padding-left: 0 !important;
+      margin: 0;
+      border-top: 1px solid var(--outline-variant);
+      padding-top: var(--space-md);
+    }
+
+    .spring-meta-list li {
+      font-size: 0.98rem;
+      color: var(--on-surface-variant);
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .spring-meta-list strong {
+      color: var(--secondary);
+    }
+
+    .spring-map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--space-md) var(--space-lg);
+      margin-top: var(--space-md);
+      font-size: 0.92rem;
+      color: var(--on-surface-variant);
+    }
+
+    .spring-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .spring-swatch {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid var(--outline);
+      display: inline-block;
+    }
+
+    /* Map 2: Northern Shinano Schematic Atlas */
+    .spring-schematic-wrap {
+      background-color: var(--surface-well);
+      background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+      background-size: 36px 36px;
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+      overflow: hidden;
+    }
+
+    .spring-schematic-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      min-height: 360px;
+    }
+
+    .shinano-node {
+      cursor: pointer;
+    }
+
+    .shinano-node circle {
+      transition: transform var(--dur-micro) var(--ease-out), fill var(--dur-micro) var(--ease-out);
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .shinano-node:hover circle,
+    .shinano-node:focus-visible circle {
+      transform: scale(1.22);
+    }
+
+    .spring-route-readout {
+      margin-top: var(--space-md);
+      background-color: var(--surface-well);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    /* Haiku & Quote blocks */
+    .spring-haiku {
+      background-color: var(--surface-well);
+      border-left: 4px solid var(--outline);
+      border-radius: 0 var(--rounded) var(--rounded) 0;
+      padding: var(--space-md) var(--space-lg);
+      margin: var(--space-md) 0;
+      font-style: italic;
+      color: var(--on-surface);
+    }
+
+    .spring-haiku-lines {
+      margin: 0;
+      white-space: pre-line;
+      text-align: center;
+      font-size: 1.18rem;
+      line-height: 1.65;
+      color: var(--heading-color);
+      text-shadow: var(--heading-shadow);
+    }
+
+    .spring-haiku-credit {
+      margin: var(--space-xs) 0 0;
+      text-align: center;
+      font-size: 0.92rem;
+      font-style: normal;
+      color: var(--secondary);
+    }
+
+    /* Elevation & Climate Comparison SVG */
+    .spring-chart-box {
+      margin-top: var(--space-lg);
+      background-color: var(--surface-container);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--card-shadow);
+    }
+
+    /* Gazetteer controls & table */
+    .spring-filter-bar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 220px);
+      gap: var(--space-md);
+      align-items: end;
+      margin-bottom: var(--space-lg);
+    }
+
+    .spring-field {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .spring-field label {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--secondary);
+      letter-spacing: 0.04em;
+    }
+
+    .spring-input,
+    .spring-select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 14px;
+      background-color: var(--surface-well);
+      color: var(--on-surface);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded);
+      font-family: var(--font-body);
+      font-size: 1rem;
+    }
+
+    .spring-select {
+      padding-right: 34px;
+    }
+
+    .spring-table-wrap {
+      overflow-x: auto;
+      background-color: var(--surface-container);
+      border: 1px solid var(--outline);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--card-shadow);
+    }
+
+    .spring-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .spring-table th {
+      background-color: var(--surface-well);
+      color: var(--heading-color);
+      text-shadow: var(--heading-shadow);
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 12px 14px;
+      border-bottom: 2px solid var(--outline);
+    }
+
+    .spring-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--outline-variant);
+      font-size: 0.98rem;
+      line-height: 1.45;
+      vertical-align: top;
+      color: var(--on-surface);
+    }
+
+    .spring-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .spring-table tbody tr:hover {
+      background-color: var(--surface-container-high);
+    }
+
+    .spring-footer {
+      margin-top: var(--space-2xl);
+      padding-top: var(--space-lg);
+      border-top: 2px solid var(--outline);
+      text-align: center;
+      color: var(--on-surface-variant);
+      font-size: 0.98rem;
+    }
+
+    /* Narrow screens under 720px: 95% container width */
+    @media (max-width: 720px) {
+      .spring-shell {
+        width: 95%;
+        padding: var(--space-xl) 0 var(--space-2xl);
+      }
+
+      .spring-map-layout {
+        grid-template-columns: 1fr;
+      }
+
+      #japan-map {
+        height: 390px;
+        min-height: 390px;
+      }
+
+      .spring-filter-bar {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .spring-nav {
+        gap: var(--space-xs) var(--space-sm);
+      }
+
+      .spring-card {
+        padding: var(--space-md);
+      }
+
+      .spring-controls-row {
+        gap: var(--space-sm);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+    button {
+    display: inline-block;
+    padding: 8px 8px;
+    background-color: #76FF76;
+    color: #005174;
+    text-decoration: none;
+    border-radius: 12px;
+    font-family: 'Caudex', 'Gentium Plus', 'Gentium Book Plus', 'EB Garamond', 'Georgia', serif;
+    font-size: medium;
+    font-weight: bold;
+	cursor: pointer;
+}
+button:hover {
+    background-color: #60C5F1;
+}
+  .center, div.center, div.center p {text-align:center;}
+  </style>
+</head>
+<body>
+   <p class="center"><button onclick="window.location.href='../index.htm';" style="cursor: pointer;" id="navindex">Storybooks Home Page</button></p>
+  
+  <p class="center"><button onclick="window.location.href='index.htm';" style="cursor: pointer;" id="navindex">The Spring of My Life Home Page</button></p>
+
+  <div class="spring-shell">
+  
+   <header class="spring-header">
+      <div class="spring-eyebrow">Shinano Province · Edo-Period Haibun Atlas · Bunsei 2 (1819)</div>
+      <h1>The Spring of My Life</h1>
+      <p class="spring-subtitle">
+        A literary and cartographic companion to Kobayashi Issa’s 1819 memoir <em>Ora ga Haru</em>, tracing the mountain passes, highway temples, and long roads between Edo and the snowy basin of Kashiwabara.
+      </p>
+      <nav class="spring-nav" aria-label="Page sections">
+        <a href="#overview">Overview</a>
+        <a href="#journey-map">Map of Issa’s Japan</a>
+        <a href="#shinano-atlas">Northern Shinano Atlas</a>
+        <a href="#seasonal-chronicle">Four Seasons of 1819</a>
+        <a href="#themes-haiku">Themes &amp; Poetics</a>
+        <a href="#gazetteer">Gazetteer</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="overview" class="spring-section">
+        <h2>A Winter’s Journey Towards Spring</h2>
+        <p class="spring-section-lede">
+          Composed in 1819 when Kobayashi Issa was fifty-six years old, <em>The Spring of My Life</em> (<em>Ora ga Haru</em>) weaves autobiographical prose, folk parables, and haiku into a year-long reckoning with grief, endurance, and homecoming.
+        </p>
+        <p>
+          To read Issa without a map is to miss half the gravity of his verse. Born in the high snow country of northern Shinano Province and sent to Edo at fourteen to earn his living, Issa spent over three decades moving along Japan’s post roads—first as an impoverished apprentice, then as a wandering poet across Kyoto, Shikoku, and Kyushu, and later as a stubborn claimant walking two hundred and twenty kilometres across mountain passes to secure half of his late father’s modest estate.
+        </p>
+        <p>
+          By 1819, settled at last in his native village of Kashiwabara beside Lake Nojiri and Mount Kurohime, Issa shaped the events of that single lunar year—a hopeful New Year’s Day, spring pilgrimages along the Hokkokukaidō, the sudden death of his infant daughter Sato in summer, and quiet winter acceptance—into one of the most intimate works of Japanese literature.
+        </p>
+
+        <div class="spring-card-grid">
+          <article class="spring-card">
+            <span class="spring-stat-value">1819</span>
+            <span class="spring-stat-label">Bunsei Year 2</span>
+            <p class="spring-stat-note">
+              The single lunar year chronicled in <em>The Spring of My Life</em>, opening on New Year’s morning in Kashiwabara and closing in winter snow.
+            </p>
+          </article>
+          <article class="spring-card">
+            <span class="spring-stat-value">670 m</span>
+            <span class="spring-stat-label">Kashiwabara Elevation</span>
+            <p class="spring-stat-note">
+              High beneath Mount Kurohime and Mount Myōkō, where winter drifts regularly bury eaves and delay the arrival of spring.
+            </p>
+          </article>
+          <article class="spring-card">
+            <span class="spring-stat-value">~220 km</span>
+            <span class="spring-stat-label">Edo to Shinano Road</span>
+            <p class="spring-stat-note">
+              Walked along the Nakasendō over Usui Pass and north via the Hokkokukaidō past Zenkō-ji into the northern basin.
+            </p>
+          </article>
+        </div>
+
+        <div class="spring-haiku">
+          <p class="spring-haiku-lines">This year’s spring too—
+all is well enough
+in my humble hut.</p>
+          <p class="spring-haiku-credit">Kobayashi Issa — opening reflection of <em>The Spring of My Life</em> (Bunsei 2, 1819)</p>
+        </div>
+      </section>
+
+      <section id="journey-map" class="spring-section">
+        <h2>Map of Issa’s Japan: Thirty Years on the Road</h2>
+        <p class="spring-section-lede">
+          Select an era below to trace Issa’s movements across the Japanese archipelago, or click any waypoint marker to inspect its place in his life and writing.
+        </p>
+
+        <div class="spring-controls-row" role="group" aria-label="Filter journey era on map">
+          <button type="button" class="spring-btn is-active" data-era="all" onclick="selectEra('all', this)">All Eras (1777–1819)</button>
+          <button type="button" class="spring-btn" data-era="edo" onclick="selectEra('edo', this)">1777–1791 · Edo Years</button>
+          <button type="button" class="spring-btn" data-era="west" onclick="selectEra('west', this)">1792–1798 · Western Pilgrimage</button>
+          <button type="button" class="spring-btn" data-era="return" onclick="selectEra('return', this)">1801–1813 · Return &amp; Dispute</button>
+          <button type="button" class="spring-btn" data-era="ora" onclick="selectEra('ora', this)">1819 · The Spring of My Life</button>
+        </div>
+
+        <div class="spring-map-frame">
+          <div class="spring-map-layout">
+            <div>
+              <div id="japan-map" aria-label="Interactive vector map of Kobayashi Issa's journeys across Japan"></div>
+              <div class="spring-map-legend">
+                <span class="spring-legend-item"><span class="spring-swatch" style="background: var(--data-1);"></span> Primary Era Route &amp; Stops</span>
+                <span class="spring-legend-item"><span class="spring-swatch" style="background: var(--data-4);"></span> Kashiwabara Homeland</span>
+                <span class="spring-legend-item"><span class="spring-swatch" style="background: var(--data-2);"></span> Historic Provinces &amp; Coast</span>
+              </div>
+            </div>
+
+            <aside class="spring-detail-panel" id="map-detail-panel" aria-live="polite">
+              <div>
+                <span class="spring-tag" id="detail-tag">All Eras · 1777–1819</span>
+                <h3 id="detail-title" style="margin-top: 0.75rem;">From Snow Country to the Eastern Capital and Back</h3>
+                <p id="detail-body">
+                  Over four decades, Issa’s life traced a wide arc across Honshu, Shikoku, and northern Kyushu before contracting into the mountain corridor between Zenkō-ji and Kashiwabara.
+                </p>
+                <div class="spring-haiku" style="margin-bottom: 0;">
+                  <p class="spring-haiku-lines" id="detail-verse">Well now, is this
+my final home?
+Five feet of snow.</p>
+                  <p class="spring-haiku-credit" id="detail-verse-note">Settling permanently in Kashiwabara after years on the road</p>
+                </div>
+              </div>
+              <ul class="spring-meta-list" id="detail-meta">
+                <li><strong>Span</strong><span>1777–1819 (42 years)</span></li>
+                <li><strong>Key Corridor</strong><span>Edo – Nakasendō – Hokkokukaidō</span></li>
+                <li><strong>Western Limit</strong><span>Nagasaki, Kyushu</span></li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="shinano-atlas" class="spring-section">
+        <h2>Northern Shinano &amp; the Hokkokukaidō Atlas</h2>
+        <p class="spring-section-lede">
+          Country-scale maps cannot resolve the forty-kilometre mountain basin where most of <em>The Spring of My Life</em> unfolds. This coordinate-projected schematic charts real latitudes, elevations, and trail bearings across northern Shinano.
+        </p>
+
+        <div class="spring-controls-row" role="group" aria-label="Preset regional routes in Northern Shinano">
+          <button type="button" class="spring-btn is-active" onclick="highlightShinanoRoute('pilgrimage', this)">Zenkō-ji → Kashiwabara (20 km)</button>
+          <button type="button" class="spring-btn" onclick="highlightShinanoRoute('border', this)">Kashiwabara → Lake Nojiri (4 km)</button>
+          <button type="button" class="spring-btn" onclick="highlightShinanoRoute('echigo', this)">Kashiwabara → Takada Pass (35 km)</button>
+          <button type="button" class="spring-btn" onclick="highlightShinanoRoute('peaks', this)">Kurohime &amp; Myōkō Ridge</button>
+        </div>
+
+        <div class="spring-map-frame">
+          <div class="spring-schematic-wrap">
+            <svg id="shinano-svg" class="spring-schematic-svg" viewBox="0 0 760 440" role="img" aria-labelledby="shinano-svg-title">
+              <title id="shinano-svg-title">Coordinate-projected schematic map of Northern Shinano, Lake Nojiri, Mount Kurohime, Mount Myoko, Zenko-ji, and Takada</title>
+              <!-- Graticule & Geography rendered dynamically from true lat/lon coordinates -->
+            </svg>
+          </div>
+
+          <div class="spring-route-readout" id="shinano-readout" aria-live="polite">
+            <h3 id="shinano-title">Zenkō-ji to Kashiwabara · The Pilgrimage Highway</h3>
+            <p id="shinano-desc" style="margin-bottom: 0.5rem;">
+              Climbing northwards from the Zenkō-ji plain (370 m) through Mure into Kashiwabara (670 m), travellers gained three hundred metres in altitude over roughly twenty kilometres (about 5.1 <em>ri</em>). Much of the action in <em>The Spring of My Life</em>—pilgrims, pedlars, winter snows, and neighbours—passes along this single post road.
+            </p>
+            <p id="shinano-stats" style="margin: 0; color: var(--secondary); font-weight: 700; font-size: 0.96rem;">
+              Direct bearing: N 4° E · Overland trail: ~20 km (5.1 ri) · Elevation gain: +300 m
+            </p>
+          </div>
+        </div>
+
+        <div class="spring-chart-box">
+          <h3>Why Spring Arrives Late in Kashiwabara</h3>
+          <p class="spring-section-lede" style="margin-bottom: var(--space-md);">
+            Comparing the elevation of Issa’s mountain village against his earlier residences in Kyoto and Edo explains why snow still weighs down the plum blossoms in his spring entries.
+          </p>
+          <svg id="elevation-chart" viewBox="0 0 720 215" style="width: 100%; height: auto; display: block;" role="img" aria-label="Elevation comparison across Edo, Osaka, Kyoto, Zenko-ji, Kashiwabara, and Mount Kurohime">
+            <!-- Rendered by JS from verified elevation figures -->
+          </svg>
+        </div>
+      </section>
+
+      <section id="seasonal-chronicle" class="spring-section">
+        <h2>The Four Seasons of 1819</h2>
+        <p class="spring-section-lede">
+          Step through the seasonal movement of <em>The Spring of My Life</em>—from tentative New Year’s gratitude to devastating summer bereavement and winter’s quiet acceptance.
+        </p>
+
+        <div class="spring-controls-row" role="group" aria-label="Select season of 1819">
+          <button type="button" class="spring-btn is-active" data-season="spring" onclick="selectSeason('spring', this)">Spring · Lunar Months 1–3</button>
+          <button type="button" class="spring-btn" data-season="summer" onclick="selectSeason('summer', this)">Summer · Lunar Months 4–6</button>
+          <button type="button" class="spring-btn" data-season="autumn" onclick="selectSeason('autumn', this)">Autumn · Lunar Months 7–9</button>
+          <button type="button" class="spring-btn" data-season="winter" onclick="selectSeason('winter', this)">Winter · Lunar Months 10–12</button>
+        </div>
+
+        <article class="spring-card" id="season-panel" aria-live="polite">
+          <div style="text-align: center; margin-bottom: var(--space-sm);">
+            <span class="spring-tag" id="season-tag">Spring · First to Third Lunar Months</span>
+          </div>
+          <h3 id="season-title">Snow on the Plum Blossoms &amp; New Year in Kashiwabara</h3>
+          <p id="season-summary">
+            <em>The Spring of My Life</em> opens on New Year’s Day in Kashiwabara with Issa—now fifty-six and recently reconciled to village life—resolving to greet the year without bitterness. In these opening pages he records local folk customs, encounters along the thawing Hokkokukaidō, his tender delight in his infant daughter Sato learning to clap and laugh, and the contrast between aristocratic Kyoto taste and rough mountain realities.
+          </p>
+          <div class="spring-haiku">
+            <p class="spring-haiku-lines" id="season-verse">Crawl out, little frog—
+Issa is here
+in these old hills.</p>
+            <p class="spring-haiku-credit" id="season-verse-note">Spring in northern Shinano — greeting small creatures emerging from thaw</p>
+          </div>
+          <ul class="spring-meta-list" id="season-meta">
+            <li><strong>Primary Setting</strong><span>Kashiwabara &amp; Zenkō-ji Road</span></li>
+            <li><strong>Emotional Register</strong><span>Wry contentment, domestic warmth, spring awakening</span></li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="themes-haiku" class="spring-section">
+        <h2>Themes &amp; Literary Craft of the Haibun</h2>
+        <p class="spring-section-lede">
+          Following Matsuo Bashō’s <em>Narrow Road to the Deep North</em>, Issa used the mixed prose-and-verse form (<em>haibun</em>) to hold comedy and tragedy inside a single frame.
+        </p>
+
+        <div class="spring-card-grid">
+          <article class="spring-card">
+            <h3>1. Haibun Architecture</h3>
+            <p>
+              Prose passages never merely repeat the accompanying haiku; instead, the prose establishes an earthly incident—a quarrelsome neighbour, a pilgrim’s tale, a child’s illness—while the seventeen-syllable poem opens a sudden window of resonance.
+            </p>
+          </article>
+          <article class="spring-card">
+            <h3>2. Kinship with the Small</h3>
+            <p>
+              Rather than looking only at famous cherry trees or moonlit bays, Issa fills his notebook with sparrows, fireflies, lean frogs, and stray dogs—giving the smallest living things moral weight alongside human villagers.
+            </p>
+          </article>
+          <article class="spring-card">
+            <h3>3. Grief &amp; Pure Land Faith</h3>
+            <p>
+              Following the death of his daughter Sato from smallpox in the sixth lunar month of 1819, the book turns inward. Issa refuses easy consolation, admitting both spiritual insight and parental heartbreak in the same breath.
+            </p>
+          </article>
+          <article class="spring-card">
+            <h3>4. Homeland Hard-Won</h3>
+            <p>
+              Having spent thirteen years petitioning magistrates and relatives after his father’s death in 1801, Issa knew every furrow and boundary stone in Kashiwabara. His devotion to Shinano is unsentimental and deeply rooted in place.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="gazetteer" class="spring-section">
+        <h2>Geographic Gazetteer of Issa’s World</h2>
+        <p class="spring-section-lede">
+          Search or filter the principal places connected with <em>The Spring of My Life</em> and the travels that preceded it. Click "Focus on Map" to jump straight to any location above.
+        </p>
+
+        <div class="spring-filter-bar">
+          <div class="spring-field">
+            <label for="gazetteer-search">Search place name, province, or note</label>
+            <input type="search" id="gazetteer-search" class="spring-input" oninput="filterGazetteer()">
+          </div>
+          <div class="spring-field">
+            <label for="gazetteer-region">Filter by region</label>
+            <select id="gazetteer-region" class="spring-select" onchange="filterGazetteer()">
+              <option value="all">All regions</option>
+              <option value="Shinano">Northern Shinano</option>
+              <option value="Echigo">Echigo &amp; Pass</option>
+              <option value="Kanto">Edo &amp; Shimōsa</option>
+              <option value="West">Western Japan</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="spring-table-wrap">
+          <table class="spring-table">
+            <thead>
+              <tr>
+                <th>Place</th>
+                <th>Province / Modern Prefecture</th>
+                <th>Coordinates</th>
+                <th>Role in Issa’s Life &amp; Work</th>
+                <th>Map</th>
+              </tr>
+            </thead>
+            <tbody id="gazetteer-body">
+              <!-- Populated by JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="spring-footer">
+      <p>
+        Built as a literary and cartographic guide to Kobayashi Issa’s <em>The Spring of My Life</em> (<em>Ora ga Haru</em>, 1819). Geographic boundaries rendered from Natural Earth public-domain vector geometry (<code>countries-50m</code>); coordinates and elevations reflect historical post towns and landmarks of Edo-period Shinano, Kantō, and western Japan.
+      </p>
+	  
+  
+  <p>&#160;</p>
+  
+
+    </footer>
+  <p class="center"><button onclick="window.location.href='../index.htm';" style="cursor: pointer;" id="navindex">Storybooks Home Page</button></p>
+  
+  <p class="center"><button onclick="window.location.href='index.htm';" style="cursor: pointer;" id="navindex">The Spring of My Life Home Page</button></p>
+
+  </div>
+
+  <script>
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    const PLACES = [
+      {
+        id: `kashiwabara`,
+        name: `Kashiwabara`,
+        province: `Shinano (Nagano)`,
+        region: `Shinano`,
+        lat: 36.803,
+        lon: 138.198,
+        elevation: `670 m`,
+        eras: [`all`, `return`, `ora`],
+        role: `Issa’s birthplace and final home; setting for the New Year opening, Sato’s life and death, and winter meditations in The Spring of My Life.`,
+        verse: `Well now, is this\nmy final home?\nFive feet of snow.`,
+        verseNote: `Returning to live in Kashiwabara at the end of his inheritance settlement`
+      },
+      {
+        id: `zenkoji`,
+        name: `Zenkō-ji (Nagano)`,
+        province: `Shinano (Nagano)`,
+        region: `Shinano`,
+        lat: 36.662,
+        lon: 138.188,
+        elevation: `370 m`,
+        eras: [`all`, `return`, `ora`],
+        role: `Great Pure Land pilgrimage temple twenty kilometres south of Kashiwabara along the Hokkokukaidō; frequent destination and spiritual touchstone in 1819.`,
+        verse: `Spring wind—\nthe temple pigeons\nknow no care.`,
+        verseNote: `Along the pilgrimage approach at Zenkō-ji`
+      },
+      {
+        id: `nojiri`,
+        name: `Lake Nojiri`,
+        province: `Shinano (Nagano)`,
+        region: `Shinano`,
+        lat: 36.827,
+        lon: 138.221,
+        elevation: `654 m`,
+        eras: [`all`, `ora`],
+        role: `Mountain lake four kilometres north-east of Kashiwabara near the Echigo border; home to local haikai friends and lakeside walks.`,
+        verse: `A spring breeze\nripples across the reeds\nof Lake Nojiri.`,
+        verseNote: `Lakeside landscape immediately north-east of Kashiwabara`
+      },
+      {
+        id: `takada`,
+        name: `Takada (Jōetsu)`,
+        province: `Echigo (Niigata)`,
+        region: `Echigo`,
+        lat: 37.113,
+        lon: 138.241,
+        elevation: `15 m`,
+        eras: [`all`, `return`, `ora`],
+        role: `Castle town on the Sea of Japan plain beyond Myōkō Pass, where Issa frequently visited patrons and pupils across deep winter snows.`,
+        verse: `Crossing the pass\ninto Echigo’s snow—\nlanterns already lit.`,
+        verseNote: `Northern highway link from Kashiwabara to the Sea of Japan`
+      },
+      {
+        id: `usui`,
+        name: `Usui Pass / Karuizawa`,
+        province: `Shinano–Kōzuke Border`,
+        region: `Shinano`,
+        lat: 36.349,
+        lon: 138.597,
+        elevation: `956 m`,
+        eras: [`all`, `edo`, `return`],
+        role: `Steep mountain barrier on the Nakasendō separating the Kantō plain from Shinano; Issa crossed it on foot whenever travelling between Edo and home.`,
+        verse: `Above the autumn mist\nthe barrier gates\nof Usui Pass.`,
+        verseNote: `Gateway between the Kantō plain and the Shinano highlands`
+      },
+      {
+        id: `edo`,
+        name: `Edo (Tokyo)`,
+        province: `Musashi (Tokyo)`,
+        region: `Kanto`,
+        lat: 35.676,
+        lon: 139.650,
+        elevation: `5 m`,
+        eras: [`all`, `edo`, `return`],
+        role: `Shogunal capital where Issa arrived at age fourteen in 1777, enduring decades of poverty while mastering Katsushika-school haikai.`,
+        verse: `In this vast Edo,\neven a lone sparrow\nhas its own corner.`,
+        verseNote: `Life as a struggling provincial poet in the Eastern Capital`
+      },
+      {
+        id: `shimosa`,
+        name: `Shimōsa (Nagareyama & Tone River)`,
+        province: `Shimōsa (Chiba / Ibaraki)`,
+        region: `Kanto`,
+        lat: 35.856,
+        lon: 139.903,
+        elevation: `12 m`,
+        eras: [`all`, `edo`, `return`],
+        role: `River country east of Edo where Issa stayed with devoted patrons such as the Akimoto family before returning to Kashiwabara.`,
+        verse: `Slowly the river mist\nlifts from the willows\nalong the Tone.`,
+        verseNote: `Lowland river plains east of Edo`
+      },
+      {
+        id: `kyoto`,
+        name: `Kyoto`,
+        province: `Yamashiro (Kyoto)`,
+        region: `West`,
+        lat: 35.012,
+        lon: 135.768,
+        elevation: `50 m`,
+        eras: [`all`, `west`],
+        role: `Imperial capital and poetic centre visited during Issa’s 1792–1798 western wandering; its courtly polish contrasts sharply with his Shinano vernacular.`,
+        verse: `Cherry blossoms in the capital—\nand yet my own sleeves\nstill smell of mountain smoke.`,
+        verseNote: `Comparing imperial elegance with rural Shinano`
+      },
+      {
+        id: `osaka`,
+        name: `Osaka`,
+        province: `Settsu (Osaka)`,
+        region: `West`,
+        lat: 34.694,
+        lon: 135.502,
+        elevation: `8 m`,
+        eras: [`all`, `west`],
+        role: `Merchant metropolis on the Inland Sea where Issa frequented haikai circles and remembered Bashō’s final resting ground.`,
+        verse: `Bustling bridges—\neven the evening sparrows\nhurry home.`,
+        verseNote: `Western wandering years in the merchant capital`
+      },
+      {
+        id: `matsuyama`,
+        name: `Matsuyama`,
+        province: `Iyo (Ehime, Shikoku)`,
+        region: `West`,
+        lat: 33.839,
+        lon: 132.766,
+        elevation: `20 m`,
+        eras: [`all`, `west`],
+        role: `Shikoku castle town where Issa forged lasting poetic friendships during his extended tour of 1795–1796.`,
+        verse: `Across the sea\nthe spring haze lingers\nover Shikoku hills.`,
+        verseNote: `Shikoku journey in the mid-1790s`
+      },
+      {
+        id: `nagasaki`,
+        name: `Nagasaki`,
+        province: `Hizen (Nagasaki, Kyushu)`,
+        region: `West`,
+        lat: 32.750,
+        lon: 129.878,
+        elevation: `10 m`,
+        eras: [`all`, `west`],
+        role: `Westernmost port of Issa’s youth, reached in his great Kyushu journey; broadened his sense of Japan’s vastness before he turned homeward.`,
+        verse: `How far from home\nto hear the same spring rain\nfall on Nagasaki roofs.`,
+        verseNote: `Westernmost point of Issa’s 1790s wandering`
+      }
+    ];
+
+    const ERAS = {
+      all: {
+        tag: `All Eras · 1777–1819`,
+        title: `From Snow Country to the Eastern Capital and Back`,
+        body: `Over four decades, Issa’s life traced a wide arc across Honshu, Shikoku, and northern Kyushu before contracting into the mountain corridor between Zenkō-ji and Kashiwabara.`,
+        verse: `Well now, is this\nmy final home?\nFive feet of snow.`,
+        verseNote: `Settling permanently in Kashiwabara after years on the road`,
+        meta: [
+          [`Span`, `1777–1819 (42 years)`],
+          [`Key Corridor`, `Edo – Nakasendō – Hokkokukaidō`],
+          [`Western Limit`, `Nagasaki, Kyushu`]
+        ],
+        route: [`nagasaki`, `matsuyama`, `osaka`, `kyoto`, `edo`, `usui`, `zenkoji`, `kashiwabara`, `takada`]
+      },
+      edo: {
+        tag: `1777–1791 · Edo Apprenticeship`,
+        title: `A Fourteen-Year-Old Leaves Shinano for Edo`,
+        body: `Sent east across Usui Pass in 1777 to ease domestic friction with his stepmother, Issa spent years working odd jobs in Edo and along the Tone River in Shimōsa while studying haikai under the Katsushika school.`,
+        verse: `In this vast Edo,\neven a lone sparrow\nhas its own corner.`,
+        verseNote: `Early years in the Eastern Capital and Shimōsa`,
+        meta: [
+          [`Age at Departure`, `14 years old (1777)`],
+          [`Principal Base`, `Edo & Shimōsa`],
+          [`Overland Crossing`, `Usui Pass (956 m)`]
+        ],
+        route: [`kashiwabara`, `zenkoji`, `usui`, `edo`, `shimosa`]
+      },
+      west: {
+        tag: `1792–1798 · Western Pilgrimage`,
+        title: `Six Years Wandering Through Kansai, Shikoku, and Kyushu`,
+        body: `Following the centenary tradition of Matsuo Bashō, Issa travelled west to Kyoto, Osaka, Matsuyama on Shikoku, and as far as Nagasaki—honing a sharp, humane voice attentive to ordinary villagers and roadside insects.`,
+        verse: `How far from home\nto hear the same spring rain\nfall on Nagasaki roofs.`,
+        verseNote: `Western pilgrimage across Shikoku and Kyushu`,
+        meta: [
+          [`Duration`, `1792–1798 (6 years)`],
+          [`Islands Crossed`, `Honshu, Shikoku, Kyushu`],
+          [`Westernmost Port`, `Nagasaki`]
+        ],
+        route: [`edo`, `kyoto`, `osaka`, `matsuyama`, `nagasaki`]
+      },
+      return: {
+        tag: `1801–1813 · Return & Inheritance`,
+        title: `Walking the 220 km Road Between Edo and Kashiwabara`,
+        body: `When Issa’s father died in 1801, a bitter dispute over the small family farm began. For more than a decade Issa walked back and forth between patrons in Edo/Shimōsa and magistrates in Shinano until a partition was settled in 1813.`,
+        verse: `Climbing the mountain road,\nthe same old cuckoo calls\nacross the pass.`,
+        verseNote: `Repeated crossings between Kantō and Shinano`,
+        meta: [
+          [`Dispute Length`, `13 years (1801–1813)`],
+          [`Single Journey`, `~220 km overland`],
+          [`Outcome`, `Half-share of Kashiwabara home`]
+        ],
+        route: [`shimosa`, `edo`, `usui`, `zenkoji`, `kashiwabara`, `takada`]
+      },
+      ora: {
+        tag: `1819 · The Spring of My Life`,
+        title: `One Year in the Northern Shinano Basin`,
+        body: `In 1819, aged fifty-six, Issa scarcely left the northern Shinano–Echigo borderlands. His world in The Spring of My Life centres on Kashiwabara, Lake Nojiri, the pilgrimage temple of Zenkō-ji, and winter journeys north to Takada.`,
+        verse: `This year’s spring too—\nall is well enough\nin my humble hut.`,
+        verseNote: `Opening of The Spring of My Life (Bunsei 2, 1819)`,
+        meta: [
+          [`Year Chronicled`, `1819 (Bunsei 2)`],
+          [`Home Elevation`, `670 m above sea level`],
+          [`Core Axis`, `Zenkō-ji – Kashiwabara – Takada`]
+        ],
+        route: [`zenkoji`, `kashiwabara`, `nojiri`, `takada`]
+      }
+    };
+
+    const SEASONS = {
+      spring: {
+        tag: `Spring · First to Third Lunar Months`,
+        title: `Snow on the Plum Blossoms & New Year in Kashiwabara`,
+        summary: `The Spring of My Life opens on New Year’s Day in Kashiwabara with Issa—now fifty-six and recently reconciled to village life—resolving to greet the year without bitterness. In these opening pages he records local folk customs, encounters along the thawing Hokkokukaidō, his tender delight in his infant daughter Sato learning to clap and laugh, and the contrast between aristocratic Kyoto taste and rough mountain realities.`,
+        verse: `Crawl out, little frog—\nIssa is here\nin these old hills.`,
+        verseNote: `Spring in northern Shinano — greeting small creatures emerging from thaw`,
+        setting: `Kashiwabara & Zenkō-ji Road`,
+        register: `Wry contentment, domestic warmth, spring awakening`
+      },
+      summer: {
+        tag: `Summer · Fourth to Sixth Lunar Months`,
+        title: `The World of Dew: Sato’s Illness & Bereavement`,
+        summary: `With summer heat and monsoon rains, smallpox sweeps through the mountain villages. In the sixth lunar month, Issa’s beloved infant daughter Sato dies—leaving the poet torn between Buddhist detachment and raw parental sorrow. The central chapters of The Spring of My Life revolve around this loss, framed by dew on morning glories and the fragile buzz of summer flies.`,
+        verse: `This world of dew\nis a world of dew—\nand yet, and yet…`,
+        verseNote: `Composed after the death of his daughter Sato in the sixth lunar month of 1819`,
+        setting: `Kashiwabara storehouse & village burial ground`,
+        register: `Shock, tender grief, spiritual questioning`
+      },
+      autumn: {
+        tag: `Autumn · Seventh to Ninth Lunar Months`,
+        title: `Buckwheat Harvests, Pilgrims, and Cooling Mountain Winds`,
+        summary: `As cool winds descend from Mount Kurohime and Mount Myōkō, Issa turns outward again to the life of Shinano’s roads: buckwheat fields turning white like early frost, peasants preparing for the tax collector, and parables of faith and self-deception. Grief remains close beneath the surface, softened by village solidarity and dry humour.`,
+        verse: `Don’t worry, spiders—\nI keep house\ncasually.`,
+        verseNote: `Autumn coexistence with household creatures in Kashiwabara`,
+        setting: `Kashiwabara hillsides & Hokkokukaidō fields`,
+        register: `Bittersweet observation, irony, quiet endurance`
+      },
+      winter: {
+        tag: `Winter · Tenth to Twelfth Lunar Months`,
+        title: `Five Feet of Snow & Pure Land Acceptance`,
+        summary: `By the tenth month snow seals the mountain passes toward Echigo and Zenkō-ji. In the closing pages of The Spring of My Life, Issa reflects on old age, poverty, and his reliance on Amida’s grace—neither boasting of enlightenment nor despairing of his flaws, but resting inside the snowy stillness of his northern valley.`,
+        verse: `Simply trust—\njust like the falling\nblossoms and snow.`,
+        verseNote: `Closing meditation of The Spring of My Life (winter of 1819)`,
+        setting: `Snowbound Kashiwabara`,
+        register: `Humility, winter stillness, Pure Land trust`
+      }
+    };
+
+    const SHINANO_POINTS = [
+      { id: `takada`, name: `Takada (Echigo)`, lat: 37.113, lon: 138.241, elev: `15 m`, type: `town` },
+      { id: `myoko`, name: `Mt. Myōkō`, lat: 36.891, lon: 138.113, elev: `2,454 m`, type: `peak` },
+      { id: `nojiri`, name: `Lake Nojiri`, lat: 36.827, lon: 138.221, elev: `654 m`, type: `lake` },
+      { id: `kashiwabara`, name: `Kashiwabara`, lat: 36.803, lon: 138.198, elev: `670 m`, type: `home` },
+      { id: `kurohime`, name: `Mt. Kurohime`, lat: 36.814, lon: 138.128, elev: `2,053 m`, type: `peak` },
+      { id: `togakushi`, name: `Mt. Togakushi`, lat: 36.768, lon: 138.057, elev: `1,904 m`, type: `peak` },
+      { id: `zenkoji`, name: `Zenkō-ji (Nagano)`, lat: 36.662, lon: 138.188, elev: `370 m`, type: `town` }
+    ];
+
+    const SHINANO_ROUTES = {
+      pilgrimage: {
+        title: `Zenkō-ji to Kashiwabara · The Pilgrimage Highway`,
+        desc: `Climbing northwards from the Zenkō-ji plain (370 m) through Mure into Kashiwabara (670 m), travellers gained three hundred metres in altitude over roughly twenty kilometres (about 5.1 ri). Much of the action in The Spring of My Life—pilgrims, pedlars, winter snows, and neighbours—passes along this single post road.`,
+        stats: `Direct bearing: N 4° E · Overland trail: ~20 km (5.1 ri) · Elevation gain: +300 m`,
+        path: [`zenkoji`, `kashiwabara`]
+      },
+      border: {
+        title: `Kashiwabara to Lake Nojiri · The Borderland Walk`,
+        desc: `Only four kilometres north-east of Issa’s storehouse lies Lake Nojiri (654 m), a cool highland basin just short of the Shinano–Echigo frontier. Issa walked here to visit fellow haikai enthusiasts and watch mist settle over the shrine island.`,
+        stats: `Direct bearing: N 38° E · Distance: ~4 km (1.0 ri) · Shoreline elevation: 654 m`,
+        path: [`kashiwabara`, `nojiri`]
+      },
+      echigo: {
+        title: `Kashiwabara to Takada · Over the Echigo Snow Pass`,
+        desc: `Descending north past Lake Nojiri and Mount Myōkō into Echigo Province led thirty-five kilometres (nearly 9 ri) down to the castle town of Takada on the Sea of Japan coastal plain—where winter snows from the sea piled deep against the mountain wall.`,
+        stats: `Direct bearing: N 6° E · Overland trail: ~35 km (8.9 ri) · Elevation change: −655 m`,
+        path: [`kashiwabara`, `nojiri`, `takada`]
+      },
+      peaks: {
+        title: `Mount Kurohime & Mount Myōkō · The Alpine Horizon`,
+        desc: `Rising immediately west and north-west of Kashiwabara, Mount Kurohime (2,053 m), Mount Myōkō (2,454 m), and Mount Togakushi (1,904 m) trap moist winter air off the Sea of Japan, giving Issa’s village its legendary five-foot snowdrifts and late mountain spring.`,
+        stats: `Ridge span: ~14 km · Highest summit: Mt. Myōkō (2,454 m) · Valley floor: 670 m`,
+        path: [`togakushi`, `kurohime`, `myoko`]
+      }
+    };
+
+    const ELEVATIONS = [
+      { label: `Edo (Tokyo)`, meters: 5, note: `5 m · Coastal plain` },
+      { label: `Osaka`, meters: 8, note: `8 m · Inland Sea delta` },
+      { label: `Kyoto`, meters: 50, note: `50 m · Basin floor` },
+      { label: `Zenkō-ji`, meters: 370, note: `370 m · Nagano plain` },
+      { label: `Kashiwabara`, meters: 670, note: `670 m · Issa’s village` },
+      { label: `Mt. Kurohime`, meters: 2053, note: `2,053 m · Western peak` }
+    ];
+
+    let japanMap = null;
+    let routeLayerGroup = null;
+    let markerLayerGroup = null;
+    let currentEra = `all`;
+
+    function initJapanMap() {
+      const container = document.getElementById(`japan-map`);
+      if (!container || typeof L === `undefined`) return;
+
+      japanMap = L.map(`japan-map`, {
+        center: [35.4, 136.2],
+        zoom: 5,
+        minZoom: 4,
+        maxZoom: 8,
+        scrollWheelZoom: false
+      });
+
+      japanMap.attributionControl.setPrefix(false);
+      japanMap.attributionControl.addAttribution(`Boundaries: Natural Earth (public domain)`);
+
+      const landFill = cssVar(`--surface-container`);
+      const neighborFill = cssVar(`--surface-land-neighbor`);
+      const borderGold = cssVar(`--outline`);
+      const borderMuted = cssVar(`--outline-subtle`);
+
+      fetch(`https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json`)
+        .then(function(response) {
+          if (!response.ok) throw new Error(`Map geometry failed to load`);
+          return response.json();
+        })
+        .then(function(topo) {
+          const geo = topojson.feature(topo, topo.objects.countries);
+          L.geoJSON(geo, {
+            style: function(feature) {
+              const isJapan = feature.properties && feature.properties.name === `Japan`;
+              return {
+                fillColor: isJapan ? landFill : neighborFill,
+                fillOpacity: 1,
+                color: isJapan ? borderGold : borderMuted,
+                weight: isJapan ? 1.4 : 0.7
+              };
+            }
+          }).addTo(japanMap);
+
+          routeLayerGroup = L.layerGroup().addTo(japanMap);
+          markerLayerGroup = L.layerGroup().addTo(japanMap);
+          renderEraOnMap(`all`);
+          japanMap.invalidateSize();
+        })
+        .catch(function() {
+          const panel = document.getElementById(`detail-body`);
+          if (panel) {
+            panel.textContent = `Interactive coastline geometry could not be loaded offline; place coordinates and era summaries remain available below.`;
+          }
+        });
+    }
+
+    function renderEraOnMap(eraKey) {
+      if (!japanMap || !routeLayerGroup || !markerLayerGroup) return;
+
+      routeLayerGroup.clearLayers();
+      markerLayerGroup.clearLayers();
+
+      const era = ERAS[eraKey] || ERAS.all;
+      const routeCoords = [];
+      era.route.forEach(function(placeId) {
+        const place = PLACES.find(function(p) { return p.id === placeId; });
+        if (place) routeCoords.push([place.lat, place.lon]);
+      });
+
+      if (routeCoords.length > 1) {
+        const line = L.polyline(routeCoords, {
+          color: cssVar(`--data-1`),
+          weight: 3.2,
+          dashArray: `7 5`,
+          opacity: 0.92
+        }).addTo(routeLayerGroup);
+
+        japanMap.fitBounds(line.getBounds(), { padding: [36, 36], maxZoom: 7 });
+      }
+
+      PLACES.forEach(function(place) {
+        const inEra = eraKey === `all` || place.eras.indexOf(eraKey) !== -1;
+        const isHome = place.id === `kashiwabara`;
+
+        const marker = L.circleMarker([place.lat, place.lon], {
+          radius: isHome ? 9 : (inEra ? 7 : 5),
+          color: isHome ? cssVar(`--heading-edge`) : cssVar(`--outline`),
+          fillColor: isHome ? cssVar(`--heading-color`) : (inEra ? cssVar(`--data-1`) : cssVar(`--surface-container-high`)),
+          fillOpacity: inEra ? 1 : 0.45,
+          weight: 2
+        });
+
+        marker.bindPopup(
+          `<strong>` + place.name + `</strong><br>` +
+          `<span>` + place.province + ` · ` + place.elevation + `</span><br>` +
+          `<span>` + place.role + `</span>`
+        );
+
+        marker.on(`click`, function() {
+          showPlaceDetail(place);
+        });
+
+        marker.addTo(markerLayerGroup);
+      });
+    }
+
+    function showPlaceDetail(place) {
+      const tag = document.getElementById(`detail-tag`);
+      const title = document.getElementById(`detail-title`);
+      const body = document.getElementById(`detail-body`);
+      const verse = document.getElementById(`detail-verse`);
+      const verseNote = document.getElementById(`detail-verse-note`);
+      const meta = document.getElementById(`detail-meta`);
+
+      if (tag) tag.textContent = place.province;
+      if (title) title.textContent = place.name;
+      if (body) body.textContent = place.role;
+      if (verse) verse.textContent = place.verse;
+      if (verseNote) verseNote.textContent = place.verseNote;
+      if (meta) {
+        meta.innerHTML =
+          `<li><strong>Coordinates</strong><span>` + place.lat.toFixed(3) + `° N, ` + place.lon.toFixed(3) + `° E</span></li>` +
+          `<li><strong>Elevation</strong><span>` + place.elevation + `</span></li>` +
+          `<li><strong>Region</strong><span>` + place.region + `</span></li>`;
+      }
+    }
+
+    function selectEra(eraKey, btn) {
+      currentEra = eraKey;
+      const era = ERAS[eraKey];
+      if (!era) return;
+
+      const buttons = document.querySelectorAll(`[data-era]`);
+      buttons.forEach(function(b) { b.classList.remove(`is-active`); });
+      if (btn) btn.classList.add(`is-active`);
+
+      const tag = document.getElementById(`detail-tag`);
+      const title = document.getElementById(`detail-title`);
+      const body = document.getElementById(`detail-body`);
+      const verse = document.getElementById(`detail-verse`);
+      const verseNote = document.getElementById(`detail-verse-note`);
+      const meta = document.getElementById(`detail-meta`);
+
+      if (tag) tag.textContent = era.tag;
+      if (title) title.textContent = era.title;
+      if (body) body.textContent = era.body;
+      if (verse) verse.textContent = era.verse;
+      if (verseNote) verseNote.textContent = era.verseNote;
+      if (meta) {
+        meta.innerHTML = era.meta.map(function(row) {
+          return `<li><strong>` + row[0] + `</strong><span>` + row[1] + `</span></li>`;
+        }).join(``);
+      }
+
+      renderEraOnMap(eraKey);
+    }
+
+    function focusPlaceOnMap(placeId) {
+      const place = PLACES.find(function(p) { return p.id === placeId; });
+      if (!place) return;
+
+      const mapSection = document.getElementById(`journey-map`);
+      if (mapSection) mapSection.scrollIntoView({ behavior: `smooth` });
+
+      showPlaceDetail(place);
+      if (japanMap) {
+        japanMap.flyTo([place.lat, place.lon], 7, { duration: 0.7 });
+      }
+    }
+
+    /* Map 2: Coordinate-projected SVG schematic of Northern Shinano */
+    function projectShinano(lat, lon) {
+      const minLat = 36.60;
+      const maxLat = 37.16;
+      const minLon = 138.01;
+      const maxLon = 138.34;
+      const width = 760;
+      const height = 440;
+      const padX = 76;
+      const padY = 44;
+
+      const x = padX + ((lon - minLon) / (maxLon - minLon)) * (width - padX * 2);
+      const y = height - padY - ((lat - minLat) / (maxLat - minLat)) * (height - padY * 2);
+      return { x: x, y: y };
+    }
+
+    function renderShinanoSchematic(routeKey) {
+      const svg = document.getElementById(`shinano-svg`);
+      if (!svg) return;
+
+      const route = SHINANO_ROUTES[routeKey] || SHINANO_ROUTES.pilgrimage;
+      const ns = `http://www.w3.org/2000/svg`;
+      svg.innerHTML = ``;
+
+      function el(tag, attrs, text) {
+        const node = document.createElementNS(ns, tag);
+        Object.keys(attrs).forEach(function(k) {
+          node.setAttribute(k, attrs[k]);
+        });
+        if (text !== undefined) node.textContent = text;
+        return node;
+      }
+
+      const cGold = cssVar(`--outline`);
+      const cFaint = cssVar(`--outline-faint`);
+      const cMedium = cssVar(`--outline-medium`);
+      const cSky = cssVar(`--data-3`);
+      const cGreen = cssVar(`--data-1`);
+      const cYellow = cssVar(`--heading-color`);
+      const cWell = cssVar(`--surface-well`);
+      const cSlate = cssVar(`--surface-container`);
+      const cWhite = cssVar(`--on-surface`);
+
+      /* Coordinate graticule lines */
+      [36.7, 36.8, 36.9, 37.0, 37.1].forEach(function(lat) {
+        const p1 = projectShinano(lat, 138.01);
+        const p2 = projectShinano(lat, 138.34);
+        svg.appendChild(el(`line`, {
+          x1: 30, y1: p1.y, x2: 730, y2: p2.y,
+          stroke: cFaint, 'stroke-dasharray': `4 4`
+        }));
+        svg.appendChild(el(`text`, {
+          x: 10, y: p1.y - 4, fill: cGold, 'font-size': `11`, 'font-family': `Caudex, Georgia, serif`
+        }, lat.toFixed(1) + `°N`));
+      });
+
+      /* Chikuma River schematic flow along the eastern valley floor */
+      const riverPoints = [
+        projectShinano(36.61, 138.24),
+        projectShinano(36.70, 138.27),
+        projectShinano(36.80, 138.29),
+        projectShinano(36.93, 138.32)
+      ];
+      const riverPath = `M ` + riverPoints.map(function(p) { return p.x.toFixed(1) + ` ` + p.y.toFixed(1); }).join(` L `);
+      svg.appendChild(el(`path`, {
+        d: riverPath, fill: `none`, stroke: cSky, 'stroke-width': `5`, 'stroke-linecap': `round`, opacity: `0.45`
+      }));
+      svg.appendChild(el(`text`, {
+        x: riverPoints[1].x - 10, y: riverPoints[1].y + 18,
+        fill: cSky, 'font-size': `12`, 'font-style': `italic`, 'font-family': `Caudex, Georgia, serif`
+      }, `Chikuma River Valley`));
+
+      /* Hokkokukaido corridor spine (Zenko-ji -> Kashiwabara -> Nojiri -> Takada) */
+      const highwayIds = [`zenkoji`, `kashiwabara`, `nojiri`, `takada`];
+      const hwPts = highwayIds.map(function(id) {
+        const pt = SHINANO_POINTS.find(function(s) { return s.id === id; });
+        return projectShinano(pt.lat, pt.lon);
+      });
+      svg.appendChild(el(`path`, {
+        d: `M ` + hwPts.map(function(p) { return p.x.toFixed(1) + ` ` + p.y.toFixed(1); }).join(` L `),
+        fill: `none`, stroke: cMedium, 'stroke-width': `2.5`, 'stroke-dasharray': `6 4`
+      }));
+
+      /* Highlighted route segment */
+      const activePts = route.path.map(function(id) {
+        const pt = SHINANO_POINTS.find(function(s) { return s.id === id; });
+        return projectShinano(pt.lat, pt.lon);
+      });
+      if (activePts.length > 1) {
+        svg.appendChild(el(`path`, {
+          d: `M ` + activePts.map(function(p) { return p.x.toFixed(1) + ` ` + p.y.toFixed(1); }).join(` L `),
+          fill: `none`, stroke: cGreen, 'stroke-width': `4.5`, 'stroke-linecap': `round`
+        }));
+      }
+
+      /* Plot true-coordinate nodes */
+      SHINANO_POINTS.forEach(function(pt) {
+        const pos = projectShinano(pt.lat, pt.lon);
+        const isActive = route.path.indexOf(pt.id) !== -1;
+        const g = el(`g`, {
+          class: `shinano-node`,
+          tabindex: `0`,
+          role: `button`,
+          'aria-label': pt.name + ` (` + pt.elev + `)`
+        });
+
+        g.addEventListener(`click`, function() {
+          inspectShinanoNode(pt);
+        });
+        g.addEventListener(`keydown`, function(e) {
+          if (e.key === `Enter` || e.key === ` `) {
+            e.preventDefault();
+            inspectShinanoNode(pt);
+          }
+        });
+
+        if (pt.type === `peak`) {
+          const size = 12;
+          const pts = [
+            pos.x + `,` + (pos.y - size),
+            (pos.x - size) + `,` + (pos.y + size * 0.8),
+            (pos.x + size) + `,` + (pos.y + size * 0.8)
+          ].join(` `);
+          g.appendChild(el(`polygon`, {
+            points: pts,
+            fill: isActive ? cYellow : cGold,
+            stroke: cWell,
+            'stroke-width': `2`
+          }));
+        } else {
+          g.appendChild(el(`circle`, {
+            cx: pos.x,
+            cy: pos.y,
+            r: pt.type === `home` ? 10 : 7.5,
+            fill: pt.type === `home` ? cYellow : (isActive ? cGreen : (pt.type === `lake` ? cSky : cSlate)),
+            stroke: cGold,
+            'stroke-width': `2.5`
+          }));
+        }
+
+        const labelX = pt.type === `peak` ? pos.x - 16 : pos.x + 14;
+        const anchor = pt.type === `peak` ? `end` : `start`;
+        g.appendChild(el(`text`, {
+          x: labelX,
+          y: pos.y + 4,
+          fill: pt.type === `home` ? cYellow : cWhite,
+          'font-size': pt.type === `home` ? `15` : `13.5`,
+          'font-weight': `700`,
+          'text-anchor': anchor,
+          'font-family': `Caudex, Georgia, serif`
+        }, pt.name + ` (` + pt.elev + `)`));
+
+        svg.appendChild(g);
+      });
+
+      /* Scale bar (10 km) and compass rose */
+      const scaleX1 = projectShinano(36.64, 138.03).x;
+      const scaleX2 = scaleX1 + 105;
+      svg.appendChild(el(`line`, { x1: scaleX1, y1: 412, x2: scaleX2, y2: 412, stroke: cYellow, 'stroke-width': `2.5` }));
+      svg.appendChild(el(`line`, { x1: scaleX1, y1: 406, x2: scaleX1, y2: 418, stroke: cYellow, 'stroke-width': `2` }));
+      svg.appendChild(el(`line`, { x1: scaleX2, y1: 406, x2: scaleX2, y2: 418, stroke: cYellow, 'stroke-width': `2` }));
+      svg.appendChild(el(`text`, {
+        x: scaleX1, y: 401, fill: cYellow, 'font-size': `12`, 'font-weight': `700`, 'font-family': `Caudex, Georgia, serif`
+      }, `Approx. 10 km (2.5 Edo ri)`));
+
+      svg.appendChild(el(`text`, {
+        x: 705, y: 36, fill: cGold, 'font-size': `14`, 'font-weight': `700`, 'text-anchor': `middle`, 'font-family': `Caudex, Georgia, serif`
+      }, `N ↑`));
+    }
+
+    function highlightShinanoRoute(routeKey, btn) {
+      const route = SHINANO_ROUTES[routeKey];
+      if (!route) return;
+
+      const parent = btn ? btn.parentElement : null;
+      if (parent) {
+        parent.querySelectorAll(`.spring-btn`).forEach(function(b) {
+          b.classList.remove(`is-active`);
+        });
+      }
+      if (btn) btn.classList.add(`is-active`);
+
+      const title = document.getElementById(`shinano-title`);
+      const desc = document.getElementById(`shinano-desc`);
+      const stats = document.getElementById(`shinano-stats`);
+      if (title) title.textContent = route.title;
+      if (desc) desc.textContent = route.desc;
+      if (stats) stats.textContent = route.stats;
+
+      renderShinanoSchematic(routeKey);
+    }
+
+    function inspectShinanoNode(pt) {
+      const title = document.getElementById(`shinano-title`);
+      const desc = document.getElementById(`shinano-desc`);
+      const stats = document.getElementById(`shinano-stats`);
+      const match = PLACES.find(function(p) { return p.id === pt.id; });
+
+      if (title) title.textContent = pt.name + ` · ` + pt.elev;
+      if (desc) {
+        desc.textContent = match
+          ? match.role
+          : `Volcanic peak framing Kashiwabara’s western horizon, shaping snowfalls and seasonal thaw along the Hokkokukaidō.`;
+      }
+      if (stats) {
+        stats.textContent = `Coordinates: ` + pt.lat.toFixed(3) + `° N, ` + pt.lon.toFixed(3) + `° E · Elevation: ` + pt.elev;
+      }
+    }
+
+    function renderElevationChart() {
+      const svg = document.getElementById(`elevation-chart`);
+      if (!svg) return;
+
+      const ns = `http://www.w3.org/2000/svg`;
+      svg.innerHTML = ``;
+      const maxVal = 2200;
+      const barStart = 148;
+      const maxWidth = 415;
+      const cYellow = cssVar(`--heading-color`);
+      const cWhite = cssVar(`--on-surface`);
+      const cWell = cssVar(`--surface-well`);
+      const cGreen = cssVar(`--data-1`);
+      const cGold = cssVar(`--data-2`);
+      const cSky = cssVar(`--data-3`);
+
+      ELEVATIONS.forEach(function(item, idx) {
+        const y = 20 + idx * 32;
+        const barW = Math.max(6, (item.meters / maxVal) * maxWidth);
+        const isHome = item.label === `Kashiwabara`;
+
+        const label = document.createElementNS(ns, `text`);
+        label.setAttribute(`x`, `136`);
+        label.setAttribute(`y`, y + 16);
+        label.setAttribute(`text-anchor`, `end`);
+        label.setAttribute(`fill`, isHome ? cYellow : cWhite);
+        label.setAttribute(`font-size`, `14`);
+        label.setAttribute(`font-weight`, isHome ? `700` : `400`);
+        label.setAttribute(`font-family`, `Caudex, Georgia, serif`);
+        label.textContent = item.label;
+        svg.appendChild(label);
+
+        const track = document.createElementNS(ns, `rect`);
+        track.setAttribute(`x`, barStart);
+        track.setAttribute(`y`, y + 3);
+        track.setAttribute(`width`, maxWidth);
+        track.setAttribute(`height`, 16);
+        track.setAttribute(`rx`, 6);
+        track.setAttribute(`fill`, cWell);
+        svg.appendChild(track);
+
+        const bar = document.createElementNS(ns, `rect`);
+        bar.setAttribute(`x`, barStart);
+        bar.setAttribute(`y`, y + 3);
+        bar.setAttribute(`width`, barW.toFixed(1));
+        bar.setAttribute(`height`, 16);
+        bar.setAttribute(`rx`, 6);
+        bar.setAttribute(`fill`, isHome ? cGreen : (item.meters > 1000 ? cGold : cSky));
+        svg.appendChild(bar);
+
+        const val = document.createElementNS(ns, `text`);
+        val.setAttribute(`x`, barStart + maxWidth + 12);
+        val.setAttribute(`y`, y + 16);
+        val.setAttribute(`fill`, isHome ? cYellow : cGold);
+        val.setAttribute(`font-size`, `13`);
+        val.setAttribute(`font-weight`, `700`);
+        val.setAttribute(`font-family`, `Caudex, Georgia, serif`);
+        val.textContent = item.note;
+        svg.appendChild(val);
+      });
+    }
+
+    function selectSeason(seasonKey, btn) {
+      const season = SEASONS[seasonKey];
+      if (!season) return;
+
+      document.querySelectorAll(`[data-season]`).forEach(function(b) {
+        b.classList.remove(`is-active`);
+      });
+      if (btn) btn.classList.add(`is-active`);
+
+      const tag = document.getElementById(`season-tag`);
+      const title = document.getElementById(`season-title`);
+      const summary = document.getElementById(`season-summary`);
+      const verse = document.getElementById(`season-verse`);
+      const note = document.getElementById(`season-verse-note`);
+      const meta = document.getElementById(`season-meta`);
+
+      if (tag) tag.textContent = season.tag;
+      if (title) title.textContent = season.title;
+      if (summary) summary.textContent = season.summary;
+      if (verse) verse.textContent = season.verse;
+      if (note) note.textContent = season.verseNote;
+      if (meta) {
+        meta.innerHTML =
+          `<li><strong>Primary Setting</strong><span>` + season.setting + `</span></li>` +
+          `<li><strong>Emotional Register</strong><span>` + season.register + `</span></li>`;
+      }
+    }
+
+    function filterGazetteer() {
+      const searchEl = document.getElementById(`gazetteer-search`);
+      const regionEl = document.getElementById(`gazetteer-region`);
+      const tbody = document.getElementById(`gazetteer-body`);
+      if (!tbody) return;
+
+      const query = searchEl ? searchEl.value.trim().toLowerCase() : ``;
+      const region = regionEl ? regionEl.value : `all`;
+
+      const filtered = PLACES.filter(function(p) {
+        const matchesRegion = region === `all` || p.region === region;
+        const haystack = (p.name + ` ` + p.province + ` ` + p.role).toLowerCase();
+        const matchesQuery = !query || haystack.indexOf(query) !== -1;
+        return matchesRegion && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5">No places match your filter. Clear the search box or select “All regions”.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(function(p) {
+        return (
+          `<tr>` +
+            `<td><strong>` + p.name + `</strong></td>` +
+            `<td>` + p.province + `<br><span style="color: var(--secondary);">` + p.elevation + `</span></td>` +
+            `<td>` + p.lat.toFixed(2) + `° N, ` + p.lon.toFixed(2) + `° E</td>` +
+            `<td>` + p.role + `</td>` +
+            `<td><button type="button" class="spring-btn" onclick="focusPlaceOnMap('` + p.id + `')">Focus on Map</button></td>` +
+          `</tr>`
+        );
+      }).join(``);
+    }
+
+    document.addEventListener(`DOMContentLoaded`, function() {
+      initJapanMap();
+      renderShinanoSchematic(`pilgrimage`);
+      renderElevationChart();
+      filterGazetteer();
+    });
+  </script>
+</body>
+</html>

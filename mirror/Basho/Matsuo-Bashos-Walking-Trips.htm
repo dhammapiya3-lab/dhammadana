@@ -1,0 +1,2271 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="nocturne">
+  <title>Matsuo Bashō’s Walking Trips(1684–1689)</title>
+<link rel="shortcut icon" href="../favicon.gif" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+
+  <style>
+  .center, div.center, div.center p {text-align:center;}
+    :root {
+      color-scheme: dark;
+
+      /* Palette: Deep navy & slate-blue nocturnal edition */
+      --background: #005174;
+      --surface-container-low: #004361;
+      --surface-container: #002774;
+      --surface-container-high: #06358c;
+      --map-ocean: #003852;
+      --map-land: #0c234d;
+
+      /* Foreground text */
+      --on-surface: #ffffff;
+      --on-surface-variant: #d9e9f5;
+      --heading-yellow: #ffff00;
+      --edge-orange: #ffa500;
+      --edge-black: #000000;
+
+      /* Accents & interactive controls */
+      --primary: #76ff76;
+      --on-primary: #005174;
+      --primary-hover: #60c5f1;
+      --accent-gold: #e6c065;
+      --on-accent-gold: #002774;
+      --outline: #e6c065;
+      --outline-variant: rgba(230, 192, 101, 0.35);
+
+      /* Route & semantic data series */
+      --data-1: #ffff00;
+      --data-2: #76ff76;
+      --data-3: #60c5f1;
+      --data-4: #e6c065;
+      --data-context: rgba(255, 255, 255, 0.25);
+
+      --positive: #76ff76;
+      --warning: #e6c065;
+      --error: #ff8a8a;
+      --focus: #ffff00;
+
+      /* Typography */
+      --font-headline: 'Caudex', 'Gentium Plus', 'Gentium Book Plus', 'EB Garamond', Georgia, serif;
+      --font-body: 'Caudex', 'Gentium Plus', 'Gentium Book Plus', 'EB Garamond', Georgia, serif;
+      --font-label: 'JetBrains Mono', monospace;
+
+      --display-size: clamp(2.35rem, 1.5rem + 3vw, 3.5rem);
+      --headline-size: clamp(1.75rem, 1.3rem + 1.5vw, 2.35rem);
+      --subhead-size: clamp(1.3rem, 1.1rem + 0.65vw, 1.65rem);
+      --body-size: 20px;
+      --label-size: 0.8125rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Shape & shadows */
+      --rounded: 0.5rem;
+      --rounded-lg: 0.75rem;
+      --rounded-btn: 12px;
+      --heading-shadow: -0.3px 0 var(--edge-orange), 0 0.3px var(--edge-orange), 0.3px 0 var(--edge-orange), 0 -0.3px var(--edge-orange);
+      --link-shadow: -0.5px 0 var(--edge-black), 0 0.5px var(--edge-black), 0.5px 0 var(--edge-black), 0 -0.5px var(--edge-black);
+      --card-shadow: 0 10px 26px rgba(0, 18, 42, 0.36);
+      --active-ring: 0 0 0 2px rgba(255, 255, 0, 0.35);
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Safe base reset (no unlayered global margin/padding reset) */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      overflow-x: clip;
+      margin: 0;
+      padding: var(--space-xl) 0 var(--space-3xl);
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      position: static !important;
+    }
+
+    /* Main centered container */
+    .main-container {
+      width: 85%;
+      max-width: 860px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2xl);
+    }
+
+    .main-container * {
+      min-width: 0;
+    }
+
+    /* Headings */
+    h1, h2, h3, h4 {
+      text-align: center;
+      color: var(--heading-yellow);
+      font-family: var(--font-headline);
+      font-weight: 700;
+      text-shadow: var(--heading-shadow);
+      margin-top: 0;
+      margin-bottom: var(--space-md);
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: var(--display-size);
+      font-variant: small-caps;
+      letter-spacing: 0.03em;
+    }
+
+    h2 {
+      font-size: var(--headline-size);
+      letter-spacing: 0.01em;
+    }
+
+    h3 {
+      font-size: var(--subhead-size);
+      font-variant: small-caps;
+      letter-spacing: 0.025em;
+    }
+
+    h4 {
+      font-size: 1.15rem;
+      color: var(--accent-gold);
+      text-shadow: none;
+    }
+
+    p, ul, ol {
+      font-size: var(--body-size);
+      line-height: 1.5;
+      color: var(--on-surface);
+      margin-top: 0;
+      margin-bottom: var(--space-md);
+      max-width: 68ch;
+    }
+
+    ul {
+      padding-left: var(--space-lg);
+    }
+
+    li + li {
+      margin-top: var(--space-xs);
+    }
+
+    /* Links */
+    a {
+      color: var(--primary);
+      text-shadow: var(--link-shadow);
+      font-weight: 700;
+      text-decoration: none;
+      transition: color var(--dur-micro) var(--ease-out);
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--on-surface);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Focus rings */
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Buttons & Interactive Controls */
+    button,
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      background-color: var(--primary);
+      color: var(--on-primary);
+      font-family: var(--font-body);
+      font-size: 1.17rem;
+      font-weight: 700;
+      border: 2px solid transparent;
+      border-radius: var(--rounded-btn);
+      padding: 10px 14px;
+      min-height: 44px;
+      cursor: pointer;
+      line-height: 1.2;
+      transition: background-color var(--dur-short) var(--ease-out),
+                  color var(--dur-short) var(--ease-out),
+                  transform var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    button:hover,
+    .btn:hover {
+      background-color: var(--primary-hover);
+      color: var(--on-primary);
+    }
+
+    button:active,
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    button.is-active,
+    .btn.is-active {
+      background-color: var(--accent-gold);
+      color: var(--on-accent-gold);
+      border-color: var(--heading-yellow);
+      box-shadow: var(--active-ring);
+    }
+
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Hero & Navigation */
+    .hero-header {
+      text-align: center;
+      padding: var(--space-xl) var(--space-lg);
+      background-color: var(--surface-container);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--card-shadow);
+    }
+
+    .hero-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: var(--space-sm);
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      font-style: italic;
+      color: var(--on-surface-variant);
+      max-width: 58ch;
+      margin: 0 auto var(--space-lg);
+    }
+
+    .hero-epigraph {
+      background-color: var(--surface-container-low);
+      border-left: 4px solid var(--accent-gold);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      margin: 0 auto var(--space-lg);
+      max-width: 56ch;
+      text-align: left;
+    }
+
+    .hero-epigraph blockquote {
+      margin: 0 0 var(--space-xs);
+      font-style: italic;
+      color: var(--on-surface);
+    }
+
+    .hero-epigraph cite {
+      display: block;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-style: normal;
+      color: var(--accent-gold);
+      letter-spacing: 0.05em;
+    }
+
+    .toc-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--space-sm) var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    .toc-nav a {
+      padding: var(--space-xs) var(--space-sm);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* Metric strip */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .metric-card {
+      background-color: var(--surface-container);
+      border: 1px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      text-align: center;
+      box-shadow: var(--card-shadow);
+    }
+
+    .metric-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-gold);
+      margin-bottom: var(--space-xs);
+    }
+
+    .metric-value {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--heading-yellow);
+      text-shadow: var(--heading-shadow);
+      line-height: 1.15;
+    }
+
+    .metric-note {
+      font-size: 0.9rem;
+      color: var(--on-surface-variant);
+      margin-top: var(--space-xs);
+    }
+
+    /* Section framing */
+    .story-section {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    .section-lede {
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .section-meta {
+      text-align: center;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-top: calc(-1 * var(--space-sm));
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Interactive Card Surfaces */
+    .slate-card {
+      background-color: var(--surface-container);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--card-shadow);
+    }
+
+    /* Controls bar */
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .control-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-gold);
+    }
+
+    /* Atlas Map & Dispatch layout */
+    .atlas-container {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .map-shell {
+      position: relative;
+      border: 2px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      overflow: hidden;
+      background-color: var(--map-ocean);
+    }
+
+    #basho-map {
+      width: 100%;
+      height: 480px;
+      min-height: 440px;
+      background-color: var(--map-ocean);
+    }
+
+    .leaflet-container {
+      background-color: var(--map-ocean);
+      font-family: var(--font-body);
+    }
+
+    .leaflet-popup-content-wrapper,
+    .leaflet-popup-tip {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+      border: 1px solid var(--accent-gold);
+    }
+
+    .leaflet-popup-content {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.4;
+      margin: 12px 14px;
+    }
+
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm) var(--space-lg);
+      justify-content: center;
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--surface-container-low);
+      border-top: 1px solid var(--outline-variant);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      color: var(--on-surface);
+    }
+
+    .legend-swatch {
+      width: 18px;
+      height: 4px;
+      border-radius: 2px;
+      display: inline-block;
+    }
+
+    /* Dispatch card synchronized with map */
+    .dispatch-panel {
+      background-color: var(--surface-container);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: var(--space-lg);
+      align-items: start;
+      box-shadow: var(--card-shadow);
+    }
+
+    .dispatch-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--accent-gold);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: var(--space-xs);
+    }
+
+    .dispatch-title {
+      text-align: left;
+      font-variant: normal;
+      color: var(--heading-yellow);
+      margin-bottom: var(--space-sm);
+    }
+
+    .dispatch-verse-box {
+      background-color: var(--surface-container-low);
+      border-left: 4px solid var(--accent-gold);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    .verse-lines {
+      font-style: italic;
+      font-size: 1.1rem;
+      line-height: 1.55;
+      color: var(--on-surface);
+      margin-bottom: var(--space-sm);
+    }
+
+    .verse-kigo {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--accent-gold);
+    }
+
+    .step-nav-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      padding-top: var(--space-sm);
+    }
+
+    .step-counter {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* Journey Route Stepper Strip (SVG Linear Visualizer) */
+    .route-strip-wrap {
+      background-color: var(--surface-container);
+      border: 1px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .route-nodes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-top: var(--space-sm);
+    }
+
+    .node-pill {
+      font-size: 0.9rem;
+      padding: 8px 12px;
+      min-height: 44px;
+    }
+
+    /* Comparative Chart Well */
+    .chart-shell {
+      background-color: var(--surface-container);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--card-shadow);
+    }
+
+    .chart-box {
+      position: relative;
+      height: 310px;
+      min-height: 300px;
+      width: 100%;
+    }
+
+    /* Travelogue Chapter Cards */
+    .chapter-card {
+      background-color: var(--surface-container);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl) var(--space-lg);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .chapter-facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      background-color: var(--surface-container-low);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+    }
+
+    .fact-item strong {
+      display: block;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      letter-spacing: 0.06em;
+    }
+
+    .fact-item span {
+      font-size: 0.98rem;
+      color: var(--on-surface);
+    }
+
+    .waypoint-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .waypoint-card {
+      background-color: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-left: 4px solid var(--accent-gold);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .waypoint-header {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--accent-gold);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .waypoint-card h4 {
+      text-align: left;
+      margin: 0 0 var(--space-xs);
+      color: var(--heading-yellow);
+    }
+
+    .waypoint-card p {
+      font-size: 0.95rem;
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Haibun verse showcase inside chapters */
+    .haibun-panel {
+      background-color: var(--background);
+      border: 1px solid var(--accent-gold);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .haibun-note {
+      margin-top: var(--space-sm);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+      font-size: 0.95rem;
+      color: var(--on-surface-variant);
+    }
+
+    .haibun-note[hidden] {
+      display: none;
+    }
+
+    /* Haiku & Seasonality Explorer */
+    .filter-panel {
+      background-color: var(--surface-container);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .filter-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+    }
+
+    .filter-select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 36px 10px 12px;
+      background-color: var(--background);
+      color: var(--on-surface);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: var(--rounded-btn);
+      font-family: var(--font-body);
+      font-size: 1rem;
+    }
+
+    .poem-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .poem-card {
+      background-color: var(--surface-container);
+      border: 1.5px solid var(--accent-gold);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      box-shadow: var(--card-shadow);
+    }
+
+    .poem-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+
+    .badge-gold {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-accent-gold);
+      background-color: var(--accent-gold);
+      padding: 3px 8px;
+      border-radius: var(--rounded);
+      font-weight: 600;
+    }
+
+    .badge-outline {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--accent-gold);
+      border: 1px solid var(--accent-gold);
+      padding: 2px 8px;
+      border-radius: var(--rounded);
+    }
+
+    .poem-card-verse {
+      font-style: italic;
+      font-size: 1.15rem;
+      line-height: 1.5;
+      color: var(--on-surface);
+      padding: var(--space-sm) 0;
+      border-bottom: 1px solid var(--outline-variant);
+    }
+
+    .poem-card-note {
+      font-size: 0.95rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1.5px solid var(--accent-gold);
+      padding-top: var(--space-lg);
+      text-align: center;
+      color: var(--on-surface-variant);
+      font-size: 0.95rem;
+    }
+
+    .site-footer p {
+      margin: 0 auto var(--space-sm);
+      font-size: 0.95rem;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 720px) {
+      .main-container {
+        width: 95%;
+      }
+      .dispatch-panel {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: var(--space-md) 0 var(--space-xl);
+      }
+      #basho-map {
+        height: 360px;
+        min-height: 340px;
+      }
+      .hero-header,
+      .chapter-card,
+      .slate-card,
+      .dispatch-panel {
+        padding: var(--space-md);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="main-container">
+    <p class="center"><button onclick="window.location.href='../index.htm';" style="cursor: pointer;" id="navindex">Storybooks Home Page</button></p>
+  
+  <p class="center"><button onclick="window.location.href='index.htm';" style="cursor: pointer;" id="navindex">Matsuo Bashō’s Walking Trips Home Page</button></p>
+
+    <header class="hero-header" id="top">
+      <div class="hero-kicker">Edo Period Travel Literature · 1684–1689</div>
+      <h1>Matsuo Bashō’s Walking Trips</h1>
+      <p class="hero-subtitle">An interactive reader’s atlas of Matsuo Bashō’s four great prose-and-verse travel journals across seventeenth-century Honshū.</p>
+
+      <div class="hero-epigraph">
+        <blockquote>“The months and days are the travellers of eternity. The years that come and go are also voyagers.”</blockquote>
+        <cite>Opening lines of <em>The Narrow Road to the Deep North</em> (1689)</cite>
+      </div>
+
+      <nav class="toc-nav" aria-label="Page sections">
+        <a href="#atlas">Interactive Route Atlas</a>
+        <a href="#chronology">Journey Comparison</a>
+        <a href="#skeleton">Weather-Exposed Skeleton</a>
+        <a href="#kashima">Kashima Shrine</a>
+        <a href="#satchel">Travel-Worn Satchel</a>
+        <a href="#narrow-road">Deep North</a>
+        <a href="#poems">Verse Explorer</a>
+        <a href="#poetics">Poetics of the Road</a>
+      </nav>
+    </header>
+
+    <section aria-label="Journey Summary Figures">
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-label">Travelogues</div>
+          <div class="metric-value">4</div>
+          <div class="metric-note">Composed between 1684 and 1689</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Combined Distance</div>
+          <div class="metric-value">~4,750 km</div>
+          <div class="metric-note">Walked, ferried, and sailed</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Mapped Waypoints</div>
+          <div class="metric-value">28</div>
+          <div class="metric-note">Across Honshū’s highways &amp; coasts</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Longest Pilgrimage</div>
+          <div class="metric-value">150 Days</div>
+          <div class="metric-note">Spring to autumn across the North</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="atlas">
+      <h2>Interactive Route Atlas &amp; Waypoint Dispatch</h2>
+      <p class="section-lede">Select a journey below to trace Bashō’s footsteps across Japan’s historic highways, mountain passes, shrines, and coastal bays. Click any plotted marker—or step through the waypoints in chronological order—to read the corresponding diary passage and verse.</p>
+
+      <div class="atlas-container">
+        <div class="controls-row" role="group" aria-label="Filter routes on map">
+          <button type="button" id="filter-all" class="is-active" onclick="selectJourney('all')">All Four Journeys</button>
+          <button type="button" id="filter-skeleton" onclick="selectJourney('skeleton')">1. Weather-Exposed Skeleton (1684)</button>
+          <button type="button" id="filter-kashima" onclick="selectJourney('kashima')">2. Kashima Shrine (1687)</button>
+          <button type="button" id="filter-satchel" onclick="selectJourney('satchel')">3. Travel-Worn Satchel (1687)</button>
+          <button type="button" id="filter-narrow" onclick="selectJourney('narrow')">4. Deep North (1689)</button>
+        </div>
+
+        <div class="map-shell">
+          <div id="basho-map" aria-label="Interactive vector map of Bashō's journeys across Japan"></div>
+          <div class="map-legend">
+            <span class="legend-item"><span class="legend-swatch" id="swatch-skeleton"></span> Weather-Exposed Skeleton (1684–85)</span>
+            <span class="legend-item"><span class="legend-swatch" id="swatch-kashima"></span> Kashima Shrine (1687)</span>
+            <span class="legend-item"><span class="legend-swatch" id="swatch-satchel"></span> Travel-Worn Satchel (1687–88)</span>
+            <span class="legend-item"><span class="legend-swatch" id="swatch-narrow"></span> Deep North (1689)</span>
+          </div>
+        </div>
+
+        <div class="route-strip-wrap">
+          <div class="control-label" id="route-strip-label">Waypoints Along Selected Route</div>
+          <div class="route-nodes" id="route-nodes"></div>
+        </div>
+
+        <article class="dispatch-panel" aria-live="polite">
+          <div>
+            <div class="dispatch-meta" id="dispatch-meta">Loading waypoint…</div>
+            <h3 class="dispatch-title" id="dispatch-title">Fukagawa Hermitage, Edo</h3>
+            <p id="dispatch-prose"></p>
+            <div class="step-nav-bar">
+              <div class="controls-row">
+                <button type="button" id="btn-prev-stop" onclick="stepStop(-1)">Previous Stop</button>
+                <button type="button" id="btn-next-stop" onclick="stepStop(1)">Next Stop</button>
+                <button type="button" id="btn-fit-route" onclick="fitCurrentRoute()">Fit Route View</button>
+              </div>
+              <span class="step-counter" id="step-counter">Stop 1 of 28</span>
+            </div>
+          </div>
+
+          <div class="dispatch-verse-box">
+            <div class="control-label">Accompanying Verse</div>
+            <div class="verse-lines" id="dispatch-verse"></div>
+            <div class="verse-kigo" id="dispatch-kigo"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story-section" id="chronology">
+      <h2>Scale &amp; Pace of the Four Pilgrimages</h2>
+      <p class="section-lede">Although Bashō’s journals share the spirit of solitary pilgrimage, their physical scale varied dramatically—from a ten-day river excursion to view the harvest moon at Kashima, to the five-month circuit of northern Honshū. Use the metric toggle to compare approximate distance covered and days spent on the road.</p>
+
+      <div class="chart-shell">
+        <div class="controls-row" role="group" aria-label="Chart metric selector" style="margin-bottom: var(--space-md);">
+          <button type="button" id="chart-btn-distance" class="is-active" onclick="updateJourneyChart('distance')">Approximate Distance (km)</button>
+          <button type="button" id="chart-btn-duration" onclick="updateJourneyChart('duration')">Duration on the Road (Days)</button>
+          <button type="button" id="chart-btn-pace" onclick="updateJourneyChart('pace')">Average Daily Pace (km / day)</button>
+        </div>
+        <div class="chart-box">
+          <canvas id="journey-chart" aria-label="Bar chart comparing Bashō's four travelogues"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="skeleton">
+      <div class="section-meta">First Major Travelogue · Eighth Month 1684 – Fourth Month 1685</div>
+      <h3>I. The Records of a Weather-Exposed Skeleton</h3>
+
+      <article class="chapter-card">
+        <div class="chapter-facts">
+          <div class="fact-item">
+            <strong>Japanese Title</strong>
+            <span>Nozarashi Kikō</span>
+          </div>
+          <div class="fact-item">
+            <strong>Companion</strong>
+            <span>Chiri (early legs)</span>
+          </div>
+          <div class="fact-item">
+            <strong>Distance &amp; Span</strong>
+            <span>~1,100 km · 9 months</span>
+          </div>
+          <div class="fact-item">
+            <strong>Primary Route</strong>
+            <span>Edo → Tōkaidō → Iga → Yoshino → Lake Biwa → Edo</span>
+          </div>
+        </div>
+
+        <p>In the autumn of 1684, grieving the loss of his mother and unsettled after the great fire that had burnt his Edo hermitage, Matsuo Bashō set out along the Tōkaidō highway with his disciple Chiri. The opening lines confront mortality without evasion: departing under an autumn wind, he pictures his own bones bleaching in a roadside field. That stark image sets the emotional register for a journey shaped by grief, sudden acts of compassion, and rigorous poetic renewal.</p>
+
+        <p>Crossing the barrier at Hakone in cold drizzle, Bashō rejoiced even when clouds concealed Mount Fuji—turning absence itself into an occasion for wonder. Soon afterwards, beside the raging Fuji River, he encountered an abandoned child weeping in the reeds; leaving what food he carried, he reflected soberly on the inscrutability of human fate before pressing westward to the sacred groves of Ise and his native town of Ueno in Iga.</p>
+
+        <div class="haibun-panel">
+          <div class="control-label">Key Haibun Moment · Hakone &amp; Homeward Grief</div>
+          <p style="margin-top: var(--space-xs); margin-bottom: var(--space-xs);"><em>“Misty autumn rain—<br>even though Mount Fuji is hidden,<br>today is still joyful.”</em></p>
+          <button type="button" onclick="toggleNote('note-skeleton-1', this)">Show Literary Note</button>
+          <div class="haibun-note" id="note-skeleton-1" hidden>
+            Here Bashō subverts conventional travel poetry, which usually demanded a clear view of Mount Fuji. By celebrating the mountain’s invisibility in mist, he announces an aesthetic that treasures imperfection, mood, and transient weather over textbook scenery.
+          </div>
+        </div>
+
+        <div class="waypoint-list">
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 2 · Tōkaidō Coast</div>
+              <h4>Fuji River</h4>
+              <p>A poignant encounter with an abandoned infant left by destitute parents beside the rushing autumn stream.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('skeleton-fuji-river')">Locate on Atlas</button>
+          </div>
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 4 · Ancestral Home</div>
+              <h4>Ueno, Iga Province</h4>
+              <p>Returning too late to see his mother alive, Bashō weeps over a lock of her white hair kept in a small silk bag.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('skeleton-iga')">Locate on Atlas</button>
+          </div>
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 7 · Owari Province</div>
+              <h4>Nagoya</h4>
+              <p>Through bitter winter gales, Bashō joins local poets to compose the linked-verse sequence <em>Winter Sun</em>, establishing his mature style.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('skeleton-nagoya')">Locate on Atlas</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="story-section" id="kashima">
+      <div class="section-meta">Autumn Moon Pilgrimage · Eighth Month 1687</div>
+      <h3>II. A Visit to Kashima Shrine</h3>
+
+      <article class="chapter-card">
+        <div class="chapter-facts">
+          <div class="fact-item">
+            <strong>Japanese Title</strong>
+            <span>Kashima Kikō</span>
+          </div>
+          <div class="fact-item">
+            <strong>Companions</strong>
+            <span>Sora &amp; the monk Sōha</span>
+          </div>
+          <div class="fact-item">
+            <strong>Distance &amp; Span</strong>
+            <span>~200 km · 10 days</span>
+          </div>
+          <div class="fact-item">
+            <strong>Primary Route</strong>
+            <span>Fukagawa → Gyōtoku → Tone River → Kashima</span>
+          </div>
+        </div>
+
+        <p>Compact, serene, and suffused with quiet humour, <em>A Visit to Kashima Shrine</em> records a short late-summer excursion eastward from Edo to view the full harvest moon over the waters of Hitachi Province. Travelling alongside his neighbour Kawai Sora and an elderly Zen priest named Sōha, Bashō likens their mismatched trio—a lay wanderer, an attendant, and a monk carrying his travelling altar—to figures stepping straight out of a classical Chinese ink painting.</p>
+
+        <p>Heavy rain threatened to ruin the purpose of their journey. On the night of the fifteenth, clouds shrouded the sky while the guests rested at Konpon-ji Temple near the shrine. Yet just before daybreak the priest roused them, and for one brief hour the clouds parted to reveal the moon gleaming through ancient cedar and pine boughs—an unexpected gift all the sweeter for having been nearly lost.</p>
+
+        <div class="haibun-panel">
+          <div class="control-label">Key Haibun Moment · Konpon-ji Temple, Kashima</div>
+          <p style="margin-top: var(--space-xs); margin-bottom: var(--space-xs);"><em>“The moon clears at last—<br>through the pine trees of the shrine,<br>a sudden break of silver.”</em></p>
+          <button type="button" onclick="toggleNote('note-kashima-1', this)">Show Literary Note</button>
+          <div class="haibun-note" id="note-kashima-1" hidden>
+            Composed in the pre-dawn silence at Konpon-ji, the verse captures both meteorological relief and spiritual clarity: the moon does not appear in unobstructed splendour, but breaks intermittently through dark pine needles.
+          </div>
+        </div>
+
+        <div class="waypoint-list">
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 2 · River Crossing</div>
+              <h4>Gyōtoku &amp; Tone River</h4>
+              <p>Boarding shallow river craft past reed banks and salt-pans along the broad eastern waterways.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('kashima-tone')">Locate on Atlas</button>
+          </div>
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 4 · Hitachi Province</div>
+              <h4>Kashima Shrine</h4>
+              <p>Keeping vigil at Konpon-ji until dawn parts the rainclouds over the shrine forest.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('kashima-shrine')">Locate on Atlas</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="story-section" id="satchel">
+      <div class="section-meta">Aesthetic Manifesto on the Road · Tenth Month 1687 – Fourth Month 1688</div>
+      <h3>III. The Records of a Travel-Worn Satchel</h3>
+
+      <article class="chapter-card">
+        <div class="chapter-facts">
+          <div class="fact-item">
+            <strong>Japanese Title</strong>
+            <span>Oi no Kobumi</span>
+          </div>
+          <div class="fact-item">
+            <strong>Companion</strong>
+            <span>Tokoku (Manju-maru)</span>
+          </div>
+          <div class="fact-item">
+            <strong>Distance &amp; Span</strong>
+            <span>~1,050 km · 6 months</span>
+          </div>
+          <div class="fact-item">
+            <strong>Primary Route</strong>
+            <span>Edo → Irago → Iga → Yoshino → Kōya → Suma &amp; Akashi</span>
+          </div>
+        </div>
+
+        <p><em>The Records of a Travel-Worn Satchel</em> opens with one of the most celebrated credos in Japanese literature. Reflecting on his restless body—housing a spirit incapable of settling down—Bashō declares that one single thread runs through the poetry of Saigyō, the linked verse of Sōgi, the ink painting of Sesshū, and the tea ceremony of Rikyū: a devotion to creative art that follows the four seasons and harmonises with nature.</p>
+
+        <p>Setting out in early winter 1687, Bashō detoured to windswept Irago Cape to comfort his banished disciple Tokoku, whom he affectionately nicknamed “Manju-maru” for the spring pilgrimage they later shared through Yoshino’s cherry-blossoming valleys. Continuing over Mount Kōya, down to the bay of Wakaura, and west to the storied beaches of Suma and Akashi—immortalised in <em>The Tale of Genji</em> and the war chronicles of the Taira clan—Bashō gathered memories of exile, fleeting glory, and coastal light.</p>
+
+        <div class="haibun-panel">
+          <div class="control-label">Key Haibun Moment · Suma &amp; Akashi Shores</div>
+          <p style="margin-top: var(--space-xs); margin-bottom: var(--space-xs);"><em>“Though the octopus pots<br>hold fleeting dreams—<br>the summer moon!”</em></p>
+          <button type="button" onclick="toggleNote('note-satchel-1', this)">Show Literary Note</button>
+          <div class="haibun-note" id="note-satchel-1" hidden>
+            At Akashi, fishermen sink earthenware pots overnight to trap octopuses before hauling them in at dawn. Bashō juxtaposes the creatures’ brief, unsuspecting slumber with the timeless summer moon—quietly echoing the vanished dreams of the Heian courtiers and warriors who once walked this same strand.
+          </div>
+        </div>
+
+        <div class="waypoint-list">
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 2 · Atsumi Peninsula</div>
+              <h4>Irago Cape</h4>
+              <p>Braving winter sea winds to visit his exiled pupil Tokoku, finding joy in steadfast friendship.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('satchel-irago')">Locate on Atlas</button>
+          </div>
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 5 · Sacred Mountain</div>
+              <h4>Mount Kōya</h4>
+              <p>Climbing through towering cedars to Kūkai’s monastery, moved by memories of his deceased parents.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('satchel-koya')">Locate on Atlas</button>
+          </div>
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 7 · Seto Inland Sea</div>
+              <h4>Suma &amp; Akashi</h4>
+              <p>Wandering historic shores haunted by Prince Genji’s exile and the fall of the Heike warriors.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('satchel-suma')">Locate on Atlas</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="story-section" id="narrow-road">
+      <div class="section-meta">Northern Odyssey · Third Month – Eighth Month 1689</div>
+      <h3>IV. The Narrow Road to the Deep North</h3>
+
+      <article class="chapter-card">
+        <div class="chapter-facts">
+          <div class="fact-item">
+            <strong>Japanese Title</strong>
+            <span>Oku no Hosomichi</span>
+          </div>
+          <div class="fact-item">
+            <strong>Companion</strong>
+            <span>Kawai Sora</span>
+          </div>
+          <div class="fact-item">
+            <strong>Distance &amp; Span</strong>
+            <span>~2,400 km · 150 days</span>
+          </div>
+          <div class="fact-item">
+            <strong>Primary Route</strong>
+            <span>Senju → Nikkō → Shirakawa → Matsushima → Hiraizumi → Dewa → Kisakata → Hokuriku → Ōgaki</span>
+          </div>
+        </div>
+
+        <p>In the spring of 1689, Bashō sold his cottage by the Sumida River and departed Edo with his devoted companion Kawai Sora on the most ambitious journey of his life. Over five months and roughly 2,400 kilometres, they walked north beyond the Shirakawa Barrier into the wild provinces of Michinoku, crossed the rugged Dewa mountains to the Sea of Japan, and followed the northern coast south-west before turning inland to Ōgaki in Mino Province.</p>
+
+        <p>Every stage of the northern road engages two horizons at once: the physical hardship of mountain storms, swollen rivers, and fleas in humble inns, and the luminous memory of centuries-old poets—Saigyō, Nōin, Minamoto no Yoshitsune—whose names clung to waterfalls, barrier gates, and ruined forts. At Hiraizumi, standing amid tall summer grass where the northern Fujiwara dynasty had once built gilded halls, Bashō distilled an entire civilisation’s rise and fall into seventeen syllables. At Yamadera’s rocky temple, the stillness of ancient pines seemed to absorb the shrill chorus of cicadas into stone itself.</p>
+
+        <div class="haibun-panel">
+          <div class="control-label">Key Haibun Moment · Hiraizumi Ruins</div>
+          <p style="margin-top: var(--space-xs); margin-bottom: var(--space-xs);"><em>“Summer grasses—<br>all that remains<br>of warriors’ dreams.”</em></p>
+          <button type="button" onclick="toggleNote('note-narrow-1', this)">Show Literary Note</button>
+          <div class="haibun-note" id="note-narrow-1" hidden>
+            Composed at Takadachi, overlooking the Kitakami River where Yoshitsune and his retainers perished in 1189, this verse pairs the lush vitality of summer grass (<em>natsukusa</em>) with the fragility of martial ambition, echoing Tu Fu’s famous lament: “The state is destroyed, yet mountains and rivers remain.”
+          </div>
+        </div>
+
+        <div class="waypoint-list">
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 4 · Pacific Coast</div>
+              <h4>Matsushima Bay</h4>
+              <p>Overwhelmed by hundreds of pine-crowned islets shimmering in moonlight, Bashō finds prose nearly fails him.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('narrow-matsushima')">Locate on Atlas</button>
+          </div>
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 6 · Dewa Mountain Gorge</div>
+              <h4>Yamadera (Risshaku-ji)</h4>
+              <p>Climbing stone steps among mossy boulders where the voices of cicadas seem to sink into the rock.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('narrow-yamadera')">Locate on Atlas</button>
+          </div>
+          <div class="waypoint-card">
+            <div>
+              <div class="waypoint-header">Stop 8 · Northernmost Reach</div>
+              <h4>Kisakata Lagoon</h4>
+              <p>Contrasted with Matsushima’s laughter, Kisakata in rain resembles a grieving beauty asleep among silk-tree blooms.</p>
+            </div>
+            <button type="button" onclick="focusWaypoint('narrow-kisakata')">Locate on Atlas</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="story-section" id="poems">
+      <h2>Seasonal Verse &amp; Motif Explorer</h2>
+      <p class="section-lede">In Bashō’s travelogues, every haiku is anchored to a place and a season through its <em>kigo</em> (seasonal word). Filter the verses below by season or recurring literary motif to trace how Bashō’s imagery evolves from his bleak autumn departure in 1684 to the luminous stillness of the northern coast.</p>
+
+      <div class="filter-panel">
+        <div class="filter-bar">
+          <div class="control-group">
+            <label class="control-label" for="season-filter">Filter by Season</label>
+            <select id="season-filter" class="filter-select" onchange="renderPoemCards()">
+              <option value="all">All Seasons</option>
+              <option value="Spring">Spring</option>
+              <option value="Summer">Summer</option>
+              <option value="Autumn">Autumn</option>
+              <option value="Winter">Winter</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="motif-filter">Filter by Poetic Motif</label>
+            <select id="motif-filter" class="filter-select" onchange="renderPoemCards()">
+              <option value="all">All Motifs</option>
+              <option value="Impermanence">Impermanence &amp; Loss</option>
+              <option value="Landscape">Sacred &amp; Storied Landscapes</option>
+              <option value="Companionship">Companionship &amp; Parting</option>
+              <option value="Stillness">Stillness &amp; Contemplation</option>
+            </select>
+          </div>
+
+          <div class="control-group">
+            <label class="control-label" for="journal-filter">Filter by Travelogue</label>
+            <select id="journal-filter" class="filter-select" onchange="renderPoemCards()">
+              <option value="all">All Four Travelogues</option>
+              <option value="skeleton">Weather-Exposed Skeleton</option>
+              <option value="kashima">Kashima Shrine</option>
+              <option value="satchel">Travel-Worn Satchel</option>
+              <option value="narrow">Deep North</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="step-counter" id="poem-count-status">Showing 12 verses</div>
+      </div>
+
+      <div class="poem-grid" id="poem-grid"></div>
+    </section>
+
+    <section class="story-section" id="poetics">
+      <h2>Poetics of the Road: Haibun, Utamakura &amp; Impermanence</h2>
+      <div class="slate-card">
+        <p>Reading Bashō’s travel journals side by side reveals how a seventeenth-century master transformed the medieval diary into a modern art of perception. Three interlocking principles bind these journeys together:</p>
+        <ul>
+          <li><strong>The Interplay of Prose and Verse (<em>Haibun</em>):</strong> Bashō never uses a haiku merely to paraphrase what his prose has already stated. Instead, the prose establishes the sensory and historical footing—a rainy ferry landing, a ruined castle mound, a conversation with a temple priest—while the verse leaps sideways into silence, contrast, or sudden emotional resonance.</li>
+          <li><strong>Pilgrimage to Poetic Places (<em>Utamakura</em>):</strong> From the Shirakawa Barrier and Matsushima to Yoshino and Suma, Bashō walked to landscapes consecrated by centuries of classical poetry. Yet he balanced reverence for ancient masters like Saigyō with fresh, unvarnished observation—noticing lice in summer robes, fleas in mountain huts, and fishermen’s octopus pots beneath a timeless moon.</li>
+          <li><strong><em>Fueki Ryūkō</em> — Permanence Within Change:</strong> Whether mourning his mother’s white hair in Iga or parting from Sora at Yamanaka Spa, Bashō treated physical displacement as a lens for spiritual clarity. By accepting that the road has no fixed home, the traveller discovers what endures across fleeting seasons.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Prepared as an interactive literary atlas of Matsuo Bashō’s travel journals (1684–1689), encompassing <em>The Records of a Weather-Exposed Skeleton</em>, <em>A Visit to Kashima Shrine</em>, <em>The Records of a Travel-Worn Satchel</em>, and <em>The Narrow Road to the Deep North</em>.</p>
+      <p>Cartographic vector boundaries: Natural Earth (public domain). Historical coordinates and distances are approximate reconstructions of Edo-period post-town routes.</p>
+  <p class="center"><button onclick="window.location.href='../index.htm';" style="cursor: pointer;" id="navindex">Storybooks Home Page</button></p>
+  
+  <p class="center"><button onclick="window.location.href='index.htm';" style="cursor: pointer;" id="navindex">Matsuo Bashō’s Walking Trips Home Page</button></p>
+
+  </footer>
+  
+  </main>
+
+  <script>
+    /* Utility: read CSS custom properties from :root so JS stays synchronized */
+    function cssVar(name) {
+      return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+    }
+
+    /* Journey metadata */
+    var JOURNEYS = {
+      skeleton: {
+        id: 'skeleton',
+        title: `The Records of a Weather-Exposed Skeleton`,
+        year: `1684–1685`,
+        colorVar: `--data-1`,
+        distanceKm: 1100,
+        days: 265
+      },
+      kashima: {
+        id: 'kashima',
+        title: `A Visit to Kashima Shrine`,
+        year: `1687`,
+        colorVar: `--data-2`,
+        distanceKm: 200,
+        days: 10
+      },
+      satchel: {
+        id: 'satchel',
+        title: `The Records of a Travel-Worn Satchel`,
+        year: `1687–1688`,
+        colorVar: `--data-3`,
+        distanceKm: 1050,
+        days: 185
+      },
+      narrow: {
+        id: 'narrow',
+        title: `The Narrow Road to the Deep North`,
+        year: `1689`,
+        colorVar: `--data-4`,
+        distanceKm: 2400,
+        days: 150
+      }
+    };
+
+    /* 28 Chronological Waypoints across the 4 journeys */
+    var WAYPOINTS = [
+      {
+        id: `skeleton-edo`,
+        journey: `skeleton`,
+        order: 1,
+        name: `Fukagawa, Edo`,
+        region: `Musashi Province`,
+        season: `Autumn`,
+        dateLabel: `Eighth Month, 1684`,
+        lat: 35.680,
+        lng: 139.800,
+        prose: `Setting out from his riverside hut by the Sumida in the eighth lunar month, Bashō accepts the perils of long travel and braces himself for the possibility of dying along the road.`,
+        verse: `A weather-exposed skeleton\nlingers in my mind—\nthe piercing autumn wind!`,
+        kigo: `Season: Autumn · Motif: Impermanence`
+      },
+      {
+        id: `skeleton-hakone`,
+        journey: `skeleton`,
+        order: 2,
+        name: `Hakone & Mount Fuji`,
+        region: `Sagami–Suruga Border`,
+        season: `Autumn`,
+        dateLabel: `Eighth Month, 1684`,
+        lat: 35.232,
+        lng: 139.020,
+        prose: `Crossing the steep Hakone barrier in cold mist, Bashō finds unexpected delight in Mount Fuji remaining hidden behind rainclouds—reversing classical conventions of sightseeing.`,
+        verse: `Misty autumn rain—\neven though Mount Fuji is hidden,\ntoday is still joyful.`,
+        kigo: `Season: Autumn · Motif: Stillness`
+      },
+      {
+        id: `skeleton-fuji-river`,
+        journey: `skeleton`,
+        order: 3,
+        name: `Fuji River`,
+        region: `Suruga Province`,
+        season: `Autumn`,
+        dateLabel: `Eighth Month, 1684`,
+        lat: 35.140,
+        lng: 138.630,
+        prose: `Beside the turbulent Fuji River, Bashō hears the cries of an abandoned child. Giving what small provisions he has in his sleeve, he reflects sorrowfully on the harshness of heaven’s decree.`,
+        verse: `Listening to the monkeys\nas the autumn wind blows—\nhow does the abandoned child fare?`,
+        kigo: `Season: Autumn · Motif: Impermanence`
+      },
+      {
+        id: `skeleton-ise`,
+        journey: `skeleton`,
+        order: 4,
+        name: `Ise Grand Shrine`,
+        region: `Ise Province`,
+        season: `Autumn`,
+        dateLabel: `Ninth Month, 1684`,
+        lat: 34.455,
+        lng: 136.725,
+        prose: `Entering the outer shrine precinct at dusk, Bashō feels the antiquity of the thousand-year cryptomerias standing firm against the evening wind.`,
+        verse: `With the passing of the moon\nat the end of the month, a thousand-year cedar\nembraces the autumn storm.`,
+        kigo: `Season: Autumn · Motif: Sacred Landscapes`
+      },
+      {
+        id: `skeleton-iga`,
+        journey: `skeleton`,
+        order: 5,
+        name: `Ueno, Iga Province`,
+        region: `Iga Province`,
+        season: `Autumn`,
+        dateLabel: `Ninth Month, 1684`,
+        lat: 34.769,
+        lng: 136.131,
+        prose: `Returning to his birthplace after his mother’s death the previous year, Bashō’s elder brother opens a small bag holding a lock of her white hair, bringing sudden tears.`,
+        verse: `Should I take it in my hand,\nit would melt away in hot tears—\nthe autumn frost.`,
+        kigo: `Season: Autumn · Motif: Impermanence`
+      },
+      {
+        id: `skeleton-yoshino`,
+        journey: `skeleton`,
+        order: 6,
+        name: `Mount Yoshino`,
+        region: `Yamato Province`,
+        season: `Autumn`,
+        dateLabel: `Ninth Month, 1684`,
+        lat: 34.365,
+        lng: 135.858,
+        prose: `Climbing deep into Yoshino’s peaks to seek the ruined mountain hut of the twelfth-century poet-priest Saigyō, Bashō drinks from the clear spring Saigyō once praised.`,
+        verse: `Dewdrops, falling—\nhow might I wash away\nthe dust of this floating world?`,
+        kigo: `Season: Autumn · Motif: Sacred Landscapes`
+      },
+      {
+        id: `skeleton-nagoya`,
+        journey: `skeleton`,
+        order: 7,
+        name: `Nagoya`,
+        region: `Owari Province`,
+        season: `Winter`,
+        dateLabel: `Eleventh Month, 1684`,
+        lat: 35.181,
+        lng: 136.906,
+        prose: `Exposed to piercing winter blasts across Owari, Bashō gathers with local poets such as Kakei and Tokoku to compose the landmark linked-verse collection Winter Sun.`,
+        verse: `Swept by winter winds,\nsomething resembling Bamboo-Dweller—\nmy ragged figure.`,
+        kigo: `Season: Winter · Motif: Companionship`
+      },
+      {
+        id: `skeleton-biwa`,
+        journey: `skeleton`,
+        order: 8,
+        name: `Ōtsu & Lake Biwa`,
+        region: `Ōmi Province`,
+        season: `Spring`,
+        dateLabel: `Second Month, 1685`,
+        lat: 35.017,
+        lng: 135.854,
+        prose: `Walking along the mountain path from Nara towards Lake Biwa as spring warms the earth, Bashō discovers modest wild violets blooming along the slope.`,
+        verse: `Crossing the mountain path,\nsomehow my heart is stirred—\nviolets in bloom.`,
+        kigo: `Season: Spring · Motif: Stillness`
+      },
+      {
+        id: `skeleton-return`,
+        journey: `skeleton`,
+        order: 9,
+        name: `Return to Fukagawa`,
+        region: `Musashi Province`,
+        season: `Summer`,
+        dateLabel: `Fourth Month, 1685`,
+        lat: 35.676,
+        lng: 139.805,
+        prose: `Back at his Edo cottage after nine months of wandering, Bashō finally sheds the heavy, well-worn robes that carried him through winter snows and spring rains.`,
+        verse: `Outliving the winter coat,\nthe lice-ridden summer robe\nfinally comes off.`,
+        kigo: `Season: Summer · Motif: Impermanence`
+      },
+
+      /* Kashima Shrine (1687) */
+      {
+        id: `kashima-edo`,
+        journey: `kashima`,
+        order: 1,
+        name: `Fukagawa Departure`,
+        region: `Musashi Province`,
+        season: `Autumn`,
+        dateLabel: `Eighth Month, 1687`,
+        lat: 35.680,
+        lng: 139.800,
+        prose: `Eager to view the harvest moon at Kashima Shrine, Bashō embarks by boat down the Onagi Canal alongside his pupil Sora and the Zen monk Sōha.`,
+        verse: `The autumn moon—\non the temple verandah,\na lone priest sits.`,
+        kigo: `Season: Autumn · Motif: Companionship`
+      },
+      {
+        id: `kashima-tone`,
+        journey: `kashima`,
+        order: 2,
+        name: `Gyōtoku & Tone River`,
+        region: `Shimōsa Province`,
+        season: `Autumn`,
+        dateLabel: `Eighth Month, 1687`,
+        lat: 35.688,
+        lng: 139.960,
+        prose: `Disembarking near Gyōtoku, the companions walk past reed marshes and salt-making villages before boarding riverboats along the broad Tone River.`,
+        verse: `In the autumn rain,\nthe fisherman’s boat glides\npast nodding reeds.`,
+        kigo: `Season: Autumn · Motif: Stillness`
+      },
+      {
+        id: `kashima-sawara`,
+        journey: `kashima`,
+        order: 3,
+        name: `Sawara & Futone`,
+        region: `Shimōsa–Hitachi Border`,
+        season: `Autumn`,
+        dateLabel: `Eighth Month, 1687`,
+        lat: 35.890,
+        lng: 140.495,
+        prose: `Passing through river lowlands under threatening skies, Bashō jokes that travellers who set out for a full moon must be prepared to meet rain instead.`,
+        verse: `Gathering clouds—\ntrying to outrun the evening rain\nalong the river shore.`,
+        kigo: `Season: Autumn · Motif: Companionship`
+      },
+      {
+        id: `kashima-shrine`,
+        journey: `kashima`,
+        order: 4,
+        name: `Kashima Shrine & Konpon-ji`,
+        region: `Hitachi Province`,
+        season: `Autumn`,
+        dateLabel: `Fifteenth Night, Eighth Month, 1687`,
+        lat: 35.969,
+        lng: 140.631,
+        prose: `Rain obscures the evening moon, yet before dawn the priest of Konpon-ji wakes the travellers. Through the dark pine boughs of the shrine, silver moonlight briefly breaks clear.`,
+        verse: `The moon clears at last—\nthrough the pine trees of the shrine,\na sudden break of silver.`,
+        kigo: `Season: Autumn · Motif: Sacred Landscapes`
+      },
+
+      /* Travel-Worn Satchel (1687-1688) */
+      {
+        id: `satchel-edo`,
+        journey: `satchel`,
+        order: 1,
+        name: `Edo Farewell`,
+        region: `Musashi Province`,
+        season: `Winter`,
+        dateLabel: `Tenth Month, 1687`,
+        lat: 35.680,
+        lng: 139.800,
+        prose: `After articulating his credo of poetic sincerity linking Saigyō, Sōgi, Sesshū, and Rikyū, Bashō departs Edo amid early winter showers and farewell verses from friends.`,
+        verse: `The winter traveller—\nlet them call me\nby the name of Chikusai.`,
+        kigo: `Season: Winter · Motif: Companionship`
+      },
+      {
+        id: `satchel-irago`,
+        journey: `satchel`,
+        order: 2,
+        name: `Irago Cape`,
+        region: `Mikawa Province`,
+        season: `Winter`,
+        dateLabel: `Eleventh Month, 1687`,
+        lat: 34.581,
+        lng: 137.018,
+        prose: `Braving sea winds at the tip of the Atsumi Peninsula, Bashō reunites with his exiled disciple Tokoku, celebrating their friendship despite cold skies and isolation.`,
+        verse: `A hawk’s keen eye—\nhow joyful to see you again\nat Irago Cape!`,
+        kigo: `Season: Winter · Motif: Companionship`
+      },
+      {
+        id: `satchel-ise`,
+        journey: `satchel`,
+        order: 3,
+        name: `Ise Grand Shrine`,
+        region: `Ise Province`,
+        season: `Spring`,
+        dateLabel: `Second Month, 1688`,
+        lat: 34.455,
+        lng: 136.725,
+        prose: `Returning to Ise in early spring, Bashō stands humbled before the ancient wooden sanctuaries, overwhelmed by an unnameable fragrance among the blossoms.`,
+        verse: `From what tree’s blossom\ncomes this fragrance—\nI cannot tell.`,
+        kigo: `Season: Spring · Motif: Sacred Landscapes`
+      },
+      {
+        id: `satchel-yoshino`,
+        journey: `satchel`,
+        order: 4,
+        name: `Yoshino Blossoms`,
+        region: `Yamato Province`,
+        season: `Spring`,
+        dateLabel: `Third Month, 1688`,
+        lat: 34.365,
+        lng: 135.858,
+        prose: `Joined by Tokoku, Bashō spends three unforgettable days beneath drifting clouds of mountain cherry blossoms, composing verses along ridges and temple paths.`,
+        verse: `Cloud upon cloud\nof blossoms—is that bell\nfrom Ueno or Asakusa?`,
+        kigo: `Season: Spring · Motif: Sacred Landscapes`
+      },
+      {
+        id: `satchel-koya`,
+        journey: `satchel`,
+        order: 5,
+        name: `Mount Kōya`,
+        region: `Kii Province`,
+        season: `Spring`,
+        dateLabel: `Third Month, 1688`,
+        lat: 34.213,
+        lng: 135.586,
+        prose: `Ascending the sacred mountain sanctuary founded by Kūkai, the lonely cry of a mountain pheasant awakens Bashō’s enduring longing for his departed parents.`,
+        verse: `Overwhelmed by parents long gone,\nhow I yearn for them—\nthe cry of the pheasant.`,
+        kigo: `Season: Spring · Motif: Impermanence`
+      },
+      {
+        id: `satchel-wakaura`,
+        journey: `satchel`,
+        order: 6,
+        name: `Wakaura Bay`,
+        region: `Kii Province`,
+        season: `Spring`,
+        dateLabel: `Late Third Month, 1688`,
+        lat: 34.187,
+        lng: 135.166,
+        prose: `Reaching the calm southern coastline just as the third lunar month draws to a close, Bashō feels as though he has overtaken the departing spring itself.`,
+        verse: `Going with the departing spring,\nI still catch up with it\nat Wakaura Bay.`,
+        kigo: `Season: Spring · Motif: Stillness`
+      },
+      {
+        id: `satchel-suma`,
+        journey: `satchel`,
+        order: 7,
+        name: `Suma & Akashi`,
+        region: `Settsu–Harima Coast`,
+        season: `Summer`,
+        dateLabel: `Fourth Month, 1688`,
+        lat: 34.644,
+        lng: 135.113,
+        prose: `Walking the beaches haunted by Prince Genji’s exile and the defeat of the Taira clan, Bashō watches fishermen lower earthenware octopus traps beneath the summer moon.`,
+        verse: `Though the octopus pots\nhold fleeting dreams—\nthe summer moon!`,
+        kigo: `Season: Summer · Motif: Impermanence`
+      },
+
+      /* Narrow Road to the Deep North (1689) */
+      {
+        id: `narrow-senju`,
+        journey: `narrow`,
+        order: 1,
+        name: `Senju, Edo`,
+        region: `Musashi Province`,
+        season: `Spring`,
+        dateLabel: `Twenty-seventh Day, Third Month, 1689`,
+        lat: 35.749,
+        lng: 139.805,
+        prose: `Having sold his Fukagawa dwelling, Bashō boards a riverboat with Kawai Sora to Senju, where friends gather to bid farewell on a road from which he doubts he will return.`,
+        verse: `Spring departs—\nbirds weep, and in the eyes of fish\nare glistening tears.`,
+        kigo: `Season: Spring · Motif: Companionship`
+      },
+      {
+        id: `narrow-nikko`,
+        journey: `narrow`,
+        order: 2,
+        name: `Nikkō Shrine`,
+        region: `Shimotsuke Province`,
+        season: `Summer`,
+        dateLabel: `First Day, Fourth Month, 1689`,
+        lat: 36.758,
+        lng: 139.599,
+        prose: `Arriving at Mount Nikkō (“Sunlight”) on the first day of summer, Bashō gazes at fresh young foliage glowing in morning radiance.`,
+        verse: `Oh, how sacred—\ngreen leaves, young leaves,\nthe light of the sun.`,
+        kigo: `Season: Summer · Motif: Sacred Landscapes`
+      },
+      {
+        id: `narrow-shirakawa`,
+        journey: `narrow`,
+        order: 3,
+        name: `Shirakawa Barrier`,
+        region: `Mutsu Border`,
+        season: `Summer`,
+        dateLabel: `Twentieth Day, Fourth Month, 1689`,
+        lat: 37.107,
+        lng: 140.228,
+        prose: `Crossing the ancient gateway into the northern provinces, Bashō recalls how earlier poets changed into formal robes here to honour the spirit of the border.`,
+        verse: `With the first song of rice-planting—\nbeginning of all poetry\nin the Deep North!`,
+        kigo: `Season: Summer · Motif: Sacred Landscapes`
+      },
+      {
+        id: `narrow-matsushima`,
+        journey: `narrow`,
+        order: 4,
+        name: `Matsushima Bay`,
+        region: `Mutsu Province`,
+        season: `Summer`,
+        dateLabel: `Ninth Day, Fifth Month, 1689`,
+        lat: 38.371,
+        lng: 141.061,
+        prose: `Cruising among hundreds of twisted pine islands at Matsushima, Bashō stays up with the moon shimmering on the bay and leaves his prose to speak where verse pauses.`,
+        verse: `Matsushima—\nlet the crane borrow\nthe plumage of the cuckoo. (Sora)`,
+        kigo: `Season: Summer · Motif: Sacred Landscapes`
+      },
+      {
+        id: `narrow-hiraizumi`,
+        journey: `narrow`,
+        order: 5,
+        name: `Hiraizumi Ruins`,
+        region: `Mutsu Province`,
+        season: `Summer`,
+        dateLabel: `Thirteenth Day, Fifth Month, 1689`,
+        lat: 38.988,
+        lng: 141.113,
+        prose: `Standing atop Takadachi hill where Minamoto no Yoshitsune’s retainers fell centuries earlier, Bashō sees only wild summer grass rippling over vanished palaces.`,
+        verse: `Summer grasses—\nall that remains\nof warriors’ dreams.`,
+        kigo: `Season: Summer · Motif: Impermanence`
+      },
+      {
+        id: `narrow-yamadera`,
+        journey: `narrow`,
+        order: 6,
+        name: `Yamadera (Risshaku-ji)`,
+        region: `Dewa Province`,
+        season: `Summer`,
+        dateLabel: `Twenty-seventh Day, Fifth Month, 1689`,
+        lat: 38.313,
+        lng: 140.437,
+        prose: `Climbing mossy stone steps to the mountain temple of Risshaku-ji, Bashō experiences a profound hush where even the shrill cry of cicadas deepens the silence.`,
+        verse: `Stillness—\nsinking deep into the rocks,\nthe shrill cry of cicadas.`,
+        kigo: `Season: Summer · Motif: Stillness`
+      },
+      {
+        id: `narrow-kisakata`,
+        journey: `narrow`,
+        order: 7,
+        name: `Kisakata Lagoon`,
+        region: `Dewa Coast`,
+        season: `Summer`,
+        dateLabel: `Sixteenth Day, Sixth Month, 1689`,
+        lat: 39.210,
+        lng: 139.904,
+        prose: `At the northernmost point of the journey on the Sea of Japan, Bashō compares rain-veiled Kisakata to the sleeping beauty Xi Shi framed by damp silk-tree blossoms.`,
+        verse: `Kisakata—\nin the rain, Lady Xi Shi\nsleeping among silk-tree blossoms.`,
+        kigo: `Season: Summer · Motif: Stillness`
+      },
+      {
+        id: `narrow-ogaki`,
+        journey: `narrow`,
+        order: 8,
+        name: `Ōgaki, Mino Province`,
+        region: `Mino Province`,
+        season: `Autumn`,
+        dateLabel: `Early Ninth Month, 1689`,
+        lat: 35.359,
+        lng: 136.612,
+        prose: `After travelling 2,400 kilometres over 150 days—including a solitary stretch after Sora fell ill—Bashō reaches Ōgaki, only to set sail again immediately for Ise Shrine.`,
+        verse: `As a clam is torn from its shell,\nI depart for Futami—\nautumn too is fading.`,
+        kigo: `Season: Autumn · Motif: Companionship`
+      }
+    ];
+
+    /* 12 Highlighted verses for the Seasonal & Motif Explorer */
+    var EXPLORER_POEMS = [
+      {
+        journey: `skeleton`,
+        journeyTitle: `Weather-Exposed Skeleton`,
+        location: `Fukagawa, Edo (1684)`,
+        season: `Autumn`,
+        motif: `Impermanence`,
+        kigo: `Autumn wind (akikaze)`,
+        verse: `A weather-exposed skeleton\nlingers in my mind—\nthe piercing autumn wind!`,
+        note: `Written at departure; confronts mortality directly as the physical wind echoes spiritual detachment.`
+      },
+      {
+        journey: `skeleton`,
+        journeyTitle: `Weather-Exposed Skeleton`,
+        location: `Hakone Barrier (1684)`,
+        season: `Autumn`,
+        motif: `Stillness`,
+        kigo: `Misty rain (kiri shigure)`,
+        verse: `Misty autumn rain—\neven though Mount Fuji is hidden,\ntoday is still joyful.`,
+        note: `Celebrates hiddenness and atmosphere over postcard clarity.`
+      },
+      {
+        journey: `skeleton`,
+        journeyTitle: `Weather-Exposed Skeleton`,
+        location: `Ueno, Iga (1684)`,
+        season: `Autumn`,
+        motif: `Impermanence`,
+        kigo: `Autumn frost (aki no shimo)`,
+        verse: `Should I take it in my hand,\nit would melt away in hot tears—\nthe autumn frost.`,
+        note: `Commingles his mother’s silver hair with perishable frost in his palm.`
+      },
+      {
+        journey: `skeleton`,
+        journeyTitle: `Weather-Exposed Skeleton`,
+        location: `Lake Biwa Road (1685)`,
+        season: `Spring`,
+        motif: `Stillness`,
+        kigo: `Violets (sumire)`,
+        verse: `Crossing the mountain path,\nsomehow my heart is stirred—\nviolets in bloom.`,
+        note: `Delicate wonder at ordinary wildflowers along an exhausting hill pass.`
+      },
+      {
+        journey: `kashima`,
+        journeyTitle: `Kashima Shrine`,
+        location: `Konpon-ji, Kashima (1687)`,
+        season: `Autumn`,
+        motif: `Landscape`,
+        kigo: `Harvest moon (meigetsu)`,
+        verse: `The moon clears at last—\nthrough the pine trees of the shrine,\na sudden break of silver.`,
+        note: `Pre-dawn clearing after an entire evening of rain; light framed by shrine pines.`
+      },
+      {
+        journey: `satchel`,
+        journeyTitle: `Travel-Worn Satchel`,
+        location: `Irago Cape (1687)`,
+        season: `Winter`,
+        motif: `Companionship`,
+        kigo: `Hawk (taka)`,
+        verse: `A hawk’s keen eye—\nhow joyful to see you again\nat Irago Cape!`,
+        note: `Greets his banished pupil Tokoku with the fierce vitality of a winter coastal hawk.`
+      },
+      {
+        journey: `satchel`,
+        journeyTitle: `Travel-Worn Satchel`,
+        location: `Mount Kōya (1688)`,
+        season: `Spring`,
+        motif: `Impermanence`,
+        kigo: `Pheasant (kiji)`,
+        verse: `Overwhelmed by parents long gone,\nhow I yearn for them—\nthe cry of the pheasant.`,
+        note: `Echoes a classical poem by Gyōki on filial memory heard inside the bird’s mountain call.`
+      },
+      {
+        journey: `satchel`,
+        journeyTitle: `Travel-Worn Satchel`,
+        location: `Akashi Coast (1688)`,
+        season: `Summer`,
+        motif: `Impermanence`,
+        kigo: `Summer moon (natsu no tsuki)`,
+        verse: `Though the octopus pots\nhold fleeting dreams—\nthe summer moon!`,
+        note: `Contrasts creatures unaware of dawn’s catch with the serene summer moon over historic waters.`
+      },
+      {
+        journey: `narrow`,
+        journeyTitle: `Deep North`,
+        location: `Senju, Edo (1689)`,
+        season: `Spring`,
+        motif: `Companionship`,
+        kigo: `Departing spring (yuku haru)`,
+        verse: `Spring departs—\nbirds weep, and in the eyes of fish\nare glistening tears.`,
+        note: `One of Japanese poetry’s most celebrated parting verses as Bashō leaves Edo behind.`
+      },
+      {
+        journey: `narrow`,
+        journeyTitle: `Deep North`,
+        location: `Hiraizumi (1689)`,
+        season: `Summer`,
+        motif: `Impermanence`,
+        kigo: `Summer grasses (natsukusa)`,
+        verse: `Summer grasses—\nall that remains\nof warriors’ dreams.`,
+        note: `Contrasts lush, indifferent nature with the vanished palaces of the northern Fujiwara lords.`
+      },
+      {
+        journey: `narrow`,
+        journeyTitle: `Deep North`,
+        location: `Yamadera (1689)`,
+        season: `Summer`,
+        motif: `Stillness`,
+        kigo: `Cicadas (semi)`,
+        verse: `Stillness—\nsinking deep into the rocks,\nthe shrill cry of cicadas.`,
+        note: `Auditory paradox: insect chorus does not break silence, but penetrates the stone.`
+      },
+      {
+        journey: `narrow`,
+        journeyTitle: `Deep North`,
+        location: `Izumozaki Coast (1689)`,
+        season: `Autumn`,
+        motif: `Landscape`,
+        kigo: `Milky Way (Ama no Gawa)`,
+        verse: `A rough sea—\nstretching across to Sado Island,\nthe River of Heaven.`,
+        note: `Links turbulent terrestrial waves with the cosmic sweep of the autumn Milky Way.`
+      }
+    ];
+
+    /* Global interactive state */
+    var activeJourney = 'all';
+    var visibleStops = WAYPOINTS.slice();
+    var currentStopIndex = 0;
+    var mapInstance = null;
+    var routeLayerGroup = null;
+    var markerMap = {};
+    var chartInstance = null;
+
+    function getJourneyColor(journeyId) {
+      var j = JOURNEYS[journeyId];
+      if (!j) return cssVar('--heading-yellow');
+      return cssVar(j.colorVar);
+    }
+
+    function initLegendSwatches() {
+      var mapSwatches = {
+        'swatch-skeleton': 'skeleton',
+        'swatch-kashima': 'kashima',
+        'swatch-satchel': 'satchel',
+        'swatch-narrow': 'narrow'
+      };
+      Object.keys(mapSwatches).forEach(function (elId) {
+        var el = document.getElementById(elId);
+        if (el) {
+          el.style.backgroundColor = getJourneyColor(mapSwatches[elId]);
+        }
+      });
+    }
+
+    /* Initialize Leaflet vector map with Natural Earth 50m Japan geometry */
+    function initMap() {
+      var mapEl = document.getElementById('basho-map');
+      if (!mapEl || typeof L === 'undefined') return;
+
+      mapInstance = L.map('basho-map', {
+        center: [36.3, 138.3],
+        zoom: 6,
+        minZoom: 5,
+        maxZoom: 9,
+        scrollWheelZoom: false
+      });
+
+      mapInstance.attributionControl.addAttribution('Boundaries: Natural Earth (public domain)');
+
+      routeLayerGroup = L.layerGroup().addTo(mapInstance);
+
+      fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json')
+        .then(function (r) { return r.json(); })
+        .then(function (topo) {
+          if (typeof topojson === 'undefined') return;
+          var geo = topojson.feature(topo, topo.objects.countries);
+          L.geoJSON(geo, {
+            style: {
+              fillColor: cssVar('--map-land'),
+              fillOpacity: 1,
+              color: cssVar('--accent-gold'),
+              weight: 1.1
+            }
+          }).addTo(mapInstance);
+          if (routeLayerGroup) routeLayerGroup.bringToFront();
+          drawRoutesAndMarkers();
+          fitCurrentRoute();
+        })
+        .catch(function () {
+          drawRoutesAndMarkers();
+          fitCurrentRoute();
+        });
+    }
+
+    function drawRoutesAndMarkers() {
+      if (!mapInstance || !routeLayerGroup) return;
+      routeLayerGroup.clearLayers();
+      markerMap = {};
+
+      var journeyIds = activeJourney === 'all'
+        ? ['skeleton', 'kashima', 'satchel', 'narrow']
+        : [activeJourney];
+
+      journeyIds.forEach(function (jid) {
+        var pts = WAYPOINTS.filter(function (w) { return w.journey === jid; });
+        var latlngs = pts.map(function (w) { return [w.lat, w.lng]; });
+        var col = getJourneyColor(jid);
+
+        if (latlngs.length > 1) {
+          L.polyline(latlngs, {
+            color: col,
+            weight: 3,
+            opacity: 0.88,
+            dashArray: jid === 'kashima' ? '6 5' : null
+          }).addTo(routeLayerGroup);
+        }
+
+        pts.forEach(function (stop) {
+          var isSelected = visibleStops[currentStopIndex] && visibleStops[currentStopIndex].id === stop.id;
+          var marker = L.circleMarker([stop.lat, stop.lng], {
+            radius: isSelected ? 10 : 6.5,
+            color: isSelected ? cssVar('--on-surface') : cssVar('--edge-black'),
+            fillColor: col,
+            fillOpacity: 1,
+            weight: isSelected ? 3 : 1.5
+          });
+
+          marker.bindPopup(
+            `<strong>${stop.order}. ${stop.name}</strong><br>` +
+            `<span>${JOURNEYS[stop.journey].title}</span><br>` +
+            `<em>${stop.dateLabel}</em>`
+          );
+
+          marker.on('click', function () {
+            var idx = visibleStops.findIndex(function (s) { return s.id === stop.id; });
+            if (idx !== -1) {
+              setStopByIndex(idx, false);
+            }
+          });
+
+          marker.addTo(routeLayerGroup);
+          markerMap[stop.id] = marker;
+        });
+      });
+    }
+
+    function selectJourney(journeyKey) {
+      activeJourney = journeyKey;
+      visibleStops = journeyKey === 'all'
+        ? WAYPOINTS.slice()
+        : WAYPOINTS.filter(function (w) { return w.journey === journeyKey; });
+      currentStopIndex = 0;
+
+      ['all', 'skeleton', 'kashima', 'satchel', 'narrow'].forEach(function (k) {
+        var btn = document.getElementById('filter-' + k);
+        if (btn) {
+          if (k === journeyKey) btn.classList.add('is-active');
+          else btn.classList.remove('is-active');
+        }
+      });
+
+      renderRouteNodes();
+      drawRoutesAndMarkers();
+      updateDispatch();
+      fitCurrentRoute();
+    }
+
+    function renderRouteNodes() {
+      var container = document.getElementById('route-nodes');
+      var labelEl = document.getElementById('route-strip-label');
+      if (!container) return;
+
+      if (labelEl) {
+        labelEl.textContent = activeJourney === 'all'
+          ? `All 28 Chronological Waypoints (1684–1689)`
+          : `${JOURNEYS[activeJourney].title} — ${visibleStops.length} Waypoints`;
+      }
+
+      container.innerHTML = visibleStops.map(function (stop, idx) {
+        var activeClass = idx === currentStopIndex ? ' is-active' : '';
+        return `<button type="button" class="node-pill${activeClass}" onclick="setStopByIndex(${idx}, true)">${stop.order}. ${stop.name}</button>`;
+      }).join('');
+    }
+
+    function setStopByIndex(idx, panMap) {
+      if (idx < 0 || idx >= visibleStops.length) return;
+      currentStopIndex = idx;
+      renderRouteNodes();
+      drawRoutesAndMarkers();
+      updateDispatch();
+
+      var stop = visibleStops[currentStopIndex];
+      if (panMap && mapInstance && stop) {
+        mapInstance.flyTo([stop.lat, stop.lng], 7, { duration: 0.65 });
+        if (markerMap[stop.id]) {
+          markerMap[stop.id].openPopup();
+        }
+      }
+    }
+
+    function stepStop(delta) {
+      var next = currentStopIndex + delta;
+      if (next < 0) next = 0;
+      if (next >= visibleStops.length) next = visibleStops.length - 1;
+      setStopByIndex(next, true);
+    }
+
+    function fitCurrentRoute() {
+      if (!mapInstance || visibleStops.length === 0) return;
+      var bounds = L.latLngBounds(visibleStops.map(function (s) { return [s.lat, s.lng]; }));
+      mapInstance.fitBounds(bounds, { padding: [36, 36], maxZoom: 7 });
+      mapInstance.invalidateSize();
+    }
+
+    function updateDispatch() {
+      var stop = visibleStops[currentStopIndex];
+      if (!stop) return;
+
+      var metaEl = document.getElementById('dispatch-meta');
+      var titleEl = document.getElementById('dispatch-title');
+      var proseEl = document.getElementById('dispatch-prose');
+      var verseEl = document.getElementById('dispatch-verse');
+      var kigoEl = document.getElementById('dispatch-kigo');
+      var counterEl = document.getElementById('step-counter');
+      var prevBtn = document.getElementById('btn-prev-stop');
+      var nextBtn = document.getElementById('btn-next-stop');
+
+      if (metaEl) metaEl.textContent = `${JOURNEYS[stop.journey].title} · ${stop.dateLabel} · ${stop.region}`;
+      if (titleEl) titleEl.textContent = `${stop.order}. ${stop.name}`;
+      if (proseEl) proseEl.textContent = stop.prose;
+      if (verseEl) verseEl.innerHTML = stop.verse.replace(/\n/g, '<br>');
+      if (kigoEl) kigoEl.textContent = stop.kigo;
+      if (counterEl) counterEl.textContent = `Stop ${currentStopIndex + 1} of ${visibleStops.length}`;
+
+      if (prevBtn) prevBtn.disabled = currentStopIndex === 0;
+      if (nextBtn) nextBtn.disabled = currentStopIndex === visibleStops.length - 1;
+    }
+
+    /* Jump from a narrative chapter card directly to the atlas waypoint */
+    function focusWaypoint(stopId) {
+      var target = WAYPOINTS.find(function (w) { return w.id === stopId; });
+      if (!target) return;
+
+      activeJourney = target.journey;
+      visibleStops = WAYPOINTS.filter(function (w) { return w.journey === target.journey; });
+      currentStopIndex = visibleStops.findIndex(function (w) { return w.id === stopId; });
+      if (currentStopIndex < 0) currentStopIndex = 0;
+
+      ['all', 'skeleton', 'kashima', 'satchel', 'narrow'].forEach(function (k) {
+        var btn = document.getElementById('filter-' + k);
+        if (btn) {
+          if (k === activeJourney) btn.classList.add('is-active');
+          else btn.classList.remove('is-active');
+        }
+      });
+
+      renderRouteNodes();
+      drawRoutesAndMarkers();
+      updateDispatch();
+
+      var atlasEl = document.getElementById('atlas');
+      if (atlasEl) {
+        atlasEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      setTimeout(function () {
+        if (mapInstance) {
+          mapInstance.invalidateSize();
+          mapInstance.flyTo([target.lat, target.lng], 7, { duration: 0.7 });
+          if (markerMap[target.id]) {
+            markerMap[target.id].openPopup();
+          }
+        }
+      }, 350);
+    }
+
+    /* Toggle inline literary note in chapter cards */
+    function toggleNote(noteId, btn) {
+      var noteEl = document.getElementById(noteId);
+      if (!noteEl) return;
+      var isHidden = noteEl.hasAttribute('hidden');
+      if (isHidden) {
+        noteEl.removeAttribute('hidden');
+        if (btn) btn.textContent = 'Hide Literary Note';
+      } else {
+        noteEl.setAttribute('hidden', '');
+        if (btn) btn.textContent = 'Show Literary Note';
+      }
+    }
+
+    /* Comparative Chart (Chart.js) */
+    function initJourneyChart() {
+      var canvas = document.getElementById('journey-chart');
+      if (!canvas || typeof Chart === 'undefined') return;
+
+      var labels = [
+        `Skeleton (1684–85)`,
+        `Kashima (1687)`,
+        `Satchel (1687–88)`,
+        `Deep North (1689)`
+      ];
+      var colors = [
+        getJourneyColor('skeleton'),
+        getJourneyColor('kashima'),
+        getJourneyColor('satchel'),
+        getJourneyColor('narrow')
+      ];
+
+      chartInstance = new Chart(canvas, {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [{
+            label: `Approximate Distance (km)`,
+            data: [1100, 200, 1050, 2400],
+            backgroundColor: colors,
+            borderColor: cssVar('--accent-gold'),
+            borderWidth: 1.5,
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false
+            },
+            tooltip: {
+              backgroundColor: cssVar('--background'),
+              titleColor: cssVar('--heading-yellow'),
+              bodyColor: cssVar('--on-surface'),
+              borderColor: cssVar('--accent-gold'),
+              borderWidth: 1
+            }
+          },
+          scales: {
+            x: {
+              ticks: {
+                color: cssVar('--on-surface'),
+                font: { family: cssVar('--font-body'), size: 14, weight: '700' }
+              },
+              grid: {
+                display: false
+              }
+            },
+            y: {
+              beginAtZero: true,
+              ticks: {
+                color: cssVar('--on-surface-variant'),
+                font: { family: cssVar('--font-label'), size: 12 }
+              },
+              grid: {
+                color: cssVar('--data-context')
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function updateJourneyChart(mode) {
+      if (!chartInstance) return;
+
+      ['distance', 'duration', 'pace'].forEach(function (m) {
+        var btn = document.getElementById('chart-btn-' + m);
+        if (btn) {
+          if (m === mode) btn.classList.add('is-active');
+          else btn.classList.remove('is-active');
+        }
+      });
+
+      var dataset = chartInstance.data.datasets[0];
+      if (mode === 'distance') {
+        dataset.label = `Approximate Distance (km)`;
+        dataset.data = [1100, 200, 1050, 2400];
+      } else if (mode === 'duration') {
+        dataset.label = `Duration on the Road (Days)`;
+        dataset.data = [265, 10, 185, 150];
+      } else {
+        dataset.label = `Average Daily Pace (km / day)`;
+        dataset.data = [4.2, 20.0, 5.7, 16.0];
+      }
+      chartInstance.update();
+    }
+
+    /* Filterable Haiku & Seasonality Grid */
+    function renderPoemCards() {
+      var seasonEl = document.getElementById('season-filter');
+      var motifEl = document.getElementById('motif-filter');
+      var journalEl = document.getElementById('journal-filter');
+      var gridEl = document.getElementById('poem-grid');
+      var statusEl = document.getElementById('poem-count-status');
+
+      if (!seasonEl || !motifEl || !journalEl || !gridEl) return;
+
+      var sVal = seasonEl.value;
+      var mVal = motifEl.value;
+      var jVal = journalEl.value;
+
+      var filtered = EXPLORER_POEMS.filter(function (p) {
+        var matchS = sVal === 'all' || p.season === sVal;
+        var matchM = mVal === 'all' || p.motif === mVal;
+        var matchJ = jVal === 'all' || p.journey === jVal;
+        return matchS && matchM && matchJ;
+      });
+
+      if (statusEl) {
+        statusEl.textContent = filtered.length === 1
+          ? `Showing 1 matching verse`
+          : `Showing ${filtered.length} of ${EXPLORER_POEMS.length} verses`;
+      }
+
+      if (filtered.length === 0) {
+        gridEl.innerHTML = `<div class="slate-card" style="grid-column: 1 / -1; text-align: center;">
+          <p style="margin: 0 auto var(--space-sm);">No verses match that exact combination of season, motif, and travelogue.</p>
+          <button type="button" onclick="resetPoemFilters()">Reset Filters</button>
+        </div>`;
+        return;
+      }
+
+      gridEl.innerHTML = filtered.map(function (p) {
+        return `<article class="poem-card">
+          <div>
+            <div class="poem-badges">
+              <span class="badge-gold">${p.season}</span>
+              <span class="badge-outline">${p.journeyTitle}</span>
+            </div>
+            <div class="poem-card-verse">${p.verse.replace(/\n/g, '<br>')}</div>
+          </div>
+          <div>
+            <div class="control-label" style="margin-bottom: var(--space-xs);">${p.location} · Kigo: ${p.kigo}</div>
+            <p class="poem-card-note">${p.note}</p>
+          </div>
+        </article>`;
+      }).join('');
+    }
+
+    function resetPoemFilters() {
+      var s = document.getElementById('season-filter');
+      var m = document.getElementById('motif-filter');
+      var j = document.getElementById('journal-filter');
+      if (s) s.value = 'all';
+      if (m) m.value = 'all';
+      if (j) j.value = 'all';
+      renderPoemCards();
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      initLegendSwatches();
+      renderRouteNodes();
+      updateDispatch();
+      initMap();
+      initJourneyChart();
+      renderPoemCards();
+    });
+  </script>
+</body>
+</html>
