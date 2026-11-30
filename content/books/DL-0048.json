@@ -53,6 +53,11 @@
       "url": "orig/DL-0048/DL-0048_원서_영어.pdf",
       "site": "",
       "sources": []
+    },
+    {
+      "lang": "미얀마어",
+      "mode": "file",
+      "url": "orig/DL-0048/DL-0048_원서_미얀마어.pdf"
     }
   ],
   "braille": [],
