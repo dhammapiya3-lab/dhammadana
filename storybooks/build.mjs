@@ -6,6 +6,8 @@ import path from 'node:path';
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const rd = f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
 const CAT = rd('catalog.json');      // 원 사이트 구조 (영어 원문)
+// 우리가 새로 그린 책(원 사이트에 없음)은 따로 둠 — 매주 원 사이트 목록으로 catalog.json 을 덮어써도 사라지지 않게 (2026-11-30, 새로 그린 자따까가 사라졌던 일)
+if (fs.existsSync(path.join(ROOT, 'data', 'own_books.json'))) Object.assign(CAT.books, rd('own_books.json'));
 const KO = rd('ko.json');            // 한국어 번역
 const READY = rd('ready.json');
 const DL = (() => { try { return rd('dl.json'); } catch (e) { return {}; } })();  // 내려받기 파일 크기 (그림책 작업이 만듦)

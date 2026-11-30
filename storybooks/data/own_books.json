@@ -1,0 +1,925 @@
+{
+ "New-Jataka": {
+  "slug": "New-Jataka",
+  "title": "Jātaka Stories — Newly Illustrated from the Pāḷi Commentary",
+  "style": "Pen and Watercolour Comic Style",
+  "own": true,
+  "summary": "",
+  "intro": "",
+  "keywords": "",
+  "cover": "New-Jataka.jpg",
+  "toc": [
+   {
+    "story": "001-Apannaka.htm",
+    "label": "01 Apaṇṇaka Jātaka"
+   },
+   {
+    "story": "002-Vannupatha.htm",
+    "label": "02 Vaṇṇupatha Jātaka"
+   },
+   {
+    "story": "003-Serivanija.htm",
+    "label": "03 Serivāṇija Jātaka"
+   },
+   {
+    "story": "004-Culasetthi.htm",
+    "label": "04 Cūḷaseṭṭhi Jātaka"
+   },
+   {
+    "story": "005-Tandulanali.htm",
+    "label": "05 Taṇḍulanāḷi Jātaka"
+   },
+   {
+    "story": "006-Devadhamma.htm",
+    "label": "06 Devadhamma Jātaka"
+   },
+   {
+    "story": "007-Katthahari.htm",
+    "label": "07 Kaṭṭhahāri Jātaka"
+   },
+   {
+    "story": "008-Gamani.htm",
+    "label": "08 Gāmaṇi Jātaka"
+   },
+   {
+    "story": "009-Maghadeva.htm",
+    "label": "09 Maghadeva Jātaka"
+   },
+   {
+    "story": "010-Sukhavihari.htm",
+    "label": "10 Sukhavihāri Jātaka"
+   }
+  ],
+  "stories": {
+   "001-Apannaka.htm": {
+    "file": "001-Apannaka.htm",
+    "title": "01 Apaṇṇaka Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/001-Apannaka-01.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-02.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-03.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-04.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-05.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-06.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-07.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-08.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-09.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-10.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-11.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-12.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-13.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-14.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-15.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-16.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-17.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-18.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-19.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-20.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-21.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-22.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-23.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-24.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-25.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-26.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-27.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-28.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-29.jpg"
+     },
+     {
+      "img": "images/001-Apannaka-30.jpg"
+     }
+    ]
+   },
+   "002-Vannupatha.htm": {
+    "file": "002-Vannupatha.htm",
+    "title": "02 Vaṇṇupatha Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/002-Vannupatha-01.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-02.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-03.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-04.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-05.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-06.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-07.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-08.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-09.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-10.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-11.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-12.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-13.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-14.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-15.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-16.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-17.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-18.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-19.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-20.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-21.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-22.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-23.jpg"
+     },
+     {
+      "img": "images/002-Vannupatha-24.jpg"
+     }
+    ]
+   },
+   "003-Serivanija.htm": {
+    "file": "003-Serivanija.htm",
+    "title": "03 Serivāṇija Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/003-Serivanija-01.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-02.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-03.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-04.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-05.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-06.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-07.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-08.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-09.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-10.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-11.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-12.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-13.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-14.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-15.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-16.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-17.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-18.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-19.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-20.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-21.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-22.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-23.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-24.jpg"
+     },
+     {
+      "img": "images/003-Serivanija-25.jpg"
+     }
+    ]
+   },
+   "004-Culasetthi.htm": {
+    "file": "004-Culasetthi.htm",
+    "title": "04 Cūḷaseṭṭhi Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/004-Culasetthi-01.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-02.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-03.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-04.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-05.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-06.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-07.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-08.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-09.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-10.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-11.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-12.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-13.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-14.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-15.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-16.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-17.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-18.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-19.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-20.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-21.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-22.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-23.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-24.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-25.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-26.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-27.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-28.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-29.jpg"
+     },
+     {
+      "img": "images/004-Culasetthi-30.jpg"
+     }
+    ]
+   },
+   "005-Tandulanali.htm": {
+    "file": "005-Tandulanali.htm",
+    "title": "05 Taṇḍulanāḷi Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/005-Tandulanali-01.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-02.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-03.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-04.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-05.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-06.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-07.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-08.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-09.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-10.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-11.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-12.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-13.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-14.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-15.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-16.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-17.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-18.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-19.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-20.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-21.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-22.jpg"
+     },
+     {
+      "img": "images/005-Tandulanali-23.jpg"
+     }
+    ]
+   },
+   "006-Devadhamma.htm": {
+    "file": "006-Devadhamma.htm",
+    "title": "06 Devadhamma Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/006-Devadhamma-01.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-02.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-03.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-04.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-05.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-06.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-07.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-08.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-09.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-10.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-11.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-12.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-13.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-14.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-15.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-16.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-17.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-18.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-19.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-20.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-21.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-22.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-23.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-24.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-25.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-26.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-27.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-28.jpg"
+     },
+     {
+      "img": "images/006-Devadhamma-29.jpg"
+     }
+    ]
+   },
+   "007-Katthahari.htm": {
+    "file": "007-Katthahari.htm",
+    "title": "07 Kaṭṭhahāri Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/007-Katthahari-01.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-02.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-03.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-04.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-05.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-06.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-07.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-08.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-09.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-10.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-11.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-12.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-13.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-14.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-15.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-16.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-17.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-18.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-19.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-20.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-21.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-22.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-23.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-24.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-25.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-26.jpg"
+     },
+     {
+      "img": "images/007-Katthahari-27.jpg"
+     }
+    ]
+   },
+   "008-Gamani.htm": {
+    "file": "008-Gamani.htm",
+    "title": "08 Gāmaṇi Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/008-Gamani-01.jpg"
+     },
+     {
+      "img": "images/008-Gamani-02.jpg"
+     },
+     {
+      "img": "images/008-Gamani-03.jpg"
+     },
+     {
+      "img": "images/008-Gamani-04.jpg"
+     },
+     {
+      "img": "images/008-Gamani-05.jpg"
+     },
+     {
+      "img": "images/008-Gamani-06.jpg"
+     },
+     {
+      "img": "images/008-Gamani-07.jpg"
+     },
+     {
+      "img": "images/008-Gamani-08.jpg"
+     },
+     {
+      "img": "images/008-Gamani-09.jpg"
+     },
+     {
+      "img": "images/008-Gamani-10.jpg"
+     },
+     {
+      "img": "images/008-Gamani-11.jpg"
+     },
+     {
+      "img": "images/008-Gamani-12.jpg"
+     },
+     {
+      "img": "images/008-Gamani-13.jpg"
+     },
+     {
+      "img": "images/008-Gamani-14.jpg"
+     },
+     {
+      "img": "images/008-Gamani-15.jpg"
+     },
+     {
+      "img": "images/008-Gamani-16.jpg"
+     },
+     {
+      "img": "images/008-Gamani-17.jpg"
+     },
+     {
+      "img": "images/008-Gamani-18.jpg"
+     },
+     {
+      "img": "images/008-Gamani-19.jpg"
+     },
+     {
+      "img": "images/008-Gamani-20.jpg"
+     },
+     {
+      "img": "images/008-Gamani-21.jpg"
+     },
+     {
+      "img": "images/008-Gamani-22.jpg"
+     },
+     {
+      "img": "images/008-Gamani-23.jpg"
+     },
+     {
+      "img": "images/008-Gamani-24.jpg"
+     },
+     {
+      "img": "images/008-Gamani-25.jpg"
+     },
+     {
+      "img": "images/008-Gamani-26.jpg"
+     },
+     {
+      "img": "images/008-Gamani-27.jpg"
+     },
+     {
+      "img": "images/008-Gamani-28.jpg"
+     },
+     {
+      "img": "images/008-Gamani-29.jpg"
+     },
+     {
+      "img": "images/008-Gamani-30.jpg"
+     },
+     {
+      "img": "images/008-Gamani-31.jpg"
+     }
+    ]
+   },
+   "009-Maghadeva.htm": {
+    "file": "009-Maghadeva.htm",
+    "title": "09 Maghadeva Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/009-Maghadeva-01.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-02.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-03.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-04.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-05.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-06.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-07.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-08.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-09.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-10.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-11.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-12.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-13.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-14.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-15.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-16.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-17.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-18.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-19.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-20.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-21.jpg"
+     },
+     {
+      "img": "images/009-Maghadeva-22.jpg"
+     }
+    ]
+   },
+   "010-Sukhavihari.htm": {
+    "file": "010-Sukhavihari.htm",
+    "title": "10 Sukhavihāri Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/010-Sukhavihari-01.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-02.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-03.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-04.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-05.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-06.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-07.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-08.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-09.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-10.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-11.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-12.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-13.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-14.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-15.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-16.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-17.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-18.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-19.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-20.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-21.jpg"
+     },
+     {
+      "img": "images/010-Sukhavihari-22.jpg"
+     }
+    ]
+   }
+  }
+ }
+}
