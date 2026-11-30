@@ -1,11 +1,39 @@
-Dipavamsa 22-Vasabha-to-Mahasena 15 장
-자동 검수: 문제 의심 0 곳
-R2 에 올림: 77 개 / 한글판 이야기 371 편
+Dipavamsa 19-Dutthagamani 11 장
+검수 Dipavamsa/20-Tissa-to-Kutikannatissa 02번 그림 상자4 [자리] 한글이 원래 글 자리(1025,866-1026,872)에서 벗어남 (1253,859)
+검수 Dipavamsa/20-Tissa-to-Kutikannatissa 02번 그림 상자4 [넘침] 한글이 상자에 다 들어가지 않음
+검수 Dipavamsa/20-Tissa-to-Kutikannatissa 02번 그림 상자4 [작음] 글자 크기 10 (원래 53)
+Dipavamsa 20-Tissa-to-Kutikannatissa 13 장
+Foremost-Laymen 02-Anathapindika 24 장
+Manimekhalai 11-12-The-Miraculous-Bowl 15 장
+Manimekhalai 29-30-Escape-from-Samsara 16 장
+Pannasa 21-Candakumara 14 장
+Pannasa 22-Sadhita 11 장
+Pannasa 27-Mahapaduma 27 장
+Pannasa 35-Gift-of-Lamps 15 장
+Pannasa 40-Suvannakumara 23 장
+Pannasa 41-Brahmakumara 13 장
+Pannasa 48-Siddhisara 15 장
+자동 검수: 문제 의심 3 곳
+R2 에 올림: 441 개 / 한글판 이야기 371 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1301150바이트
-이야기 Dipavamsa/22-Vasabha-to-Mahasena {'pdf': 16494586, 'zip': 16225897, 'n': 15}
-책 Dipavamsa {'pdf': 294134072, 'pdfs': 33420158, 'zip': 293789748, 'stories': 22, 'n': 283}
-내려받기 파일: 2 묶음 새로 만듦
+공개 주소 확인: 200 1152681바이트
+이야기 Dipavamsa/19-Dutthagamani {'pdf': 11108813, 'zip': 10850512, 'n': 11}
+이야기 Dipavamsa/20-Tissa-to-Kutikannatissa {'pdf': 13503062, 'zip': 13233394, 'n': 13}
+책 Dipavamsa {'pdf': 294133205, 'pdfs': 33420012, 'zip': 293788882, 'stories': 22, 'n': 283}
+이야기 Foremost-Laymen/02-Anathapindika {'pdf': 36387262, 'zip': 36111872, 'n': 24}
+책 Foremost-Laymen {'pdf': 229249980, 'pdfs': 24266537, 'zip': 228935346, 'stories': 10, 'n': 157}
+이야기 Manimekhalai/11-12-The-Miraculous-Bowl {'pdf': 14833014, 'zip': 14564233, 'n': 15}
+이야기 Manimekhalai/29-30-Escape-from-Samsara {'pdf': 18708087, 'zip': 18434286, 'n': 16}
+책 Manimekhalai {'pdf': 233321123, 'pdfs': 25089635, 'zip': 232992376, 'stories': 16, 'n': 204}
+이야기 Pannasa/21-Candakumara {'pdf': 18951679, 'zip': 18689427, 'n': 14}
+이야기 Pannasa/22-Sadhita {'pdf': 15612001, 'zip': 15350899, 'n': 11}
+이야기 Pannasa/27-Mahapaduma {'pdf': 34139001, 'zip': 33868217, 'n': 27}
+이야기 Pannasa/35-Gift-of-Lamps {'pdf': 18211178, 'zip': 17947458, 'n': 15}
+이야기 Pannasa/40-Suvannakumara {'pdf': 32130690, 'zip': 31858841, 'n': 23}
+이야기 Pannasa/41-Brahmakumara {'pdf': 17207719, 'zip': 16940276, 'n': 13}
+이야기 Pannasa/48-Siddhisara {'pdf': 20937124, 'zip': 20671183, 'n': 15}
+책 Pannasa {'pdf': 1037258895, 'pdfs': 100141602, 'zip': 1036708103, 'stories': 50, 'n': 803}
+내려받기 파일: 16 묶음 새로 만듦
 글로 보기: 371 이야기
 18-Verses-2
 08-Light-of-Asia
@@ -29,7 +57,7 @@ Traceback (most recent call last):
   File "/usr/lib/python3.14/concurrent/futures/_base.py", line 311, in _result_or_cancel
     return fut.result(timeout)
            ~~~~~~~~~~^^^^^^^^^
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 450, in result
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
     return self.__get_result()
            ~~~~~~~~~~~~~~~~~^^
   File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
