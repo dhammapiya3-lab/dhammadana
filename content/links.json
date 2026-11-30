@@ -5,6 +5,11 @@
       "url": "https://storybooks.dhammadana.kr/",
       "note": "부처님의 전생 이야기와 제자들의 생애를 그림으로 보는 한국어 그림책",
       "sb": true
+    },
+    {
+      "name": "빠알리어 공부",
+      "url": "https://palistudy.dhammadana.kr/",
+      "note": "빠알리 프라이머 · 경전으로 배우기 — 빠알리어를 문자부터 경전까지"
     }
   ],
   "groups": [
