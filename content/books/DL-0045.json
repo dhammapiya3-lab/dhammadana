@@ -10,6 +10,8 @@
   "country": [
     "미얀마"
   ],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "happyforest",
   "press": false,
   "provider_chip": false,
@@ -45,8 +47,11 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
-      "url": "orig/DL-0045/DL-0045_원서_영어.pdf"
+      "url": "orig/DL-0045/DL-0045_원서_영어.pdf",
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
@@ -184,7 +189,7 @@
           "archive": ""
         }
       ],
-      "collection": "",
+      "collection": "행복한 숲 출판사 카페",
       "collected": "",
       "permission_status": "confirmed",
       "notice": "법보시 게시를 허락해주신 묘원 법사님께 감사드립니다.",
