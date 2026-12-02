@@ -49,6 +49,7 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
       "url": "orig/DL-0048/DL-0048_원서_영어.pdf",
       "site": "",
@@ -56,8 +57,11 @@
     },
     {
       "lang": "미얀마어",
+      "name": "",
       "mode": "file",
-      "url": "orig/DL-0048/DL-0048_원서_미얀마어.pdf"
+      "url": "orig/DL-0048/DL-0048_원서_미얀마어.pdf",
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
@@ -125,12 +129,12 @@
       "sources": [
         {
           "file": "pdf",
-          "url": "https://cafe.daum.net/Happy-forest/6Qah/29",
-          "checked": "",
+          "url": "https://cafe.daum.net/Happy-forest/6QbL/24",
+          "checked": "2026년 12월 3일",
           "archive": ""
         }
       ],
-      "collection": "행복한숲 출판사 블로그",
+      "collection": "행복한숲 출판사 카페",
       "collected": "",
       "permission_status": "confirmed",
       "notice": "법보시 게시를 허락해주신 묘원 법사님께 감사드립니다.",
