@@ -101,13 +101,19 @@
       "reader": false,
       "sources": [
         {
+          "file": "pdf",
+          "url": "https://cafe.daum.net/Happy-forest/6QbL/11",
+          "checked": "2026년 12월 3일",
+          "archive": ""
+        },
+        {
           "file": "hwp",
-          "url": "https://cafe.daum.net/Happy-forest/6Qah/8",
-          "checked": "",
+          "url": "https://cafe.daum.net/Happy-forest/6QbL/11",
+          "checked": "2026년 12월 3일",
           "archive": ""
         }
       ],
-      "collection": "행복한숲 출판사 블로그",
+      "collection": "행복한숲 출판사 카페",
       "collected": "",
       "permission_status": "confirmed",
       "notice": "법보시 게시를 허락해주신 묘원 법사님께 감사드립니다.",
