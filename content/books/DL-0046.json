@@ -171,10 +171,10 @@
         "created": ""
       },
       "hwp": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "hwp/DL-0046/DL-0046_1판2쇄.hwp"
       },
       "reader": false,
       "sources": [
