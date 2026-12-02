@@ -147,10 +147,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "file",
-        "url": "pdf/DL-0046/DL-0046_1판2쇄.pdf",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0046/DL-0046_1판2쇄.pdf"
       },
       "pdf_print": {
         "mode": "none",
