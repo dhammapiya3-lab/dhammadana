@@ -59,7 +59,7 @@ if (fs.existsSync(C('texts'))) for (const f of fs.readdirSync(C('texts')).filter
   while ((m = re.exec(body))) { if (last) last.text = body.slice(last.start, m.index).trim(); last = { label: m[1].replace(/\s*쪽$/, ''), start: re.lastIndex }; pages.push(last); }
   if (last) last.text = body.slice(last.start).trim();
   if (!pages.length) pages.push({ label: '', text: body.trim() });
-  TEXTS[t.book] = { spread: !!t.spread, center_heads: !!t.center_heads, spk_small: !!t.spk_small, ly: t.ly || null, say: t.say || null, ph: t.ph || null, table_dl: t.table_dl || null, fn_site: t.fn_site || null, p_site: Array.isArray(t.p_site) ? t.p_site : null, edition: t.edition || '', pages: pages.map(p => ({ label: p.label, text: p.text })), toc: (t.toc || []).filter(x => x && x.title && x.page).map(x => ({ title: (x.sub ? '  ' : '') + x.title, page: +x.page, label: (pages[+x.page - 1] || {}).label || '', ...(x.at ? { at: String(x.at) } : {}), ...(x.toc_title ? { list: String(x.toc_title) } : {}), ...(x.bold ? { bold: true } : {}) })) };
+  TEXTS[t.book] = { spread: !!t.spread, center_heads: !!t.center_heads, spk_small: !!t.spk_small, ly: t.ly || null, say: t.say || null, ph: t.ph || null, table_dl: t.table_dl || null, fn_site: t.fn_site || null, p_site: Array.isArray(t.p_site) ? t.p_site : null, edition: t.edition || '', pages: pages.map(p => ({ label: p.label, text: p.text })), toc: (t.toc || []).filter(x => x && x.title && x.page).map(x => ({ title: (x.sub ? '  ' : '') + String(x.title).replace(/\[\^[^\]]*\]/g, '').trimEnd(), page: +x.page, label: (pages[+x.page - 1] || {}).label || '', ...(x.at ? { at: String(x.at) } : {}), ...(x.toc_title ? { list: String(x.toc_title) } : {}), ...(x.bold ? { bold: true } : {}) })) };
 }
 // 원서 대조 짝 자료 (운영자 요청, 2026-11-15): content/parallel/<ID>.<말>.json — 읽기 화면 '⇄ 원서 대조'
 const PARALLEL = {};
@@ -980,6 +980,7 @@ const matExt = m => (String(m.url).split('?')[0].split('.').pop() || '').toUpper
 const serMats = (p, s) => (p.materials || []).filter(m => m && m.url && String(m.ep) === 's-' + s.id);
 // 강의자료 내려받기(예전 이름 '강의자료 모아 보기', 2026-11-28 바꿈): 시리즈 전체 자료 + 강의마다의 자료(강의 차례대로)
 const allMats = (p, s) => [...serMats(p, s).map(m => ({ m, n: 0, t: '' })), ...s.list.flatMap((e, j) => matsOf(p, e).map(m => ({ m, n: j + 1, t: e.title })))];
+// '전체 법문'(s.id 'all')에는 강의자료 내려받기 상자를 두지 않음 — 재생목록(아비담마 등)을 누르면 그 재생목록 것만 보임. 재생목록이 따로 없는 채널은 그대로 (운영자 요청, 2026-12-05)
 const matAllHtml = (p, s) => { const L = allMats(p, s); if (!L.length) return '';
   return `<details class="mat-all"><summary>📄 강의자료 내려받기 <span class="muted small">(${L.length}개)</span></summary><ul>${L.map(({ m, n, t }) => `<li><a href="${esc(fileUrl(m.url))}" download target="_blank" rel="noopener"><span class="mk">${n ? esc(t) : '시리즈 전체'}</span> <span class="mt">${esc(m.name)}</span><span class="sr"> 내려받기</span></a></li>`).join('')}</ul></details>`; };
 // 강의자료 단추는 늘 '📄 강의자료' 하나 — 누르면 파일 이름 목록이 펼쳐지고 이름을 누르면 내려받음 (운영자 요청, 2026-11-28)
@@ -1003,7 +1004,7 @@ function talksBody() {
     ${p.subs.length > 1 ? `<div class="chips sub-chips" role="tablist" aria-label="재생목록">${p.subs.map(s => `<button class="chip" role="tab" data-sub="${p.id}:${s.id}">${esc(s.name)}<span class="n">${s.list.length}</span></button>`).join('')}</div>` : ''}
     ${p.subs.map(s => `<div class="sub-panel" data-subpanel="${p.id}:${s.id}" hidden>
       <div class="sub-head"><b>${esc(s.name)}</b> <span class="muted small">${s.list.length}개${s.id === 'all' ? (s.asc ? ' · 1강부터' : ' · 최근 올린 순') : ' · 1강부터'}</span>${s.list.length ? ` <button class="btn sm" data-playall="${p.id}:${s.id}">▶ 처음부터 모두 듣기</button>` : ''}</div>
-      ${matAllHtml(p, s)}
+      ${s.id === 'all' && p.subs.length > 1 ? '' : matAllHtml(p, s)}
       <div role="list">${s.list.map((e, i) => row(p, s, e, i)).join('')}</div>
       ${s.list.length > 50 ? `<div class="more-wrap"><button class="btn sm ghost" data-more>더 보기</button></div>` : ''}
     </div>`).join('')}
@@ -1210,7 +1211,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
       const nm = p.name + (x.id === 'all' ? '' : ' · ' + x.name);
       const rows = x.list.map((e, j) => ({ href: e.audio, ic: '▶', kind: 'ep', data: { t: e.title, pl: nm, n: j + 1, ...(x.id === 'all' && !x.asc && p.alt.get(e.audio) ? { alt: p.alt.get(e.audio) } : {}) }, cols: [e.title, e.date || '', e.duration || ''] }));
       // 강의자료는 목록에 늘어놓지 않고 맨 위 '📁 강의자료' 폴더 하나로 — 누르면 시리즈 전체 자료·강의마다의 자료 (운영자 요청, 2026-11-28)
-      const AM = allMats(p, x);
+      const AM = x.id === 'all' && p.subs.length > 1 ? [] : allMats(p, x);  // '전체 법문'에는 강의자료 묶음을 두지 않고 재생목록마다 (운영자 요청, 2026-12-05)
       if (AM.length) {
         rows.unshift({ href: `/simple/talks/${p.id}/${i + 1}/mats/`, ic: '📁', kind: 'folder', cols: ['강의자료', '폴더', `파일 ${AM.length}개`] });
         sFolderPage(`simple/talks/${p.id}/${i + 1}/mats/index.html`, { title: `${nm} 강의자료`, path: [...P1, [x.name, `/simple/talks/${p.id}/${i + 1}/`], ['강의자료', '']], up: `/simple/talks/${p.id}/${i + 1}/`, normal: `/dhammatalk/?pl=${p.id}`, what: '강의자료',

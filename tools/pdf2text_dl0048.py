@@ -273,7 +273,7 @@ def emit_pages(p0, p1, title, first_page_head=None):
                 if t.startswith('\x01'): t = '++ ' + t[1:]
             body.append(t)
             if kind == 'h' and not t.startswith('## 제') and not t.startswith('## 역주'):
-                toc.append({'title': t[3:].strip(), 'page': pno, 'sub': True, 'at': t[3:].strip()})
+                toc.append({'title': re.sub(r'\[\^[^\]]*\]', '', t[3:]).strip(), 'page': pno, 'sub': True, 'at': t[3:].strip()})
             if kind == 'notehead':
                 toc.append({'title': '역주', 'page': pno, 'sub': True, 'at': '역주'})
 
