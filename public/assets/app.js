@@ -3423,7 +3423,8 @@ function sPlayerMake() {
   };
   STALK.step = step; STALK.seek = d => { if (!cur()) { sayKey('듣는 것이 없습니다'); return; } au.currentTime = Math.max(0, Math.min(au.duration || 1e9, au.currentTime + d)); sayKey(`${d > 0 ? '15초 앞으로' : '15초 뒤로'}, ${sFmtT(au.currentTime)}`); };
   au.addEventListener('play', () => { if (SR.speaking) srStop(true); });  // 책 '▶ 듣기'와 법문이 겹쳐 나오지 않게
-  STALK.toggle = () => { if (!cur()) { const pl = sTalkPageList(); if (!pl.length) { sayKey('법문 목록 화면에서 법문을 고르세요'); return; } const sel = $('.s-list > li.k-ep[aria-selected="true"]'); play(pl, sel ? $$('.s-list > li.k-ep').indexOf(sel) : 0); return; } if (au.paused) au.play().catch(() => {}); else au.pause(); };
+  STALK.toggle = () => { if (!cur()) { const pl = sTalkPageList(); if (!pl.length) { sayKey('법문 목록 화면에서 법문을 고르세요'); return; } const sv = store.get(SK, null), ri = sv && sv.p === location.pathname ? pl.findIndex(e => e.a === sv.a) : -1; if (ri > -1) { play(STALK.pageList && STALK.pageList.length === pl.length ? STALK.pageList : pl, ri); return; }  // 위 알림 줄에 '지난번에 들은 법문'이 보이면 ▶ 는 그 법문을 이어 들음 (2026-12-05 이용자 의견 — 고른 줄 1-1강이 재생되던 것)
+    const sel = $('.s-list > li.k-ep[aria-selected="true"]'); play(pl, sel ? $$('.s-list > li.k-ep').indexOf(sel) : 0); return; } if (au.paused) au.play().catch(() => {}); else au.pause(); };
   STALK.now = () => cur() ? `${au.paused ? '멈춤' : '듣는 중'}: ${cur().ab ? '오디오북 ' + cur().pl + ', ' : ''}${cur().t}, ${sFmtT(au.currentTime)} / ${sFmtT(au.duration)}` : '';
   bP.onclick = STALK.toggle; q('#sPrev').onclick = () => step(-1); q('#sNext').onclick = () => step(1);
   q('#sBack15').onclick = () => { au.currentTime = Math.max(0, au.currentTime - 15); }; q('#sFwd15').onclick = () => { au.currentTime = Math.min(au.duration || 1e9, au.currentTime + 15); };
@@ -3490,7 +3491,7 @@ function initSimpleTalk() {
   // 같은 화면을 다시 열었으면 지금 듣는 목록과 같은 목록으로 이어 감
   STALK.pageList = STALK.page === location.pathname && STALK.list.length === list.length ? STALK.list : list;
   const sv = store.get('stalk', null), i0 = !STALK.list.length && sv && sv.p === location.pathname ? list.findIndex(e => e.a === sv.a) : -1;
-  if (i0 > -1) $('#sNow').textContent = `지난번에 ‘${list[i0].t}’을 ${sFmtT(sv.t)}까지 들었습니다. 그 줄을 고르고 Enter 를 누르면 이어 듣습니다.`;
+  if (i0 > -1) $('#sNow').textContent = `지난번에 ‘${list[i0].t}’을 ${sFmtT(sv.t)}까지 들었습니다. 위 ▶ 재생 단추를 누르거나 그 줄을 고르고 Enter 를 누르면 이어 듣습니다.`;
 }
 // 단순 화면 안에서 옮겨 가기: 법문을 듣는 중이면 페이지를 새로 열지 않고 본문만 바꿈(재생기가 끊기지 않게), 아니면 보통 이동
 // 처음 연 화면(새로 불러온 페이지)에서 재생을 시작하면, 그 화면의 뒤로 가기는 브라우저가 페이지를 새로 열어 소리가 멈춤 —
