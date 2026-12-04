@@ -1,4 +1,5 @@
-// 그림책 사이트(storybooks.dhammadana.kr) 방문 통계 — 도서관 /admin/stats/ 의 '그림책 사이트' 칸에 따로 모임 (운영자 요청, 2026-11-24)
+// 그림책 사이트(storybooks.dhammadana.kr)·빠알리어 공부(palistudy.dhammadana.kr, 2026-12-05) 방문 통계 — 어느 사이트인지는 서버(hit.js)가 보낸 곳(Origin)으로 가름, 각각 따로 모임.
+// 그림책 사이트 — 도서관 /admin/stats/ 의 '그림책 사이트' 칸에 따로 모임 (운영자 요청, 2026-11-24)
 // 그림책 사이트의 모든 페이지 </body> 앞에 한 줄: <script src="https://dhammadana.kr/assets/sbhit.js" defer></script>
 // 보내는 것: 화면 주소·제목·들어온 사이트·기기마다 무작위 번호뿐 (이름·IP·이메일은 보내지 않음).
 // 관리자 기기 빼기: 그 기기에서 https://storybooks.dhammadana.kr/?dd-notrack=1 을 한 번 열면 그 뒤로 보내지 않음(?dd-notrack=0 이면 다시 셈).

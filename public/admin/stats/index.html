@@ -102,19 +102,21 @@ function drawRange(){
 const DEV={m:'휴대폰·태블릿',pc:'컴퓨터'};
 const ctName=k=>{try{return new Intl.DisplayNames(['ko'],{type:'region'}).of(k)||k}catch(e){return k}};
 const CT={KR:'한국',US:'미국',JP:'일본',MM:'미얀마',TH:'태국',LK:'스리랑카',CN:'중국',DE:'독일',AU:'호주',CA:'캐나다',GB:'영국',SG:'싱가포르',MY:'말레이시아',VN:'베트남',IN:'인도',TW:'대만',FR:'프랑스',NZ:'뉴질랜드',HK:'홍콩',ID:'인도네시아'};
-// 그림책 사이트(storybooks.dhammadana.kr) — 도서관 숫자와 따로 (2026-11-24)
-const SBU='https://storybooks.dhammadana.kr';
-function sbCard(j){
-  const g=j.sb||{visitors:0,views:0,pages:[],refs:[],dev:{}}, last=j.days[j.days.length-1]||{}, dT=Object.values(g.dev).reduce((a,b)=>a+b,0)||1;
+// 그림책 사이트(storybooks.dhammadana.kr, 2026-11-24)·빠알리어 공부(palistudy.dhammadana.kr, 2026-12-05) — 도서관 숫자와 따로
+const SBU='https://storybooks.dhammadana.kr', PSU='https://palistudy.dhammadana.kr';
+function siteCard(g0,last,o){
+  const g=g0||{visitors:0,views:0,pages:[],refs:[],dev:{}}, dT=Object.values(g.dev).reduce((a,b)=>a+b,0)||1, U=o.url, host=U.replace('https://','');
   const none=!g.views;
-  return `<div class="card"><h2>그림책 사이트 <span class="note" style="font-weight:400">(storybooks.dhammadana.kr)</span></h2>
+  return `<div class="card"><h2>${o.name} <span class="note" style="font-weight:400">(${host})</span></h2>
     <div class="kpi" style="margin:0"><div><b>${num(g.visitors)}</b><span>방문자 (기기 수)</span></div><div><b>${num(g.views)}</b><span>화면을 연 횟수</span></div>
-    <div><b>${num(last.sbvisitors||0)}</b><span>오늘 방문자</span></div><div><b>${num(last.sbviews||0)}</b><span>오늘 연 횟수</span></div></div>
-    ${none?'':`<div class="two" style="margin-top:12px"><div><h2 style="font-size:15px">많이 연 그림책 화면</h2>${table(g.pages.map(([p,c,t])=>`<tr><td>${esc(t||p)}<br><small><a href="${SBU}${esc(p)}" target="_blank" rel="noopener">${esc(p)}</a></small></td><td class="n">${num(c)}</td></tr>`))}</div>
+    <div><b>${num(last[o.k+'visitors']||0)}</b><span>오늘 방문자</span></div><div><b>${num(last[o.k+'views']||0)}</b><span>오늘 연 횟수</span></div></div>
+    ${none?'':`<div class="two" style="margin-top:12px"><div><h2 style="font-size:15px">${o.pagesTitle}</h2>${table(g.pages.map(([p,c,t])=>`<tr><td>${esc(t||p)}<br><small><a href="${U}${esc(p)}" target="_blank" rel="noopener">${esc(p)}</a></small></td><td class="n">${num(c)}</td></tr>`))}</div>
       <div><h2 style="font-size:15px">들어온 곳 · 기기</h2>${table([...g.refs.map(([r,c])=>`<tr><td>${esc(r)}</td><td class="n">${num(c)}</td></tr>`),...Object.entries(g.dev).map(([k,c])=>`<tr><td>${DEV[k]||esc(k)}</td><td class="n">${Math.round(c/dT*100)}%</td></tr>`)])}</div></div>`}
-    <p class="note">그림책 사이트의 방문은 위아래 도서관 숫자에 들어가지 않고 여기에만 따로 셉니다(기기마다 무작위 번호만 — 도서관과 그림책 사이트는 주소가 달라 같은 기기도 따로 셈). 그림책 사이트 페이지에 통계 한 줄(&lt;script src="https://dhammadana.kr/assets/sbhit.js" defer&gt;)이 들어간 뒤부터 셉니다.${none?' <b>아직 기록이 없습니다.</b>':''}
-    이 기기의 그림책 사이트 방문을 빼려면 <a href="${SBU}/?dd-notrack=1" target="_blank" rel="noopener">이 링크를 한 번 여세요</a>.</p></div>`;
+    <p class="note">${o.name}의 방문은 도서관 숫자에 들어가지 않고 여기에만 따로 셉니다(기기마다 무작위 번호만 — 주소가 다른 사이트라 같은 기기도 따로 셈). ${o.name} 페이지에 통계 한 줄(&lt;script src="https://dhammadana.kr/assets/sbhit.js" defer&gt;)이 들어간 뒤부터 셉니다.${none?' <b>아직 기록이 없습니다.</b>':''}
+    이 기기의 ${o.name} 방문을 빼려면 <a href="${U}/?dd-notrack=1" target="_blank" rel="noopener">이 링크를 한 번 여세요</a>.</p></div>`;
 }
+function sbCard(j){ const last=j.days[j.days.length-1]||{};
+  return siteCard(j.sb,last,{k:'sb',name:'그림책 사이트',url:SBU,pagesTitle:'많이 연 그림책 화면'})+siteCard(j.ps,last,{k:'ps',name:'빠알리어 공부',url:PSU,pagesTitle:'많이 연 화면'}); }
 function table(rows){ return rows.length?`<table>${rows.join('')}</table>`:'<p class="note">아직 기록이 없습니다.</p>'; }
 async function load(){
   drawRange(); $('#out').innerHTML='<p class="note" style="margin-top:16px">불러오는 중… (처음에는 조금 걸릴 수 있습니다)</p>';
