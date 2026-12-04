@@ -1696,3 +1696,11 @@ nav.main a .ext{font-size:.92em;opacity:.75}
 #rStepPop button{font:inherit;font-size:16px;text-align:left;padding:10px 14px;border:0;border-radius:8px;background:none;color:var(--ink);cursor:pointer}
 #rStepPop button.on{background:var(--leaf-soft,#eef3ea);font-weight:600}
 #rStepPop button:hover,#rStepPop button:focus-visible{background:var(--line)}
+
+/* 화면 규칙 검토 (운영자 요청, 2026-12-05): ① 창 끝에 닿아도 뒤 본문이 따라 넘어가지 않게 ② 움직임 줄이기 ③ 휴대폰 누를 때 회색 번쩍임·두 번 눌러 확대 지연 없애기 ④ 크기를 적은 그림이 늘어나지 않게 */
+.panel,#fnPop,#rStepPop,.lightbox,.lb-wrap,.s-keys{overscroll-behavior:contain}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+html{-webkit-tap-highlight-color:transparent}
+a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"],.s-row{touch-action:manipulation}
+.cover-box img,.teacher-head img,.pub-logo img{height:auto;max-width:100%}
+.portrait img{height:100%}

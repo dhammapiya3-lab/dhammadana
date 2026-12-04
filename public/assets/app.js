@@ -389,6 +389,8 @@ async function studyReader(d, it, want, pairs) {
 }
 
 /* ---------- 허락서 보기 ---------- */
+// 기기에서 '움직임 줄이기'를 켰으면 부드럽게 미끄러지지 않고 바로 옮김 (2026-12-05 — 화면 규칙 검토)
+function smoothB() { try { return matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'; } catch (_) { return 'smooth'; } }
 function zoomView(html, title) {
   const d = document.createElement('div'); d.className = 'lightbox zoomer'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', title);
   d.innerHTML = `<div class="lb-bar"><span>${esc(title)}</span><span class="zm"><button class="tbtn" data-z="-1" aria-label="작게">−</button><button class="tbtn" data-z="1" aria-label="크게">+</button></span><button class="tbtn" id="lbClose">닫기 ✕</button></div><div class="lb-wrap"><div class="zoom-in" style="--z:1">${html}</div></div>`;
@@ -2385,10 +2387,10 @@ function abMark(follow, keep) {
   const view = br.height - topPad - botPad, top0 = br.top + topPad;
   if (r.height > view * 0.6) {  // 화면보다 긴 문단: 지금 읽는 줄쯤(문단 안 진행 정도)이 화면 위쪽 1/4 에 오게
     const y = r.top + r.height * abFrac();
-    if (y < top0 || y > top0 + view * 0.7) body.scrollTo({ top: body.scrollTop + y - top0 - view * 0.25, behavior: 'smooth' });
+    if (y < top0 || y > top0 + view * 0.7) body.scrollTo({ top: body.scrollTop + y - top0 - view * 0.25, behavior: smoothB() });
     return;
   }
-  if (keep ? (r.bottom < top0 || r.top > top0 + view - 20) : (r.top < top0 || r.bottom > top0 + view)) body.scrollTo({ top: body.scrollTop + r.top - top0 - Math.max(0, view * 0.15), behavior: 'smooth' });
+  if (keep ? (r.bottom < top0 || r.top > top0 + view - 20) : (r.top < top0 || r.bottom > top0 + view)) body.scrollTo({ top: body.scrollTop + r.top - top0 - Math.max(0, view * 0.15), behavior: smoothB() });
 }
 // 이어 듣던 자리 — 짧은 장을 이웃 장과 한 파일로 합친 뒤(2026-11-29 tools/audiobook_merge_short.py)에도 맞게: 장 번호 n 으로 찾고, 합친 장이면 그 조각의 시작 초만큼 더함
 function abPosGet(id, chs) {
