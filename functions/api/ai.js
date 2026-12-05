@@ -14,7 +14,7 @@ const day = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); 
 // OpenRouter 의 글 흐름(OpenAI 모양)을 Gemini 모양 'data: {candidates…}' 로 바꿔 넘김 — 화면(aiprompt.js readSSE)은 그대로.
 // 2026-12-05: nemotron-3-super·nano 무료판이 없어짐(404 'unavailable for free') → 지금 무료 Nemotron, 마지막은 OpenRouter 무료 자동 고르기
 // 2026-12-05 '아직도 너무 오래 걸려' — Ultra(550B)는 생각이 길어 첫 글까지 70초 넘게 걸림 → 빠른 Lightning 을 먼저
-const OR_MODELS = ['nvidia/nemotron-3.5-super-vl:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free'];
+const OR_MODELS = ['nvidia/nemotron-3.5-super-vl:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'openrouter/free'];
 // 무료 한도(429)가 찬 Gemini 모델은 30분 동안 건너뜀 — 전에는 번역할 때마다 다 찬 모델 둘을 먼저 물어보느라 3초쯤 더 걸렸음.
 // PAPER 창고 ai/skip.json 에 {모델: 다시 물어볼 시각}만 둠(글·열쇠는 두지 않음), 사이트 열쇠일 때만.
 // (caches.default 는 dhammadana.pages.dev 에서는 저장되지 않아 R2 를 씀)
