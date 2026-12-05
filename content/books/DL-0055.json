@@ -40,8 +40,11 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
-      "url": "orig/DL-0055/DL-0055_원서_영어.pdf"
+      "url": "orig/DL-0055/DL-0055_원서_영어.pdf",
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
@@ -76,10 +79,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0055/DL-0055_1판.pdf"
+        "url": "pdf/DL-0055/DL-0055_1판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
@@ -133,7 +136,7 @@
       "publisher_print": "",
       "publisher_print_show": "",
       "isbn": "",
-      "published_ebook": "2026년 12월 5일",
+      "published_ebook": "2026년 12월 6일",
       "publisher_ebook": "我無말들",
       "ebook_note": "",
       "isbn_ebook": "",
