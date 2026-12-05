@@ -1682,8 +1682,8 @@ nav.main a .ext{font-size:.92em;opacity:.75}
 /* 문답의 말하는 이 표시를 인쇄본처럼 작은 보통 글씨로 — 텍스트 JSON spk_small (『쉐우민의 스승들』 '수행자'·'사야도', 운영자 요청 2026-11-28) */
 :root .reflow.spks .spk{color:inherit;font-weight:400;font-size:.7em;letter-spacing:0;margin-right:1.1em}
 /* 『어디서 와서 어디로 가는가』 8쪽 12연기 도표: 글 폭보다 넓게, 화면 높이에 맞게 크게 (운영자 요청, 2026-11-29) */
-.r-fig:has(img[src*="DL-0046-12yeongi"]){width:min(96vw,1100px);position:relative;left:50%;transform:translateX(-50%);margin:.4em 0 1em}
-.r-fig .fig-btn img[src*="DL-0046-12yeongi"]{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);max-width:100%;width:auto}
+.r-fig:has(img[src*="DL-0046-12yeongi"]),.r-fig:has(img[src*="DL-0053-12yeongi"]){width:min(96vw,1100px);position:relative;left:50%;transform:translateX(-50%);margin:.4em 0 1em}
+.r-fig .fig-btn img[src*="DL-0046-12yeongi"],.r-fig .fig-btn img[src*="DL-0053-12yeongi"]{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);max-width:100%;width:auto}
 /* 그림·표 크게 보기: 키워도 잘리지 않고 끝까지 밀어 볼 수 있게 — transform 은 자리 크기가 그대로라 스크롤 상자가 넓어지지 않았음(zoom 은 자리도 커짐), 읽기 화면 위 메뉴·쪽 표시보다 위에 (운영자 알림, 2026-11-29) */
 .lightbox.zoomer{z-index:1100;background:#14100c}
 .zoomer .lb-wrap{width:100%;max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);text-align:center}
