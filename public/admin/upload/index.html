@@ -389,10 +389,17 @@ function tmPlan(){
   return TMFILES.map(f=>{
     if(TMZIP.has(f)) return {f,e};
     const n=tmNum(f.name); if(!n) return {f,e};
-    const re=new RegExp('(?:^|[^\\d])0*'+n+'\\s*강');
+    // 'N강' 이 없으면 'N-1강'(한 강의를 여러 법문으로 나눈 것)의 첫 법문 — 2026-12-05: 152-1강처럼 나뉜 강의를
+    // 못 찾아 목록의 152번째(73-1강)에 붙던 것. 목록 순서로 찾는 것은 제목에 강 번호가 하나도 없을 때만.
+    const re=new RegExp('(?:^|[^\\d])0*'+n+'\\s*강'), reP=new RegExp('(?:^|[^\\d])0*'+n+'\\s*-\\s*(\\d+)\\s*강');
     const hit=L.filter(x=>re.test(x.t));
     if(hit.length===1) return {f,e:hit[0],n};
-    if(!hit.length&&s.asc&&L[n-1]) return {f,e:L[n-1],n};
+    if(!hit.length){
+      const ps=L.map(x=>({x,m:x.t.match(reP)})).filter(o=>o.m).sort((a,b)=>a.m[1]-b.m[1]);
+      if(ps.length) return {f,e:ps[0].x,n};
+      const numbered=L.some(x=>/\d\s*(?:-\s*\d+\s*)?강/.test(x.t));
+      if(!numbered&&s.asc&&L[n-1]) return {f,e:L[n-1],n};
+    }
     return {f,e};
   });
 }
