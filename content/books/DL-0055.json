@@ -37,7 +37,13 @@
   "content_languages": [],
   "original_source": "",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0055/DL-0055_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "마하시 시리즈 3",
   "main": [],
