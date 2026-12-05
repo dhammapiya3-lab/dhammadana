@@ -5,10 +5,13 @@
 // - 문법 분석: 빠알리 낱말은 DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0)를 tipitakapali.org 공개 API 로 찾아 함께 줌.
 // - AI: 이 기기에 개인 Gemini 열쇠가 있으면 Google 로 바로, 없으면 사이트 서버(/api/ai, 운영자 열쇠)로.
 (function () {
-  const V = '20261205c';
+  const V = '20261205d';
   const GLOSS = 'https://raw.githubusercontent.com/dhammapiya3-lab/pali-glossary/main/data/concepts-index.json';
   const DPD = w => `https://api.tipitakapali.org/api/dict/lookup?w=${encodeURIComponent(w)}&dict=dpd&d=yes`;
   const KEY = 'dd-ai-key';
+  // 붙여 넣은 열쇠의 빈칸·따옴표·보이지 않는 글자·전각 글자를 정리 (2026-12-05 — 열쇠를 넣어도 '사이트에 AI 열쇠가 아직 설정되지 않았습니다'가 나오던 것)
+  const keyClean = v => String(v || '').normalize('NFKC').replace(/[\s"'`‘’“”\u200b-\u200f\u2060\ufeff]/g, '');
+  const keyGet = () => keyClean(localStorage.getItem(KEY));
   const $ = (s, el = document) => el.querySelector(s);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const fold = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -69,8 +72,9 @@
   async function call(q, onText) {
     // 개인 열쇠도 사이트 서버를 거쳐 보냄(x-user-key — 서버는 저장하지 않음): 휴대폰에서 Google 로 바로 부르면
     // 'Failed to fetch'가 나는 일이 있었음 (운영자 알림, 2026-12-05). 연결이 끊기면 한 번 더 해 봄.
-    const key = localStorage.getItem(KEY), p = await prompt();
-    const h = { 'content-type': 'application/json' }; if (key) h['x-user-key'] = key.trim();
+    const key = keyGet(), p = await prompt();
+    if (key && !/^[\x21-\x7e]{20,200}$/.test(key)) { const x = new Error('넣으신 열쇠에 열쇠가 아닌 글자가 섞여 있습니다. ‘⚙ 내 열쇠’에서 지우고 Google AI Studio 에서 열쇠를 다시 복사해 넣어 주세요.'); x.code = 'badkey'; throw x; }
+    const h = { 'content-type': 'application/json' }; if (key) h['x-user-key'] = key;
     let r;
     for (let i = 0; ; i++) {
       try { r = await fetch('/api/ai', { method: 'POST', headers: h, body: JSON.stringify(q) }); break; }
@@ -117,6 +121,10 @@
 <p class="ai-cr">AI(Google Gemini) 번역은 틀릴 수 있으니 참고로만 쓰세요. 참고 자료: 빠알리 용어집 출판사 번역어, DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0 · tipitakapali.org).</p>`;
     document.body.appendChild(box);
     $('.ai-x', box).onclick = close;
+    // 열쇠 칸에서 Enter 를 누르거나 칸을 떠나도 저장 — '저장'을 누르지 않고 '다시'를 눌러 열쇠 없이 보내던 것 (2026-12-05)
+    const ki = $('.ai-key input', box);
+    ki.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('[data-a="ksave"]', box).click(); } });
+    ki.addEventListener('change', () => { const v = keyClean(ki.value); if (v && v !== keyGet()) { localStorage.setItem(KEY, v); keyLab(); toast('열쇠를 이 기기에 저장했습니다'); } });
     box.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); close(); } });
     box.addEventListener('click', e => {
       const a = e.target.closest('[data-a]'); if (!a) return;
@@ -124,13 +132,13 @@
       if (k === 'copy') { const t = $('.ai-out', box).innerText.trim(); if (t) navigator.clipboard.writeText(t).then(() => toast('번역을 복사했습니다'), () => {}); }
       else if (k === 'again' && last) run(last);
       else if (k === 'mode' && last) run({ ...last, mode: last.mode === 'gr' ? 'tr' : 'gr' });
-      else if (k === 'key') { const kb = $('.ai-key', box); kb.hidden = !kb.hidden; if (!kb.hidden) { $('input', kb).value = localStorage.getItem(KEY) || ''; $('input', kb).focus(); } }
-      else if (k === 'ksave') { const v = $('.ai-key input', box).value.trim(); if (v) { localStorage.setItem(KEY, v); toast('열쇠를 이 기기에 저장했습니다'); $('.ai-key', box).hidden = true; keyLab(); if (last) run(last); } }
+      else if (k === 'key') { const kb = $('.ai-key', box); kb.hidden = !kb.hidden; if (!kb.hidden) { $('input', kb).value = keyGet(); $('input', kb).focus(); } }
+      else if (k === 'ksave') { const v = keyClean($('.ai-key input', box).value); if (v) { localStorage.setItem(KEY, v); toast('열쇠를 이 기기에 저장했습니다'); $('.ai-key', box).hidden = true; keyLab(); if (last) run(last); } }
       else if (k === 'kdel') { localStorage.removeItem(KEY); $('.ai-key input', box).value = ''; toast('이 기기에서 열쇠를 지웠습니다'); keyLab(); }
     });
     return box;
   }
-  const keyLab = () => { $('[data-a="key"]', box).textContent = localStorage.getItem(KEY) ? '⚙ 내 열쇠 (사용 중)' : '⚙ 내 열쇠'; };
+  const keyLab = () => { $('[data-a="key"]', box).textContent = keyGet() ? '⚙ 내 열쇠 (사용 중)' : '⚙ 내 열쇠'; };
   const toast = m => (window.ddToast ? window.ddToast(m) : null);
   function close() { if (box) box.classList.remove('show'); if (box && box._back && box._back.focus) box._back.focus(); }
 
