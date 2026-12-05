@@ -492,6 +492,22 @@ function hl(text, terms) {
   rg.forEach(([a, b]) => { if (a < p) return; out += esc(text.slice(p, a)) + '<mark>' + esc(text.slice(a, b)) + '</mark>'; p = b; });
   return out + esc(text.slice(p));
 }
+// 찾은 말을 이미 그린 글(원서 칸·문장마다 줄)에도 표시 — 글자마다 norm 해서(ā=a) 한 글 조각 안에서 찾음 (운영자 요청, 2026-12-05)
+function hlDom(root, terms) {
+  terms = (terms || []).filter(Boolean); if (!root || !terms.length) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: nd => nd.parentNode.closest('mark, sup, button, .sr, .ph-say, script, style') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodes = []; let nd; while ((nd = w.nextNode())) nodes.push(nd);
+  nodes.forEach(nd => {
+    const nn = norm(nd.data); if (!terms.some(x => nn.includes(x))) return;   // 빠르게: 찾는 말이 없는 조각은 건너뜀
+    let flat = '', at = []; for (let i = 0; i < nd.length; i++) { const c = norm(nd.data[i]) || (/\s/.test(nd.data[i]) ? ' ' : ''); for (const _ of c) at.push(i); flat += c; }
+    const rg = []; terms.forEach(x => { let j = 0; while ((j = flat.indexOf(x, j)) > -1) { rg.push([at[j], at[j + x.length - 1] + 1]); j += x.length; } });
+    if (!rg.length) return; rg.sort((a, b) => a[0] - b[0]);
+    const fr = document.createDocumentFragment(); let p = 0;
+    rg.forEach(([a, b]) => { if (a < p) return; if (a > p) fr.appendChild(document.createTextNode(nd.data.slice(p, a))); const m = document.createElement('mark'); m.textContent = nd.data.slice(a, b); fr.appendChild(m); p = b; });
+    if (p < nd.length) fr.appendChild(document.createTextNode(nd.data.slice(p)));
+    nd.parentNode.replaceChild(fr, nd);
+  });
+}
 function snippet(text, terms) {
   const nt = norm(text); let at = -1;
   for (const t of terms) { const i = nt.indexOf(t); if (i > -1 && (at < 0 || i < at)) at = i; }
@@ -1221,6 +1237,7 @@ function renderReader() {
   if (fkey) { const f = $(fkey, el); if (f && f.offsetParent !== null) f.focus({ preventScroll: true }); else el._fkey = fkey; }  // 닫힌 창 안의 단추면 창을 다시 연 뒤(reopen)에 커서를 되돌림
   sprBar(); spreadWas = spreadOn();  // 화면을 돌리면 처음 한 번부터 바로 다시 그리게
   parApply();
+  if (R.hl.length && R.view === 'text') hlDom($('#rBody .reflow'), R.hl);   // 차례·표·제목 등 본문 문단 밖에서도 찾은 말 표시 (2026-12-05)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
   if (R.view === 'text') { const c = chapters()[Math.max(0, chapterOf(n))]; const pm = $('#pm-' + n); if (pm && n !== c.from) pm.scrollIntoView({ block: 'start' }); else $('#rBody').scrollTop = 0; }
   // 다음 쪽 그림 미리 받기
@@ -1506,6 +1523,7 @@ function bindReader() {
       const y = hitY(e), mid = y != null ? y : (er.height > body.clientHeight * 0.6 ? er.top + body.clientHeight * 0.3 : er.top + er.height / 2);
       const want = Math.max(0, mid - br.top + body.scrollTop - body.clientHeight / 2); if (Math.abs(want - body.scrollTop) > 2) body.scrollTop = want; };
     place(); t.classList.add('found'); setTimeout(() => t.classList.remove('found'), 2500);
+    $$('#rBody mark.cur').forEach(x => x.classList.remove('cur')); { const m = t.querySelector('mark'); if (m) m.classList.add('cur'); }   // 지금 찾아간 곳의 말은 한 번 더 눈에 띄게 (2026-12-05)
     let on = true; const t0 = Date.now();
     const stop = () => { on = false; body.removeEventListener('wheel', stop); body.removeEventListener('touchstart', stop); body.removeEventListener('mousedown', stop); };
     body.addEventListener('wheel', stop, { passive: true }); body.addEventListener('touchstart', stop, { passive: true }); body.addEventListener('mousedown', stop);
@@ -3146,6 +3164,7 @@ function parApply() {
       shown++;
     });
   });
+  if (R.hl.length) hlDom(rf, R.hl);   // 원서 대조에서도 찾은 말 표시 (2026-12-05)
 }
 
 /* ---------- 원서 대조 중 각주: 한국어 각주 창에 원서 각주도, 원서 위첨자 번호를 누르면 원서 각주 (운영자 요청, 2026-11-17) ---------- */
