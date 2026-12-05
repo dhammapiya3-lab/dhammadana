@@ -2,11 +2,45 @@
 // 운영자의 Gemini 열쇠는 Cloudflare Pages 비밀 변수 GEMINI_API_KEY 에만 둠(화면·GitHub 에 두지 않음).
 // 이 서버는 정해진 모양의 번역 요청만 받아 지시문을 직접 만들므로(aiprompt.js) 아무 질문이나 넘기는 통로가 되지 않음.
 // 하루 사용량 한도: 비밀 변수 AI_DAILY(없으면 300번) — PAPER 창고 ai/count/<날짜>.json 에 횟수만 셈(고른 글·사람 정보는 저장하지 않음).
-import { buildPrompt, geminiBody, thinkErr, AI_MODELS, AI_THINK, AI_LIMIT } from '../../public/assets/aiprompt.js';
+import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_LIMIT } from '../../public/assets/aiprompt.js';
 
 const ALLOW = /^https:\/\/(dhammadana\.kr|www\.dhammadana\.kr|[a-z0-9-]+\.dhammadana\.pages\.dev)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 const J = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const day = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);   // 한국 날짜
+
+// ── 예비 모델: OpenRouter 의 무료 Nemotron (운영자 요청, 2026-12-05 'Gemini 를 먼저 쓰고 한도가 차면 Nemotron 으로') ──
+// 열쇠는 Cloudflare Pages 비밀 변수 OPENROUTER_API_KEY, 모델은 OPENROUTER_MODEL(없으면 아래 차례로).
+// OpenRouter 의 글 흐름(OpenAI 모양)을 Gemini 모양 'data: {candidates…}' 로 바꿔 넘김 — 화면(aiprompt.js readSSE)은 그대로.
+const OR_MODELS = ['nvidia/nemotron-3-super-120b-a12b:free', 'nvidia/nemotron-3-nano-30b-a3b:free'];
+function toGemini(body) {
+  const enc = new TextEncoder(), dec = new TextDecoder();
+  let buf = '';
+  const send = (c, o) => c.enqueue(enc.encode('data: ' + JSON.stringify(o) + '\n\n'));
+  const line = (c, ln) => {
+    ln = ln.trim(); if (!ln.startsWith('data:')) return;
+    const d = ln.slice(5).trim(); if (!d || d === '[DONE]') return;
+    let j; try { j = JSON.parse(d); } catch (e) { return; }
+    if (j.error) { send(c, { error: { message: j.error.message || '예비 AI 오류' } }); return; }
+    const t = j.choices && j.choices[0] && j.choices[0].delta && j.choices[0].delta.content;
+    if (t) send(c, { candidates: [{ content: { parts: [{ text: t }] } }] });
+  };
+  return body.pipeThrough(new TransformStream({
+    transform(ch, c) { buf += dec.decode(ch, { stream: true }); let i; while ((i = buf.indexOf('\n')) >= 0) { line(c, buf.slice(0, i)); buf = buf.slice(i + 1); } },
+    flush(c) { if (buf) line(c, buf); },
+  }));
+}
+async function fallback(env, pr, T0, why) {
+  const KEY = env.OPENROUTER_API_KEY; if (!KEY) return null;
+  const models = env.OPENROUTER_MODEL ? [env.OPENROUTER_MODEL, ...OR_MODELS] : OR_MODELS;
+  for (const m of models) {
+    let r; try {
+      r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + KEY, 'x-title': 'dhammadana.kr AI translate' }, body: JSON.stringify(openaiBody(pr, m)) });
+    } catch (e) { continue; }
+    if (!r.ok) { await r.text().catch(() => ''); continue; }   // 모델이 없거나 바쁘거나 한도 — 다음 모델로
+    return new Response(toGemini(r.body), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m.replace(/:free$/, ''), 'x-ai-fallback': why, 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-fallback' } });
+  }
+  return null;
+}
 
 async function countUp(env) {
   const lim = parseInt(env.AI_DAILY) || 300;
@@ -29,15 +63,16 @@ export async function onRequestPost({ request, env }) {
   // 개인 열쇠가 왔는데 모양이 맞지 않으면 사이트 열쇠로 넘어가지 않고 알려 줌 (2026-12-05 — 전에는 '사이트 열쇠가 없습니다'로 나와 헷갈렸음)
   if (uk && !own) return J({ err: 'badkey', msg: '넣으신 열쇠 모양이 맞지 않습니다. ‘⚙ 내 열쇠’에서 열쇠를 다시 복사해 넣어 주세요.' }, 400);
   const KEY = own ? uk : env.GEMINI_API_KEY;
-  if (!KEY) return J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
+  if (!KEY && !env.OPENROUTER_API_KEY) return J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
   let q; try { q = await request.json(); } catch (e) { return J({ err: 'bad' }, 400); }
   const text = String(q.text || '').trim();
   if (!text || text.length > AI_LIMIT.text) return J({ err: 'len', msg: `한 번에 ${AI_LIMIT.text}자까지 번역할 수 있습니다.` }, 400);
   const c = own ? { ok: true } : await countUp(env);
-  if (!c.ok) return J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
   const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd });
+  if (!KEY) return (await fallback(env, pr, T0, 'nokey')) || J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
+  if (!c.ok) return (await fallback(env, pr, T0, 'daily')) || J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
   const models = env.GEMINI_MODEL ? [env.GEMINI_MODEL, ...AI_MODELS] : AI_MODELS;
-  let last = '';
+  let last = '', q429 = false;
   for (const m of models) {
     // 글이 나오는 대로 화면에 보내 줌(SSE) — 다 만들 때까지 기다리지 않음 (운영자 요청, 2026-12-05 '너무 느림')
     const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(geminiBody(pr, think)) });
@@ -52,9 +87,11 @@ export async function onRequestPost({ request, env }) {
     if (!r || r.status === 400) continue;
     if (r.status === 404) { last = `모델 ${m} 없음`; continue; }   // 모델 이름이 바뀌면 다음 후보로
     if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; continue; }   // 바쁘면 다음 모델로
-    if (r.status === 429) return J({ err: 'quota', msg: own ? '이 열쇠의 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' : 'AI 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' }, 429);
+    if (r.status === 429) { q429 = true; last = 'quota'; continue; }   // Gemini 무료 한도는 모델마다 따로라 다음 모델부터, 다 차면 아래에서 예비 모델(Nemotron)로
     if (!r.ok) { const j = await r.json().catch(() => ({})); return J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 502); }
     return new Response(r.body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m, 'x-ai-think': AI_THINK[ti] || 'none', 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms' } });
   }
+  const fb = await fallback(env, pr, T0, q429 ? 'quota' : 'busy'); if (fb) return fb;
+  if (q429) return J({ err: 'quota', msg: own ? '이 열쇠의 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' : 'AI 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' }, 429);
   return J({ err: 'model', msg: last || 'AI 모델을 찾지 못했습니다.' }, 502);
 }

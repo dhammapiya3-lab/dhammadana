@@ -19,8 +19,10 @@ const RULES = `당신은 테라와다불교 서적을 한국어로 옮기는 숙
 - 영어·미얀마어·태국어 원문의 불교 용어는 먼저 빠알리 원어로 되돌린 뒤 한국어 번역어를 정합니다(feeling → vedanā 느낌, defilements → kilesa 번뇌, mindfulness/awareness → sati 마음챙김, 미얀마어 ကုသိုလ် → kusala 등).
 - 번역투를 피합니다: 사물 주어 피동문, '~하는 것이다' 남발, 대명사·복수 '-들' 남용, 영어식 긴 수식 구조를 줄이고 한국어로 처음 쓴 글처럼 읽히게 합니다. 교리 용어는 바꿔 쓰지 않습니다.
 - 원문에 없는 해석을 번역문에 덧붙이지 않습니다. 빠뜨리는 문장이 없게 합니다. 확실하지 않은 곳은 [확인 필요: …]로 표시합니다.
-- 교리 용어는 한국 불교에서 익숙한 한자어를 쓰고, 처음 나올 때 괄호로 빠알리 원어(IAST 로마자, ā ī ū ṃ ṅ ñ ṭ ḍ ṇ ḷ)를 붙입니다: 열반(nibbāna).
-- 핵심 용어(이 표가 가장 우선): Buddha 부처님, Bhagavā 세존, Tathāgata 여래, Dhamma 법(가르침), Saṅgha 승가, bhikkhu 비구, nibbāna 열반, kamma 업, vipāka 과보, kusala/akusala 유익한/해로운, puñña 공덕, dāna 보시, sīla 계, samādhi 삼매(수행 지침에서는 집중도 됨), paññā 지혜, sati 마음챙김(늘 이 말로 — '새김'·'알아차림' 쓰지 않음), sampajañña 분명한 앎, jhāna 선정, samatha 사마타, vipassanā 위빳사나, anicca 무상, dukkha 괴로움, anattā 무아, paṭicca samuppāda 연기, taṇhā 갈애, upādāna 취착, avijjā 무명, kilesa 번뇌, āsava 번뇌의 흐름[漏], nīvaraṇa 장애, khandha 무더기, citta 마음, cetasika 마음부수, nāma/rūpa 정신/물질, vedanā 느낌, saññā 인식, saṅkhāra 형성, viññāṇa 의식, mettā 자애, karuṇā 연민, muditā 더불어 기뻐함, upekkhā 평온, pāramī 바라밀, sotāpanna 수다원, sakadāgāmī 사다함, anāgāmī 아나함, arahant 아라한, yogī 수행자, Sayadaw 사야도, Ajahn 아잔.
+- 교리 용어는 한국 불교에서 익숙한 번역어를 쓰고, 처음 나올 때 괄호로 빠알리 원어(IAST 로마자, ā ī ū ṃ ṅ ñ ṭ ḍ ṇ ḷ)를 붙입니다: 열반(nibbāna).
+- 한자(漢字)는 한 글자도 쓰지 않습니다 — 괄호 속 한자 병기(욕계(欲界) 등)도 하지 않습니다. 용어집 번역어에 한자가 붙어 있으면 한자만 빼고 씁니다.
+- 잘 쓰지 않는 어려운 한자어(예: 사지·사대·오취온·제행·멸진정처럼 한자를 알아야 뜻이 통하는 말)는 쉬운 한국어로 풀어 씁니다: '네 가지 세계(욕계·색계·무색계·출세간)', '집착의 대상인 다섯 무더기'. 위 핵심 용어표의 말과 열반·업·선정처럼 널리 쓰이는 말은 그대로 씁니다.
+- 핵심 용어(이 표가 가장 우선): Buddha 부처님, Bhagavā 세존, Tathāgata 여래, Dhamma 법(가르침), Saṅgha 승가, bhikkhu 비구, nibbāna 열반, kamma 업, vipāka 과보, kusala/akusala 유익한/해로운, puñña 공덕, dāna 보시, sīla 계, samādhi 삼매(수행 지침에서는 집중도 됨), paññā 지혜, sati 마음챙김(늘 이 말로 — '새김'·'알아차림' 쓰지 않음), sampajañña 분명한 앎, jhāna 선정, samatha 사마타, vipassanā 위빳사나, anicca 무상, dukkha 괴로움, anattā 무아, paṭicca samuppāda 연기, taṇhā 갈애, upādāna 취착, avijjā 무명, kilesa 번뇌, āsava 번뇌의 흐름, nīvaraṇa 장애, khandha 무더기, citta 마음, cetasika 마음부수, nāma/rūpa 정신/물질, vedanā 느낌, saññā 인식, saṅkhāra 형성, viññāṇa 의식, mettā 자애, karuṇā 연민, muditā 더불어 기뻐함, upekkhā 평온, pāramī 바라밀, sotāpanna 수다원, sakadāgāmī 사다함, anāgāmī 아나함, arahant 아라한, yogī 수행자, Sayadaw 사야도, Ajahn 아잔.
 - 위 표에 없는 용어는 아래 [용어집]에 실린 출판사 번역어 가운데 문맥에 가장 맞는 것을 글자 그대로 씁니다(고치거나 섞지 않음). 쓴 번역어와 그 출판사를 용어 메모에 적습니다.
 - 빠알리 인명·지명은 무기음 k·c·ṭ·t·p 를 된소리(ㄲ·ㅉ·ㄸ·ㄸ·ㅃ), 유기음 kh·ch·th·ph 를 거센소리(ㅋ·ㅊ·ㅌ·ㅍ)로 적고 장모음은 늘이지 않습니다: 사리뿟따, 목갈라나, 사왓티, 라자가하. 현대 스승 이름은 한국에서 통용되는 표기(마하시 사야도, 아잔 차)를 따릅니다.
 - 경 이름은 한국어 제목 뒤에 원제를 괄호로: 『염처경(Satipaṭṭhāna Sutta)』. 출처 약어(MN 10, SN 56.11, Dhp 1)는 그대로 둡니다.
@@ -72,6 +74,20 @@ export function geminiBody(p, think = 'low') {
   const gc = { maxOutputTokens: 8192 };
   if (think) gc.thinkingConfig = { thinkingLevel: think === true ? 'low' : think };
   return { systemInstruction: { parts: [{ text: p.system }] }, contents: [{ role: 'user', parts: [{ text: p.user }] }], generationConfig: gc };
+}
+// OpenRouter(OpenAI 모양) 요청 본문 — Gemini 한도가 찼을 때 예비 모델(Nemotron)용 (운영자 요청, 2026-12-05). 지시문은 Gemini 와 같음.
+export function openaiBody(p, model) {
+  return { model, stream: true, max_tokens: 8192, reasoning: { effort: 'low', exclude: true }, messages: [{ role: 'system', content: p.system }, { role: 'user', content: p.user }] };
+}
+// 한자 빼기 (운영자 요청, 2026-12-05 '한자가 부정확하면 한자는 넣지 않게 — 불필요') — AI 가 지시를 어겨도 화면에는 한자가 보이지 않게.
+// '사지(四地)' → '사지', '열반(涅槃, nibbāna)' → '열반(nibbāna)', '[漏]' → ''
+const HAN = /[\u2E80-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]+/g;
+export function noHanja(t) {
+  return String(t || '').replace(HAN, '\u0001')
+    .replace(/\u0001(?:[\s·・,、]*\u0001)*/g, '\u0001')
+    .replace(/\(\s*\u0001\s*(?:[,·]\s*)?\)|\[\s*\u0001\s*\]|［\u0001］/g, '')
+    .replace(/([(\[]\s*)\u0001\s*[,·;]\s*/g, '$1').replace(/\s*[,·;]\s*\u0001\s*(?=[)\]])/g, '')
+    .replace(/\u0001/g, '').replace(/[ \t]{2,}/g, ' ').replace(/ +([,.)])/g, '$1');
 }
 export const thinkErr = s => /thinking/i.test(String(s || ''));
 // 글이 나오는 대로 받기 (streamGenerateContent?alt=sse) — 'data: {…}' 줄마다 글 조각을 onText(지금까지 모은 글)로 넘김
