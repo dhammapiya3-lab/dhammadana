@@ -13,7 +13,14 @@ const day = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); 
 // 열쇠는 Cloudflare Pages 비밀 변수 OPENROUTER_API_KEY, 모델은 OPENROUTER_MODEL(없으면 아래 차례로).
 // OpenRouter 의 글 흐름(OpenAI 모양)을 Gemini 모양 'data: {candidates…}' 로 바꿔 넘김 — 화면(aiprompt.js readSSE)은 그대로.
 // 2026-12-05: nemotron-3-super·nano 무료판이 없어짐(404 'unavailable for free') → 지금 무료 Nemotron, 마지막은 OpenRouter 무료 자동 고르기
-const OR_MODELS = ['nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-super-vl:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free'];
+// 2026-12-05 '아직도 너무 오래 걸려' — Ultra(550B)는 생각이 길어 첫 글까지 70초 넘게 걸림 → 빠른 Lightning 을 먼저
+const OR_MODELS = ['nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'openrouter/free'];
+// 무료 한도(429)가 찬 Gemini 모델은 30분 동안 건너뜀 — 전에는 번역할 때마다 다 찬 모델 둘을 먼저 물어보느라 3초쯤 더 걸렸음.
+// PAPER 창고 ai/skip.json 에 {모델: 다시 물어볼 시각}만 둠(글·열쇠는 두지 않음), 사이트 열쇠일 때만.
+// (caches.default 는 dhammadana.pages.dev 에서는 저장되지 않아 R2 를 씀)
+const SKIP_MIN = 30, SKIP_K = 'ai/skip.json';
+async function skipGet(env) { try { const o = env.PAPER && await env.PAPER.get(SKIP_K); return o ? await o.json() : {}; } catch (e) { return {}; } }
+async function skipSet(env, sk, m) { try { if (env.PAPER) { sk[m] = Date.now() + SKIP_MIN * 60e3; await env.PAPER.put(SKIP_K, JSON.stringify(sk)); } } catch (e) {} }
 function toGemini(body) {
   const enc = new TextEncoder(), dec = new TextDecoder();
   let buf = '';
@@ -86,7 +93,11 @@ async function handle({ request, env }) {
   if (!c.ok) return (await fallback(env, pr, T0, 'daily')) || J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
   const models = env.GEMINI_MODEL ? [env.GEMINI_MODEL, ...AI_MODELS] : AI_MODELS;
   let last = '', q429 = false, loc = false; const tr = [];
-  for (const m of models) {
+  // 한도가 찬 모델은 건너뛰되, 모두 찼다고 표시돼 있으면 그래도 차례대로 다시 물어봄(한도가 풀렸을 수 있으므로)
+  let use = models;
+  const sk = own ? {} : await skipGet(env);
+  if (!own) { const ok = models.filter(m => !(sk[m] > Date.now())); if (ok.length) { if (ok.length < models.length) tr.push('skip:' + models.filter(m => !ok.includes(m)).join(',')); use = ok; } }
+  for (const m of use) {
     // 글이 나오는 대로 화면에 보내 줌(SSE) — 다 만들 때까지 기다리지 않음 (운영자 요청, 2026-12-05 '너무 느림')
     const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(geminiBody(pr, think)) });
     let r, ti = 0;
@@ -106,7 +117,7 @@ async function handle({ request, env }) {
     if (!r || r.status === 400) continue;
     if (r.status === 404) { last = `모델 ${m} 없음`; continue; }   // 모델 이름이 바뀌면 다음 후보로
     if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; continue; }   // 바쁘면 다음 모델로
-    if (r.status === 429) { tr.push((await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 160)); q429 = true; last = 'quota'; continue; }   // Gemini 무료 한도는 모델마다 따로라 다음 모델부터, 다 차면 아래에서 예비 모델(Nemotron)로
+    if (r.status === 429) { tr.push((await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 160)); q429 = true; last = 'quota'; if (!own) await skipSet(env, sk, m); continue; }   // Gemini 무료 한도는 모델마다 따로라 다음 모델부터, 다 차면 아래에서 예비 모델(Nemotron)로
     if (!r.ok) { const j = await r.json().catch(() => ({})); return J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 424); }
     return new Response(r.body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m, 'x-ai-think': AI_THINK[ti] || 'none', 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms' } });
   }
