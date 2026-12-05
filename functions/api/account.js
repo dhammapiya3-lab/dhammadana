@@ -76,15 +76,19 @@ async function findBudget(env) {  // 아이디 찾기 메일: 사이트 전체 �
   c.n++; await putJ(env, k, c); return true;
 }
 
-const DATA_KEY = /^(bm|ul|hist|plast|pl|pos-[\w.-]{1,40}|ppos-[^\s]{1,300}|sub-[\w.-]{1,60}|sb-b-[\w.-]{1,60}|ttspos-[\w.-]{1,40}|abpos-[\w.-]{1,40}|stalk-hist)$/;  // ttspos-·abpos-·stalk-hist: TTS·오디오북·법문 이어 듣기 (2026-11-18)  // sb-b-<책>: 그림책 사이트 내 서재
+const DATA_KEY = /^(bm|ul|hist|plast|pl|pos-[\w.-]{1,40}|ppos-[^\s]{1,300}|sub-[\w.-]{1,60}|sb-b-[\w.-]{1,60}|ttspos-[\w.-]{1,40}|abpos-[\w.-]{1,40}|stalk-hist|ps-(?:primer|sutta))$/;  // ttspos-·abpos-·stalk-hist: TTS·오디오북·법문 이어 듣기 (2026-11-18)  // sb-b-<책>: 그림책 사이트 내 서재  // ps-primer·ps-sutta: 빠알리어 공부 두 앱 학습 기록 (2026-12-05)
 
 // 그림책 사이트(storybooks.dhammadana.kr)에서도 같은 회원으로 로그인·내 서재 이어 읽기 (운영자 요청, 2026-11-14)
 // 그 사이트에서는 로그인·확인·로그아웃·기록 맞추기만 됨 (가입·비밀번호 찾기는 이 사이트에서)
 const SB_ORIGIN = 'https://storybooks.dhammadana.kr', SB_OPS = new Set(['login', 'me', 'logout', 'sync']);
-const cors = (r, origin) => { if (origin !== SB_ORIGIN) return r; const h = new Headers(r.headers); h.set('access-control-allow-origin', SB_ORIGIN); h.set('vary', 'Origin'); return new Response(r.body, { status: r.status, headers: h }); };
-export const onRequestOptions = ({ request }) => request.headers.get('origin') === SB_ORIGIN
-  ? new Response(null, { status: 204, headers: { 'access-control-allow-origin': SB_ORIGIN, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'Origin' } })
-  : new Response(null, { status: 403 });
+// 빠알리어 공부(palistudy.dhammadana.kr)도 같은 회원으로 로그인·학습 기록 이어 보기 (운영자 요청, 2026-12-05)
+// 그림책 사이트와 같은 일만 받고, 기록은 ps- 키만 읽고 씀 (도서관 독서 기록은 건드리지 못함)
+const PS_ORIGIN = 'https://palistudy.dhammadana.kr';
+const SITE_ORIGINS = new Set([SB_ORIGIN, PS_ORIGIN]);
+const cors = (r, origin) => { if (!SITE_ORIGINS.has(origin)) return r; const h = new Headers(r.headers); h.set('access-control-allow-origin', origin); h.set('vary', 'Origin'); return new Response(r.body, { status: r.status, headers: h }); };
+export const onRequestOptions = ({ request }) => { const o = request.headers.get('origin') || ''; return SITE_ORIGINS.has(o)
+  ? new Response(null, { status: 204, headers: { 'access-control-allow-origin': o, 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'Origin' } })
+  : new Response(null, { status: 403 }); };
 
 export async function onRequestPost(ctx) {
   const origin = ctx.request.headers.get('origin') || '';
@@ -95,7 +99,7 @@ async function handle({ request, env }, origin) {
   if (!env.PAPER) return json({ error: '회원 저장소가 아직 연결되지 않았습니다.' }, 503);
   let b = {}; try { b = await request.json(); } catch (e) { return json({ error: '잘못된 요청입니다.' }, 400); }
   const op = String(b.op || '');
-  if (origin === SB_ORIGIN && !SB_OPS.has(op)) return json({ error: '이 일은 법보시 도서관(dhammadana.kr)에서 해 주세요.' }, 403);
+  if (SITE_ORIGINS.has(origin) && !SB_OPS.has(op)) return json({ error: '이 일은 법보시 도서관(dhammadana.kr)에서 해 주세요.' }, 403);
 
   if (op === 'signup') {
     const id = normId(b.id), email = String(b.email || '').trim();
@@ -178,11 +182,14 @@ async function handle({ request, env }, origin) {
   if (op === 'sync') {  // 보낸 것과 저장된 것을 키마다 더 나중 것으로 합쳐서 돌려줌
     const dk = `acct/data/${keyOf(u.id)}.json`, cur = await getJ(env, dk, {});
     let changed = false;
+    const psOnly = origin === PS_ORIGIN;
     for (const [k, x] of Object.entries(b.data || {})) {
+      if (psOnly && !k.startsWith('ps-')) continue;
       if (!DATA_KEY.test(k) || !x || typeof x.t !== 'number') continue;
       if (!cur[k] || x.t > cur[k].t) { cur[k] = { v: x.v, t: Math.min(x.t, Date.now() + 60e3) }; changed = true; }
     }
     if (changed) { const s = JSON.stringify(cur); if (s.length > 4e6) return json({ error: '저장할 기록이 너무 많습니다.' }, 413); await putJ(env, dk, cur); }
+    if (psOnly || b.only === 'ps') return json({ ok: true, data: Object.fromEntries(Object.entries(cur).filter(([k]) => k.startsWith('ps-'))) });
     if (b.only === 'sb') return json({ ok: true, data: Object.fromEntries(Object.entries(cur).filter(([k]) => k.startsWith('sb-'))) });
     return json({ ok: true, data: cur });
   }
