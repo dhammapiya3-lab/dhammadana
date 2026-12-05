@@ -21,22 +21,33 @@ async function countUp(env) {
 export async function onRequestPost({ request, env }) {
   const o = request.headers.get('origin') || '';
   if (o && !ALLOW.test(o)) return J({ err: 'origin' }, 403);
-  if (!env.GEMINI_API_KEY) return J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
+  // 방문자 개인 열쇠(x-user-key)가 오면 그 열쇠로 — 휴대폰 브라우저에서 Google 로 바로 부르면 'Failed to fetch'가 나는 일이 있어(2026-12-05) 서버를 거침.
+  // 개인 열쇠는 Google 로 넘기기만 하고 저장·기록하지 않음, 사이트 하루 한도에도 세지 않음.
+  const uk = (request.headers.get('x-user-key') || '').trim();
+  const own = /^[A-Za-z0-9_-]{20,100}$/.test(uk);
+  const KEY = own ? uk : env.GEMINI_API_KEY;
+  if (!KEY) return J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
   let q; try { q = await request.json(); } catch (e) { return J({ err: 'bad' }, 400); }
   const text = String(q.text || '').trim();
   if (!text || text.length > AI_LIMIT.text) return J({ err: 'len', msg: `한 번에 ${AI_LIMIT.text}자까지 번역할 수 있습니다.` }, 400);
-  const c = await countUp(env);
+  const c = own ? { ok: true } : await countUp(env);
   if (!c.ok) return J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
   const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd });
   const models = env.GEMINI_MODEL ? [env.GEMINI_MODEL, ...AI_MODELS] : AI_MODELS;
   let last = '';
   for (const m of models) {
     // 글이 나오는 대로 화면에 보내 줌(SSE) — 다 만들 때까지 기다리지 않음 (운영자 요청, 2026-12-05 '너무 느림')
-    const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY }, body: JSON.stringify(geminiBody(pr, think)) });
-    let r = await go(true);
-    if (r.status === 400) { const t = await r.text(); if (thinkErr(t)) r = await go(false); else return J({ err: 'api', msg: t.slice(0, 300) }, 502); }
+    const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(geminiBody(pr, think)) });
+    let r;
+    try { r = await go(true); } catch (e) { last = '연결 오류'; continue; }
+    if (r.status === 400) {
+      const t = await r.text();
+      if (/API key/i.test(t)) return J({ err: own ? 'badkey' : 'api', msg: own ? '넣으신 열쇠가 맞지 않습니다. 열쇠를 다시 확인해 주세요.' : '사이트 AI 열쇠가 맞지 않습니다.' }, 400);
+      if (thinkErr(t)) r = await go(false); else return J({ err: 'api', msg: t.slice(0, 300) }, 502);
+    }
     if (r.status === 404) { last = `모델 ${m} 없음`; continue; }   // 모델 이름이 바뀌면 다음 후보로
-    if (r.status === 429) return J({ err: 'quota', msg: 'AI 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' }, 429);
+    if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; continue; }   // 바쁘면 다음 모델로
+    if (r.status === 429) return J({ err: 'quota', msg: own ? '이 열쇠의 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' : 'AI 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' }, 429);
     if (!r.ok) { const j = await r.json().catch(() => ({})); return J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 502); }
     return new Response(r.body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m } });
   }
