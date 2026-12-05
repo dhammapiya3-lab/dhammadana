@@ -131,6 +131,15 @@ def _fix(m_):
     return m_.group(0)
 for o in orig:
     if o['k'] != 'fn': o['t'] = re.sub(r'\[\^([^\]]+)\](?!:)', _fix, o['t'])
+# 쪽을 넘어 이어지는 각주(번호 없는 각주 글)와 빈 줄 뒤 각주 문단은 앞 각주 끝에 이어 붙임 — 원서 각주 창에 앞부분만 보이던 것 (운영자 질문, 2026-12-05).
+# 본문(PDF 41~498)만, 'မှတ်ချက်'(각주 구역 제목)은 넣지 않음. 문단 번호가 바뀌지 않게 이어진 문단은 그대로 두고(이름이 없어 원서 대조에는 들어가지 않음) 글만 앞 각주에 더함.
+_lastfn = None
+for o in orig:
+    if o['k'] != 'fn' or not 41 <= int(o['pdf']) <= 498: continue
+    if re.match(r'\[\^[^\]]+\]:', o['t']): _lastfn = o; continue
+    if o['t'].strip() == 'မှတ်ချက်': _lastfn = None; continue
+    if _lastfn is not None: _lastfn['t'] += (' ' if not re.search(r'[။”)]$', _lastfn['t']) else '\n') + o['t']; _lastfn['_pe'] = o['pdf']; print('각주 이어 붙임', _lastfn['t'][:12], '←', o['pdf'], o['t'][:20])
+for o in orig: o.pop('_pe', None)
 json.dump(orig, open(os.path.join(OUT, 'DL-0048.my.paras.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(os.path.join(OUT, 'ဓမ္မစကြာ တရားတော်__AI 필사.txt'), 'w', encoding='utf-8').write(
     'ဓမ္မစကြာ တရားတော် — မဟာစည်ဆရာတော်ဘုရားကြီး ဟောကြားတော်မူသော\n'

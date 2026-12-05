@@ -3115,7 +3115,7 @@ function parApply() {
     const oX = l => l.map(([i]) => D.lang + ':' + i).join(' ');   // 찾기 결과가 원서마다 그 문단·문장 줄로 가게 (2026-12-05)
     const noteHtml = (g, gi) => `<p class="par-note" lang="ko" data-ng="${D.lang}:${gi}">※ ${multi ? esc(ln) + ' ' : ''}${esc(g.note).replace(/원서 (?:『[^』]*』 )?[0-9]+쪽(?: ?\(PDF [0-9]+쪽\))?/, m => `<button type="button" class="par-ngo link" data-ngo="${gi}" data-li="${li}" title="원서 차례에서 이 글 앞뒤가 있는 곳으로 가기">${m}</button>`)}</p>`;
     // 원서 조각의 종류가 게송·인용 줄(pv)·제목(h)이면 문장마다 보기에서도 따로 구분되어 보이게 (운영자 요청, 2026-12-05 — 『초전법륜경』 미얀마어 기억용 게송 ဆောင်ပုဒ်)
-    const orHtml = p => p.or.map(([i, a, b]) => { const k = O[i].k, h = oHtml(parBal(O[i].t, a, b)); return k === 'pv' ? `<span class="ps-ov">${h}</span>` : k === 'h' ? `<span class="ps-oh">${h}</span>` : h; }).join(' ');
+    const orHtml = p => p.or.map(([i, a, b]) => { const k = O[i].v ? 'pv' : O[i].k, h = oHtml(parBal(O[i].t, a, b)); return k === 'pv' ? `<span class="ps-ov">${h}</span>` : k === 'h' ? `<span class="ps-oh">${h}</span>` : h; }).join(' ');
     const psHtml = (p, pi, heads) => {   // 문장 한 줄 (한국어 + 원서)
       const ko = koOf(p), or = p.or.map(([i, a, b]) => parBal(O[i].t, a, b)).join(' ');
       const onlyHead = p.ko.length && p.ko.every(([k]) => heads.some(e => `${e.dataset.pg}:${e.dataset.s}` === k));
@@ -3132,7 +3132,7 @@ function parApply() {
       const last = els[els.length - 1];
       if (R.parMode === 'para') {
         const box = document.createElement('div'); box.className = 'par-or'; box.lang = D.lang; box.dataset.g = gi; box.dataset.li = li; box.dataset.ln = ln;
-        box.innerHTML = g.or.map(i => { const o = O[i]; return `<p class="${o.k === 'h' ? 'par-h' : o.k === 'gl' ? 'par-gl' : o.k === 'cite' ? 'par-cite' : o.k === 'pv' ? 'par-pv' : ''}" ${oA}="${i}" data-ox="${D.lang}:${i}">${oHtml(o.t)}</p>`; }).join('') + (O[g.or[0]].pg !== lastPg && !g.note ? `<span class="par-pg" aria-hidden="true">${pgLab(O[g.or[0]])}</span>` : '') + (g.note ? noteHtml(g, gi) : '');   // 원서와 순서가 다른 짝 메모 (운영자 요청, 2026-11-17 — DL-0005)
+        box.innerHTML = g.or.map(i => { const o = O[i]; return `<p class="${o.k === 'h' ? 'par-h' : o.k === 'gl' ? 'par-gl' : o.k === 'cite' ? 'par-cite' : o.k === 'pv' || o.v ? 'par-pv' : ''}" ${oA}="${i}" data-ox="${D.lang}:${i}">${oHtml(o.t)}</p>`; }).join('') + (O[g.or[0]].pg !== lastPg && !g.note ? `<span class="par-pg" aria-hidden="true">${pgLab(O[g.or[0]])}</span>` : '') + (g.note ? noteHtml(g, gi) : '');   // 원서와 순서가 다른 짝 메모 (운영자 요청, 2026-11-17 — DL-0005)
         lastPg = O[g.or[g.or.length - 1]].pg;
         const vis = els.filter(e => e.getClientRects().length);   // 장 제목과 같아 숨긴 글(ch-dup)은 빼고
         if (wide && vis.length) {   // 넓은 화면: 같은 줄 오른쪽 칸 (한국어 문단 수만큼 줄을 차지, 원서가 여럿이면 원서마다 한 칸)

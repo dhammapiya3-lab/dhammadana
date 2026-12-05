@@ -155,7 +155,7 @@ def __sents(t, lang):
         b = m.start() if t[m.start()] == '\n' else m.end()
         seg = t[a:b].strip()
         if A.my_comma and t[m.start() - 1:m.start()] == '၊' and (lang == 'ko' or not MYEND.search(t[a:m.start()])): continue
-        if m.group(0) != '\n' and re.fullmatch(r'(## |%% )?[0-9IVXⅠ-Ⅻ]+\.', seg): continue
+        if m.group(0) != '\n' and re.fullmatch(r'(## |%% )?(\*\*|°°)?[0-9IVXⅠ-Ⅻ]+\.', seg): continue
         if lang == 'ko' and A.ko_dots and m.group(0) != '\n':
             pre = t[a:m.start()].rstrip('”’"\')]')
             if re.search(r'(\.\.\.|…)$', pre) and not re.search(r'[다요까죠네오라][”’"\']*\s*(\.\.\.|…)$', pre): continue   # '1. 제목'·'I. 제목' 의 번호 뒤에서는 나누지 않음
@@ -321,7 +321,12 @@ def sim(i0, i1, j0, j1):
             if j in SPINR and not all(i0 <= x < i1 for x in SPINR[j]): return -1.0
         if bonus: return _sim(i0, i1, j0, j1) + bonus
     return _sim(i0, i1, j0, j1)
+# 제목(한국어 '## '·'^^ ' 문단, 원서 h)과 본문 문장은 한 묶음으로 섞지 않음 — 제목이 앞 문장에 붙어 '…생깁니다. 1. 좌선할 때'처럼 보이던 것 (2026-12-05 DL-0010, 모든 책: 다시 돌릴 때부터)
+KH = [bool(re.match(r'(## |\^\^ )', KO_DP[x[0]]['t'])) for x in KS]; EH = [ORIG[x[0]]['k'] == 'h' for x in ES]
+def _mixh(i0, i1, j0, j1):
+    return (i1 - i0 > 1 and len(set(KH[i0:i1])) > 1) or (j1 - j0 > 1 and len(set(EH[j0:j1])) > 1)
 def _sim(i0, i1, j0, j1):
+    if _mixh(i0, i1, j0, j1): return -1.0
     if _SEG and i1 > i0 and j1 > j0 and len({KSg[i0], KSg[i1 - 1], ESg[j0], ESg[j1 - 1]}) > 1: return -1.0
     a = cK[i1] - cK[i0]; b = cE[j1] - cE[j0]
     return float(a @ b / (np.linalg.norm(a) * np.linalg.norm(b) + 1e-9))
@@ -374,6 +379,11 @@ while (i, j) != (0, 0):
     a, b = B[(i, j)]; beads.append((i - a, i, j - b, j)); i, j = i - a, j - b
 beads.reverse()
 
+# 게송·인용 줄(짧은 줄 여럿으로 인쇄된 원서 문단)은 원서 대조 화면에서 따로 구분되어 보이게 v 표시 — 짝짓기에는 그대로 씀 (2026-12-05, 미얀마어 원서: DL-0001 자애경 게송·DL-0003 빠알리 게송)
+def _isv(p):
+    if A.lang != 'my' or p['k'] != 'p': return False
+    L = [l.strip() for l in p['t'].split('\n') if l.strip()]
+    return len(L) >= 2 and all(len(l) <= 70 for l in L) and not any(re.match(r'(\([၀-၉0-9]+\)|[–•✻-])', l) for l in L)
 # ---------- 문단 묶음 ----------
 groups = []   # [set ko paras, set en paras, beads]
 for i0, i1, j0, j1 in beads:
@@ -551,7 +561,7 @@ scores = [s['sc'] for g in out if not g.get('toc') for s in g['s'] if 'sc' in s]
 res = {'book': A.book, 'lang': A.lang, 'title': A.title, 'by': A.by, 'source': A.source,
        'made': datetime.date.today().isoformat(), 'method': 'LaBSE 문장 뜻 비교 + 순서 지키는 짝짓기(1:1·1:2·2:1·2:2·1:3·3:1·건너뛰기)',
        'note': '짝 자료: groups[].ko = 한국어 문단 열쇠 "쪽 순번:문단 순번"(content/texts 본문 기준), or = 원서 문단 번호, s = 문장 짝 [문단 열쇠·번호, 시작 글자, 끝 글자], sc = 뜻 비슷함(0~1)',
-       'orig': [{'pg': p['pg'], 'k': p['k'], 't': p['t'], **({'pdf': p['pdf']} if p.get('pdf') else {})} for p in ORIG], 'groups': out, **({'fn': FN} if FN else {}), **({'fnpg': FNPG} if KF and EF and FNPG else {})}
+       'orig': [{'pg': p['pg'], 'k': p['k'], 't': p['t'], **({'pdf': p['pdf']} if p.get('pdf') else {}), **({'v': 1} if _isv(p) else {})} for p in ORIG], 'groups': out, **({'fn': FN} if FN else {}), **({'fnpg': FNPG} if KF and EF and FNPG else {})}
 os.makedirs(os.path.join(REPO, 'content/parallel'), exist_ok=True)
 json.dump(res, open(os.path.join(REPO, 'content/parallel', f'{A.book}.{A.lang}.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 low = [(g, s) for g in out for s in g['s'] if not g.get('gl') and not g.get('toc') and not g.get('pin') and (s.get('sc', 1) < 0.5 or 'sc' not in s)]   # 용어 풀이·차례·손으로 정한 짝은 확인 목록에서 뺌
