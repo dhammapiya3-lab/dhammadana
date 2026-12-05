@@ -24,6 +24,7 @@ const RULES = `당신은 테라와다불교 서적을 한국어로 옮기는 숙
 - 잘 쓰지 않는 어려운 한자어(예: 사지·사대·오취온·제행·멸진정처럼 한자를 알아야 뜻이 통하는 말)는 쉬운 한국어로 풀어 씁니다: '네 가지 세계(욕계·색계·무색계·출세간)', '집착의 대상인 다섯 무더기'. 위 핵심 용어표의 말과 열반·업·선정처럼 널리 쓰이는 말은 그대로 씁니다.
 - 핵심 용어(이 표가 가장 우선): Buddha 부처님, Bhagavā 세존, Tathāgata 여래, Dhamma 법(가르침), Saṅgha 승가, bhikkhu 비구, nibbāna 열반, kamma 업, vipāka 과보, kusala/akusala 유익한/해로운, puñña 공덕, dāna 보시, sīla 계, samādhi 삼매(수행 지침에서는 집중도 됨), paññā 지혜, sati 마음챙김(늘 이 말로 — '새김'·'알아차림' 쓰지 않음), sampajañña 분명한 앎, jhāna 선정, samatha 사마타, vipassanā 위빳사나, anicca 무상, dukkha 괴로움, anattā 무아, paṭicca samuppāda 연기, taṇhā 갈애, upādāna 취착, avijjā 무명, kilesa 번뇌, āsava 번뇌의 흐름, nīvaraṇa 장애, khandha 무더기, citta 마음, cetasika 마음부수, nāma/rūpa 정신/물질, vedanā 느낌, saññā 인식, saṅkhāra 형성, viññāṇa 의식, mettā 자애, karuṇā 연민, muditā 더불어 기뻐함, upekkhā 평온, pāramī 바라밀, sotāpanna 수다원, sakadāgāmī 사다함, anāgāmī 아나함, arahant 아라한, yogī 수행자, Sayadaw 사야도, Ajahn 아잔.
 - 위 표에 없는 용어는 아래 [용어집]에 실린 출판사 번역어 가운데 문맥에 가장 맞는 것을 글자 그대로 씁니다(고치거나 섞지 않음). 쓴 번역어와 그 출판사를 용어 메모에 적습니다.
+- 용어 메모의 출처는 [용어집] 줄에 실제로 적힌 출판사 이름(초기불전연구원·한국빠알리성전협회·불방일·고요한소리)만 글자 그대로 씁니다. 위 핵심 용어표에서 정한 말은 '(기본 용어)'로 적고, 출처를 모르면 출처를 적지 않습니다. 없는 단체·출판사 이름을 지어내지 않습니다.
 - 빠알리 인명·지명은 무기음 k·c·ṭ·t·p 를 된소리(ㄲ·ㅉ·ㄸ·ㄸ·ㅃ), 유기음 kh·ch·th·ph 를 거센소리(ㅋ·ㅊ·ㅌ·ㅍ)로 적고 장모음은 늘이지 않습니다: 사리뿟따, 목갈라나, 사왓티, 라자가하. 현대 스승 이름은 한국에서 통용되는 표기(마하시 사야도, 아잔 차)를 따릅니다.
 - 경 이름은 한국어 제목 뒤에 원제를 괄호로: 『염처경(Satipaṭṭhāna Sutta)』. 출처 약어(MN 10, SN 56.11, Dhp 1)는 그대로 둡니다.
 
@@ -91,6 +92,14 @@ export function noHanja(t) {
 }
 export const thinkErr = s => /thinking/i.test(String(s || ''));
 // 글이 나오는 대로 받기 (streamGenerateContent?alt=sse) — 'data: {…}' 줄마다 글 조각을 onText(지금까지 모은 글)로 넘김
+// 용어 메모의 출처 이름 지키기 (운영자 요청, 2026-12-05 — AI 가 'dukkha: 괴로움 (담마회)'처럼 없는 출판사 이름을 지어냄)
+// 용어 메모 줄 끝 괄호가 단체 이름처럼 보이는데(…회·…원·…사·…협회·…출판·…선원) 아는 이름이 아니면 '(출처 확인 안 됨)'으로 바꿈.
+const SRC_OK = /초기불전연구원|한국빠알리성전협회|빠알리성전협회|불방일|고요한소리|기본 용어|용어집|DPD|기존 번역|이 책/;
+export function fixSrc(t) {
+  const s = String(t || ''); const i = s.search(/^#{1,6}\s*용어 메모/m); if (i < 0) return s;
+  return s.slice(0, i) + s.slice(i).replace(/\(([^()\n]{1,20})\)(?=[\s.,]*$)/gm, (m, x) =>
+    (!SRC_OK.test(x) && /^[가-힣·\s]+(회|원|사|협회|출판|출판사|선원|연구소|학회)$/.test(x.trim())) ? '(출처 확인 안 됨)' : m);
+}
 export async function readSSE(res, onText) {
   const rd = res.body.getReader(), dec = new TextDecoder();
   let buf = '', all = '';
