@@ -83,7 +83,11 @@ const tradsOfTeacher = id => tradIdsOf(teacherById(id)).map(tradById).filter(Boo
 const bookTradIds = b => b.trad_none ? [] : (b.trad_set || []).length ? [...new Set(b.trad_set)].filter(tradById) : [...new Set(tIds(b).flatMap(x => tradIdsOf(teacherById(x))))];
 // 책 소개 위 길의 수행전통 — '이 책에 넣을 수행전통'을 여럿 고르면 '마하시·쉐우민 전통'처럼 모두 (운영자 요청 2026-12-05)
 const tradCrumb = b => {
-  const ts = ((b.trad_set || []).length && !b.trad_none ? bookTradIds(b) : [bookTradIds(b)[0]]).map(tradById).filter(Boolean);
+  // 위 길에는 고른 전통 가운데 스승의 수행전통만, 스승의 차례대로 (운영자 요청 2026-12-05 — 『대념처경 주석서』는 모곡도 골랐지만 위 길은 '마하시·쉐우민 전통')
+  let ids = (b.trad_set || []).length && !b.trad_none ? bookTradIds(b) : [bookTradIds(b)[0]];
+  const tt = tradIdsOf(teacherById(b.teacher)).filter(x => ids.includes(x));
+  if (ids.length > 1 && tt.length) ids = tt;
+  const ts = ids.map(tradById).filter(Boolean);
   const all = ts.length > 1 && ts.every(t => / 전통$/.test(t.name));
   return ts.map((t, i) => `<a href="/library/?trad=${t.id}">${esc(all && i < ts.length - 1 ? t.name.replace(/ 전통$/, '') : t.name)}</a>`).join('·');
 };
