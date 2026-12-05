@@ -151,10 +151,10 @@
         "created": ""
       },
       "hwp": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "hwp/DL-0054/DL-0054_1판2쇄.hwp"
       },
       "reader": false,
       "sources": [
