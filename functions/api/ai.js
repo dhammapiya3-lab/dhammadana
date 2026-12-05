@@ -4,7 +4,7 @@
 // 하루 사용량 한도: 비밀 변수 AI_DAILY(없으면 300번) — PAPER 창고 ai/count/<날짜>.json 에 횟수만 셈(고른 글·사람 정보는 저장하지 않음).
 import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_LIMIT } from '../../public/assets/aiprompt.js';
 
-const ALLOW = /^https:\/\/(dhammadana\.kr|www\.dhammadana\.kr|[a-z0-9-]+\.dhammadana\.pages\.dev)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
+const ALLOW = /^https:\/\/(dhammadana\.kr|www\.dhammadana\.kr|([a-z0-9-]+\.)?dhammadana\.pages\.dev)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 // 오류는 502 로 돌려주지 않음 — dhammadana.kr 에서는 Cloudflare 가 502 를 자기 'Bad gateway' 화면으로 바꿔 오류 글이 사라짐(2026-12-05)
 const J = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const day = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);   // 한국 날짜
@@ -54,7 +54,18 @@ async function countUp(env) {
   return { ok: true, lim, n: n + 1 };
 }
 
-export async function onRequestPost({ request, env }) {
+const CORS = o => (o && ALLOW.test(o)) ? { 'access-control-allow-origin': o, 'vary': 'origin' } : {};
+export function onRequestOptions({ request }) {
+  const o = request.headers.get('origin') || '';
+  if (!ALLOW.test(o)) return new Response(null, { status: 403 });
+  return new Response(null, { status: 204, headers: { ...CORS(o), 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type, x-user-key', 'access-control-max-age': '86400' } });
+}
+export async function onRequestPost(ctx) {
+  const res = await handle(ctx), o = ctx.request.headers.get('origin') || '';
+  for (const [k, v] of Object.entries(CORS(o))) res.headers.set(k, v);
+  return res;
+}
+async function handle({ request, env }) {
   const T0 = Date.now();   // 서버 시간 재기 — 화면에 '응답 시작 N초'로 보임 (느리다는 말이 있을 때 어디서 늦는지 보려고)
   const o = request.headers.get('origin') || '';
   if (o && !ALLOW.test(o)) return J({ err: 'origin' }, 403);

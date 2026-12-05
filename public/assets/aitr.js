@@ -80,7 +80,10 @@
     const h = { 'content-type': 'application/json' }; if (key) h['x-user-key'] = key;
     let r;
     for (let i = 0; ; i++) {
-      try { r = await fetch('/api/ai', { method: 'POST', headers: h, body: JSON.stringify(q) }); r._th = performance.now(); break; }
+      // dhammadana.kr 은 한국에서 홍콩(HKG) Cloudflare 로 이어져 Google 이 Gemini 를 막음 — dhammadana.pages.dev 는 서울(ICN)로 이어지므로
+      // 그 주소의 같은 서버로 보냄(같은 사이트 코드·같은 비밀 변수). 그쪽이 안 되면 두 번째는 이 주소로 (2026-12-05).
+      const url = (i === 0 && location.hostname.endsWith('dhammadana.kr')) ? 'https://dhammadana.pages.dev/api/ai' : '/api/ai';
+      try { r = await fetch(url, { method: 'POST', headers: h, body: JSON.stringify(q) }); r._th = performance.now(); break; }
       catch (e) { if (i) { const x = new Error('인터넷 연결이 끊겼습니다. 잠시 뒤 ‘다시’를 눌러 주세요.'); x.code = 'net'; throw x; } await new Promise(z => setTimeout(z, 800)); }
     }
     if (r.ok && /event-stream/.test(r.headers.get('content-type') || '')) {
