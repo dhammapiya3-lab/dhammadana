@@ -78,6 +78,8 @@ export function buildPrompt(q) {
   if (q.ko) parts.push(`[이 책의 한국어 번역 — 같은 자리의 기존 번역, 참고만]\n${cut(q.ko, AI_LIMIT.ko)}\n(기존 번역을 베끼지 말고 고른 원문을 새로 정확히 옮깁니다. 기존 번역과 뜻이 다르게 읽히는 곳이 있으면 용어 메모에 짧게 적습니다.)`);
   if (q.gloss) parts.push(`[용어집 — 빠알리 용어 출판사 번역어]\n${cut(q.gloss, AI_LIMIT.gloss)}`);
   if (mode === 'gr' && q.dpd) parts.push(`[DPD 사전 자료 — Digital Pāḷi Dictionary]\n${cut(q.dpd, AI_LIMIT.dpd)}`);
+  const pw = paliWords(q.text, q.lang);
+  if (pw.length) parts.push(`[빠알리 음역 표 — 규칙표대로 컴퓨터가 정한 것. 이 낱말을 이름·음역으로 옮길 때는 반드시 이 꼴 그대로 쓰고, 뜻이 있는 말(kumāra 왕자·소년, nibbāna 열반 등)은 뜻으로 옮깁니다]\n${pw.map(x => `${x.w} = ${x.k}`).join('\n')}`);
   parts.push(`[고른 원문]\n${cut(q.text, AI_LIMIT.text)}`);
   parts.push(mode === 'gr' ? '위 원문을 번역하고 문법을 분석해 주세요.' : '위 원문을 번역해 주세요.');
   return { system: RULES + '\n\n' + (mode === 'gr' ? OUT_GR : OUT_TR), user: parts.join('\n\n') };
@@ -147,4 +149,130 @@ export function geminiText(j, raw) {
   const c = j && j.candidates && j.candidates[0];
   const t = ((c && c.content && c.content.parts) || []).filter(x => x.text && !x.thought).map(x => x.text).join('');
   return raw ? t : t.trim();
+}
+
+// ── 빠알리 음역은 AI 에게 맡기지 않고 규칙표대로 컴퓨터가 정함 (운영자 요청, 2026-12-05 '모델에 상관없이 일관성 있게') ──
+// 아래 paliKo 는 app.js 의 PALI(사이트 '듣기'·오디오북의 음역)와 같은 코드 — 한쪽을 고치면 다른 쪽도 같게 고칠 것.
+export const paliKo = (() => {
+  const CHO = { 'ㄱ': 0, 'ㄲ': 1, 'ㄴ': 2, 'ㄷ': 3, 'ㄸ': 4, 'ㄹ': 5, 'ㅁ': 6, 'ㅂ': 7, 'ㅃ': 8, 'ㅅ': 9, 'ㅇ': 11, 'ㅈ': 12, 'ㅉ': 13, 'ㅊ': 14, 'ㅋ': 15, 'ㅌ': 16, 'ㅍ': 17, 'ㅎ': 18 };
+  const JONG = { '': 0, 'ㄱ': 1, 'ㄴ': 4, 'ㄹ': 8, 'ㅁ': 16, 'ㅂ': 17, 'ㅅ': 19, 'ㅇ': 21 };
+  const V = { a: [0, 2, 9], ā: [0, 2, 9], i: [20, 20, 16], ī: [20, 20, 16], u: [13, 17, 13], ū: [13, 17, 13], e: [5, 7, 15], o: [8, 12, 8] }; // [보통, y붙음, w붙음]
+  const ONSET = { k: 'ㄲ', kh: 'ㅋ', g: 'ㄱ', gh: 'ㄱ', c: 'ㅉ', ch: 'ㅊ', j: 'ㅈ', jh: 'ㅈ', 'ṭ': 'ㄸ', 'ṭh': 'ㅌ', 'ḍ': 'ㄷ', 'ḍh': 'ㄷ', t: 'ㄸ', th: 'ㅌ', d: 'ㄷ', dh: 'ㄷ', p: 'ㅃ', ph: 'ㅍ', b: 'ㅂ', bh: 'ㅂ', n: 'ㄴ', 'ṇ': 'ㄴ', 'ñ': 'ㄴ', m: 'ㅁ', y: 'ㅇ', r: 'ㄹ', l: 'ㄹ', 'ḷ': 'ㄹ', s: 'ㅅ', h: 'ㅎ', v: 'ㅇ', 'ṅ': 'ㅇ', 'ṃ': 'ㅇ' };
+  const CODA = { k: 'ㄱ', kh: 'ㄱ', g: 'ㄱ', gh: 'ㄱ', c: 'ㅅ', ch: 'ㅅ', j: 'ㅅ', jh: 'ㅅ', 'ṭ': 'ㅅ', 'ṭh': 'ㅅ', 'ḍ': 'ㅅ', 'ḍh': 'ㅅ', t: 'ㅅ', th: 'ㅅ', d: 'ㅅ', dh: 'ㅅ', s: 'ㅅ', p: 'ㅂ', ph: 'ㅂ', b: 'ㅂ', bh: 'ㅂ', n: 'ㄴ', 'ṇ': 'ㄴ', 'ñ': 'ㄴ', m: 'ㅁ', 'ṅ': 'ㅇ', 'ṃ': 'ㅇ', l: 'ㄹ', 'ḷ': 'ㄹ' };
+  const NASAL = new Set(['n', 'ṇ', 'ñ', 'm', 'ṅ', 'ṃ']);
+  const base = c => c.replace('h', '') || c;
+  const syl = (cho, jung, jong = '') => String.fromCharCode(0xAC00 + (CHO[cho] * 21 + jung) * 28 + JONG[jong]);
+  function units(w) {
+    const out = []; let i = 0;
+    while (i < w.length) {
+      const two = w.slice(i, i + 2), one = w[i];
+      if (V[one]) { out.push({ v: one }); i++; continue; }
+      if (two.length === 2 && two[1] === 'h' && ONSET[two]) { out.push({ c: two }); i += 2; continue; }
+      if (ONSET[one]) { out.push({ c: one }); i++; continue; }
+      return null; // 빨리어가 아닌 글자
+    }
+    return out;
+  }
+  function conv(word) {
+    const w = word.toLowerCase().normalize('NFC').replace(/ṁ/g, 'ṃ').replace(/vaṃs/g, 'vams'); // 스승 이름 -vaṃsa 는 '왐사' (사이트 결정)
+    const u = units(w); if (!u || !u.some(x => x.v)) return null;
+    const S = []; // {cho, jung, jong}
+    const plain = c => S.push({ cho: ONSET[c] === undefined ? 'ㅇ' : ONSET[c], jung: 18, jong: '' }); // 모음 없는 자음: '으'
+    let i = 0;
+    while (i < u.length) {
+      // 자음 묶음 모으기
+      const cl = []; while (i < u.length && u[i].c) cl.push(u[i++].c);
+      const vow = i < u.length ? u[i++].v : null;
+      let k = 0;
+      // 앞 음절 받침
+      if (S.length && cl.length) {
+        const prev = S[S.length - 1], c0 = cl[0];
+        if (cl.length === 1 && (c0 === 'l' || c0 === 'ḷ') && vow) prev.jong = prev.jong || 'ㄹ';           // 모음 사이 l: ㄹ 덧붙임
+        else if (c0 === 'ṃ' || c0 === 'ṅ') { prev.jong = 'ㅇ'; k = 1; }
+        else if (cl.length >= 2 && (base(c0) === base(cl[1]) || NASAL.has(c0) || c0 === 'l' || c0 === 'ḷ') && CODA[c0] && !(cl[1] === 'y' && !NASAL.has(c0) && base(c0) !== base(cl[1]))) {
+          if (base(c0) === 'y' || base(c0) === 'v') k = 1; else { prev.jong = CODA[c0]; k = 1; }
+        } else if (!vow && CODA[c0] && cl.length === 1) { prev.jong = CODA[c0]; k = 1; }
+      }
+      // 남은 자음: 마지막 하나는 첫소리, 그 앞은 '으' (단, 자음+y 는 합침)
+      const rest = cl.slice(k);
+      if (!vow) { rest.forEach(plain); break; }
+      let onset = 'ㅇ', glide = 0;
+      if (rest.length) {
+        let last = rest[rest.length - 1], before = rest.slice(0, -1);
+        if (last === 'y' && before.length) { last = before.pop(); glide = 1; }
+        else if (last === 'y') glide = 1;
+        else if (last === 'v') { glide = 2; if (before.length) { last = before.pop(); } else last = 'v'; }
+        else if (last === 'ñ' && 'aāeo'.includes(vow)) glide = 1;
+        before.forEach(plain);
+        onset = ONSET[last];
+      }
+      let jung = V[vow][glide];
+      if (glide === 2 && onset !== 'ㅇ') { // 자음+v: 자음에 '으'를 붙이고 와/위…
+        S.push({ cho: onset, jung: 18, jong: '' }); onset = 'ㅇ';
+      }
+      S.push({ cho: onset, jung, jong: '' });
+    }
+    return S.map(x => syl(x.cho, x.jung, x.jong)).join('');
+  }
+  return conv;
+})();
+// 원문에서 빠알리 낱말(이름·음역할 말) 뽑기: 빠알리어 원문이면 모든 로마자 낱말, 다른 말이면 발음 부호가 있는 낱말과
+// 빠알리처럼 생긴 대문자 낱말(모음으로 끝남, f·q·w·x·z 없음, 흔한 영어 낱말 아님)
+const EN_STOP = new Set('also into unto onto upon only once some this that there these those they then them their where were here have having gave give gone done none more more like made make take came come some same such sure true blue ago yet too two who into one nine three five there would could should therefore however because before after above about again among anyone anything everyone everything nothing something someone india asia china burma thailand sri lanka buddha'.split(' '));
+const PALI_LET = /^[a-zāīūṭḍṇṅñṃṁḷ]+$/i;
+export function paliWords(text, lang) {
+  const out = new Map();
+  for (const m of String(text || '').normalize('NFC').matchAll(/[A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ]+/g)) {
+    const w = m[0]; if (w.length < 3 || !PALI_LET.test(w)) continue;
+    const lw = w.toLowerCase(), mark = /[āīūṭḍṇṅñṃṁḷ]/i.test(w);
+    const ok = lang === 'pi' || mark || (/^[A-ZĀĪŪ]/.test(w) && /[aiuāīūoṃṁ]$/i.test(w) && !/[fqwxz]/i.test(w) && !EN_STOP.has(lw) && w.length >= 4);
+    if (!ok) continue;
+    const k = paliKo(w); if (k && !out.has(lw)) out.set(lw, { w, k });
+  }
+  return [...out.values()].slice(0, 60);
+}
+// 한글 음역끼리 견주는 열쇠: 받침을 빼고, 된소리·거센소리·예사소리를 같게, v(와·위·웨)와 ㅂ 을 같게, 겹모음을 홑모음으로
+const KCHO = 'ㄱㄱㄴㄷㄷㄹㅁㅂㅂㅅㅅㅇㅈㅈㅈㄱㄷㅂㅎ', KJ = 'ㅏㅐㅏㅐㅓㅔㅓㅔㅗㅏㅐㅔㅗㅜㅓㅔㅣㅜㅡㅣㅣ';
+const VW = { 9: ['ㅂ', 'ㅏ'], 10: ['ㅂ', 'ㅐ'], 14: ['ㅂ', 'ㅓ'], 15: ['ㅂ', 'ㅔ'], 16: ['ㅂ', 'ㅣ'] };
+function keyOf(h) {
+  let k = '';
+  for (const ch of h) {
+    const c = ch.charCodeAt(0) - 0xAC00; if (c < 0 || c > 11171) { k += ch; continue; }
+    const cho = Math.floor(c / 588), jung = Math.floor((c % 588) / 28);
+    let a = KCHO[cho], b = KJ[jung];
+    if (VW[jung]) { if (cho === 11 || cho === 7 || cho === 8) a = VW[jung][0]; b = VW[jung][1]; }
+    if (jung === 15 || jung === 10 || jung === 11) b = 'ㅔ';   // ㅞ·ㅙ·ㅚ → ㅔ (뤠 = 레)
+    k += a + b;
+  }
+  return k;
+}
+// AI 답의 음역을 표대로 바로잡기: ① '한글(로마자)' 짝 — 로마자의 규칙 음역과 소리가 거의 같은데 다르게 적었으면 바꿈
+// (뜻으로 옮긴 '열반(nibbāna)' 은 소리가 달라 그대로) ② 원문 빠알리 낱말의 바른 음역(3음절 넘게)과 소리 열쇠가 같은 다른 꼴을 글 전체에서 바꿈
+export function fixPali(t, text, lang) {
+  let s = String(t || ''); const words = paliWords(text, lang);
+  const wrong = new Map();   // 틀린 꼴 → 바른 꼴
+  s = s.replace(/([가-힣]+(?: [가-힣]+)*)\(([A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ' -]{3,60})\)/g, (m, h, r) => {
+    const parts = r.trim().split(/[\s-]+/), ko = parts.map(w => PALI_LET.test(w) ? paliKo(w) : null);
+    if (ko.some(x => !x)) return m;
+    const hs = h.split(' '), take = hs.slice(-parts.length), good = ko.join(' ');
+    if (take.join(' ') === good || take.length !== parts.length) {
+      const one = ko.join(''), last = hs[hs.length - 1];
+      if (last !== one && keyOf(last) === keyOf(one)) { wrong.set(last, one); return hs.slice(0, -1).concat(one).join(' ') + '(' + r + ')'; }
+      return m;
+    }
+    if (keyOf(take.join('')) !== keyOf(ko.join(''))) return m;
+    take.forEach((x, i) => { if (x !== ko[i] && x.length >= 2) wrong.set(x, ko[i]); });
+    return hs.slice(0, -parts.length).concat(ko).join(' ') + '(' + r + ')';
+  });
+  for (const { k } of words) if (k.length >= 3) {
+    const key = keyOf(k);
+    s = s.replace(/[가-힣]+/g, tok => {
+      for (let n = Math.min(tok.length, k.length + 1); n >= Math.max(3, k.length - 1); n--) {
+        const head = tok.slice(0, n); if (head !== k && keyOf(head) === key) return k + tok.slice(n);
+      }
+      return tok;
+    });
+  }
+  for (const [a, b] of wrong) s = s.replace(new RegExp('(^|[^가-힣])' + a, 'g'), '$1' + b);
+  return s;
 }
