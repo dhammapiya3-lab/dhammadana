@@ -70,10 +70,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "file",
-        "url": "pdf/DL-0055/DL-0055_1판.pdf",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0055/DL-0055_1판.pdf"
       },
       "pdf_print": {
         "mode": "none",
