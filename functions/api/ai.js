@@ -115,7 +115,7 @@ async function handle({ request, env }) {
     }
     if (loc) break;
     if (!r || r.status === 400) continue;
-    if (r.status === 404) { last = `모델 ${m} 없음`; continue; }   // 모델 이름이 바뀌면 다음 후보로
+    if (r.status === 404) { last = `모델 ${m} 없음`; if (!own) await skipSet(env, sk, m); continue; }   // 모델 이름이 바뀌면 다음 후보로
     if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; continue; }   // 바쁘면 다음 모델로
     if (r.status === 429) { tr.push((await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 160)); q429 = true; last = 'quota'; if (!own) await skipSet(env, sk, m); continue; }   // Gemini 무료 한도는 모델마다 따로라 다음 모델부터, 다 차면 아래에서 예비 모델(Nemotron)로
     if (!r.ok) { const j = await r.json().catch(() => ({})); return J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 424); }
