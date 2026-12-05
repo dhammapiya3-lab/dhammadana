@@ -1211,7 +1211,7 @@ function renderReader() {
     <div class="panel" id="p-uledit"><h5>밑줄</h5><div class="quote" id="ulText" style="font-size:13.5px"></div>
       <div class="row"><input id="ulNote" placeholder="메모 한 줄" aria-label="밑줄 메모" style="flex:1;height:34px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:var(--paper)"></div>
       <div class="row"><button class="tbtn" id="ulSave">메모 저장</button>${R.noCopy ? '' : '<button class="tbtn" id="ulCopy">출처와 함께 복사</button>'}<button class="tbtn" id="ulDel">밑줄 지우기</button></div></div>
-    <div class="sel-pop" id="selPop" role="toolbar" aria-label="고른 글"><button id="selUl">밑줄 긋기</button><button id="selNote">밑줄+메모</button>${R.noCopy ? '' : '<button id="selCopy">복사</button>'}<button id="selShare">공유</button>${R.pages.some(x => x.text) ? '<button id="selPlay">▶ 여기부터 TTS 듣기</button>' : ''}${R.ab ? '<button id="selAb">🎧 여기부터 오디오북</button>' : ''}</div>
+    <div class="sel-pop" id="selPop" role="toolbar" aria-label="고른 글"><button id="selUl">밑줄 긋기</button><button id="selNote">밑줄+메모</button>${R.noCopy ? '' : '<button id="selCopy">복사</button>'}<button id="selShare">공유</button>${R.pages.some(x => x.text) ? '<button id="selPlay">▶ 여기부터 TTS 듣기</button>' : ''}${R.ab ? '<button id="selAb">🎧 여기부터 오디오북</button>' : ''}<button id="selAi" class="sel-ai">🌐 AI 번역</button><button id="selAiG" class="sel-ai">📖 문법 분석과 함께 번역</button></div>
     <div class="panel" id="p-bm"><h5>내 책갈피</h5><ul>${bms().map((m, k) => `<li><span><a class="link" href="/read/${m.id}/${m.p}">『${esc(m.t)}』 ${esc(m.pl || m.p)}쪽</a>${m.note ? `<br><span class="muted small">${esc(m.note)}</span>` : ''}</span><button class="link" data-bmdel="${k}" aria-label="책갈피 지우기">지우기</button></li>`).join('') || '<li class="muted">아직 책갈피가 없습니다.</li>'}</ul>
       <div class="row" style="margin-top:12px"><input id="bmNote" placeholder="이 쪽에 한 줄 메모" aria-label="책갈피 메모" style="flex:1;height:34px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:var(--paper)"><button class="tbtn" id="bmSave">저장</button></div>
       <p class="note">회원가입 없이 이 기기의 브라우저에만 저장됩니다. 다른 기기로 옮길 때는 내 서재의 ‘옮기기’를 쓰세요.</p></div>
@@ -1652,8 +1652,11 @@ function bindReader() {
     if (!s || s.isCollapsed || !s.toString().trim()) { if (!pop._hold) pop.classList.remove('show'); return; }
     const node = s.anchorNode && (s.anchorNode.nodeType === 1 ? s.anchorNode : s.anchorNode.parentElement); const sp0 = selParaOf(node), para = sp0 && sp0.el;
     const head = !para && node && node.closest('.ch-head');   // 장 제목을 골라도 창을 띄움 — 듣기만 (운영자 요청, 2026-11-12)
-    if (!(para && body.contains(para)) && !(head && body.contains(head))) { pop.classList.remove('show'); return; }
-    pop.classList.toggle('on-head', !!head);
+    const orig = !para && !head && node && node.closest('.par-or, .ps-o');   // 원서 글을 고르면 AI 번역 단추만 (운영자 요청, 2026-12-05)
+    if (!(para && body.contains(para)) && !(head && body.contains(head)) && !(orig && body.contains(orig))) { pop.classList.remove('show'); return; }
+    pop.classList.toggle('on-head', !!head); pop.classList.toggle('on-orig', !!orig);
+    pop.classList.toggle('ai-on', aiTextOk(s.toString()));
+    pop._ai = aiCtx(s.toString(), node, orig);
     const z = bodyZoom(), r = s.getRangeAt(0).getBoundingClientRect(), pw = (pop.offsetWidth || 240) * z, ph = 46 * z;
     pop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) / z + 'px';
     // 휴대폰은 위쪽에 기기 자체의 복사 메뉴가 뜨므로 아래쪽에 둠
@@ -1701,6 +1704,7 @@ function bindReader() {
   };
   if ($('#selCopy')) $('#selCopy').onclick = () => { const d = $('#selPop')._sel; if (d) copy(`“${d.text}” — ${R.by}, 『${R.title}』 ${plabel(d.p) || d.p}쪽 (${SITE})`, '고른 글을 출처와 함께 복사했습니다'); $('#selPop').classList.remove('show'); };
   $('#selShare').onclick = () => { const d = $('#selPop')._sel; $('#selPop').classList.remove('show'); if (d) openShare(d, plabel(d.p)); };
+  $('#selAi').onclick = () => aiOpen('tr'); $('#selAiG').onclick = () => aiOpen('gr');
   $$('u.ul', el).forEach(u => u.onclick = e => { e.stopPropagation(); openUl(+u.dataset.hid); });
 }
 // 카카오톡 공유 (카카오 JavaScript SDK, 설정의 kakao_js_key)
@@ -4260,4 +4264,34 @@ function sPageInit() {
     else { toast('다음 문장'); if (TT.jump) TT.jump(1); }
   }, { passive: true, capture: true });
 })();
+// ── AI 번역 도우미 (운영자 요청, 2026-12-05 — 원서 대조 화면에서 영어·빠알리어·미얀마어 등을 고르면 번역·문법 분석) ──
+// 화면·AI 부르기는 public/assets/aitr.js(처음 누를 때만 받음), 지시문은 aiprompt.js, 서버는 functions/api/ai.js.
+// 단추는 고른 글에 한글이 아닌 글자(로마자·미얀마 문자·태국 문자 등)가 있을 때만 보임. 원서 칸을 고르면 AI 단추만.
+function aiTextOk(t) { const x = String(t || '').replace(/[\s\d\p{P}\p{S}]/gu, ''); if (!x) return false; const ko = (x.match(/[가-힣ㄱ-ㆎ]/g) || []).length; return ko / x.length < 0.5; }
+function aiLangOf(t, orig) {
+  if (/[က-႟]/.test(t)) return 'my'; if (/[฀-๿]/.test(t)) return 'th'; if (/[඀-෿]/.test(t)) return 'si';
+  const l = orig && (orig.lang || (orig.closest('[lang]') || {}).lang); return /^(en|pi|my|th|si)$/.test(l || '') ? l : '';
+}
+function aiCtx(text, node, orig) {
+  const t = String(text || '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+  let ko = '';
+  try {
+    if (orig) {
+      const row = orig.closest('.ps');
+      if (row) { const k = row.querySelector('.ps-k'); ko = k ? (k.innerText || k.textContent) : ''; }
+      else {
+        const box = orig.closest('.par-or'), D = box && R.parDs && R.parDs[box.lang], g = D && D.groups[+box.dataset.g];
+        if (g) ko = (g.ko || []).map(k => { const [n, x] = String(k).split(':'); const e = $(`#rBody [data-pg="${n}"][data-s="${x}"]`); return e ? (e.innerText || e.textContent) : ''; }).join('\n');
+      }
+    }
+  } catch (e) {}
+  return { text: t, lang: aiLangOf(t, orig), book: `『${R.title}』 ${R.by || ''}`.trim(), ko: ko.trim() };
+}
+let aiLoad = null;
+function aiOpen(mode) {
+  const pop = $('#selPop'), q = pop && pop._ai; if (!q || !q.text) return;
+  pop.classList.remove('show'); window.ddToast = toast;
+  (aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261205a'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })))
+    .then(() => window.ddAI.open({ ...q, mode }), () => toast('AI 번역 도우미를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요'));
+}
 })();

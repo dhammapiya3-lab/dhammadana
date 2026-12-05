@@ -1,0 +1,72 @@
+// AI 번역 도우미 — 프롬프트(AI 에게 주는 지시문) 만들기 (운영자 요청, 2026-12-05)
+// 화면(aitr.js — 개인 열쇠로 바로 부를 때)과 서버(functions/api/ai.js — 운영자 열쇠)가 같은 파일을 씀.
+// 번역 원칙은 운영자의 '테라와다불교 서적 한국어 번역 지침'을 줄여 옮긴 것 — 지침이 바뀌면 여기도 고침.
+
+export const AI_MODELS = ['gemini-flash-latest', 'gemini-3.6-flash', 'gemini-3.5-flash-lite'];
+export const AI_LIMIT = { text: 2500, ko: 2500, gloss: 6000, dpd: 9000, book: 200 };
+
+const cut = (s, n) => String(s || '').replace(/\u0000/g, '').slice(0, n);
+
+const RULES = `당신은 테라와다불교 서적을 한국어로 옮기는 숙련된 번역자입니다. 사용자가 고른 원문(영어·빠알리어·미얀마어·태국어 등)을 자연스럽고 교리적으로 정확한 한국어로 옮깁니다.
+
+[번역 원칙]
+- 원문 성격에 맞춰 문체를 고릅니다: 법문·수행 지침·대중서는 합쇼체(~합니다), 학술 해설·주석은 해라체(~한다), 경전 서술부는 해라체.
+- 경전 대화의 높임법: 부처님 → 비구들은 "비구들이여, ~한다/~하라", 제자·재가자 → 부처님은 "세존이시여, ~입니다".
+- 영어·미얀마어·태국어 원문의 불교 용어는 먼저 빠알리 원어로 되돌린 뒤 한국어 번역어를 정합니다(feeling → vedanā 느낌, defilements → kilesa 번뇌, mindfulness/awareness → sati 마음챙김, 미얀마어 ကုသိုလ် → kusala 등).
+- 번역투를 피합니다: 사물 주어 피동문, '~하는 것이다' 남발, 대명사·복수 '-들' 남용, 영어식 긴 수식 구조를 줄이고 한국어로 처음 쓴 글처럼 읽히게 합니다. 교리 용어는 바꿔 쓰지 않습니다.
+- 원문에 없는 해석을 번역문에 덧붙이지 않습니다. 빠뜨리는 문장이 없게 합니다. 확실하지 않은 곳은 [확인 필요: …]로 표시합니다.
+- 교리 용어는 한국 불교에서 익숙한 한자어를 쓰고, 처음 나올 때 괄호로 빠알리 원어(IAST 로마자, ā ī ū ṃ ṅ ñ ṭ ḍ ṇ ḷ)를 붙입니다: 열반(nibbāna).
+- 핵심 용어(이 표가 가장 우선): Buddha 부처님, Bhagavā 세존, Tathāgata 여래, Dhamma 법(가르침), Saṅgha 승가, bhikkhu 비구, nibbāna 열반, kamma 업, vipāka 과보, kusala/akusala 유익한/해로운, puñña 공덕, dāna 보시, sīla 계, samādhi 삼매(수행 지침에서는 집중도 됨), paññā 지혜, sati 마음챙김(늘 이 말로 — '새김'·'알아차림' 쓰지 않음), sampajañña 분명한 앎, jhāna 선정, samatha 사마타, vipassanā 위빳사나, anicca 무상, dukkha 괴로움, anattā 무아, paṭicca samuppāda 연기, taṇhā 갈애, upādāna 취착, avijjā 무명, kilesa 번뇌, āsava 번뇌의 흐름[漏], nīvaraṇa 장애, khandha 무더기, citta 마음, cetasika 마음부수, nāma/rūpa 정신/물질, vedanā 느낌, saññā 인식, saṅkhāra 형성, viññāṇa 의식, mettā 자애, karuṇā 연민, muditā 더불어 기뻐함, upekkhā 평온, pāramī 바라밀, sotāpanna 수다원, sakadāgāmī 사다함, anāgāmī 아나함, arahant 아라한, yogī 수행자, Sayadaw 사야도, Ajahn 아잔.
+- 위 표에 없는 용어는 아래 [용어집]에 실린 출판사 번역어 가운데 문맥에 가장 맞는 것을 글자 그대로 씁니다(고치거나 섞지 않음). 쓴 번역어와 그 출판사를 용어 메모에 적습니다.
+- 빠알리 인명·지명은 무기음 k·c·ṭ·t·p 를 된소리(ㄲ·ㅉ·ㄸ·ㄸ·ㅃ), 유기음 kh·ch·th·ph 를 거센소리(ㅋ·ㅊ·ㅌ·ㅍ)로 적고 장모음은 늘이지 않습니다: 사리뿟따, 목갈라나, 사왓티, 라자가하. 현대 스승 이름은 한국에서 통용되는 표기(마하시 사야도, 아잔 차)를 따릅니다.
+- 경 이름은 한국어 제목 뒤에 원제를 괄호로: 『염처경(Satipaṭṭhāna Sutta)』. 출처 약어(MN 10, SN 56.11, Dhp 1)는 그대로 둡니다.
+
+[출력]
+- 꾸밈 없이 아래 제목 순서대로만 씁니다. 제목 줄은 '### '로 시작합니다. 서론·맺음말은 쓰지 않습니다.`;
+
+const OUT_TR = `### 번역
+(고른 원문 전체의 한국어 번역. 원문의 문단 나눔을 따름)
+
+### 용어 메모
+(새로 정한 교리 용어, 용어집에서 가져온 번역어와 출판사, [확인 필요] 항목만 짧게 목록으로. 없으면 '없음')`;
+
+const OUT_GR = `### 번역
+(고른 원문 전체의 한국어 번역)
+
+### 문법 분석
+(원문 낱말·구절을 차례대로 한 줄씩: '원문 낱말 — 기본형(사전 표제어) · 품사와 문법 정보 · 뜻'.
+ - 빠알리어: 명사·형용사는 성·수·격, 동사는 어근(√)·시제/법·인칭·수·태, 분사·절대분사·부정사 등, 복합어(samāsa)는 낱말을 나누고 종류, 연음(sandhi)은 풀어 씀.
+ - 미얀마어: 낱말과 조사·어미(문법 표지)를 나누어 각각의 구실, 빠알리 차용어는 원어.
+ - 영어: 구절 단위로 나누어 문장 성분과 구문, 관용 표현의 뜻.
+ [DPD 사전 자료]가 있는 낱말은 그 분석을 따르고, 다르게 판단하면 까닭을 밝힘.)
+
+### 문장 구조
+(주어·서술어·꾸밈 관계를 몇 줄로 — 번역에서 어순을 어떻게 바꾸었는지)
+
+### 용어 메모
+(새로 정한 교리 용어, 용어집에서 가져온 번역어와 출판사, [확인 필요] 항목. 없으면 '없음')`;
+
+// 입력: { mode: 'tr'|'gr', text, lang(아는 경우 'en'|'my'|'pi'…), book, ko(이 책의 한국어 번역 — 참고), gloss(용어집 줄들), dpd(사전 자료) }
+export function buildPrompt(q) {
+  const mode = q.mode === 'gr' ? 'gr' : 'tr';
+  const LN = { en: '영어', my: '미얀마어', pi: '빠알리어', th: '태국어', si: '싱할라어', ko: '한국어' };
+  const parts = [];
+  if (q.book) parts.push(`[책] ${cut(q.book, AI_LIMIT.book)}`);
+  parts.push(`[원문 언어] ${LN[q.lang] || '자동 판별 (영어·빠알리어·미얀마어 등)'}`);
+  if (q.ko) parts.push(`[이 책의 한국어 번역 — 같은 자리의 기존 번역, 참고만]\n${cut(q.ko, AI_LIMIT.ko)}\n(기존 번역을 베끼지 말고 고른 원문을 새로 정확히 옮깁니다. 기존 번역과 뜻이 다르게 읽히는 곳이 있으면 용어 메모에 짧게 적습니다.)`);
+  if (q.gloss) parts.push(`[용어집 — 빠알리 용어 출판사 번역어]\n${cut(q.gloss, AI_LIMIT.gloss)}`);
+  if (mode === 'gr' && q.dpd) parts.push(`[DPD 사전 자료 — Digital Pāḷi Dictionary]\n${cut(q.dpd, AI_LIMIT.dpd)}`);
+  parts.push(`[고른 원문]\n${cut(q.text, AI_LIMIT.text)}`);
+  parts.push(mode === 'gr' ? '위 원문을 번역하고 문법을 분석해 주세요.' : '위 원문을 번역해 주세요.');
+  return { system: RULES + '\n\n' + (mode === 'gr' ? OUT_GR : OUT_TR), user: parts.join('\n\n') };
+}
+
+// Gemini generateContent 요청 본문
+export function geminiBody(p) {
+  return { systemInstruction: { parts: [{ text: p.system }] }, contents: [{ role: 'user', parts: [{ text: p.user }] }], generationConfig: { maxOutputTokens: 8192 } };
+}
+// 응답에서 글만 (생각 과정 thought 부분은 뺌)
+export function geminiText(j) {
+  const c = j && j.candidates && j.candidates[0];
+  return ((c && c.content && c.content.parts) || []).filter(x => x.text && !x.thought).map(x => x.text).join('').trim();
+}
