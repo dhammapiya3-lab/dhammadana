@@ -37,8 +37,8 @@ const RULES = `당신은 테라와다불교 서적을 한국어로 옮기는 숙
 - 위 표에 없는 용어는 아래 [용어집]에 실린 출판사 번역어 가운데 문맥에 가장 맞는 것을 글자 그대로 씁니다(고치거나 섞지 않음).
 - 용어 메모에는 출처·출판사·단체 이름이나 '(기본 용어)' 같은 꼬리표를 쓰지 않습니다. '낱말: 번역어'만 적습니다.
 - 빠알리 인명·지명·음역어는 아래 음역 규칙을 지킵니다. 영어·산스끄리뜨식 관습 표기(고타마·사리푸트라·카사파·사밧티·싯다르타·니르바나)를 쓰지 않습니다 — 관습 표기가 떠오르면 빠알리 원어 글자로 다시 옮깁니다.
-  음역 규칙: k ㄲ, kh ㅋ, g·gh ㄱ / c ㅉ, ch ㅊ, j·jh ㅈ / ṭ·t ㄸ, ṭh·th ㅌ, ḍ·d·ḍh·dh ㄷ / p ㅃ, ph ㅍ, b·bh ㅂ / m ㅁ, n·ṇ ㄴ, ñ 냐·녀·뇨 / y 야·여·요 / r ㄹ / l·ḷ ㄹ(모음 사이는 앞 음절 받침 ㄹ + ㄹ) / v 와·위·웨(va 와, vi 위, ve 웨) / s ㅅ, h ㅎ / ṃ·ṁ 은 받침(뒤 자음에 따라 ㅇ·ㄴ·ㅁ, 끝이면 ㅇ). 겹자음은 앞 음절 받침으로(kk·kkh ㄱ, tt·tth·cc·cch ㅅ, pp·pph ㅂ, ll ㄹ, mm ㅁ, nn·ññ ㄴ). 장모음(ā ī ū)은 늘이지 않고, e 에, o 오.
-  보기: Gotama 고따마(고타마 아님), Sāriputta 사리뿟따, Moggallāna 목갈라나, Kassapa 깟사빠, Sāvatthī 사왓티, Rājagaha 라자가하, Siddhattha 싯닷타, Ānanda 아난다, Koṇḍañña 꼰단냐, Vesālī 웨살리, Isipatana 이시빠따나, Uruvelā 우루웰라. 'bho Gotama' 같은 부름말은 '고따마 존자시여'·'고따마 스승님이시여'. 현대 스승 이름은 한국에서 통용되는 표기(마하시 사야도, 아잔 차)를 따릅니다.
+  음역 규칙: k ㄲ, kh ㅋ, g·gh ㄱ / c ㅉ, ch ㅊ, j·jh ㅈ / ṭ·t ㄸ, ṭh·th ㅌ, ḍ·d·ḍh·dh ㄷ / p ㅃ, ph ㅍ, b·bh ㅂ / m ㅁ, n·ṇ ㄴ, ñ 냐·녀·뇨 / y 야·여·요 / r ㄹ / l·ḷ ㄹ(모음 사이는 앞 음절 받침 ㄹ + ㄹ) / v 와·위·웨(va 와, vi 위, ve 웨) / s ㅅ, h ㅎ / ṃ·ṁ 은 받침(뒤 자음에 따라 ㅇ·ㄴ·ㅁ, 끝이면 ㅇ). 겹자음은 앞 음절 받침으로(kk·kkh·gg·ggh ㄱ, tt·tth·ṭṭ·ṭṭh·dd·ddh·cc·cch·jj·jjh·ss ㅅ, pp·pph·bb·bbh ㅂ, ll ㄹ, mm ㅁ, nn·ṇṇ·ññ ㄴ). s 는 늘 ㅅ — ㅆ 을 쓰지 않습니다(쏘·싸 아님). 장모음(ā ī ū)은 늘이지 않고, e 에, o 오.
+  보기: Gotama 고따마(고타마 아님), Sāriputta 사리뿟따, Moggallāna 목갈라나, Kassapa 깟사빠, Sāvatthī 사왓티, Rājagaha 라자가하, Siddhattha 싯닷타, Ānanda 아난다, Koṇḍañña 꼰단냐, Vesālī 웨살리, Isipatana 이시빠따나, Uruvelā 우루웰라. Jāṇussoṇi 자눗소니, Majjhima Nikāya 맛지마 니까야, Dīgha Nikāya 디가 니까야, Saṃyutta Nikāya 상윳따 니까야, Aṅguttara Nikāya 앙굿따라 니까야, Khuddaka Nikāya 쿳다까 니까야, Dhammapada 담마빠다, Sutta Nipāta 숫따 니빠따, Bhayabherava Sutta 두려움과 공포 경. 'bho Gotama' 같은 부름말은 '고따마 존자시여'·'고따마 스승님이시여'. 현대 스승 이름은 한국에서 통용되는 표기(마하시 사야도, 아잔 차)를 따릅니다.
 - 경 이름은 한국어 제목 뒤에 원제를 괄호로: 『염처경(Satipaṭṭhāna Sutta)』. 출처 약어(MN 10, SN 56.11, Dhp 1)는 그대로 둡니다.
 
 [출력]
