@@ -1483,7 +1483,10 @@ function bindReader() {
       try { await parLoad(); } catch (e) { toast('원서를 불러오지 못했습니다'); return; }
       toast('대조본: ' + parSel().map(x => PAR_LN[x] || x).join(' · '));
     }
-    R.i = n - 1; stopSpeak(false); renderReader(); if (k >= 0) $('#p-find').classList.add('open');  // 쪽으로 가기는 찾기 창을 닫고 그 쪽 첫머리로
+    // 휴대폰처럼 찾기 창이 화면을 거의 다 덮으면 창을 닫고 찾은 곳을 보여 줌 — 다시 '찾기'를 누르면 결과와 보던 자리 그대로 (운영자 요청, 2026-12-05)
+    const fp0 = $('#p-find'), cover = fp0 && fp0.getBoundingClientRect().width > innerWidth * 0.6; R.findScroll = fp0 ? fp0.scrollTop : 0;
+    R.i = n - 1; stopSpeak(false); renderReader(); if (k >= 0 && !cover) { const fp = $('#p-find'); fp.classList.add('open'); fp.scrollTop = R.findScroll; }  // 쪽으로 가기는 찾기 창을 닫고 그 쪽 첫머리로
+    if (cover) $('#reader').classList.add('chrome-off');
     if (k < 0) { const t = $('#pm-' + n); if (t) { t.scrollIntoView({ block: 'start' }); t.classList.add('found'); setTimeout(() => t.classList.remove('found'), 1800); } return; }
     const ft = R.findTerms; if (pgo) R.findTerms = [];   // 원서 쪽으로 가기: 찾은 말 표시 없이 그 원서 문단을 가운데에
     findAt(n, k, b.dataset.o != null ? +b.dataset.o : null, b.dataset.ng != null ? `#rBody .par-note[data-ng="${b.dataset.ng}"]` : null, ol); R.findTerms = ft;
@@ -3254,6 +3257,7 @@ function openPanel(name, toggle) {
   $$('.panel', el).forEach(x => x.classList.remove('open'));
   if (o && toggle) return true;
   el.classList.remove('chrome-off'); p.classList.add('open');
+  if (name === 'find' && R && R.findScroll) p.scrollTop = R.findScroll;   // 휴대폰: 찾은 곳을 보고 돌아오면 보던 결과 자리 그대로
   setTimeout(() => { const t = name === 'find' ? $('#findQ') : $('h5', p); if (!t) return; if (t.tagName === 'H5') t.tabIndex = -1; try { t.focus({ preventScroll: true }); } catch (e) {} }, 40);
   return true;
 }
