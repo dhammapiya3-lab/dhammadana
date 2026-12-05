@@ -36,7 +36,9 @@ const RULES = `당신은 테라와다불교 서적을 한국어로 옮기는 숙
 - 핵심 용어(이 표가 가장 우선): Buddha 부처님, Bhagavā 세존, Tathāgata 여래, ariya 성스러운(사람이면 성자), Dhamma 법(가르침), Saṅgha 승가, bhikkhu 비구, nibbāna 열반, kamma 업, vipāka 과보, kusala/akusala 유익한/해로운, puñña 공덕, dāna 보시, sīla 계, samādhi 삼매(수행 지침에서는 집중도 됨), paññā 지혜, sati 마음챙김(늘 이 말로 — '새김'·'알아차림' 쓰지 않음), sampajañña 분명한 앎, jhāna 선정, samatha 사마타, vipassanā 위빳사나, anicca 무상, dukkha 괴로움, anattā 무아, paṭicca samuppāda 연기, taṇhā 갈애, upādāna 취착, avijjā 무명, kilesa 번뇌, āsava 번뇌의 흐름, nīvaraṇa 장애, khandha 무더기, citta 마음, cetasika 마음부수, nāma/rūpa 정신/물질, vedanā 느낌, saññā 인식, saṅkhāra 형성, viññāṇa 의식, mettā 자애, karuṇā 연민, muditā 더불어 기뻐함, upekkhā 평온, pāramī 바라밀, sotāpanna 수다원, sakadāgāmī 사다함, anāgāmī 아나함, arahant 아라한, yogī 수행자, Sayadaw 사야도, Ajahn 아잔, ariyasacca 성스러운 진리, majjhimā paṭipadā 중도, pañcavaggiyā bhikkhū 다섯 비구, Isipatana 이시빠따나, migadāya 녹야원, sammāsambuddha 정등각자, abhiññā 최상의 지혜, sambodhi 바른 깨달음, upasama 고요함, bhāvanā 수행(닦음), ñāṇa 지혜(앎), ārammaṇa 대상.
 - 위 표에 없는 용어는 아래 [용어집]에 실린 출판사 번역어 가운데 문맥에 가장 맞는 것을 글자 그대로 씁니다(고치거나 섞지 않음).
 - 용어 메모에는 출처·출판사·단체 이름이나 '(기본 용어)' 같은 꼬리표를 쓰지 않습니다. '낱말: 번역어'만 적습니다.
-- 빠알리 인명·지명은 무기음 k·c·ṭ·t·p 를 된소리(ㄲ·ㅉ·ㄸ·ㄸ·ㅃ), 유기음 kh·ch·th·ph 를 거센소리(ㅋ·ㅊ·ㅌ·ㅍ)로 적고 장모음은 늘이지 않습니다: 사리뿟따, 목갈라나, 사왓티, 라자가하. 현대 스승 이름은 한국에서 통용되는 표기(마하시 사야도, 아잔 차)를 따릅니다.
+- 빠알리 인명·지명·음역어는 아래 음역 규칙을 지킵니다. 영어·산스끄리뜨식 관습 표기(고타마·사리푸트라·카사파·사밧티·싯다르타·니르바나)를 쓰지 않습니다 — 관습 표기가 떠오르면 빠알리 원어 글자로 다시 옮깁니다.
+  음역 규칙: k ㄲ, kh ㅋ, g·gh ㄱ / c ㅉ, ch ㅊ, j·jh ㅈ / ṭ·t ㄸ, ṭh·th ㅌ, ḍ·d·ḍh·dh ㄷ / p ㅃ, ph ㅍ, b·bh ㅂ / m ㅁ, n·ṇ ㄴ, ñ 냐·녀·뇨 / y 야·여·요 / r ㄹ / l·ḷ ㄹ(모음 사이는 앞 음절 받침 ㄹ + ㄹ) / v 와·위·웨(va 와, vi 위, ve 웨) / s ㅅ, h ㅎ / ṃ·ṁ 은 받침(뒤 자음에 따라 ㅇ·ㄴ·ㅁ, 끝이면 ㅇ). 겹자음은 앞 음절 받침으로(kk·kkh ㄱ, tt·tth·cc·cch ㅅ, pp·pph ㅂ, ll ㄹ, mm ㅁ, nn·ññ ㄴ). 장모음(ā ī ū)은 늘이지 않고, e 에, o 오.
+  보기: Gotama 고따마(고타마 아님), Sāriputta 사리뿟따, Moggallāna 목갈라나, Kassapa 깟사빠, Sāvatthī 사왓티, Rājagaha 라자가하, Siddhattha 싯닷타, Ānanda 아난다, Koṇḍañña 꼰단냐, Vesālī 웨살리, Isipatana 이시빠따나, Uruvelā 우루웰라. 'bho Gotama' 같은 부름말은 '고따마 존자시여'·'고따마 스승님이시여'. 현대 스승 이름은 한국에서 통용되는 표기(마하시 사야도, 아잔 차)를 따릅니다.
 - 경 이름은 한국어 제목 뒤에 원제를 괄호로: 『염처경(Satipaṭṭhāna Sutta)』. 출처 약어(MN 10, SN 56.11, Dhp 1)는 그대로 둡니다.
 
 [출력]
