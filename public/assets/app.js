@@ -1656,6 +1656,7 @@ function bindReader() {
     if (!(para && body.contains(para)) && !(head && body.contains(head)) && !(orig && body.contains(orig))) { pop.classList.remove('show'); return; }
     pop.classList.toggle('on-head', !!head); pop.classList.toggle('on-orig', !!orig);
     pop.classList.toggle('ai-on', aiTextOk(s.toString()));
+    if (pop.classList.contains('ai-on')) aiPre();   // 단추가 보이면 도우미·용어집을 미리 받아 둠(누를 때 빨리)
     pop._ai = aiCtx(s.toString(), node, orig);
     const z = bodyZoom(), r = s.getRangeAt(0).getBoundingClientRect(), pw = (pop.offsetWidth || 240) * z, ph = 46 * z;
     pop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) / z + 'px';
@@ -4288,10 +4289,11 @@ function aiCtx(text, node, orig) {
   return { text: t, lang: aiLangOf(t, orig), book: `『${R.title}』 ${R.by || ''}`.trim(), ko: ko.trim() };
 }
 let aiLoad = null;
+function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261205b'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
 function aiOpen(mode) {
   const pop = $('#selPop'), q = pop && pop._ai; if (!q || !q.text) return;
   pop.classList.remove('show'); window.ddToast = toast;
-  (aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261205a'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })))
+  aiPre()
     .then(() => window.ddAI.open({ ...q, mode }), () => toast('AI 번역 도우미를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요'));
 }
 })();

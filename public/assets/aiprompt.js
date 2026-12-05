@@ -62,11 +62,36 @@ export function buildPrompt(q) {
 }
 
 // Gemini generateContent 요청 본문
-export function geminiBody(p) {
-  return { systemInstruction: { parts: [{ text: p.system }] }, contents: [{ role: 'user', parts: [{ text: p.user }] }], generationConfig: { maxOutputTokens: 8192 } };
+// 빠르게 (운영자 요청, 2026-12-05 '번역이 너무 느림'): 생각(thinking)은 낮게 — Gemini 3 Flash 는 처음 값이 '중간'이라 답이 늦음.
+// think=false 면 thinkingConfig 를 빼고 보냄(모델이 이 설정을 받지 않을 때 다시 보내는 용).
+export function geminiBody(p, think = true) {
+  const gc = { maxOutputTokens: 8192 };
+  if (think) gc.thinkingConfig = { thinkingLevel: 'low' };
+  return { systemInstruction: { parts: [{ text: p.system }] }, contents: [{ role: 'user', parts: [{ text: p.user }] }], generationConfig: gc };
+}
+export const thinkErr = s => /thinking/i.test(String(s || ''));
+// 글이 나오는 대로 받기 (streamGenerateContent?alt=sse) — 'data: {…}' 줄마다 글 조각을 onText(지금까지 모은 글)로 넘김
+export async function readSSE(res, onText) {
+  const rd = res.body.getReader(), dec = new TextDecoder();
+  let buf = '', all = '';
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (value) buf += dec.decode(value, { stream: true });
+    let i;
+    while ((i = buf.indexOf('\n')) >= 0) {
+      const ln = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
+      if (!ln.startsWith('data:')) continue;
+      let j; try { j = JSON.parse(ln.slice(5)); } catch (e) { continue; }
+      if (j.error) throw new Error(j.error.message || 'AI 오류');
+      const t = geminiText(j, true); if (t) { all += t; onText(all); }
+    }
+    if (done) break;
+  }
+  return all.trim();
 }
 // 응답에서 글만 (생각 과정 thought 부분은 뺌)
-export function geminiText(j) {
+export function geminiText(j, raw) {
   const c = j && j.candidates && j.candidates[0];
-  return ((c && c.content && c.content.parts) || []).filter(x => x.text && !x.thought).map(x => x.text).join('').trim();
+  const t = ((c && c.content && c.content.parts) || []).filter(x => x.text && !x.thought).map(x => x.text).join('');
+  return raw ? t : t.trim();
 }

@@ -5,7 +5,7 @@
 // - 문법 분석: 빠알리 낱말은 DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0)를 tipitakapali.org 공개 API 로 찾아 함께 줌.
 // - AI: 이 기기에 개인 Gemini 열쇠가 있으면 Google 로 바로, 없으면 사이트 서버(/api/ai, 운영자 열쇠)로.
 (function () {
-  const V = '20261205a';
+  const V = '20261205b';
   const GLOSS = 'https://raw.githubusercontent.com/dhammapiya3-lab/pali-glossary/main/data/concepts-index.json';
   const DPD = w => `https://api.tipitakapali.org/api/dict/lookup?w=${encodeURIComponent(w)}&dict=dpd&d=yes`;
   const KEY = 'dd-ai-key';
@@ -52,7 +52,7 @@
     const ws = words(text).filter(w => lang === 'pi' || isPali(text, lang) || DIA.test(w)).slice(0, 10);
     if (!ws.length) return '';
     const one = async w => {
-      const ac = new AbortController(), to = setTimeout(() => ac.abort(), 9000);
+      const ac = new AbortController(), to = setTimeout(() => ac.abort(), 5000);
       try {
         const j = await (await fetch(DPD(w.toLowerCase()), { signal: ac.signal })).json();
         const es = (j.dpd || []).slice().sort((a, b) => (b.isExact ? 1 : 0) - (a.isExact ? 1 : 0)).slice(0, 2);
@@ -64,23 +64,33 @@
   }
 
   // ── AI 부르기 ──
-  async function call(q) {
-    const key = localStorage.getItem(KEY);
+  // 글이 나오는 대로 onText(지금까지 글)로 그림 (운영자 요청, 2026-12-05 '너무 느림')
+  async function call(q, onText) {
+    const key = localStorage.getItem(KEY), p = await prompt();
     if (!key) {
       const r = await fetch('/api/ai', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(q) });
+      if (r.ok && /event-stream/.test(r.headers.get('content-type') || '')) {
+        const t = await p.readSSE(r, onText); if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
+        return { text: t, model: r.headers.get('x-ai-model') || '' };
+      }
       const j = await r.json().catch(() => ({ err: 'net', msg: `연결 오류 (${r.status})` }));
       if (!r.ok || j.err) { const e = new Error(j.msg || '연결 오류'); e.code = j.err; throw e; }
       return j;
     }
-    const p = await prompt(), body = JSON.stringify(p.geminiBody(p.buildPrompt(q)));
+    const pr = p.buildPrompt(q);
     for (const m of p.AI_MODELS) {
-      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body });
+      const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(p.geminiBody(pr, think)) });
+      let r = await go(true);
       if (r.status === 404) continue;
-      const j = await r.json().catch(() => ({}));
-      if (r.status === 400 && /API key/i.test(JSON.stringify(j))) { const e = new Error('넣으신 열쇠가 맞지 않습니다. 열쇠를 다시 확인해 주세요.'); e.code = 'badkey'; throw e; }
+      if (r.status === 400) {
+        const s = await r.text();
+        if (/API key/i.test(s)) { const e = new Error('넣으신 열쇠가 맞지 않습니다. 열쇠를 다시 확인해 주세요.'); e.code = 'badkey'; throw e; }
+        if (!p.thinkErr(s)) throw new Error(s.slice(0, 300));
+        r = await go(false);
+      }
       if (r.status === 429) { const e = new Error('이 열쇠의 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.'); e.code = 'quota'; throw e; }
-      if (!r.ok) throw new Error((j.error && j.error.message) || `AI 오류 (${r.status})`);
-      const t = p.geminiText(j); if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
+      if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error((j.error && j.error.message) || `AI 오류 (${r.status})`); }
+      const t = await p.readSSE(r, onText); if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
       return { text: t, model: m, own: 1 };
     }
     throw new Error('AI 모델을 찾지 못했습니다.');
@@ -140,12 +150,16 @@
     const out = $('.ai-out', box), src = $('.ai-src p', box);
     src.textContent = q.text; src.lang = q.lang || '';
     $('[data-a="mode"]', box).textContent = q.mode === 'gr' ? '번역만 보기' : '📖 문법 분석과 함께';
-    out.innerHTML = `<p class="ai-wait">${q.mode === 'gr' ? '용어집·사전을 찾고 번역과 문법 분석을 만드는 중…' : '용어집을 찾고 번역하는 중…'} (10~40초)</p>`;
+    out.innerHTML = `<p class="ai-wait">${q.mode === 'gr' ? '용어집·사전을 찾고 번역과 문법 분석을 만드는 중…' : '용어집을 찾고 번역하는 중…'} </p>`;
     box.classList.add('show'); $('#aiH', box).focus();
     try {
       const [g, d] = await Promise.all([glossFor(q.text, q.lang), q.mode === 'gr' ? dpdFor(q.text, q.lang) : '']);
       if (last !== q) return;
-      const r = await call({ mode: q.mode, text: q.text, lang: q.lang, book: q.book, ko: q.ko, gloss: g, dpd: d });
+      let drawn = 0;
+      const r = await call({ mode: q.mode, text: q.text, lang: q.lang, book: q.book, ko: q.ko, gloss: g, dpd: d }, t => {
+        if (last !== q) return; const now = Date.now(); if (now - drawn < 120) return; drawn = now;
+        out.innerHTML = md(t) + '<p class="ai-wait">…</p>';
+      });
       if (last !== q) return;
       out.innerHTML = md(r.text) + `<p class="ai-meta">${esc(r.model)}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
     } catch (e) {
@@ -155,6 +169,7 @@
     }
   }
 
+  gloss();   // 파일을 받자마자 용어집도 미리 받아 둠
   window.ddAI = {
     // q: { mode: 'tr'|'gr', text, lang, book, ko }
     open(q) { panel()._back = document.activeElement; run(q); },
