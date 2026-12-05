@@ -2,7 +2,7 @@
   "id": "DL-0050",
   "title": "대념처경 주석서 1",
   "subtitle": "신념처, 수념처",
-  "cover": "",
+  "cover": "/uploads/20261205_162051.png",
   "byline": "묘원",
   "translator": "",
   "teacher": "myowon",
@@ -68,10 +68,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0050/DL-0050_1판.pdf"
+        "url": "pdf/DL-0050/DL-0050_1판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
@@ -92,10 +92,10 @@
         "created": ""
       },
       "hwp": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "hwp/DL-0050/DL-0050_1판.hwp"
+        "url": "hwp/DL-0050/DL-0050_1판.hwp",
+        "site": "",
+        "created": ""
       },
       "reader": false,
       "sources": [
