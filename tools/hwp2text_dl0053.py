@@ -229,6 +229,10 @@ FX = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dl0053_fixes.json
 for a, b, _ in (json.load(open(FX)) if os.path.exists(FX) else []):
     assert body.count(a) or body.count(b), a
     body = body.replace(a, b)
+    ta, tb = re.sub(r'^## ', '', a), re.sub(r'^## ', '', b)
+    for t in toc:   # 장 이름(읽기 목차)도 같게
+        t['title'] = t['title'].replace(ta, tb)
+        if 'at' in t: t['at'] = t['at'].replace(ta, tb)
 # 12연기 도표 그림 — PDF 5쪽에 든 그림 그대로
 imgs = d[4].get_images()
 assert len(imgs) == 1
