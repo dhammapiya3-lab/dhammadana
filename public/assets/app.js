@@ -1671,9 +1671,11 @@ function bindReader() {
   const onSel = () => {
     const s = window.getSelection(), pop = $('#selPop'); if (!pop) return;
     if (!s || s.isCollapsed || !s.toString().trim()) { if (!pop._hold) pop.classList.remove('show'); return; }
-    const node = s.anchorNode && (s.anchorNode.nodeType === 1 ? s.anchorNode : s.anchorNode.parentElement); const sp0 = selParaOf(node), para = sp0 && sp0.el;
-    const head = !para && node && node.closest('.ch-head');   // 장 제목을 골라도 창을 띄움 — 듣기만 (운영자 요청, 2026-11-12)
-    const orig = !para && !head && node && node.closest('.par-or, .ps-o');   // 원서 글을 고르면 AI 번역 단추만 (운영자 요청, 2026-12-05)
+    const node = s.anchorNode && (s.anchorNode.nodeType === 1 ? s.anchorNode : s.anchorNode.parentElement);
+    // 원서 글(원서 문단·문장 줄·차례 줄의 원서 제목)을 고르면 AI 번역 단추만 — TTS 듣기·밑줄은 원서에 없음 (운영자 요청, 2026-12-05: 차례의 미얀마어 줄은 한국어 차례 문단 안이라 TTS 가 보였음)
+    const orig = node && node.closest('.par-or, .ps-o, .tl-or');
+    const sp0 = orig ? null : selParaOf(node), para = sp0 && sp0.el;
+    const head = !para && !orig && node && node.closest('.ch-head');   // 장 제목을 골라도 창을 띄움 — 듣기만 (운영자 요청, 2026-11-12)
     if (!(para && body.contains(para)) && !(head && body.contains(head)) && !(orig && body.contains(orig))) { pop.classList.remove('show'); return; }
     pop.classList.toggle('on-head', !!head); pop.classList.toggle('on-orig', !!orig);
     pop.classList.toggle('ai-on', aiTextOk(s.toString()));
