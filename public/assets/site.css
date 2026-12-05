@@ -1710,7 +1710,7 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .sel-pop{flex-wrap:wrap;max-width:calc(100vw - 16px)}
 .sel-pop .sel-ai{display:none}
 .sel-pop.ai-on .sel-ai{display:inline-block}
-.sel-pop.on-orig button:not(.sel-ai){display:none}
+.sel-pop.on-orig #selPlay,.sel-pop.on-orig #selAb{display:none}   /* 원서 글: TTS·오디오북만 숨김 (2026-12-05) */
 #aiPanel{position:fixed;z-index:1200;right:16px;bottom:16px;width:min(560px,calc(100vw - 32px));max-height:min(78vh,760px);overflow:auto;display:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px rgba(0,0,0,.22);padding:14px 18px 12px;font-size:15px;line-height:1.75}
 #aiPanel.show{display:block}
 #aiPanel .ai-h{display:flex;justify-content:space-between;align-items:center;gap:8px;position:sticky;top:-14px;background:var(--card);padding:4px 0 6px;margin-top:-4px}

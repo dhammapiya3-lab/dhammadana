@@ -817,9 +817,30 @@ function siteNoteList(pages, pSite, fnSite) {
     if (hit) out.push({ ...hit, s: `사이트 안내 (각주 ${num}) — ` + tx }); }
   return out.sort((a, b) => a.n - b.n || a.k - b.k);
 }
+// 원서 글 밑줄 (운영자 요청, 2026-12-05): h.o = 원서 말 — 원서 칸에만 그음
+const ULO = { en: '영어', my: '미얀마어', pi: '빠알리어', th: '태국어' };
+const ulPl = (h, pl) => h.o ? `${ULO[h.o] || h.o} 원서 · 한국어판 ${pl}쪽` : `${pl}쪽`;
+function ulDom(root) {
+  const L = uls().filter(h => h.id === R.id && h.o && h.ox && h.text); if (!root || !L.length) return;
+  L.forEach(h => { $$('[data-ox]', root).filter(e => e.dataset.ox.split(' ').includes(h.ox)).map(e => e.matches('.ps') ? e.querySelector(':scope > .ps-o:not(.ps-o2)') : e).filter(Boolean).some(box => {
+      const w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, { acceptNode: nd => nd.parentNode.closest('sup, button, .sr, .ph-say, u.ul') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+      const nodes = []; let nd, flat = '', at = []; while ((nd = w.nextNode())) nodes.push(nd);
+      nodes.forEach((x, ni) => { for (let i = 0; i < x.length; i++) { const c = x.data[i]; if (/\s/.test(c)) { if (flat.endsWith(' ')) continue; flat += ' '; } else flat += c; at.push([ni, i]); } });
+      const j = flat.indexOf(h.text); if (j < 0) return false;
+      const a = at[j], b = at[j + h.text.length - 1];
+      for (let ni = a[0]; ni <= b[0]; ni++) {
+        const x = nodes[ni], s0 = ni === a[0] ? a[1] : 0, e0 = ni === b[0] ? b[1] + 1 : x.length; if (e0 <= s0) continue;
+        const r = document.createRange(); r.setStart(x, s0); r.setEnd(x, e0);
+        const u = document.createElement('u'); u.className = 'ul'; u.dataset.hid = h.k; u.title = '밑줄 · 눌러서 메모나 지우기';
+        u.onclick = e => { e.stopPropagation(); openUl(h.k); }; r.surroundContents(u);
+      }
+      return true;   // 같은 원서 문단에서 처음 맞은 곳에만
+    });
+  });
+}
 function markUl(s, n) {
   if (R.hl.length) return hl(s, R.hl);
-  const rg = uls().filter(h => h.id === R.id && h.p === n && h.text && s.includes(h.text) && !/\*\*/.test(h.text)).map(h => { const a = s.indexOf(h.text); return [a, a + h.text.length, h.k]; }).sort((x, y) => x[0] - y[0]);
+  const rg = uls().filter(h => h.id === R.id && !h.o && h.p === n && h.text && s.includes(h.text) && !/\*\*/.test(h.text)).map(h => { const a = s.indexOf(h.text); return [a, a + h.text.length, h.k]; }).sort((x, y) => x[0] - y[0]);
   let out = '', p = 0; rg.forEach(([a, b, k]) => { if (a < p) return; out += esc(s.slice(p, a)) + `<u class="ul" data-hid="${k}" title="밑줄 · 눌러서 메모나 지우기">` + esc(s.slice(a, b)) + '</u>'; p = b; });
   return out + esc(s.slice(p));
 }
@@ -1219,7 +1240,7 @@ function renderReader() {
        <div class="row">문단 정렬 <span class="seg" role="group" aria-label="문단 정렬"><button data-ral="left" class="${alignNow() === 'left' ? 'on' : ''}">왼쪽 정렬</button><button data-ral="just" class="${alignNow() === 'just' ? 'on' : ''}">양쪽 정렬</button></span></div>
        <div class="row">문단 사이 <span class="seg" role="group" aria-label="문단 사이 간격">${PGAPS.map(([v, l]) => `<button data-pgap="${v}" class="${pgapNow() === v ? 'on' : ''}" aria-label="문단 사이 ${l}">${l}</button>`).join('')}</span></div>${R.spreadOk && spreadWide() ? `
        <div class="row">쪽 보기 <span class="seg"><button data-spread="0" class="${R.spread ? '' : 'on'}">한쪽씩</button><button data-spread="1" class="${R.spread ? 'on' : ''}">양쪽으로</button></span></div>` : ''}`}${R.view === 'text' ? `<h5 class="rstep-h">‹ › 넘기는 단위</h5><div class="seg" role="group" aria-label="‹ › 넘기는 단위">${STEP_UNITS.map(([k, v]) => `<button data-rstep="${k}" class="${stepUnit() === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">아래 바의 ‹ › 단추를 누르면 이 단위로 넘어갑니다.</p>` : ''}</div>
-    <div class="panel" id="p-ul"><h5>이 책의 밑줄</h5><ul>${uls().filter(h => h.id === R.id).sort((a, b) => a.p - b.p).map(h => `<li style="display:block"><button class="link" data-go="${h.p}">${esc(h.pl || h.p)}쪽</button><div class="quote" style="font-size:13.5px">${esc(h.text)}</div>${h.note ? `<div class="small muted">${esc(h.note)}</div>` : ''}</li>`).join('') || '<li class="muted">글을 끌어서 고르면 밑줄을 그을 수 있습니다.</li>'}</ul>
+    <div class="panel" id="p-ul"><h5>이 책의 밑줄</h5><ul>${uls().filter(h => h.id === R.id).sort((a, b) => a.p - b.p).map(h => `<li style="display:block"><button class="link" data-go="${h.p}">${esc(ulPl(h, h.pl || h.p))}</button><div class="quote" style="font-size:13.5px">${esc(h.text)}</div>${h.note ? `<div class="small muted">${esc(h.note)}</div>` : ''}</li>`).join('') || '<li class="muted">글을 끌어서 고르면 밑줄을 그을 수 있습니다.</li>'}</ul>
       <div class="row"><a class="tbtn" href="/mynotes/">내 서재에서 모두 보기</a></div></div>
     <div class="panel" id="p-share"><h5>고른 글 공유하기</h5><div class="quote" id="shText" style="font-size:13.5px;white-space:pre-wrap"></div>
       <div class="share-btns">${navigator.share ? '<button class="sh-main" data-sh="app">📱 카카오톡·문자 등 앱으로 보내기</button>' : ''}<button data-sh="kakao">카카오톡</button><button data-sh="band">네이버 밴드</button><button data-sh="x">X(트위터)</button><button data-sh="fb">페이스북</button><button data-sh="mail">이메일</button>${R.noCopy ? '' : '<button data-sh="copy">복사</button>'}</div>
@@ -1672,7 +1693,7 @@ function bindReader() {
     const s = window.getSelection(), pop = $('#selPop'); if (!pop) return;
     if (!s || s.isCollapsed || !s.toString().trim()) { if (!pop._hold) pop.classList.remove('show'); return; }
     const node = s.anchorNode && (s.anchorNode.nodeType === 1 ? s.anchorNode : s.anchorNode.parentElement);
-    // 원서 글(원서 문단·문장 줄·차례 줄의 원서 제목)을 고르면 AI 번역 단추만 — TTS 듣기·밑줄은 원서에 없음 (운영자 요청, 2026-12-05: 차례의 미얀마어 줄은 한국어 차례 문단 안이라 TTS 가 보였음)
+    // 원서 글(원서 문단·문장 줄·차례 줄의 원서 제목) — TTS·오디오북 말고 모든 단추, 밑줄은 원서 칸에 (운영자 요청, 2026-12-05)
     const orig = node && node.closest('.par-or, .ps-o, .tl-or');
     const sp0 = orig ? null : selParaOf(node), para = sp0 && sp0.el;
     const head = !para && !orig && node && node.closest('.ch-head');   // 장 제목을 골라도 창을 띄움 — 듣기만 (운영자 요청, 2026-11-12)
@@ -1688,8 +1709,12 @@ function bindReader() {
     if (top < 8) top = r.bottom + 14;
     if (top > window.innerHeight - ph - 70) top = Math.max(8, r.top - ph - 50);
     pop.style.top = top / z + 'px';
-    pop.classList.add('show'); pop._sel = { text: s.toString().replace(/\s+/g, ' ').trim(), p: para ? sp0.pg : (chapters()[chapterOf(R.i + 1)] || {}).from || R.i + 1 };
+    pop.classList.add('show'); pop._sel = { text: s.toString().replace(/\s+/g, ' ').trim(), p: para ? sp0.pg : (orig && origPg(orig)) || (chapters()[chapterOf(R.i + 1)] || {}).from || R.i + 1 };
+    if (orig) { const ox = node.closest('[data-ox]'); pop._sel.ox = ox ? ox.dataset.ox.split(' ')[0] : ''; pop._sel.o = pop._sel.ox.split(':')[0] || orig.lang || 'en'; }
   };
+  // 원서 글이 있는 한국어판 쪽: 문장마다 보기는 줄의 data-k, 아니면 바로 앞 한국어 문단
+  const origPg = o => { const ps = o.closest('.ps[data-k]'); if (ps) return +ps.dataset.k.split(':')[0] || 0;
+    let n = 0; for (const k of $$('#rBody [data-pg]')) { if (k.compareDocumentPosition(o) & Node.DOCUMENT_POSITION_FOLLOWING) n = +k.dataset.pg; else break; } return n; };
   let selT; window._ddOnSel = () => { clearTimeout(selT); selT = setTimeout(onSel, touch ? 350 : 30); };
   if (!window._ddSelBound) { document.addEventListener('selectionchange', () => window._ddOnSel && window._ddOnSel()); window._ddSelBound = true; }
   body.addEventListener('mouseup', window._ddOnSel); body.addEventListener('keyup', window._ddOnSel);
@@ -1698,7 +1723,7 @@ function bindReader() {
   const plabel = n => (R.pages[n - 1] || {}).label || '';
   const addUl = withNote => {
     const pop = $('#selPop'), d = pop._sel; if (!d) return; const l = uls(); const k = Date.now();
-    l.push({ k, id: R.id, t: R.title, by: R.by, p: d.p, pl: plabel(d.p), text: d.text, note: '', d: today(), ...(R.noCopy ? { nc: 1 } : {}) }); store.set('ul', l);
+    l.push({ k, id: R.id, t: R.title, by: R.by, p: d.p, pl: plabel(d.p), text: d.text, note: '', d: today(), ...(d.o ? { o: d.o, ox: d.ox } : {}), ...(R.noCopy ? { nc: 1 } : {}) }); store.set('ul', l);
     window.getSelection().removeAllRanges(); pop.classList.remove('show'); renderReader();
     if (withNote) openUl(k); else toast('밑줄을 그었습니다. ‘밑줄 모음’과 내 서재에서 모아 볼 수 있습니다');
   };
@@ -1726,8 +1751,8 @@ function bindReader() {
     const len = sp.el.textContent.length, frac = len ? Math.min(1, sp.off / len) : 0;
     sel.removeAllRanges(); abStartAt(sp.pg, sp.s, frac);
   };
-  if ($('#selCopy')) $('#selCopy').onclick = () => { const d = $('#selPop')._sel; if (d) copy(`“${d.text}” — ${R.by}, 『${R.title}』 ${plabel(d.p) || d.p}쪽 (${SITE})`, '고른 글을 출처와 함께 복사했습니다'); $('#selPop').classList.remove('show'); };
-  $('#selShare').onclick = () => { const d = $('#selPop')._sel; $('#selPop').classList.remove('show'); if (d) openShare(d, plabel(d.p)); };
+  if ($('#selCopy')) $('#selCopy').onclick = () => { const d = $('#selPop')._sel; if (d) copy(`“${d.text}” — ${R.by}, 『${R.title}』 ${ulPl(d, plabel(d.p) || d.p)} (${SITE})`, '고른 글을 출처와 함께 복사했습니다'); $('#selPop').classList.remove('show'); };
+  $('#selShare').onclick = () => { const d = $('#selPop')._sel; $('#selPop').classList.remove('show'); if (d) openShare(d, d.o ? ulPl(d, plabel(d.p) || d.p).replace(/쪽$/, '') : plabel(d.p)); };
   $('#selAi').onclick = () => aiOpen('tr'); $('#selAiG').onclick = () => aiOpen('gr');
   $$('u.ul', el).forEach(u => u.onclick = e => { e.stopPropagation(); openUl(+u.dataset.hid); });
 }
@@ -1799,7 +1824,7 @@ function openUl(k) {
   $('#p-uledit').classList.add('open'); $('#ulText').textContent = h.text; $('#ulNote').value = h.note || ''; $('#ulNote').focus();
   $('#ulSave').onclick = () => { const l = uls(); const x = l.find(x => x.k === k); x.note = $('#ulNote').value.trim(); store.set('ul', l); renderReader(); toast('메모를 저장했습니다'); };
   $('#ulDel').onclick = () => { store.set('ul', uls().filter(x => x.k !== k)); renderReader(); toast('밑줄을 지웠습니다'); };
-  if ($('#ulCopy')) $('#ulCopy').onclick = () => copy(`“${h.text}” — ${h.by}, 『${h.t}』 ${h.pl || h.p}쪽 (${SITE})`, '출처와 함께 복사했습니다');
+  if ($('#ulCopy')) $('#ulCopy').onclick = () => copy(`“${h.text}” — ${h.by}, 『${h.t}』 ${ulPl(h, h.pl || h.p)} (${SITE})`, '출처와 함께 복사했습니다');
 }
 // 빨리어 로마자 → 한글 소리 (니까야 번역 용어집 v1.1 음역 규칙)
 const PALI = (() => {
@@ -2590,7 +2615,7 @@ function renderNotes() {
   const U = uls(), B = bms();
   const groups = {}; U.forEach(h => (groups[h.id] = groups[h.id] || []).push(h));
   const ulHtml = Object.keys(groups).length ? Object.entries(groups).map(([id, l]) => `<div class="book-group"><h3>『${esc(l[0].t)}』</h3><div class="small muted">${esc(l[0].by)} · 밑줄 ${l.length}개</div>
-    ${l.sort((a, c) => a.p - c.p).map(h => `<div class="note-item"><div class="meta"><a href="/read/${id}/${h.p}">${esc(h.pl || h.p)}쪽에서 보기 →</a><span>${esc(h.d || '')}</span></div><div class="quote">${esc(h.text)}</div>${h.note ? `<div class="memo">메모: ${esc(h.note)}</div>` : ''}
+    ${l.sort((a, c) => a.p - c.p).map(h => `<div class="note-item"><div class="meta"><a href="/read/${id}/${h.p}">${esc(ulPl(h, h.pl || h.p))}에서 보기 →</a><span>${esc(h.d || '')}</span></div><div class="quote">${esc(h.text)}</div>${h.note ? `<div class="memo">메모: ${esc(h.note)}</div>` : ''}
     <div class="acts">${h.nc ? '' : `<button data-ncopy="${h.k}">출처와 함께 복사</button>`}<button data-ndel="${h.k}">지우기</button></div></div>`).join('')}</div>`).join('')
     : `<p class="muted">아직 밑줄이 없습니다. 읽기 화면에서 글을 끌어서 고르면 ‘밑줄 긋기’ 단추가 나옵니다.</p>`;
   const bmHtml = B.length ? B.map((m, k) => `<div class="note-item"><div class="meta"><a href="/read/${m.id}/${m.p}">『${esc(m.t)}』 ${esc(m.pl || m.p)}쪽 →</a><span>${esc(m.d || '')}</span></div>${m.note ? `<div class="memo">${esc(m.note)}</div>` : ''}<div class="acts"><button data-bdel="${k}">지우기</button></div></div>`).join('') : '<p class="muted">아직 책갈피가 없습니다.</p>';
@@ -2666,9 +2691,9 @@ function renderNotes() {
   $$('[data-hdel]', root).forEach(b => b.onclick = () => { const h = store.get('hist', []); h.splice(+b.dataset.hdel, 1); store.set('hist', h); renderNotes(); });
   if ($('[data-hc]', root)) data().then(D => $$('[data-hc]', root).forEach(a => { const bk = D.books.find(x => x.id === a.dataset.hc); if (bk && bk.cover) a.innerHTML = `<img src="${esc(bk.cover)}" alt="">`; })).catch(() => {});
   $$('[data-ndel]', root).forEach(b => b.onclick = () => { store.set('ul', uls().filter(x => x.k !== +b.dataset.ndel)); renderNotes(); toast('밑줄을 지웠습니다'); });
-  $$('[data-ncopy]', root).forEach(b => b.onclick = () => { const h = uls().find(x => x.k === +b.dataset.ncopy); copy(`“${h.text}” — ${h.by}, 『${h.t}』 ${h.pl || h.p}쪽 (${SITE})`, '출처와 함께 복사했습니다'); });
+  $$('[data-ncopy]', root).forEach(b => b.onclick = () => { const h = uls().find(x => x.k === +b.dataset.ncopy); copy(`“${h.text}” — ${h.by}, 『${h.t}』 ${ulPl(h, h.pl || h.p)} (${SITE})`, '출처와 함께 복사했습니다'); });
   $$('[data-bdel]', root).forEach(b => b.onclick = () => { const l = bms(); l.splice(+b.dataset.bdel, 1); store.set('bm', l); renderNotes(); });
-  const ca = $('#copyAll'); if (ca) ca.onclick = () => copy(uls().filter(h => !h.nc).map(h => `“${h.text}” — ${h.by}, 『${h.t}』 ${h.pl || h.p}쪽${h.note ? `\n  메모: ${h.note}` : ''}`).join('\n\n') + `\n\n(${SITE})`, '밑줄을 모두 복사했습니다');
+  const ca = $('#copyAll'); if (ca) ca.onclick = () => copy(uls().filter(h => !h.nc).map(h => `“${h.text}” — ${h.by}, 『${h.t}』 ${ulPl(h, h.pl || h.p)}${h.note ? `\n  메모: ${h.note}` : ''}`).join('\n\n') + `\n\n(${SITE})`, '밑줄을 모두 복사했습니다');
   const ex = $('#ioExport'); if (ex) ex.onclick = () => copy(JSON.stringify({ ul: uls(), bm: bms(), hist: store.get('hist', []) }), '복사했습니다. 다른 기기의 가져오기 칸에 붙여넣으세요');
   const im = $('#ioImport'); if (im) im.onclick = () => {
     try {
@@ -3171,6 +3196,7 @@ function parApply() {
     });
   });
   parTocGrid(two, Ds.length);
+  ulDom(rf);   // 원서 글에 그은 밑줄 (2026-12-05)
   if (R.hl.length) hlDom(rf, R.hl);   // 원서 대조에서도 찾은 말 표시 (2026-12-05)
 }
 
