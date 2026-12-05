@@ -1744,3 +1744,7 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 :root.mode-mono #rBody mark.cur{background:#000;color:#fff;outline:3px solid #000;outline-offset:1px}
 :root.mode-contrast #rBody mark{background:#FFFF00;color:#000;box-shadow:none}
 :root.mode-contrast #rBody mark.cur{background:#00FFFF;color:#000;outline:3px solid #fff}
+/* 차례 줄 대조도 여러 원서 (2026-12-05): 한 칸에서는 원서 줄 앞에 작게 언어 이름 */
+.r-toc.tc1 .tl-or[data-ln]::before{content:attr(data-ln);font-family:var(--sans);font-size:.75em;font-weight:700;font-style:normal;color:var(--muted,#888);margin-right:.5em}
+.r-toc .tl-or:lang(my){font-family:'Noto Sans Myanmar','Myanmar Text','Padauk','Myanmar Sangam MN',var(--sans);line-height:1.9}
+.r-toc .tl-or:lang(th){font-family:'Noto Sans Thai','Leelawadee UI','Thonburi',var(--sans)}
