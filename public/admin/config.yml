@@ -194,6 +194,7 @@ collections:
                 fields:
                   - { name: ids, label: "책 (여러 권을 한 줄로 묶으려면 여럿)", widget: relation, collection: books, value_field: id, search_fields: [title, id], display_fields: [title], multiple: true }
                   - { name: label, label: "묶음 이름 (여러 권일 때, 예: 법구경 이야기 1·2·3)", widget: string, required: false }
+                  - { name: parts, label: "책마다 짧은 이름 (여러 권일 때, 비우면 1권·2권)", widget: list, required: false }
                   - { name: why, label: 한 줄 설명, widget: string, required: false }
       - name: topics
         label: 주제

@@ -812,7 +812,7 @@ if (COURSES.length) put('courses/index.html', layout({ title: '추천 코스', n
     <ol class="course-list">${c.items.map((it, k) => `<li class="course-item" data-ids="${esc(it.bs.map(b => b.id).join('|'))}">
       <span class="ci-mark" aria-hidden="true"></span>
       <a class="ci-cover" href="/book/${it.bs[0].id}/" tabindex="-1" aria-hidden="true">${it.bs[0].cover ? `<img src="${esc(it.bs[0].cover)}" alt="" loading="lazy"${ctrCover(it.bs[0].cover)}>` : ''}</a>
-      <div class="ci-body"><div class="ci-t">${k + 1}. ${it.bs.length > 1 ? `『${esc(courseItemTitle(it))}』 — ${it.bs.map((b, j) => `<a href="/book/${b.id}/">${j + 1}권</a>`).join(' · ')}` : `<a href="/book/${it.bs[0].id}/">『${esc(it.bs[0].title)}』</a>`}<span class="ci-st"></span></div>
+      <div class="ci-body"><div class="ci-t">${k + 1}. ${it.bs.length > 1 ? `『${esc(courseItemTitle(it))}』 — ${it.bs.map((b, j) => `<a href="/book/${b.id}/">${esc((it.parts || [])[j] || `${j + 1}권`)}</a>`).join(' · ')}` : `<a href="/book/${it.bs[0].id}/">『${esc(it.bs[0].title)}』</a>`}<span class="ci-st"></span></div>
         <div class="ci-by small muted">${esc(it.bs[0].byline || '')}${it.bs[0].translator ? ' | ' + esc(it.bs[0].translator) : ''}</div>
         ${it.why ? `<div class="ci-why">${esc(it.why)}</div>` : ''}</div></li>`).join('')}</ol>
     ${c.group !== 'topic' && LEVELC[i + 1] ? `<p class="course-next"><a href="#${esc(LEVELC[i + 1].id)}">다 읽으면 → ${esc(LEVELC[i + 1].name)}</a></p>` : ''}
@@ -1227,7 +1227,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     sFolderPage('simple/courses/index.html', { title: '추천 코스', path: [['추천 코스', '/simple/courses/']], up: '/simple/', normal: '/courses/', what: '코스',
       rows: [...LEVELC, ...TOPICC].map((c, i) => F(c.group === 'topic' ? `주제별 · ${c.name}` : `${i + 1}단계 ${c.name}`, `/simple/courses/${c.id}/`, `${c.who} · ${c.items.length}권`, '📚')) });
     COURSES.forEach(c => {
-      const rows = c.items.flatMap((it, k) => it.bs.map((b, j) => ({ href: `/simple/book/${b.id}/`, ic: '📕', kind: 'book', cols: [it.bs.length > 1 ? `${b.title}` : b.title, sBy(b), `${k + 1}번째${it.bs.length > 1 ? ` (${j + 1}권)` : ''}${it.why ? ' · ' + it.why : ''}`, sFmt(b)] })));
+      const rows = c.items.flatMap((it, k) => it.bs.map((b, j) => ({ href: `/simple/book/${b.id}/`, ic: '📕', kind: 'book', cols: [it.bs.length > 1 ? `${b.title}` : b.title, sBy(b), `${k + 1}번째${it.bs.length > 1 ? ` (${(it.parts || [])[j] || `${j + 1}권`})` : ''}${it.why ? ' · ' + it.why : ''}`, sFmt(b)] })));
       put(`simple/courses/${c.id}/index.html`, simpleLayout({ title: c.name, path: [['추천 코스', '/simple/courses/'], [c.name, '']], up: '/simple/courses/', normal: `/courses/#${c.id}`, status: `책 ${rows.length}`,
         body: sList(`${c.name}, 읽는 차례대로 책 ${rows.length}권`, ['이름', '지은이 · 옮긴이', '차례 · 설명', '형식'], rows) }));
     });
