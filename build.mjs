@@ -81,6 +81,12 @@ const tradIdsOf = x => x ? [x.tradition, ...(x.traditions_also || [])].filter(Bo
 const tradsOfTeacher = id => tradIdsOf(teacherById(id)).map(tradById).filter(Boolean);
 // 책의 수행전통 (운영자 요청, 2026-11-29 — 전의 '넣지 않을 수행전통' trad_hide 를 '넣을 수행전통'으로 바꿈): 책 JSON trad_none 이면 없음, trad_set [전통 아이디…] 을 골랐으면 그 전통만, 비었으면 스승들의 수행전통
 const bookTradIds = b => b.trad_none ? [] : (b.trad_set || []).length ? [...new Set(b.trad_set)].filter(tradById) : [...new Set(tIds(b).flatMap(x => tradIdsOf(teacherById(x))))];
+// 책 소개 위 길의 수행전통 — '이 책에 넣을 수행전통'을 여럿 고르면 '마하시·쉐우민 전통'처럼 모두 (운영자 요청 2026-12-05)
+const tradCrumb = b => {
+  const ts = ((b.trad_set || []).length && !b.trad_none ? bookTradIds(b) : [bookTradIds(b)[0]]).map(tradById).filter(Boolean);
+  const all = ts.length > 1 && ts.every(t => / 전통$/.test(t.name));
+  return ts.map((t, i) => `<a href="/library/?trad=${t.id}">${esc(all && i < ts.length - 1 ? t.name.replace(/ 전통$/, '') : t.name)}</a>`).join('·');
+};
 const bookTrad = b => tradById(bookTradIds(b)[0]);  // 책 카드·책 소개 위 길에 보일 전통 하나
 // 국가·지역 (도서관 찾아보기의 따로 된 칸, 스승 목록의 country 로 — 운영자 요청, 2026-11-15)
 const COUNTRIES = ['한국', '서양', '미얀마', '태국', '스리랑카', '인도'];
@@ -806,7 +812,7 @@ for (const b of BOOKS) {
   put(`book/${b.id}/index.html`, layout({
     simple: `/simple/book/${b.id}/`, title: b.title, nav: 'library', page: 'book', image: b.cover || '', ld: bookLd(b, e, t), desc: `${b.title} — ${b.byline}${b.translator ? ', ' + b.translator : ''}`, body: `<div class="wrap detail">
   <div><div class="cover-box${wideCover(b.cover) ? ' wide' : ''}"${wideCover(b.cover) ? ` style="aspect-ratio:${Math.round(wideCover(b.cover).w / 2)}/${wideCover(b.cover).h}"` : ''}>${b.cover ? `<img class="cover-img" src="${esc(b.cover)}" alt="${esc(b.title)} 표지"${whAttr(b.cover)}>` : `<div class="cover-ph big">${esc(b.title)}</div>`}</div></div>
-  <div class="d-body"><div class="d-head"><div class="crumb"><a href="/library/">법보시 도서관</a>${['예불집', '사전'].includes(b.book_type) ? ` › <a href="/library/?btype=${encodeURIComponent(b.book_type)}">${esc(b.book_type === '예불집' ? '예불 독송집' : b.book_type)}</a>` : b.book_type === '경전' && (b.main || [])[0] ? ` › <a href="/library/?main=${encodeURIComponent(b.main[0])}">${esc(b.main[0])}</a>` : tr ? ` › <a href="/library/?trad=${tr.id}">${esc(tr.name)}</a> › <a href="/teacher/${t.id}/">${esc(t.name)}</a>` : t ? ` › <a href="/teacher/${t.id}/">${esc(t.name)}</a>` : ''}</div>
+  <div class="d-body"><div class="d-head"><div class="crumb"><a href="/library/">법보시 도서관</a>${['예불집', '사전'].includes(b.book_type) ? ` › <a href="/library/?btype=${encodeURIComponent(b.book_type)}">${esc(b.book_type === '예불집' ? '예불 독송집' : b.book_type)}</a>` : b.book_type === '경전' && (b.main || [])[0] ? ` › <a href="/library/?main=${encodeURIComponent(b.main[0])}">${esc(b.main[0])}</a>` : tr ? ` › ${tradCrumb(b)} › <a href="/teacher/${t.id}/">${esc(t.name)}</a>` : t ? ` › <a href="/teacher/${t.id}/">${esc(t.name)}</a>` : ''}</div>
     ${b.series ? `<div class="small muted">${esc(b.series)}</div>` : ''}
     <h1>${esc(b.title)}</h1>${b.subtitle ? `<div class="orig" style="font-style:normal">${esc(b.subtitle)}</div>` : ''}${b.original_title || langsOf(b).length ? `<div class="orig">${esc(b.original_title || '')}${langsOf(b).length ? `<span class="lang-tag${b.original_title ? '' : ' solo'}">${esc(langsOf(b).join('·'))} 원서</span>` : ''}</div>` : ''}
     <div class="people">${peopleLinks(b, b.byline, 'by')}${b.translator ? ' | ' + peopleLinks(b, b.translator, 'tr') : ''}</div>
