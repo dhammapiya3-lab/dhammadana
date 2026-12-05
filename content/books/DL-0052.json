@@ -39,7 +39,7 @@
   "parallel_editions": [],
   "originals": [],
   "braille": [],
-  "series": "",
+  "series": "BBS 불교방송 불교강좌",
   "main": [],
   "topics": [
     "팔정도",
@@ -70,10 +70,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0052/DL-0052_1판.pdf"
+        "url": "pdf/DL-0052/DL-0052_1판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
@@ -94,10 +94,10 @@
         "created": ""
       },
       "hwp": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "hwp/DL-0052/DL-0052_1판.hwp"
+        "url": "hwp/DL-0052/DL-0052_1판.hwp",
+        "site": "",
+        "created": ""
       },
       "reader": false,
       "sources": [
