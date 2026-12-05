@@ -654,7 +654,8 @@ OPFIX = [('짝꾸빨라', '짝쿠빨라'), ('Ashin sīāandā', 'Ashin Sīlānan
          ('아나따삔디까', '아나타삔디까'), ('따다라마나', '따다람마나'), ('코나가마나', '꼬나가마나'), ('③ 사부 붓다', '③ 웻사부 붓다'),
          ('사냥꾸마라', '사낭꾸마라'), ('까무빠다(', '까무빠다나('), ('싸사나 에익타', '사사나 에익타'), ('싼띠라나', '산띠라나'),
          ('로마함싸', '로마함사'), ('삭까야뿟띠야', '삭꺄뿟띠야'),
-         ('Sayādaw', 'Sayadaw'), ('Manual of Vipassana Meditation', 'Manual of Vipassanā Meditation')]
+         ('Sayādaw', 'Sayadaw'), ('Manual of Vipassana Meditation', 'Manual of Vipassanā Meditation'),
+         ('kusala-cittā)', 'kusala-citta)'), ('③자극', '③ 자극'), ('위빠사나', '위빳사나')]
 for a, b2 in OPFIX:
     if a not in body: NOTE.append(('교정할 글 없음', a))
     body = body.replace(a, b2)
