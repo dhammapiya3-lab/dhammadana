@@ -69,11 +69,14 @@
 
   // ── AI 부르기 ──
   // 글이 나오는 대로 onText(지금까지 글)로 그림 (운영자 요청, 2026-12-05 '너무 느림')
-  async function call(q, onText) {
+  async function call(q, onText, skipKey) {
     // 개인 열쇠도 사이트 서버를 거쳐 보냄(x-user-key — 서버는 저장하지 않음): 휴대폰에서 Google 로 바로 부르면
     // 'Failed to fetch'가 나는 일이 있었음 (운영자 알림, 2026-12-05). 연결이 끊기면 한 번 더 해 봄.
-    const key = keyGet(), p = await prompt();
-    if (key && !/^[\x21-\x7e]{20,200}$/.test(key)) { const x = new Error('넣으신 열쇠에 열쇠가 아닌 글자가 섞여 있습니다. ‘⚙ 내 열쇠’에서 지우고 Google AI Studio 에서 열쇠를 다시 복사해 넣어 주세요.'); x.code = 'badkey'; throw x; }
+    // 저장된 개인 열쇠가 모양이 틀리거나 Google 이 맞지 않다고 하면 오류를 내지 않고 사이트(운영자) 열쇠로 다시 번역하고
+    // 결과 아래에 알림만 보임 (운영자 요청, 2026-12-05).
+    let key = skipKey ? '' : keyGet(), bad = !!skipKey;
+    const p = await prompt();
+    if (key && !/^[\x21-\x7e]{20,200}$/.test(key)) { key = ''; bad = true; }
     const h = { 'content-type': 'application/json' }; if (key) h['x-user-key'] = key;
     let r;
     for (let i = 0; ; i++) {
@@ -83,9 +86,10 @@
     if (r.ok && /event-stream/.test(r.headers.get('content-type') || '')) {
       let t; try { t = p.noHanja(await p.readSSE(r, x => onText(p.noHanja(x)))); } catch (e) { throw new Error(/network|fetch/i.test(e.message) ? '번역을 받는 중에 연결이 끊겼습니다. ‘다시’를 눌러 주세요.' : e.message); }
       if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
-      return { text: t, model: r.headers.get('x-ai-model') || '', fb: r.headers.get('x-ai-fallback') || '', think: r.headers.get('x-ai-think') || '', own: key ? 1 : 0, th: r._th };
+      return { text: t, model: r.headers.get('x-ai-model') || '', fb: r.headers.get('x-ai-fallback') || '', think: r.headers.get('x-ai-think') || '', own: key ? 1 : 0, keyBad: bad, th: r._th };
     }
     const j = await r.json().catch(() => ({ err: 'net', msg: `연결 오류 (${r.status})` }));
+    if (key && j.err === 'badkey') return call(q, onText, true);
     const e = new Error(j.msg || '연결 오류'); e.code = j.err; throw e;
   }
 
@@ -118,7 +122,7 @@
  <label>Gemini 열쇠 <input type="password" autocomplete="off" spellcheck="false" placeholder="AIza…"></label>
  <div class="ai-kb"><button type="button" data-a="ksave">저장</button><button type="button" data-a="kdel">이 기기에서 지우기</button></div>
 </div>
-<p class="ai-cr">AI(Google Gemini) 번역은 틀릴 수 있으니 참고로만 쓰세요. 참고 자료: 빠알리 용어집 출판사 번역어, DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0 · tipitakapali.org).</p>`;
+<p class="ai-cr"><span class="ai-crw">AI</span> 번역은 틀릴 수 있으니 참고로만 쓰세요. 참고 자료: 빠알리 용어집 출판사 번역어, DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0 · tipitakapali.org).</p>`;
     document.body.appendChild(box);
     $('.ai-x', box).onclick = close;
     // 열쇠 칸에서 Enter 를 누르거나 칸을 떠나도 저장 — '저장'을 누르지 않고 '다시'를 눌러 열쇠 없이 보내던 것 (2026-12-05)
@@ -137,6 +141,15 @@
       else if (k === 'kdel') { localStorage.removeItem(KEY); $('.ai-key input', box).value = ''; toast('이 기기에서 열쇠를 지웠습니다'); keyLab(); }
     });
     return box;
+  }
+  // 번역한 AI 이름 — 모델 이름(x-ai-model)을 읽기 쉬운 이름으로 (운영자 요청, 2026-12-05)
+  function aiName(m, fb) {
+    m = String(m || '');
+    let n;
+    if (/nemotron/i.test(m)) { const s = /super/i.test(m) ? ' Super' : /nano/i.test(m) ? ' Nano' : ''; n = 'NVIDIA Nemotron' + s + ' (OpenRouter 무료)'; }
+    else if (/gemini/i.test(m)) { const v = (m.match(/gemini-(\d+(?:\.\d+)?)/i) || [])[1]; n = 'Google Gemini' + (v ? ' ' + v : '') + (/lite/i.test(m) ? ' Flash-Lite' : /flash/i.test(m) ? ' Flash' : /pro/i.test(m) ? ' Pro' : ''); }
+    else n = m || 'AI';
+    return n + (fb ? ' — 예비 모델' : '');
   }
   const keyLab = () => { $('[data-a="key"]', box).textContent = keyGet() ? '⚙ 내 열쇠 (사용 중)' : '⚙ 내 열쇠'; };
   const toast = m => (window.ddToast ? window.ddToast(m) : null);
@@ -162,7 +175,9 @@
       });
       if (last !== q) return;
       const sec = x => (x / 1000).toFixed(1) + '초';
-      out.innerHTML = md(r.text) + `<p class="ai-meta">준비 ${sec(tp - t0)} · ${r.th ? '응답 시작 ' + sec(r.th - t0) + ' · ' : ''}${first ? '첫 글 ' + sec(first - t0) + ' · ' : ''}다 됨 ${sec(performance.now() - t0)} · ${esc(r.model)}${r.fb ? ' · 예비 모델' : ''}${r.think ? ' (생각 ' + esc(r.think) + ')' : ''}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
+      const who = aiName(r.model, r.fb);
+      $('.ai-crw', box).textContent = who.replace(/ —.*/, '').replace(/ \(.*\)/, '');
+      out.innerHTML = md(r.text) + `<p class="ai-who">🤖 번역한 AI: <b>${esc(who)}</b></p>${r.keyBad ? '<p class="ai-kbad">이 기기에 저장된 개인 열쇠가 맞지 않아 사이트 열쇠로 번역했습니다. ‘⚙ 내 열쇠’에서 지우거나 바르게 다시 넣어 주세요.</p>' : ''}<p class="ai-meta">준비 ${sec(tp - t0)} · ${r.th ? '응답 시작 ' + sec(r.th - t0) + ' · ' : ''}${first ? '첫 글 ' + sec(first - t0) + ' · ' : ''}다 됨 ${sec(performance.now() - t0)} · ${esc(r.model)}${r.think ? ' (생각 ' + esc(r.think) + ')' : ''}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
     } catch (e) {
       if (last !== q) return;
       out.innerHTML = `<p class="ai-err">${esc(e.message || '오류가 났습니다')}</p>` + (/nokey|quota|badkey/.test(e.code || '') ? '<p>아래 ‘⚙ 내 열쇠’를 눌러 개인 열쇠를 넣으면 바로 쓸 수 있습니다.</p>' : '');
