@@ -89,11 +89,6 @@ export async function onRequestPost({ request, env }) {
     if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; continue; }   // 바쁘면 다음 모델로
     if (r.status === 429) { q429 = true; last = 'quota'; continue; }   // Gemini 무료 한도는 모델마다 따로라 다음 모델부터, 다 차면 아래에서 예비 모델(Nemotron)로
     if (!r.ok) { const j = await r.json().catch(() => ({})); return J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 502); }
-    // 임시 시험(2026-12-05): dhammadana.kr 에서만 502 — 흐름을 그대로 넘기는 것과 한 번 거치는 것 비교
-    if (q.dbg === 'a') return new Response('data: {"candidates":[{"content":{"parts":[{"text":"시험"}]}}]}\n\n', { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store' } });
-    if (q.dbg === 'b') return new Response(r.body.pipeThrough(new TransformStream()), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store' } });
-    if (q.dbg === 'c') return new Response(await r.text(), { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
-    if (q.dbg === 'd') return new Response(r.body.pipeThrough(new TransformStream()), { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
     return new Response(r.body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m, 'x-ai-think': AI_THINK[ti] || 'none', 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms' } });
   }
   const fb = await fallback(env, pr, T0, q429 ? 'quota' : 'busy'); if (fb) return fb;
