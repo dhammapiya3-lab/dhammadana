@@ -4,7 +4,8 @@
 PDF 412쪽은 한자 몇 자(尋·伺·精進)가 빠져 찍혀 있어 PDF 쪽을 잘라 쓰지 않고 한글 파일에서 다시 그림.
 소리로 읽을 글(say)은 hwp2text_dl0051.py 가 같은 칸 글로 텍스트 JSON 에 넣음.
 """
-import sys, os, subprocess, html
+import sys, os, subprocess, html, re, json
+FIX = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dl0051_fixes.json')))
 import xml.etree.ElementTree as ET
 from playwright.sync_api import sync_playwright
 
@@ -33,7 +34,11 @@ def ctext(cell):
             s += f'<b>{t}</b>' if c.get('bold') == '1' and t.strip() else t
         s = s.strip()
         if s: out.append(s)
-    return '<br>'.join(out)
+    h = '<br>'.join(out)
+    for a, b, _ in FIX:   # 운영자가 정한 교정 — 굵게 표시가 낀 곳도 맞춤
+        pat = ''.join(re.escape(ch) + '(?:</?b>)*' for ch in a)
+        h = re.sub(pat, lambda m: b, h)
+    return h
 
 CSS = '''body{margin:0;background:#fff;font-family:"Inter","Noto Sans CJK KR","Noto Sans KR",sans-serif;color:#222}
 .w{padding:28px 30px;display:inline-block}

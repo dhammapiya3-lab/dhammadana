@@ -230,6 +230,11 @@ for n in order:
     lab = f'{n}쪽' if PMIN <= n <= PMAX else ''
     body += f"=== {lab} ===\n\n" + '\n\n'.join(pages[n]) + '\n\n'
 body = body.rstrip() + '\n'
+# 운영자가 정한 교정(2026-12-05) — 도표 글(say)·본문 모두. 고칠 글이 꼭 있어야 함(없으면 멈춤)
+for a, b, _ in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dl0051_fixes.json'))):
+    n = body.count(a) + sum(v.count(a) for v in SAY.values())
+    assert n or (body.count(b) + sum(v.count(b) for v in SAY.values())), a
+    body = body.replace(a, b); SAY = {k: v.replace(a, b) for k, v in SAY.items()}
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
 json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': IMAGES, 'say': SAY, 'body': body}, open(out, 'w'), ensure_ascii=False, indent=1)
 print('장', len(chapters), '소제목', len(subs), '쪽', len(order), '쪽 번호', PMIN, '~', PMAX, '→', out)
