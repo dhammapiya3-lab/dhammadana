@@ -1,0 +1,56 @@
+# DL-0031 『빨리어 예경독송집』 ↔ Daily Chants (3판) — 원서 각주(쪽 아래 경전 출처) 1~26: 인쇄본에서 경 제목 끝·∗ 표시 뒤에 위첨자 번호 (2026-12-05 PDF 위첨자 글자로 찾음)
+# 원서 2 는 머리말 끝 서명(각주가 아님) → pq
+kind	2	pq	Venerable Dhammasubho
+# 77쪽 각주 15·16 이 한 문단으로 합쳐져 있던 것을 나눔
+split	852	16	Paragraph marked with an asterisk
+name	288	1	Khuddakapāṭṭha.3-4, 
+mark	275	1	Maṅgalasuttaṁ
+name	327	2	Khuddakapāṭṭha.4-7, 
+mark	318	2	Ratanasuttaṁ
+name	397	3	Khuddakapāṭṭha.10-11
+mark	385	3	Mettasuttaṁ
+name	428	4	Vi.4.245, Jātaka.1.5
+mark	416	4	Khandhasuttaṁ
+name	455	5	Jātaka.1.38.
+mark	442	5	Morasuttaṁ
+name	484	6	Cariyāpiṭaka.415.
+mark	471	6	Vaṭṭasuttaṁ
+name	503	7	Saṁ.1.220-222.
+mark	491	7	Dhajaggasuttaṁ
+name	590	8	Paragraphs marked wi
+mark	584	8	**∗
+name	604	9	Paragraphs marked wi
+mark	591	9	**∗
+name	642	10	∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗
+mark	640	10	**∗
+name	656	11	∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗
+mark	653	11	**∗
+name	671	12	Saṁ.3.71-72.
+mark	659	12	Paṭhamagilānasuttaṁ
+name	716	13	Saṁ.3.72-73.
+mark	703	13	Dutiyagilānasuttaṁ
+name	758	14	Saṁ.3.73.
+mark	747	14	Tatiyagilānasuttaṁ
+name	852	15	Paragraphs marked wi
+mark	845	15	**∗
+mark	849	16	**∗
+name	874	17	Dī.2.231-252, Ma.1.7
+mark	861	17	Mahāsatipaṭṭhānasuttaṁ
+name	1779	18	Abhi.2.142-145.
+mark	1764	18	Paṭiccasamuppādavibhaṅgo
+name	1942	19	Saṁ.3.368-371, Vi.3.
+mark	1931	19	Dhammacakkappavattanasuttaṁ
+name	2101	20	Saṁ.2.55-56, Vi.3.18
+mark	2089	20	Anattalakkhaṇasuttaṁ
+name	2226	21	Aṅ.3.325.
+mark	2212	21	Pabbajita-abhiṇhasuttaṁ
+name	2310	22	∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗
+mark	2297	22	Paccayuddeso
+name	2326	23	Abhi, paṭṭhāna.1.1-1
+mark	2311	23	Paccayaniddeso
+name	2795	24	Dī.3.158-174.
+mark	2784	24	Āṭānāṭiyasuttaṁ
+name	3345	25	Aṅ.3.342-345.
+mark	3333	25	Girimānandasuttaṁ
+name	3519	26	Dī.2.203-210.
+mark	3507	26	Mahāsamayasuttaṁ

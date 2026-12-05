@@ -3217,8 +3217,9 @@ function parFnAdd(pop, koN, origN, koPg, only) {
   });
 }
 // 원서 주 번호 이름: 'e12' 는 미주 12 (DL-0034 개정 2판 — 쪽 아래 각주와 장 끝 미주가 따로 번호, 2026-11-22)
-function ofnLab(n) { return /^e\d+$/.test(n) ? '미주 ' + n.slice(1) : '각주 ' + n; }
-function ofnSup(n) { return /^e\d+$/.test(n) ? n.slice(1) : n; }
+// '*3' 은 별표 각주(인쇄본 표시가 * — DL-0046, tools/parallel/ofn_fix.py), 'p26-1' 은 쪽마다 1부터인 각주 (2026-12-05)
+function ofnLab(n) { return /^e\d+$/.test(n) ? '미주 ' + n.slice(1) : /^\*\d+$/.test(n) ? '각주 *' : /^p[^-]+-./.test(n) ? '각주 ' + n.replace(/^p[^-]+-/, '') : '각주 ' + n; }
+function ofnSup(n) { return /^e\d+$/.test(n) ? n.slice(1) : /^\*\d+$/.test(n) ? '*' : /^p[^-]+-./.test(n) ? n.replace(/^p[^-]+-/, '') : n; }
 document.addEventListener('click', e => {
   const sup = e.target.closest && e.target.closest('.par-fn[data-ofn]');
   if (!sup) return;

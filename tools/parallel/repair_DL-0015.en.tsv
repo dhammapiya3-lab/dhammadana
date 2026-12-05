@@ -1,0 +1,47 @@
+# DL-0015 『붓다의 말씀』 ↔ The Word of the Buddha — 번호 항목 짝 바로잡기 (2026-12-05)
+# 두 가지 팔정도: 쪽이 넘어가며 갈린 한국어 문장 '두 가지의 팔정도란 … 첫 / 번째 계위인 …' 전체 ↔ 원서 1.·2. 항목
+cut	두 가지의 팔정도란	1. The ‘mundane’ (lokiya)
+# 〈대념처경〉 서언: '네 가지란 무엇인가?' 다음 1.~4. 항목을 원서는 한 문장으로 줄임
+cut	1. 몸에 대한 마음챙김의 확립 [身念處]	Herein the disciple dwells in contemplation of the Body
+# 원서 소제목(대문자)과 한국어 번호 소제목, 원서 본문 번호와 한국어 본문 — 읽어 보니 맞는 짝
+ok	1. 거짓말[妄語]을 삼감	ABSTAINING FROM LYING
+ok	여기 어떤 사람이 있어서 거짓말을	1. Herein someone avoids lying
+ok	2. 이간질하는 말[兩舌]을 삼감	ABSTAINING FROM TALE-BEARING
+ok	그는 이간질하는 말을 버리고	2. He avoids tale-bearing
+ok	3. 거친 말[惡口]을 삼감	ABSTAINING FROM HARSH LANGUAGE
+ok	그는 거친 말을 버리고	3. He avoids harsh language
+ok	4. 쓸모없는 말[綺語]을 삼감	ABSTAINING FROM VAIN TALK
+ok	그는 쓸모없는 말을 버리고	4. He avoids vain talk
+ok	1. 살생을 하지 않음[不殺生]	ABSTAINING FROM KILLING
+ok	여기 어떤 사람이 살아 있는 생명을	1. Herein someone avoids the killing
+ok	2. 주어지지 않은 것을 취하지 않음	ABSTAINING FROM STEALING
+ok	그는 주어지지 않은 것을 가지는	2. He avoids stealing
+ok	3. 잘못된 성행위를 하지 않음	ABSTAINING FROM UNLAWFUL SEXUAL
+ok	그는 잘못된 성행위를 피하고	3. He avoids unlawful sexual
+ok	몸에 대한 마음챙김의 확립 [身念處]	1. CONTEMPLATION OF THE BODY
+# 호흡에 대한 마음챙김(간추림): 한국어판은 16단계를 먼저 늘어놓고 네 묶음(몸·느낌·마음·법)으로 다시 설명, 원서는 네 묶음(I.~IV.)만 — 한국어 16단계 첫 목록은 원서 없음
+cut	비구들이여, 어떻게 네 가지 마음챙김[四念處]	But how do the four Foundations
+regroup	비구들이여, 호흡에 대한 마음챙김[入出息念]을 닦아	따라서 이 경우를
+item	비구들이여, 호흡에 대한 마음챙김[入出息念]을 닦아	Watching over In - and Out-breathing (ānāpāna
+item	비구들이여, 어떻게 호흡에 대한 마음챙김을 닦고, 자주	
+item	비구들이여, 여기에 어떤 비구가 숲 속에	
+item	호흡의 관찰과 네 가지 마음챙김	
+item	비구들이여, 어떻게 호흡에 대한 마음챙김[入出息念]을 닦아 자주	But how does Watching over
+item	1) 호흡의 관찰과 몸에 대한	
+item	(1) 비구들이여 어느 비구가 길게	I. Whenever the disciple (1)
+item	왜냐하면 나는 바로 이 들숨	For, inhalation and exhalation I call
+item	2) 호흡의 관찰과 느낌에	
+item	(5) 비구들이여 어느 비구가	II. Whenever the disciple
+item	-	For, the full awareness
+item	3) 호흡의 관찰과 마음에	
+item	(9) 비구들이여, 어느 비구가	III. Whenever the disciple
+item	-	For, without mindfulness
+item	4) 호흡의 관찰과 법에	
+item	(13) 비구들이여, 어느 비구가	IV. Whenever the disciple
+item	왜냐하면 지혜에 의해서	Having seen, through understanding
+item	따라서 이 경우를	
+item	-	Watching over In- and Out-breathing, thus
+end
+# 한국어 한 문장이 원서 번호 항목 둘을 함께 담은 곳 — 맞는 짝
+ok	두 가지의 팔정도란	1. The ‘mundane’
+ok	1. 몸에 대한 마음챙김의 확립 [身念處]	Herein the disciple dwells

@@ -1,0 +1,58 @@
+# DL-0046 『어디서 와서 어디로 가는가』 ↔ The Doctrine of Paticcasamuppada — 원서 쪽 아래 * 각주 (2026-12-05 스캔 쪽 그림과 대조)
+# 이름은 *1~*26(화면에는 위첨자 *), 본문의 * 표시(글자 인식이 * 로 읽은 것)를 각주 표시로 바꿈. 본문에 표시가 인쇄되지 않은 각주(49·85·89·97·120쪽)는 이름만.
+# 원서 161(11쪽 끝 '1. By way of Sammuti sacca …')은 본문인데 각주로 들어간 것 → 다음 쪽 문단(162 'people, creatures …')의 묶음에
+kind	161	p	1. By way of Sammuti
+attach	161	next
+# 원서 247(25쪽 끝)은 본문 인용(여는 따옴표를 * 로 읽음) → 앞 문단 묶음에
+kind	247	p	* So also where Dosa
+sub	247	* So also	‘ So also
+attach	247
+# 120쪽 각주는 글 뽑기에서 끝줄이 빠짐 (인쇄본: 'Vedanā is more than that.')
+append	683	than that.
+name	94	*1	* When Ditthi is sai
+mark	90	*1	elimination of these	del
+name	119	*2	* Bhikkhu dwells con
+mark	111	*2	viharati.	del
+name	124	*3	* When the body was 
+mark	122	*3	format on of Dhatu	del
+name	132	*4	* (1) Here it means 
+mark	130	*4	mistaken views and	del
+name	133	*5	* (2) Nata Prinna mu
+mark	131	*5	^	del
+name	205	*6	* (1) wrong view tha
+mark	200	*6	wrong view of	del
+name	206	*7	* (2) wrong view tha
+mark	200	*7	Issaranimmana Ditthi,	del
+name	207	*8	* (3) wrong view tha
+mark	200	*8	Akiriya Ditthi and	del
+name	221	*9	* Nakhasthha Sutta. 
+mark	216	*9	it may imply.	del
+name	277	*10	* “Kiriya ” means ju
+mark	275	*10	implications or result	del
+name	287	*11	* This should not be
+mark	286	*11	Samsara is	del
+name	314	*12	* Vedana must not be
+mark	313	*12	Cakkhusamphassaja. Vedana	del
+name	361	*13	* Kamabhumi. 2. Apay
+name	373	*14	Good deeds always be
+mark	371	*14	existences?	del
+name	426	*15	* Maha Thera Mogok S
+mark	423	*15	^	del
+name	443	*16	4 Apayabhumi, 1 Manu
+mark	440	*16	offence in the	del
+name	539	*17	Footnote: The Buddhi
+name	560	*18	Footnote: The late M
+name	594	*19	intending Yogis are 
+name	627	*20	* It much be observe
+mark	626	*20	must be done while	del
+name	634	*21	* When there is no K
+mark	632	*21	(defilement)	del
+name	641	*22	* The Buddha said ou
+mark	639	*22	Apaya Jati).	del
+name	656	*23	* 1 Element of hardn
+mark	652	*23	Vayo, Tejo.	del
+name	666	*24	* He who has gained 
+mark	665	*24	indispensable is the norm	del
+name	683	*25	It is generally beli
+name	730	*26	* It is generally be
+mark	725	*26	off the track.	del

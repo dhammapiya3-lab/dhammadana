@@ -12,7 +12,7 @@
     풀이가 없는 각주 표시
  ④ 원서 게송·인용 줄: 짧은 줄 여럿으로 된 원서 문단인데 게송 표시(k pv 또는 v)가 없는 곳 — 화면에서 본문과 구분되지 않음
 """
-import json, re, sys, glob, os
+import json, re, sys, glob, os, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DIG = str.maketrans('၀၁၂၃၄၅၆၇၈၉๐๑๒๓๔๕๖๗๘๙', '01234567890123456789')
@@ -52,6 +52,12 @@ def onums(t):
 def check(path):
     b, lang = os.path.basename(path).split('.')[:2]
     d = json.load(open(path)); O = d['orig']; P = kparas(b)
+    # 읽어 보니 맞는 짝(repair_<ID>.<말>.tsv 의 ok)과 순서를 바꿔 옮겨 손으로 묶은 곳(rg)은 ① 에서 뺌
+    oks = []
+    rp = f'{ROOT}/tools/parallel/repair_{b}.{lang}.tsv'
+    if os.path.exists(rp):
+        nz = lambda t: unicodedata.normalize('NFKC', re.sub(r'\s+', '', clean(t)))
+        oks = [(nz(l.split('\t')[1]), nz(l.split('\t')[2])) for l in open(rp, encoding='utf-8') if l.startswith('ok\t')]
     rows = []
     for gi, g in enumerate(d['groups']):
         if g.get('toc'): continue
@@ -63,6 +69,8 @@ def check(path):
     out = {'①': [], '②': [], '③': [], '④': []}
     for n, (gi, s, kt, ot) in enumerate(rows):
         K, M = knums(kt), onums(ot)
+        g = d['groups'][gi]; nk, no = unicodedata.normalize('NFKC', re.sub(r'\s+', '', clean(kt))), unicodedata.normalize('NFKC', re.sub(r'\s+', '', clean(ot)))
+        if g.get('rg') or any(nk.startswith(a) and no.startswith(c) for a, c in oks): K = M = set()
         if (K or M) and not (K and M and K & M):
             nb = rows[max(0, n - 3):n + 4]
             if [x for x in K if any(x in onums(r[3]) for r in nb)] or [x for x in M if any(x in knums(r[2]) for r in nb)]:
@@ -82,6 +90,9 @@ def check(path):
         if o['k'] == 'p' and not o.get('v') and len(L) >= 2 and all(len(l) <= 70 for l in L) \
            and not any(re.match(r'\s*(\([0-9၀-၉]+\)|[0-9၀-၉]+[\.။)]|[–•✻\-*])', l) for l in L):
             out['④'].append(f'원서 {i} ({o.get("pg")}쪽) {L[0][:40]!r} …')
+    sp = f'{ROOT}/tools/parallel/verse_skip.tsv'
+    sk = [l.rstrip('\n').split('\t', 1)[1] for l in open(sp, encoding='utf-8') if l.startswith(f'{b}.{lang}\t')] if os.path.exists(sp) else []
+    out['④'] = [x for x in out['④'] if not any(h in O[int(x.split()[1])]['t'][:200] for h in sk)]   # 게송이 아닌 짧은 줄 문단 (verse_skip.tsv)
     if len(out['④']) > 0.3 * sum(1 for o in O if o['k'] == 'p'): out['④'] = []   # 잠언집처럼 거의 모든 문단이 짧은 줄인 책(DL-0005)은 따로 표시하지 않음
     return b, lang, len(rows), out
 

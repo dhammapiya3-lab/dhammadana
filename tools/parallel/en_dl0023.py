@@ -149,6 +149,10 @@ os.makedirs(OUT, exist_ok=True)
 for bid, a, b in BOOKS:
     L = [dict(p) for p in paras if a <= p['v'] <= b]
     for p in L: p['pg'] = str(p['pg']); p.pop('v', None)
+    # 풀이가 없는 위첨자 숫자는 각주 표시가 아니라 쪽·줄 번호 (2권 343쪽 'Petavatthu Commentary 279²³-280⁴' — 2026-12-05)
+    labs = {m.group(1) for p in L if p['k'] == 'fn' for m in [re.match(r'\[\^([^\]]+)\]:', p['t'])] if m}
+    for p in L:
+        if p['k'] != 'fn': p['t'] = re.sub(r'\[\^(\d+)\](?!:)', lambda m: m.group(0) if m.group(1) in labs else m.group(1).translate(str.maketrans('0123456789', '⁰¹²³⁴⁵⁶⁷⁸⁹')), p['t'])
     json.dump(L, open(os.path.join(OUT, f'{bid}.en.paras.json'), 'w'), ensure_ascii=False, indent=0)
     from collections import Counter
     print(bid, len(L), Counter(p['k'] for p in L), '이야기', sum(1 for p in L if p.get('story')))

@@ -381,9 +381,11 @@ beads.reverse()
 
 # 게송·인용 줄(짧은 줄 여럿으로 인쇄된 원서 문단)은 원서 대조 화면에서 따로 구분되어 보이게 v 표시 — 짝짓기에는 그대로 씀 (2026-12-05, 미얀마어 원서: DL-0001 자애경 게송·DL-0003 빠알리 게송)
 def _isv(p):
-    if A.lang != 'my' or p['k'] != 'p': return False
-    L = [l.strip() for l in p['t'].split('\n') if l.strip()]
-    return len(L) >= 2 and all(len(l) <= 70 for l in L) and not any(re.match(r'(\([၀-၉0-9]+\)|[–•✻-])', l) for l in L)
+    # 원서 게송·인용 줄(짧은 줄 여럿) — 처음엔 미얀마어만, 2026-12-05 부터 모든 말 (mark_verse.py isverse 와 같은 규칙; 뺄 문단은 mark_verse.py 가 verse_skip.tsv 로)
+    if p['k'] != 'p': return False
+    L = [l for l in p['t'].split('\n') if l.strip()]
+    if A.lang == 'my': return len(L) >= 2 and all(len(l.strip()) <= 70 for l in L) and not any(re.match(r'(\([၀-၉0-9]+\)|[–•✻-])', l.strip()) for l in L)   # 미얀마어는 예전 규칙 그대로
+    return len(L) >= 2 and all(len(l) <= 70 for l in L) and not any(re.match(r'\s*(\([0-9၀-၉]+\)|[0-9၀-၉]+[\.။)]|[–•✻\-*])', l) for l in L)
 # ---------- 문단 묶음 ----------
 groups = []   # [set ko paras, set en paras, beads]
 for i0, i1, j0, j1 in beads:
