@@ -126,10 +126,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0053/DL-0053_1판2쇄.pdf"
       },
       "pdf_print": {
         "mode": "none",
