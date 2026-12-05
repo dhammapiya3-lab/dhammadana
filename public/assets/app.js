@@ -1103,7 +1103,7 @@ const boldHead = e => { const t = e.textContent.trim(), b = e.firstElementChild;
 function subTargets(c) {
   if (!c) return [];
   // 소제목 글과 같은 문단(목차 쪽과 다음 쪽에서)을 찾아 그 자리로. 각주 문단에는 멈추지 않음 (운영자 요청, 2026-11-09)
-  const nk = x => headKey(x).replace(/[.,:·\-–—!?■□▷◆◇_“”"]/g, '');  // 소제목 앞 □·▷ 표시는 빼고 비교 (DL-0034, 2026-11-17)
+  const nk = x => headKey(x).replace(/[.,:·\-–—!?■□▣▷◆◇_“”"]/g, '');  // 소제목 앞 □·▷·▣ 표시는 빼고 비교 (DL-0034, 2026-11-17 · ▣ DL-0050)
   const vis = e => e && e.getClientRects().length && !e.classList.contains('fn');
   // 장 끝의 굵은 한 줄(뒤에 본문 글이 없음 — 머리말 끝 서명 '…합장' 등)은 소제목이 아님: 거기 멈추면 장 끝 각주·사진에 멈춘 것처럼 보임 (운영자 요청, 2026-11-11)
   const hasAfter = e => { for (let x = e.nextElementSibling; x; x = x.nextElementSibling) if (x.matches('p[data-pg]:not(.fn):not(.ch-dup)') && !boldHead(x) && x.textContent.trim()) return true; return false; };
@@ -2210,7 +2210,7 @@ function blockHtml(s, n, k) {
 const tocLines = s => s.replace(/^%% /, '').split('\n').filter(l => l.trim()).map(l => { if (l.trim() === '~') return { sp: true, lv: 0, t: '', p: '' }; const m = l.match(/^(-*)\s*(.*?)(?:\s+\|\s*(\S+))?\s*$/); return { lv: m[1].length, t: m[2], p: m[3] || '' }; });
 const isFootnote = p => /^\[\^[^\]]+\]:/.test(p);
 // 장 첫 쪽에서 장 제목과 같은 글(소제목·가운데 제목)은 화면에서 숨기고 소리로도 두 번 읽지 않음 — 장 제목으로 통일
-const dupKey = t => headKey(String(t).replace(/^(::|\^\^|##|\+\+)\s*/, '').replace(/^[^┃\n]*┃/, '')).replace(/[.,:·\-–—!?■□●○◆◇◎◉★☆▶▷◀◁※•_*/]/g, '');  // '*'·'/' 도 무시 — 녹취 법문집 장 첫 줄 '* 제2차결집_근본분열/분파…' (DL-0038·0039, 2026-11-21). '책 제목┃부록' 같은 쪽 머리 표시는 뒤쪽 이름만
+const dupKey = t => headKey(String(t).replace(/^(::|\^\^|##|\+\+)\s*/, '').replace(/^[^┃\n]*┃/, '')).replace(/[.,:·\-–—－!?■□▣●○◆◇◎◉★☆▶▷◀◁※•_*/]/g, '');  // '*'·'/' 도 무시 (－·▣ 는 DL-0050 묶음 표지 '몸을 알아차림 / －들숨과…') — 녹취 법문집 장 첫 줄 '* 제2차결집_근본분열/분파…' (DL-0038·0039, 2026-11-21). '책 제목┃부록' 같은 쪽 머리 표시는 뒤쪽 이름만
 // 장 첫머리의 문단 몇 개(예: 'Ⅰ' + '껍데기는 버리고…')를 이으면 장 제목과 같아지는지 → 그 문단들의 'n:k' 모음
 function chDups(c) {
   if (!c || !c.title) return new Set();
