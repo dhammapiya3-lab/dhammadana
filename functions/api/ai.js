@@ -24,7 +24,9 @@ export async function onRequestPost({ request, env }) {
   // 방문자 개인 열쇠(x-user-key)가 오면 그 열쇠로 — 휴대폰 브라우저에서 Google 로 바로 부르면 'Failed to fetch'가 나는 일이 있어(2026-12-05) 서버를 거침.
   // 개인 열쇠는 Google 로 넘기기만 하고 저장·기록하지 않음, 사이트 하루 한도에도 세지 않음.
   const uk = (request.headers.get('x-user-key') || '').trim();
-  const own = /^[A-Za-z0-9_-]{20,100}$/.test(uk);
+  const own = /^[\x21-\x7e]{20,200}$/.test(uk);
+  // 개인 열쇠가 왔는데 모양이 맞지 않으면 사이트 열쇠로 넘어가지 않고 알려 줌 (2026-12-05 — 전에는 '사이트 열쇠가 없습니다'로 나와 헷갈렸음)
+  if (uk && !own) return J({ err: 'badkey', msg: '넣으신 열쇠 모양이 맞지 않습니다. ‘⚙ 내 열쇠’에서 열쇠를 다시 복사해 넣어 주세요.' }, 400);
   const KEY = own ? uk : env.GEMINI_API_KEY;
   if (!KEY) return J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
   let q; try { q = await request.json(); } catch (e) { return J({ err: 'bad' }, 400); }
