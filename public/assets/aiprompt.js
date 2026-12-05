@@ -87,8 +87,10 @@ export function geminiBody(p, think = 'low') {
   return { systemInstruction: { parts: [{ text: p.system }] }, contents: [{ role: 'user', parts: [{ text: p.user }] }], generationConfig: gc };
 }
 // OpenRouter(OpenAI 모양) 요청 본문 — Gemini 한도가 찼을 때 예비 모델(Nemotron)용 (운영자 요청, 2026-12-05). 지시문은 Gemini 와 같음.
-export function openaiBody(p, model) {
-  return { model, stream: true, max_tokens: 8192, reasoning: { effort: 'low', exclude: true }, messages: [{ role: 'system', content: p.system }, { role: 'user', content: p.user }] };
+// 생각 수준 (운영자 요청 2026-12-05 '생각 수준을 낮춰야'): OR_THINK — 'off' 는 생각 끄기(enabled:false), 나머지는 OpenRouter effort
+export const OR_THINK = 'low';
+export function openaiBody(p, model, eff = OR_THINK) {
+  return { model, stream: true, max_tokens: 8192, reasoning: eff === 'off' ? { enabled: false } : { effort: eff, exclude: true }, messages: [{ role: 'system', content: p.system }, { role: 'user', content: p.user }] };
 }
 // 한자 빼기 (운영자 요청, 2026-12-05 '한자가 부정확하면 한자는 넣지 않게 — 불필요') — AI 가 지시를 어겨도 화면에는 한자가 보이지 않게.
 // '사지(四地)' → '사지', '열반(涅槃, nibbāna)' → '열반(nibbāna)', '[漏]' → ''

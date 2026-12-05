@@ -14,7 +14,7 @@ const day = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); 
 // OpenRouter 의 글 흐름(OpenAI 모양)을 Gemini 모양 'data: {candidates…}' 로 바꿔 넘김 — 화면(aiprompt.js readSSE)은 그대로.
 // 2026-12-05: nemotron-3-super·nano 무료판이 없어짐(404 'unavailable for free') → 지금 무료 Nemotron, 마지막은 OpenRouter 무료 자동 고르기
 // 2026-12-05 '아직도 너무 오래 걸려' — Ultra(550B)는 생각이 길어 첫 글까지 70초 넘게 걸림 → 빠른 Lightning 을 먼저
-const OR_MODELS = ['nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-super-vl:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'openrouter/free'];
+const OR_MODELS = ['nvidia/nemotron-3.5-super-vl:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free'];
 // 무료 한도(429)가 찬 Gemini 모델은 30분 동안 건너뜀 — 전에는 번역할 때마다 다 찬 모델 둘을 먼저 물어보느라 3초쯤 더 걸렸음.
 // PAPER 창고 ai/skip.json 에 {모델: 다시 물어볼 시각}만 둠(글·열쇠는 두지 않음), 사이트 열쇠일 때만.
 // (caches.default 는 dhammadana.pages.dev 에서는 저장되지 않아 R2 를 씀)
@@ -61,18 +61,18 @@ function toGemini(body) {
     flush(c) { if (buf) line(c, buf); if (!got) send(c, { error: { message: `예비 AI 가 글 없이 끝냈습니다 (끝난 까닭: ${fin || '알 수 없음'}${think ? ', 생각 ' + think + '자' : ''}). 다시 해 보세요.` } }); },
   }));
 }
-async function fallback(env, pr, T0, why, tr = [], only = '') {
+async function fallback(env, pr, T0, why, tr = [], only = '', eff) {
   const KEY = env.OPENROUTER_API_KEY; if (!KEY) return null;
   const models = only ? [only] : env.OPENROUTER_MODEL ? [env.OPENROUTER_MODEL, ...OR_MODELS] : OR_MODELS;
   for (const m of models) {
     let r; try {
-      r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + KEY, 'x-title': 'dhammadana.kr AI translate' }, body: JSON.stringify(openaiBody(pr, m)) });
+      r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + KEY, 'x-title': 'dhammadana.kr AI translate' }, body: JSON.stringify(openaiBody(pr, m, eff)) });
     } catch (e) { tr.push(m.split('/').pop() + ':net'); continue; }
     if (!r.ok) { const t = await r.text().catch(() => ''); tr.push(m.split('/').pop() + ':' + r.status + ' ' + t.replace(/\s+/g, ' ').slice(0, 80)); continue; }   // 모델이 없거나 바쁘거나 한도 — 다음 모델로
     // 첫 글이 올 때까지 미리 읽어 봄 — 2026-12-05 시험 번역에서 Lightning 이 글 없이 끝나(빈 답) 화면에 아무것도 안 나오던 것: 빈 답이면 다음 모델로
     const pk = await peekContent(r.body);
     if (!pk.ok) { tr.push(m.split('/').pop() + ':empty' + (pk.fin ? ' ' + pk.fin : '')); continue; }
-    return new Response(toGemini(pk.body), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m.replace(/:free$/, ''), 'x-ai-fallback': why, 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-fallback' } });
+    return new Response(toGemini(pk.body), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m.replace(/:free$/, ''), 'x-ai-fallback': why, 'x-ai-think': String(eff || 'default'), 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-fallback' } });
   }
   return null;
 }
@@ -116,7 +116,7 @@ async function handle({ request, env }) {
   const c = own ? { ok: true } : await countUp(env);
   const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd });
   // 시험용 (2026-12-05 시험 번역): q.ai === 'or' 이면 Gemini 를 건너뛰고 예비 모델(Nemotron)로, q.orModel 로 OR_MODELS 가운데 하나를 고를 수 있음
-  if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '')) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
+  if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '', ['off', 'none', 'minimal', 'low', 'medium'].includes(q.orThink) ? q.orThink : undefined)) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
   if (!KEY) return (await fallback(env, pr, T0, 'nokey')) || J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
   if (!c.ok) return (await fallback(env, pr, T0, 'daily')) || J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
   const models = env.GEMINI_MODEL ? [env.GEMINI_MODEL, ...AI_MODELS] : AI_MODELS;
