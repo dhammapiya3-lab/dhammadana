@@ -5,7 +5,7 @@
 // - 문법 분석: 빠알리 낱말은 DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0)를 tipitakapali.org 공개 API 로 찾아 함께 줌.
 // - AI: 이 기기에 개인 Gemini 열쇠가 있으면 Google 로 바로, 없으면 사이트 서버(/api/ai, 운영자 열쇠)로.
 (function () {
-  const V = '20261205b';
+  const V = '20261205c';
   const GLOSS = 'https://raw.githubusercontent.com/dhammapiya3-lab/pali-glossary/main/data/concepts-index.json';
   const DPD = w => `https://api.tipitakapali.org/api/dict/lookup?w=${encodeURIComponent(w)}&dict=dpd&d=yes`;
   const KEY = 'dd-ai-key';
@@ -36,7 +36,8 @@
   }
   const words = t => [...new Set((String(t).match(/\p{Script=Latin}+/gu) || []).filter(w => w.length >= 4))];
   async function glossFor(text, lang) {
-    const g = await gloss(); if (!g) return '';
+    if (!words(text).length) return '';   // 로마자 낱말이 없으면(미얀마어 등) 용어집을 기다리지 않음
+    const g = await Promise.race([gloss(), new Promise(z => setTimeout(() => z(null), 1500))]); if (!g) return '';   // 느린 인터넷이면 1.5초만 기다림
     const out = [], seen = new Set(), add = l => (l || []).forEach(e => { if (!seen.has(e.t) && out.length < 30) { seen.add(e.t); out.push(`${e.t} — ${e.tr}`); } });
     for (const w of words(text)) {
       const f = fold(w);
@@ -66,34 +67,22 @@
   // ── AI 부르기 ──
   // 글이 나오는 대로 onText(지금까지 글)로 그림 (운영자 요청, 2026-12-05 '너무 느림')
   async function call(q, onText) {
+    // 개인 열쇠도 사이트 서버를 거쳐 보냄(x-user-key — 서버는 저장하지 않음): 휴대폰에서 Google 로 바로 부르면
+    // 'Failed to fetch'가 나는 일이 있었음 (운영자 알림, 2026-12-05). 연결이 끊기면 한 번 더 해 봄.
     const key = localStorage.getItem(KEY), p = await prompt();
-    if (!key) {
-      const r = await fetch('/api/ai', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(q) });
-      if (r.ok && /event-stream/.test(r.headers.get('content-type') || '')) {
-        const t = await p.readSSE(r, onText); if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
-        return { text: t, model: r.headers.get('x-ai-model') || '' };
-      }
-      const j = await r.json().catch(() => ({ err: 'net', msg: `연결 오류 (${r.status})` }));
-      if (!r.ok || j.err) { const e = new Error(j.msg || '연결 오류'); e.code = j.err; throw e; }
-      return j;
+    const h = { 'content-type': 'application/json' }; if (key) h['x-user-key'] = key.trim();
+    let r;
+    for (let i = 0; ; i++) {
+      try { r = await fetch('/api/ai', { method: 'POST', headers: h, body: JSON.stringify(q) }); break; }
+      catch (e) { if (i) { const x = new Error('인터넷 연결이 끊겼습니다. 잠시 뒤 ‘다시’를 눌러 주세요.'); x.code = 'net'; throw x; } await new Promise(z => setTimeout(z, 800)); }
     }
-    const pr = p.buildPrompt(q);
-    for (const m of p.AI_MODELS) {
-      const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(p.geminiBody(pr, think)) });
-      let r = await go(true);
-      if (r.status === 404) continue;
-      if (r.status === 400) {
-        const s = await r.text();
-        if (/API key/i.test(s)) { const e = new Error('넣으신 열쇠가 맞지 않습니다. 열쇠를 다시 확인해 주세요.'); e.code = 'badkey'; throw e; }
-        if (!p.thinkErr(s)) throw new Error(s.slice(0, 300));
-        r = await go(false);
-      }
-      if (r.status === 429) { const e = new Error('이 열쇠의 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.'); e.code = 'quota'; throw e; }
-      if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error((j.error && j.error.message) || `AI 오류 (${r.status})`); }
-      const t = await p.readSSE(r, onText); if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
-      return { text: t, model: m, own: 1 };
+    if (r.ok && /event-stream/.test(r.headers.get('content-type') || '')) {
+      let t; try { t = await p.readSSE(r, onText); } catch (e) { throw new Error(/network|fetch/i.test(e.message) ? '번역을 받는 중에 연결이 끊겼습니다. ‘다시’를 눌러 주세요.' : e.message); }
+      if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
+      return { text: t, model: r.headers.get('x-ai-model') || '', own: key ? 1 : 0 };
     }
-    throw new Error('AI 모델을 찾지 못했습니다.');
+    const j = await r.json().catch(() => ({ err: 'net', msg: `연결 오류 (${r.status})` }));
+    const e = new Error(j.msg || '연결 오류'); e.code = j.err; throw e;
   }
 
   // ── 결과 글 꾸미기 (### 제목, - 목록, **굵게**) ──
@@ -120,7 +109,7 @@
 <div class="ai-out" aria-live="polite"></div>
 <div class="ai-bar"><button type="button" data-a="copy">복사</button><button type="button" data-a="again">다시</button><button type="button" data-a="mode"></button><button type="button" data-a="key">⚙ 내 열쇠</button></div>
 <div class="ai-key" hidden>
- <p>개인 Gemini 열쇠를 넣으면 사이트 사용량 한도와 상관없이 쓸 수 있습니다. 열쇠는 <b>이 기기에만</b> 저장되고 Google 로 바로 보내집니다.</p>
+ <p>개인 Gemini 열쇠를 넣으면 사이트 사용량 한도와 상관없이 쓸 수 있습니다. 열쇠는 <b>이 기기에만</b> 저장되고, 번역할 때 사이트 서버를 거쳐 Google 로 보내집니다(서버에는 남기지 않음).</p>
  <ol><li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio 열쇠 만들기 ↗</a>에 구글 계정으로 들어갑니다.</li><li>'API 키 만들기(Create API key)'를 누르고 나온 긴 글자를 복사합니다.</li><li>아래 칸에 붙여 넣고 '저장'을 누릅니다. (무료로 쓸 수 있습니다)</li></ol>
  <label>Gemini 열쇠 <input type="password" autocomplete="off" spellcheck="false" placeholder="AIza…"></label>
  <div class="ai-kb"><button type="button" data-a="ksave">저장</button><button type="button" data-a="kdel">이 기기에서 지우기</button></div>
@@ -147,6 +136,7 @@
 
   async function run(q) {
     last = q; panel(); keyLab();
+    const t0 = performance.now();
     const out = $('.ai-out', box), src = $('.ai-src p', box);
     src.textContent = q.text; src.lang = q.lang || '';
     $('[data-a="mode"]', box).textContent = q.mode === 'gr' ? '번역만 보기' : '📖 문법 분석과 함께';
@@ -155,13 +145,15 @@
     try {
       const [g, d] = await Promise.all([glossFor(q.text, q.lang), q.mode === 'gr' ? dpdFor(q.text, q.lang) : '']);
       if (last !== q) return;
-      let drawn = 0;
+      let drawn = 0, first = 0;
       const r = await call({ mode: q.mode, text: q.text, lang: q.lang, book: q.book, ko: q.ko, gloss: g, dpd: d }, t => {
+        if (!first) first = performance.now();
         if (last !== q) return; const now = Date.now(); if (now - drawn < 120) return; drawn = now;
         out.innerHTML = md(t) + '<p class="ai-wait">…</p>';
       });
       if (last !== q) return;
-      out.innerHTML = md(r.text) + `<p class="ai-meta">${esc(r.model)}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
+      const sec = x => (x / 1000).toFixed(1) + '초';
+      out.innerHTML = md(r.text) + `<p class="ai-meta">${first ? '첫 글 ' + sec(first - t0) + ' · ' : ''}다 됨 ${sec(performance.now() - t0)} · ${esc(r.model)}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
     } catch (e) {
       if (last !== q) return;
       out.innerHTML = `<p class="ai-err">${esc(e.message || '오류가 났습니다')}</p>` + (/nokey|quota|badkey/.test(e.code || '') ? '<p>아래 ‘⚙ 내 열쇠’를 눌러 개인 열쇠를 넣으면 바로 쓸 수 있습니다.</p>' : '');
