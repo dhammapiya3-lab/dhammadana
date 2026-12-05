@@ -1321,6 +1321,17 @@ fs.writeFileSync(path.join(OUT, 'data/study-config.json'), studyCfgJson);  // �
 fs.writeFileSync(path.join(OUT, 'data/downloads.json'), JSON.stringify(DOWNLOADS));
 fs.mkdirSync(path.join(OUT, 'texts'), { recursive: true });
 if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { recursive: true }); for (const f of fs.readdirSync(C('parallel')).filter(f => /\.json$/.test(f))) fs.copyFileSync(C('parallel/' + f), path.join(OUT, 'parallel', f)); }
+// 사이트 전체 검색용 원서 글 — 글자 종류마다 한 파일(로마자 = 영어·빠알리어, 미얀마 글자, 태국 글자), 짝 정보는 빼고 원서 글·쪽·번역 자리만 (운영자 요청, 2026-12-05)
+{ const SG = { lat: [], my: [], th: [] };
+  for (const id of Object.keys(PARALLEL)) for (const l of PARALLEL[id]) {
+    const g = l === 'my' ? 'my' : l === 'th' ? 'th' : 'lat';
+    let P; try { P = JSON.parse(fs.readFileSync(C(`parallel/${id}.${l}.json`), 'utf8')); } catch (e) { continue; }
+    const own = {}; for (const gr of P.groups || []) { if (gr.toc || !(gr.ko || []).length) continue; for (const i of gr.or || []) if (!(i in own)) own[i] = gr.ko[0]; }
+    const o = []; (P.orig || []).forEach((x, i) => { if (!(i in own) || !x.t || x.k === 'fn') return; const [n, k] = own[i].split(':').map(Number); o.push([i, x.pg == null ? '' : x.pg, x.pdf == null ? '' : x.pdf, x.t, n, k]); });
+    if (o.length) SG[g].push({ id, l, o });
+  }
+  fs.mkdirSync(path.join(OUT, 'search'), { recursive: true });
+  for (const g in SG) fs.writeFileSync(path.join(OUT, 'search', `orig-${g}.json`), JSON.stringify({ books: SG[g] })); }
 // 색인처럼 표로 된 자료: content/indexes/<자료번호>.json (본문의 [[색인]] 자리에 찾기·순서 바꾸기가 되는 표로 보임)
 const indexOf = id => { const f = C('indexes/' + id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; };
 // 관리자 화면 '법문 강의자료 올리기'가 강의를 고를 때 쓰는 목록 (2026-11-23)

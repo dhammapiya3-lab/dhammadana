@@ -506,6 +506,7 @@ async function initSearch() {
   $('#sForm').onsubmit = e => { e.preventDefault(); const p = new URLSearchParams({ q: $('#sq').value.trim(), scope: $('#scope').value }); if (exact) p.set('exact', '1'); history.replaceState(null, '', '/search/?' + p); runSearch(); };
   if ($('#sq').value) runSearch(); else $('#sq').focus();
 }
+const ORIG_IX = {};   // 전체 검색용 원서 글 (글자 종류마다 한 번만 받음)
 async function runSearch() {
   const box = $('#sResult'), q = $('#sq').value.trim(), scope = $('#scope').value;
   if (!q) return;
@@ -548,6 +549,17 @@ async function runSearch() {
     if ((scope === 'all') && has(b.desc) && !why.length) why.push('소개');
     if (why.length || body.length) res.push({ b, why, body });
   }
+  // 원서 글에서도 찾음 — 찾는 말의 글자 종류로 그 언어 원서만 받아 옴: 미얀마 글자 → 미얀마어, 태국 글자 → 태국어, 한글 없는 로마자 → 영어·빠알리어 (운영자 요청, 2026-12-05)
+  const og = /[\u1000-\u109f]/.test(q) ? 'my' : /[\u0e00-\u0e7f]/.test(q) ? 'th' : /[A-Za-z\u00c0-\u024f\u1e00-\u1eff]/.test(q) && !/[\uac00-\ud7a3\u3131-\u318e]/.test(q) ? 'lat' : '';
+  const orRes = [];
+  if (og && (scope === 'all' || scope === 'body')) {
+    try { ORIG_IX[og] = ORIG_IX[og] || await (await fetch(`/search/orig-${og}.json`)).json(); } catch (e) { ORIG_IX[og] = null; }
+    const bk = new Map(D.books.map(b => [b.id, b]));
+    for (const x of (ORIG_IX[og] && ORIG_IX[og].books) || []) { const b = bk.get(x.id); if (!b) continue;
+      const hits = x.o.filter(r => has(plainT(r[3]))).slice(0, 60).map(r => ({ i: r[0], pg: r[1], pdf: r[2], n: r[4], k: r[5], s: snippet(plainT(r[3]).replace(/\s+/g, ' '), terms) || plainT(r[3]).slice(0, 80) }));
+      if (hits.length) orRes.push({ b, l: x.l, hits }); }
+  }
+  const nOr = orRes.reduce((a, r) => a + r.hits.length, 0);
   const hq = encodeURIComponent(terms.join('|'));
   const info = res.filter(r => r.why.length), inBody = res.filter(r => r.body.length);
   const nBody = inBody.reduce((a, r) => a + r.body.length, 0);
@@ -561,11 +573,16 @@ async function runSearch() {
       <div class="sr-gh">${thumb(b)}<div><a class="sr-t" href="/book/${b.id}/">${esc(b.title)}</a><div class="sr-m">${body.length}${body.length >= 60 ? '곳 이상' : '곳'}</div></div></div>
       <ol class="sr-hits">${body.map((x, i) => `<li${i >= 4 ? ' hidden' : ''}><a href="/read/${b.id}/${x.n}?hl=${hq}"><span class="sr-pg">${esc(x.label)}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`).join('')}</ol>
       ${body.length > 4 ? `<button class="sr-more">${body.length - 4}곳 더 보기</button>` : ''}</div>`).join('');
+  const orHtml = orRes.map(({ b, l, hits }) => { const ln = PAR_LN[l] || l; return `<div class="sr-group">
+      <div class="sr-gh">${thumb(b)}<div><a class="sr-t" href="/book/${b.id}/">${esc(b.title)}</a><div class="sr-m">${esc(ln)} 원서 · ${hits.length}${hits.length >= 60 ? '곳 이상' : '곳'}</div></div></div>
+      <ol class="sr-hits" lang="${esc(l)}">${hits.map((x, i) => `<li${i >= 4 ? ' hidden' : ''}><a href="/read/${b.id}/${x.n}?ol=${l}&oi=${x.i}&ok=${x.k}&hl=${hq}"><span class="sr-pg" lang="ko">${esc(ln)} 원서${x.pg !== '' ? ' ' + esc(x.pg) + '쪽' : ''}${x.pdf !== '' && x.pdf !== x.pg ? ` (PDF ${esc(x.pdf)}쪽)` : ''}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`).join('')}</ol>
+      ${hits.length > 4 ? `<button class="sr-more">${hits.length - 4}곳 더 보기</button>` : ''}</div>`; }).join('');
   box.innerHTML = (group ? `<div class="variant-note"><span>‘${esc(q)}’와 같은 말인 ${group.filter(x => norm(x) !== norm(q)).map(x => `‘${esc(x)}’`).join(', ')}도 함께 찾았습니다.</span><button id="exactBtn">입력한 표기만 찾기</button></div>`
       : exact ? `<div class="variant-note"><span>입력한 표기 ‘${esc(q)}’만 찾았습니다.</span><button id="exactBtn">비슷한 표기도 찾기</button></div>` : '')
-    + (res.length ? `<div class="sr-sum">${info.length ? `<a href="#srInfo">책 <b>${info.length}</b>권</a>` : ''}${inBody.length ? `<a href="#srBody">본문 <b>${nBody}</b>곳${inBody.some(r => r.body.length >= 60) ? ' 이상' : ''}</a>` : ''}</div>`
+    + (res.length || orRes.length ? `<div class="sr-sum">${info.length ? `<a href="#srInfo">책 <b>${info.length}</b>권</a>` : ''}${inBody.length ? `<a href="#srBody">본문 <b>${nBody}</b>곳${inBody.some(r => r.body.length >= 60) ? ' 이상' : ''}</a>` : ''}${orRes.length ? `<a href="#srOrig">원서 <b>${nOr}</b>곳${orRes.some(r => r.hits.length >= 60) ? ' 이상' : ''}</a>` : ''}</div>`
       + (info.length ? `<section id="srInfo" class="sr-sec"><h2 class="sr-h">📚 책 정보에서 찾음 <small>제목·저자·옮긴이·주제</small></h2>${infoHtml}</section>` : '')
       + (inBody.length ? `<section id="srBody" class="sr-sec"><h2 class="sr-h">📖 책 본문에서 찾음 <small>누르면 그 쪽을 바로 엽니다</small></h2>${bodyHtml}</section>` : '')
+      + (orRes.length ? `<section id="srOrig" class="sr-sec"><h2 class="sr-h">🌐 원서에서 찾음 <small>누르면 원서 대조를 켜고 그 원서 문장으로 갑니다</small></h2>${orHtml}</section>` : '')
       : `<p class="muted">찾는 자료가 없습니다. 다른 표기나 더 짧은 말로 찾아보세요. <a href="/library/">도서관에서 둘러보기 →</a></p>`);
   $$('.sr-more', box).forEach(btn => btn.onclick = () => { $$('li[hidden]', btn.previousElementSibling).forEach(li => li.hidden = false); btn.remove(); });
   const eb = $('#exactBtn'); if (eb) eb.onclick = () => { exact = !exact; runSearch(); };
@@ -756,6 +773,11 @@ async function initReaderPage() {
   // 내 서재 'TTS 이어 듣기' 줄: ?listen=1&s=문단 → 그 문단을 보여 주고 '▶ 듣기'에 커서, 누르면 그 문단부터 (운영자 요청, 2026-11-19)
   { const q = new URLSearchParams(location.search); if (q.has('listen')) { R.resumeAt = { i: R.i, k: +q.get('s') || 0 }; history.replaceState(history.state, '', location.pathname);
     setTimeout(() => { const el = $(`#rBody p[data-pg="${R.i + 1}"][data-s="${R.resumeAt ? R.resumeAt.k : 0}"]`); if (el) { el.scrollIntoView({ block: 'center' }); el.classList.add('resume-at'); } const rd = $('#reader'); if (rd) rd.classList.remove('chrome-off'); const b = $('#rSpeak'); if (b) b.focus(); toast('▶ TTS 듣기를 누르면 듣던 문단부터 이어서 읽습니다'); }, 400); }
+    else if (q.has('oi') && R.par.includes(q.get('ol'))) {   // 전체 검색의 원서 결과 → 그 원서를 대조본에 넣고 원서 대조를 켜서 그 원서 문장으로 (2026-12-05)
+      const ol = q.get('ol'), oi = +q.get('oi'), k = +q.get('ok') || 0; history.replaceState(history.state, '', location.pathname);
+      const cur = parSel(); store.set('parl-' + R.id, R.par.filter(x => cur.includes(x) || x === ol));
+      if (R.parMode === 'off') { R.parMode = 'para'; store.set('par-' + R.id, 'para'); }
+      (async () => { try { await parLoad(); } catch (e) { return; } renderReader(); R.findTerms = R.hl; setTimeout(() => { if (R.findAt) R.findAt(R.i + 1, k, oi, null, ol); }, 300); })(); }
     else if (q.has('s')) { const k = +q.get('s') || 0; history.replaceState(history.state, '', location.pathname); setTimeout(() => linkAt(`#rBody p[data-pg="${R.i + 1}"][data-s="${k}"]`), 400); } }
   saveBookOffline(id, man);
   if ('serviceWorker' in navigator && navigator.serviceWorker.controller && !store.get('off-' + id)) { store.set('off-' + id, 1); setTimeout(() => toast('이 책을 이 기기에 저장했습니다. 이제 인터넷 없이도 읽을 수 있습니다'), 1500); }
