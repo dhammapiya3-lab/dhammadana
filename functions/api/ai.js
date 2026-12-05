@@ -56,7 +56,20 @@ export function qualityIssues(t) {
   const eng = (noPar.match(/(^|[^A-Za-zĀ-ſḀ-ỿ])[a-z]{3,}(?![A-Za-zĀ-ſḀ-ỿ])/g) || []).length;   // 괄호 밖의 소문자 영어 낱말
   if (eng >= 1) out.push('latin' + eng);
   if (/[\u0E00-\u0E7F\u3040-\u30FF\u0400-\u04FF]/.test(body)) out.push('script');   // 태국·일본·러시아 글자
+  if (narrStyle(body)) out.push('style');
   return out;
+}
+// 서술을 합쇼체(~습니다)로 썼는지 — 따옴표 안 대화·독송 정형구는 셈하지 않음
+export function narrStyle(body) {
+  const out = body.replace(/“[^”]*”|"[^"\n]*"|‘[^’]*’|'[^'\n]*'|「[^」]*」|\([^)]*\)/g, ' ');
+  const ends = out.match(/[가-힣]+(?=[.!?。…]|\s*$|\s*\n)/gm) || [];
+  let polite = 0, plain = 0;
+  for (const w of ends) {
+    if (/(귀의합니다|드립니다|봅시다|올리겠습니다|하겠습니다|겠습니다)$/.test(w)) continue;
+    if (/(니다|니까|세요|시오|에요|예요|해요)$/.test(w)) polite++;
+    else if (/(다|라|냐|가|자|지|네)$/.test(w)) plain++;
+  }
+  return polite >= 2 && polite > plain;
 }
 // 모은 글을 Gemini 모양 흐름 한 덩이로
 function geminiSSE(text) {
