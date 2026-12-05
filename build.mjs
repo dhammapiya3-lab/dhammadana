@@ -688,8 +688,6 @@ put('index.html', layout({ simple: '/simple/', ld: { '@context': 'https://schema
     <input id="hq" name="q" placeholder="제목, 스승, 옮긴이, 주제어, 본문으로 찾기" autocomplete="off"><button class="btn" type="submit">찾기</button></form>
   <div class="hint">예: <a href="/search/?q=위빳사나">위빳사나</a> · <a href="/search/?q=난다말라비왐사">난다말라비왐사</a> · <a href="/search/?q=metta">metta</a> · <a href="/search/?q=업과 윤회">업과 윤회</a></div>
 </section>
-${COURSES.length ? `<section class="section wrap courses-home"><div class="section-head"><h2>어디서부터 읽을까요? — 추천 코스</h2><a class="more" href="/courses/">코스 모두 보기 →</a></div>
-  <ul class="course-grid" role="list">${courseCards()}</ul></section>` : ''}
 <section class="section wrap two">
   <div><div class="section-head"><h2>최근 업데이트</h2><a class="more" href="/library/">도서관 →</a></div>
     <ul class="upd" role="list">${updatesList().slice(0, 6).map(u => `<li><a class="upd-item" href="/book/${u.b.id}/" aria-label="${esc(u.b.title + ', ' + sayDate(u.d) + ' ' + u.c)}"><span class="upd-cover">${u.b.cover ? `<img src="${esc(u.b.cover)}" alt="" loading="lazy"${ctrCover(u.b.cover)}>` : ''}</span> <span class="upd-t">${esc(u.b.title)}</span> <span class="upd-m">${esc(u.d)} · ${esc(u.c)}</span></a></li>`).join('')}</ul></div>
@@ -698,6 +696,8 @@ ${COURSES.length ? `<section class="section wrap courses-home"><div class="secti
 </section>
 <section class="section wrap"><div class="section-head"><h2>수행전통으로 둘러보기</h2><a class="more" href="/library/?open=trad">도서관에서 찾아보기 →</a></div>
   <ul class="trad-grid" role="list">${TRADS.filter(t => t.representatives?.length).sort((a, b) => countTrad(b.id) - countTrad(a.id)).map(t => `<li><a class="trad${countTrad(t.id) ? '' : ' empty'}" href="/library/?trad=${t.id}" aria-label="${esc([t.region, t.name, t.representatives.map(id => teacherById(id)?.name || '').join(' · '), countTrad(t.id) ? '자료 ' + countTrad(t.id) + '권' : '준비 중'].join(' '))}"><div class="k">${esc(t.region)}</div> <div class="nm">${esc(t.name)}</div> <div class="ts">${t.representatives.map(id => esc(teacherById(id)?.name || '')).join(' · ')}</div> <div class="ts" style="margin-top:6px">${countTrad(t.id) ? `자료 ${countTrad(t.id)}권` : '준비 중'}</div></a></li>`).join('')}</ul></section>
+${COURSES.length ? `<section class="section wrap courses-home"><div class="section-head"><h2>어디서부터 읽을까요? — 추천 코스</h2><a class="more" href="/courses/">코스 모두 보기 →</a></div>
+  <ul class="course-grid" role="list">${courseCards()}</ul></section>` : ''}
 <section class="section wrap sb-new" id="sbNew" data-src="${SB_URL}/new.json"${SB_NEW.length ? '' : ' hidden'}><div class="section-head"><h2>새로 올라온 그림책</h2><a class="more" href="${SB_URL}/">그림책 사이트 →</a></div>
   <p class="small muted sbn-note">테라와다 불교 전통의 이야기를 그림으로 보는 한국어 그림책입니다.</p>
   <ul class="sbn-grid" role="list">${sbCards(SB_NEW)}</ul></section>
@@ -799,7 +799,7 @@ function libraryBody() {
     <p class="muted" id="libEmpty" hidden>조건에 맞는 자료가 아직 없습니다. 찾아보기를 줄여 보세요.</p>
   </section></div>`;
 }
-put('library/index.html', layout({ title: '법보시 도서관', nav: 'library', page: 'library', simple: '/simple/recent/', body: (COURSES.length ? `<div class="wrap course-hint"><a href="/courses/">📚 처음이신가요? 추천 코스로 시작해 보세요 →</a></div>` : '') + libraryBody() }));
+put('library/index.html', layout({ title: '법보시 도서관', nav: 'library', page: 'library', simple: '/simple/recent/', body: libraryBody() }));
 
 // 추천 코스 화면 (운영자 요청, 2026-12-06) — 읽은 책 ✓·진행 막대는 app.js initCourses 가 이 기기 읽은 책 기록(hist)으로 채움
 if (COURSES.length) put('courses/index.html', layout({ title: '추천 코스', nav: 'library', page: 'courses', simple: '/simple/courses/', desc: COURSES_RAW.intro || '',
