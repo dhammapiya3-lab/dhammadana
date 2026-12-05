@@ -1377,34 +1377,40 @@ function bindReader() {
     const ch = n => { const c = chapters()[chapterOf(n)]; return c && c.title ? c.title : ''; };
     R.findTerms = terms;
     const siteHits = siteNoteList(R.pages, R.pSite, R.fnSite).filter(h => terms.some(x => norm(h.s).includes(x)));
-    // 원서 대조를 켜 두었으면 원서 글에서도 찾음 — 결과를 누르면 그 원서 문단(문장마다 보기는 그 문장 줄)으로 (운영자 요청, 2026-11-25)
-    const oHits = [], D = R.parMode && R.parMode !== 'off' && R.parD;
-    if (D) { const O = D.orig || [], seen = new Set();
-      D.groups.forEach(g => { if (g.toc || !g.ko.length) return; const [n, k] = g.ko[0].split(':').map(Number);
-        (g.or || []).forEach(i => { const o = O[i]; if (!o || seen.has(i)) return; seen.add(i); const tx = plainT(o.t);
-          if (terms.some(x => norm(tx).includes(x))) oHits.push({ n, k, o: i, pg: o.pg, s: snippet(tx, terms) || tx.slice(0, 80) }); }); });
-      oHits.sort((a, b) => a.n - b.n || a.k - b.k); }
-    // '※ 원서와 순서가 다릅니다 — 원서 201쪽…' 메모도 찾음 (운영자 요청, 2026-11-25)
-    const nHits = [];
-    if (D) D.groups.forEach((g, gi) => { if (!g.note || !g.ko.length || !terms.some(x => norm(g.note).includes(x))) return; const [n, k] = g.ko[0].split(':').map(Number); nHits.push({ n, k, gi, o: g.or[0], s: g.note }); });
-    const oLang = D ? ({ en: '영어', my: '미얀마어', pi: '빠알리어', th: '태국어' }[D.lang] || '') : '';
-    // 원서 쪽 번호로 찾기: '74'·'74쪽'·'원서 74'·'p.74'·'XVII' → 그 원서 쪽 첫 문단으로 (운영자 요청, 2026-11-25)
-    const oPgHits = [];
-    if (D) { const oq = q.replace(/\s+/g, '').replace(/^(?:영어|미얀마어|빠알리어|태국어)?원서/, '');
-      const om = oq.match(/^(?:p\.?|pp\.?|PDF)?(\d{1,4}|[IVXLC]{1,8})(?:쪽|페이지|면|p)?$/i);
-      if (om) { const O = D.orig || [], N = om[1], isNum = /^\d+$/.test(N), own = {};
-        D.groups.forEach(g => { if (!g.toc && g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = g; }); });
-        D.groups.forEach(g => { if (g.toc && g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = g; }); });   // 원서 차례 쪽은 한국어 차례로
-        const pgKey = v => { const t = String(v == null ? '' : v); const m = t.match(/(\d+)$/); return isNum ? (m ? String(+m[1]) : '') : t.replace(/^p/, '').toUpperCase(); };
-        const want = isNum ? String(+N) : N.toUpperCase(), seenPg = new Set();
-        const pick = (test, via) => { let first = -1;
-          for (let i = 0; i < O.length; i++) { const o = O[i]; if (!o || !test(o)) continue; if (first < 0) first = i;
-            const lab = via ? 'pdf' + o.pdf : String(o.pg); if (seenPg.has(lab)) continue;
-            let j = i; while (j < O.length && !(j in own)) j++;   // 짝 없는 원서 글(각주·머리 정보)이면 그 뒤 처음 짝지은 문단으로
-            if (j >= O.length) continue; seenPg.add(lab);
-            const [n, k] = own[j].ko[0].split(':').map(Number); oPgHits.push({ n, k, o: j, pg: o.pg, pdf: via ? o.pdf : null }); } };
-        pick(o => pgKey(o.pg) === want, false);
-        if (isNum) pick(o => o.pdf != null && String(o.pdf) === want && pgKey(o.pg) !== want, true); } }
+    // 원서 글에서도 찾음 — 결과를 누르면 그 원서 문단(문장마다 보기는 그 문장 줄)으로 (운영자 요청, 2026-11-25)
+    // 등록된 원서는 모두 찾음 — 대조를 끄거나 고르지 않은 원서도(누르면 그 원서를 대조본에 넣고 켬) (운영자 요청, 2026-12-05 — 미얀마어·태국어·빠알리어 원서가 찾아지지 않던 것)
+    const ORS = [];
+    if (R.par && R.par.length) { R.parDs = R.parDs || {};
+      for (const l of R.par) if (!R.parDs[l]) { try { R.parDs[l] = await (await fetch('/parallel/' + R.id + '.' + l + '.json')).json(); } catch (e) {} }
+      const on = R.parMode && R.parMode !== 'off' ? parSel() : [];
+      R.par.slice().sort((x, y) => (on.includes(x) ? on.indexOf(x) : 99) - (on.includes(y) ? on.indexOf(y) : 99)).forEach(l => { const D = R.parDs[l]; if (!D) return;
+        const oHits = [], O = D.orig || [], seen = new Set();
+        D.groups.forEach(g => { if (g.toc || !g.ko.length) return; const [n, k] = g.ko[0].split(':').map(Number);
+          (g.or || []).forEach(i => { const o = O[i]; if (!o || seen.has(i)) return; seen.add(i); const tx = plainT(o.t);
+            if (terms.some(x => norm(tx).includes(x))) oHits.push({ n, k, o: i, pg: o.pg, s: snippet(tx, terms) || tx.slice(0, 80) }); }); });
+        oHits.sort((a, b) => a.n - b.n || a.k - b.k);
+        // '※ 원서와 순서가 다릅니다 — 원서 201쪽…' 메모도 찾음 (운영자 요청, 2026-11-25)
+        const nHits = [];
+        D.groups.forEach((g, gi) => { if (!g.note || !g.ko.length || !terms.some(x => norm(g.note).includes(x))) return; const [n, k] = g.ko[0].split(':').map(Number); nHits.push({ n, k, gi, o: g.or[0], s: g.note }); });
+        // 원서 쪽 번호로 찾기: '74'·'74쪽'·'원서 74'·'p.74'·'XVII' → 그 원서 쪽 첫 문단으로 (운영자 요청, 2026-11-25) — 원서 대조를 켜 둔 원서만
+        const oPgHits = [];
+        if (on.includes(l)) { const oq = q.replace(/\s+/g, '').replace(/^(?:영어|미얀마어|빠알리어|태국어)?원서/, '');
+          const om = oq.match(/^(?:p\.?|pp\.?|PDF)?(\d{1,4}|[IVXLC]{1,8})(?:쪽|페이지|면|p)?$/i);
+          if (om) { const N = om[1], isNum = /^\d+$/.test(N), own = {};
+            D.groups.forEach(g => { if (!g.toc && g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = g; }); });
+            D.groups.forEach(g => { if (g.toc && g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = g; }); });   // 원서 차례 쪽은 한국어 차례로
+            const pgKey = v => { const t = String(v == null ? '' : v); const m = t.match(/(\d+)$/); return isNum ? (m ? String(+m[1]) : '') : t.replace(/^p/, '').toUpperCase(); };
+            const want = isNum ? String(+N) : N.toUpperCase(), seenPg = new Set();
+            const pick = (test, via) => {
+              for (let i = 0; i < O.length; i++) { const o = O[i]; if (!o || !test(o)) continue;
+                const lab = via ? 'pdf' + o.pdf : String(o.pg); if (seenPg.has(lab)) continue;
+                let j = i; while (j < O.length && !(j in own)) j++;   // 짝 없는 원서 글(각주·머리 정보)이면 그 뒤 처음 짝지은 문단으로
+                if (j >= O.length) continue; seenPg.add(lab);
+                const [n, k] = own[j].ko[0].split(':').map(Number); oPgHits.push({ n, k, o: j, pg: o.pg, pdf: via ? o.pdf : null }); } };
+            pick(o => pgKey(o.pg) === want, false);
+            if (isNum) pick(o => o.pdf != null && String(o.pdf) === want && pgKey(o.pg) !== want, true); } }
+        if (on.includes(l) || oHits.length || nHits.length) ORS.push({ l, D, oLang: PAR_LN[l] || l, oHits, nHits, oPgHits });
+      }); }
     // 쪽 번호로 찾기: '74', '74쪽', 'p.74', '74페이지' → 그 쪽으로 가는 줄을 맨 위에 (운영자 요청, 2026-11-10)
     const pm = q.replace(/\s+/g, '').match(/^(?:p\.?|pp\.?)?(\d{1,4})(?:쪽|페이지|면|p)?$/i);
     let pgHits = pm ? R.pages.filter(x => String(x.label || '').replace(/쪽$/, '') === pm[1]) : [];
@@ -1427,28 +1433,35 @@ function bindReader() {
     const pgHtml = pgHits.map(x => `<li><button class="link" data-find="${x.n}" data-k="-1"><b>📄 ${esc(pgVia || pageName(x))}으로 가기</b>${ch(x.n) ? `<br><span class="muted small">${esc(ch(x.n))}</span>` : ''}</button></li>`).join('');
     R.findRes = `<p class="note">${pgHits.length ? `${esc(pgVia || pageName(pgHits[0]))}이 있습니다. ` : ''}${fnHits.length ? `각주 ${fm[1]}번이 있습니다. ` : ''}${hits.length ? `${hits.length}곳을 찾았습니다.` : pgHits.length || fnHits.length ? '' : siteHits.length ? '본문에는 찾는 말이 없습니다.' : '찾는 말이 없습니다.'}${group ? ` (${group.map(esc).join(', ')} 함께 찾음)` : ''}</p>
       <ul class="find-list">${pgHtml}${fnHtml}${hits.slice(0, 200).map(h => `<li><button class="link" data-find="${h.n}" data-k="${h.k}"><span class="muted small">${esc(pageName(R.pages[h.n - 1]))}${ch(h.n) ? ' · ' + esc(ch(h.n)) : ''}</span><br>${phMark(hl(h.s, terms))}</button></li>`).join('')}</ul>${hits.length > 200 ? '<p class="note">앞의 200곳만 보입니다. 더 자세한 말로 찾아보세요.</p>' : ''}${siteHits.length ? `<p class="note find-or-h"><b>사이트 안내에서</b> ${siteHits.length}곳을 찾았습니다.</p><ul class="find-list find-site">${siteHits.map(h => `<li><button class="link" data-find="${h.n}" data-k="${h.k}"><span class="muted small">${esc(pageName(R.pages[h.n - 1]))}${ch(h.n) ? ' · ' + esc(ch(h.n)) : ''}</span><br>ⓘ ${hl(snippet(h.s, terms) || h.s.slice(0, 90), terms)}</button></li>`).join('')}</ul>` : ''}`
-      + (D ? `<p class="note find-or-h"><b>${esc(oLang)} 원서에서</b> ${oPgHits.length ? `원서 쪽이 있습니다. ` : ''}${oHits.length ? `${oHits.length}곳을 찾았습니다.` : oPgHits.length ? '' : '찾는 말이 없습니다.'}</p>${oPgHits.length ? `<ul class="find-list find-or-pg">${oPgHits.map(h => `<li><button class="link" data-find="${h.n}" data-k="${h.k}" data-o="${h.o}" data-pgo="1"><b>📄 ${esc(oLang)} 원서 ${h.pdf != null ? `PDF ${esc(h.pdf)}쪽 (원서 ${esc(h.pg)}쪽)` : esc(h.pg) + '쪽'}으로 가기</b><br><span class="muted small">번역 ${esc(pageName(R.pages[h.n - 1]))}${ch(h.n) ? ' · ' + esc(ch(h.n)) : ''}</span></button></li>`).join('')}</ul>` : ''}${oHits.length ? `<ul class="find-list find-or" lang="${esc(D.lang || '')}">${oHits.slice(0, 200).map(h => `<li><button class="link" data-find="${h.n}" data-k="${h.k}" data-o="${h.o}"><span class="muted small" lang="ko">${esc(oLang)} 원서${h.pg ? ' ' + esc(h.pg) + '쪽' : ''} · 번역 ${esc(pageName(R.pages[h.n - 1]))}</span><br>${hl(h.s, terms)}</button></li>`).join('')}</ul>${oHits.length > 200 ? '<p class="note">앞의 200곳만 보입니다.</p>' : ''}` : ''}${nHits.length ? `<p class="note find-or-h"><b>원서 순서 메모에서</b> ${nHits.length}곳을 찾았습니다.</p><ul class="find-list find-note">${nHits.map(h => `<li><button class="link" data-find="${h.n}" data-k="${h.k}" data-o="${h.o}" data-ng="${h.gi}"><span class="muted small">번역 ${esc(pageName(R.pages[h.n - 1]))}${ch(h.n) ? ' · ' + esc(ch(h.n)) : ''}</span><br>※ ${hl(h.s, terms)}</button></li>`).join('')}</ul>` : ''}` : '');
+      + ORS.map(({ l, D, oLang, oHits, nHits, oPgHits }) => `<p class="note find-or-h"><b>${esc(oLang)} 원서에서</b> ${oPgHits.length ? `원서 쪽이 있습니다. ` : ''}${oHits.length ? `${oHits.length}곳을 찾았습니다.` : oPgHits.length ? '' : '찾는 말이 없습니다.'}</p>${oPgHits.length ? `<ul class="find-list find-or-pg">${oPgHits.map(h => `<li><button class="link" data-find="${h.n}" data-k="${h.k}" data-o="${h.o}" data-ol="${l}" data-pgo="1"><b>📄 ${esc(oLang)} 원서 ${h.pdf != null ? `PDF ${esc(h.pdf)}쪽 (원서 ${esc(h.pg)}쪽)` : esc(h.pg) + '쪽'}으로 가기</b><br><span class="muted small">번역 ${esc(pageName(R.pages[h.n - 1]))}${ch(h.n) ? ' · ' + esc(ch(h.n)) : ''}</span></button></li>`).join('')}</ul>` : ''}${oHits.length ? `<ul class="find-list find-or" lang="${esc(D.lang || '')}">${oHits.slice(0, 200).map(h => `<li><button class="link" data-find="${h.n}" data-k="${h.k}" data-o="${h.o}" data-ol="${l}"><span class="muted small" lang="ko">${esc(oLang)} 원서${h.pg ? ' ' + esc(h.pg) + '쪽' : ''} · 번역 ${esc(pageName(R.pages[h.n - 1]))}</span><br>${hl(h.s, terms)}</button></li>`).join('')}</ul>${oHits.length > 200 ? '<p class="note">앞의 200곳만 보입니다.</p>' : ''}` : ''}${nHits.length ? `<p class="note find-or-h"><b>${ORS.length > 1 ? esc(oLang) + ' ' : ''}원서 순서 메모에서</b> ${nHits.length}곳을 찾았습니다.</p><ul class="find-list find-note">${nHits.map(h => `<li><button class="link" data-find="${h.n}" data-k="${h.k}" data-o="${h.o}" data-ol="${l}" data-ng="${l}:${h.gi}"><span class="muted small">번역 ${esc(pageName(R.pages[h.n - 1]))}${ch(h.n) ? ' · ' + esc(ch(h.n)) : ''}</span><br>※ ${hl(h.s, terms)}</button></li>`).join('')}</ul>` : ''}`).join('');
     $('#findRes').innerHTML = R.findRes; bindFind();
   };
-  const bindFind = () => $$('[data-find]', el).forEach(b => b.onclick = () => {
-    const n = +b.dataset.find, k = +b.dataset.k, pgo = !!b.dataset.pgo; R.hl = k < 0 || pgo ? [] : (R.findTerms || []);
+  const bindFind = () => $$('[data-find]', el).forEach(b => b.onclick = async () => {
+    const n = +b.dataset.find, k = +b.dataset.k, pgo = !!b.dataset.pgo, ol = b.dataset.ol; R.hl = k < 0 || pgo ? [] : (R.findTerms || []);
+    if (ol && (R.parMode === 'off' || !parSel().includes(ol))) {   // 대조를 끄거나 고르지 않은 원서에서 찾은 곳 — 그 원서를 대조본에 넣고 켬 (2026-12-05)
+      const cur = parSel(); store.set('parl-' + R.id, R.par.filter(x => cur.includes(x) || x === ol));
+      if (R.parMode === 'off') { R.parMode = 'para'; store.set('par-' + R.id, 'para'); }
+      try { await parLoad(); } catch (e) { toast('원서를 불러오지 못했습니다'); return; }
+      toast('대조본: ' + parSel().map(x => PAR_LN[x] || x).join(' · '));
+    }
     R.i = n - 1; stopSpeak(false); renderReader(); if (k >= 0) $('#p-find').classList.add('open');  // 쪽으로 가기는 찾기 창을 닫고 그 쪽 첫머리로
     if (k < 0) { const t = $('#pm-' + n); if (t) { t.scrollIntoView({ block: 'start' }); t.classList.add('found'); setTimeout(() => t.classList.remove('found'), 1800); } return; }
     const ft = R.findTerms; if (pgo) R.findTerms = [];   // 원서 쪽으로 가기: 찾은 말 표시 없이 그 원서 문단을 가운데에
-    findAt(n, k, b.dataset.o != null ? +b.dataset.o : null, b.dataset.ng != null ? `#rBody .par-note[data-ng="${b.dataset.ng}"]` : null); R.findTerms = ft;
+    findAt(n, k, b.dataset.o != null ? +b.dataset.o : null, b.dataset.ng != null ? `#rBody .par-note[data-ng="${b.dataset.ng}"]` : null, ol); R.findTerms = ft;
   });
   // 찾은 문단을 화면 가운데에 — 원서 대조(문단 나란히·문장마다)·그림·글꼴이 늦게 그려져 글이 밀려도 몇 초 동안 자리를 다시 맞춤,
   // 읽는 분이 직접 넘기면 그만 (운영자 요청, 2026-11-25 — 찾은 곳 대신 그 쪽 첫머리가 보이던 것)
-  const findAt = (n, k, oi, sel) => {
+  const findAt = (n, k, oi, sel, ol) => {
+    ol = ol || (R.parD && R.parD.lang);
     const body = $('#rBody'); if (!body) return;
     const key = `${n}:${k}`, terms = R.findTerms || [];
     const hasT = e => terms.some(x => norm(e.textContent).includes(x));
     const target = () => {
       if (sel) { const e = $(sel); if (e && e.getClientRects().length) return e; }   // 원서 순서 메모 등 (2026-11-25)
-      if (oi != null) {   // 원서에서 찾은 곳: 문단 나란히는 원서 문단, 문장마다는 그 원서 문단의 문장 줄
-        const op = $(`#rBody .par-or p[data-o="${oi}"]`); if (op && op.getClientRects().length) return op;
-        const rows = $$('#rBody .ps[data-o]').filter(r => r.dataset.o.split(' ').includes(String(oi)));
-        const r = rows.find(x => hasT(x.querySelector('.ps-o') || x)) || rows[0]; if (r) return r;
+      if (oi != null) {   // 원서에서 찾은 곳: 문단 나란히는 원서 문단, 문장마다는 그 원서 문단의 문장 줄 — 원서마다 data-ox="말:번호" (2026-12-05)
+        const ox = `${ol}:${oi}`, xs = $$('#rBody [data-ox]').filter(e => e.dataset.ox.split(' ').includes(ox) && e.getClientRects().length);
+        const op = xs.find(e => e.matches('.par-or p')); if (op) return op;
+        const r = xs.find(x => hasT(x.matches('.ps') ? (x.querySelector(`.ps-o[lang="${ol}"]`) || x) : x)) || xs[0]; if (r) return r;
       }
       const p = $(`#rBody [data-pg="${n}"][data-s="${k}"]`);
       if (p && p.getClientRects().length) return p;
@@ -3024,13 +3037,14 @@ function parApply() {
     const oHtml = t => boldMark(esc(t)).replace(/\[\^([^\]\s]+)\]/g, (m, n) => `<sup class="par-fn" role="button" tabindex="0" data-ofn="${n}" data-ol="${D.lang}" aria-label="${esc(ln)} 원서 ${ofnLab(n)}">${ofnSup(n)}</sup>`).replace(/\n/g, '<br>');  // 원서 각주 번호 [^n] → 작은 위첨자, 누르면 원서 각주
     const pgLab = o => `${esc(ln)} 원서 ${esc(o.pg + '쪽')}${o.pdf && o.pdf !== o.pg ? ` (PDF ${esc(o.pdf)}쪽)` : ''}`;
     // '원서와 순서가 다릅니다 — 원서 201쪽…' 메모의 '원서 201쪽'을 누르면 원서 차례로 그 앞뒤 글이 있는 곳으로 (운영자 요청, 2026-11-25)
-    const noteHtml = (g, gi) => `<p class="par-note" lang="ko"${li ? '' : ` data-ng="${gi}"`}>※ ${multi ? esc(ln) + ' ' : ''}${esc(g.note).replace(/원서 (?:『[^』]*』 )?[0-9]+쪽(?: ?\(PDF [0-9]+쪽\))?/, m => `<button type="button" class="par-ngo link" data-ngo="${gi}" data-li="${li}" title="원서 차례에서 이 글 앞뒤가 있는 곳으로 가기">${m}</button>`)}</p>`;
+    const oX = l => l.map(([i]) => D.lang + ':' + i).join(' ');   // 찾기 결과가 원서마다 그 문단·문장 줄로 가게 (2026-12-05)
+    const noteHtml = (g, gi) => `<p class="par-note" lang="ko" data-ng="${D.lang}:${gi}">※ ${multi ? esc(ln) + ' ' : ''}${esc(g.note).replace(/원서 (?:『[^』]*』 )?[0-9]+쪽(?: ?\(PDF [0-9]+쪽\))?/, m => `<button type="button" class="par-ngo link" data-ngo="${gi}" data-li="${li}" title="원서 차례에서 이 글 앞뒤가 있는 곳으로 가기">${m}</button>`)}</p>`;
     const psHtml = (p, pi, heads) => {   // 문장 한 줄 (한국어 + 원서)
       const ko = koOf(p), or = p.or.map(([i, a, b]) => parBal(O[i].t, a, b)).join(' ');
       const onlyHead = p.ko.length && p.ko.every(([k]) => heads.some(e => `${e.dataset.pg}:${e.dataset.s}` === k));
       const pk = p.ko.map(([k]) => k).join(' '), po = p.or.map(([i]) => i).join(' ');   // 찾기 결과에서 그 문단·원서 문단의 문장 줄을 찾을 수 있게 (2026-11-25)
       const ps = pi != null ? ` data-pi="${pi}"` : '', oL = `<div class="ps-o" lang="${D.lang}" data-ln="${esc(ln)}">${oHtml(or)}</div>`;
-      return onlyHead ? (or ? `<div class="ps ps-hd" data-k="${pk}" ${oA}="${po}"${ps}>${oL}</div>` : '') : `<div class="ps" data-k="${pk}" ${oA}="${po}"${ps}>${ko ? `<div class="ps-k">${kHtml(ko)}</div>` : ''}${or ? oL : ''}</div>`;
+      return onlyHead ? (or ? `<div class="ps ps-hd" data-k="${pk}" ${oA}="${po}" data-ox="${oX(p.or)}"${ps}>${oL}</div>` : '') : `<div class="ps" data-k="${pk}" ${oA}="${po}" data-ox="${oX(p.or)}"${ps}>${ko ? `<div class="ps-k">${kHtml(ko)}</div>` : ''}${or ? oL : ''}</div>`;
     };
     let lastPg = null;
     D.groups.forEach((g, gi) => {
@@ -3041,7 +3055,7 @@ function parApply() {
       const last = els[els.length - 1];
       if (R.parMode === 'para') {
         const box = document.createElement('div'); box.className = 'par-or'; box.lang = D.lang; box.dataset.g = gi; box.dataset.li = li; box.dataset.ln = ln;
-        box.innerHTML = g.or.map(i => { const o = O[i]; return `<p class="${o.k === 'h' ? 'par-h' : o.k === 'gl' ? 'par-gl' : o.k === 'cite' ? 'par-cite' : o.k === 'pv' ? 'par-pv' : ''}" ${oA}="${i}">${oHtml(o.t)}</p>`; }).join('') + (O[g.or[0]].pg !== lastPg && !g.note ? `<span class="par-pg" aria-hidden="true">${pgLab(O[g.or[0]])}</span>` : '') + (g.note ? noteHtml(g, gi) : '');   // 원서와 순서가 다른 짝 메모 (운영자 요청, 2026-11-17 — DL-0005)
+        box.innerHTML = g.or.map(i => { const o = O[i]; return `<p class="${o.k === 'h' ? 'par-h' : o.k === 'gl' ? 'par-gl' : o.k === 'cite' ? 'par-cite' : o.k === 'pv' ? 'par-pv' : ''}" ${oA}="${i}" data-ox="${D.lang}:${i}">${oHtml(o.t)}</p>`; }).join('') + (O[g.or[0]].pg !== lastPg && !g.note ? `<span class="par-pg" aria-hidden="true">${pgLab(O[g.or[0]])}</span>` : '') + (g.note ? noteHtml(g, gi) : '');   // 원서와 순서가 다른 짝 메모 (운영자 요청, 2026-11-17 — DL-0005)
         lastPg = O[g.or[g.or.length - 1]].pg;
         const vis = els.filter(e => e.getClientRects().length);   // 장 제목과 같아 숨긴 글(ch-dup)은 빼고
         if (wide && vis.length) {   // 넓은 화면: 같은 줄 오른쪽 칸 (한국어 문단 수만큼 줄을 차지, 원서가 여럿이면 원서마다 한 칸)
@@ -3069,10 +3083,13 @@ function parApply() {
           let row = null;
           if (p.ko.length) { const pi = prow.findIndex(r => r.some(([k, a, b]) => p.ko.some(([k2, a2, b2]) => k === k2 && a < b2 && a2 < b))); if (pi >= 0) row = $(`#rBody .ps[data-pi="${pi}"]`); }
           else row = prev;
-          const d = document.createElement('div'); d.className = 'ps-o ps-o2'; d.lang = D.lang; d.dataset.ln = ln; d.setAttribute('data-o2', p.or.map(([i]) => i).join(' ')); d.innerHTML = oHtml(or);
-          if (row) { row.appendChild(d); prev = row; return; }
+          const d = document.createElement('div'); d.className = 'ps-o ps-o2'; d.lang = D.lang; d.dataset.ln = ln; d.setAttribute('data-o2', p.or.map(([i]) => i).join(' ')); d.dataset.ox = oX(p.or); d.innerHTML = oHtml(or);
+          const o0 = O[p.or[0][0]]; let pl = '';   // 둘째 원서도 원서 쪽이 바뀌면 '미얀마어 원서 N쪽' (운영자 요청, 2026-12-05)
+          if (o0 && o0.pg && o0.pg !== lastPg && !g.note) pl = `<span class="par-pg ps-pg ps-pg2" aria-hidden="true">${pgLab(o0)}</span>`;
+          if (o0 && !g.note) lastPg = o0.pg;
+          if (row) { if (pl) row.insertAdjacentHTML('beforeend', pl); row.appendChild(d); prev = row; return; }
           if (!extra) { extra = document.createElement('div'); extra.className = 'par-sent par-sent2'; last.after(extra); }
-          extra.insertAdjacentHTML('beforeend', psHtml(p, null, heads)); prev = extra.lastElementChild;
+          extra.insertAdjacentHTML('beforeend', pl + psHtml(p, null, heads)); prev = extra.lastElementChild;
           els.forEach(e => { if (!heads.includes(e) && !e.classList.contains('par-hide')) e.classList.add('par-hide'); });
         });
         if (g.note) { const n = document.createElement('div'); n.innerHTML = noteHtml(g, gi); (prev || last).after(n.firstChild); }
@@ -3088,7 +3105,7 @@ function parApply() {
       if (j == null) return;
       const [n, k] = D.groups[own[j]].ko[0].split(':').map(Number);
       R.i = n - 1; R.hl = []; R.findTerms = []; stopSpeak(false); renderReader();
-      if (R.findAt) R.findAt(n, k, li ? null : j);
+      if (R.findAt) R.findAt(n, k, j, null, D.lang);
       toast(`원서 차례로 ${b.textContent} 앞뒤 글이 있는 곳입니다`);
     });
     // 쪽 아래 각주에도 원서 각주를 함께 (운영자 요청, 2026-11-20 — DL-0022 보디 스님 미주)
