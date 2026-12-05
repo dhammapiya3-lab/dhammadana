@@ -78,7 +78,7 @@ export function buildPrompt(q) {
   if (q.ko) parts.push(`[이 책의 한국어 번역 — 같은 자리의 기존 번역, 참고만]\n${cut(q.ko, AI_LIMIT.ko)}\n(기존 번역을 베끼지 말고 고른 원문을 새로 정확히 옮깁니다. 기존 번역과 뜻이 다르게 읽히는 곳이 있으면 용어 메모에 짧게 적습니다.)`);
   if (q.gloss) parts.push(`[용어집 — 빠알리 용어 출판사 번역어]\n${cut(q.gloss, AI_LIMIT.gloss)}`);
   if (mode === 'gr' && q.dpd) parts.push(`[DPD 사전 자료 — Digital Pāḷi Dictionary]\n${cut(q.dpd, AI_LIMIT.dpd)}`);
-  const pw = paliWords(q.text, q.lang);
+  const pw = paliWords(q.text, q.lang, q.pali);
   if (pw.length) parts.push(`[빠알리 음역 표 — 규칙표대로 컴퓨터가 정한 것. 이 낱말을 이름·음역으로 옮길 때는 반드시 이 꼴 그대로 쓰고, 뜻이 있는 말(kumāra 왕자·소년, nibbāna 열반 등)은 뜻으로 옮깁니다]\n${pw.map(x => `${x.w} = ${x.k}`).join('\n')}`);
   parts.push(`[고른 원문]\n${cut(q.text, AI_LIMIT.text)}`);
   parts.push(mode === 'gr' ? '위 원문을 번역하고 문법을 분석해 주세요.' : '위 원문을 번역해 주세요.');
@@ -97,7 +97,7 @@ export function geminiBody(p, think = 'low') {
 // 생각 수준 (운영자 요청 2026-12-05 '생각 수준을 낮춰야'): OR_THINK — 'off' 는 생각 끄기(enabled:false), 나머지는 OpenRouter effort
 export const OR_THINK = 'off';   // 2026-12-05 시험: 끔 1~11초·비슷한 품질, low 44~67초(빈 답도)
 export function openaiBody(p, model, eff = OR_THINK) {
-  return { model, stream: true, max_tokens: 8192, reasoning: eff === 'off' ? { enabled: false } : { effort: eff, exclude: true }, messages: [{ role: 'system', content: p.system }, { role: 'user', content: p.user }] };
+  return { model, stream: true, max_tokens: 8192, temperature: 0.3, reasoning: eff === 'off' ? { enabled: false } : { effort: eff, exclude: true }, messages: [{ role: 'system', content: p.system }, { role: 'user', content: p.user }] };
 }
 // 한자 빼기 (운영자 요청, 2026-12-05 '한자가 부정확하면 한자는 넣지 않게 — 불필요') — AI 가 지시를 어겨도 화면에는 한자가 보이지 않게.
 // '사지(四地)' → '사지', '열반(涅槃, nibbāna)' → '열반(nibbāna)', '[漏]' → ''
@@ -220,8 +220,12 @@ export const paliKo = (() => {
 // 빠알리처럼 생긴 대문자 낱말(모음으로 끝남, f·q·w·x·z 없음, 흔한 영어 낱말 아님)
 const EN_STOP = new Set('also into unto onto upon only once some this that there these those they then them their where were here have having gave give gone done none more more like made make take came come some same such sure true blue ago yet too two who into one nine three five there would could should therefore however because before after above about again among anyone anything everyone everything nothing something someone india asia china burma thailand sri lanka buddha'.split(' '));
 const PALI_LET = /^[a-zāīūṭḍṇṅñṃṁḷ]+$/i;
-export function paliWords(text, lang) {
+export function paliWords(text, lang, extra) {
   const out = new Map();
+  for (const w of (Array.isArray(extra) ? extra : []).slice(0, 60)) {   // 미얀마 문자 빠알리를 로마자로 바꾼 낱말 (화면이 DPD 로 찾아 보냄)
+    const lw = String(w || '').normalize('NFC').toLowerCase(); if (lw.length < 3 || lw.length > 40 || !PALI_LET.test(lw)) continue;
+    const k = paliKo(lw); if (k && !out.has(lw)) out.set(lw, { w: lw, k });
+  }
   for (const m of String(text || '').normalize('NFC').matchAll(/[A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ]+/g)) {
     const w = m[0]; if (w.length < 3 || !PALI_LET.test(w)) continue;
     const lw = w.toLowerCase(), mark = /[āīūṭḍṇṅñṃṁḷ]/i.test(w);
@@ -248,8 +252,8 @@ function keyOf(h) {
 }
 // AI 답의 음역을 표대로 바로잡기: ① '한글(로마자)' 짝 — 로마자의 규칙 음역과 소리가 거의 같은데 다르게 적었으면 바꿈
 // (뜻으로 옮긴 '열반(nibbāna)' 은 소리가 달라 그대로) ② 원문 빠알리 낱말의 바른 음역(3음절 넘게)과 소리 열쇠가 같은 다른 꼴을 글 전체에서 바꿈
-export function fixPali(t, text, lang) {
-  let s = String(t || ''); const words = paliWords(text, lang);
+export function fixPali(t, text, lang, extra) {
+  let s = String(t || ''); const words = paliWords(text, lang, extra);
   const wrong = new Map();   // 틀린 꼴 → 바른 꼴
   s = s.replace(/([가-힣]+(?: [가-힣]+)*)\(([A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ' -]{3,60})\)/g, (m, h, r) => {
     const parts = r.trim().split(/[\s-]+/), ko = parts.map(w => PALI_LET.test(w) ? paliKo(w) : null);
@@ -275,4 +279,77 @@ export function fixPali(t, text, lang) {
   }
   for (const [a, b] of wrong) s = s.replace(new RegExp('(^|[^가-힣])' + a, 'g'), '$1' + b);
   return s;
+}
+
+// ── 미얀마 문자로 적힌 빠알리 → 로마자 (운영자 요청, 2026-12-05 '미얀마 빨리어 표기도 정확하게 음역해줘') ──
+// 미얀마 문자 빠알리 표기 규칙대로 글자를 로마자로 바꾸고(ရေဝတ → revata, ဥပတိဿ → upatissa, သစ္စာ → saccā),
+// 미얀마어 글 속에서 빠알리 낱말인지는 DPD 낱말 목록(dict — 점·막대 뺀 꼴)으로 가림. 미얀마어에만 쓰는 성조 표시(း ့)·ဲ·ို 가 든 음절은 빠알리가 아님.
+const MY_C = { 'က': 'k', 'ခ': 'kh', 'ဂ': 'g', 'ဃ': 'gh', 'င': 'ṅ', 'စ': 'c', 'ဆ': 'ch', 'ဇ': 'j', 'ဈ': 'jh', 'ဉ': 'ñ', 'ည': 'ññ', 'ဋ': 'ṭ', 'ဌ': 'ṭh', 'ဍ': 'ḍ', 'ဎ': 'ḍh', 'ဏ': 'ṇ', 'တ': 't', 'ထ': 'th', 'ဒ': 'd', 'ဓ': 'dh', 'န': 'n', 'ပ': 'p', 'ဖ': 'ph', 'ဗ': 'b', 'ဘ': 'bh', 'မ': 'm', 'ယ': 'y', 'ရ': 'r', 'လ': 'l', 'ဝ': 'v', 'သ': 's', 'ဟ': 'h', 'ဠ': 'ḷ', 'အ': '', 'ဿ': 'ss' };
+const MY_IV = { 'ဣ': 'i', 'ဤ': 'ī', 'ဥ': 'u', 'ဦ': 'ū', 'ဧ': 'e', 'ဩ': 'o' };
+const MY_MED = { 'ျ': 'y', 'ြ': 'r', 'ွ': 'v', 'ှ': 'h' };
+const MY_MARK = /[ဋဌဍဎဏဠဿညဣဤဥဦဧဩ္]/;   // 빠알리에서 흔하고 미얀마 고유어에는 드문 글자 (겹자음 ္ 등)
+// 음절(글자 묶음) 나누기 — [{r 로마자, bad 미얀마어 표시, mk 빠알리 표시, dead 끝 자음만(် ), s 원글}]
+function myUnits(run) {
+  const U = []; const ch = [...run]; let i = 0;
+  while (i < ch.length) {
+    const c = ch[i];
+    if (MY_C[c] === undefined && !MY_IV[c]) { U.push({ r: '', bad: 1, s: c }); i++; continue; }
+    let u = { r: '', bad: 0, mk: MY_MARK.test(c) ? 1 : 0, dead: 0, s: c }, cons = MY_IV[c] ? '' : MY_C[c], vow = MY_IV[c] || 'a';
+    i++;
+    // 겹낱자 앞 자음 (C ္) 와 kinzi (င ် ္) 는 앞 음절 받침
+    if (ch[i] === '္' || (c === 'င' && ch[i] === '်' && ch[i + 1] === '္')) {
+      const n = c === 'င' && ch[i] === '်' ? 2 : 1;
+      const prev = U[U.length - 1]; const code = cons;
+      if (prev && !prev.bad) { prev.r += code; prev.s += c + ch.slice(i, i + n).join(''); prev.mk = 1; } else U.push({ r: code, bad: 0, mk: 1, dead: 1, s: c });
+      i += n; continue;
+    }
+    let med = '';
+    while (MY_MED[ch[i]]) { med += MY_MED[ch[i]]; u.s += ch[i]; i++; }
+    let e = 0;
+    for (; i < ch.length; i++) {
+      const m = ch[i];
+      if (m === 'ေ') { e = 1; vow = 'e'; }
+      else if (m === 'ာ' || m === 'ါ') vow = e ? 'o' : (vow === 'a' && !MY_IV[c] ? 'ā' : vow === 'a' ? 'ā' : vow);
+      else if (m === 'ိ') vow = 'i'; else if (m === 'ီ') vow = 'ī'; else if (m === 'ု') vow = vow === 'i' ? (u.bad = 1, 'o') : 'u'; else if (m === 'ူ') vow = 'ū';
+      else if (m === 'ံ') { u.nas = 1; }
+      else if (m === '်') { if (e && vow === 'o') u.bad = 1; else { u.dead = 1; vow = ''; } }
+      else if (m === 'း' || m === '့' || m === 'ဲ' || m === 'ၚ') u.bad = 1;
+      else break;
+      u.s += m;
+    }
+    if (MY_IV[c] && vow === 'a') vow = MY_IV[c];
+    u.r = cons + med + vow + (u.nas ? 'ṃ' : '');
+    U.push(u);
+  }
+  // ṃ 뒤 자음에 따라 ṅ·ñ·ṇ·n·m (saṃgha 처럼 적어도 빠알리는 saṅgha)
+  for (let k = 0; k < U.length - 1; k++) if (/ṃ$/.test(U[k].r)) {
+    const f = U[k + 1].r[0] || '', to = /[kg]/.test(f) ? 'ṅ' : /[cj]/.test(f) ? 'ñ' : /[ṭḍ]/.test(f) ? 'ṇ' : /[td]/.test(f) ? 'n' : '';
+    if (to) U[k].r = U[k].r.slice(0, -1) + to;
+  }
+  return U;
+}
+const myFold = w => w.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[ṅñṇ]/g, 'n').replace(/[ṭ]/g, 't').replace(/[ḍ]/g, 'd').replace(/[ḷ]/g, 'l').replace(/ṃ/g, 'm');
+export function myToRoman(s) { return myUnits(String(s || '').normalize('NFC')).map(u => u.r).join(''); }
+// 미얀마 문자 글에서 빠알리 낱말 찾기 — 같은 음절 줄에서 DPD 에 있는 가장 긴 낱말(3음절 넘게, 또는 2음절이라도 겹자음 등 빠알리 표시가 있으면)
+export function myPali(text, dict) {
+  const out = new Map(); if (!dict || !dict.size) return [];
+  const has = w => dict.has(myFold(w));
+  for (const m of String(text || '').normalize('NFC').matchAll(/[က-၏‌​]+/g)) {
+    const U = myUnits(m[0].replace(/[​‌]/g, ''));
+    for (let i = 0; i < U.length;) {
+      if (U[i].bad || !U[i].r || (U[i].dead && !U[i].mk)) { i++; continue; }
+      let best = null;
+      for (let j = Math.min(U.length, i + 12); j > i + 1; j--) {
+        const seg = U.slice(i, j); if (seg.some(u => u.bad)) continue;
+        let w = seg.map(u => u.r).join(''); const mk = seg.some(u => u.mk);
+        if (seg.length < (mk ? 2 : 3) || myFold(w).length < 4) continue;
+        if (seg[seg.length - 1].dead && !seg[seg.length - 1].mk) { const t = /ṅ$/.test(w) ? 'ga' : 'a'; if (has(w + t)) w += t; else continue; }   // မဂ္ဂင် → maggaṅga   // နိဗ္ဗာန် → nibbāna (미얀마식 끝 자음)
+        else if (!has(w)) continue;
+        const en = /^(.{4,})(ca|va|pi)$/.exec(w); if (en && j < U.length && has(en[1])) w = en[1];   // dhamma+ca (ဓမ္မစကြာ) → dhamma
+        best = { w, j }; break;
+      }
+      if (best) { if (!out.has(best.w)) out.set(best.w, best.w); i = best.j; } else i++;
+    }
+  }
+  return [...out.keys()].slice(0, 60);
 }
