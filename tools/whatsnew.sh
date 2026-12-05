@@ -1,7 +1,7 @@
 #!/bin/sh
 # 새 요청을 받으면 맨 먼저 돌리는 확인 (운영자 요청, 2026-11-18)
 #   sh tools/whatsnew.sh          최신본을 받고, 마지막으로 확인한 뒤 올라온 변경을 보여 줌
-#                                 (특히 지침 파일 CLAUDE.md 에서 바뀐 줄)
+#                                 (특히 지침 파일 CLAUDE.md 에서 바뀐 줄, 바뀐 책 기록 파일 docs/books/<ID>.md 이름)
 #   sh tools/whatsnew.sh --mark   지금 상태를 '확인함'으로 적어 둠 (내가 올린 뒤에 돌려, 내 변경을 다음에 다시 보이지 않게)
 # 마지막으로 확인한 곳은 .git/dd-last-seen (저장소에 올라가지 않음). 없으면(새 작업 공간) 지난 24시간을 보여 줌.
 cd "$(dirname "$0")/.." || exit 1
@@ -24,5 +24,7 @@ if [ "$N" = 0 ]; then echo "새로 올라온 변경 없음."; else
   else echo "== 지침(CLAUDE.md)에서 바뀐 줄 (+ 새로 들어간 글, - 빠진 글) =="
     git diff -U0 --word-diff=plain --word-diff-regex='[^[:space:]]+' "$RANGE" -- CLAUDE.md | grep -v '^@@\|^diff\|^index\|^---\|^+++' | grep -o '{+[^}]*+}\|\[-[^]]*-\]' | sed 's/^{+/+ /;s/+}$//;s/^\[-/- /;s/-\]$//' | cut -c1-400
   fi
+  BK=$(git diff --name-only "$RANGE" -- docs/books | sed 's#docs/books/##;s#\.md$##' | tr '\n' ' ')
+  [ -n "$BK" ] && echo "== 책 기록(docs/books)이 바뀐 책: $BK — 그 책을 만질 때는 그 파일을 다시 읽을 것 =="
 fi
 echo "$NEW" > "$M"
