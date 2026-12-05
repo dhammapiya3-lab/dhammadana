@@ -2,7 +2,7 @@
 // 운영자의 Gemini 열쇠는 Cloudflare Pages 비밀 변수 GEMINI_API_KEY 에만 둠(화면·GitHub 에 두지 않음).
 // 이 서버는 정해진 모양의 번역 요청만 받아 지시문을 직접 만들므로(aiprompt.js) 아무 질문이나 넘기는 통로가 되지 않음.
 // 하루 사용량 한도: 비밀 변수 AI_DAILY(없으면 300번) — PAPER 창고 ai/count/<날짜>.json 에 횟수만 셈(고른 글·사람 정보는 저장하지 않음).
-import { buildPrompt, geminiBody, geminiText, AI_MODELS, AI_LIMIT } from '../../public/assets/aiprompt.js';
+import { buildPrompt, geminiBody, thinkErr, AI_MODELS, AI_LIMIT } from '../../public/assets/aiprompt.js';
 
 const ALLOW = /^https:\/\/(dhammadana\.kr|www\.dhammadana\.kr|[a-z0-9-]+\.dhammadana\.pages\.dev)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 const J = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
@@ -27,18 +27,18 @@ export async function onRequestPost({ request, env }) {
   if (!text || text.length > AI_LIMIT.text) return J({ err: 'len', msg: `한 번에 ${AI_LIMIT.text}자까지 번역할 수 있습니다.` }, 400);
   const c = await countUp(env);
   if (!c.ok) return J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
-  const body = JSON.stringify(geminiBody(buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd })));
+  const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd });
   const models = env.GEMINI_MODEL ? [env.GEMINI_MODEL, ...AI_MODELS] : AI_MODELS;
   let last = '';
   for (const m of models) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY }, body });
+    // 글이 나오는 대로 화면에 보내 줌(SSE) — 다 만들 때까지 기다리지 않음 (운영자 요청, 2026-12-05 '너무 느림')
+    const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY }, body: JSON.stringify(geminiBody(pr, think)) });
+    let r = await go(true);
+    if (r.status === 400) { const t = await r.text(); if (thinkErr(t)) r = await go(false); else return J({ err: 'api', msg: t.slice(0, 300) }, 502); }
     if (r.status === 404) { last = `모델 ${m} 없음`; continue; }   // 모델 이름이 바뀌면 다음 후보로
-    const j = await r.json().catch(() => ({}));
     if (r.status === 429) return J({ err: 'quota', msg: 'AI 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' }, 429);
-    if (!r.ok) return J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 502);
-    const out = geminiText(j);
-    if (!out) return J({ err: 'empty', msg: 'AI 가 답을 내지 못했습니다. 다시 해 보세요.' }, 502);
-    return J({ text: out, model: m });
+    if (!r.ok) { const j = await r.json().catch(() => ({})); return J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 502); }
+    return new Response(r.body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m } });
   }
   return J({ err: 'model', msg: last || 'AI 모델을 찾지 못했습니다.' }, 502);
 }
