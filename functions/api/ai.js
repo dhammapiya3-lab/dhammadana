@@ -21,32 +21,58 @@ const OR_MODELS = ['nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-su
 const SKIP_MIN = 30, SKIP_K = 'ai/skip.json';
 async function skipGet(env) { try { const o = env.PAPER && await env.PAPER.get(SKIP_K); return o ? await o.json() : {}; } catch (e) { return {}; } }
 async function skipSet(env, sk, m) { try { if (env.PAPER) { sk[m] = Date.now() + SKIP_MIN * 60e3; await env.PAPER.put(SKIP_K, JSON.stringify(sk)); } } catch (e) {} }
+// OpenAI 모양 흐름에서 글(content)이 처음 나올 때까지 읽음 → {ok, body(읽은 것 + 나머지), fin}
+async function peekContent(body) {
+  const rd = body.getReader(), dec = new TextDecoder(), got = [];
+  let buf = '', fin = '';
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) return { ok: false, fin };
+    got.push(value); buf += dec.decode(value, { stream: true });
+    let i, hit = false;
+    while ((i = buf.indexOf('\n')) >= 0) {
+      const ln = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
+      if (!ln.startsWith('data:')) continue;
+      let j; try { j = JSON.parse(ln.slice(5)); } catch (e) { continue; }
+      const c = j.choices && j.choices[0];
+      if (c && c.finish_reason) fin = c.finish_reason;
+      if (j.error) fin = 'error ' + String(j.error.message || '').slice(0, 60);
+      if (c && c.delta && c.delta.content) hit = true;
+    }
+    if (hit) return { ok: true, fin, body: new ReadableStream({ start(ctl) { for (const g of got) ctl.enqueue(g); }, async pull(ctl) { const x = await rd.read(); if (x.done) ctl.close(); else ctl.enqueue(x.value); }, cancel() { rd.cancel(); } }) };
+  }
+}
 function toGemini(body) {
   const enc = new TextEncoder(), dec = new TextDecoder();
-  let buf = '';
+  let buf = '', got = 0, fin = '', think = 0;   // 빈 답 알아보기 (2026-12-05 시험 번역 — Lightning 이 70초 뒤 글 없이 끝난 일)
   const send = (c, o) => c.enqueue(enc.encode('data: ' + JSON.stringify(o) + '\n\n'));
   const line = (c, ln) => {
     ln = ln.trim(); if (!ln.startsWith('data:')) return;
     const d = ln.slice(5).trim(); if (!d || d === '[DONE]') return;
     let j; try { j = JSON.parse(d); } catch (e) { return; }
     if (j.error) { send(c, { error: { message: j.error.message || '예비 AI 오류' } }); return; }
-    const t = j.choices && j.choices[0] && j.choices[0].delta && j.choices[0].delta.content;
-    if (t) send(c, { candidates: [{ content: { parts: [{ text: t }] } }] });
+    const ch0 = j.choices && j.choices[0], dl = ch0 && ch0.delta, t = dl && dl.content;
+    if (ch0 && ch0.finish_reason) fin = ch0.finish_reason;
+    if (dl && (dl.reasoning || dl.reasoning_content)) think += String(dl.reasoning || dl.reasoning_content).length;
+    if (t) { got += t.length; send(c, { candidates: [{ content: { parts: [{ text: t }] } }] }); }
   };
   return body.pipeThrough(new TransformStream({
     transform(ch, c) { buf += dec.decode(ch, { stream: true }); let i; while ((i = buf.indexOf('\n')) >= 0) { line(c, buf.slice(0, i)); buf = buf.slice(i + 1); } },
-    flush(c) { if (buf) line(c, buf); },
+    flush(c) { if (buf) line(c, buf); if (!got) send(c, { error: { message: `예비 AI 가 글 없이 끝냈습니다 (끝난 까닭: ${fin || '알 수 없음'}${think ? ', 생각 ' + think + '자' : ''}). 다시 해 보세요.` } }); },
   }));
 }
-async function fallback(env, pr, T0, why, tr = []) {
+async function fallback(env, pr, T0, why, tr = [], only = '') {
   const KEY = env.OPENROUTER_API_KEY; if (!KEY) return null;
-  const models = env.OPENROUTER_MODEL ? [env.OPENROUTER_MODEL, ...OR_MODELS] : OR_MODELS;
+  const models = only ? [only] : env.OPENROUTER_MODEL ? [env.OPENROUTER_MODEL, ...OR_MODELS] : OR_MODELS;
   for (const m of models) {
     let r; try {
       r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + KEY, 'x-title': 'dhammadana.kr AI translate' }, body: JSON.stringify(openaiBody(pr, m)) });
     } catch (e) { tr.push(m.split('/').pop() + ':net'); continue; }
     if (!r.ok) { const t = await r.text().catch(() => ''); tr.push(m.split('/').pop() + ':' + r.status + ' ' + t.replace(/\s+/g, ' ').slice(0, 80)); continue; }   // 모델이 없거나 바쁘거나 한도 — 다음 모델로
-    return new Response(toGemini(r.body), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m.replace(/:free$/, ''), 'x-ai-fallback': why, 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-fallback' } });
+    // 첫 글이 올 때까지 미리 읽어 봄 — 2026-12-05 시험 번역에서 Lightning 이 글 없이 끝나(빈 답) 화면에 아무것도 안 나오던 것: 빈 답이면 다음 모델로
+    const pk = await peekContent(r.body);
+    if (!pk.ok) { tr.push(m.split('/').pop() + ':empty' + (pk.fin ? ' ' + pk.fin : '')); continue; }
+    return new Response(toGemini(pk.body), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m.replace(/:free$/, ''), 'x-ai-fallback': why, 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-fallback' } });
   }
   return null;
 }
@@ -89,6 +115,8 @@ async function handle({ request, env }) {
   if (!text || text.length > AI_LIMIT.text) return J({ err: 'len', msg: `한 번에 ${AI_LIMIT.text}자까지 번역할 수 있습니다.` }, 400);
   const c = own ? { ok: true } : await countUp(env);
   const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd });
+  // 시험용 (2026-12-05 시험 번역): q.ai === 'or' 이면 Gemini 를 건너뛰고 예비 모델(Nemotron)로, q.orModel 로 OR_MODELS 가운데 하나를 고를 수 있음
+  if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '')) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
   if (!KEY) return (await fallback(env, pr, T0, 'nokey')) || J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
   if (!c.ok) return (await fallback(env, pr, T0, 'daily')) || J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
   const models = env.GEMINI_MODEL ? [env.GEMINI_MODEL, ...AI_MODELS] : AI_MODELS;
