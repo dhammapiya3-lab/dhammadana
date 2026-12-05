@@ -630,7 +630,31 @@ for n in order:
 body = body.rstrip() + '\n'
 # 운영자가 정한 교정 (2026-12-06) — 교정 파일·인쇄본의 오자
 OPFIX = [('짝꾸빨라', '짝쿠빨라'), ('Ashin sīāandā', 'Ashin Sīlānanda'), ('Buddha-sāana', 'Buddha-sāsana'),
-         ('⑮ 음식의 조건(食緣]', '⑮ 음식의 조건[食緣]'), ('정등각하셨다 ⑤) 사실대로', '정등각하셨다 ⑤ 사실대로')]
+         ('⑮ 음식의 조건(食緣]', '⑮ 음식의 조건[食緣]'), ('정등각하셨다 ⑤) 사실대로', '정등각하셨다 ⑤ 사실대로'),
+         # 2026-12-06 교정 1회차 (운영자 결정) — 로마자 오자
+         ('mano-viññaṇa', 'mano-viññāṇa'), ('vinñāṇa', 'viññāṇa'), ('paññātti', 'paññatti'), ('Tittira Jākata', 'Tittira Jātaka'),
+         ('paṭismbhidā', 'paṭisambhidā'), ('yamaka-paṭihāriya', 'yamaka-pāṭihāriya'), ('suddhāvasā', 'suddhāvāsā'),
+         ('ekayāno maggo', 'ekāyano maggo'), ('Mahā-nagā', 'Mahā-nāga'), ('panca-sīla', 'pañca-sīla'), ('Mahā-ṭikā', 'Mahā-ṭīkā'),
+         ('Agga-Mahā-pandita', 'Agga-Mahā-paṇḍita'), ('majjhima-patipadā', 'majjhima-paṭipadā'), ('Ti-Pitaka', 'Ti-Piṭaka'),
+         ('citta-niyama', 'citta-niyāma'), ('(arammaṇānusaya', '(ārammaṇānusaya'), ('kaṭatta-kamma', 'kaṭattā-kamma'),
+         ('Puṇṇā', 'Puṇṇa'), ('Pasenadī', 'Pasenadi'), ('Ledī', 'Ledi'), ('kāmā-āsava', 'kāma-āsava'),
+         ('Anāgatavaṁsa', 'Anāgatavaṃsa'), ('U sobhaṇa', 'U Sobhana'), ('마하 까삿빠Maha Kasappa', '마하 깟사빠Mahā Kassapa'),
+         # 오자·띄어쓰기·같은 꼴로
+         ('삼심삼천', '삼십삼천'), ('위빠사나수행', '위빳사나 수행'), ('인식 과정', '인식과정'), ('정신 활동', '정신활동'),
+         ('두세번', '두세 번'), ('다섯가지', '다섯 가지'), ('살아있는', '살아 있는'), ('따로 따로', '따로따로'),
+         # 조사·글
+         ('사사나(sāsana)은', '사사나(sāsana)는'), ('집착을 뜻하는(upādāna)가', '집착을 뜻하는 우빠다나(upādāna)가'),
+         # 문장부호
+         ('미세합니다.대신에', '미세합니다. 대신에'), ('알 수 있습니다.정신', '알 수 있습니다. 정신'),
+         ('“유일한 길ekāyano maggo[^2]입니다', '“유일한 길ekāyano maggo”[^2]입니다'),
+         ('(vikāra) :', '(vikāra):'), ('(lakkhaṇa) :', '(lakkhaṇa):'), ('(nibbāna) :', '(nibbāna):'), ('(paññatti) :', '(paññatti):'),
+         # 한글 음역 (규칙과 다른 꼴)
+         ('띠락까나', '띠락카나'), ('숩바붓다', '숩빠붓다'), ('위빠시', '위빳시'), ('아소카', '아소까'), ('빱빳자', '빱밧자'),
+         ('마하까사빠', '마하깟사빠'), ('삼마빠다나', '삼맙빠다나'), ('맛찌마니까야', '맛지마니까야'), ('푸루사', '뿌루사'),
+         ('아나따삔디까', '아나타삔디까'), ('따다라마나', '따다람마나'), ('코나가마나', '꼬나가마나'), ('③ 사부 붓다', '③ 웻사부 붓다'),
+         ('사냥꾸마라', '사낭꾸마라'), ('까무빠다(', '까무빠다나('), ('싸사나 에익타', '사사나 에익타'), ('싼띠라나', '산띠라나'),
+         ('로마함싸', '로마함사'), ('삭까야뿟띠야', '삭꺄뿟띠야'),
+         ('Sayādaw', 'Sayadaw'), ('Manual of Vipassana Meditation', 'Manual of Vipassanā Meditation')]
 for a, b2 in OPFIX:
     if a not in body: NOTE.append(('교정할 글 없음', a))
     body = body.replace(a, b2)
