@@ -70,10 +70,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0052/DL-0052_1판.pdf"
       },
       "pdf_print": {
         "mode": "none",
