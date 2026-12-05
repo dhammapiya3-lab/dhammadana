@@ -658,7 +658,7 @@ OPFIX = [('짝꾸빨라', '짝쿠빨라'), ('Ashin sīāandā', 'Ashin Sīlānan
          ('kusala-cittā)', 'kusala-citta)'),
          # 2026-12-06 교정 2회차 (운영자 결정)
          ('patipadā', 'paṭipadā'), ('왕이다. 마야(Mahā-māyā) 부인', '왕이다. 마하마야(Mahā-māyā) 부인'),
-         ('(Sakkya-puttiya)는 ‘사끼야의', '(Sakyaputtiya)는 ‘사꺄의'), ('최우선으로 강조하는 연기법입니다.', '최우선으로 강조하는 연기법이다.'), ('③자극', '③ 자극'), ('위빠사나', '위빳사나')]
+         ('(Sakkya-puttiya)는 ‘사끼야의', '(Sakyaputtiya)는 ‘사꺄의'), ('③자극', '③ 자극'), ('위빠사나', '위빳사나')]
 for a, b2 in OPFIX:
     if a not in body: NOTE.append(('교정할 글 없음', a))
     body = body.replace(a, b2)
