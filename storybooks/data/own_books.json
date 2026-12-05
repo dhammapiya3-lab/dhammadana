@@ -48,6 +48,10 @@
    {
     "story": "010-Sukhavihari.htm",
     "label": "10 Sukhavihāri Jātaka"
+   },
+   {
+    "story": "011-Lakkhana.htm",
+    "label": "11 Lakkhaṇa Jātaka"
    }
   ],
   "stories": {
@@ -917,6 +921,74 @@
      },
      {
       "img": "images/010-Sukhavihari-22.jpg"
+     }
+    ]
+   },
+   "011-Lakkhana.htm": {
+    "file": "011-Lakkhana.htm",
+    "title": "11 Lakkhaṇa Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/011-Lakkhana-01.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-02.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-03.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-04.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-05.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-06.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-07.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-08.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-09.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-10.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-11.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-12.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-13.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-14.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-15.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-16.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-17.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-18.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-19.jpg"
+     },
+     {
+      "img": "images/011-Lakkhana-20.jpg"
      }
     ]
    }
