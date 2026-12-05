@@ -662,8 +662,10 @@ const COURSES_RAW = fs.existsSync(C('courses.json')) ? readJSON('courses.json') 
 const COURSES = (COURSES_RAW.courses || []).filter(c => !c.hidden).map(c => ({ ...c,
   items: (c.books || []).map(it => ({ ...it, bs: (it.ids || []).map(id => BOOKS.find(b => b.id === id)).filter(b => b && LIB_OK(b)) })).filter(it => it.bs.length) }))
   .filter(c => c.items.length);
+// 단계 코스(group 없음)와 주제별 코스(group: 'topic') — 첫 화면 카드·'다음 코스'는 단계 코스만 (운영자 요청, 2026-12-06)
+const LEVELC = COURSES.filter(c => c.group !== 'topic'), TOPICC = COURSES.filter(c => c.group === 'topic');
 const courseItemTitle = it => it.label || it.bs[0].title;
-const courseCards = () => COURSES.map((c, i) => `<li><a class="course-card" href="/courses/#${esc(c.id)}" aria-label="${esc(`${i + 1}단계, ${c.name}, ${c.who}, ${c.items.length}권`)}"><span class="cc-step">${i + 1}단계</span><span class="cc-name">${esc(c.short || c.name)}</span><span class="cc-who">${esc(c.who)} · ${c.items.length}권</span></a></li>`).join('');
+const courseCards = () => LEVELC.map((c, i) => `<li><a class="course-card" href="/courses/#${esc(c.id)}" aria-label="${esc(`${i + 1}단계, ${c.name}, ${c.who}, ${c.items.length}권`)}"><span class="cc-step">${i + 1}단계</span><span class="cc-name">${esc(c.short || c.name)}</span><span class="cc-who">${esc(c.who)} · ${c.items.length}권</span></a></li>`).join('');
 
 // 첫 화면
 function updatesList() {
@@ -694,7 +696,7 @@ put('index.html', layout({ simple: '/simple/', ld: { '@context': 'https://schema
   <div><div class="section-head"><h2>주제로 둘러보기</h2><a class="more" href="/library/">모든 주제 →</a></div>
     <div class="chips">${TOPICS.groups.flatMap(g => g.labels).filter(t => countTopic(t) > 0).sort((a, b) => countTopic(b) - countTopic(a)).slice(0, 14).map(t => `<a class="chip" href="/library/?topic=${slugT(t)}">${esc(t)}<span class="n">${countTopic(t)}</span></a>`).join('')}</div></div>
 </section>
-${COURSES.length ? `<section class="section wrap courses-home"><div class="section-head"><h2>어디서부터 읽을까요? — 추천 코스</h2><a class="more" href="/courses/">코스 모두 보기 →</a></div>
+${LEVELC.length ? `<section class="section wrap courses-home"><div class="section-head"><h2>어디서부터 읽을까요? — 추천 코스</h2><a class="more" href="/courses/">코스 모두 보기 →</a></div>
   <ul class="course-grid" role="list">${courseCards()}</ul></section>` : ''}
 <section class="section wrap sb-new" id="sbNew" data-src="${SB_URL}/new.json"${SB_NEW.length ? '' : ' hidden'}><div class="section-head"><h2>새로 올라온 그림책</h2><a class="more" href="${SB_URL}/">그림책 사이트 →</a></div>
   <p class="small muted sbn-note">테라와다 불교 전통의 이야기를 그림으로 보는 한국어 그림책입니다.</p>
@@ -802,9 +804,9 @@ put('library/index.html', layout({ title: '법보시 도서관', nav: 'library',
 // 추천 코스 화면 (운영자 요청, 2026-12-06) — 읽은 책 ✓·진행 막대는 app.js initCourses 가 이 기기 읽은 책 기록(hist)으로 채움
 if (COURSES.length) put('courses/index.html', layout({ title: '추천 코스', nav: 'library', page: 'courses', simple: '/simple/courses/', desc: COURSES_RAW.intro || '',
   body: `<div class="wrap prose courses-page"><h1>추천 코스</h1>${COURSES_RAW.intro ? `<p class="muted">${esc(COURSES_RAW.intro)}</p>` : ''}
-  <nav class="course-jump" aria-label="코스 바로 가기">${COURSES.map((c, i) => `<a href="#${esc(c.id)}">${i + 1}. ${esc(c.short || c.name)}</a>`).join('')}</nav>
-  ${COURSES.map((c, i) => `<section class="course" id="${esc(c.id)}" data-course="${esc(c.id)}" aria-labelledby="ch-${esc(c.id)}">
-    <h2 id="ch-${esc(c.id)}"><span class="cc-step">${i + 1}단계</span> ${esc(c.name)}</h2>
+  <nav class="course-jump" aria-label="코스 바로 가기">${LEVELC.map((c, i) => `<a href="#${esc(c.id)}">${i + 1}. ${esc(c.short || c.name)}</a>`).join('')}${TOPICC.length ? `<a class="cj-topic" href="#topics">주제별 코스</a>` : ''}</nav>
+  ${[...LEVELC, ...TOPICC].map((c, i) => `${c === TOPICC[0] ? `<h2 class="topic-h" id="topics">주제별 코스</h2><p class="muted">관심 있는 주제에 따라 골라 읽는 코스입니다.</p>` : ''}<section class="course${c.group === 'topic' ? ' topic' : ''}" id="${esc(c.id)}" data-course="${esc(c.id)}" aria-labelledby="ch-${esc(c.id)}">
+    ${c.group === 'topic' ? `<h3 id="ch-${esc(c.id)}">${esc(c.name)}</h3>` : `<h2 id="ch-${esc(c.id)}"><span class="cc-step">${i + 1}단계</span> ${esc(c.name)}</h2>`}
     <p class="muted course-sub">${esc(c.who)} · ${c.items.length}권<span class="course-prog" aria-live="polite"></span></p>
     <div class="course-bar" aria-hidden="true"><span></span></div>
     <ol class="course-list">${c.items.map((it, k) => `<li class="course-item" data-ids="${esc(it.bs.map(b => b.id).join('|'))}">
@@ -813,7 +815,7 @@ if (COURSES.length) put('courses/index.html', layout({ title: '추천 코스', n
       <div class="ci-body"><div class="ci-t">${k + 1}. ${it.bs.length > 1 ? `『${esc(courseItemTitle(it))}』 — ${it.bs.map((b, j) => `<a href="/book/${b.id}/">${j + 1}권</a>`).join(' · ')}` : `<a href="/book/${it.bs[0].id}/">『${esc(it.bs[0].title)}』</a>`}<span class="ci-st"></span></div>
         <div class="ci-by small muted">${esc(it.bs[0].byline || '')}${it.bs[0].translator ? ' | ' + esc(it.bs[0].translator) : ''}</div>
         ${it.why ? `<div class="ci-why">${esc(it.why)}</div>` : ''}</div></li>`).join('')}</ol>
-    ${COURSES[i + 1] ? `<p class="course-next"><a href="#${esc(COURSES[i + 1].id)}">다 읽으면 → ${esc(COURSES[i + 1].name)}</a></p>` : ''}
+    ${c.group !== 'topic' && LEVELC[i + 1] ? `<p class="course-next"><a href="#${esc(LEVELC[i + 1].id)}">다 읽으면 → ${esc(LEVELC[i + 1].name)}</a></p>` : ''}
   </section>`).join('')}</div>` }));
 
 // 책 상세
@@ -1223,7 +1225,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
   ] });
   if (COURSES.length) {  // 추천 코스 (운영자 요청, 2026-12-06): 코스 폴더 → 읽는 차례대로 책 줄
     sFolderPage('simple/courses/index.html', { title: '추천 코스', path: [['추천 코스', '/simple/courses/']], up: '/simple/', normal: '/courses/', what: '코스',
-      rows: COURSES.map((c, i) => F(`${i + 1}단계 ${c.name}`, `/simple/courses/${c.id}/`, `${c.who} · ${c.items.length}권`, '📚')) });
+      rows: [...LEVELC, ...TOPICC].map((c, i) => F(c.group === 'topic' ? `주제별 · ${c.name}` : `${i + 1}단계 ${c.name}`, `/simple/courses/${c.id}/`, `${c.who} · ${c.items.length}권`, '📚')) });
     COURSES.forEach(c => {
       const rows = c.items.flatMap((it, k) => it.bs.map((b, j) => ({ href: `/simple/book/${b.id}/`, ic: '📕', kind: 'book', cols: [it.bs.length > 1 ? `${b.title}` : b.title, sBy(b), `${k + 1}번째${it.bs.length > 1 ? ` (${j + 1}권)` : ''}${it.why ? ' · ' + it.why : ''}`, sFmt(b)] })));
       put(`simple/courses/${c.id}/index.html`, simpleLayout({ title: c.name, path: [['추천 코스', '/simple/courses/'], [c.name, '']], up: '/simple/courses/', normal: `/courses/#${c.id}`, status: `책 ${rows.length}`,

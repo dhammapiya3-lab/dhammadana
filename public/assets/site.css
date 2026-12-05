@@ -1798,3 +1798,6 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .courses-page .ci-t a,.courses-page .course-next a,.courses-page .course-jump a{text-decoration:none}
 .courses-page .ci-t a:hover,.courses-page .course-next a:hover{text-decoration:underline}
 .courses-page .ci-t{font-family:var(--sans)}
+.courses-page .topic-h{margin-top:48px;padding-top:18px;border-top:2px solid var(--line);font-size:24px}
+.course.topic h3{font-size:21px;margin:0 0 4px}
+.course-jump .cj-topic{border-style:dashed}

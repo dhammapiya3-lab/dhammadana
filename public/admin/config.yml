@@ -186,6 +186,7 @@ collections:
               - { name: name, label: 코스 이름, widget: string }
               - { name: short, label: "짧은 이름 (첫 화면 카드)", widget: string, required: false }
               - { name: who, label: 누구에게, widget: string }
+              - { name: group, label: "코스 종류", widget: select, options: [{label: "단계별 (첫 화면 카드·다음 코스)", value: ""}, {label: "주제별", value: "topic"}], required: false }
               - { name: hidden, label: "숨김 (보류)", widget: boolean, required: false, default: false }
               - name: books
                 label: 책 (읽는 차례대로)
