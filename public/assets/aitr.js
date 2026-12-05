@@ -5,7 +5,7 @@
 // - 문법 분석: 빠알리 낱말은 DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0)를 tipitakapali.org 공개 API 로 찾아 함께 줌.
 // - AI: 이 기기에 개인 Gemini 열쇠가 있으면 Google 로 바로, 없으면 사이트 서버(/api/ai, 운영자 열쇠)로.
 (function () {
-  const V = '20261205e';
+  const V = '20261205f';
   const GLOSS = 'https://raw.githubusercontent.com/dhammapiya3-lab/pali-glossary/main/data/concepts-index.json';
   const DPD = w => `https://api.tipitakapali.org/api/dict/lookup?w=${encodeURIComponent(w)}&dict=dpd&d=yes`;
   const KEY = 'dd-ai-key';
@@ -30,7 +30,7 @@
       for (const e of (j && j.terms) || []) {
         const tr = String(e.tr || '').split(' · ').filter(x => !/:\s*(미수록|만들어지지 않음)\s*$/.test(x)).join(' · ');
         if (!tr) continue;
-        const it = { t: e.t, tr }, f = fold(e.t).replace(/\s+/g, '');
+        const it = { t: e.t, tr: tr.replace(/\s*[(（][\u3400-\u9FFF\uF900-\uFAFF·,\s]+[)）]/g, '').replace(/[\u3400-\u9FFF\uF900-\uFAFF]+/g, '') }, f = fold(e.t).replace(/\s+/g, '');
         put(ex, f, it); put(st, stem(f), it);
       }
       return { ex, st };
@@ -81,9 +81,9 @@
       catch (e) { if (i) { const x = new Error('인터넷 연결이 끊겼습니다. 잠시 뒤 ‘다시’를 눌러 주세요.'); x.code = 'net'; throw x; } await new Promise(z => setTimeout(z, 800)); }
     }
     if (r.ok && /event-stream/.test(r.headers.get('content-type') || '')) {
-      let t; try { t = await p.readSSE(r, onText); } catch (e) { throw new Error(/network|fetch/i.test(e.message) ? '번역을 받는 중에 연결이 끊겼습니다. ‘다시’를 눌러 주세요.' : e.message); }
+      let t; try { t = p.noHanja(await p.readSSE(r, x => onText(p.noHanja(x)))); } catch (e) { throw new Error(/network|fetch/i.test(e.message) ? '번역을 받는 중에 연결이 끊겼습니다. ‘다시’를 눌러 주세요.' : e.message); }
       if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
-      return { text: t, model: r.headers.get('x-ai-model') || '', think: r.headers.get('x-ai-think') || '', own: key ? 1 : 0, th: r._th };
+      return { text: t, model: r.headers.get('x-ai-model') || '', fb: r.headers.get('x-ai-fallback') || '', think: r.headers.get('x-ai-think') || '', own: key ? 1 : 0, th: r._th };
     }
     const j = await r.json().catch(() => ({ err: 'net', msg: `연결 오류 (${r.status})` }));
     const e = new Error(j.msg || '연결 오류'); e.code = j.err; throw e;
@@ -162,7 +162,7 @@
       });
       if (last !== q) return;
       const sec = x => (x / 1000).toFixed(1) + '초';
-      out.innerHTML = md(r.text) + `<p class="ai-meta">준비 ${sec(tp - t0)} · ${r.th ? '응답 시작 ' + sec(r.th - t0) + ' · ' : ''}${first ? '첫 글 ' + sec(first - t0) + ' · ' : ''}다 됨 ${sec(performance.now() - t0)} · ${esc(r.model)}${r.think ? ' (생각 ' + esc(r.think) + ')' : ''}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
+      out.innerHTML = md(r.text) + `<p class="ai-meta">준비 ${sec(tp - t0)} · ${r.th ? '응답 시작 ' + sec(r.th - t0) + ' · ' : ''}${first ? '첫 글 ' + sec(first - t0) + ' · ' : ''}다 됨 ${sec(performance.now() - t0)} · ${esc(r.model)}${r.fb ? ' · 예비 모델' : ''}${r.think ? ' (생각 ' + esc(r.think) + ')' : ''}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
     } catch (e) {
       if (last !== q) return;
       out.innerHTML = `<p class="ai-err">${esc(e.message || '오류가 났습니다')}</p>` + (/nokey|quota|badkey/.test(e.code || '') ? '<p>아래 ‘⚙ 내 열쇠’를 눌러 개인 열쇠를 넣으면 바로 쓸 수 있습니다.</p>' : '');
