@@ -94,10 +94,10 @@
         "created": ""
       },
       "hwp": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "hwp/DL-0052/DL-0052_1판.hwp"
       },
       "reader": false,
       "sources": [
