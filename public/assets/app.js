@@ -3114,11 +3114,13 @@ function parApply() {
     // '원서와 순서가 다릅니다 — 원서 201쪽…' 메모의 '원서 201쪽'을 누르면 원서 차례로 그 앞뒤 글이 있는 곳으로 (운영자 요청, 2026-11-25)
     const oX = l => l.map(([i]) => D.lang + ':' + i).join(' ');   // 찾기 결과가 원서마다 그 문단·문장 줄로 가게 (2026-12-05)
     const noteHtml = (g, gi) => `<p class="par-note" lang="ko" data-ng="${D.lang}:${gi}">※ ${multi ? esc(ln) + ' ' : ''}${esc(g.note).replace(/원서 (?:『[^』]*』 )?[0-9]+쪽(?: ?\(PDF [0-9]+쪽\))?/, m => `<button type="button" class="par-ngo link" data-ngo="${gi}" data-li="${li}" title="원서 차례에서 이 글 앞뒤가 있는 곳으로 가기">${m}</button>`)}</p>`;
+    // 원서 조각의 종류가 게송·인용 줄(pv)·제목(h)이면 문장마다 보기에서도 따로 구분되어 보이게 (운영자 요청, 2026-12-05 — 『초전법륜경』 미얀마어 기억용 게송 ဆောင်ပုဒ်)
+    const orHtml = p => p.or.map(([i, a, b]) => { const k = O[i].k, h = oHtml(parBal(O[i].t, a, b)); return k === 'pv' ? `<span class="ps-ov">${h}</span>` : k === 'h' ? `<span class="ps-oh">${h}</span>` : h; }).join(' ');
     const psHtml = (p, pi, heads) => {   // 문장 한 줄 (한국어 + 원서)
       const ko = koOf(p), or = p.or.map(([i, a, b]) => parBal(O[i].t, a, b)).join(' ');
       const onlyHead = p.ko.length && p.ko.every(([k]) => heads.some(e => `${e.dataset.pg}:${e.dataset.s}` === k));
       const pk = p.ko.map(([k]) => k).join(' '), po = p.or.map(([i]) => i).join(' ');   // 찾기 결과에서 그 문단·원서 문단의 문장 줄을 찾을 수 있게 (2026-11-25)
-      const ps = pi != null ? ` data-pi="${pi}"` : '', oL = `<div class="ps-o" lang="${D.lang}" data-ln="${esc(ln)}">${oHtml(or)}</div>`;
+      const ps = pi != null ? ` data-pi="${pi}"` : '', oL = `<div class="ps-o" lang="${D.lang}" data-ln="${esc(ln)}">${orHtml(p)}</div>`;
       return onlyHead ? (or ? `<div class="ps ps-hd" data-k="${pk}" ${oA}="${po}" data-ox="${oX(p.or)}"${ps}>${oL}</div>` : '') : `<div class="ps" data-k="${pk}" ${oA}="${po}" data-ox="${oX(p.or)}"${ps}>${ko ? `<div class="ps-k">${kHtml(ko)}</div>` : ''}${or ? oL : ''}</div>`;
     };
     let lastPg = null;
@@ -3158,7 +3160,7 @@ function parApply() {
           let row = null;
           if (p.ko.length) { const pi = prow.findIndex(r => r.some(([k, a, b]) => p.ko.some(([k2, a2, b2]) => k === k2 && a < b2 && a2 < b))); if (pi >= 0) row = $(`#rBody .ps[data-pi="${pi}"]`); }
           else row = prev;
-          const d = document.createElement('div'); d.className = 'ps-o ps-o2'; d.lang = D.lang; d.dataset.ln = ln; d.setAttribute('data-o2', p.or.map(([i]) => i).join(' ')); d.dataset.ox = oX(p.or); d.innerHTML = oHtml(or);
+          const d = document.createElement('div'); d.className = 'ps-o ps-o2'; d.lang = D.lang; d.dataset.ln = ln; d.setAttribute('data-o2', p.or.map(([i]) => i).join(' ')); d.dataset.ox = oX(p.or); d.innerHTML = orHtml(p);
           const o0 = O[p.or[0][0]]; let pl = '';   // 둘째 원서도 원서 쪽이 바뀌면 '미얀마어 원서 N쪽' (운영자 요청, 2026-12-05)
           if (o0 && o0.pg && o0.pg !== lastPg && !g.note) pl = `<span class="par-pg ps-pg ps-pg2" aria-hidden="true">${pgLab(o0)}</span>`;
           if (o0 && !g.note) lastPg = o0.pg;

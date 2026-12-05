@@ -43,6 +43,7 @@ def th_sents(t):   # 미얀마어 문장: '။' 뒤, 줄 바꿈(게송 줄), 말
     out = []; a = 0
     for m in re.finditer(r'(?<=[။?!])[”’"\')\]]*\s+|\n|(?<=၊)\s+', t):
         if t[m.start() - 1:m.start()] == '၊' and not MYEND.search(t[a:m.start()]): continue
+        if t[m.start()] == '\n' and not re.search(r'[။၊?!”’)]\s*$', t[:m.start()]) and not re.match(r'\s*\(', t[m.end():]): continue   # 게송 한 항목이 두 줄로 인쇄된 곳('…နှလုံးသွင်းတာက⏎သင်္ခါရ…။')은 이어 한 문장으로 (2026-12-05)
         b = m.start() if t[m.start()] == '\n' else m.end()
         if t[a:b].strip(): out.append([a, a + len(t[a:b].rstrip())])
         a = m.end()
@@ -72,6 +73,16 @@ if need:
 EE = np.array([C[x] for x in et]); TE = np.array([C[x] for x in tt])
 print('새로 계산한 문장', len(need), flush=True)
 N, M = len(EU), len(TU)
+# 번호 항목 짝 — 영어 'N. …' ↔ 미얀마어 '(N) …' 이 같은 짝에 들게 (운영자 요청 2026-12-05: (၇)↔7. Sorrow, (၉)↔9. Association …)
+MYD = str.maketrans('၀၁၂၃၄၅၆၇၈၉', '0123456789')
+def _en_no(t):   # 영어 단위 첫머리나 '…: 1) …' 처럼 단위 안 첫 번호
+    m = re.match(r'\s*(\d{1,2})[.)]\s+[A-Z(“"]', t) or re.search(r'(?:^|[:.]\s)(\d{1,2})\)\s+[A-Z(“"]', t); return int(m.group(1)) if m else 0
+def _my_no(t):
+    m = re.match(r'\s*\(([၀-၉]{1,2})\)\s', t); return int(m.group(1).translate(MYD)) if m else 0
+ENUM = np.array([_en_no(x) for x in et]); TNUM = np.array([_my_no(x) for x in tt])
+# 게송·인용 줄('| ' 줄 — 미얀마어 기억용 게송 ဆောင်ပုဒ်·빠알리 인용)인 미얀마어 문장
+TPV = np.array([TH[i]['k'] == 'pv' for i, a, b in TU])
+TNUM[TPV] = 0   # 게송의 (၁)(၂)… 는 게송 번호라 본문 항목 번호와 견주지 않음
 # ---------- 대강의 길: 영어 단위 64개씩 · 태국어 문장 묶음 평균으로 ----------
 S = EE @ TE.T
 # 띠의 가운데 선: 영어 20단위·태국어 30문장씩 묶은 평균 벡터로 먼저 순서 있는 큰 길(DTW)을 찾음
@@ -142,6 +153,11 @@ for i in range(N + 1):
             e = PE[ni] - PE[i]; t = PT[j1] - PT[j0]
             sim_ = (t @ e) / (np.linalg.norm(t, axis=1) * np.linalg.norm(e) + 1e-9)
             g = (sim_ - A.base) * (di + dj) / 2 - .5 * ((EH[ni] - EH[i] > 0) != (THh[j1] - THh[j0] > 0))
+            en_ = [ENUM[e] for e in range(i, ni) if ENUM[e]]
+            if en_:   # 번호 항목: 같은 번호가 이 짝 안에 있으면 더하고, 번호가 엇갈리면 뺌
+                tn = np.stack([TNUM[np.minimum(j0 + q, M - 1)] * (q < dj) for q in range(max(dj, 1))], 1)
+                hasn = (tn > 0).sum(1); mt = sum((tn == n).any(1).astype(float) for n in en_)
+                g = g + np.where(hasn > 0, .3 * mt - .2 * ((len(en_) - mt) + (hasn - mt)), 0)
         nv = v[m_] + g; tgt = j1 - LO[ni]
         # 같은 칸에 여러 후보가 오면 가장 큰 것
         order = np.argsort(nv); tgt_o = tgt[order]; nv_o = nv[order]; src_o = j0[order]
@@ -158,6 +174,30 @@ while i > 0 or j > 0:
     if (pi, pj) == (i, j): break
     i, j = int(pi), int(pj)
 pairs.reverse()
+# 짝 하나에 영어 여럿 · 미얀마어 여럿이 묶이면(2:2 등) 영어 단위마다 미얀마어 문장을 차례대로 나눔 — 전에는 모두 첫 영어 단위(첫 한국어 줄)로 가서 (၆)(၇) 이 6. 줄에 함께 붙었음 (2026-12-05)
+def _split(es, ts):
+    if len(es) < 2 or len(ts) < 2: return [(es, ts)]
+    ne, nt = len(es), len(ts)
+    def sc(e, tl):
+        if not tl: return -.15
+        v = float(np.mean([S[e, t] for t in tl if not TPV[t]] or [.3])) - A.base
+        n = ENUM[e]; nums = [TNUM[t] for t in tl if TNUM[t]]
+        if n and nums: v += .3 if n in nums else -.3
+        return v * len(tl) ** .5
+    best = {}   # (영어 k개, 미얀마어 x개 사용) → (점수, 경계들)
+    best[(0, 0)] = (0.0, [])
+    for k in range(ne):
+        for x in range(nt + 1):
+            if (k, x) not in best: continue
+            v0, cut = best[(k, x)]
+            for y in range(x, nt + 1):
+                if k == ne - 1 and y != nt: continue
+                v = v0 + sc(es[k], ts[x:y])
+                if (k + 1, y) not in best or v > best[(k + 1, y)][0]: best[(k + 1, y)] = (v, cut + [y])
+    cut = best[(ne, nt)][1]; out = []; x = 0
+    for e, y in zip(es, cut): out.append(([e], ts[x:y])); x = y
+    return out
+pairs = [q for es, ts in pairs for q in _split(es, ts)]
 e2t = {}
 for es, ts in pairs:
     for e in es: e2t[e] = ts
@@ -203,10 +243,18 @@ for g in EN['groups']:
         for t in tl: t2[t] = (o, TU[t][1] - a, TU[t][2] - a)
     for s, ts in rows:
         if not s['ko'] and not ts: continue
+        # 게송·인용 줄(pv)이 본문 문장과 한 줄에 섞이면 따로 원서만 있는 줄로 — 본문 문장 앞이면 앞에, 뒤면 뒤에 (2026-12-05)
+        pv = [t for t in ts if TPV[t]]; pr = [t for t in ts if not TPV[t]]
+        if pv and pr:
+            pre = [t for t in pv if t < pr[0]]; post = [t for t in pv if t > pr[0]]
+            for t in pre: ng['s'].append({'ko': [], 'or': [list(t2[t])], '_t': t})
+            ts = pr
+        else: post = []
         sc = float(np.mean([S[u, t] for (i, a, b) in s['or'] for u in units_of(i, a, b) for t in ts])) if ts else None
         e = {'ko': s['ko'], 'or': [list(t2[t]) for t in ts], '_t': max(ts) if ts else -1}
         if sc is not None: e['sc'] = round(sc, 3)
         ng['s'].append(e)
+        for t in post: ng['s'].append({'ko': [], 'or': [list(t2[t])], '_t': t})
     if g.get('note'): ng['note'] = f"원서와 순서가 다릅니다 — 원서 {TH[TU[allt[0]][0]]['pg']}쪽(PDF {TH[TU[allt[0]][0]]['pdf']}쪽)에 있는 글입니다."   # 영어 짝에서 차례를 옮긴 묶음만
     groups.append(ng)
 # 짝 없는 태국어 문장: 바로 앞 태국어 문장이 들어간 묶음 끝에 원서만 있는 줄로
@@ -317,7 +365,7 @@ for ks, parts in hand:
     hg.append(g)
 # 남은 부록 글(구족계를 받음·경 끝맺음)은 마지막 묶음 끝에 원서만 있는 줄로
 for j in APX:
-    if j > last_i and TH[j]['k'] in ('p', 'h'):
+    if j > last_i and TH[j]['k'] in ('p', 'h', 'pv'):
         p = TH[j]; orig.append({'pg': p['pg'], 'pdf': p['pdf'], 'k': p['k'], 't': p['t']}); hg[-1]['or'].append(len(orig) - 1); hg[-1]['s'].append({'ko': [], 'or': [[len(orig) - 1, 0, len(p['t'])]]})
 groups = hg + groups
 print('원문 부록 묶음', len(hg))
@@ -335,5 +383,6 @@ json.dump(res, open(os.path.join(REPO, 'content/parallel/DL-0048.my.json'), 'w')
 rep = os.path.join(REPO, 'tools/out/parallel/DL-0048.my.pivot.tsv')
 with open(rep, 'w') as f:
     for es, ts in pairs:
+        if not ts: f.write('\t'.join(['-', ' '.join(EO[EU[e][0]]['t'][EU[e][1]:EU[e][2]] for e in es), '']) + '\n'); continue
         f.write('\t'.join([str(round(sim(es[0], es[-1] + 1, ts[0], ts[-1] + 1), 3)), ' '.join(EO[EU[e][0]]['t'][EU[e][1]:EU[e][2]] for e in es), ' '.join(TH[TU[t][0]]['t'][TU[t][1]:TU[t][2]] for t in ts)]) + '\n')
 print('영어↔태국어 짝 목록 →', rep)

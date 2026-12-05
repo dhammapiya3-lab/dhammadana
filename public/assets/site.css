@@ -1750,3 +1750,8 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .r-toc.tc1 .tl-or[data-ln]::before{content:attr(data-ln);font-family:var(--sans);font-size:.75em;font-weight:700;font-style:normal;color:var(--muted,#888);margin-right:.5em}
 .r-toc .tl-or:lang(my){font-family:'Noto Sans Myanmar','Myanmar Text','Padauk','Myanmar Sangam MN',var(--sans);line-height:1.9}
 .r-toc .tl-or:lang(th){font-family:'Noto Sans Thai','Leelawadee UI','Thonburi',var(--sans)}
+
+/* 원서 대조: 게송·인용 줄(pv)·원서 제목(h) 따로 구분 — 문장마다 보기에도 (운영자 요청, 2026-12-05 『초전법륜경』 미얀마어 게송) */
+.par-sent .ps-ov{display:block;font-weight:600;color:var(--robe);padding:.15em 0 .15em .7em;border-left:3px solid var(--robe-soft);margin:.15em 0}
+.par-sent .ps-oh{display:block;font-weight:700;color:var(--ink)}
+.par-or:lang(my) .par-pv,.par-or:lang(th) .par-pv{font-style:normal;color:var(--robe);padding-left:.7em;border-left:3px solid var(--robe-soft)}

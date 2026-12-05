@@ -81,7 +81,7 @@ for f in sorted(glob.glob(os.path.join(SRC, '[0-9][0-9][0-9].txt'))):
                 add('sep' if s.strip() == '❋' else 'pq', s.strip()); verse = fn = None; continue
             mk, t = m.group(1), m.group(2).strip()
             if mk == '| ':
-                if verse is None: verse = add('p', t)
+                if verse is None: verse = add('pv', t)   # 게송·인용 줄 — 원서 대조에서 따로 구분되어 보이게 (운영자 요청, 2026-12-05)
                 else: verse['t'] += '\n' + t; txt[-1] = verse['t']
                 fn = None; continue
             verse = None
