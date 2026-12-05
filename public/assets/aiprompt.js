@@ -2,7 +2,11 @@
 // 화면(aitr.js — 개인 열쇠로 바로 부를 때)과 서버(functions/api/ai.js — 운영자 열쇠)가 같은 파일을 씀.
 // 번역 원칙은 운영자의 '테라와다불교 서적 한국어 번역 지침'을 줄여 옮긴 것 — 지침이 바뀌면 여기도 고침.
 
-export const AI_MODELS = ['gemini-flash-latest', 'gemini-3.6-flash', 'gemini-3.5-flash-lite'];
+// 첫 글이 20초쯤 걸리던 것(운영자 알림, 2026-12-05 — '첫 글 19.7초 · 다 됨 21.8초'): gemini-flash-latest(3.8 Flash)는 생각을 'low' 아래로 줄일 수 없어
+// 생각하느라 늦음 → 생각을 'minimal'까지 줄일 수 있는 3.6 Flash 를 먼저 씀.
+export const AI_MODELS = ['gemini-3.6-flash', 'gemini-flash-latest', 'gemini-3.5-flash-lite'];
+// 생각 단계: 가장 낮은 것부터, 모델이 받지 않으면(400) 다음 것으로, 끝(null)은 설정을 빼고 보냄
+export const AI_THINK = ['minimal', 'low', null];
 export const AI_LIMIT = { text: 2500, ko: 2500, gloss: 6000, dpd: 9000, book: 200 };
 
 const cut = (s, n) => String(s || '').replace(/\u0000/g, '').slice(0, n);
@@ -64,9 +68,9 @@ export function buildPrompt(q) {
 // Gemini generateContent 요청 본문
 // 빠르게 (운영자 요청, 2026-12-05 '번역이 너무 느림'): 생각(thinking)은 낮게 — Gemini 3 Flash 는 처음 값이 '중간'이라 답이 늦음.
 // think=false 면 thinkingConfig 를 빼고 보냄(모델이 이 설정을 받지 않을 때 다시 보내는 용).
-export function geminiBody(p, think = true) {
+export function geminiBody(p, think = 'low') {
   const gc = { maxOutputTokens: 8192 };
-  if (think) gc.thinkingConfig = { thinkingLevel: 'low' };
+  if (think) gc.thinkingConfig = { thinkingLevel: think === true ? 'low' : think };
   return { systemInstruction: { parts: [{ text: p.system }] }, contents: [{ role: 'user', parts: [{ text: p.user }] }], generationConfig: gc };
 }
 export const thinkErr = s => /thinking/i.test(String(s || ''));
