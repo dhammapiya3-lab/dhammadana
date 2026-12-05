@@ -1705,3 +1705,33 @@ html{-webkit-tap-highlight-color:transparent}
 a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"],.s-row{touch-action:manipulation}
 .cover-box img,.teacher-head img,.pub-logo img{height:auto;max-width:100%}
 .portrait img{height:100%}
+
+/* AI 번역 도우미 (운영자 요청, 2026-12-05) — 글 고르기 창 단추 + 결과 창(#aiPanel, public/assets/aitr.js) */
+.sel-pop{flex-wrap:wrap;max-width:calc(100vw - 16px)}
+.sel-pop .sel-ai{display:none}
+.sel-pop.ai-on .sel-ai{display:inline-block}
+.sel-pop.on-orig button:not(.sel-ai){display:none}
+#aiPanel{position:fixed;z-index:1200;right:16px;bottom:16px;width:min(560px,calc(100vw - 32px));max-height:min(78vh,760px);overflow:auto;display:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px rgba(0,0,0,.22);padding:14px 18px 12px;font-size:15px;line-height:1.75}
+#aiPanel.show{display:block}
+#aiPanel .ai-h{display:flex;justify-content:space-between;align-items:center;gap:8px;position:sticky;top:-14px;background:var(--card);padding:4px 0 6px;margin-top:-4px}
+#aiPanel h3{margin:0;font-size:16px;color:var(--robe)}
+#aiPanel h3:focus{outline:none}
+#aiPanel .ai-x{border:0;background:none;font-size:18px;cursor:pointer;color:var(--ink-soft);padding:4px 8px}
+#aiPanel .ai-src{margin:2px 0 8px;font-size:13px;color:var(--ink-soft)}
+#aiPanel .ai-src summary{cursor:pointer}
+#aiPanel .ai-src p{margin:6px 0 0;white-space:pre-wrap;max-height:9em;overflow:auto}
+#aiPanel .ai-out h4{margin:12px 0 4px;font-size:14px;color:var(--robe)}
+#aiPanel .ai-out p{margin:0 0 8px}
+#aiPanel .ai-out ul{margin:0 0 8px;padding-left:1.2em}
+#aiPanel .ai-out li{margin:2px 0}
+#aiPanel .ai-wait{color:var(--ink-soft)}
+#aiPanel .ai-err{color:#b3261e;font-weight:600}
+#aiPanel .ai-meta{font-size:12px;color:var(--ink-soft);margin-top:6px}
+#aiPanel .ai-bar,#aiPanel .ai-kb{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
+#aiPanel .ai-bar button,#aiPanel .ai-kb button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
+#aiPanel .ai-bar button:hover,#aiPanel .ai-kb button:hover{border-color:var(--robe)}
+#aiPanel .ai-key{border-top:1px dashed var(--line);margin-top:6px;padding-top:8px;font-size:13px}
+#aiPanel .ai-key ol{margin:4px 0 8px;padding-left:1.3em}
+#aiPanel .ai-key input{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font-size:14px}
+#aiPanel .ai-cr{font-size:11.5px;color:var(--ink-soft);margin:6px 0 0}
+@media (max-width:700px){#aiPanel{left:8px;right:8px;bottom:8px;width:auto;max-height:72vh;padding:12px 14px}}
