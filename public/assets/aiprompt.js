@@ -79,7 +79,7 @@ export function buildPrompt(q) {
   if (q.gloss) parts.push(`[용어집 — 빠알리 용어 출판사 번역어]\n${cut(q.gloss, AI_LIMIT.gloss)}`);
   if (mode === 'gr' && q.dpd) parts.push(`[DPD 사전 자료 — Digital Pāḷi Dictionary]\n${cut(q.dpd, AI_LIMIT.dpd)}`);
   const pw = paliWords(q.text, q.lang, q.pali);
-  if (pw.length) parts.push(`[빠알리 음역 표 — 규칙표대로 컴퓨터가 정한 것. 이 낱말을 이름·음역으로 옮길 때는 반드시 이 꼴 그대로 쓰고, 뜻이 있는 말(kumāra 왕자·소년, nibbāna 열반 등)은 뜻으로 옮깁니다]\n${pw.map(x => `${x.w} = ${x.k}`).join('\n')}`);
+  if (pw.length) parts.push(`[빠알리 음역 표 — 규칙표대로 컴퓨터가 정한 것. 이 낱말을 이름·음역으로 옮길 때는 반드시 이 꼴 그대로 쓰고(격 변화한 꼴도 기본형의 음역으로 — revato·revataṃ 도 늘 '레와따'), 뜻이 있는 말(kumāra 왕자·소년, nibbāna 열반 등)은 뜻으로 옮깁니다]\n${pw.map(x => x.st ? `${x.w} (기본형 ${x.st}) = ${x.k}` : `${x.w} = ${x.k}`).join('\n')}`);
   parts.push(`[고른 원문]\n${cut(q.text, AI_LIMIT.text)}`);
   parts.push(mode === 'gr' ? '위 원문을 번역하고 문법을 분석해 주세요.' : '위 원문을 번역해 주세요.');
   return { system: RULES + '\n\n' + (mode === 'gr' ? OUT_GR : OUT_TR), user: parts.join('\n\n') };
@@ -220,6 +220,13 @@ export const paliKo = (() => {
 // 빠알리처럼 생긴 대문자 낱말(모음으로 끝남, f·q·w·x·z 없음, 흔한 영어 낱말 아님)
 const EN_STOP = new Set('also into unto onto upon only once some this that there these those they then them their where were here have having gave give gone done none more more like made make take came come some same such sure true blue ago yet too two who into one nine three five there would could should therefore however because before after above about again among anyone anything everyone everything nothing something someone india asia china burma thailand sri lanka buddha'.split(' '));
 const PALI_LET = /^[a-zāīūṭḍṇṅñṃṁḷ]+$/i;
+// 이름은 기본형(사전 꼴)으로 음역 (운영자 요청 2026-12-05 — 'revato' 를 '레와또'로 옮기던 것: 같은 사람은 늘 '레와따')
+// a 로 끝나는 남성 명사의 격 끝(-o·-aṃ·-assa·-ena·-āya·-asmā·-amhā·-e)과 붙은 -pi·-ca 를 떼어 -a 로
+const noClitic = w => { const c = String(w || '').normalize('NFC').match(/^(.{4,}?)(pi|ca)$/i); return c && /(o|ṃ|ṁ|a|e)$/i.test(c[1]) ? c[1] : String(w || '').normalize('NFC'); };
+export function paliStem(w) {
+  const s = noClitic(w), m = s.match(/^(.{3,}?)(o|aṃ|aṁ|assa|ena|āya|asmā|amhā|e)$/i);
+  return m ? m[1] + 'a' : s;
+}
 export function paliWords(text, lang, extra) {
   const out = new Map();
   for (const w of (Array.isArray(extra) ? extra : []).slice(0, 60)) {   // 미얀마 문자 빠알리를 로마자로 바꾼 낱말 (화면이 DPD 로 찾아 보냄)
@@ -231,7 +238,7 @@ export function paliWords(text, lang, extra) {
     const lw = w.toLowerCase(), mark = /[āīūṭḍṇṅñṃṁḷ]/i.test(w);
     const ok = lang === 'pi' || mark || (/^[A-ZĀĪŪ]/.test(w) && /[aiuāīūoṃṁ]$/i.test(w) && !/[fqwxz]/i.test(w) && !EN_STOP.has(lw) && w.length >= 4);
     if (!ok) continue;
-    const k = paliKo(w); if (k && !out.has(lw)) out.set(lw, { w, k });
+    const st = paliStem(w), k = paliKo(st); if (k && !out.has(lw)) out.set(lw, st !== w ? { w, k, st, ki: paliKo(noClitic(w)) } : { w, k });
   }
   return [...out.values()].slice(0, 60);
 }
@@ -268,6 +275,8 @@ export function fixPali(t, text, lang, extra) {
     take.forEach((x, i) => { if (x !== ko[i] && x.length >= 2) wrong.set(x, ko[i]); });
     return hs.slice(0, -parts.length).concat(ko).join(' ') + '(' + r + ')';
   });
+  for (const { k, ki } of words) if (ki && ki !== k && k.length >= 3 && ki.length >= 3)   // 격 변화 꼴의 음역(레와또·우빠띳소) → 기본형(레와따·우빠띳사)
+    s = s.replace(new RegExp('(^|[^가-힣])' + ki + '(을|은|과)?', 'g'), (m0, a, j) => a + k + (j ? ({ 을: '를', 은: '는', 과: '와' })[j] : ''));
   for (const { k } of words) if (k.length >= 3) {
     const key = keyOf(k);
     s = s.replace(/[가-힣]+/g, tok => {
