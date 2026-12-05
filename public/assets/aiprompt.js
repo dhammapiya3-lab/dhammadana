@@ -88,7 +88,7 @@ export function geminiBody(p, think = 'low') {
 }
 // OpenRouter(OpenAI 모양) 요청 본문 — Gemini 한도가 찼을 때 예비 모델(Nemotron)용 (운영자 요청, 2026-12-05). 지시문은 Gemini 와 같음.
 // 생각 수준 (운영자 요청 2026-12-05 '생각 수준을 낮춰야'): OR_THINK — 'off' 는 생각 끄기(enabled:false), 나머지는 OpenRouter effort
-export const OR_THINK = 'low';
+export const OR_THINK = 'off';   // 2026-12-05 시험: 끔 1~11초·비슷한 품질, low 44~67초(빈 답도)
 export function openaiBody(p, model, eff = OR_THINK) {
   return { model, stream: true, max_tokens: 8192, reasoning: eff === 'off' ? { enabled: false } : { effort: eff, exclude: true }, messages: [{ role: 'system', content: p.system }, { role: 'user', content: p.user }] };
 }
