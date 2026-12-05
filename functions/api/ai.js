@@ -21,6 +21,27 @@ const OR_MODELS = ['nvidia/nemotron-3.5-lightning:free', 'nvidia/nemotron-3.5-su
 const SKIP_MIN = 30, SKIP_K = 'ai/skip.json';
 async function skipGet(env) { try { const o = env.PAPER && await env.PAPER.get(SKIP_K); return o ? await o.json() : {}; } catch (e) { return {}; } }
 async function skipSet(env, sk, m) { try { if (env.PAPER) { sk[m] = Date.now() + SKIP_MIN * 60e3; await env.PAPER.put(SKIP_K, JSON.stringify(sk)); } } catch (e) {} }
+// OpenAI 모양 흐름에서 글(content)이 처음 나올 때까지 읽음 → {ok, body(읽은 것 + 나머지), fin}
+async function peekContent(body) {
+  const rd = body.getReader(), dec = new TextDecoder(), got = [];
+  let buf = '', fin = '';
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) return { ok: false, fin };
+    got.push(value); buf += dec.decode(value, { stream: true });
+    let i, hit = false;
+    while ((i = buf.indexOf('\n')) >= 0) {
+      const ln = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
+      if (!ln.startsWith('data:')) continue;
+      let j; try { j = JSON.parse(ln.slice(5)); } catch (e) { continue; }
+      const c = j.choices && j.choices[0];
+      if (c && c.finish_reason) fin = c.finish_reason;
+      if (j.error) fin = 'error ' + String(j.error.message || '').slice(0, 60);
+      if (c && c.delta && c.delta.content) hit = true;
+    }
+    if (hit) return { ok: true, fin, body: new ReadableStream({ start(ctl) { for (const g of got) ctl.enqueue(g); }, async pull(ctl) { const x = await rd.read(); if (x.done) ctl.close(); else ctl.enqueue(x.value); }, cancel() { rd.cancel(); } }) };
+  }
+}
 function toGemini(body) {
   const enc = new TextEncoder(), dec = new TextDecoder();
   let buf = '', got = 0, fin = '', think = 0;   // 빈 답 알아보기 (2026-12-05 시험 번역 — Lightning 이 70초 뒤 글 없이 끝난 일)
@@ -48,7 +69,10 @@ async function fallback(env, pr, T0, why, tr = [], only = '') {
       r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + KEY, 'x-title': 'dhammadana.kr AI translate' }, body: JSON.stringify(openaiBody(pr, m)) });
     } catch (e) { tr.push(m.split('/').pop() + ':net'); continue; }
     if (!r.ok) { const t = await r.text().catch(() => ''); tr.push(m.split('/').pop() + ':' + r.status + ' ' + t.replace(/\s+/g, ' ').slice(0, 80)); continue; }   // 모델이 없거나 바쁘거나 한도 — 다음 모델로
-    return new Response(toGemini(r.body), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m.replace(/:free$/, ''), 'x-ai-fallback': why, 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-fallback' } });
+    // 첫 글이 올 때까지 미리 읽어 봄 — 2026-12-05 시험 번역에서 Lightning 이 글 없이 끝나(빈 답) 화면에 아무것도 안 나오던 것: 빈 답이면 다음 모델로
+    const pk = await peekContent(r.body);
+    if (!pk.ok) { tr.push(m.split('/').pop() + ':empty' + (pk.fin ? ' ' + pk.fin : '')); continue; }
+    return new Response(toGemini(pk.body), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m.replace(/:free$/, ''), 'x-ai-fallback': why, 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-fallback' } });
   }
   return null;
 }
