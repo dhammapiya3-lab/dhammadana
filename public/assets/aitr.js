@@ -5,7 +5,7 @@
 // - 문법 분석: 빠알리 낱말은 DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0)를 tipitakapali.org 공개 API 로 찾아 함께 줌.
 // - AI: 이 기기에 개인 Gemini 열쇠가 있으면 Google 로 바로, 없으면 사이트 서버(/api/ai, 운영자 열쇠)로.
 (function () {
-  const V = '20261205s';
+  const V = '20261205t';
   const GLOSS = 'https://raw.githubusercontent.com/dhammapiya3-lab/pali-glossary/main/data/concepts-index.json';
   const DPD = w => `https://api.tipitakapali.org/api/dict/lookup?w=${encodeURIComponent(w)}&dict=dpd&d=yes`;
   const KEY = 'dd-ai-key';
@@ -50,6 +50,15 @@
     return out.join('\n');
   }
 
+  // ── 미얀마 문자 빠알리 (2026-12-05 '미얀마 빨리어 표기도 정확하게 음역해줘'): DPD 낱말 목록으로 빠알리 낱말을 찾아 로마자로 → 음역 표·바로잡기 ──
+  let LEXP = null;
+  const lex = () => LEXP || (LEXP = fetch('/data/pali-words.txt').then(r => r.ok ? r.text() : '').then(t => new Set(t.split('\n').filter(l => l && l[0] !== '#'))).catch(() => (LEXP = null, new Set())));
+  async function myWords(text) {
+    if (!/[\u1000-\u109F]/.test(text)) return [];
+    const d = await Promise.race([lex(), new Promise(z => setTimeout(() => z(null), 4000))]); if (!d) return [];
+    const p = await prompt(); return p.myPali ? p.myPali(text, d) : [];
+  }
+
   // ── DPD 사전 (문법 분석) ──
   const isPali = (text, lang) => lang === 'pi' || (!lang || lang === 'en') && words(text).filter(w => DIA.test(w)).length >= Math.max(2, words(text).length * 0.25);
   async function dpdFor(text, lang) {
@@ -87,7 +96,7 @@
       catch (e) { if (i) { const x = new Error('인터넷 연결이 끊겼습니다. 잠시 뒤 ‘다시’를 눌러 주세요.'); x.code = 'net'; throw x; } await new Promise(z => setTimeout(z, 800)); }
     }
     if (r.ok && /event-stream/.test(r.headers.get('content-type') || '')) {
-      const fx = x => p.fixPali(p.fixSrc(p.noHanja(x)), q.text, q.lang);   // 빠알리 음역은 규칙표대로 바로잡음 (2026-12-05)
+      const fx = x => p.fixPali(p.fixSrc(p.noHanja(x)), q.text, q.lang, q.pali);   // 빠알리 음역은 규칙표대로 바로잡음 (2026-12-05)
       let t; try { t = fx(await p.readSSE(r, x => onText(fx(x)))); } catch (e) { throw new Error(/network|fetch/i.test(e.message) ? '번역을 받는 중에 연결이 끊겼습니다. ‘다시’를 눌러 주세요.' : e.message); }
       if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
       return { text: t, model: r.headers.get('x-ai-model') || '', fb: r.headers.get('x-ai-fallback') || '', think: r.headers.get('x-ai-think') || '', own: key ? 1 : 0, keyBad: bad, th: r._th };
@@ -169,11 +178,12 @@
     out.innerHTML = `<p class="ai-wait">${q.mode === 'gr' ? '용어집·사전을 찾고 번역과 문법 분석을 만드는 중…' : '용어집을 찾고 번역하는 중…'} </p>`;
     box.classList.add('show'); $('#aiH', box).focus();
     try {
-      const [g, d] = await Promise.all([glossFor(q.text, q.lang), q.mode === 'gr' ? dpdFor(q.text, q.lang) : '']);
+      const pal = await myWords(q.text);
+      const [g, d] = await Promise.all([glossFor(pal.length ? q.text + ' ' + pal.join(' ') : q.text, q.lang), q.mode === 'gr' ? dpdFor(q.text, q.lang) : '']);
       if (last !== q) return;
       const tp = performance.now();   // 용어집·사전 준비가 끝난 때
       let drawn = 0, first = 0;
-      const r = await call({ mode: q.mode, text: q.text, lang: q.lang, book: q.book, ko: q.ko, gloss: g, dpd: d }, t => {
+      const r = await call({ mode: q.mode, text: q.text, lang: q.lang, book: q.book, ko: q.ko, gloss: g, dpd: d, pali: pal }, t => {
         if (!first) first = performance.now();
         if (last !== q) return; const now = Date.now(); if (now - drawn < 120) return; drawn = now;
         out.innerHTML = md(t) + '<p class="ai-wait">…</p>';

@@ -63,7 +63,8 @@ function toGemini(body) {
 }
 async function fallback(env, pr, T0, why, tr = [], only = '', eff) {
   const KEY = env.OPENROUTER_API_KEY; if (!KEY) return null;
-  const models = only ? [only] : env.OPENROUTER_MODEL ? [env.OPENROUTER_MODEL, ...OR_MODELS] : OR_MODELS;
+  const em = env.OPENROUTER_MODEL || '', freeM = /:free$|^openrouter\/free$/.test(em);   // 충전한 돈이 빠지지 않게 무료 모델만 (2026-12-05 충전 뒤)
+  const models = only ? [only] : freeM ? [em, ...OR_MODELS] : OR_MODELS;
   for (const m of models) {
     let r; try {
       r = await fetch('https://openrouter.ai/api/v1/chat/completions', { method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + KEY, 'x-title': 'dhammadana.kr AI translate' }, body: JSON.stringify(openaiBody(pr, m, eff)) });
@@ -93,6 +94,18 @@ export function onRequestOptions({ request }) {
   if (!ALLOW.test(o)) return new Response(null, { status: 403 });
   return new Response(null, { status: 204, headers: { ...CORS(o), 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type, x-user-key', 'access-control-max-age': '86400' } });
 }
+// OpenRouter 열쇠 상태 보기 (운영자 요청, 2026-12-05 '결제됐는지 확인해줘'): GET /api/ai?orkey=1 → 유료 계정인지·한도·쓴 금액만 돌려줌(열쇠·이름은 돌려주지 않음)
+export async function onRequestGet({ request, env }) {
+  const u = new URL(request.url);
+  if (u.searchParams.get('orkey') !== '1') return J({ err: 'bad' }, 400);
+  if (!env.OPENROUTER_API_KEY) return J({ err: 'nokey' }, 503);
+  try {
+    const r = await fetch('https://openrouter.ai/api/v1/key', { headers: { authorization: 'Bearer ' + env.OPENROUTER_API_KEY } });
+    const d = ((await r.json().catch(() => ({}))) || {}).data || {};
+    const pick = {}; for (const k of ['is_free_tier', 'limit', 'limit_remaining', 'limit_reset', 'usage', 'usage_daily', 'usage_monthly']) if (k in d) pick[k] = d[k];
+    return J({ status: r.status, ...pick });
+  } catch (e) { return J({ err: 'net', msg: String(e.message || e).slice(0, 120) }, 502); }
+}
 export async function onRequestPost(ctx) {
   const res = await handle(ctx), o = ctx.request.headers.get('origin') || '';
   for (const [k, v] of Object.entries(CORS(o))) res.headers.set(k, v);
@@ -114,7 +127,7 @@ async function handle({ request, env }) {
   const text = String(q.text || '').trim();
   if (!text || text.length > AI_LIMIT.text) return J({ err: 'len', msg: `한 번에 ${AI_LIMIT.text}자까지 번역할 수 있습니다.` }, 400);
   const c = own ? { ok: true } : await countUp(env);
-  const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd });
+  const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
   // 시험용 (2026-12-05 시험 번역): q.ai === 'or' 이면 Gemini 를 건너뛰고 예비 모델(Nemotron)로, q.orModel 로 OR_MODELS 가운데 하나를 고를 수 있음
   if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '', ['off', 'none', 'minimal', 'low', 'medium'].includes(q.orThink) ? q.orThink : undefined)) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
   if (!KEY) return (await fallback(env, pr, T0, 'nokey')) || J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
