@@ -125,29 +125,53 @@ async function handle({ request, env }) {
   let use = models;
   const sk = own ? {} : await skipGet(env);
   if (!own) { const ok = models.filter(m => !(sk[m] > Date.now())); if (ok.length) { if (ok.length < models.length) tr.push('skip:' + models.filter(m => !ok.includes(m)).join(',')); use = ok; } }
-  for (const m of use) {
-    // 글이 나오는 대로 화면에 보내 줌(SSE) — 다 만들 때까지 기다리지 않음 (운영자 요청, 2026-12-05 '너무 느림')
-    const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(geminiBody(pr, think)) });
-    let r, ti = 0;
-    try { r = await go(AI_THINK[0]); } catch (e) { last = '연결 오류'; tr.push(m + ':net'); continue; }
-    tr.push(m + ':' + r.status);
+  // 빠르게 (운영자 요청, 2026-12-05 '제미나이 번역이 좀 더 빠르게'): Google 이 어떤 모델에서 첫 답을 1분 넘게 붙잡는 일이 있어
+  // (실제 사이트 76초·128초), 한 모델이 HEDGE_MS 안에 답을 시작하지 않으면 다음 모델도 함께 불러 먼저 답하는 쪽을 씀(늦은 쪽은 끊음).
+  const HEDGE_MS = 6000;
+  if (q.gModel && !own && AI_MODELS.includes(q.gModel)) use = [q.gModel];   // 시험용: 모델 하나만
+  const ctrls = [];
+  const attempt = async m => {
+    const ac = new AbortController(); ctrls.push(ac);
+    const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`, { method: 'POST', signal: ac.signal, headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(geminiBody(pr, think)) });
+    let r, ti = 0; const t1 = Date.now();
+    try { r = await go(AI_THINK[0]); } catch (e) { tr.push(m + ':net'); last = '연결 오류'; return null; }
+    tr.push(m + ':' + r.status + '@' + Math.round((Date.now() - t1) / 100) / 10 + 's');
     while (r.status === 400) {
       const t = await r.text();
       tr.push(t.replace(/\s+/g, ' ').slice(0, 120));
-      if (/API key/i.test(t)) return J({ err: own ? 'badkey' : 'api', msg: own ? '넣으신 열쇠가 맞지 않습니다. 열쇠를 다시 확인해 주세요.' : '사이트 AI 열쇠가 맞지 않습니다.' }, 400);
+      if (/API key/i.test(t)) return { fatal: J({ err: own ? 'badkey' : 'api', msg: own ? '넣으신 열쇠가 맞지 않습니다. 열쇠를 다시 확인해 주세요.' : '사이트 AI 열쇠가 맞지 않습니다.' }, 400) };
       // 이 서버가 홍콩 등 Gemini 를 쓸 수 없는 곳의 Cloudflare 에서 돌면 Google 이 'User location is not supported'(400)로 막음 —
       // 2026-12-05 한국에서 dhammadana.kr 이 홍콩(HKG)으로 이어져 모든 번역이 실패하던 것. 그때는 예비 모델(Nemotron)로.
-      if (/location is not supported|FAILED_PRECONDITION/i.test(t)) { loc = true; last = 'Gemini 를 이 지역 서버에서 쓸 수 없음'; break; }
-      if (!thinkErr(t) || ti >= AI_THINK.length - 1) return J({ err: 'api', msg: t.slice(0, 300) }, 424);
-      ti++; try { r = await go(AI_THINK[ti]); } catch (e) { last = '연결 오류'; break; }
+      if (/location is not supported|FAILED_PRECONDITION/i.test(t)) { loc = true; last = 'Gemini 를 이 지역 서버에서 쓸 수 없음'; return { loc: true }; }
+      if (!thinkErr(t) || ti >= AI_THINK.length - 1) return { fatal: J({ err: 'api', msg: t.slice(0, 300) }, 424) };
+      ti++; try { r = await go(AI_THINK[ti]); } catch (e) { last = '연결 오류'; return null; }
     }
-    if (loc) break;
-    if (!r || r.status === 400) continue;
-    if (r.status === 404) { last = `모델 ${m} 없음`; if (!own) await skipSet(env, sk, m); continue; }   // 모델 이름이 바뀌면 다음 후보로
-    if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; continue; }   // 바쁘면 다음 모델로
-    if (r.status === 429) { tr.push((await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 160)); q429 = true; last = 'quota'; if (!own) await skipSet(env, sk, m); continue; }   // Gemini 무료 한도는 모델마다 따로라 다음 모델부터, 다 차면 아래에서 예비 모델(Nemotron)로
-    if (!r.ok) { const j = await r.json().catch(() => ({})); return J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 424); }
-    return new Response(r.body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m, 'x-ai-think': AI_THINK[ti] || 'none', 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms' } });
+    if (r.status === 404) { last = `모델 ${m} 없음`; if (!own) await skipSet(env, sk, m); return null; }   // 모델 이름이 바뀌면 다음 후보로
+    if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; return null; }   // 바쁘면 다음 모델로
+    if (r.status === 429) { tr.push((await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 160)); q429 = true; last = 'quota'; if (!own) await skipSet(env, sk, m); return null; }   // Gemini 무료 한도는 모델마다 따로 — 다음 모델로, 30분 건너뜀
+    if (!r.ok) { const j = await r.json().catch(() => ({})); return { fatal: J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 424) }; }
+    return { ok: r, m, ti, ac };
+  };
+  const win = await new Promise(done => {
+    let i = 0, live = 0, over = false, timer = 0;
+    const next = () => {
+      clearTimeout(timer);
+      if (over || i >= use.length || loc) { if (!live && !over) { over = true; done(null); } return; }
+      const m = use[i++]; live++;
+      attempt(m).then(res => {
+        live--; if (over) { if (res && res.ac) res.ac.abort(); return; }
+        if (res && (res.ok || res.fatal)) { over = true; clearTimeout(timer); done(res); return; }
+        next();
+      }, () => { live--; if (!over) next(); });
+      if (i < use.length) timer = setTimeout(next, HEDGE_MS);
+    };
+    next();
+  });
+  for (const c2 of ctrls) if (!win || win.ac !== c2) try { c2.abort(); } catch (e) {}
+  if (win && win.fatal) return win.fatal;
+  if (win && win.ok) {
+    const { ok: r, m, ti } = win;
+    return new Response(r.body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m, 'x-ai-think': AI_THINK[ti] || 'none', 'x-ai-ms': String(Date.now() - T0), 'x-ai-tr': tr.join(' | ').replace(/[^\x20-\x7e]/g, '').slice(0, 300), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-tr' } });
   }
   const fb = await fallback(env, pr, T0, loc ? 'region' : q429 ? 'quota' : 'busy', tr); if (fb) return fb;
   if (q429) return J({ err: 'quota', msg: own ? '이 열쇠의 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' : 'AI 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.', tr }, 429);
