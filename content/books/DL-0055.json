@@ -64,7 +64,7 @@
   "editions": [
     {
       "label": "1판",
-      "label_display": "",
+      "label_display": "초판 (PDF)",
       "current": true,
       "public": true,
       "page_count": 392,
