@@ -102,7 +102,8 @@ export function writeCatalog({ OUT, C, S, BOOKS, TEXTS, PARALLEL, AUDIO, HEADS, 
     }
     // ② 책 파일 (PDF·EPUB·HWP)
     for (const kind of ['epub', 'pdf', 'pdf_print', 'pdf_cover', 'hwp']) {
-      const x = e[kind]; if (!x || !x.mode || x.mode === 'none' || !x.url) continue;
+      const okf = y => y && y.mode && y.mode !== 'none' && y.url;   // 가장 뒤 지금 판에 없으면 다른 지금 판의 파일 (2026-12-06)
+      const x = okf(e[kind]) ? e[kind] : ((b.editions || []).filter(y => y.current && okf(y[kind])).pop() || {})[kind]; if (!okf(x)) continue;
       const url = x.mode === 'link' || /^https?:/.test(x.url) ? x.url : fileUrl(x.url);
       const ext = (x.url.match(/\.([a-z0-9]+)$/i) || [])[1]?.toLowerCase() || kind;
       const h = HEADS[url] || {};

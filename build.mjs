@@ -167,11 +167,13 @@ function formats(b) {
   const e = curEd(b), f = [];
   const ok = x => x && x.mode && x.mode !== 'none' && x.url;
   const both = ok(e.pdf) && ok(e.pdf_print);
+  // '지금 판'이 여럿이면 가장 뒤 판을 쓰되, 그 판에 없는 파일은 다른 지금 판의 파일로 (운영자 요청, 2026-12-06 — DL-0055 1판 PDF + 개정판)
+  const src = kind => ok(e[kind]) ? e : (b.editions || []).filter(x => x.current && ok(x[kind])).pop() || e;
   const add = (kind, k, name) => {
-    const x = e[kind]; if (!ok(x)) return;
+    const se = src(kind), x = se[kind]; if (!ok(x)) return;
     if (x.mode === 'link') { f.push({ k, name, ext: true, url: fileUrl(x.url), site: x.site || '제공처 사이트' }); return; }
     if (/^https?:/.test(x.url)) { f.push({ k, name, ext: false, url: x.url }); return; }
-    (DOWNLOADS[b.id] = DOWNLOADS[b.id] || {})[kind] = { key: x.url.replace(/^\//, ''), name: dlName(b, e, kind) };
+    (DOWNLOADS[b.id] = DOWNLOADS[b.id] || {})[kind] = { key: x.url.replace(/^\//, ''), name: dlName(b, se, kind) };
     f.push({ k, name, ext: false, url: `/download/${b.id}/${kind}` });
   };
   add('pdf', 'PDF', both ? 'PDF (화면용)' : 'PDF');
@@ -529,7 +531,9 @@ ${body}
 const pubKey = n => String(n || '').replace(/\s+/g, '');
 function pubsOf(b) {
   const e = curEd(b) || {}, out = [];
-  for (const [n, kind] of [[e.publisher_print, '종이책'], [e.publisher_ebook, '전자책']]) {
+  // '지금 판'이 여럿이면 가장 뒤 판에 없는 종이책·전자책 출판사는 다른 지금 판에서 (운영자 요청, 2026-12-06 — DL-0055 행복한 숲 1판 + 我無말들 개정판)
+  const cur = (b.editions || []).filter(x => x.current), pick = k => e[k] || (cur.filter(x => x[k]).pop() || {})[k];
+  for (const [n, kind] of [[pick('publisher_print'), '종이책'], [pick('publisher_ebook'), '전자책']]) {
     const name = String(n || '').trim(); if (!name) continue;
     const o = out.find(x => pubKey(x.name) === pubKey(name));
     // 위쪽 'OO 출간' 줄·책 카드에만 짧게 보일 이름 (판의 publisher_print_show, 운영자 요청 2026-11-16 — 자료 기록에는 원래 이름 그대로)
