@@ -146,7 +146,8 @@
   function aiName(m, fb) {
     m = String(m || '');
     let n;
-    if (/nemotron/i.test(m)) { const s = /super/i.test(m) ? ' Super' : /nano/i.test(m) ? ' Nano' : ''; n = 'NVIDIA Nemotron' + s + ' (OpenRouter 무료)'; }
+    if (/nemotron/i.test(m)) { const s = /ultra/i.test(m) ? ' Ultra' : /super/i.test(m) ? ' Super' : /lightning/i.test(m) ? ' Lightning' : /nano/i.test(m) ? ' Nano' : ''; n = 'NVIDIA Nemotron' + s + ' (OpenRouter 무료)'; }
+    else if (/^openrouter\//i.test(m)) n = 'OpenRouter 무료 AI';
     else if (/gemini/i.test(m)) { const v = (m.match(/gemini-(\d+(?:\.\d+)?)/i) || [])[1]; n = 'Google Gemini' + (v ? ' ' + v : '') + (/lite/i.test(m) ? ' Flash-Lite' : /flash/i.test(m) ? ' Flash' : /pro/i.test(m) ? ' Pro' : ''); }
     else n = m || 'AI';
     return n + (fb ? ' — 예비 모델' : '');

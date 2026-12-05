@@ -12,7 +12,8 @@ const day = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); 
 // ── 예비 모델: OpenRouter 의 무료 Nemotron (운영자 요청, 2026-12-05 'Gemini 를 먼저 쓰고 한도가 차면 Nemotron 으로') ──
 // 열쇠는 Cloudflare Pages 비밀 변수 OPENROUTER_API_KEY, 모델은 OPENROUTER_MODEL(없으면 아래 차례로).
 // OpenRouter 의 글 흐름(OpenAI 모양)을 Gemini 모양 'data: {candidates…}' 로 바꿔 넘김 — 화면(aiprompt.js readSSE)은 그대로.
-const OR_MODELS = ['nvidia/nemotron-3-super-120b-a12b:free', 'nvidia/nemotron-3-nano-30b-a3b:free'];
+// 2026-12-05: nemotron-3-super·nano 무료판이 없어짐(404 'unavailable for free') → 지금 무료 Nemotron, 마지막은 OpenRouter 무료 자동 고르기
+const OR_MODELS = ['nvidia/nemotron-3-ultra-550b-a55b:free', 'nvidia/nemotron-3.5-super-vl:free', 'nvidia/nemotron-3.5-lightning:free', 'openrouter/free'];
 function toGemini(body) {
   const enc = new TextEncoder(), dec = new TextDecoder();
   let buf = '';

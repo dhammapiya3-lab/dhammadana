@@ -16,3 +16,8 @@ bucket_name = "dhammadana-study"
 [[r2_buckets]]
 binding = "PAPER"
 bucket_name = "dhammadana-paper"
+
+# 서버 코드(Functions)를 서울 가까이에서 돌림 (2026-12-05) — 한국 접속이 홍콩(HKG) Cloudflare 로 이어지면
+# Google 이 Gemini 를 'User location is not supported'·무료 한도 0 으로 막아 AI 번역이 모두 실패했음.
+[placement]
+region = "gcp:asia-northeast3"
