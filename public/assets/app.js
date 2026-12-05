@@ -110,7 +110,8 @@ function initPage() {
   if (p === 'library') initLibrary();
   if (p === 'search') initSearch();
   if (p === 'talks') initTalks();
-  if (p === 'mynotes') renderNotes();
+  if (p === 'mynotes') { renderNotes(); courseProg(); }
+  if (p === 'courses') initCourses();
   if (p === 'reader') initReaderPage();
   if (p === 'book') initBook();
   if (p === 'members') initMembers();
@@ -4367,5 +4368,32 @@ function aiOpen(mode) {
   pop.classList.remove('show'); window.ddToast = toast;
   aiPre()
     .then(() => window.ddAI.open({ ...q, mode }), () => toast('AI 번역 도우미를 불러오지 못했습니다. 인터넷 연결을 확인해 주세요'));
+}
+
+/* ---------- 추천 코스 (운영자 요청, 2026-12-06) ---------- */
+// 읽은 책: 이 기기 읽은 책 기록(hist)의 마지막 쪽이 90% 넘으면 '다 읽음', 기록만 있으면 '읽는 중'
+function crState(ids) { const H = store.get('hist', []), st = ids.map(id => { const h = H.find(x => x.id === id); return !h ? 0 : (h.pct || 0) >= 90 ? 2 : 1; });
+  return st.every(v => v === 2) ? 2 : st.some(v => v) ? 1 : 0; }
+function initCourses() {
+  $$('[data-course]').forEach(sec => {
+    const items = $$('.course-item', sec); let done = 0, next = null;
+    items.forEach(li => { const s = crState(li.dataset.ids.split('|')); li.classList.toggle('done', s === 2); li.classList.toggle('reading', s === 1);
+      const st = $('.ci-st', li); if (st) st.textContent = s === 2 ? ' · 다 읽음' : s === 1 ? ' · 읽는 중' : '';
+      if (s === 2) done++; else if (!next) next = li; });
+    items.forEach(li => li.classList.toggle('next', li === next && done > 0));
+    if (next && done > 0) { const st = $('.ci-st', next); if (st && !st.textContent) st.textContent = ' · 다음에 읽을 책'; }
+    const pr = $('.course-prog', sec); if (pr) pr.textContent = done ? ` · ${items.length}권 가운데 ${done}권 읽음` : '';
+    const bar = $('.course-bar span', sec); if (bar) bar.style.width = Math.round(done / items.length * 100) + '%';
+  });
+}
+function courseProg() {
+  const box = $('#courseProg'); if (!box) return;
+  fetch('/data/courses.json').then(r => r.json()).then(CS => {
+    const rows = CS.map(c => { const st = c.items.map(it => crState(it.ids)), done = st.filter(v => v === 2).length, nx = c.items.find((it, k) => st[k] !== 2);
+      return { c, done, started: st.some(v => v), nx }; }).filter(x => x.started);
+    if (!rows.length) { box.hidden = true; return; }
+    box.hidden = false;
+    box.innerHTML = `<section class="course-mine" aria-labelledby="cmH"><h2 id="cmH">추천 코스 진행</h2>${rows.map(x => `<a class="cm-row" href="/courses/#${esc(x.c.id)}"><span class="cm-top"><b>${esc(x.c.name)}</b><span class="small muted">${x.done} / ${x.c.items.length}권${x.nx ? ` · 이어서 『${esc(x.nx.t)}』` : ' · 다 읽음'}</span></span><span class="course-bar" aria-hidden="true"><span style="width:${Math.round(x.done / x.c.items.length * 100)}%"></span></span></a>`).join('')}</section>`;
+  }).catch(() => {});
 }
 })();

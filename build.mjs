@@ -657,6 +657,14 @@ const countTrad = id => LIB().filter(b => bookTradIds(b).includes(id)).length;
 const pages = {};
 const put = (p, html) => { pages[p] = html; };
 
+// 추천 코스 (운영자 요청, 2026-12-06): content/courses.json — 코스마다 읽는 차례대로 책 묶음(ids 여럿이면 1·2·3권처럼 한 줄), hidden 코스는 만들지 않음
+const COURSES_RAW = fs.existsSync(C('courses.json')) ? readJSON('courses.json') : { courses: [] };
+const COURSES = (COURSES_RAW.courses || []).filter(c => !c.hidden).map(c => ({ ...c,
+  items: (c.books || []).map(it => ({ ...it, bs: (it.ids || []).map(id => BOOKS.find(b => b.id === id)).filter(b => b && LIB_OK(b)) })).filter(it => it.bs.length) }))
+  .filter(c => c.items.length);
+const courseItemTitle = it => it.label || it.bs[0].title;
+const courseCards = () => COURSES.map((c, i) => `<li><a class="course-card" href="/courses/#${esc(c.id)}" aria-label="${esc(`${i + 1}단계, ${c.name}, ${c.who}, ${c.items.length}권`)}"><span class="cc-step">${i + 1}단계</span><span class="cc-name">${esc(c.short || c.name)}</span><span class="cc-who">${esc(c.who)} · ${c.items.length}권</span></a></li>`).join('');
+
 // 첫 화면
 function updatesList() {
   const rows = [];
@@ -680,6 +688,8 @@ put('index.html', layout({ simple: '/simple/', ld: { '@context': 'https://schema
     <input id="hq" name="q" placeholder="제목, 스승, 옮긴이, 주제어, 본문으로 찾기" autocomplete="off"><button class="btn" type="submit">찾기</button></form>
   <div class="hint">예: <a href="/search/?q=위빳사나">위빳사나</a> · <a href="/search/?q=난다말라비왐사">난다말라비왐사</a> · <a href="/search/?q=metta">metta</a> · <a href="/search/?q=업과 윤회">업과 윤회</a></div>
 </section>
+${COURSES.length ? `<section class="section wrap courses-home"><div class="section-head"><h2>어디서부터 읽을까요? — 추천 코스</h2><a class="more" href="/courses/">코스 모두 보기 →</a></div>
+  <ul class="course-grid" role="list">${courseCards()}</ul></section>` : ''}
 <section class="section wrap two">
   <div><div class="section-head"><h2>최근 업데이트</h2><a class="more" href="/library/">도서관 →</a></div>
     <ul class="upd" role="list">${updatesList().slice(0, 6).map(u => `<li><a class="upd-item" href="/book/${u.b.id}/" aria-label="${esc(u.b.title + ', ' + sayDate(u.d) + ' ' + u.c)}"><span class="upd-cover">${u.b.cover ? `<img src="${esc(u.b.cover)}" alt="" loading="lazy"${ctrCover(u.b.cover)}>` : ''}</span> <span class="upd-t">${esc(u.b.title)}</span> <span class="upd-m">${esc(u.d)} · ${esc(u.c)}</span></a></li>`).join('')}</ul></div>
@@ -789,7 +799,24 @@ function libraryBody() {
     <p class="muted" id="libEmpty" hidden>조건에 맞는 자료가 아직 없습니다. 찾아보기를 줄여 보세요.</p>
   </section></div>`;
 }
-put('library/index.html', layout({ title: '법보시 도서관', nav: 'library', page: 'library', simple: '/simple/recent/', body: libraryBody() }));
+put('library/index.html', layout({ title: '법보시 도서관', nav: 'library', page: 'library', simple: '/simple/recent/', body: (COURSES.length ? `<div class="wrap course-hint"><a href="/courses/">📚 처음이신가요? 추천 코스로 시작해 보세요 →</a></div>` : '') + libraryBody() }));
+
+// 추천 코스 화면 (운영자 요청, 2026-12-06) — 읽은 책 ✓·진행 막대는 app.js initCourses 가 이 기기 읽은 책 기록(hist)으로 채움
+if (COURSES.length) put('courses/index.html', layout({ title: '추천 코스', nav: 'library', page: 'courses', simple: '/simple/courses/', desc: COURSES_RAW.intro || '',
+  body: `<div class="wrap prose courses-page"><h1>추천 코스</h1>${COURSES_RAW.intro ? `<p class="muted">${esc(COURSES_RAW.intro)}</p>` : ''}
+  <nav class="course-jump" aria-label="코스 바로 가기">${COURSES.map((c, i) => `<a href="#${esc(c.id)}">${i + 1}. ${esc(c.short || c.name)}</a>`).join('')}</nav>
+  ${COURSES.map((c, i) => `<section class="course" id="${esc(c.id)}" data-course="${esc(c.id)}" aria-labelledby="ch-${esc(c.id)}">
+    <h2 id="ch-${esc(c.id)}"><span class="cc-step">${i + 1}단계</span> ${esc(c.name)}</h2>
+    <p class="muted course-sub">${esc(c.who)} · ${c.items.length}권<span class="course-prog" aria-live="polite"></span></p>
+    <div class="course-bar" aria-hidden="true"><span></span></div>
+    <ol class="course-list">${c.items.map((it, k) => `<li class="course-item" data-ids="${esc(it.bs.map(b => b.id).join('|'))}">
+      <span class="ci-mark" aria-hidden="true"></span>
+      <a class="ci-cover" href="/book/${it.bs[0].id}/" tabindex="-1" aria-hidden="true">${it.bs[0].cover ? `<img src="${esc(it.bs[0].cover)}" alt="" loading="lazy"${ctrCover(it.bs[0].cover)}>` : ''}</a>
+      <div class="ci-body"><div class="ci-t">${k + 1}. ${it.bs.length > 1 ? `『${esc(courseItemTitle(it))}』 — ${it.bs.map((b, j) => `<a href="/book/${b.id}/">${j + 1}권</a>`).join(' · ')}` : `<a href="/book/${it.bs[0].id}/">『${esc(it.bs[0].title)}』</a>`}<span class="ci-st"></span></div>
+        <div class="ci-by small muted">${esc(it.bs[0].byline || '')}${it.bs[0].translator ? ' | ' + esc(it.bs[0].translator) : ''}</div>
+        ${it.why ? `<div class="ci-why">${esc(it.why)}</div>` : ''}</div></li>`).join('')}</ol>
+    ${COURSES[i + 1] ? `<p class="course-next"><a href="#${esc(COURSES[i + 1].id)}">다 읽으면 → ${esc(COURSES[i + 1].name)}</a></p>` : ''}
+  </section>`).join('')}</div>` }));
 
 // 책 상세
 for (const b of BOOKS) {
@@ -1094,7 +1121,7 @@ put('account/index.html', layout({ title: '로그인 · 회원', page: 'account'
   <div id="acctRoot"><p class="muted">불러오는 중…</p></div>
   <p class="small muted" style="margin-top:28px">저장하는 것: 아이디, 되돌릴 수 없게 바꾼 비밀번호·복구 코드, 넣은 분만 이메일(아이디·비밀번호 찾기 메일에만 씀), 독서 기록. 이름·전화번호·IP 주소는 저장하지 않습니다. 탈퇴하면 모두 지워집니다.</p></div>` }));
 // 내 서재
-put('mynotes/index.html', layout({ title: '내 서재', page: 'mynotes', body: `<div class="wrap"><div class="prose" style="padding-bottom:0"><h1>내 서재</h1><p class="muted">밑줄과 책갈피를 책별로 모아 봅니다. 회원가입을 하지 않으면 이 기기의 브라우저에만 저장됩니다.</p></div><div id="notesRoot"></div><div id="installBox"></div></div>` }));
+put('mynotes/index.html', layout({ title: '내 서재', page: 'mynotes', body: `<div class="wrap"><div class="prose" style="padding-bottom:0"><h1>내 서재</h1><p class="muted">밑줄과 책갈피를 책별로 모아 봅니다. 회원가입을 하지 않으면 이 기기의 브라우저에만 저장됩니다.</p></div><div id="courseProg" hidden></div><div id="notesRoot"></div><div id="installBox"></div></div>` }));
 
 // 인터넷이 없을 때
 // 학습 자료실: 빈 틀만 만들고, 내용(파일 목록)은 로그인한 뒤 /study/api/list 에서 받아 옵니다. 자료는 공개 저장소에 두지 않습니다.
@@ -1182,6 +1209,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     F('내 서재 (이어 읽기·TTS 이어 듣기·음성 녹음 이어 듣기·책갈피)', '/simple/mine/', '이 기기에 저장된 기록'),
     F('책 제목으로 찾기', '/simple/find/', '제목·지은이로 찾기', '🔍', 'find', '찾기'),
     F('최근 올라온 책', '/simple/recent/', `${lib.length}권`),
+    ...(COURSES.length ? [F('추천 코스', '/simple/courses/', `코스 ${COURSES.length}개`, '📚')] : []),  // 운영자 요청, 2026-12-06
     ...(mList.length ? [F('주요 자료', '/simple/main/', `${mList.length}가지`)] : []),
     F('스승별로 보기', '/simple/teachers/', `${tList.length}분`),
     F('수행전통별로 보기', '/simple/trads/', `${trList.length}곳`),
@@ -1195,6 +1223,15 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     F('법보시 도서관 소개', '/simple/about/', '도서관 소개·저작권 일러두기', 'ℹ️', 'about', '안내'),
     F('일반 화면으로', '/?ui=normal', '지금 사이트 화면', '↩', 'normal', '이동'),
   ] });
+  if (COURSES.length) {  // 추천 코스 (운영자 요청, 2026-12-06): 코스 폴더 → 읽는 차례대로 책 줄
+    sFolderPage('simple/courses/index.html', { title: '추천 코스', path: [['추천 코스', '/simple/courses/']], up: '/simple/', normal: '/courses/', what: '코스',
+      rows: COURSES.map((c, i) => F(`${i + 1}단계 ${c.name}`, `/simple/courses/${c.id}/`, `${c.who} · ${c.items.length}권`, '📚')) });
+    COURSES.forEach(c => {
+      const rows = c.items.flatMap((it, k) => it.bs.map((b, j) => ({ href: `/simple/book/${b.id}/`, ic: '📕', kind: 'book', cols: [it.bs.length > 1 ? `${b.title}` : b.title, sBy(b), `${k + 1}번째${it.bs.length > 1 ? ` (${j + 1}권)` : ''}${it.why ? ' · ' + it.why : ''}`, sFmt(b)] })));
+      put(`simple/courses/${c.id}/index.html`, simpleLayout({ title: c.name, path: [['추천 코스', '/simple/courses/'], [c.name, '']], up: '/simple/courses/', normal: `/courses/#${c.id}`, status: `책 ${rows.length}`,
+        body: sList(`${c.name}, 읽는 차례대로 책 ${rows.length}권`, ['이름', '지은이 · 옮긴이', '차례 · 설명', '형식'], rows) }));
+    });
+  }
   sBooksPage('simple/recent/index.html', { title: '최근 올라온 책', path: [['최근 올라온 책', '/simple/recent/']], up: '/simple/', normal: '/library/', books: lib });
   if (mList.length) {
     sFolderPage('simple/main/index.html', { title: '주요 자료', path: [['주요 자료', '/simple/main/']], up: '/simple/', normal: '/library/', what: '묶음',
@@ -1349,6 +1386,7 @@ if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { r
 // 색인처럼 표로 된 자료: content/indexes/<자료번호>.json (본문의 [[색인]] 자리에 찾기·순서 바꾸기가 되는 표로 보임)
 const indexOf = id => { const f = C('indexes/' + id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; };
 // 관리자 화면 '법문 강의자료 올리기'가 강의를 고를 때 쓰는 목록 (2026-11-23)
+fs.writeFileSync(path.join(OUT, 'data/courses.json'), JSON.stringify(COURSES.map(c => ({ id: c.id, name: c.name, short: c.short || c.name, items: c.items.map(it => ({ t: courseItemTitle(it), ids: it.bs.map(b => b.id) })) }))));  // 내 서재·추천 코스 화면의 진행 (2026-12-06)
 fs.writeFileSync(path.join(OUT, 'data/talk-eps.json'), JSON.stringify(PLAYLISTS.map(p => ({ id: p.id, name: p.name, subs: p.subs.map(x => ({ id: x.id, name: x.name, ...(x.id !== 'all' || x.asc ? { asc: 1 } : {}), eps: [{ k: 's-' + x.id, t: `(시리즈 전체 자료) ${x.name}`, d: '', ser: 1 }, ...x.list.map(e => ({ k: epKey(e), t: e.title, d: e.date || '' }))] })) }))));
 fs.mkdirSync(path.join(OUT, 'data/audio'), { recursive: true });
 for (const [id, a] of Object.entries(AUDIO)) fs.writeFileSync(path.join(OUT, 'data/audio', id + '.json'), JSON.stringify({ book: id, voice: a.voice || '', chapters: a.chapters.map(c => ({ ...c, url: fileUrl(c.file) + '?v=' + (c.size || '') + (a.up && a.up[c.n] ? '-' + a.up[c.n] : '') }))  /* 같은 이름으로 새 파일을 올려도 옛 파일을 저장해 둔 기기·저장소가 새 파일을 받게 */ }));

@@ -173,6 +173,27 @@ collections:
         search_fields: ["main.*.label"]
         multiple: true
         required: false
+      - name: courses
+        label: 추천 코스
+        file: content/courses.json
+        fields:
+          - { name: intro, label: 추천 코스 화면 첫 안내 글, widget: text, required: false }
+          - name: courses
+            label: 코스 (위에서부터 1단계, 2단계…)
+            widget: list
+            fields:
+              - { name: id, label: "코스 아이디 (영문, 주소에 씀)", widget: string }
+              - { name: name, label: 코스 이름, widget: string }
+              - { name: short, label: "짧은 이름 (첫 화면 카드)", widget: string, required: false }
+              - { name: who, label: 누구에게, widget: string }
+              - { name: hidden, label: "숨김 (보류)", widget: boolean, required: false, default: false }
+              - name: books
+                label: 책 (읽는 차례대로)
+                widget: list
+                fields:
+                  - { name: ids, label: "책 (여러 권을 한 줄로 묶으려면 여럿)", widget: relation, collection: books, value_field: id, search_fields: [title, id], display_fields: [title], multiple: true }
+                  - { name: label, label: "묶음 이름 (여러 권일 때, 예: 법구경 이야기 1·2·3)", widget: string, required: false }
+                  - { name: why, label: 한 줄 설명, widget: string, required: false }
       - name: topics
         label: 주제
         hint: 여러 개 고를 수 있습니다. 새 주제는 '목록 → 주제'에서 더합니다.

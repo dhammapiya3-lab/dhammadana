@@ -1755,3 +1755,46 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .par-sent .ps-ov{display:block;font-weight:600;color:var(--robe);padding:.15em 0 .15em .7em;border-left:3px solid var(--robe-soft);margin:.15em 0}
 .par-sent .ps-oh{display:block;font-weight:700;color:var(--ink)}
 .par-or:lang(my) .par-pv,.par-or:lang(th) .par-pv{font-style:normal;color:var(--robe);padding-left:.7em;border-left:3px solid var(--robe-soft)}
+
+/* ===== 추천 코스 (운영자 요청, 2026-12-06) ===== */
+.course-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.course-card{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
+.course-card:hover,.course-card:focus-visible{border-color:var(--robe)}
+.cc-step{display:inline-block;align-self:flex-start;font-size:12.5px;padding:2px 9px;border-radius:6px;background:var(--robe-soft);color:var(--robe);font-family:var(--sans);font-weight:500;vertical-align:middle}
+.cc-name{font-family:var(--serif);font-size:18px;font-weight:600;margin-top:4px}
+.cc-who{font-size:13.5px;color:var(--ink-soft)}
+@media (max-width:760px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.course-hint{margin-top:14px}
+.course-hint a{display:inline-block;padding:8px 14px;border-radius:10px;background:var(--robe-soft);color:var(--robe);font-size:15px;text-decoration:none}
+.course-hint a:hover{text-decoration:underline}
+.courses-page{max-width:860px}
+.course-jump{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.course-jump a{padding:5px 12px;border:1px solid var(--line);border-radius:999px;font-size:14px;text-decoration:none;color:var(--ink)}
+.course{margin-top:34px;padding-top:6px;scroll-margin-top:80px}
+.course h2{font-size:23px;margin-bottom:4px}
+.course-sub{margin:0 0 8px}
+.course-bar{display:block;height:6px;border-radius:3px;background:var(--paper-2);overflow:hidden}
+.course-bar>span{display:block;height:100%;width:0;background:var(--robe);transition:width .3s}
+.course-list{list-style:none;margin:12px 0 0;padding:0}
+.course-item{display:grid;grid-template-columns:22px 52px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.ci-mark{width:20px;height:20px;margin-top:3px;border-radius:50%;border:2px solid var(--line)}
+.course-item.reading .ci-mark{border-color:var(--robe);background:linear-gradient(90deg,var(--robe) 50%,transparent 50%)}
+.course-item.done .ci-mark{border-color:var(--leaf);background:var(--leaf);position:relative}
+.course-item.done .ci-mark::after{content:'';position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid var(--card);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.course-item.next{background:var(--robe-soft);border-radius:8px;padding-left:8px;padding-right:8px}
+.ci-cover img{width:52px;height:72px;object-fit:cover;border-radius:3px;display:block;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.ci-t{font-family:var(--serif);font-size:17px;font-weight:600}
+.ci-t a{text-decoration:none;color:var(--ink)}
+.ci-t a:hover{text-decoration:underline}
+.ci-st{font-family:var(--sans);font-size:13px;font-weight:400;color:var(--robe)}
+.ci-why{margin-top:4px;font-size:15px;line-height:1.6}
+.course-next{text-align:right;margin:10px 0 0}
+.course-mine{margin:18px 0 6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.course-mine h2{font-size:18px;margin:0 0 8px}
+.cm-row{display:block;padding:8px 0;color:var(--ink);text-decoration:none;border-top:1px solid var(--line)}
+.cm-row:first-of-type{border-top:0}
+.cm-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:5px}
+@media (prefers-reduced-motion:reduce){.course-bar>span{transition:none}}
+.courses-page .ci-t a,.courses-page .course-next a,.courses-page .course-jump a{text-decoration:none}
+.courses-page .ci-t a:hover,.courses-page .course-next a:hover{text-decoration:underline}
+.courses-page .ci-t{font-family:var(--sans)}
