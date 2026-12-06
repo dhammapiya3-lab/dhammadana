@@ -37,5 +37,7 @@ python3 tools/parallel/dl0055_cross.py --write   # 한국어판이 문장 차례
 python3 tools/parallel/my_dl0055.py
 HF_HUB_DISABLE_XET=1 python3 tools/parallel/pivot_my.py --book DL-0055
 python3 tools/parallel/toc.py DL-0055 my
-for t in fix_heads ofn_fix repair fix_heads mark_verse; do python3 tools/parallel/$t.py DL-0055 my --write; done   # 손 짝: repair_DL-0055.my.tsv
+python3 tools/parallel/fix_heads.py DL-0055 my --write
+python3 tools/parallel/refine_ko_my.py DL-0055 --write   # 묶음 안 미얀마어 문장을 한국어 줄에 다시 나눔
+for t in ofn_fix repair fix_heads mark_verse; do python3 tools/parallel/$t.py DL-0055 my --write; done   # 손 짝: repair_DL-0055.my.tsv
 python3 tools/parallel/check_pairs.py DL-0055
