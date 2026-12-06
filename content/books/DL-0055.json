@@ -36,7 +36,16 @@
   ],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "A Discourse on Dependent Origination",
+      "by": "Venerable Mahāsi Sayādaw of Burma, translated by U Aye Maung, edited by Bhikkhu Pesala",
+      "edition": "First published by Buddhasāsana Nuggaha Organization, March 1982 · Online Edition August 2013, Association for Insight Meditation (PDF), © 2013 Bhikkhu Pesala",
+      "url": "",
+      "note": "'영어 원서 N쪽'은 이 판에 인쇄된 쪽 번호(PDF 쪽 − 9). 편집자(빅쿠 뻬살라)가 다듬은 온라인판이라 한국어판이 옮긴 영어본과 글이 다른 곳이 있음. 한국어판이 문장 차례를 바꿔 옮긴 곳(8장 이식·덤덤한 느낌, 9장 의심, 15장 행과 업의 생성, 끝 요약)은 문장마다 손으로 짝지음. 원서 끝 ● 요약 목록·찾아보기는 한국어판에 없음"
+    }
+  ],
   "originals": [
     {
       "lang": "영어",
