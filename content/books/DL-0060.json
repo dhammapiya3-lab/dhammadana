@@ -145,10 +145,10 @@
         "created": ""
       },
       "hwp": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "hwp/DL-0060/DL-0060_개정판.hwp"
       },
       "reader": false,
       "sources": [
