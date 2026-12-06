@@ -17,11 +17,11 @@ storybooks.dhammadana.kr 책 화면의 **'이 그림책을 만든 방법 · 프�
 | 경우 | 언제 | 하는 일 | 지금 책 |
 |---|---|---|---|
 | **가. 원작 안내 그대로** | 원작 안내의 예시 책 자체 | `After-Awakening.html` (안내 번역, 아난다조띠 스님, CC BY-SA 4.0) | After-Awakening |
-| **나. 원작 안내 + 이 책 프롬프트 1개** | 운영자가 그 책의 프롬프트를 줌 (가장 흔함) | 스펙 파일 → `making_page.py new` | Jataka, Rasavahini, Way-Beyond, Pannasa, Jatakamala, Dhammapada |
+| **나. 원작 안내 + 이 책 프롬프트 1개** | 운영자가 그 책의 프롬프트를 줌 (가장 흔함) | 스펙 파일 → `making_page.py new` | Jataka, Rasavahini, Way-Beyond, Pannasa, Jatakamala, Dhammapada, Dipavamsa, Manimekhalai, Light-of-Asia |
 | **다. 원작 안내 + 프롬프트 여러 개** | 이야기를 여러 부분으로 나눠 만든 책 (첫 프롬프트 + 이어지는 프롬프트 2/2 …) | 스펙에 `note`(왜 그림이 많은지) + `prompt` 묶음 여러 개 | Foremost-Laywomen |
 | **라. 다른 책 쪽을 그대로** | 운영자가 "○○ 쪽을 그대로 써" | `making_page.py copy <원본> <새 책>` | The-Great-Emancipation·Vinaya-Stories ← After-Awakening / Foremost-Monks·Nuns·Laymen·Four-Rich-Men ← Foremost-Laywomen |
 | **마. 우리가 새로 그린 책** | 새로 그린 자따까(New-Jataka) | 우리 지침·프롬프트 전부 공개, 편마다 더함 — **jataka-picturebook-upload 스킬**의 `make_making.py` (STORIES 에 줄 추가 → `New-Jataka.html`) | New-Jataka |
-| **바. 프롬프트를 모름** | 운영자가 프롬프트를 주지 않은 책 | **만들지 않는다.** 프롬프트를 지어내지 않는다. 필요하면 운영자에게 프롬프트를 달라고 하거나, '라'처럼 다른 책 쪽을 그대로 쓸지 묻는다 | 디빠왕사·마니메칼라이 등 |
+| **바. 프롬프트를 모름** | 운영자가 프롬프트를 주지 않은 책 | **만들지 않는다.** 프롬프트를 지어내지 않는다. 필요하면 운영자에게 프롬프트를 달라고 하거나, '라'처럼 다른 책 쪽을 그대로 쓸지 묻는다 | (지금은 없음) |
 
 '라'로 복사한 쪽은 글 속 책 이름이 원본 책 이름 그대로다(예: Foremost-Monks 쪽에 「으뜸 여자 재가 신자들의 생애」). 운영자가 그대로 쓰라고 한 것이므로 그대로 둔다. 책 이름을 바꾸고 싶다는 요청이 있으면 '나'처럼 그 책 스펙을 따로 만든다.
 
@@ -51,6 +51,10 @@ storybooks.dhammadana.kr 책 화면의 **'이 그림책을 만든 방법 · 프�
      | Use dot over m (ṁ) for niggahīta. | 닉가히따(niggahīta)는 점이 위에 찍힌 m(ṁ)으로 쓸 것. |
      | Monastics should never / not have any markers on their forehead(s). | 출가자의 이마에는 어떤 표시도 그리지 말 것. |
      | Use watercolour style. | 수채화 양식으로 그릴 것. |
+     | Everyone in the slides should look like Indians. | 슬라이드 속 모든 사람은 인도 사람처럼 보이게 할 것. |
+     | Make the text a little large and easily readable. | 글자는 조금 크게, 쉽게 읽을 수 있게 할 것. |
+     | Make the slides like Central Kandyan period paintings and patterns in Sri Lanka, using their distinctive colors. | 슬라이드를 스리랑카 중부 깐디 시대의 그림과 무늬처럼, 그 특유의 색을 써서 만들 것. |
+     | Make the slides like Madhubani / Thanjavur Painting with Bright Colours, using their distinctive colors. | 슬라이드를 밝은 색의 마두바니 그림(인도 비하르 지방의 민화) / 탄자부르 그림(남인도 타밀 지방의 금박 전통 회화)처럼, 그 그림 특유의 색을 써서 만들 것. (한 쪽에서 두 번째부터는 괄호 풀이 없이) |
 
      원문의 'uṣṇiṣa'(i 위 줄 없음)는 프롬프트에서는 그대로 두고, 풀이에서는 바른 표기 uṣṇīṣa 로 쓴다. 맞춰 볼 때는 `making_page.py spec <책>` 으로 책마다 풀이를 뽑아 같은 문장끼리 비교한다.
 3. 이 책 부분의 첫 문장은 늘 같은 틀: '「책」 역시 아래와 같은 방법으로 만들어졌으며, 프롬프트만 「책」에 맞게 바뀌었습니다. 「책」 프롬프트는 다음과 같습니다.' — 도구가 만든다. 책 이름은 `ko.json` 의 우리말 책 제목, 길면 `short:` 로 짧은 이름.
