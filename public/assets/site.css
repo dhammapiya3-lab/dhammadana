@@ -994,6 +994,7 @@ p.r-center + .r-fig:has(img[src*="DL-0011-bridge."]){margin-bottom:2.6em}
 .install-bar .btn{min-height:44px;padding:0 18px;flex:1 1 0;font-size:16px;font-weight:700;justify-content:center}
 .install-bar .ib-no{background:var(--card);color:var(--ink);border:1px solid var(--line)}  /* '나중에'도 '지금 추가'와 같은 크기 (운영자 요청, 2026-12-06) */
 .ib-steps{margin:10px 0 0;padding-left:1.4em}.ib-steps li{margin:3px 0}
+.ib-done{margin:10px 0 0}
 .install-box .ib-more .ib-later{margin:8px 0 0}
 
 /* 읽기 화면: 위 메뉴·아래 바는 글 위에 떠 있고, 기본은 숨김 — 휴대폰은 화면을 누르면, 컴퓨터는 마우스를 맨 위·맨 아래로 가져가면 보임 (전자책 리더처럼) */

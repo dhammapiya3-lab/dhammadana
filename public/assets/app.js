@@ -2861,7 +2861,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     inapp: ['지금은 카카오톡 같은 앱 안에서 열려 있어 홈 화면에 추가할 수 없어요.', '오른쪽 위(또는 아래) 메뉴에서 ‘다른 브라우저로 열기’를 누릅니다.', '아이폰은 사파리, 안드로이드는 크롬이나 삼성 인터넷으로 연 뒤 다시 해 보세요.'],
     desktop: ['크롬이나 엣지로 이 사이트를 엽니다.', '주소창 오른쪽의 설치 아이콘(모니터에 ↓ 모양)을 누릅니다.', '아이콘이 없으면 오른쪽 위 메뉴 ⋮ → ‘전송, 저장, 공유’ → ‘페이지를 앱으로 설치’를 누릅니다.', '이미 설치했다면 주소창 오른쪽 ‘앱에서 열기’ 아이콘이나 바탕화면·시작 메뉴의 ‘법보시 도서관’으로 여세요.']
   };
-  const stepsHtml = () => `<ol class="ib-steps">${STEPS[dev].map(s => `<li>${s}</li>`).join('')}</ol>`;
+  const stepsHtml = maybe => `<ol class="ib-steps">${STEPS[dev].filter(x => !(maybe && /^이미 설치했다면/.test(x))).map(s => `<li>${s}</li>`).join('')}</ol>`;
   const where = pc ? '바탕화면·시작 메뉴' : '휴대폰 첫 화면';
   const note = '<p class="ib-later small">기록·내 서재는 브라우저와 앱이 따로 저장할 수 있어요. 이어 보려면 앱에서도 로그인하세요.</p>';
   let ev = null;
@@ -2874,6 +2874,25 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   const installed = () => store.set('install-off', 'installed');
   // 누른 때 아직 신호가 없으면 2초까지 기다려 봄 (신호가 늦게 오는 브라우저)
   const waitEv = () => ev ? Promise.resolve(true) : new Promise(r => { let n = 0; const t = setInterval(() => { if (ev || ++n > 20) { clearInterval(t); r(!!ev); } }, 100); });
+  // 이미 설치되어 있는지 (운영자 요청, 2026-12-06 — 이미 설치한 컴퓨터에서 '지금 추가'를 누르면 순서 안내만 나와 헷갈리던 것)
+  //  true = 확실(앱으로 연 기록 'installed' 또는 브라우저가 알려 줌 getInstalledRelatedApps — manifest related_applications),
+  //  'maybe' = 크롬·엣지·삼성 인터넷인데 신호가 끝내 안 옴(대개 이미 설치함, 드물게 설치 창을 취소한 뒤 잠시 막힘), false = 모름
+  const chromish = dev === 'samsung' || (/Chrome|Edg\//.test(ua) && !/Firefox|OPR\/|YaBrowser|Whale/.test(ua));
+  const relApps = async () => { try { if (navigator.getInstalledRelatedApps) { const a = await navigator.getInstalledRelatedApps(); return !!(a && a.length); } } catch (e) {} return false; };
+  const probe = async () => {
+    if (store.get('install-off', false) === 'installed' || await relApps()) return true;
+    return (dev === 'desktop' || dev === 'android' || dev === 'samsung') && chromish ? 'maybe' : false;
+  };
+  const openHint = pc ? '바탕화면·시작 메뉴의 ‘법보시 도서관’으로 여세요.' : '휴대폰 첫 화면(또는 앱 목록)의 ‘법보시 도서관’으로 여세요.';
+  const reHint = pc ? '바탕화면 아이콘을 지워도 앱은 남아 있어요. 다시 설치하려면 주소창에 chrome://apps(엣지는 edge://apps)를 넣고, ‘법보시 도서관’을 오른쪽 단추로 눌러 삭제한 뒤 새로고침하세요.'
+    : '홈 화면 아이콘만 지우면 앱은 남아 있을 수 있어요. 다시 추가하려면 앱 목록에서 ‘법보시 도서관’을 꾹 눌러 삭제한 뒤 이 화면을 새로고침하세요.';
+  // 신호가 끝내 안 왔을 때 창 안에 펼칠 글 — 이미 설치됐으면 짧게, 아니면 따라 할 순서
+  const noSignalHtml = async () => {
+    const p = await probe();
+    if (p === true) return `<p class="ib-done"><b>✅ 이미 설치되어 있어요.</b> ${openHint}</p><p class="ib-later small">${reHint}</p>`;
+    if (p === 'maybe') return `<p class="ib-done"><b>이미 설치되어 있는 것 같아요.</b> ${openHint}</p><p class="ib-later small">아이콘이 없다면 아래 순서대로 해 보세요. ${reHint}</p>${stepsHtml(true)}`;
+    return stepsHtml();
+  };
 
   // ① 내 서재 맨 아래 '📲 앱 설치' 칸 — 모든 기기
   const box = $('#installBox');
@@ -2886,10 +2905,12 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치하기' : '📲 홈 화면에 추가'}</b><p class="small muted ib-t">${where}에서 바로 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p><div class="ib-more"></div></div><button class="btn" id="ibBox">지금 추가</button></div>`;
     $('#ibBox').onclick = async () => {
       if (await waitEv() && await tryInstall()) { installed(); drawBox(); return; }
-      $('.ib-more', box).innerHTML = stepsHtml() + note; const b = $('#ibBox'); if (b) b.remove();
+      $('.ib-more', box).innerHTML = (await noSignalHtml()) + note; const b = $('#ibBox'); if (b) b.remove();
     };
   };
   drawBox();
+  // 브라우저가 '이미 설치됨'을 알려 주면 기록해 두고 칸을 '추가됨 ✅'으로 (설치 신호가 오면 그대로 '지금 추가')
+  if (!standalone && store.get('install-off', false) !== 'installed') relApps().then(y => { if (y && !ev) { installed(); drawBox(); } });
 
   // ② 처음 방문 안내 창 — 한 번만 (읽기·관리자·학습 자료실·내 서재·단순 화면에서는 띄우지 않음)
   const placeOk = () => !(standalone || document.body.classList.contains('simple-ui') || /^\/(admin|read|study|mynotes|archive|simple|account)\b/.test(location.pathname));
@@ -2908,7 +2929,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     $('#ibNo').onclick = () => { close(); toast(pc ? '나중에 내 서재 맨 아래 ‘💻 앱으로 설치하기’에서 언제든 할 수 있어요' : '나중에 내 서재 맨 아래 ‘📲 홈 화면에 추가’에서 언제든 할 수 있어요'); };  // 운영자 요청, 2026-12-06
     $('#ibGo').onclick = async () => {
       if (await waitEv() && await tryInstall()) { installed(); close(); return; }  // 누를 때 신호가 있으면 바로 설치 창 (운영자 요청, 2026-12-06 — 단추는 늘 '지금 추가')
-      $('.ib-more', b).innerHTML = stepsHtml(); $('#ibGo').remove(); $('#ibNo').textContent = '닫기';
+      $('.ib-more', b).innerHTML = await noSignalHtml(); $('#ibGo').remove(); $('#ibNo').textContent = '닫기';
     };
   };
   const signalDev = dev === 'desktop' || dev === 'android' || dev === 'samsung';
