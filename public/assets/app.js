@@ -2903,7 +2903,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
       <span class="ib-b"><button class="tbtn" id="ibNo">나중에</button><button class="btn" id="ibGo">${direct ? '지금 추가' : '방법 보기'}</button></span>`;
     document.body.appendChild(b);
     const close = () => b.remove();
-    $('#ibNo').onclick = close;
+    $('#ibNo').onclick = () => { close(); toast(pc ? '나중에 내 서재 맨 아래 ‘💻 앱 설치’에서 언제든 할 수 있어요' : '나중에 내 서재 맨 아래 ‘📲 홈 화면에 추가’에서 언제든 할 수 있어요'); };  // 운영자 요청, 2026-12-06
     $('#ibGo').onclick = async () => {
       if (direct && await tryInstall()) { installed(); close(); return; }
       $('.ib-more', b).innerHTML = stepsHtml(); $('#ibGo').remove(); $('#ibNo').textContent = '닫기';
@@ -2918,6 +2918,13 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   });
   window.addEventListener('appinstalled', () => { ev = null; installed(); const b = $('#installBar'); if (b) b.remove(); drawBox(); });
   if (!signalDev && placeOk() && !store.get('install-off', false)) setTimeout(() => show(false), 300);  // 아이폰·앱 안 브라우저: 신호가 없으니 화면이 뜨면 바로
+  // 시험용 (운영자 요청, 2026-12-06): 주소 끝에 ?install-test 를 붙여 열면 이 기기의 기록을 지우고 안내 창을 한 번 띄움
+  //  — 신호가 1.5초 안에 오면 '지금 추가', 안 오면(이미 설치했거나 아이폰 등) '방법 보기'
+  if (/[?&]install-test\b/.test(location.search)) {
+    try { localStorage.removeItem('dd-install-off'); } catch (e) {}
+    try { const u = new URL(location.href); u.searchParams.delete('install-test'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (e) {}
+    setTimeout(() => show(!!ev), 1500);
+  }
 })();
 if ('speechSynthesis' in window) speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', () => { const v = $('#ttsVoice'); if (v) v.innerHTML = voiceOptions(ttsOpt().voice); });
 const SIMPLE_UI = document.body.classList.contains('simple-ui');  // 단순 화면에는 머리·재생기가 없음
