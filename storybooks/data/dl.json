@@ -1099,18 +1099,18 @@
 "zip": 18434286
 },
 "New-Jataka": {
-"n": 290,
-"pdf": 231858807,
-"pdfs": 41839822,
-"stories": 11,
-"zip": 231619580
+"n": 317,
+"pdf": 254308161,
+"pdfs": 45819466,
+"stories": 12,
+"zip": 254063001
 },
 "New-Jataka-en": {
-"n": 290,
-"pdf": 231984619,
-"pdfs": 42197831,
-"stories": 11,
-"zip": 231712298
+"n": 317,
+"pdf": 254566477,
+"pdfs": 46238322,
+"stories": 12,
+"zip": 254286927
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
@@ -1221,6 +1221,16 @@
 "n": 20,
 "pdf": 16996872,
 "zip": 16802168
+},
+"New-Jataka/012-Nigrodhamiga": {
+"n": 27,
+"pdf": 22622952,
+"zip": 22439238
+},
+"New-Jataka/012-Nigrodhamiga-en": {
+"n": 27,
+"pdf": 22771579,
+"zip": 22571637
 },
 "Pannasa": {
 "n": 803,
@@ -1692,6 +1702,18 @@
 "n": 10,
 "pdf": 12707285,
 "zip": 12448545
+},
+"Thupavamsa": {
+"n": 13,
+"pdf": 16017565,
+"pdfs": 1707245,
+"stories": 1,
+"zip": 15768583
+},
+"Thupavamsa/IN-01-The-Aspiration": {
+"n": 13,
+"pdf": 16021571,
+"zip": 15768337
 },
 "Vinaya-Stories": {
 "n": 706,
