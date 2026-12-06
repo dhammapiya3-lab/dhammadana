@@ -2030,6 +2030,7 @@ function sayable(s, o = ttsOpt(), mark = false) {
   const en = w => mark ? EN_A + w + EN_B : w;
   // 말하는 이 표시(§§해설자 1§§·§§첫 번째 목소리§§·§§수행자§§ …) 다음에는 잠깐 쉬고 읽음 — 마침표를 붙여 쉼 (운영자 요청, 2026-11-29 — 『붓다의 일생』, 모든 책)
   let t = citeSay(unB(spkSay(s)).replace(/^## /, ''));
+  t = t.replace(/[ \t]*∥[ \t]*/g, '. ');   // 문답 표시 '문∥ …'·'답∥ …'·'요점 ∥ …' 는 '문.' 처럼 잠깐 쉬고 읽음 — ∥ 를 '평행'으로 읽지 않게 (운영자 요청, 2026-12-06 — DL-0056·0048)
   t = t.replace(/□\s*(?=\d)/g, '');   // 네모 번호 제목의 □ 는 읽지 않음
   // 숫자 사이의 줄표는 '빼기(마이너스)'로 읽지 않음 (운영자 요청, 2026-11-10)
   //  - 범위(앞 수 < 뒤 수: 8-10, 1-2, 3-7, 1885-1910, 238-242쪽)는 물결(~)처럼 '에서': 8에서 10
@@ -2090,7 +2091,7 @@ const plainT = s => unB(s).replace(/!\[[^\]]*\]\([^)]*\)/g, ' ').replace(/^#{1,6
 // **굵게**, ==색 강조(인쇄본·전자책의 하늘색 글자)==
 // □ 안 번호 제목('□5 대념처경') → 네모 테두리 번호 (운영자 요청, 2026-11-16 — DL-0031)
 const boxNum = h => h.replace(/□\s*(\d{1,3})\s*/g, '<span class="boxnum">$1</span>');
-const boldMark = h => boxNum(h).replace(/ㆍ/g, '·').replace(/\*\*(?!\s|\*\*)([\s\S]*?[^\s*])\*\*/g, '<strong>$1</strong>').replace(/==(?=\S)([\s\S]*?\S)==/g, '<span class="hl">$1</span>').replace(/\{\{([\s\S]*?)\}\}/g, '<span class="faint" title="생략할 수 있는 부분">$1</span>').replace(/@@([\s\S]*?)@@/g, '<span class="pron">$1</span>').replace(/°°([\s\S]*?)°°/g, '<span class="pli">$1</span>').replace(/§§([\s\S]*?)§§/g, '<span class="spk">$1</span>').replace(/__(?=[^_\s])([\s\S]*?[^_\s])__/g, '<u class="pu">$1</u>').replace(/-{8,}(?=\*|\[\^)/g, m => `<span class="dash-rule" style="width:${Math.min(16, m.length * .5)}em" aria-hidden="true"></span>`);  // 각주 번호가 붙은 점선('------------[^19]') → 가운데 가로줄 (운영자 요청, 2026-11-15)  // @@…@@ 빠알리 한글 소리 줄 (DL-0027: 원본처럼 굵은 둥근 글꼴)  // {{…}} 희미한 글자 (DL-0027: 인도자가 없거나 간략히 할 때 생략하는 부분)
+const boldMark = h => boxNum(h).replace(/ㆍ/g, '·').replace(/∥/g, '<span class="dbar"><span>∥</span></span>').replace(/\*\*(?!\s|\*\*)([\s\S]*?[^\s*])\*\*/g, '<strong>$1</strong>').replace(/==(?=\S)([\s\S]*?\S)==/g, '<span class="hl">$1</span>').replace(/\{\{([\s\S]*?)\}\}/g, '<span class="faint" title="생략할 수 있는 부분">$1</span>').replace(/@@([\s\S]*?)@@/g, '<span class="pron">$1</span>').replace(/°°([\s\S]*?)°°/g, '<span class="pli">$1</span>').replace(/§§([\s\S]*?)§§/g, '<span class="spk">$1</span>').replace(/__(?=[^_\s])([\s\S]*?[^_\s])__/g, '<u class="pu">$1</u>').replace(/-{8,}(?=\*|\[\^)/g, m => `<span class="dash-rule" style="width:${Math.min(16, m.length * .5)}em" aria-hidden="true"></span>`);  // 각주 번호가 붙은 점선('------------[^19]') → 가운데 가로줄 (운영자 요청, 2026-11-15)  // @@…@@ 빠알리 한글 소리 줄 (DL-0027: 원본처럼 굵은 둥근 글꼴)  // {{…}} 희미한 글자 (DL-0027: 인도자가 없거나 간략히 할 때 생략하는 부분)
 // 빠알리어 한글 표기(발음 부호 붙은 한글): 텍스트 JSON 의 ph 사전(tools/pali_hangul.py)대로 바꿔 PaliHangul 글꼴로 — 본문 글자는 그대로, 화면에만
 let PH_RE = null, PH_OF = null;
 const phMark = h => latMark(phMark0(h));

@@ -208,6 +208,15 @@ for a, b, _ in (json.load(open(FX)) if os.path.exists(FX) else []):
     for t in toc:
         t['title'] = t['title'].replace(ta, tb)
         if 'at' in t: t['at'] = t['at'].replace(ta, tb)
+# 읽기 목차·책 소개 목차의 문답 이름은 인쇄된 차례 글 그대로('1. 붓다의 깨달음' — 모두 번호가 붙음). 본문 제목은 인쇄본대로
+# (번호가 있는 것·없는 것이 섞여 있음) 두고 목차 이름만 (운영자 요청, 2026-12-06 '모두 번호를 달아줘'). 'at' 은 본문 제목 글이라 그대로.
+trows = [re.sub(r' \| \d+$', '', r)[2:] for r in re.search(r'^%% (.*?)\n\n', body, re.S | re.M).group(1).split('\n') if r.startswith('- ')]
+sb = [t for t in toc if t['sub']]
+assert len(trows) == len(sb), (len(trows), len(sb))
+for t, r in zip(sb, trows):
+    k = lambda x: re.sub(r'[\s\d.()\[\]]', '', x)
+    assert k(t['title']) == k(r) or t['title'] in ('위빠사나의 지혜와 사마타 지혜',), (t['title'], r)
+    t['title'] = r
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
 json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [], 'body': body}, open(out, 'w'), ensure_ascii=False, indent=1)
 print('장', len(chapters), '문답', len(subs), '쪽', len(order), '→', out)

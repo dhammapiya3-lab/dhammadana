@@ -1809,3 +1809,7 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .course.topic h3{font-size:21px;margin:0 0 4px}
 .course-jump .cj-topic{border-style:dashed}
 .install-box .ib-why{margin-top:6px}.install-box .ib-why summary{cursor:pointer;color:var(--ink-soft)}.install-box .ib-why p{margin:6px 0 0}
+
+/* 문답 표시 '문∥'·'답∥'·'요점 ∥' — 본문 글꼴에서 ∥ 가 비스듬히(⫽) 보여 곧은 두 줄로 그림, 글자는 그대로(복사·찾기는 ∥) (운영자 요청, 2026-12-06 — DL-0056·0048) */
+.dbar{display:inline-block;position:relative;width:.3em;height:.82em;margin:0 .14em 0 .1em;border-left:.09em solid currentColor;border-right:.09em solid currentColor;vertical-align:-.06em;opacity:.75}
+.dbar>span{position:absolute;inset:0;color:transparent;overflow:hidden;line-height:1}
