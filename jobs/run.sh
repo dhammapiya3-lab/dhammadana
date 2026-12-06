@@ -41,6 +41,7 @@ curl -s -o /dev/null -w "공개 주소 확인: %{http_code} %{size_download}바�
 rm -rf out
 # 그림책 사이트에 '한글판 준비된 이야기' 목록 반영
 git clone -q --depth 1 -b storybooks "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}" /tmp/site
+git -C /tmp/site config user.name storybooks-bot; git -C /tmp/site config user.email actions@users.noreply.github.com  # 겹쳐서 다시 받아 올릴 때(rebase)에도 이름이 필요함
 # stamp.json: 이야기마다 그림 판 번호 — 그림을 다시 만들면 주소(?v=)가 바뀌어 예전 그림이 기기·CDN 에 남지 않음
 python3 -c "import json;d=json.load(open('data/rendered_stamp.json'));json.dump({k:v[:8] for k,v in d.items()},open('/tmp/stamp.json','w'),indent=0)"
 # 내려받기 파일 (이야기 PDF·ZIP, 책 PDF·ZIP) — 그림이 바뀐 이야기와 그 책만 다시 만듦 → dl.json
