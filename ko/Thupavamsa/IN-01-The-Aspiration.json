@@ -1,0 +1,683 @@
+[
+ {
+  "img": "images/IN-01-The-Aspiration-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     210,
+     192,
+     590,
+     238
+    ],
+    "ko": "탑의 전설",
+    "cover": [
+     224,
+     166,
+     73
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     210,
+     238,
+     590,
+     269
+    ],
+    "ko": "살아 있는 다리의 예언",
+    "cover": [
+     225,
+     165,
+     78
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     84,
+     299,
+     716,
+     333
+    ],
+    "ko": "온 세상의 행복을 위해 말을 잇다",
+    "cover": [
+     211,
+     146,
+     58
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     84,
+     334,
+     716,
+     405
+    ],
+    "ko": "『탑의 전설』은 예전에 한 성자가 랑까섬을 위해 지었지만,\n싱할라어로 쓰여 모든 사람에게 쓰일 수는 없었습니다.\n모든 존재의 기쁨을 위해, 온 세상이 알도록 이 전설을 다시 옮깁니다.",
+    "cover": [
+     210,
+     147,
+     58
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     486,
+     112,
+     738,
+     170
+    ],
+    "ko": "최고의 예배처",
+    "cover": [
+     211,
+     146,
+     51
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     490,
+     172,
+     736,
+     350
+    ],
+    "ko": "탑이란 무엇인가?\n깨달은 분의 거룩한 사리를\n모시고 세운 성스러운\n예배처입니다.\n누가 탑을 모실 만한가?\n가장 높은 분들뿐입니다.\n곧 여래, 아라한,\n정등각자입니다.",
+    "cover": [
+     211,
+     147,
+     52
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     442,
+     69,
+     750,
+     102
+    ],
+    "ko": "십력의 부처님을 맞을 길",
+    "cover": [
+     235,
+     214,
+     175
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     442,
+     106,
+     750,
+     248
+    ],
+    "ko": "람마 도시에 기쁜 소식이 왔습니다.\n십력을 갖추신 세존 디빵까라\n부처님께서 오신다는 것이었습니다.\n깨달은 분께는 흠 없는 길이\n있어야 하기에, 사람들은 정성껏\n길을 닦기 시작했습니다.",
+    "cover": [
+     239,
+     217,
+     180
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     339,
+     772,
+     365
+    ],
+    "ko": "수메다가 애쓰는 길을 고르다",
+    "cover": [
+     224,
+     181,
+     110
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     366,
+     772,
+     429
+    ],
+    "ko": "큰 신통력을 지닌 수메다는 생각했습니다. \"나는 신통으로\n이 자리를 고를 수 있지만, 그것으로는 만족하지 못하리라. 오늘은\n몸으로 일하여 섬겨야겠다.\" 참된 공덕을 바라며 그는 진흙탕을 메웠습니다.",
+    "cover": [
+     227,
+     188,
+     125
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     37,
+     272,
+     363,
+     303
+    ],
+    "ko": "디빵까라 부처님께서 오시다",
+    "cover": [
+     40,
+     46,
+     69
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     37,
+     305,
+     363,
+     411
+    ],
+    "ko": "황금 동굴을 나서는 사자처럼\n디빵까라 부처님께서 오셨습니다.\n번개처럼 빛나는 붉은 가사를 입고\n청정한 아라한 사십만에 둘러싸여\n세존께서는 한 길 광명과 부처님의\n여섯 빛깔 광채를 내셨습니다.",
+    "cover": [
+     42,
+     46,
+     66
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     58,
+     682,
+     90
+    ],
+    "ko": "살아 있는 보석 다리",
+    "cover": [
+     237,
+     204,
+     143
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     91,
+     682,
+     204
+    ],
+    "ko": "시간이 없었습니다. 위험한 진흙탕이 길을 막고 있었습니다.\n부처님께서 다가오시는 것을 본 수메다는 가장 큰 희생을 했습니다.\n엉킨 머리를 풀고 가죽과 나무껍질 옷을 펼쳐 진흙에 엎드렸습니다.\n\"세존께서 보석 다리를 밟듯 제 등을 밟고 지나가소서.\"",
+    "cover": [
+     238,
+     207,
+     153
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     388,
+     215,
+     740,
+     246
+    ],
+    "ko": "법의 배를 몰겠다는 서원",
+    "cover": [
+     233,
+     186,
+     116
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     388,
+     248,
+     740,
+     389
+    ],
+    "ko": "진흙에 엎드린 채 수메다는\n바로 그날 번뇌를 없애고 열반에\n이를 수 있음을 알았습니다.\n그러나 그는 마다했습니다.\n'내가 위없는 깨달음을 얻어 법의 배를\n마련하면 어떨까? 많은 이를 윤회의\n바다 너머로 건네주리라.'",
+    "cover": [
+     243,
+     206,
+     146
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     492,
+     72,
+     742,
+     102
+    ],
+    "ko": "진흙탕에서의 만남",
+    "cover": [
+     142,
+     226,
+     78
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     104,
+     742,
+     236
+    ],
+    "ko": "디빵까라 부처님께서\n수메다의 머리맡에 멈춰\n진흙에 누운 고행자를\n내려다보셨습니다.\n은자의 큰 결심을 보시고\n아라한 대중에게 돌아서서\n행렬을 멈추신 채\n먼 앞날을 밝히셨습니다.",
+    "cover": [
+     144,
+     226,
+     84
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     376,
+     155,
+     732,
+     194
+    ],
+    "ko": "겁을 건너는 예언",
+    "cover": [
+     236,
+     212,
+     170
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     376,
+     197,
+     732,
+     322
+    ],
+    "ko": "\"진흙탕에 누운, 엄한 고행을 닦는 저\n은자가 보이느냐?\" 디빵까라 부처님께서\n비구들에게 물으셨습니다. \"그는 서원을\n세우며 여기 누워 있다. 십만 겁과 사\n아승기 뒤에 그 서원이 이루어져\n고따마라는 이름의 부처가 되리라.\"",
+    "cover": [
+     235,
+     212,
+     172
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     206,
+     58,
+     430,
+     92
+    ],
+    "ko": "\"미래 승리자의 길\"",
+    "cover": [
+     126,
+     20,
+     45
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     206,
+     101,
+     394,
+     141
+    ],
+    "ko": "떠난 곳:\n아름다운 까삘라 도시",
+    "cover": [
+     149,
+     37,
+     65
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "outline": true,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     402,
+     154,
+     554,
+     196
+    ],
+    "ko": "공양: 염소치기 나무\n아래서 드신 우유죽",
+    "cover": [
+     59,
+     51,
+     91
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     291,
+     308,
+     414,
+     348
+    ],
+    "ko": "건넌 곳:\n네란자라 강",
+    "cover": [
+     75,
+     101,
+     57
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     368,
+     370,
+     520,
+     413
+    ],
+    "ko": "깨달은 곳: 빛나는\n앗삿타 보리수",
+    "cover": [
+     175,
+     116,
+     36
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     252,
+     19,
+     548,
+     51
+    ],
+    "ko": "미래의 승가",
+    "cover": [
+     232,
+     212,
+     179
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     182,
+     93,
+     322,
+     132
+    ],
+    "ko": "부모:\n마야와 숫도다나",
+    "cover": [
+     232,
+     210,
+     171
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     10,
+     209,
+     154,
+     260
+    ],
+    "ko": "상수제자:\n꼴리따와 우빠띳사",
+    "cover": [
+     230,
+     208,
+     168
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     650,
+     209,
+     792,
+     260
+    ],
+    "ko": "상수 여제자:\n케마와 웁빨라완나",
+    "cover": [
+     230,
+     208,
+     169
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     332,
+     409,
+     476,
+     435
+    ],
+    "ko": "시자: 아난다",
+    "cover": [
+     231,
+     209,
+     173
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-01-The-Aspiration-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     272,
+     149,
+     530,
+     181
+    ],
+    "ko": "서원이 이루어지다",
+    "cover": [
+     233,
+     204,
+     152
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     272,
+     183,
+     530,
+     322
+    ],
+    "ko": "한 번 몸을 바친 행이 진흙탕에\n살아 있는 다리를 놓았습니다.\n수메다의 서원은 셀 수 없는 겁을\n이어 고따마 부처님의 깨달음으로\n이루어졌습니다. 오늘 빛나는 탑들은\n끊이지 않은 이 계보의 증거이며,\n모든 존재에게 영원한 기쁨을 주는\n빛나는 보석 더미입니다.",
+    "cover": [
+     234,
+     205,
+     153
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
