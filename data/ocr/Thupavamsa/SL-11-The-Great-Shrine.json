@@ -1,0 +1,770 @@
+[
+ {
+  "img": "images/SL-11-The-Great-Shrine-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     356,
+     167
+    ],
+    "bbox": [
+     982,
+     460,
+     1666,
+     1081
+    ],
+    "shape": "box",
+    "en": "The Great Thup The King’s Final Journey tale of merit, mortality, and spiritual legacy. King Dutthagamani has built magnificent monuments to the Dhamma. Now, struck by fatal disease, he faces the one enemy his armies cannot defeat.",
+    "conf": 87
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     619,
+     162
+    ],
+    "bbox": [
+     1809,
+     367,
+     2361,
+     698
+    ],
+    "shape": "bubble",
+    "en": "The Parasol: Crafted rapidly from bamboo-reeds.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     201,
+     167
+    ],
+    "bbox": [
+     215,
+     512,
+     734,
+     949
+    ],
+    "shape": "bubble",
+    "en": "ors The Dome: Covered entirely in white cloth.",
+    "conf": 38
+   },
+   {
+    "seed": [
+     638,
+     242
+    ],
+    "bbox": [
+     1858,
+     701,
+     2470,
+     1283
+    ],
+    "shape": "bubble",
+    "en": "The Ornaments: Sun and moon discs made of rough cloth, brilliantly painted with lac and golden earth.",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "The",
+   "Illusion",
+   "Completion",
+   "Knowing",
+   "the",
+   "King",
+   "was",
+   "too",
+   "weak",
+   "survive",
+   "until",
+   "the",
+   "Great",
+   "Thupa",
+   "was",
+   "finished,",
+   "his",
+   "brother",
+   "Saddhatissa",
+   "crafted",
+   "loving",
+   "deception:",
+   "ANY"
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     312,
+     264
+    ],
+    "bbox": [
+     420,
+     856,
+     2228,
+     1389
+    ],
+    "shape": "box",
+    "en": "iK Final, Joyful View Carried to the south gate on palanquin, the King lay on his right side Looking right, he beheld the magnificent Great Thupa. Looking left he saw the splendid Brazen Palace Surrounded by the monuments of his faith, his heart filled with profound gladness",
+    "conf": 65
+   }
+  ],
+  "loose": [
+   "fil"
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Enem",
+   "Ninety-six",
+   "crores",
+   "monks",
+   "and",
+   "nuns",
+   "gathered.",
+   "The",
+   "King",
+   "confessed",
+   "his",
+   "fear",
+   "the",
+   "Elder",
+   "Theraputtabhaya:",
+   "fought",
+   "twenty-eight",
+   "great",
+   "battles",
+   "and",
+   "never",
+   "retreated.",
+   "Now,",
+   "struggle",
+   "alone",
+   "with",
+   "death.",
+   "cannot",
+   "overcome",
+   "this",
+   "enemy.”",
+   "The",
+   "Elder",
+   "Fear",
+   "not",
+   "Lord",
+   "Men.",
+   "Unconquerable",
+   "replied:",
+   "unconquerable",
+   "replied:"
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ala",
+   "The",
+   "Hierarchy",
+   "Impermanence",
+   "Death",
+   "advances",
+   "upon",
+   "all",
+   "beings,",
+   "crushing",
+   "everything",
+   "its",
+   "path:",
+   "The",
+   "Worldly:",
+   "Nobles,",
+   "sweepers,",
+   "and",
+   "great",
+   "kings.",
+   "The",
+   "Powerful:",
+   "The",
+   "incredibly",
+   "wealthy",
+   "and",
+   "those",
+   "with",
+   "psychic",
+   "insight.",
+   "The",
+   "Awakened:",
+   "Even",
+   "Supreme",
+   "Buddhas",
+   "enter",
+   "the",
+   "mouth",
+   "death.",
+   "Only",
+   "conquering",
+   "the",
+   "internal",
+   "corruptions",
+   "brings",
+   "ultimate",
+   "victory.",
+   "ultimate"
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     386,
+     205
+    ],
+    "bbox": [
+     1174,
+     661,
+     2483,
+     1336
+    ],
+    "shape": "box",
+    "en": "The Book of Meritorious Deeds To console the King, scribes read his lifelong ledger of generosity: Maricavatti Monastery: 99 crores The Brazen Palace: 30 crores Great Thupa Treasures: 1,024 crores Offerings: Thousands of perpetually burning lamps and massive donations to the sick across Lanka.",
+    "conf": 89
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     595,
+     157
+    ],
+    "bbox": [
+     1878,
+     469,
+     2490,
+     1008
+    ],
+    "shape": "box",
+    "en": "The Humble Gruel dish of sour millet-gruel given to five Arahats during the bitter Akkhakhayika famine without care for his own life",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "The",
+   "Weight",
+   "Merit",
+   "Despite",
+   "his",
+   "monumental",
+   "royal",
+   "gifts,",
+   "the",
+   "King’s",
+   "heart",
+   "only",
+   "two",
+   "humble",
+   "The",
+   "Grand",
+   "Wealth",
+   "Billions",
+   "gold",
+   "given",
+   "during",
+   "times",
+   "ultimate",
+   "royal",
+   "power.",
+   "age",
+   "The",
+   "rejoiced",
+   "offerings:",
+   "LA,",
+   "YZ."
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     125,
+     103
+    ],
+    "bbox": [
+     271,
+     311,
+     694,
+     734
+    ],
+    "shape": "bubble",
+    "en": "5. Shared outward to nourish thousands of monks across Lanka.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     659,
+     225
+    ],
+    "bbox": [
+     2096,
+     681,
+     2480,
+     1058
+    ],
+    "shape": "bubble",
+    "en": "2. Given unhesitatingly A\\despite personal starvation.",
+    "conf": 38
+   },
+   {
+    "seed": [
+     565,
+     329
+    ],
+    "bbox": [
+     1792,
+     1022,
+     2113,
+     1346
+    ],
+    "shape": "bubble",
+    "en": "3. Pleased the holy recipients.",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "Anatomy",
+   "the",
+   "Perfect",
+   "Gift",
+   "Elder",
+   "Abhaya",
+   "explained",
+   "why",
+   "the",
+   "humble",
+   "famine",
+   "gift",
+   "was",
+   "far",
+   "sup",
+   "Obtained",
+   "properly",
+   "without",
+   "hurting",
+   "others.",
+   "Given",
+   "with",
+   "strong",
+   "faith",
+   "producing",
+   "lasting",
+   "joy.",
+   "erior:"
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     317,
+     64
+    ],
+    "bbox": [
+     446,
+     152,
+     2202,
+     393
+    ],
+    "shape": "box",
+    "en": "The Celestial Chariots Descend As the monks recited the doctrine in chorus, the metaphysical world breached the physical. Devatas from the six deva-worlds descended in six radiant chariots. Each celestial being implored the dying King to choose their specific divine realm for his rebirth.",
+    "conf": 89
+   }
+  ],
+  "loose": [
+   "AC."
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     388,
+     102
+    ],
+    "bbox": [
+     1256,
+     258,
+     1957,
+     608
+    ],
+    "shape": "box",
+    "en": "ky To prove the chariots were real, the King threw flower wreaths—which hung suspended on the invisible chariot poles",
+    "conf": 56
+   },
+   {
+    "seed": [
+     171,
+     260
+    ],
+    "bbox": [
+     212,
+     830,
+     1114,
+     1332
+    ],
+    "shape": "box",
+    "en": "Gesture Misunderstood The King raised his hand, gesturing to the devatas: “Wait as long as listen to the doctrine” Thinking the King meant them, the monks stopped chanting The crowd thought the King was panicking from the fear of death",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     146,
+     89
+    ],
+    "bbox": [
+     192,
+     258,
+     813,
+     1289
+    ],
+    "shape": "box",
+    "en": "Choosing Tusita The King asked the Elder which of the deva-worlds was most delightful. “The Tusita abode is delightful,” the Elder replied. “The compassionate Bodhisatta Metteyya dwells there, awaiting his time of Buddhahood.” Hearing this, the King settled his mind firmly on the Tusita abode.",
+    "conf": 89
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Final",
+   "Ascent",
+   "Gazing",
+   "the",
+   "Great",
+   "Thupa,",
+   "the",
+   "King",
+   "passed",
+   "away.",
+   "was",
+   "instantly",
+   "reborn—as",
+   "though",
+   "awakening",
+   "from",
+   "sleep—into",
+   "the",
+   "celestial",
+   "chariot.",
+   "Adorned",
+   "with",
+   "divine",
+   "ornaments,",
+   "drove",
+   "the",
+   "chariot",
+   "around",
+   "the",
+   "Great",
+   "three",
+   "final",
+   "homage",
+   "pay",
+   "before",
+   "ascending",
+   "Tusita."
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     208,
+     181
+    ],
+    "bbox": [
+     598,
+     503,
+     2047,
+     998
+    ],
+    "shape": "bubble",
+    "en": "Earthly Completion and Mourning While the King ascended, the earthly work continued. His brother Saddhatissa completed the authentic plaster-work and parasol of the shrine. Meanwhile, the multitudes gathered, weeping with outstretched hands as the great King’s body was cremated at the Rajamalaka enclosure.",
+    "conf": 76
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     260,
+     13
+    ],
+    "bbox": [
+     572,
+     36,
+     2086,
+     231
+    ],
+    "shape": "box",
+    "en": "The Prophecy of Metteyya The epilogue foretells the cosmic destiny of the King’s family:",
+    "conf": 92
+   },
+   {
+    "seed": [
+     223,
+     87
+    ],
+    "bbox": [
+     668,
+     284,
+     1260,
+     370
+    ],
+    "shape": "box",
+    "en": "The Rox",
+    "conf": 33
+   },
+   {
+    "seed": [
+     427,
+     95
+    ],
+    "bbox": [
+     1392,
+     284,
+     2334,
+     370
+    ],
+    "shape": "box",
+    "en": "cz Future Role oe under Buddha Metteyya",
+    "conf": 55
+   },
+   {
+    "seed": [
+     218,
+     253
+    ],
+    "bbox": [
+     661,
+     820,
+     1266,
+     982
+    ],
+    "shape": "box",
+    "en": "Viharamahadevi (Mother)",
+    "conf": 91
+   },
+   {
+    "seed": [
+     439,
+     261
+    ],
+    "bbox": [
+     1382,
+     820,
+     1987,
+     982
+    ],
+    "shape": "box",
+    "en": "Mother of Metteyya",
+    "conf": 93
+   },
+   {
+    "seed": [
+     219,
+     319
+    ],
+    "bbox": [
+     661,
+     1015,
+     1266,
+     1167
+    ],
+    "shape": "box",
+    "en": "Saddhatissa (Brother)",
+    "conf": 91
+   },
+   {
+    "seed": [
+     444,
+     319
+    ],
+    "bbox": [
+     1382,
+     1015,
+     1898,
+     1167
+    ],
+    "shape": "bubble",
+    "en": "Second Disciple",
+    "conf": 97
+   },
+   {
+    "seed": [
+     224,
+     375
+    ],
+    "bbox": [
+     661,
+     1200,
+     1266,
+     1346
+    ],
+    "shape": "box",
+    "en": "Prince Saliraja (Son)",
+    "conf": 92
+   },
+   {
+    "seed": [
+     438,
+     375
+    ],
+    "bbox": [
+     1382,
+     1200,
+     1898,
+     1346
+    ],
+    "shape": "bubble",
+    "en": "Son of Metteyya",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "King",
+   "Dutthagamani",
+   "Chief",
+   "Disciple",
+   "King",
+   "Kakavannatissa",
+   "(Father)",
+   "Father",
+   "Metteyya"
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     274,
+     347
+    ],
+    "bbox": [
+     658,
+     1071,
+     1984,
+     1428
+    ],
+    "shape": "box",
+    "en": "The Author’s Dedication lived with alms-bowl and robe, devoted to the welfare of all beings Thus the Legend of the Topes has reached completion free from confusion. Whatever merit have obtained by this good deed, may the beings be appeased with it.” Elder Vacissara",
+    "conf": 89
+   }
+  ],
+  "loose": [
+   "VAS"
+  ]
+ }
+]

@@ -1,0 +1,530 @@
+[
+ {
+  "img": "images/SL-10-The-Enshrinement-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     389,
+     152
+    ],
+    "bbox": [
+     936,
+     503,
+     1713,
+     1041
+    ],
+    "shape": "box",
+    "en": "EOF LIT The Legend of the Thupa An Epic of Kings, Nagas, and Miracles aad",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "King",
+   "Dutthagamani",
+   "completed",
+   "the",
+   "great",
+   "relic-chamber.",
+   "convened",
+   "the",
+   "Order",
+   "monks,",
+   "entrusting",
+   "them",
+   "with",
+   "sacred",
+   "mission:",
+   "find",
+   "and",
+   "retrieve",
+   "the",
+   "dispersed",
+   "relics",
+   "the",
+   "Buddha",
+   "for",
+   "enshrinement",
+   "before",
+   "the",
+   "Uttarasalha",
+   "constellation",
+   "the",
+   "very",
+   "next",
+   "day.",
+   "Bit",
+   "VAN"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     109,
+     333
+    ],
+    "bbox": [
+     301,
+     1088,
+     2351,
+     1425
+    ],
+    "shape": "box",
+    "en": "The he Order chose Sonuttara, gifted sixteen-year-old een- year- old monk possessing uw six supernatural 2. tural faculties. His 2 task was monumental: on Et 35} to journey oD to the om serpent-abode Sa abode and retrieve the cB) sacred relics WN destined for Tambapanni island.",
+    "conf": 46
+   }
+  ],
+  "loose": [
+   "WY,",
+   "AZ."
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "“Long",
+   "ago,",
+   "shrine",
+   "built",
+   "the",
+   "Koliyas",
+   "was",
+   "destroyed",
+   "flood.",
+   "The",
+   "sacred",
+   "urn",
+   "drifted",
+   "into",
+   "the",
+   "ocean.",
+   "The",
+   "Serpent-king",
+   "Mahakala",
+   "brought",
+   "his",
+   "realm,",
+   "honoring",
+   "with",
+   "vast",
+   "jewels",
+   "and",
+   "immense",
+   "reverence."
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     574,
+     101
+    ],
+    "bbox": [
+     1888,
+     274,
+     2367,
+     1270
+    ],
+    "shape": "box",
+    "en": "Above ground, the King prepared for the relics. Tambapanni was adorned like hall of the devas, filled with five-colored lotuses, golden jars, and costly garlands. The King stood ready in his chariot, waiting under white parasol.",
+    "conf": 90
+   }
+  ],
+  "loose": [
+   "Tal"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Using",
+   "profound",
+   "meditation,",
+   "Sonuttara",
+   "plunged",
+   "into",
+   "the",
+   "earth",
+   "and",
+   "LAS",
+   "appeared",
+   "before",
+   "Mahakala.",
+   "calmly",
+   "requested",
+   "the",
+   "relics",
+   "for",
+   "the",
+   "great",
+   "Overcome",
+   "with",
+   "dejection,",
+   "the",
+   "serpent-king",
+   "secretly",
+   "plotted",
+   "keep",
+   "his",
+   "prized",
+   "treasure.",
+   "king",
+   "ala.",
+   "uttara",
+   "mly",
+   "ion,"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     559,
+     275
+    ],
+    "bbox": [
+     1597,
+     817,
+     2440,
+     1299
+    ],
+    "shape": "bubble",
+    "en": "Unwilling to part with the relics, Mahakila signaled his nephew. Vasuladatta swallowed the relic-urn and fled to the foot of Mount Sineru, coiling himself in massive ring of smoke and flames to guard it.",
+    "conf": 82
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "hey",
+   "(Ae",
+   "Mahakala",
+   "lied,",
+   "claiming",
+   "the",
+   "relics",
+   "were",
+   "lost.",
+   "Undeterred,",
+   "Sonuttara",
+   "used",
+   "his",
+   "psychic",
+   "power.",
+   "created",
+   "slender,",
+   "magical",
+   "arm,",
+   "reached",
+   "straight",
+   "down",
+   "the",
+   "throat,",
+   "and",
+   "retrieved",
+   "the",
+   "urn",
+   "without",
+   "the",
+   "serpent",
+   "even",
+   "realizing.",
+   "ala",
+   "throat,"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     69,
+     99
+    ],
+    "bbox": [
+     192,
+     245,
+     645,
+     1293
+    ],
+    "shape": "box",
+    "en": "Discovering the loss, the serpents wept bitterly, their eyes vo wn streaming ra oO oD like blue and Eas white lotuses. wn Out of profound compassion, 1 the Order gifted few relics back to the serpents, allowing them to continue their reverence and attain heaven.",
+    "conf": 47
+   }
+  ],
+  "loose": [
+   "AY,"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "king",
+   "the",
+   "built",
+   "for",
+   "the",
+   "held",
+   "celestial",
+   "parasol,",
+   "musicians",
+   "played,",
+   "and",
+   "devatas",
+   "showered",
+   "the",
+   "relics",
+   "with",
+   "divine",
+   "perfumes",
+   "and",
+   "golden",
+   "flowers.\"",
+   "devas,",
+   "instantly",
+   "jeweled",
+   "pavilion",
+   "The",
+   "rejoiced.",
+   "Brahma",
+   "and",
+   "divine"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     216,
+     372
+    ],
+    "bbox": [
+     691,
+     1220,
+     1957,
+     1465
+    ],
+    "shape": "box",
+    "en": "At the great Thupa, the relics ie rose from the King’s head They assumed the glowing form of the Buddha, complete with the usnisa, performing the glorious Twin-miracle of fire and water to marveling crowd",
+    "conf": 52
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "great",
+   "earth",
+   "quaked",
+   "violently.",
+   "The",
+   "ocean",
+   "stirred,",
+   "and",
+   "lightning",
+   "flashed",
+   "the",
+   "sky.",
+   "Overjoyed,",
+   "the",
+   "King",
+   "washed",
+   "the",
+   "relics",
+   "all",
+   "fragrant",
+   "water",
+   "and",
+   "offered",
+   "his",
+   "royal",
+   "ornaments,",
+   "dedicating",
+   "his",
+   "entire",
+   "kingdom",
+   "the",
+   "Buddha.",
+   "AWA",
+   "Call",
+   "ntning",
+   "red"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     85,
+     361
+    ],
+    "bbox": [
+     208,
+     1164,
+     2440,
+     1481
+    ],
+    "shape": "box",
+    "en": "The relics were gently laid to rest upon costly couch. The Arahats decreed final blessing: the perfumes shall never dry up, the flowers shall not wither, and the golden stones shall hold together forever",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "Wy,",
+   "WAS"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     621,
+     81
+    ],
+    "bbox": [
+     2047,
+     228,
+     2493,
+     1336
+    ],
+    "shape": "box",
+    "en": "The enshrinement unified the cosmos. The Heavens: Devas provided celestial protection and music. The Earth: The King and Arahats built the eternal Thupa. The Deep: The Nagas safeguarded the relics through the ages.",
+    "conf": 90
+   }
+  ],
+  "loose": [
+   "12)"
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ING",
+   "thousand",
+   "relics",
+   "were",
+   "deposited",
+   "that",
+   "day.",
+   "The",
+   "great",
+   "stood",
+   "eternal",
+   "refuge",
+   "for",
+   "the",
+   "people—",
+   "lasting",
+   "testament",
+   "devotion,",
+   "magic,",
+   "and",
+   "the",
+   "enduring",
+   "legacy",
+   "the",
+   "Enlightened",
+   "One.",
+   "NAS;",
+   "vAy",
+   "gacy"
+  ]
+ }
+]
