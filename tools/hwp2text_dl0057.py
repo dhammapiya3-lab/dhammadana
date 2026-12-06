@@ -1,6 +1,6 @@
 """『사념처 명상의 세계』(DL-0057, 묘원 지음, (주)도서출판 행복한숲 1판 2015) → content/texts/DL-0057.json
   python3 tools/hwp2text_dl0057.py 책.hwp 책.pdf
-  (다음에 python3 tools/split_chapters.py --write → python3 tools/join_pagewords.py --scan DL-0057)
+  (교정 목록 tools/dl0057_fixes.json 을 끝에 적용. 다음에 python3 tools/split_chapters.py --write → python3 tools/join_pagewords.py --scan DL-0057)
 
 글은 한글(HWP) 파일에서, 쪽은 PDF 에서 (DL-0047·0050 과 같은 방식, 2026-12-07).
 - PDF 는 한글 파일을 'Microsoft Print To PDF'로 인쇄한 A4 911쪽 — PDF 쪽 = 인쇄 쪽 + 1 (쪽 아래 '24 • 사념처 명상의 세계' = PDF 25쪽).
@@ -336,6 +336,12 @@ body = ''
 for n in order:
     body += f"=== {n}쪽 ===\n\n" + '\n\n'.join(pages[n]) + '\n\n'
 body = body.rstrip() + '\n'
+# 운영자가 정한 교정 (tools/dl0057_fixes.json — [찾을 글(정규식), 바꿀 글, 메모], 늘 한 곳씩, 두 번 돌려도 같게)
+for pat, rep, note in json.load(open(os.path.join(REPO, 'tools/dl0057_fixes.json'))):
+    if rep in body and not re.search(pat, body): continue
+    assert len(re.findall(pat, body)) == 1, (pat, len(re.findall(pat, body)))
+    body = re.sub(pat, rep, body)
+    for t_ in toc: t_['title'] = re.sub(pat, rep, t_['title'])
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
 json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [{'image': CHART, 'caption': '12연기 도표'}], 'say': {CHART: SAY}, 'body': body}, open(out, 'w'), ensure_ascii=False, indent=1)
 with open(os.path.join(WORK, 'joinlog.tsv'), 'w') as f:
