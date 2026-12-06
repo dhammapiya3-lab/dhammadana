@@ -895,12 +895,15 @@
       "roman": "",
       "aliases": [],
       "country": [],
-      "tradition": "scholar",
+      "tradition": "mahasi",
       "bio": "",
       "urls": [],
       "photo": "",
       "rank": 399,
-      "lay": true
+      "lay": true,
+      "traditions_also": [
+        "shweoomin"
+      ]
     }
   ]
 }
