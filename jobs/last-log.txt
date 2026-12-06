@@ -1,19 +1,12 @@
+Dhammapada 01-04 14 장
 자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 373 편
-새 그림책 올림: New-Jataka/011-Lakkhana-en 20 장
-새 그림책 올림: New-Jataka/011-Lakkhana 20 장
-새 그림책: 올린 그림 40 장
-공개 주소 확인: 404 27150바이트
-이야기 New-Jataka/011-Lakkhana {'pdf': 16944057, 'zip': 16766158, 'n': 20}
-책 New-Jataka {'pdf': 231858807, 'pdfs': 41839822, 'zip': 231619580, 'stories': 11, 'n': 290}
-이야기 New-Jataka/011-Lakkhana-en {'pdf': 16996872, 'zip': 16802168, 'n': 20}
-책 New-Jataka-en {'pdf': 231984619, 'pdfs': 42197831, 'zip': 231712298, 'stories': 11, 'n': 290}
-내려받기 파일: 4 묶음 새로 만듦
-글로 보기: 373 이야기
+R2 에 올림: 75 개 / 한글판 이야기 374 편
+새 그림책: 올린 그림 0 장
+공개 주소 확인: 200 455125바이트
+이야기 Dhammapada/01-04 {'pdf': 7870275, 'zip': 7596339, 'n': 14}
+책 Dhammapada {'pdf': 25714258, 'pdfs': 3669911, 'zip': 25444841, 'stories': 4, 'n': 60}
+내려받기 파일: 2 묶음 새로 만듦
+글로 보기: 374 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
@@ -36,7 +29,7 @@ Traceback (most recent call last):
   File "/usr/lib/python3.14/concurrent/futures/_base.py", line 311, in _result_or_cancel
     return fut.result(timeout)
            ~~~~~~~~~~^^^^^^^^^
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 450, in result
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
     return self.__get_result()
            ~~~~~~~~~~~~~~~~~^^
   File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
