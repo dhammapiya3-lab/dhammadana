@@ -8,6 +8,8 @@
   "teacher": "nandamala",
   "co_teachers": [],
   "country": [],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "dhammadipa",
   "press": true,
   "provider_chip": true,
@@ -15,6 +17,7 @@
   "paper": "soldout",
   "paper_url": "",
   "stores": [],
+  "videos": [],
   "book_type": "법문집",
   "original_title": "အကာကိုပစ်၍ အနှစ်ကိုရှာ 외 4권",
   "original_language": [
@@ -67,15 +70,18 @@
   "originals": [
     {
       "lang": "미얀마어",
+      "name": "",
       "mode": "file",
       "url": "orig/DL-0001/DL-0001_원서_미얀마어.zip",
-      "site": ""
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [
     {
-      "note": "",
       "format": "ZIP",
+      "inner": "BBF",
+      "files": 2,
       "mode": "file",
       "url": "braille/DL-0001/DL-0001_점자.zip",
       "site": "",
@@ -85,8 +91,7 @@
       "collection": "점자도서관에 의뢰해 제작",
       "made": "2022-10-11",
       "updated": "2025-12-15",
-      "inner": "BBF",
-      "files": 2
+      "note": ""
     }
   ],
   "series": "난다말라 사야도 시리즈 ①",
@@ -202,10 +207,10 @@
         "created": "2023년 5월 11일"
       },
       "epub": {
-        "site": "",
-        "created": "2022년 6월 8일",
         "mode": "file",
-        "url": "epub/DL-0001/DL-0001_개정판.epub"
+        "url": "epub/DL-0001/DL-0001_개정판.epub",
+        "site": "",
+        "created": "2026년 12월 6일"
       },
       "hwp": {
         "mode": "none",
@@ -237,7 +242,7 @@
       "collection": "我無말들 자체 제작",
       "collected": "",
       "permission_status": "public",
-      "notice": "* 쉐우민 수행센터에서 한국어 통역을 담당하시는 청현 스님을 통해 아신 떼자니야 사야도께 법보시 전자책 출간을 허락받았으며 냐눗따라 스님께서 원고 파일을 제공해주셨습니다.\n\n* 법보시 전자책은 냐눗따라 스님과 상의하여 기존 종이책에서 좀 더 교정하였습니다.",
+      "notice": "담마디빠 선원 출판사에서 차후 재출판될 예정입니다.",
       "permission_note": "* 본 도서는 법보시용 도서(비매품)입니다. \n상업적 목적이 아닌 한 무단 복제와 전재를 마음껏 하십시오. \n단, 내용을 임의로 변경해서는 안 됩니다.",
       "permission_image": "",
       "permissions": [
