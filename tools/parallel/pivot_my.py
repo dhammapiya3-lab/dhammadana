@@ -14,10 +14,15 @@ import json, re, os, sys, argparse, numpy as np
 REPO = os.path.normpath(os.path.join(os.path.dirname(__file__), '..', '..'))
 sys.path.insert(0, os.path.dirname(__file__))
 ap = argparse.ArgumentParser(); ap.add_argument('--band', type=int, default=200); ap.add_argument('--base', type=float, default=.32)
-ap.add_argument('--title', default='ဓမ္မစကြာ တရားတော်'); ap.add_argument('--by', default='မဟာစည်ဆရာတော်ဘုရားကြီး'); ap.add_argument('--source', default='ဓမ္မစကြာ တရားတော် (ဗုဒ္ဓသာသနာ့နုဂ္ဂဟအဖွဲ့ချုပ် 초판 2008, 스캔본 PDF 512쪽 — 쪽 그림을 보며 옮겨 적음)')
-A = ap.parse_args()
-EN = json.load(open(os.path.join(REPO, 'content/parallel/DL-0048.en.json')))
-TH = json.load(open(os.path.join(REPO, 'tools/out/parallel/DL-0048.my.paras.json')))
+ap.add_argument('--book', default='DL-0048')   # DL-0055『마하시 사야도의 12연기』도 (2026-12-06 — 원서 글은 my_dl0055.py, 두 권)
+ap.add_argument('--title'); ap.add_argument('--by', default='မဟာစည်ဆရာတော်ဘုရားကြီး'); ap.add_argument('--source')
+A = ap.parse_args(); BK_ = A.book
+DEF = {'DL-0048': ('ဓမ္မစကြာ တရားတော်', 'ဓမ္မစကြာ တရားတော် (ဗုဒ္ဓသာသနာ့နုဂ္ဂဟအဖွဲ့ချုပ် 초판 2008, 스캔본 PDF 512쪽 — 쪽 그림을 보며 옮겨 적음)'),
+       'DL-0055': ('ပဋိစ္စသမုပ္ပါဒ် တရားတော်ကြီး', 'ပဋိစ္စသမုပ္ပါဒ် တရားတော်ကြီး 1권 ပထမတွဲ(2011 판, 스캔본 PDF 396쪽)·2권 ဒုတိယတွဲ(1995 판 6쇄, 스캔본 PDF 404쪽) — 쪽 그림을 보며 옮겨 적음')}
+A.title = A.title or DEF[BK_][0]; A.source = A.source or DEF[BK_][1]
+EN = json.load(open(os.path.join(REPO, f'content/parallel/{BK_}.en.json')))
+TH = json.load(open(os.path.join(REPO, f'tools/out/parallel/{BK_}.my.paras.json')))
+def _isbody(p): return p['_body'] if '_body' in p else 41 <= int(p['pdf']) <= 498
 EO = EN['orig']
 # ---------- 영어 단위: 한국어 짝에 쓰인 영어 글자 자리 + 그 사이 남은 글 ----------
 used = {}
@@ -55,11 +60,11 @@ def th_sents(t):   # 미얀마어 문장: '။' 뒤, 줄 바꿈(게송 줄), 말
     return m2 or [[0, len(t.rstrip())]]
 TU = []
 for i, p in enumerate(TH):
-    if p['k'] in ('toc', 'fn', 'pq', 'sep') or not 41 <= int(p['pdf']) <= 498: continue   # 본문(PDF 41~498쪽)만 — 머리말·차례(PDF 9~40)와 빠알리 경문 부록(499~510)은 영어 짝이 없음
+    if p['k'] in ('toc', 'fn', 'pq', 'sep') or not _isbody(p): continue   # 본문(PDF 41~498쪽)만 — 머리말·차례(PDF 9~40)와 빠알리 경문 부록(499~510)은 영어 짝이 없음
     for a, b in th_sents(p['t']): TU.append((i, a, b))
 print('영어 단위', len(EU), '태국어 문장', len(TU))
 # ---------- 뜻 벡터 ----------
-cache = os.path.join(REPO, 'tools/out/parallel/DL-0048.pivot.emb.pkl')   # 문장 글 → 뜻 벡터 (글자를 고친 문장만 다시 계산)
+cache = os.path.join(REPO, f'tools/out/parallel/{BK_}.pivot.emb.pkl')   # 문장 글 → 뜻 벡터 (글자를 고친 문장만 다시 계산)
 import pickle
 et = [EO[i]['t'][a:b] for i, a, b in EU]; tt = [TH[i]['t'][a:b] for i, a, b in TU]
 C = pickle.load(open(cache, 'rb')) if os.path.exists(cache) else {}
@@ -289,7 +294,7 @@ print('묶음', len(groups), '원서 조각', len(orig), '짝 없는 태국어 �
 # ---------- 한국어판 '초전법륜경 원문'(17~25쪽) ↔ 원서 부록 빠알리 경문(PDF 499~510) — 손으로 정한 문단 짝 (2026-12-05) ----------
 # 영어판에는 이 부분이 없어 영어를 다리로 쓸 수 없음. 빠알리 경문과 한국어 번역을 문단마다 맞춤.
 #   한국어 열쇠(쪽 순번:문단) 여럿 = 원서 부록 문단 첫머리 여럿 ('첫머리<글' 은 그 문단에서 '글' 앞까지, '첫머리>글' 은 '글'부터 끝까지)
-HAND = """6:0+6:1+6:2 = ဓမ္မစက္ကပ္ပဝတ္တနခေါ်+ဓမ္မစကြာသုတ်ပါဠိတော်
+HAND = '' if BK_ != 'DL-0048' else """6:0+6:1+6:2 = ဓမ္မစက္ကပ္ပဝတ္တနခေါ်+ဓမ္မစကြာသုတ်ပါဠိတော်
 6:3 = ဧဝံ မေ သုတံ<တတြ ခေါ
 6:4 = ဧဝံ မေ သုတံ>တတြ ခေါ
 6:5 = ဒွေ, မေ ဘိက္ခဝေ<ကတမေ
@@ -332,12 +337,12 @@ HAND = """6:0+6:1+6:2 = ဓမ္မစက္ကပ္ပဝတ္တနခေ�
 14:0+14:1 = “ဧဟိ ဘိက္ခူ”တိ"""
 import importlib.util as _iu
 _sp = _iu.spec_from_file_location('toc', os.path.join(os.path.dirname(__file__), 'toc.py')); _tm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_tm)
-_KT = json.load(open(os.path.join(REPO, 'content/texts/DL-0048.json')))['body']
+_KT = json.load(open(os.path.join(REPO, f'content/texts/{BK_}.json')))['body']
 KOT = {f'{n}:{k}': p for n, pg in enumerate(_tm._pages(_KT), 1) for k, p in enumerate(_tm._paras(pg))}
-APX = [i for i, p in enumerate(TH) if int(p['pdf']) >= 499 and p['k'] != 'fn']
+APX = [i for i, p in enumerate(TH) if BK_ == 'DL-0048' and int(p['pdf']) >= 499 and p['k'] != 'fn']
 def _norm(x): return re.sub(r'\s', '', x)
 hand = []; hused = set()
-for line in HAND.strip().split('\n'):
+for line in (HAND.strip().split('\n') if HAND else []):
     kk, _, rr = line.partition(' = ')
     ks = kk.split('+'); parts = []
     for r in rr.split('+'):
@@ -351,7 +356,7 @@ for line in HAND.strip().split('\n'):
         parts.append((i, a, b))
     for k in ks: assert k in KOT, k
     hand.append((ks, parts))
-hg = []; last_i = APX[0] - 1
+hg = []; last_i = APX[0] - 1 if APX else 0
 for ks, parts in hand:
     g = {'ko': ks, 'or': [], 'ka': re.sub(r'^(## |:: )', '', KOT[ks[0]])[:24], 'pin': 1, 's': []}
     for i, a, b in parts:
@@ -377,10 +382,10 @@ for p in TH:
 # 원서 차례 항목(차례 줄 대조는 toc.py DL-0048 my 가 이것으로 만듦)
 for p in TH:
     if p['k'] == 'toc': orig.append({'pg': p['pg'], 'pdf': p['pdf'], 'k': 'toc', 't': p['t']})
-res = {'book': 'DL-0048', 'lang': 'my', 'title': A.title, 'by': A.by, 'source': A.source, 'orig': orig, 'groups': groups}
-json.dump(res, open(os.path.join(REPO, 'content/parallel/DL-0048.my.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+res = {'book': BK_, 'lang': 'my', 'title': A.title, 'by': A.by, 'source': A.source, 'orig': orig, 'groups': groups}
+json.dump(res, open(os.path.join(REPO, f'content/parallel/{BK_}.my.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 # 확인 목록
-rep = os.path.join(REPO, 'tools/out/parallel/DL-0048.my.pivot.tsv')
+rep = os.path.join(REPO, f'tools/out/parallel/{BK_}.my.pivot.tsv')
 with open(rep, 'w') as f:
     for es, ts in pairs:
         if not ts: f.write('\t'.join(['-', ' '.join(EO[EU[e][0]]['t'][EU[e][1]:EU[e][2]] for e in es), '']) + '\n'); continue
