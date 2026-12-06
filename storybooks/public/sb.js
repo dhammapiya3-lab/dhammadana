@@ -806,3 +806,48 @@ const PALI = (() => {
   if (start > 0 && start < pages.length) requestAnimationFrame(() => go(start, false));
   show(start < pages.length ? start : 0);
 })();
+
+// '홈 화면에 추가'(앱처럼 설치) — 내 서재 맨 아래 칸 (운영자 요청, 2026-12-06 — 법보시 도서관과 같은 방식)
+// 단추는 늘 '지금 추가': 브라우저 신호(beforeinstallprompt)가 있으면(없으면 2초까지 기다려) 바로 설치 창, 끝내 없으면(아이폰·이미 설치함) 기기별 순서
+(() => {
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('/sw.js').catch(() => {});
+  let ev = null;
+  const KEY = 'sb-install';  // 'installed' = 이 브라우저에서 설치함 (지우면 신호가 다시 와서 단추로 돌아감)
+  const get = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
+  const set = v => { try { localStorage.setItem(KEY, v); } catch (e) {} };
+  const ua = navigator.userAgent;
+  const dev = /KAKAOTALK|NAVER\(inapp|Instagram|FBAN|FBAV|Line\/|everytimeApp|BAND\//i.test(ua) ? 'inapp'
+    : (/iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) ? 'ios'
+    : /SamsungBrowser/i.test(ua) ? 'samsung' : /Android/i.test(ua) ? 'android' : 'desktop';
+  const pc = dev === 'desktop';
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (standalone) set('installed');
+  const STEPS = {
+    ios: ['사파리(Safari)로 이 사이트를 엽니다.', '화면 아래(아이패드는 위)의 공유 단추 □↑ 를 누릅니다. 안 보이면 ··· 를 먼저 누르세요.', '메뉴를 조금 내려 ‘홈 화면에 추가’를 누릅니다.', '오른쪽 위 ‘추가’를 누르면 끝입니다.'],
+    android: ['크롬(Chrome)으로 이 사이트를 엽니다.', '오른쪽 위 점 세 개 ⋮ 를 누릅니다.', '‘홈 화면에 추가’ 또는 ‘앱 설치’를 누릅니다.', '‘설치’(또는 ‘추가’)를 누르면 끝입니다.'],
+    samsung: ['삼성 인터넷으로 이 사이트를 엽니다.', '화면 아래 메뉴 ≡ 를 누르고 ‘현재 페이지 추가’ → ‘홈 화면’을 누릅니다.', '‘앱스 화면에 추가’로 넣으면 아이콘이 앱 목록에 생겨요(몇 초~1분 걸릴 수 있어요). 앱 목록에서 꾹 눌러 홈 화면으로 끌어 놓으면 됩니다.', '갤럭시의 ‘보안 위험 자동 차단’이 켜져 있으면 ‘앱 설치’는 막히지만, 위의 ‘현재 페이지 추가 → 홈 화면’은 막히지 않아요.'],
+    inapp: ['지금은 카카오톡 같은 앱 안에서 열려 있어 홈 화면에 추가할 수 없어요.', '오른쪽 위(또는 아래) 메뉴에서 ‘다른 브라우저로 열기’를 누릅니다.', '아이폰은 사파리, 안드로이드는 크롬이나 삼성 인터넷으로 연 뒤 다시 해 보세요.'],
+    desktop: ['크롬이나 엣지로 이 사이트를 엽니다.', '주소창 오른쪽의 설치 아이콘(모니터에 ↓ 모양)을 누릅니다.', '아이콘이 없으면 오른쪽 위 메뉴 ⋮ → ‘전송, 저장, 공유’ → ‘페이지를 앱으로 설치’를 누릅니다.', '이미 설치했다면 주소창 오른쪽 ‘앱에서 열기’ 아이콘이나 바탕화면·시작 메뉴의 ‘붓다담마 그림책’으로 여세요.']
+  };
+  const box = document.getElementById('installBox');
+  const draw = () => {
+    if (!box) return;
+    if (standalone || (get() === 'installed' && !ev)) {
+      box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치됨 ✅' : '📲 홈 화면에 추가됨 ✅'}</b><p class="muted">${pc ? '바탕화면·시작 메뉴의 ‘붓다담마 그림책’ 아이콘으로 여세요.' : '휴대폰 첫 화면의 그림책 아이콘으로 여세요.'}</p></div></div>`;
+      return;
+    }
+    box.innerHTML = `<div class="install-box"><div class="ib-main"><b>${pc ? '💻 앱으로 설치하기' : '📲 홈 화면에 추가'}</b><p class="muted">${pc ? '바탕화면·시작 메뉴' : '휴대폰 첫 화면'}에 아이콘을 만들어 두면 앱처럼 한 번에 열 수 있어요.</p><div class="ib-more"></div></div><button type="button" class="btn ib-go">지금 추가</button></div>`;
+    box.querySelector('.ib-go').onclick = async () => {
+      const wait = () => ev ? Promise.resolve(true) : new Promise(r => { let n = 0; const t = setInterval(() => { if (ev || ++n > 20) { clearInterval(t); r(!!ev); } }, 100); });
+      if (await wait()) {
+        const e0 = ev; ev = null;
+        try { await e0.prompt(); const c = await e0.userChoice; if (c && c.outcome === 'accepted') { set('installed'); draw(); return; } } catch (e) {}
+      }
+      box.querySelector('.ib-more').innerHTML = `<ol>${STEPS[dev].map(s => `<li>${s}</li>`).join('')}</ol><p class="muted">기록은 브라우저와 앱이 따로 저장할 수 있어요. 이어 읽으려면 앱에서도 로그인하세요.</p>`;
+      const b = box.querySelector('.ib-go'); if (b) b.remove();
+    };
+  };
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); ev = e; draw(); });
+  window.addEventListener('appinstalled', () => { ev = null; set('installed'); draw(); });
+  draw();
+})();

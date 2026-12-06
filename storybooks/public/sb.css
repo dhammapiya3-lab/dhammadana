@@ -246,3 +246,10 @@ body.sb-text .sv, body.sb-text .sv-thumbs{display:none}
 .making img{max-width:100%;height:auto;display:block;margin:12px auto 20px;border:1px solid var(--line);border-radius:8px}
 .making pre{white-space:pre-wrap;word-break:break-word;background:var(--paper-2);border-radius:8px;padding:12px 14px;font-size:13.5px;line-height:1.55}
 .making hr.mk-sep{border:0;border-top:1px solid var(--line);margin:2.2em 0 1.6em}
+
+/* 내 서재 맨 아래 '홈 화면에 추가' 칸 (2026-12-06) */
+#installBox{margin:36px 0 24px}
+.install-box{display:flex;gap:14px;align-items:center;justify-content:space-between;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px 18px}
+.install-box p{margin:4px 0 0;font-size:14.5px}
+.install-box ol{margin:10px 0 0;padding-left:1.4em;font-size:14.5px}
+.install-box .ib-go{flex:none;background:var(--robe);color:var(--paper);font:inherit;font-weight:700;cursor:pointer;padding:8px 20px}

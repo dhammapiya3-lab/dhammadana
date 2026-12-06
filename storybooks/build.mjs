@@ -85,6 +85,7 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<meta name="descript
 <meta property="og:description" content="${esc(desc || S.intro)}">
 ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon-192.png">
 <meta name="theme-color" content="#F7F1E5">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&family=Noto+Sans:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -212,7 +213,8 @@ put('shelf/index.html', layout({ title: '내 서재', page: 'shelf', noindex: tr
 <p id="shelfLogin" class="note" hidden>지금은 기록이 이 기기에만 저장됩니다. <a href="/login/">로그인</a>하면 휴대폰·컴퓨터 어느 기기에서나 읽던 곳을 이어 읽을 수 있습니다.</p>
 <div id="shelf"></div>
 <p id="shelfEmpty" class="muted" hidden>아직 펼쳐 본 그림책이 없습니다. <a href="/">그림책 목록</a>에서 책을 골라 보세요.</p>
-<section id="marksWrap" hidden><h2>☆ 그림 책갈피</h2><p class="muted">그림을 보다가 ☆ 책갈피를 누르면 여기에 모입니다. 그림을 누르면 그 쪽이 바로 열립니다.</p><div id="marks" class="mk-grid"></div></section></div>` }));
+<section id="marksWrap" hidden><h2>☆ 그림 책갈피</h2><p class="muted">그림을 보다가 ☆ 책갈피를 누르면 여기에 모입니다. 그림을 누르면 그 쪽이 바로 열립니다.</p><div id="marks" class="mk-grid"></div></section>
+<div id="installBox"></div></div>` }));
 
 // 로그인: 법보시 도서관(dhammadana.kr)과 같은 회원 (가입·찾기는 도서관에서)
 put('login/index.html', layout({ title: '로그인', page: 'login', noindex: true, body: `<div class="wrap login">
