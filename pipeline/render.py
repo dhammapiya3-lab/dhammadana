@@ -140,6 +140,33 @@ def fit(draw, text, w, h, maxsize):
     return f, wrap(draw, text, f, w), 13
 
 
+def keep_lines(img, out, rect, W, depth=18):
+    """rect(800px 기준) 둘레 띠에서 원본의 길이 40px 넘는 가는 가로·세로 선을 out 에 되살림.
+    depth: 숫자면 네 변 모두 안쪽 depth px, {"t":7,"l":5} 처럼 주면 그 변만 (바깥은 늘 14px)."""
+    H = img.shape[0]; kk = W / 800
+    x0, y0, x1, y1 = [int(round(v * kk)) for v in rect]
+    mo, L = int(14 * kk), max(20, int(40 * kk))
+    dp = depth if isinstance(depth, dict) else {s: depth for s in "tblr"}
+    a0, b0, a1, b1 = max(0, x0 - mo), max(0, y0 - mo), min(W, x1 + mo), min(H, y1 + mo)
+    crop = img[b0:b1, a0:a1]
+    thin = (np.abs(crop.astype(np.int16) - cv2.medianBlur(crop, 9).astype(np.int16)).max(2) > 40).astype(np.uint8)
+    ln = cv2.morphologyEx(thin, cv2.MORPH_OPEN, np.ones((1, L), np.uint8)) | cv2.morphologyEx(thin, cv2.MORPH_OPEN, np.ones((L, 1), np.uint8))
+    band = np.zeros_like(ln)
+    for s_, d_ in dp.items():
+        d_ = int(d_ * kk)
+        if s_ == "t": band[0:max(0, y0 + d_ - b0), :] = 1
+        if s_ == "b": band[max(0, y1 - d_ - b0):, :] = 1
+        if s_ == "l": band[:, 0:max(0, x0 + d_ - a0)] = 1
+        if s_ == "r": band[:, max(0, x1 - d_ - a0):] = 1
+    ln = (ln & band).astype(np.uint8)
+    # 상자 변 길이의 절반 넘게 이어진 선만 (화살표·두루마리 끝 같은 짧은 조각은 되살리지 않음)
+    n_, lb_, st_, _ = cv2.connectedComponentsWithStats(ln, 8)
+    keep_ = [q for q in range(1, n_) if st_[q, 2] >= 0.5 * (x1 - x0) or st_[q, 3] >= 0.5 * (y1 - y0)]
+    ln = cv2.dilate(np.isin(lb_, keep_).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+    res = out.copy(); sub = res[b0:b1, a0:a1]; sub[ln] = crop[ln]
+    return res
+
+
 def render(src_path, boxes):
     img = cv2.imread(src_path)
     H, W = img.shape[:2]
@@ -234,6 +261,8 @@ def render(src_path, boxes):
                             out[m_ok] = img[m_ok]
                     except Exception:
                         pass
+        if b.get("keepline") and b.get("rect"):  # 덮은 뒤 원본 상자 테두리의 곧은 선(가는 겹선·이름표 테두리)을 되살림 (2026-12-06 운영자: 테두리 지워짐)
+            out[:] = keep_lines(img, out, b["rect"], W, 18 if b["keepline"] is True else b["keepline"])
         full = inner
         # 원래 글자 크기 재기: 글자 조각들의 높이 중앙값 (대문자 높이 ≈ 글자 크기의 0.7)
         n_, lab, st, _ = cv2.connectedComponentsWithStats(text_px)
@@ -291,6 +320,11 @@ def render(src_path, boxes):
                 if seedin: tb = best[1] if best else tb
                 elif best and best[0][0] >= f0.size - 1.5 * sc_: tb = best[1]
                 else: tb = r0
+            kl_ = b.get("keepline")
+            if kl_ and not b.get("ellipse"):  # 되살린 테두리 선과 글이 겹치지 않게 글 자리를 선 안쪽으로 (2026-12-06)
+                kl_ = {s_: 18 for s_ in "tblr"} if kl_ is True else kl_; kk_ = W / 800
+                ins_ = {s_: max(0, kl_.get(s_, 0) - 5) * kk_ for s_ in "tblr"}  # 얕은 선은 글 여백(pad) 안이라 그대로
+                tb = (tb[0] + int(ins_["l"]), tb[1] + int(ins_["t"]), tb[2] - int(ins_["r"]), tb[3] - int(ins_["b"]))
             layout.append((tb, b["ko"], b.get("align", "center"), em, dark)); continue
         layout.append((inner_rect(full, tb), b["ko"], b.get("align", "left" if b.get("shape") == "box" else "center"), em, dark,
                        solid(full) if not b.get("cover") else None, b.get("max")))  # max: 이 상자 글자 상한(800px 기준)  # 말풍선 모양(구멍 메움): 글줄이 안에 드는지 그릴 때 확인

@@ -116,7 +116,7 @@
     "rect": [
      237,
      354,
-     563,
+     545,
      434
     ],
     "ko": "여러 생 뒤, 가사를 꿰매기 힘들어하는\n벽지불을 만나 망설임 없이 윗옷을\n올렸습니다. 이 작은 보시가 큰 업의\n씨앗이 됩니다.",
@@ -129,7 +129,10 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "keepline": {
+     "r": 4
+    }
    }
   ]
  },
@@ -220,7 +223,7 @@
    {
     "rect": [
      238,
-     326,
+     330,
      360,
      357
     ],
@@ -234,7 +237,10 @@
     "whole": true,
     "em": 13,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "keepline": {
+     "t": 4
+    }
    }
   ]
  },
@@ -287,7 +293,7 @@
    {
     "rect": [
      78,
-     341,
+     344,
      211,
      373
     ],
@@ -301,7 +307,10 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "keepline": {
+     "t": 4
+    }
    },
    {
     "rect": [

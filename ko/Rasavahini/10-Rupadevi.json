@@ -116,7 +116,7 @@
    {
     "rect": [
      32,
-     311,
+     314,
      768,
      351
     ],
@@ -127,7 +127,10 @@
     "grow": 6,
     "em": 28,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "keepline": {
+     "t": 4
+    }
    },
    {
     "rect": [
