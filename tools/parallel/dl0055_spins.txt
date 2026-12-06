@@ -1,0 +1,43 @@
+# DL-0055 문장 손 짝 (2026-12-06) — "한국어 첫머리=원서 첫머리", 한쪽이 비면 짝 없음
+# 한국어판에만 있는 소제목이 원서 본문 첫 문장과 짝지어지던 곳
+땅의 요소[地大]=
+땅의 요소는 단단하다=The element of solidity has
+추론으로 아는 것이 아니다=
+이상 땅의 요소, 불의 요소, 바람의 요소=Solidity, heat, and motion
+바른 견해[正見]~2=
+이상 열 가지 사견은=All these wrong views
+사냥꾼 꼬까 이야기=
+이 이야기에서 우리가 강조하고자=Citta and Sambhūta were blameless
+# 원서에만 있는 소제목 (한국어판은 소제목 없이 이어짐)
+감각기관에 대한 접촉은=THE impact on the sense-organs
+=From Contact, Feeling Arises
+=The Extinction of Craving
+대상이 아름다우면=If the object is beautiful
+# 9장 의심 — 한국어판이 더한 맺음 문장
+이러한 의문은 과거에 대한 의심 다섯=
+자아나 에고에=One overcomes all these doubts
+다시 말해서 본다는 것은=One realises that it is a psychophysical
+# 3장 연기 요약 — 반 문장씩 밀리던 곳
+재생연결식을 원인으로 정신과 물질=Consciousness gives rise to mind and matter
+정신과 물질을 원인으로 육입[六入]=From mind and matter, the six
+# 3장 지혜로운 선행 — 한국어판이 더한 색계·불선행 설명은 짝 없음
+업에 대한 믿음으로 행하는 모든 선행은=Every meritorious deed based
+믿음이 없는 선행은=Without it, a meritorious act
+다섯 가지 색계 선법은=
+공덕이 되지 않는 행위, 즉 불선행은=
+# 5장 의도 — 가려움 보기
+이것이 바로 그렇게 하도록 충동하는=It is volition that urges
+# 7장 예담마 게송 — 빠알리 게송은 한국어판에 없음, 번역 넉 줄 ↔ 원서 'This verse says …'
+=“Ye dhammā hetuppabhavā
+“모든 법은 다른 현상들의=This verse says, “All phenomena
+이 다른 현상은 바로 원인이다=This verse says, “All phenomena
+=Tesañca yo nirodho
+=(Vin i 40)
+앗사지 장로가 읊은 게송=For it is said that the ascetic Upatissa
+왜냐하면 나중에 사리뿟따 존자가 된=For it is said that the ascetic Upatissa
+부처님의 상수제자였던 사리뿟따와=Among the Buddha’s disciples
+부처님께서는 이 원인을 가르치셨고=The Buddha pointed out these causes
+원인이 소멸하면 결과도 소멸함을=The Buddha pointed out these causes
+우빠띳사와 그의 동료인=Upatissa and his friend Kolita
+자신의 지적 능력에 따라=One may understand the Buddha’s teaching
+주석서는 이 게송을 사성제=The Commentary explains the verse

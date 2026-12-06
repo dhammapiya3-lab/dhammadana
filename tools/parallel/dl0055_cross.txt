@@ -1,0 +1,86 @@
+# DL-0055 — 한국어판이 원서 문장 차례를 바꿔 옮긴 곳 (dl0055_cross.py)
+# ① 8장 이식·덤덤한 느낌: 원서 431쪽 문단 끝 두 문장(논장의 덤덤한 느낌)은 한국어판 '덤덤한 느낌' 절로, 원서 434 끝 세 문장(즐거운 소리…)은 한국어판 이식 절로
+@ 159:1,159:2,162:3,163:0,163:1,163:2,163:3,164:0,164:1 | 431,433,434,435
+G
+우리는 즐겁거나 괴로운 소리에	We have pleasant or unpleasant feelings according
+좋은 소리, 감미로운	Songs and sweet
+평범한 소리를 들을 때는	When we hear ordinary
+이런 경우 우리는	In such cases
+즐거운 소리를 들을 때	It is evident in the pleasant
+달콤한 말은	Sweet words are welcome
+평범한 소리로 인한	The feelings caused by ordinary
+항상 알아차림이	The three kinds of feeling
+그는 소리와 귀의	One knows that painful
+수행자의 집중이 계발됨에	As concentration develops, one becomes aware
+G
+사실 논장에서는	Although the Abhidhamma books
+대신에, 수행자는	Instead, one should
+더구나 안식 등이	Although sense consciousness may
+시끄러운 소리는	Loud noises
+마찬가지로 덤덤한 느낌도	Likewise, the neutral feeling
+우리는 아름다운	We enjoy seeing
+덤덤한 느낌은 선업의	This shows the pleasant
+이와 관련하여	In this connection
+다른 말로 하면	In other words
+더구나 덤덤한 느낌은 괴로운	Moreover, although
+사실 악행으로	So the effect
+그래서 복주석서는	Elaborating on the function
+“불선업에 원인을 둔 덤덤한 느낌은 바람직하지	“The neutral feeling that results
+선업에 원인을 둔 덤덤한 느낌은 바람직하기	The neutral feeling that has its origin
+# ② 15장 행과 업의 생성: 한국어판은 원서 117~118쪽의 '구별하는 방법'(706 끝~710)을 먼저, '과거의 다섯 가지 원인'(706 앞부분)을 뒤에
+@ 310:0,310:1,310:2,310:3,310:4,311:0,311:1,311:2,311:3,311:4,312:0 | 705,706,707,708,709,710
+G
+## 행과 업의 생성을 구별하는 방법	Distinction Between
+G
+주석서에서는	The Commentary makes
+그러므로 보시행을	So seeking money
+살생을 위해	Plotting a murder
+행과 업의 생성을 구별하는 또 다른	Another distinction
+살생을 하는 경우나	All acts of murder
+처음 여섯 개의	The first six
+행과 업의 생성을 구별하는 세 번째	A third way
+이 마지막 구분	The third method
+이상 세 가지	All the three distinctions
+그 외에도	Alternatively, the Visuddhimagga
+그래서 이 주석서대로	So according to this Commentary
+G
+## 과거의 다섯 가지 원인	-
+G
+연기의 가르침에서는	The doctrine describes
+그리고 행도	Mental formations, too
+그래서 『무애해도』	So the Paṭisambhidāmagga
+“무명은	“Avijjā is
+행이란 형성하고	Saṅkhārā means
+갈애는 현생	Taṇhā is
+집착은 행과	Upādāna is
+업의 생성은 의도다	Kammabhava is volition
+이러한 과거의	These five factors
+그래서 우리가 과거의	Thus we have
+그중에서 무명	Of these, ignorance
+그리고 행, 업의	Mental formations and becoming are called
+# ③ 9장 의심: 원서는 경전 인용 안에 물음이 이어지고 한국어판은 물음을 따로 한 문단으로, 맺음 문장을 더함
+@ 169:3,169:4,169:5,170:0 | 415,416
+G
+일곱째, 과거와 미래	Doubt about both
+이 해석은 빨리어	This interpretation agrees
+그런 의심에서	-
+“나는 진정 나 자신인가	Does the self exist
+G
+이러한 의문은 과거에	-
+자아나 에고에	One overcomes
+# ④ 요약(369쪽): 한국어 (1)~(5) ↔ 원서 1.~5. — (2)는 원서 한 문단(2. Mind and matter …)을 한국어판이 정신·물질·정신과 물질 세 줄로 순서를 바꿔 옮김. 원서 ● 요약 목록(137쪽)은 한국어판 본문에 없음
+@ 354:0,354:1,354:2,354:3,354:4,354:5,354:6 | 815,816,817,818,819,820,821,822,823,824,825,826,827,828,829
+G
+(1) 식(識	1. Consciousness
+G
+(2) 정신[名	Mental states (cetasikā)
+물질[色, rūpa]	and the physical phenomena
+정신과 물질[名色	2. Mind and matter
+G
+(3) 육입	3. The six sense-bases
+G
+(4) 접촉	4. Contact
+G
+(5) 느낌[受	5. Feeling
+또한 봄, 들음	We may also distinguish
+-	●The Two Root Causes

@@ -1108,7 +1108,8 @@ function subTargets(c) {
   const vis = e => e && e.getClientRects().length && !e.classList.contains('fn');
   // 장 끝의 굵은 한 줄(뒤에 본문 글이 없음 — 머리말 끝 서명 '…합장' 등)은 소제목이 아님: 거기 멈추면 장 끝 각주·사진에 멈춘 것처럼 보임 (운영자 요청, 2026-11-11)
   const hasAfter = e => { for (let x = e.nextElementSibling; x; x = x.nextElementSibling) if (x.matches('p[data-pg]:not(.fn):not(.ch-dup)') && !boldHead(x) && x.textContent.trim()) return true; return false; };
-  return R.toc.filter(t => /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to).map(t => {
+  // 목차의 그림·표 항목(fig — DL-0055 부록 표, 2026-12-06)은 소제목이 아니므로 › 가 멈추지 않음
+  return R.toc.filter(t => !t.fig && /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to).map(t => {
     const want = nk(t.title).slice(0, 10);
     for (const pg of [t.page, t.page + 1]) {
       const ps = [...$$(`#rBody p[data-pg="${pg}"]`)].filter(vis);
