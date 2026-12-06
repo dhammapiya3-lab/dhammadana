@@ -2872,6 +2872,8 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     try { await e0.prompt(); const r = await e0.userChoice; return !!(r && r.outcome === 'accepted'); } catch (e) { return false; }
   };
   const installed = () => store.set('install-off', 'installed');
+  // 누른 때 아직 신호가 없으면 2초까지 기다려 봄 (신호가 늦게 오는 브라우저)
+  const waitEv = () => ev ? Promise.resolve(true) : new Promise(r => { let n = 0; const t = setInterval(() => { if (ev || ++n > 20) { clearInterval(t); r(!!ev); } }, 100); });
 
   // ① 내 서재 맨 아래 '📲 앱 설치' 칸 — 모든 기기
   const box = $('#installBox');
@@ -2881,9 +2883,9 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
       box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치됨 ✅' : '📲 홈 화면에 추가됨 ✅'}</b><p class="small muted">${pc ? '바탕화면·시작 메뉴의 ‘법보시 도서관’ 아이콘으로 여세요.' : '휴대폰 첫 화면의 도서관 아이콘으로 여세요.'}</p></div></div>`;
       return;
     }
-    box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치하기' : '📲 홈 화면에 추가'}</b><p class="small muted ib-t">${where}에서 바로 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p><div class="ib-more"></div></div><button class="btn" id="ibBox">${ev ? '지금 추가' : '방법 보기'}</button></div>`;
+    box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치하기' : '📲 홈 화면에 추가'}</b><p class="small muted ib-t">${where}에서 바로 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p><div class="ib-more"></div></div><button class="btn" id="ibBox">지금 추가</button></div>`;
     $('#ibBox').onclick = async () => {
-      if (ev && await tryInstall()) { installed(); drawBox(); return; }
+      if (await waitEv() && await tryInstall()) { installed(); drawBox(); return; }
       $('.ib-more', box).innerHTML = stepsHtml() + note; const b = $('#ibBox'); if (b) b.remove();
     };
   };
@@ -2899,13 +2901,13 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     b.innerHTML = `<p class="ib-h" id="ibTitle">${pc ? '💻 법보시 도서관을 앱으로 설치할까요?' : '📲 법보시 도서관을 홈 화면에 추가할까요?'}</p>
       <p class="ib-t">${where}에 아이콘을 만들어 두면 앱처럼 한 번에 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p>
       <div class="ib-more"></div>
-      <p class="ib-later small">나중에 하셔도 돼요. <b>내 서재 → 맨 아래 ‘📲 ${pc ? '앱 설치' : '홈 화면에 추가'}’</b>에서 언제든 할 수 있어요.</p>
-      <span class="ib-b"><button class="tbtn" id="ibNo">나중에</button><button class="btn" id="ibGo">${direct ? '지금 추가' : '방법 보기'}</button></span>`;
+      <p class="ib-later small">나중에 하셔도 돼요. <b>내 서재 → 맨 아래 ‘${pc ? '💻 앱으로 설치하기' : '📲 홈 화면에 추가'}’</b>에서 언제든 할 수 있어요.</p>
+      <span class="ib-b"><button class="btn ib-no" id="ibNo">나중에</button><button class="btn" id="ibGo">지금 추가</button></span>`;
     document.body.appendChild(b);
     const close = () => b.remove();
-    $('#ibNo').onclick = () => { close(); toast(pc ? '나중에 내 서재 맨 아래 ‘💻 앱 설치’에서 언제든 할 수 있어요' : '나중에 내 서재 맨 아래 ‘📲 홈 화면에 추가’에서 언제든 할 수 있어요'); };  // 운영자 요청, 2026-12-06
+    $('#ibNo').onclick = () => { close(); toast(pc ? '나중에 내 서재 맨 아래 ‘💻 앱으로 설치하기’에서 언제든 할 수 있어요' : '나중에 내 서재 맨 아래 ‘📲 홈 화면에 추가’에서 언제든 할 수 있어요'); };  // 운영자 요청, 2026-12-06
     $('#ibGo').onclick = async () => {
-      if (direct && await tryInstall()) { installed(); close(); return; }
+      if (await waitEv() && await tryInstall()) { installed(); close(); return; }  // 누를 때 신호가 있으면 바로 설치 창 (운영자 요청, 2026-12-06 — 단추는 늘 '지금 추가')
       $('.ib-more', b).innerHTML = stepsHtml(); $('#ibGo').remove(); $('#ibNo').textContent = '닫기';
     };
   };
@@ -2923,7 +2925,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   if (/[?&]install-test\b/.test(location.search)) {
     try { localStorage.removeItem('dd-install-off'); } catch (e) {}
     try { const u = new URL(location.href); u.searchParams.delete('install-test'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (e) {}
-    setTimeout(() => show(!!ev), 1500);
+    setTimeout(() => show(true), 1500);
   }
 })();
 if ('speechSynthesis' in window) speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', () => { const v = $('#ttsVoice'); if (v) v.innerHTML = voiceOptions(ttsOpt().voice); });
