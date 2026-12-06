@@ -60,7 +60,7 @@ for vol, V in VOLS.items():
                 t = re.sub(r'\[\^([^\].]+)\]', lambda m_: f'[^{fid(m_.group(1))}]', t)
             o = {'pg': PG, 'pdf': str(pdf), 'k': k, 't': t, '_vol': vol, '_body': body}
             orig.append(o); txt.append(t); return o
-        verse = None; fn = None; buf = []; cont = [None]   # cont: None | 'j'(잇기 규칙) | 's'(빈칸) | 'n'(붙임)
+        verse = None; fn = None; buf = []; cont = [None]; last_fig = None   # cont: None | 'j'(잇기 규칙) | 's'(빈칸) | 'n'(붙임)
         def end_buf():
             global last_p
             if not buf: return
@@ -84,11 +84,15 @@ for vol, V in VOLS.items():
                 elif s.startswith('+ '): cont[0] = 's'; s = s[2:]
                 else: cont[0] = 'j'; s = s[1:]
             first = False
+            if s.startswith('[그림] ') and last_fig is not None:   # 그림 속 글 (2/392·394 — 운영자 결정 2026-12-06)
+                end_buf(); last_fig['t'] += '\n' + s[5:].strip(); txt[-1] = last_fig['t']; verse = fn = None; continue
             m = re.match(r'(## |:: |>> |\| |~~ |%% )(.*)', s)
             if m or s.strip() in ('❋', '[그림]'):
                 end_buf()
                 if not m:
-                    add('sep' if s.strip() == '❋' else 'pq', s.strip()); verse = fn = None; continue
+                    o_ = add('sep' if s.strip() == '❋' else 'pq', s.strip()); verse = fn = None
+                    if s.strip() == '[그림]': last_fig = o_
+                    continue
                 mk, t = m.group(1), m.group(2).strip()
                 if mk == '| ':
                     if vcont and last_v is not None:   # 앞 쪽 게송 묶음에 이어지는 줄
