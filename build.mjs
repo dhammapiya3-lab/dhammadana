@@ -454,7 +454,7 @@ function bookLd(b, e, t) {
 }
 
 function layout({ title, nav = '', page = '', body, desc = '', image = '', ld = null, simple = '' }) {  // simple: 이 화면에 맞는 단순 화면 주소 — 단순 모드를 고른 기기는 그리로 (운영자 요청, 2026-11-18)
-  const t = title ? `${title} · ${S.site_name}` : `${S.site_name} · 테라와다불교 도서관`;  // 첫 화면 제목에 '테라와다불교' (검색용, 운영자 요청 2026-11-10)
+  const t = title ? `${title} · ${S.site_name}` : `${S.site_name} · 테라와다불교 도서관`;  // 첫 화면 제목에 '테라와다불교' (검색용, 운영자 요청 2026-11-10 — 2026-12-06 운영자 결정: 짧게 바꾸지 않고 이대로 둠)
   const P = S.publisher;
   return `<!DOCTYPE html>
 <html lang="ko">
