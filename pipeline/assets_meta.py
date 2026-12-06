@@ -2,7 +2,7 @@
 그림 자체는 받지 않고 HEAD 요청만 한다.
 python3 pipeline/assets_meta.py  → data/assets_meta.json
 """
-import json, os, urllib.request
+import json, os, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 BASE = "https://dharma-storybooks.net/"
@@ -18,7 +18,7 @@ for slug, b in cat["books"].items():
 
 
 def head(u):
-    req = urllib.request.Request(BASE + u, method="HEAD", headers={"User-Agent": UA})
+    req = urllib.request.Request(urllib.parse.quote(BASE + u, safe=":/%?=&#~"), method="HEAD", headers={"User-Agent": UA})
     for _ in range(3):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:

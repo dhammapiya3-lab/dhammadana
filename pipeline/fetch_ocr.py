@@ -1,7 +1,7 @@
 """원본 그림을 받아 글 상자를 찾는다.
 python3 pipeline/fetch_ocr.py <책 slug> [--keep 이야기파일 ...]
 결과: data/ocr/<책>/<이야기>.json  (--keep 으로 준 이야기는 원본 그림을 work/orig/ 에도 저장)"""
-import json, os, sys, urllib.request, cv2, numpy as np
+import json, os, sys, urllib.request, urllib.parse, cv2, numpy as np
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(__file__))
 from boxes import detect
@@ -10,8 +10,13 @@ BASE = "https://dharma-storybooks.net/"
 cat = json.load(open("data/catalog.json", encoding="utf-8"))
 
 
+def q(url):
+    # 원 사이트 그림 이름에 빈칸이 있는 경우가 있음(투빠왕사 SL-09 'The Relic-Chamber', 2026-12-06) — 주소를 %20 으로 바꿔 받는다
+    return urllib.parse.quote(url, safe=":/%?=&#~")
+
+
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "dhammadana-korean-translation (CC BY-SA)"})
+    req = urllib.request.Request(q(url), headers={"User-Agent": "dhammadana-korean-translation (CC BY-SA)"})
     for _ in range(3):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
@@ -56,7 +61,7 @@ def main():
     first = next((i["img"] for st in b["stories"].values() for i in st["items"] if "img" in i), None)
     if first and not os.environ.get("NOPROBE"):
         try:
-            req = urllib.request.Request(BASE + slug + "/" + first, headers={"User-Agent": "dhammadana-korean-translation (CC BY-SA)"})
+            req = urllib.request.Request(q(BASE + slug + "/" + first), headers={"User-Agent": "dhammadana-korean-translation (CC BY-SA)"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 head = r.read(200); ctype = r.headers.get("Content-Type"); code = r.status
         except Exception as e:
