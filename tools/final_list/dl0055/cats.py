@@ -14,6 +14,19 @@ def cat(x):
     if re.sub(rf'[^{ROM}]','',b)!=re.sub(rf'[^{ROM}]','',a) and re.sub(rf'[{ROM}\s\-”“]','',b)==re.sub(rf'[{ROM}\s\-”“]','',a): return '로마자'
     if len(b)+len(a)>40 and re.sub(rf'[{ROM}\s]','',b)!=re.sub(rf'[{ROM}\s]','',a): return '문장·내용'
     return '맞춤법·오자·문장부호·음역'
+cur=json.load(open('content/texts/DL-0055.json'))['body']
+M=[]
+for x in R:   # 마지막 커밋 뒤 고친 곳(830d6b5 다음) — 운영자가 원서 대조 뒤 결정을 다시 고침
+    if x['src']=='처음 본문':
+        x['src']='원서 대조 뒤 결정 (운영자가 다시 고침)'
+        if M and M[-1]['pi']==x['pi'] and M[-1]['src']==x['src']:
+            M[-1]['before']+=' '+x['before']; M[-1]['after']+=' '+x['after']; continue
+    M.append(x)
+R=M
+for x in R:
+    if x['page']=='31쪽' and x['src'].startswith('원서 대조 뒤'):
+        x['before']='그렇다고 이야기나 유머가 섞인 법문을 경전 법문이라고 비하하는 것은 잘못입니다.'
+        x['after']='이야기나 유머가 섞이지 않았다고 해서 경전을 비하하는 것은 잘못입니다.'
 for x in R:
     if x['src']=='2회차 쪽마다 읽기 ‘나’':
         t=x['after'].replace('⏎','\n')
