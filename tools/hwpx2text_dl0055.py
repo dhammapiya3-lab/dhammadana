@@ -894,6 +894,19 @@ OPFIX = [('짝꾸빨라', '짝쿠빨라'), ('Ashin sīāandā', 'Ashin Sīlānan
          ('마하깟사빠(Mahākassapa)', '마하깟사빠(Mahā-kassapa)'),  # 나-Mahā
          ('마하시와(Mahāsiva)', '마하시와(Mahā-siva)'),  # 나-Mahā
          ('마하나마(Mahānāma)', '마하나마(Mahā-nāma)'),  # 나-Mahā
+         # 2026-12-06 Mahā- 이름은 '마하깟사빠(Mahākassapa)' 꼴로 통일 (운영자 결정)
+         ('마하깟사빠(Mahā-kassapa)', '마하깟사빠(Mahākassapa)'),
+         ('마하담미까Mahā-dhammika', '마하담미까(Mahādhammika)'),
+         ('마하시와(Mahā-siva)', '마하시와(Mahāsiva)'),
+         ('마하깟짜야나(Mahā-kaccāyana)', '마하깟짜야나(Mahākaccāyana)'),
+         ('마하마야(Mahā-māyā)', '마하마야(Mahāmāyā)'),
+         ('마하나가Mahā-nāga', '마하나가(Mahānāga)'),
+         ('마하띳사Mahā-tissa', '마하띳사(Mahātissa)'),
+         ('마하나마(Mahā-nāma)', '마하나마(Mahānāma)'),
+         ('마하빤타까(Mahā-panthaka)', '마하빤타까(Mahāpanthaka)'),
+         ('마하브라흐마(Mahā-brahmā)', '마하브라흐마(Mahābrahmā)'),
+         ('『마하띠까(Mahā-ṭīkā)』', '『마하띠까(Mahāṭīkā)』'),
+         ('대복주석서Mahā-ṭīkā', '대복주석서Mahāṭīkā'),
          ('・', '·')]
 for a, b2 in OPFIX:
     if a not in body: NOTE.append(('교정할 글 없음', a))
