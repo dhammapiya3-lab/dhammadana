@@ -382,6 +382,14 @@ for p in TH:
 # 원서 차례 항목(차례 줄 대조는 toc.py DL-0048 my 가 이것으로 만듦)
 for p in TH:
     if p['k'] == 'toc': orig.append({'pg': p['pg'], 'pdf': p['pdf'], 'k': 'toc', 't': p['t']})
+# 원서 조각 번호를 원서 글 차례대로 다시 매김 — 짝 없는 문장 조각이 뒤에 붙어 번호가 글 차례와 어긋나면 repair.py cut 이 원서 글을 엉뚱한 차례로 나눔 (2026-12-06 DL-0055)
+if BK_ == 'DL-0055':
+    _k = lambda o: (0, PST[o][0], PST[o][1]) if o in PST else (1, o, 0)
+    _ord = sorted(range(len(orig)), key=_k); _new = {o: n for n, o in enumerate(_ord)}
+    orig = [orig[o] for o in _ord]
+    for g in groups:
+        g['or'] = sorted(_new[o] for o in g['or'])
+        for s in g['s']: s['or'] = [[_new[o], a, b] for o, a, b in s['or']]
 res = {'book': BK_, 'lang': 'my', 'title': A.title, 'by': A.by, 'source': A.source, 'orig': orig, 'groups': groups}
 json.dump(res, open(os.path.join(REPO, f'content/parallel/{BK_}.my.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 # 확인 목록

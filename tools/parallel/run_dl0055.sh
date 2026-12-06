@@ -33,3 +33,9 @@ d['fn'] = {'2': ix('p31-1'), '4': ix('p31-2'), '21': ix('p115-1')}; d['fnpg'] = 
 json.dump(d, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
 PY
 python3 tools/parallel/dl0055_cross.py --write   # 한국어판이 문장 차례를 바꿔 옮긴 곳 (dl0055_cross.txt)
+# ---- 미얀마어 원서 짝 (2026-12-06) — 영어 짝(위)을 다리로. 원서 글: tools/parallel/dl0055_my/ (옮겨 적은 쪽) ----
+python3 tools/parallel/my_dl0055.py
+HF_HUB_DISABLE_XET=1 python3 tools/parallel/pivot_my.py --book DL-0055
+python3 tools/parallel/toc.py DL-0055 my
+for t in fix_heads ofn_fix repair fix_heads mark_verse; do python3 tools/parallel/$t.py DL-0055 my --write; done   # 손 짝: repair_DL-0055.my.tsv
+python3 tools/parallel/check_pairs.py DL-0055
