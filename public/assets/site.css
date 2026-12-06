@@ -1808,3 +1808,4 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .courses-page .topic-h{margin-top:48px;padding-top:18px;border-top:2px solid var(--line);font-size:24px}
 .course.topic h3{font-size:21px;margin:0 0 4px}
 .course-jump .cj-topic{border-style:dashed}
+.install-box .ib-why{margin-top:6px}.install-box .ib-why summary{cursor:pointer;color:var(--ink-soft)}.install-box .ib-why p{margin:6px 0 0}

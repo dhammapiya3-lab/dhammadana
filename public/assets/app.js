@@ -2896,10 +2896,16 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
 
   // ① 내 서재 맨 아래 '📲 앱 설치' 칸 — 모든 기기
   const box = $('#installBox');
+  // 누르기 전에 알 수 있게 (운영자 요청, 2026-12-06): 화면이 뜬 뒤 2.5초 안에 설치 신호가 없으면 probe 로 '이미 설치됨' 상태를 칸에 바로 보임
+  let known = null;
   const drawBox = () => {
     if (!box) return;
-    if (standalone || (store.get('install-off', false) === 'installed' && !ev)) {
-      box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치됨 ✅' : '📲 홈 화면에 추가됨 ✅'}</b><p class="small muted">${pc ? '바탕화면·시작 메뉴의 ‘법보시 도서관’ 아이콘으로 여세요.' : '휴대폰 첫 화면의 도서관 아이콘으로 여세요.'}</p></div></div>`;
+    if (standalone || (!ev && (store.get('install-off', false) === 'installed' || known === true))) {
+      box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치됨 ✅' : '📲 홈 화면에 추가됨 ✅'}</b><p class="small muted">${pc ? '바탕화면·시작 메뉴의 ‘법보시 도서관’ 아이콘으로 여세요.' : '휴대폰 첫 화면(또는 앱 목록)의 ‘법보시 도서관’ 아이콘으로 여세요.'}</p>${standalone ? '' : `<details class="ib-why small"><summary>아이콘이 안 보이나요?</summary><p class="muted">${reHint}</p></details>`}</div></div>`;
+      return;
+    }
+    if (!ev && known === 'maybe') {
+      box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 이미 설치되어 있는 것 같아요' : '📲 이미 홈 화면에 추가되어 있는 것 같아요'}</b><p class="small muted">${openHint}</p><details class="ib-why small"><summary>아이콘이 안 보이나요?</summary><p class="muted">${reHint}</p>${stepsHtml(true)}</details></div></div>`;
       return;
     }
     box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치하기' : '📲 홈 화면에 추가'}</b><p class="small muted ib-t">${where}에서 바로 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p><div class="ib-more"></div></div><button class="btn" id="ibBox">지금 추가</button></div>`;
@@ -2909,16 +2915,21 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
     };
   };
   drawBox();
-  // 브라우저가 '이미 설치됨'을 알려 주면 기록해 두고 칸을 '추가됨 ✅'으로 (설치 신호가 오면 그대로 '지금 추가')
-  if (!standalone && store.get('install-off', false) !== 'installed') relApps().then(y => { if (y && !ev) { installed(); drawBox(); } });
+  if (!standalone) setTimeout(async () => { if (ev) return; known = await probe(); if (known === true && store.get('install-off', false) !== 'installed') installed(); if (!ev) drawBox(); }, 2500);
 
   // ② 처음 방문 안내 창 — 한 번만 (읽기·관리자·학습 자료실·내 서재·단순 화면에서는 띄우지 않음)
   const placeOk = () => !(standalone || document.body.classList.contains('simple-ui') || /^\/(admin|read|study|mynotes|archive|simple|account)\b/.test(location.pathname));
   let tm = 0;
-  const show = direct => {
+  const show = (direct, inst) => {
     if ($('#installBar')) return;
     store.set('install-off', true);
     const b = document.createElement('div'); b.id = 'installBar'; b.className = 'install-bar'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-labelledby', 'ibTitle');
+    if (inst) {  // 이미 설치된 기기 — 처음부터 그렇게 알림 (운영자 요청, 2026-12-06: 누르기 전에 알 수 있게)
+      b.innerHTML = `<p class="ib-h" id="ibTitle">${inst === true ? '✅ 법보시 도서관이 이미 설치되어 있어요' : '법보시 도서관이 이미 설치되어 있는 것 같아요'}</p>
+        <p class="ib-t">${openHint}</p><p class="ib-later small">${reHint}</p>
+        <span class="ib-b"><button class="btn" id="ibNo">닫기</button></span>`;
+      document.body.appendChild(b); $('#ibNo').onclick = () => b.remove(); return;
+    }
     b.innerHTML = `<p class="ib-h" id="ibTitle">${pc ? '💻 법보시 도서관을 앱으로 설치할까요?' : '📲 법보시 도서관을 홈 화면에 추가할까요?'}</p>
       <p class="ib-t">${where}에 아이콘을 만들어 두면 앱처럼 한 번에 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p>
       <div class="ib-more"></div>
@@ -2946,7 +2957,7 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   if (/[?&]install-test\b/.test(location.search)) {
     try { localStorage.removeItem('dd-install-off'); } catch (e) {}
     try { const u = new URL(location.href); u.searchParams.delete('install-test'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); } catch (e) {}
-    setTimeout(() => show(true), 1500);
+    setTimeout(async () => { $('#installBar') && $('#installBar').remove(); show(true, ev ? false : await probe()); }, 1500);
   }
 })();
 if ('speechSynthesis' in window) speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', () => { const v = $('#ttsVoice'); if (v) v.innerHTML = voiceOptions(ttsOpt().voice); });
