@@ -75,23 +75,31 @@ def write_cfb(src_path, out_path, replace):
     empty=(b'\0'*64+struct.pack('<HBB',0,0,0)+struct.pack('<III',NOS,NOS,NOS)+b'\0'*16+b'\0'*4+b'\0'*16+struct.pack('<IQ',0,0))
     dirb+=empty*(pad//128)
     dir_start=alloc(dirb)
-    # FAT sectors
-    nfat=1
+    # FAT sectors (+ DIFAT sectors when FAT needs more than 109 sectors — files over ~7MB, 2026-12-06 DL-0008 데이지 한글 파일 12MB)
+    DIFS=0xFFFFFFFC; per=SEC//4
+    nfat=1; ndif=0
     while True:
-        total=len(secs)+nfat
-        if (total+SEC//4-1)//(SEC//4)<=nfat: break
+        ndif=0 if nfat<=109 else (nfat-109+per-2)//(per-1)
+        total=len(secs)+nfat+ndif
+        if (total+per-1)//per<=nfat: break
         nfat+=1
-    assert nfat<=109
     fat_start=len(secs)
     for k in range(nfat): fat.append(FATS)
-    fat+= [FREE]*(nfat*(SEC//4)-len(fat))
+    dif_start=len(secs)+nfat
+    for k in range(ndif): fat.append(DIFS)
+    fat+= [FREE]*(nfat*per-len(fat))
     fatb=b''.join(struct.pack('<I',x) for x in fat)
     for k in range(nfat): secs.append(fatb[k*SEC:(k+1)*SEC])
-    difat=[fat_start+k for k in range(nfat)]+[FREE]*(109-nfat)
+    fatsecs=[fat_start+k for k in range(nfat)]
+    difat=fatsecs[:109]+[FREE]*(109-min(nfat,109))
+    rest=fatsecs[109:]
+    for k in range(ndif):
+        chunk=rest[k*(per-1):(k+1)*(per-1)]
+        chunk+= [FREE]*((per-1)-len(chunk))
+        nxt=dif_start+k+1 if k<ndif-1 else EOC
+        secs.append(b''.join(struct.pack('<I',x) for x in chunk+[nxt]))
     hdr=bytes.fromhex('D0CF11E0A1B11AE1')+b'\0'*16+struct.pack('<HHHHH',0x3E,3,0xFFFE,9,6)+b'\0'*6
-    hdr+=struct.pack('<IIIIIIIIII',0,nfat,dir_start,0,CUT,mf_start,n_mf,EOC,0,0)[:-8]  # placeholder fix below
-    hdr=bytes.fromhex('D0CF11E0A1B11AE1')+b'\0'*16+struct.pack('<HHHHH',0x3E,3,0xFFFE,9,6)+b'\0'*6
-    hdr+=struct.pack('<IIIIIIIII',0,nfat,dir_start,0,CUT,mf_start,n_mf,EOC,0)
+    hdr+=struct.pack('<IIIIIIIII',0,nfat,dir_start,0,CUT,mf_start,n_mf,dif_start if ndif else EOC,ndif)
     hdr+=b''.join(struct.pack('<I',x) for x in difat)
     assert len(hdr)==512,len(hdr)
     open(out_path,'wb').write(hdr+b''.join(secs))
