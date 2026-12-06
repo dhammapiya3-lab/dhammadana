@@ -6,7 +6,9 @@
 글은 한글(HWP) 파일에서, 쪽은 PDF 에서 (운영자 요청, 2026-12-07 — 『물 위에 떠있는 공처럼』(DL-0060) 도구를 옮긴 것).
 - 운영자가 준 파일은 인쇄본(469쪽)이 아니라 원고: 한글 파일 '거미줄에 걸리지 않는 바람처럼 가라.hwp' 와
   그것을 Microsoft Print To PDF 로 내보낸 A4 200쪽 PDF(글자층의 문장부호가 줄 뒤로 따로 빠져 글은 한글 파일에서).
-- 쪽 이름: PDF 쪽 아래에 인쇄된 '- N -' (PDF N쪽 = N) → '=== N쪽 ==='. 인쇄본 쪽 번호와 다름.
+- 쪽 이름: 종이책(469쪽) 쪽 번호 기준 (운영자 요청, 2026-12-07 '실제 인쇄된 책 쪽수 기준으로') — 알 수 있는 것은 장마다
+  시작하는 쪽뿐이라(PRINT_PG, 운영자가 알려 줌) 장 첫 쪽 12개에만 'N쪽', 나머지 쪽은 이름 없음(===  ===).
+  원고 PDF 쪽 아래 '- N -'(원고 쪽 번호)는 쪽 이름으로 쓰지 않음(쪽 나눔에만 씀). 장이 쪽 중간에서 시작하면 도구가 그 쪽을 둘로 나눔(앞은 이름 없음).
 - 쪽 나눔: 한글 파일의 한글 글자를 차례대로 PDF 쪽마다 그 쪽 한글 글자 수만큼 나누고 쪽마다 글자 모음이 같은지 확인(다르면 멈춤).
   문단은 시작한 쪽에 둠.
 - 한글 파일 문단(엔터) 하나 = 사이트 문단 하나(산문). 빈 문단은 건너뜀. 단, 빈 문단 없이 바로 이어진 두 문단 2곳(57. 자각 '…하지 않는다. / 하지만…',
@@ -92,7 +94,10 @@ def clean(s):
 
 pages = collections.OrderedDict()
 chapters, subs = [], []
+REDIR, NAME = {}, {}   # REDIR: 장이 쪽 중간에서 시작하면 그 뒤 글은 새 쪽(n + 0.5)으로 / NAME: 쪽 이름(종이책 쪽 번호)
+def K(n): return REDIR.get(n, n)
 def add(n, s, kind=None, title=None):
+    n = K(n)
     pages.setdefault(n, []).append(s)
     if kind:
         a = re.sub(r'^## ', '', s).strip()[:20]
@@ -116,13 +121,13 @@ chapters.append(('머리말', -1, 0, None))
 for x in pre[:-1]: add(-1, x)
 add(-1, '>> ' + pre[-1])
 # 차례 — 운영자가 알려 준 장마다 시작하는 종이책(469쪽) 쪽 번호(2026-12-07, 운영자 결정 '차례 쪽 만들기').
-# 사이트의 쪽 이름은 원고(PDF) 쪽이라 이 번호와 다름. 장 이름은 위 CHAPS 그대로.
+# 같은 번호를 장 첫 쪽의 쪽 이름으로도 씀. 장 이름은 위 CHAPS 그대로.
 PRINT_PG = {1: 18, 34: 56, 67: 94, 100: 132, 133: 168, 166: 206, 199: 244, 232: 282, 265: 320, 298: 358, 331: 396, 364: 434}
 chapters.append(('차례', 0, 0, None))
 add(0, '## 차례')
 add(0, '%% ' + '\n'.join(f'{CHAPS[k]} | {PRINT_PG[k]}' for k in sorted(CHAPS)))
 n0 = PGOF[0]
-chapters.append((CHAPS[1], n0, 0, None))
+chapters.append((CHAPS[1], n0, 0, None)); NAME[n0] = f'{PRINT_PG[1]}쪽'
 # 원고 맨 앞 굵은 큰 글 '5분 명상'은 넣지 않음 (운영자 요청, 2026-12-07 '소제목은 지워줘')
 heads, want, JOIN = [], 1, {}
 TRE = re.compile(r'^(\d+)\.? \S')
@@ -135,11 +140,12 @@ for i in range(1, len(P)):
         k = int(m.group(1))
         assert k == want, (i, pt, want)
         want = k + 1
-        if k in CHAPS and k > 1:
-            chapters.append((CHAPS[k], n, len(pages.get(n, [])), pt[:20]))
+        if k in CHAPS and k > 1:    # 장 시작: 쪽 중간이면 새 쪽으로 나누고, 그 쪽에 종이책 쪽 번호
+            if pages.get(n): REDIR[n] = n + 0.5
+            chapters.append((CHAPS[k], K(n), 0, None)); NAME[K(n)] = f'{PRINT_PG[k]}쪽'
         add(n, '## ' + pt, 'sub'); heads.append(pt); continue
     if JOIN and i - 1 in JOIN:          # 빈 문단 없이 바로 이어진 두 문단 — 인쇄본(PDF)에서 문단 사이가 벌어지지 않아 한 문단으로
-        k = pages[JOIN[i - 1]]; k[-1] += ' ' + pt; continue
+        k = pages[K(JOIN[i - 1])]; k[-1] += ' ' + pt; continue
     if i + 1 < len(P) and clean(P[i + 1]['t']) and not (TRE.match(clean(P[i + 1]['t'])) and len(clean(P[i + 1]['t'])) < 45):
         JOIN[i] = n
     add(n, pt)
@@ -156,7 +162,7 @@ for n, j, t, a, sb in items:
     toc.append(e)
 body = ''
 for n in order:
-    body += (f"=== {PGNAME[n - 1]} ===\n\n" if n > 0 else "===  ===\n\n") + '\n\n'.join(pages[n]) + '\n\n'
+    body += (f"=== {NAME[n]} ===\n\n" if n in NAME else "===  ===\n\n") + '\n\n'.join(pages[n]) + '\n\n'
 body = body.rstrip() + '\n'
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
 old = json.load(open(out)) if os.path.exists(out) else {}
