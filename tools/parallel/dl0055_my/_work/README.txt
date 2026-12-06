@@ -8,3 +8,8 @@ DL-0055 미얀마어 옮겨 적기 작업 도구 (작업 공간용 — 새 대�
    운영자 인식 결과: ou1.txt·ou2.txt (연기법_법문_1·2_ocr.txt, '━━━ 페이지 N ━━━' 로 쪽 나눔)
 3) python3 view.py <권> <PDF쪽> 0 1 1050  → /tmp/v.png (여백 자른 쪽 전체, 폭 1050 — 이 크기로 읽힘)
 4) python3 zoom.py <권> <PDF쪽> y0 y1 [x0 x1 폭] → /tmp/z.png (원래 그림 기준 비율, 애매한 낱말 확대)
+(2026-12-06 더함)
+- ocrq.sh 6 ; ocrq.sh 4  → 남은 쪽(1권 186~, 1권 1~38, 2권)부터 인식, 2개씩 나란히(먼저 tessdata 에 mya.traineddata — 매뉴얼 4장, tessdata_best 를 sparse 로)
+- python3 ou.py <권> <PDF쪽>  → 운영자 인식 결과의 그 쪽 글
+- python3 cmp.py <처음> <끝>  → 1권 옮긴 쪽을 ou·o6 와 견줘 '두 인식이 같은 꼴로 다르게 읽은 곳'만 보임 (검수 1회차 후보)
+- python3 stack.py <권> 쪽:y0:y1:x0:x1 …  → 여러 곳을 잘라 한 그림(/tmp/s.png)에 쌓음 (비율은 원래 그림 기준)
