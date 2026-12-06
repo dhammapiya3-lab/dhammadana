@@ -282,7 +282,7 @@
      536,
      219
     ],
-    "ko": "만족:\n없음",
+    "ko": "만족: 없음",
     "cover": [
      222,
      190,
@@ -339,7 +339,7 @@
      536,
      301
     ],
-    "ko": "만족:\n없음",
+    "ko": "만족: 없음",
     "cover": [
      223,
      190,
@@ -396,7 +396,7 @@
      536,
      381
     ],
-    "ko": "만족:\n없음",
+    "ko": "만족: 없음",
     "cover": [
      223,
      190,
@@ -415,92 +415,96 @@
   "boxes": [
    {
     "rect": [
-     376,
+     366,
      72,
-     424,
-     100
+     434,
+     104
     ],
     "ko": "재물",
     "cover": [
-     179,
-     92,
-     83
+     166,
+     19,
+     19
     ],
     "align": "center",
     "whole": true,
-    "em": 13,
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "ellipse": true
    },
    {
     "rect": [
-     302,
-     156,
-     356,
-     188
+     282,
+     157,
+     350,
+     189
     ],
     "ko": "배신",
     "cover": [
-     173,
-     68,
-     55
+     166,
+     19,
+     19
     ],
     "align": "center",
     "whole": true,
-    "em": 13,
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "ellipse": true
    },
    {
     "rect": [
-     452,
-     156,
-     498,
-     188
+     451,
+     157,
+     519,
+     189
     ],
     "ko": "싫증",
     "cover": [
-     175,
-     67,
-     59
+     166,
+     19,
+     19
     ],
     "align": "center",
     "whole": true,
-    "em": 13,
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "ellipse": true
    },
    {
     "rect": [
      366,
-     240,
-     436,
-     268
+     238,
+     434,
+     270
     ],
     "ko": "오름",
     "cover": [
-     179,
-     84,
-     77
+     166,
+     19,
+     19
     ],
     "align": "center",
     "whole": true,
-    "em": 13,
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "ellipse": true
    },
    {
     "rect": [
-     360,
-     128,
-     440,
-     204
+     358,
+     138,
+     442,
+     200
     ],
     "ko": "갈애의\n바퀴",
     "cover": [
-     171,
-     40,
-     38
+     166,
+     19,
+     19
     ],
     "align": "center",
     "whole": true,
