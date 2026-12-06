@@ -1,19 +1,18 @@
+Thupavamsa IN-01-The-Aspiration 13 장
 자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 374 편
+R2 에 올림: 73 개 / 한글판 이야기 375 편
 새 그림책 올림: New-Jataka/012-Nigrodhamiga-en 27 장
 새 그림책 올림: New-Jataka/012-Nigrodhamiga 27 장
 새 그림책: 올린 그림 54 장
-공개 주소 확인: 404 27150바이트
+공개 주소 확인: 200 1561787바이트
 이야기 New-Jataka/012-Nigrodhamiga {'pdf': 22622952, 'zip': 22439238, 'n': 27}
 책 New-Jataka {'pdf': 254308161, 'pdfs': 45819466, 'zip': 254063001, 'stories': 12, 'n': 317}
+이야기 Thupavamsa/IN-01-The-Aspiration {'pdf': 16021571, 'zip': 15768337, 'n': 13}
+책 Thupavamsa {'pdf': 16017565, 'pdfs': 1707245, 'zip': 15768583, 'stories': 1, 'n': 13}
 이야기 New-Jataka/012-Nigrodhamiga-en {'pdf': 22771579, 'zip': 22571637, 'n': 27}
 책 New-Jataka-en {'pdf': 254566477, 'pdfs': 46238322, 'zip': 254286927, 'stories': 12, 'n': 317}
-내려받기 파일: 4 묶음 새로 만듦
-글로 보기: 376 이야기
+내려받기 파일: 6 묶음 새로 만듦
+글로 보기: 377 이야기
 To https://github.com/dhammapiya3-lab/dhammadana
  ! [rejected]        storybooks -> storybooks (fetch first)
 error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
@@ -34,6 +33,6 @@ Run
 to set your account's default identity.
 Omit --global to set the identity only in this repository.
 
-fatal: empty ident name (for <runner@runnervm5g69j.gp5pq4lzi1xubbtpv3wytst3zd.gx.internal.cloudapp.net>) not allowed
+fatal: empty ident name (for <runner@runnervm5g69j.jgw4jbjfx3ludlxuygy41f2yrb.gx.internal.cloudapp.net>) not allowed
 error: cannot pull with rebase: Your index contains uncommitted changes.
 error: Please commit or stash them.
