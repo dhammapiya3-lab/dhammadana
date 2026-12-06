@@ -829,11 +829,25 @@ const PALI = (() => {
     inapp: ['지금은 카카오톡 같은 앱 안에서 열려 있어 홈 화면에 추가할 수 없어요.', '오른쪽 위(또는 아래) 메뉴에서 ‘다른 브라우저로 열기’를 누릅니다.', '아이폰은 사파리, 안드로이드는 크롬이나 삼성 인터넷으로 연 뒤 다시 해 보세요.'],
     desktop: ['크롬이나 엣지로 이 사이트를 엽니다.', '주소창 오른쪽의 설치 아이콘(모니터에 ↓ 모양)을 누릅니다.', '아이콘이 없으면 오른쪽 위 메뉴 ⋮ → ‘전송, 저장, 공유’ → ‘페이지를 앱으로 설치’를 누릅니다.', '이미 설치했다면 주소창 오른쪽 ‘앱에서 열기’ 아이콘이나 바탕화면·시작 메뉴의 ‘붓다담마 그림책’으로 여세요.']
   };
+  // 이미 설치됐는지 — 누르기 전에 알 수 있게 (운영자 요청, 2026-12-06): 화면이 뜬 뒤 2.5초 안에 설치 신호가 없으면
+  //  기록 'installed' 또는 브라우저 알림(getInstalledRelatedApps — manifest related_applications) → 확실, 크롬 계열인데 모르면 '것 같아요'
+  const relApps = async () => { try { if (navigator.getInstalledRelatedApps) { const a = await navigator.getInstalledRelatedApps(); return !!(a && a.length); } } catch (e) {} return false; };
+  const chromish = dev === 'samsung' || (/Chrome|Edg\//.test(ua) && !/Firefox|OPR\/|YaBrowser|Whale/.test(ua));
+  const probe = async () => (get() === 'installed' || await relApps()) ? true : ((dev === 'desktop' || dev === 'android' || dev === 'samsung') && chromish && !ev ? 'maybe' : false);
+  const openHint = pc ? '바탕화면·시작 메뉴의 ‘붓다담마 그림책’ 아이콘으로 여세요.' : '휴대폰 첫 화면(또는 앱 목록)의 그림책 아이콘으로 여세요.';
+  const reHint = pc ? '바탕화면 아이콘을 지워도 앱은 남아 있어요. 다시 설치하려면 주소창에 chrome://apps(엣지는 edge://apps)를 넣고, ‘붓다담마 그림책’을 오른쪽 단추로 눌러 삭제한 뒤 새로고침하세요.'
+    : '홈 화면 아이콘만 지우면 앱은 남아 있을 수 있어요. 다시 추가하려면 앱 목록에서 그림책을 꾹 눌러 삭제한 뒤 이 화면을 새로고침하세요.';
+  const why = steps => `<details class="ib-why"><summary>아이콘이 안 보이나요?</summary><p class="muted">${reHint}</p>${steps ? `<ol>${STEPS[dev].filter(x => !/^이미 설치했다면/.test(x)).map(s => `<li>${s}</li>`).join('')}</ol>` : ''}</details>`;
+  let known = null;
   const box = document.getElementById('installBox');
   const draw = () => {
     if (!box) return;
-    if (standalone || (get() === 'installed' && !ev)) {
-      box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치됨 ✅' : '📲 홈 화면에 추가됨 ✅'}</b><p class="muted">${pc ? '바탕화면·시작 메뉴의 ‘붓다담마 그림책’ 아이콘으로 여세요.' : '휴대폰 첫 화면의 그림책 아이콘으로 여세요.'}</p></div></div>`;
+    if (standalone || (!ev && (get() === 'installed' || known === true))) {
+      box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치됨 ✅' : '📲 홈 화면에 추가됨 ✅'}</b><p class="muted">${openHint}</p>${standalone ? '' : why(false)}</div></div>`;
+      return;
+    }
+    if (!ev && known === 'maybe') {
+      box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 이미 설치되어 있는 것 같아요' : '📲 이미 홈 화면에 추가되어 있는 것 같아요'}</b><p class="muted">${openHint}</p>${why(true)}</div></div>`;
       return;
     }
     box.innerHTML = `<div class="install-box"><div class="ib-main"><b>${pc ? '💻 앱으로 설치하기' : '📲 홈 화면에 추가'}</b><p class="muted">${pc ? '바탕화면·시작 메뉴' : '휴대폰 첫 화면'}에 아이콘을 만들어 두면 앱처럼 한 번에 열 수 있어요.</p><div class="ib-more"></div></div><button type="button" class="btn ib-go">지금 추가</button></div>`;
@@ -850,4 +864,5 @@ const PALI = (() => {
   window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); ev = e; draw(); });
   window.addEventListener('appinstalled', () => { ev = null; set('installed'); draw(); });
   draw();
+  if (!standalone) setTimeout(async () => { if (ev) return; known = await probe(); if (known === true) set('installed'); if (!ev) draw(); }, 2500);
 })();

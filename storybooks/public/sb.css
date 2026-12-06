@@ -253,3 +253,4 @@ body.sb-text .sv, body.sb-text .sv-thumbs{display:none}
 .install-box p{margin:4px 0 0;font-size:14.5px}
 .install-box ol{margin:10px 0 0;padding-left:1.4em;font-size:14.5px}
 .install-box .ib-go{flex:none;background:var(--robe);color:var(--paper);font:inherit;font-weight:700;cursor:pointer;padding:8px 20px}
+.install-box .ib-why{margin-top:6px}.install-box .ib-why summary{cursor:pointer;color:inherit;opacity:.75}.install-box .ib-why p{margin:6px 0 0}
