@@ -99,7 +99,7 @@
         "mode": "file",
         "url": "hwp/DL-0057/DL-0057_1판.hwp"
       },
-      "reader": false,
+      "reader": true,
       "sources": [
         {
           "file": "pdf",
