@@ -52,6 +52,10 @@
    {
     "story": "011-Lakkhana.htm",
     "label": "11 Lakkhaṇa Jātaka"
+   },
+   {
+    "story": "012-Nigrodhamiga.htm",
+    "label": "12 Nigrodhamiga Jātaka"
    }
   ],
   "stories": {
@@ -989,6 +993,95 @@
      },
      {
       "img": "images/011-Lakkhana-20.jpg"
+     }
+    ]
+   },
+   "012-Nigrodhamiga.htm": {
+    "file": "012-Nigrodhamiga.htm",
+    "title": "12 Nigrodhamiga Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/012-Nigrodhamiga-01.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-02.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-03.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-04.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-05.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-06.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-07.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-08.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-09.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-10.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-11.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-12.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-13.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-14.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-15.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-16.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-17.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-18.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-19.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-20.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-21.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-22.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-23.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-24.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-25.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-26.jpg"
+     },
+     {
+      "img": "images/012-Nigrodhamiga-27.jpg"
      }
     ]
    }
