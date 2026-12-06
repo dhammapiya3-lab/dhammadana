@@ -1,108 +1,39 @@
-Rasavahini 02-The-Hunter 11 장
-Rasavahini 03-Three-Characters 15 장
-Rasavahini 04-The-Wise-Buddheni 11 장
-Rasavahini 06-The-Elder-Sarana 15 장
-Rasavahini 08-King-Mandhata 14 장
-Rasavahini 10-Rupadevi 15 장
-Rasavahini 11-King-Nandiya 11 장
-Rasavahini 12-A-Certain-Man 12 장
-Rasavahini 13-Prince-Visamaloma 14 장
-Rasavahini 15-The-Gracious-Tiger 15 장
-Rasavahini 18-Marutta-and-His-Dog 13 장
-Rasavahini 19-A-Drop-of-Water 12 장
-Rasavahini 20-The-Brahmin-Soma 11 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 385 개 / 한글판 이야기 374 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1144811바이트
-이야기 Rasavahini/02-The-Hunter {'pdf': 12344432, 'zip': 12067248, 'n': 11}
-이야기 Rasavahini/03-Three-Characters {'pdf': 15258777, 'zip': 14969513, 'n': 15}
-이야기 Rasavahini/04-The-Wise-Buddheni {'pdf': 13094998, 'zip': 12812478, 'n': 11}
-이야기 Rasavahini/06-The-Elder-Sarana {'pdf': 16135128, 'zip': 15854274, 'n': 15}
-이야기 Rasavahini/08-King-Mandhata {'pdf': 14563186, 'zip': 14283166, 'n': 14}
-이야기 Rasavahini/10-Rupadevi {'pdf': 15165665, 'zip': 14885691, 'n': 15}
-이야기 Rasavahini/11-King-Nandiya {'pdf': 13158990, 'zip': 12882054, 'n': 11}
-이야기 Rasavahini/12-A-Certain-Man {'pdf': 13121121, 'zip': 12843283, 'n': 12}
-이야기 Rasavahini/13-Prince-Visamaloma {'pdf': 13465731, 'zip': 13182346, 'n': 14}
-이야기 Rasavahini/15-The-Gracious-Tiger {'pdf': 14818498, 'zip': 14535654, 'n': 15}
-이야기 Rasavahini/18-Marutta-and-His-Dog {'pdf': 13401671, 'zip': 13121764, 'n': 13}
-이야기 Rasavahini/19-A-Drop-of-Water {'pdf': 11239717, 'zip': 10960007, 'n': 12}
-이야기 Rasavahini/20-The-Brahmin-Soma {'pdf': 14339327, 'zip': 14059902, 'n': 11}
-책 Rasavahini {'pdf': 269721082, 'pdfs': 30800730, 'zip': 269358471, 'stories': 20, 'n': 259}
-내려받기 파일: 14 묶음 새로 만듦
-글로 보기: 374 이야기
-18-Verses-2
-08-Light-of-Asia
-04-Kalavaliya-the-Treasurer
-34-Woodpecker
-20-The-Brahmin-Soma
-29-30-Escape-from-Samsara
-13-11
-08-Last-Years
-5-The-Complete-Emancipation-of-the-Elders
-22-Vasabha-to-Mahasena
-Traceback (most recent call last):
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 95, in <module>
-    main()
-    ~~~~^^
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 76, in main
-    res = list(ex.map(lambda i: one(slug, sf, i, sf in keep), imgs))
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 639, in result_iterator
-    yield _result_or_cancel(fs.pop())
-          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 311, in _result_or_cancel
-    return fut.result(timeout)
-           ~~~~~~~~~~^^^^^^^^^
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
-    return self.__get_result()
-           ~~~~~~~~~~~~~~~~~^^
-  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
-    raise self._exception
-  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
-    result = ctx.run(self.task)
-  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
-    return fn(*args, **kwargs)
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 76, in <lambda>
-    res = list(ex.map(lambda i: one(slug, sf, i, sf in keep), imgs))
-                                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 35, in one
-    data = get(url)
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 21, in get
-    raise err
-  File "/home/runner/work/dhammadana/dhammadana/pipeline/fetch_ocr.py", line 17, in get
-    with urllib.request.urlopen(req, timeout=120) as r:
-         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
-    return opener.open(url, data, timeout)
-           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 487, in open
-    response = self._open(req, data)
-  File "/usr/lib/python3.14/urllib/request.py", line 504, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-                              '_open', req)
-  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
-    result = func(*args)
-  File "/usr/lib/python3.14/urllib/request.py", line 1369, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-                        context=self._context)
-                        ^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/urllib/request.py", line 1321, in do_open
-    h.request(req.get_method(), req.selector, req.data, headers,
-    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-              encode_chunked=req.has_header('Transfer-encoding'))
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/http/client.py", line 1367, in request
-    self._send_request(method, url, body, headers, encode_chunked)
-    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/http/client.py", line 1378, in _send_request
-    self.putrequest(method, url, **skips)
-    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.14/http/client.py", line 1212, in putrequest
-    self._validate_path(url)
-    ~~~~~~~~~~~~~~~~~~~^^^^^
-  File "/usr/lib/python3.14/http/client.py", line 1312, in _validate_path
-    raise InvalidURL(f"URL can't contain control characters. {url!r} "
-                     f"(found at least {match.group()!r})")
-http.client.InvalidURL: URL can't contain control characters. '/Thupavamsa/images/SL-09-The Relic-Chamber-01-Original.jpg' (found at least ' ')
-Thupavamsa : 세 장 연속 못 받아 이 책 미리보기는 멈춤
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 374 편
+새 그림책 올림: New-Jataka/012-Nigrodhamiga-en 27 장
+새 그림책 올림: New-Jataka/012-Nigrodhamiga 27 장
+새 그림책: 올린 그림 54 장
+공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/012-Nigrodhamiga {'pdf': 22622952, 'zip': 22439238, 'n': 27}
+책 New-Jataka {'pdf': 254308161, 'pdfs': 45819466, 'zip': 254063001, 'stories': 12, 'n': 317}
+이야기 New-Jataka/012-Nigrodhamiga-en {'pdf': 22771579, 'zip': 22571637, 'n': 27}
+책 New-Jataka-en {'pdf': 254566477, 'pdfs': 46238322, 'zip': 254286927, 'stories': 12, 'n': 317}
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 376 이야기
+To https://github.com/dhammapiya3-lab/dhammadana
+ ! [rejected]        storybooks -> storybooks (fetch first)
+error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+Committer identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <runner@runnervm5g69j.gp5pq4lzi1xubbtpv3wytst3zd.gx.internal.cloudapp.net>) not allowed
+error: cannot pull with rebase: Your index contains uncommitted changes.
+error: Please commit or stash them.
