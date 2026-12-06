@@ -1,0 +1,601 @@
+[
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     90,
+     680,
+     158
+    ],
+    "ko": "증오에서 풀려나다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     341,
+     600,
+     384
+    ],
+    "ko": "약키니 깔리 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     24,
+     448,
+     61
+    ],
+    "ko": "안식처를 향한 필사의 도주",
+    "cover": [
+     248,
+     246,
+     238
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     64,
+     448,
+     171
+    ],
+    "ko": "젊은 어머니가 겁에 질린 얼굴로 갓난 아들을\n안고 제따와나 정사 문을 향해 달립니다.\n무서운 약키니가 바짝 뒤쫓는데, 또렷한 모습보다는\n어두운 빛깔의 소용돌이와 사나운 눈으로 보입니다.\n멀리 정사가 고요한 등불처럼 서 있습니다.",
+    "cover": [
+     248,
+     245,
+     237
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     38,
+     616,
+     82
+    ],
+    "ko": "\"이 아이를 드립니다. 목숨을 살려 주십시오.\"",
+    "cover": [
+     247,
+     248,
+     243
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     216,
+     93,
+     620,
+     187
+    ],
+    "ko": "법회에 이른 어머니는 고요히 앉으신 부처님 발치에\n아기를 내려놓습니다. 약키니는 문턱에서 멈춥니다.\n그곳의 깊은 고요가 사나운 기세를 막아 세웠습니다.\n문을 지키는 수마나 천신이 들어오지 못하게 막습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     24,
+     496,
+     61
+    ],
+    "ko": "아이 못 낳는 여인에게서 시작된 원한",
+    "cover": [
+     248,
+     246,
+     237
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     64,
+     464,
+     147
+    ],
+    "ko": "이야기는 지난 생에서 시작됩니다. 한 장자의 첫째 아내는\n아이를 못 낳아 버림받을까 두려워, 아이를 낳을 수 있는\n둘째 아내를 남편에게 들였습니다. 질투에 사로잡힌\n첫째 아내는 몰래 약을 써서 둘째 아내를 세 번 유산시켰습니다.",
+    "cover": [
+     246,
+     244,
+     232
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     142,
+     264,
+     158
+    ],
+    "ko": " ",
+    "cover": [
+     247,
+     244,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     38,
+     336,
+     82
+    ],
+    "ko": "잡아먹겠다는 서원",
+    "cover": [
+     247,
+     247,
+     243
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     96,
+     340,
+     320
+    ],
+    "ko": "세 번째 임신 때는 약이 유산시키지 못하고\n아이를 옆으로 걸리게 하여, 어머니는\n극심한 고통을 겪었습니다. 죽어 가며\n그녀는 강한 서원을 세웠습니다.\n\"이 생을 마치면 약키니로 태어나\n네 아이들을 잡아먹을 수 있기를.\"\n그녀는 같은 집에 고양이로 태어났고,\n경쟁자였던 아이 못 낳는 아내는 남편에게\n맞아 죽어 암탉으로 태어났습니다.",
+    "cover": [
+     244,
+     244,
+     240
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     24,
+     680,
+     62
+    ],
+    "ko": "생을 거듭하며 커지는 원한",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     376,
+     390,
+     435
+    ],
+    "ko": "고양이와 암탉 — 고양이(아이를 낳은 아내)가\n암탉의 알을 세 번 먹어 치웁니다. 죽기 전에\n암탉은 이번엔 고양이의 새끼를 먹겠다고 맹세합니다.",
+    "cover": [
+     246,
+     246,
+     240
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     374,
+     799,
+     446
+    ],
+    "ko": "표범과 암사슴 — 암탉은 표범(아이 못 낳는 아내)으로\n태어나 암사슴(아이를 낳은 아내)의 새끼를 거듭\n사냥해 죽입니다. 죽어 가는 암사슴은 복수할 힘을\n얻게 해 달라고 마지막으로 간절히 서원합니다.",
+    "cover": [
+     245,
+     245,
+     239
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     38,
+     344,
+     82
+    ],
+    "ko": "증오가 몸을 얻다",
+    "cover": [
+     246,
+     247,
+     242
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     96,
+     342,
+     322
+    ],
+    "ko": "마지막 생에서 두 사람은 지금의 대결에\n이릅니다. 암사슴은 힘센 약키니 깔리로,\n표범은 사왓티의 사람 여인으로\n태어났습니다. 여러 생 쌓인 증오에\n내몰린 약키니는 이미 그 여인이 낳은\n첫 두 아들을 잡아먹었습니다. 그래서\n여인은 셋째 아들을 안고 부처님께\n필사적으로 달아난 것입니다.",
+    "cover": [
+     243,
+     243,
+     237
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     22,
+     680,
+     70
+    ],
+    "ko": "\"어찌하여 증오에 증오로 갚느냐?\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     72,
+     720,
+     160
+    ],
+    "ko": "아난다 존자가 불러온 두 원수에게 부처님께서 직접 말씀하십니다.\n그들의 다툼이 오래된 되풀이임을 일러 주십니다. \"나 같은 부처를\n만나지 않았다면 그대들은 한 겁 동안 서로 증오를 품었으리라,\n뱀과 몽구스처럼… 까마귀와 올빼미처럼.\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     104,
+     168,
+     696,
+     294
+    ],
+    "ko": "이 세상에서 증오는 증오로\n결코 가라앉지 않는다. 증오 없음으로만 가라앉나니,\n이것은 영원한 진리이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     280,
+     310,
+     520,
+     338
+    ],
+    "ko": "(법구경 게송 5)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     30,
+     774,
+     66
+    ],
+    "ko": "움켜쥔 주먹이 풀리다",
+    "cover": [
+     248,
+     248,
+     244
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     320,
+     68,
+     774,
+     158
+    ],
+    "ko": "게송을 듣자 약키니의 분노가 녹아내리고,\n그녀는 깨달음의 첫 단계, 수다원과를 얻었습니다.\n부처님께서 어머니에게 이르십니다. \"그대의 아이를\n이 약키니에게 주어라.\" 어머니는 두려워 망설입니다.",
+    "cover": [
+     248,
+     248,
+     243
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     27,
+     528,
+     63
+    ],
+    "ko": "믿음의 행동, 북받치는 뉘우침",
+    "cover": [
+     248,
+     248,
+     243
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     65,
+     704,
+     129
+    ],
+    "ko": "어머니가 아이를 건네자 약키니는 해치지 않고 입 맞추고 어루만진 뒤\n살며시 돌려줍니다. 분노가 사라진 그녀는 울기 시작합니다. 화가 나서가\n아니라, 뉘우침과 이제 어찌 살지 모르는 막막함 때문입니다.",
+    "cover": [
+     247,
+     247,
+     241
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     26,
+     600,
+     64
+    ],
+    "ko": "원수에서 수호자로",
+    "cover": [
+     246,
+     245,
+     241
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     67,
+     774,
+     165
+    ],
+    "ko": "부처님께서는 어머니에게 약키니를 집으로 데려가 돌보라고 이르십니다. 그 보답으로\n약키니는 앞을 내다보는 힘으로 그 집 농사가 잘되도록 돕습니다. \"올해는 비가 많이 올 테니\n마른 땅에 심으세요. 올해는 가물 테니 젖은 땅에 심으세요.\"",
+    "cover": [
+     245,
+     244,
+     240
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     21,
+     560,
+     56
+    ],
+    "ko": "모두를 위한 축복",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     94,
+     58,
+     706,
+     149
+    ],
+    "ko": "곧 온 마을 사람들이 약키니를 공경하러 옵니다. 그녀는 마을의 모든 농작물을\n지켜 주며 자비로운 신이 됩니다. 마을 사람들은 그녀에게 많은 공물을 바치고,\n그녀는 '여덟 가지 산가지 공양'을 세웁니다. 원전에 따르면 이 공양의 전통은\n\"오늘날까지도 이어지고 있다\"고 합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-04-Yakkhini-Kali-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     109,
+     672,
+     181
+    ],
+    "ko": "이것은 영원한 진리이다.",
+    "cover": [
+     249,
+     248,
+     244
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     184,
+     314,
+     616,
+     381
+    ],
+    "ko": "\"증오는 증오로 가라앉지 않는다…\n증오 없음으로만 가라앉는다.\"",
+    "cover": [
+     249,
+     248,
+     244
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
