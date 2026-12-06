@@ -445,6 +445,13 @@ body = ''
 for n in order:
     body += f"=== {n}쪽 ===\n\n" + '\n\n'.join(pages[n]) + '\n\n'
 body = body.rstrip() + '\n'
+# 교정 (운영자 요청 2026-12-07 — 원문 오자, 사이트 본문만; 한글 파일은 그대로)
+FIXES = [('업의 생성이입니다', '업의 생성입니다'),      # 112쪽
+         ('[觸,, phassa]', '[觸, phassa]'),           # 152쪽
+         ('- 6. 좌선, 경행, 와선, 일상의 알아차림\u2024 59', '- 6. 좌선\u2024경행\u2024와선\u2024일상의 알아차림\u2024 59')]   # 7쪽 차례 — 인쇄본(PDF)대로 가운뎃점 (운영자 결정)
+for a, b_ in FIXES:
+    assert body.count(a) == 1, a
+    body = body.replace(a, b_)
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
 json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': IMAGES, 'say': SAY, 'body': body}, open(out, 'w'), ensure_ascii=False, indent=1)
 print('장', len(chapters), '소제목(목차)', len(subs), '## 전체', len(heads), '쪽', len(order), '각주', len(FNTXT), '→', out)
