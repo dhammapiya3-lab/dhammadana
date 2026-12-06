@@ -1,0 +1,12 @@
+# 원작 그림책 번역 도구 (Claude 작업용)
+
+스킬 `storybooks-translate-story`·`storybooks-review-rounds` 가 쓰는 도구. 자세한 순서는 스킬에 있음.
+
+- `paths.py` — 작업 폴더 자리(SB=storybooks-src, REV=storybooks-review 원본 그림). 기본 /home/claude/sb, /home/claude/rev
+- `mont.py 책 이야기` — 원본 그림을 두 장씩 1000px 몽타주로(/tmp/x/oN.jpg). 번역 대본의 좌표는 이 몽타주 기준(M()이 800px 로 바꿈)
+- `common.py` — 대본용 도구: S·SL(밝은 덮개)·D(어두운 덮개)·X(덮기만)·M(좌표)·run()
+- `build.py`·`auto.py` — 번역 파일(ko/<책>/<이야기>.json) 만들기 + 미리보기(/tmp/pv/<이야기>/)
+- `pvg.py 이야기` — 미리보기를 네 장씩 모아 보기(/tmp/x/gN.jpg)
+- `engscan.py 책 이야기` — 글자 인식으로 남은 영어 찾기(일부러 둔 빠알리 게송은 걸림 — 무시)
+- `qa.py 이야기 책` — render.py 자동 검수 결과
+- `examples/` — 실제로 쓴 대본 보기
