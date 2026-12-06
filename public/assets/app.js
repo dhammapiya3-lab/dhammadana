@@ -2843,48 +2843,81 @@ function initAccount() {
 // 인터넷 없이 읽기 (서비스 워커)
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('/sw.js').catch(() => {});
 
-/* ---------- 앱으로 설치하기 안내 (운영자 요청, 2026-11-09) ----------
-   처음 오신 분에게만 아래쪽에 작게 보이고, '닫기'나 설치를 하면 다시 보이지 않음.
-   안드로이드·컴퓨터(크롬·엣지·삼성 인터넷): 누르면 바로 설치 창 / 아이폰·아이패드: '홈 화면에 추가' 방법 안내 */
+/* ---------- '홈 화면에 추가'(앱처럼 설치) 안내 (운영자 요청, 2026-11-09 · 휴대폰에도 2026-12-06 — 빠알리어 공부 사이트 방식) ----------
+   처음 오신 분께 한 번 안내 창. 크롬·엣지·삼성 인터넷(컴퓨터·안드로이드)은 브라우저의 '설치할 수 있음' 신호가 온 뒤 0.3초에 '지금 추가'로,
+   신호를 보내지 않는 아이폰·카카오톡 등 앱 안 브라우저는 화면이 뜨면 '방법 보기'로. 기록 dd-install-off: true = 안내를 봄, 'installed' = 설치함
+   (설치했다가 지워서 신호가 다시 오면 한 번 더). 내 서재 맨 아래 '📲 앱 설치' 칸에서 언제든 다시. 자세한 것은 docs/guides/install-app.md */
 (() => {
-  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  const ios = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  // 컴퓨터에서만 안내 (운영자 요청, 2026-11-10: 휴대폰·태블릿은 갤럭시 자동 차단 등으로 헷갈려서 안내하지 않음)
-  if (ios || /Android|Mobile|Tablet|SamsungBrowser/i.test(navigator.userAgent)) { const bx = $('#installBox'); if (bx) bx.remove(); return; }
+  const ua = navigator.userAgent;
+  const dev = inApp() ? 'inapp' : (/iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) ? 'ios'
+    : /SamsungBrowser/i.test(ua) ? 'samsung' : /Android/i.test(ua) ? 'android' : 'desktop';
+  const pc = dev === 'desktop';
+  const standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (standalone) store.set('install-off', 'installed');  // 앱으로 열렸으면 설치한 것으로 (지운 뒤 브라우저로 오면 다시 안내)
+  const STEPS = {
+    ios: ['사파리(Safari)로 이 사이트를 엽니다.', '화면 아래(아이패드는 위)의 공유 단추 □↑ 를 누릅니다. 안 보이면 ··· 를 먼저 누르세요.', '메뉴를 조금 내려 ‘홈 화면에 추가’를 누릅니다.', '오른쪽 위 ‘추가’를 누르면 끝입니다.'],
+    android: ['크롬(Chrome)으로 이 사이트를 엽니다.', '오른쪽 위 점 세 개 ⋮ 를 누릅니다.', '‘홈 화면에 추가’ 또는 ‘앱 설치’를 누릅니다.', '‘설치’(또는 ‘추가’)를 누르면 끝입니다.'],
+    samsung: ['삼성 인터넷으로 이 사이트를 엽니다.', '화면 아래 메뉴 ≡ 를 누르고 ‘현재 페이지 추가’ → ‘홈 화면’을 누릅니다.', '‘앱스 화면에 추가’로 넣으면 아이콘이 홈 화면이 아니라 앱 목록에 생겨요(몇 초~1분 걸릴 수 있어요). 앱 목록에서 꾹 눌러 홈 화면으로 끌어 놓으면 됩니다.', '갤럭시의 ‘보안 위험 자동 차단’이 켜져 있으면 ‘앱 설치’는 막히지만, 위의 ‘현재 페이지 추가 → 홈 화면’은 막히지 않아요.'],
+    inapp: ['지금은 카카오톡 같은 앱 안에서 열려 있어 홈 화면에 추가할 수 없어요.', '오른쪽 위(또는 아래) 메뉴에서 ‘다른 브라우저로 열기’를 누릅니다.', '아이폰은 사파리, 안드로이드는 크롬이나 삼성 인터넷으로 연 뒤 다시 해 보세요.'],
+    desktop: ['크롬이나 엣지로 이 사이트를 엽니다.', '주소창 오른쪽의 설치 아이콘(모니터에 ↓ 모양)을 누릅니다.', '아이콘이 없으면 오른쪽 위 메뉴 ⋮ → ‘전송, 저장, 공유’ → ‘페이지를 앱으로 설치’를 누릅니다.', '이미 설치했다면 주소창 오른쪽 ‘앱에서 열기’ 아이콘이나 바탕화면·시작 메뉴의 ‘법보시 도서관’으로 여세요.']
+  };
+  const stepsHtml = () => `<ol class="ib-steps">${STEPS[dev].map(s => `<li>${s}</li>`).join('')}</ol>`;
+  const where = pc ? '바탕화면·시작 메뉴' : '휴대폰 첫 화면';
+  const note = '<p class="ib-later small">기록·내 서재는 브라우저와 앱이 따로 저장할 수 있어요. 이어 보려면 앱에서도 로그인하세요.</p>';
   let ev = null;
-  const guideText = () => {
-    const mob = /Android/i.test(navigator.userAgent), sam = /SamsungBrowser/i.test(navigator.userAgent);
-    return sam ? '아래쪽 <b>⋮(또는 ≡) 메뉴 → ‘현재 페이지 추가’ → ‘홈 화면’</b>을 누르세요. 홈 화면에 도서관 아이콘이 생겨요. (갤럭시의 ‘보안 위험 자동 차단’이 켜져 있으면 ‘앱 설치’는 ‘안전하지 않은 앱 설치 차단됨’으로 막히지만, 이 방법은 막히지 않아요.)'
-      : ios ? '아래쪽(아이패드는 위쪽)의 <b>공유 단추 □↑</b>를 누르고 → <b>‘홈 화면에 추가’</b>를 고르세요. 그러면 홈 화면에 도서관 아이콘이 생겨요.'
-      : mob ? '브라우저 오른쪽 위 <b>⋮ 메뉴</b> → <b>‘앱 설치’</b> 또는 <b>‘홈 화면에 추가’</b>를 누르세요.'
-      : '이 컴퓨터에 <b>이미 설치되어 있으면</b> 설치 창이 뜨지 않아요 — 주소창 오른쪽의 <b>‘앱에서 열기’ 아이콘</b>이나 바탕화면·시작 메뉴의 <b>‘법보시 도서관’</b>으로 여세요. 아직 설치하지 않았다면 오른쪽 위 <b>⋮ 메뉴 → ‘전송, 저장, 공유’ → ‘페이지를 앱으로 설치’</b>를 누르세요.';
+  // 설치 창을 띄워 보고 → true: 설치함 / 안 뜨거나 취소하면 false (따라 할 순서를 보여 줌)
+  const tryInstall = async () => {
+    if (!ev) return false;
+    const e0 = ev; ev = null;
+    try { await e0.prompt(); const r = await e0.userChoice; return !!(r && r.outcome === 'accepted'); } catch (e) { return false; }
   };
-  // 설치 창을 띄워 보고, 안 뜨거나 취소하면 메뉴로 설치하는 방법을 보여 줌 → true: 설치함
-  const tryInstall = async showGuide => {
-    if (ev && !/SamsungBrowser/i.test(navigator.userAgent)) { const e0 = ev; ev = null; try { await e0.prompt(); const r = await e0.userChoice; if (r && r.outcome === 'accepted') return true; } catch (e) {} }
-    showGuide(guideText()); return false;
-  };
-  const off = () => { store.set('install-off', true); const b = $('#installBar'); if (b) b.remove(); };
-  // 내 서재의 '앱 설치' 칸 (운영자 요청, 2026-11-10): 처음 안내 띠를 닫았어도 여기서 설치.
-  // 브라우저가 '설치할 수 있다'고 알려 줄 때(beforeinstallprompt)만 단추가 생김 → 이미 설치한 컴퓨터에는 안 보이고, 앱을 지우면 다시 보임
+  const installed = () => store.set('install-off', 'installed');
+
+  // ① 내 서재 맨 아래 '📲 앱 설치' 칸 — 모든 기기
   const box = $('#installBox');
-  const showBox = () => {
-    if (!box || standalone || $('#ibBox')) return;
-    box.innerHTML = `<div class="install-box"><div><b>📲 앱으로 설치하기</b><p class="small muted ib-t">바탕화면·시작 메뉴에서 바로 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p></div><button class="btn" id="ibBox">앱 설치</button></div>`;
-    $('#ibBox').onclick = () => tryInstall(t => { $('.ib-t', box).innerHTML = t; }).then(ok => { if (ok) { box.innerHTML = '<p class="note">설치했습니다. 바탕화면·시작 메뉴의 ‘법보시 도서관’으로 여세요.</p>'; off(); } });
+  const drawBox = () => {
+    if (!box) return;
+    if (standalone || (store.get('install-off', false) === 'installed' && !ev)) {
+      box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치됨 ✅' : '📲 홈 화면에 추가됨 ✅'}</b><p class="small muted">${pc ? '바탕화면·시작 메뉴의 ‘법보시 도서관’ 아이콘으로 여세요.' : '휴대폰 첫 화면의 도서관 아이콘으로 여세요.'}</p></div></div>`;
+      return;
+    }
+    box.innerHTML = `<div class="install-box"><div><b>${pc ? '💻 앱으로 설치하기' : '📲 홈 화면에 추가'}</b><p class="small muted ib-t">${where}에서 바로 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p><div class="ib-more"></div></div><button class="btn" id="ibBox">${ev ? '지금 추가' : '방법 보기'}</button></div>`;
+    $('#ibBox').onclick = async () => {
+      if (ev && await tryInstall()) { installed(); drawBox(); return; }
+      $('.ib-more', box).innerHTML = stepsHtml() + note; const b = $('#ibBox'); if (b) b.remove();
+    };
   };
-  const barOk = !(standalone || store.get('install-off', false) || inApp() || /^\/(admin|read|study|mynotes)\b/.test(location.pathname));
-  const show = () => {
-    if (!barOk || $('#installBar')) return;
-    const b = document.createElement('div'); b.id = 'installBar'; b.className = 'install-bar'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', '앱으로 설치하기');
-    b.innerHTML = `<span class="ib-t">📲 이 도서관을 휴대폰·컴퓨터에 <b>앱처럼 설치</b>하면 홈 화면에서 바로 열고, 읽은 책은 인터넷 없이도 볼 수 있어요.</span><span class="ib-b"><button class="btn" id="ibGo">설치하기</button><button class="tbtn" id="ibNo">닫기</button></span>`;
+  drawBox();
+
+  // ② 처음 방문 안내 창 — 한 번만 (읽기·관리자·학습 자료실·내 서재·단순 화면에서는 띄우지 않음)
+  const placeOk = () => !(standalone || document.body.classList.contains('simple-ui') || /^\/(admin|read|study|mynotes|archive|simple|account)\b/.test(location.pathname));
+  let tm = 0;
+  const show = direct => {
+    if ($('#installBar')) return;
+    store.set('install-off', true);
+    const b = document.createElement('div'); b.id = 'installBar'; b.className = 'install-bar'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-labelledby', 'ibTitle');
+    b.innerHTML = `<p class="ib-h" id="ibTitle">${pc ? '💻 법보시 도서관을 앱으로 설치할까요?' : '📲 법보시 도서관을 홈 화면에 추가할까요?'}</p>
+      <p class="ib-t">${where}에 아이콘을 만들어 두면 앱처럼 한 번에 열고, 한 번 읽은 책은 인터넷 없이도 볼 수 있어요.</p>
+      <div class="ib-more"></div>
+      <p class="ib-later small">나중에 하셔도 돼요. <b>내 서재 → 맨 아래 ‘📲 ${pc ? '앱 설치' : '홈 화면에 추가'}’</b>에서 언제든 할 수 있어요.</p>
+      <span class="ib-b"><button class="tbtn" id="ibNo">나중에</button><button class="btn" id="ibGo">${direct ? '지금 추가' : '방법 보기'}</button></span>`;
     document.body.appendChild(b);
-    $('#ibNo').onclick = off;
-    $('#ibGo').onclick = () => tryInstall(t => { $('.ib-t', b).innerHTML = t + ' 이미 설치하셨다면 이 안내는 닫으셔도 돼요.'; const g = $('#ibGo'); if (g) g.remove(); }).then(ok => ok && off());
+    const close = () => b.remove();
+    $('#ibNo').onclick = close;
+    $('#ibGo').onclick = async () => {
+      if (direct && await tryInstall()) { installed(); close(); return; }
+      $('.ib-more', b).innerHTML = stepsHtml(); $('#ibGo').remove(); $('#ibNo').textContent = '닫기';
+    };
   };
-  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); ev = e; show(); showBox(); });
-  window.addEventListener('appinstalled', () => { off(); if (box) box.innerHTML = '<p class="note">설치했습니다. 홈 화면의 도서관 아이콘으로 여세요.</p>'; });
-  if (ios && /Safari/i.test(navigator.userAgent) && !/CriOS|FxiOS|EdgiOS/i.test(navigator.userAgent)) setTimeout(show, 1500);
+  const signalDev = dev === 'desktop' || dev === 'android' || dev === 'samsung';
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); ev = e; drawBox();
+    const st = store.get('install-off', false);
+    if (!placeOk() || (st && st !== 'installed')) return;   // 안내를 본 기기는 다시 안 띄움, 설치했다가 지운 기기('installed' + 신호)는 한 번 더
+    clearTimeout(tm); tm = setTimeout(() => show(true), 300);
+  });
+  window.addEventListener('appinstalled', () => { ev = null; installed(); const b = $('#installBar'); if (b) b.remove(); drawBox(); });
+  if (!signalDev && placeOk() && !store.get('install-off', false)) setTimeout(() => show(false), 300);  // 아이폰·앱 안 브라우저: 신호가 없으니 화면이 뜨면 바로
 })();
 if ('speechSynthesis' in window) speechSynthesis.addEventListener && speechSynthesis.addEventListener('voiceschanged', () => { const v = $('#ttsVoice'); if (v) v.innerHTML = voiceOptions(ttsOpt().voice); });
 const SIMPLE_UI = document.body.classList.contains('simple-ui');  // 단순 화면에는 머리·재생기가 없음
