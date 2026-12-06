@@ -1,11 +1,47 @@
-Thupavamsa IN-01-The-Aspiration 13 장
+Rasavahini 01-King-Dhammasondaka 12 장
+Rasavahini 02-The-Hunter 11 장
+Rasavahini 03-Three-Characters 15 장
+Rasavahini 04-The-Wise-Buddheni 11 장
+Rasavahini 06-The-Elder-Sarana 15 장
+Rasavahini 07-Queen-Vessamitta 15 장
+Rasavahini 08-King-Mandhata 14 장
+Rasavahini 09-Merchant-Buddhavamma 14 장
+Rasavahini 10-Rupadevi 15 장
+Rasavahini 11-King-Nandiya 11 장
+Rasavahini 12-A-Certain-Man 12 장
+Rasavahini 13-Prince-Visamaloma 14 장
+Rasavahini 14-Princess-Kancanadevi 11 장
+Rasavahini 15-The-Gracious-Tiger 15 장
+Rasavahini 16-Deliverance-and-Gratitude 15 장
+Rasavahini 17-Ingratitude 13 장
+Rasavahini 18-Marutta-and-His-Dog 13 장
+Rasavahini 19-A-Drop-of-Water 12 장
+Rasavahini 20-The-Brahmin-Soma 11 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 73 개 / 한글판 이야기 377 편
+R2 에 올림: 545 개 / 한글판 이야기 377 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1561787바이트
-이야기 Thupavamsa/IN-01-The-Aspiration {'pdf': 16033345, 'zip': 15780111, 'n': 13}
-책 Thupavamsa {'pdf': 16029339, 'pdfs': 1711168, 'zip': 15780357, 'stories': 1, 'n': 13}
-내려받기 파일: 2 묶음 새로 만듦
+공개 주소 확인: 200 1273892바이트
+이야기 Rasavahini/01-King-Dhammasondaka {'pdf': 12502386, 'zip': 12221784, 'n': 12}
+이야기 Rasavahini/02-The-Hunter {'pdf': 12369429, 'zip': 12092244, 'n': 11}
+이야기 Rasavahini/03-Three-Characters {'pdf': 15263964, 'zip': 14974700, 'n': 15}
+이야기 Rasavahini/04-The-Wise-Buddheni {'pdf': 13123129, 'zip': 12840609, 'n': 11}
+이야기 Rasavahini/06-The-Elder-Sarana {'pdf': 16263186, 'zip': 15982331, 'n': 15}
+이야기 Rasavahini/07-Queen-Vessamitta {'pdf': 18994569, 'zip': 18711160, 'n': 15}
+이야기 Rasavahini/08-King-Mandhata {'pdf': 14640141, 'zip': 14360120, 'n': 14}
+이야기 Rasavahini/09-Merchant-Buddhavamma {'pdf': 12973377, 'zip': 12690616, 'n': 14}
+이야기 Rasavahini/10-Rupadevi {'pdf': 15174111, 'zip': 14894137, 'n': 15}
+이야기 Rasavahini/11-King-Nandiya {'pdf': 13164161, 'zip': 12887225, 'n': 11}
+이야기 Rasavahini/12-A-Certain-Man {'pdf': 13127409, 'zip': 12849571, 'n': 12}
+이야기 Rasavahini/13-Prince-Visamaloma {'pdf': 13598725, 'zip': 13315340, 'n': 14}
+이야기 Rasavahini/14-Princess-Kancanadevi {'pdf': 13381431, 'zip': 13098882, 'n': 11}
+이야기 Rasavahini/15-The-Gracious-Tiger {'pdf': 14892416, 'zip': 14609572, 'n': 15}
+이야기 Rasavahini/16-Deliverance-and-Gratitude {'pdf': 15224696, 'zip': 14940164, 'n': 15}
+이야기 Rasavahini/17-Ingratitude {'pdf': 12799777, 'zip': 12521387, 'n': 13}
+이야기 Rasavahini/18-Marutta-and-His-Dog {'pdf': 13528592, 'zip': 13248685, 'n': 13}
+이야기 Rasavahini/19-A-Drop-of-Water {'pdf': 11259087, 'zip': 10979377, 'n': 12}
+이야기 Rasavahini/20-The-Brahmin-Soma {'pdf': 14452865, 'zip': 14173440, 'n': 11}
+책 Rasavahini {'pdf': 271166934, 'pdfs': 30906558, 'zip': 270804319, 'stories': 20, 'n': 259}
+내려받기 파일: 20 묶음 새로 만듦
 글로 보기: 377 이야기
 18-Verses-2
 08-Light-of-Asia
