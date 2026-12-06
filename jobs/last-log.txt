@@ -1,11 +1,15 @@
-Dhammapada 01-04 14 장
+Rasavahini 06-The-Elder-Sarana 15 장
+Rasavahini 10-Rupadevi 15 장
+Rasavahini 11-King-Nandiya 11 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 75 개 / 한글판 이야기 374 편
+R2 에 올림: 129 개 / 한글판 이야기 374 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 455125바이트
-이야기 Dhammapada/01-04 {'pdf': 7870275, 'zip': 7596339, 'n': 14}
-책 Dhammapada {'pdf': 25714258, 'pdfs': 3669911, 'zip': 25444841, 'stories': 4, 'n': 60}
-내려받기 파일: 2 묶음 새로 만듦
+공개 주소 확인: 200 1227658바이트
+이야기 Rasavahini/06-The-Elder-Sarana {'pdf': 16135128, 'zip': 15854274, 'n': 15}
+이야기 Rasavahini/10-Rupadevi {'pdf': 15152115, 'zip': 14872141, 'n': 15}
+이야기 Rasavahini/11-King-Nandiya {'pdf': 13158990, 'zip': 12882054, 'n': 11}
+책 Rasavahini {'pdf': 269608934, 'pdfs': 30796944, 'zip': 269246323, 'stories': 20, 'n': 259}
+내려받기 파일: 4 묶음 새로 만듦
 글로 보기: 374 이야기
 18-Verses-2
 08-Light-of-Asia
