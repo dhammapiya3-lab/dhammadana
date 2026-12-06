@@ -21,6 +21,7 @@
 - 판권지의 누리집 주소 'http://www.vipassanacenter.com' 은 한글 파일 글상자(GShapeObjectControl) 안 글이라 따로 읽어 E-mail 줄 끝에.
 - 왼쪽 여백을 둔 인용 묶음(78~79쪽 8정도 설명, 136~140쪽 딸의 편지·답장, 174~175쪽 사과 이야기, 204~205쪽 관상 책 인용 — 한글 파일 문단 왼쪽 여백 > 0)은 '++ '.
 - 구분 막대 '｜' 는 ' | ' 로(지침), 한컴 글꼴 안 글자 U+F0854·U+F0855 는 『 』 로.
+- 운영자가 정한 고침(2026-12-07, 끝의 FIXES): '․'(U+2024) 26곳 → '·', 12쪽 차례 '미안마에는' → '미얀마에는'.
 - 굵게 **…** 는 한글 파일 글자 모양대로. 글자는 한글 파일 그대로 (U+3000·탭은 빈칸, 두 칸 넘는 빈칸은 한 칸, 줄 끝 빈칸은 뺌).
 """
 import sys, os, re, json, bisect, collections
@@ -202,6 +203,10 @@ for n in order:
     lab = f'{n}쪽' if PMIN <= n <= PMAX else ''
     body += f"=== {lab} ===\n\n" + '\n\n'.join(pages[n]) + '\n\n'
 body = body.rstrip() + '\n'
+# 운영자가 정한 고침 (2026-12-07): 가운뎃점으로 쓴 '․'(U+2024, 26곳 — 사이트 글꼴에서 마침표처럼 보임) → '·', 인쇄된 차례의 오자
+FIXES = [('\u2024', '·', 26), ('- 미안마에는 49제가 없다 | 229', '- 미얀마에는 49제가 없다 | 229', 1)]
+for a, b_, k in FIXES:
+    assert body.count(a) == k, (a, body.count(a)); body = body.replace(a, b_)
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
 json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [], 'body': body}, open(out, 'w'), ensure_ascii=False, indent=1)
 print('장', len(chapters), '소제목', len(subs), '쪽', len(order), '→', out)
