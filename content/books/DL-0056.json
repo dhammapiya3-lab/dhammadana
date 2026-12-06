@@ -88,10 +88,10 @@
         "created": ""
       },
       "hwp": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "hwp/DL-0056/DL-0056_초판.hwp"
       },
       "reader": false,
       "sources": [
