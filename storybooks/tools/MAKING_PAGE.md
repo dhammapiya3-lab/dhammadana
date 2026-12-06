@@ -1,6 +1,6 @@
 # 그림책 '만든 방법 · 프롬프트 공개' 쪽 넣기 — 지침·매뉴얼
 
-storybooks.dhammadana.kr 책 화면의 **'이 그림책을 만든 방법 · 프롬프트 공개 →'** 단추와 `/<책>/making/` 쪽을 넣는 방법입니다. (운영자 요청 2026-11-21·22, 정리 2026-12-06)
+storybooks.dhammadana.kr 책 화면의 **'이 그림책을 만든 방법 · 프롬프트 공개 →'** 단추와 `/<책>/making/` 쪽을 넣는 방법입니다. (운영자 요청 2026-11-21·22, 정리 2026-12-06, 풀이 표준 표 2026-12-06)
 
 ## 1. 어떻게 움직이나
 
@@ -32,6 +32,27 @@ storybooks.dhammadana.kr 책 화면의 **'이 그림책을 만든 방법 · 프�
    - 용어: 육계(uṣṇīṣa), 벽지불, 보살, 테라와다 비구·비구니, 겉가사, 닉가히따(niggahīta) — 이미 쓴 쪽들과 같게.
    - 그림 양식 이름은 풀어 준다: '마두바니 그림(인도 비하르 지방의 민화)', '란나 벽화', '깐디 시대 그림'.
    - 원문에 없는 내용은 더하지 않는다. 뜻이 애매하면 운영자에게 묻는다.
+   - **자주 나오는 프롬프트 문장은 아래 표의 풀이를 그대로 쓴다** (2026-12-06, 법구경 쪽이 다른 말투로 풀려 있던 것을 맞추며 정함). 새 문장은 표의 말투('~할 것.')를 따르고, 새로 정한 풀이는 이 표에 더한다.
+
+     | 프롬프트 문장 | 우리말 풀이 |
+     |---|---|
+     | The slides should be more figurative and less abstract. | 추상적이기보다 구체적인 그림으로 할 것. |
+     | Keep text away from the edges. | 글은 가장자리에서 떨어뜨려 둘 것. |
+     | Always add a patterned border to the slide, around 8% of canvas size, and keep text and text boxes away from the edges. | 슬라이드마다 화면 크기의 8% 안팎으로 무늬 테두리를 두르고, 글과 글 상자는 가장자리에서 떨어뜨려 둘 것. |
+     | A maximum of N words on each slide. | 슬라이드마다 글은 많아야 N낱말. |
+     | There should be consistency in the appearance of the characters. | 인물들의 생김새가 처음부터 끝까지 한결같을 것. |
+     | Householders and others / everyone else should be Indians. | 재가자와 그 밖의 (모든) 사람은 인도 사람으로 그릴 것. |
+     | Monks and nuns should dress like Theravāda monks and nuns, with shaved, uncovered heads, orange robes. | 비구와 비구니는 테라와다 비구·비구니처럼 입힐 것 — 머리를 깎아 가리지 않고, 주황색 가사. |
+     | Nuns should also have their right shoulder covered by a blouse under their outer robe. | 비구니는 겉가사 안에 입은 웃옷으로 오른쪽 어깨도 가릴 것. |
+     | The Buddha should always have his uṣṇiṣa. | 부처님께는 늘 육계(uṣṇīṣa)가 있을 것. |
+     | The Buddha and Paccekabuddhas should always have a uṣṇiṣa and black curly hair. | 부처님과 벽지불께는 늘 육계(uṣṇīṣa)와 검은 곱슬머리가 있을 것. |
+     | The Bodhisatta should look like an ordinary person/animal, he should not have Buddha markings yet. | 보살은 평범한 사람이나 동물로 그리고, 아직 부처님의 상호를 갖추지 않게 할 것. |
+     | Use the correct diacritics only with fonts that support Sanskrit transliteration, unicode compliant. | 발음 기호는 산스끄리뜨 로마자 표기를 지원하는(유니코드에 맞는) 글꼴에서만 바르게 쓸 것. |
+     | Use dot over m (ṁ) for niggahīta. | 닉가히따(niggahīta)는 점이 위에 찍힌 m(ṁ)으로 쓸 것. |
+     | Monastics should never / not have any markers on their forehead(s). | 출가자의 이마에는 어떤 표시도 그리지 말 것. |
+     | Use watercolour style. | 수채화 양식으로 그릴 것. |
+
+     원문의 'uṣṇiṣa'(i 위 줄 없음)는 프롬프트에서는 그대로 두고, 풀이에서는 바른 표기 uṣṇīṣa 로 쓴다. 맞춰 볼 때는 `making_page.py spec <책>` 으로 책마다 풀이를 뽑아 같은 문장끼리 비교한다.
 3. 이 책 부분의 첫 문장은 늘 같은 틀: '「책」 역시 아래와 같은 방법으로 만들어졌으며, 프롬프트만 「책」에 맞게 바뀌었습니다. 「책」 프롬프트는 다음과 같습니다.' — 도구가 만든다. 책 이름은 `ko.json` 의 우리말 책 제목, 길면 `short:` 로 짧은 이름.
 4. 원작 안내 부분(lead·노트북 사용법·그림 11장·원문 주소·라이선스)은 고치지 않는다. 안내 번역을 고쳐야 하면 `After-Awakening.html` 하나만 고치고 '나·다' 책은 스펙으로 다시 만든다('라' 책은 다시 복사).
 5. 운영자가 준 원작자 설명 원문(영어)이 있으면 `after` 칸에 `<p class="muted">원문 설명: …</p>` 로 둔다(Foremost-Laywomen 처럼).
