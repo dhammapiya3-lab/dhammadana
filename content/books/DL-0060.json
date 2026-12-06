@@ -10,7 +10,9 @@
   "country": [
     "한국"
   ],
-  "trad_set": [],
+  "trad_set": [
+    "myanmar-etc"
+  ],
   "trad_none": false,
   "provider": "happyforest",
   "press": false,
@@ -121,10 +123,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0060/DL-0060_개정판.pdf"
+        "url": "pdf/DL-0060/DL-0060_개정판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
@@ -145,10 +147,10 @@
         "created": ""
       },
       "hwp": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "hwp/DL-0060/DL-0060_개정판.hwp"
+        "url": "hwp/DL-0060/DL-0060_개정판.hwp",
+        "site": "",
+        "created": ""
       },
       "reader": false,
       "sources": [
