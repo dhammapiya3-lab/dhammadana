@@ -14,6 +14,8 @@
 - 장: 차례(%% 한 화면, 쪽 번호가 인쇄되지 않아 줄마다 글 그대로 — 단계 표시 없음) · 본문(글 192편 가운데 본문에 있는 182편,
   'N. 제목' 굵은 줄은 '## ' 소제목 + 읽기 목차 아랫단계). 본문 장 이름 '본문'은 일반 이름(인쇄된 장 제목이 없음).
 - 굵게: 한글 파일에서 굵은 글은 책 제목·'차례'·글 제목뿐 — 모두 '## ' 이거나 뺀 것이라 ** 표시 없음.
+- 차례 줄 4곳은 운영자 결정(2026-12-07)으로 본문 제목에 맞춤: '92. 잘못된 것'→'92. 잘못', '104. 맞춤'→'104. 눈 맞춤',
+  '136. 정신병환자와 미아'→'136. 정신질환자와 미아', '184. 城'→'184. 성(城)' (TOC_FIX). '190. 새로운 법法'은 그대로(운영자 결정).
 - U+00A0 는 빈칸으로, 줄 앞뒤 빈칸은 빼고 줄 가운데 여러 칸 빈칸은 한 칸.
 """
 import sys, os, re, json, bisect, collections
@@ -85,6 +87,8 @@ def add(n, s, kind=None, title=None):
         a = re.sub(r'^(## |%% )', '', s).strip()[:20]
         (chapters if kind == 'ch' else subs).append((title or re.sub(r'^## ', '', s).strip(), n, len(pages[n]) - 1, a))
 
+TOC_FIX = {'92. 잘못된 것': '92. 잘못', '104. 맞춤': '104. 눈 맞춤',
+           '136. 정신병환자와 미아': '136. 정신질환자와 미아', '184. 城': '184. 성(城)'}
 TITLE = '물 위에 떠있는 공처럼(개정판/2009)'
 assert clean(P[0]['t']) == TITLE
 heads, toc_rows = [], []
@@ -99,7 +103,7 @@ while i < len(P):
     if pt == '차례' and q['bold']:
         add(n, '## 차례', 'ch', '차례'); i += 1; continue
     if not heads and not q['bold']:      # 차례 줄
-        toc_rows.append(pt); i += 1; continue
+        toc_rows.append(TOC_FIX.get(pt, pt)); i += 1; continue
     if q['bold']:                        # 글 제목
         assert re.match(r'\d+\. ', pt), (i, pt)
         flush()
