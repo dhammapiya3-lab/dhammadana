@@ -6,9 +6,14 @@
   "byline": "비구 보디 지음",
   "translator": "전병재 옮김",
   "teacher": "bodhi",
+  "co_teachers": [],
+  "country": [],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "calmvoice",
   "press": false,
   "provider_chip": false,
+  "partner_chips": [],
   "paper": "",
   "paper_url": "",
   "stores": [
@@ -17,13 +22,54 @@
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=4814066&start=pcsearch_auto"
     }
   ],
+  "videos": [],
   "book_type": "법문집",
   "original_title": "The Noble Eightfold Path : Way to the End of Suffering",
   "original_language": [
     "영어"
   ],
+  "content_languages": [],
   "original_source": "The Wheel Publication No. 308-311 1984 Second edition(revised) 1994 BUDDHIST PUBLICATION SOCIETY Kandy․Sri Lanka",
-  "series": "법륜",
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "The Noble Eightfold Path — The Way to the End of Suffering",
+      "by": "Bhikkhu Bodhi",
+      "edition": "Buddhist Publication Society, Kandy • Sri Lanka · The Wheel Publication No. 308–311 · First edition 1984, Second edition (revised) 1994, Reprinted 1999, 2006 · Copyright © 1984, 1994 by Bhikkhu Bodhi · BPS 온라인판 PDF (169쪽)",
+      "url": "https://buddhistuniversity.net/content/booklets/noble-eightfold-path_bodhi",
+      "note": "한국어판도 개정 2판(1994)을 옮긴 것. 원서 부록의 팔정도 요소별 분석 표는 한국어판 부록 1 표와 짝짓지 않음. 추천 도서는 한국어판 순서를 따라 원서 순서와 다른 곳이 있음."
+    }
+  ],
+  "originals": [
+    {
+      "lang": "영어",
+      "name": "",
+      "mode": "file",
+      "url": "orig/DL-0020/DL-0020_원서_영어.pdf",
+      "site": "",
+      "sources": [
+        "https://buddhistuniversity.net/content/booklets/noble-eightfold-path_bodhi"
+      ]
+    }
+  ],
+  "braille": [
+    {
+      "format": "ZIP",
+      "inner": "BRF",
+      "files": 2,
+      "mode": "file",
+      "url": "braille/DL-0020/DL-0020_점자.zip",
+      "site": "",
+      "org": "서울시각장애인복지관",
+      "sponsor": "혜광맹인복지회 · 고요한소리",
+      "year": "2022",
+      "collection": "점자도서관에 의뢰해 제작",
+      "made": "2022년 12월",
+      "updated": "2026-11-26",
+      "note": ""
+    }
+  ],
+  "series": "법륜 18",
   "main": [
     "테라와다불교 입문서"
   ],
@@ -47,9 +93,11 @@
       "page_count": 257,
       "published": "2009년 9월 30일",
       "publisher_print": "고요한소리",
+      "publisher_print_show": "",
       "isbn": "978-89-85186-76-6",
       "published_ebook": "",
       "publisher_ebook": "",
+      "ebook_note": "",
       "isbn_ebook": "",
       "changes": "",
       "hide_update": false,
@@ -72,6 +120,12 @@
         "created": ""
       },
       "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
         "mode": "none",
         "url": "",
         "site": "",
@@ -96,17 +150,19 @@
       "page_count": 248,
       "published": "2026년 3월 20일",
       "publisher_print": "고요한소리",
+      "publisher_print_show": "",
       "isbn": "978-89-85186-76-6",
       "published_ebook": "",
       "publisher_ebook": "",
+      "ebook_note": "",
       "isbn_ebook": "",
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0020/DL-0020_개정판18쇄.pdf"
+        "url": "pdf/DL-0020/DL-0020_개정판18쇄.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
@@ -121,6 +177,12 @@
         "created": ""
       },
       "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
         "mode": "none",
         "url": "",
         "site": "",
@@ -150,42 +212,6 @@
   "added": "2026-11-11",
   "order": null,
   "hidden": false,
-  "hide_update": false,
-  "originals": [
-    {
-      "lang": "영어",
-      "mode": "file",
-      "url": "orig/DL-0020/DL-0020_원서_영어.pdf",
-      "sources": [
-        "https://buddhistuniversity.net/content/booklets/noble-eightfold-path_bodhi"
-      ]
-    }
-  ],
-  "parallel_editions": [
-    {
-      "lang": "en",
-      "title": "The Noble Eightfold Path — The Way to the End of Suffering",
-      "by": "Bhikkhu Bodhi",
-      "edition": "Buddhist Publication Society, Kandy • Sri Lanka · The Wheel Publication No. 308–311 · First edition 1984, Second edition (revised) 1994, Reprinted 1999, 2006 · Copyright © 1984, 1994 by Bhikkhu Bodhi · BPS 온라인판 PDF (169쪽)",
-      "url": "https://buddhistuniversity.net/content/booklets/noble-eightfold-path_bodhi",
-      "note": "한국어판도 개정 2판(1994)을 옮긴 것. 원서 부록의 팔정도 요소별 분석 표는 한국어판 부록 1 표와 짝짓지 않음. 추천 도서는 한국어판 순서를 따라 원서 순서와 다른 곳이 있음."
-    }
-  ],
-  "braille": [
-    {
-      "note": "",
-      "format": "ZIP",
-      "mode": "file",
-      "url": "braille/DL-0020/DL-0020_점자.zip",
-      "site": "",
-      "org": "서울시각장애인복지관",
-      "sponsor": "혜광맹인복지회 · 고요한소리",
-      "year": "2022",
-      "collection": "점자도서관에 의뢰해 제작",
-      "made": "2022년 12월",
-      "updated": "2026-11-26",
-      "inner": "BRF",
-      "files": 2
-    }
-  ]
+  "no_copy": false,
+  "hide_update": false
 }
