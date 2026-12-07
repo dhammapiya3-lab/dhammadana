@@ -60,6 +60,10 @@
    {
     "story": "013-Kandi.htm",
     "label": "13 Kaṇḍi Jātaka"
+   },
+   {
+    "story": "014-Vatamiga.htm",
+    "label": "14 Vātamiga Jātaka"
    }
   ],
   "stories": {
@@ -1184,6 +1188,125 @@
      },
      {
       "img": "images/013-Kandi-30.jpg"
+     }
+    ]
+   },
+   "014-Vatamiga.htm": {
+    "file": "014-Vatamiga.htm",
+    "title": "14 Vātamiga Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/014-Vatamiga-01.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-02.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-03.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-04.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-05.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-06.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-07.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-08.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-09.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-10.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-11.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-12.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-13.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-14.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-15.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-16.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-17.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-18.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-19.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-20.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-21.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-22.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-23.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-24.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-25.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-26.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-27.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-28.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-29.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-30.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-31.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-32.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-33.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-34.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-35.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-36.jpg"
+     },
+     {
+      "img": "images/014-Vatamiga-37.jpg"
      }
     ]
    }
