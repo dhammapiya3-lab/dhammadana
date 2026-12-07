@@ -1,0 +1,9 @@
+window.__caps=window.__caps||{};
+if(!window.__origFetch){window.__origFetch=window.fetch;window.fetch=async(...a)=>{const r=await window.__origFetch(...a);try{const u=(a[0]&&a[0].url)||String(a[0]);if(/rd-gg/.test(u)&&window.__curKey){r.clone().blob().then(b=>{if(b.size>100000)window.__caps[window.__curKey]=b;});}}catch(e){}return r;};}
+window.__draw=async(key,n,tot)=>{window.__KEY=key;__go(n,0);await new Promise(r=>setTimeout(r,6000));
+for(let k=0;k<38;k++){const qs=[...document.querySelectorAll('user-query')];const c=qs[qs.length-1].closest('.conversation-container');const im=c.querySelector('model-response img');if(new RegExp('SCENE '+n+'/'+tot).test(qs[qs.length-1].textContent)&&im&&im.complete&&im.naturalWidth>100){await new Promise(r=>setTimeout(r,2000));im.scrollIntoView({block:'center'});return 'ok '+n;}await new Promise(r=>setTimeout(r,1000));}
+const qs=[...document.querySelectorAll('user-query')];return 'wait '+qs[qs.length-1].textContent.match(/SCENE \d+\/\d+/)?.[0]+' '+(qs[qs.length-1].closest('.conversation-container').querySelector('model-response')?.innerText.slice(0,120));};
+window.__grabX=async(list)=>{const log=[];for(const [key,re] of list){const qs=[...document.querySelectorAll('user-query')];let c=null;for(const q of qs){if(re.test(q.textContent)){const cc=q.closest('.conversation-container');if(cc.querySelector('model-response img'))c=cc;}}
+if(!c){log.push(key+':noq');continue;}const img=c.querySelector('model-response img');img.scrollIntoView({block:'center'});img.dispatchEvent(new MouseEvent('mouseover',{bubbles:true}));await new Promise(r=>setTimeout(r,800));
+const b=c.querySelector('button[aria-label="원본 크기 이미지 다운로드"]');if(!b){log.push(key+':nobtn');continue;}window.__curKey=key;b.click();
+for(let k=0;k<40&&!__caps[key];k++)await new Promise(r=>setTimeout(r,1000));log.push(key+':'+(__caps[key]?__caps[key].size:'none'));}window.__gdone=log;return log;};

@@ -1,0 +1,50 @@
+# 새로 그린 자따까 — 작업 도구 (jataka-tools)
+
+이 폴더는 '새로 그린 자따까' 그림책을 만드는 도구 전체입니다. 그림 파일(png/jpg/zip)은 빼고, 다시 만들 수 있는 것만 담았습니다.
+- 백업 위치 1: GitHub `dhammapiya3-lab/dhammadana` 저장소의 **`jataka-tools` 브랜치**
+- 백업 위치 2: 운영자 컴퓨터 `C:\Users\HP\Downloads\자따까_새그림\_도구\`
+- 작업 공간 위치: `/home/claude/jataka_new/` (스크립트들이 이 경로를 기준으로 삼음)
+
+## 새 대화에서 되살리기
+1. `add_repo`로 `dhammapiya3-lab/dhammadana`를 붙인다(push 권한).
+2. `git clone -b jataka-tools <받은 주소> /tmp/jt && mkdir -p /home/claude/jataka_new && cp -r /tmp/jt/. /home/claude/jataka_new/`
+   - GitHub가 안 되면: 운영자 컴퓨터 `자따까_새그림\_도구\jataka_tools.zip`을 `device_stage_files`로 가져와 `/home/claude/jataka_new/`에 푼다.
+3. `bash /home/claude/jataka_new/restore.sh` (글꼴 복사, 파이썬 꾸러미 설치, `gemini/all.js` 다시 만들기)
+4. 사이트 올리기용 저장소 두 개:
+   - 그림: `dhammapiya3-lab/dhammadana` 브랜치 `storybooks-src` → `/home/claude/dhammadana`
+   - 목록·소개: `dhammapiya3-lab/dhammadana` 브랜치 `storybooks` → `/home/claude/site`
+
+## 들어 있는 것
+| 파일 | 하는 일 |
+|---|---|
+| `compose.py` | 그림+해설을 1920×1080 쪽으로 합성. `python3 compose.py NNN-이름 captions_NNN.json NNN-이름/out N [장번호…]` — 장마다 줄 수를 찍음(3줄 넘으면 해설 줄이기). 영어판은 `CAPFONT=fonts/LiberationSerif-Regular.ttf` |
+| `dewm.py` | 오른쪽 아래 제미나이 표식(✦) 지우기 — 역알파(`wm_alpha_fit.npy`) + 테두리 메우기 (1~11번에 씀) |
+| `dewm3.py` | 개선판(12번부터): `ghost()` 그림 안에 덧그려진 별 지우기, `main()` 표식 지우기, `corner_fix()` 액자 모서리 다시 맞춤. 순서: ghost → main → corner_fix |
+| `wm_alpha_fit.npy` | 표식 모양(160×160 알파) |
+| `make_making.py` | 사이트 '만든 방법·프롬프트 공개' 쪽 HTML 만들기. 새 이야기는 STORIES 목록에 한 줄 더함 |
+| `NNN-이름/make.py` | 이야기별 인물표(cast)·장면(S) → `scenes.json`(프롬프트) |
+| `NNN-이름/ghosts.json` | 덧그린 별 위치(있을 때) |
+| `captions_NNN.json`, `en/captions_NNN_en.json` | 한국어·영어 해설 |
+| `gemini/all.js` | 제미나이 페이지에 붙여 넣는 도우미 한 덩어리(아래) — `gemini/make_gemini_js.py`로 다시 만듦 |
+| `fonts/` | 고운돋움(한국어 해설), Liberation Serif(영어 해설) |
+| `restore.sh` | 되살리기 |
+
+## 제미나이 도우미 (`gemini/all.js`)
+제미나이 대화 https://gemini.google.com/app/49b0adbfbf581d81 를 Claude in Chrome으로 열고, `javascript_tool`로 `all.js` 내용을 그대로 실행한다(페이지를 새로 열 때마다 다시).
+- `__STY`, `__H`: 그림체 고정 머리말·공통 머리말 (낱말 'watermark/sparkle' 넣지 않음)
+- `__build(key, C, S)`: 인물표·장면으로 프롬프트를 만들어 localStorage에 넣음 → `__run(1,N)`
+- `__one(C, 인물들, n, N, 문장)`: 다시 그릴 장면 프롬프트 하나
+- `__setMode('Hydrogen')`: 모드 고르기
+- `__run(from,to)`: 차례로 그리기. 진행은 `__dlog`. **40초씩 기다리는 javascript_tool 호출로 계속 지켜볼 것**(안 보면 아주 느려짐). 'limit resets'가 나오면 멈춤(오후 몇 시에 풀리는지 화면 아래에 나옴)
+- `__grabX([[키, 정규식]])`: 원본 크기 그림을 `__caps`에 모음(정규식에 맞는 마지막 장면) / `__zip(키들, 'jN.zip')`: 무압축 zip으로 내려받기 → 운영자 컴퓨터 `Downloads`
+- 큰 묶음은 `(async()=>{await __grabX(L); await __zip(...)})()`로 돌려 두고 상태만 40초씩 확인(그냥 기다리면 45초에서 끊김)
+
+## 그림 받은 뒤
+```
+cd /home/claude/jataka_new/NNN-이름 && mkdir -p raw && cd raw && unzip -o /mnt/user-data/uploads/Downloads/jN.zip && cd ..
+python3 -c "import sys,cv2;sys.path.insert(0,'..');import dewm3
+for n in range(1,N+1):
+    im=cv2.imread('raw/키_%02d'%n); dewm3.main(im); dewm3.corner_fix(im)
+    cv2.imwrite('scene_%02d.png'%n,im); cv2.imwrite('scene_%02d.jpg'%n,im,[1,92])"
+```
+덧그린 별이 있으면 원본 모서리를 모아 보고 `dewm3.ghost(im,dx,dy,배율,(옮길x,옮길y))`를 main 앞에 넣는다(12번 `ghosts.json` 참고).
