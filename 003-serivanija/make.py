@@ -7,7 +7,7 @@ cast={
 "GIRL":"the granddaughter (girl about 12, two black plaits, faded rose-pink cotton skirt and blouse, barefoot)",
 "DISH":"the golden dish (a large round plate, its whole surface dull and blackened with tarnish so it looks like worthless old metal)",
 "BOATMAN":"the ferryman (old wiry man, white loincloth, long bamboo pole, small wooden ferry boat)",
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MONK":"a young monk who has given up his effort (about 25, shaved bare head, orange Theravada robe with right shoulder bare, downcast face, no mark on forehead)",
 "MONKS":"other monks (shaved bare heads, orange Theravada robes, right shoulder bare, no forehead marks)",
 }

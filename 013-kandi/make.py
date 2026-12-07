@@ -2,7 +2,7 @@ import json,re
 src=open('/home/claude/jataka_new/012-nigrodhamiga/make.py').read()
 exec(src.split('cast={')[0])   # STY, header 그대로
 cast={
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MONKS":"monks (shaved bare heads, clean-shaven, orange Theravada robes, right shoulder bare, no forehead marks)",
 "LAYMAN":"a householder of Savatthi of good family (about 60, thin weathered face with deep lines, CLEAN-SHAVEN with NO beard and NO moustache, short grey hair, plain white dhoti and a pale-ochre shawl)",
 "OLDMONK":"the old monk, the same man after ordination (about 60, thin weathered face with deep lines, CLEAN-SHAVEN with NO beard and NO moustache, SHAVED head, orange Theravada robe with right shoulder bare, a plain black clay alms bowl, no forehead mark)",

@@ -4,7 +4,7 @@ header="🎨 Draw a new illustration now (image output only). This is a NEW stor
 
 
 cast={
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MONK":"the young monk who gives up effort (about 28, lean, long narrow face, thick dark eyebrows, CLEAN-SHAVEN with NO beard and NO moustache, shaved bare head, orange Theravada robe with right shoulder bare, carries an alms bowl in a cloth bag and a small water strainer, no forehead mark)",
 "ELDERS":"his teachers and fellow monks (shaved heads, clean-shaven, orange Theravada robes, right shoulder bare; one is an older stern teacher of about 60, thin and grey-stubbled head)",
 "VILLAGERS":"poor villagers of a border village in Kosala (simple homespun cotton, bare feet)",

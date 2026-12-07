@@ -5,7 +5,7 @@ header="🎨 Draw a new illustration now (image output only). This is a NEW stor
 
 
 cast={
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MONKS":"monks (shaved bare heads, clean-shaven, orange Theravada robes, right shoulder bare, no forehead marks)",
 "KING":"King Maghadeva of Mithila, the Bodhisatta (looks about 50, noble calm face, CLEAN-SHAVEN with NO beard and NO moustache, long JET-BLACK hair tied in a topknot under a golden crown, deep-blue and gold royal robes; an ordinary man, no halo)",
 "BARBER":"the royal barber (about 45, thin, alert kind face, short black moustache, small white cap, brown sleeveless vest over a white dhoti, carries a cloth roll of barber's tools including a small GOLD tweezers)",

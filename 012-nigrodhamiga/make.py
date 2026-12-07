@@ -5,7 +5,7 @@ STY=STY.replace(" No logos, no watermark, no sparkle symbol.","")
 header=re.search(r'^header="(.*)"$',src,re.M).group(1).encode().decode('unicode_escape').encode('latin1').decode('utf-8')
 
 cast={
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MONKS":"monks (shaved bare heads, clean-shaven, orange Theravada robes, right shoulder bare, no forehead marks)",
 "DAUGHTER":"the rich young woman of Rajagaha (about 20, slender, gentle serious face, long black hair in a simple bun, plain pale-blue cotton sari, almost no jewellery)",
 "NUN":"the young nun, the same woman (about 21, gentle serious face, SHAVED head, orange Theravada nun's robe covering both shoulders, no jewellery, no forehead mark)",

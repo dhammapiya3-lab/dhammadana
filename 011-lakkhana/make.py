@@ -8,7 +8,7 @@ header="🎨 Draw a new illustration now (image output only). This is a NEW stor
 
 
 cast={
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MONKS":"monks (shaved bare heads, clean-shaven, orange Theravada robes, right shoulder bare, no forehead marks)",
 "SARIPUTTA":"the Elder Sariputta (about 45, tall, dignified serene face, CLEAN-SHAVEN, shaved head, orange Theravada robe)",
 "MOGGALLANA":"the Elder Moggallana (about 45, darker skin, broad calm face, CLEAN-SHAVEN, shaved head, orange Theravada robe)",

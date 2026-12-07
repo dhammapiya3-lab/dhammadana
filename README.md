@@ -48,3 +48,8 @@ for n in range(1,N+1):
     cv2.imwrite('scene_%02d.png'%n,im); cv2.imwrite('scene_%02d.jpg'%n,im,[1,92])"
 ```
 덧그린 별이 있으면 원본 모서리를 모아 보고 `dewm3.ghost(im,dx,dy,배율,(옮길x,옮길y))`를 main 앞에 넣는다(12번 `ghosts.json` 참고).
+
+## 2026-12-08 부처님 정수리
+- 14 와따미가 37장에서 육계 위에 뾰족한 꼭지(갈색 원뿔)가 그려져 지움(014-vatamiga/fix). 옛 판은 컴퓨터 014_와따미가\old\scene_37.jpg.
+- 모든 make.py의 BUDDHA 설정에 "ROUNDED usnisa … NOTHING on top — NO pointed tip, NO flame, NO jewel, NO knob or finial"을 넣음. 다음 이야기도 이 문장을 그대로 씀.
+- 검수 때 부처님 정수리를 확대해 뾰족한 것이 없는지 봄.

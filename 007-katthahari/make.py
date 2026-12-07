@@ -3,7 +3,7 @@ header="🎨 Draw a new illustration now (image output only). This is a NEW stor
 
 
 cast={
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MONKS":"monks (shaved bare heads, clean-shaven, orange Theravada robes, right shoulder bare, no forehead marks)",
 "KOSALAKING":"the King of Kosala (about 45, broad face, thick BLACK moustache and short trimmed BLACK beard, golden crown with a red jewel, saffron-yellow and gold royal robes)",
 "VASABHA":"Queen Vasabhakhattiya (about 25, delicate oval face, large sad dark eyes, long black hair in a simple plait, now in a plain undecorated pale-lilac sari, almost no jewellery)",

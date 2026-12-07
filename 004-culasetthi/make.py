@@ -1,7 +1,7 @@
 import json
 header="🎨 Draw a new illustration now (image output only). This is a NEW story with NEW characters. Same art style as the earlier pictures in this chat: hand-drawn ink outlines, light cross-hatching, soft watercolor washes, warm colors, textured paper, 16:9 landscape. DYNAMIC CINEMATIC composition: dramatic camera angle, strong diagonals, movement, dramatic light; dignified and serious, no comic effects, no speed lines. Absolutely no text, letters, numbers or speech bubbles. Keep all faces away from the picture edges and out of the bottom fifth of the picture. Ancient India only."
 cast={
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MAHA":"Mahapanthaka, the elder brother monk (about 30, tall and strong, square jaw, stern serious face, shaved bare head, orange Theravada robe with right shoulder bare, no forehead mark)",
 "CULLA":"Cullapanthaka, the younger brother monk (about 20, slight build, round gentle face, big soft eyes, shaved bare head, orange Theravada robe with right shoulder bare, no forehead mark)",
 "MONKS":"other monks (shaved bare heads, orange Theravada robes, right shoulder bare, no forehead marks)",

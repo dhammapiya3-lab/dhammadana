@@ -2,7 +2,7 @@ import json,re
 src=open('/home/claude/jataka_new/012-nigrodhamiga/make.py').read()
 exec(src.split('cast={')[0])   # STY, header 그대로 (012 → 011)
 cast={
-"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
 "MONKS":"monks (shaved bare heads, clean-shaven, orange Theravada robes, right shoulder bare, no forehead marks)",
 "TISSA":"Tissa, the young son of a very rich family of Rajagaha (about 20, fine oval face, CLEAN-SHAVEN with NO beard and NO moustache, black hair tied in a topknot, SKY-BLUE silk dhoti with a white shawl, gold earrings and a gold necklace)",
 "TISSAMONK":"the Elder Tissa, the same young man as a monk (about 21, fine oval face, lean, CLEAN-SHAVEN with NO beard and NO moustache, SHAVED head, a PATCHED orange Theravada rag-robe with right shoulder bare, a plain black clay alms bowl, no forehead mark)",
