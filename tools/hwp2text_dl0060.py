@@ -95,6 +95,19 @@ TOC_FIX = {'92. 잘못된 것': '92. 잘못', '104. 맞춤': '104. 눈 맞춤',
 TITLE = '물 위에 떠있는 공처럼(개정판/2009)'
 assert clean(P[0]['t']) == TITLE
 heads, toc_rows = [], []
+def add_supplement(n):
+    """보충 한글 파일(hwp5txt)의 141~150편: 제목 줄 = '## ', 빈 줄로 연을 나눔."""
+    txt = open(os.path.join(REPO, 'tools/dl0060/supplement.txt'), encoding='utf-8').read()
+    st = []
+    def fl():
+        if st: add(n, '\n'.join(st)); st.clear()
+    for ln in txt.split('\n'):
+        t = clean(ln)
+        if not t: fl(); continue
+        if re.match(r'1(4[1-9]|50)\. ', t) and not st:
+            add(n, '## ' + t, 'sub'); continue
+        st.append(t)
+    fl()
 i, stanza, sp = 1, [], None
 def flush():
     global stanza
@@ -110,6 +123,8 @@ while i < len(P):
     if q['bold']:                        # 글 제목
         assert re.match(r'\d+\. ', pt), (i, pt)
         flush()
+        if pt.startswith('151. '):         # 141~150 — 원고에 빠져 운영자가 준 보충 한글 파일에서 (2026-12-07, tools/dl0060/supplement.txt)
+            add_supplement(n)
         if toc_rows:
             add(1, '%% ' + '\n'.join(toc_rows)); toc_rows = []
         add(n, '## ' + pt, 'sub'); heads.append(pt); i += 1; continue
