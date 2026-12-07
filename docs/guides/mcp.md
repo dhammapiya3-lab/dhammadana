@@ -32,7 +32,7 @@
 | `get_book` | 책 정보(지은이·출판·이용 조건·소개·주소) + 장 목록(쪽, 몇 부분) |
 | `read_chapter` | 장 글 한 부분 + 끝에 '읽던 자리' |
 | `continue_reading` | 읽던 자리에서 다음 부분(장 끝이면 다음 장), `again` 이면 다시 |
-| `search_in_book` | 책 한 권 본문 찾기(ā=a), 장·부분·앞뒤 글 |
+| `search_in_book` | 책 한 권 본문 찾기 — 빠알리어 부호·대소문자 무시(sikkhapada = sikkhāpada, 나뉜 부호 글자도), 장·부분·앞뒤 글 |
 | `lookup_term` | 용어 사전 — 없으면 '만드는 중' 안내 |
 | `pali_to_hangul` | 로마자(또는 미얀마 문자) 빠알리어 → 한글 소리(규칙표), `stem` 이면 사전 꼴로 |
 | `get_saved_translations` | 운영자가 확인한 AI 번역(책별, 원서 문단 차례) |

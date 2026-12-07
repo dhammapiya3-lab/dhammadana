@@ -39,7 +39,7 @@ async function booksData(env, request) {
 async function bookText(env, request, id) {
   const c = MEM.text.get(id); if (c && Date.now() - c.at < 300e3) return c.ch;
   const r = await asset(env, request, `/mcp/text/${id}.txt`); if (!r) return null;
-  const ch = (await r.text()).split('\f');
+  const ch = (await r.text()).normalize('NFC').split('\f');   // 몇 책에 a+̄ 처럼 나뉜 글자가 있어 — 부호 없이 찾기가 늘 맞게
   if (MEM.text.size > 6) MEM.text.delete(MEM.text.keys().next().value);
   MEM.text.set(id, { ch, at: Date.now() }); return ch;
 }
@@ -251,7 +251,7 @@ async function call(name, a, env, request) {
     const q = fold(a.query); if (q.length < 1) return '찾을 말을 넣어 주세요.';
     const chs = await bookText(env, request, b.id); if (!chs) return '책 글을 불러오지 못했습니다.';
     const n = lim(a.limit, 10, 50), hits = []; let total = 0;
-    const qq = fold1(String(a.query).normalize('NFC').trim());
+    const qq = fold1(String(a.query).normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').replace(/\s+/g, ' ').trim());   // 빠알리어는 부호·대소문자 없이도(sikkhapada = sikkhāpada)
     chs.forEach((t, ci) => {   // 서버 계산 시간을 아끼려고: 장마다 몇 곳인지만 세고, 보여 줄 곳이 남았을 때만 부분으로 나눠 앞뒤 글을 뽑음
       const cnt = fold1(t.replace(MARK_RE, '')).split(qq).length - 1; if (!cnt) return;
       if (hits.length >= n) { total += cnt; return; }
