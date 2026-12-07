@@ -1821,3 +1821,10 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 /* 다른 기기에서 읽던 곳 알림 (2026-12-07) */
 .pos-offer{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);z-index:9999;background:var(--paper,#fff);color:inherit;border:1px solid var(--line,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:calc(100vw - 24px);font-size:15px}
 .pos-offer[hidden]{display:none}
+
+/* 사이트 안 링크를 누르면 바로 보이는 '넘어가는 중' 막대 (운영자 알림 2026-12-07) */
+#navBusy{position:fixed;left:0;top:0;height:3px;width:0;z-index:2147483000;pointer-events:none;background:var(--robe);opacity:0}
+html.nav-busy #navBusy{opacity:1;animation:navBusy 8s cubic-bezier(.08,.6,.2,1) forwards}
+@keyframes navBusy{0%{width:0}8%{width:35%}40%{width:70%}100%{width:92%}}
+html.nav-busy, html.nav-busy a{cursor:progress}
+@media (prefers-reduced-motion: reduce){html.nav-busy #navBusy{animation:none;width:100%}}

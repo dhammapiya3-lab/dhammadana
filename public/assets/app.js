@@ -4577,4 +4577,18 @@ addEventListener('dd-synced', ev => {
   bar.hidden = false; bar.onclick = e => { const a = e.target.closest('button'); if (!a) return; bar.hidden = true; if (a.dataset.a === 'go') posGo(v); };
   clearTimeout(bar._t); bar._t = setTimeout(() => { bar.hidden = true; }, 20000);
 });
+// 사이트 안 링크를 누르면 곧바로 화면 맨 위에 '넘어가는 중' 막대를 보임 — 다음 화면이 늦게 와도 누른 것이 받아들여졌음을 알 수 있게 (운영자 알림 2026-12-07 '눌러도 바로 반응되어 넘어가지 않음')
+(() => {
+  const bar = document.createElement('div'); bar.id = 'navBusy'; bar.setAttribute('aria-hidden', 'true'); document.body.appendChild(bar);
+  let t = 0; const off = () => { clearTimeout(t); document.documentElement.classList.remove('nav-busy'); };
+  document.addEventListener('click', e => {
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.target || a.hasAttribute('download') || a.origin !== location.origin) return;
+    if (a.pathname === location.pathname && a.search === location.search) return;  // 같은 화면 안(# 이동)
+    if (/^\/(download|api)\//.test(a.pathname)) return;  // 내려받기는 화면이 바뀌지 않음
+    setTimeout(() => { if (e.defaultPrevented) return; off(); document.documentElement.classList.add('nav-busy'); t = setTimeout(off, 10000); }, 0);
+  });
+  addEventListener('pageshow', off); addEventListener('pagehide', () => setTimeout(off, 0));
+})();
 })();
