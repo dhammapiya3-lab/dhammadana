@@ -254,3 +254,10 @@ body.sb-text .sv, body.sb-text .sv-thumbs{display:none}
 .install-box ol{margin:10px 0 0;padding-left:1.4em;font-size:14.5px}
 .install-box .ib-go{flex:none;background:var(--robe);color:var(--paper);font:inherit;font-weight:700;cursor:pointer;padding:8px 20px}
 .install-box .ib-why{margin-top:6px}.install-box .ib-why summary{cursor:pointer;color:inherit;opacity:.75}.install-box .ib-why p{margin:6px 0 0}
+
+/* 사이트 안 링크를 누르면 바로 보이는 '넘어가는 중' 막대 (운영자 알림 2026-12-07) */
+#navBusy{position:fixed;left:0;top:0;height:3px;width:0;z-index:2147483000;pointer-events:none;background:var(--robe);opacity:0}
+html.nav-busy #navBusy{opacity:1;animation:navBusy 8s cubic-bezier(.08,.6,.2,1) forwards}
+@keyframes navBusy{0%{width:0}8%{width:35%}40%{width:70%}100%{width:92%}}
+html.nav-busy, html.nav-busy a{cursor:progress}
+@media (prefers-reduced-motion: reduce){html.nav-busy #navBusy{animation:none;width:100%}}
