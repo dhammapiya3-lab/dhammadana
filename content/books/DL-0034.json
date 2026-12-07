@@ -10,6 +10,8 @@
   "country": [
     "미얀마"
   ],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "seongjeonsa",
   "press": false,
   "provider_chip": false,
@@ -22,7 +24,8 @@
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=243160108"
     }
   ],
-  "book_type": "해설서",
+  "videos": [],
+  "book_type": "법문집",
   "original_title": "Working of Kammas",
   "original_language": [
     "영어"
@@ -42,6 +45,7 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
       "url": "orig/DL-0034/DL-0034_원서_영어.pdf",
       "site": "",
