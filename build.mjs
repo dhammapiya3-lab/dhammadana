@@ -330,7 +330,7 @@ function pSiteOf(id) {
     return o;
   });
 }
-function bookTxt(b, nopg) {
+function bookTxt(b, nopg, cuts) {  // cuts(배열)를 주면 장이 시작하는 줄 자리를 모으고 줄 배열을 그대로 돌려줌 — 도서관 MCP 의 장 글(tools/mcp_data.mjs)
   const t = TEXTS[b.id], e = curEd(b), say = t.say || {}, ix = indexOf(b.id);
   const chaps = t.toc.filter(x => !/^\s/.test(x.title));
   const out = [b.title];
@@ -347,13 +347,13 @@ function bookTxt(b, nopg) {
     const n = pi + 1, starts = chaps.filter(c => c.page === n);
     let paras = pg.text ? pg.text.split(/\n\s*\n/) : [];
     const head = starts.find(c => !c.at), mids = starts.filter(c => c.at);
-    if (head) out.push('', '', (nopg ? '' : '■ ') + head.title.trim(), '');
+    if (head) { if (cuts) cuts.push({ i: out.length, title: head.title.trim(), page: n }); out.push('', '', (nopg ? '' : '■ ') + head.title.trim(), ''); }
     if (pg.label && !nopg) out.push(`[${pg.label}쪽]`);
     let firstHead = head ? norm(head.title) : null, seen = 0;
     for (let q of paras) {
       q = q.trim(); if (!q) continue; const raw0 = q; q = txtPairs(q);
       const mid = mids.find(c => norm(q).startsWith(norm(c.at)));
-      if (mid) { out.push('', '', (nopg ? '' : '■ ') + mid.title.trim(), ''); firstHead = norm(mid.title); seen = 0; }
+      if (mid) { if (cuts) cuts.push({ i: out.length, title: mid.title.trim(), page: n }); out.push('', '', (nopg ? '' : '■ ') + mid.title.trim(), ''); firstHead = norm(mid.title); seen = 0; }
       seen++;
       if (firstHead && seen <= 3 && norm(q) === firstHead) continue;  // 장 제목과 같은 첫머리 제목은 한 번만
       if (/^\[\[색인\]\]$/.test(q)) {
@@ -381,6 +381,7 @@ function bookTxt(b, nopg) {
       for (const [fn, note] of Object.entries(t.fn_site || {})) if (raw0.includes(`[^${fn}]`) && !raw0.includes(`[^${fn}]:`)) out.push(`[각주 ${fn} — 사이트 안내] ${note}`, '');  // 인쇄본에 풀이가 없는 각주 (2026-11-19)
     }
   });
+  if (cuts) return out;
   let all = out.join('\n');
   if (nopg) all = all.split('\n').map(txtUndeco).join('\n');  // 듣기용: 줄 첫머리 꾸밈 기호를 뺌 (운영자 요청, 2026-12-07)
   return '﻿' + all.replace(/\n{4,}/g, '\n\n\n').replace(/\n/g, '\r\n');
@@ -1365,7 +1366,7 @@ for (const [p, html] of Object.entries(pages)) {
     .map(([p]) => SITE + '/' + p.replace(/index\.html$/, '')).sort();
   const xe = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${xe(encodeURI(u))}</loc></url>`).join('\n')}\n</urlset>\n`);
-  fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /account/\nDisallow: /mynotes/\nDisallow: /study/\nDisallow: /archive/\nDisallow: /download/\nDisallow: /search/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /account/\nDisallow: /mynotes/\nDisallow: /study/\nDisallow: /archive/\nDisallow: /download/\nDisallow: /search/\nDisallow: /mcp\nDisallow: /mcp/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 }
 // 검색·내 서재·읽기에 쓰는 자료
 const site = {
@@ -1404,6 +1405,7 @@ for (const [id, a] of Object.entries(AUDIO)) fs.writeFileSync(path.join(OUT, 'da
 for (const [id, t] of Object.entries(TEXTS)) { const ix = indexOf(id); fs.writeFileSync(path.join(OUT, 'texts', id + '.json'), JSON.stringify({ book: id, edition: t.edition, pages: t.pages, toc: t.toc, ...(t.say ? { say: t.say } : {}), ...(t.ph ? { ph: t.ph } : {}), ...(t.table_dl ? { table_dl: t.table_dl } : {}), ...(t.fn_site ? { fn_site: t.fn_site } : {}), ...(t.p_site ? { p_site: pSiteOf(id) } : {}), ...(t.spread ? { spread: true } : {}), ...(t.center_heads ? { center_heads: true } : {}), ...(t.spk_small ? { spk_small: true } : {}), ...(t.ly ? { ly: t.ly } : {}), ...(ix ? { index: { colnames: ix.colnames, parts: ix.parts } } : {}) })); }
 for (const b of LIB().filter(txtOk)) { const d = path.join(OUT, 'txt', b.id); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, txtName(b)), bookTxt(b)); fs.writeFileSync(path.join(d, txtName(b, true)), bookTxt(b, true)); }
 // 앱 연동 목록 (운영자 요청, 2026-11-17): /api/v1/catalog.json — 규격은 public/api/v1/README.md
+await import('./tools/mcp_data.mjs').then(m => m.writeMcpData({ OUT, S, BOOKS, TEXTS, PARALLEL, AUDIO, curEd, hasText, txtOk, bookTxt, txtUndeco, teacherById, tradById, bookTradIds, tIds, langsOf, C }));
 await import('./tools/app_catalog.mjs').then(m => m.writeCatalog({ OUT, C, S, BOOKS, TEXTS, PARALLEL, AUDIO, HEADS, LICENSES: LIC_URL, fileUrl, curEd, hasText, formats, teacherById, PAGES, dlName, langsOf }));
 // 관리자 화면이 예전 설정(config.yml)을 기억하지 않도록 바뀔 때마다 주소 끝에 표시를 붙입니다.
 { const ai = path.join(OUT, 'admin', 'index.html'); if (fs.existsSync(ai)) fs.writeFileSync(ai, fs.readFileSync(ai, 'utf8').replace('/admin/config.yml"', `/admin/config.yml?v=${ver('admin/config.yml')}"`)); }
