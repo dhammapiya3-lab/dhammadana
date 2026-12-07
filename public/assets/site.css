@@ -1842,3 +1842,9 @@ html.nav-busy #navBusy{opacity:1;animation:navBusy 8s cubic-bezier(.08,.6,.2,1) 
 @keyframes navBusy{0%{width:0}8%{width:35%}40%{width:70%}100%{width:92%}}
 html.nav-busy, html.nav-busy a{cursor:progress}
 @media (prefers-reduced-motion: reduce){html.nav-busy #navBusy{animation:none;width:100%}}
+
+/* 읽기 화면 '찾은 말을 표시하고 있습니다' 띠 — 위 메뉴에 가리지 않게: 메뉴가 숨으면 맨 위, 메뉴가 보이면 메뉴 바로 아래 (운영자 요청, 2026-12-08) */
+.reader .hl-bar{position:absolute;left:0;right:0;top:0;z-index:5;border-radius:0;box-shadow:0 2px 8px rgba(0,0,0,.08);transition:top .22s ease;justify-content:center}
+.reader:not(.chrome-off) .hl-bar{top:var(--rtop,56px)}
+.reader .hl-bar button{font-size:13.5px;padding:4px 14px}
+.reader.has-hl .r-body{padding-top:68px}

@@ -1229,6 +1229,8 @@ function placePanels(el) {
   el.style.setProperty('--ptop', Math.round(t.offsetTop + t.offsetHeight + 6) + 'px');  // 숨김(밀어 올림) 상태와 관계없이 원래 자리 기준
 }
 window.addEventListener('resize', () => placePanels());
+function hlTop() { const el = $('#reader'), t = el && $('.r-top', el); if (t) el.style.setProperty('--rtop', t.offsetHeight + 'px'); }
+window.addEventListener('resize', hlTop);
 // 화면 낭독기: 읽기 화면이 열려 있는 동안 뒤에 가려진 사이트(머리·본문·바닥)는 건너뛰게 (운영자 요청, 2026-11-17 — 화면은 그대로)
 function bgInert(on) { $$('body > .skip, body > header.site, body > main, body > footer.site').forEach(x => { x.inert = on; if (on) x.setAttribute('aria-hidden', 'true'); else x.removeAttribute('aria-hidden'); }); }
 // 읽기 화면을 다시 그리기 전에 커서가 있던 단추를 기억 (id 또는 data-* 값)
@@ -1256,7 +1258,7 @@ function renderReader() {
       <button class="tbtn" data-panel="bm">책갈피 목록</button>
       ${hasText ? '<button class="tbtn" data-panel="ul">밑줄 모음</button>' : ''}
     </div></div>
-    ${R.hl.length ? `<div class="variant-note" style="border-radius:0">찾은 말을 표시하고 있습니다. <button id="hlOff">표시 끄기</button></div>` : ''}
+    ${R.hl.length ? `<div class="variant-note hl-bar" role="status">찾은 말을 표시하고 있습니다. <button id="hlOff">표시 끄기</button></div>` : ''}
     <div class="r-body" id="rBody">${R.view === 'page' ? pageHtml(p) : reflowHtml()}</div>
     <div class="r-bottom"><button class="tbtn" id="rPrev" ${(R.view === 'text' ? chapterOf(n) === 0 && !chHasSubs(n) && stepUnit() !== 'sent' && stepUnit() !== 'para' && stepUnit() !== 'page' : R.i === 0) ? 'disabled' : ''} aria-label="${R.view === 'text' ? stepName(-1) : '이전 쪽'}">‹${R.view === 'text' ? stepU() : ''}</button>
       <label for="rRange" class="sr">쪽 이동</label><input type="range" id="rRange" min="1" max="${N}" value="${n}">
@@ -1325,7 +1327,7 @@ function bindReader() {
   // 장 안에 소제목(목차의 들여쓴 항목)이 있으면 › 는 다음 소제목으로, ‹ 는 앞 소제목으로 내려가고/올라가고, 장 끝·처음에서만 장을 넘김 (운영자 요청, 2026-11-09)
   // 소제목으로 옮긴 뒤 위쪽 그림이 늦게 받아져 글이 밀리면(사진·구분선 자리에 멈춘 것처럼 보임) 몇 초 동안 소제목 자리를 다시 맞춤 (운영자 요청, 2026-11-10)
   // 위 메뉴가 떠 있으면(글 위에 겹쳐 보임) 그 높이만큼 아래에 소제목이 오게 — 메뉴에 가려 사진·구분선에 멈춘 것처럼 보이지 않게
-  const navOff = () => { const t = $('.r-top', el); return 8 + (t && !el.classList.contains('chrome-off') ? t.offsetHeight : 0); };
+  const navOff = () => { const t = $('.r-top', el), hb = $('.hl-bar', el); return 8 + (t && !el.classList.contains('chrome-off') ? t.offsetHeight : 0) + (hb ? hb.offsetHeight : 0); };  // 찾은 말 표시 띠 아래로도 (2026-12-08)
   const pin = e => {
     const body = $('#rBody'); if (!body || !e) return;
     const place = () => { body.scrollTop = Math.max(0, e.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - navOff()); };
@@ -1603,6 +1605,8 @@ function bindReader() {
   $$('[data-zoom-img]', el).forEach(b => b.onclick = () => zoomView(`<img src="${esc(b.dataset.zoomImg)}" alt="${esc(b.dataset.cap)}">`, b.dataset.cap || '그림'));
   $$('[data-zoom-tbl]', el).forEach(b => b.onclick = () => zoomView(b.parentElement.querySelector('table').outerHTML, '표'));
   bindIx();
+  // '찾은 말 표시' 띠는 위 메뉴 아래에 떠 있음 — 메뉴가 보이면 메뉴 높이만큼 내려가서 '표시 끄기'가 가리지 않게 (운영자 요청, 2026-12-08)
+  el.classList.toggle('has-hl', !!R.hl.length); hlTop();
   const ho = $('#hlOff'); if (ho) ho.onclick = () => { R.hl = []; history.replaceState(null, '', location.pathname); renderReader(); };
   
   // 휴대폰: 전자책 앱처럼 글을 읽거나 손가락으로 밀어 올리면 위 메뉴·아래 바를 숨기고, 화면을 한 번 누르면 다시 보임 (운영자 요청, 2026-11-09)
@@ -1627,6 +1631,7 @@ function bindReader() {
       // 맨 위·맨 아래 가장자리(좁게)에서만 나타남, 글 속 단추(장 끝의 ← 앞 장 / 다음 장 → 등) 위에서는 나타나지 않음 — 단추를 가리지 않게 (운영자 요청, 2026-11-10)
       const onBodyBtn = e.target.closest && e.target.closest('#rBody button, #rBody a, #rBody input');
       const nearTop = e.clientY < 40, nearBot = e.clientY > innerHeight - 28 && !onBodyBtn;
+      if (e.target.closest && e.target.closest('.hl-bar')) return;  // 찾은 말 표시 띠 위에서는 메뉴를 바꾸지 않음 — '표시 끄기'를 누를 수 있게 (2026-12-08)
       const onChrome = e.target.closest && e.target.closest('.r-top,.r-bottom,.panel,#selPop');
       if (nearTop || nearBot || onChrome) el.classList.remove('chrome-off');
       else if (!$('.panel.open', el)) el.classList.add('chrome-off');
