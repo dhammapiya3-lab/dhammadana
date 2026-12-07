@@ -3190,7 +3190,12 @@ function parApply() {
   const kText = key => { if (!(key in ptx)) { const [n, k] = key.split(':').map(Number); ptx[key] = (paras((R.pages[n - 1] || {}).text)[k]) || ''; } return ptx[key]; };
   const kHtml = t => fnMark(phMark(boldMark(esc(t.replace(/^## |^\^\^ |^:: |^>> |^\|\| |^\+\+ /gm, ''))))).replace(/\n/g, '<br>');
   const koOf = p => p.ko.map(([k, a, b]) => parBal(kText(k), a, b).replace(/^(?:## |\^\^ |:: |>> |\|\| |\+\+ )/gm, '')).join(' ');   // 조각마다 줄 첫머리 표시를 뺌 — 두 문단을 이은 문장에서 '++ ' 가 가운데에 남던 것 (DL-0030 90쪽, 2026-11-28)
-  const elOf = k => { const [n, x] = k.split(':'); return $(`#rBody [data-pg="${n}"][data-s="${x}"]`); };
+  // 한국어 문단 찾기·보이는지·위 여백은 원서 상자를 끼우기 전에 한 번에 잼 — 상자를 끼울 때마다 재면 그때마다 화면 배치를 처음부터 다시 계산해
+  //   『초전법륜경』 제3장(영어·미얀마어 '문단 나란히')이 느린 휴대폰에서 11초 멈추던 것 (운영자 알림 '원서 대조에서 반응이 느려짐', 2026-12-07)
+  const kEl = new Map(), kVis = new Set(), kMt = new Map();
+  $$('#rBody [data-pg][data-s]').forEach(e => { const k = e.dataset.pg + ':' + e.dataset.s; if (!kEl.has(k)) kEl.set(k, e); });
+  if (R.parMode === 'para') kEl.forEach(e => { if (e.getClientRects().length) { kVis.add(e); if (two) kMt.set(e, parseFloat(getComputedStyle(e).marginTop) || 0); } });
+  const elOf = k => kEl.get(k) || null;
   rf.classList.add('par-on', two ? 'par2' : 'par1'); if (multi) rf.classList.add('par-multi');
   if (two) { rf.style.maxWidth = `calc(${R.mw}em * ${1 + Ds.length} + ${3 * Ds.length}em)`; rf.style.gridTemplateColumns = `repeat(${1 + Ds.length}, minmax(0,1fr))`; }
   let shown = 0;
@@ -3222,10 +3227,10 @@ function parApply() {
         const box = document.createElement('div'); box.className = 'par-or'; box.lang = D.lang; box.dataset.g = gi; box.dataset.li = li; box.dataset.ln = ln;
         box.innerHTML = g.or.map(i => { const o = O[i]; return `<p class="${o.k === 'h' ? 'par-h' : o.k === 'gl' ? 'par-gl' : o.k === 'cite' ? 'par-cite' : o.k === 'pv' || o.v ? 'par-pv' : ''}" ${oA}="${i}" data-ox="${D.lang}:${i}">${oHtml(o.t)}</p>`; }).join('') + (O[g.or[0]].pg !== lastPg && !g.note ? `<span class="par-pg" aria-hidden="true">${pgLab(O[g.or[0]])}</span>` : '') + (g.note ? noteHtml(g, gi) : '');   // 원서와 순서가 다른 짝 메모 (운영자 요청, 2026-11-17 — DL-0005)
         lastPg = O[g.or[g.or.length - 1]].pg;
-        const vis = els.filter(e => e.getClientRects().length);   // 장 제목과 같아 숨긴 글(ch-dup)은 빼고
+        const vis = els.filter(e => kVis.has(e));   // 장 제목과 같아 숨긴 글(ch-dup)은 빼고 (미리 잰 것)
         if (wide && vis.length) {   // 넓은 화면: 같은 줄 오른쪽 칸 (한국어 문단 수만큼 줄을 차지, 원서가 여럿이면 원서마다 한 칸)
           vis.forEach(e => e.classList.add('par-k')); box.style.gridRow = `span ${vis.length}`; box.style.gridColumn = String(2 + li);
-          const mt = parseFloat(getComputedStyle(vis[0]).marginTop) || 0; if (mt) box.style.marginTop = mt + 'px';   // 소제목처럼 위 여백이 있는 문단과 첫 줄 높이를 맞춤
+          const mt = kMt.get(vis[0]) || 0; if (mt) box.style.marginTop = mt + 'px';   // 소제목처럼 위 여백이 있는 문단과 첫 줄 높이를 맞춤
           let at = vis[0]; while (at.nextElementSibling && at.nextElementSibling.classList.contains('par-or') && +at.nextElementSibling.dataset.li < li) at = at.nextElementSibling;   // 같은 줄의 원서 칸은 원서 차례대로 (격자가 줄을 건너뛰지 않게)
           at.after(box);
         } else { let at = vis[vis.length - 1] || last; while (at.nextElementSibling && at.nextElementSibling.classList.contains('par-or') && !at.nextElementSibling.classList.contains('par-fnor') && +at.nextElementSibling.dataset.li < li) at = at.nextElementSibling; at.after(box); }

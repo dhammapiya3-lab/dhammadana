@@ -1813,3 +1813,6 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 /* 문답 표시 '문∥'·'답∥'·'요점 ∥' — 본문 글꼴에서 ∥ 가 비스듬히(⫽) 보여 곧은 두 줄로 그림, 글자는 그대로(복사·찾기는 ∥) (운영자 요청, 2026-12-06 — DL-0056·0048) */
 .dbar{display:inline-block;position:relative;width:.3em;height:.82em;margin:0 .14em 0 .1em;border-left:.09em solid currentColor;border-right:.09em solid currentColor;vertical-align:-.06em;opacity:.75}
 .dbar>span{position:absolute;inset:0;color:transparent;overflow:hidden;line-height:1}
+/* 원서 대조 빠르게 — 화면 밖의 원서 상자·문장 줄은 보일 때 배치 (운영자 알림 '원서 대조에서 반응이 느려짐', 2026-12-07)
+   장을 열 때 원서 줄 수천 개를 한 번에 배치하느라 느린 휴대폰에서 1초 넘게 멈추던 것. 높이는 한 번 그린 뒤 기억(auto). */
+.reflow.par-on .ps,.reflow.par1 .par-or{content-visibility:auto;contain-intrinsic-size:auto 160px}
