@@ -684,6 +684,25 @@
       "rank": 236
     },
     {
+      "id": "uottama",
+      "name": "우 옷따마 스님",
+      "roman": "U Ottama",
+      "aliases": [
+        "아신 옷따마",
+        "아신 옷따마 스님",
+        "우 옷따마",
+        "우 옷따마 사야도",
+        "Ashin Ottama"
+      ],
+      "country": [
+        "미얀마"
+      ],
+      "tradition": "myanmar-etc",
+      "rank": 237,
+      "bio": "",
+      "photo": ""
+    },
+    {
       "id": "jungmyeong",
       "name": "정명 스님",
       "roman": "",
