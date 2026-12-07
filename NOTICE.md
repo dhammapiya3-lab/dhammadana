@@ -29,7 +29,7 @@
 
 ## 3. 다른 분이 만든 글꼴과 프로그램 — 각자의 라이선스
 
-- 글꼴: `public/fonts/` — Gothic A1·Jua(SIL Open Font License 1.1, 같은 폴더의 LICENSE 파일), KoPub World(`public/fonts/kopub/LICENSE.md`), PaliHangul(만든 분의 이용 조건)
+- 글꼴: `public/fonts/` — Gothic A1·Jua(SIL Open Font License 1.1, 같은 폴더의 LICENSE 파일), KoPub World(`public/fonts/kopub/LICENSE.md`), PaliHangul(나눔명조를 바탕으로 빠알리어 한글 표기 부호를 더한 글꼴 — 나눔명조와 같은 SIL Open Font License 1.1, `public/fonts/PaliHangul-LICENSE.txt`)
 - `public/admin/cm-editor.js` — CodeMirror 6 묶음(MIT)
 - npm 꾸러미 `marked`(MIT), 브라우저에서 불러 쓰는 `fflate`(MIT)
 
