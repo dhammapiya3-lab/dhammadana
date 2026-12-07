@@ -1714,16 +1714,21 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 13,
-"pdf": 16048773,
-"pdfs": 1720589,
-"stories": 1,
-"zip": 15799791
+"n": 24,
+"pdf": 31730273,
+"pdfs": 3519426,
+"stories": 2,
+"zip": 31477431
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
 "pdf": 16052779,
 "zip": 15799545
+},
+"Thupavamsa/IN-02-The-Existing-Thupas": {
+"n": 11,
+"pdf": 15938952,
+"zip": 15677784
 },
 "Vinaya-Stories": {
 "n": 706,
