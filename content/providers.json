@@ -378,6 +378,20 @@
       ],
       "logo": "https://cdn.imweb.me/thumbnail/20220920/bc4e7c127af0c.png",
       "bio": "부처님 원음(빠알리어)을 초기불전연구원이 우리말로 옮깁니다."
+    },
+    {
+      "id": "mangalavihara",
+      "name": "망갈라위하라",
+      "kind": "승원·사원",
+      "urls": [
+        "https://cafe.naver.com/mangalavihara"
+      ],
+      "partner": true,
+      "note": "네이버 카페 · cafe.naver.com/mangalavihara",
+      "aliases": [
+        "망갈라 위하라"
+      ],
+      "image": "/uploads/partner-mangalavihara.png"
     }
   ]
 }
