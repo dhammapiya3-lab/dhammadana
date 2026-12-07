@@ -677,7 +677,7 @@ const COURSES = (COURSES_RAW.courses || []).filter(c => !c.hidden).map(c => ({ .
 const LEVELC = COURSES.filter(c => c.group !== 'topic'), TOPICC = COURSES.filter(c => c.group === 'topic');
 const courseItemTitle = it => it.label || it.bs[0].title;
 // 첫 화면 주제별 코스 카드 (운영자 요청, 2026-12-08): 단계별 코스 칸 아래 — 컴퓨터 4개·휴대폰 2개씩, 많으면 돌아가며 보임(app.js initTopicRot)
-const topicCards = () => TOPICC.map(c => `<li><a class="course-card" href="/courses/#${esc(c.id)}" aria-label="${esc(`주제별 코스, ${c.name}, ${c.who}, ${c.items.length}권`)}"><span class="cc-step cc-topic">주제</span><span class="cc-name">${esc(c.short || c.name)}</span><span class="cc-who">${esc(c.who)} · ${c.items.length}권</span></a></li>`).join('');
+const topicCards = () => TOPICC.map(c => `<li><a class="course-card" href="/courses/#${esc(c.id)}" aria-label="${esc(`주제별 코스, ${c.name}, ${c.who}, ${c.items.length}권`)}"><span class="cc-name">${esc(c.short || c.name)}</span><span class="cc-who">${esc(c.who)} · ${c.items.length}권</span></a></li>`).join('');
 const courseCards = () => LEVELC.map((c, i) => `<li><a class="course-card" href="/courses/#${esc(c.id)}" aria-label="${esc(`${i + 1}단계, ${c.name}, ${c.who}, ${c.items.length}권`)}"><span class="cc-step">${i + 1}단계</span><span class="cc-name">${esc(c.short || c.name)}</span><span class="cc-who">${esc(c.who)} · ${c.items.length}권</span></a></li>`).join('');
 
 // 첫 화면
