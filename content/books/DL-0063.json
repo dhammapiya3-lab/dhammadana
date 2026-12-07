@@ -122,10 +122,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0063/DL-0063_초판4쇄.pdf"
       },
       "pdf_print": {
         "mode": "none",
