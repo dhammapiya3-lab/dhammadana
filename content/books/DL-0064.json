@@ -3,7 +3,7 @@
   "title": "거룩한 마음가짐",
   "subtitle": "사무량심",
   "cover": "/uploads/20261208_062356.png",
-  "byline": "냐나뽀니까 스님",
+  "byline": "냐나뽀니까 스님 지음",
   "translator": "강대자행 옮김",
   "teacher": "nyanaponika",
   "co_teachers": [],
@@ -124,10 +124,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0064/DL-0064_2판4쇄.pdf"
+        "url": "pdf/DL-0064/DL-0064_2판4쇄.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
