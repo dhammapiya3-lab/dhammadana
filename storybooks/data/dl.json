@@ -1724,11 +1724,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 49,
-"pdf": 64958325,
-"pdfs": 7114733,
-"stories": 4,
-"zip": 64696159
+"n": 76,
+"pdf": 103314200,
+"pdfs": 11232609,
+"stories": 6,
+"zip": 103042097
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1749,6 +1749,16 @@
 "n": 12,
 "pdf": 15799126,
 "zip": 15542125
+},
+"Thupavamsa/IN-05-Depositing-the-Relics": {
+"n": 12,
+"pdf": 15364223,
+"zip": 15105390
+},
+"Thupavamsa/IN-06-84000-Relics": {
+"n": 15,
+"pdf": 23501321,
+"zip": 23240792
 },
 "Vinaya-Stories": {
 "n": 706,
