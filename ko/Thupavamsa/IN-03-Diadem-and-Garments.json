@@ -1,0 +1,1279 @@
+[
+ {
+  "img": "images/IN-03-Diadem-and-Garments-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     210,
+     334,
+     596,
+     370
+    ],
+    "ko": "하늘나라 탑들의 전설",
+    "cover": [
+     248,
+     239,
+     213
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     210,
+     370,
+     596,
+     419
+    ],
+    "ko": "위대한 출가와 왕관 탑·옷 탑의 거룩한 유래.\n보살이 위없는 깨달음에 이른 길을 그림으로 보여 줍니다.",
+    "cover": [
+     248,
+     239,
+     212
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     40,
+     774,
+     69
+    ],
+    "ko": "뚜시따 천상의 쇠퇴",
+    "cover": [
+     243,
+     229,
+     194
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     69,
+     774,
+     117
+    ],
+    "ko": "산뚜시따 천신이었던 보살은 천상의 열 가지 덕에서 뛰어났습니다. 그러나 다섯 가지\n쇠퇴의 조짐이 나타나자, 천신들은 그가 뚜시따 천상에 머물 때가 다했음을 알았습니다.",
+    "cover": [
+     244,
+     232,
+     203
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     116,
+     158,
+     276,
+     213
+    ],
+    "ko": "1. 옷이\n더러워짐",
+    "cover": [
+     243,
+     229,
+     196
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     518,
+     149,
+     686,
+     202
+    ],
+    "ko": "2. 화환이\n시듦",
+    "cover": [
+     243,
+     229,
+     197
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     67,
+     242,
+     269,
+     303
+    ],
+    "ko": "3. 겨드랑이에\n땀이 남",
+    "cover": [
+     242,
+     228,
+     194
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     108,
+     356,
+     300,
+     406
+    ],
+    "ko": "4. 몸이\n추해짐",
+    "cover": [
+     243,
+     229,
+     196
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     498,
+     361,
+     740,
+     416
+    ],
+    "ko": "5. 천신의 자리가\n즐겁지 않음",
+    "cover": [
+     244,
+     230,
+     199
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     381,
+     39,
+     424,
+     62
+    ],
+    "ko": "때",
+    "cover": [
+     242,
+     221,
+     180
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     526,
+     98,
+     582,
+     122
+    ],
+    "ko": "나라",
+    "cover": [
+     204,
+     168,
+     118
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     538,
+     218,
+     598,
+     240
+    ],
+    "ko": "지역",
+    "cover": [
+     239,
+     216,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     218,
+     216,
+     273,
+     238
+    ],
+    "ko": "가문",
+    "cover": [
+     237,
+     215,
+     176
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     282,
+     124,
+     342,
+     170
+    ],
+    "ko": "어머니와\n그 수명",
+    "cover": [
+     238,
+     215,
+     176
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     330,
+     716,
+     360
+    ],
+    "ko": "다섯 가지 큰 관찰",
+    "cover": [
+     104,
+     7,
+     5
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     360,
+     716,
+     445
+    ],
+    "ko": "일만 세계 천신들이 '어머니에게서 태어나소서' 하고 간청하자,\n보살은 마지막 생에 알맞은 조건을 다섯 가지로 살폈습니다.\n• 때   • 나라   • 지역   • 가문   • 어머니(와 그 수명)\n살핌을 마친 보살은 사꺄족 왕가에 태어났습니다.",
+    "cover": [
+     101,
+     8,
+     4
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     14,
+     354,
+     784,
+     379
+    ],
+    "ko": "세속의 굴레",
+    "cover": [
+     104,
+     9,
+     6
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     14,
+     379,
+     784,
+     438
+    ],
+    "ko": "세 계절의 세 궁전에서 크나큰 호사를 누리던 보살은 윗사깜마 천신이 꾸며 줄 때 아들 라훌라가\n태어났다는 소식을 듣고, 세속 집착의 무게를 깨달아 말했습니다. \"이 굴레가 자라기 전에 끊으리라.\"",
+    "cover": [
+     96,
+     9,
+     0
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     274,
+     134,
+     528,
+     170
+    ],
+    "ko": "네 전령",
+    "cover": [
+     133,
+     31,
+     16
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     274,
+     170,
+     528,
+     334
+    ],
+    "ko": "유원에 갈 때 천신들이\n차례로 세 전령을 보여\n보살의 마음을 크게 흔들었습니다.\n• 늙은 이  • 병든 이  • 죽은 이\n네 번째에는 출가자를 보고\n궁극의 진리를 깨달았습니다.\n\"출가자의 삶이야말로 좋구나.\"",
+    "cover": [
+     136,
+     31,
+     22
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     14,
+     339,
+     786,
+     371
+    ],
+    "ko": "출가를 일깨운 게송",
+    "cover": [
+     247,
+     232,
+     199
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     14,
+     371,
+     786,
+     437
+    ],
+    "ko": "성으로 돌아오는 길에 고모의 딸 끼사고따미가 게송을 읊었습니다. \"이런 분의 어머니는 참으로\n복되고, 아버지도 참으로 복되며, 이런 분을 남편으로 둔 아내도 참으로 복되리라.\" 보살은 그녀가\n평안(열반)의 길을 말했음을 깨닫고, 십만 냥 값어치의 진주 목걸이를 상으로 내렸습니다.",
+    "cover": [
+     247,
+     234,
+     204
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     253,
+     370,
+     298
+    ],
+    "ko": "위대한 출가",
+    "cover": [
+     128,
+     15,
+     11
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     298,
+     370,
+     414
+    ],
+    "ko": "잠든 무희들에게 싫증 나고 마음이 지친\n보살은 찬나와 일만 세계 천신들을 거느리고\n말 깐타까에 올랐습니다. 하룻밤에 세 왕국을\n지나, 보석 더미처럼 빛나는 아노마 강의\n모래톱에 마침내 내렸습니다.",
+    "cover": [
+     122,
+     14,
+     14
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     24,
+     43,
+     776,
+     75
+    ],
+    "ko": "상투의 시험",
+    "cover": [
+     240,
+     227,
+     185
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     75,
+     776,
+     179
+    ],
+    "ko": "찬나에게 장신구를 가지고 돌아가라 이르고, 보살은 왕의 칼로 상투와 왕관을 잘랐습니다.\n그리고 그것을 하늘로 던지며 말했습니다. \"내가 깨달은 분이 될 것이라면 이것이 허공에\n머물고, 아니라면 땅에 떨어지라.\" 상투와 보석 왕관은 1요자나 높이로 솟아올라\n신기하게도 그대로 떠 있었습니다.",
+    "cover": [
+     241,
+     227,
+     187
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     18,
+     221,
+     370,
+     293
+    ],
+    "ko": "첫째 사리:\n왕관 탑",
+    "cover": [
+     133,
+     24,
+     27
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     299,
+     365,
+     429
+    ],
+    "ko": "천 개의 눈을 지닌 신들의 왕 삭까가 허공에 뜬\n상투를 1요자나 크기의 보석 박힌 황금 함에\n공경히 받아 천상으로 모셔 갔습니다. 그리고\n시네루 산꼭대기에 빛나는 왕관 탑을 세웠으니,\n크기 3요자나에 온통 빛나는 사파이어로\n지은 탑이었습니다.",
+    "cover": [
+     30,
+     25,
+     55
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     43,
+     776,
+     79
+    ],
+    "ko": "여덟 가지 필수품",
+    "cover": [
+     155,
+     8,
+     6
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     79,
+     776,
+     131
+    ],
+    "ko": "깟사빠 부처님 때부터의 벗인 대범천 가띠까라가 보살의 위대한 출가를 알아보았습니다.\n그는 내려와 선정에 전념하는 수행자에게 꼭 필요한 여덟 가지 물건을 갖추어 주었습니다.",
+    "cover": [
+     147,
+     10,
+     5
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     261,
+     298,
+     285
+    ],
+    "ko": "1. 첫째 가사",
+    "cover": [
+     249,
+     211,
+     117
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     315,
+     304,
+     339
+    ],
+    "ko": "2. 둘째 가사",
+    "cover": [
+     249,
+     212,
+     122
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     371,
+     298,
+     395
+    ],
+    "ko": "3. 셋째 가사",
+    "cover": [
+     248,
+     210,
+     117
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     316,
+     390,
+     400,
+     414
+    ],
+    "ko": "4. 발우",
+    "cover": [
+     248,
+     210,
+     117
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     446,
+     306,
+     515,
+     328
+    ],
+    "ko": "5. 면도칼",
+    "cover": [
+     250,
+     213,
+     123
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     442,
+     390,
+     509,
+     414
+    ],
+    "ko": "6. 바늘",
+    "cover": [
+     249,
+     211,
+     119
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     549,
+     390,
+     618,
+     414
+    ],
+    "ko": "7. 허리띠",
+    "cover": [
+     244,
+     203,
+     104
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     645,
+     391,
+     747,
+     414
+    ],
+    "ko": "8. 물 거르개",
+    "cover": [
+     232,
+     182,
+     79
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     18,
+     221,
+     370,
+     293
+    ],
+    "ko": "둘째 사리:\n옷 탑",
+    "cover": [
+     128,
+     22,
+     25
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     299,
+     365,
+     429
+    ],
+    "ko": "필수품을 받은 보살은 아라한의 깃발을 달아\n온전한 출가자의 옷차림이 되었습니다.\n왕의 옷 한 벌을 하늘로 던지자 가띠까라\n범천이 받아 범천의 세계에 큰 옷 탑을\n세웠습니다. 크기 12요자나에 온갖 훌륭한\n보석으로 지은 탑이었습니다.",
+    "cover": [
+     31,
+     26,
+     50
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     21,
+     608,
+     55
+    ],
+    "ko": "하늘나라의 두 탑",
+    "cover": [
+     186,
+     13,
+     8
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     192,
+     55,
+     608,
+     96
+    ],
+    "ko": "단 하룻밤의 출가에서 생겨난 이 두 큰 탑에는\n보살의 세속 모습이 모셔져 있습니다.",
+    "cover": [
+     183,
+     13,
+     7
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     120,
+     189,
+     151
+    ],
+    "ko": "구분",
+    "cover": [
+     249,
+     241,
+     220
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     203,
+     120,
+     464,
+     151
+    ],
+    "ko": "왕관 탑",
+    "cover": [
+     248,
+     241,
+     220
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     475,
+     120,
+     734,
+     151
+    ],
+    "ko": "옷 탑",
+    "cover": [
+     249,
+     241,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     164,
+     189,
+     202
+    ],
+    "ko": "사리",
+    "cover": [
+     248,
+     240,
+     219
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     213,
+     189,
+     251
+    ],
+    "ko": "세운 이",
+    "cover": [
+     250,
+     241,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     262,
+     189,
+     301
+    ],
+    "ko": "자리",
+    "cover": [
+     249,
+     242,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     313,
+     189,
+     350
+    ],
+    "ko": "크기",
+    "cover": [
+     249,
+     241,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     362,
+     189,
+     399
+    ],
+    "ko": "재료",
+    "cover": [
+     249,
+     241,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     165,
+     404,
+     201
+    ],
+    "ko": "상투와 왕관",
+    "cover": [
+     249,
+     241,
+     220
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     213,
+     404,
+     251
+    ],
+    "ko": "삭까(신들의 왕)",
+    "cover": [
+     250,
+     241,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     262,
+     395,
+     301
+    ],
+    "ko": "시네루 산꼭대기",
+    "cover": [
+     249,
+     241,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     313,
+     396,
+     350
+    ],
+    "ko": "3요자나",
+    "cover": [
+     248,
+     241,
+     219
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     362,
+     398,
+     399
+    ],
+    "ko": "사파이어",
+    "cover": [
+     249,
+     240,
+     220
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     165,
+     672,
+     201
+    ],
+    "ko": "왕의 옷 한 벌",
+    "cover": [
+     249,
+     242,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     213,
+     652,
+     251
+    ],
+    "ko": "가띠까라 범천",
+    "cover": [
+     250,
+     241,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     262,
+     654,
+     301
+    ],
+    "ko": "범천의 세계",
+    "cover": [
+     249,
+     241,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     313,
+     656,
+     350
+    ],
+    "ko": "12요자나",
+    "cover": [
+     248,
+     240,
+     220
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     362,
+     658,
+     399
+    ],
+    "ko": "온갖 보석",
+    "cover": [
+     249,
+     241,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-03-Diadem-and-Garments-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     110,
+     568,
+     142
+    ],
+    "ko": "위대한 인격의 힘",
+    "cover": [
+     240,
+     226,
+     196
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     292,
+     307,
+     512,
+     330
+    ],
+    "ko": " ",
+    "cover": [
+     242,
+     225,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     234,
+     146,
+     570,
+     308
+    ],
+    "ko": "번뇌를 다 없애고 깨달음을 얻기 전에도\n보살의 영적 무게는 이미 대단했습니다.\n그의 옷과 머리카락 한 줌은 곧바로\n천상의 가장 높은 예경을 받았습니다.\n그러니 깨달은 분이 어떤 분인지 알려면\n위대한 보살들의 생애를 깊이 살펴야 합니다.",
+    "cover": [
+     241,
+     226,
+     192
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
