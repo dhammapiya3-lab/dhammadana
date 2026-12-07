@@ -1737,6 +1737,7 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 #aiPanel .ai-cache{font-size:13px;margin:4px 0 0;color:var(--muted,#555)}
 #aiPanel .ai-fb{font-size:13.5px;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}#aiPanel .ai-fb button{font-size:13.5px;padding:4px 10px;border:1px solid var(--line,#ccc);border-radius:16px;background:var(--bg2,#f7f7f7);cursor:pointer}#aiPanel .ai-fbn{flex-basis:100%;display:flex;flex-direction:column;gap:6px}#aiPanel .ai-fbn textarea{width:100%;box-sizing:border-box;font:inherit}
 #aiPanel .ai-kbad{font-size:12.5px;color:var(--ink-soft);margin:4px 0 0}
+#aiPanel .ai-kwarn{font-size:13px;color:#a3261b;margin:6px 0 0}
 #aiPanel .ai-meta{font-size:12px;color:var(--ink-soft);margin-top:6px}
 #aiPanel .ai-bar,#aiPanel .ai-kb{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
 #aiPanel .ai-bar button,#aiPanel .ai-kb button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}

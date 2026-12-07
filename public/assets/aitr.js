@@ -5,7 +5,7 @@
 // - 문법 분석: 빠알리 낱말은 DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0)를 tipitakapali.org 공개 API 로 찾아 함께 줌.
 // - AI: 이 기기에 개인 Gemini 열쇠가 있으면 Google 로 바로, 없으면 사이트 서버(/api/ai, 운영자 열쇠)로.
 (function () {
-  const V = "20261207c";
+  const V = "20261207d";
   const GLOSS = 'https://raw.githubusercontent.com/dhammapiya3-lab/pali-glossary/main/data/concepts-index.json';
   const DPD = w => `https://api.tipitakapali.org/api/dict/lookup?w=${encodeURIComponent(w)}&dict=dpd&d=yes`;
   const KEY = 'dd-ai-key';
@@ -135,7 +135,7 @@
  <p>개인 Gemini 열쇠를 넣으면 사이트 사용량 한도와 상관없이 쓸 수 있습니다. 열쇠는 <b>이 기기에만</b> 저장되고, 번역할 때 사이트 서버를 거쳐 Google 로 보내집니다(서버에는 남기지 않음).</p>
  <ol><li><a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio 열쇠 만들기 ↗</a>에 구글 계정으로 들어갑니다.</li><li>'API 키 만들기(Create API key)'를 누르고 나온 긴 글자를 복사합니다.</li><li>아래 칸에 붙여 넣고 '저장'을 누릅니다. (무료로 쓸 수 있습니다)</li></ol>
  <label>Gemini 열쇠 <input type="password" autocomplete="off" spellcheck="false" placeholder="AIza…"></label>
- <div class="ai-kb"><button type="button" data-a="ksave">저장</button><button type="button" data-a="kdel">이 기기에서 지우기</button></div>
+ <p class="ai-kwarn" role="alert" hidden>열쇠 모양이 아닙니다. Google AI Studio 에서 복사한 <b>AIza…</b> 로 시작하는 긴 글자를 그대로 붙여 넣어 주세요.</p><div class="ai-kb"><button type="button" data-a="ksave">저장</button><button type="button" data-a="kdel">이 기기에서 지우기</button></div>
 </div>
 <p class="ai-cr"><span class="ai-crw">AI</span> 번역은 틀릴 수 있으니 참고로만 쓰세요. 참고 자료: 빠알리 용어집 출판사 번역어, DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0 · tipitakapali.org).</p>`;
     document.body.appendChild(box);
@@ -143,7 +143,8 @@
     // 열쇠 칸에서 Enter 를 누르거나 칸을 떠나도 저장 — '저장'을 누르지 않고 '다시'를 눌러 열쇠 없이 보내던 것 (2026-12-05)
     const ki = $('.ai-key input', box);
     ki.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); $('[data-a="ksave"]', box).click(); } });
-    ki.addEventListener('change', () => { const v = keyClean(ki.value); if (v && v !== keyGet()) { localStorage.setItem(KEY, v); keyLab(); toast('열쇠를 이 기기에 저장했습니다'); } });
+    ki.addEventListener('input', () => { $('.ai-kwarn', box).hidden = true; });
+    ki.addEventListener('change', () => { const v = keyClean(ki.value); if (v && v !== keyGet() && keyPut(v)) toast('열쇠를 이 기기에 저장했습니다'); });
     box.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); close(); } });
     box.addEventListener('click', e => {
       const a = e.target.closest('[data-a]'); if (!a) return;
@@ -154,9 +155,9 @@
       else if (k === 'fbsend') fbSend('bad');
       else if (k === 'again' && last) run({ ...last, fresh: 1 });   // '다시'는 저장된 번역을 쓰지 않고 새로 번역해 덮어씀 (2026-12-07)
       else if (k === 'mode' && last) run({ ...last, mode: last.mode === 'gr' ? 'tr' : 'gr', fresh: 0 });
-      else if (k === 'key') { const kb = $('.ai-key', box); kb.hidden = !kb.hidden; if (!kb.hidden) { $('input', kb).value = keyGet(); $('input', kb).focus(); } }
-      else if (k === 'ksave') { const v = keyClean($('.ai-key input', box).value); if (v) { localStorage.setItem(KEY, v); toast('열쇠를 이 기기에 저장했습니다'); $('.ai-key', box).hidden = true; keyLab(); if (last) run(last); } }
-      else if (k === 'kdel') { localStorage.removeItem(KEY); $('.ai-key input', box).value = ''; toast('이 기기에서 열쇠를 지웠습니다'); keyLab(); }
+      else if (k === 'key') { const kb = $('.ai-key', box); kb.hidden = !kb.hidden; if (!kb.hidden) { $('input', kb).value = keyGet(); $('.ai-kwarn', box).hidden = !(keyGet() && !keyShape(keyGet())); $('input', kb).focus(); } }
+      else if (k === 'ksave') { const v = keyClean($('.ai-key input', box).value); if (v && keyPut(v)) { toast('열쇠를 이 기기에 저장했습니다'); $('.ai-key', box).hidden = true; if (last) run(last); } }
+      else if (k === 'kdel') { localStorage.removeItem(KEY); $('.ai-key input', box).value = ''; $('.ai-kwarn', box).hidden = true; toast('이 기기에서 열쇠를 지웠습니다'); keyLab(); }
     });
     return box;
   }
@@ -170,7 +171,16 @@
     else n = m || 'AI';
     return n + (fb ? ' — 예비 모델' : '');
   }
-  const keyLab = () => { $('[data-a="key"]', box).textContent = keyGet() ? '⚙ 내 열쇠 (사용 중)' : '⚙ 내 열쇠'; };
+  // 열쇠 모양(글자 20~200자, 빈칸·한글 없음)이 아니면 저장하지 않고 칸 아래에 알림 — 엉뚱한 글자가 저장된 채 '(사용 중)'으로 보이던 것 (2026-12-07 시험)
+  // Google 이 맞지 않다고 한 열쇠는 단추에 '(맞지 않음)'
+  const keyShape = v => /^[\x21-\x7e]{20,200}$/.test(v);
+  const keyBadNow = () => { const k = keyGet(); if (!k) return false; if (!keyShape(k)) return true; try { return sessionStorage.getItem('dd-ai-keybad') === k.length + ':' + k.slice(-4); } catch (e) { return false; } };
+  function keyPut(v) {
+    const w = $('.ai-kwarn', box);
+    if (!keyShape(v)) { w.hidden = false; toast('열쇠 모양이 아닙니다'); return false; }
+    w.hidden = true; localStorage.setItem(KEY, v); try { sessionStorage.removeItem('dd-ai-keybad'); } catch (e) {} keyLab(); return true;
+  }
+  const keyLab = () => { $('[data-a="key"]', box).textContent = !keyGet() ? '⚙ 내 열쇠' : keyBadNow() ? '⚙ 내 열쇠 (맞지 않음)' : '⚙ 내 열쇠 (사용 중)'; };
   const toast = m => (window.ddToast ? window.ddToast(m) : null);
   function close() { if (box) box.classList.remove('show'); if (box && box._back && box._back.focus) box._back.focus(); }
 
@@ -221,6 +231,7 @@
       const who = aiName(r.model, r.fb);
       $('.ai-crw', box).textContent = who.replace(/ —.*/, '').replace(/ \(.*\)/, '');
       out.innerHTML = md(r.text) + `<p class="ai-who">🤖 번역한 AI: <b>${esc(who)}</b></p>${fbHtml(r)}${r.cache ? `<p class="ai-cache">💾 ${r.ok ? '운영자가 확인한 ' : '저장된 '}번역입니다${/^\d{4}-/.test(r.cache) ? ` (${esc(new Date(r.cache).toLocaleDateString('ko-KR'))}에 번역)` : ''} — 같은 글을 먼저 번역한 결과를 바로 보여 드렸습니다. 새로 번역하려면 ‘다시’를 누르세요.</p>` : ''}${r.keyBad ? '<p class="ai-kbad">이 기기에 저장된 개인 열쇠가 맞지 않아 사이트 열쇠로 번역했습니다. ‘⚙ 내 열쇠’에서 지우거나 바르게 다시 넣어 주세요.</p>' : ''}<p class="ai-meta">준비 ${sec(tp - t0)} · ${r.th ? '응답 시작 ' + sec(r.th - t0) + ' · ' : ''}${first ? '첫 글 ' + sec(first - t0) + ' · ' : ''}다 됨 ${sec(performance.now() - t0)} · ${esc(r.model)}${r.think ? ' (생각 ' + esc(r.think) + ')' : ''}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
+      keyLab();   // 열쇠가 맞지 않았으면 단추에 '(맞지 않음)' (2026-12-07)
     } catch (e) {
       if (last !== q) return;
       out.innerHTML = `<p class="ai-err">${esc(e.message || '오류가 났습니다')}</p>` + (/nokey|quota|badkey/.test(e.code || '') ? '<p>아래 ‘⚙ 내 열쇠’를 눌러 개인 열쇠를 넣으면 바로 쓸 수 있습니다.</p>' : '');
