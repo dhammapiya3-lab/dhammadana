@@ -2741,7 +2741,7 @@ function syncMark(k) {
 async function acctApi(op, o = {}) {
   // keepalive(화면을 떠나도 보내기)는 브라우저가 64KB 넘는 글을 소리 없이 막음 — 그보다 크면 보통으로 보냄 (2026-12-07 '이어 읽기가 서버에 안 올라감'의 원인)
   const body = JSON.stringify({ op, token: ACC.token, ...o });
-  const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: op === 'sync' && body.length < 60000 });
+  const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: op === 'sync' && new Blob([body]).size < 60000 });   // 글자 수가 아니라 바이트 — 한글은 한 글자가 3바이트
   let j = {}; try { j = await r.json(); } catch (e) {}
   if (j.relogin) acctClear();
   if (!r.ok || j.error) throw new Error(j.error || '연결이 잘 되지 않습니다. 잠시 뒤에 다시 해 주세요.');
