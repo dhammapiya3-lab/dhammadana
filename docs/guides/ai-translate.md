@@ -50,5 +50,5 @@
 
 ### 밤에 미리 번역 (운영자 요청 'AI 로 문단마다 미리 조금씩 번역해 두면')
 - `.github/workflows/ai-pretranslate.yml` 이 한국 01:07 에 `node tools/ai_pretranslate.mjs --max 150 --minutes 320`. 비밀 열쇠 없음 — 서버가 q.pre 를 스스로 막음: 한국 1~7시에만, 사이트 하루 한도(AI_DAILY)의 절반까지만(방문자 몫), Gemini 무료 모델로만(OpenRouter 안 씀), 번역만(tr).
-- 차례: GET /api/ai?top=1(지난 30일 읽은 쪽 많은 책 ID 만) → 나머지 책. 원서 문단(k p·v·pv, 글자 20개 넘음)을 100개씩 {pre:1, peek:[…]} 로 물어 아직 없는 것만 번역, 하나에 6초 쉼. 'stop'·'wait' 이면 끝.
+- 차례(운영자 요청 2026-12-07): **미얀마어 원서 먼저, 그다음 영어 원서**, 그 밖(빠알리어·태국어)은 마지막. 말마다 GET /api/ai?top=1(지난 30일 읽은 쪽 많은 책 ID 만) → 나머지 책. 원서 문단(k p·v·pv, 글자 20개 넘음)을 100개씩 {pre:1, peek:[…]} 로 물어 아직 없는 것만 번역, 하나에 6초 쉼. 'stop'·'wait' 이면 끝.
 - 의견 기록이 있는 문단은 다시 만들지 않음. 손으로 돌리기: GitHub Actions 'ai-pretranslate' → Run workflow(한국 1~7시에만 번역함). 시험: `node tools/ai_pretranslate.mjs --dry`.

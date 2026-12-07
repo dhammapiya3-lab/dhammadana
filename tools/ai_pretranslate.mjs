@@ -1,7 +1,7 @@
 // 밤에 원서 대조 문단을 미리 AI 번역해 저장해 두기 (운영자 요청, 2026-12-07 'AI 로 문단마다 미리 조금씩 번역해 두면')
 // .github/workflows/ai-pretranslate.yml 이 한국 시각 새벽 1시쯤 돌림. 비밀 열쇠는 쓰지 않음 — 서버(/api/ai q.pre)가 스스로 막음:
 // 한국 시각 1~7시에만, 사이트 하루 한도의 절반까지만(방문자 몫을 남김), Gemini 무료 모델로만(OpenRouter 는 쓰지 않음).
-// 차례: 지난 30일 많이 읽은 책부터(/api/ai?top=1), 그다음 나머지 책. 책 안에서는 원서 문단 차례대로, 이미 저장된 문단은 건너뜀.
+// 차례: 미얀마어 원서 → 영어 원서 → 그 밖, 말마다 지난 30일 많이 읽은 책부터(/api/ai?top=1), 그다음 나머지 책. 책 안에서는 원서 문단 차례대로, 이미 저장된 문단은 건너뜀.
 // 쓰는 법: node tools/ai_pretranslate.mjs [--max 150] [--dry]
 import fs from 'node:fs';
 const API = process.env.AI_API || 'https://dhammadana.pages.dev/api/ai';
@@ -18,9 +18,12 @@ const files = fs.readdirSync('content/parallel').filter(f => /^[A-Z]+-\d+\.[a-z]
 const books = [...new Set(files.map(f => f.split('.')[0]))].sort((a, b) => { const ia = top.indexOf(a), ib = top.indexOf(b); return (ia < 0 ? 1e9 : ia) - (ib < 0 ? 1e9 : ib) || a.localeCompare(b); });
 console.log('책 차례:', books.join(' '));
 let saved = 0, bad = 0;
-for (const id of books) {
+// 원서 말 차례 (운영자 요청, 2026-12-07): 미얀마어 원서 먼저, 그다음 영어 원서, 그 밖(빠알리어·태국어)은 마지막 — 말마다 많이 읽은 책부터
+const LORD = ['my', 'en'], langOf = f => f.split('.')[1];
+const langs = [...new Set(files.map(langOf))].sort((a, b) => (LORD.indexOf(a) + 1 || 99) - (LORD.indexOf(b) + 1 || 99));
+for (const L of langs) for (const id of books) {
   let title = id; try { title = JSON.parse(fs.readFileSync(`content/books/${id}.json`, 'utf8')).title || id; } catch (e) {}
-  for (const f of files.filter(f => f.startsWith(id + '.'))) {
+  for (const f of files.filter(f => f === `${id}.${L}.json`)) {
     const D = JSON.parse(fs.readFileSync('content/parallel/' + f, 'utf8')), lang = D.lang || f.split('.')[1];
     const all = (D.orig || []).map((o, i) => ({ o, i })).filter(({ o }) => KIND.has(o.k || 'p') && letters(o.t) >= 20 && clean(o.t).length <= 3000);
     const paras = all.map(({ o }) => clean(o.t)), oxs = all.map(({ i }) => `${lang}:${i}`);
