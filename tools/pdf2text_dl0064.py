@@ -27,6 +27,7 @@ log = collections.Counter()
 STANZA_END = {'32', '36', '38', '39', '44', '46'}   # 시 연이 쪽 끝에서 끝나는 인쇄 쪽 (다음 쪽 첫 줄은 새 연) — 32쪽은 쪽이 덜 참, 46쪽은 '이야말로 최상의 사랑/연민' 다음과 같은 짜임,
 # 36·38·39·44쪽은 영어 원서(BPS Wheel 6, accesstoinsight)의 문단 나눔으로 확인 (2026-12-08)
 SKEW = {}
+FIXES = [('‘더불어 기뻐함’ 을 기울일', '‘더불어 기뻐함’을 기울일')]   # 15쪽 줄 끝 빈칸 — 운영자 결정 2026-12-08 (붙임)
 
 
 def skew_origins(n):
@@ -312,6 +313,7 @@ for P in PAGES:
         p = re.sub(r'[  ]+\n', '\n', p)
         if not p.startswith('%% '): p = re.sub(r'(?<=\S)[ ]{2,}(?=\S)', ' ', p)
         p = p.replace('°° °°', ' ').replace('** **', ' ').replace('°°°°', '')   # 줄 끝에서 나뉜 기울임 로마자 이음(52쪽 kamma-paṭisaraṇa)
+        for x, y in FIXES: p = p.replace(x, y)
         if (PAGES.index(P), j) in QP:
             p = '++ ' + '\n'.join('**' + x.strip() + '**' for x in p.strip().split('\n')); log['인용 게송 ++'] += 1
         P['paras'][j] = p
