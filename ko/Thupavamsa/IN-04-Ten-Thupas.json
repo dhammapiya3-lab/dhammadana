@@ -1,0 +1,705 @@
+[
+ {
+  "img": "images/IN-04-Ten-Thupas-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     56,
+     748,
+     114
+    ],
+    "ko": "열 개 탑의 전설",
+    "cover": [
+     243,
+     229,
+     204
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     117,
+     748,
+     174
+    ],
+    "ko": "깨달은 분께서 남기신 놀라운 유산, 마지막 장례의 기적,\n그리고 전쟁이 일어날 뻔했던 거룩한 사리의 나눔",
+    "cover": [
+     242,
+     229,
+     208
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     48,
+     764,
+     102
+    ],
+    "ko": "법을 펴신 마흔다섯 해",
+    "cover": [
+     243,
+     225,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     105,
+     764,
+     182
+    ],
+    "ko": "보리수 아래에서 위없는 깨달음을 이루신 부처님께서는 법의 바퀴를 굴리셨습니다.\n마흔다섯 해 동안 온 땅을 다니시며 셀 수 없는 중생을 존재의 광야에서 건지시다가,\n마침내 이 몸으로 세상에 머무실 때가 끝나 갔습니다.",
+    "cover": [
+     242,
+     225,
+     194
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     66,
+     270,
+     84
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     214,
+     167
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     41,
+     392,
+     74
+    ],
+    "ko": "꾸시나라에서의 반열반",
+    "cover": [
+     244,
+     214,
+     167
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     75,
+     392,
+     151
+    ],
+    "ko": "웨사카 달 보름날, 세존께서 한 쌍의 살라\n나무 사이에 누우셨습니다. 깊이 공경한\n나무들이 때 아닌 꽃을 피워, 완전한\n열반에 드시는 세존께 꽃잎을 뿌렸습니다.",
+    "cover": [
+     243,
+     214,
+     168
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     36,
+     564,
+     166
+    ],
+    "ko": " ",
+    "cover": [
+     235,
+     208,
+     167
+    ],
+    "align": "center",
+    "whole": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     242,
+     42,
+     558,
+     68
+    ],
+    "ko": "하늘과 땅이 울다",
+    "cover": [
+     235,
+     208,
+     167
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     242,
+     68,
+     558,
+     160
+    ],
+    "ko": "슬픔이 일만 세계에 울렸습니다. 말라족 족장들은\n오백 겹 천과 음악과 춤으로 유해를 공경했고,\n하늘이 열려 천신들이 황금빛 만다라와 꽃과\n하늘 전단향 가루를 비처럼 뿌렸습니다.",
+    "cover": [
+     235,
+     208,
+     167
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     50,
+     580,
+     86
+    ],
+    "ko": "타오르지 않는 화장 더미",
+    "cover": [
+     239,
+     215,
+     176
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     228,
+     88,
+     594,
+     182
+    ],
+    "ko": "말라족은 향기로운 전단나무로 큰 화장 더미를\n쌓았지만, 풀무질과 부채질에도 불이 붙지\n않았습니다. 천신들이 마하깟사빠 존자를\n기다리며 일부러 불을 막았던 것입니다.",
+    "cover": [
+     240,
+     217,
+     181
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     45,
+     768,
+     88
+    ],
+    "ko": "불과 물의 기적",
+    "cover": [
+     242,
+     223,
+     190
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     90,
+     768,
+     160
+    ],
+    "ko": "마하깟사빠 존자가 공경히 절하자 부처님의 두 발이 화장 더미 밖으로 신기하게 나왔습니다.\n아라한들이 예경하자 화장 더미에 저절로 불이 붙었고, 장례가 끝나자\n하늘과 땅에서 물줄기가 솟아 불길을 껐습니다.",
+    "cover": [
+     241,
+     223,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     35,
+     768,
+     82
+    ],
+    "ko": "부서지지 않는 사리",
+    "cover": [
+     240,
+     223,
+     189
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     83,
+     768,
+     166
+    ],
+    "ko": "하늘의 불은 재도 그을음도 남기지 않고 유해를 태웠습니다. 남은 것은 진주 같은\n황금빛 사리였습니다. 대부분은 겨자씨만 한 작은 조각으로 흩어졌으나,\n일곱 큰 사리는 부서지지 않고 온전히 남았습니다.",
+    "cover": [
+     240,
+     224,
+     194
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     571,
+     214,
+     710,
+     245
+    ],
+    "ko": "머리뼈 하나",
+    "cover": [
+     12,
+     12,
+     41
+    ],
+    "align": "center",
+    "dark": true,
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     82,
+     306,
+     270,
+     336
+    ],
+    "ko": "빗장뼈 둘",
+    "cover": [
+     12,
+     12,
+     40
+    ],
+    "align": "center",
+    "dark": true,
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     554,
+     307,
+     674,
+     336
+    ],
+    "ko": "치아 넷",
+    "cover": [
+     12,
+     12,
+     39
+    ],
+    "align": "center",
+    "dark": true,
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     70,
+     300,
+     86
+    ],
+    "ko": " ",
+    "cover": [
+     240,
+     216,
+     176
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     314,
+     138,
+     336,
+     176
+    ],
+    "ko": " ",
+    "cover": [
+     240,
+     216,
+     176
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     48,
+     324,
+     77
+    ],
+    "ko": "전쟁의 위기",
+    "cover": [
+     238,
+     213,
+     172
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     78,
+     326,
+     192
+    ],
+    "ko": "황금 사리 소식이 빠르게 퍼지자\n아자따삿뚜 왕과 강한 일곱 부족이\n네 가지 군대를 이끌고 꾸시나라로\n쳐들어왔습니다. 에워싸인 말라족은\n거룩한 보물을 끝내 나누지 않으려 해,\n큰 피바람이 일어날 지경이었습니다.",
+    "cover": [
+     241,
+     217,
+     177
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     44,
+     640,
+     92
+    ],
+    "ko": "인욕의 목소리",
+    "cover": [
+     244,
+     227,
+     200
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     100,
+     290,
+     254
+    ],
+    "ko": "무기를 뽑아 들었을 때, 지혜로운\n도나 바라문이 나섰습니다. 성난\n왕들 앞 높은 곳에 서서, 깨달은\n분께서는 다툼을 싫어하시고 완전한\n인욕을 가르치셨음을 일깨우고,\n사리를 사이좋게 나누자고\n간청했습니다.",
+    "cover": [
+     244,
+     228,
+     200
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     285,
+     100,
+     324,
+     198
+    ],
+    "ko": " ",
+    "cover": [
+     245,
+     230,
+     202
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     157,
+     330,
+     199
+    ],
+    "ko": "여덟 몫으로 나누다",
+    "cover": [
+     239,
+     222,
+     192
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     202,
+     330,
+     315
+    ],
+    "ko": "왕들은 무기를 내리고 뜻을 모았습니다.\n도나는 황금 되 단지로 사리를 정성껏\n똑같이 여덟 몫으로 나누었습니다.\n부족마다 거룩한 몫을 받아 고향으로\n가져가 제 땅에 모셨습니다.",
+    "cover": [
+     241,
+     225,
+     195
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     596,
+     74,
+     644,
+     90
+    ],
+    "ko": " ",
+    "cover": [
+     239,
+     223,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     44,
+     680,
+     82
+    ],
+    "ko": "숨긴 치아와 황금 단지",
+    "cover": [
+     239,
+     223,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     83,
+     712,
+     154
+    ],
+    "ko": "사리를 나눌 때 도나는 오른쪽 치아를 몰래 터번 속에 숨겼습니다.\n그러나 천신들의 왕 삭까가 보이지 않게 가져가 천상에 모셨습니다.\n치아가 없어진 것을 안 도나는 사리를 되던 황금 단지를 몫으로 청했습니다.",
+    "cover": [
+     240,
+     224,
+     194
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-04-Ten-Thupas-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     35,
+     85,
+     765,
+     100
+    ],
+    "ko": " ",
+    "cover": [
+     245,
+     224,
+     191
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     32,
+     768,
+     91
+    ],
+    "ko": "열 개 탑의 유산",
+    "cover": [
+     244,
+     221,
+     186
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     93,
+     768,
+     187
+    ],
+    "ko": "거룩한 기념탑들이 온 대륙에 세워져 평화가 지켜졌습니다. 여덟 탑에는 몸의 사리를\n모셨고, 한 탑에는 도나의 황금 단지를 모셨습니다. 늦게 온 모리야족은\n화장 더미의 재 위에 열째 탑을 세웠습니다.",
+    "cover": [
+     245,
+     224,
+     191
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
