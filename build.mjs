@@ -300,7 +300,7 @@ const LIB = () => BOOKS.filter(b => LIB_OK(b) || (LIB_SIMPLE && brlOnly(b)));
 // 꾸밈 표시(** °° @@ == §§ {{ }})는 빼고 글자는 그대로, 장 제목 '■', 쪽 표시 '[N쪽]', 각주 '[각주 N]', 그림은 설명만, 구분선·장식 그림은 뺌
 const TXT_DECO = /^(구분 ?장식|구분선|장식|꾸밈|무늬|법륜|사자상 그림|보리수 잎 그림)$/;
 const txtSafe = s => String(s || '').replace(/[\\/:*?"<>|\u0000-\u001f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80).replace(/[.\s]+$/, '') || '책';
-const txtName = b => `${txtSafe(b.title)}.txt`;
+const txtName = (b, nopg) => `${txtSafe(b.title)}${nopg ? '_듣기용' : ''}.txt`;  // nopg: 쪽 표시를 뺀 듣기용 판 (운영자 요청, 2026-12-07 — 단순 화면)
 const txtOk = b => hasText(b) && !b.no_copy;
 // 짝을 이룬 꾸밈 표시만 뺌 — 읽기 화면 boldMark 와 같은 규칙(문단 단위), 인쇄된 '***선원'·'불기 **년'·'§§16~18' 같은 글자는 그대로 (2026-11-18 검수)
 const txtPairs = s => String(s).replace(/__(?=[^_\s])([\s\S]*?[^_\s])__/g, '$1').replace(/\*\*(?!\s|\*\*)([\s\S]*?[^\s*])\*\*/g, '$1').replace(/==(?=\S)([\s\S]*?\S)==/g, '$1').replace(/\{\{([\s\S]*?)\}\}/g, '$1').replace(/@@([\s\S]*?)@@/g, '$1').replace(/°°([\s\S]*?)°°/g, '$1').replace(/§§([\s\S]*?)§§/g, '$1');
@@ -327,7 +327,7 @@ function pSiteOf(id) {
     return o;
   });
 }
-function bookTxt(b) {
+function bookTxt(b, nopg) {
   const t = TEXTS[b.id], e = curEd(b), say = t.say || {}, ix = indexOf(b.id);
   const chaps = t.toc.filter(x => !/^\s/.test(x.title));
   const out = [b.title];
@@ -335,15 +335,17 @@ function bookTxt(b) {
   for (const x of [b.byline, b.translator]) if (x) out.push(String(x));
   const pub = [e.publisher_print || e.publisher_ebook, e.label, e.date || e.year].filter(Boolean).join(', '); if (pub) out.push(pub);
   if (b.license) out.push('이용 조건: ' + b.license);
-  out.push(`출처: 붓다담마 법보시 도서관 ${(S.site_url || 'https://dhammadana.kr').replace(/\/$/, '')}/book/${b.id}/`, '');
-  if (chaps.length > 1) { out.push('차례'); chaps.forEach(c => out.push(`- ${c.title.trim()}${c.label ? ` (${c.label}쪽)` : ''}`)); out.push(''); }
+  out.push(`출처: 붓다담마 법보시 도서관 ${(S.site_url || 'https://dhammadana.kr').replace(/\/$/, '')}/book/${b.id}/`);
+  if (nopg) out.push('이 파일은 화면 낭독기로 듣기 편하도록 쪽 표시를 뺀 판입니다. 쪽 번호가 필요하면 쪽수가 있는 글 파일을 받으세요.');
+  out.push('');
+  if (chaps.length > 1) { out.push('차례'); chaps.forEach(c => out.push(`- ${c.title.trim()}${c.label && !nopg ? ` (${c.label}쪽)` : ''}`)); out.push(''); }
   const norm = x => txtInline(x).replace(/^(##|\^\^|::|>>|\+\+|\|\||%%)\s*/, '').replace(/[\s.,·:()\[\]「」『』'"‘’“”]/g, '');
   t.pages.forEach((pg, pi) => {
     const n = pi + 1, starts = chaps.filter(c => c.page === n);
     let paras = pg.text ? pg.text.split(/\n\s*\n/) : [];
     const head = starts.find(c => !c.at), mids = starts.filter(c => c.at);
     if (head) out.push('', '', '■ ' + head.title.trim(), '');
-    if (pg.label) out.push(`[${pg.label}쪽]`);
+    if (pg.label && !nopg) out.push(`[${pg.label}쪽]`);
     let firstHead = head ? norm(head.title) : null, seen = 0;
     for (let q of paras) {
       q = q.trim(); if (!q) continue; const raw0 = q; q = txtPairs(q);
@@ -365,7 +367,7 @@ function bookTxt(b) {
         if (/^\s*\|/.test(l)) { lines.push(l.replace(/^\s*\||\|\s*$/g, '').split('|').map(c => txtInline(c.trim())).filter(Boolean).join(' / ')); continue; }
         if (/^%%\s?/.test(l) || (lines.length && /^%%/.test(q))) {  // 차례 줄: '-' 단계는 들여쓰기, ' | 18' 은 쪽 번호
           l = l.replace(/^%%\s?/, ''); const d = (l.match(/^-+/) || [''])[0].length; l = l.replace(/^-+\s*/, '');
-          l = l.replace(/\s+\|\s+([^|]+)$/, ', $1쪽'); lines.push('  '.repeat(d) + txtInline(l)); continue;
+          l = l.replace(/\s+\|\s+([^|]+)$/, nopg ? '' : ', $1쪽'); lines.push('  '.repeat(d) + txtInline(l)); continue;
         }
         l = l.replace(/^\[\^([^\]]+)\]:\s*/, '[각주 $1] ').replace(/^(##|\^\^|::|>>|\+\+|\|\|)\s*/, '').replace(/^\|\s+(?=[^|]*$)/, '');  // '>> | 숫자는 게송 번호임'처럼 구분 막대로 시작하는 한 줄 (2026-11-18 다시 검수)
         lines.push(txtInline(l));
@@ -1288,7 +1290,8 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     if (hasText(b)) rows.push({ href: `/simple/book/${b.id}/read/?listen=1`, ic: '🔊', kind: 'listen', cols: ['듣기 (TTS)', 'TTS로 듣던 곳(없으면 읽던 곳, 처음이면 첫 장)을 열고 ‘▶ 듣기’ 단추로 — Enter 를 누르면 기기 목소리가 읽어 줌'] });
     if (hasText(b) && AUDIO[b.id]) rows.push({ href: `/simple/book/${b.id}/read/?audio=1`, ic: '🎧', kind: 'audio', cols: [AUDIO[b.id].human ? '오디오북 (사람이 읽은 녹음)' : '오디오북 (기계 음성 녹음)', '듣던 장(처음이면 첫 장)을 열고 ‘🎧 오디오북’ 단추로 — 맨 위 재생기에서 재생, 듣는 문단을 따라감'] });
     for (const x of brlOf(b)) rows.push({ href: x.url, ic: '⠿', kind: 'file', dl: !x.ext, ext: x.ext, cols: [x.label + (x.ext ? ' (다른 사이트에서)' : ''), x.info.map(([k, v]) => `${k}: ${v}`).join(', ').replace(/\n/g, ' ')] });
-    if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기', '본문 글만 담은 파일 — 점자정보단말기·데이지 플레이어·메모장에서 읽기'] });
+    if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기 — 쪽수 있음', '본문 글만 담은 파일, 쪽마다 [N쪽] 표시가 있음 — 점자정보단말기·데이지 플레이어·메모장에서 읽기, 쪽 번호를 찾을 때'] });
+    if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b, true))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기 — 쪽수 없음, 듣기용', '쪽 표시를 뺀 본문 글 — 화면 낭독기로 들을 때 쪽 번호가 끼어들지 않음'] });  // 운영자 요청, 2026-12-07
     for (const x of f) rows.push({ href: x.url, ic: x.k === 'PDF' ? '📄' : x.k === 'EPUB' ? '📘' : '📝', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.name} ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? x.site : '파일'] });
     for (const x of origsOf(b)) rows.push({ href: x.url, ic: '🌐', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.label} ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? (x.site || '다른 사이트') : '번역의 바탕이 된 원서 파일'] });  // 원서 파일 — 일반 화면처럼 PDF·EPUB·HWP 다음 (2026-11-19 검수: 단순 화면에 빠져 있던 것)
     for (const x of vidsOf(b)) rows.push({ href: x.url, ic: '🎬', kind: 'file', ext: true, cols: [x.label + ' (다른 사이트에서)', (() => { try { return new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) { return ''; } })()] });  // 법문 영상 (2026-11-23)
@@ -1394,7 +1397,7 @@ fs.writeFileSync(path.join(OUT, 'data/talk-eps.json'), JSON.stringify(PLAYLISTS.
 fs.mkdirSync(path.join(OUT, 'data/audio'), { recursive: true });
 for (const [id, a] of Object.entries(AUDIO)) fs.writeFileSync(path.join(OUT, 'data/audio', id + '.json'), JSON.stringify({ book: id, voice: a.voice || '', chapters: a.chapters.map(c => ({ ...c, url: fileUrl(c.file) + '?v=' + (c.size || '') + (a.up && a.up[c.n] ? '-' + a.up[c.n] : '') }))  /* 같은 이름으로 새 파일을 올려도 옛 파일을 저장해 둔 기기·저장소가 새 파일을 받게 */ }));
 for (const [id, t] of Object.entries(TEXTS)) { const ix = indexOf(id); fs.writeFileSync(path.join(OUT, 'texts', id + '.json'), JSON.stringify({ book: id, edition: t.edition, pages: t.pages, toc: t.toc, ...(t.say ? { say: t.say } : {}), ...(t.ph ? { ph: t.ph } : {}), ...(t.table_dl ? { table_dl: t.table_dl } : {}), ...(t.fn_site ? { fn_site: t.fn_site } : {}), ...(t.p_site ? { p_site: pSiteOf(id) } : {}), ...(t.spread ? { spread: true } : {}), ...(t.center_heads ? { center_heads: true } : {}), ...(t.spk_small ? { spk_small: true } : {}), ...(t.ly ? { ly: t.ly } : {}), ...(ix ? { index: { colnames: ix.colnames, parts: ix.parts } } : {}) })); }
-for (const b of LIB().filter(txtOk)) { const d = path.join(OUT, 'txt', b.id); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, txtName(b)), bookTxt(b)); }
+for (const b of LIB().filter(txtOk)) { const d = path.join(OUT, 'txt', b.id); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, txtName(b)), bookTxt(b)); fs.writeFileSync(path.join(d, txtName(b, true)), bookTxt(b, true)); }
 // 앱 연동 목록 (운영자 요청, 2026-11-17): /api/v1/catalog.json — 규격은 public/api/v1/README.md
 await import('./tools/app_catalog.mjs').then(m => m.writeCatalog({ OUT, C, S, BOOKS, TEXTS, PARALLEL, AUDIO, HEADS, LICENSES: LIC_URL, fileUrl, curEd, hasText, formats, teacherById, PAGES, dlName, langsOf }));
 // 관리자 화면이 예전 설정(config.yml)을 기억하지 않도록 바뀔 때마다 주소 끝에 표시를 붙입니다.
