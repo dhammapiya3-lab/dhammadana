@@ -103,6 +103,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
   <p class="sadhu">이 법보시의 공덕을 모든 존재와 함께 나눕니다. Sādhu! Sādhu! Sādhu!</p>
 </div></footer>
 <script src="/sb.js?v=${V}" defer></script>
+<script src="https://dhammadana.kr/assets/sbhit.js" defer></script>
 </body>
 </html>`;
 }
