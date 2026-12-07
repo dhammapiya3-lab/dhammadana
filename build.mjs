@@ -302,6 +302,9 @@ const TXT_DECO = /^(구분 ?장식|구분선|장식|꾸밈|무늬|법륜|사자�
 const txtSafe = s => String(s || '').replace(/[\\/:*?"<>|\u0000-\u001f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80).replace(/[.\s]+$/, '') || '책';
 const txtName = (b, nopg) => `${txtSafe(b.title)}${nopg ? '_듣기용' : ''}.txt`;  // nopg: 쪽 표시를 뺀 듣기용 판 (운영자 요청, 2026-12-07 — 단순 화면)
 const txtOk = b => hasText(b) && !b.no_copy;
+// 듣기용 글 파일: 줄 첫머리 꾸밈 기호(☸ ❦ ◈ ▣ ♠ ❖ ⊙ ☞ 📖 ■ □ • ● 등 — 유니코드 '기타 기호'와 글머리 점)는 화면 낭독기가 '진리의 수레바퀴'·'black diamond minus white X'처럼 읽어서 뺌. 글자·숫자·괄호·따옴표·※·＊·줄표·≪ 는 그대로 (운영자 요청, 2026-12-07)
+const TXT_DECO_RE = /^(\s*)(?:(?:[\p{So}\u2022\u2219\u25E6\u2023\u2043\u2230\u2299\uFE0F\u200D]|\p{Extended_Pictographic})+\s*)+/u;
+const txtUndeco = l => { const m = l.match(TXT_DECO_RE); if (!m) return l; const r = l.slice(m[0].length); return r ? m[1] + r : '―'; };  // 기호만 있던 구분 줄(❦·◈◈◈◈◈·♠ ♠ ♠)은 가로줄 ― 하나로 (운영자 결정, 2026-12-07)
 // 짝을 이룬 꾸밈 표시만 뺌 — 읽기 화면 boldMark 와 같은 규칙(문단 단위), 인쇄된 '***선원'·'불기 **년'·'§§16~18' 같은 글자는 그대로 (2026-11-18 검수)
 const txtPairs = s => String(s).replace(/__(?=[^_\s])([\s\S]*?[^_\s])__/g, '$1').replace(/\*\*(?!\s|\*\*)([\s\S]*?[^\s*])\*\*/g, '$1').replace(/==(?=\S)([\s\S]*?\S)==/g, '$1').replace(/\{\{([\s\S]*?)\}\}/g, '$1').replace(/@@([\s\S]*?)@@/g, '$1').replace(/°°([\s\S]*?)°°/g, '$1').replace(/§§([\s\S]*?)§§/g, '$1');
 function txtInline(s) {
@@ -338,19 +341,19 @@ function bookTxt(b, nopg) {
   out.push(`출처: 붓다담마 법보시 도서관 ${(S.site_url || 'https://dhammadana.kr').replace(/\/$/, '')}/book/${b.id}/`);
   if (nopg) out.push('이 파일은 화면 낭독기로 듣기 편하도록 쪽 표시를 뺀 판입니다. 쪽 번호가 필요하면 쪽수가 있는 글 파일을 받으세요.');
   out.push('');
-  if (chaps.length > 1) { out.push('차례'); chaps.forEach(c => out.push(`- ${c.title.trim()}${c.label && !nopg ? ` (${c.label}쪽)` : ''}`)); out.push(''); }
+  if (chaps.length > 1) { out.push('차례'); chaps.forEach(c => out.push(`${nopg ? '' : '- '}${c.title.trim()}${c.label && !nopg ? ` (${c.label}쪽)` : ''}`)); out.push(''); }
   const norm = x => txtInline(x).replace(/^(##|\^\^|::|>>|\+\+|\|\||%%)\s*/, '').replace(/[\s.,·:()\[\]「」『』'"‘’“”]/g, '');
   t.pages.forEach((pg, pi) => {
     const n = pi + 1, starts = chaps.filter(c => c.page === n);
     let paras = pg.text ? pg.text.split(/\n\s*\n/) : [];
     const head = starts.find(c => !c.at), mids = starts.filter(c => c.at);
-    if (head) out.push('', '', '■ ' + head.title.trim(), '');
+    if (head) out.push('', '', (nopg ? '' : '■ ') + head.title.trim(), '');
     if (pg.label && !nopg) out.push(`[${pg.label}쪽]`);
     let firstHead = head ? norm(head.title) : null, seen = 0;
     for (let q of paras) {
       q = q.trim(); if (!q) continue; const raw0 = q; q = txtPairs(q);
       const mid = mids.find(c => norm(q).startsWith(norm(c.at)));
-      if (mid) { out.push('', '', '■ ' + mid.title.trim(), ''); firstHead = norm(mid.title); seen = 0; }
+      if (mid) { out.push('', '', (nopg ? '' : '■ ') + mid.title.trim(), ''); firstHead = norm(mid.title); seen = 0; }
       seen++;
       if (firstHead && seen <= 3 && norm(q) === firstHead) continue;  // 장 제목과 같은 첫머리 제목은 한 번만
       if (/^\[\[색인\]\]$/.test(q)) {
@@ -378,7 +381,9 @@ function bookTxt(b, nopg) {
       for (const [fn, note] of Object.entries(t.fn_site || {})) if (raw0.includes(`[^${fn}]`) && !raw0.includes(`[^${fn}]:`)) out.push(`[각주 ${fn} — 사이트 안내] ${note}`, '');  // 인쇄본에 풀이가 없는 각주 (2026-11-19)
     }
   });
-  return '﻿' + out.join('\n').replace(/\n{4,}/g, '\n\n\n').replace(/\n/g, '\r\n');
+  let all = out.join('\n');
+  if (nopg) all = all.split('\n').map(txtUndeco).join('\n');  // 듣기용: 줄 첫머리 꾸밈 기호를 뺌 (운영자 요청, 2026-12-07)
+  return '﻿' + all.replace(/\n{4,}/g, '\n\n\n').replace(/\n/g, '\r\n');
 }
 
 const readerManifest = b => { const e = curEd(b); if (hasText(b)) return `/texts/${b.id}.json`; return e.reader ? fileUrl(`reader/${b.id}/${encodeURIComponent(e.label || 'ed')}/manifest.json`) : ''; };
