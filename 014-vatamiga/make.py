@@ -1,0 +1,76 @@
+import json,re
+src=open('/home/claude/jataka_new/012-nigrodhamiga/make.py').read()
+exec(src.split('cast={')[0])   # STY, header 그대로 (012 → 011)
+cast={
+"BUDDHA":"the Buddha (usnisa and black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"MONKS":"monks (shaved bare heads, clean-shaven, orange Theravada robes, right shoulder bare, no forehead marks)",
+"TISSA":"Tissa, the young son of a very rich family of Rajagaha (about 20, fine oval face, CLEAN-SHAVEN with NO beard and NO moustache, black hair tied in a topknot, SKY-BLUE silk dhoti with a white shawl, gold earrings and a gold necklace)",
+"TISSAMONK":"the Elder Tissa, the same young man as a monk (about 21, fine oval face, lean, CLEAN-SHAVEN with NO beard and NO moustache, SHAVED head, a PATCHED orange Theravada rag-robe with right shoulder bare, a plain black clay alms bowl, no forehead mark)",
+"LAYTISSA":"Tissa after leaving the robes (about 21, the same fine oval face, CLEAN-SHAVEN with NO beard and NO moustache, very short stubbly hair, plain WHITE lay dhoti and white shawl, no jewellery)",
+"FATHER":"Tissa's rich father (about 55, heavy-set, grey moustache, NO beard, white turban, cream silk dhoti with a gold border, gold rings)",
+"MOTHER":"Tissa's rich mother (about 50, round kind face, black hair streaked with grey in a bun, MAROON silk sari with a gold border, gold bangles)",
+"COURTESAN":"the courtesan (about 28, beautiful face with sharp clever eyes, CLEAN face, black hair coiled high and decked with white jasmine, modest DEEP-VIOLET silk sari with a silver border covering her shoulders, silver earrings and anklets)",
+"RETINUE":"the courtesan's large retinue (maids in pale-pink saris, attendants and guards in white turbans with staffs)",
+"SERVANTS":"the courtesan's house servants (simple white and pale-pink cotton clothes)",
+"TOWNSPEOPLE":"townspeople (simple cotton clothes of ancient India)",
+"KING":"Brahmadatta, King of Benares, the Bodhisatta (about 40, dignified calm face, a neat thin black moustache and NO beard, golden crown, white and gold royal silk clothes, NO halo)",
+"SANJAYA":"Sanjaya the king's park-keeper (about 45, lean and sun-browned, a SHORT BLACK BEARD, GREEN head-cloth, ochre-brown dhoti, a woven bamboo basket)",
+"VATAMIGA":"the wind-deer (a small, slender, very shy and swift antelope, sandy-fawn coat with a white belly and white rings around the eyes, short straight ringed horns, large dark eyes, thin legs)",
+"COURTIERS":"courtiers and palace guards (white turbans, white dhotis, CLEAN-SHAVEN)",
+}
+S=[
+(["BUDDHA","TISSA","MONKS"],"Veluvana bamboo grove monastery near Rajagaha: the BUDDHA teaches from a seat among tall bamboo; seen over the shoulder of the richly dressed young TISSA, who sits in the crowd with joined palms, deeply moved, longing to go forth. Green light filtering through bamboo."),
+(["TISSA","FATHER","MOTHER"],"A rich mansion in Rajagaha: TISSA kneels with joined palms asking his parents' permission to become a monk; the FATHER turns his face away sternly and the MOTHER shakes her head, clutching her son's arm, refusing. Low angle from the floor, polished pillars."),
+(["TISSA","FATHER","MOTHER"],"TISSA lies on a mat on the floor of his room, thin and weak, refusing to eat; untouched dishes of rice and sweets stand beside him; his MOTHER kneels in tears holding out a bowl, the FATHER stands helplessly in the doorway. High angle looking down, dim light."),
+(["TISSA","FATHER","MOTHER"],"The same room, days later: the FATHER and MOTHER, giving in at last, help the weak TISSA to sit up and nod their permission, the MOTHER weeping; TISSA joins his palms in gratitude. Morning light through a lattice window. COMPLETELY DIFFERENT COMPOSITION from the previous picture: seen from beside the window."),
+(["BUDDHA","TISSAMONK","MONKS"],"Veluvana: the new monk TISSAMONK, head freshly shaved, in his new orange robe, kneels and bows before the BUDDHA, who has given him the going-forth; monks sit around in the bamboo grove. Serene high angle."),
+(["BUDDHA","TISSAMONK","MONKS"],"A long country road from Rajagaha toward Savatthi: the BUDDHA walks ahead with a line of MONKS following, the young TISSAMONK among them carrying his bowl; fields and distant hills. Sweeping wide view along the road, diagonal line of monks."),
+(["TISSAMONK","TOWNSPEOPLE"],"A street of Savatthi on alms round: TISSAMONK, lean and ascetic in his patched rag-robe, walks from house to house in order, eyes lowered; TOWNSPEOPLE bow respectfully to him and whisper his name in admiration; a pale full moon is still visible in the morning sky. Low angle from the street."),
+(["FATHER","MOTHER"],"Rajagaha at night during the great festival: through the window, lamps and festival crowds outside; inside, the FATHER and MOTHER sit on the floor weeping, the MOTHER clasping to her chest a jewelled casket holding her son's former ornaments (gold necklace, earrings). Warm lamplight and deep shadows."),
+(["COURTESAN","MOTHER"],"The mansion hall: the COURTESAN, having come to the house, stands before the weeping MOTHER and bends toward her, asking why she weeps; the jewelled casket open in the mother's lap. Over the courtesan's shoulder."),
+(["COURTESAN","MOTHER"],"Close two-figure scene: the COURTESAN, with a confident sly look, holds up a hand making her bargain; the MOTHER, wiping her tears, grasps the courtesan's hand and agrees. Dramatic side light."),
+(["COURTESAN","MOTHER","RETINUE"],"The mansion gate in the morning: the MOTHER hands the COURTESAN a heavy purse of coins for the journey; a covered carriage drawn by white oxen and a large RETINUE of maids and attendants wait to set out. Low angle from the gateway."),
+(["COURTESAN","RETINUE"],"Arrival in Savatthi: the covered ox-carriage with curtains, surrounded by the RETINUE, stops before a fine house on a street; servants carry chests inside as she takes up residence on that street. Wide street view, afternoon sun."),
+(["COURTESAN","TISSAMONK","SERVANTS"],"Front of the courtesan's house: TISSAMONK on alms round stands at the threshold holding out his bowl; the COURTESAN herself pours a ladle of rich rice-gruel into it, and a servant adds fragrant tasty dishes. Close view at the doorway, steam rising."),
+(["COURTESAN","TISSAMONK","SERVANTS"],"Inside the courtesan's house: TISSAMONK now sits on a low seat in the front hall eating delicious food from his bowl; the COURTESAN kneels at a respectful distance serving more dishes. COMPLETELY DIFFERENT COMPOSITION: seen from deep inside the hall toward the bright doorway."),
+(["COURTESAN","SERVANTS"],"An inner bedroom: the COURTESAN lies down on a couch pretending to be sick, a cloth on her forehead, giving quiet instructions to a maid. Dim, shuttered light, curtained doorway."),
+(["TISSAMONK","SERVANTS"],"The front hall at alms time: servants take TISSAMONK's bowl and seat him; he looks around and asks where the lay-woman is; a maid answers with joined palms, gesturing toward the curtained inner door. Seen from behind the maid."),
+(["TISSAMONK"],"The curtained doorway of the inner room: TISSAMONK, his face torn between hesitation and craving, lifts the curtain and steps into the inner room. Strong chiaroscuro, low angle, the robe edge catching light."),
+(["COURTESAN","TISSAMONK"],"Inside the inner room: the COURTESAN, sitting up on her couch, fully clothed, talks persuasively to TISSAMONK, who stands a few steps away listening, wavering; on a small table beside her are the jewelled casket and dishes of tasty food. Soft warm lamplight."),
+(["LAYTISSA","COURTESAN","RETINUE"],"The street before the house: TISSA, now in plain white lay clothes with a shaved stubbly head, climbs into the covered ox-carriage, the COURTESAN guiding him by the arm; the RETINUE gathers to leave for Rajagaha. Wide diagonal view."),
+(["MONKS"],"Jetavana, the Dhamma hall in the evening: groups of MONKS sit together talking, shocked and grave, about how the Elder Tissa was led away. Lamplight across pillars, wide view."),
+(["BUDDHA","MONKS"],"The Dhamma hall: the BUDDHA has come in and sits on the adorned Dhamma seat, asking what the monks were talking about; the MONKS bow and explain. Over the shoulders of the monks toward the Buddha."),
+(["BUDDHA","MONKS"],"Close view of the BUDDHA on the Dhamma seat, one hand raised, beginning to tell a story of the past; the attentive faces of MONKS in the foreground. Warm golden light."),
+(["SANJAYA","VATAMIGA"],"Long ago, the royal pleasure garden of Benares: among flowering trees the shy wind-deer VATAMIGA, catching sight of SANJAYA the park-keeper, bounds away in fright; SANJAYA stands still and calm, making no move to chase or threaten it. Dynamic diagonal, morning light."),
+(["SANJAYA","VATAMIGA"],"The same garden on another day: the VATAMIGA grazes peacefully on a lawn among flowering shrubs; SANJAYA, small and far away behind a tree, watches quietly with his basket. High wide view of the garden."),
+(["KING","SANJAYA","COURTIERS"],"The palace audience hall: SANJAYA kneels and presents a basket brimming with flowers and fruits to the KING on his throne; COURTIERS stand by. Low angle toward the throne."),
+(["KING","SANJAYA","COURTIERS"],"The palace: the KING leans forward with interest, questioning SANJAYA; a courtier hands SANJAYA a small clay pot of honey at the king's command. Seen from beside the throne."),
+(["SANJAYA"],"The garden at the deer's grazing place: SANJAYA crouches and smears golden honey on clumps of grass with his fingers, the honey pot beside him; then he will hide behind a bush. Close, low angle, glistening honey."),
+(["SANJAYA","VATAMIGA"],"The VATAMIGA eagerly licks and eats the honey-smeared grass, absorbed; SANJAYA peers out from hiding behind a thick bush in the background. Over Sanjaya's shoulder from the bush."),
+(["SANJAYA","VATAMIGA"],"SANJAYA steps out into the open on the lawn; the VATAMIGA lifts its head in alarm and runs off toward the trees. Wide view, strong diagonal, dust and leaves."),
+(["SANJAYA","VATAMIGA"],"Days later, close view: the VATAMIGA, now trusting, eats honeyed grass right out of SANJAYA's outstretched hand; SANJAYA kneels, gentle and patient. Soft warm light, intimate."),
+(["SANJAYA","COURTIERS"],"The road from the garden to the palace: workers under SANJAYA's direction set up long screens of woven reed mats on both sides of the road, making a closed lane, and scatter broken leafy branches along it. High angle looking down the long walled lane toward the palace."),
+(["SANJAYA","VATAMIGA"],"Inside the mat-walled lane: SANJAYA walks backward, a gourd of honey hanging from his shoulder and a bundle of grass under his arm, scattering honeyed grass in front of the VATAMIGA, which follows step by step, eating; the palace gate looms ahead. Low angle behind the deer."),
+(["VATAMIGA","COURTIERS"],"The palace courtyard: the gate has just been shut behind; the VATAMIGA, seeing many people, trembles with fear of death and runs wildly round the courtyard; COURTIERS stand around the edges. High angle, dramatic shadows."),
+(["KING","VATAMIGA","COURTIERS"],"The KING comes down the palace steps and stops, looking at the trembling VATAMIGA cornered in the courtyard; his face grave and thoughtful. Low angle from the courtyard up the steps."),
+(["KING","COURTIERS","SANJAYA"],"The KING stands on the steps teaching the gathered COURTIERS and SANJAYA, one hand raised, speaking of the danger of craving for taste; the courtiers listen with joined palms. Wide view of the courtyard, soft late light."),
+(["VATAMIGA"],"The edge of a deep forest: the VATAMIGA, released, bounds freely away into the thick woods; the open palace road behind. Joyful sweeping landscape, morning light."),
+(["BUDDHA","MONKS"],"Closing scene at Jetavana: the BUDDHA concludes the story, identifying who was who; the MONKS bow with joined palms. COMPLETELY DIFFERENT COMPOSITION from earlier hall pictures: high view from behind the Buddha over the assembly in an open-air pavilion under great trees at sunset."),
+]
+R={
+1:(["BUDDHA","TISSA","MONKS"],"REDRAW — Veluvana bamboo grove monastery near Rajagaha: the BUDDHA teaches from a seat among tall bamboo; seen over the shoulder of the richly dressed young TISSA, who sits in the crowd with joined palms, deeply moved, longing to go forth. Green light filtering through bamboo."),
+2:(["TISSA","FATHER","MOTHER"],"REDRAW — a rich mansion hall in Rajagaha: TISSA kneels with joined palms asking his parents' permission to become a monk; the FATHER, seated, turns his face away sternly and the MOTHER shakes her head, clutching her son's arm, refusing. Low angle from the floor, polished pillars."),
+10:(["COURTESAN","MOTHER"],"REDRAW — COMPLETELY DIFFERENT COMPOSITION from the previous picture: seen from behind the MOTHER's shoulder; the COURTESAN, kneeling opposite with a confident sly smile, raises one finger as she states her bargain; the MOTHER, wiping her tears with the end of her sari, nods her agreement. NO handshake (ancient India). Dramatic side light from a lamp."),
+18:(["COURTESAN","TISSAMONK"],"REDRAW — COMPLETELY DIFFERENT COMPOSITION from the previous bedroom pictures (do NOT reuse the couch-and-window view): close view from behind TISSAMONK's shoulder; the COURTESAN, sitting upright on the edge of her couch, fully clothed, leans forward speaking persuasively, one hand gesturing toward the open jewelled casket and dishes of tasty food on a small table; TISSAMONK's face is wavering. Warm lamplight."),
+22:(["BUDDHA","MONKS"],"REDRAW — COMPLETELY DIFFERENT COMPOSITION from the previous hall picture: close three-quarter view of the BUDDHA's face and raised hand as he begins to tell a story of the past, seen from low beside the Dhamma seat; the MONKS are only soft shapes in the background. Warm golden lamplight."),
+26:(["KING","SANJAYA","COURTIERS"],"REDRAW — COMPLETELY DIFFERENT COMPOSITION from the previous throne-hall picture: a palace garden terrace; the KING, standing, leans toward SANJAYA with interest and points as he questions him; a COURTIER places a small clay pot of honey into SANJAYA's hands at the king's command. Seen over the king's shoulder, bright afternoon."),
+27:(["SANJAYA"],"REDRAW — close low view at ground level: SANJAYA's hands smear golden honey on clumps of grass in a small clearing, the honey pot beside him; NO deer in this picture (the deer has not come yet). His face concentrated, a thick bush nearby where he will hide. Glistening honey, morning light."),
+28:(["SANJAYA","VATAMIGA"],"REDRAW — COMPLETELY DIFFERENT COMPOSITION from the earlier garden pictures: seen from low behind SANJAYA's back as he hides in a thick flowering bush; through the leaves, in the middle distance, the VATAMIGA eagerly eats the honey-smeared grass, absorbed. Dappled light."),
+}
+for k,v in R.items(): S[k-1]=v   # 다시 그린 장면(2026-12-08)
+n=len(S); P=[]
+for i,(cs,sc) in enumerate(S,1):
+    P.append(STY+header+"\n\nCharacters in this picture: "+"; ".join(f"{c} = {cast[c]}" for c in cs)+f"\n\nSCENE {i}/{n} — "+sc)
+json.dump({"header":header,"cast":cast,"scenes":[f"{i} — {s[1]}" for i,s in enumerate(S,1)],"prompts":P},open('scenes.json','w'),ensure_ascii=False,indent=1)
+json.dump({"C":cast,"S":S},open('/tmp/cs14.json','w'),ensure_ascii=False)
+print(n)
