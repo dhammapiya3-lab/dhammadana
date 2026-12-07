@@ -4473,10 +4473,12 @@ function aiCtx(text, node, orig) {
       }
     }
   } catch (e) {}
-  return { text: t, lang: aiLangOf(t, orig), book: `『${R.title}』 ${R.by || ''}`.trim(), ko: ko.trim() };
+  // 책 ID·원서 문단 자리도 보냄 — 저장된 번역을 책의 초벌 번역·공부 자료로 원서 차례대로 모으려고 (2026-12-07)
+  let ox = ''; try { const e = orig && orig.closest('[data-ox]'); ox = e ? String(e.dataset.ox || '').split(/[ ,]/)[0] : ''; } catch (e) {}
+  return { text: t, lang: aiLangOf(t, orig), book: `『${R.title}』 ${R.by || ''}`.trim(), ko: ko.trim(), bk: R.id, ox };
 }
 let aiLoad = null;
-function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261207b'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
+function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261207c'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
 function aiOpen(mode) {
   const pop = $('#selPop'), q = pop && pop._ai; if (!q || !q.text) return;
   pop.classList.remove('show'); window.ddToast = toast;

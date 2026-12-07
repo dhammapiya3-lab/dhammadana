@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AI 번역 의견 · 관리자</title>
+<link rel="icon" href="/images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  body{background:var(--paper)}
+  .up{max-width:820px;margin:0 auto;padding:30px 18px 80px}
+  .up h1{font-size:26px;margin:0 0 4px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:14px}
+  input[type=password]{height:44px;border:1px solid var(--line);border-radius:8px;padding:0 12px;background:var(--paper);font-size:15px;width:100%}
+  .msg{border-radius:8px;padding:12px 14px;font-size:14.5px;margin-top:14px;line-height:1.6}
+  .msg.err{background:#F6E1DC;color:#8A2E1C}
+  .msg.warn{background:var(--robe-soft);color:var(--ink)}
+  .note{font-size:13px;color:var(--ink-soft);line-height:1.6}
+  .tabs2{display:flex;gap:6px;margin-top:16px;flex-wrap:wrap}
+  .tabs2 button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+  .tabs2 button.on{background:var(--robe);border-color:var(--robe);color:var(--paper)}
+  .rq{display:grid;grid-template-columns:96px 1fr;gap:5px 12px;font-size:15px;margin:10px 0}
+  .rq dt{color:var(--ink-soft)} .rq dd{margin:0;white-space:pre-wrap;word-break:break-all}
+  .hd{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+  .hd b{font-size:16px}
+  .st{font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--robe-soft);color:var(--robe)}
+  .st.sent{background:var(--leaf-soft);color:var(--leaf)}
+  .st.accepted{background:#e6f0fa;color:#2b5d8f}
+  .acts{display:flex;gap:8px;flex-wrap:wrap}
+  .acts button{border:1px solid var(--line);background:var(--paper);border-radius:8px;padding:8px 12px;cursor:pointer;font:inherit;font-size:14px;color:var(--ink)}
+  .acts button.main{background:var(--robe);border-color:var(--robe);color:var(--paper)}
+  .acts button.del{color:#A23A22}
+  .rp{border-top:1px dashed var(--line);padding-top:10px;margin-top:4px}
+  .rpi{background:var(--paper-2);border-radius:8px;padding:8px 12px;margin-bottom:8px}
+  .rpt{white-space:pre-wrap;font-size:15px}
+  .rpi.u{background:var(--leaf-soft)}
+  .rpdel{border:0;background:none;color:#A23A22;cursor:pointer;font-size:12.5px}
+  .rpin{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:8px;padding:9px 12px;background:var(--paper);font:inherit;font-size:15px;margin-bottom:8px}
+  .tr{white-space:pre-wrap;font-size:14.5px;background:var(--paper-2);border-radius:8px;padding:8px 12px;max-height:340px;overflow:auto}
+  .src{white-space:pre-wrap;font-size:14px;color:var(--ink-soft)}
+  .cnt{font-size:14px}
+</style>
+</head>
+<body>
+<div class="up">
+  <p class="note"><a href="/admin/">← 관리자 화면</a> · <a href="/admin/stats/">사이트 통계</a></p>
+  <h1>AI 번역 저장본·의견</h1>
+  <p class="note">원서 대조 화면의 AI 번역은 다 되면 저장해 두고, 같은 글을 고르는 다음 분께 AI 없이 바로 보여 드립니다(확인하지 않은 것도 지우지 않고 남김). 밤에는 많이 읽는 책의 문단을 미리 번역해 둡니다.<br>
+  · <b>✓ 확인됨</b>: 화면에 ‘운영자가 확인한 번역’으로 보이고, 읽는 분의 ‘이상해요’가 와도 쉬지 않습니다.<br>
+  · <b>↻ 다시 번역해 보기</b>: 그 자리에서 새로 번역해 나란히 보여 드립니다 — 더 나은 쪽을 고르세요.<br>
+  · <b>✎ 고치기</b>: 글을 직접 고쳐 저장합니다(확인됨이 됨). · <b>지우기</b>: 다음 분은 새로 번역을 받습니다.<br>
+  읽는 분의 ‘👍 좋아요·👎 이상해요’는 판단이 틀릴 수 있어 <b>신호로만</b>씁니다(‘이상해요’ 두 번이면 그 저장본을 쉬게 하고 여기서 정하실 때까지 남겨 둠).</p>
+  <div class="card" id="tokCard" hidden>
+    <p>관리자 열쇠(GitHub 토큰)를 넣어 주세요. 관리자 화면에 들어가 있으면 보통 저절로 채워집니다.</p>
+    <input type="password" id="tok" placeholder="ghp_… 또는 github_pat_…">
+    <div class="acts" style="margin-top:10px"><button class="main" id="tokSave">들어가기</button></div>
+    <div id="tokMsg"></div>
+  </div>
+  <div id="main" hidden>
+    <div class="tabs2" id="tabs"><button data-t="cache" class="on">저장된 번역</button><button data-t="bad">이상해요 의견</button><button data-t="good">좋아요 의견</button><button data-t="book">책별 모아 보기</button></div>
+    <div class="card" id="bookBar" hidden><p class="note" style="margin-top:0">쌓인 저장본을 원서 문단 차례대로 모읍니다 — <b>번역만</b>은 책의 초벌 번역, <b>문법 분석과 함께</b>는 미얀마어 공부 자료(운영자 참고용, 공개하지 않음). 아직 번역이 없는 문단은 ‘— 아직 없음’, 확인하지 않은 번역은 ‘(확인 전)’으로 표시됩니다.</p>
+      <div class="acts"><input id="bkId" placeholder="책 ID (예: DL-0048)" style="height:40px;border:1px solid var(--line);border-radius:8px;padding:0 10px;font:inherit;width:150px">
+      <select id="bkMode" style="height:40px;border-radius:8px;font:inherit"><option value="tr">번역만 (초벌 번역)</option><option value="gr">문법 분석과 함께 (공부 자료)</option></select>
+      <button class="main" id="bkGo">모아 보기</button><button id="bkDl" hidden>글 파일로 내려받기</button></div></div>
+    <p class="note" id="sum"></p>
+    <div id="list"><p class="note">불러오는 중…</p></div>
+    <div class="acts" style="margin-top:12px"><button id="more" hidden>더 보기</button></div>
+    <p class="note" style="margin-top:24px"><button class="link" id="logout" style="border:0;background:none;color:var(--robe);cursor:pointer;padding:0">이 기기에서 열쇠 지우기</button></p>
+  </div>
+</div>
+<script>
+(function(){
+const REPO='dhammapiya3-lab/dhammadana', API='https://api.github.com/repos/'+REPO;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let TOKEN='', ITEMS=[];
+function findToken(){
+  try{ const t=localStorage.getItem('dd-gh-token'); if(t) return t; }catch(e){}
+  try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(!/sveltia/i.test(k)) continue;
+    const v=localStorage.getItem(k); const m=v&&v.match(/"token"\s*:\s*"([^"]+)"/); if(m) return m[1]; } }catch(e){}
+  return '';
+}
+async function check(t){
+  const r=await fetch(API,{headers:{authorization:'Bearer '+t,accept:'application/vnd.github+json'}});
+  if(!r.ok) return false; const j=await r.json(); return !!(j.permissions&&(j.permissions.push||j.permissions.admin));
+}
+const call=async(body)=>{ const r=await fetch('/api/ai',body?{method:'POST',headers:{'content-type':'application/json',authorization:'Bearer '+TOKEN},body:JSON.stringify(body)}:{headers:{authorization:'Bearer '+TOKEN}}); let j={}; try{j=await r.json();}catch(e){j={error:'연결 오류'};} return j; };
+async function start(){ TOKEN=findToken(); if(TOKEN&&await check(TOKEN)){ $('#main').hidden=false; load(); } else $('#tokCard').hidden=false; }
+$('#tokSave').onclick=async()=>{ const t=$('#tok').value.trim(); $('#tokMsg').innerHTML='<p class="note">확인 중…</p>';
+  if(await check(t)){ TOKEN=t; try{localStorage.setItem('dd-gh-token',t)}catch(e){} $('#tokCard').hidden=true; $('#main').hidden=false; load(); }
+  else $('#tokMsg').innerHTML='<div class="msg err">이 열쇠로는 사이트를 고칠 수 없습니다.</div>'; };
+$('#logout').onclick=()=>{try{localStorage.removeItem('dd-gh-token')}catch(e){} location.reload();};
+const AIURL=location.hostname.endsWith('dhammadana.kr')?'https://dhammadana.pages.dev/api/ai':'/api/ai';
+let TAB='cache', CUR='', CACHE=[], P=null;
+const st=f=>f.ok?'<span class="st sent">확인됨</span>':f.del?'<span class="st">지움</span>':f.off?'<span class="st">쉬는 중</span>':'<span class="st">확인 전</span>';
+function card(f){
+  return `<div class="card" data-id="${f.id}"><div class="hd"><span class="cnt">👎 ${f.b||0} · 👍 ${f.g||0} · ${esc((f.at2||f.at||'').slice(0,16).replace('T',' '))} · ${esc(f.m||'')}${f.edited?' · 운영자 고침':''}</span>${st(f)}</div>
+<p class="note" style="margin:8px 0 2px">원문</p><div class="src">${esc(f.src||'(원문 기록 없음)')}</div>
+<p class="note" style="margin:8px 0 2px">저장된 번역</p><div class="tr" data-cur>${esc(f.t)}</div>
+${(f.notes||[]).length?'<p class="note" style="margin:8px 0 2px">읽는 분이 적은 글</p>'+f.notes.map(n=>'<div class="rpi">'+(n.k==='b'?'👎 ':'👍 ')+esc(n.n)+'</div>').join(''):''}
+<div class="acts" style="margin-top:10px"><button class="main" data-act="ok">✓ 확인됨</button><button data-act="re">↻ 다시 번역해 보기</button><button data-act="edit">✎ 고치기</button><button data-act="del" class="del">지우기</button>${TAB!=='cache'?'<button data-act="drop">의견 목록에서 빼기</button>':''}</div><div class="cmp"></div></div>`;
+}
+let BK=null;
+async function bookView(){
+  const id=$('#bkId').value.trim().toUpperCase(), mode=$('#bkMode').value; if(!id) return;
+  $('#list').innerHTML='<p class="note">모으는 중…</p>'; $('#bkDl').hidden=true;
+  const j=await call({admin:1,book:id,mode}); if(j.error){ $('#list').innerHTML='<div class="msg err">'+esc(j.error)+'</div>'; return; }
+  const langs=[...new Set(Object.keys(j.items||{}).map(k=>k.split(':')[0]))];
+  for(const l of ['en','my','pi','th']) if(!langs.includes(l)){ const r=await fetch('/parallel/'+id+'.'+l+'.json',{method:'HEAD'}).catch(()=>null); if(r&&r.ok) langs.push(l); }
+  if(!langs.length){ $('#list').innerHTML='<p class="note">이 책에는 원서 대조 자료나 저장된 번역이 없습니다.</p>'; return; }
+  const LN={en:'영어',my:'미얀마어',pi:'빠알리어',th:'태국어'}; let html='', txt='', have=0, tot=0;
+  for(const l of langs){
+    const D=await fetch('/parallel/'+id+'.'+l+'.json').then(r=>r.json()).catch(()=>null); if(!D) continue;
+    html+=`<h2 style="margin-top:20px">${esc(D.title||id)} · ${LN[l]||l} 원서</h2>`; txt+=`# ${D.title||id} · ${LN[l]||l} 원서 — ${mode==='gr'?'문법 분석과 함께 (미얀마어 공부 자료)':'AI 초벌 번역'} (운영자 참고용)\n\n`;
+    (D.orig||[]).forEach((o,i)=>{ const k=o.k||'p'; if(!['p','v','pv','h'].includes(k)) return; const e=(j.items||{})[l+':'+i];
+      if(k==='h'){ html+=`<h3>${esc(o.t)}</h3>`; txt+=`## ${o.t}\n\n`; if(!e) return; }
+      tot++; if(e) have++;
+      const lab=e?(e.ok?'확인됨':e.off?'쉬는 중':'확인 전'):'';
+      html+=`<div class="card"><div class="src">${esc(o.t)}</div>${e?`<div class="tr" style="margin-top:6px">${esc(e.t)}</div><p class="note">${lab} · ${esc(e.m||'')}</p>`:'<p class="note">— 아직 없음</p>'}</div>`;
+      txt+=`[원서 ${o.pg||''}] ${o.t}\n${e?(e.ok?'':'(확인 전) ')+e.t:'— 아직 없음'}\n\n`; });
+  }
+  $('#sum').textContent=`${id} · 문단 ${tot}개 가운데 번역 있음 ${have}개`;
+  $('#list').innerHTML=html; BK={id,mode,txt}; $('#bkDl').hidden=false;
+}
+$('#bkGo').onclick=bookView; $('#bkId').onkeydown=e=>{ if(e.key==='Enter') bookView(); };
+$('#bkDl').onclick=()=>{ if(!BK) return; const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([BK.txt],{type:'text/plain;charset=utf-8'})); a.download=`${BK.id}_${BK.mode==='gr'?'문법분석_공부자료':'AI초벌번역'}.txt`; a.click(); };
+async function load(more){
+  $('#more').hidden=true; $('#bookBar').hidden=TAB!=='book';
+  if(TAB==='book'){ document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===TAB)); $('#list').innerHTML=''; $('#sum').textContent=''; return; }
+  if(TAB==='cache'){
+    if(!more){CACHE=[];CUR='';}
+    const j=await call({admin:1,cache:1,cursor:CUR});
+    if(j.error){ $('#list').innerHTML='<div class="msg err">'+esc(j.error)+'</div>'; return; }
+    CACHE=CACHE.concat(j.items||[]); CUR=j.cursor||''; ITEMS=CACHE;
+    $('#sum').textContent='보이는 저장본 '+CACHE.length+'개'+(CUR?' (더 있음)':''); $('#more').hidden=!CUR;
+  } else {
+    const j=await call({admin:1,list:1});
+    if(j.error){ $('#list').innerHTML='<div class="msg err">'+esc(j.error)+'</div>'; return; }
+    ITEMS=(j.items||[]).filter(f=>TAB==='bad'?f.b>0:!f.b); $('#sum').textContent='저장된 번역 '+(j.saved||0)+'개 · 의견이 붙은 번역 '+(j.items||[]).length+'개';
+  }
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===TAB));
+  $('#list').innerHTML=ITEMS.length?ITEMS.map(card).join(''):'<p class="note">없습니다.</p>';
+}
+$('#more').onclick=()=>load(true);
+$('#tabs').onclick=e=>{const b=e.target.closest('button'); if(b){TAB=b.dataset.t; load();}};
+// 다시 번역: 저장하지 않고(nosave) 새로 받아 나란히 — 화면 번역 도우미와 같은 바로잡기(한자 빼기·출처 빼기·음역)를 거침
+async function retrans(f,box){
+  box.innerHTML='<p class="note">새로 번역하는 중…</p>';
+  try{
+    P=P||await import('/assets/aiprompt.js');
+    const r=await fetch(AIURL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({mode:f.mode||'tr',text:f.src,lang:f.lang||'',fresh:1,nosave:1})});
+    if(!/event-stream/.test(r.headers.get('content-type')||'')){ const j=await r.json().catch(()=>({})); throw new Error(j.msg||('오류 '+r.status)); }
+    const raw=await P.readSSE(r,()=>{}), t=P.fixPali(P.fixSrc(P.noHanja(raw)),f.src,f.lang,[]), m=r.headers.get('x-ai-model')||'';
+    box.innerHTML=`<p class="note" style="margin:10px 0 2px">새 번역 (${esc(m)}) — 저장되지 않았습니다</p><div class="tr" data-new>${esc(t)}</div>
+<div class="acts" style="margin-top:8px"><button class="main" data-act="use">새 번역으로 바꾸기 (확인됨)</button><button data-act="keep">예전 번역 그대로</button><button data-act="re">↻ 또 다시</button></div>`;
+    box._t=t; box._m=m;
+  }catch(e){ box.innerHTML='<div class="msg err">'+esc(e.message||'새로 번역하지 못했습니다')+'</div>'; }
+}
+$('#list').onclick=async e=>{const b=e.target.closest('[data-act]'); if(!b) return; const el=b.closest('[data-id]'), id=el.dataset.id, f=ITEMS.find(x=>x.id===id)||{}, box=el.querySelector('.cmp'), act=b.dataset.act;
+  if(act==='re'){ if(!f.src){ box.innerHTML='<div class="msg err">원문 기록이 없는 예전 저장본이라 다시 번역할 수 없습니다.</div>'; return; } return retrans(f,box); }
+  if(act==='keep'){ box.innerHTML=''; return; }
+  if(act==='edit'){ box.innerHTML=`<textarea class="rpin" rows="12">${esc(f.t)}</textarea><div class="acts"><button class="main" data-act="save">고친 글 저장 (확인됨)</button><button data-act="keep">그만두기</button></div>`; return; }
+  let body={admin:1,act,id};
+  if(act==='use') body={admin:1,act:'set',id,t:box._t,m:box._m};
+  if(act==='save') body={admin:1,act:'set',id,t:box.querySelector('textarea').value,edited:1};
+  b.disabled=true; const j=await call(body);
+  if(j.error){ b.insertAdjacentHTML('afterend','<span class="msg err">'+esc(j.error)+'</span>'); b.disabled=false; return; }
+  if(act==='use'||act==='save'){ f.t=body.t; f.ok=true; f.off=false; if(body.m) f.m=body.m; if(body.edited) f.edited=true; }
+  if(act==='ok'){ f.ok=true; f.off=false; } if(act==='del'){ f.del=true; }
+  if(act==='drop'||(act==='del'&&TAB==='cache')){ ITEMS=ITEMS.filter(x=>x!==f); if(TAB==='cache') CACHE=ITEMS; el.remove(); return; }
+  el.outerHTML=card(f);
+};
+start();
+})();
+</script>
+</body>
+</html>
