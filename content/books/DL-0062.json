@@ -115,6 +115,63 @@
       "permission_image": "",
       "permissions": [],
       "note": ""
+    },
+    {
+      "label": "2판 5쇄",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 152,
+      "published": "2026년 8월 10일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "978-89-85186-52-0",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [],
+      "collection": "",
+      "collected": "",
+      "permission_status": "",
+      "notice": "",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
     }
   ],
   "audiobook": null,
