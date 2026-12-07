@@ -2,13 +2,13 @@
 
 운영자 요청 2026-12-07. AI 도우미(Claude 등)가 도서관 책을 찾고, 장 글을 읽고, 용어 사전·운영자가 확인한 저장 번역을 보게 하는 도구 모음(MCP 서버).
 
-## 아직 공개하지 않음 (운영자 결정, 2026-12-07)
+## 공개 (운영자 결정, 2026-12-07)
 
-"실제로 사람들이 사용할 수 있게 하는 건 용어 정리가 완성된 다음에" — 그래서 서버는 **잠긴 채로** 올라간다.
+처음에는 "용어 정리가 완성된 다음에"(잠긴 채로 올림)였다가, 같은 날 "MCP는 지금 공개해도 돼"로 바뀌어 공개함.
 
-- dhammadana.kr/mcp 는 Cloudflare Pages 환경 변수 `MCP_OPEN` 이 `1` 일 때만 열림. 그 전에는 '준비 중입니다'(404).
-- 잠겨 있어도 미리보기 주소(`<가지>.dhammadana.pages.dev/mcp`)와 로컬에서는 동작 — 시험용. (`dhammadana.pages.dev` 자체는 실제 사이트와 같으므로 잠김.)
-- **공개할 때**: 용어 사전(content/terms.json)이 들어온 뒤, 운영자가 Cloudflare → Pages → dhammadana → 설정 → 변수에 `MCP_OPEN` = `1` 을 넣고 다시 배포. 소식 글·소개 페이지 안내는 그때 쓴다.
+- dhammadana.kr/mcp 는 2026-12-07 공개함(운영자 결정 'MCP는 지금 공개해도 돼'). 잠시 닫으려면 Cloudflare → Pages → dhammadana → 설정 → 변수에 `MCP_OPEN` = `0` 을 넣고 다시 배포 → '준비 중입니다'(404). 미리보기 주소·로컬은 늘 열림.
+- 닫아 두어도 미리보기 주소(`<가지>.dhammadana.pages.dev/mcp`)와 로컬에서는 동작 — 시험용. (`dhammadana.pages.dev` 자체는 실제 사이트와 같으므로 잠김.)
+- 용어 사전(content/terms.json)은 아직 없음 — 들어오면 lookup_term 이 저절로 씀(그 전에는 '용어 사전 준비 중' 답). 소식 글·소개 페이지 안내는 운영자가 원할 때 쓴다.
 
 ## 구조
 
@@ -61,10 +61,10 @@
 
 1. `npm run build` → '도서관 MCP 자료: 책 N권, 장 글 N개 …' 줄 확인.
 2. 로컬 서버: functions/mcp.js 의 onRequestPost 를 node http 로 감싸 env.ASSETS 를 dist 파일로 돌려주게 하고(2026-12-07 작업 공간 /tmp/mcpt/serve.mjs), 공식 MCP SDK 클라이언트(`@modelcontextprotocol/sdk` StreamableHTTPClientTransport)로 initialize·tools/list·tools/call.
-3. 2026-12-07 첫 시험: SDK 1.32 로 연결·도구 8개 확인. 글 있는 모든 책을 read_chapter → continue_reading 으로 처음부터 끝까지 읽어(5,088번) 받은 글이 장 글과 빈칸 말고 같음, 한글 소리 표시가 새지 않음, 한 부분 최대 4,000자. 잠김: 주소가 dhammadana.kr 이고 MCP_OPEN 이 없으면 404. 가장 큰 책(DL-0057) '마음' 찾기 4,606곳 약 20ms.
+3. 2026-12-07 첫 시험: SDK 1.32 로 연결·도구 8개 확인. 글 있는 모든 책을 read_chapter → continue_reading 으로 처음부터 끝까지 읽어(5,088번) 받은 글이 장 글과 빈칸 말고 같음, 한글 소리 표시가 새지 않음, 한 부분 최대 4,000자. 잠금 시험: 주소가 dhammadana.kr 이고 MCP_OPEN=0 이면 404. 가장 큰 책(DL-0057) '마음' 찾기 4,606곳 약 20ms.
 4. 미리보기 주소에서: claude.ai 설정 → 커넥터 → 사용자 지정 커넥터에 `https://<가지>.dhammadana.pages.dev/mcp` 를 넣어 실제로 써 봄.
 
-## 쓰는 사람 안내 (공개한 뒤)
+## 쓰는 사람 안내
 
 - claude.ai·Claude 앱: 설정 → 커넥터 → 사용자 지정 커넥터 추가 → 주소 `https://dhammadana.kr/mcp`.
 - Claude Code: `claude mcp add --transport http dhammadana https://dhammadana.kr/mcp`.

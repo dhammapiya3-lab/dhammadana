@@ -15,9 +15,12 @@ const PART = 4000;   // 한 번에 돌려주는 글 길이(글자) — 화면 �
 const MARK_RE = /([^]*)/g;   // 로마자 빠알리어 뒤의 한글 소리 표시(빌드가 넣음)
 
 const isOpen = (request, env) => {
-  if (String(env.MCP_OPEN || '') === '1') return true;
-  const h = new URL(request.url).hostname;
-  return /^(localhost|127\.0\.0\.1)$/.test(h) || (/\.dhammadana\.pages\.dev$/.test(h) && h !== 'dhammadana.pages.dev');
+  // 2026-12-07 공개(운영자 결정). 잠시 닫으려면 Pages 환경 변수 MCP_OPEN=0.
+  if (String(env.MCP_OPEN || '') === '0') {
+    const h = new URL(request.url).hostname;
+    return /^(localhost|127\.0\.0\.1)$/.test(h) || (/\.dhammadana\.pages\.dev$/.test(h) && h !== 'dhammadana.pages.dev');
+  }
+  return true;
 };
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST, GET, OPTIONS', 'access-control-allow-headers': 'content-type, accept, mcp-protocol-version, mcp-session-id, authorization', 'access-control-expose-headers': 'mcp-protocol-version' };
 const J = (o, status = 200) => new Response(o == null ? null : JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...CORS } });
