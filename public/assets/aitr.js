@@ -5,7 +5,7 @@
 // - 문법 분석: 빠알리 낱말은 DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0)를 tipitakapali.org 공개 API 로 찾아 함께 줌.
 // - AI: 이 기기에 개인 Gemini 열쇠가 있으면 Google 로 바로, 없으면 사이트 서버(/api/ai, 운영자 열쇠)로.
 (function () {
-  const V = "20261205x";
+  const V = "20261207a";
   const GLOSS = 'https://raw.githubusercontent.com/dhammapiya3-lab/pali-glossary/main/data/concepts-index.json';
   const DPD = w => `https://api.tipitakapali.org/api/dict/lookup?w=${encodeURIComponent(w)}&dict=dpd&d=yes`;
   const KEY = 'dd-ai-key';
@@ -86,6 +86,8 @@
     let key = skipKey ? '' : keyGet(), bad = !!skipKey;
     const p = await prompt();
     if (key && !/^[\x21-\x7e]{20,200}$/.test(key)) { key = ''; bad = true; }
+    // Google 이 한 번 '맞지 않다'고 한 열쇠는 이 창에서 다시 보내지 않음 — 번역할 때마다 틀린 열쇠로 먼저 물었다가 다시 보내느라 늦던 것 (2026-12-07)
+    const kh = key ? key.length + ':' + key.slice(-4) : ''; if (key && sessionStorage.getItem('dd-ai-keybad') === kh) { key = ''; bad = true; }
     const h = { 'content-type': 'application/json' }; if (key) h['x-user-key'] = key;
     let r;
     for (let i = 0; ; i++) {
@@ -102,7 +104,7 @@
       return { text: t, model: r.headers.get('x-ai-model') || '', fb: r.headers.get('x-ai-fallback') || '', think: r.headers.get('x-ai-think') || '', own: key ? 1 : 0, keyBad: bad, th: r._th };
     }
     const j = await r.json().catch(() => ({ err: 'net', msg: `연결 오류 (${r.status})` }));
-    if (key && j.err === 'badkey') return call(q, onText, true);
+    if (key && j.err === 'badkey') { try { sessionStorage.setItem('dd-ai-keybad', kh); } catch (e) {} return call(q, onText, true); }
     const e = new Error(j.msg || '연결 오류'); e.code = j.err; throw e;
   }
 

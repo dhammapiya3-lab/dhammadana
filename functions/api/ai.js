@@ -2,7 +2,7 @@
 // 운영자의 Gemini 열쇠는 Cloudflare Pages 비밀 변수 GEMINI_API_KEY 에만 둠(화면·GitHub 에 두지 않음).
 // 이 서버는 정해진 모양의 번역 요청만 받아 지시문을 직접 만들므로(aiprompt.js) 아무 질문이나 넘기는 통로가 되지 않음.
 // 하루 사용량 한도: 비밀 변수 AI_DAILY(없으면 300번) — PAPER 창고 ai/count/<날짜>.json 에 횟수만 셈(고른 글·사람 정보는 저장하지 않음).
-import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_LIMIT } from '../../public/assets/aiprompt.js';
+import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_THINK_START, AI_LIMIT } from '../../public/assets/aiprompt.js';
 
 const ALLOW = /^https:\/\/(dhammadana\.kr|www\.dhammadana\.kr|([a-z0-9-]+\.)?dhammadana\.pages\.dev)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 // 오류는 502 로 돌려주지 않음 — dhammadana.kr 에서는 Cloudflare 가 502 를 자기 'Bad gateway' 화면으로 바꿔 오류 글이 사라짐(2026-12-05)
@@ -20,7 +20,14 @@ const OR_MODELS = ['nvidia/nemotron-3.5-super-vl:free', 'nvidia/nemotron-3-ultra
 // (caches.default 는 dhammadana.pages.dev 에서는 저장되지 않아 R2 를 씀)
 const SKIP_MIN = 30, SKIP_K = 'ai/skip.json';
 async function skipGet(env) { try { const o = env.PAPER && await env.PAPER.get(SKIP_K); return o ? await o.json() : {}; } catch (e) { return {}; } }
-async function skipSet(env, sk, m) { try { if (env.PAPER) { sk[m] = Date.now() + SKIP_MIN * 60e3; await env.PAPER.put(SKIP_K, JSON.stringify(sk)); } } catch (e) {} }
+async function skipSet(env, sk, m, min = SKIP_MIN) { try { if (env.PAPER) { sk[m] = Math.max(sk[m] || 0, Date.now() + min * 60e3); await env.PAPER.put(SKIP_K, JSON.stringify(sk)); } } catch (e) {} }
+// 느려짐이 되풀이되던 까닭 (운영자 알림 2026-12-07 '다시 느려졌다' — 첫 글 19.7초): Google 무료 모델이 그때그때 503(바쁨)을 내거나
+// 답을 시작하지 않고 붙잡고 있는데, 예전에는 그런 모델도 번역할 때마다 차례대로 다시 물어보고 한 모델에 6초씩 기다렸음.
+// 실제 기록: 3.6-flash 503 → flash-latest 가 minimal 을 거절(400)한 뒤 low 로 다시 물어 멈춤 → 6초 → 3.5-flash 멈춤 → 6초 → 2.5-flash 0.6초.
+// 그래서 ① 503·답을 늦게 시작한 모델은 5분 건너뛰고 ② 마지막에 빨리 답한 모델을 먼저 묻고 ③ 기다림을 2.5초로 줄이고
+// ④ minimal 을 받지 않는 모델은 처음부터 low 로 물음(aiprompt.js AI_THINK_START).
+const SLOW_MIN = 5, WIN_K = '_win';
+
 // OpenAI 모양 흐름을 끝까지 읽어 글(content)만 모음 — 너무 오래 걸리면(maxMs) 거기까지
 async function collectContent(body, maxMs) {
   const rd = body.getReader(), dec = new TextDecoder(), end = Date.now() + maxMs;
@@ -160,17 +167,18 @@ async function handle({ request, env }) {
   let use = models;
   const sk = own ? {} : await skipGet(env);
   if (!own) { const ok = models.filter(m => !(sk[m] > Date.now())); if (ok.length) { if (ok.length < models.length) tr.push('skip:' + models.filter(m => !ok.includes(m)).join(',')); use = ok; } }
+  if (!own && sk[WIN_K] && use.includes(sk[WIN_K])) use = [sk[WIN_K], ...use.filter(m => m !== sk[WIN_K])];   // 마지막에 빨리 답한 모델을 먼저
   // 빠르게 (운영자 요청, 2026-12-05 '제미나이 번역이 좀 더 빠르게'): Google 이 어떤 모델에서 첫 답을 1분 넘게 붙잡는 일이 있어
   // (실제 사이트 76초·128초), 한 모델이 HEDGE_MS 안에 답을 시작하지 않으면 다음 모델도 함께 불러 먼저 답하는 쪽을 씀(늦은 쪽은 끊음).
-  const HEDGE_MS = 6000;
+  const HEDGE_MS = 2500;   // 잘 되는 모델은 1초 안에 답을 시작함(2026-12-07 잰 것: 0.6~0.8초)
   if (q.gModel && !own && AI_MODELS.includes(q.gModel)) use = [q.gModel];   // 시험용: 모델 하나만
-  const ctrls = [];
+  const ctrls = [], started = new Map(), answered = new Set();
   const attempt = async m => {
-    const ac = new AbortController(); ctrls.push(ac);
+    const ac = new AbortController(); ctrls.push(ac); started.set(m, Date.now());
     const go = think => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:streamGenerateContent?alt=sse`, { method: 'POST', signal: ac.signal, headers: { 'content-type': 'application/json', 'x-goog-api-key': KEY }, body: JSON.stringify(geminiBody(pr, think)) });
-    let r, ti = 0; const t1 = Date.now();
-    try { r = await go(AI_THINK[0]); } catch (e) { tr.push(m + ':net'); last = '연결 오류'; return null; }
-    tr.push(m + ':' + r.status + '@' + Math.round((Date.now() - t1) / 100) / 10 + 's');
+    let r, ti = AI_THINK_START[m] || 0; const t1 = Date.now();
+    try { r = await go(AI_THINK[ti]); } catch (e) { tr.push(m + ':net'); last = '연결 오류'; return null; }
+    answered.add(m); tr.push(m + ':' + r.status + '@' + Math.round((Date.now() - t1) / 100) / 10 + 's');
     while (r.status === 400) {
       const t = await r.text();
       tr.push(t.replace(/\s+/g, ' ').slice(0, 120));
@@ -179,13 +187,13 @@ async function handle({ request, env }) {
       // 2026-12-05 한국에서 dhammadana.kr 이 홍콩(HKG)으로 이어져 모든 번역이 실패하던 것. 그때는 예비 모델(Nemotron)로.
       if (/location is not supported|FAILED_PRECONDITION/i.test(t)) { loc = true; last = 'Gemini 를 이 지역 서버에서 쓸 수 없음'; return { loc: true }; }
       if (!thinkErr(t) || ti >= AI_THINK.length - 1) return { fatal: J({ err: 'api', msg: t.slice(0, 300) }, 424) };
-      ti++; try { r = await go(AI_THINK[ti]); } catch (e) { last = '연결 오류'; return null; }
+      ti++; answered.delete(m); try { r = await go(AI_THINK[ti]); } catch (e) { last = '연결 오류'; return null; }
     }
     if (r.status === 404) { last = `모델 ${m} 없음`; if (!own) await skipSet(env, sk, m); return null; }   // 모델 이름이 바뀌면 다음 후보로
-    if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; return null; }   // 바쁘면 다음 모델로
+    if (r.status >= 500) { last = `AI 서버가 바쁨 (${r.status})`; if (!own) await skipSet(env, sk, m, SLOW_MIN); return null; }   // 바쁘면 다음 모델로
     if (r.status === 429) { tr.push((await r.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 160)); q429 = true; last = 'quota'; if (!own) await skipSet(env, sk, m); return null; }   // Gemini 무료 한도는 모델마다 따로 — 다음 모델로, 30분 건너뜀
     if (!r.ok) { const j = await r.json().catch(() => ({})); return { fatal: J({ err: 'api', msg: (j.error && j.error.message) || `AI 오류 (${r.status})` }, 424) }; }
-    return { ok: r, m, ti, ac };
+    r._m = m; return { ok: r, m, ti, ac };
   };
   const win = await new Promise(done => {
     let i = 0, live = 0, over = false, timer = 0;
@@ -203,6 +211,11 @@ async function handle({ request, env }) {
     next();
   });
   for (const c2 of ctrls) if (!win || win.ac !== c2) try { c2.abort(); } catch (e) {}
+  if (!own && win && win.ok) {   // 답을 시작하지 못하고 진 모델은 5분 건너뛰고, 이긴 모델을 다음에 먼저
+    let ch = sk[WIN_K] !== win.m; sk[WIN_K] = win.m;
+    for (const [m2, t2] of started) if (m2 !== win.m && !answered.has(m2) && Date.now() - t2 > HEDGE_MS) { sk[m2] = Date.now() + SLOW_MIN * 60e3; tr.push(m2 + ':slow'); ch = true; }
+    if (ch && env.PAPER) await env.PAPER.put(SKIP_K, JSON.stringify(sk)).catch(() => {});
+  }
   if (win && win.fatal) return win.fatal;
   if (win && win.ok) {
     const { ok: r, m, ti } = win;
