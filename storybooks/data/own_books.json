@@ -56,6 +56,10 @@
    {
     "story": "012-Nigrodhamiga.htm",
     "label": "12 Nigrodhamiga Jātaka"
+   },
+   {
+    "story": "013-Kandi.htm",
+    "label": "13 Kaṇḍi Jātaka"
    }
   ],
   "stories": {
@@ -1082,6 +1086,104 @@
      },
      {
       "img": "images/012-Nigrodhamiga-27.jpg"
+     }
+    ]
+   },
+   "013-Kandi.htm": {
+    "file": "013-Kandi.htm",
+    "title": "13 Kaṇḍi Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/013-Kandi-01.jpg"
+     },
+     {
+      "img": "images/013-Kandi-02.jpg"
+     },
+     {
+      "img": "images/013-Kandi-03.jpg"
+     },
+     {
+      "img": "images/013-Kandi-04.jpg"
+     },
+     {
+      "img": "images/013-Kandi-05.jpg"
+     },
+     {
+      "img": "images/013-Kandi-06.jpg"
+     },
+     {
+      "img": "images/013-Kandi-07.jpg"
+     },
+     {
+      "img": "images/013-Kandi-08.jpg"
+     },
+     {
+      "img": "images/013-Kandi-09.jpg"
+     },
+     {
+      "img": "images/013-Kandi-10.jpg"
+     },
+     {
+      "img": "images/013-Kandi-11.jpg"
+     },
+     {
+      "img": "images/013-Kandi-12.jpg"
+     },
+     {
+      "img": "images/013-Kandi-13.jpg"
+     },
+     {
+      "img": "images/013-Kandi-14.jpg"
+     },
+     {
+      "img": "images/013-Kandi-15.jpg"
+     },
+     {
+      "img": "images/013-Kandi-16.jpg"
+     },
+     {
+      "img": "images/013-Kandi-17.jpg"
+     },
+     {
+      "img": "images/013-Kandi-18.jpg"
+     },
+     {
+      "img": "images/013-Kandi-19.jpg"
+     },
+     {
+      "img": "images/013-Kandi-20.jpg"
+     },
+     {
+      "img": "images/013-Kandi-21.jpg"
+     },
+     {
+      "img": "images/013-Kandi-22.jpg"
+     },
+     {
+      "img": "images/013-Kandi-23.jpg"
+     },
+     {
+      "img": "images/013-Kandi-24.jpg"
+     },
+     {
+      "img": "images/013-Kandi-25.jpg"
+     },
+     {
+      "img": "images/013-Kandi-26.jpg"
+     },
+     {
+      "img": "images/013-Kandi-27.jpg"
+     },
+     {
+      "img": "images/013-Kandi-28.jpg"
+     },
+     {
+      "img": "images/013-Kandi-29.jpg"
+     },
+     {
+      "img": "images/013-Kandi-30.jpg"
      }
     ]
    }
