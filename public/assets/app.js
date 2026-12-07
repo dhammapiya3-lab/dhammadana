@@ -1109,7 +1109,15 @@ function subTargets(c) {
   // 장 끝의 굵은 한 줄(뒤에 본문 글이 없음 — 머리말 끝 서명 '…합장' 등)은 소제목이 아님: 거기 멈추면 장 끝 각주·사진에 멈춘 것처럼 보임 (운영자 요청, 2026-11-11)
   const hasAfter = e => { for (let x = e.nextElementSibling; x; x = x.nextElementSibling) if (x.matches('p[data-pg]:not(.fn):not(.ch-dup)') && !boldHead(x) && x.textContent.trim()) return true; return false; };
   // 목차의 그림·표 항목(fig — DL-0055 부록 표, 2026-12-06)은 소제목이 아니므로 › 가 멈추지 않음
-  return R.toc.filter(t => !t.fig && /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to).map(t => {
+  return R.toc.filter(t => !t.fig && /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to).map(tocTarget)
+    .concat($$('#rBody .sub-h').filter(vis), $$('#rBody p[data-pg]').filter(boldHead).filter(vis).filter(hasAfter))  // 목차에 없는 본문 소제목(## 줄 등)에도 멈춤 — 모든 책 (운영자 요청, 2026-11-10)
+    .filter((e, i, a) => e && a.indexOf(e) === i).sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+}
+// 목차 소제목 한 줄 → 본문에서 그 소제목 문단 (› 소제목 넘기기와 목차 창 누르기가 함께 씀 — 2026-12-07)
+function tocTarget(t) {
+  const nk = x => headKey(x).replace(/[.,:·\-–—!?■□▣▷◆◇_“”"]/g, '');
+  const vis = e => e && e.getClientRects().length && !e.classList.contains('fn');
+  {
     const want = nk(t.title).slice(0, 10);
     for (const pg of [t.page, t.page + 1]) {
       const ps = [...$$(`#rBody p[data-pg="${pg}"]`)].filter(vis);
@@ -1119,8 +1127,7 @@ function subTargets(c) {
     }
     const e = $(`#rBody p[data-pg="${t.page}"][data-s="${paraIdx(t)}"]`);
     return vis(e) ? e : $('#pm-' + t.page);
-  }).concat($$('#rBody .sub-h').filter(vis), $$('#rBody p[data-pg]').filter(boldHead).filter(vis).filter(hasAfter))  // 목차에 없는 본문 소제목(## 줄 등)에도 멈춤 — 모든 책 (운영자 요청, 2026-11-10)
-    .filter((e, i, a) => e && a.indexOf(e) === i).sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+  }
 }
 const chHasSubs = n => { const c = chapters()[Math.max(0, chapterOf(n))]; return !!c && (R.toc.some(t => /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to) || R.pages.slice(c.from - 1, c.to).some(p => /^## |^\*\*[^*\n]{2,40}\*\*$/m.test(p.text || ''))); };
 function tocFor(n) { let cur = null; for (const t of R.toc) if (t.page <= n) cur = t; return cur; }
@@ -1224,7 +1231,7 @@ function renderReader() {
       <form id="findForm" class="row" style="gap:6px"><input id="findQ" placeholder="찾을 말" aria-label="찾을 말" value="${esc(R.findQ || '')}" style="flex:1;height:36px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--paper)"><button class="tbtn" type="submit">찾기</button></form>
       <div id="findRes">${R.findRes || '<p class="note">낱말을 넣으면 이 책의 모든 쪽에서 찾습니다. 위빳사나·vipassanā처럼 다른 표기도 함께 찾습니다.</p>'}</div></div>
     <div class="panel" id="p-toc"><h5>목차</h5>${(() => { const W = tocWithFigs(), fli = f => { const pg = R.pages[f.pg - 1] || {}; return `<li class="fig"><button class="link" data-fgo="${f.pg}" data-fk="${f.k}">${figBadge(f.kind, f.label)} ${esc(f.label)}</button><span class="muted">${esc(pg.label || '')}</span></li>`; };
-      return (W.figs.length ? `<label class="fig-only"><input type="checkbox" id="figOnly"> 그림·표만 보기 <span class="muted">(${W.figs.length})</span></label>` : '') + `<ul>${W.top.map(fli).join('')}${R.toc.map((t, j) => `<li class="${/^\s/.test(t.title) ? 'sub' : ''}${W.mark.has(j) ? ' has-fig' : ''}"><button class="link" data-go="${t.page}"${!/^\s/.test(t.title) ? ` data-ci="${chapters().findIndex(c => c.title === t.title.trim() && c.from === t.page)}"` : ''}>${W.mark.has(j) ? figBadge(W.mark.get(j), t.title) + ' ' : ''}${t.bold ? `<b>${boxNum(esc(t.title.trim()))}</b>` : boxNum(esc(t.title.trim()))}</button><span class="muted">${esc(t.label || '')}</span></li>` + W.after[j].map(fli).join('')).join('')}</ul>`; })()}</div>
+      return (W.figs.length ? `<label class="fig-only"><input type="checkbox" id="figOnly"> 그림·표만 보기 <span class="muted">(${W.figs.length})</span></label>` : '') + `<ul>${W.top.map(fli).join('')}${R.toc.map((t, j) => `<li class="${/^\s/.test(t.title) ? 'sub' : ''}${W.mark.has(j) ? ' has-fig' : ''}"><button class="link" data-go="${t.page}"${!/^\s/.test(t.title) ? ` data-ci="${chapters().findIndex(c => c.title === t.title.trim() && c.from === t.page)}"` : ` data-tj="${j}"`}>${W.mark.has(j) ? figBadge(W.mark.get(j), t.title) + ' ' : ''}${t.bold ? `<b>${boxNum(esc(t.title.trim()))}</b>` : boxNum(esc(t.title.trim()))}</button><span class="muted">${esc(t.label || '')}</span></li>` + W.after[j].map(fli).join('')).join('')}</ul>`; })()}</div>
     <div class="panel" id="p-font"><h5>글씨</h5>
       ${R.view === 'page' && hasImg ? `<div class="row">쪽 확대 <span><button class="tbtn" data-zoom="-1" aria-label="쪽 축소">−</button> ${Math.round(R.zoom * 100)}% <button class="tbtn" data-zoom="1" aria-label="쪽 확대">+</button></span></div>${hasText ? '<p class="note">쪽 보기에서는 원본 쪽을 확대합니다. 글자만 크게 보거나 밑줄을 그으려면 ‘글로 보기’로 바꾸세요.</p>' : ''}` :
       `<div class="row">글자 크기 <span class="fs-step"><button class="tbtn" data-fsd="-1" aria-label="글자 작게">가−</button><b aria-live="polite">${Math.round(R.fs * 100)}%</b><button class="tbtn" data-fsd="1" aria-label="글자 크게">가+</button></span></div>
@@ -1323,6 +1330,7 @@ function bindReader() {
     }
   };
   el._stepSub = stepSub;  // Alt+Shift+↓↑ 단축키가 씀
+  el._pin = pin;  // 목차 창 소제목 누르기가 씀 (2026-12-07)
   // ‹ › 넘기는 단위 — 문장·문단·쪽·소제목·장 (운영자 요청, 2026-11-19: '화면' 창에서 고름, 처음 값 소제목, 이 기기에 기억)
   const body0 = () => $('#rBody');
   const yOf = e => { const b = body0(); return e.getBoundingClientRect().top - b.getBoundingClientRect().top + b.scrollTop - navOff(); };
@@ -1613,7 +1621,10 @@ function bindReader() {
   $('#rKeys').onclick = () => openPanel('keys');
   loadReadFont(R.font); loadFontLabels();
   panelA11y(el);
-  $$('[data-go]', el).forEach(b => b.onclick = () => go(+b.dataset.go, b.dataset.ci != null ? +b.dataset.ci : null));
+  // 목차 창의 소제목 줄은 그 쪽 처음이 아니라 소제목 자리로 — 원서 대조를 켜면 한 쪽이 길어져 앞 소제목 글에 멈추던 것 (운영자 알림, 2026-12-07 『초전법륜경』 휴대폰)
+  $$('[data-go]', el).forEach(b => b.onclick = () => { go(+b.dataset.go, b.dataset.ci != null ? +b.dataset.ci : null);
+    const t = b.dataset.tj != null && R && R.view === 'text' ? R.toc[+b.dataset.tj] : null, e = t && tocTarget(t);
+    const p = e && $('#reader') && $('#reader')._pin; if (p) p(e); });
   // 목차 창의 그림·표 줄: 그 쪽으로 가서 그림·표에 커서 (2026-11-19)
   $$('[data-fgo]', el).forEach(b => b.onclick = () => { const pg = +b.dataset.fgo, k = +b.dataset.fk; go(pg); const land = () => { const t = $(`#rBody [data-pg="${pg}"][data-s="${k}"]`); if (!t) return; t.scrollIntoView({ block: 'start' }); const nav = $('.r-top'); if (nav && !$('#reader').classList.contains('chrome-off')) $('#rBody').scrollTop -= nav.offsetHeight + 8; t.classList.add('found'); setTimeout(() => t.classList.remove('found'), 1600); const f = $('button, a', t) || t; if (!f.matches('button,a')) f.tabIndex = -1; try { f.focus({ preventScroll: true }); } catch (e) {} }; setTimeout(land, 80); setTimeout(() => { if (!$('#rBody') || !$('#rBody').contains(document.activeElement)) land(); }, 450); });  // 쪽을 그린 뒤 한 번 더(장 바꾸기·자리 맞추기로 다시 그려 커서가 사라지면)
   { const fo = $('#figOnly', el), ul = $('#p-toc ul', el); if (fo && ul) { fo.checked = !!R.figOnly; ul.classList.toggle('figs-only', fo.checked); fo.onchange = () => { R.figOnly = fo.checked; ul.classList.toggle('figs-only', fo.checked); }; } }
@@ -3275,6 +3286,25 @@ function parApply() {
     });
   });
   parTocGrid(two, Ds.length);
+  // 여러 원서를 함께 볼 때 이 장에 짝이 하나도 없는 원서가 있으면 장 첫머리에 알림 — 말없이 빠지면 고장처럼 보임
+  //   (운영자 알림, 2026-12-07 — 『초전법륜경』 '초전법륜경 원문' 장: 영어 원서에는 경문이 따로 실려 있지 않아 미얀마어만 나옴)
+  {
+    const has = Ds.map(D => !!rf.querySelector(`.par-or[lang="${D.lang}"], .ps-o[lang="${D.lang}"], .tl-or[lang="${D.lang}"]`));
+    const miss = Ds.filter((D, i) => !has[i]).map(D => PAR_LN[D.lang] || D.lang), ok = Ds.filter((D, i) => has[i]).map(D => PAR_LN[D.lang] || D.lang);
+    const note = t => { const n = document.createElement('p'); n.className = 'par-note par-miss'; n.lang = 'ko'; if (two) n.style.gridColumn = '1 / -1'; n.textContent = t;
+      const head = rf.querySelector('.ch-head'); if (head && head.parentNode === rf) head.after(n); else rf.prepend(n); };
+    if (miss.length && ok.length) note(`※ ${miss.join('·')} 원서에는 이 장과 짝지은 글이 없습니다 — ${ok.join('·')} 원서만 함께 보입니다.`);
+    else if (!multi && miss.length && R.par.length > 1) {   // 원서 하나만 골랐는데 이 장에 짝이 없음 — 고르지 않은 다른 원서에 이 장 짝이 있으면 알려 줌
+      const c = chapters()[Math.max(0, chapterOf(R.i + 1))], id = R.id, ci = chapterOf(R.i + 1);
+      const inCh = D => D.groups.some(g => g.or.length && g.ko.some(k => { const n = +k.split(':')[0]; return n >= c.from && n <= c.to; }));
+      (async () => {
+        const oth = [];
+        for (const l of R.par.filter(x => !sel.includes(x))) { try { if (!R.parDs[l]) R.parDs[l] = await (await fetch('/parallel/' + id + '.' + l + '.json')).json(); if (inCh(R.parDs[l])) oth.push(PAR_LN[l] || l); } catch (e) {} }
+        if (!oth.length || !R || R.id !== id || chapterOf(R.i + 1) !== ci || !document.contains(rf) || rf.querySelector('.par-miss')) return;
+        note(`※ ${miss.join('·')} 원서에는 이 장과 짝지은 글이 없습니다 — '⇄ 원서 대조' 창의 '대조본'에서 ${oth.join('·')} 원서를 고르면 함께 볼 수 있습니다.`);
+      })();
+    }
+  }
   ulDom(rf);   // 원서 글에 그은 밑줄 (2026-12-05)
   if (R.hl.length) hlDom(rf, R.hl);   // 원서 대조에서도 찾은 말 표시 (2026-12-05)
 }
