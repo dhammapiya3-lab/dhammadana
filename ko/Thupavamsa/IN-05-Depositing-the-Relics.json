@@ -1,0 +1,745 @@
+[
+ {
+  "img": "images/IN-05-Depositing-the-Relics-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     138,
+     112,
+     662,
+     163
+    ],
+    "ko": "사리를 모신 비밀의 방",
+    "cover": [
+     249,
+     241,
+     223
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     138,
+     165,
+     662,
+     200
+    ],
+    "ko": "마하깟사빠 존자와 아자따삿뚜 왕의 땅속 탑",
+    "cover": [
+     249,
+     242,
+     224
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     88,
+     506,
+     163
+    ],
+    "ko": "사리가 위태로움을 알아차린\n마하깟사빠 존자가\n아자따삿뚜 왕을 찾아갔습니다.",
+    "cover": [
+     247,
+     237,
+     217
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     278,
+     277,
+     555,
+     382
+    ],
+    "ko": "두 분은 뜻을 모았습니다. 존자는\n온 나라에서 사리를 모으는\n거룩한 일을 맡고, 왕은 아무도\n뚫을 수 없는 방을 지어 사리를\n안전히 모시기로 했습니다.",
+    "cover": [
+     248,
+     238,
+     218
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     29,
+     43,
+     771,
+     77
+    ],
+    "ko": "깟사빠 존자는 일곱 도시에서 사리를 모았습니다.",
+    "cover": [
+     247,
+     245,
+     236
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     29,
+     383,
+     771,
+     424
+    ],
+    "ko": "그러나 라마가마의 사리는 그대로 두었습니다. 나가들이 지키는 이 사리가 앞날 랑까섬의\n대탑에 모셔질 것임을 존자가 미리 내다보고, 나가들에게 맡겨 둔 것입니다.",
+    "cover": [
+     247,
+     245,
+     234
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     202,
+     202,
+     304
+    ],
+    "ko": "라자가하에 터를 닦으려고\n깟사빠 존자가 굳게\n결의하자, 바위가 사라지고\n먼지가 씻기고 땅속 물이\n물러났습니다.",
+    "cover": [
+     251,
+     242,
+     221
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     202,
+     773,
+     301
+    ],
+    "ko": "왕은 땅을 80완척 깊이로\n팠습니다. 바닥에는 단단한\n쇠 바닥을 깔고, 그 위에\n대제자들을 위한 탑\n여든 개를 세웠습니다.",
+    "cover": [
+     251,
+     240,
+     218
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     53,
+     276,
+     128
+    ],
+    "ko": "사리를 지키는\n겹겹의 짜임새",
+    "cover": [
+     248,
+     241,
+     224
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     138,
+     278,
+     400
+    ],
+    "ko": "사리는 놀랍도록 여러 겹으로\n포갠 상자 안에 모셨습니다.\n한 가지 재료로 만든 상자\n여덟 개가 같은 재료로 만든\n탑 여덟 개에 꼭 맞게 들어\n가고, 그것이 다시 다음 겹에\n들어갔습니다. 맨 위의 수정\n탑은 승원만큼 컸습니다.",
+    "cover": [
+     249,
+     241,
+     223
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     60,
+     784,
+     87
+    ],
+    "ko": "노란 전단향",
+    "cover": [
+     246,
+     239,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     92,
+     784,
+     119
+    ],
+    "ko": "붉은 전단향",
+    "cover": [
+     246,
+     239,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     124,
+     784,
+     151
+    ],
+    "ko": "상아",
+    "cover": [
+     247,
+     239,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     155,
+     784,
+     182
+    ],
+    "ko": "온갖 보석",
+    "cover": [
+     247,
+     239,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     187,
+     784,
+     214
+    ],
+    "ko": "금",
+    "cover": [
+     247,
+     240,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     218,
+     784,
+     246
+    ],
+    "ko": "은",
+    "cover": [
+     248,
+     240,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     250,
+     784,
+     278
+    ],
+    "ko": "마니 보석",
+    "cover": [
+     248,
+     240,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     282,
+     784,
+     310
+    ],
+    "ko": "루비",
+    "cover": [
+     248,
+     240,
+     221
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     314,
+     784,
+     342
+    ],
+    "ko": "묘안석",
+    "cover": [
+     247,
+     240,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     690,
+     346,
+     784,
+     374
+    ],
+    "ko": "수정",
+    "cover": [
+     248,
+     240,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     125,
+     314,
+     165
+    ],
+    "ko": "보석으로 지은 방",
+    "cover": [
+     251,
+     240,
+     215
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     168,
+     314,
+     350
+    ],
+    "ko": "맨 위 수정 탑 위에 왕은\n한가운데를 지키려고 여러 겹의\n방을 지었습니다. 가장 안쪽\n방은 온갖 보석으로 짓고,\n그것을 금으로, 다시 은으로\n감쌌으며, 맨 바깥은 단단한\n청동으로 지은 큰 방이었습니다.",
+    "cover": [
+     252,
+     240,
+     219
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     232,
+     351,
+     571,
+     374
+    ],
+    "ko": "사리 곁의 황금상들",
+    "cover": [
+     248,
+     239,
+     213
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     230,
+     375,
+     573,
+     438
+    ],
+    "ko": "방 안에는 사리를 공경하려고 순금상 수천 개를 두었습니다.\n자따까 오백오십 편의 장면, 여든 분의 대장로, 마하마야 왕비,\n부처님과 같은 때 태어난 이들의 모습이었습니다.",
+    "cover": [
+     247,
+     238,
+     213
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     46,
+     560,
+     80
+    ],
+    "ko": "시들지 않는 공양",
+    "cover": [
+     248,
+     237,
+     209
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     363,
+     754,
+     421
+    ],
+    "ko": "향유를 채운 황금 등불 오백 개를 밝혔습니다. 방이 길이 거룩하게 남도록\n마하깟사빠 존자는 이렇게 결의했습니다. “화환은 시들지 말고, 향은 사라지지 말며,\n등불은 꺼지지 말지어다.”",
+    "cover": [
+     248,
+     238,
+     209
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     74,
+     157,
+     334,
+     192
+    ],
+    "ko": "앞날에 남긴 글",
+    "cover": [
+     245,
+     235,
+     205
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     193,
+     334,
+     306
+    ],
+    "ko": "떠나기 전 깟사빠 존자는 방 안에\n예언을 새긴 황금판을 두었습니다.\n‘앞날에 삐야다사라는 왕자가\n왕의 일산을 펼치고 아소까라는\n이름의 바른 왕이 될 것이다.\n그가 이 사리를 널리 퍼뜨리리라.’",
+    "cover": [
+     245,
+     234,
+     205
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     46,
+     560,
+     80
+    ],
+    "ko": "청동 문을 봉하다",
+    "cover": [
+     245,
+     233,
+     202
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     362,
+     754,
+     421
+    ],
+    "ko": "아자따삿뚜 왕은 장신구로 사리를 공경한 뒤 밖으로 나와 청동 문을 닫았습니다.\n당기는 줄에 봉인 반지와 열쇠를 매고, 문 옆에 큰 보석 더미를 두며 글을 새겼습니다.\n‘뒷날 재물이 모자란 왕들은 이 보석으로 사리를 공경하라.’",
+    "cover": [
+     245,
+     234,
+     204
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     35,
+     560,
+     70
+    ],
+    "ko": "천신이 만든 자동 인형",
+    "cover": [
+     247,
+     235,
+     209
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     192,
+     172,
+     274
+    ],
+    "ko": "천신의 왕 삭까가\n윗사깜마를 보내\n그곳을 지키게\n했습니다.",
+    "cover": [
+     249,
+     238,
+     216
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     622,
+     156,
+     774,
+     325
+    ],
+    "ko": "윗사깜마는 사나운\n짐승을 막을 무서운\n장치를 만들었습니다.\n수정빛 칼을 든 나무\n인형들이 바람처럼\n빠르게 사리 방\n둘레를 돌게 한\n것입니다.",
+    "cover": [
+     248,
+     237,
+     215
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-05-Depositing-the-Relics-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     48,
+     344,
+     99
+    ],
+    "ko": " ",
+    "cover": [
+     248,
+     239,
+     222
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     50,
+     320,
+     88
+    ],
+    "ko": "숨겨진 탑",
+    "cover": [
+     248,
+     239,
+     222
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     90,
+     333,
+     197
+    ],
+    "ko": "돌아가는 인형들은 빗장 하나로\n잠근 큰 돌 울타리 안에 두었습니다.\n왕은 땅 위의 흙먼지 자국을 다\n치우고 땅을 판판히 고른 뒤 소박한\n돌탑을 세워, 땅 밑의 경이를\n세상에서 감추었습니다.",
+    "cover": [
+     248,
+     241,
+     223
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
