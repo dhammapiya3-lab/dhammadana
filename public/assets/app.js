@@ -2739,7 +2739,9 @@ function syncMark(k) {
   clearTimeout(syncTimer); syncNow._due = due; syncTimer = setTimeout(() => { syncTimer = null; syncNow._due = 0; syncNow(); }, due - Date.now());
 }
 async function acctApi(op, o = {}) {
-  const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ op, token: ACC.token, ...o }), keepalive: op === 'sync' });
+  // keepalive(화면을 떠나도 보내기)는 브라우저가 64KB 넘는 글을 소리 없이 막음 — 그보다 크면 보통으로 보냄 (2026-12-07 '이어 읽기가 서버에 안 올라감'의 원인)
+  const body = JSON.stringify({ op, token: ACC.token, ...o });
+  const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: op === 'sync' && body.length < 60000 });
   let j = {}; try { j = await r.json(); } catch (e) {}
   if (j.relogin) acctClear();
   if (!r.ok || j.error) throw new Error(j.error || '연결이 잘 되지 않습니다. 잠시 뒤에 다시 해 주세요.');
@@ -2753,17 +2755,21 @@ let syncing = false;
 async function syncNow() {
   if (!ACC.token || syncing) return; syncing = true;
   try {
-    const m = syncT(), first = !localStorage.getItem('dd-synced'), data = {};
+    // 보낼 것은 마지막으로 보낸 뒤 바뀐 기록만 (운영자 알림, 2026-12-07 — 전에는 늘 모든 기록(66KB)을 보내 keepalive 한도 64KB 를 넘어 아무것도 올라가지 않았음)
+    const m = syncT(), first = !localStorage.getItem('dd-synced'), data = {}, all = {}, sent0 = Date.now();
+    const upAt = +localStorage.getItem('dd-syncup') || 0;
     for (let i = 0; i < localStorage.length; i++) {
       const lk = localStorage.key(i); if (!lk || !lk.startsWith('dd-')) continue;
       const k = lk.slice(3); if (!SYNC_RE.test(k)) continue;
       let v; try { v = JSON.parse(localStorage.getItem(lk)); } catch (e) { continue; }
-      data[k] = { v, t: m[k] || 1 };
+      all[k] = { v, t: m[k] || 1 };
+      if ((m[k] || 0) >= upAt - 2000) data[k] = all[k];
     }
     let j = await acctApi('sync', { data: first ? {} : data });
+    if (!first) try { localStorage.setItem('dd-syncup', String(sent0)); } catch (e) {}
     if (first) {  // 이 기기에서 처음: 목록(책갈피·밑줄·내 서재)은 두 쪽을 합치고, 나머지는 더 나중 것
       const up = {};
-      for (const [k, x] of Object.entries(data)) {
+      for (const [k, x] of Object.entries(all)) {
         const sv = j.data[k];
         if (LISTS.includes(k) && sv && Array.isArray(sv.v) && Array.isArray(x.v)) {
           const seen = new Set(sv.v.map(y => JSON.stringify(y))), add = x.v.filter(y => !seen.has(JSON.stringify(y)));
@@ -2771,13 +2777,13 @@ async function syncNow() {
         } else if (!sv || x.t > sv.t) up[k] = x;
       }
       if (Object.keys(up).length) j = await acctApi('sync', { data: up });
-      localStorage.setItem('dd-synced', '1');
+      localStorage.setItem('dd-synced', '1'); localStorage.setItem('dd-syncup', String(sent0));
     }
     // 저장소 쪽이 더 나중이면 이 기기에 씀
     const mm = syncT(); let changed = false; const got = [];
     for (const [k, x] of Object.entries(j.data || {})) {
       if (!SYNC_RE.test(k)) continue;
-      if (!(k in data) || x.t > (mm[k] || 0)) { const cur = localStorage.getItem('dd-' + k), nv = JSON.stringify(x.v); if (cur !== nv) { localStorage.setItem('dd-' + k, nv); changed = true; got.push(k); } mm[k] = x.t; }
+      if (x.t > (mm[k] || 0)) { const cur = localStorage.getItem('dd-' + k), nv = JSON.stringify(x.v); if (cur !== nv) { localStorage.setItem('dd-' + k, nv); changed = true; got.push(k); } mm[k] = x.t; }
     }
     if (got.length) try { dispatchEvent(new CustomEvent('dd-synced', { detail: got })); } catch (e) {}   // 읽기 화면이 다른 기기에서 온 읽던 자리를 알아채게 (2026-12-07)
     localStorage.setItem('dd-synct', JSON.stringify(mm));
