@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-07",
+ "new_books": [
+  {
+   "book": "Tenzin-Palmo",
+   "title": "The Life of Tenzin Palmo",
+   "stories": 16
+  },
+  {
+   "book": "Dipa-Ma",
+   "title": "The Life and Teachings of Dīpa Mā",
+   "stories": 13
+  }
+ ],
+ "removed_books": [],
+ "new_stories": [],
+ "removed_stories": [],
+ "changed_text": [],
+ "changed_images": [
+  "Way-Beyond/images/06-Upasiva-02-Original.jpg"
+ ],
+ "added_images": [],
+ "removed_images": [],
+ "needs_review": [
+  "Way-Beyond/06-Upasiva"
+ ]
+}
