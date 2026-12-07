@@ -1,0 +1,855 @@
+[
+ {
+  "img": "images/IN-06-84000-Relics-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     232,
+     192,
+     568,
+     224
+    ],
+    "ko": " ",
+    "cover": [
+     240,
+     223,
+     188
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     232,
+     102,
+     568,
+     210
+    ],
+    "ko": "왕과\n팔만 사천 탑",
+    "cover": [
+     239,
+     222,
+     186
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 46,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     232,
+     211,
+     568,
+     272
+    ],
+    "ko": "아소까 대왕의\n깨어남과 큰 여정",
+    "cover": [
+     239,
+     223,
+     189
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     232,
+     276,
+     568,
+     362
+    ],
+    "ko": "관정식 없이 4년을 보낸 뒤 아소까 왕은\n잠부섬을 모두 정복했습니다. 세속의 사치로\n시작한 그의 통치는 부처님 사리를 가장 크게\n나누어 모신 건축 불사로 바뀌었습니다.",
+    "cover": [
+     239,
+     223,
+     188
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     214,
+     295,
+     586,
+     448
+    ],
+    "ko": " ",
+    "cover": [
+     242,
+     226,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     226,
+     302,
+     574,
+     334
+    ],
+    "ko": "잠부섬의 대왕",
+    "cover": [
+     242,
+     226,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     226,
+     336,
+     574,
+     445
+    ],
+    "ko": "부처님 열반 2백 년 뒤 아소까는 전륜왕이\n되었습니다. 그 위엄이 땅과 하늘에 미쳐, 천신들이\n날마다 맑은 물과 약 열매를 가져오고, 앵무새는\n쌀을 날라 오고, 꿀벌은 단 꿀을 빚었습니다.\n대장간에서는 곰이 망치를 휘두르고 표범이\n방패를 흔들었습니다. 신비로운 풍요의 제국이었습니다.",
+    "cover": [
+     242,
+     226,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     477,
+     270,
+     750,
+     299
+    ],
+    "ko": "눈으로 올린 공경",
+    "cover": [
+     242,
+     226,
+     190
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     477,
+     301,
+     750,
+     416
+    ],
+    "ko": "신통을 지닌 아소까는 큰 검은 나가 왕을 황금\n사슬로 묶었습니다. 나가가 한 겁을 살았음을 알고\n왕은 명했습니다. “깨달은 분의 모습을 보여 다오.”\n이레 동안 아소까는 연꽃과 갖가지 빛의 후광으로\n꾸민 눈부신 부처님 모습에 예경했습니다.\n그러나 그의 이해는 아직 얕았습니다.",
+    "cover": [
+     243,
+     226,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     237,
+     290,
+     573,
+     448
+    ],
+    "ko": " ",
+    "cover": [
+     238,
+     222,
+     187
+    ],
+    "align": "center",
+    "whole": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     246,
+     296,
+     563,
+     326
+    ],
+    "ko": "참된 몸가짐을 찾아서",
+    "cover": [
+     238,
+     222,
+     187
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     246,
+     328,
+     563,
+     445
+    ],
+    "ko": "아소까는 3년 동안 외도와 유행자 6만 명을 먹였습니다.\n높은 의자에서 감각을 다스리지 못하고 어지럽게 구는\n그들을 보고 왕은 말했습니다. “쓸모없구나.” 창밖을\n보던 왕은 광장을 지나는 어린 수행자 니그로다를\n보았습니다. 감각이 고요하고 마음이 가라앉은 바른\n몸가짐이었습니다. 그를 보자 왕의 마음은 곧\n고요해졌습니다.",
+    "cover": [
+     238,
+     222,
+     187
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     566,
+     130,
+     770,
+     164
+    ],
+    "ko": "반얀나무 아라한",
+    "cover": [
+     238,
+     221,
+     179
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     566,
+     165,
+     770,
+     342
+    ],
+    "ko": "이 고요한 소년은 누구였을까요?\n살해된 아소까의 맏형 수마나 왕자의\n아들이었습니다. 어머니 수마나는\n변장하고 달아나 힘센 반얀나무 신의\n보살핌을 받았고, 아들 이름을\n니그로다라 지었습니다.\n\n겨우 일곱 살에 마하와루나 존자가\n왕자를 출가시켰고, 소년은 삭발하는\n곳에서 아라한의 경지에 올랐습니다.",
+    "cover": [
+     239,
+     222,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     237,
+     296,
+     573,
+     448
+    ],
+    "ko": " ",
+    "cover": [
+     234,
+     219,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     246,
+     302,
+     563,
+     333
+    ],
+    "ko": "스승의 자리",
+    "cover": [
+     234,
+     219,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     246,
+     334,
+     563,
+     445
+    ],
+    "ko": "아소까는 수행자를 불러 흰 일산 아래 왕의 자리를\n권했습니다. 니그로다가 그 자리에 오르자 아소까는\n생각했습니다. “오늘 이 수행자가 이 집의 주인이\n되겠구나.” 왕은 손수 음식을 올리고, 공양이 끝나자\n물었습니다. “스승께 받은 가르침을 아십니까?”\n니그로다는 가르침의 한 부분을 들려주기로 했습니다.",
+    "cover": [
+     234,
+     219,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     306,
+     100,
+     496,
+     164
+    ],
+    "ko": "불방일의\n가르침",
+    "cover": [
+     242,
+     214,
+     159
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     306,
+     166,
+     496,
+     362
+    ],
+    "ko": "니그로다는 불방일품을 설했습니다.\n“방일하지 않음은 불사의 길,\n방일은 죽음의 길이다.”\n깊은 믿음이 생긴 아소까 왕은\n신하들을 삼귀의와 오계에\n머물게 했습니다.\n왕은 곧 유행자 6만 명의 공양을\n끊고, 대신 왕궁에서 비구 6만\n명에게 날마다 공양을 올렸습니다.",
+    "cover": [
+     242,
+     218,
+     166
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     307,
+     660,
+     339
+    ],
+    "ko": "가르침의 크기를 묻다",
+    "cover": [
+     238,
+     218,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     144,
+     341,
+     660,
+     434
+    ],
+    "ko": "큰 아소까 승원을 지은 뒤 왕은 비구 6만 명의 승가 가운데 앉아 물었습니다.\n“존자들이시여! 세존께서 설하신 법은 얼마나 됩니까?” 승가가 답했습니다.\n“대왕이시여, 아홉 갈래이며 큰 법의 무더기가 팔만 사천입니다.”\n이를 듣고 아소까는 그 하나하나를 기념물로 공경하기로 결심했습니다.",
+    "cover": [
+     237,
+     217,
+     181
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     176,
+     600,
+     331
+    ],
+    "ko": " ",
+    "cover": [
+     239,
+     221,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     210,
+     184,
+     590,
+     218
+    ],
+    "ko": "팔만 사천 곳을 잇다",
+    "cover": [
+     239,
+     221,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     210,
+     219,
+     590,
+     326
+    ],
+    "ko": "가르침을 공경하려고 아소까는 신하들에게 잠부섬의\n팔만 사천 도시마다 승원을 하나씩 짓게 했습니다.\n큰 아라한 인다굿따 존자가 이끈 이 큰일은 96꼬띠를\n들여 3년 만에 끝났습니다. 다 지었다는 편지가\n한꺼번에 오자, 아소까는 승가에 새로 물었습니다.\n“사리는 어디서 얻어야 합니까?”",
+    "cover": [
+     239,
+     221,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     468,
+     37,
+     780,
+     237
+    ],
+    "ko": " ",
+    "cover": [
+     242,
+     224,
+     188
+    ],
+    "align": "center",
+    "whole": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     45,
+     770,
+     78
+    ],
+    "ko": "빈 탑들",
+    "cover": [
+     242,
+     224,
+     188
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     80,
+     770,
+     232
+    ],
+    "ko": "승가도 본래 사리가 있는 곳을\n몰랐습니다. 아소까는 라자가하·웨살리·\n까삘라왓투의 탑을 열었으나 모두\n부서지고 비어 있었습니다. 라마가마에서는\n신비한 나가들이 탑을 허물지 못하게\n했습니다. 알라깝빠·빠와·꾸시나라에서도\n찾지 못하고 빈손으로 라자가하에 돌아온\n왕은 살아 있는 기억을 찾아 대중을\n모았습니다.",
+    "cover": [
+     242,
+     224,
+     188
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     92,
+     181,
+     172,
+     203
+    ],
+    "ko": "라자가하",
+    "cover": [
+     235,
+     215,
+     171
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     306,
+     216,
+     378,
+     238
+    ],
+    "ko": "웨살리",
+    "cover": [
+     242,
+     225,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     112,
+     376,
+     227,
+     400
+    ],
+    "ko": "까삘라왓투",
+    "cover": [
+     233,
+     209,
+     162
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     469,
+     397,
+     570,
+     421
+    ],
+    "ko": "라마가마",
+    "cover": [
+     237,
+     215,
+     170
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     412,
+     302,
+     778,
+     330
+    ],
+    "ko": "백스무 해의 기억",
+    "cover": [
+     238,
+     216,
+     170
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     330,
+     778,
+     434
+    ],
+    "ko": "큰 모임에서 나이 백스무 살 된 한 장로가 나섰습니다.\n“사리를 모신 곳을 정확히는 모릅니다. 하지만 일곱 살 때\n큰 장로이던 아버지가 저에게 화환을 들려, 깊은 덤불 속에\n숨은 돌탑에 가져가게 하셨습니다.” 크게 기뻐한 아소까\n왕은 그곳을 치우게 했습니다. 땅이 비밀을 드러낼 때였습니다.",
+    "cover": [
+     242,
+     221,
+     180
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     512,
+     53,
+     764,
+     91
+    ],
+    "ko": "“숨겨진 궁전”",
+    "cover": [
+     236,
+     215,
+     176
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     512,
+     99,
+     764,
+     242
+    ],
+    "ko": "“덤불과 돌탑, 흙, 회반죽, 벽돌을 파\n내려간 아소까는 마침내 칠보로 겹겹이\n꾸민 80완척의 궁전에 닿았습니다.\n그러나 입구는 굳게 지켜지고 있었습니다.\n오래된 정교한 장치로 움직이는 사나운\n나무 인형들이 가장자리를 쉼 없이 돌며\n아무도 안쪽 방에 다가가지 못하게\n했습니다. 덫의 처음과 끝을 찾지 못한\n아소까는 천신들께 공양을 올렸습니다.”",
+    "cover": [
+     239,
+     219,
+     183
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     53,
+     144,
+     342,
+     186
+    ],
+    "ko": "장치를 부수다",
+    "cover": [
+     239,
+     219,
+     181
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     53,
+     192,
+     342,
+     365
+    ],
+    "ko": "왕의 신심을 본 천신의 왕 삭까는\n윗사깜마에게 도우라고 명했습니다.\n\n윗사깜마는 정수리에 머리를 다섯\n갈래로 묶은 시골 소년의 모습으로\n활을 들고 아소까 앞에 나타났습니다.\n\n“대왕이시여, 제가 사리를 가져오겠습니다.”\n소년은 화살 한 대로 장치의 이음매를\n꿰뚫었고, 나무 인형들은 산산이\n부서져 흩어졌습니다.",
+    "cover": [
+     241,
+     223,
+     187
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     212,
+     50,
+     594,
+     75
+    ],
+    "ko": "시간이 멈춘 방",
+    "cover": [
+     232,
+     207,
+     159
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     212,
+     76,
+     594,
+     181
+    ],
+    "ko": "봉인 반지와 열쇠로 아소까는 마지막 문을 열었습니다.\n안에서는 시간이 멈춰 있었습니다. 218년 전에 켠 등불이\n여전히 밝게 타고, 푸른 연꽃은 방금 꺾은 듯했으며 뿌린\n꽃도 싱싱했습니다. 크게 감동한 아소까는 마하깟사빠 존자가\n봉한 사리임을 알아보았습니다. 늘 예경할 몇 과만 남기고\n나머지 사리를 모시니, 더없이 귀한 보배를 얻었습니다.",
+    "cover": [
+     238,
+     215,
+     174
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-06-84000-Relics-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     198,
+     182,
+     602,
+     216
+    ],
+    "ko": "팔만 사천 탑",
+    "cover": [
+     245,
+     223,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     198,
+     217,
+     602,
+     286
+    ],
+    "ko": "아소까는 옛 사리 방을 처음 그대로 닫고, 거룩한 사리를 잠부섬\n곳곳에 나누어 다 지은 팔만 사천 승원에 모셨습니다. 세상의 모든\n탑은 한결같이 빛나며 모두 천상과 해탈로 이끕니다. 할 일을 아는\n이는 다른 일을 제쳐 두고 언제나 탑에 예경해야 합니다.",
+    "cover": [
+     244,
+     223,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
