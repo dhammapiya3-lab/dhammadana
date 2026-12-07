@@ -92,7 +92,7 @@ $('#tokSave').onclick=async()=>{ const t=$('#tok').value.trim(); $('#tokMsg').in
   else $('#tokMsg').innerHTML='<div class="msg err">이 열쇠로는 사이트를 고칠 수 없습니다.</div>'; };
 $('#logout').onclick=()=>{try{localStorage.removeItem('dd-gh-token')}catch(e){} location.reload();};
 const AIURL=location.hostname.endsWith('dhammadana.kr')?'https://dhammadana.pages.dev/api/ai':'/api/ai';
-let TAB='cache', CUR='', CACHE=[], P=null;
+let TAB=location.hash==='#bad'?'bad':'cache', CUR='', CACHE=[], P=null;
 const st=f=>f.ok?'<span class="st sent">확인됨</span>':f.del?'<span class="st">지움</span>':f.off?'<span class="st">쉬는 중</span>':'<span class="st">확인 전</span>';
 function card(f){
   return `<div class="card" data-id="${f.id}"><div class="hd"><span class="cnt">👎 ${f.b||0} · 👍 ${f.g||0} · ${esc((f.at2||f.at||'').slice(0,16).replace('T',' '))} · ${esc(f.m||'')}${f.edited?' · 운영자 고침':''}</span>${st(f)}</div>

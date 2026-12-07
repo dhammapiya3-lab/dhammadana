@@ -76,7 +76,7 @@ async function cachePut(env, k, text, m, mode, src, lang, bk, ox) {
 // 의견은 신호로만 씀: '좋아요'는 숫자만 세고(확인된 번역으로 치지 않음), '이상해요'는 HIDE_AT(2)번 모이면 그 저장본을 쉬게 해(off) 다음 분은 새로 번역함.
 // 한 번의 '이상해요'로는 지우지 않음. 운영자가 /admin/ai/ 에서 보고 '좋은 번역으로 확인'(ok — 이상해요가 와도 쉬지 않음)·'저장본 지우기'·'목록에서 빼기'로 정함.
 // 의견 기록은 ai/fb/<열쇠>.json {src 원문, t 그때 번역, m, g, b, notes[{at, n}], ok, off, at} — 이름·기기 번호·IP 는 두지 않음.
-async function feedback(env, q) {
+async function feedback(env, q, ctx) {
   const id = String(q.ck || ''); if (!/^[0-9a-f]{64}$/.test(id) || !env.PAPER) return J({ err: 'bad' }, 400);
   const kind = q.fb === 'good' ? 'g' : q.fb === 'bad' ? 'b' : ''; if (!kind) return J({ err: 'bad' }, 400);
   const ck = CACHE_P + id + '.json', fk = FB_P + id + '.json';
@@ -85,7 +85,34 @@ async function feedback(env, q) {
   const note = String(q.note || '').replace(/\s+/g, ' ').trim().slice(0, 300); if (note && f.notes.length < 30) f.notes.push({ at: f.at, k: kind, n: note });
   if (c) { c[kind] = (c[kind] || 0) + 1; if (kind === 'b' && !c.ok && c.b >= HIDE_AT) { c.off = true; f.off = true; f.t = c.t; } await env.PAPER.put(ck, JSON.stringify(c)); }
   await env.PAPER.put(fk, JSON.stringify(f));
+  if (kind === 'b') { const job = badMail(env, id, f, c, note); if (ctx && ctx.waitUntil) ctx.waitUntil(job); else await job; }
   return J({ ok: true, off: !!f.off });
+}
+// '이상해요' 알림 메일 (운영자 요청, 2026-12-07 '이상해요가 눌린 문장을 나에게 보고해서 확인할 수 있게'):
+// 누를 때마다 운영자 Gmail 로(PAPER_NOTIFY_URL — 종이책 신청 알림과 같은 Apps Script, to 없음 = 운영자) 원문·번역·모델·책·메모와 /admin/ai/#bad 링크.
+// 누군가 단추를 거듭 눌러 메일이 쏟아지지 않게 한국 날짜로 하루 MAIL_MAX 통까지(넘으면 그날은 관리 화면 '이상해요 의견' 칸에서만 봄).
+const MAIL_MAX = 20;
+async function badMail(env, id, f, c, note) {
+  if (!env.PAPER_NOTIFY_URL) return;
+  try {
+    const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10), mk = `ai/fbmail/${day}.json`;
+    const cnt = ((await cacheGet(env, mk)) || {}).n || 0; if (cnt >= MAIL_MAX) return;
+    await env.PAPER.put(mk, JSON.stringify({ n: cnt + 1 }));
+    const bk = (c && c.bk) || '', cut = (s, n) => { s = String(s || ''); return s.length > n ? s.slice(0, n) + ' …' : s; };
+    const state = f.ok ? '확인됨(쉬지 않음)' : f.off ? `쉬는 중 — 이상해요 ${HIDE_AT}번이 모여 다음 분께는 새로 번역합니다` : '아직 보이는 중';
+    const lines = [
+      '읽는 분이 AI 번역 아래 ‘👎 번역이 이상해요’를 눌렀습니다.', '',
+      `■ 이상해요 ${f.b}번 · 좋아요 ${f.g}번 · 지금: ${state}`,
+      bk ? `■ 책: ${bk} (https://dhammadana.kr/book/${bk}/)` : '', f.m ? `■ 번역한 AI: ${f.m}` : '',
+      note ? `■ 남긴 말: ${note}` : '', '',
+      '── 원문 ──', cut(f.src || (c && c.src), 1500), '',
+      '── 저장된 번역 ──', cut((c && c.t) || f.t, 3000), '',
+      '확인·고치기·지우기: https://dhammadana.kr/admin/ai/#bad',
+      `(번역 열쇠 ${id.slice(0, 12)}… — 오늘 ${cnt + 1}번째 알림, 하루 ${MAIL_MAX}통까지)`,
+    ].filter((x, i, a) => x !== '' || a[i - 1] !== '');
+    await fetch(env.PAPER_NOTIFY_URL, { method: 'POST', headers: { 'content-type': 'text/plain; charset=utf-8' },
+      body: JSON.stringify({ key: env.PAPER_NOTIFY_KEY || '', subject: `[AI 번역 이상해요] ${bk || '책 모름'} · ${cut(String(f.src || (c && c.src) || '').replace(/\s+/g, ' '), 40)}`.slice(0, 160), body: lines.join('\n') }) });
+  } catch (e) {}
 }
 async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
   if (!(await canWriteToken((request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '')))) return J({ error: '허락되지 않았습니다.' }, 401);
@@ -275,7 +302,7 @@ async function handle(ctx) {
   const KEY = own ? uk : env.GEMINI_API_KEY;
   if (!KEY && !env.OPENROUTER_API_KEY) return J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
   let q; try { q = await request.json(); } catch (e) { return J({ err: 'bad' }, 400); }
-  if (q.fb) return feedback(env, q);
+  if (q.fb) return feedback(env, q, ctx);
   if (q.pre && Array.isArray(q.peek)) {   // 밤 미리 번역: 아직 저장되지 않은 문단 번호만 돌려줌(100개까지) — AI 는 부르지 않음
     const miss = []; await Promise.all(q.peek.slice(0, 100).map(async (t, i) => { const k = await cacheKey({ mode: 'tr' }, String(t || '')); if (!(await cacheGet(env, k)) && !(await cacheGet(env, FB_P + k.slice(CACHE_P.length)))) miss.push(i); }));
     return J({ miss: miss.sort((a, b) => a - b) });
