@@ -28,6 +28,45 @@ async function skipSet(env, sk, m, min = SKIP_MIN) { try { if (env.PAPER) { sk[m
 // ④ minimal 을 받지 않는 모델은 처음부터 low 로 물음(aiprompt.js AI_THINK_START).
 const SLOW_MIN = 5, WIN_K = '_win';
 
+// ── 번역 저장해 두고 다시 쓰기 (운영자 요청, 2026-12-07 — 이용자 의견 '누군가 번역하면 저장해서 다음 분은 저장된 것으로, 토큰을 아끼게') ──
+// 다 된 번역을 PAPER 창고 ai/cache/<열쇠>.json 에 {t 번역 글, m 모델, mode, at 시각}으로 둠(고른 원문·사람 정보·열쇠는 두지 않음).
+// 열쇠 = SHA-256(지시문 틀 + 모드 + 원문 언어 + 고른 원문(빈칸 정리) + 함께 준 한국어 번역 + CACHE_V).
+// 지시문 틀(aiprompt.js RULES·출력 모양·안내 글)이 바뀌면 열쇠가 저절로 바뀌어 예전 번역을 내지 않음.
+// 지시문 말고 서버·화면 코드가 번역 내용을 바꾸게 고쳤을 때(음역 표 만드는 법 등)는 CACHE_V 를 올림.
+// 화면의 '다시'(q.fresh)는 저장본을 쓰지 않고 새로 번역해 덮어씀. 시험 요청(gModel·ai:'or')은 쓰지도 저장하지도 않음.
+// 빈 답·잘린 답(MAX_TOKENS 등)·품질 검사(qualityIssues)에 걸린 답은 저장하지 않음. 저장본에서 나간 번역은 하루 사용량에 세지 않음.
+const CACHE_V = 1, CACHE_P = 'ai/cache/';
+const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+const normT = s => String(s || '').normalize('NFC').replace(/[​-‍﻿]/g, '').replace(/\s+/g, ' ').trim();
+async function cacheKey(q, text) {
+  const mode = q.mode === 'gr' ? 'gr' : 'tr', lang = String(q.lang || '');
+  const tp = buildPrompt({ mode, text: '', lang });   // 지시문 틀
+  const src = [CACHE_V, tp.system, tp.user, mode, lang, normT(text), normT(q.ko)].join('\u0000');
+  return CACHE_P + hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(src))) + '.json';
+}
+async function cacheGet(env, k) { try { const o = env.PAPER && await env.PAPER.get(k); return o ? await o.json() : null; } catch (e) { return null; } }
+async function cachePut(env, k, text, m, mode) {
+  if (!env.PAPER || !text || qualityIssues(text).length) return false;
+  try { await env.PAPER.put(k, JSON.stringify({ t: text, m, mode, at: new Date().toISOString() }), { httpMetadata: { contentType: 'application/json' } }); return true; } catch (e) { return false; }
+}
+// Gemini 흐름을 끝까지 읽어 글만 모음(생각 부분 뺌) — 끝 까닭(finishReason)이 STOP 일 때만 저장
+async function collectGemini(body) {
+  const rd = body.getReader(), dec = new TextDecoder(); let buf = '', text = '', fin = '';
+  for (;;) {
+    const x = await rd.read(); if (x.done) break;
+    buf += dec.decode(x.value, { stream: true });
+    let i; while ((i = buf.indexOf('\n')) >= 0) {
+      const ln = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
+      if (!ln.startsWith('data:')) continue;
+      let j; try { j = JSON.parse(ln.slice(5).trim()); } catch (e) { continue; }
+      const c = j && j.candidates && j.candidates[0]; if (!c) continue;
+      if (c.finishReason) fin = c.finishReason;
+      text += ((c.content && c.content.parts) || []).filter(p => p.text && !p.thought).map(p => p.text).join('');
+    }
+  }
+  return { text: text.trim(), fin };
+}
+
 // OpenAI 모양 흐름을 끝까지 읽어 글(content)만 모음 — 너무 오래 걸리면(maxMs) 거기까지
 async function collectContent(body, maxMs) {
   const rd = body.getReader(), dec = new TextDecoder(), end = Date.now() + maxMs;
@@ -83,7 +122,7 @@ function geminiSSE(text) {
   const enc = new TextEncoder();
   return new ReadableStream({ start(c) { c.enqueue(enc.encode('data: ' + JSON.stringify({ candidates: [{ content: { parts: [{ text }] } }] }) + '\n\n')); c.close(); } });
 }
-async function fallback(env, pr, T0, why, tr = [], only = '', eff) {
+async function fallback(env, pr, T0, why, tr = [], only = '', eff, ck) {
   const KEY = env.OPENROUTER_API_KEY; if (!KEY) return null;
   const em = env.OPENROUTER_MODEL || '', freeM = /:free$|^openrouter\/free$/.test(em);   // 충전한 돈이 빠지지 않게 무료 모델만 (2026-12-05 충전 뒤)
   const models = only ? [only] : freeM ? [em, ...OR_MODELS] : OR_MODELS;
@@ -104,6 +143,7 @@ async function fallback(env, pr, T0, why, tr = [], only = '', eff) {
     break;
   }
   if (!best) return null;
+  if (ck && !best.bad.length) await ck(best.text, best.m.replace(/:free$/, ''));
   return new Response(geminiSSE(best.text), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': best.m.replace(/:free$/, ''), 'x-ai-fallback': why, 'x-ai-think': String(eff || 'default'), 'x-ai-ms': String(Date.now() - T0), 'x-ai-tr': tr.join(' | ').replace(/[^\x20-\x7e]/g, '').slice(0, 300), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-fallback, x-ai-tr' } });
 }
 
@@ -140,7 +180,8 @@ export async function onRequestPost(ctx) {
   for (const [k, v] of Object.entries(CORS(o))) res.headers.set(k, v);
   return res;
 }
-async function handle({ request, env }) {
+async function handle(ctx) {
+  const { request, env } = ctx;
   const T0 = Date.now();   // 서버 시간 재기 — 화면에 '응답 시작 N초'로 보임 (느리다는 말이 있을 때 어디서 늦는지 보려고)
   const o = request.headers.get('origin') || '';
   if (o && !ALLOW.test(o)) return J({ err: 'origin' }, 403);
@@ -155,12 +196,19 @@ async function handle({ request, env }) {
   let q; try { q = await request.json(); } catch (e) { return J({ err: 'bad' }, 400); }
   const text = String(q.text || '').trim();
   if (!text || text.length > AI_LIMIT.text) return J({ err: 'len', msg: `한 번에 ${AI_LIMIT.text}자까지 번역할 수 있습니다.` }, 400);
+  const test = !!(q.gModel || q.ai || q.orModel || q.orThink);   // 시험 요청은 저장본을 쓰지도 만들지도 않음
+  const ck = test ? '' : await cacheKey(q, text);
+  if (ck && !q.fresh) {
+    const hit = await cacheGet(env, ck);
+    if (hit && hit.t) return new Response(geminiSSE(hit.t), { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': String(hit.m || ''), 'x-ai-cache': String(hit.at || '1'), 'x-ai-ms': String(Date.now() - T0), 'access-control-expose-headers': 'x-ai-model, x-ai-cache, x-ai-ms' } });
+  }
+  const save = ck ? (t, m) => cachePut(env, ck, t, m, q.mode) : null;
   const c = own ? { ok: true } : await countUp(env);
   const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
   // 시험용 (2026-12-05 시험 번역): q.ai === 'or' 이면 Gemini 를 건너뛰고 예비 모델(Nemotron)로, q.orModel 로 OR_MODELS 가운데 하나를 고를 수 있음
   if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '', ['off', 'none', 'minimal', 'low', 'medium'].includes(q.orThink) ? q.orThink : undefined)) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
-  if (!KEY) return (await fallback(env, pr, T0, 'nokey')) || J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
-  if (!c.ok) return (await fallback(env, pr, T0, 'daily')) || J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
+  if (!KEY) return (await fallback(env, pr, T0, 'nokey', [], '', undefined, save)) || J({ err: 'nokey', msg: '사이트에 AI 열쇠가 아직 설정되지 않았습니다.' }, 503);
+  if (!c.ok) return (await fallback(env, pr, T0, 'daily', [], '', undefined, save)) || J({ err: 'quota', msg: '오늘 사이트의 AI 사용 한도가 다 찼습니다. 내일 다시 쓰시거나, 개인 열쇠를 넣으면 바로 쓸 수 있습니다.' }, 429);
   const models = env.GEMINI_MODEL ? [env.GEMINI_MODEL, ...AI_MODELS] : AI_MODELS;
   let last = '', q429 = false, loc = false; const tr = [];
   // 한도가 찬 모델은 건너뛰되, 모두 찼다고 표시돼 있으면 그래도 차례대로 다시 물어봄(한도가 풀렸을 수 있으므로)
@@ -219,9 +267,15 @@ async function handle({ request, env }) {
   if (win && win.fatal) return win.fatal;
   if (win && win.ok) {
     const { ok: r, m, ti } = win;
-    return new Response(r.body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m, 'x-ai-think': AI_THINK[ti] || 'none', 'x-ai-ms': String(Date.now() - T0), 'x-ai-tr': tr.join(' | ').replace(/[^\x20-\x7e]/g, '').slice(0, 300), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-tr' } });
+    let body = r.body;
+    if (save) {   // 화면에는 흐르는 대로 보내고, 같은 흐름 사본을 끝까지 읽어 저장 (응답을 보낸 뒤에도 waitUntil 로 마저)
+      const [a, b] = r.body.tee(); body = a;
+      const job = collectGemini(b).then(g => (g.fin === 'STOP' || !g.fin) && g.text ? save(g.text, m) : false).catch(() => false);
+      if (ctx.waitUntil) ctx.waitUntil(job);
+    }
+    return new Response(body, { headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-ai-model': m, 'x-ai-think': AI_THINK[ti] || 'none', 'x-ai-ms': String(Date.now() - T0), 'x-ai-tr': tr.join(' | ').replace(/[^\x20-\x7e]/g, '').slice(0, 300), 'access-control-expose-headers': 'x-ai-model, x-ai-think, x-ai-ms, x-ai-tr' } });
   }
-  const fb = await fallback(env, pr, T0, loc ? 'region' : q429 ? 'quota' : 'busy', tr); if (fb) return fb;
+  const fb = await fallback(env, pr, T0, loc ? 'region' : q429 ? 'quota' : 'busy', tr, '', undefined, save); if (fb) return fb;
   if (q429) return J({ err: 'quota', msg: own ? '이 열쇠의 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.' : 'AI 무료 사용량이 잠시 다 찼습니다. 1분쯤 뒤에 다시 해 보세요.', tr }, 429);
   return J({ err: 'model', msg: last || 'AI 모델을 찾지 못했습니다.', tr }, 424);
 }

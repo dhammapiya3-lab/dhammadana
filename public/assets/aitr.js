@@ -5,7 +5,7 @@
 // - 문법 분석: 빠알리 낱말은 DPD(Digital Pāḷi Dictionary, CC BY-NC 4.0)를 tipitakapali.org 공개 API 로 찾아 함께 줌.
 // - AI: 이 기기에 개인 Gemini 열쇠가 있으면 Google 로 바로, 없으면 사이트 서버(/api/ai, 운영자 열쇠)로.
 (function () {
-  const V = "20261207a";
+  const V = "20261207b";
   const GLOSS = 'https://raw.githubusercontent.com/dhammapiya3-lab/pali-glossary/main/data/concepts-index.json';
   const DPD = w => `https://api.tipitakapali.org/api/dict/lookup?w=${encodeURIComponent(w)}&dict=dpd&d=yes`;
   const KEY = 'dd-ai-key';
@@ -101,7 +101,7 @@
       const fx = x => p.fixPali(p.fixSrc(p.noHanja(x)), q.text, q.lang, q.pali);   // 빠알리 음역은 규칙표대로 바로잡음 (2026-12-05)
       let t; try { t = fx(await p.readSSE(r, x => onText(fx(x)))); } catch (e) { throw new Error(/network|fetch/i.test(e.message) ? '번역을 받는 중에 연결이 끊겼습니다. ‘다시’를 눌러 주세요.' : e.message); }
       if (!t) throw new Error('AI 가 답을 내지 못했습니다. 다시 해 보세요.');
-      return { text: t, model: r.headers.get('x-ai-model') || '', fb: r.headers.get('x-ai-fallback') || '', think: r.headers.get('x-ai-think') || '', own: key ? 1 : 0, keyBad: bad, th: r._th };
+      return { text: t, model: r.headers.get('x-ai-model') || '', fb: r.headers.get('x-ai-fallback') || '', think: r.headers.get('x-ai-think') || '', cache: r.headers.get('x-ai-cache') || '', own: key ? 1 : 0, keyBad: bad, th: r._th };
     }
     const j = await r.json().catch(() => ({ err: 'net', msg: `연결 오류 (${r.status})` }));
     if (key && j.err === 'badkey') { try { sessionStorage.setItem('dd-ai-keybad', kh); } catch (e) {} return call(q, onText, true); }
@@ -149,8 +149,8 @@
       const a = e.target.closest('[data-a]'); if (!a) return;
       const k = a.dataset.a;
       if (k === 'copy') { const t = $('.ai-out', box).innerText.trim(); if (t) navigator.clipboard.writeText(t).then(() => toast('번역을 복사했습니다'), () => {}); }
-      else if (k === 'again' && last) run(last);
-      else if (k === 'mode' && last) run({ ...last, mode: last.mode === 'gr' ? 'tr' : 'gr' });
+      else if (k === 'again' && last) run({ ...last, fresh: 1 });   // '다시'는 저장된 번역을 쓰지 않고 새로 번역해 덮어씀 (2026-12-07)
+      else if (k === 'mode' && last) run({ ...last, mode: last.mode === 'gr' ? 'tr' : 'gr', fresh: 0 });
       else if (k === 'key') { const kb = $('.ai-key', box); kb.hidden = !kb.hidden; if (!kb.hidden) { $('input', kb).value = keyGet(); $('input', kb).focus(); } }
       else if (k === 'ksave') { const v = keyClean($('.ai-key input', box).value); if (v) { localStorage.setItem(KEY, v); toast('열쇠를 이 기기에 저장했습니다'); $('.ai-key', box).hidden = true; keyLab(); if (last) run(last); } }
       else if (k === 'kdel') { localStorage.removeItem(KEY); $('.ai-key input', box).value = ''; toast('이 기기에서 열쇠를 지웠습니다'); keyLab(); }
@@ -185,7 +185,7 @@
       if (last !== q) return;
       const tp = performance.now();   // 용어집·사전 준비가 끝난 때
       let drawn = 0, first = 0;
-      const r = await call({ mode: q.mode, text: q.text, lang: q.lang, book: q.book, ko: q.ko, gloss: g, dpd: d, pali: pal }, t => {
+      const r = await call({ mode: q.mode, text: q.text, lang: q.lang, book: q.book, ko: q.ko, gloss: g, dpd: d, pali: pal, fresh: q.fresh ? 1 : 0 }, t => {
         if (!first) first = performance.now();
         if (last !== q) return; const now = Date.now(); if (now - drawn < 120) return; drawn = now;
         out.innerHTML = md(t) + '<p class="ai-wait">…</p>';
@@ -194,7 +194,7 @@
       const sec = x => (x / 1000).toFixed(1) + '초';
       const who = aiName(r.model, r.fb);
       $('.ai-crw', box).textContent = who.replace(/ —.*/, '').replace(/ \(.*\)/, '');
-      out.innerHTML = md(r.text) + `<p class="ai-who">🤖 번역한 AI: <b>${esc(who)}</b></p>${r.keyBad ? '<p class="ai-kbad">이 기기에 저장된 개인 열쇠가 맞지 않아 사이트 열쇠로 번역했습니다. ‘⚙ 내 열쇠’에서 지우거나 바르게 다시 넣어 주세요.</p>' : ''}<p class="ai-meta">준비 ${sec(tp - t0)} · ${r.th ? '응답 시작 ' + sec(r.th - t0) + ' · ' : ''}${first ? '첫 글 ' + sec(first - t0) + ' · ' : ''}다 됨 ${sec(performance.now() - t0)} · ${esc(r.model)}${r.think ? ' (생각 ' + esc(r.think) + ')' : ''}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
+      out.innerHTML = md(r.text) + `<p class="ai-who">🤖 번역한 AI: <b>${esc(who)}</b></p>${r.cache ? `<p class="ai-cache">💾 저장된 번역입니다${/^\d{4}-/.test(r.cache) ? ` (${esc(new Date(r.cache).toLocaleDateString('ko-KR'))}에 번역)` : ''} — 같은 글을 먼저 번역한 결과를 바로 보여 드렸습니다. 새로 번역하려면 ‘다시’를 누르세요.</p>` : ''}${r.keyBad ? '<p class="ai-kbad">이 기기에 저장된 개인 열쇠가 맞지 않아 사이트 열쇠로 번역했습니다. ‘⚙ 내 열쇠’에서 지우거나 바르게 다시 넣어 주세요.</p>' : ''}<p class="ai-meta">준비 ${sec(tp - t0)} · ${r.th ? '응답 시작 ' + sec(r.th - t0) + ' · ' : ''}${first ? '첫 글 ' + sec(first - t0) + ' · ' : ''}다 됨 ${sec(performance.now() - t0)} · ${esc(r.model)}${r.think ? ' (생각 ' + esc(r.think) + ')' : ''}${r.own ? ' · 내 열쇠' : ''}${g ? ` · 용어집 ${g.split('\n').length}어` : ''}${d ? ` · DPD ${d.split('\n').length}어` : ''}</p>`;
     } catch (e) {
       if (last !== q) return;
       out.innerHTML = `<p class="ai-err">${esc(e.message || '오류가 났습니다')}</p>` + (/nokey|quota|badkey/.test(e.code || '') ? '<p>아래 ‘⚙ 내 열쇠’를 눌러 개인 열쇠를 넣으면 바로 쓸 수 있습니다.</p>' : '');
