@@ -122,7 +122,7 @@ function initPage() {
 }
 
 /* ---------- 첫 화면 주제별 코스 돌아가며 보이기 (운영자 요청, 2026-12-08) ---------- */
-// 컴퓨터 4개·휴대폰(760px 아래) 2개씩. 코스가 그보다 많으면 ‹ › 단추와 7초마다 저절로 넘김 —
+// 컴퓨터 4개·휴대폰(760px 아래) 2개씩. 코스가 그보다 많으면 ‹ › 단추와 5초마다 저절로 넘김 —
 // 마우스를 올리거나 커서가 칸 안에 있으면 쉬고, ❚❚ 로 멈춤(WCAG 2.2.2), 기기의 '움직임 줄이기'면 저절로 넘기지 않음
 function initTopicRot() {
   const sec = $('#topicRot'); if (!sec) return;
@@ -137,7 +137,7 @@ function initTopicRot() {
     items.forEach((li, i) => { const r = (i - st + L) % L, on = n > 1 ? r < k : true; li.classList.toggle('tr-off', !on); li.style.order = n > 1 ? r : ''; li.classList.remove('tr-in'); if (on && anim) { void li.offsetWidth; li.classList.add('tr-in'); } });
     ctl.hidden = n < 2; pgEl.textContent = `${page + 1} / ${n}`;
   };
-  const tick = () => { clearInterval(timer); timer = 0; if (!stopped && pages() > 1) timer = setInterval(() => { if (!hold && !document.hidden) { page++; show(true); } }, 7000); };
+  const tick = () => { clearInterval(timer); timer = 0; if (!stopped && pages() > 1) timer = setInterval(() => { if (!hold && !document.hidden) { page++; show(true); } }, 5000); };
   const fit = () => { const np = mq.matches ? 2 : 4; if (np !== per) { const first = page * per; per = np; page = Math.floor(first / per); } show(false); tick(); };
   sec.querySelector('.tr-prev').onclick = () => { page--; show(true); tick(); };
   sec.querySelector('.tr-next').onclick = () => { page++; show(true); tick(); };
