@@ -439,6 +439,7 @@ collections:
               - { name: registration, label: 출판등록 }
               - { name: license, label: 기본 라이선스 }
           - { name: footer_license, label: 맨 아래 라이선스 안내, widget: text }
+          - { name: footer_site_license, label: 맨 아래 사이트 기능 라이선스 안내, widget: text, required: false }
           - { name: footer_sadhu, label: 맨 아래 회향 글 }
       - name: teachers
         label: 스승

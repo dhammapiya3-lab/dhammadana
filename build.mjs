@@ -512,6 +512,7 @@ ${body}
   <div>
     <p>${esc(P.name)} · 발행인 ${esc(P.publisher_person)} · 전화 ${esc(P.phone)} · 출판등록 ${esc(P.registration)} · 이메일 ${esc(P.email)}</p>
     <p>${esc(S.footer_license)}</p>
+    ${S.footer_site_license ? `<p>${esc(S.footer_site_license)} <a href="/about/#reuse">자세히</a> · <a href="https://github.com/dhammapiya3-lab/dhammadana" rel="noopener">소스 코드 ↗</a></p>` : ''}
     <p class="sadhu">${esc(S.footer_sadhu)}</p>
   </div>
 </div></footer>
