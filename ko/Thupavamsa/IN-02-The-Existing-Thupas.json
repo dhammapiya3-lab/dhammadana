@@ -1,0 +1,436 @@
+[
+ {
+  "img": "images/IN-02-The-Existing-Thupas-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     172,
+     291,
+     630,
+     342
+    ],
+    "ko": "탑의 전설",
+    "cover": [
+     244,
+     231,
+     199
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     172,
+     342,
+     630,
+     398
+    ],
+    "ko": "깨달은 분들의 계보와 그 사리의 행방,\n그리고 신심의 기념탑",
+    "cover": [
+     244,
+     231,
+     202
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     21,
+     626,
+     125
+    ],
+    "ko": "이 계보의 첫새벽, 십력을 갖추신 디빵까라 부처님께서\n람마 도시에 오셨습니다. 아라한 사십만에 둘러싸여\n보살을 칭찬하셨고, 바로 여기서 이 고행자가\n언젠가 깨달은 분 고따마 부처님이 되리라는\n큰 예언을 하셨습니다.",
+    "cover": [
+     241,
+     229,
+     198
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     155,
+     523,
+     312
+    ],
+    "ko": "보살은 헤아릴 수 없는 겁 동안\n여러 모습으로 지난 부처님들을\n섬기며 깨달음을 구했습니다.\n• 신통한 나가 왕 아뚤라\n• 빈 숲의 힘센 사자\n• 위대한 전륜성왕\n큰 보시와 흔들림 없는 신심으로\n그 길을 닦았습니다.",
+    "cover": [
+     242,
+     232,
+     203
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     128,
+     317,
+     696,
+     413
+    ],
+    "ko": "할 일을 모두 마치신 깨달은 분들은 열반에 드시어\n다시 태어날 바탕을 남기지 않으셨습니다. 땔감이 다해\n불이 꺼지듯 그분들의 의식은 해탈하였습니다.\n세상에 남은 것은 그분들의 거룩한 사리였습니다.",
+    "cover": [
+     241,
+     228,
+     195
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     216,
+     38,
+     584,
+     90
+    ],
+    "ko": "사리의 행방\n거룩한 유해가 모두 같은 길을 간 것은 아닙니다.",
+    "cover": [
+     238,
+     224,
+     189
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     67,
+     346,
+     320,
+     434
+    ],
+    "ko": "황금 형상처럼 한 덩이로:\n디빵까라·망갈라·깟사빠·\n수자따 등 열여섯 성자의\n사리는 온전히 남았습니다.",
+    "cover": [
+     238,
+     224,
+     191
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     486,
+     346,
+     742,
+     434
+    ],
+    "ko": "여러 곳으로 흩어지다:\n레와따·소비따·빠두마·풋사 등\n여덟 큰 성자의 사리는\n널리 퍼졌습니다.",
+    "cover": [
+     238,
+     223,
+     190
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     16,
+     32,
+     414,
+     67
+    ],
+    "ko": "크기 가늠하기",
+    "cover": [
+     235,
+     221,
+     186
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     16,
+     67,
+     414,
+     199
+    ],
+    "ko": "옛 문헌은 큰 탑들을 아주 큰 거리 단위로 잽니다.\n가부따: 요자나의 4분의 1\n요자나: 약 7~8마일(11~13km)\n요자나 하나 너비의 탑을 세우는 것만도\n잠부디빠 사람들의 크나큰 신심의 일이었습니다.",
+    "cover": [
+     235,
+     221,
+     186
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     492,
+     291,
+     769,
+     317
+    ],
+    "ko": "엄청난 크기의 기념탑",
+    "cover": [
+     238,
+     218,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     492,
+     317,
+     769,
+     439
+    ],
+    "ko": "맨 처음 부처님들께 잠부섬 사람들은\n헤아릴 수 없이 큰 탑을 세웠습니다.\n• 디빵까라 36요자나\n• 망갈라 30요자나\n• 아노마닷시 25요자나\n대중이 모여 세운 거대한 기념탑입니다.",
+    "cover": [
+     234,
+     220,
+     185
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     37,
+     53,
+     322,
+     91
+    ],
+    "ko": "뒷시대의 기념탑",
+    "cover": [
+     240,
+     229,
+     200
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     37,
+     91,
+     322,
+     346
+    ],
+    "ko": "겁이 흐르며 크기는 바뀌었지만\n신심은 그대로였습니다.\n\n• 깟사빠 부처님 탑: 1요자나\n• 까꾸산다 부처님 탑: 1가부따\n• 수자따 부처님 탑: 1가부따\n\n넓이는 작아도 정교한 아름다움과\n재료의 엄청난 값어치는 견줄 데가\n없었습니다.",
+    "cover": [
+     240,
+     229,
+     199
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     206,
+     48,
+     594,
+     83
+    ],
+    "ko": "'진흙 일'과 '물 일'",
+    "cover": [
+     238,
+     227,
+     198
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     83,
+     596,
+     213
+    ],
+    "ko": " ",
+    "cover": [
+     240,
+     227,
+     198
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     216,
+     83,
+     587,
+     211
+    ],
+    "ko": "탑들은 기적 같은 재물로 세워졌습니다.\n• 기초는 빻은 돌로 다졌습니다.\n• 회반죽은 노랗고 붉은 웅황으로 만들었습니다.\n• '물 일'에는 좋은 기름과 버터기름을 썼습니다.\n하나에 천만 냥씩 하는 귀한 보석들도 들어갔습니다.",
+    "cover": [
+     240,
+     227,
+     198
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     186,
+     282,
+     616,
+     432
+    ],
+    "ko": "탑을 봉헌하거나 깨달은 분께서 법을 설하실 때면\n승가가 모였습니다. 수천 아라한이 모였고,\n마음이 청정한 비구와 비구니들이 예경을 올렸습니다.\n그들을 통해 세상의 보호자이신 부처님들의 가르침이\n널리 퍼져 많은 이를 괴로움에서 구했습니다.",
+    "cover": [
+     243,
+     230,
+     197
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/IN-02-The-Existing-Thupas-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     158,
+     22,
+     656,
+     50
+    ],
+    "ko": "깨달은 분들의 사리",
+    "cover": [
+     242,
+     232,
+     199
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     158,
+     50,
+     656,
+     114
+    ],
+    "ko": "깨달은 분들의 사리는 땅 위에 흩어졌든 황금 형상처럼 모셔졌든\n오래 남아, 큰 탑들 안에서 믿는 이들의 공경과 예배를 받습니다.\n모든 선한 이의 맑은 기쁨과 감동을 위해 이 이야기를 엮었습니다.",
+    "cover": [
+     244,
+     233,
+     201
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
