@@ -66,6 +66,7 @@ R={
 26:(["KING","SANJAYA","COURTIERS"],"REDRAW — COMPLETELY DIFFERENT COMPOSITION from the previous throne-hall picture: a palace garden terrace; the KING, standing, leans toward SANJAYA with interest and points as he questions him; a COURTIER places a small clay pot of honey into SANJAYA's hands at the king's command. Seen over the king's shoulder, bright afternoon."),
 27:(["SANJAYA"],"REDRAW — close low view at ground level: SANJAYA's hands smear golden honey on clumps of grass in a small clearing, the honey pot beside him; NO deer in this picture (the deer has not come yet). His face concentrated, a thick bush nearby where he will hide. Glistening honey, morning light."),
 28:(["SANJAYA","VATAMIGA"],"REDRAW — COMPLETELY DIFFERENT COMPOSITION from the earlier garden pictures: seen from low behind SANJAYA's back as he hides in a thick flowering bush; through the leaves, in the middle distance, the VATAMIGA eagerly eats the honey-smeared grass, absorbed. Dappled light."),
+37:(["BUDDHA","MONKS"],"REDRAW — Closing scene at Jetavana: the BUDDHA concludes the story, identifying who was who; the MONKS bow with joined palms. High view from behind the Buddha over the assembly in an open-air pavilion under great trees at sunset. The crown of the BUDDHA's head is a smooth ROUNDED dome of tight black curls with ABSOLUTELY NOTHING on top of it — NO pointed tip, NO cone, NO flame, NO jewel, NO knob."),
 }
 for k,v in R.items(): S[k-1]=v   # 다시 그린 장면(2026-12-08)
 n=len(S); P=[]
