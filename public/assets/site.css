@@ -1816,3 +1816,6 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 /* 원서 대조 빠르게 — 화면 밖의 원서 상자·문장 줄은 보일 때 배치 (운영자 알림 '원서 대조에서 반응이 느려짐', 2026-12-07)
    장을 열 때 원서 줄 수천 개를 한 번에 배치하느라 느린 휴대폰에서 1초 넘게 멈추던 것. 높이는 한 번 그린 뒤 기억(auto). */
 .reflow.par-on .ps,.reflow.par1 .par-or{content-visibility:auto;contain-intrinsic-size:auto 160px}
+/* 다른 기기에서 읽던 곳 알림 (2026-12-07) */
+.pos-offer{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);z-index:9999;background:var(--paper,#fff);color:inherit;border:1px solid var(--line,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:calc(100vw - 24px);font-size:15px}
+.pos-offer[hidden]{display:none}
