@@ -17,6 +17,7 @@ STORIES = [
     ('10 수카위하리 자따까 — 편히 잠드는 이', 'Sukhavihāri Jātaka (Ja 10)', J + '010-sukhavihari/scenes.json', J + 'captions_010.json', J + 'en/captions_010_en.json'),
     ('11 락카나 자따까 — 지혜로운 사슴과 어리석은 사슴', 'Lakkhaṇa Jātaka (Ja 11)', J + '011-lakkhana/scenes.json', J + 'captions_011.json', J + 'en/captions_011_en.json'),
     ('12 니그로다미가 자따까 — 새끼 밴 암사슴 대신 목숨을 내놓은 사슴왕', 'Nigrodhamiga Jātaka (Ja 12)', J + '012-nigrodhamiga/scenes.json', J + 'captions_012.json', J + 'en/captions_012_en.json'),
+    ('13 깐디 자따까 — 마음이 묶여 산을 내려간 사슴', 'Kaṇḍi Jātaka (Ja 13)', J + '013-kandi/scenes.json', J + 'captions_013.json', J + 'en/captions_013_en.json'),
 ]
 def pre(t): return f'<pre class="prompt">{E(t)}</pre>'
 
