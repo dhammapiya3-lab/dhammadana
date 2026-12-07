@@ -1848,3 +1848,8 @@ html.nav-busy, html.nav-busy a{cursor:progress}
 .reader:not(.chrome-off) .hl-bar{top:var(--rtop,56px)}
 .reader .hl-bar button{font-size:13.5px;padding:4px 14px}
 .reader.has-hl .r-body{padding-top:68px}
+
+/* 첫 화면 추천 코스 제목 — 휴대폰에서 '관심 주제로 골라 읽기' 한 줄, '— 주제별 코스' 다음 줄 (운영자 요청 2026-12-08) */
+.courses-home .section-head h2 .h-main,.courses-home .section-head h2 .h-sub{white-space:nowrap}
+.courses-home .section-head .more{white-space:nowrap}
+@media (max-width:600px){.courses-home .section-head{align-items:last baseline}.courses-home .section-head h2{line-height:1.35}.courses-home .section-head h2 .h-sub{display:block;margin-top:2px}}

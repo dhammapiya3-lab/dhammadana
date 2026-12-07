@@ -709,9 +709,9 @@ put('index.html', layout({ simple: '/simple/', ld: { '@context': 'https://schema
   <div><div class="section-head"><h2>주제로 둘러보기</h2><a class="more" href="/library/">모든 주제 →</a></div>
     <div class="chips">${TOPICS.groups.flatMap(g => g.labels).filter(t => countTopic(t) > 0).sort((a, b) => countTopic(b) - countTopic(a)).slice(0, 14).map(t => `<a class="chip" href="/library/?topic=${slugT(t)}">${esc(t)}<span class="n">${countTopic(t)}</span></a>`).join('')}</div></div>
 </section>
-${LEVELC.length ? `<section class="section wrap courses-home"><div class="section-head"><h2>어디서부터 읽을까요? — 추천 코스</h2><a class="more" href="/courses/">코스 모두 보기 →</a></div>
+${LEVELC.length ? `<section class="section wrap courses-home"><div class="section-head"><h2><span class="h-main">어디서부터 읽을까요?</span><span class="h-sub"> — 추천 코스</span></h2><a class="more" href="/courses/">코스 모두 보기 →</a></div>
   <ul class="course-grid" role="list">${courseCards()}</ul></section>` : ''}
-${TOPICC.length ? `<section class="section wrap courses-home topic-home" id="topicRot" aria-roledescription="돌아가며 보이는 목록" aria-labelledby="topicRotH"><div class="section-head"><h2 id="topicRotH">관심 주제로 골라 읽기 — 주제별 코스</h2><a class="more" href="/courses/#topics">주제별 코스 모두 보기 →</a></div>
+${TOPICC.length ? `<section class="section wrap courses-home topic-home" id="topicRot" aria-roledescription="돌아가며 보이는 목록" aria-labelledby="topicRotH"><div class="section-head"><h2 id="topicRotH"><span class="h-main">관심 주제로 골라 읽기</span><span class="h-sub"> — 주제별 코스</span></h2><a class="more" href="/courses/#topics">주제별 코스 모두 보기 →</a></div>
   <ul class="course-grid tr-list" role="list">${topicCards()}</ul>
   <div class="tr-ctl" hidden><button type="button" class="tr-btn tr-prev" aria-label="앞 주제별 코스 보기">‹</button><span class="tr-pg" aria-live="polite"></span><button type="button" class="tr-btn tr-next" aria-label="다음 주제별 코스 보기">›</button><button type="button" class="tr-btn tr-pause" aria-pressed="false" aria-label="저절로 넘기기 멈춤">❚❚</button></div></section>` : ''}
 <section class="section wrap sb-new" id="sbNew" data-src="${SB_URL}/new.json"${SB_NEW.length ? '' : ' hidden'}><div class="section-head"><h2>새로 올라온 그림책</h2><a class="more" href="${SB_URL}/">그림책 사이트 →</a></div>
