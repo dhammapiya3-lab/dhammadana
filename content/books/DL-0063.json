@@ -27,7 +27,7 @@
     }
   ],
   "videos": [],
-  "book_type": "",
+  "book_type": "법문집",
   "original_title": "The Message in the Teachings of • Kamma • Rebirth • Samsara A Gateway to Deeper Understanding",
   "original_language": [
     "영어"
@@ -122,10 +122,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0063/DL-0063_초판4쇄.pdf"
+        "url": "pdf/DL-0063/DL-0063_초판4쇄.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
