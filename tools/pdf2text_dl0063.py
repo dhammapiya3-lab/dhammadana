@@ -354,6 +354,7 @@ for P in PAGES:
         P['paras'][j] = p
     for f in P['fns']:
         FN[f] = FN[f].replace('°° °°', ' ').replace('** **', ' ').replace('°°-°°', '-')
+        if f == '18' and '것을주목할' in FN[f]: FN[f] = FN[f].replace('것을주목할', '것을 주목할'); log['띄어쓰기(운영자 결정)'] += 1   # 70쪽 줄 바꿈 자리 — 운영자 결정 2026-12-08
         P['paras'].append(f'[^{f}]: ' + re.sub(r'[  ]+(\n|$)', r'\1', re.sub(r'(?<=\S)[ ]{2,}(?=\S)', ' ', FN[f])).strip())
 
 toc = []
