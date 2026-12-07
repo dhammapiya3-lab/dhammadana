@@ -1,12 +1,19 @@
-Thupavamsa IN-04-Ten-Thupas 12 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 71 개 / 한글판 이야기 382 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 989887바이트
-이야기 Thupavamsa/IN-04-Ten-Thupas {'pdf': 15799126, 'zip': 15542125, 'n': 12}
-책 Thupavamsa {'pdf': 64958325, 'pdfs': 7114733, 'zip': 64696159, 'stories': 4, 'n': 49}
-내려받기 파일: 2 묶음 새로 만듦
-글로 보기: 382 이야기
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 382 편
+새 그림책 올림: New-Jataka/014-Vatamiga-en 37 장
+새 그림책 올림: New-Jataka/014-Vatamiga 37 장
+새 그림책: 올린 그림 74 장
+공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/014-Vatamiga {'pdf': 31415163, 'zip': 31226869, 'n': 37}
+책 New-Jataka {'pdf': 310254766, 'pdfs': 55584916, 'zip': 309991405, 'stories': 14, 'n': 384}
+이야기 New-Jataka/014-Vatamiga-en {'pdf': 31610747, 'zip': 31408926, 'n': 37}
+책 New-Jataka-en {'pdf': 310666209, 'pdfs': 56108497, 'zip': 310368731, 'stories': 14, 'n': 384}
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 384 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
