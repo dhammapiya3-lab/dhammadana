@@ -603,6 +603,22 @@
       "rank": 70
     },
     {
+      "id": "rastrapal",
+      "name": "라스뜨라빨 스님",
+      "roman": "Rastrapal Mahathera",
+      "aliases": [
+        "Rastrapal",
+        "라스뜨라빨 마하테라"
+      ],
+      "country": [
+        "인도"
+      ],
+      "tradition": "mahasi",
+      "bio": "",
+      "photo": "",
+      "rank": 75
+    },
+    {
       "id": "vasava",
       "name": "우 와사와 사야도",
       "roman": "Sayadaw U Vāsava",
