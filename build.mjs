@@ -676,6 +676,8 @@ const COURSES = (COURSES_RAW.courses || []).filter(c => !c.hidden).map(c => ({ .
 // 단계 코스(group 없음)와 주제별 코스(group: 'topic') — 첫 화면 카드·'다음 코스'는 단계 코스만 (운영자 요청, 2026-12-06)
 const LEVELC = COURSES.filter(c => c.group !== 'topic'), TOPICC = COURSES.filter(c => c.group === 'topic');
 const courseItemTitle = it => it.label || it.bs[0].title;
+// 첫 화면 주제별 코스 카드 (운영자 요청, 2026-12-08): 단계별 코스 칸 아래 — 컴퓨터 4개·휴대폰 2개씩, 많으면 돌아가며 보임(app.js initTopicRot)
+const topicCards = () => TOPICC.map(c => `<li><a class="course-card" href="/courses/#${esc(c.id)}" aria-label="${esc(`주제별 코스, ${c.name}, ${c.who}, ${c.items.length}권`)}"><span class="cc-step cc-topic">주제</span><span class="cc-name">${esc(c.short || c.name)}</span><span class="cc-who">${esc(c.who)} · ${c.items.length}권</span></a></li>`).join('');
 const courseCards = () => LEVELC.map((c, i) => `<li><a class="course-card" href="/courses/#${esc(c.id)}" aria-label="${esc(`${i + 1}단계, ${c.name}, ${c.who}, ${c.items.length}권`)}"><span class="cc-step">${i + 1}단계</span><span class="cc-name">${esc(c.short || c.name)}</span><span class="cc-who">${esc(c.who)} · ${c.items.length}권</span></a></li>`).join('');
 
 // 첫 화면
@@ -709,6 +711,9 @@ put('index.html', layout({ simple: '/simple/', ld: { '@context': 'https://schema
 </section>
 ${LEVELC.length ? `<section class="section wrap courses-home"><div class="section-head"><h2>어디서부터 읽을까요? — 추천 코스</h2><a class="more" href="/courses/">코스 모두 보기 →</a></div>
   <ul class="course-grid" role="list">${courseCards()}</ul></section>` : ''}
+${TOPICC.length ? `<section class="section wrap courses-home topic-home" id="topicRot" aria-roledescription="돌아가며 보이는 목록" aria-labelledby="topicRotH"><div class="section-head"><h2 id="topicRotH">관심 주제로 골라 읽기 — 주제별 코스</h2><a class="more" href="/courses/#topics">주제별 코스 모두 보기 →</a></div>
+  <ul class="course-grid tr-list" role="list">${topicCards()}</ul>
+  <div class="tr-ctl" hidden><button type="button" class="tr-btn tr-prev" aria-label="앞 주제별 코스 보기">‹</button><span class="tr-pg" aria-live="polite"></span><button type="button" class="tr-btn tr-next" aria-label="다음 주제별 코스 보기">›</button><button type="button" class="tr-btn tr-pause" aria-pressed="false" aria-label="저절로 넘기기 멈춤">❚❚</button></div></section>` : ''}
 <section class="section wrap sb-new" id="sbNew" data-src="${SB_URL}/new.json"${SB_NEW.length ? '' : ' hidden'}><div class="section-head"><h2>새로 올라온 그림책</h2><a class="more" href="${SB_URL}/">그림책 사이트 →</a></div>
   <p class="small muted sbn-note">테라와다 불교 전통의 이야기를 그림으로 보는 한국어 그림책입니다.</p>
   <ul class="sbn-grid" role="list">${sbCards(SB_NEW)}</ul></section>

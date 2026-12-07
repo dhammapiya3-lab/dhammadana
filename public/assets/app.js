@@ -116,9 +116,42 @@ function initPage() {
   if (p === 'book') initBook();
   if (p === 'members') initMembers();
   if (p === 'account') initAccount();
-  if (p === 'home') initSbNew();
+  if (p === 'home') { initSbNew(); initTopicRot(); }
   acctBtn();
   $$('[data-permit]').forEach(b => b.onclick = () => lightbox(b.dataset.permit, b.dataset.title));
+}
+
+/* ---------- 첫 화면 주제별 코스 돌아가며 보이기 (운영자 요청, 2026-12-08) ---------- */
+// 컴퓨터 4개·휴대폰(760px 아래) 2개씩. 코스가 그보다 많으면 ‹ › 단추와 7초마다 저절로 넘김 —
+// 마우스를 올리거나 커서가 칸 안에 있으면 쉬고, ❚❚ 로 멈춤(WCAG 2.2.2), 기기의 '움직임 줄이기'면 저절로 넘기지 않음
+function initTopicRot() {
+  const sec = $('#topicRot'); if (!sec) return;
+  const items = [...sec.querySelectorAll('.tr-list>li')], ctl = sec.querySelector('.tr-ctl'), pgEl = sec.querySelector('.tr-pg'), pauseB = sec.querySelector('.tr-pause');
+  const mq = matchMedia('(max-width:760px)'), calm = matchMedia('(prefers-reduced-motion:reduce)');
+  let per = 4, page = 0, timer = 0, stopped = calm.matches, hold = false;
+  const pages = () => Math.ceil(items.length / per);
+  const show = (anim) => {
+    const n = pages(); page = (page + n) % n;
+    // 마지막 쪽이 덜 차면 처음 코스로 채워 늘 per 개씩(예: 6개·4개씩 → 2쪽은 5·6·1·2)
+    const L = items.length, st = page * per, k = Math.min(per, L);
+    items.forEach((li, i) => { const r = (i - st + L) % L, on = n > 1 ? r < k : true; li.classList.toggle('tr-off', !on); li.style.order = n > 1 ? r : ''; li.classList.remove('tr-in'); if (on && anim) { void li.offsetWidth; li.classList.add('tr-in'); } });
+    ctl.hidden = n < 2; pgEl.textContent = `${page + 1} / ${n}`;
+  };
+  const tick = () => { clearInterval(timer); timer = 0; if (!stopped && pages() > 1) timer = setInterval(() => { if (!hold && !document.hidden) { page++; show(true); } }, 7000); };
+  const fit = () => { const np = mq.matches ? 2 : 4; if (np !== per) { const first = page * per; per = np; page = Math.floor(first / per); } show(false); tick(); };
+  sec.querySelector('.tr-prev').onclick = () => { page--; show(true); tick(); };
+  sec.querySelector('.tr-next').onclick = () => { page++; show(true); tick(); };
+  const setPause = v => { stopped = v; pauseB.setAttribute('aria-pressed', String(v)); pauseB.textContent = v ? '▶' : '❚❚'; pauseB.setAttribute('aria-label', v ? '저절로 넘기기 다시 시작' : '저절로 넘기기 멈춤'); tick(); };
+  pauseB.onclick = () => setPause(!stopped);
+  sec.addEventListener('mouseenter', () => hold = true); sec.addEventListener('mouseleave', () => hold = false);
+  sec.addEventListener('focusin', () => hold = true); sec.addEventListener('focusout', e => { if (!sec.contains(e.relatedTarget)) hold = false; });
+  let sx = null; const list = sec.querySelector('.tr-list');  // 휴대폰: 옆으로 밀어 넘기기
+  list.addEventListener('touchstart', e => { sx = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
+  list.addEventListener('touchend', e => { if (!sx || pages() < 2) return; const t = e.changedTouches[0], dx = t.clientX - sx[0], dy = t.clientY - sx[1]; sx = null; if (Math.abs(dx) > 50 && Math.abs(dy) < Math.abs(dx) / 2) { page += dx < 0 ? 1 : -1; show(true); tick(); } }, { passive: true });
+  (mq.addEventListener ? mq.addEventListener('change', fit) : mq.addListener(fit));
+  if (calm.matches) setPause(true);
+  sec.setAttribute('aria-roledescription', '돌아가며 보이는 목록');
+  fit();
 }
 
 /* ---------- 첫 화면 '새로 올라온 그림책' (운영자 요청, 2026-11-24) ---------- */

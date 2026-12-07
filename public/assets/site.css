@@ -1771,9 +1771,22 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .course-card{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
 .course-card:hover,.course-card:focus-visible{border-color:var(--robe)}
 .cc-step{display:inline-block;align-self:flex-start;font-size:12.5px;padding:2px 9px;border-radius:6px;background:var(--robe-soft);color:var(--robe);font-family:var(--sans);font-weight:500;vertical-align:middle}
-.cc-name{font-family:var(--serif);font-size:18px;font-weight:600;margin-top:4px}
+.cc-name{font-family:var(--serif);font-size:18px;font-weight:600;margin-top:4px;word-break:keep-all}
 .cc-who{font-size:13.5px;color:var(--ink-soft)}
 @media (max-width:760px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 첫 화면 주제별 코스 — 돌아가며 보이기 (운영자 요청, 2026-12-08) */
+.topic-home{padding-top:6px}
+.cc-topic{background:var(--paper-2);color:var(--ink-soft)}
+.tr-list>li.tr-off{display:none}
+.tr-list>li.tr-in{animation:trIn .35s ease}
+@keyframes trIn{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tr-list>li.tr-in{animation:none}}
+.tr-ctl{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;font-family:var(--sans)}
+.tr-ctl[hidden]{display:none}
+.tr-btn{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;touch-action:manipulation}
+.tr-btn:hover,.tr-btn:focus-visible{border-color:var(--robe);color:var(--robe)}
+.tr-pause{font-size:12px;letter-spacing:-1px}
+.tr-pg{min-width:44px;text-align:center;font-size:14px;color:var(--ink-soft)}
 .course-hint{margin-top:14px}
 .course-hint a{display:inline-block;padding:8px 14px;border-radius:10px;background:var(--robe-soft);color:var(--robe);font-size:15px;text-decoration:none}
 .course-hint a:hover{text-decoration:underline}
