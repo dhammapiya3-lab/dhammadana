@@ -8,6 +8,7 @@
 | [dhammadana-ai-translate-rules](dhammadana-ai-translate-rules/SKILL.md) | AI 번역 도우미의 번역 지침(용어·빠알리 음역·말투·한자 금지)을 고치거나 시험할 때 |
 | [dhammadana-audiobook-paragraph-fix](dhammadana-audiobook-paragraph-fix/SKILL.md) | 기계 음성 오디오북에서 바뀐 문단만 다시 만들어 끼울 때 |
 | [dhammadana-talk-materials](dhammadana-talk-materials/SKILL.md) | '법문 바로 듣기' 재생목록을 확인하고 강의자료를 강의마다 붙일 때 |
+| [dhammadana-simple-view](dhammadana-simple-view/SKILL.md) | 시각장애인용 '단순 화면'과 화면 낭독기·키보드·단축키 동작을 만들거나 고치고 검사할 때 |
 | [pwa-home-screen-install](pwa-home-screen-install/SKILL.md) | '홈 화면에 추가'(앱처럼 설치) 안내 창을 만들거나 설치 문의를 풀 때 |
 
 ## 쓰는 법
