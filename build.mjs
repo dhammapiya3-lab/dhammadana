@@ -1397,6 +1397,11 @@ if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { r
     let t = id; try { t = JSON.parse(fs.readFileSync(C(`books/${id}.json`), 'utf8')).title || id; } catch (e) {}
     (AB[id] = AB[id] || { t, l: {} }).l[l] = n;
   }
+  // 한국어 번역서의 서술 말투 — 합쇼체(~습니다) 문장 비율 %, 따옴표·괄호·각주는 빼고 셈 (책마다 말투의 처음 값, aiprompt.js BOOK_STYLE 은 75% 넘는 책)
+  for (const id of Object.keys(AB)) { let b = ''; try { b = JSON.parse(fs.readFileSync(C(`texts/${id}.json`), 'utf8')).body || ''; } catch (e) {}
+    b = b.replace(/^\[\^[^\]]+\]:.*$/gm, '').replace(/“[^”]*”|‘[^’]*’|"[^"\n]*"|\([^)]*\)/g, ' '); let p = 0, q = 0;
+    for (const w of b.match(/[가-힣]+(?=[.!?…]|\s*$)/gm) || []) { if (/(니다|니까|세요|시오|에요|예요|해요|지요|죠)$/.test(w)) p++; else if (/(다|라|냐|가|자|지|네)$/.test(w)) q++; }
+    AB[id].pp = p + q ? Math.round(p / (p + q) * 100) : null; }
   fs.writeFileSync(path.join(OUT, 'data/ai-books.json'), JSON.stringify(AB)); }
 // 사이트 전체 검색용 원서 글 — 글자 종류마다 한 파일(로마자 = 영어·빠알리어, 미얀마 글자, 태국 글자), 짝 정보는 빼고 원서 글·쪽·번역 자리만 (운영자 요청, 2026-12-05)
 { const SG = { lat: [], my: [], th: [] };

@@ -42,7 +42,7 @@ const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')
 const normT = s => String(s || '').replace(/\[\^[^\]]*\]/g, '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}]+/gu, '');
 async function cacheKey(q, text) {
   const mode = q.mode === 'gr' ? 'gr' : 'tr';
-  const tp = buildPrompt({ mode, text: '', lang: '', style: BOOK_STYLE[q.bk] || '' });   // 지시문 틀 (책마다 말투가 다르면 열쇠도 다름)
+  const tp = buildPrompt({ mode, text: '', lang: '', style: q._st || '' });   // 지시문 틀 (책마다 말투가 다르면 열쇠도 다름)
   const src = [CACHE_V, tp.system, tp.user, mode, normT(text)].join('\u0000');
   return CACHE_P + hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(src))) + '.json';
 }
@@ -65,8 +65,8 @@ async function bookIndex(env, bk, mode, ox, id) {
   const k = `ai/book/${bk}.${mode === 'gr' ? 'gr' : 'tr'}.json`, ix = (await cacheGet(env, k)) || {};
   if (ix[ox] === id) return; ix[ox] = id; await env.PAPER.put(k, JSON.stringify(ix)).catch(() => {});
 }
-async function cachePut(env, k, text, m, mode, src, lang, bk, ox) {
-  if (!env.PAPER || !text || cacheIssues(text, src, BOOK_STYLE[bk] || '').length) return false;
+async function cachePut(env, k, text, m, mode, src, lang, bk, ox, st) {
+  if (!env.PAPER || !text || cacheIssues(text, src, st || '').length) return false;
   const old = await cacheGet(env, k); if (old && old.ok && !old.off) return false;   // 운영자가 확인한 번역은 '다시'로 덮어쓰지 않음
   try { await env.PAPER.put(k, JSON.stringify({ t: text, m, mode, src: String(src || '').slice(0, 3000), lang: String(lang || ''), ...(BK_RE.test(bk || '') ? { bk } : old && old.bk ? { bk: old.bk } : {}), ...(OX_RE.test(ox || '') ? { ox } : old && old.ox ? { ox: old.ox } : {}), at: new Date().toISOString(), ...(old && !old.off ? { g: old.g || 0, b: old.b || 0 } : {}) }), { httpMetadata: { contentType: 'application/json' } });
     if (BK_RE.test(bk || '') && OX_RE.test(ox || '')) await bookIndex(env, bk, mode, ox, k.slice(CACHE_P.length, -5));
@@ -102,6 +102,13 @@ async function termAdd(env, bk, lang, pairs, own) {
     else { e.alt = e.alt || {}; e.alt[b] = (e.alt[b] || 0) + 1; ch = true; }
   }
   if (ch) { f.at = new Date().toISOString(); await env.PAPER.put(k, JSON.stringify(f)).catch(() => {}); }
+}
+// 책마다 말투 (운영자 요청, 2026-12-08 '말투는 책마다 어울리는 말투') — 운영자가 /admin/ai/ 에서 정한 것(PAPER ai/style.json {책: polite|plain}) → 없으면
+// 그 책 한국어 번역서의 서술 말투로 정한 것(aiprompt.js BOOK_STYLE, 합쇼체 문장이 75% 넘는 책). 'plain' 은 해라체.
+async function styleOf(env, bk) {
+  if (!BK_RE.test(bk || '')) return '';
+  const o = (await cacheGet(env, 'ai/style.json')) || {};
+  const v = o[bk] || BOOK_STYLE[bk] || ''; return v === 'polite' ? 'polite' : '';
 }
 // 운영자 고침 배우기 (운영자 요청, 2026-12-08 '관리자가 고친 내용들을 학습해서 이후에 반영해줘') — 모델을 학습시키는 것이 아니라,
 // ✎ 고치기로 바꾼 번역을 '원문 · AI 번역 · 운영자 고침' 예로 모아(PAPER ai/learn/<책>.json, 책 없는 것은 _all) 다음 번역 지시문에 보기로 줌:
@@ -208,13 +215,18 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
       for (const o of r.objects) { const m = o.key.slice(TERM_P.length).match(/^([A-Z]{1,4}-\d{1,5})\./); if (!m) continue; const f = await cacheGet(env, o.key);
         const b = out[m[1]] = out[m[1]] || { tr: {}, gr: {}, un: 0, off: 0, alt: 0, at: '' }; b.alt += Object.values((f && f.t) || {}).filter(e => e.alt && Object.keys(e.alt).length).length; }
       cursor = r.truncated ? r.cursor : undefined; } while (cursor);
-    return J({ books: out });
+    return J({ books: out, style: (await cacheGet(env, 'ai/style.json')) || {} });
   } catch (e) { return J({ error: '책 목록 오류: ' + (e && e.message || e) }, 500); }
   if (q.learn) {   // 배운 고침 보기 · 빼기
     if (q.del) { const k = learnFile(String(q.bk || '')), f = await cacheGet(env, k); if (f) { f.items = f.items.filter(x => !(x.id === q.del && (!q.at || x.at === q.at))); await env.PAPER.put(k, JSON.stringify(f)); } return J({ ok: true }); }
     const r = await env.PAPER.list({ prefix: LEARN_P, limit: 200 }), out = [];
     for (const o of r.objects) { const f = await cacheGet(env, o.key); if (f) out.push(...f.items.map(x => ({ ...x, bk: o.key.slice(LEARN_P.length, -5) }))); }
     return J({ items: out.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+  }
+  if (q.styleset) {   // 책 말투 정하기 — st: polite(합쇼체)·plain(해라체)·''(한국어 번역서대로)
+    const bk = String(q.styleset); if (!BK_RE.test(bk)) return J({ error: '책 ID 가 올바르지 않습니다.' }, 400);
+    const o = (await cacheGet(env, 'ai/style.json')) || {}; if (q.st === 'polite' || q.st === 'plain') o[bk] = q.st; else delete o[bk];
+    await env.PAPER.put('ai/style.json', JSON.stringify(o)); return J({ ok: true, style: o });
   }
   if (q.termset) {   // 운영자가 번역어를 정함 (운영자 요청, 2026-12-08 '번역어가 어긋난 건 나한테 물어줘') — 정한 번역어로, 엇갈림 기록은 비움
     const bk = String(q.termset), w = String(q.w || '').slice(0, 60), r = String(q.r || '').slice(0, 60); if (!BK_RE.test(bk) || !termKey(w) || !r.trim()) return J({ error: '책 ID·낱말·번역어를 확인해 주세요.' }, 400);
@@ -418,13 +430,14 @@ async function handle(ctx) {
   let q; try { q = await request.json(); } catch (e) { return J({ err: 'bad' }, 400); }
   if (q.fb) return feedback(env, q, ctx);
   if (q.pre && Array.isArray(q.peek)) {   // 밤 미리 번역: 아직 저장되지 않은 문단 번호만 돌려줌(100개까지) — AI 는 부르지 않음
-    const miss = []; await Promise.all(q.peek.slice(0, 100).map(async (t, i) => { const k = await cacheKey({ mode: 'tr', bk: q.bk }, String(t || '')); if (!(await cacheGet(env, k)) && !(await cacheGet(env, FB_P + k.slice(CACHE_P.length)))) miss.push(i); }));
+    const pst = await styleOf(env, q.bk), miss = []; await Promise.all(q.peek.slice(0, 100).map(async (t, i) => { const k = await cacheKey({ mode: 'tr', _st: pst }, String(t || '')); if (!(await cacheGet(env, k)) && !(await cacheGet(env, FB_P + k.slice(CACHE_P.length)))) miss.push(i); }));
     return J({ miss: miss.sort((a, b) => a - b) });
   }
   if (q.admin) return fbAdmin(request, env, q);
   const text = String(q.text || '').trim();
   if (!text || text.length > AI_LIMIT.text) return J({ err: 'len', msg: `한 번에 ${AI_LIMIT.text}자까지 번역할 수 있습니다.` }, 400);
   const test = !!(q.gModel || q.ai || q.orModel || q.orThink);   // 시험 요청은 저장본을 쓰지도 만들지도 않음
+  q._st = await styleOf(env, q.bk);   // 책 말투 (운영자가 정한 것 → 한국어 번역서에서 정한 것)
   const ck = test ? '' : await cacheKey(q, text); ctx._ck = ck;
   if (ck && !q.fresh) {
     const hit = await cacheGet(env, ck);
@@ -444,11 +457,11 @@ async function handle(ctx) {
     try { const o = env.PAPER && await env.PAPER.get(`ai/count/${day()}.json`); if (o) n = (await o.json()).n || 0; } catch (e) {}
     if (n >= lim / 2) return J({ pre: 'stop', msg: '오늘 몫 다 씀 (방문자 몫은 남김)', n, lim });
   }
-  const save = ck && !q.nosave ? (t, m) => cachePut(env, ck, t, m, q.mode, text, q.lang, String(q.bk || ''), String(q.ox || '').split(',')[0]) : null;
+  const save = ck && !q.nosave ? (t, m) => cachePut(env, ck, t, m, q.mode, text, q.lang, String(q.bk || ''), String(q.ox || '').split(',')[0], q._st) : null;
   const c = own ? { ok: true } : await countUp(env);
   const terms = await termsFor(env, String(q.bk || ''), q.lang, text).catch(() => '');   // 이 책에서 앞서 정한 번역어 (2026-12-08)
   const learn = await learnFor(env, String(q.bk || ''), q.lang, text).catch(() => '');   // 운영자가 고친 번역 보기 (2026-12-08)
-  const pr = buildPrompt({ mode: q.mode, style: BOOK_STYLE[q.bk] || '', learn, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, terms, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
+  const pr = buildPrompt({ mode: q.mode, style: q._st, learn, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, terms, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
   // 시험용 (2026-12-05 시험 번역): q.ai === 'or' 이면 Gemini 를 건너뛰고 예비 모델(Nemotron)로, q.orModel 로 OR_MODELS 가운데 하나를 고를 수 있음
   if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '', ['off', 'none', 'minimal', 'low', 'medium'].includes(q.orThink) ? q.orThink : undefined)) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
   if (pre && !KEY) return J({ pre: 'stop', msg: 'Gemini 열쇠 없음' });

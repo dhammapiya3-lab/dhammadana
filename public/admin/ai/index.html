@@ -138,18 +138,19 @@ async function learnView(){
 document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ldel]'); if(!b) return; b.disabled=true; await call({admin:1,learn:1,del:b.dataset.ldel,bk:b.dataset.lbk==='_all'?'':b.dataset.lbk,at:b.dataset.lat}); learnView(); });
 let BK=null;
 // 책 고르기 목록 (운영자 요청, 2026-12-08 '책 별로 쉽게 모아볼 수 있게') — 책 ID 를 적지 않고 눌러서 엶
-let BKS=null, BKCUR='';
+let BKS=null, BKCUR='', STY={}, BST={}, ABK={};
+const styNow=id=>STY[id]||BST[id]||'plain', STL={polite:'~합니다 (합쇼체)',plain:'~했다 (해라체)'};
 const LNS={en:'영어',my:'미얀마어',pi:'빠알리어',th:'태국어'};
 async function bookList(){
   BKCUR=''; $('#bkBack').hidden=true; $('#bkDl').hidden=true; $('#bkQ').hidden=false; $('#sum').textContent='';
   $('#list').innerHTML='<p class="note">책 목록을 불러오는 중…</p>';
   const [all,j]=await Promise.all([fetch('/data/ai-books.json').then(r=>r.json()).catch(()=>({})),call({admin:1,books:1})]);
   if(j.error){ $('#list').innerHTML='<div class="msg err">'+esc(j.error)+'</div>'; return; }
-  const sv=j.books||{}, mode=$('#bkMode').value;
+  const sv=j.books||{}, mode=$('#bkMode').value; STY=j.style||{}; const PM=await PP; BST=PM.BOOK_STYLE||{};
   BKS=[...new Set([...Object.keys(all),...Object.keys(sv)])].map(id=>{ const a=all[id]||{t:id,l:{}}, s=sv[id]||{tr:{},gr:{},un:0,off:0,alt:0};
     const ls=[...new Set([...Object.keys(a.l||{}),...Object.keys(s[mode]||{})])].sort((x,y)=>['my','en','pi','th'].indexOf(x)-['my','en','pi','th'].indexOf(y));
     const have=ls.reduce((n,l)=>n+((s[mode]||{})[l]||0),0), tot=ls.reduce((n,l)=>n+((a.l||{})[l]||0),0);
-    return {id,t:a.t||id,ls,a,s,have,tot,at:s.at||''}; });
+    ABK[id]=a; return {id,t:a.t||id,ls,a,s,have,tot,at:s.at||''}; });
   BKS.sort((x,y)=>(y.have>0)-(x.have>0)||String(y.at).localeCompare(String(x.at))||x.id.localeCompare(y.id));
   bookListDraw();
 }
@@ -161,7 +162,7 @@ function bookListDraw(){
   $('#list').innerHTML=rows.length?rows.map(b=>{
     const per=b.ls.map(l=>{ const h=(b.s[mode]||{})[l]||0, t=(b.a.l||{})[l]||0, pc=t?Math.min(100,Math.round(h/t*100)):0;
       return `<div style="display:flex;align-items:center;gap:8px;margin-top:4px"><span style="width:70px">${LNS[l]||l}</span><span style="flex:1;height:8px;background:#eee;border-radius:4px;overflow:hidden"><span style="display:block;height:100%;width:${pc}%;background:var(--robe,#a0522d)"></span></span><span class="note" style="white-space:nowrap">${h} / ${t} 문단${t?' ('+pc+'%)':''}</span></div>`; }).join('');
-    const tags=[b.s.un?`확인 전 ${b.s.un}`:'',b.s.off?`쉬는 중 ${b.s.off}`:'',b.s.alt?`<b style="color:#a3261b">용어 엇갈림 ${b.s.alt}</b>`:'',b.s.part?'(일부만 셈)':''].filter(Boolean).join(' · ');
+    const tags=[`말투 ${STL[styNow(b.id)]}${STY[b.id]?' · 운영자가 정함':''}`,b.s.un?`확인 전 ${b.s.un}`:'',b.s.off?`쉬는 중 ${b.s.off}`:'',b.s.alt?`<b style="color:#a3261b">용어 엇갈림 ${b.s.alt}</b>`:'',b.s.part?'(일부만 셈)':''].filter(Boolean).join(' · ');
     return `<button class="card bkrow" data-bk="${b.id}" style="display:block;width:100%;text-align:left;cursor:pointer;font:inherit;${b.have?'':'opacity:.65'}"><div class="hd"><b>${esc(b.t)}</b><span class="note">${b.id}</span></div>${per}${tags?'<p class="note" style="margin:6px 0 0">'+tags+'</p>':''}</button>`; }).join(''):'<p class="note">맞는 책이 없습니다.</p>';
 }
 async function bookView(id){
@@ -183,9 +184,16 @@ async function bookView(id){
       txt+=`[원서 ${o.pg||''}] ${o.t}\n${e?(e.ok?'':'(확인 전) ')+e.t:'— 아직 없음'}\n\n`; });
   }
   $('#sum').textContent=`${id} · 문단 ${tot}개 가운데 번역 있음 ${have}개`;
-  $('#list').innerHTML=(await termsHtml(id))+html; koFill(); BK={id,mode,txt}; $('#bkDl').hidden=false;
+  $('#list').innerHTML=styleHtml(id)+(await termsHtml(id))+html; koFill(); BK={id,mode,txt}; $('#bkDl').hidden=false;
   const rb=$('#tmRe'); if(rb) rb.onclick=async()=>{ rb.disabled=true; rb.textContent='다시 만드는 중…'; const r=await call({admin:1,terms:id,rebuild:1}); if(r.error){ rb.textContent=r.error; return; } bookView(); };
 }
+// 책 말투 (운영자 요청, 2026-12-08 '말투는 책마다 어울리는 말투') — 처음 값은 한국어 번역서의 서술 말투, 바꾸면 그 뒤 번역부터
+function styleHtml(id){
+  const a=ABK[id]||{}, cur=styNow(id), auto=BST[id]||'plain';
+  return `<div class="card"><h3 style="margin:0">🗣 이 책의 번역 말투: ${STL[cur]}</h3><p class="note">처음 값은 이 책 한국어 번역서의 말투입니다${a.pp!=null?` (한국어 번역서의 서술 문장 가운데 ~습니다 꼴 ${a.pp}%)`:''} → ${STL[auto]}. ${STY[id]?'지금은 운영자가 정한 말투입니다.':''} 바꾸면 그 뒤 번역부터 바뀌고, 이미 저장된 번역은 그대로 남습니다(새 말투 번역과 따로 저장).</p>
+<div class="acts">${['polite','plain'].map(v=>`<button data-sty="${v}" ${cur===v?'class="main"':''}>${STL[v]}</button>`).join('')}${STY[id]?'<button data-sty="">한국어 번역서대로 되돌리기</button>':''}</div></div>`;
+}
+document.addEventListener('click',async e=>{ const b=e.target.closest('[data-sty]'); if(!b||!BKCUR) return; b.disabled=true; const j=await call({admin:1,styleset:BKCUR,st:b.dataset.sty}); if(j.error){ b.textContent=j.error; return; } STY=j.style||{}; bookView(); });
 // 책 용어 기억 (운영자 요청, 2026-12-08 '책 한 권 안에서 용어가 일관되게') — 같은 낱말을 다르게 옮긴 곳(엇갈림)을 먼저
 async function termsHtml(id){
   const j=await call({admin:1,terms:id}); if(j.error) return '';
