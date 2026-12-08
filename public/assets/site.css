@@ -1853,3 +1853,6 @@ html.nav-busy, html.nav-busy a{cursor:progress}
 .courses-home .section-head h2 .h-main,.courses-home .section-head h2 .h-sub{white-space:nowrap}
 .courses-home .section-head .more{white-space:nowrap}
 @media (max-width:600px){.courses-home .section-head{align-items:last baseline}.courses-home .section-head h2{line-height:1.35}.courses-home .section-head h2 .h-sub{display:block;margin-top:2px}}
+
+/* 표 칸 안에서 낱말 가운데 줄을 바꾸지 않음 (운영자 요청 2026-12-08 — '세 가지 굴레'가 '세 가 / 지 굴 / 레'로 갈라지던 것) */
+.r-tbl th,.r-tbl td{word-break:keep-all;overflow-wrap:break-word}
