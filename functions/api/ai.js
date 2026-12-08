@@ -247,6 +247,7 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
   if (q.act === 'ok') { if (c) { c.ok = true; c.off = false; await env.PAPER.put(ck, JSON.stringify(c)); } if (f) { f.ok = true; f.off = false; await env.PAPER.put(fk, JSON.stringify(f)); } }
   else if (q.act === 'del') {   // 지우면 책 색인에서도 뺌 (2026-12-08 — 책 목록의 번역 수가 맞게)
     if (c && BK_RE.test(c.bk || '') && c.ox) for (const md of ['tr', 'gr']) { const bkk = `ai/book/${c.bk}.${md}.json`, ix = await cacheGet(env, bkk); if (ix && ix[c.ox] === id) { delete ix[c.ox]; await env.PAPER.put(bkk, JSON.stringify(ix)); } }
+    if (c) await env.PAPER.put('ai/trash/' + id + '.json', JSON.stringify({ ...c, delAt: new Date().toISOString() }));   // 지운 번역은 ai/trash/ 에 남김(되살릴 수 있게)
     await env.PAPER.delete(ck); if (f) { f.del = true; f.off = true; await env.PAPER.put(fk, JSON.stringify(f)); } }
   else if (q.act === 'drop') await env.PAPER.delete(fk);
   else if (q.act === 'set') {   // 운영자가 고친 글 또는 새로 받은 번역으로 바꿈 → 확인된 번역
