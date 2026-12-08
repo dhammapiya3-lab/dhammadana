@@ -299,14 +299,18 @@ const head1 = h => keyOf(String(h || '').slice(0, 1));
 const PEND = w => /[aāiīuūeoṃṁ]$/i.test(w);   // 빠알리 낱말 꼴(모음·ṃ 으로 끝남)만 — 'arahant'(아라한) 같은 영어식 꼴은 '아라한뜨'로 바꾸지 않음
 export function fixPali(t, text, lang, extra) {
   let s = String(t || '');
+  const s0 = s;
   // '한글, 로마자' · '한글 (로마자)' → '한글(로마자)' — 한글 낱말 수와 로마자 낱말 수가 같고 낱말마다 첫 음절 소리가 같을 때만
-  s = s.replace(new RegExp('([가-힣]+(?: [가-힣]+)*)(\\s*[,，]\\s*| \\()([' + ROM + "' -]{3,60}?)(\\))?(?=[\\s.,;:!?)\\]]|$)", 'g'), (m, h, sep, r, close) => {
+  s = s.replace(new RegExp('([가-힣]+(?: [가-힣]+)*)(\\s*[,，]\\s*| \\()([' + ROM + "' -]{3,60}?)(\\))?(?=[\\s.,;:!?)\\]]|$)", 'g'), (m, h, sep, r, close, off) => {
     if (sep.includes('(') && !close) return m;
     const parts = r.trim().split(/[\s-]+/).filter(Boolean), ko = parts.map(w => PALI_LET.test(w) && PEND(w) ? paliKo(w) : null);
     if (!parts.length || ko.some(x => !x)) return m;
     const hs = h.split(' '); if (hs.length < parts.length) return m;
     const take = hs.slice(-parts.length); if (!take.every((x, i) => head1(x) === head1(ko[i]))) return m;
-    return hs.slice(0, -parts.length).concat(ko).join(' ').replace(/^ /, '') + '(' + r.trim() + ')';
+    const hk = hs.slice(0, -parts.length).concat(ko).join(' ').replace(/^ /, '');
+    // 괄호 안 '뜻(음역, 로마자)' 꼴(운영자가 고친 꼴 — '해로운 마음(아꾸살라 찟따, akusala-citta)')은 쉼표를 두고 음역만 바로잡음
+    if (!sep.includes('(') && s0.slice(0, off).lastIndexOf('(') > s0.slice(0, off).lastIndexOf(')')) return hk + sep + r;
+    return hk + '(' + r.trim() + ')';
   });
   // 용어 메모 '낱말 (로마자): 한글' — 한글이 음역이면(낱말마다 첫 음절 소리가 같으면) 규칙 음역으로
   s = s.replace(new RegExp('\\(([' + ROM + "' -]{3,60})\\)(\\s*[:：]\\s*)([가-힣]+(?: [가-힣]+)*)(?=\\s*(?:$|\\n|[(,;]))", 'gm'), (m, r, sep, h) => {

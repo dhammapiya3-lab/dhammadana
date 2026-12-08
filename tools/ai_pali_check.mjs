@@ -9,6 +9,8 @@ const CASES = [
   ['불선(akusala)한 마음(citta)', '불선(akusala)한 마음(citta)', 'my'],
   ['အရဟတော (arahant): 아라한', '(arahant): 아라한\n', 'my'],
   ['ပစ္စေကဗုဒ္ဓါ (paccekabuddha): 빳쩨카붓다', '(paccekabuddha): 빳쩨까붓다', 'my'],
+  ['해로운 마음(아쿠살라 짓, akusala-citta)으로', '해로운 마음(아꾸살라 찟따, akusala-citta)으로', 'my'],
+  ['해로운 마음(아꾸살라 찟따, akusala-citta)으로', '해로운 마음(아꾸살라 찟따, akusala-citta)으로', 'my'],
   ['열반(nibbāna)에 이른다', '열반(nibbāna)에 이른다', 'pi'],
 ];
 let bad = 0;
