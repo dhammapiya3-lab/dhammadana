@@ -296,12 +296,13 @@ function keyOf(h) {
 // 낱말마다 첫 음절 소리가 같으면(아쿠살라~아꾸살라, 짓~찟따) 규칙 음역으로 바꿈. 뜻으로 옮긴 말(불선·마음)은 첫 음절이 달라 그대로.
 const ROM = "A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ";
 const head1 = h => keyOf(String(h || '').slice(0, 1));
+const PEND = w => /[aāiīuūeoṃṁ]$/i.test(w);   // 빠알리 낱말 꼴(모음·ṃ 으로 끝남)만 — 'arahant'(아라한) 같은 영어식 꼴은 '아라한뜨'로 바꾸지 않음
 export function fixPali(t, text, lang, extra) {
   let s = String(t || '');
   // '한글, 로마자' · '한글 (로마자)' → '한글(로마자)' — 한글 낱말 수와 로마자 낱말 수가 같고 낱말마다 첫 음절 소리가 같을 때만
   s = s.replace(new RegExp('([가-힣]+(?: [가-힣]+)*)(\\s*[,，]\\s*| \\()([' + ROM + "' -]{3,60}?)(\\))?(?=[\\s.,;:!?)\\]]|$)", 'g'), (m, h, sep, r, close) => {
     if (sep.includes('(') && !close) return m;
-    const parts = r.trim().split(/[\s-]+/).filter(Boolean), ko = parts.map(w => PALI_LET.test(w) ? paliKo(w) : null);
+    const parts = r.trim().split(/[\s-]+/).filter(Boolean), ko = parts.map(w => PALI_LET.test(w) && PEND(w) ? paliKo(w) : null);
     if (!parts.length || ko.some(x => !x)) return m;
     const hs = h.split(' '); if (hs.length < parts.length) return m;
     const take = hs.slice(-parts.length); if (!take.every((x, i) => head1(x) === head1(ko[i]))) return m;
@@ -309,12 +310,12 @@ export function fixPali(t, text, lang, extra) {
   });
   // 용어 메모 '낱말 (로마자): 한글' — 한글이 음역이면(낱말마다 첫 음절 소리가 같으면) 규칙 음역으로
   s = s.replace(new RegExp('\\(([' + ROM + "' -]{3,60})\\)(\\s*[:：]\\s*)([가-힣]+(?: [가-힣]+)*)(?=\\s*(?:$|\\n|[(,;]))", 'gm'), (m, r, sep, h) => {
-    const parts = r.trim().split(/[\s-]+/).filter(Boolean), ko = parts.map(w => PALI_LET.test(w) ? paliKo(w) : null), hs = h.split(' ');
+    const parts = r.trim().split(/[\s-]+/).filter(Boolean), ko = parts.map(w => PALI_LET.test(w) && PEND(w) ? paliKo(w) : null), hs = h.split(' ');
     if (!parts.length || ko.some(x => !x) || hs.length !== parts.length || !hs.every((x, i) => head1(x) === head1(ko[i]))) return m;
     return '(' + r + ')' + sep + ko.join(' ');
   });
   const outWords = [];   // AI 답 속 괄호 안 로마자 낱말 (줄표 겹낱말은 낱말마다)
-  for (const m of s.matchAll(new RegExp('\\(([' + ROM + "' -]{3,60})\\)", 'g'))) for (const w of m[1].split(/[\s-]+/)) if (w.length >= 3 && PALI_LET.test(w)) outWords.push(w.toLowerCase());
+  for (const m of s.matchAll(new RegExp('\\(([' + ROM + "' -]{3,60})\\)", 'g'))) for (const w of m[1].split(/[\s-]+/)) if (w.length >= 3 && PALI_LET.test(w) && PEND(w)) outWords.push(w.toLowerCase());
   const words = paliWords(text, lang, [...(Array.isArray(extra) ? extra : []), ...outWords]);
   const wrong = new Map();   // 틀린 꼴 → 바른 꼴
   s = s.replace(/([가-힣]+(?: [가-힣]+)*)\(([A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ' -]{3,60})\)/g, (m, h, r) => {
@@ -326,7 +327,7 @@ export function fixPali(t, text, lang, extra) {
       if (last !== one && keyOf(last) === keyOf(one)) { wrong.set(last, one); return hs.slice(0, -1).concat(one).join(' ') + '(' + r + ')'; }
       return m;
     }
-    if (keyOf(take.join('')) !== keyOf(ko.join('')) && !take.every((x, i) => head1(x) === head1(ko[i]))) return m;
+    if (keyOf(take.join('')) !== keyOf(ko.join('')) && !(parts.every(PEND) && take.every((x, i) => head1(x) === head1(ko[i])))) return m;
     take.forEach((x, i) => { if (x !== ko[i] && x.length >= 2) wrong.set(x, ko[i]); });
     return hs.slice(0, -parts.length).concat(ko).join(' ') + '(' + r + ')';
   });

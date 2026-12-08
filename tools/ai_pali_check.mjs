@@ -7,8 +7,10 @@ const CASES = [
   ['고타마(Gotama) 붓다와 사리풋타(Sāriputta)', '고따마(Gotama) 붓다와 사리뿟따(Sāriputta)', 'en'],
   ['위빠사나 (vipassanā) 수행', '위빳사나(vipassanā) 수행', 'en'],
   ['불선(akusala)한 마음(citta)', '불선(akusala)한 마음(citta)', 'my'],
+  ['အရဟတော (arahant): 아라한', '(arahant): 아라한\n', 'my'],
+  ['ပစ္စေကဗုဒ္ဓါ (paccekabuddha): 빳쩨카붓다', '(paccekabuddha): 빳쩨까붓다', 'my'],
   ['열반(nibbāna)에 이른다', '열반(nibbāna)에 이른다', 'pi'],
 ];
 let bad = 0;
-for (const [inp, want, lang] of CASES) { const got = fixPali(inp, '', lang, []); if (!got.includes(want)) { bad++; console.log('✗', inp, '→', got, '(기대:', want + ')'); } }
+for (const [inp, want, lang] of CASES) { const got = fixPali(inp + '\n', '', lang, []); if (!got.includes(want)) { bad++; console.log('✗', inp, '→', got, '(기대:', want + ')'); } }
 console.log(bad ? `${bad}곳 실패` : `모두 통과 (${CASES.length})`); process.exit(bad ? 1 : 0);
