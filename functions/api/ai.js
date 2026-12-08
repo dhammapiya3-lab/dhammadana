@@ -178,12 +178,12 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
         if (o.uploaded && String(o.uploaded.toISOString ? o.uploaded.toISOString() : o.uploaded) > b.at) b.at = o.uploaded.toISOString ? o.uploaded.toISOString() : String(o.uploaded);
         if (m[2] === 'tr') { const ids = Object.values(ix).slice(0, Math.max(0, 900 - reads)); reads += ids.length; if (ids.length < Object.keys(ix).length) b.part = 1;
           (await Promise.all(ids.map(id => cacheGet(env, CACHE_P + id + '.json')))).forEach(c => { if (!c) return; if (c.off) b.off++; else if (!c.ok) b.un++; }); } }
-      cursor = r.truncated ? r.cursor : null; } while (cursor);
-    cursor = null;
+      cursor = r.truncated ? r.cursor : undefined; } while (cursor);
+    cursor = undefined;
     do { const r = await env.PAPER.list({ prefix: TERM_P, cursor, limit: 1000 });
       for (const o of r.objects) { const m = o.key.slice(TERM_P.length).match(/^([A-Z]{1,4}-\d{1,5})\./); if (!m) continue; const f = await cacheGet(env, o.key);
         const b = out[m[1]] = out[m[1]] || { tr: {}, gr: {}, un: 0, off: 0, alt: 0, at: '' }; b.alt += Object.values((f && f.t) || {}).filter(e => e.alt && Object.keys(e.alt).length).length; }
-      cursor = r.truncated ? r.cursor : null; } while (cursor);
+      cursor = r.truncated ? r.cursor : undefined; } while (cursor);
     return J({ books: out });
   } catch (e) { return J({ error: '책 목록 오류: ' + (e && e.message || e) }, 500); }
   if (q.termset) {   // 운영자가 번역어를 정함 (운영자 요청, 2026-12-08 '번역어가 어긋난 건 나한테 물어줘') — 정한 번역어로, 엇갈림 기록은 비움
