@@ -86,6 +86,22 @@
       "rank": 355
     },
     {
+      "id": "saddhammasara",
+      "name": "삿담마사라 스님",
+      "roman": "Bhikkhu Saddhammasāra",
+      "aliases": [
+        "빅쿠 삿담마사라",
+        "삿담마사라"
+      ],
+      "country": [
+        "한국"
+      ],
+      "tradition": "paauk",
+      "bio": "",
+      "photo": "/uploads/teacher-saddhammasara.jpg",
+      "rank": 356
+    },
+    {
       "id": "alokadhammika",
       "name": "알로까담미까 스님",
       "roman": "Bhikkhu Ālokadhammika",
@@ -100,7 +116,7 @@
       "tradition": "paauk",
       "bio": "파욱국제승원의 밧단따 위말라(bhaddanta vimala) 사야도를 은사로 구족계(빅쿠계)를 수지. 파욱 사야도, 위말라 사야도, 우 꼬위다(kovida) 반떼, 우 레와따 반떼를 스승으로 사마타·위빠사나 수행 및 계율을 공부했다.",
       "photo": "/uploads/teacher-alokadhammika-v2.jpg",
-      "rank": 356
+      "rank": 357
     },
     {
       "id": "nandamala",
@@ -550,8 +566,8 @@
       "roman": "Sayadaw U Revata",
       "aliases": [],
       "tradition": "paauk",
-      "bio": "",
-      "photo": "",
+      "bio": "우 레와따 사야도는 1971년 미얀마 몰라먀인에서 태어났다. 1994년 양곤대학교에서 학사 학위를 받았고, 이후 5년 동안 혼자 컴퓨터 기술을 가르쳤다. 1999년 파욱 또야에서 파욱 사야도이신 우 아찐나 큰스님을 은사로 모시고 테라와다 빅쿠가 되었다. 빠알리 삼장과 주석서를 공부했으며, 미얀마어·영어·태국어를 한다.\n\n스님은 파욱 사야도와 사야도 우 찟따라, 사야도 우 실라의 지도를 받으며 수행했다. 2002년부터는 출가자와 재가자, 미얀마 사람과 외국인 가리지 않고 수행자들에게 명상을 가르치기 시작했다. 지금은 파욱 사야도의 보조 지도 스승으로서 미얀마와 해외에서 온 수행자들을 가르친다. 또한 수행을 잘 성취한 사람들이 직접 명상을 지도할 수 있도록 길러 내는 일을 맡고 있다.\n\n스님은 뛰어난 수행자이자 스승이다. 미얀마는 물론 해외에서도 널리 가르쳤다. 중국, 인도네시아, 한국, 미국, 라트비아, 말레이시아, 싱가포르, 대만, 태국, 베트남에서 집중수행을 이끌었다. 미얀마어로 책 네 권을 썼는데, 그중 세 권은 파욱 사야도와 함께 썼다.\n\n스님의 가르침과 법문은 영어로 묶여 여러 권의 책으로 나왔다. 『깨어나라, 세상이여!(Awaken, O World!)』(2006), 『내면의 규율(The Discipline Within)』(2008), 『짐을 진 자들(Bearers of the Burden)』(2011), 『자기 견해에서 비롯된 기대(Expectation Derived from One's Own Points of View)』(2015), 『자신을 찾아가는 여정(A Journey of Self-Discovery)』(2015), 『모든 부처님께서 가르치신 진리(The Truth Taught by All the Buddhas)』(2016)가 그것이다. 이 책들은 한국어, 인도네시아어, 태국어, 베트남어, 중국어로 번역되었다.",
+      "photo": "/uploads/teacher-revata.jpg",
       "rank": 150
     },
     {
@@ -601,6 +617,24 @@
       "bio": "",
       "photo": "",
       "rank": 70
+    },
+    {
+      "id": "rastrapal",
+      "name": "라스뜨라빨 스님",
+      "roman": "Rastrapal Mahāthera",
+      "aliases": [
+        "Rastrapal Mahathera",
+        "Rastrapal",
+        "라스뜨라빨 큰스님",
+        "라스뜨라빨 마하테라"
+      ],
+      "country": [
+        "인도"
+      ],
+      "tradition": "mahasi",
+      "bio": "인도, 부다가야Bodh Gaya에 〈국제선원 International Meditation Center〉을 설립하여 선원장으로 있으면서 수행을 지도하였다. 2009년 입적.",
+      "photo": "",
+      "rank": 75
     },
     {
       "id": "vasava",
@@ -684,6 +718,25 @@
       "rank": 236
     },
     {
+      "id": "uottama",
+      "name": "우 옷따마 스님",
+      "roman": "U Ottama",
+      "aliases": [
+        "아신 옷따마",
+        "아신 옷따마 스님",
+        "우 옷따마",
+        "우 옷따마 사야도",
+        "Ashin Ottama"
+      ],
+      "country": [
+        "서양"
+      ],
+      "tradition": "myanmar-etc",
+      "rank": 237,
+      "bio": "아신 옷따마는 1947년 체코슬로바키아에서 태어났으며 성년 이후에는 주로 스위스에서 생활하였다. 그는 1970년부터 붓다의 가르침에 따라 수행하고 있고, 1992년 미얀마에서 비구계를 받았다. 현재 부처님 가르침을 전하는 데 많은 시간을 보내고 있다.",
+      "photo": ""
+    },
+    {
       "id": "jungmyeong",
       "name": "정명 스님",
       "roman": "",
@@ -699,7 +752,7 @@
         "http://www.jungmyeong.com/"
       ],
       "photo": "",
-      "rank": 357
+      "rank": 358
     },
     {
       "id": "chanmyay",

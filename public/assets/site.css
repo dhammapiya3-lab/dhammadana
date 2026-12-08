@@ -1734,7 +1734,10 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 #aiPanel .ai-wait{color:var(--ink-soft)}
 #aiPanel .ai-err{color:#b3261e;font-weight:600}
 #aiPanel .ai-who{font-size:13.5px;margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--line,#ccc)}
+#aiPanel .ai-cache{font-size:13px;margin:4px 0 0;color:var(--muted,#555)}
+#aiPanel .ai-fb{font-size:13.5px;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}#aiPanel .ai-fb button{font-size:13.5px;padding:4px 10px;border:1px solid var(--line,#ccc);border-radius:16px;background:var(--bg2,#f7f7f7);cursor:pointer}#aiPanel .ai-fbn{flex-basis:100%;display:flex;flex-direction:column;gap:6px}#aiPanel .ai-fbn textarea{width:100%;box-sizing:border-box;font:inherit}
 #aiPanel .ai-kbad{font-size:12.5px;color:var(--ink-soft);margin:4px 0 0}
+#aiPanel .ai-kwarn{font-size:13px;color:#a3261b;margin:6px 0 0}
 #aiPanel .ai-meta{font-size:12px;color:var(--ink-soft);margin-top:6px}
 #aiPanel .ai-bar,#aiPanel .ai-kb{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
 #aiPanel .ai-bar button,#aiPanel .ai-kb button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:6px 10px;font-size:13px;cursor:pointer}
@@ -1768,9 +1771,22 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .course-card{display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none}
 .course-card:hover,.course-card:focus-visible{border-color:var(--robe)}
 .cc-step{display:inline-block;align-self:flex-start;font-size:12.5px;padding:2px 9px;border-radius:6px;background:var(--robe-soft);color:var(--robe);font-family:var(--sans);font-weight:500;vertical-align:middle}
-.cc-name{font-family:var(--serif);font-size:18px;font-weight:600;margin-top:4px}
+.cc-name{font-family:var(--serif);font-size:18px;font-weight:600;margin-top:4px;word-break:keep-all}
 .cc-who{font-size:13.5px;color:var(--ink-soft)}
 @media (max-width:760px){.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 첫 화면 주제별 코스 — 돌아가며 보이기 (운영자 요청, 2026-12-08) */
+.topic-home{padding-top:6px}
+.cc-topic{background:var(--paper-2);color:var(--ink-soft)}
+.tr-list>li.tr-off{display:none}
+.tr-list>li.tr-in{animation:trIn .35s ease}
+@keyframes trIn{from{opacity:0;transform:translateX(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tr-list>li.tr-in{animation:none}}
+.tr-ctl{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;font-family:var(--sans)}
+.tr-ctl[hidden]{display:none}
+.tr-btn{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-size:18px;line-height:1;cursor:pointer;touch-action:manipulation}
+.tr-btn:hover,.tr-btn:focus-visible{border-color:var(--robe);color:var(--robe)}
+.tr-pause{font-size:12px;letter-spacing:-1px}
+.tr-pg{min-width:44px;text-align:center;font-size:14px;color:var(--ink-soft)}
 .course-hint{margin-top:14px}
 .course-hint a{display:inline-block;padding:8px 14px;border-radius:10px;background:var(--robe-soft);color:var(--robe);font-size:15px;text-decoration:none}
 .course-hint a:hover{text-decoration:underline}
@@ -1813,3 +1829,27 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 /* 문답 표시 '문∥'·'답∥'·'요점 ∥' — 본문 글꼴에서 ∥ 가 비스듬히(⫽) 보여 곧은 두 줄로 그림, 글자는 그대로(복사·찾기는 ∥) (운영자 요청, 2026-12-06 — DL-0056·0048) */
 .dbar{display:inline-block;position:relative;width:.3em;height:.82em;margin:0 .14em 0 .1em;border-left:.09em solid currentColor;border-right:.09em solid currentColor;vertical-align:-.06em;opacity:.75}
 .dbar>span{position:absolute;inset:0;color:transparent;overflow:hidden;line-height:1}
+/* 원서 대조 빠르게 — 화면 밖의 원서 상자·문장 줄은 보일 때 배치 (운영자 알림 '원서 대조에서 반응이 느려짐', 2026-12-07)
+   장을 열 때 원서 줄 수천 개를 한 번에 배치하느라 느린 휴대폰에서 1초 넘게 멈추던 것. 높이는 한 번 그린 뒤 기억(auto). */
+.reflow.par-on .ps,.reflow.par1 .par-or{content-visibility:auto;contain-intrinsic-size:auto 160px}
+/* 다른 기기에서 읽던 곳 알림 (2026-12-07) */
+.pos-offer{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);z-index:9999;background:var(--paper,#fff);color:inherit;border:1px solid var(--line,#ccc);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.18);padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:calc(100vw - 24px);font-size:15px}
+.pos-offer[hidden]{display:none}
+
+/* 사이트 안 링크를 누르면 바로 보이는 '넘어가는 중' 막대 (운영자 알림 2026-12-07) */
+#navBusy{position:fixed;left:0;top:0;height:3px;width:0;z-index:2147483000;pointer-events:none;background:var(--robe);opacity:0}
+html.nav-busy #navBusy{opacity:1;animation:navBusy 8s cubic-bezier(.08,.6,.2,1) forwards}
+@keyframes navBusy{0%{width:0}8%{width:35%}40%{width:70%}100%{width:92%}}
+html.nav-busy, html.nav-busy a{cursor:progress}
+@media (prefers-reduced-motion: reduce){html.nav-busy #navBusy{animation:none;width:100%}}
+
+/* 읽기 화면 '찾은 말을 표시하고 있습니다' 띠 — 위 메뉴에 가리지 않게: 메뉴가 숨으면 맨 위, 메뉴가 보이면 메뉴 바로 아래 (운영자 요청, 2026-12-08) */
+.reader .hl-bar{position:absolute;left:0;right:0;top:0;z-index:5;border-radius:0;box-shadow:0 2px 8px rgba(0,0,0,.08);transition:top .22s ease;justify-content:center}
+.reader:not(.chrome-off) .hl-bar{top:var(--rtop,56px)}
+.reader .hl-bar button{font-size:13.5px;padding:4px 14px}
+.reader.has-hl .r-body{padding-top:68px}
+
+/* 첫 화면 추천 코스 제목 — 휴대폰에서 '관심 주제로 골라 읽기' 한 줄, '— 주제별 코스' 다음 줄 (운영자 요청 2026-12-08) */
+.courses-home .section-head h2 .h-main,.courses-home .section-head h2 .h-sub{white-space:nowrap}
+.courses-home .section-head .more{white-space:nowrap}
+@media (max-width:600px){.courses-home .section-head{align-items:last baseline}.courses-home .section-head h2{line-height:1.35}.courses-home .section-head h2 .h-sub{display:block;margin-top:2px}}

@@ -8,6 +8,8 @@
   "teacher": "tejaniya",
   "co_teachers": [],
   "country": [],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "amumaldeul",
   "press": true,
   "provider_chip": false,
@@ -20,6 +22,7 @@
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=360212496"
     }
   ],
+  "videos": [],
   "book_type": "법문집",
   "original_title": "",
   "original_language": [
@@ -103,7 +106,7 @@
         {
           "file": "epub",
           "url": "https://blog.naver.com/k3a3n3g3/222720005809",
-          "checked": "2026년 11월 8일",
+          "checked": "2026년 12월 8일",
           "archive": ""
         }
       ],

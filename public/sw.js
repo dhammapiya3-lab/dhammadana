@@ -8,6 +8,8 @@ self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(CORE.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
+  // 페이지를 열 때 서비스 워커가 깨어나는 동안 기다리지 않도록, 그 사이에 페이지 받기를 먼저 시작함 (운영자 알림 2026-12-07 '눌러도 바로 안 넘어감')
+  if (self.registration.navigationPreload) e.waitUntil(self.registration.navigationPreload.enable().catch(() => {}));
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('dd-offline-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 
@@ -37,17 +39,30 @@ self.addEventListener('fetch', e => {
     e.respondWith(caches.open(CACHE).then(async c => (await c.match(keyOf(url))) || fetch(req).then(r => { if (r.ok) c.put(keyOf(url), r.clone()); return r; })));
     return;
   }
+  const nav = req.mode === 'navigate';
   e.respondWith((async () => {
-    const c = await caches.open(CACHE), key = keyOf(url);
+    const key = keyOf(url), cP = caches.open(CACHE);
+    // 새 내용을 먼저 받되, 화면 이동은 인터넷이 느리면(3초) 저장해 둔 페이지를 먼저 보여 주고 받은 것은 저장만 해 둠 (다음에 열 때 새것)
+    const net = (async () => {
+      const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), nav ? 15000 : 6000);
+      try {
+        const r = (nav && await e.preloadResponse) || await fetch(req, { signal: ctl.signal });
+        if (r && r.ok && (r.type === 'basic' || r.type === 'default')) { const cl = r.clone(); cP.then(c => c.put(key, cl)).catch(() => {}); }
+        return r;
+      } finally { clearTimeout(to); }
+    })();
+    e.waitUntil(net.catch(() => {}));
+    const cached = async () => { const c = await cP; return (await c.match(key)) || (await c.match(key, { ignoreSearch: true })); };
     try {
-      const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 6000);
-      const r = await fetch(req, { signal: ctl.signal }); clearTimeout(to);
-      if (r.ok && (r.type === 'basic' || r.type === 'default')) c.put(key, r.clone());
-      return r;
+      if (!nav) return await net;
+      const slow = new Promise(res => setTimeout(() => res('slow'), 3000));
+      const first = await Promise.race([net, slow]);
+      if (first !== 'slow') return first;
+      const hit = await cached(); if (hit) return hit;
+      return await net;
     } catch (err) {
-      const hit = await c.match(key) || await c.match(key, { ignoreSearch: true });
-      if (hit) return hit;
-      if (req.mode === 'navigate') return (await c.match(location.origin + '/offline.html')) || Response.error();
+      const hit = await cached(); if (hit) return hit;
+      if (nav) return (await (await cP).match(location.origin + '/offline.html')) || Response.error();
       return Response.error();
     }
   })());

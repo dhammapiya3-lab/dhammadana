@@ -11,6 +11,9 @@
 - 한글 파일 문단(엔터) 하나 = 인쇄 줄 하나. 빈 문단(빈칸·U+00A0 뿐인 문단 포함)에서 연을 나누고, 한 연의 줄들은
   사이트 문단 하나 안의 줄 바꿈으로. 연은 시작한 쪽에 둠.
 - 맨 앞 '물 위에 떠있는 공처럼(개정판/2009)'(차례 위에 함께 인쇄된 책 제목)은 넣지 않음(지침 — 맨 앞 책 제목은 뺌).
+- 머리말: 원고에 머리말 글이 없어 운영자가 준 글(tools/dl0060/preface.txt — 글자 그대로, 끝 서명만 '>> ' 오른쪽 맞춤)을
+  차례와 본문 사이 이름 없는 쪽 하나로 넣음 (운영자 요청, 2026-12-07). 그 다음 쪽에 인용 글(tools/dl0060/epigraph.txt — 운영자가 준 글,
+  '―본문 중에서'는 '>> ' 오른쪽 맞춤)을 이름 없는 쪽 하나로 — '본문' 장은 이 쪽부터.
 - 장: 차례(%% 한 화면, 쪽 번호가 인쇄되지 않아 줄마다 글 그대로 — 단계 표시 없음) · 본문(글 192편 가운데 본문에 있는 182편,
   'N. 제목' 굵은 줄은 '## ' 소제목 + 읽기 목차 아랫단계). 본문 장 이름 '본문'은 일반 이름(인쇄된 장 제목이 없음).
 - 굵게: 한글 파일에서 굵은 글은 책 제목·'차례'·글 제목뿐 — 모두 '## ' 이거나 뺀 것이라 ** 표시 없음.
@@ -92,6 +95,19 @@ TOC_FIX = {'92. 잘못된 것': '92. 잘못', '104. 맞춤': '104. 눈 맞춤',
 TITLE = '물 위에 떠있는 공처럼(개정판/2009)'
 assert clean(P[0]['t']) == TITLE
 heads, toc_rows = [], []
+def add_supplement(n):
+    """보충 한글 파일(hwp5txt)의 141~150편: 제목 줄 = '## ', 빈 줄로 연을 나눔."""
+    txt = open(os.path.join(REPO, 'tools/dl0060/supplement.txt'), encoding='utf-8').read()
+    st = []
+    def fl():
+        if st: add(n, '\n'.join(st)); st.clear()
+    for ln in txt.split('\n'):
+        t = clean(ln)
+        if not t: fl(); continue
+        if re.match(r'1(4[1-9]|50)\. ', t) and not st:
+            add(n, '## ' + t, 'sub'); continue
+        st.append(t)
+    fl()
 i, stanza, sp = 1, [], None
 def flush():
     global stanza
@@ -107,14 +123,25 @@ while i < len(P):
     if q['bold']:                        # 글 제목
         assert re.match(r'\d+\. ', pt), (i, pt)
         flush()
+        if pt.startswith('151. '):         # 141~150 — 원고에 빠져 운영자가 준 보충 한글 파일에서 (2026-12-07, tools/dl0060/supplement.txt)
+            add_supplement(n)
         if toc_rows:
             add(1, '%% ' + '\n'.join(toc_rows)); toc_rows = []
-        if not heads:
-            chapters.append(('본문', n, len(pages.get(n, [])), None))
         add(n, '## ' + pt, 'sub'); heads.append(pt); i += 1; continue
     if not stanza: sp = n
     stanza.append(pt); i += 1
 flush()
+
+# 머리말 — 원고(한글 파일·PDF)에 없어 운영자가 채팅으로 준 글 그대로 (2026-12-07, tools/dl0060/preface.txt)
+PRE = os.path.join(REPO, 'tools/dl0060/preface.txt')
+pre = [x.strip() for x in open(PRE, encoding='utf-8').read().split('\n\n') if x.strip()]
+for k, x in enumerate(pre):
+    add(6.5, x, 'ch' if k == 0 else None, '머리말')
+# 머리말 다음 쪽의 인용 글(본문 31편에서 뽑은 글) — 운영자가 준 글 그대로 (2026-12-07, tools/dl0060/epigraph.txt)
+EPI = os.path.join(REPO, 'tools/dl0060/epigraph.txt')
+epi = [x.strip() for x in open(EPI, encoding='utf-8').read().split('\n\n') if x.strip()]
+for k, x in enumerate(epi):
+    add(6.7, x, 'ch' if k == 0 else None, '본문')
 
 order = [n for n in sorted(pages) if pages[n]]
 idx = {k: j for j, k in enumerate(order)}

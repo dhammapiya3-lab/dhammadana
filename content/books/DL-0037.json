@@ -10,6 +10,8 @@
   "country": [
     "서양"
   ],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "calmvoice",
   "press": false,
   "provider_chip": false,
@@ -22,6 +24,7 @@
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=190670&start=pcsearch_auto"
     }
   ],
+  "videos": [],
   "book_type": "",
   "original_title": "The Life of Sāriputta : The Marshal of the Dhamma",
   "original_language": [
@@ -42,8 +45,10 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
       "url": "orig/DL-0037/DL-0037_원서_영어.pdf",
+      "site": "",
       "sources": [
         "https://static.sariputta.com/pdf/tipitaka/1154/wh090_nyanaponika_the-life-of-sariiputta.pdf"
       ]
@@ -51,8 +56,9 @@
   ],
   "braille": [
     {
-      "note": "",
       "format": "BRF",
+      "inner": "",
+      "files": null,
       "mode": "file",
       "url": "braille/DL-0037/DL-0037_점자.brf",
       "site": "",
@@ -62,11 +68,10 @@
       "collection": "점자도서관에 의뢰해 제작",
       "made": "2025년 8월",
       "updated": "2026-11-26",
-      "inner": "",
-      "files": ""
+      "note": ""
     }
   ],
-  "series": "",
+  "series": "법륜 14",
   "main": [
     "테라와다 불교사"
   ],
@@ -162,10 +167,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0037/DL-0037_2판6쇄.pdf"
+        "url": "pdf/DL-0037/DL-0037_2판6쇄.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",

@@ -1,0 +1,180 @@
+{
+  "id": "DL-0063",
+  "title": "업-재생-윤회의 가르침",
+  "subtitle": "",
+  "cover": "/uploads/20261208_055949.png",
+  "byline": "아신 옷따마 지음",
+  "translator": "홍윤선 옮김",
+  "teacher": "uottama",
+  "co_teachers": [],
+  "country": [
+    "서양"
+  ],
+  "trad_set": [
+    "myanmar-etc"
+  ],
+  "trad_none": false,
+  "provider": "calmvoice",
+  "press": false,
+  "provider_chip": false,
+  "partner_chips": [],
+  "paper": "",
+  "paper_url": "",
+  "stores": [
+    {
+      "name": "",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=332305297"
+    }
+  ],
+  "videos": [],
+  "book_type": "법문집",
+  "original_title": "The Message in the Teachings of • Kamma • Rebirth • Samsara A Gateway to Deeper Understanding",
+  "original_language": [
+    "영어"
+  ],
+  "content_languages": [],
+  "original_source": "The Wheel Publication No.425/427 Buddhist Publication Society Kandy, Sri Lanka, 1982",
+  "parallel_editions": [],
+  "originals": [],
+  "braille": [],
+  "series": "법륜 25",
+  "main": [],
+  "topics": [
+    "업과 윤회"
+  ],
+  "description": "이 글은 업-재생-윤회라는 세 가지 주제를 상좌부불교의 논장을 기본으로하여 설명했다. 이는 우리 삶이 '당면한 현실'이 왜 그런지 의문을 제기하고 진지하게 탐구하고자 하는 분들에게 인간 존재의 본성과 고난에 대해 철저하게 보는 또 한 번의 계기를 마련해드리기 위한 것이다.",
+  "author_intro": "아신 옷따마 \n\n아신 옷따마는 1947년 체코슬로바키아에서 태어났으며 성년 이후에는 주로 스위스에서 생활하였다. 그는 1970년부터 붓다의 가르침에 따라 수행 하고 있고, 1992년 미얀마에서 비구계를 받았다. 현재 부처님 가르침을 전하는 데 많은 시간을 보내고 있다",
+  "translator_intro": "",
+  "translator_intro_title": "",
+  "contents": "시작하며 07\n용어 설명 10\n업-재생-윤회를 왜 알아야 하는가 16\n\n1. 업 22\n\n  물리학과의 유사성  23\n  물은 바다를 향하여  25\n  ‘고집스런 할머니’의 요리  28\n  선과 불선 32\n  몇 가지 예 34\n  추레한 승객  40\n  있는 그대로 보려면  42\n  사과나무에 바나나가 열리랴  44\n  담마의 체험 교실  51\n  업으로 가득 찬 배낭?  57\n\n2. 재생 61\n  예행연습  62\n  이 ‘나’란 무엇인가? 64\n  진정한 ‘고’ 69\n  ‘나’라고 할 것이 없다  74\n  미시적으로 본 재생  76\n  누렇게 바랜 사진  79\n\n3. 윤회 88\n  인간은 어디까지 체험할 수 있나  91\n  물질은 단단한가  99\n  ‘대경’이 실재하는﻿가  109\n  윤회의 감옥  113\n\n4. 덧붙이는 말 117\n  비슷해 보이는 산봉우리들 121\n\n저자 소개 127",
+  "editions": [
+    {
+      "label": "초판 1쇄",
+      "label_display": "",
+      "current": false,
+      "public": false,
+      "page_count": 126,
+      "published": "2023년 12월 28일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "979-11-91224-13-9",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [],
+      "collection": "",
+      "collected": "",
+      "permission_status": "",
+      "notice": "",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    },
+    {
+      "label": "초판 4쇄",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 136,
+      "published": "2026년 8월 10일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "979-11-91224-13-9",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "file",
+        "url": "pdf/DL-0063/DL-0063_초판4쇄.pdf",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "http://www.calmvoice.org/book/view.asp?idx=113&cate=1",
+          "checked": "2026년 12월 8일",
+          "archive": ""
+        }
+      ],
+      "collection": "고요한소리 홈페이지",
+      "collected": "",
+      "permission_status": "confirmed",
+      "notice": "법보시 게시를 허락해주신 고요한소리에 감사드립니다.",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    }
+  ],
+  "audiobook": null,
+  "license": "CC BY-NC-ND",
+  "added": "2026-12-08",
+  "order": null,
+  "hidden": false,
+  "no_copy": false,
+  "hide_update": false
+}

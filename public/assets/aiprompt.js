@@ -9,6 +9,8 @@
 export const AI_MODELS = ['gemini-3.6-flash', 'gemini-flash-latest', 'gemini-3.5-flash', 'gemini-2.5-flash', 'gemini-3.5-flash-lite'];
 // 생각 단계: 가장 낮은 것부터, 모델이 받지 않으면(400) 다음 것으로, 끝(null)은 설정을 빼고 보냄
 export const AI_THINK = ['minimal', 'low', null];
+// 'minimal' 을 받지 않는 모델은 처음부터 'low'(AI_THINK 의 1번)로 — 거절당하고 다시 묻느라 한 번 더 기다리던 것 (2026-12-07)
+export const AI_THINK_START = { 'gemini-flash-latest': 1 };
 export const AI_LIMIT = { text: 2500, ko: 2500, gloss: 6000, dpd: 9000, book: 200 };
 
 const cut = (s, n) => String(s || '').replace(/\u0000/g, '').slice(0, n);
@@ -37,6 +39,7 @@ const RULES = `당신은 테라와다불교 서적을 한국어로 옮기는 숙
 - 핵심 용어(이 표가 가장 우선): Buddha 부처님, Bhagavā 세존, Tathāgata 여래, ariya 성스러운(사람이면 성자), Dhamma 법(가르침), Saṅgha 승가, bhikkhu 비구, nibbāna 열반, kamma 업, vipāka 과보, kusala/akusala 유익한/해로운, puñña 공덕, dāna 보시, sīla 계, samādhi 삼매(수행 지침에서는 집중도 됨), paññā 지혜, sati 마음챙김(늘 이 말로 — '새김'·'알아차림' 쓰지 않음), sampajañña 분명한 앎, jhāna 선정, samatha 사마타, vipassanā 위빳사나, anicca 무상, dukkha 괴로움, anattā 무아, paṭicca samuppāda 연기, taṇhā 갈애, upādāna 취착, avijjā 무명, kilesa 번뇌, āsava 번뇌의 흐름, nīvaraṇa 장애, khandha 무더기, citta 마음, cetasika 마음부수, nāma/rūpa 정신/물질, vedanā 느낌, saññā 인식, saṅkhāra 형성, viññāṇa 의식, mettā 자애, karuṇā 연민, muditā 더불어 기뻐함, upekkhā 평온, pāramī 바라밀, sotāpanna 수다원, sakadāgāmī 사다함, anāgāmī 아나함, arahant 아라한, yogī 수행자, Sayadaw 사야도, Ajahn 아잔, ariyasacca 성스러운 진리, majjhimā paṭipadā 중도, pañcavaggiyā bhikkhū 다섯 비구, Isipatana 이시빠따나, migadāya 녹야원, sammāsambuddha 정등각자, abhiññā 최상의 지혜, sambodhi 바른 깨달음, upasama 고요함, bhāvanā 수행(닦음), ñāṇa 지혜(앎), ārammaṇa 대상.
 - 위 표에 없는 용어는 아래 [용어집]에 실린 출판사 번역어 가운데 문맥에 가장 맞는 것을 글자 그대로 씁니다(고치거나 섞지 않음).
 - 용어 메모에는 출처·출판사·단체 이름이나 '(기본 용어)' 같은 꼬리표를 쓰지 않습니다. '낱말: 번역어'만 적습니다.
+- 용어 메모의 '낱말'은 원문에 쓰인 글자 그대로 적습니다. 미얀마어 원문이면 미얀마 문자 그대로 쓰고(맞음: စိတ်ဆင်းရဲ: 정신적 괴로움), 빠알리에서 온 말이면 뒤 괄호에 빠알리 로마자를 덧붙입니다(맞음: ဒုက္ခ (dukkha): 괴로움). 미얀마어 낱말을 로마자로 옮겨 적지 않습니다(틀림: citsaiṅray, hnlūṅmsāhmu). 로마자로 쓰는 것은 빠알리 원어뿐입니다.
 - 빠알리 인명·지명·음역어는 아래 음역 규칙을 지킵니다. 영어·산스끄리뜨식 관습 표기(고타마·사리푸트라·카사파·사밧티·싯다르타·니르바나)를 쓰지 않습니다 — 관습 표기가 떠오르면 빠알리 원어 글자로 다시 옮깁니다.
   음역 규칙: k ㄲ, kh ㅋ, g·gh ㄱ / c ㅉ, ch ㅊ, j·jh ㅈ / ṭ·t ㄸ, ṭh·th ㅌ, ḍ·d·ḍh·dh ㄷ / p ㅃ, ph ㅍ, b·bh ㅂ / m ㅁ, n·ṇ ㄴ, ñ 냐·녀·뇨 / y 야·여·요 / r ㄹ / l·ḷ ㄹ(모음 사이는 앞 음절 받침 ㄹ + ㄹ) / v 와·위·웨(va 와, vi 위, ve 웨) / s ㅅ, h ㅎ / ṃ·ṁ 은 받침(뒤 자음에 따라 ㅇ·ㄴ·ㅁ, 끝이면 ㅇ). 겹자음은 앞 음절 받침으로(kk·kkh·gg·ggh ㄱ, tt·tth·ṭṭ·ṭṭh·dd·ddh·cc·cch·jj·jjh·ss ㅅ, pp·pph·bb·bbh ㅂ, ll ㄹ, mm ㅁ, nn·ṇṇ·ññ ㄴ). s 는 늘 ㅅ — ㅆ 을 쓰지 않습니다(쏘·싸 아님). 장모음(ā ī ū)은 늘이지 않고, 모음은 a 아, i 이, u 우, e 에, o 오 그대로입니다 — 겹모음(ㅞ·ㅙ·ㅝ·ㅟ)은 v 를 옮길 때(와·위·웨)만 쓰고 r·l·다른 자음 뒤에 붙이지 않습니다(re 레 — 뤠 아님, le 레, ro 로). v 는 늘 와·위·웨이며 ㅂ·ㅃ 으로 적지 않습니다(바·비·베 아님).
   보기: Gotama 고따마(고타마 아님), Sāriputta 사리뿟따, Moggallāna 목갈라나, Kassapa 깟사빠, Sāvatthī 사왓티, Rājagaha 라자가하, Siddhattha 싯닷타, Ānanda 아난다, Koṇḍañña 꼰단냐, Vesālī 웨살리, Isipatana 이시빠따나, Uruvelā 우루웰라, Revata 레와따(뤠바따·레바따 아님), Devadatta 데와닷따, Vāseṭṭha 와셋타, Vessantara 웻산따라, Vipassī 위빳시, Kosala 꼬살라, bhikkhave 빅카웨(비구들이여). k 는 낱말 첫머리에서도 늘 ㄲ 입니다(kumāra 꾸마라, Kosambī 꼬삼비, Kapilavatthu 까삘라왓투 — 쿠·코·카 아님).
@@ -50,7 +53,7 @@ const OUT_TR = `### 번역
 (고른 원문 전체의 한국어 번역. 원문의 문단 나눔을 따름)
 
 ### 용어 메모
-(교리 용어와 번역어, [확인 필요] 항목만 짧게 '낱말: 번역어' 목록으로 — 출처·출판사 이름은 쓰지 않음. 없으면 '없음')`;
+(교리 용어와 번역어, [확인 필요] 항목만 짧게 '낱말: 번역어' 목록으로 — 낱말은 원문 글자 그대로(미얀마어는 미얀마 문자), 출처·출판사 이름은 쓰지 않음. 없으면 '없음')`;
 
 const OUT_GR = `### 번역
 (고른 원문 전체의 한국어 번역)
@@ -66,7 +69,7 @@ const OUT_GR = `### 번역
 (주어·서술어·꾸밈 관계를 몇 줄로 — 번역에서 어순을 어떻게 바꾸었는지)
 
 ### 용어 메모
-(교리 용어와 번역어, [확인 필요] 항목을 '낱말: 번역어'로 — 출처·출판사 이름은 쓰지 않음. 없으면 '없음')`;
+(교리 용어와 번역어, [확인 필요] 항목을 '낱말: 번역어'로 — 낱말은 원문 글자 그대로(미얀마어는 미얀마 문자), 출처·출판사 이름은 쓰지 않음. 없으면 '없음')`;
 
 // 입력: { mode: 'tr'|'gr', text, lang(아는 경우 'en'|'my'|'pi'…), book, ko(이 책의 한국어 번역 — 참고), gloss(용어집 줄들), dpd(사전 자료) }
 // 미얀마어 낱말 풀이 (2026-12-05 시험 번역: 예비 모델이 ခုနစ်နှစ်(일곱 살)을 16·21살로, ရဟန်းပြု(출가)를 '아라한이 되다'로 옮김)
@@ -81,6 +84,7 @@ export function buildPrompt(q) {
   const parts = [];
   if (q.book) parts.push(`[책] ${cut(q.book, AI_LIMIT.book)}`);
   parts.push(`[원문 언어] ${LN[q.lang] || '자동 판별 (영어·빠알리어·미얀마어 등)'}`);
+  if (/[\u1000-\u109F]/.test(String(q.text || ''))) parts.push('[미얀마어 원문 주의] 용어 메모·문법 분석의 낱말은 미얀마 문자 그대로 적습니다(로마자로 옮겨 적지 않음 — 로마자는 빠알리 원어 괄호에만).');
   if (q.ko) parts.push(`[이 책의 한국어 번역 — 같은 자리의 기존 번역, 참고만]\n${cut(q.ko, AI_LIMIT.ko)}\n(기존 번역을 베끼지 말고 고른 원문을 새로 정확히 옮깁니다. 기존 번역과 뜻이 다르게 읽히는 곳이 있으면 용어 메모에 짧게 적습니다.)`);
   if (q.gloss) parts.push(`[용어집 — 빠알리 용어 출판사 번역어]\n${cut(q.gloss, AI_LIMIT.gloss)}`);
   if (mode === 'gr' && q.dpd) parts.push(`[DPD 사전 자료 — Digital Pāḷi Dictionary]\n${cut(q.dpd, AI_LIMIT.dpd)}`);

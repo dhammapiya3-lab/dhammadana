@@ -1,0 +1,182 @@
+{
+  "id": "DL-0064",
+  "title": "거룩한 마음가짐",
+  "subtitle": "사무량심",
+  "cover": "/uploads/20261208_062356.png",
+  "byline": "냐나뽀니까 스님 지음",
+  "translator": "강대자행 옮김",
+  "teacher": "nyanaponika",
+  "co_teachers": [],
+  "country": [
+    "서양"
+  ],
+  "trad_set": [
+    "srilanka-etc"
+  ],
+  "trad_none": false,
+  "provider": "calmvoice",
+  "press": false,
+  "provider_chip": false,
+  "partner_chips": [],
+  "paper": "",
+  "paper_url": "",
+  "stores": [
+    {
+      "name": "",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=259460017"
+    }
+  ],
+  "videos": [],
+  "book_type": "법문집",
+  "original_title": "",
+  "original_language": [
+    "영어"
+  ],
+  "content_languages": [],
+  "original_source": "The Four Sublime States (Brahma Vihāra) Contemplations on Love, Compassion, Sympathetic Joy, and Equanimity",
+  "parallel_editions": [],
+  "originals": [],
+  "braille": [],
+  "series": "보리수잎 5",
+  "main": [],
+  "topics": [
+    "사마타",
+    "자애·사무량심",
+    "수행을 돕는 법들"
+  ],
+  "description": "",
+  "author_intro": "",
+  "translator_intro": "사랑함, 더불어 아파함, 더불어 기뻐함 평온한 마음가짐을 지님으로써 거룩하고 신성한 주체에 머물게 되는 수행법, 이 수행의 궁극에는 훌륭하고 고결한 인품이 개발되면서 청정한 해탈의 삶을 살 수 있게 된다. 냐나뽀니까 스님의 사무량심 해설서",
+  "translator_intro_title": "",
+  "contents": "․들어가는 말  6\n․경전에 나오는 기본 글귀  24\n․네 가지 거룩한 마음가짐  27\n  Ⅰ 자애[慈]  27\n  Ⅱ 연민[悲]  34\n  Ⅲ 더불어 기뻐함[喜]  41\n  Ⅳ 평온[捨]  47\n․네 가지 거룩한 마음가짐의 상호연관성  61",
+  "editions": [
+    {
+      "label": "초판 1쇄",
+      "label_display": "",
+      "current": false,
+      "public": false,
+      "page_count": 80,
+      "published": "1987년 11월 5일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "978-89-85186-05-6",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [],
+      "collection": "",
+      "collected": "",
+      "permission_status": "",
+      "notice": "",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    },
+    {
+      "label": "2판 4쇄",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 84,
+      "published": "2024년 2월 25일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "978-89-85186-05-6",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "file",
+        "url": "pdf/DL-0064/DL-0064_2판4쇄.pdf",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "http://www.calmvoice.org/book/view.asp?idx=31&cate=2",
+          "checked": "2026년 12월 8일",
+          "archive": ""
+        }
+      ],
+      "collection": "고요한소리 홈페이지",
+      "collected": "",
+      "permission_status": "confirmed",
+      "notice": "법보시 게시를 허락해주신 고요한소리에 감사드립니다.",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    }
+  ],
+  "audiobook": null,
+  "license": "CC BY-NC-ND",
+  "added": "2026-12-08",
+  "order": null,
+  "hidden": false,
+  "no_copy": false,
+  "hide_update": false
+}

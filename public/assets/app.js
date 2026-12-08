@@ -116,9 +116,42 @@ function initPage() {
   if (p === 'book') initBook();
   if (p === 'members') initMembers();
   if (p === 'account') initAccount();
-  if (p === 'home') initSbNew();
+  if (p === 'home') { initSbNew(); initTopicRot(); }
   acctBtn();
   $$('[data-permit]').forEach(b => b.onclick = () => lightbox(b.dataset.permit, b.dataset.title));
+}
+
+/* ---------- 첫 화면 주제별 코스 돌아가며 보이기 (운영자 요청, 2026-12-08) ---------- */
+// 컴퓨터 4개·휴대폰(760px 아래) 2개씩. 코스가 그보다 많으면 ‹ › 단추와 5초마다 저절로 넘김 —
+// 마우스를 올리거나 커서가 칸 안에 있으면 쉬고, ❚❚ 로 멈춤(WCAG 2.2.2), 기기의 '움직임 줄이기'면 저절로 넘기지 않음
+function initTopicRot() {
+  const sec = $('#topicRot'); if (!sec) return;
+  const items = [...sec.querySelectorAll('.tr-list>li')], ctl = sec.querySelector('.tr-ctl'), pgEl = sec.querySelector('.tr-pg'), pauseB = sec.querySelector('.tr-pause');
+  const mq = matchMedia('(max-width:760px)'), calm = matchMedia('(prefers-reduced-motion:reduce)');
+  let per = 4, page = 0, timer = 0, stopped = calm.matches, hold = false;
+  const pages = () => Math.ceil(items.length / per);
+  const show = (anim) => {
+    const n = pages(); page = (page + n) % n;
+    // 마지막 쪽이 덜 차면 처음 코스로 채워 늘 per 개씩(예: 6개·4개씩 → 2쪽은 5·6·1·2)
+    const L = items.length, st = page * per, k = Math.min(per, L);
+    items.forEach((li, i) => { const r = (i - st + L) % L, on = n > 1 ? r < k : true; li.classList.toggle('tr-off', !on); li.style.order = n > 1 ? r : ''; li.classList.remove('tr-in'); if (on && anim) { void li.offsetWidth; li.classList.add('tr-in'); } });
+    ctl.hidden = n < 2; pgEl.textContent = `${page + 1} / ${n}`;
+  };
+  const tick = () => { clearInterval(timer); timer = 0; if (!stopped && pages() > 1) timer = setInterval(() => { if (!hold && !document.hidden) { page++; show(true); } }, 5000); };
+  const fit = () => { const np = mq.matches ? 2 : 4; if (np !== per) { const first = page * per; per = np; page = Math.floor(first / per); } show(false); tick(); };
+  sec.querySelector('.tr-prev').onclick = () => { page--; show(true); tick(); };
+  sec.querySelector('.tr-next').onclick = () => { page++; show(true); tick(); };
+  const setPause = v => { stopped = v; pauseB.setAttribute('aria-pressed', String(v)); pauseB.textContent = v ? '▶' : '❚❚'; pauseB.setAttribute('aria-label', v ? '저절로 넘기기 다시 시작' : '저절로 넘기기 멈춤'); tick(); };
+  pauseB.onclick = () => setPause(!stopped);
+  sec.addEventListener('mouseenter', () => hold = true); sec.addEventListener('mouseleave', () => hold = false);
+  sec.addEventListener('focusin', () => hold = true); sec.addEventListener('focusout', e => { if (!sec.contains(e.relatedTarget)) hold = false; });
+  let sx = null; const list = sec.querySelector('.tr-list');  // 휴대폰: 옆으로 밀어 넘기기
+  list.addEventListener('touchstart', e => { sx = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
+  list.addEventListener('touchend', e => { if (!sx || pages() < 2) return; const t = e.changedTouches[0], dx = t.clientX - sx[0], dy = t.clientY - sx[1]; sx = null; if (Math.abs(dx) > 50 && Math.abs(dy) < Math.abs(dx) / 2) { page += dx < 0 ? 1 : -1; show(true); tick(); } }, { passive: true });
+  (mq.addEventListener ? mq.addEventListener('change', fit) : mq.addListener(fit));
+  if (calm.matches) setPause(true);
+  sec.setAttribute('aria-roledescription', '돌아가며 보이는 목록');
+  fit();
 }
 
 /* ---------- 첫 화면 '새로 올라온 그림책' (운영자 요청, 2026-11-24) ---------- */
@@ -795,7 +828,8 @@ async function initReaderPage() {
       const cur = parSel(); store.set('parl-' + R.id, R.par.filter(x => cur.includes(x) || x === ol));
       if (R.parMode === 'off') { R.parMode = 'para'; store.set('par-' + R.id, 'para'); }
       (async () => { try { await parLoad(); } catch (e) { return; } renderReader(); R.findTerms = R.hl; setTimeout(() => { if (R.findAt) R.findAt(R.i + 1, k, oi, null, ol); }, 300); })(); }
-    else if (q.has('s')) { const k = +q.get('s') || 0; history.replaceState(history.state, '', location.pathname); setTimeout(() => linkAt(`#rBody p[data-pg="${R.i + 1}"][data-s="${k}"]`), 400); } }
+    else if (q.has('s')) { const k = +q.get('s') || 0; history.replaceState(history.state, '', location.pathname); setTimeout(() => linkAt(`#rBody p[data-pg="${R.i + 1}"][data-s="${k}"]`), 400); }
+    else if (!q.has('hl') && !q.has('audio')) posOpen(want); }   // 읽던 자리(장 안의 문단까지)로 (2026-12-07)
   saveBookOffline(id, man);
   if ('serviceWorker' in navigator && navigator.serviceWorker.controller && !store.get('off-' + id)) { store.set('off-' + id, 1); setTimeout(() => toast('이 책을 이 기기에 저장했습니다. 이제 인터넷 없이도 읽을 수 있습니다'), 1500); }
   if (!want && last > 1) toast(`지난번에 읽던 ${pageName(R.pages[R.i])}을 열었습니다`);
@@ -1109,7 +1143,15 @@ function subTargets(c) {
   // 장 끝의 굵은 한 줄(뒤에 본문 글이 없음 — 머리말 끝 서명 '…합장' 등)은 소제목이 아님: 거기 멈추면 장 끝 각주·사진에 멈춘 것처럼 보임 (운영자 요청, 2026-11-11)
   const hasAfter = e => { for (let x = e.nextElementSibling; x; x = x.nextElementSibling) if (x.matches('p[data-pg]:not(.fn):not(.ch-dup)') && !boldHead(x) && x.textContent.trim()) return true; return false; };
   // 목차의 그림·표 항목(fig — DL-0055 부록 표, 2026-12-06)은 소제목이 아니므로 › 가 멈추지 않음
-  return R.toc.filter(t => !t.fig && /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to).map(t => {
+  return R.toc.filter(t => !t.fig && /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to).map(tocTarget)
+    .concat($$('#rBody .sub-h').filter(vis), $$('#rBody p[data-pg]').filter(boldHead).filter(vis).filter(hasAfter))  // 목차에 없는 본문 소제목(## 줄 등)에도 멈춤 — 모든 책 (운영자 요청, 2026-11-10)
+    .filter((e, i, a) => e && a.indexOf(e) === i).sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+}
+// 목차 소제목 한 줄 → 본문에서 그 소제목 문단 (› 소제목 넘기기와 목차 창 누르기가 함께 씀 — 2026-12-07)
+function tocTarget(t) {
+  const nk = x => headKey(x).replace(/[.,:·\-–—!?■□▣▷◆◇_“”"]/g, '');
+  const vis = e => e && e.getClientRects().length && !e.classList.contains('fn');
+  {
     const want = nk(t.title).slice(0, 10);
     for (const pg of [t.page, t.page + 1]) {
       const ps = [...$$(`#rBody p[data-pg="${pg}"]`)].filter(vis);
@@ -1119,8 +1161,7 @@ function subTargets(c) {
     }
     const e = $(`#rBody p[data-pg="${t.page}"][data-s="${paraIdx(t)}"]`);
     return vis(e) ? e : $('#pm-' + t.page);
-  }).concat($$('#rBody .sub-h').filter(vis), $$('#rBody p[data-pg]').filter(boldHead).filter(vis).filter(hasAfter))  // 목차에 없는 본문 소제목(## 줄 등)에도 멈춤 — 모든 책 (운영자 요청, 2026-11-10)
-    .filter((e, i, a) => e && a.indexOf(e) === i).sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top);
+  }
 }
 const chHasSubs = n => { const c = chapters()[Math.max(0, chapterOf(n))]; return !!c && (R.toc.some(t => /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to) || R.pages.slice(c.from - 1, c.to).some(p => /^## |^\*\*[^*\n]{2,40}\*\*$/m.test(p.text || ''))); };
 function tocFor(n) { let cur = null; for (const t of R.toc) if (t.page <= n) cur = t; return cur; }
@@ -1188,6 +1229,8 @@ function placePanels(el) {
   el.style.setProperty('--ptop', Math.round(t.offsetTop + t.offsetHeight + 6) + 'px');  // 숨김(밀어 올림) 상태와 관계없이 원래 자리 기준
 }
 window.addEventListener('resize', () => placePanels());
+function hlTop() { const el = $('#reader'), t = el && $('.r-top', el); if (t) el.style.setProperty('--rtop', t.offsetHeight + 'px'); }
+window.addEventListener('resize', hlTop);
 // 화면 낭독기: 읽기 화면이 열려 있는 동안 뒤에 가려진 사이트(머리·본문·바닥)는 건너뛰게 (운영자 요청, 2026-11-17 — 화면은 그대로)
 function bgInert(on) { $$('body > .skip, body > header.site, body > main, body > footer.site').forEach(x => { x.inert = on; if (on) x.setAttribute('aria-hidden', 'true'); else x.removeAttribute('aria-hidden'); }); }
 // 읽기 화면을 다시 그리기 전에 커서가 있던 단추를 기억 (id 또는 data-* 값)
@@ -1215,7 +1258,7 @@ function renderReader() {
       <button class="tbtn" data-panel="bm">책갈피 목록</button>
       ${hasText ? '<button class="tbtn" data-panel="ul">밑줄 모음</button>' : ''}
     </div></div>
-    ${R.hl.length ? `<div class="variant-note" style="border-radius:0">찾은 말을 표시하고 있습니다. <button id="hlOff">표시 끄기</button></div>` : ''}
+    ${R.hl.length ? `<div class="variant-note hl-bar" role="status">찾은 말을 표시하고 있습니다. <button id="hlOff">표시 끄기</button></div>` : ''}
     <div class="r-body" id="rBody">${R.view === 'page' ? pageHtml(p) : reflowHtml()}</div>
     <div class="r-bottom"><button class="tbtn" id="rPrev" ${(R.view === 'text' ? chapterOf(n) === 0 && !chHasSubs(n) && stepUnit() !== 'sent' && stepUnit() !== 'para' && stepUnit() !== 'page' : R.i === 0) ? 'disabled' : ''} aria-label="${R.view === 'text' ? stepName(-1) : '이전 쪽'}">‹${R.view === 'text' ? stepU() : ''}</button>
       <label for="rRange" class="sr">쪽 이동</label><input type="range" id="rRange" min="1" max="${N}" value="${n}">
@@ -1224,7 +1267,7 @@ function renderReader() {
       <form id="findForm" class="row" style="gap:6px"><input id="findQ" placeholder="찾을 말" aria-label="찾을 말" value="${esc(R.findQ || '')}" style="flex:1;height:36px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--paper)"><button class="tbtn" type="submit">찾기</button></form>
       <div id="findRes">${R.findRes || '<p class="note">낱말을 넣으면 이 책의 모든 쪽에서 찾습니다. 위빳사나·vipassanā처럼 다른 표기도 함께 찾습니다.</p>'}</div></div>
     <div class="panel" id="p-toc"><h5>목차</h5>${(() => { const W = tocWithFigs(), fli = f => { const pg = R.pages[f.pg - 1] || {}; return `<li class="fig"><button class="link" data-fgo="${f.pg}" data-fk="${f.k}">${figBadge(f.kind, f.label)} ${esc(f.label)}</button><span class="muted">${esc(pg.label || '')}</span></li>`; };
-      return (W.figs.length ? `<label class="fig-only"><input type="checkbox" id="figOnly"> 그림·표만 보기 <span class="muted">(${W.figs.length})</span></label>` : '') + `<ul>${W.top.map(fli).join('')}${R.toc.map((t, j) => `<li class="${/^\s/.test(t.title) ? 'sub' : ''}${W.mark.has(j) ? ' has-fig' : ''}"><button class="link" data-go="${t.page}"${!/^\s/.test(t.title) ? ` data-ci="${chapters().findIndex(c => c.title === t.title.trim() && c.from === t.page)}"` : ''}>${W.mark.has(j) ? figBadge(W.mark.get(j), t.title) + ' ' : ''}${t.bold ? `<b>${boxNum(esc(t.title.trim()))}</b>` : boxNum(esc(t.title.trim()))}</button><span class="muted">${esc(t.label || '')}</span></li>` + W.after[j].map(fli).join('')).join('')}</ul>`; })()}</div>
+      return (W.figs.length ? `<label class="fig-only"><input type="checkbox" id="figOnly"> 그림·표만 보기 <span class="muted">(${W.figs.length})</span></label>` : '') + `<ul>${W.top.map(fli).join('')}${R.toc.map((t, j) => `<li class="${/^\s/.test(t.title) ? 'sub' : ''}${W.mark.has(j) ? ' has-fig' : ''}"><button class="link" data-go="${t.page}"${!/^\s/.test(t.title) ? ` data-ci="${chapters().findIndex(c => c.title === t.title.trim() && c.from === t.page)}"` : ` data-tj="${j}"`}>${W.mark.has(j) ? figBadge(W.mark.get(j), t.title) + ' ' : ''}${t.bold ? `<b>${boxNum(esc(t.title.trim()))}</b>` : boxNum(esc(t.title.trim()))}</button><span class="muted">${esc(t.label || '')}</span></li>` + W.after[j].map(fli).join('')).join('')}</ul>`; })()}</div>
     <div class="panel" id="p-font"><h5>글씨</h5>
       ${R.view === 'page' && hasImg ? `<div class="row">쪽 확대 <span><button class="tbtn" data-zoom="-1" aria-label="쪽 축소">−</button> ${Math.round(R.zoom * 100)}% <button class="tbtn" data-zoom="1" aria-label="쪽 확대">+</button></span></div>${hasText ? '<p class="note">쪽 보기에서는 원본 쪽을 확대합니다. 글자만 크게 보거나 밑줄을 그으려면 ‘글로 보기’로 바꾸세요.</p>' : ''}` :
       `<div class="row">글자 크기 <span class="fs-step"><button class="tbtn" data-fsd="-1" aria-label="글자 작게">가−</button><b aria-live="polite">${Math.round(R.fs * 100)}%</b><button class="tbtn" data-fsd="1" aria-label="글자 크게">가+</button></span></div>
@@ -1267,7 +1310,7 @@ function renderReader() {
   const nx = R.pages[R.i + 1]; if (nx && nx.img && R.view === 'page') { const im = new Image(); im.src = nx.img; }
   if (AB.on) { el.classList.add('ab-on'); abMark(!AB.detached && Date.now() - AB.userAt > 8000); }
   latLater();  // 화면 낭독기: DPD 낱말 목록을 뒤에서 받아 로마자 빠알리어를 한 번 더 가름 (2026-11-17)
-  store.set('pos-' + R.id, n);
+  if (store.get('pos-' + R.id, 0) !== n) store.set('pos-' + R.id, n);   // 같은 쪽이면 다시 저장하지 않음 — 책을 열 때 이 기기의 예전 쪽을 '방금 읽은 곳'으로 새로 적어 다른 기기에서 온 더 새 자리를 덮어쓰던 것 (운영자 알림, 2026-12-07)
   saveHistory(n);
   history.replaceState(history.state, '', `/read/${R.id}/${n}` + location.search);
 }
@@ -1284,7 +1327,7 @@ function bindReader() {
   // 장 안에 소제목(목차의 들여쓴 항목)이 있으면 › 는 다음 소제목으로, ‹ 는 앞 소제목으로 내려가고/올라가고, 장 끝·처음에서만 장을 넘김 (운영자 요청, 2026-11-09)
   // 소제목으로 옮긴 뒤 위쪽 그림이 늦게 받아져 글이 밀리면(사진·구분선 자리에 멈춘 것처럼 보임) 몇 초 동안 소제목 자리를 다시 맞춤 (운영자 요청, 2026-11-10)
   // 위 메뉴가 떠 있으면(글 위에 겹쳐 보임) 그 높이만큼 아래에 소제목이 오게 — 메뉴에 가려 사진·구분선에 멈춘 것처럼 보이지 않게
-  const navOff = () => { const t = $('.r-top', el); return 8 + (t && !el.classList.contains('chrome-off') ? t.offsetHeight : 0); };
+  const navOff = () => { const t = $('.r-top', el), hb = $('.hl-bar', el); return 8 + (t && !el.classList.contains('chrome-off') ? t.offsetHeight : 0) + (hb ? hb.offsetHeight : 0); };  // 찾은 말 표시 띠 아래로도 (2026-12-08)
   const pin = e => {
     const body = $('#rBody'); if (!body || !e) return;
     const place = () => { body.scrollTop = Math.max(0, e.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - navOff()); };
@@ -1323,6 +1366,7 @@ function bindReader() {
     }
   };
   el._stepSub = stepSub;  // Alt+Shift+↓↑ 단축키가 씀
+  el._pin = pin;  // 목차 창 소제목 누르기가 씀 (2026-12-07)
   // ‹ › 넘기는 단위 — 문장·문단·쪽·소제목·장 (운영자 요청, 2026-11-19: '화면' 창에서 고름, 처음 값 소제목, 이 기기에 기억)
   const body0 = () => $('#rBody');
   const yOf = e => { const b = body0(); return e.getBoundingClientRect().top - b.getBoundingClientRect().top + b.scrollTop - navOff(); };
@@ -1561,6 +1605,8 @@ function bindReader() {
   $$('[data-zoom-img]', el).forEach(b => b.onclick = () => zoomView(`<img src="${esc(b.dataset.zoomImg)}" alt="${esc(b.dataset.cap)}">`, b.dataset.cap || '그림'));
   $$('[data-zoom-tbl]', el).forEach(b => b.onclick = () => zoomView(b.parentElement.querySelector('table').outerHTML, '표'));
   bindIx();
+  // '찾은 말 표시' 띠는 위 메뉴 아래에 떠 있음 — 메뉴가 보이면 메뉴 높이만큼 내려가서 '표시 끄기'가 가리지 않게 (운영자 요청, 2026-12-08)
+  el.classList.toggle('has-hl', !!R.hl.length); hlTop();
   const ho = $('#hlOff'); if (ho) ho.onclick = () => { R.hl = []; history.replaceState(null, '', location.pathname); renderReader(); };
   
   // 휴대폰: 전자책 앱처럼 글을 읽거나 손가락으로 밀어 올리면 위 메뉴·아래 바를 숨기고, 화면을 한 번 누르면 다시 보임 (운영자 요청, 2026-11-09)
@@ -1585,6 +1631,7 @@ function bindReader() {
       // 맨 위·맨 아래 가장자리(좁게)에서만 나타남, 글 속 단추(장 끝의 ← 앞 장 / 다음 장 → 등) 위에서는 나타나지 않음 — 단추를 가리지 않게 (운영자 요청, 2026-11-10)
       const onBodyBtn = e.target.closest && e.target.closest('#rBody button, #rBody a, #rBody input');
       const nearTop = e.clientY < 40, nearBot = e.clientY > innerHeight - 28 && !onBodyBtn;
+      if (e.target.closest && e.target.closest('.hl-bar')) return;  // 찾은 말 표시 띠 위에서는 메뉴를 바꾸지 않음 — '표시 끄기'를 누를 수 있게 (2026-12-08)
       const onChrome = e.target.closest && e.target.closest('.r-top,.r-bottom,.panel,#selPop');
       if (nearTop || nearBot || onChrome) el.classList.remove('chrome-off');
       else if (!$('.panel.open', el)) el.classList.add('chrome-off');
@@ -1613,7 +1660,10 @@ function bindReader() {
   $('#rKeys').onclick = () => openPanel('keys');
   loadReadFont(R.font); loadFontLabels();
   panelA11y(el);
-  $$('[data-go]', el).forEach(b => b.onclick = () => go(+b.dataset.go, b.dataset.ci != null ? +b.dataset.ci : null));
+  // 목차 창의 소제목 줄은 그 쪽 처음이 아니라 소제목 자리로 — 원서 대조를 켜면 한 쪽이 길어져 앞 소제목 글에 멈추던 것 (운영자 알림, 2026-12-07 『초전법륜경』 휴대폰)
+  $$('[data-go]', el).forEach(b => b.onclick = () => { go(+b.dataset.go, b.dataset.ci != null ? +b.dataset.ci : null);
+    const t = b.dataset.tj != null && R && R.view === 'text' ? R.toc[+b.dataset.tj] : null, e = t && tocTarget(t);
+    const p = e && $('#reader') && $('#reader')._pin; if (p) p(e); });
   // 목차 창의 그림·표 줄: 그 쪽으로 가서 그림·표에 커서 (2026-11-19)
   $$('[data-fgo]', el).forEach(b => b.onclick = () => { const pg = +b.dataset.fgo, k = +b.dataset.fk; go(pg); const land = () => { const t = $(`#rBody [data-pg="${pg}"][data-s="${k}"]`); if (!t) return; t.scrollIntoView({ block: 'start' }); const nav = $('.r-top'); if (nav && !$('#reader').classList.contains('chrome-off')) $('#rBody').scrollTop -= nav.offsetHeight + 8; t.classList.add('found'); setTimeout(() => t.classList.remove('found'), 1600); const f = $('button, a', t) || t; if (!f.matches('button,a')) f.tabIndex = -1; try { f.focus({ preventScroll: true }); } catch (e) {} }; setTimeout(land, 80); setTimeout(() => { if (!$('#rBody') || !$('#rBody').contains(document.activeElement)) land(); }, 450); });  // 쪽을 그린 뒤 한 번 더(장 바꾸기·자리 맞추기로 다시 그려 커서가 사라지면)
   { const fo = $('#figOnly', el), ul = $('#p-toc ul', el); if (fo && ul) { fo.checked = !!R.figOnly; ul.classList.toggle('figs-only', fo.checked); fo.onchange = () => { R.figOnly = fo.checked; ul.classList.toggle('figs-only', fo.checked); }; } }
@@ -2606,7 +2656,8 @@ document.addEventListener('keydown', e => {
 /* ---------- 내 서재 ---------- */
 // 읽기 기록 (이 기기에만)
 function saveHistory(n) {
-  if (!R) return; const h = store.get('hist', []).filter(x => x.id !== R.id), c = chapters()[chapterOf(n)];
+  if (!R) return; { const h0 = store.get('hist', [])[0]; if (h0 && h0.id === R.id && h0.p === n && h0.d === today()) return; }   // 바뀐 것이 없으면 다시 저장하지 않음 (다른 기기 기록을 덮어쓰지 않게, 2026-12-07)
+  const h = store.get('hist', []).filter(x => x.id !== R.id), c = chapters()[chapterOf(n)];
   h.unshift({ id: R.id, t: R.title, by: R.by, p: n, pl: (R.pages[n - 1] || {}).label || '', ch: c && c.title || '', pct: Math.round(n / R.pages.length * 100), first: (store.get('hist', []).find(x => x.id === R.id) || {}).first || today(), d: today(), ts: Date.now() });
   store.set('hist', h.slice(0, 100));
 }
@@ -2641,7 +2692,7 @@ function renderNotes() {
       <div class="hist-bar" aria-label="읽은 만큼 ${x.pct}%"><span style="width:${x.pct}%"></span></div>
       <div class="small">${esc(x.ch ? x.ch + ' · ' : '')}${esc(x.pl || x.p)}쪽 · ${x.pct}%</div>
       <div class="small muted">마지막으로 읽은 날 ${esc(x.d)}${x.first && x.first !== x.d ? ` · 처음 읽은 날 ${esc(x.first)}` : ''}</div>
-      <div class="acts"><label class="pick"><input type="checkbox" data-pk="hist:${esc(x.id)}"${nPicked.has('hist:' + x.id) ? ' checked' : ''}> 고르기<span class="sr">: 『${esc(x.t)}』</span></label><a class="btn sm" href="/read/${x.id}/${x.p}">이어 읽기</a><button data-hdel="${k}">기록 지우기</button></div></div></div>`; }).join('')}</div>${pager(H.length)}` : '<p class="muted">아직 읽은 책이 없습니다. 책 페이지에서 ‘온라인으로 읽기’를 누르면 여기에 모입니다.</p>';
+      <div class="acts"><label class="pick"><input type="checkbox" data-pk="hist:${esc(x.id)}"${nPicked.has('hist:' + x.id) ? ' checked' : ''}> 고르기<span class="sr">: 『${esc(x.t)}』</span></label><a class="btn sm" href="/read/${x.id}/">이어 읽기</a><button data-hdel="${k}">기록 지우기</button></div></div></div>`; }).join('')}</div>${pager(H.length)}` : '<p class="muted">아직 읽은 책이 없습니다. 책 페이지에서 ‘온라인으로 읽기’를 누르면 여기에 모입니다.</p>';
   // 그림책 사이트(storybooks.dhammadana.kr)에서 읽던 기록 (운영자 요청, 2026-11-24): 같은 아이디로 로그인했을 때 회원 동기화로 받아 온 sb-b-<책> 을 dd-sbshelf 에 둔 것(syncNow) — 보기만
   const SBU = 'https://storybooks.dhammadana.kr', SBL = Object.values(store.get('sbshelf', {})).filter(r => r && r.url && r.book).sort((a, c) => (c.t || 0) - (a.t || 0));
   const sbAbs = u => /^https?:/.test(u || '') ? u : SBU + (String(u || '').startsWith('/') ? '' : '/') + (u || '');
@@ -2726,7 +2777,9 @@ function syncMark(k) {
   clearTimeout(syncTimer); syncNow._due = due; syncTimer = setTimeout(() => { syncTimer = null; syncNow._due = 0; syncNow(); }, due - Date.now());
 }
 async function acctApi(op, o = {}) {
-  const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ op, token: ACC.token, ...o }), keepalive: op === 'sync' });
+  // keepalive(화면을 떠나도 보내기)는 브라우저가 64KB 넘는 글을 소리 없이 막음 — 그보다 크면 보통으로 보냄 (2026-12-07 '이어 읽기가 서버에 안 올라감'의 원인)
+  const body = JSON.stringify({ op, token: ACC.token, ...o });
+  const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: op === 'sync' && new Blob([body]).size < 60000 });   // 글자 수가 아니라 바이트 — 한글은 한 글자가 3바이트
   let j = {}; try { j = await r.json(); } catch (e) {}
   if (j.relogin) acctClear();
   if (!r.ok || j.error) throw new Error(j.error || '연결이 잘 되지 않습니다. 잠시 뒤에 다시 해 주세요.');
@@ -2740,17 +2793,21 @@ let syncing = false;
 async function syncNow() {
   if (!ACC.token || syncing) return; syncing = true;
   try {
-    const m = syncT(), first = !localStorage.getItem('dd-synced'), data = {};
+    // 보낼 것은 마지막으로 보낸 뒤 바뀐 기록만 (운영자 알림, 2026-12-07 — 전에는 늘 모든 기록(66KB)을 보내 keepalive 한도 64KB 를 넘어 아무것도 올라가지 않았음)
+    const m = syncT(), first = !localStorage.getItem('dd-synced'), data = {}, all = {}, sent0 = Date.now();
+    const upAt = +localStorage.getItem('dd-syncup') || 0;
     for (let i = 0; i < localStorage.length; i++) {
       const lk = localStorage.key(i); if (!lk || !lk.startsWith('dd-')) continue;
       const k = lk.slice(3); if (!SYNC_RE.test(k)) continue;
       let v; try { v = JSON.parse(localStorage.getItem(lk)); } catch (e) { continue; }
-      data[k] = { v, t: m[k] || 1 };
+      all[k] = { v, t: m[k] || 1 };
+      if ((m[k] || 0) >= upAt - 2000) data[k] = all[k];
     }
     let j = await acctApi('sync', { data: first ? {} : data });
+    if (!first) try { localStorage.setItem('dd-syncup', String(sent0)); } catch (e) {}
     if (first) {  // 이 기기에서 처음: 목록(책갈피·밑줄·내 서재)은 두 쪽을 합치고, 나머지는 더 나중 것
       const up = {};
-      for (const [k, x] of Object.entries(data)) {
+      for (const [k, x] of Object.entries(all)) {
         const sv = j.data[k];
         if (LISTS.includes(k) && sv && Array.isArray(sv.v) && Array.isArray(x.v)) {
           const seen = new Set(sv.v.map(y => JSON.stringify(y))), add = x.v.filter(y => !seen.has(JSON.stringify(y)));
@@ -2758,14 +2815,15 @@ async function syncNow() {
         } else if (!sv || x.t > sv.t) up[k] = x;
       }
       if (Object.keys(up).length) j = await acctApi('sync', { data: up });
-      localStorage.setItem('dd-synced', '1');
+      localStorage.setItem('dd-synced', '1'); localStorage.setItem('dd-syncup', String(sent0));
     }
     // 저장소 쪽이 더 나중이면 이 기기에 씀
-    const mm = syncT(); let changed = false;
+    const mm = syncT(); let changed = false; const got = [];
     for (const [k, x] of Object.entries(j.data || {})) {
       if (!SYNC_RE.test(k)) continue;
-      if (!(k in data) || x.t > (mm[k] || 0)) { const cur = localStorage.getItem('dd-' + k), nv = JSON.stringify(x.v); if (cur !== nv) { localStorage.setItem('dd-' + k, nv); changed = true; } mm[k] = x.t; }
+      if (x.t > (mm[k] || 0)) { const cur = localStorage.getItem('dd-' + k), nv = JSON.stringify(x.v); if (cur !== nv) { localStorage.setItem('dd-' + k, nv); changed = true; got.push(k); } mm[k] = x.t; }
     }
+    if (got.length) try { dispatchEvent(new CustomEvent('dd-synced', { detail: got })); } catch (e) {}   // 읽기 화면이 다른 기기에서 온 읽던 자리를 알아채게 (2026-12-07)
     localStorage.setItem('dd-synct', JSON.stringify(mm));
     // 그림책 사이트에서 읽던 책(sb-b-<책>, 책갈피 _marks 는 뺌)은 보기만 하는 사본으로 (운영자 요청, 2026-11-24)
     const sb = {}; for (const [k, x] of Object.entries(j.data || {})) if (k.startsWith('sb-b-') && k !== 'sb-b-_marks' && x && x.v && !x.v.del) sb[k.slice(5)] = x.v;
@@ -3179,7 +3237,12 @@ function parApply() {
   const kText = key => { if (!(key in ptx)) { const [n, k] = key.split(':').map(Number); ptx[key] = (paras((R.pages[n - 1] || {}).text)[k]) || ''; } return ptx[key]; };
   const kHtml = t => fnMark(phMark(boldMark(esc(t.replace(/^## |^\^\^ |^:: |^>> |^\|\| |^\+\+ /gm, ''))))).replace(/\n/g, '<br>');
   const koOf = p => p.ko.map(([k, a, b]) => parBal(kText(k), a, b).replace(/^(?:## |\^\^ |:: |>> |\|\| |\+\+ )/gm, '')).join(' ');   // 조각마다 줄 첫머리 표시를 뺌 — 두 문단을 이은 문장에서 '++ ' 가 가운데에 남던 것 (DL-0030 90쪽, 2026-11-28)
-  const elOf = k => { const [n, x] = k.split(':'); return $(`#rBody [data-pg="${n}"][data-s="${x}"]`); };
+  // 한국어 문단 찾기·보이는지·위 여백은 원서 상자를 끼우기 전에 한 번에 잼 — 상자를 끼울 때마다 재면 그때마다 화면 배치를 처음부터 다시 계산해
+  //   『초전법륜경』 제3장(영어·미얀마어 '문단 나란히')이 느린 휴대폰에서 11초 멈추던 것 (운영자 알림 '원서 대조에서 반응이 느려짐', 2026-12-07)
+  const kEl = new Map(), kVis = new Set(), kMt = new Map();
+  $$('#rBody [data-pg][data-s]').forEach(e => { const k = e.dataset.pg + ':' + e.dataset.s; if (!kEl.has(k)) kEl.set(k, e); });
+  if (R.parMode === 'para') kEl.forEach(e => { if (e.getClientRects().length) { kVis.add(e); if (two) kMt.set(e, parseFloat(getComputedStyle(e).marginTop) || 0); } });
+  const elOf = k => kEl.get(k) || null;
   rf.classList.add('par-on', two ? 'par2' : 'par1'); if (multi) rf.classList.add('par-multi');
   if (two) { rf.style.maxWidth = `calc(${R.mw}em * ${1 + Ds.length} + ${3 * Ds.length}em)`; rf.style.gridTemplateColumns = `repeat(${1 + Ds.length}, minmax(0,1fr))`; }
   let shown = 0;
@@ -3211,10 +3274,10 @@ function parApply() {
         const box = document.createElement('div'); box.className = 'par-or'; box.lang = D.lang; box.dataset.g = gi; box.dataset.li = li; box.dataset.ln = ln;
         box.innerHTML = g.or.map(i => { const o = O[i]; return `<p class="${o.k === 'h' ? 'par-h' : o.k === 'gl' ? 'par-gl' : o.k === 'cite' ? 'par-cite' : o.k === 'pv' || o.v ? 'par-pv' : ''}" ${oA}="${i}" data-ox="${D.lang}:${i}">${oHtml(o.t)}</p>`; }).join('') + (O[g.or[0]].pg !== lastPg && !g.note ? `<span class="par-pg" aria-hidden="true">${pgLab(O[g.or[0]])}</span>` : '') + (g.note ? noteHtml(g, gi) : '');   // 원서와 순서가 다른 짝 메모 (운영자 요청, 2026-11-17 — DL-0005)
         lastPg = O[g.or[g.or.length - 1]].pg;
-        const vis = els.filter(e => e.getClientRects().length);   // 장 제목과 같아 숨긴 글(ch-dup)은 빼고
+        const vis = els.filter(e => kVis.has(e));   // 장 제목과 같아 숨긴 글(ch-dup)은 빼고 (미리 잰 것)
         if (wide && vis.length) {   // 넓은 화면: 같은 줄 오른쪽 칸 (한국어 문단 수만큼 줄을 차지, 원서가 여럿이면 원서마다 한 칸)
           vis.forEach(e => e.classList.add('par-k')); box.style.gridRow = `span ${vis.length}`; box.style.gridColumn = String(2 + li);
-          const mt = parseFloat(getComputedStyle(vis[0]).marginTop) || 0; if (mt) box.style.marginTop = mt + 'px';   // 소제목처럼 위 여백이 있는 문단과 첫 줄 높이를 맞춤
+          const mt = kMt.get(vis[0]) || 0; if (mt) box.style.marginTop = mt + 'px';   // 소제목처럼 위 여백이 있는 문단과 첫 줄 높이를 맞춤
           let at = vis[0]; while (at.nextElementSibling && at.nextElementSibling.classList.contains('par-or') && +at.nextElementSibling.dataset.li < li) at = at.nextElementSibling;   // 같은 줄의 원서 칸은 원서 차례대로 (격자가 줄을 건너뛰지 않게)
           at.after(box);
         } else { let at = vis[vis.length - 1] || last; while (at.nextElementSibling && at.nextElementSibling.classList.contains('par-or') && !at.nextElementSibling.classList.contains('par-fnor') && +at.nextElementSibling.dataset.li < li) at = at.nextElementSibling; at.after(box); }
@@ -3275,6 +3338,25 @@ function parApply() {
     });
   });
   parTocGrid(two, Ds.length);
+  // 여러 원서를 함께 볼 때 이 장에 짝이 하나도 없는 원서가 있으면 장 첫머리에 알림 — 말없이 빠지면 고장처럼 보임
+  //   (운영자 알림, 2026-12-07 — 『초전법륜경』 '초전법륜경 원문' 장: 영어 원서에는 경문이 따로 실려 있지 않아 미얀마어만 나옴)
+  {
+    const has = Ds.map(D => !!rf.querySelector(`.par-or[lang="${D.lang}"], .ps-o[lang="${D.lang}"], .tl-or[lang="${D.lang}"]`));
+    const miss = Ds.filter((D, i) => !has[i]).map(D => PAR_LN[D.lang] || D.lang), ok = Ds.filter((D, i) => has[i]).map(D => PAR_LN[D.lang] || D.lang);
+    const note = t => { const n = document.createElement('p'); n.className = 'par-note par-miss'; n.lang = 'ko'; if (two) n.style.gridColumn = '1 / -1'; n.textContent = t;
+      const head = rf.querySelector('.ch-head'); if (head && head.parentNode === rf) head.after(n); else rf.prepend(n); };
+    if (miss.length && ok.length) note(`※ ${miss.join('·')} 원서에는 이 장과 짝지은 글이 없습니다 — ${ok.join('·')} 원서만 함께 보입니다.`);
+    else if (!multi && miss.length && R.par.length > 1) {   // 원서 하나만 골랐는데 이 장에 짝이 없음 — 고르지 않은 다른 원서에 이 장 짝이 있으면 알려 줌
+      const c = chapters()[Math.max(0, chapterOf(R.i + 1))], id = R.id, ci = chapterOf(R.i + 1);
+      const inCh = D => D.groups.some(g => g.or.length && g.ko.some(k => { const n = +k.split(':')[0]; return n >= c.from && n <= c.to; }));
+      (async () => {
+        const oth = [];
+        for (const l of R.par.filter(x => !sel.includes(x))) { try { if (!R.parDs[l]) R.parDs[l] = await (await fetch('/parallel/' + id + '.' + l + '.json')).json(); if (inCh(R.parDs[l])) oth.push(PAR_LN[l] || l); } catch (e) {} }
+        if (!oth.length || !R || R.id !== id || chapterOf(R.i + 1) !== ci || !document.contains(rf) || rf.querySelector('.par-miss')) return;
+        note(`※ ${miss.join('·')} 원서에는 이 장과 짝지은 글이 없습니다 — '⇄ 원서 대조' 창의 '대조본'에서 ${oth.join('·')} 원서를 고르면 함께 볼 수 있습니다.`);
+      })();
+    }
+  }
   ulDom(rf);   // 원서 글에 그은 밑줄 (2026-12-05)
   if (R.hl.length) hlDom(rf, R.hl);   // 원서 대조에서도 찾은 말 표시 (2026-12-05)
 }
@@ -3904,9 +3986,11 @@ async function initSimpleRead() {
   if (listen && !c && !pp) { const tp = store.get('ttspos-' + SR.id, null); if (tp && tp.p) { pp = tp.p; ps = tp.s; } else { const h = store.get('hist', []).find(x => x.id === SR.id); pp = h && h.p || 1; } }  // TTS 로 듣던 곳이 있으면 거기부터 (없으면 읽던 곳)
   // 오디오북(?audio=1): 이어 듣던 장(없으면 첫 장)을 열고 커서를 '🎧 오디오북' 단추에 — Enter 한 번이면 재생 (운영자 요청, 2026-11-18)
   if (audio && !c && !pp) { let ap = store.get('abpos-' + SR.id, null); pp = 1; if (ap) { try { const j = await sAbData(SR.id, root.dataset.audio); ap = abPosGet(SR.id, j.chapters); const ch = j.chapters[ap.ci]; if (ch) pp = ch.page; } catch (e) {} } }
+  // 장 목록·내 서재의 '이어 읽기'(?r=1): 가장 새로 읽던 문단으로 — 다른 기기에서 읽은 곳 포함 (운영자 요청, 2026-12-07)
+  let rv = null; if (q.has('r') && !c && !listen && !audio) { rv = posLatest(SR.id); if (rv && rv.p) { pp = rv.p; ps = null; } else rv = null; }
   if (!c && !pp) { SR.ci0 = null; srList(root); return; }
   const ci = c ? Math.min(c, SR.cs.length) - 1 : withR(() => chapterOf(Math.min(pp, pages.length)));
-  srChapter(ci, pp && !c ? Math.min(pp, pages.length) : 0, false);
+  srChapter(ci, pp && !c ? Math.min(pp, pages.length) : 0, false, rv ? () => { SRP.user = false; const fire = () => srPosGo(rv, true); if (document.readyState === 'complete') setTimeout(fire, 60); else addEventListener('load', () => setTimeout(fire, 60), { once: true }); } : undefined);
   if (pp && !c && ps != null) SR.anchorS = { p: Math.min(pp, pages.length), s: ps };  // ▶ 듣기가 그 문단부터
   if (pp && !c && ps != null && !listen && !audio) setTimeout(() => linkAt(`#sRead p[data-pg="${Math.min(pp, pages.length)}"][data-s="${ps}"]`), 400);  // 사이트 안내 링크 등으로 문단에 바로 옴 (2026-11-22)
   if (audio) { const fa = () => { const b = $('#sAb'); if (b) { b.focus(); toast('🎧 오디오북 단추입니다. Enter 를 누르면 맨 위 재생기에서 재생합니다'); } }; if (document.readyState === 'complete') setTimeout(fa, 300); else addEventListener('load', () => setTimeout(fa, 300), { once: true }); }
@@ -3918,14 +4002,15 @@ async function initSimpleRead() {
 function srList(root) {
   const cs = SR.cs, id = SR.id, pages = SR.r.pages;
   const rng = ch => { const a = pages[ch.from - 1], b = pages[ch.to - 1]; return a && a.label ? `${a.label}쪽${b && b.label && b.label !== a.label ? '~' + b.label + '쪽' : ''}` : ''; };
-  const last = store.get('pos-' + id, 0), lc = last > 1 ? withR(() => chapterOf(last)) : -1;
-  const rows = [].concat(lc >= 0 ? [sRow(`?p=${last}`, [`이어 읽기: ${srName(cs[lc], lc)}`, pageName(pages[last - 1] || { n: last }), '지난번에 읽던 곳'], '🔖', 'resume')] : [])
+  const lv = posLatest(id), last = lv ? Math.min(lv.p, pages.length) : 0, lc = last > 1 ? withR(() => chapterOf(last)) : -1;
+  const rows = [].concat(lc >= 0 ? [sRow(`?p=${last}&r=1`, [`이어 읽기: ${srName(cs[lc], lc)}`, pageName(pages[last - 1] || { n: last }), '지난번에 읽던 곳'], '🔖', 'resume')] : [])
     .concat(cs.map((ch, i) => sRow(`?c=${i + 1}`, [srName(ch, i), rng(ch), `${i + 1} / ${cs.length}`], '📄', 'ch')));
   root.innerHTML = `<div class="s-tbl" style="--cols:minmax(0,3fr) minmax(0,1.3fr) 110px">` + sHead(['장 이름', '쪽', '순서']) + `<ul class="s-list" data-label="${esc(SR.title)} 장 목록, ${cs.length}개">${rows.join('')}</ul></div>`;
   sStat(`장 ${cs.length}`); sFocusFirst();
 }
 function srChapter(ci, page, push, then) {
   const root = $('#sRead'), cs = SR.cs; ci = Math.max(0, Math.min(ci, cs.length - 1)); SR.ci = ci;
+  SRP.until = Date.now() + 1500; setTimeout(() => { if (Date.now() >= SRP.until - 100) SRP.base = scrollY; }, 1500);
   const ch = cs[ci], R0 = SR.r; R0.i = (page || ch.from) - 1; SR.anchor = page || null;
   const full = withR(() => reflowHtml()), hd = (full.match(/<div class="ch-head">[\s\S]*?<\/div>/) || [''])[0];
   const headFn = (hd.match(/<sup class="fn-ref"[^>]*>[^<]*<\/sup>/g) || []).join('');  // 장 제목에 붙은 각주 번호 — 숨긴 같은 제목 줄에서 옮겨 온 것 (2026-11-18: 단순 화면에서 빠져 그 각주를 열 수 없었음)
@@ -3952,15 +4037,71 @@ function srChapter(ci, page, push, then) {
   if (push) { try { history.pushState({}, '', `?c=${ci + 1}`); } catch (e) {} lastDoc = location.pathname + location.search; }
   srSavePos(R0.i + 1, ch);
   if (then) { then(); return; }
-  const go = () => { const t = page && $('#pm-' + page); if (t) t.scrollIntoView(); else scrollTo(0, 0); h1.focus({ preventScroll: true }); };
+  const go = () => { const t = page && $('#pm-' + page); if (t) t.scrollIntoView(); else scrollTo(0, 0); SRP.base = scrollY; h1.focus({ preventScroll: true }); };
   if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
 }
 function srSavePos(n, ch) {
-  const id = SR.id; store.set('pos-' + id, n);  // 일반 읽기 화면에서도 이어 읽게
-  const old = store.get('hist', []), h = old.filter(x => x.id !== id);  // 내 서재 '이어 읽기'
+  const id = SR.id; if (store.get('pos-' + id, 0) !== n) store.set('pos-' + id, n);  // 일반 읽기 화면에서도 이어 읽게 — 같은 쪽이면 다시 적지 않음(다른 기기에서 온 새 자리를 덮지 않게, 2026-12-07)
+  const old = store.get('hist', []); { const h0 = old[0]; if (h0 && h0.id === id && h0.p === n && h0.d === today()) return; }
+  const h = old.filter(x => x.id !== id);  // 내 서재 '이어 읽기'
   h.unshift({ id, t: SR.title, by: SR.r.by, p: n, pl: (SR.r.pages[n - 1] || {}).label || '', ch: (ch && ch.title) || '', pct: Math.round(n / SR.r.pages.length * 100), first: (old.find(x => x.id === id) || {}).first || today(), d: today(), ts: Date.now() });
   store.set('hist', h.slice(0, 100));
 }
+// ── 단순 화면도 읽던 자리를 장 안의 문단까지 (운영자 요청, 2026-12-07 — 일반 화면과 같은 기록 pos-<책>.at 을 씀) ──
+//   글 화면을 넘기다 멈추면(1.2초) 화면 맨 위(파란 줄·재생기 아래) 문단을 적음. 화면 낭독기로 읽어 내려가면 낭독기가 화면을 넘기므로 그것도 '읽음'으로 침
+//   — 다만 장을 그리거나 자리를 맞추느라 사이트가 넘긴 것은 빼고(SRP.until), 화면이 60px 넘게 움직였거나 화면을 만졌을 때만.
+//   장 목록·내 서재의 '이어 읽기'(?r=1)로 열면 그 문단으로 가서 커서도 그 문단에 — 낭독기가 거기부터 읽음. 다른 기기에서 새 자리가 들어오면 일반 화면과 같이.
+const SRP = { user: false, until: 0, base: 0, t: 0 };
+const srHead = () => (STALK.el && STALK.el.isConnected ? STALK.el.getBoundingClientRect().bottom : sBarH()) + 4;
+const srCands = () => $$('#sRead .s-text [data-pg][data-s]').filter(e => !e.closest('.fn,.ch-dup') && e.getClientRects().length);
+function srPosNow() {
+  if (!SR.r || !$('#sRead .s-text')) return null;
+  const y = srHead(); let hit = null, r = null;
+  for (const e of srCands()) { const q = e.getBoundingClientRect(); if (!q.height) continue; if (q.top > y) { if (!hit) { hit = e; r = q; } break; } hit = e; r = q; }
+  if (!hit) return null;
+  return { p: +hit.dataset.pg, s: +hit.dataset.s, f: Math.round(Math.max(0, Math.min(1, (y - r.top) / Math.max(1, r.height))) * 1000) / 1000 };
+}
+function srPosSave() {
+  if (!SRP.user || Date.now() < SRP.until) return; const v = srPosNow(); if (!v) return;
+  const k = 'pos-' + SR.id + '.at', o = store.get(k, null);
+  if (o && o.p === v.p && o.s === v.s && Math.abs((o.f || 0) - v.f) < 0.15) return;
+  store.set(k, { ...v, ts: Date.now() });
+  srSavePos(v.p, SR.cs[SR.ci]); SR.anchor = v.p;
+}
+// 그 자리로 (자리를 맞추는 동안은 저장하지 않음). focus: 커서를 그 문단에 — 화면 낭독기가 거기부터 읽게
+function srPosGo(v, focus) {
+  if (!v || !v.p) return; const pages = SR.r.pages; v = { ...v, p: Math.min(v.p, pages.length) };
+  const ci = withR(() => chapterOf(v.p)), done = () => {
+    SRP.until = Date.now() + 1500;
+    const e = v.s >= 0 ? $(`#sRead .s-text [data-pg="${v.p}"][data-s="${v.s}"]`) : $(`#sRead .s-text [data-pg="${v.p}"][data-s]`), el = (v.s >= 0 && e && e.getClientRects().length) ? e : ($('#pm-' + v.p) || e);
+    if (!el) return;
+    const q = el.getBoundingClientRect(); scrollTo(0, Math.max(0, scrollY + q.top + q.height * (v.f || 0) - srHead()));
+    SRP.base = scrollY; SR.anchor = v.p; if (v.s >= 0) SR.anchorS = { p: v.p, s: v.s };
+    if (focus && e) { e.setAttribute('tabindex', '-1'); try { e.focus({ preventScroll: true }); } catch (x) {} }
+    setTimeout(() => { SRP.base = scrollY; }, 1500);
+  };
+  if (ci !== SR.ci || !$('#sRead .s-text')) srChapter(ci, v.p, false, () => setTimeout(done, 60)); else done();
+}
+['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(t => addEventListener(t, e => { if (e.target && e.target.closest && e.target.closest('#sRead .s-text')) SRP.user = true; }, { passive: true, capture: true }));
+addEventListener('scroll', () => {
+  if (!SR.r || !$('#sRead .s-text')) return;
+  if (Date.now() > SRP.until && Math.abs(scrollY - SRP.base) > 60) SRP.user = true;
+  clearTimeout(SRP.t); SRP.t = setTimeout(srPosSave, 1200);
+}, { passive: true });
+const srPosFlush = () => { if (!SR.r || !SRP.user || !$('#sRead .s-text')) return; clearTimeout(SRP.t); const u = SRP.until; SRP.until = 0; srPosSave(); SRP.until = u; if (ACC.token && syncTimer) { clearTimeout(syncTimer); syncTimer = null; syncNow(); } };
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') srPosFlush(); else if (SR.r) SRP.user = false; });
+addEventListener('pagehide', srPosFlush);
+addEventListener('dd-synced', ev => {
+  if (!SR.r || !SR.id || !$('#sRead .s-text') || !(ev.detail || []).some(k => k === 'pos-' + SR.id + '.at' || k === 'pos-' + SR.id)) return;
+  const v = posLatest(SR.id); if (!v || !v.p) return;
+  const now = srPosNow(); if (now && now.p === v.p && (now.s === v.s || (v.s < 0 && withR(() => chapterOf(now.p) === chapterOf(v.p))))) return;
+  const lab = (SR.r.pages[v.p - 1] || {}).label || v.p;
+  if (!SRP.user && !SR.speaking) { srPosGo(v, true); toast(`다른 기기에서 읽던 곳(${lab}쪽)으로 옮겼습니다`); return; }
+  let bar = $('#posOffer'); if (!bar) { bar = document.createElement('div'); bar.id = 'posOffer'; bar.className = 'pos-offer'; bar.setAttribute('role', 'status'); document.body.appendChild(bar); }
+  bar.innerHTML = `<span>다른 기기에서 ${esc(String(lab))}쪽까지 읽으셨습니다.</span> <button type="button" class="btn sm" data-a="go">그곳으로 가기</button> <button type="button" class="btn sm ghost" data-a="x" aria-label="닫기">닫기</button>`;
+  bar.hidden = false; bar.onclick = e => { const a = e.target.closest('button'); if (!a) return; bar.hidden = true; if (a.dataset.a === 'go') { if (SR.speaking) srStop(true); srPosGo(v, true); } };
+  clearTimeout(bar._t); bar._t = setTimeout(() => { bar.hidden = true; }, 20000);
+});
 function srStop(quiet) {
   TT.gen++; TT.jump = null; TT.redo = null; SR.si = 0; SR.speaking = false; try { speechSynthesis.cancel(); } catch (e) {} wake(false, 'tts');
   $$('.s-text .speaking').forEach(x => x.classList.remove('speaking'));
@@ -4052,7 +4193,7 @@ function initSimpleMine() {
   AL.sort(byRecent);
   const TS = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!/^dd-ttspos-/.test(k)) continue; const v = JSON.parse(localStorage.getItem(k) || 'null'); if (v && v.b && v.p) TS.push({ id: k.slice(10), ...v }); } } catch (e) {}
   TS.sort(byRecent);
-  const R_ = h => ({ w: when(h), del: 'hist:' + h.id, nm: `『${h.t}』 이어 읽기`, html: sRow(`/simple/book/${h.id}/read/?p=${h.p}`, [h.t, `이어 읽기${h.ch ? ': ' + h.ch : ''}${h.pl ? ', ' + h.pl + '쪽' : ''}`, `${h.pct || 0}% · ${h.d || ''}`], '📖', 'resume') });
+  const R_ = h => ({ w: when(h), del: 'hist:' + h.id, nm: `『${h.t}』 이어 읽기`, html: sRow(`/simple/book/${h.id}/read/?p=${h.p}&r=1`, [h.t, `이어 읽기${h.ch ? ': ' + h.ch : ''}${h.pl ? ', ' + h.pl + '쪽' : ''}`, `${h.pct || 0}% · ${h.d || ''}`], '📖', 'resume') });
   const A_ = a => ({ w: when(a), del: 'ab:' + a.id, nm: `『${a.b}』 오디오북 이어 듣기`, html: sRow(`/simple/book/${a.id}/read/?audio=1`, [a.b, `오디오북 이어 듣기${a.ch ? ': ' + a.ch : ''}, ${sFmtT(a.t)}부터`, a.d || ''], '🎧', 'abres') });
   const S_ = a => ({ w: when(a), del: 'tts:' + a.id, nm: `『${a.b}』 TTS 이어 듣기`, html: sRow(`/simple/book/${a.id}/read/?listen=1&p=${a.p}&s=${a.s || 0}`, [a.b, `TTS 이어 듣기${a.ch ? ': ' + a.ch : ''}${a.pl ? ', ' + a.pl + '쪽' : ''}`, a.d || ''], '🔊', 'ttsres') });
   const T_ = h => ({ w: when(h), ep: h, del: 'ep:' + h.a, nm: `법문 「${h.t}」 이어 듣기`, html: sRow(h.a, [h.t, `법문 이어 듣기: ${sFmtT(h.pos)}${h.dur ? ' / ' + sFmtT(h.dur) : ''}${h.pl ? ' · ' + h.pl : ''}`, h.d || ''], '🎙', 'ep') });
@@ -4435,10 +4576,12 @@ function aiCtx(text, node, orig) {
       }
     }
   } catch (e) {}
-  return { text: t, lang: aiLangOf(t, orig), book: `『${R.title}』 ${R.by || ''}`.trim(), ko: ko.trim() };
+  // 책 ID·원서 문단 자리도 보냄 — 저장된 번역을 책의 초벌 번역·공부 자료로 원서 차례대로 모으려고 (2026-12-07)
+  let ox = ''; try { const e = orig && orig.closest('[data-ox]'); ox = e ? String(e.dataset.ox || '').split(/[ ,]/)[0] : ''; } catch (e) {}
+  return { text: t, lang: aiLangOf(t, orig), book: `『${R.title}』 ${R.by || ''}`.trim(), ko: ko.trim(), bk: R.id, ox };
 }
 let aiLoad = null;
-function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261205x'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
+function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261207d'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
 function aiOpen(mode) {
   const pop = $('#selPop'), q = pop && pop._ai; if (!q || !q.text) return;
   pop.classList.remove('show'); window.ddToast = toast;
@@ -4472,4 +4615,95 @@ function courseProg() {
     box.innerHTML = `<section class="course-mine" aria-labelledby="cmH"><h2 id="cmH">추천 코스 진행</h2>${rows.map(x => `<a class="cm-row" href="/courses/#${esc(x.c.id)}"><span class="cm-top"><b>${esc(x.c.name)}</b><span class="small muted">${x.done} / ${x.c.items.length}권${x.nx ? ` · 이어서 『${esc(x.nx.t)}』` : ' · 다 읽음'}</span></span><span class="course-bar" aria-hidden="true"><span style="width:${Math.round(x.done / x.c.items.length * 100)}%"></span></span></a>`).join('')}</section>`;
   }).catch(() => {});
 }
+
+// ── 읽던 자리 이어 읽기 — 장 안에서 읽어 내려간 자리까지 (운영자 알림, 2026-12-07 '컴퓨터와 모바일 읽던 곳 연동이 안 됨', 원서 대조·일반 읽기 모두) ──
+//   전에는 장·쪽을 옮길 때만 쪽 번호(pos-<책>)를 적어 장 안에서 읽어 내려간 자리는 남지 않았음.
+//   이제 글 화면을 넘기고 멈추면 화면 맨 위 문단과 그 문단 안 위치를 pos-<책>.at {p 쪽, s 문단, f 문단 안 0~1, ts} 로 적고(회원이면 다른 기기로 보냄),
+//   책을 열 때와 다른 기기에서 새 자리가 들어왔을 때 그 자리로 감. 읽는 분이 화면을 만지기 전에는 적지 않음(막 연 기기가 예전 자리로 다른 기기 기록을 덮지 않게).
+//   '문장마다' 보기는 숨은 한국어 문단 대신 문장 줄(.ps[data-k])로 — 원서 대조를 켜고 끈 기기 사이에서도 같은 문단으로 감.
+const POS = { user: false, t: 0, until: 0, raf: 0 };
+const posKey = () => 'pos-' + R.id + '.at';
+const posCands = () => { const b = $('#rBody'); if (!b) return []; return $$('#rBody .reflow [data-pg][data-s], #rBody .ps[data-k]').filter(e => !e.closest('.fn,.ch-dup') && e.getClientRects().length); };
+function posNow() {
+  if (!R || R.view !== 'text') return null; const b = $('#rBody'); if (!b) return null;
+  const y = b.getBoundingClientRect().top + 4; let hit = null, r = null;
+  for (const e of posCands()) { const q = e.getBoundingClientRect(); if (!q.height) continue; if (q.top > y) { if (!hit) { hit = e; r = q; } break; } hit = e; r = q; }
+  if (!hit) return null;
+  const k = hit.dataset.k ? hit.dataset.k.split(' ')[0] : hit.dataset.pg + ':' + hit.dataset.s; const [p, s] = k.split(':').map(Number);
+  const f = Math.max(0, Math.min(1, (y - r.top) / Math.max(1, r.height)));
+  return { p, s, f: Math.round(f * 1000) / 1000 };
+}
+function posSave() {
+  if (!R || !POS.user || Date.now() < POS.until) return; const v = posNow(); if (!v) return;
+  const o = store.get(posKey(), null); if (o && o.p === v.p && o.s === v.s && Math.abs((o.f || 0) - v.f) < 0.02) return;
+  store.set(posKey(), { ...v, ts: Date.now() });
+  if (store.get('pos-' + R.id, 0) !== v.p) { store.set('pos-' + R.id, v.p); try { history.replaceState(history.state, '', `/read/${R.id}/${v.p}` + location.search); } catch (e) {} }
+  saveHistory(v.p);
+}
+function posEl(v) {
+  if (v.s < 0) return $('#pm-' + v.p) || null;   // 쪽만 아는 자리: 그 쪽 처음
+  const k = v.p + ':' + v.s, sent = $(`#rBody .ps[data-k~="${k}"]`); if (sent && sent.getClientRects().length) return sent;
+  const e = $(`#rBody .reflow [data-pg="${v.p}"][data-s="${v.s}"]`); return e && e.getClientRects().length ? e : (sent || null);
+}
+// 그 자리로: 쪽이 다른 장이면 장을 열고, 6초 동안(원서 대조·그림·글꼴이 늦게 그려져 글이 밀려도) 자리를 다시 맞춤 — 읽는 분이 직접 넘기면 그만
+function posGo(v, msg) {
+  if (!R || R.view !== 'text' || !v || !v.p || v.p > R.pages.length) return;
+  if (chapterOf(v.p) !== chapterOf(R.i + 1)) go(v.p);
+  POS.until = Date.now() + 6000; const b0 = $('#rBody'); cancelAnimationFrame(POS.raf);
+  const step = () => {
+    const b = $('#rBody'); if (!b || !R || Date.now() > POS.until) return;
+    const e = posEl(v); if (e) { const q = e.getBoundingClientRect(), y = b.getBoundingClientRect().top + 4, d = q.top + q.height * (v.f || 0) - y; if (Math.abs(d) > 2) b.scrollTop += d; }
+    POS.raf = requestAnimationFrame(step);
+  };
+  step(); if (msg) toast(msg);
+}
+// 화면을 만졌는지 · 넘기다 멈추면 저장
+['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(t => addEventListener(t, e => { if (!R || !e.target.closest || !e.target.closest('#reader')) return; POS.user = true; POS.until = 0; cancelAnimationFrame(POS.raf); }, { passive: true, capture: true }));
+addEventListener('scroll', e => { if (!R || !e.target || e.target.id !== 'rBody') return; clearTimeout(POS.t); POS.t = setTimeout(posSave, 1200); }, { passive: true, capture: true });
+// 떠날 때·화면을 끌 때는 기다리지 않고 바로 적어서 보냄
+const posFlush = () => { if (!R || !POS.user) return; clearTimeout(POS.t); const u = POS.until; POS.until = 0; posSave(); POS.until = u; if (ACC.token && syncTimer) { clearTimeout(syncTimer); syncTimer = null; syncNow(); } };
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') posFlush(); });
+addEventListener('pagehide', posFlush);
+// 책을 열 때: 적어 둔 자리가 지금 연 장에 있으면 그 자리로
+// 가장 새로 읽던 곳: 문단 자리(.at)가 쪽 기록(pos-)보다 오래되지 않았으면 그 문단, 아니면(목차로 장만 옮기고 넘기지 않았을 때 등) 그 쪽 처음
+function posLatest(id) {
+  const at = store.get('pos-' + id + '.at', null), p = store.get('pos-' + id, 0), pt = syncT()['pos-' + id] || 0;
+  if (at && at.p && (at.p === p || (at.ts || 0) + 3000 >= pt)) return at;
+  return p ? { p, s: -1, f: 0 } : null;
+}
+// 책을 열 때: 주소에 쪽이 없으면(책 소개 '온라인으로 읽기'·내 서재 '이어 읽기') 가장 새로 읽던 곳으로 — 다른 장이어도.
+//   쪽이 있는 주소(책갈피·목차 등)로 열었으면 그 장 안에 적어 둔 자리가 있을 때만 (2026-12-07 '12연기 컴퓨터·휴대폰 이어 읽기가 안 됨')
+function posOpen(want) {
+  if (!R || R.view !== 'text') return; POS.user = false;
+  const v = posLatest(R.id); if (!v || !v.p) return;
+  if (!want || chapterOf(v.p) === chapterOf(R.i + 1)) posGo(v);
+}
+// 다른 앱·다른 기기에 갔다가 이 화면으로 돌아오면 '아직 만지지 않음'으로 — 그 사이 다른 기기에서 읽은 곳이 들어오면 묻지 않고 바로 옮김
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && R && R.view === 'text') { POS.user = false; POS.back = Date.now(); } });
+// 다른 기기에서 새 자리가 들어오면: 아직 화면을 만지지 않았으면 바로 옮기고, 읽는 중이면 물어봄
+addEventListener('dd-synced', ev => {
+  if (!R || R.view !== 'text' || !(ev.detail || []).some(k => k === 'pos-' + R.id + '.at' || k === 'pos-' + R.id)) return;
+  const v = posLatest(R.id); if (!v || !v.p) return;
+  const now = posNow(); if (now && now.p === v.p && (now.s === v.s || (v.s < 0 && chapterOf(now.p) === chapterOf(v.p)))) return;
+  const lab = (R.pages[v.p - 1] || {}).label || v.p;
+  if (!POS.user) { posGo(v, `다른 기기에서 읽던 곳(${lab}쪽)으로 옮겼습니다`); return; }
+  let bar = $('#posOffer'); if (!bar) { bar = document.createElement('div'); bar.id = 'posOffer'; bar.className = 'pos-offer'; bar.setAttribute('role', 'status'); document.body.appendChild(bar); }
+  bar.innerHTML = `<span>다른 기기에서 ${esc(String(lab))}쪽까지 읽으셨습니다.</span> <button type="button" class="btn sm" data-a="go">그곳으로 가기</button> <button type="button" class="btn sm ghost" data-a="x" aria-label="닫기">닫기</button>`;
+  bar.hidden = false; bar.onclick = e => { const a = e.target.closest('button'); if (!a) return; bar.hidden = true; if (a.dataset.a === 'go') posGo(v); };
+  clearTimeout(bar._t); bar._t = setTimeout(() => { bar.hidden = true; }, 20000);
+});
+// 사이트 안 링크를 누르면 곧바로 화면 맨 위에 '넘어가는 중' 막대를 보임 — 다음 화면이 늦게 와도 누른 것이 받아들여졌음을 알 수 있게 (운영자 알림 2026-12-07 '눌러도 바로 반응되어 넘어가지 않음')
+(() => {
+  const bar = document.createElement('div'); bar.id = 'navBusy'; bar.setAttribute('aria-hidden', 'true'); document.body.appendChild(bar);
+  let t = 0; const off = () => { clearTimeout(t); document.documentElement.classList.remove('nav-busy'); };
+  document.addEventListener('click', e => {
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.target || a.hasAttribute('download') || a.origin !== location.origin) return;
+    if (a.pathname === location.pathname && a.search === location.search) return;  // 같은 화면 안(# 이동)
+    if (/^\/(download|api)\//.test(a.pathname)) return;  // 내려받기는 화면이 바뀌지 않음
+    setTimeout(() => { if (e.defaultPrevented) return; off(); document.documentElement.classList.add('nav-busy'); t = setTimeout(off, 10000); }, 0);
+  });
+  addEventListener('pageshow', off); addEventListener('pagehide', () => setTimeout(off, 0));
+})();
 })();

@@ -12,9 +12,13 @@
     "lilydesilva",
     "walshe"
   ],
+  "country": [],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "calmvoice",
   "press": false,
   "provider_chip": false,
+  "partner_chips": [],
   "paper": "",
   "paper_url": "",
   "stores": [
@@ -23,13 +27,54 @@
       "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=259472503&start=pcsearch_auto"
     }
   ],
+  "videos": [],
   "book_type": "해설서",
   "original_title": "DĀNA : The Practice of Giving",
   "original_language": [
     "영어"
   ],
+  "content_languages": [],
   "original_source": "(The Wheel Publication No. 367-369 1990) Second edition(revised) 1994 BUDDHIST PUBLICATION SOCIETY Kandy․Sri Lanka",
-  "series": "법륜",
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "DĀNA — The Practice of Giving: Selected Essays",
+      "by": "Edited by Bhikkhu Bodhi",
+      "edition": "Buddhist Publication Society, Kandy • Sri Lanka · The Wheel Publication No. 367–9 · First published 1990, Second Edition 2003, Reprinted 2005 · BPS Online Edition © 2011 (PDF 86쪽)",
+      "url": "https://buddhistuniversity.net/content/booklets/dana_bodhi-et-al",
+      "note": "한국어판은 개정 2판(1994)을 옮긴 것이라 몇 곳 글이 다를 수 있음. 원서의 지은이 소개(About the Contributors)는 한국어판에서 장마다 각주로 실림."
+    }
+  ],
+  "originals": [
+    {
+      "lang": "영어",
+      "name": "",
+      "mode": "file",
+      "url": "orig/DL-0019/DL-0019_원서_영어.pdf",
+      "site": "",
+      "sources": [
+        "https://buddhistuniversity.net/content/booklets/dana_bodhi-et-al"
+      ]
+    }
+  ],
+  "braille": [
+    {
+      "format": "BRF",
+      "inner": "",
+      "files": null,
+      "mode": "file",
+      "url": "braille/DL-0019/DL-0019_점자.brf",
+      "site": "",
+      "org": "서울시각장애인복지관",
+      "sponsor": "혜광맹인복지회 · 고요한소리",
+      "year": "2021",
+      "collection": "점자도서관에 의뢰해 제작",
+      "made": "2021-11-15",
+      "updated": "2026-11-26",
+      "note": ""
+    }
+  ],
+  "series": "법륜 10",
   "main": [
     "테라와다불교 입문서"
   ],
@@ -53,9 +98,11 @@
       "page_count": 93,
       "published": "1993년 8월 15일",
       "publisher_print": "고요한소리",
+      "publisher_print_show": "",
       "isbn": "978-89-85186-39-1",
       "published_ebook": "",
       "publisher_ebook": "",
+      "ebook_note": "",
       "isbn_ebook": "",
       "changes": "",
       "hide_update": false,
@@ -78,6 +125,12 @@
         "created": ""
       },
       "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
         "mode": "none",
         "url": "",
         "site": "",
@@ -102,9 +155,11 @@
       "page_count": 132,
       "published": "2025년 1월 15일",
       "publisher_print": "고요한소리",
+      "publisher_print_show": "",
       "isbn": "978-89-85186-39-1",
       "published_ebook": "",
       "publisher_ebook": "",
+      "ebook_note": "",
       "isbn_ebook": "",
       "changes": "",
       "hide_update": false,
@@ -127,6 +182,12 @@
         "created": ""
       },
       "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
         "mode": "none",
         "url": "",
         "site": "",
@@ -156,42 +217,6 @@
   "added": "2026-11-11",
   "order": null,
   "hidden": false,
-  "hide_update": false,
-  "originals": [
-    {
-      "lang": "영어",
-      "mode": "file",
-      "url": "orig/DL-0019/DL-0019_원서_영어.pdf",
-      "sources": [
-        "https://buddhistuniversity.net/content/booklets/dana_bodhi-et-al"
-      ]
-    }
-  ],
-  "parallel_editions": [
-    {
-      "lang": "en",
-      "title": "DĀNA — The Practice of Giving: Selected Essays",
-      "by": "Edited by Bhikkhu Bodhi",
-      "edition": "Buddhist Publication Society, Kandy • Sri Lanka · The Wheel Publication No. 367–9 · First published 1990, Second Edition 2003, Reprinted 2005 · BPS Online Edition © 2011 (PDF 86쪽)",
-      "url": "https://buddhistuniversity.net/content/booklets/dana_bodhi-et-al",
-      "note": "한국어판은 개정 2판(1994)을 옮긴 것이라 몇 곳 글이 다를 수 있음. 원서의 지은이 소개(About the Contributors)는 한국어판에서 장마다 각주로 실림."
-    }
-  ],
-  "braille": [
-    {
-      "note": "",
-      "format": "BRF",
-      "mode": "file",
-      "url": "braille/DL-0019/DL-0019_점자.brf",
-      "site": "",
-      "org": "서울시각장애인복지관",
-      "sponsor": "혜광맹인복지회 · 고요한소리",
-      "year": "2021",
-      "collection": "점자도서관에 의뢰해 제작",
-      "made": "2021-11-15",
-      "updated": "2026-11-26",
-      "inner": "",
-      "files": ""
-    }
-  ]
+  "no_copy": false,
+  "hide_update": false
 }

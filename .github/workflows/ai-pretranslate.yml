@@ -1,0 +1,20 @@
+# 원서 대조 문단을 밤에 미리 AI 번역해 저장 (운영자 요청, 2026-12-07) — tools/ai_pretranslate.mjs
+# 한국 시각 새벽 1시 7분에 돌고, 서버가 1~7시·하루 한도 절반·Gemini 무료 모델로만 허락함
+name: ai-pretranslate
+on:
+  schedule:
+    - cron: "7 16 * * *"   # UTC 16:07 = 한국 01:07
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: { group: ai-pretranslate, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "content\ntools", sparse-checkout-cone-mode: true }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node tools/ai_pretranslate.mjs --max 150 --minutes 320

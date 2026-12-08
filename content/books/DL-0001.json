@@ -207,10 +207,10 @@
         "created": "2023년 5월 11일"
       },
       "epub": {
-        "mode": "file",
-        "url": "epub/DL-0001/DL-0001_개정판.epub",
         "site": "",
-        "created": "2026년 12월 6일"
+        "created": "2026년 12월 6일",
+        "mode": "file",
+        "url": "epub/DL-0001/DL-0001_개정판.epub"
       },
       "hwp": {
         "mode": "none",
