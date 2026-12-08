@@ -33,12 +33,19 @@ for (const L of langs) for (const id of books) {
       if (!pk.miss) { console.log('peek 실패', pk); process.exit(0); }
       for (const j of pk.miss) {
         if (DRY) { console.log('[dry]', id, lang, chunk[j].slice(0, 60)); saved++; continue; }
-        const r = await post({ pre: 1, mode: 'tr', text: chunk[j], lang, book: `『${title}』`, bk: id, ox: ox[j] });
+        // Gemini 무료 모델이 잠깐 모두 바쁘거나 분당 한도(429)에 걸리면 바로 끝내지 않고 10분 쉬었다가 같은 문단을 다시 (2026-12-08 —
+        // 첫 실행이 1개 저장 뒤 '모두 답하지 않음'으로 끝났음). 하루 한도 절반(stop+n)·시간 밖(wait)이면 끝냄.
+        let r, tries = 0;
+        for (;;) {
+          r = await post({ pre: 1, mode: 'tr', text: chunk[j], lang, book: `『${title}』`, bk: id, ox: ox[j] });
+          if (!(r.pre === 'stop' && r.n === undefined && /답하지 않음/.test(r.msg || '')) || ++tries > 6 || Date.now() + 10 * 60e3 > T_END) break;
+          console.log('쉼 10분 (모델이 모두 바쁨):', (r.tr || '').slice(0, 300)); await sleep(10 * 60e3);
+        }
         if (r.pre === 'saved') saved++; else if (r.pre === 'bad') bad++;
-        else if (r.pre !== 'have') { console.log('멈춤:', r.pre || r.err, r.msg || '', { saved, bad }); process.exit(0); }
+        else if (r.pre !== 'have') { console.log('멈춤:', r.pre || r.err, r.msg || '', r.tr || '', { saved, bad }); process.exit(0); }
         console.log(id, lang, r.pre, r.m || '', r.ms || '', chunk[j].slice(0, 50).replace(/\s+/g, ' '));
         if (saved >= MAX || Date.now() > T_END) break;
-        await sleep(6000);   // 무료 모델 분당 한도를 넘지 않게
+        await sleep(12000);   // 무료 모델 분당 한도를 넘지 않게 (2026-12-08 6초 → 12초)
       }
     }
   }
