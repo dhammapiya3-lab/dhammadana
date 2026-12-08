@@ -1389,6 +1389,15 @@ fs.writeFileSync(path.join(OUT, 'data/study-config.json'), studyCfgJson);  // �
 fs.writeFileSync(path.join(OUT, 'data/downloads.json'), JSON.stringify(DOWNLOADS));
 fs.mkdirSync(path.join(OUT, 'texts'), { recursive: true });
 if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { recursive: true }); for (const f of fs.readdirSync(C('parallel')).filter(f => /\.json$/.test(f))) fs.copyFileSync(C('parallel/' + f), path.join(OUT, 'parallel', f)); }
+// 운영자 화면 /admin/ai/ 책 고르기 목록 — 책마다 원서 말별 '번역할 문단 수'(밤 미리 번역 tools/ai_pretranslate.mjs 와 같은 기준) (운영자 요청, 2026-12-08)
+{ const AB = {}, cl = t => String(t || '').replace(/\[\^[^\]]*\]/g, '').replace(/\*\*|__/g, '').trim();
+  for (const id of Object.keys(PARALLEL)) for (const l of PARALLEL[id]) {
+    let P; try { P = JSON.parse(fs.readFileSync(C(`parallel/${id}.${l}.json`), 'utf8')); } catch (e) { continue; }
+    const n = (P.orig || []).filter(o => ['p', 'v', 'pv'].includes(o.k || 'p') && (cl(o.t).match(/[\p{L}\p{M}]/gu) || []).length >= 20 && cl(o.t).length <= 3000).length;
+    let t = id; try { t = JSON.parse(fs.readFileSync(C(`books/${id}.json`), 'utf8')).title || id; } catch (e) {}
+    (AB[id] = AB[id] || { t, l: {} }).l[l] = n;
+  }
+  fs.writeFileSync(path.join(OUT, 'data/ai-books.json'), JSON.stringify(AB)); }
 // 사이트 전체 검색용 원서 글 — 글자 종류마다 한 파일(로마자 = 영어·빠알리어, 미얀마 글자, 태국 글자), 짝 정보는 빼고 원서 글·쪽·번역 자리만 (운영자 요청, 2026-12-05)
 { const SG = { lat: [], my: [], th: [] };
   for (const id of Object.keys(PARALLEL)) for (const l of PARALLEL[id]) {

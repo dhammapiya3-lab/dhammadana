@@ -169,6 +169,29 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
     await Promise.all(Object.entries(ix).map(async ([ox, id]) => { const c = await cacheGet(env, CACHE_P + id + '.json'); if (c) items[ox] = { id, t: c.t, m: c.m, ok: !!c.ok, off: !!c.off, edited: !!c.edited }; }));
     return J({ items });
   }
+  if (q.books) {   // 책 고르기 목록 (운영자 요청, 2026-12-08 '책 별로 쉽게 모아볼 수 있게') — 책마다 말별 번역 수·확인 전·쉬는 중·용어 엇갈림
+    const out = {}; let cursor, reads = 0;
+    do { const r = await env.PAPER.list({ prefix: 'ai/book/', cursor, limit: 1000 });
+      for (const o of r.objects) { const m = o.key.match(/^ai\/book\/([A-Z]{1,4}-\d{1,5})\.(tr|gr)\.json$/); if (!m) continue;
+        const ix = (await cacheGet(env, o.key)) || {}, b = out[m[1]] = out[m[1]] || { tr: {}, gr: {}, un: 0, off: 0, alt: 0, at: '' };
+        for (const ox of Object.keys(ix)) { const l = ox.split(':')[0]; b[m[2]][l] = (b[m[2]][l] || 0) + 1; }
+        if (o.uploaded && String(o.uploaded.toISOString ? o.uploaded.toISOString() : o.uploaded) > b.at) b.at = o.uploaded.toISOString ? o.uploaded.toISOString() : String(o.uploaded);
+        if (m[2] === 'tr') { const ids = Object.values(ix).slice(0, Math.max(0, 900 - reads)); reads += ids.length; if (ids.length < Object.keys(ix).length) b.part = 1;
+          (await Promise.all(ids.map(id => cacheGet(env, CACHE_P + id + '.json')))).forEach(c => { if (!c) return; if (c.off) b.off++; else if (!c.ok) b.un++; }); } }
+      cursor = r.truncated ? r.cursor : null; } while (cursor);
+    cursor = null;
+    do { const r = await env.PAPER.list({ prefix: TERM_P, cursor, limit: 1000 });
+      for (const o of r.objects) { const m = o.key.slice(TERM_P.length).match(/^([A-Z]{1,4}-\d{1,5})\./); if (!m) continue; const f = await cacheGet(env, o.key);
+        const b = out[m[1]] = out[m[1]] || { tr: {}, gr: {}, un: 0, off: 0, alt: 0, at: '' }; b.alt += Object.values((f && f.t) || {}).filter(e => e.alt && Object.keys(e.alt).length).length; }
+      cursor = r.truncated ? r.cursor : null; } while (cursor);
+    return J({ books: out });
+  }
+  if (q.termset) {   // 운영자가 번역어를 정함 (운영자 요청, 2026-12-08 '번역어가 어긋난 건 나한테 물어줘') — 정한 번역어로, 엇갈림 기록은 비움
+    const bk = String(q.termset), w = String(q.w || '').slice(0, 60), r = String(q.r || '').slice(0, 60); if (!BK_RE.test(bk) || !termKey(w) || !r.trim()) return J({ error: '책 ID·낱말·번역어를 확인해 주세요.' }, 400);
+    const k = termFile(bk, String(q.lang || '')), f = (await cacheGet(env, k)) || { t: {} }, key = termKey(w), e = f.t[key];
+    f.t[key] = { w: e ? e.w : w, r: r.trim(), n: e ? (e.n || 0) + Object.values(e.alt || {}).reduce((a, b) => a + b, 0) : 0, own: 1, at: new Date().toISOString() };
+    f.at = new Date().toISOString(); await env.PAPER.put(k, JSON.stringify(f)); return J({ ok: true, term: f.t[key] });
+  }
   if (q.terms) {   // 책 용어 기억 보기 · 엇갈림 (운영자 요청, 2026-12-08) — rebuild=1 이면 저장된 번역(문단 차례)으로 다시 만듦
     const bk = String(q.terms), lang = String(q.lang || ''); if (!BK_RE.test(bk)) return J({ error: '책 ID 가 올바르지 않습니다.' }, 400);
     if (q.rebuild) {

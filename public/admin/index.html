@@ -12,10 +12,10 @@
 // 관리자 기기는 사이트 통계에서 빼기 (처음 한 번만 — /admin/stats/ 에서 바꿀 수 있음)
 try { if (!localStorage.getItem('dd-notrack')) localStorage.setItem('dd-notrack', 'true'); } catch (e) {}
 // 다른 관리 화면으로 가는 단추
-// 컴퓨터: 오른쪽 아래(통계·종이책 신청·파일 올리기), 왼쪽 아래(학습 자료실·아카이빙 자료실)
+// 컴퓨터: 오른쪽 아래(원서 번역 — 운영자 요청 2026-12-08 · 통계·종이책 신청·파일 올리기), 왼쪽 아래(학습 자료실·아카이빙 자료실)
 // 휴대폰(너비 700px 이하): 단추가 겹치지 않게 왼쪽 아래 '☰ 관리 메뉴' 하나로 모으고, 누르면 목록이 위로 펼쳐짐 (운영자 요청, 2026-11-12)
 document.addEventListener('DOMContentLoaded', () => {
-  const R = [['/admin/stats/', '📊 통계'], ['/admin/paper/', '📦 종이책 신청'], ['/admin/upload/', '⬆ 파일 올리기']];
+  const R = [['/admin/ai/', '🌐 원서 번역'], ['/admin/stats/', '📊 통계'], ['/admin/paper/', '📦 종이책 신청'], ['/admin/upload/', '⬆ 파일 올리기']];
   const L = [['/study/', '📚 학습 자료실'], ['/archive/', '🗄 아카이빙 자료실']];
   const st = document.createElement('style');
   st.textContent = `
