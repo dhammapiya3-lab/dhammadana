@@ -3,7 +3,7 @@
 // 이 서버는 정해진 모양의 번역 요청만 받아 지시문을 직접 만들므로(aiprompt.js) 아무 질문이나 넘기는 통로가 되지 않음.
 // 하루 사용량 한도: 비밀 변수 AI_DAILY(없으면 300번) — PAPER 창고 ai/count/<날짜>.json 에 횟수만 셈(고른 글·사람 정보는 저장하지 않음).
 import { canWriteToken } from './_auth.js';
-import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_THINK_START, AI_LIMIT, BOOK_STYLE } from '../../public/assets/aiprompt.js';
+import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_THINK_START, AI_LIMIT, BOOK_STYLE, fixPali } from '../../public/assets/aiprompt.js';
 
 const ALLOW = /^https:\/\/(dhammadana\.kr|www\.dhammadana\.kr|([a-z0-9-]+\.)?dhammadana\.pages\.dev)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 // 오류는 502 로 돌려주지 않음 — dhammadana.kr 에서는 Cloudflare 가 502 를 자기 'Bad gateway' 화면으로 바꿔 오류 글이 사라짐(2026-12-05)
@@ -66,6 +66,7 @@ async function bookIndex(env, bk, mode, ox, id) {
   if (ix[ox] === id) return; ix[ox] = id; await env.PAPER.put(k, JSON.stringify(ix)).catch(() => {});
 }
 async function cachePut(env, k, text, m, mode, src, lang, bk, ox, st) {
+  try { text = fixPali(text, src, lang, []); } catch (e) {}   // 빠알리 음역은 규칙표대로 바로잡아 저장 (2026-12-08 — 전에는 화면에서만 고치고 저장본은 AI 답 그대로였음)
   if (!env.PAPER || !text || cacheIssues(text, src, st || '').length) return false;
   const old = await cacheGet(env, k); if (old && old.ok && !old.off) return false;   // 운영자가 확인한 번역은 '다시'로 덮어쓰지 않음
   try { await env.PAPER.put(k, JSON.stringify({ t: text, m, mode, src: String(src || '').slice(0, 3000), lang: String(lang || ''), ...(BK_RE.test(bk || '') ? { bk } : old && old.bk ? { bk: old.bk } : {}), ...(OX_RE.test(ox || '') ? { ox } : old && old.ox ? { ox: old.ox } : {}), at: new Date().toISOString(), ...(old && !old.off ? { g: old.g || 0, b: old.b || 0 } : {}) }), { httpMetadata: { contentType: 'application/json' } });
@@ -222,6 +223,17 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
     const r = await env.PAPER.list({ prefix: LEARN_P, limit: 200 }), out = [];
     for (const o of r.objects) { const f = await cacheGet(env, o.key); if (f) out.push(...f.items.map(x => ({ ...x, bk: o.key.slice(LEARN_P.length, -5) }))); }
     return J({ items: out.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+  }
+  if (q.fixpali) {   // 저장본의 빠알리 음역을 규칙표대로 다시 바로잡기 (2026-12-08) — 운영자가 고친 번역(edited)은 건드리지 않고 알려만 줌
+    let cursor, n = 0, fixed = 0; const ex = [], skipped = [];
+    do { const r = await env.PAPER.list({ prefix: CACHE_P, cursor, limit: 200 });
+      for (const o of r.objects) { const c = await cacheGet(env, o.key); if (!c || !c.t) continue; n++;
+        const t2 = fixPali(c.t, c.src || '', c.lang || '', []); if (t2 === c.t) continue;
+        if (c.edited) { skipped.push(o.key.slice(CACHE_P.length, -5)); continue; }
+        if (!q.dry) await env.PAPER.put(o.key, JSON.stringify({ ...c, t: t2, pfix: new Date().toISOString() }));
+        fixed++; if (ex.length < 8) { const a = c.t.split('\n'), b = t2.split('\n'); a.forEach((l, i) => { if (l !== b[i] && ex.length < 8) ex.push([l.slice(0, 120), String(b[i]).slice(0, 120)]); }); } }
+      cursor = r.truncated ? r.cursor : undefined; } while (cursor);
+    return J({ n, fixed, skipped, ex });
   }
   if (q.styleset) {   // 책 말투 정하기 — st: polite(합쇼체)·plain(해라체)·''(한국어 번역서대로)
     const bk = String(q.styleset); if (!BK_RE.test(bk)) return J({ error: '책 ID 가 올바르지 않습니다.' }, 400);

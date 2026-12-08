@@ -225,6 +225,7 @@ async function load(more){
     ITEMS=(j.items||[]).filter(f=>TAB==='bad'?f.b>0:!f.b); $('#sum').textContent='저장된 번역 '+(j.saved||0)+'개 · 의견이 붙은 번역 '+(j.items||[]).length+'개';
   }
   document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===TAB));
+  try{ const PM=await PP; ITEMS.forEach(f=>{ if(f.t&&!f.edited) f.t=PM.fixPali(f.t,f.src||'',f.lang||'',[]); }); }catch(e){}   // 빠알리 음역 규칙표대로 (화면 번역 도우미와 같게)
   $('#list').innerHTML=ITEMS.length?ITEMS.map(card).join(''):'<p class="note">없습니다.</p>';
   koFill();
 }
