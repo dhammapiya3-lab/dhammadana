@@ -245,7 +245,9 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
   const id = String(q.id || ''); if (!/^[0-9a-f]{64}$/.test(id)) return J({ error: 'bad' }, 400);
   const ck = CACHE_P + id + '.json', fk = FB_P + id + '.json', c = await cacheGet(env, ck), f = await cacheGet(env, fk);
   if (q.act === 'ok') { if (c) { c.ok = true; c.off = false; await env.PAPER.put(ck, JSON.stringify(c)); } if (f) { f.ok = true; f.off = false; await env.PAPER.put(fk, JSON.stringify(f)); } }
-  else if (q.act === 'del') { await env.PAPER.delete(ck); if (f) { f.del = true; f.off = true; await env.PAPER.put(fk, JSON.stringify(f)); } }
+  else if (q.act === 'del') {   // 지우면 책 색인에서도 뺌 (2026-12-08 — 책 목록의 번역 수가 맞게)
+    if (c && BK_RE.test(c.bk || '') && c.ox) for (const md of ['tr', 'gr']) { const bkk = `ai/book/${c.bk}.${md}.json`, ix = await cacheGet(env, bkk); if (ix && ix[c.ox] === id) { delete ix[c.ox]; await env.PAPER.put(bkk, JSON.stringify(ix)); } }
+    await env.PAPER.delete(ck); if (f) { f.del = true; f.off = true; await env.PAPER.put(fk, JSON.stringify(f)); } }
   else if (q.act === 'drop') await env.PAPER.delete(fk);
   else if (q.act === 'set') {   // 운영자가 고친 글 또는 새로 받은 번역으로 바꿈 → 확인된 번역
     const t = String(q.t || '').slice(0, 12000); if (!t.trim()) return J({ error: '글이 비었습니다.' }, 400);
