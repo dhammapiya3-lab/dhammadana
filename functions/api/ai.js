@@ -103,6 +103,30 @@ async function termAdd(env, bk, lang, pairs, own) {
   }
   if (ch) { f.at = new Date().toISOString(); await env.PAPER.put(k, JSON.stringify(f)).catch(() => {}); }
 }
+// 운영자 고침 배우기 (운영자 요청, 2026-12-08 '관리자가 고친 내용들을 학습해서 이후에 반영해줘') — 모델을 학습시키는 것이 아니라,
+// ✎ 고치기로 바꾼 번역을 '원문 · AI 번역 · 운영자 고침' 예로 모아(PAPER ai/learn/<책>.json, 책 없는 것은 _all) 다음 번역 지시문에 보기로 줌:
+// 같은 책·같은 말의 최근 고침 먼저(원문 낱말이 겹치는 것 우선), 모자라면 다른 책의 같은 말 고침 — 모두 LEARN_IN 개까지. 용어는 따로 책 용어 기억(own)으로도 들어감.
+const LEARN_P = 'ai/learn/', LEARN_MAX = 80, LEARN_IN = 3;
+const trPart = t => { const m = String(t || '').match(/###\s*번역\s*\n([\s\S]*?)(?=\n###|$)/); return (m ? m[1] : String(t || '')).trim(); };
+const learnFile = bk => LEARN_P + (BK_RE.test(bk || '') ? bk : '_all') + '.json';
+async function learnAdd(env, bk, e) {
+  const k = learnFile(bk), f = (await cacheGet(env, k)) || { items: [] };
+  f.items = [{ ...e, src: String(e.src).slice(0, 1500), ai: trPart(e.ai).slice(0, 1500), fix: trPart(e.fix).slice(0, 1500), at: new Date().toISOString() }, ...f.items.filter(x => x.id !== e.id)].slice(0, LEARN_MAX);
+  await env.PAPER.put(k, JSON.stringify(f)).catch(() => {});
+}
+async function learnFor(env, bk, lang, text) {
+  if (!env.PAPER) return '';
+  const words = new Set((String(text).toLowerCase().match(/[\p{L}\p{M}]{2,}/gu) || []));
+  const score = x => (String(x.src).toLowerCase().match(/[\p{L}\p{M}]{2,}/gu) || []).filter(w => words.has(w)).length;
+  const pick = (items, n) => items.filter(x => !lang || !x.lang || x.lang === lang).map((x, i) => [x, score(x) * 10 - i]).sort((a, b) => b[1] - a[1]).slice(0, n).map(a => a[0]);
+  let out = BK_RE.test(bk || '') ? pick(((await cacheGet(env, learnFile(bk))) || { items: [] }).items, LEARN_IN) : [];
+  if (out.length < LEARN_IN) {
+    const r = await env.PAPER.list({ prefix: LEARN_P, limit: 50 }).catch(() => ({ objects: [] })), more = [];
+    for (const o of r.objects) { if (o.key === learnFile(bk)) continue; const f = await cacheGet(env, o.key); if (f) more.push(...f.items); }
+    more.sort((a, b) => String(b.at).localeCompare(String(a.at))); out = out.concat(pick(more, LEARN_IN - out.length));
+  }
+  return out.map((x, i) => `(보기 ${i + 1})\n원문: ${x.src}\nAI 번역: ${x.ai}\n운영자가 고친 번역: ${x.fix}`).join('\n\n');
+}
 // 이 문단 원문에 든 낱말의 번역어만 (로마자 낱말은 낱말 첫머리부터 — 격 변화·복수 꼴(paccekabuddhas·dukkhassa)도 잡힘)
 async function termsFor(env, bk, lang, text) {
   if (!env.PAPER || !BK_RE.test(bk || '')) return '';
@@ -186,6 +210,12 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
       cursor = r.truncated ? r.cursor : undefined; } while (cursor);
     return J({ books: out });
   } catch (e) { return J({ error: '책 목록 오류: ' + (e && e.message || e) }, 500); }
+  if (q.learn) {   // 배운 고침 보기 · 빼기
+    if (q.del) { const k = learnFile(String(q.bk || '')), f = await cacheGet(env, k); if (f) { f.items = f.items.filter(x => !(x.id === q.del && (!q.at || x.at === q.at))); await env.PAPER.put(k, JSON.stringify(f)); } return J({ ok: true }); }
+    const r = await env.PAPER.list({ prefix: LEARN_P, limit: 200 }), out = [];
+    for (const o of r.objects) { const f = await cacheGet(env, o.key); if (f) out.push(...f.items.map(x => ({ ...x, bk: o.key.slice(LEARN_P.length, -5) }))); }
+    return J({ items: out.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+  }
   if (q.termset) {   // 운영자가 번역어를 정함 (운영자 요청, 2026-12-08 '번역어가 어긋난 건 나한테 물어줘') — 정한 번역어로, 엇갈림 기록은 비움
     const bk = String(q.termset), w = String(q.w || '').slice(0, 60), r = String(q.r || '').slice(0, 60); if (!BK_RE.test(bk) || !termKey(w) || !r.trim()) return J({ error: '책 ID·낱말·번역어를 확인해 주세요.' }, 400);
     const k = termFile(bk, String(q.lang || '')), f = (await cacheGet(env, k)) || { t: {} }, key = termKey(w), e = f.t[key];
@@ -222,6 +252,7 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
     const n = { ...(c || {}), t, ok: true, off: false, m: String(q.m || (c && c.m) || ''), edited: !!q.edited, at2: new Date().toISOString() };
     if (!n.src && f) n.src = f.src; await env.PAPER.put(ck, JSON.stringify(n));
     if (n.bk) await termAdd(env, n.bk, n.lang, termLines(t), true);   // 운영자가 고친 번역의 용어는 그 책의 번역어로
+    if (q.edited && c && c.t && c.t !== t && n.src) await learnAdd(env, n.bk, { id, lang: n.lang || '', src: n.src, ai: c.t, fix: t });
     if (f) { f.ok = true; f.off = false; f.t = t; await env.PAPER.put(fk, JSON.stringify(f)); }
   }
   else return J({ error: 'bad' }, 400);
@@ -413,7 +444,8 @@ async function handle(ctx) {
   const save = ck && !q.nosave ? (t, m) => cachePut(env, ck, t, m, q.mode, text, q.lang, String(q.bk || ''), String(q.ox || '').split(',')[0]) : null;
   const c = own ? { ok: true } : await countUp(env);
   const terms = await termsFor(env, String(q.bk || ''), q.lang, text).catch(() => '');   // 이 책에서 앞서 정한 번역어 (2026-12-08)
-  const pr = buildPrompt({ mode: q.mode, style: BOOK_STYLE[q.bk] || '', text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, terms, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
+  const learn = await learnFor(env, String(q.bk || ''), q.lang, text).catch(() => '');   // 운영자가 고친 번역 보기 (2026-12-08)
+  const pr = buildPrompt({ mode: q.mode, style: BOOK_STYLE[q.bk] || '', learn, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, terms, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
   // 시험용 (2026-12-05 시험 번역): q.ai === 'or' 이면 Gemini 를 건너뛰고 예비 모델(Nemotron)로, q.orModel 로 OR_MODELS 가운데 하나를 고를 수 있음
   if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '', ['off', 'none', 'minimal', 'low', 'medium'].includes(q.orThink) ? q.orThink : undefined)) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
   if (pre && !KEY) return J({ pre: 'stop', msg: 'Gemini 열쇠 없음' });

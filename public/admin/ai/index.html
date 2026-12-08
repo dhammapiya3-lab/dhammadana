@@ -58,7 +58,7 @@
     <div id="tokMsg"></div>
   </div>
   <div id="main" hidden>
-    <div class="tabs2" id="tabs"><button data-t="cache" class="on">저장된 번역</button><button data-t="bad">이상해요 의견</button><button data-t="good">좋아요 의견</button><button data-t="book">책별 모아 보기</button></div>
+    <div class="tabs2" id="tabs"><button data-t="cache" class="on">저장된 번역</button><button data-t="bad">이상해요 의견</button><button data-t="good">좋아요 의견</button><button data-t="book">책별 모아 보기</button><button data-t="learn">배운 고침</button></div>
     <div class="card" id="bookBar" hidden><p class="note" style="margin-top:0">쌓인 저장본을 원서 문단 차례대로 모읍니다 — <b>번역만</b>은 책의 초벌 번역, <b>문법 분석과 함께</b>는 미얀마어 공부 자료(운영자 참고용, 공개하지 않음). 아직 번역이 없는 문단은 ‘— 아직 없음’, 확인하지 않은 번역은 ‘(확인 전)’으로 표시됩니다.</p>
       <div class="acts"><button id="bkBack" hidden>← 책 목록으로</button>
       <select id="bkMode" style="height:40px;border-radius:8px;font:inherit"><option value="tr">번역만 (초벌 번역)</option><option value="gr">문법 분석과 함께 (공부 자료)</option></select>
@@ -127,6 +127,15 @@ async function koFill(root){
     el.innerHTML=`<p class="note" style="margin:8px 0 2px">한국어 번역서 (참고용${pg?' · '+esc(pg):''}) — AI 에게 주지 않음</p><div class="src" style="background:#f4f7fb">${esc(koPlain(seg.map(x=>x.t).join(' ')).trim())}</div>`;
   }
 }
+// 배운 고침 (운영자 요청, 2026-12-08 '관리자가 고친 내용들을 학습해서 이후에 반영해줘') — ✎ 고치기로 바꾼 번역을 모아 다음 번역 지시문에 보기로 줌
+async function learnView(){
+  $('#list').innerHTML='<p class="note">불러오는 중…</p>'; const j=await call({admin:1,learn:1});
+  if(j.error){ $('#list').innerHTML='<div class="msg err">'+esc(j.error)+'</div>'; return; }
+  const it=j.items||[]; $('#sum').textContent='배운 고침 '+it.length+'개 — ✎ 고치기로 고친 번역은 저절로 여기에 모이고, 다음 번역 때 같은 책(없으면 다른 책)의 고침 몇 개를 AI 에게 보기로 줍니다. 맞지 않는 보기는 빼 주세요.';
+  $('#list').innerHTML=it.length?it.map(x=>`<div class="card"><div class="hd"><span class="cnt">${esc(x.bk==='_all'?'책 모름':x.bk)} · ${esc((x.at||'').slice(0,16).replace('T',' '))}</span><button data-ldel="${esc(x.id)}" data-lbk="${esc(x.bk)}" data-lat="${esc(x.at)}">보기에서 빼기</button></div>
+<p class="note" style="margin:8px 0 2px">원문</p><div class="src">${esc(x.src)}</div><p class="note" style="margin:8px 0 2px">AI 번역</p><div class="tr" style="opacity:.7">${esc(x.ai)}</div><p class="note" style="margin:8px 0 2px">운영자가 고친 번역</p><div class="tr">${esc(x.fix)}</div></div>`).join(''):'<p class="note">아직 없습니다. 저장된 번역에서 ✎ 고치기로 고치면 여기에 모입니다.</p>';
+}
+document.addEventListener('click',async e=>{ const b=e.target.closest('[data-ldel]'); if(!b) return; b.disabled=true; await call({admin:1,learn:1,del:b.dataset.ldel,bk:b.dataset.lbk==='_all'?'':b.dataset.lbk,at:b.dataset.lat}); learnView(); });
 let BK=null;
 // 책 고르기 목록 (운영자 요청, 2026-12-08 '책 별로 쉽게 모아볼 수 있게') — 책 ID 를 적지 않고 눌러서 엶
 let BKS=null, BKCUR='';
@@ -194,6 +203,7 @@ $('#list').addEventListener('click',async e=>{ const r=e.target.closest('.bkrow'
 $('#bkDl').onclick=()=>{ if(!BK) return; const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([BK.txt],{type:'text/plain;charset=utf-8'})); a.download=`${BK.id}_${BK.mode==='gr'?'문법분석_공부자료':'AI초벌번역'}.txt`; a.click(); };
 async function load(more){
   $('#more').hidden=true; $('#bookBar').hidden=TAB!=='book';
+  if(TAB==='learn'){ document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===TAB)); return learnView(); }
   if(TAB==='book'){ document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===TAB)); bookList(); return; }
   if(TAB==='cache'){
     if(!more){CACHE=[];CUR='';}
