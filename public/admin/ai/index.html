@@ -98,9 +98,34 @@ const st=f=>f.ok?'<span class="st sent">확인됨</span>':f.del?'<span class="st
 function card(f){
   return `<div class="card" data-id="${f.id}"><div class="hd"><span class="cnt">👎 ${f.b||0} · 👍 ${f.g||0} · ${esc((f.at2||f.at||'').slice(0,16).replace('T',' '))} · ${esc(f.m||'')}${f.edited?' · 운영자 고침':''}</span>${st(f)}</div>
 <p class="note" style="margin:8px 0 2px">원문</p><div class="src">${esc(f.src||'(원문 기록 없음)')}</div>
-<p class="note" style="margin:8px 0 2px">저장된 번역</p><div class="tr" data-cur>${esc(f.t)}</div>
+${f.bk&&f.ox?`<div class="koref" data-bk="${esc(f.bk)}" data-ox="${esc(f.ox)}"></div>`:''}<p class="note" style="margin:8px 0 2px">저장된 번역</p><div class="tr" data-cur>${esc(f.t)}</div>
 ${(f.notes||[]).length?'<p class="note" style="margin:8px 0 2px">읽는 분이 적은 글</p>'+f.notes.map(n=>'<div class="rpi">'+(n.k==='b'?'👎 ':'👍 ')+esc(n.n)+'</div>').join(''):''}
 <div class="acts" style="margin-top:10px"><button class="main" data-act="ok">✓ 확인됨</button><button data-act="re">↻ 다시 번역해 보기</button><button data-act="edit">✎ 고치기</button><button data-act="del" class="del">지우기</button>${TAB!=='cache'?'<button data-act="drop">의견 목록에서 빼기</button>':''}</div><div class="cmp"></div></div>`;
+}
+// 한국어 번역서 문장 — 운영자 참고용 (운영자 요청, 2026-12-08: AI 에게 주지 않고 읽는 분께도 보이지 않음)
+// 원서 대조 짝 자료(/parallel/<책>.<말>.json)에서 이 원서 문단과 짝지은 한국어 문단(/texts/<책>.json, 'N쪽 순번:문단 순번' — align.py 와 같은 나누기)
+const KOC={};
+const koGet=u=>KOC[u]||(KOC[u]=fetch(u).then(r=>r.ok?r.json():null).catch(()=>null));
+function koParas(T){ if(Array.isArray(T.pages)){ const P={}; T.pages.forEach((pg,i)=>String(pg.text||'').trim().split(/\n\s*\n/).filter(x=>x.trim()).forEach((x,j)=>{ P[(i+1)+':'+j]={pg:pg.label?pg.label+'쪽':'',t:x.trim().split('\n').map(l=>l.trim()).join('\n')}; })); return P; }
+  const body=String(T.body||'').replace(/\r\n/g,'\n'), re=/^===\s*(.*?)\s*===\s*$/gm, ms=[...body.matchAll(re)], P={};
+  ms.forEach((m,i)=>{ const st=m.index+m[0].length, en=i+1<ms.length?ms[i+1].index:body.length;
+    String(body.slice(st,en)).trim().split(/\n\s*\n/).filter(x=>x.trim()).forEach((x,j)=>{ P[(i+1)+':'+j]={pg:m[1],t:x.trim().split('\n').map(l=>l.trim()).join('\n')}; }); });
+  return P; }
+const koPlain=x=>x.replace(/\[\^[^\]]+\]/g,'').replace(/^(## |\^\^ |:: |>> |\+\+ |\|\| |%% )/gm,'').replace(/\*\*|==|°°|§§|@@|\{\{|\}\}/g,'');
+async function koFill(root){
+  for(const el of (root||document).querySelectorAll('.koref:not([data-done])')){ el.dataset.done=1;
+    const bk=el.dataset.bk, [l,n]=el.dataset.ox.split(':'), i=+n;
+    const [D,T]=await Promise.all([koGet('/parallel/'+bk+'.'+l+'.json'),koGet('/texts/'+bk+'.json')]); if(!D||!T) continue;
+    const g=(D.groups||[]).find(g=>!g.toc&&(g.or||[]).includes(i)); if(!g||!(g.ko||[]).length){ el.innerHTML='<p class="note" style="margin:8px 0 2px">한국어 번역서 (참고용)</p><p class="note">— 이 원서 문단과 짝지은 한국어 문장이 없습니다</p>'; continue; }
+    T._P=T._P||koParas(T);
+    // 문장 짝 가운데 이 원서 문단이 든 것만 (없으면 묶음의 한국어 문단 전체)
+    const ss=(g.s||[]).filter(x=>(x.or||[]).some(o=>o[0]===i)), seg=[];
+    if(ss.length) ss.forEach(x=>(x.ko||[]).forEach(([k,a,b])=>{ const p=T._P[k]; if(p) seg.push({pg:p.pg,t:p.t.slice(a,b)}); }));
+    else g.ko.forEach(k=>{ const p=T._P[k]; if(p) seg.push(p); });
+    if(!seg.length) continue;
+    const pg=[...new Set(seg.map(x=>x.pg).filter(Boolean))].join('·');
+    el.innerHTML=`<p class="note" style="margin:8px 0 2px">한국어 번역서 (참고용${pg?' · '+esc(pg):''}) — AI 에게 주지 않음</p><div class="src" style="background:#f4f7fb">${esc(koPlain(seg.map(x=>x.t).join(' ')).trim())}</div>`;
+  }
 }
 let BK=null;
 // 책 고르기 목록 (운영자 요청, 2026-12-08 '책 별로 쉽게 모아볼 수 있게') — 책 ID 를 적지 않고 눌러서 엶
@@ -145,11 +170,11 @@ async function bookView(id){
       if(k==='h'){ html+=`<h3>${esc(o.t)}</h3>`; txt+=`## ${o.t}\n\n`; if(!e) return; }
       tot++; if(e) have++;
       const lab=e?(e.ok?'확인됨':e.off?'쉬는 중':'확인 전'):'';
-      html+=`<div class="card"><div class="src">${esc(o.t)}</div>${e?`<div class="tr" style="margin-top:6px">${esc(e.t)}</div><p class="note">${lab} · ${esc(e.m||'')}</p>`:'<p class="note">— 아직 없음</p>'}</div>`;
+      html+=`<div class="card"><div class="src">${esc(o.t)}</div><div class="koref" data-bk="${id}" data-ox="${l}:${i}"></div>${e?`<div class="tr" style="margin-top:6px">${esc(e.t)}</div><p class="note">${lab} · ${esc(e.m||'')}</p>`:'<p class="note">— 아직 없음</p>'}</div>`;
       txt+=`[원서 ${o.pg||''}] ${o.t}\n${e?(e.ok?'':'(확인 전) ')+e.t:'— 아직 없음'}\n\n`; });
   }
   $('#sum').textContent=`${id} · 문단 ${tot}개 가운데 번역 있음 ${have}개`;
-  $('#list').innerHTML=(await termsHtml(id))+html; BK={id,mode,txt}; $('#bkDl').hidden=false;
+  $('#list').innerHTML=(await termsHtml(id))+html; koFill(); BK={id,mode,txt}; $('#bkDl').hidden=false;
   const rb=$('#tmRe'); if(rb) rb.onclick=async()=>{ rb.disabled=true; rb.textContent='다시 만드는 중…'; const r=await call({admin:1,terms:id,rebuild:1}); if(r.error){ rb.textContent=r.error; return; } bookView(); };
 }
 // 책 용어 기억 (운영자 요청, 2026-12-08 '책 한 권 안에서 용어가 일관되게') — 같은 낱말을 다르게 옮긴 곳(엇갈림)을 먼저
@@ -183,22 +208,29 @@ async function load(more){
   }
   document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===TAB));
   $('#list').innerHTML=ITEMS.length?ITEMS.map(card).join(''):'<p class="note">없습니다.</p>';
+  koFill();
 }
 $('#more').onclick=()=>load(true);
 $('#tabs').onclick=e=>{const b=e.target.closest('button'); if(b){TAB=b.dataset.t; load();}};
 // 다시 번역: 저장하지 않고(nosave) 새로 받아 나란히 — 화면 번역 도우미와 같은 바로잡기(한자 빼기·출처 빼기·음역)를 거침
 async function retrans(f,box){
-  box.innerHTML='<p class="note">새로 번역하는 중…</p>';
+  // 빠르게 (운영자 요청, 2026-12-08 '다시 번역해보기 반응이 너무 느려'): 누르자마자 걸린 시간을 세고, 받는 글을 바로바로 보임(전에는 다 받을 때까지 '번역하는 중…'만),
+  // aiprompt.js 는 화면을 열 때 미리 받아 둠, 책·문단 자리(bk·ox)를 함께 보내 책 용어 기억도 씀
+  const t0=Date.now(); let first=0;
+  box.innerHTML='<p class="note" style="margin:10px 0 2px">새로 번역하는 중… <span data-el>0초</span></p><div class="tr" data-new style="min-height:2em;opacity:.75"></div>';
+  const elT=box.querySelector('[data-el]'), live=box.querySelector('[data-new]'), tick=setInterval(()=>{ elT.textContent=((Date.now()-t0)/1000).toFixed(0)+'초'+(first?' (첫 글 '+first.toFixed(1)+'초)':''); },300);
   try{
-    P=P||await import('/assets/aiprompt.js');
-    const r=await fetch(AIURL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({mode:f.mode||'tr',text:f.src,lang:f.lang||'',fresh:1,nosave:1})});
+    P=P||await PP;
+    const r=await fetch(AIURL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({mode:f.mode||'tr',text:f.src,lang:f.lang||'',fresh:1,nosave:1,...(f.bk?{bk:f.bk}:{}),...(f.ox?{ox:f.ox}:{})})});
     if(!/event-stream/.test(r.headers.get('content-type')||'')){ const j=await r.json().catch(()=>({})); throw new Error(j.msg||('오류 '+r.status)); }
-    const raw=await P.readSSE(r,()=>{}), t=P.fixPali(P.fixSrc(P.noHanja(raw)),f.src,f.lang,[]), m=r.headers.get('x-ai-model')||'';
-    box.innerHTML=`<p class="note" style="margin:10px 0 2px">새 번역 (${esc(m)}) — 저장되지 않았습니다</p><div class="tr" data-new>${esc(t)}</div>
+    const raw=await P.readSSE(r,all=>{ if(!first) first=(Date.now()-t0)/1000; live.textContent=all; }), t=P.fixPali(P.fixSrc(P.noHanja(raw)),f.src,f.lang,[]), m=r.headers.get('x-ai-model')||'';
+    clearInterval(tick); const sec=((Date.now()-t0)/1000).toFixed(1);
+    box.innerHTML=`<p class="note" style="margin:10px 0 2px">새 번역 (${esc(m)} · 첫 글 ${first?first.toFixed(1):sec}초 · 다 됨 ${sec}초) — 저장되지 않았습니다</p><div class="tr" data-new>${esc(t)}</div>
 <div class="acts" style="margin-top:8px"><button class="main" data-act="use">새 번역으로 바꾸기 (확인됨)</button><button data-act="keep">예전 번역 그대로</button><button data-act="re">↻ 또 다시</button></div>`;
     box._t=t; box._m=m;
-  }catch(e){ box.innerHTML='<div class="msg err">'+esc(e.message||'새로 번역하지 못했습니다')+'</div>'; }
+  }catch(e){ clearInterval(tick); box.innerHTML='<div class="msg err">'+esc(e.message||'새로 번역하지 못했습니다')+'</div>'; }
 }
+const PP=import('/assets/aiprompt.js');
 $('#list').onclick=async e=>{const b=e.target.closest('[data-act]'); if(!b) return; const el=b.closest('[data-id]'), id=el.dataset.id, f=ITEMS.find(x=>x.id===id)||{}, box=el.querySelector('.cmp'), act=b.dataset.act;
   if(act==='re'){ if(!f.src){ box.innerHTML='<div class="msg err">원문 기록이 없는 예전 저장본이라 다시 번역할 수 없습니다.</div>'; return; } return retrans(f,box); }
   if(act==='keep'){ box.innerHTML=''; return; }
