@@ -3,7 +3,7 @@
 // 이 서버는 정해진 모양의 번역 요청만 받아 지시문을 직접 만들므로(aiprompt.js) 아무 질문이나 넘기는 통로가 되지 않음.
 // 하루 사용량 한도: 비밀 변수 AI_DAILY(없으면 300번) — PAPER 창고 ai/count/<날짜>.json 에 횟수만 셈(고른 글·사람 정보는 저장하지 않음).
 import { canWriteToken } from './_auth.js';
-import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_THINK_START, AI_LIMIT } from '../../public/assets/aiprompt.js';
+import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_THINK_START, AI_LIMIT, BOOK_STYLE } from '../../public/assets/aiprompt.js';
 
 const ALLOW = /^https:\/\/(dhammadana\.kr|www\.dhammadana\.kr|([a-z0-9-]+\.)?dhammadana\.pages\.dev)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 // 오류는 502 로 돌려주지 않음 — dhammadana.kr 에서는 Cloudflare 가 502 를 자기 'Bad gateway' 화면으로 바꿔 오류 글이 사라짐(2026-12-05)
@@ -42,7 +42,7 @@ const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')
 const normT = s => String(s || '').replace(/\[\^[^\]]*\]/g, '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}]+/gu, '');
 async function cacheKey(q, text) {
   const mode = q.mode === 'gr' ? 'gr' : 'tr';
-  const tp = buildPrompt({ mode, text: '', lang: '' });   // 지시문 틀
+  const tp = buildPrompt({ mode, text: '', lang: '', style: BOOK_STYLE[q.bk] || '' });   // 지시문 틀 (책마다 말투가 다르면 열쇠도 다름)
   const src = [CACHE_V, tp.system, tp.user, mode, normT(text)].join('\u0000');
   return CACHE_P + hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(src))) + '.json';
 }
@@ -51,8 +51,8 @@ async function cacheGet(env, k) { try { const o = env.PAPER && await env.PAPER.g
 // 번역 칸 없음·한글이 너무 적음·영어 낱말 섞임·다른 나라 글자·서술 합쇼체(qualityIssues) + 한자 + 원문의 두 자리 넘는 숫자가 번역에 없음
 const HAN_RE = /[\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFAFF]/;
 const myDigit = s => String(s).replace(/[\u1040-\u1049]/g, d => d.charCodeAt(0) - 0x1040).replace(/[\u0E50-\u0E59]/g, d => d.charCodeAt(0) - 0x0E50);
-export function cacheIssues(t, src) {
-  const out = qualityIssues(t), m = t.match(/###\s*번역\s*\n([\s\S]*?)(?=\n###|$)/), body = m ? m[1] : t;
+export function cacheIssues(t, src, style) {
+  const out = qualityIssues(t, style), m = t.match(/###\s*번역\s*\n([\s\S]*?)(?=\n###|$)/), body = m ? m[1] : t;
   if (HAN_RE.test(body)) out.push('hanja');
   const nums = [...new Set((myDigit(String(src || '').replace(/\[\^[^\]]*\]/g, '')).match(/\d{2,}/g) || []))];
   const miss = nums.filter(n => !myDigit(body).includes(n)); if (miss.length) out.push('num:' + miss.slice(0, 3).join(','));
@@ -66,7 +66,7 @@ async function bookIndex(env, bk, mode, ox, id) {
   if (ix[ox] === id) return; ix[ox] = id; await env.PAPER.put(k, JSON.stringify(ix)).catch(() => {});
 }
 async function cachePut(env, k, text, m, mode, src, lang, bk, ox) {
-  if (!env.PAPER || !text || cacheIssues(text, src).length) return false;
+  if (!env.PAPER || !text || cacheIssues(text, src, BOOK_STYLE[bk] || '').length) return false;
   const old = await cacheGet(env, k); if (old && old.ok && !old.off) return false;   // 운영자가 확인한 번역은 '다시'로 덮어쓰지 않음
   try { await env.PAPER.put(k, JSON.stringify({ t: text, m, mode, src: String(src || '').slice(0, 3000), lang: String(lang || ''), ...(BK_RE.test(bk || '') ? { bk } : old && old.bk ? { bk: old.bk } : {}), ...(OX_RE.test(ox || '') ? { ox } : old && old.ox ? { ox: old.ox } : {}), at: new Date().toISOString(), ...(old && !old.off ? { g: old.g || 0, b: old.b || 0 } : {}) }), { httpMetadata: { contentType: 'application/json' } });
     if (BK_RE.test(bk || '') && OX_RE.test(ox || '')) await bookIndex(env, bk, mode, ox, k.slice(CACHE_P.length, -5));
@@ -169,7 +169,7 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
     await Promise.all(Object.entries(ix).map(async ([ox, id]) => { const c = await cacheGet(env, CACHE_P + id + '.json'); if (c) items[ox] = { id, t: c.t, m: c.m, ok: !!c.ok, off: !!c.off, edited: !!c.edited }; }));
     return J({ items });
   }
-  if (q.books) {   // 책 고르기 목록 (운영자 요청, 2026-12-08 '책 별로 쉽게 모아볼 수 있게') — 책마다 말별 번역 수·확인 전·쉬는 중·용어 엇갈림
+  if (q.books) try {   // 책 고르기 목록 (운영자 요청, 2026-12-08 '책 별로 쉽게 모아볼 수 있게') — 책마다 말별 번역 수·확인 전·쉬는 중·용어 엇갈림
     const out = {}; let cursor, reads = 0;
     do { const r = await env.PAPER.list({ prefix: 'ai/book/', cursor, limit: 1000 });
       for (const o of r.objects) { const m = o.key.match(/^ai\/book\/([A-Z]{1,4}-\d{1,5})\.(tr|gr)\.json$/); if (!m) continue;
@@ -185,7 +185,7 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
         const b = out[m[1]] = out[m[1]] || { tr: {}, gr: {}, un: 0, off: 0, alt: 0, at: '' }; b.alt += Object.values((f && f.t) || {}).filter(e => e.alt && Object.keys(e.alt).length).length; }
       cursor = r.truncated ? r.cursor : null; } while (cursor);
     return J({ books: out });
-  }
+  } catch (e) { return J({ error: '책 목록 오류: ' + (e && e.message || e) }, 500); }
   if (q.termset) {   // 운영자가 번역어를 정함 (운영자 요청, 2026-12-08 '번역어가 어긋난 건 나한테 물어줘') — 정한 번역어로, 엇갈림 기록은 비움
     const bk = String(q.termset), w = String(q.w || '').slice(0, 60), r = String(q.r || '').slice(0, 60); if (!BK_RE.test(bk) || !termKey(w) || !r.trim()) return J({ error: '책 ID·낱말·번역어를 확인해 주세요.' }, 400);
     const k = termFile(bk, String(q.lang || '')), f = (await cacheGet(env, k)) || { t: {} }, key = termKey(w), e = f.t[key];
@@ -269,7 +269,7 @@ async function collectContent(body, maxMs) {
   return { text: text.trim(), fin };
 }
 // 예비 모델 답 살펴보기 — 고칠 수 없는 잘못만 셈(음역·한자·따옴표는 화면이 바로잡음)
-export function qualityIssues(t) {
+export function qualityIssues(t, style) {
   const out = [];
   const m = t.match(/###\s*번역\s*\n([\s\S]*?)(?=\n###|$)/);
   if (!m) { out.push('nohead'); return out; }
@@ -280,11 +280,11 @@ export function qualityIssues(t) {
   const eng = (noPar.match(/(^|[^A-Za-zĀ-ſḀ-ỿ])[a-z]{3,}(?![A-Za-zĀ-ſḀ-ỿ])/g) || []).length;   // 괄호 밖의 소문자 영어 낱말
   if (eng >= 1) out.push('latin' + eng);
   if (/[\u0E00-\u0E7F\u3040-\u30FF\u0400-\u04FF]/.test(body)) out.push('script');   // 태국·일본·러시아 글자
-  if (narrStyle(body)) out.push('style');
+  if (narrStyle(body, style)) out.push('style');
   return out;
 }
-// 서술을 합쇼체(~습니다)로 썼는지 — 따옴표 안 대화·독송 정형구는 셈하지 않음
-export function narrStyle(body) {
+// 서술 말투가 틀렸는지 — 보통은 합쇼체(~습니다)로 썼으면, 말투가 'polite' 인 책(BOOK_STYLE)은 해라체로 썼으면. 따옴표 안 대화·독송 정형구는 셈하지 않음
+export function narrStyle(body, style) {
   const out = body.replace(/“[^”]*”|"[^"\n]*"|‘[^’]*’|'[^'\n]*'|「[^」]*」|\([^)]*\)/g, ' ');
   const ends = out.match(/[가-힣]+(?=[.!?。…]|\s*$|\s*\n)/gm) || [];
   let polite = 0, plain = 0;
@@ -293,7 +293,7 @@ export function narrStyle(body) {
     if (/(니다|니까|세요|시오|에요|예요|해요)$/.test(w)) polite++;
     else if (/(다|라|냐|가|자|지|네)$/.test(w)) plain++;
   }
-  return polite >= 2 && polite > plain;
+  return style === 'polite' ? plain >= 2 && plain > polite : polite >= 2 && polite > plain;
 }
 // 모은 글을 Gemini 모양 흐름 한 덩이로
 function geminiSSE(text) {
@@ -315,7 +315,7 @@ async function fallback(env, pr, T0, why, tr = [], only = '', eff, ck) {
     // 생각을 끈 예비 모델은 몇 초~십몇 초면 끝나므로 흐름 대신 모아서 보냄. 모든 모델이 나쁘면 가장 나은 답을 씀.
     const g = await collectContent(r.body, Math.max(8e3, Math.min(60e3, 75e3 - (Date.now() - T0))));
     if (!g.text) { tr.push(m.split('/').pop() + ':empty' + (g.fin ? ' ' + g.fin : '')); continue; }
-    const bad = qualityIssues(g.text);
+    const bad = qualityIssues(g.text, pr.style);
     if (!best || bad.length < best.bad.length) best = { m, text: g.text, bad };
     if (bad.length) { tr.push(m.split('/').pop() + ':bad ' + bad.join(',')); if (Date.now() - T0 > 50e3) break; continue; }   // 너무 오래 걸리면 지금까지 가장 나은 답으로
     break;
@@ -384,7 +384,7 @@ async function handle(ctx) {
   let q; try { q = await request.json(); } catch (e) { return J({ err: 'bad' }, 400); }
   if (q.fb) return feedback(env, q, ctx);
   if (q.pre && Array.isArray(q.peek)) {   // 밤 미리 번역: 아직 저장되지 않은 문단 번호만 돌려줌(100개까지) — AI 는 부르지 않음
-    const miss = []; await Promise.all(q.peek.slice(0, 100).map(async (t, i) => { const k = await cacheKey({ mode: 'tr' }, String(t || '')); if (!(await cacheGet(env, k)) && !(await cacheGet(env, FB_P + k.slice(CACHE_P.length)))) miss.push(i); }));
+    const miss = []; await Promise.all(q.peek.slice(0, 100).map(async (t, i) => { const k = await cacheKey({ mode: 'tr', bk: q.bk }, String(t || '')); if (!(await cacheGet(env, k)) && !(await cacheGet(env, FB_P + k.slice(CACHE_P.length)))) miss.push(i); }));
     return J({ miss: miss.sort((a, b) => a - b) });
   }
   if (q.admin) return fbAdmin(request, env, q);
@@ -413,7 +413,7 @@ async function handle(ctx) {
   const save = ck && !q.nosave ? (t, m) => cachePut(env, ck, t, m, q.mode, text, q.lang, String(q.bk || ''), String(q.ox || '').split(',')[0]) : null;
   const c = own ? { ok: true } : await countUp(env);
   const terms = await termsFor(env, String(q.bk || ''), q.lang, text).catch(() => '');   // 이 책에서 앞서 정한 번역어 (2026-12-08)
-  const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, terms, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
+  const pr = buildPrompt({ mode: q.mode, style: BOOK_STYLE[q.bk] || '', text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, terms, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
   // 시험용 (2026-12-05 시험 번역): q.ai === 'or' 이면 Gemini 를 건너뛰고 예비 모델(Nemotron)로, q.orModel 로 OR_MODELS 가운데 하나를 고를 수 있음
   if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '', ['off', 'none', 'minimal', 'low', 'medium'].includes(q.orThink) ? q.orThink : undefined)) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
   if (pre && !KEY) return J({ pre: 'stop', msg: 'Gemini 열쇠 없음' });

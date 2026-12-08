@@ -29,7 +29,7 @@ for (const L of langs) for (const id of books) {
     const paras = all.map(({ o }) => clean(o.t)), oxs = all.map(({ i }) => `${lang}:${i}`);
     for (let i = 0; i < paras.length; i += 100) {
       if (Date.now() > T_END || saved >= MAX) { console.log('끝: 시간·개수 한도', { saved, bad }); process.exit(0); }
-      const chunk = paras.slice(i, i + 100), ox = oxs.slice(i, i + 100), pk = await post({ pre: 1, peek: chunk });
+      const chunk = paras.slice(i, i + 100), ox = oxs.slice(i, i + 100), pk = await post({ pre: 1, peek: chunk, bk: id });   // bk: 책마다 말투가 다르면 저장본 열쇠가 다름 (2026-12-08)
       if (!pk.miss) { console.log('peek 실패', pk); process.exit(0); }
       for (const j of pk.miss) {
         if (DRY) { console.log('[dry]', id, lang, chunk[j].slice(0, 60)); saved++; continue; }
