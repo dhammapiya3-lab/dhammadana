@@ -43,11 +43,17 @@
       const bs = [...row.querySelectorAll('button[data-q]')].sort((a, b) => a.dataset.i - b.dataset.i);
       bs.forEach(b => row.insertBefore(b, tog));
       if (tog.classList.contains('on')) { bs.sort((a, b) => a.textContent.localeCompare(b.textContent, 'ko')).forEach(b => { b.hidden = false; row.insertBefore(b, tog); }); tog.hidden = false; return; }
-      bs.forEach(b => b.hidden = false); tog.hidden = true;
-      const top = bs[0].offsetTop, over = () => bs.some(b => !b.hidden && b.offsetTop > top + 4);
-      if (!over()) return;
-      tog.hidden = false;
-      for (let k = bs.length - 1; k > 0 && (over() || tog.offsetTop > top + 4); k--) bs[k].hidden = true;
+      // 화면 반응 빠르게 (운영자 요청, 2026-12-08 '사이트를 눌렀을 때 반응이 느림'): 예전에는 단추를 하나씩 숨기며 그때마다
+      // 모든 단추 자리를 다시 재서(단추 354개 → 화면 배치를 수백 번 다시 계산) 느린 휴대폰에서 첫 화면이 0.5초쯤 멈췄음.
+      // → 단추 자리를 한 번에 재고, 첫 줄에 '＋ 더 보기'까지 들어가는 단추만 남긴 뒤 한 번에 숨김
+      bs.forEach(b => b.hidden = false); tog.hidden = false;
+      const pos = bs.map(b => b.getBoundingClientRect()), top = pos[0].top;
+      if (!pos.some(p => p.top > top + 4)) { tog.hidden = true; return; }
+      const cs = getComputedStyle(row), gap = parseFloat(cs.columnGap) || 6;
+      const lim = row.getBoundingClientRect().right - parseFloat(cs.paddingRight || 0) - parseFloat(cs.borderRightWidth || 0) - tog.getBoundingClientRect().width - gap;
+      let keep = 0; pos.forEach((p, k) => { if (p.top <= top + 4 && p.right <= lim + 0.5) keep = k + 1; });
+      bs.forEach((b, k) => { if (k >= Math.max(1, keep)) b.hidden = true; });
+      for (let k = Math.max(1, keep) - 1; k > 0 && tog.getBoundingClientRect().top > bs[0].getBoundingClientRect().top + 4; k--) bs[k].hidden = true;  // 혹시 넘치면(드묾) 하나씩 더
     };
     const rows = [...document.querySelectorAll('.qex .qrow')];
     const fitAll = () => rows.forEach(fitRow);
