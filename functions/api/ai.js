@@ -70,7 +70,49 @@ async function cachePut(env, k, text, m, mode, src, lang, bk, ox) {
   const old = await cacheGet(env, k); if (old && old.ok && !old.off) return false;   // 운영자가 확인한 번역은 '다시'로 덮어쓰지 않음
   try { await env.PAPER.put(k, JSON.stringify({ t: text, m, mode, src: String(src || '').slice(0, 3000), lang: String(lang || ''), ...(BK_RE.test(bk || '') ? { bk } : old && old.bk ? { bk: old.bk } : {}), ...(OX_RE.test(ox || '') ? { ox } : old && old.ox ? { ox: old.ox } : {}), at: new Date().toISOString(), ...(old && !old.off ? { g: old.g || 0, b: old.b || 0 } : {}) }), { httpMetadata: { contentType: 'application/json' } });
     if (BK_RE.test(bk || '') && OX_RE.test(ox || '')) await bookIndex(env, bk, mode, ox, k.slice(CACHE_P.length, -5));
+    if (BK_RE.test(bk || '') && !old) await termAdd(env, bk, lang, termLines(text));   // 같은 문단을 '다시' 번역한 것은 세지 않음
     return true; } catch (e) { return false; }
+}
+// ── 책 안 용어 통일 (운영자 요청, 2026-12-08 '책 한 권 안에서 용어가 일관되게 번역되도록') ──
+// 책마다·원서 말마다 '용어 기억' PAPER ai/terms/<책>.<말>.json {t: {열쇠: {w 원문 낱말, r 번역어, n 쓴 횟수, alt {다른 번역어: 횟수}, own 운영자가 정함}}}.
+// 저장한 번역의 '용어 메모'(낱말: 번역어)를 모아 두고, 같은 책의 다른 문단을 번역할 때 그 문단 원문에 든 낱말의 번역어만 지시문에 넣음.
+// 처음 정한 번역어를 지킴 — 다르게 옮긴 것은 alt 에 세어 두어 운영자 화면 '용어 엇갈림'에 보임. 운영자가 고친 번역(set)의 용어는 그 번역어로 바꿈.
+const TERM_P = 'ai/terms/', TERM_MAX = 3000, TERM_IN = 40;
+const termKey = w => String(w || '').normalize('NFC').replace(/\([^)]*\)/g, '').replace(/[\[\]*'"‘’“”`]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+function termLines(t) {
+  const m = String(t || '').split(/^#{2,4}\s*용어 메모\s*$/m)[1]; if (!m) return [];
+  const out = [];
+  for (const l of m.split(/^#{2,4}\s/m)[0].split('\n')) {
+    const x = l.replace(/^\s*(?:[-*•·]|\d+[.)])\s*/, '').replace(/\*\*/g, '').trim(), i = x.search(/[:：]/); if (i < 1) continue;
+    const a = x.slice(0, i).trim(), b = x.slice(i + 1).replace(/\[확인 필요\]/g, '').replace(/\s+/g, ' ').trim();
+    if (!a || !b || a.length > 60 || b.length > 60 || termKey(a).length < 2 || /^없음/.test(b)) continue;
+    out.push([a, b]);
+  }
+  return out.slice(0, 60);
+}
+const termFile = (bk, lang) => `${TERM_P}${bk}.${/^[a-z]{2}$/.test(lang || '') ? lang : 'xx'}.json`;
+async function termAdd(env, bk, lang, pairs, own) {
+  if (!env.PAPER || !BK_RE.test(bk || '') || !pairs.length) return;
+  const k = termFile(bk, lang), f = (await cacheGet(env, k)) || { t: {} }; let ch = false;
+  for (const [a, b] of pairs) {
+    const key = termKey(a); if (!key) continue; const e = f.t[key];
+    if (!e) { if (Object.keys(f.t).length >= TERM_MAX) continue; f.t[key] = { w: a, r: b, n: 1, ...(own ? { own: 1 } : {}) }; ch = true; }
+    else if (e.r === b) { e.n = (e.n || 0) + 1; ch = true; }
+    else if (own) { e.alt = e.alt || {}; e.alt[e.r] = (e.alt[e.r] || 0) + (e.n || 1); delete e.alt[b]; e.r = b; e.n = 1; e.own = 1; ch = true; }
+    else { e.alt = e.alt || {}; e.alt[b] = (e.alt[b] || 0) + 1; ch = true; }
+  }
+  if (ch) { f.at = new Date().toISOString(); await env.PAPER.put(k, JSON.stringify(f)).catch(() => {}); }
+}
+// 이 문단 원문에 든 낱말의 번역어만 (로마자 낱말은 낱말 첫머리부터 — 격 변화·복수 꼴(paccekabuddhas·dukkhassa)도 잡힘)
+async function termsFor(env, bk, lang, text) {
+  if (!env.PAPER || !BK_RE.test(bk || '')) return '';
+  const f = await cacheGet(env, termFile(bk, lang)); if (!f || !f.t) return '';
+  const src = ' ' + termKey(text) + ' ', out = [];
+  for (const [key, e] of Object.entries(f.t)) {
+    if (/^[\x00-ɏḀ-ỿ\s-]+$/.test(key) ? !new RegExp('(^|[^\\p{L}\\p{M}])' + key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') , 'u').test(src) : !src.includes(key)) continue;
+    out.push([(e.own ? 1e6 : 0) + (e.n || 0), `${e.w}: ${e.r}`]);
+  }
+  return out.sort((x, y) => y[0] - x[0]).slice(0, TERM_IN).map(x => x[1]).join('\n');
 }
 // ── 번역 의견 (운영자 요청, 2026-12-07 '번역이 좋아요·이상해요 단추' + '사용자 판단만 너무 신뢰하지는 말고') ──
 // 의견은 신호로만 씀: '좋아요'는 숫자만 세고(확인된 번역으로 치지 않음), '이상해요'는 HIDE_AT(2)번 모이면 그 저장본을 쉬게 해(off) 다음 분은 새로 번역함.
@@ -127,6 +169,20 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
     await Promise.all(Object.entries(ix).map(async ([ox, id]) => { const c = await cacheGet(env, CACHE_P + id + '.json'); if (c) items[ox] = { id, t: c.t, m: c.m, ok: !!c.ok, off: !!c.off, edited: !!c.edited }; }));
     return J({ items });
   }
+  if (q.terms) {   // 책 용어 기억 보기 · 엇갈림 (운영자 요청, 2026-12-08) — rebuild=1 이면 저장된 번역(문단 차례)으로 다시 만듦
+    const bk = String(q.terms), lang = String(q.lang || ''); if (!BK_RE.test(bk)) return J({ error: '책 ID 가 올바르지 않습니다.' }, 400);
+    if (q.rebuild) {
+      const ix = (await cacheGet(env, `ai/book/${bk}.tr.json`)) || {}, by = {};
+      const ent = Object.entries(ix).sort((a, b) => a[0].localeCompare(b[0], 'en', { numeric: true })).slice(0, 600);
+      const got = await Promise.all(ent.map(([, id]) => cacheGet(env, CACHE_P + id + '.json')));
+      got.forEach(c => { if (c && !c.off) (by[c.lang || 'xx'] = by[c.lang || 'xx'] || []).push(c); });
+      for (const [lg, list] of Object.entries(by)) { await env.PAPER.delete(termFile(bk, lg)).catch(() => {}); for (const c of list) await termAdd(env, bk, lg, termLines(c.t), !!(c.ok && c.edited)); }
+      return J({ ok: true, rebuilt: Object.fromEntries(Object.entries(by).map(([lg, l]) => [lg, l.length])) });
+    }
+    const langs = lang ? [lang] : ['my', 'en', 'pi', 'th', 'si', 'xx'], out = {};
+    for (const lg of langs) { const f = await cacheGet(env, termFile(bk, lg)); if (f && f.t) out[lg] = f.t; }
+    return J({ terms: out });
+  }
   if (q.list) {
     const out = []; let cursor;
     do { const r = await env.PAPER.list({ prefix: FB_P, cursor, limit: 1000 }); for (const o of r.objects) { const f = await cacheGet(env, o.key); if (f) out.push({ id: o.key.slice(FB_P.length, -5), ...f }); } cursor = r.truncated ? r.cursor : null; } while (cursor);
@@ -142,6 +198,7 @@ async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
     const t = String(q.t || '').slice(0, 12000); if (!t.trim()) return J({ error: '글이 비었습니다.' }, 400);
     const n = { ...(c || {}), t, ok: true, off: false, m: String(q.m || (c && c.m) || ''), edited: !!q.edited, at2: new Date().toISOString() };
     if (!n.src && f) n.src = f.src; await env.PAPER.put(ck, JSON.stringify(n));
+    if (n.bk) await termAdd(env, n.bk, n.lang, termLines(t), true);   // 운영자가 고친 번역의 용어는 그 책의 번역어로
     if (f) { f.ok = true; f.off = false; f.t = t; await env.PAPER.put(fk, JSON.stringify(f)); }
   }
   else return J({ error: 'bad' }, 400);
@@ -332,7 +389,8 @@ async function handle(ctx) {
   }
   const save = ck && !q.nosave ? (t, m) => cachePut(env, ck, t, m, q.mode, text, q.lang, String(q.bk || ''), String(q.ox || '').split(',')[0]) : null;
   const c = own ? { ok: true } : await countUp(env);
-  const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
+  const terms = await termsFor(env, String(q.bk || ''), q.lang, text).catch(() => '');   // 이 책에서 앞서 정한 번역어 (2026-12-08)
+  const pr = buildPrompt({ mode: q.mode, text, lang: q.lang, book: q.book, ko: q.ko, gloss: q.gloss, dpd: q.dpd, terms, pali: Array.isArray(q.pali) ? q.pali.filter(x => typeof x === 'string').slice(0, 60) : [] });
   // 시험용 (2026-12-05 시험 번역): q.ai === 'or' 이면 Gemini 를 건너뛰고 예비 모델(Nemotron)로, q.orModel 로 OR_MODELS 가운데 하나를 고를 수 있음
   if (q.ai === 'or' && !own) return (await fallback(env, pr, T0, 'test', [], OR_MODELS.includes(q.orModel) ? q.orModel : '', ['off', 'none', 'minimal', 'low', 'medium'].includes(q.orThink) ? q.orThink : undefined)) || J({ err: 'model', msg: '예비 모델이 답하지 않습니다.' }, 424);
   if (pre && !KEY) return J({ pre: 'stop', msg: 'Gemini 열쇠 없음' });

@@ -11,7 +11,7 @@ export const AI_MODELS = ['gemini-3.6-flash', 'gemini-flash-latest', 'gemini-3.5
 export const AI_THINK = ['minimal', 'low', null];
 // 'minimal' 을 받지 않는 모델은 처음부터 'low'(AI_THINK 의 1번)로 — 거절당하고 다시 묻느라 한 번 더 기다리던 것 (2026-12-07)
 export const AI_THINK_START = { 'gemini-flash-latest': 1 };
-export const AI_LIMIT = { text: 2500, ko: 2500, gloss: 6000, dpd: 9000, book: 200 };
+export const AI_LIMIT = { text: 2500, ko: 2500, gloss: 6000, dpd: 9000, book: 200, terms: 3000 };
 
 const cut = (s, n) => String(s || '').replace(/\u0000/g, '').slice(0, n);
 
@@ -87,6 +87,8 @@ export function buildPrompt(q) {
   if (/[\u1000-\u109F]/.test(String(q.text || ''))) parts.push('[미얀마어 원문 주의] 용어 메모·문법 분석의 낱말은 미얀마 문자 그대로 적습니다(로마자로 옮겨 적지 않음 — 로마자는 빠알리 원어 괄호에만).');
   if (q.ko) parts.push(`[이 책의 한국어 번역 — 같은 자리의 기존 번역, 참고만]\n${cut(q.ko, AI_LIMIT.ko)}\n(기존 번역을 베끼지 말고 고른 원문을 새로 정확히 옮깁니다. 기존 번역과 뜻이 다르게 읽히는 곳이 있으면 용어 메모에 짧게 적습니다.)`);
   if (q.gloss) parts.push(`[용어집 — 빠알리 용어 출판사 번역어]\n${cut(q.gloss, AI_LIMIT.gloss)}`);
+  // 책 안 용어 통일 (운영자 요청, 2026-12-08): 같은 책의 다른 문단을 번역할 때 쓴 번역어 — 서버(ai.js termsFor)가 이 문단 원문에 든 낱말만 골라 줌
+  if (q.terms) parts.push(`[이 책에서 앞서 정한 번역어 — 같은 책의 다른 문단에서 쓴 말. 같은 낱말·이름은 반드시 이 번역어 그대로 쓰고 용어 메모에도 같은 번역어로 적습니다. 원문 뜻이 분명히 다른 자리만 다르게 옮기고 용어 메모에 '[확인 필요]'로 짧게 까닭을 적습니다]\n${cut(q.terms, AI_LIMIT.terms)}`);
   if (mode === 'gr' && q.dpd) parts.push(`[DPD 사전 자료 — Digital Pāḷi Dictionary]\n${cut(q.dpd, AI_LIMIT.dpd)}`);
   const pw = paliWords(q.text, q.lang, q.pali);
   if (pw.length) parts.push(`[빠알리 음역 표 — 규칙표대로 컴퓨터가 정한 것. 이 낱말을 이름·음역으로 옮길 때는 반드시 이 꼴 그대로 쓰고(격 변화한 꼴도 기본형의 음역으로 — revato·revataṃ 도 늘 '레와따'), 뜻이 있는 말(kumāra 왕자·소년, nibbāna 열반 등)은 뜻으로 옮깁니다]\n${pw.map(x => x.st ? `${x.w} (기본형 ${x.st}) = ${x.k}` : `${x.w} = ${x.k}`).join('\n')}`);
