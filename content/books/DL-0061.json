@@ -91,10 +91,10 @@
         "created": ""
       },
       "hwp": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "hwp/DL-0061/DL-0061_1판.hwp"
       },
       "reader": false,
       "sources": [
