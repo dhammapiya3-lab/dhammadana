@@ -7,7 +7,7 @@
     "img_base": "https://files.dhammadana.kr/storybooks",
     "orig_url": "https://dharma-storybooks.net/",
     "intro": "부처님의 전생 이야기부터 위대한 제자들, 여러 나라 스승들의 삶까지 — 법을 담은 그림책을 우리말로 옮겨 법보시합니다. 누구나 무료로 읽고, 내려받고, 인쇄하고, 나눌 수 있습니다.",
-    "credit": "원작: 아난다조띠 스님(Bhante Ānandajoti)이 기획하고 Gemini Notebook으로 만든 『Dharma Storybooks』 (dharma-storybooks.net). 한국어판: 붓다담마 법보시 도서관(我無말들)이 우리말로 옮김.",
+    "credit": "원작: 아난다조띠 스님(Bhante Ānandajoti)이 기획하고 Gemini Notebook으로 만든 『Dharma Storybooks』 (dharma-storybooks.net). 한국어판: 붓다담마 법보시 도서관(我無말들)이 Claude AI를 활용해 우리말로 옮김.",
     "license": "원작과 한국어판 모두 크리에이티브 커먼즈 저작자표시-동일조건변경허락 4.0 (CC BY-SA 4.0) 라이선스를 따릅니다. 출처를 밝히면 누구나 자유롭게 나누고 고쳐 쓸 수 있으며, 고친 결과물도 같은 라이선스로 나누어야 합니다."
   },
   "ui": {
