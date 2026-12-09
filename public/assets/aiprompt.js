@@ -109,7 +109,7 @@ export function buildPrompt(q) {
   if (pw.length) parts.push(`[빠알리 음역 표 — 규칙표대로 컴퓨터가 정한 것. 이 낱말을 이름·음역으로 옮길 때는 반드시 이 꼴 그대로 쓰고(격 변화한 꼴도 기본형의 음역으로 — revato·revataṃ 도 늘 '레와따'), 뜻이 있는 말(kumāra 왕자·소년, nibbāna 열반 등)은 뜻으로 옮깁니다]\n${pw.map(x => x.st ? `${x.w} (기본형 ${x.st}) = ${x.k}` : `${x.w} = ${x.k}`).join('\n')}`);
   const mg = myGloss(q.text); if (mg.length) parts.push(`[미얀마어 낱말 풀이 — 컴퓨터가 원문에서 찾은 말. 숫자·나이·햇수와 이 낱말들의 뜻을 틀리지 않게 참고]\n${mg.join('\n')}`);
   // 음역 꼴 (2026-12-08 '아쿠살라 짓, akusala-citta' — 지시문 틀(system)은 저장본 열쇠라 건드리지 않고 여기에): 화면·저장 때 fixPali 가 다시 바로잡음
-  parts.push("[음역 꼴] 빠알리 말을 소리로 옮기면 늘 '음역(로마자)' 꼴로 붙여 적습니다(쉼표로 잇지 않음). 줄표로 이은 겹낱말은 낱말마다 음역해 띄어 씁니다 — akusala-citta → 아꾸살라 찟따(akusala-citta). 미얀마어 속 빠알리 차용어(အကုသိုလ်စိတ်·ကုသိုလ်·သမာဓိ)는 미얀마 소리로 읽지 말고 빠알리 원어를 음역 규칙대로 옮깁니다.");
+  parts.push("[빠알리 용어 적는 꼴 — 운영자 요청 2026-12-08] 빠알리 용어는 대부분 뜻으로 옮기고 원어를 괄호에 붙입니다: 불선한 마음(akusala-citta), 집중(samādhi), 대상(ārammaṇa). 한글 음역은 꼭 필요한 경우에만 씁니다 — 사람·땅·경전·책 이름, 그리고 용어집 번역어가 음역인 말(위빳사나 등)뿐입니다. 음역할 때는 '음역(로마자)' 꼴로 붙여 적고(쉼표로 잇지 않음), 줄표 겹낱말은 낱말마다 음역해 띄어 씁니다. 미얀마어 속 빠알리 차용어(အကုသိုလ်စိတ်·ကုသိုလ်·သမာဓိ)는 미얀마 소리가 아니라 빠알리 원어로 적습니다. 용어 메모의 번역어도 뜻으로 적습니다(အကုသိုလ်စိတ် (akusala-citta): 불선한 마음).");
   parts.push(`[고른 원문]\n${cut(q.text, AI_LIMIT.text)}`);
   parts.push(mode === 'gr' ? '위 원문을 번역하고 문법을 분석해 주세요.' : '위 원문을 번역해 주세요.');
   return { system: RULES + '\n\n' + (mode === 'gr' ? OUT_GR : OUT_TR) + (q.style === 'polite' ? POLITE : ''), user: parts.join('\n\n'), style: q.style === 'polite' ? 'polite' : '' };
@@ -296,6 +296,12 @@ function keyOf(h) {
 // 낱말마다 첫 음절 소리가 같으면(아쿠살라~아꾸살라, 짓~찟따) 규칙 음역으로 바꿈. 뜻으로 옮긴 말(불선·마음)은 첫 음절이 달라 그대로.
 const ROM = "A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ";
 const head1 = h => keyOf(String(h || '').slice(0, 1));
+// 한글이 로마자 빠알리 낱말의 음역인지 (낱말마다 첫 음절 소리가 같음) — 용어 기억에 음역을 번역어로 쌓지 않으려고 씀 (2026-12-08)
+export function isTranslit(h, r) {
+  const parts = String(r || '').trim().split(/[\s-]+/).filter(Boolean), hs = String(h || '').trim().split(/\s+/);
+  if (!parts.length || /^[A-ZĀĪŪ]/.test(parts[0]) || hs.length !== parts.length) return false;
+  return parts.every((w, i) => { const k = PALI_LET.test(w) && PEND(w) ? paliKo(w) : null; return k && (head1(hs[i]) === head1(k)) && Math.abs(hs[i].length - k.length) <= 1; });
+}
 const PEND = w => /[aāiīuūeoṃṁ]$/i.test(w);   // 빠알리 낱말 꼴(모음·ṃ 으로 끝남)만 — 'arahant'(아라한) 같은 영어식 꼴은 '아라한뜨'로 바꾸지 않음
 export function fixPali(t, text, lang, extra) {
   let s = String(t || '');

@@ -3,7 +3,7 @@
 // 이 서버는 정해진 모양의 번역 요청만 받아 지시문을 직접 만들므로(aiprompt.js) 아무 질문이나 넘기는 통로가 되지 않음.
 // 하루 사용량 한도: 비밀 변수 AI_DAILY(없으면 300번) — PAPER 창고 ai/count/<날짜>.json 에 횟수만 셈(고른 글·사람 정보는 저장하지 않음).
 import { canWriteToken } from './_auth.js';
-import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_THINK_START, AI_LIMIT, BOOK_STYLE, fixPali } from '../../public/assets/aiprompt.js';
+import { buildPrompt, geminiBody, openaiBody, thinkErr, AI_MODELS, AI_THINK, AI_THINK_START, AI_LIMIT, BOOK_STYLE, fixPali, isTranslit } from '../../public/assets/aiprompt.js';
 
 const ALLOW = /^https:\/\/(dhammadana\.kr|www\.dhammadana\.kr|([a-z0-9-]+\.)?dhammadana\.pages\.dev)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
 // 오류는 502 로 돌려주지 않음 — dhammadana.kr 에서는 Cloudflare 가 502 를 자기 'Bad gateway' 화면으로 바꿔 오류 글이 사라짐(2026-12-05)
@@ -87,6 +87,7 @@ function termLines(t) {
     const x = l.replace(/^\s*(?:[-*•·]|\d+[.)])\s*/, '').replace(/\*\*/g, '').trim(), i = x.search(/[:：]/); if (i < 1) continue;
     const a = x.slice(0, i).trim(), b = x.slice(i + 1).replace(/\[확인 필요\]/g, '').replace(/\s+/g, ' ').trim();
     if (!a || !b || a.length > 60 || b.length > 60 || termKey(a).length < 2 || /^없음/.test(b)) continue;
+    const rm = a.match(/\(([^()]+)\)\s*$/); if (rm && isTranslit(b, rm[1])) continue;   // 음역은 번역어로 쌓지 않음 (운영자 요청 2026-12-08 '대부분은 불선한 마음(akusala-citta) 꼴')
     out.push([a, b]);
   }
   return out.slice(0, 60);
@@ -142,6 +143,7 @@ async function termsFor(env, bk, lang, text) {
   const src = ' ' + termKey(text) + ' ', out = [];
   for (const [key, e] of Object.entries(f.t)) {
     if (/^[\x00-ɏḀ-ỿ\s-]+$/.test(key) ? !new RegExp('(^|[^\\p{L}\\p{M}])' + key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') , 'u').test(src) : !src.includes(key)) continue;
+    const rm = !e.own && String(e.w).match(/\(([^()]+)\)\s*$/); if (rm && isTranslit(e.r, rm[1])) continue;   // 예전에 쌓인 음역 번역어는 주지 않음
     out.push([(e.own ? 1e6 : 0) + (e.n || 0), `${e.w}: ${e.r}`]);
   }
   return out.sort((x, y) => y[0] - x[0]).slice(0, TERM_IN).map(x => x[1]).join('\n');
