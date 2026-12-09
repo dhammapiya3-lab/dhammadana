@@ -67,10 +67,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0061/DL-0061_1판.pdf"
       },
       "pdf_print": {
         "mode": "none",
