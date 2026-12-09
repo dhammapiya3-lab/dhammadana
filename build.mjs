@@ -1227,7 +1227,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     F('최근 올라온 책', '/simple/recent/', `${lib.length}권`),
     ...(COURSES.length ? [F('추천 코스', '/simple/courses/', `코스 ${COURSES.length}개`, '📚')] : []),  // 운영자 요청, 2026-12-06
     ...(mList.length ? [F('주요 자료', '/simple/main/', `${mList.length}가지`)] : []),
-    F('스승별로 보기', '/simple/teachers/', `${tList.length}분`),
+    F('저자별로 보기', '/simple/teachers/', `${tList.length}분`),
     F('수행전통별로 보기', '/simple/trads/', `${trList.length}곳`),
     F('출판사·단체별로 보기', '/simple/pubs/', `${pList.length}곳`),
     F('주제별로 보기', '/simple/topics/', `${topList.length}가지`),
@@ -1254,9 +1254,9 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
       rows: mList.map((m, i) => F(m, `/simple/main/${i + 1}/`, `책 ${countMain(m)}권`, '📚')) });
     mList.forEach((m, i) => sBooksPage(`simple/main/${i + 1}/index.html`, { title: m, path: [['주요 자료', '/simple/main/'], [m, '']], up: '/simple/main/', normal: `/library/?main=${slugT(m)}`, books: lib.filter(b => (b.main || []).includes(m)) }));
   }
-  sFolderPage('simple/teachers/index.html', { title: '스승별로 보기', path: [['스승별로 보기', '/simple/teachers/']], up: '/simple/', normal: '/library/', what: '스승',
+  sFolderPage('simple/teachers/index.html', { title: '저자별로 보기', path: [['저자별로 보기', '/simple/teachers/']], up: '/simple/', normal: '/library/', what: '저자',
     rows: tList.map(t => F(t.name, `/simple/teacher/${t.id}/`, `책 ${countTeacher(t.id)}권`, t.lay ? '👤' : '🙏')) });
-  for (const t of tList) sBooksPage(`simple/teacher/${t.id}/index.html`, { title: t.name, path: [['스승별로 보기', '/simple/teachers/'], [t.name, '']], up: '/simple/teachers/', normal: `/teacher/${t.id}/`, books: lib.filter(b => tIds(b).includes(t.id)) });
+  for (const t of tList) sBooksPage(`simple/teacher/${t.id}/index.html`, { title: t.name, path: [['저자별로 보기', '/simple/teachers/'], [t.name, '']], up: '/simple/teachers/', normal: `/teacher/${t.id}/`, books: lib.filter(b => tIds(b).includes(t.id)) });
   sFolderPage('simple/trads/index.html', { title: '수행전통별로 보기', path: [['수행전통별로 보기', '/simple/trads/']], up: '/simple/', normal: '/library/', what: '전통',
     rows: trList.map(t => F(`${t.region} ${t.name}`, `/simple/trad/${t.id}/`, `책 ${countTrad(t.id)}권`)) });
   for (const t of trList) sBooksPage(`simple/trad/${t.id}/index.html`, { title: `${t.region} ${t.name}`, path: [['수행전통별로 보기', '/simple/trads/'], [t.name, '']], up: '/simple/trads/', normal: `/library/?trad=${t.id}`, books: lib.filter(b => bookTradIds(b).includes(t.id)) });
