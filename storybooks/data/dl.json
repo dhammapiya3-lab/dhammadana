@@ -72,11 +72,11 @@
 "zip": 11983005
 },
 "Dhammapada": {
-"n": 74,
-"pdf": 32349696,
-"pdfs": 4610840,
-"stories": 5,
-"zip": 32075679
+"n": 89,
+"pdf": 39435435,
+"pdfs": 5656322,
+"stories": 6,
+"zip": 39156879
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -102,6 +102,11 @@
 "n": 14,
 "pdf": 6906127,
 "zip": 6629935
+},
+"Dhammapada/01-06": {
+"n": 15,
+"pdf": 7363410,
+"zip": 7080330
 },
 "Dipavamsa": {
 "n": 283,
@@ -1526,10 +1531,10 @@
 },
 "Rasavahini": {
 "n": 259,
-"pdf": 271258244,
-"pdfs": 30927045,
+"pdf": 271253153,
+"pdfs": 30926416,
 "stories": 20,
-"zip": 270895628
+"zip": 270890537
 },
 "Rasavahini/01-King-Dhammasondaka": {
 "n": 12,
@@ -1538,8 +1543,8 @@
 },
 "Rasavahini/02-The-Hunter": {
 "n": 11,
-"pdf": 12384827,
-"zip": 12107642
+"pdf": 12384592,
+"zip": 12107407
 },
 "Rasavahini/03-Three-Characters": {
 "n": 15,
@@ -1573,8 +1578,8 @@
 },
 "Rasavahini/09-Merchant-Buddhavamma": {
 "n": 14,
-"pdf": 12984527,
-"zip": 12701765
+"pdf": 12984211,
+"zip": 12701449
 },
 "Rasavahini/10-Rupadevi": {
 "n": 15,
@@ -1583,8 +1588,8 @@
 },
 "Rasavahini/11-King-Nandiya": {
 "n": 11,
-"pdf": 13167077,
-"zip": 12890141
+"pdf": 13167897,
+"zip": 12890963
 },
 "Rasavahini/12-A-Certain-Man": {
 "n": 12,
@@ -1598,8 +1603,8 @@
 },
 "Rasavahini/14-Princess-Kancanadevi": {
 "n": 11,
-"pdf": 13413418,
-"zip": 13130869
+"pdf": 13408941,
+"zip": 13126392
 },
 "Rasavahini/15-The-Gracious-Tiger": {
 "n": 15,
@@ -1613,13 +1618,13 @@
 },
 "Rasavahini/17-Ingratitude": {
 "n": 13,
-"pdf": 12804898,
-"zip": 12526508
+"pdf": 12804452,
+"zip": 12526062
 },
 "Rasavahini/18-Marutta-and-His-Dog": {
 "n": 13,
-"pdf": 13530437,
-"zip": 13250530
+"pdf": 13528153,
+"zip": 13248246
 },
 "Rasavahini/19-A-Drop-of-Water": {
 "n": 12,
@@ -1739,11 +1744,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 91,
-"pdf": 124563550,
-"pdfs": 13533277,
-"stories": 7,
-"zip": 124285842
+"n": 115,
+"pdf": 160082341,
+"pdfs": 17251278,
+"stories": 9,
+"zip": 159795827
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1779,6 +1784,16 @@
 "n": 15,
 "pdf": 21504522,
 "zip": 21244558
+},
+"Thupavamsa/SL-02-04-The-Bodhi-Tree": {
+"n": 12,
+"pdf": 17589751,
+"zip": 17331085
+},
+"Thupavamsa/SL-05-Mahiyangana": {
+"n": 12,
+"pdf": 18438058,
+"zip": 18179271
 },
 "Vinaya-Stories": {
 "n": 706,
