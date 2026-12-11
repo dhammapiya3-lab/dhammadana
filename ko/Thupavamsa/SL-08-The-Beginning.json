@@ -1,0 +1,767 @@
+[
+ {
+  "img": "images/SL-08-The-Beginning-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     178,
+     58,
+     626,
+     112
+    ],
+    "ko": "대탑 공사의 시작",
+    "cover": [
+     246,
+     225,
+     185
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     178,
+     117,
+     626,
+     158
+    ],
+    "ko": "전해 오는 주춧돌 의식과 대중 모임 이야기",
+    "cover": [
+     246,
+     224,
+     185
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     438,
+     80,
+     730,
+     376
+    ],
+    "ko": "금과 재료가 다 모이자, 왕은\n웨사카 달 보름날 터를 닦기\n시작했습니다.\n\n아살하 달 상현 무렵에는\n땅이 다 갖추어졌습니다.\n\n왕이 선포했습니다. \"내일\n보름 포살일에 내가 주춧돌을\n놓겠다. 온 승가는 모이라.\"",
+    "cover": [
+     243,
+     225,
+     189
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     516,
+     64,
+     760,
+     107
+    ],
+    "ko": "거룩한 층 쌓기",
+    "cover": [
+     244,
+     223,
+     186
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     516,
+     107,
+     760,
+     404
+    ],
+    "ko": "• 은판(비소와 참기름)\n• 구리·청동판\n• 돌과 산수정\n• 향기로운 모래\nㅤ(히마완뜨에서)\n• 쇠 그물과 진사 돌\n• 거친 회반죽과 벽돌\n• 버터 진흙\nㅤ(코끼리가 밟아 다짐)",
+    "cover": [
+     244,
+     223,
+     186
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     210,
+     141,
+     594,
+     325
+    ],
+    "ko": "위사카와 시리데와 두 대신이 은빛 모래와\n향기로운 꽃, 보석 빛깔 대나무로 터를\n꾸몄습니다. 도성은 새 모습이 되었습니다.\n시민들은 수염 손질과 목욕, 고운 옷과\n단 음식을 받으며 대탑 축제를 준비했습니다.",
+    "cover": [
+     247,
+     224,
+     188
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     48,
+     372,
+     189
+    ],
+    "ko": "왕은 군사 사만 명의 호위를 받고\n우아하게 춤추는 여인들과 함께\n터로 나아갔습니다. 옷 꾸러미를 실은\n수레 천여 대가 늘어섰고, 기름·꿀·\n설탕·버터기름 공양물이 사방에\n쌓였습니다.",
+    "cover": [
+     241,
+     220,
+     181
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     174,
+     30,
+     626,
+     98
+    ],
+    "ko": "96꼬띠의 아라한이 모였습니다.\n주요 대표단은 이렇습니다.",
+    "cover": [
+     243,
+     222,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     94,
+     154,
+     200,
+     218
+    ],
+    "ko": "바라나시\n12,000",
+    "cover": [
+     243,
+     223,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     288,
+     154,
+     397,
+     218
+    ],
+    "ko": "웨살리\n18,000",
+    "cover": [
+     243,
+     223,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     484,
+     154,
+     594,
+     218
+    ],
+    "ko": "웃제니\n40,000",
+    "cover": [
+     243,
+     223,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     680,
+     154,
+     790,
+     218
+    ],
+    "ko": "사왓티\n60,000",
+    "cover": [
+     243,
+     223,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     94,
+     311,
+     200,
+     397
+    ],
+    "ko": "라자가하\n80,000",
+    "cover": [
+     243,
+     222,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     282,
+     311,
+     397,
+     397
+    ],
+    "ko": "빠딸리뿟따\n160,000",
+    "cover": [
+     243,
+     222,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     311,
+     594,
+     397
+    ],
+    "ko": "간다라\n280,000",
+    "cover": [
+     243,
+     222,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     672,
+     311,
+     790,
+     397
+    ],
+    "ko": "빨라와\n460,000",
+    "cover": [
+     243,
+     221,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     24,
+     48,
+     298,
+     424
+    ],
+    "ko": "산호 난간을 둘러친 안쪽에\n큰 아라한 다섯 분이 저마다\n아라한 오백 명을 이끌고\n자리를 잡았습니다.\n• 동쪽: 붓다락키따\n• 남쪽: 담마락키따\n• 서쪽: 상가락키따\n• 북쪽: 아난다\n• 북동쪽: 삐야닷신",
+    "cover": [
+     242,
+     226,
+     190
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     578,
+     19,
+     656,
+     50
+    ],
+    "ko": "아난다",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "label": true,
+    "dark": false,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     688,
+     304,
+     798,
+     332
+    ],
+    "ko": "붓다락키따",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "label": true,
+    "dark": false,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     308,
+     304,
+     404,
+     332
+    ],
+    "ko": "상가락키따",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "label": true,
+    "dark": false,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     596,
+     412,
+     698,
+     442
+    ],
+    "ko": "담마락키따",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "label": true,
+    "dark": false,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     342,
+     762,
+     421
+    ],
+    "ko": "싯닷타 장로와 큰 장로 열한 분이 물 채운 그릇을 들고 동쪽을 향했습니다.\n왕은 가문 좋은 대신 숩빠띳티따 브라흐마를 골라 금 기둥에 묶은\n은 돌림 막대를 잡게 했습니다. 둘레를 그리기 전에 왕은 가르침을 청했습니다.",
+    "cover": [
+     241,
+     220,
+     181
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     522,
+     69,
+     758,
+     156
+    ],
+    "ko": "싯닷타 장로는 왕이\n끝내지도 보수하지도\n못할 만큼 큰 탑을\n짓지 않게 막았습니다.",
+    "cover": [
+     243,
+     225,
+     183
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     522,
+     156,
+     758,
+     342
+    ],
+    "ko": "왕이 지혜로운 장로에게\n여쭈었습니다. \"존자시여,\n얼마나 크게 지어야\n합니까?\"\n\"내가 가는 곳을 따라\n둘레를 삼으십시오.\"\n장로는 이렇게 답하며\n탑의 둘레를 정확히\n가리켜 보였습니다.",
+    "cover": [
+     243,
+     225,
+     183
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     470,
+     63,
+     764,
+     127
+    ],
+    "ko": "왕은 뽑힌 대신의\n가문을 확인했습니다.",
+    "cover": [
+     244,
+     229,
+     198
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     470,
+     127,
+     764,
+     319
+    ],
+    "ko": "• 아버지: 난디세나\n• 어머니: 수마나데위\n\n\"이들의 이름은 모두 매우 상서롭다고\n여겨지니, 탑 공사는… 반드시\n완성되리라.\" 왕은 기뻐했습니다.\n\n금 그릇 여덟 개와 은 그릇 여덟 개를\n가운데에 놓았습니다.",
+    "cover": [
+     244,
+     229,
+     198
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     84,
+     107,
+     204,
+     135
+    ],
+    "ko": "난디세나",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "label": true,
+    "dark": false,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     228,
+     187,
+     356,
+     215
+    ],
+    "ko": "수마나데위",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "label": true,
+    "dark": false,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     52,
+     744,
+     152
+    ],
+    "ko": "금벽돌 여덟 장과 은벽돌 여덟 장을 마련했습니다.\n숩빠띳티따 브라흐마 대신이 금벽돌 하나를 들고, 이름이\n비슷한 대신 일곱 명이 나머지를 들었습니다. 땅을 고르려고\n미따 장로가 돌림 막대로 표시한 땅에 향기로운 진흙을 놓았습니다.",
+    "cover": [
+     244,
+     217,
+     161
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     258,
+     66,
+     548,
+     175
+    ],
+    "ko": "자야세나 장로가 의식의 물을 부었습니다.\n숩빠띳티따 브라흐마는 깊이 공경하며\n길한 밧다 별자리 때에 첫 주춧돌을\n놓았습니다. 수마나 장로가 재스민\n꽃으로 공양했습니다.",
+    "cover": [
+     244,
+     221,
+     179
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     290,
+     178,
+     455,
+     258
+    ],
+    "ko": "바로 그때\n큰 땅이\n흔들렸습니다.",
+    "cover": [
+     246,
+     226,
+     186
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     50,
+     500,
+     240
+    ],
+    "ko": "\"주춧돌을 놓은 뒤 왕은 나머지 은벽돌을\n놓았습니다. 왕은 믿는 마음으로 사방에 선\n큰 아라한들에게 다가가 향과 꽃다발과\n금 꽃으로 공양하고, 한 분 한 분께\n오체투지로 절을 올렸습니다.\"",
+    "cover": [
+     245,
+     224,
+     188
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     56,
+     418,
+     179
+    ],
+    "ko": "마침내 왕은 북동쪽의 삐야닷신 장로에게\n다가갔습니다. 큰 장로는 주춧돌 의식을\n찬탄하며 왕과 모인 대중에게 법을\n설했습니다. 크나큰 영적 힘을 지닌\n설법이었습니다.",
+    "cover": [
+     242,
+     225,
+     191
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-08-The-Beginning-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     42,
+     724,
+     80
+    ],
+    "ko": "주춧돌 의식으로 많은 이가 크나큰 해탈을 얻었습니다.",
+    "cover": [
+     246,
+     228,
+     190
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     80,
+     724,
+     226
+    ],
+    "ko": "ㅤㅤㅤ• 재가자 4만 명이 아라한이 되었습니다.\nㅤㅤㅤ• 4만 명이 수다원이 되었습니다.\nㅤㅤㅤ• 천 명이 사다함이 되었습니다.\nㅤㅤㅤ• 천 명이 아나함이 되었습니다.\nㅤㅤㅤ• 비구 1만 8천 명과 비구니 1만 4천 명이 아라한이 되었습니다.",
+    "cover": [
+     246,
+     228,
+     190
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     226,
+     724,
+     262
+    ],
+    "ko": "이렇게 대탑 공사가 시작되었습니다.",
+    "cover": [
+     246,
+     228,
+     190
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
