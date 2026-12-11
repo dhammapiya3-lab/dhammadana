@@ -1,13 +1,15 @@
+Dhammapada 01-07 15 장
 Thupavamsa SL-06-Maricavatti 12 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 71 개 / 한글판 이야기 394 편
+R2 에 올림: 101 개 / 한글판 이야기 395 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1663558바이트
+공개 주소 확인: 200 547512바이트
+이야기 Dhammapada/01-07 {'pdf': 8905982, 'zip': 8630672, 'n': 15}
+책 Dhammapada {'pdf': 48071537, 'pdfs': 6810889, 'zip': 47787928, 'stories': 7, 'n': 104}
 이야기 Thupavamsa/SL-06-Maricavatti {'pdf': 18191153, 'zip': 17931423, 'n': 12}
 책 Thupavamsa {'pdf': 178017982, 'pdfs': 19260347, 'zip': 177727007, 'stories': 10, 'n': 127}
-내려받기 파일: 2 묶음 새로 만듦
-글로 보기: 394 이야기
-Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="I7SK43G'
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 395 이야기
 18-Verses-2
 Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="UmoayfV'
 08-Light-of-Asia
