@@ -1749,11 +1749,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 127,
-"pdf": 178017982,
-"pdfs": 19260347,
-"stories": 10,
-"zip": 177727007
+"n": 141,
+"pdf": 197798766,
+"pdfs": 21459561,
+"stories": 11,
+"zip": 197502530
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1804,6 +1804,11 @@
 "n": 12,
 "pdf": 18191153,
 "zip": 17931423
+},
+"Thupavamsa/SL-07-Obtaining-Materials": {
+"n": 14,
+"pdf": 20035318,
+"zip": 19775724
 },
 "Vinaya-Stories": {
 "n": 706,
