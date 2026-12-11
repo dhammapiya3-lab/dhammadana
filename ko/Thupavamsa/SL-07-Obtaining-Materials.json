@@ -1,0 +1,949 @@
+[
+ {
+  "img": "images/SL-07-Obtaining-Materials-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     72,
+     392,
+     118
+    ],
+    "ko": "하늘이 내린 설계도",
+    "cover": [
+     248,
+     235,
+     207
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     118,
+     392,
+     152
+    ],
+    "ko": "공덕으로 세운 청동 궁전과 대탑",
+    "cover": [
+     248,
+     235,
+     207
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     152,
+     392,
+     400
+    ],
+    "ko": "둣타가마니 왕은 왕실 궤에서 금판\n하나를 찾아냈습니다. 거기에는\n140년 전 마힌다 장로가 남긴 예언이\n적혀 있었습니다. 왕이 9층, 120완척\n높이의 청동 궁전과 장엄한 대탑을\n세우리라는 것이었습니다.",
+    "cover": [
+     248,
+     235,
+     207
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     99,
+     344,
+     183
+    ],
+    "ko": "하늘에서 온\n설계도",
+    "cover": [
+     248,
+     204,
+     94
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     183,
+     344,
+     366
+    ],
+    "ko": "하늘의 설계를 얻으려고 승가는\n아라한 장로 여덟 분을 천상에\n보냈습니다. 장로들은 뾰족탑 천 개로\n꾸민 비라나 천신의 딸의 눈부신\n궁전을 보았습니다. 그리고 아마포에\n주홍 물감으로 그 모습을 그대로\n그려 와 왕께 하늘의 설계도를\n바쳤습니다.",
+    "cover": [
+     248,
+     204,
+     94
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     84,
+     384,
+     136
+    ],
+    "ko": "올바른 공사",
+    "cover": [
+     34,
+     31,
+     70
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     136,
+     384,
+     392
+    ],
+    "ko": "“궁전 일에 품삯 없는 일은\n없게 하라.” 공사를 시작하기 전에\n왕은 일꾼마다 정당한 품삯을\n받게 했습니다.\n\n왕은 네 문마다 금화 80만 닢과\n옷 천 꾸러미, 당밀·기름·설탕·꿀을\n함께 놓아 두었습니다.",
+    "cover": [
+     34,
+     31,
+     70
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     74,
+     82,
+     450,
+     140
+    ],
+    "ko": "청동 궁전",
+    "cover": [
+     248,
+     248,
+     245
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     140,
+     450,
+     381
+    ],
+    "ko": "완성된 이 경이로운 건물은 길이가\n100완척, 높이도 그만큼이었습니다.\n9층으로 솟았고 금 풍경이 줄줄이\n둘러 있었습니다. 큰 건물 지붕을\n온통 반짝이는 구리와 쇠 기와로\n덮었기에, 이 큰 포살당은 모두에게\n청동 궁전(로하빠사다)으로\n알려졌습니다.",
+    "cover": [
+     248,
+     248,
+     245
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     62,
+     387,
+     162
+    ],
+    "ko": "가운데\n보배 누각",
+    "cover": [
+     228,
+     164,
+     60
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     162,
+     387,
+     402
+    ],
+    "ko": "안쪽의 보배 누각은 하늘 수레를\n본떠, 땅과 하늘에서 가장 귀한\n재료로 지었습니다.\n• 덮개: 금 해, 은 달, 진주 별\n• 기둥: 사자·호랑이 모양을 새긴\nㅤ칠보 기둥\n• 가운데: 산수정 위의 상아 옥좌\n• 꾸밈: 자따까 장면을 새긴\nㅤ금 덩굴무늬",
+    "cover": [
+     228,
+     164,
+     60
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     35,
+     53,
+     259,
+     87
+    ],
+    "ko": "아홉 층의 차례",
+    "cover": [
+     247,
+     247,
+     244
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     35,
+     87,
+     259,
+     208
+    ],
+    "ko": "청동 궁전에서 지내는 자리는\n수행의 성취로 정해졌습니다.\n가장 높은 층들은 궁극의\n해탈을 이룬 이들만의\n자리였습니다.",
+    "cover": [
+     247,
+     247,
+     244
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     74,
+     774,
+     123
+    ],
+    "ko": "6~9층: 아라한",
+    "cover": [
+     225,
+     156,
+     55
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     171,
+     774,
+     197
+    ],
+    "ko": "5층: 아나함",
+    "cover": [
+     206,
+     71,
+     52
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     222,
+     774,
+     246
+    ],
+    "ko": "4층: 사다함",
+    "cover": [
+     87,
+     112,
+     76
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     271,
+     774,
+     296
+    ],
+    "ko": "3층: 수다원",
+    "cover": [
+     220,
+     157,
+     74
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     321,
+     774,
+     362
+    ],
+    "ko": "2층: 삼장에\n통달한 이들",
+    "cover": [
+     208,
+     72,
+     48
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     386,
+     774,
+     426
+    ],
+    "ko": "1층: 일반 재가자",
+    "cover": [
+     82,
+     116,
+     72
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     92,
+     352,
+     138
+    ],
+    "ko": "공덕이 열매 맺다",
+    "cover": [
+     130,
+     166,
+     98
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     138,
+     352,
+     396
+    ],
+    "ko": "그 뒤 쉬던 왕은 걱정했습니다.\n“다밀라와의 전쟁으로 백성이\n시달렸다. 어떻게 하면 백성에게\n짐을 지우지 않고 대탑에 쓸\n벽돌을 모을까?”\n\n이 청정하고 자비로운 생각이\n온 우주에 퍼져, 신들이 잇달아\n돕는 일을 불러일으켰습니다.",
+    "cover": [
+     130,
+     166,
+     98
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     53,
+     349,
+     83
+    ],
+    "ko": "신이 빚은 벽돌이 나타나다",
+    "cover": [
+     240,
+     221,
+     187
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     83,
+     349,
+     183
+    ],
+    "ko": "삭까의 분부로 윗사깜마 천신이 도성 북쪽\n1요자나 감비라 강가에 흠 없는 벽돌을\n빚어 두었습니다. 다음 날 아침, 큰 이구아나로\n변한 천신이 그 고장 사냥꾼과 사냥개들을\n신비한 벽돌 더미로 곧장 이끌었습니다.",
+    "cover": [
+     240,
+     221,
+     187
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     23,
+     31,
+     777,
+     142
+    ],
+    "ko": null,
+    "cover": [
+     245,
+     230,
+     202
+    ],
+    "align": "center",
+    "whole": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     34,
+     773,
+     62
+    ],
+    "ko": "잭프루트의 기적: 공양",
+    "cover": [
+     245,
+     230,
+     202
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     62,
+     773,
+     139
+    ],
+    "ko": "남쪽 8요자나 되는 곳에서 나무를 구하던 상인이 가지가 휘도록 큰 잭프루트(빠나사)를 보았습니다.\n공덕 지을 기회임을 안 그는 열매를 잘라 그 단 즙을 아라한 장로 여덟 분께 기쁘게 올렸고,\n장로들은 허공으로 날아 떠났습니다.",
+    "cover": [
+     245,
+     230,
+     202
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     23,
+     30,
+     777,
+     141
+    ],
+    "ko": null,
+    "cover": [
+     242,
+     227,
+     196
+    ],
+    "align": "center",
+    "whole": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     33,
+     773,
+     61
+    ],
+    "ko": "잭프루트의 기적: 보답",
+    "cover": [
+     242,
+     227,
+     196
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     61,
+     773,
+     138
+    ],
+    "ko": "장로들 가운데 인다굿따 장로가 남아 상인을 이끌었습니다. 장로는 그를 암밧타꼴라의 산굴로\n가는 길로 보냈습니다. 굴 안에서 상인은 번쩍이는 큰 은 더미를 찾았습니다.\n상인은 칼로 한 덩이를 잘라 왕께 서둘러 돌아갔습니다.",
+    "cover": [
+     242,
+     227,
+     196
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     66,
+     350,
+     116
+    ],
+    "ko": "땅의 보배",
+    "cover": [
+     244,
+     215,
+     162
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     116,
+     350,
+     402
+    ],
+    "ko": "온 나라에서 한꺼번에 기적이 일어나\n땅이 보물을 내놓았습니다.\n• 북동쪽(3요자나): 아짜라윗티에\nㅤ비 온 뒤 한 뼘만 한 금덩이들이\nㅤ나타났습니다.\n• 동쪽(7요자나): 땀바삣티에서\nㅤ구리와 쇠가 많이 나왔습니다.\n• 남동쪽(4요자나): 수마나와삐에서\nㅤ빛나는 보석과 사파이어, 루비가\nㅤ드러났습니다.",
+    "cover": [
+     244,
+     215,
+     162
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     90,
+     166,
+     715,
+     202
+    ],
+    "ko": "바다와 바위의 보물",
+    "cover": [
+     53,
+     100,
+     52
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     90,
+     202,
+     715,
+     300
+    ],
+    "ko": "• 서쪽(5요자나): 큰 아말라까 열매만 한 진주가 산호와 섞여 예순 수레나\nㅤ우루웰라 산 가까운 바닷가로 밀려왔습니다.\n• 북서쪽(7요자나): 맛따라는 사냥꾼이 뻴리와삐 굴에서 작은 맷돌만 하고\nㅤ아마꽃 빛깔인 훌륭한 보석 네 개를 찾았습니다.",
+    "cover": [
+     53,
+     100,
+     52
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     27,
+     42,
+     309,
+     72
+    ],
+    "ko": "탑 재료가 모인 곳",
+    "cover": [
+     43,
+     40,
+     61
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     72,
+     309,
+     164
+    ],
+    "ko": "재료가 모두 단 하루 만에\n기적처럼 모여들었습니다. 온 나라가\n신이 마련한 공급망이 되었고, 곳곳은\n거기서 나온 보물로 이름을 얻었습니다.",
+    "cover": [
+     43,
+     40,
+     61
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     428,
+     44,
+     505,
+     75
+    ],
+    "ko": "벽돌",
+    "cover": [
+     235,
+     208,
+     161
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     646,
+     120,
+     716,
+     151
+    ],
+    "ko": "금",
+    "cover": [
+     237,
+     207,
+     159
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     668,
+     248,
+     782,
+     279
+    ],
+    "ko": "구리·쇠",
+    "cover": [
+     240,
+     215,
+     169
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     626,
+     365,
+     748,
+     397
+    ],
+    "ko": "여러 보석",
+    "cover": [
+     239,
+     212,
+     166
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     405,
+     574,
+     437
+    ],
+    "ko": "은",
+    "cover": [
+     236,
+     206,
+     158
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     332,
+     250,
+     474,
+     282
+    ],
+    "ko": "아누라다뿌라",
+    "cover": [
+     237,
+     208,
+     163
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     247,
+     194,
+     279
+    ],
+    "ko": "맷돌만 한 보석",
+    "cover": [
+     237,
+     212,
+     167
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     97,
+     365,
+     222,
+     398
+    ],
+    "ko": "진주·산호",
+    "cover": [
+     237,
+     210,
+     165
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-07-Obtaining-Materials-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     134,
+     38,
+     668,
+     68
+    ],
+    "ko": "공덕의 정점",
+    "cover": [
+     45,
+     40,
+     32
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     134,
+     68,
+     668,
+     129
+    ],
+    "ko": "청정하고 사심 없는 뜻으로 둣타가마니 왕은 자연까지 움직였습니다.\n대탑을 짓는 데 드는 헤아릴 수 없는 재물이 단 하루에 모였습니다.\n공덕의 힘을 보여 준 이 일로, 하늘이 베풀어 백성은 짐을 지지 않았습니다.",
+    "cover": [
+     45,
+     40,
+     32
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
