@@ -1,65 +1,31 @@
-Dhammapada 01-05 14 장
-검수 Dhammapada/01-06 04번 그림 상자2 [자리] 한글이 원래 글 자리(175,945-531,1030)에서 벗어남 (707,985)
-검수 Dhammapada/01-06 04번 그림 상자4 [자리] 한글이 원래 글 자리(1440,945-1788,1030)에서 벗어남 (1987,985)
-Dhammapada 01-06 15 장
-Rasavahini 02-The-Hunter 11 장
-Rasavahini 04-The-Wise-Buddheni 11 장
-Rasavahini 05-The-Snake-Charmer 10 장
-Rasavahini 09-Merchant-Buddhavamma 14 장
-Rasavahini 11-King-Nandiya 11 장
-Rasavahini 14-Princess-Kancanadevi 11 장
-Rasavahini 17-Ingratitude 13 장
-Rasavahini 18-Marutta-and-His-Dog 13 장
-Rasavahini 19-A-Drop-of-Water 12 장
-Rasavahini 20-The-Brahmin-Soma 11 장
-Thupavamsa SL-02-04-The-Bodhi-Tree 12 장
-Thupavamsa SL-05-Mahiyangana 12 장
-자동 검수: 문제 의심 2 곳
-R2 에 올림: 387 개 / 한글판 이야기 391 편
-새 그림책 올림: New-Jataka/015-Kharadiya-en 19 장
-새 그림책 올림: New-Jataka/015-Kharadiya 19 장
-새 그림책: 올린 그림 38 장
-공개 주소 확인: 200 355113바이트
-이야기 Dhammapada/01-03 {'pdf': 5330387, 'zip': 5051696, 'n': 16}
-이야기 Dhammapada/01-04 {'pdf': 7870461, 'zip': 7596525, 'n': 14}
-이야기 Dhammapada/01-05 {'pdf': 6906127, 'zip': 6629935, 'n': 14}
-이야기 Dhammapada/01-06 {'pdf': 7363410, 'zip': 7080330, 'n': 15}
-책 Dhammapada {'pdf': 39435435, 'pdfs': 5656322, 'zip': 39156879, 'stories': 6, 'n': 89}
-이야기 New-Jataka/015-Kharadiya {'pdf': 15581411, 'zip': 15400755, 'n': 19}
-책 New-Jataka {'pdf': 334698645, 'pdfs': 58308252, 'zip': 334430270, 'stories': 15, 'n': 403}
-이야기 Rasavahini/02-The-Hunter {'pdf': 12384592, 'zip': 12107407, 'n': 11}
-이야기 Rasavahini/05-The-Snake-Charmer {'pdf': 9704406, 'zip': 9423944, 'n': 10}
-이야기 Rasavahini/06-The-Elder-Sarana {'pdf': 16263583, 'zip': 15982362, 'n': 15}
-이야기 Rasavahini/07-Queen-Vessamitta {'pdf': 19006447, 'zip': 18723038, 'n': 15}
-이야기 Rasavahini/09-Merchant-Buddhavamma {'pdf': 12984211, 'zip': 12701449, 'n': 14}
-이야기 Rasavahini/10-Rupadevi {'pdf': 15174229, 'zip': 14894255, 'n': 15}
-이야기 Rasavahini/11-King-Nandiya {'pdf': 13167897, 'zip': 12890963, 'n': 11}
-이야기 Rasavahini/14-Princess-Kancanadevi {'pdf': 13408941, 'zip': 13126392, 'n': 11}
-이야기 Rasavahini/17-Ingratitude {'pdf': 12804452, 'zip': 12526062, 'n': 13}
-이야기 Rasavahini/18-Marutta-and-His-Dog {'pdf': 13528153, 'zip': 13248246, 'n': 13}
-이야기 Rasavahini/19-A-Drop-of-Water {'pdf': 11265576, 'zip': 10985866, 'n': 12}
-책 Rasavahini {'pdf': 271253153, 'pdfs': 30926416, 'zip': 270890537, 'stories': 20, 'n': 259}
-이야기 Thupavamsa/IN-05-Depositing-the-Relics {'pdf': 15363794, 'zip': 15104961, 'n': 12}
-이야기 Thupavamsa/IN-06-84000-Relics {'pdf': 23501065, 'zip': 23240536, 'n': 15}
-이야기 Thupavamsa/SL-01-The-Monasteries {'pdf': 21504522, 'zip': 21244558, 'n': 15}
-이야기 Thupavamsa/SL-02-04-The-Bodhi-Tree {'pdf': 17589751, 'zip': 17331085, 'n': 12}
-이야기 Thupavamsa/SL-05-Mahiyangana {'pdf': 18438058, 'zip': 18179271, 'n': 12}
-책 Thupavamsa {'pdf': 160082341, 'pdfs': 17251278, 'zip': 159795827, 'stories': 9, 'n': 115}
-이야기 Vinaya-Stories/31-Seniority {'pdf': 13443170, 'zip': 13180907, 'n': 11}
-이야기 Vinaya-Stories/39-Second-Council {'pdf': 46912935, 'zip': 46641023, 'n': 39}
-책 Vinaya-Stories {'pdf': 823088973, 'pdfs': 83042056, 'zip': 822579259, 'stories': 40, 'n': 706}
-이야기 New-Jataka/015-Kharadiya-en {'pdf': 15563881, 'zip': 15368392, 'n': 19}
-책 New-Jataka-en {'pdf': 335058450, 'pdfs': 58841492, 'zip': 334755726, 'stories': 15, 'n': 403}
-내려받기 파일: 30 묶음 새로 만듦
-글로 보기: 393 이야기
+Thupavamsa SL-06-Maricavatti 12 장
+자동 검수: 문제 의심 0 곳
+R2 에 올림: 71 개 / 한글판 이야기 394 편
+새 그림책: 올린 그림 0 장
+공개 주소 확인: 200 1663558바이트
+이야기 Thupavamsa/SL-06-Maricavatti {'pdf': 18191153, 'zip': 17931423, 'n': 12}
+책 Thupavamsa {'pdf': 178017982, 'pdfs': 19260347, 'zip': 177727007, 'stories': 10, 'n': 127}
+내려받기 파일: 2 묶음 새로 만듦
+글로 보기: 394 이야기
+Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="I7SK43G'
 18-Verses-2
+Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="UmoayfV'
 08-Light-of-Asia
+Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="V2AjJsH'
 04-Kalavaliya-the-Treasurer
+Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="GQZL16s'
 34-Woodpecker
+Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="ddE/nl+'
 20-The-Brahmin-Soma
+Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="iytLK6r'
 29-30-Escape-from-Samsara
+Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="PMgNg7d'
 13-11
+Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="PLP0tol'
 08-Last-Years
+Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="bA7aCgf'
 5-The-Complete-Emancipation-of-the-Elders
+Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="VrLA874'
 22-Vasabha-to-Mahasena
+Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="+g3Kdwe'
 SL-11-The-Great-Shrine
