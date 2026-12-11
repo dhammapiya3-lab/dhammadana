@@ -13,3 +13,5 @@ window.__mkzip=async(files)=>{ // files: [[이름, Blob]]
   return new Blob([...parts,...cen,e.buffer],{type:'application/zip'});};
 window.__zip=async(keys,name)=>{const fs=keys.filter(k=>window.__caps[k]).map(k=>[k,window.__caps[k]]);const z=await window.__mkzip(fs);
   const a=document.createElement('a');a.href=URL.createObjectURL(z);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),120000);return name+' '+z.size;};
+// 그림 두 개 중 고르는 화면('이 대답이 더 유용합니다')이 나오면 5초마다 첫 번째 단추를 누른다(2026-12-08, 12-11 도우미에 넣음).
+window.__pickA=window.__pickA||setInterval(()=>{const b=[...document.querySelectorAll('button')].filter(x=>/이 대답이 더 유용합니다|I prefer this response/.test(x.innerText||x.getAttribute('aria-label')||''));if(b.length)b[0].click();},5000);

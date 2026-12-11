@@ -33,6 +33,8 @@ window.__mkzip=async(files)=>{ // files: [[이름, Blob]]
   return new Blob([...parts,...cen,e.buffer],{type:'application/zip'});};
 window.__zip=async(keys,name)=>{const fs=keys.filter(k=>window.__caps[k]).map(k=>[k,window.__caps[k]]);const z=await window.__mkzip(fs);
   const a=document.createElement('a');a.href=URL.createObjectURL(z);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),120000);return name+' '+z.size;};
+// 그림 두 개 중 고르는 화면('이 대답이 더 유용합니다')이 나오면 5초마다 첫 번째 단추를 누른다(2026-12-08, 12-11 도우미에 넣음).
+window.__pickA=window.__pickA||setInterval(()=>{const b=[...document.querySelectorAll('button')].filter(x=>/이 대답이 더 유용합니다|I prefer this response/.test(x.innerText||x.getAttribute('aria-label')||''));if(b.length)b[0].click();},5000);
 
 // 인물표 C={이름:설명}, 장면 S=[[[인물...],'장면 문장'],...] 로 프롬프트를 만들어 localStorage[key]에 넣는다.
 window.__build=(key,C,S)=>{const N=S.length;const P=S.map(([cs,sc],i)=>window.__STY+window.__H+'\n\nCharacters in this picture: '+cs.map(c=>c+' = '+C[c]).join('; ')+'\n\nSCENE '+(i+1)+'/'+N+' — '+sc);localStorage.setItem(key,JSON.stringify(P));window.__KEY=key;return P.length;};

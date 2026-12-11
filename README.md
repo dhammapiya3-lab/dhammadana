@@ -53,3 +53,9 @@ for n in range(1,N+1):
 - 14 와따미가 37장에서 육계 위에 뾰족한 꼭지(갈색 원뿔)가 그려져 지움(014-vatamiga/fix). 옛 판은 컴퓨터 014_와따미가\old\scene_37.jpg.
 - 모든 make.py의 BUDDHA 설정에 "ROUNDED usnisa … NOTHING on top — NO pointed tip, NO flame, NO jewel, NO knob or finial"을 넣음. 다음 이야기도 이 문장을 그대로 씀.
 - 검수 때 부처님 정수리를 확대해 뾰족한 것이 없는지 봄.
+
+
+## 2026-12-11 (15 카라디야)
+- 제미나이 원본이 2720×1530으로 오기 시작함. 이 크기는 오른쪽 아래 표식이 W-124, H-120에 0.5배로 있어 `dewm3.main` 대신 `dewm15.main2(im)`을 씀(세기 자동 맞춤). 덧그린 별은 없었음.
+- 부처님 이마 점 지우기: `015-kharadiya/dots.py`의 `dot(im,x,y,r)` (점 둘레 짙은 덩어리 → 5px 넓혀 INPAINT_NS).
+- `__pickA`(두 그림 중 고르기 화면 자동 선택)가 gemini/zip.js에 들어가 all.js에 자동으로 포함됨.
