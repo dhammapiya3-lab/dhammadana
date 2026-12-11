@@ -489,6 +489,24 @@
      "l": 4,
      "r": 4
     }
+   },
+   {
+    "rect": [
+     513,
+     132,
+     530,
+     147
+    ],
+    "ko": " ",
+    "cover": [
+     230,
+     196,
+     124
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
    }
   ]
  },

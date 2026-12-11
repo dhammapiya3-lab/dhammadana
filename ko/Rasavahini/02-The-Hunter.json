@@ -547,6 +547,24 @@
     "em": 13,
     "shape": "box",
     "manual": true
+   },
+   {
+    "rect": [
+     639,
+     186,
+     654,
+     202
+    ],
+    "ko": " ",
+    "cover": [
+     241,
+     237,
+     225
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
    }
   ]
  },

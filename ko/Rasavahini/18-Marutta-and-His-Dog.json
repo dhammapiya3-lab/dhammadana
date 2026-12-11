@@ -133,6 +133,60 @@
      "l": 4,
      "r": 4
     }
+   },
+   {
+    "rect": [
+     559,
+     165,
+     577,
+     181
+    ],
+    "ko": " ",
+    "cover": [
+     241,
+     227,
+     192
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     503,
+     166,
+     523,
+     180
+    ],
+    "ko": " ",
+    "cover": [
+     241,
+     227,
+     192
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     411,
+     167,
+     441,
+     180
+    ],
+    "ko": " ",
+    "cover": [
+     241,
+     227,
+     192
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
    }
   ]
  },

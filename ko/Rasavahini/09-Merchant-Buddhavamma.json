@@ -552,6 +552,24 @@
      "t": 4,
      "b": 4
     }
+   },
+   {
+    "rect": [
+     547,
+     115,
+     559,
+     137
+    ],
+    "ko": " ",
+    "cover": [
+     235,
+     216,
+     183
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
    }
   ]
  },
