@@ -68,6 +68,10 @@
    {
     "story": "015-Kharadiya.htm",
     "label": "15 Kharādiya Jātaka"
+   },
+   {
+    "story": "016-Tipallatthamiga.htm",
+    "label": "16 Tipallatthamiga Jātaka"
    }
   ],
   "stories": {
@@ -1376,6 +1380,131 @@
      },
      {
       "img": "images/015-Kharadiya-19.jpg"
+     }
+    ]
+   },
+   "016-Tipallatthamiga.htm": {
+    "file": "016-Tipallatthamiga.htm",
+    "title": "16 Tipallatthamiga Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/016-Tipallatthamiga-01.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-02.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-03.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-04.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-05.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-06.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-07.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-08.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-09.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-10.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-11.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-12.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-13.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-14.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-15.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-16.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-17.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-18.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-19.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-20.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-21.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-22.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-23.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-24.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-25.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-26.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-27.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-28.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-29.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-30.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-31.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-32.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-33.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-34.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-35.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-36.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-37.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-38.jpg"
+     },
+     {
+      "img": "images/016-Tipallatthamiga-39.jpg"
      }
     ]
    }
