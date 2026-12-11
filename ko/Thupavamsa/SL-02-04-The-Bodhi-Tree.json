@@ -1,0 +1,423 @@
+[
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     294,
+     160,
+     512,
+     238
+    ],
+    "ko": "법의 두루마리",
+    "cover": [
+     247,
+     192,
+     15
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     294,
+     244,
+     512,
+     332
+    ],
+    "ko": "랑까섬에 온 보리수와\n탑들의 전설",
+    "cover": [
+     249,
+     193,
+     16
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     261,
+     32,
+     560,
+     178
+    ],
+    "ko": "아눌라 왕비가 출가하기를 바랐습니다.\n마힌다 장로는 여인은 여인이\n출가시켜야 한다고 했습니다.\n바다 건너 전갈이 갔습니다.\n“상가밋따 장로니와 깨달은 분의\n거룩한 보리수를 보내 주십시오.”",
+    "cover": [
+     243,
+     217,
+     172
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     186,
+     386,
+     614,
+     446
+    ],
+    "ko": "담마소까 왕이 엄숙히 서원했습니다.\n은 자리에서 붉은 웅황으로 표시하자 거룩한 보리수 가지가\n칼 없이 저절로 잘려 금 항아리 안에 고이 들어앉았습니다.",
+    "cover": [
+     23,
+     165,
+     227
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     174,
+     409,
+     192,
+     429
+    ],
+    "ko": " ",
+    "cover": [
+     23,
+     165,
+     227
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     608,
+     409,
+     626,
+     429
+    ],
+    "ko": " ",
+    "cover": [
+     23,
+     165,
+     227
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     496,
+     34,
+     782,
+     58
+    ],
+    "ko": "황금 배가 큰 바다로 나아갔습니다.",
+    "cover": [
+     238,
+     218,
+     183
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     57,
+     784,
+     135
+    ],
+    "ko": "물결이 잔잔해지고 물 위에 다섯 빛깔 연꽃이\n피었습니다. 거룩한 가지가 잠부꼴라로 가는\n동안 하늘의 악기 소리가 하늘과 바다에\n울려 퍼졌습니다.",
+    "cover": [
+     239,
+     219,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     50,
+     362,
+     123
+    ],
+    "ko": "데와낭삐야띳사 왕은 목까지 차는 바다에\n들어가 보리수를 머리에 이고 왔습니다.\n왕은 사흘 동안 바닷가에서 보리수를 공경하고\n온 땀바빤니의 왕권을 바쳤습니다.",
+    "cover": [
+     36,
+     159,
+     216
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     299,
+     180,
+     501,
+     286
+    ],
+    "ko": "보리수를 마하메가 숲에\n심었습니다. 지난 네 분의\n부처님께서 저마다 거룩한\n나무 아래에서 멸진정에\n드셨던 바로 그 자리입니다.",
+    "cover": [
+     233,
+     213,
+     174
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     48,
+     762,
+     90
+    ],
+    "ko": "상가밋따 장로니가 아눌라 왕비와 여인 천 명을 아라한과에 이르게 했고, 아릿타와 남자 오백 명도\n마힌다 장로 아래 출가해 아라한과를 얻었습니다. 살아 있는 승가가 굳게 뿌리내렸습니다.",
+    "cover": [
+     230,
+     213,
+     181
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     184,
+     351,
+     616,
+     409
+    ],
+    "ko": "왕이 꽃을 뿌리자 땅이 크게 흔들렸습니다. 마힌다 장로가\n두 건축물을 예언했습니다. 앞으로 지을 승가의 강당과,\n견줄 데 없는 세존의 마하투빠(큰 탑)입니다.",
+    "cover": [
+     230,
+     210,
+     174
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     317,
+     242,
+     419,
+     267
+    ],
+    "ko": "아누라다뿌라",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "label": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     58,
+     130,
+     207,
+     280
+    ],
+    "ko": "“제가 짓겠습니다.”\n왕이 청했습니다.\n\n“아닙니다.”\n마힌다 장로가\n답했습니다.",
+    "cover": [
+     232,
+     204,
+     155
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     188,
+     744,
+     390
+    ],
+    "ko": "“대왕의 손자\n둣타가마니\n아바야가 지을\n것입니다.”\n\n열두 완척\n돌기둥에 글을\n새겨 이 예언을\n뒷날까지\n전했습니다.",
+    "cover": [
+     231,
+     204,
+     155
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     261,
+     13,
+     543,
+     91
+    ],
+    "ko": "왕은 거룩한 사리를 위없는 부처님의\n발우에 담아 코끼리에 모시고,\n땀바빤니섬 곳곳에 한 요자나마다\n훌륭한 탑을 세웠습니다.",
+    "cover": [
+     232,
+     207,
+     157
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     184,
+     370,
+     618,
+     445
+    ],
+    "ko": "평화가 무너지고, 정당한 왕들이 바다를 건너온\n찬탈자들에게 쓰러졌습니다. 그러나 수십 년의 포로\n생활과 타밀의 통치 속에서도 왕통은 살아남아, 옛 돌기둥의\n예언대로 둣타가마니 아바야가 왕이 되었습니다.",
+    "cover": [
+     229,
+     203,
+     152
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     304,
+     286,
+     672,
+     354
+    ],
+    "ko": "잎의 이름(왼쪽부터, 다스린 햇수)\n데와낭삐야띳사 24년 · 웃띠야 10년 · 마하시와 10년\n수라띳사 10년 · 세나와 굿따까 22년 · 아셀라 10년 · 엘라라 44년",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "label": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-02-04-The-Bodhi-Tree-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     246,
+     365,
+     558,
+     446
+    ],
+    "ko": "보리수는 씨앗이었습니다. 아라한들은 살아\n있는 숨결이었습니다. 탑들은 흔들림 없는\n토대였습니다. 이 세 기둥이 함께 랑까섬에\n영원한 불교 문명을 세웠습니다.",
+    "cover": [
+     227,
+     202,
+     151
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
