@@ -1,0 +1,450 @@
+[
+ {
+  "img": "images/SL-01-The-Monasteries-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     238,
+     154,
+     562,
+     234
+    ],
+    "ko": "탑의 전설",
+    "cover": [
+     241,
+     227,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     238,
+     235,
+     562,
+     317
+    ],
+    "ko": "아소까 왕의 후계자들이\n부처님의 가르침과 거룩한 사리를\n실론섬에 전한 이야기",
+    "cover": [
+     241,
+     227,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     76,
+     59,
+     221,
+     407
+    ],
+    "ko": "아소까 왕은\n팔만 사천 승원을\n지었지만, 참된\n유산을 이으려면\n희생이\n필요했습니다.\n아들 마힌다와\n딸 상가밋따의\n출가를 허락하여\n아소까는\n부처님 가르침의\n참된 상속자가\n되었습니다.",
+    "cover": [
+     156,
+     39,
+     0
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     230,
+     304,
+     574,
+     406
+    ],
+    "ko": "신들의 왕 삭까의 일깨움을 받은\n마힌다 존자는 때가 되었음을 알았습니다.\n존자는 아라한 여섯 분과 함께 허공으로\n날아올라, 인도에서 땀바빤니의\n밋사까 산에 내려앉았습니다.",
+    "cover": [
+     239,
+     213,
+     159
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     411,
+     69,
+     750,
+     187
+    ],
+    "ko": "축제를 즐기던 데와낭삐야띳사 왕이\n큰 사슴을 쫓아 산으로 들어갔습니다.\n이 사냥은 산신이 지어낸 환영이었으니,\n왕을 곧장 마힌다 존자에게 이끌었습니다.",
+    "cover": [
+     147,
+     38,
+     9
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     282,
+     172,
+     530,
+     324
+    ],
+    "ko": "왕이 사람이냐고 묻자\n마힌다 존자가 답했습니다.\n“대왕이시여, 저희는 사문으로\n법왕의 제자들입니다.\n대왕을 가엾이 여겨\n잠부섬에서 이곳으로 왔습니다.”",
+    "cover": [
+     243,
+     232,
+     197
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     354,
+     756,
+     413
+    ],
+    "ko": "땀바빤니에서 신기한 대나무 줄기와 진주가 나와 아소까 왕에게 바쳐졌습니다.\n답례로 아소까는 왕위의 표장과 귀한 전언을 보냈습니다. “부처님과 법과 승가에 귀의하십시오.”",
+    "cover": [
+     238,
+     223,
+     180
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     616,
+     112,
+     742,
+     144
+    ],
+    "ko": "왕의 공양",
+    "cover": [
+     231,
+     187,
+     114
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     610,
+     152,
+     744,
+     357
+    ],
+    "ko": "왕은 훌륭한\n음식을 올렸습니다.\n이어 마힌다 존자가\n아눌라 왕비와\n여인 오백 명에게\n법을 설했습니다.\n법을 들은 오백 명\n모두가 수다원과를\n얻었습니다.",
+    "cover": [
+     232,
+     187,
+     112
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     408,
+     78,
+     734,
+     128
+    ],
+    "ko": "가르침은 이레 동안 퍼져 나갔습니다.\n• 코끼리 마구간: 수다원 천 명",
+    "cover": [
+     39,
+     52,
+     64
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     536,
+     214,
+     738,
+     261
+    ],
+    "ko": "• 난다나 동산: 또 천 명이\n귀의했습니다.",
+    "cover": [
+     40,
+     54,
+     66
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     536,
+     330,
+     738,
+     372
+    ],
+    "ko": "• 왕실의 마하메가 숲을\n승가에 바쳤습니다.",
+    "cover": [
+     38,
+     51,
+     61
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     106,
+     148,
+     378,
+     318
+    ],
+    "ko": "우기가 다가오자 아라한들에게는\n안거를 보낼 곳이 필요했습니다.\n왕은 쩨띠야 산에 작은 처소\n예순여덟 채를 지었지만,\n섬에는 아직 예배할\n거룩한 곳이 없었습니다.",
+    "cover": [
+     243,
+     223,
+     180
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     182,
+     531,
+     286
+    ],
+    "ko": "탑을 세우려면 사리가 필요했습니다.\n수행자 수마나가 서둘러 길을 떠나\n아소까 왕에게서 부처님의 발우를,\n삭까에게서 오른쪽 쇄골을 받았습니다.",
+    "cover": [
+     39,
+     60,
+     88
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     69,
+     301,
+     178
+    ],
+    "ko": "거룩한 쇄골 사리를 훌륭한\n왕실 코끼리 등에 모시자\n큰 코끼리가 기뻐 울부짖었습니다.\n기적의 비가 쏟아지고 큰 지진이\n일어나 거룩한 터가 섰음을 알렸습니다.",
+    "cover": [
+     40,
+     58,
+     82
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     283,
+     352,
+     525,
+     437
+    ],
+    "ko": "터를 손바닥처럼 깨끗이 치웠습니다.\n코끼리는 말라 버린 아바야 저수지의\n진흙으로 기단을 쌓을 때까지\n사리를 내려놓지 않았습니다.",
+    "cover": [
+     40,
+     58,
+     82
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     669,
+     56,
+     766,
+     414
+    ],
+    "ko": "대중이\n지켜보는\n가운데\n사리가\n야자나무\n일곱 그루\n높이로\n솟아올라\n불과 물의\n쌍신변을\n보였습니다.\n오직 깨달은\n분들만이\n지닌\n힘입니다.",
+    "cover": [
+     39,
+     57,
+     84
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     104,
+     166,
+     333,
+     291
+    ],
+    "ko": "사리는 마지막으로 왕의 머리\n위에 머문 뒤 모셔졌습니다.\n탑이 완성되자 땅이 다시\n흔들려, 모든 천신과 사람이\n놀라고 기뻐했습니다.",
+    "cover": [
+     241,
+     225,
+     183
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-01-The-Monasteries-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     144,
+     520,
+     328
+    ],
+    "ko": "승리자의 사리로 땀바빤니에\n이로움과 행복이 내렸습니다.\n깨달은 분들은 헤아릴 수 없고,\n온전히 믿는 이의 과보도\n헤아릴 수 없습니다.",
+    "cover": [
+     137,
+     54,
+     24
+    ],
+    "align": "center",
+    "dark": true,
+    "whole": true,
+    "em": 17,
+    "ellipse": true,
+    "outline": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
