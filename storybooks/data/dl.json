@@ -115,10 +115,10 @@
 },
 "Dipavamsa": {
 "n": 283,
-"pdf": 295480894,
-"pdfs": 33520643,
+"pdf": 295461821,
+"pdfs": 33519433,
 "stories": 22,
-"zip": 295136569
+"zip": 295117496
 },
 "Dipavamsa/01-Buddhas-Subjection-of-the-Yakkhas": {
 "n": 15,
@@ -182,53 +182,53 @@
 },
 "Dipavamsa/13-The-Earthquakes": {
 "n": 14,
-"pdf": 15817818,
-"zip": 15556293
+"pdf": 15815602,
+"zip": 15554078
 },
 "Dipavamsa/14-Mahavihara-and-the-Cetiyapabbata": {
 "n": 11,
-"pdf": 11496128,
-"zip": 11226586
+"pdf": 11489049,
+"zip": 11219506
 },
 "Dipavamsa/15-The-Relics-the-Buddhas-and-Queen-Anula": {
 "n": 14,
-"pdf": 13602013,
-"zip": 13330563
+"pdf": 13601906,
+"zip": 13330457
 },
 "Dipavamsa/16-The-Bodhi-Tree": {
 "n": 13,
-"pdf": 13932079,
-"zip": 13675409
+"pdf": 13940676,
+"zip": 13684005
 },
 "Dipavamsa/17-The-Passing-of-a-Generation": {
 "n": 14,
-"pdf": 15559446,
-"zip": 15295199
+"pdf": 15558442,
+"zip": 15294195
 },
 "Dipavamsa/18-The-Bhikkhuni-Lineage": {
 "n": 14,
-"pdf": 14641841,
-"zip": 14380228
+"pdf": 14640888,
+"zip": 14379275
 },
 "Dipavamsa/19-Dutthagamani": {
 "n": 11,
-"pdf": 11255520,
-"zip": 10997219
+"pdf": 11256796,
+"zip": 10998495
 },
 "Dipavamsa/20-Tissa-to-Kutikannatissa": {
 "n": 13,
-"pdf": 13506571,
-"zip": 13236904
+"pdf": 13501919,
+"zip": 13232252
 },
 "Dipavamsa/21-Abhaya-to-Subha": {
 "n": 10,
-"pdf": 11774168,
-"zip": 11510827
+"pdf": 11772740,
+"zip": 11509399
 },
 "Dipavamsa/22-Vasabha-to-Mahasena": {
 "n": 15,
-"pdf": 16508686,
-"zip": 16239997
+"pdf": 16497179,
+"zip": 16228490
 },
 "Foremost-Laymen": {
 "n": 157,
@@ -1759,11 +1759,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 141,
-"pdf": 197798766,
-"pdfs": 21459561,
-"stories": 11,
-"zip": 197502530
+"n": 156,
+"pdf": 219870439,
+"pdfs": 23915496,
+"stories": 12,
+"zip": 219568776
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1819,6 +1819,11 @@
 "n": 14,
 "pdf": 20035318,
 "zip": 19775724
+},
+"Thupavamsa/SL-08-The-Beginning": {
+"n": 15,
+"pdf": 22328592,
+"zip": 22066200
 },
 "Vinaya-Stories": {
 "n": 706,
@@ -2029,20 +2034,20 @@
 },
 "Way-Beyond": {
 "n": 223,
-"pdf": 152504429,
-"pdfs": 12962877,
+"pdf": 152521046,
+"pdfs": 12964079,
 "stories": 19,
-"zip": 152174396
+"zip": 152191014
 },
 "Way-Beyond/00-Introduction": {
 "n": 38,
-"pdf": 25934917,
-"zip": 25669488
+"pdf": 25945085,
+"zip": 25679656
 },
 "Way-Beyond/01-Ajita": {
 "n": 10,
-"pdf": 5960246,
-"zip": 5699487
+"pdf": 5960207,
+"zip": 5699448
 },
 "Way-Beyond/02-Tissa-Metteyya": {
 "n": 11,
@@ -2061,8 +2066,8 @@
 },
 "Way-Beyond/05-Dhotaka": {
 "n": 15,
-"pdf": 10250467,
-"zip": 9986729
+"pdf": 10251808,
+"zip": 9988070
 },
 "Way-Beyond/06-Upasiva": {
 "n": 10,
@@ -2081,13 +2086,13 @@
 },
 "Way-Beyond/09-Todeyya": {
 "n": 8,
-"pdf": 5150927,
-"zip": 4889656
+"pdf": 5150821,
+"zip": 4889550
 },
 "Way-Beyond/10-Kappa": {
 "n": 9,
-"pdf": 7291204,
-"zip": 7031488
+"pdf": 7293235,
+"zip": 7033519
 },
 "Way-Beyond/11-Jatukanni": {
 "n": 12,
@@ -2101,8 +2106,8 @@
 },
 "Way-Beyond/13-Udaya": {
 "n": 13,
-"pdf": 8512584,
-"zip": 8250631
+"pdf": 8513741,
+"zip": 8251788
 },
 "Way-Beyond/14-Posala": {
 "n": 7,
@@ -2111,8 +2116,8 @@
 },
 "Way-Beyond/15-Mogharaja": {
 "n": 8,
-"pdf": 6073920,
-"zip": 5812647
+"pdf": 6076473,
+"zip": 5815200
 },
 "Way-Beyond/16-Pingiya": {
 "n": 10,
@@ -2121,8 +2126,8 @@
 },
 "Way-Beyond/17-Verses-1": {
 "n": 12,
-"pdf": 10025624,
-"zip": 9755609
+"pdf": 10025137,
+"zip": 9755122
 },
 "Way-Beyond/18-Verses-2": {
 "n": 10,
