@@ -778,8 +778,9 @@ put('press/support/index.html', layout({ title: '후원계좌', nav: 'press', pa
 
 // 도서관
 // 출판사 이름은 제공처의 filter_name(찾아보기에 따로 보일 이름)이 있으면 그것으로 (운영자 요청, 2026-11-15)
-const PUBS = () => { const m = new Map(); for (const b of LIB()) for (const p of pubsAll(b)) { const o = m.get(p.key) || { key: p.key, names: {}, n: 0 }; o.names[p.name] = (o.names[p.name] || 0) + 1; o.n++; m.set(p.key, o); }
-  return [...m.values()].filter(o => { const p = provOfPub(o.key); return !(p && p.coop === false); })  // 협력 단체가 아닌 출판사(불교시대사 등)는 찾아보기에 안 넣음 (운영자 요청, 2026-11-12)
+const PUBS = (all = false) => { const m = new Map(); for (const b of LIB()) for (const p of pubsAll(b)) { const o = m.get(p.key) || { key: p.key, names: {}, n: 0 }; o.names[p.name] = (o.names[p.name] || 0) + 1; o.n++; m.set(p.key, o); }
+  return [...m.values()].filter(o => { const p = provOfPub(o.key); return all || !(p && p.coop === false); })  // all: 단순 화면 '출판사·단체별로 보기'는 협력 단체가 아니어도 모두 (운영자 요청, 2026-12-11)
+     // 협력 단체가 아닌 출판사(불교시대사 등)는 찾아보기에 안 넣음 (운영자 요청, 2026-11-12)
     .map(o => ({ key: o.key, name: provOfPub(o.key)?.filter_name || Object.entries(o.names).sort((a, b) => b[1] - a[1])[0][0], n: o.n })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, 'ko')); };
 const BTYPES = ['경전', '예불집', '법문집', '해설서', '잠언집', '수행기', '일대기', '사전'];
 const LANGS = ['빠알리어', '영어', '미얀마어', '태국어', '싱할라어', '한국어', '기타'].filter(l => LIB().some(b => langsOf(b).includes(l)));
@@ -1214,7 +1215,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
   // 스승·전통·출판사·주제 묶음
   const tList = TEACHERS.filter(t => countTeacher(t.id));
   const trList = TRADS.filter(t => countTrad(t.id));
-  const pList = PUBS();
+  const pList = PUBS(true);  // 단순 화면은 협력 단체가 아닌 출판사도 모두 (운영자 요청, 2026-12-11)
   const topList = [...new Set(lib.flatMap(b => b.topics || []))].map(l => ({ l, n: lib.filter(b => (b.topics || []).includes(l)).length })).sort((a, b) => b.n - a.n || a.l.localeCompare(b.l, 'ko'));
   const audio = lib.filter(b => AUDIO[b.id] && curEd(b).reader);
   const brl = lib.filter(b => brlOf(b).length);  // 점자 파일이 있는 책 (운영자 요청, 2026-11-20)
