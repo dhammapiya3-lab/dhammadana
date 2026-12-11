@@ -1,31 +1,35 @@
-Thupavamsa SL-07-Obtaining-Materials 14 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 75 개 / 한글판 이야기 396 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1293629바이트
-이야기 Thupavamsa/SL-07-Obtaining-Materials {'pdf': 20035318, 'zip': 19775724, 'n': 14}
-책 Thupavamsa {'pdf': 197798766, 'pdfs': 21459561, 'zip': 197502530, 'stories': 11, 'n': 141}
-내려받기 파일: 2 묶음 새로 만듦
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 396 편
+새 그림책 올림: New-Jataka/015-Kharadiya-en 19 장
+새 그림책 올림: New-Jataka/015-Kharadiya 19 장
+새 그림책: 올린 그림 38 장
+공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/015-Kharadiya {'pdf': 15561183, 'zip': 15380527, 'n': 19}
+책 New-Jataka {'pdf': 334678418, 'pdfs': 58311591, 'zip': 334410042, 'stories': 15, 'n': 403}
+이야기 New-Jataka/015-Kharadiya-en {'pdf': 15545736, 'zip': 15350247, 'n': 19}
+책 New-Jataka-en {'pdf': 335040305, 'pdfs': 58845397, 'zip': 334737581, 'stories': 15, 'n': 403}
+내려받기 파일: 4 묶음 새로 만듦
 글로 보기: 396 이야기
-Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="kjDg/Rp'
+To https://github.com/dhammapiya3-lab/dhammadana
+ ! [rejected]        storybooks -> storybooks (fetch first)
+error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 18-Verses-2
-Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="hobBNJb'
 08-Light-of-Asia
-Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="sKhii8s'
 04-Kalavaliya-the-Treasurer
-Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="/Nx/ozG'
 34-Woodpecker
-Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="1gVPzKE'
 20-The-Brahmin-Soma
-Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="ZzaCABa'
 29-30-Escape-from-Samsara
-Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="z4Coh+N'
 13-11
-Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="Bb80cam'
 08-Last-Years
-Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="EFWfhAp'
 5-The-Complete-Emancipation-of-the-Elders
-Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="5zgci6p'
 22-Vasabha-to-Mahasena
-Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="+mKGsAS'
 SL-11-The-Great-Shrine
