@@ -1724,11 +1724,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 76,
-"pdf": 103314200,
-"pdfs": 11232609,
-"stories": 6,
-"zip": 103042097
+"n": 91,
+"pdf": 124563418,
+"pdfs": 13533150,
+"stories": 7,
+"zip": 124285710
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1759,6 +1759,11 @@
 "n": 15,
 "pdf": 23501321,
 "zip": 23240792
+},
+"Thupavamsa/SL-01-The-Monasteries": {
+"n": 15,
+"pdf": 21503705,
+"zip": 21243741
 },
 "Vinaya-Stories": {
 "n": 706,
