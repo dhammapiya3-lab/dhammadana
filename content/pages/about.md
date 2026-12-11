@@ -2,6 +2,7 @@
 title: 도서관 소개
 homage: Namo tassa bhagavato arahato sammāsambuddhassa
 ---
+
 붓다담마 법보시 도서관은 부처님과 근본불교·테라와다불교 스승들의 가르침을 담은 법보시 서적을 한곳에 모아, 누구나 무료로 찾고, 내려받고, 온라인으로 읽을 수 있게 하는 곳입니다. 我無말들 출판사가 운영합니다.
 
 ## 저작권 일러두기
@@ -13,10 +14,10 @@ homage: Namo tassa bhagavato arahato sammāsambuddhassa
 
 <h3 id="reuse">사이트 기능 자유롭게 활용하기</h3>
 
-- **법보시 도서관의 모든 사이트 기능은 CC BY-NC-SA 4.0으로 자유롭게 활용하실 수 있습니다.** [설명 보기 ↗](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)
+- **법보시 도서관의 사이트 기능**은 **CC BY-NC-SA 4.0**으로 자유롭게 활용하실 수 있습니다. [설명 보기 ↗](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko)
 - 사이트를 만든 코드(읽기 화면·원서 대조·듣기·검색·단순 화면 등), 작업 순서를 정리한 스킬, 사이트가 직접 만든 자료(용어 설명, AI 초벌 번역 등)가 여기에 해당합니다. 코드와 스킬은 [GitHub 저장소 ↗](https://github.com/dhammapiya3-lab/dhammadana)에서 누구나 보고 내려받을 수 있습니다.
 - 쓰실 때는 출처(붓다담마 법보시 도서관, dhammadana.kr)를 밝히고, 비영리로 쓰시고, 고쳐 만든 것도 같은 CC BY-NC-SA 4.0으로 나누어 주세요.
-- 도서관에 올린 책·오디오북·표지·그림과 원서 글은 위에 적은 대로 **자료마다 표시된 라이선스**(대부분 CC BY-NC-ND)를 따릅니다. 글꼴과 함께 쓴 공개 프로그램도 각자의 라이선스를 따릅니다.
+- **도서관에 올린 책·오디오북·표지·그림과 원서 글**은 위에 적은 대로 **자료마다 표시된 라이선스**(대부분 CC BY-NC-ND)를 따릅니다. 글꼴과 함께 쓴 공개 프로그램도 각자의 라이선스를 따릅니다.
 
 ### 라이선스 종류
 
