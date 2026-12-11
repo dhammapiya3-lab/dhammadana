@@ -71,7 +71,8 @@
     "align": "center",
     "em": 24,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 140
    }
   ]
  },
