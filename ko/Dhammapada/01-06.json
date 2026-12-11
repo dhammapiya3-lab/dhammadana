@@ -1,0 +1,823 @@
+[
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     152,
+     544,
+     254
+    ],
+    "ko": "두 갈래 길:\n정진과 유혹의 비유",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     256,
+     260,
+     544,
+     308
+    ],
+    "ko": "법구경 주석서에 나오는\n쭐라 깔라와 마하 깔라 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     47,
+     680,
+     98
+    ],
+    "ko": "세따위야에서 함께한 시작",
+    "cover": [
+     247,
+     244,
+     239
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     54,
+     112,
+     752,
+     226
+    ],
+    "ko": "세 형제가 있었습니다. 맏이 마하 깔라, 둘째 맛지마 깔라, 막내 쭐라 깔라입니다.\n그들은 부유한 장자이자 상인으로, 수레 오백 대의 대상을 꾸렸습니다.\n마하 깔라와 쭐라 깔라는 물건을 구하러 다니고, 맛지마 깔라는 그것을 팔았습니다.\n두 사람의 길이 갈라지기 전, 형제는 이렇게 남들과 다름없는 삶을 함께 살았습니다.",
+    "cover": [
+     246,
+     241,
+     231
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     54,
+     48,
+     512,
+     90
+    ],
+    "ko": "법과의 만남",
+    "cover": [
+     247,
+     244,
+     238
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     54,
+     110,
+     480,
+     272
+    ],
+    "ko": "사왓티 근처에 머물 때, 마하 깔라는 사람들이\n부처님 법문을 들으러 가는 것을 보았습니다.\n궁금해진 그는 동생에게 수레를 맡기고 따라갔습니다.\n스승께서는 마하 깔라의 성향에 맞추어\n'감각적 욕망의 위험과 타락과 오염'을 설하셨습니다.",
+    "cover": [
+     245,
+     243,
+     234
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     294,
+     464,
+     422
+    ],
+    "ko": "\"사람은 이 세상을 떠날 때\n모든 것을 두고 가야 한다.\n저세상으로 갈 때는 재산도 친척도 따라오지 못한다.\n내가 왜 계속 집에서 살아야 하겠는가?\n나는 출가하리라.\"",
+    "cover": [
+     245,
+     243,
+     232
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     19,
+     640,
+     63
+    ],
+    "ko": "같은 결심, 다른 속마음",
+    "cover": [
+     247,
+     245,
+     241
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     282,
+     380,
+     314
+    ],
+    "ko": "마하 깔라",
+    "cover": [
+     246,
+     245,
+     241
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     317,
+     388,
+     426
+    ],
+    "ko": "가르침에 깊이 감동한 그는 스승께 출가를\n청했습니다. 그리고 재산을 내놓으며\n쭐라 깔라에게 말했습니다.\n\"아우야, 이 재산을 모두 받아라.\"\n무상을 꿰뚫어 본 데서 나온 참된 결심이었습니다.",
+    "cover": [
+     246,
+     245,
+     241
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     282,
+     772,
+     314
+    ],
+    "ko": "쭐라 깔라",
+    "cover": [
+     246,
+     245,
+     241
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     317,
+     772,
+     426
+    ],
+    "ko": "그는 형을 말리다가 끝내 뜻을 굽혔습니다.\n그도 출가했지만 속셈이 따로 있었습니다.\n그의 속생각은 이러했습니다.\n\"얼마 뒤에 환속하면서\n형도 데리고 나가야지.\"",
+    "cover": [
+     246,
+     245,
+     241
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     18,
+     13,
+     528,
+     56
+    ],
+    "ko": "수행의 길: 묘지",
+    "cover": [
+     247,
+     243,
+     229
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     37,
+     80,
+     411,
+     430
+    ],
+    "ko": "마하 깔라는 스승께 나아가\n교법에서 할 일을 여쭈었습니다.\n할 일은 둘, 경전 공부와 수행이라는\n말씀을 듣고 그는 수행을 골랐습니다.\n\"세존이시여, 저는 늙어서 출가했으니\n경전 공부는 다하지 못하겠지만,\n수행은 다할 수 있습니다.\"\n그는 특별히 청하여 '아라한과로 이끄는\n묘지에 머무는 두타행'을 배웠습니다.\n그는 모두가 잠든 뒤에 묘지로 가서\n아무도 일어나기 전에 돌아왔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     45,
+     640,
+     93
+    ],
+    "ko": "묘지지기의 규칙",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     151,
+     360,
+     335
+    ],
+    "ko": "마하 깔라 앞에 묘지를 지키는\n여인 깔리가 나타났습니다.\n그는 그녀를 물리치지 않고\n겸손히 물었습니다.\n\"우바이여, 제가 무엇을 해야 합니까?\"\n\n그녀가 일러 준 규칙에서\n묘지에 머무는 이에게 필요한\n엄격한 계율이 드러납니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     506,
+     128,
+     768,
+     218
+    ],
+    "ko": "1. 머문다고 알리기: 도둑으로\n오해받지 않도록 묘지지기들과\n대장로, 마을 촌장에게 알리십시오.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     506,
+     242,
+     768,
+     309
+    ],
+    "ko": "2. 엄격한 절제: 생선·고기·참깨·\n가루·기름·당밀을 멀리하십시오.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     506,
+     320,
+     768,
+     418
+    ],
+    "ko": "3. 흔들림 없는 정진: 낮에 자지 말고,\n게으르지 말고, 굳센 결의로 지내며,\n속이지 마십시오.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     44,
+     680,
+     94
+    ],
+    "ko": "냉엄한 약속과 엄숙한 부탁",
+    "cover": [
+     247,
+     247,
+     241
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     130,
+     270,
+     258
+    ],
+    "ko": "해내면:\n\"시신을 화장 장작에 올리고\n향과 꽃다발로 예를 갖추어\n장례를 치러 드리겠습니다.\"",
+    "cover": [
+     245,
+     246,
+     240
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     534,
+     130,
+     768,
+     232
+    ],
+    "ko": "해내지 못하면:\n\"장작에 불을 붙이고, 시신을\n막대로 끌어 밖에 내던지고,\n토막 내어… 태워 버리겠습니다.\"",
+    "cover": [
+     246,
+     245,
+     240
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     72,
+     381,
+     728,
+     436
+    ],
+    "ko": "마하 깔라는 수행에만 마음을 두고 답했습니다. \"다만 형상을 관찰하는 수행 주제로\n알맞겠다 싶은 시신이 보이면, 부디 알려 주십시오.\"",
+    "cover": [
+     247,
+     248,
+     243
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     29,
+     680,
+     77
+    ],
+    "ko": "무상을 관찰하다",
+    "cover": [
+     248,
+     244,
+     237
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     98,
+     532,
+     426
+    ],
+    "ko": "젊고 아름다운 여인이 갑자기 죽어 묘지로\n실려 왔습니다. 묘지지기는 그 시신이\n수행 주제로 알맞다고 알아보았습니다.\n\n마하 깔라는 먼저 금빛 고운 몸을 살펴본 뒤\n묘지지기에게 일렀습니다. \"이 몸을 불에 넣고,\n불길이 붙거든 알려 주십시오.\"\n\n그는 시신이 탄 뒤에 다시 와서 살폈습니다.\n그 모습이 낱낱이 적혀 있습니다.\n\"불길이 닿은 살은 얼룩소 빛깔이 되었고,\n발은 튀어나와 늘어졌으며, 손은 오그라들었고,\n이마는 살갗이 벗겨져 있었다.\"",
+    "cover": [
+     247,
+     244,
+     237
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     58,
+     680,
+     102
+    ],
+    "ko": "깨달음: 바위산이 서다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     112,
+     116,
+     708,
+     164
+    ],
+    "ko": "불탄 시신을 본 마하 깔라의 통찰: \"조금 전까지 보는 이들이 성스러운 말씀마저\n잊게 하던 이 몸이, 이제 쇠퇴에 이르렀고 이제 죽음에 이르렀구나.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     112,
+     166,
+     708,
+     212
+    ],
+    "ko": "\"형성된 것들은 참으로 무상하여 생겨나고 사라지는 것이 본성이니,\n생겨났다가는 소멸한다. 그것들이 가라앉음이 행복이다.\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     112,
+     216,
+     708,
+     266
+    ],
+    "ko": "그 결과: \"마하 깔라는 위빳사나를 닦아\n네 가지 무애해와 함께 아라한과를 얻었습니다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     21,
+     752,
+     75
+    ],
+    "ko": "방일의 길: 약한 나무",
+    "cover": [
+     248,
+     244,
+     237
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     55,
+     772,
+     299
+    ],
+    "ko": "\"그러나 쭐라 깔라 장로는\n바쁘게 일을 벌이며\n늘 집안 살림을 생각하고\n아들과 아내를 떠올리며\n혼잣말을 했습니다.\n'형님은 너무나 어려운\n일을 하고 있구나.'\"",
+    "cover": [
+     247,
+     244,
+     238
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     309,
+     772,
+     431
+    ],
+    "ko": "이 말에서 그의 게으름과\n감각적 욕망에 대한 집착,\n마음을 다스리지 못함이 드러납니다.\n그의 관심은 오로지 떠나온\n세속의 삶에 쏠려 있었습니다.",
+    "cover": [
+     247,
+     244,
+     238
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     54,
+     44,
+     456,
+     122
+    ],
+    "ko": "첫 번째 유혹과\n무너짐",
+    "cover": [
+     247,
+     245,
+     241
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     54,
+     134,
+     476,
+     404
+    ],
+    "ko": "스승과 승가가 공양에 초대받자,\n쭐라 깔라가 앞서 가서 자리를 마련했습니다.\n\n옛 아내들은 그를 사정없이 조롱했습니다.\n\"무슨 권리로 지시를 하나요…?\n누가 당신을 출가시켰나요?\"\n\n그들은 \"그의 아랫옷과 윗옷을 벗기고 대신 흰옷을\n입히고, 머리에 꽃다발을 씌워 내보냈습니다.\"\n\n주석서는 \"비구가 된 지 얼마 안 된 이들은…\n부끄러움을 모른다\"고 적고 있습니다. 쭐라 깔라는\n재가자가 되어 아무렇지 않게 스승께 돌아왔습니다.",
+    "cover": [
+     245,
+     244,
+     240
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     43,
+     720,
+     99
+    ],
+    "ko": "두 번째 유혹과 시험",
+    "cover": [
+     247,
+     244,
+     237
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     426,
+     117,
+     778,
+     434
+    ],
+    "ko": "이튿날, 마하 깔라의 옛 아내 여덟 명이\n남편을 되찾으려고 스승을 초대했습니다.\n\n공양이 끝나자 그들은 마하 깔라를 붙잡아\n두었습니다. 비구들은 전날 일과 닮은꼴이라\n걱정했습니다.\n\n\"쭐라 깔라는 아내가 둘이었지만 마하 깔라는\n여덟입니다. 여덟 아내가 둘러싸고 붙잡으면\n그가 어찌하겠습니까, 세존이시여?\"\n\n스승께서는 앞일을 내다보시며 답하셨습니다.\n\"비구들이여, 그렇게 말하지 말라…\n내 아들 마하 깔라는… 단단한 바위산처럼\n흔들림이 없다.\"",
+    "cover": [
+     246,
+     243,
+     236
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     30,
+     480,
+     74
+    ],
+    "ko": "흔들리지 않는 산",
+    "cover": [
+     248,
+     245,
+     239
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     126,
+     400,
+     404
+    ],
+    "ko": "• 옛 아내들이 노란 가사를 벗기려 하자,\n  마하 깔라는 그들의 속셈을 알아차렸습니다.\n\n• 그는 얻은 힘을 드러내어 \"앉아 있던\n  자리에서 일어나 신통력으로 날아올라\n  집의 지붕 꼭대기를 뚫고 나갔습니다.\"\n\n• 그는 허공을 날아 스승의 발아래 내려와\n  절을 올렸습니다. 그의 출가 생활은\n  누구도 범할 수 없었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     64,
+     42,
+     736,
+     95
+    ],
+    "ko": "부처님의 판정 I: 약한 나무",
+    "cover": [
+     250,
+     247,
+     242
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     133,
+     424,
+     351
+    ],
+    "ko": "아름답다고 보며 지내고\n감각 기능을 단속하지 않으며\n음식에 적당량을 모르고\n게으르고 정진이 약한 이 —\n마라는 반드시 그를 꺾는다,\n바람이 약한 나무를 꺾듯이.",
+    "cover": [
+     249,
+     246,
+     241
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-06-Culla-Kala-and-Maha-Kala-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     36,
+     744,
+     84
+    ],
+    "ko": "부처님의 판정 II: 바위산",
+    "cover": [
+     249,
+     244,
+     236
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     106,
+     412,
+     342
+    ],
+    "ko": "더럽다고 보며 지내고\n감각 기능을 잘 단속하며\n음식에 적당량을 알고\n믿음 있고 정진에 힘쓰는 이 —\n마라는 그를 꺾지 못한다,\n바람이 바위산을 어쩌지 못하듯이.",
+    "cover": [
+     248,
+     244,
+     237
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
