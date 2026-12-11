@@ -64,6 +64,10 @@
    {
     "story": "014-Vatamiga.htm",
     "label": "14 Vātamiga Jātaka"
+   },
+   {
+    "story": "015-Kharadiya.htm",
+    "label": "15 Kharādiya Jātaka"
    }
   ],
   "stories": {
@@ -1307,6 +1311,71 @@
      },
      {
       "img": "images/014-Vatamiga-37.jpg"
+     }
+    ]
+   },
+   "015-Kharadiya.htm": {
+    "file": "015-Kharadiya.htm",
+    "title": "15 Kharādiya Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/015-Kharadiya-01.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-02.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-03.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-04.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-05.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-06.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-07.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-08.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-09.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-10.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-11.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-12.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-13.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-14.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-15.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-16.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-17.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-18.jpg"
+     },
+     {
+      "img": "images/015-Kharadiya-19.jpg"
      }
     ]
    }
