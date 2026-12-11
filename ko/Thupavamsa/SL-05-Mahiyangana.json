@@ -1,0 +1,615 @@
+[
+ {
+  "img": "images/SL-05-Mahiyangana-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     254,
+     240,
+     550,
+     298
+    ],
+    "ko": "마히양가나의 거룩한 층들",
+    "cover": [
+     6,
+     109,
+     44
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     254,
+     301,
+     550,
+     373
+    ],
+    "ko": "왕좌를 두고 벌인 사람들의 전쟁,\n거룩한 땅을 깨끗이 비운 신성한 일.\n두 큰 역사가 만나 웅대한 탑 하나가 섭니다.",
+    "cover": [
+     4,
+     111,
+     51
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     566,
+     51,
+     766,
+     106
+    ],
+    "ko": "마하나가를 노린 독 망고가\n어린 왕자를 죽였습니다.",
+    "cover": [
+     242,
+     191,
+     62
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     566,
+     106,
+     766,
+     184
+    ],
+    "ko": "로하나로 달아난 마하나가는\n새 왕가를 열었습니다. 이 뿌리에서\n까까완나띳사 왕이 나와\n지상 왕국의 터가 마련되었습니다.",
+    "cover": [
+     243,
+     191,
+     63
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     306,
+     136,
+     503,
+     330
+    ],
+    "ko": " ",
+    "cover": [
+     43,
+     66,
+     97
+    ],
+    "align": "center",
+    "whole": true,
+    "ellipse": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     346,
+     160,
+     462,
+     196
+    ],
+    "ko": "덕 높은 왕비\n위하라마하데위가",
+    "cover": [
+     43,
+     66,
+     97
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 12,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     316,
+     190,
+     492,
+     271
+    ],
+    "ko": "죽어 가는 비구에게 간청하자\n비구는 받아들여 숨을 거두고\n왕비의 태에 다시 태어났습니다.\n황금 가마를 탄 왕비는\n용맹한 가마니 왕자를",
+    "cover": [
+     43,
+     66,
+     97
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 12,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     350,
+     265,
+     458,
+     287
+    ],
+    "ko": "낳았습니다.",
+    "cover": [
+     43,
+     66,
+     97
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 12,
+    "max": 12,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     95,
+     327,
+     295,
+     349
+    ],
+    "ko": "까까완나띳사 왕",
+    "cover": [
+     115,
+     22,
+     35
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     66,
+     350,
+     318,
+     406
+    ],
+    "ko": "아들의 금사슬과 겁쟁이라는 빗댐에\n깊이 모욕을 느꼈으나, 평화를 사랑한\n왕은 전쟁을 피할 뜻을 굳게 지켰습니다.",
+    "cover": [
+     115,
+     22,
+     35
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     535,
+     327,
+     705,
+     349
+    ],
+    "ko": "가마니 왕자",
+    "cover": [
+     31,
+     87,
+     52
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     482,
+     349,
+     746,
+     407
+    ],
+    "ko": "아버지가 다밀라와 싸우지 못하게 하자\n성난 가마니는 겁쟁이라며 금사슬을 보내고\n말라야로 달아나 둣타가마니라 불렸습니다.",
+    "cover": [
+     31,
+     87,
+     52
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     467,
+     352,
+     482,
+     392
+    ],
+    "ko": " ",
+    "cover": [
+     31,
+     87,
+     52
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     300,
+     356,
+     500,
+     378
+    ],
+    "ko": "둣타가마니",
+    "cover": [
+     41,
+     49,
+     66
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     190,
+     378,
+     630,
+     435
+    ],
+    "ko": "아버지가 돌아가시자 띳사 왕자가 어머니와 왕실 코끼리\n깐둘라를 차지했습니다. 큰 싸움이 벌어졌고, 둣타가마니는\n쓰라리게 패하여 대신과 암말을 데리고 목숨을 건져 달아났습니다.",
+    "cover": [
+     41,
+     49,
+     66
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     74,
+     302,
+     194
+    ],
+    "ko": "쫓기며 굶주리던 패한 왕은\n금 발우에 담은 자기 음식을\n꾸뚬비야띳사 장로께 올렸습니다.\n발우는 기적처럼 허공을 날아\n아라한 오백 분을 먹이고\n돌아왔습니다.",
+    "cover": [
+     237,
+     193,
+     96
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     16,
+     650,
+     110
+    ],
+    "ko": "큰 장로들이 형제 사이에 화해를 이루었습니다.\n하나가 된 둣타가마니는 마히양가나로 진군했습니다.\n비구 오백 명과 함께 힘센 코끼리 깐둘라를 타고\n세속의 왕이 그 땅을 차지하러 왔습니다.",
+    "cover": [
+     134,
+     24,
+     28
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     544,
+     288,
+     766,
+     419
+    ],
+    "ko": "그보다 여러 세기 전, 깨달으신 뒤\n아홉째 달에 부처님께서 마하나가\n정원에 오셨습니다. 그 땅을 차지한\n약카들 위 허공에 머무시며 무서운\n폭풍과 어둠을 일으키시고\n앉을 자리를 내놓으라 하셨습니다.",
+    "cover": [
+     22,
+     27,
+     45
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     301,
+     296,
+     419
+    ],
+    "ko": "부처님께서 가죽 깔개를 펴시고\n불 까시나 선정에 드셨습니다. 번져 가는\n불길에 겁먹은 약카들은 바닷가로\n쫓겨났습니다. 마침내 섬은 평화로워졌고\n천신들이 모여 가르침을 들었습니다.",
+    "cover": [
+     246,
+     199,
+     71
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     500,
+     75,
+     703,
+     98
+    ],
+    "ko": "거룩한 토대",
+    "cover": [
+     106,
+     15,
+     22
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     504,
+     108,
+     702,
+     178
+    ],
+    "ko": "준 분: 살아 계신 부처님\n받은 이: 수마나 천왕\n사리: 검푸른 머리카락\n탑: 청옥 (7완척)",
+    "cover": [
+     24,
+     36,
+     60
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 14,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     500,
+     285,
+     703,
+     309
+    ],
+    "ko": "거룩한 토대",
+    "cover": [
+     103,
+     15,
+     21
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     504,
+     319,
+     702,
+     390
+    ],
+    "ko": "준 곳: 다비한 장작더미\n받은 이: 사라부 장로\n사리: 쇄골\n탑: 금빛 돌 (12완척)",
+    "cover": [
+     23,
+     36,
+     60
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 14,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     106,
+     181,
+     234
+    ],
+    "ko": "1. 수마나가\n머리카락을\n일곱 완척 높이\n청옥 탑에\n모셨습니다.",
+    "cover": [
+     230,
+     203,
+     124
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     620,
+     108,
+     766,
+     238
+    ],
+    "ko": "2. 사라부가\n쇄골을 더하고\n금빛 돌로 덮어\n열두 완척까지\n쌓았습니다.",
+    "cover": [
+     229,
+     200,
+     124
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     322,
+     766,
+     410
+    ],
+    "ko": "3. 쭐라바야 왕이\n그 위에 서른 완척\n높이로 겉을\n덮어 쌓았습니다.",
+    "cover": [
+     231,
+     201,
+     119
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-05-Mahiyangana-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     300,
+     343,
+     510,
+     369
+    ],
+    "ko": "두 역사가 만나다",
+    "cover": [
+     40,
+     78,
+     49
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     252,
+     369,
+     558,
+     435
+    ],
+    "ko": "승리한 둣타가마니 왕은 거룩한 사리를\n팔십 완척의 거대한 겉 덮개 안에 모셨습니다.\n피 흘린 사람의 전쟁이 마침내 으뜸가는 성지를\n지켜 냈으니, 마히양가나 탑이 완성되었습니다.",
+    "cover": [
+     40,
+     78,
+     48
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
