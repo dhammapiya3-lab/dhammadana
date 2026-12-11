@@ -1744,11 +1744,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 115,
-"pdf": 160082341,
-"pdfs": 17251278,
-"stories": 9,
-"zip": 159795827
+"n": 127,
+"pdf": 178017982,
+"pdfs": 19260347,
+"stories": 10,
+"zip": 177727007
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1794,6 +1794,11 @@
 "n": 12,
 "pdf": 18438058,
 "zip": 18179271
+},
+"Thupavamsa/SL-06-Maricavatti": {
+"n": 12,
+"pdf": 18191153,
+"zip": 17931423
 },
 "Vinaya-Stories": {
 "n": 706,
