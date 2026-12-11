@@ -367,7 +367,7 @@ def render(src_path, boxes):
                 f, lines, lh = fit(d, ko, X1 - X0, Y1 - Y0, f.size - 1)
         y = Y0 + ((Y1 - Y0) - lh * len(lines)) / 2
         drawn.append(dict(size=f.size / scale, box=[(x0 + pad), y0 + pad, x1 - pad, y1 - pad], ty=(y / scale, (y + lh * len(lines)) / scale),
-                          tw=max((f.width(d, l) for l in lines), default=0) / scale, overflow=lh * len(lines) > (Y1 - Y0) + 1))
+                          texts=list(lines), tw=max((f.width(d, l) for l in lines), default=0) / scale, overflow=lh * len(lines) > (Y1 - Y0) + 1))
         for l in lines:
             lw = f.width(d, l)
             x = X0 if align == "left" else X0 + ((X1 - X0) - lw) / 2

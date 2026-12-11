@@ -43,6 +43,8 @@ def fix_box(b, ot, gone, o):
             if s == 'b': sl = (y1 - 1 - d, slice(x0, x1))
             if s == 'l': sl = (slice(y0, y1), x0 + d)
             if s == 'r': sl = (slice(y0, y1), x1 - 1 - d)
+            ix = sl[0] if not isinstance(sl[0], slice) else sl[1]
+            if not (0 <= ix < (ot.shape[0] if not isinstance(sl[0], slice) else ot.shape[1])): continue  # 그림 가장자리 밖
             row = ot[sl]; g = gone[sl] & row
             if longest(row) >= (0.85 if span < 60 else 0.6) * span and g.sum() >= 0.3 * row.sum():
                 best = d
