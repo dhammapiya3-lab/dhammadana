@@ -1,71 +1,20 @@
+Thupavamsa SL-01-The-Monasteries 15 장
 자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 386 편
-새 그림책 올림: New-Jataka/001-Apannaka-en 30 장
-새 그림책 올림: New-Jataka/001-Apannaka 30 장
-새 그림책 올림: New-Jataka/002-Vannupatha-en 24 장
-새 그림책 올림: New-Jataka/002-Vannupatha 24 장
-새 그림책 올림: New-Jataka/003-Serivanija-en 25 장
-새 그림책 올림: New-Jataka/003-Serivanija 25 장
-새 그림책 올림: New-Jataka/004-Culasetthi-en 37 장
-새 그림책 올림: New-Jataka/004-Culasetthi 37 장
-새 그림책 올림: New-Jataka/005-Tandulanali-en 23 장
-새 그림책 올림: New-Jataka/005-Tandulanali 23 장
-새 그림책 올림: New-Jataka/006-Devadhamma-en 29 장
-새 그림책 올림: New-Jataka/006-Devadhamma 29 장
-새 그림책 올림: New-Jataka/007-Katthahari-en 27 장
-새 그림책 올림: New-Jataka/007-Katthahari 27 장
-새 그림책 올림: New-Jataka/008-Gamani-en 31 장
-새 그림책 올림: New-Jataka/008-Gamani 31 장
-새 그림책 올림: New-Jataka/009-Maghadeva-en 22 장
-새 그림책 올림: New-Jataka/009-Maghadeva 22 장
-새 그림책 올림: New-Jataka/010-Sukhavihari-en 22 장
-새 그림책 올림: New-Jataka/010-Sukhavihari 22 장
-새 그림책 올림: New-Jataka/011-Lakkhana-en 20 장
-새 그림책 올림: New-Jataka/011-Lakkhana 20 장
-새 그림책 올림: New-Jataka/012-Nigrodhamiga-en 27 장
-새 그림책 올림: New-Jataka/012-Nigrodhamiga 27 장
-새 그림책 올림: New-Jataka/013-Kandi-en 30 장
-새 그림책 올림: New-Jataka/013-Kandi 30 장
-새 그림책 올림: New-Jataka/014-Vatamiga-en 37 장
-새 그림책 올림: New-Jataka/014-Vatamiga 37 장
-새 그림책: 올린 그림 768 장
-공개 주소 확인: 404 27150바이트
-이야기 New-Jataka/001-Apannaka {'pdf': 22753187, 'zip': 22575121, 'n': 30}
-이야기 New-Jataka/002-Vannupatha {'pdf': 16552371, 'zip': 16377234, 'n': 24}
-이야기 New-Jataka/003-Serivanija {'pdf': 19909059, 'zip': 19733491, 'n': 25}
-이야기 New-Jataka/004-Culasetthi {'pdf': 31473651, 'zip': 31292486, 'n': 37}
-이야기 New-Jataka/005-Tandulanali {'pdf': 19865456, 'zip': 19691627, 'n': 23}
-이야기 New-Jataka/006-Devadhamma {'pdf': 23366447, 'zip': 23190758, 'n': 29}
-이야기 New-Jataka/007-Katthahari {'pdf': 23800006, 'zip': 23623647, 'n': 27}
-이야기 New-Jataka/008-Gamani {'pdf': 26600616, 'zip': 26422700, 'n': 31}
-이야기 New-Jataka/009-Maghadeva {'pdf': 18803238, 'zip': 18627511, 'n': 22}
-이야기 New-Jataka/010-Sukhavihari {'pdf': 19081928, 'zip': 18906561, 'n': 22}
-이야기 New-Jataka/011-Lakkhana {'pdf': 17735753, 'zip': 17557850, 'n': 20}
-이야기 New-Jataka/012-Nigrodhamiga {'pdf': 23406371, 'zip': 23222654, 'n': 27}
-이야기 New-Jataka/013-Kandi {'pdf': 25860149, 'zip': 25678364, 'n': 30}
-이야기 New-Jataka/014-Vatamiga {'pdf': 32282533, 'zip': 32094236, 'n': 37}
-책 New-Jataka {'pdf': 319290892, 'pdfs': 55552025, 'zip': 319027502, 'stories': 14, 'n': 384}
-이야기 New-Jataka/001-Apannaka-en {'pdf': 22760107, 'zip': 22559425, 'n': 30}
-이야기 New-Jataka/002-Vannupatha-en {'pdf': 16580808, 'zip': 16384125, 'n': 24}
-이야기 New-Jataka/003-Serivanija-en {'pdf': 19903975, 'zip': 19705210, 'n': 25}
-이야기 New-Jataka/004-Culasetthi-en {'pdf': 31531535, 'zip': 31328353, 'n': 37}
-이야기 New-Jataka/005-Tandulanali-en {'pdf': 19885411, 'zip': 19688699, 'n': 23}
-이야기 New-Jataka/006-Devadhamma-en {'pdf': 23597653, 'zip': 23397290, 'n': 29}
-이야기 New-Jataka/007-Katthahari-en {'pdf': 23812798, 'zip': 23614753, 'n': 27}
-이야기 New-Jataka/008-Gamani-en {'pdf': 26532436, 'zip': 26330818, 'n': 31}
-이야기 New-Jataka/009-Maghadeva-en {'pdf': 18804828, 'zip': 18606848, 'n': 22}
-이야기 New-Jataka/010-Sukhavihari-en {'pdf': 19061985, 'zip': 18864075, 'n': 22}
-이야기 New-Jataka/011-Lakkhana-en {'pdf': 17785196, 'zip': 17590488, 'n': 20}
-이야기 New-Jataka/012-Nigrodhamiga-en {'pdf': 23561928, 'zip': 23361985, 'n': 27}
-이야기 New-Jataka/013-Kandi-en {'pdf': 25847291, 'zip': 25647924, 'n': 30}
-이야기 New-Jataka/014-Vatamiga-en {'pdf': 32474750, 'zip': 32272925, 'n': 37}
-책 New-Jataka-en {'pdf': 319682971, 'pdfs': 56075216, 'zip': 319385461, 'stories': 14, 'n': 384}
-내려받기 파일: 30 묶음 새로 만듦
-글로 보기: 386 이야기
+R2 에 올림: 77 개 / 한글판 이야기 387 편
+새 그림책: 올린 그림 0 장
+공개 주소 확인: 200 1341403바이트
+이야기 Thupavamsa/SL-01-The-Monasteries {'pdf': 21503705, 'zip': 21243741, 'n': 15}
+책 Thupavamsa {'pdf': 124563418, 'pdfs': 13533150, 'zip': 124285710, 'stories': 7, 'n': 91}
+내려받기 파일: 2 묶음 새로 만듦
+글로 보기: 387 이야기
+To https://github.com/dhammapiya3-lab/dhammadana
+ ! [rejected]        storybooks -> storybooks (fetch first)
+error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
