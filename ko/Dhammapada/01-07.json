@@ -1,0 +1,692 @@
+[
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     38,
+     608,
+     90
+    ],
+    "ko": "여러 생에 걸친 되풀이",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     210,
+     346,
+     590,
+     436
+    ],
+    "ko": "\"비구들이여, 데와닷따가 자기에게 어울리지 않는\n가사를 입은 것은 이번이 처음이 아니다.\n전생에도 그는 자기에게 어울리지 않는\n가사를 입었다.\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     19,
+     560,
+     66
+    ],
+    "ko": "두 생, 하나의 허물",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     66,
+     376,
+     404,
+     449
+    ],
+    "ko": "지금: 라자가하\n부처님의 사촌 데와닷따가\n재가자들 사이에서 세력을 키웁니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     436,
+     376,
+     744,
+     449
+    ],
+    "ko": "과거: 바라나시\n코끼리 사냥꾼이 원시림에서\n사냥감을 찾습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     272,
+     20,
+     528,
+     64
+    ],
+    "ko": "거룩한 가사",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     382,
+     388,
+     434
+    ],
+    "ko": "라자가하에서 값을 매길 수 없는 가사가\n가장 훌륭한 비구에게 드리라고 바쳐집니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     416,
+     382,
+     760,
+     434
+    ],
+    "ko": "숲속의 코끼리들은 노란 가사를\n평화와 덕의 표시로 알아봅니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     156,
+     24,
+     644,
+     71
+    ],
+    "ko": "지혜가 일깨운 보시",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     518,
+     99,
+     795,
+     429
+    ],
+    "ko": "사리뿟따 장로가 보시의\n공덕에 대해 힘 있는 법문을\n합니다. 혼자 보시하는 것과\n남에게도 권하는 것을\n나누어 설합니다.\n\n감동한 한 지혜로운 사람이\n비구 천 명을 위해\n큰 공양을 마련합니다.\n\n모자랄 때를 대비해 바친\n훌륭한 노란 가사 한 벌이\n남습니다. 이제 모인 이들이\n정해야 합니다.\n\"이것을 누구에게 드릴까요?\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     148,
+     28,
+     652,
+     68
+    ],
+    "ko": "덕이냐, 곁에 있음이냐",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     104,
+     280,
+     152
+    ],
+    "ko": "어떤 이들은 법에 통달한\n사리뿟따 장로를 내세웁니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     541,
+     104,
+     774,
+     154
+    ],
+    "ko": "더 많은 이들이 목소리를 높여\n데와닷따를 내세웁니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     549,
+     168,
+     774,
+     317
+    ],
+    "ko": "\"사리뿟따 장로는 오셨다가\n가시곤 합니다. 하지만\n데와닷따는 잔칫날에도\n여느 날에도 늘 우리와\n함께 있고, 물항아리처럼\n언제나 곁에 있습니다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     541,
+     360,
+     768,
+     424
+    ],
+    "ko": "네 표 차이로, 값진 가사는\n데와닷따에게 주어집니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     30,
+     560,
+     79
+    ],
+    "ko": "도둑맞은 거룩함",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     89,
+     688,
+     115
+    ],
+    "ko": "코끼리 사냥꾼은 코끼리들이 벽지불들께 예배하는 것을 봅니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     136,
+     123,
+     672,
+     150
+    ],
+    "ko": "그는 코끼리들이 노란 가사 자체를 공경한다고 여깁니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     224,
+     157,
+     584,
+     183
+    ],
+    "ko": "\"나도 당장 노란 가사를 구해야겠다.\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     128,
+     191,
+     680,
+     221
+    ],
+    "ko": "벽지불 한 분이 목욕하는 사이, 사냥꾼은 강둑에 둔 가사를 훔칩니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     188,
+     28,
+     612,
+     80
+    ],
+    "ko": "어울리지 않는 옷",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     400,
+     388,
+     448
+    ],
+    "ko": "라자가하 사람들이 말합니다.\n\"이 가사는 데와닷따에게 어울리지 않는다.\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     408,
+     400,
+     780,
+     448
+    ],
+    "ko": "사냥꾼은 가사를 망토처럼 걸쳐,\n안전의 표시를 죽음의 도구로 바꿉니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     46,
+     412,
+     92
+    ],
+    "ko": "우두머리의 걱정",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     140,
+     96,
+     442,
+     330
+    ],
+    "ko": "무리의 우두머리인 보살은\n무리가 줄어드는 것을 봅니다.\n\n그가 묻습니다. \"코끼리들이 어디로\n가기에 무리가 이렇게 줄었는가?\"\n\n길에 있는 가사 입은 이가 의심스럽습니다.\n\"저자를 지켜봐야겠다.\"\n\n우두머리는 몸소 살펴서\n무리를 지키기로 합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     32,
+     396,
+     74
+    ],
+    "ko": "\"맞닥뜨림\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     112,
+     308,
+     404
+    ],
+    "ko": "무리의 우두머리는 다른\n코끼리들을 앞세워 보내고\n자신은 맨 뒤에 따라갑니다.\n\n그가 다가가자 사냥꾼이\n창을 던집니다.\n\n보살은 주의를 모아\n뒤로 물러나 공격을 피합니다.\n\n그는 이렇게 깨닫습니다.\n\"내 코끼리들을 죽인 자가\n바로 이자로구나.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     112,
+     28,
+     425,
+     72
+    ],
+    "ko": "\"훔친 덕의 방패\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     106,
+     324,
+     442
+    ],
+    "ko": "코끼리가 사냥꾼을 잡으려고\n앞으로 뛰어나갑니다.\n\n다급해진 사냥꾼은 가사를\n벗어 코끼리에게 보여 줍니다.\n\n보살은 생각합니다.\n\"내가 이 사람을 해치면,\n수천 부처님께서 … 내게\n품으시는 공경을 반드시\n잃고 말 것이다.\"\n\n그는 분노를 다스리고\n인내를 지킵니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     32,
+     560,
+     68
+    ],
+    "ko": "숲속의 꾸짖음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     116,
+     302,
+     400
+    ],
+    "ko": "코끼리가 묻습니다. \"내 친족을\n모두 죽인 것이 너냐?\"\n사냥꾼은 그렇다고 인정합니다.\n\n\"어찌 그리 악한 짓을 했느냐?\n번뇌에서 벗어난 이들에게\n어울리는 가사를 입었으나,\n너에게는 어울리지 않는다.\n이런 짓을 하였으니\n너는 무거운 죄를 지었다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     32,
+     560,
+     69
+    ],
+    "ko": "인물을 밝히시다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     298,
+     114,
+     502,
+     365
+    ],
+    "ko": "지난 이야기를 마치신 뒤\n스승께서 이야기 속\n인물을 밝히십니다.\n\n\"그때의 코끼리 사냥꾼은\n데와닷따였고,\n그를 꾸짖은 고귀한\n코끼리는 바로 나였다.\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     170,
+     680,
+     234
+    ],
+    "ko": "자격 없는 이의 표지",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     288,
+     240,
+     512,
+     272
+    ],
+    "ko": "법구경 게송 9",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     318,
+     696,
+     374
+    ],
+    "ko": "더러움을 떨치지 못한 채 가사를 걸치려는 이,\n절제와 진실이 없는 그는 가사를 입을 자격이 없다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     171,
+     680,
+     234
+    ],
+    "ko": "자격 있는 이의 덕목",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     288,
+     240,
+     512,
+     270
+    ],
+    "ko": "법구경 게송 10",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     224,
+     319,
+     576,
+     402
+    ],
+    "ko": "더러움을 토해 버리고\n계에 굳건히 머물며\n절제와 진실을 갖춘 이,\n그야말로 가사를 입을 만하다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-07-Devadatta-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     32,
+     608,
+     86
+    ],
+    "ko": "해탈로 이끄는 가르침",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     192,
+     338,
+     608,
+     445
+    ],
+    "ko": "가르침을 마치시자, 나란히 견준 이야기들과\n뜻을 밝히는 게송이 듣는 이들의 마음에\n깊이 울렸습니다. 많은 비구가 수다원과와\n그 밖의 깨달음을 얻었고, 이 가르침은\n들은 모든 이에게 큰 이익이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
