@@ -72,11 +72,11 @@
 "zip": 11983005
 },
 "Dhammapada": {
-"n": 60,
-"pdf": 25714258,
-"pdfs": 3669911,
-"stories": 4,
-"zip": 25444841
+"n": 74,
+"pdf": 32349696,
+"pdfs": 4610840,
+"stories": 5,
+"zip": 32075679
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -90,13 +90,18 @@
 },
 "Dhammapada/01-03": {
 "n": 16,
-"pdf": 5330041,
-"zip": 5051382
+"pdf": 5330387,
+"zip": 5051696
 },
 "Dhammapada/01-04": {
 "n": 14,
-"pdf": 7870275,
-"zip": 7596339
+"pdf": 7870461,
+"zip": 7596525
+},
+"Dhammapada/01-05": {
+"n": 14,
+"pdf": 6906127,
+"zip": 6629935
 },
 "Dipavamsa": {
 "n": 283,
@@ -1511,10 +1516,10 @@
 },
 "Rasavahini": {
 "n": 259,
-"pdf": 271166934,
-"pdfs": 30906558,
+"pdf": 271285382,
+"pdfs": 30934132,
 "stories": 20,
-"zip": 270804319
+"zip": 270922767
 },
 "Rasavahini/01-King-Dhammasondaka": {
 "n": 12,
@@ -1523,8 +1528,8 @@
 },
 "Rasavahini/02-The-Hunter": {
 "n": 11,
-"pdf": 12369429,
-"zip": 12092244
+"pdf": 12384827,
+"zip": 12107642
 },
 "Rasavahini/03-Three-Characters": {
 "n": 15,
@@ -1533,23 +1538,23 @@
 },
 "Rasavahini/04-The-Wise-Buddheni": {
 "n": 11,
-"pdf": 13123129,
-"zip": 12840609
+"pdf": 13135127,
+"zip": 12852607
 },
 "Rasavahini/05-The-Snake-Charmer": {
 "n": 10,
-"pdf": 9695214,
-"zip": 9417706
+"pdf": 9708361,
+"zip": 9427899
 },
 "Rasavahini/06-The-Elder-Sarana": {
 "n": 15,
-"pdf": 16263186,
-"zip": 15982331
+"pdf": 16263583,
+"zip": 15982362
 },
 "Rasavahini/07-Queen-Vessamitta": {
 "n": 15,
-"pdf": 18994569,
-"zip": 18711160
+"pdf": 19006447,
+"zip": 18723038
 },
 "Rasavahini/08-King-Mandhata": {
 "n": 14,
@@ -1558,18 +1563,18 @@
 },
 "Rasavahini/09-Merchant-Buddhavamma": {
 "n": 14,
-"pdf": 12973377,
-"zip": 12690616
+"pdf": 12984958,
+"zip": 12702196
 },
 "Rasavahini/10-Rupadevi": {
 "n": 15,
-"pdf": 15174111,
-"zip": 14894137
+"pdf": 15174229,
+"zip": 14894255
 },
 "Rasavahini/11-King-Nandiya": {
 "n": 11,
-"pdf": 13164161,
-"zip": 12887225
+"pdf": 13167077,
+"zip": 12890141
 },
 "Rasavahini/12-A-Certain-Man": {
 "n": 12,
@@ -1583,8 +1588,8 @@
 },
 "Rasavahini/14-Princess-Kancanadevi": {
 "n": 11,
-"pdf": 13381431,
-"zip": 13098882
+"pdf": 13420043,
+"zip": 13137495
 },
 "Rasavahini/15-The-Gracious-Tiger": {
 "n": 15,
@@ -1598,23 +1603,23 @@
 },
 "Rasavahini/17-Ingratitude": {
 "n": 13,
-"pdf": 12799777,
-"zip": 12521387
+"pdf": 12806958,
+"zip": 12528568
 },
 "Rasavahini/18-Marutta-and-His-Dog": {
 "n": 13,
-"pdf": 13528592,
-"zip": 13248685
+"pdf": 13530437,
+"zip": 13250530
 },
 "Rasavahini/19-A-Drop-of-Water": {
 "n": 12,
-"pdf": 11259087,
-"zip": 10979377
+"pdf": 11264370,
+"zip": 10984660
 },
 "Rasavahini/20-The-Brahmin-Soma": {
 "n": 11,
-"pdf": 14452865,
-"zip": 14173440
+"pdf": 14454295,
+"zip": 14174870
 },
 "The-Great-Emancipation": {
 "n": 234,
@@ -1725,10 +1730,10 @@
 },
 "Thupavamsa": {
 "n": 91,
-"pdf": 124563418,
-"pdfs": 13533150,
+"pdf": 124563550,
+"pdfs": 13533277,
 "stories": 7,
-"zip": 124285710
+"zip": 124285842
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1752,25 +1757,25 @@
 },
 "Thupavamsa/IN-05-Depositing-the-Relics": {
 "n": 12,
-"pdf": 15364223,
-"zip": 15105390
+"pdf": 15363794,
+"zip": 15104961
 },
 "Thupavamsa/IN-06-84000-Relics": {
 "n": 15,
-"pdf": 23501321,
-"zip": 23240792
+"pdf": 23501065,
+"zip": 23240536
 },
 "Thupavamsa/SL-01-The-Monasteries": {
 "n": 15,
-"pdf": 21503705,
-"zip": 21243741
+"pdf": 21504522,
+"zip": 21244558
 },
 "Vinaya-Stories": {
 "n": 706,
-"pdf": 823089422,
-"pdfs": 83042115,
+"pdf": 823088973,
+"pdfs": 83042056,
 "stories": 40,
-"zip": 822579709
+"zip": 822579259
 },
 "Vinaya-Stories/00-Veranja": {
 "n": 37,
@@ -1929,8 +1934,8 @@
 },
 "Vinaya-Stories/31-Seniority": {
 "n": 11,
-"pdf": 13443308,
-"zip": 13181045
+"pdf": 13443170,
+"zip": 13180907
 },
 "Vinaya-Stories/32-Schism": {
 "n": 62,
@@ -1969,8 +1974,8 @@
 },
 "Vinaya-Stories/39-Second-Council": {
 "n": 39,
-"pdf": 46913247,
-"zip": 46641335
+"pdf": 46912935,
+"zip": 46641023
 },
 "Way-Beyond": {
 "n": 223,
