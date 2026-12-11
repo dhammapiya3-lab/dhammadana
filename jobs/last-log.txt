@@ -1,20 +1,97 @@
+Dhammapada 01-03 16 장
+Dhammapada 01-04 14 장
+Rasavahini 02-The-Hunter 11 장
+Rasavahini 04-The-Wise-Buddheni 11 장
+Rasavahini 05-The-Snake-Charmer 10 장
+Rasavahini 06-The-Elder-Sarana 15 장
+Rasavahini 07-Queen-Vessamitta 15 장
+Rasavahini 09-Merchant-Buddhavamma 14 장
+Rasavahini 10-Rupadevi 15 장
+Rasavahini 11-King-Nandiya 11 장
+Rasavahini 14-Princess-Kancanadevi 11 장
+Rasavahini 17-Ingratitude 13 장
+Rasavahini 18-Marutta-and-His-Dog 13 장
+Rasavahini 19-A-Drop-of-Water 12 장
+Rasavahini 20-The-Brahmin-Soma 11 장
+Thupavamsa IN-05-Depositing-the-Relics 12 장
+Thupavamsa IN-06-84000-Relics 15 장
 Thupavamsa SL-01-The-Monasteries 15 장
+Vinaya-Stories 31-Seniority 11 장
+Vinaya-Stories 39-Second-Council 39 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 77 개 / 한글판 이야기 387 편
+R2 에 올림: 615 개 / 한글판 이야기 387 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1341403바이트
-이야기 Thupavamsa/SL-01-The-Monasteries {'pdf': 21503705, 'zip': 21243741, 'n': 15}
-책 Thupavamsa {'pdf': 124563418, 'pdfs': 13533150, 'zip': 124285710, 'stories': 7, 'n': 91}
-내려받기 파일: 2 묶음 새로 만듦
+공개 주소 확인: 200 296490바이트
+이야기 Dhammapada/01-03 {'pdf': 5330387, 'zip': 5051696, 'n': 16}
+이야기 Dhammapada/01-04 {'pdf': 7870461, 'zip': 7596525, 'n': 14}
+책 Dhammapada {'pdf': 25714758, 'pdfs': 3669949, 'zip': 25445341, 'stories': 4, 'n': 60}
+이야기 Rasavahini/02-The-Hunter {'pdf': 12384827, 'zip': 12107642, 'n': 11}
+이야기 Rasavahini/04-The-Wise-Buddheni {'pdf': 13135127, 'zip': 12852607, 'n': 11}
+이야기 Rasavahini/05-The-Snake-Charmer {'pdf': 9708361, 'zip': 9427899, 'n': 10}
+이야기 Rasavahini/06-The-Elder-Sarana {'pdf': 16263583, 'zip': 15982362, 'n': 15}
+이야기 Rasavahini/07-Queen-Vessamitta {'pdf': 19006447, 'zip': 18723038, 'n': 15}
+이야기 Rasavahini/09-Merchant-Buddhavamma {'pdf': 12984958, 'zip': 12702196, 'n': 14}
+이야기 Rasavahini/10-Rupadevi {'pdf': 15174229, 'zip': 14894255, 'n': 15}
+이야기 Rasavahini/11-King-Nandiya {'pdf': 13167077, 'zip': 12890141, 'n': 11}
+이야기 Rasavahini/14-Princess-Kancanadevi {'pdf': 13420043, 'zip': 13137495, 'n': 11}
+이야기 Rasavahini/17-Ingratitude {'pdf': 12806958, 'zip': 12528568, 'n': 13}
+이야기 Rasavahini/18-Marutta-and-His-Dog {'pdf': 13530437, 'zip': 13250530, 'n': 13}
+이야기 Rasavahini/19-A-Drop-of-Water {'pdf': 11264370, 'zip': 10984660, 'n': 12}
+이야기 Rasavahini/20-The-Brahmin-Soma {'pdf': 14454295, 'zip': 14174870, 'n': 11}
+책 Rasavahini {'pdf': 271285382, 'pdfs': 30934132, 'zip': 270922767, 'stories': 20, 'n': 259}
+이야기 Thupavamsa/IN-05-Depositing-the-Relics {'pdf': 15363794, 'zip': 15104961, 'n': 12}
+이야기 Thupavamsa/IN-06-84000-Relics {'pdf': 23501065, 'zip': 23240536, 'n': 15}
+이야기 Thupavamsa/SL-01-The-Monasteries {'pdf': 21504522, 'zip': 21244558, 'n': 15}
+책 Thupavamsa {'pdf': 124563550, 'pdfs': 13533277, 'zip': 124285842, 'stories': 7, 'n': 91}
+이야기 Vinaya-Stories/31-Seniority {'pdf': 13443170, 'zip': 13180907, 'n': 11}
+이야기 Vinaya-Stories/39-Second-Council {'pdf': 46912935, 'zip': 46641023, 'n': 39}
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 917, in _error_catcher
+    yield
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1042, in _raw_read
+    data = self._fp_read(amt, read1=read1) if not fp_closed else b""
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1025, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+                                                      ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/http/client.py", line 500, in read
+    s = self._safe_read(self.length)
+  File "/usr/lib/python3.14/http/client.py", line 652, in _safe_read
+    raise IncompleteRead(data, amt - len(data))
+http.client.IncompleteRead: IncompleteRead(851968 bytes read, 245551 more expected)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/botocore/response.py", line 98, in read
+    chunk = self._raw_stream.read(amt)
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1130, in read
+    data = self._raw_read(amt)
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1041, in _raw_read
+    with self._error_catcher():
+         ~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 944, in _error_catcher
+    raise ProtocolError(f"Connection broken: {e!r}", e) from e
+urllib3.exceptions.ProtocolError: ('Connection broken: IncompleteRead(851968 bytes read, 245551 more expected)', IncompleteRead(851968 bytes read, 245551 more expected))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/dhammadana/dhammadana/pipeline/bundles.py", line 129, in <module>
+    b = get(f"{k}/big/{i:02d}.jpg"); big.append(b); zf.writestr(f"{folder}/{i:02d}.jpg", b)
+  File "/home/runner/work/dhammadana/dhammadana/pipeline/bundles.py", line 47, in get
+    cache[key] = s3.get_object(Bucket=BUCKET, Key="storybooks/" + key)["Body"].read()
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/botocore/httpchecksum.py", line 241, in read
+    chunk = super().read(amt=amt)
+  File "/usr/lib/python3/dist-packages/botocore/response.py", line 103, in read
+    raise ResponseStreamingError(error=e)
+botocore.exceptions.ResponseStreamingError: An error occurred while reading from response stream: ('Connection broken: IncompleteRead(851968 bytes read, 245551 more expected)', IncompleteRead(851968 bytes read, 245551 more expected))
+내려받기 파일 만들기 실패 — 다음 작업 때 다시
 글로 보기: 387 이야기
-To https://github.com/dhammapiya3-lab/dhammadana
- ! [rejected]        storybooks -> storybooks (fetch first)
-error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
