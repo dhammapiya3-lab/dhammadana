@@ -115,120 +115,120 @@
 },
 "Dipavamsa": {
 "n": 283,
-"pdf": 294133205,
-"pdfs": 33420012,
+"pdf": 295480894,
+"pdfs": 33520643,
 "stories": 22,
-"zip": 293788882
+"zip": 295136569
 },
 "Dipavamsa/01-Buddhas-Subjection-of-the-Yakkhas": {
 "n": 15,
-"pdf": 13708741,
-"zip": 13434167
+"pdf": 13707141,
+"zip": 13436899
 },
 "Dipavamsa/02-The-Conquering-of-the-Nagas": {
 "n": 15,
-"pdf": 15806395,
-"zip": 15536686
+"pdf": 16038908,
+"zip": 15774875
 },
 "Dipavamsa/03-The-Great-Lineage": {
 "n": 14,
-"pdf": 13885520,
-"zip": 13622247
+"pdf": 13894687,
+"zip": 13631413
 },
 "Dipavamsa/04-The-First-and-Second-Councils": {
 "n": 12,
-"pdf": 12417033,
-"zip": 12157676
+"pdf": 12472955,
+"zip": 12213598
 },
 "Dipavamsa/05-The-Schools-of-the-Teachers": {
 "n": 12,
-"pdf": 13988309,
-"zip": 13729099
+"pdf": 14063818,
+"zip": 13804609
 },
 "Dipavamsa/06-Asokas-Conversion": {
 "n": 13,
-"pdf": 16541636,
-"zip": 16281557
+"pdf": 16626075,
+"zip": 16365996
 },
 "Dipavamsa/07-The-Council-of-the-True-Faith": {
 "n": 10,
-"pdf": 9415970,
-"zip": 9157412
+"pdf": 9443761,
+"zip": 9185202
 },
 "Dipavamsa/08-The-Missions": {
 "n": 10,
-"pdf": 12657240,
-"zip": 12399948
+"pdf": 12709122,
+"zip": 12451830
 },
 "Dipavamsa/09-Vijayas-Story": {
 "n": 11,
-"pdf": 13579635,
-"zip": 13320880
+"pdf": 13628057,
+"zip": 13369302
 },
 "Dipavamsa/10-Panduvasa": {
 "n": 15,
-"pdf": 15526179,
-"zip": 15268473
+"pdf": 15606696,
+"zip": 15348991
 },
 "Dipavamsa/11-Devanampiyatissa": {
 "n": 12,
-"pdf": 11225331,
-"zip": 10963429
+"pdf": 11261058,
+"zip": 10999155
 },
 "Dipavamsa/12-The-Coming-of-Mahinda": {
 "n": 15,
-"pdf": 13351933,
-"zip": 13091167
+"pdf": 13365996,
+"zip": 13105231
 },
 "Dipavamsa/13-The-Earthquakes": {
 "n": 14,
-"pdf": 15738802,
-"zip": 15477277
+"pdf": 15817818,
+"zip": 15556293
 },
 "Dipavamsa/14-Mahavihara-and-the-Cetiyapabbata": {
 "n": 11,
-"pdf": 11480706,
-"zip": 11211164
+"pdf": 11496128,
+"zip": 11226586
 },
 "Dipavamsa/15-The-Relics-the-Buddhas-and-Queen-Anula": {
 "n": 14,
-"pdf": 13479155,
-"zip": 13207707
+"pdf": 13602013,
+"zip": 13330563
 },
 "Dipavamsa/16-The-Bodhi-Tree": {
 "n": 13,
-"pdf": 13893172,
-"zip": 13636502
+"pdf": 13932079,
+"zip": 13675409
 },
 "Dipavamsa/17-The-Passing-of-a-Generation": {
 "n": 14,
-"pdf": 15530976,
-"zip": 15266729
+"pdf": 15559446,
+"zip": 15295199
 },
 "Dipavamsa/18-The-Bhikkhuni-Lineage": {
 "n": 14,
-"pdf": 14491072,
-"zip": 14229459
+"pdf": 14641841,
+"zip": 14380228
 },
 "Dipavamsa/19-Dutthagamani": {
 "n": 11,
-"pdf": 11108813,
-"zip": 10850512
+"pdf": 11255520,
+"zip": 10997219
 },
 "Dipavamsa/20-Tissa-to-Kutikannatissa": {
 "n": 13,
-"pdf": 13503062,
-"zip": 13233394
+"pdf": 13506571,
+"zip": 13236904
 },
 "Dipavamsa/21-Abhaya-to-Subha": {
 "n": 10,
-"pdf": 11750590,
-"zip": 11487249
+"pdf": 11774168,
+"zip": 11510827
 },
 "Dipavamsa/22-Vasabha-to-Mahasena": {
 "n": 15,
-"pdf": 16494586,
-"zip": 16225897
+"pdf": 16508686,
+"zip": 16239997
 },
 "Foremost-Laymen": {
 "n": 157,
@@ -1114,18 +1114,18 @@
 "zip": 18434286
 },
 "New-Jataka": {
-"n": 403,
-"pdf": 334678418,
-"pdfs": 58311591,
-"stories": 15,
-"zip": 334410042
+"n": 442,
+"pdf": 365447538,
+"pdfs": 63870673,
+"stories": 16,
+"zip": 365169853
 },
 "New-Jataka-en": {
-"n": 403,
-"pdf": 335040305,
-"pdfs": 58845397,
-"stories": 15,
-"zip": 334737581
+"n": 442,
+"pdf": 365768958,
+"pdfs": 64441399,
+"stories": 16,
+"zip": 365456302
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
@@ -1269,13 +1269,23 @@
 },
 "New-Jataka/015-Kharadiya": {
 "n": 19,
-"pdf": 15561183,
-"zip": 15380527
+"pdf": 15568051,
+"zip": 15387395
 },
 "New-Jataka/015-Kharadiya-en": {
 "n": 19,
-"pdf": 15545736,
-"zip": 15350247
+"pdf": 15553536,
+"zip": 15358047
+},
+"New-Jataka/016-Tipallatthamiga": {
+"n": 39,
+"pdf": 30936321,
+"zip": 30746966
+},
+"New-Jataka/016-Tipallatthamiga-en": {
+"n": 39,
+"pdf": 30909772,
+"zip": 30705479
 },
 "Pannasa": {
 "n": 803,
