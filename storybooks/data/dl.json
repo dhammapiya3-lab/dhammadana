@@ -1104,18 +1104,18 @@
 "zip": 18434286
 },
 "New-Jataka": {
-"n": 384,
-"pdf": 319290892,
-"pdfs": 55552025,
-"stories": 14,
-"zip": 319027502
+"n": 403,
+"pdf": 334698645,
+"pdfs": 58308252,
+"stories": 15,
+"zip": 334430270
 },
 "New-Jataka-en": {
-"n": 384,
-"pdf": 319682971,
-"pdfs": 56075216,
-"stories": 14,
-"zip": 319385461
+"n": 403,
+"pdf": 335058450,
+"pdfs": 58841492,
+"stories": 15,
+"zip": 334755726
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
@@ -1256,6 +1256,16 @@
 "n": 37,
 "pdf": 32474750,
 "zip": 32272925
+},
+"New-Jataka/015-Kharadiya": {
+"n": 19,
+"pdf": 15581411,
+"zip": 15400755
+},
+"New-Jataka/015-Kharadiya-en": {
+"n": 19,
+"pdf": 15563881,
+"zip": 15368392
 },
 "Pannasa": {
 "n": 803,
@@ -1516,10 +1526,10 @@
 },
 "Rasavahini": {
 "n": 259,
-"pdf": 271285382,
-"pdfs": 30934132,
+"pdf": 271258244,
+"pdfs": 30927045,
 "stories": 20,
-"zip": 270922767
+"zip": 270895628
 },
 "Rasavahini/01-King-Dhammasondaka": {
 "n": 12,
@@ -1543,8 +1553,8 @@
 },
 "Rasavahini/05-The-Snake-Charmer": {
 "n": 10,
-"pdf": 9708361,
-"zip": 9427899
+"pdf": 9704406,
+"zip": 9423944
 },
 "Rasavahini/06-The-Elder-Sarana": {
 "n": 15,
@@ -1563,8 +1573,8 @@
 },
 "Rasavahini/09-Merchant-Buddhavamma": {
 "n": 14,
-"pdf": 12984958,
-"zip": 12702196
+"pdf": 12984527,
+"zip": 12701765
 },
 "Rasavahini/10-Rupadevi": {
 "n": 15,
@@ -1588,8 +1598,8 @@
 },
 "Rasavahini/14-Princess-Kancanadevi": {
 "n": 11,
-"pdf": 13420043,
-"zip": 13137495
+"pdf": 13413418,
+"zip": 13130869
 },
 "Rasavahini/15-The-Gracious-Tiger": {
 "n": 15,
@@ -1603,8 +1613,8 @@
 },
 "Rasavahini/17-Ingratitude": {
 "n": 13,
-"pdf": 12806958,
-"zip": 12528568
+"pdf": 12804898,
+"zip": 12526508
 },
 "Rasavahini/18-Marutta-and-His-Dog": {
 "n": 13,
@@ -1613,8 +1623,8 @@
 },
 "Rasavahini/19-A-Drop-of-Water": {
 "n": 12,
-"pdf": 11264370,
-"zip": 10984660
+"pdf": 11265576,
+"zip": 10985866
 },
 "Rasavahini/20-The-Brahmin-Soma": {
 "n": 11,
