@@ -1769,11 +1769,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 186,
-"pdf": 263740158,
-"pdfs": 28720624,
-"stories": 14,
-"zip": 263427311
+"n": 201,
+"pdf": 284792343,
+"pdfs": 30998326,
+"stories": 15,
+"zip": 284473737
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1844,6 +1844,11 @@
 "n": 15,
 "pdf": 22535530,
 "zip": 22276147
+},
+"Thupavamsa/SL-11-The-Great-Shrine": {
+"n": 15,
+"pdf": 21305184,
+"zip": 21046699
 },
 "Vinaya-Stories": {
 "n": 706,
