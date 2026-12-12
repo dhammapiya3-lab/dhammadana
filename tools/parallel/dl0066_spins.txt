@@ -1,0 +1,3 @@
+# DL-0066 문장 손 짝 (한국어 문장 첫머리=원서 문장 첫머리) — run_dl0066.sh 가 --spin 으로 넣음
+# 18쪽 '법을 알고 보는 것은 …' 문장들이 한 칸씩 밀렸던 곳 (2026-12-13 내용 검수 1회차) — 이 손 짝 하나로 '고통 ↔ make an end' 1:1, '오온·불사 ↔ burden·experience' 2:2 (둘 다 뜻이 맞음)
+법을 알고 보는 것은 불사=Knowing and seeing the Dhamma is the way to experience
