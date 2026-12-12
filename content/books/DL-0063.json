@@ -34,7 +34,16 @@
   ],
   "content_languages": [],
   "original_source": "The Wheel Publication No.425/427 Buddhist Publication Society Kandy, Sri Lanka, 1982",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "The Message in the Teachings of Kamma, Rebirth, & Saṃsāra — A Gateway to Deeper Understanding",
+      "by": "Ashin Ottama",
+      "edition": "Buddhist Publication Society, Kandy • Sri Lanka · The Wheel Publication No. 425/427 · Published in 1998 · BPS Online Edition © 2011 (PDF 105쪽)",
+      "url": "",
+      "note": "원서 앞표지 그림에는 ‘Wheel Publication No. 417/418’로 찍혀 있음(속표지는 425/427). 이 온라인판에는 원서 주 2~4의 풀이가 빠져 있어 본문에 번호(²³⁴)만 있음 — 한국어판 [원주] 13·19·25."
+    }
+  ],
   "originals": [
     {
       "lang": "영어",

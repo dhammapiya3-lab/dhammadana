@@ -20,6 +20,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument('book'); ap.add_argument('lang'); ap.add_argument('orig')
 ap.add_argument('--gl-start', default=None, help='용어 풀이가 시작하는 한국어 문단(정규식, 예: "^\\*\\*깜마\\[")');
 ap.add_argument('--gl-end', default=None, help='용어 풀이가 끝난 뒤 첫 한국어 문단(정규식) — 그 뒤(역자 후기·판권지 등)는 짝짓지 않음')
+ap.add_argument('--gl-mid', action='store_true', help='용어 풀이가 책 가운데(앞쪽)에 있음 — --gl-end 뒤 한국어 문단도 본문으로 짝지음 (DL-0063: 시작하며 → 용어 설명 → 본문)')
+ap.add_argument('--gl-dash', action='store_true', help="용어 풀이가 '**낱말**roman (…) - 풀이' 모양 (DL-0063) — 굵은 낱말 뒤 ' - '·' – ' 앞의 로마자로 원서 낱말을 찾음, 'Practice of Dhamma' ↔ 'Dhamma, practice of' 도")
 ap.add_argument('--gl-nl', action='store_true', help="용어 풀이가 '낱말(roman)⏎풀이' 모양(DL-0011) — 쪽에서 잘린 낱말 조각('**웨**' + '**다나(vedanā)**')도 이어 읽음")
 ap.add_argument('--pin', action='append', default=[], help='짝을 손으로 정함: "한국어 열쇠+…=원서 번호+…" (예 "1:0=0+1" 속표지 ↔ 원서 제목·지은이). 원서 쪽을 비우면("2:0+2:1=") 그 한국어 문단은 짝 없음');
 ap.add_argument('--spin', action='append', default=[], help='문장 짝을 손으로: "한국어 문장 첫머리=원서 문장 첫머리" — 그 두 문장을 반드시 짝지음, "한국어 첫머리=" 는 그 한국어 문장을 짝짓지 않음, "=원서 첫머리" 는 그 원서 문장을 짝짓지 않음 (DL-0023~25: 한국어판이 줄여 옮긴 이야기를 읽고 정함). 첫머리가 둘 이상 맞으면 "글~N"(N 번째)');
@@ -77,7 +79,7 @@ GL0 = next((i + 2 for i, p in enumerate(KO) if re.match(r'## IV\.', p['t'])), le
 if A.gl_start: GL0 = next((i for i, p in enumerate(KO) if re.search(A.gl_start, p['t'])), len(KO))
 GLE = len(KO)
 if A.gl_end: GLE = next((i for i, p in enumerate(KO) if i > GL0 and re.search(A.gl_end, p['t'])), len(KO))
-KO_GL = KO[GL0:GLE]; KO_DP = KO[:GL0]
+KO_GL = KO[GL0:GLE]; KO_DP = KO[:GL0] + (KO[GLE:] if A.gl_mid else [])
 for sk in A.ko_skip:   # 원서에 없는 부분(--ko-skip)
     s0, _, s1 = sk.partition('|')
     i0 = next((i for i, p in enumerate(KO_DP) if re.search(s0, p['t'])), None)
@@ -494,6 +496,15 @@ for p in KO_GL:
     pt = ''.join(plain(f['t']) for f in frag) + plain(p['t'])
     m3 = (re.match(r'[^\n(]*?\(([^)]*[a-zāīūṃṅñṭḍṇḷ][^)]*)\)\s*\n', pt) or re.match(r'[^\n(]+\n[a-z]\) ([a-zāīūṃṅñṭḍṇḷ]+)\n', pt)) if A.gl_nl else None
     m = m3 or re.match(r'[^\n(]*?\(([^)]*[a-zāīūṃṅñṭḍṇḷ][^)]*)\)\s*:', plain(p['t'])) or re.match(r'[^\n\[]*?\[([^\]]*[a-zāīūṃṅñṭḍṇḷ][^\]]*)\]\s*\n', plain(p['t']))   # '낱말(roman) : 풀이' 또는 '낱말[roman]⏎풀이'(DL-0013)
+    if A.gl_dash and not m:   # '**붓다**°°Buddha°° - …', '**담마의 실천**Practice of °°Dhamma°° - …', '**개념**Concept – …' (DL-0063)
+        m4 = re.match(r'\*\*[^*\n]+\*\*\s*([^\n]*?)\s+[-–]\s', p['t'])
+        if m4:
+            c4 = re.sub(r'°°', '', re.sub(r'\s*\(.*$', '', m4.group(1))).strip()
+            m5 = re.fullmatch(r'(\w+) of (\w+)', c4)
+            class _M:
+                def __init__(s, g): s.g = g
+                def group(s, k): return s.g
+            m = _M(c4 + (',' + m5.group(2) + m5.group(1) + 'of' if m5 else ''))
     if m:
         j = None
         for c in m.group(1).split(','):          # 'pāramī, pāramita' 처럼 여러 표기
