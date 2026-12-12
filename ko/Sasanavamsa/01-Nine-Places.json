@@ -1,0 +1,686 @@
+[
+ {
+  "img": "images/01-Nine-Places-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     152,
+     254,
+     650,
+     299
+    ],
+    "ko": "빛나는 담마",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     152,
+     302,
+     650,
+     354
+    ],
+    "ko": "테라와다 계보가 되풀이해 지켜지고\n아홉 지역으로 퍼져 간 여정을 그림으로 밝힌 역사",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     152,
+     357,
+     650,
+     389
+    ],
+    "ko": "『사사나왕사』에서 옮김",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     420,
+     122,
+     720,
+     178
+    ],
+    "ko": "대반열반",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     418,
+     181,
+     724,
+     366
+    ],
+    "ko": "마흔다섯 해 동안 큰 연민의\n그물을 펼치신 뒤, 위없는\n부처님께서 반열반에 드셨습니다.\n깜박이던 등불이 꺼지듯,\n그분은 열반의 세계로\n남김없이 드셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     420,
+     126,
+     724,
+     174
+    ],
+    "ko": "첫 위협이 일어나다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     418,
+     178,
+     726,
+     355
+    ],
+    "ko": "반열반 소식을 듣고 수밧다는\n기뻐했습니다. \"사문 고따마에게서\n벗어났다. 이제 우리 마음대로\n할 수 있다.\" 이 적의는\n새로 세운 교단을 금세\n무너뜨릴 만한 위협이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     88,
+     283,
+     712,
+     317
+    ],
+    "ko": "제1차 결집이 승가를 맑히다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     317,
+     720,
+     386
+    ],
+    "ko": "마하깟사빠 존자가 아라한 오백 명을 삿따빤니 동굴에 모았습니다.\n아자따삿뚜 왕의 후원 아래 일곱 달 동안 가르침을 합송하여,\n교단이 깔리 시대 끝까지 이어지게 세웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     86,
+     680,
+     126
+    ],
+    "ko": "백 년 뒤 다시 찾아온 타락",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     128,
+     712,
+     194
+    ],
+    "ko": "백 년 뒤, 왓지뿟따까 비구들이 웨살리에서 율에 어긋나는\n열 가지 일을 내세웠습니다. 그들은 금지된 세속의 허용을 바랐습니다.\n뿔에 소금 모아 두기, 정오 지나 먹기, 금은 받기 같은 것들입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     88,
+     283,
+     712,
+     317
+    ],
+    "ko": "제2차 결집이 법을 되살리다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     317,
+     720,
+     386
+    ],
+    "ko": "야사 존자가 그 위험을 알아보았습니다. 깔라소까 왕의 후원 아래\n아라한 칠백 명을 왈루까라마에 모아, 여덟 달 동안 그릇된 일들을\n물리치고 참된 법을 지켰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     490,
+     126,
+     728,
+     198
+    ],
+    "ko": "이교도가\n승가에 스며들다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     485,
+     200,
+     731,
+     358
+    ],
+    "ko": "238년째에 이르러\n교단이 번성하자 계를 받지 않은\n이교도 육만 명이 몰려들었습니다.\n세속의 이익을 좇던 그들은\n승가를 더럽혔고, 그 때문에\n거룩한 포살 의식이\n일곱 해 동안 멈추었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     494,
+     125,
+     730,
+     200
+    ],
+    "ko": "제3차 결집이\n거짓을 몰아내다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     490,
+     202,
+     734,
+     374
+    ],
+    "ko": "담마소까 왕은 참된 가르침을\n배우고 이교도들을 내쫓았습니다.\n이어 목갈리뿟따 띳사 장로가\n아라한 천 명을 이끌고\n아홉 달 동안 법을 합송하여\n그 청정함을 온전히 지켰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     516,
+     80,
+     770,
+     166
+    ],
+    "ko": "큰 분열로\n갈라져 나가다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     516,
+     174,
+     772,
+     358
+    ],
+    "ko": "이교도들은 열일곱 부파로\n갈라졌습니다. 백조 떼 속의\n두루미와 같았습니다.\n오직 테라와다 계보만이\n곧고 끊어지지 않는 실처럼\n남아, 더럽혀지지 않은\n부처님 말씀을 지켰습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     229,
+     389,
+     331,
+     421
+    ],
+    "ko": "테라와다",
+    "cover": [
+     217,
+     173,
+     63
+    ],
+    "align": "center",
+    "label": true,
+    "dark": false,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     442,
+     120,
+     740,
+     202
+    ],
+    "ko": "끊어지지 않은\n황금 발자국",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     438,
+     206,
+     746,
+     352
+    ],
+    "ko": "보이는 발자국이 보이지 않는\n걸음을 증명하듯, 장로들의 청정한\n행실은 계보가 끊어지지 않았음을\n증명합니다. 테라와다의 전승은\n우빨리에서 목갈리뿟따 띳사까지\n온전히 이어졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     270,
+     58,
+     450,
+     126
+    ],
+    "ko": "목갈리뿟따\n띳사",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     82,
+     144,
+     195,
+     182
+    ],
+    "ko": "식가와",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     285,
+     200,
+     392,
+     238
+    ],
+    "ko": "소나까",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     293,
+     280,
+     400,
+     318
+    ],
+    "ko": "다사까",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     280,
+     360,
+     363,
+     398
+    ],
+    "ko": "우빨리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     446,
+     118,
+     734,
+     200
+    ],
+    "ko": "온 세상으로 펼칠\n앞날을 보다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     446,
+     202,
+     734,
+     352
+    ],
+    "ko": "교단이 중심 지역 밖에서도\n번성하리라 보고, 목갈리뿟따\n띳사는 대장로들을 아홉 지역으로\n보냈습니다. 이제 법은\n바깥으로 빛을 내뿜어\n온 세상을 밝히게 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     452,
+     120,
+     736,
+     198
+    ],
+    "ko": "북쪽과 서쪽으로 간\n전법단",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     203,
+     754,
+     357
+    ],
+    "ko": "장로들은 산과 바다를 건너\n가르침을 전했습니다.\n맛잔띠까는 까스미라·간다라로,\n마하락키따는 요나까로,\n담마락키따는 아빠란따로,\n락키따는 와나와시의 숲으로 갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     307,
+     192,
+     418,
+     272
+    ],
+    "ko": "중심\n지역",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     117,
+     320,
+     200
+    ],
+    "ko": "동쪽과 남쪽으로 간\n전법단",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     51,
+     202,
+     325,
+     347
+    ],
+    "ko": "법은 새 지평에 이르렀습니다.\n마힌다는 스리랑카에 교단을\n세웠고, 다른 이들은 멀리\n마힝사까만달라와 마하랏타의\n큰 도시들, 그리고 먼 찌나\n나라까지 갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     352,
+     194,
+     462,
+     284
+    ],
+    "ko": "중심\n지역",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     541,
+     102,
+     595,
+     123
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     35,
+     744,
+     107
+    ],
+    "ko": "황금의 땅 수완나부미",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 44,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     336,
+     117,
+     712,
+     213
+    ],
+    "ko": "소나와 웃따라는 칠백 요자나를 항해하여\n바닷가의 큰 무역항 수완나부미에\n이르렀습니다. 그곳에서 두 분은\n황금의 땅에 가르침을 굳게 세웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Nine-Places-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     350,
+     564,
+     378
+    ],
+    "ko": "달처럼 빛나는 유산",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     230,
+     379,
+     573,
+     434
+    ],
+    "ko": "위험에서 벗어난 교단은 아홉 지역에 굳게 섰습니다.\n검은 구름에서 마침내 벗어난 달처럼,\n노란 가사의 참된 광채로 빛났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
