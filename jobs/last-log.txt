@@ -1,20 +1,38 @@
-Thupavamsa SL-10-The-Enshrinement 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 77 개 / 한글판 이야기 401 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1570799바이트
-이야기 Thupavamsa/SL-10-The-Enshrinement {'pdf': 22535530, 'zip': 22276147, 'n': 15}
-책 Thupavamsa {'pdf': 263740158, 'pdfs': 28720624, 'zip': 263427311, 'stories': 14, 'n': 186}
-내려받기 파일: 2 묶음 새로 만듦
-글로 보기: 401 이야기
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 401 편
+새 그림책 올림: New-Jataka/017-Maluta-en 18 장
+새 그림책 올림: New-Jataka/017-Maluta 18 장
+새 그림책: 올린 그림 36 장
+공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/017-Maluta {'pdf': 14781806, 'zip': 14606601, 'n': 18}
+책 New-Jataka {'pdf': 380060742, 'pdfs': 66469533, 'zip': 379777650, 'stories': 17, 'n': 460}
+이야기 New-Jataka/017-Maluta-en {'pdf': 14753452, 'zip': 14558617, 'n': 18}
+책 New-Jataka-en {'pdf': 380334268, 'pdfs': 67054945, 'zip': 380015882, 'stories': 17, 'n': 460}
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 403 이야기
+Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="lR1pSqi'
 18-Verses-2
+Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="F9cdR4E'
 08-Light-of-Asia
+Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="OyctULD'
 04-Kalavaliya-the-Treasurer
+Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="XAqLcpX'
 34-Woodpecker
+Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="QdkkB+a'
 20-The-Brahmin-Soma
+Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="TM32iZt'
 29-30-Escape-from-Samsara
+Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="etWzVUA'
 13-11
+Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="9GCzip/'
 08-Last-Years
+Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="nDLt1Kn'
 5-The-Complete-Emancipation-of-the-Elders
+Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="WYZnAP3'
 22-Vasabha-to-Mahasena
+Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="Gqvd5b6'
 SL-11-The-Great-Shrine
