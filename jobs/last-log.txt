@@ -1,87 +1,11 @@
-Dipavamsa 01-Buddhas-Subjection-of-the-Yakkhas 15 장
-Dipavamsa 02-The-Conquering-of-the-Nagas 15 장
-Dipavamsa 03-The-Great-Lineage 14 장
-Dipavamsa 04-The-First-and-Second-Councils 12 장
-Dipavamsa 05-The-Schools-of-the-Teachers 12 장
-Dipavamsa 06-Asokas-Conversion 13 장
-Dipavamsa 07-The-Council-of-the-True-Faith 10 장
-Dipavamsa 08-The-Missions 10 장
-Dipavamsa 09-Vijayas-Story 11 장
-검수 Dipavamsa/10-Panduvasa 12번 그림 상자1 [자리] 한글이 원래 글 자리(2514,286-2525,488)에서 벗어남 (2007,387)
-Dipavamsa 10-Panduvasa 15 장
-Dipavamsa 11-Devanampiyatissa 12 장
-Dipavamsa 12-The-Coming-of-Mahinda 15 장
-Dipavamsa 13-The-Earthquakes 14 장
-Dipavamsa 14-Mahavihara-and-the-Cetiyapabbata 11 장
-Dipavamsa 15-The-Relics-the-Buddhas-and-Queen-Anula 14 장
-Dipavamsa 16-The-Bodhi-Tree 13 장
-Dipavamsa 17-The-Passing-of-a-Generation 14 장
-Dipavamsa 18-The-Bhikkhuni-Lineage 14 장
-Dipavamsa 19-Dutthagamani 11 장
-검수 Dipavamsa/20-Tissa-to-Kutikannatissa 02번 그림 상자4 [자리] 한글이 원래 글 자리(1025,866-1026,872)에서 벗어남 (1253,859)
-검수 Dipavamsa/20-Tissa-to-Kutikannatissa 02번 그림 상자4 [넘침] 한글이 상자에 다 들어가지 않음
-검수 Dipavamsa/20-Tissa-to-Kutikannatissa 02번 그림 상자4 [작음] 글자 크기 10 (원래 53)
-Dipavamsa 20-Tissa-to-Kutikannatissa 13 장
-Dipavamsa 21-Abhaya-to-Subha 10 장
-Dipavamsa 22-Vasabha-to-Mahasena 15 장
-Thupavamsa SL-08-The-Beginning 15 장
-Way-Beyond 00-Introduction 38 장
-Way-Beyond 01-Ajita 10 장
-Way-Beyond 05-Dhotaka 15 장
-Way-Beyond 09-Todeyya 8 장
-Way-Beyond 10-Kappa 9 장
-Way-Beyond 13-Udaya 13 장
-Way-Beyond 15-Mogharaja 8 장
-Way-Beyond 17-Verses-1 12 장
-자동 검수: 문제 의심 4 곳
-R2 에 올림: 869 개 / 한글판 이야기 397 편
-새 그림책 올림: New-Jataka/015-Kharadiya-en 19 장
-새 그림책 올림: New-Jataka/015-Kharadiya 19 장
-새 그림책 올림: New-Jataka/016-Tipallatthamiga-en 39 장
-새 그림책 올림: New-Jataka/016-Tipallatthamiga 39 장
-새 그림책: 올린 그림 116 장
-공개 주소 확인: 200 793372바이트
-이야기 Dipavamsa/01-Buddhas-Subjection-of-the-Yakkhas {'pdf': 13707141, 'zip': 13436899, 'n': 15}
-이야기 Dipavamsa/02-The-Conquering-of-the-Nagas {'pdf': 16038908, 'zip': 15774875, 'n': 15}
-이야기 Dipavamsa/03-The-Great-Lineage {'pdf': 13894687, 'zip': 13631413, 'n': 14}
-이야기 Dipavamsa/04-The-First-and-Second-Councils {'pdf': 12472955, 'zip': 12213598, 'n': 12}
-이야기 Dipavamsa/05-The-Schools-of-the-Teachers {'pdf': 14063818, 'zip': 13804609, 'n': 12}
-이야기 Dipavamsa/06-Asokas-Conversion {'pdf': 16626075, 'zip': 16365996, 'n': 13}
-이야기 Dipavamsa/07-The-Council-of-the-True-Faith {'pdf': 9443761, 'zip': 9185202, 'n': 10}
-이야기 Dipavamsa/08-The-Missions {'pdf': 12709122, 'zip': 12451830, 'n': 10}
-이야기 Dipavamsa/09-Vijayas-Story {'pdf': 13628057, 'zip': 13369302, 'n': 11}
-이야기 Dipavamsa/10-Panduvasa {'pdf': 15606696, 'zip': 15348991, 'n': 15}
-이야기 Dipavamsa/11-Devanampiyatissa {'pdf': 11261058, 'zip': 10999155, 'n': 12}
-이야기 Dipavamsa/12-The-Coming-of-Mahinda {'pdf': 13365996, 'zip': 13105231, 'n': 15}
-이야기 Dipavamsa/13-The-Earthquakes {'pdf': 15815602, 'zip': 15554078, 'n': 14}
-이야기 Dipavamsa/14-Mahavihara-and-the-Cetiyapabbata {'pdf': 11489049, 'zip': 11219506, 'n': 11}
-이야기 Dipavamsa/15-The-Relics-the-Buddhas-and-Queen-Anula {'pdf': 13601906, 'zip': 13330457, 'n': 14}
-이야기 Dipavamsa/16-The-Bodhi-Tree {'pdf': 13940676, 'zip': 13684005, 'n': 13}
-이야기 Dipavamsa/17-The-Passing-of-a-Generation {'pdf': 15558442, 'zip': 15294195, 'n': 14}
-이야기 Dipavamsa/18-The-Bhikkhuni-Lineage {'pdf': 14640888, 'zip': 14379275, 'n': 14}
-이야기 Dipavamsa/19-Dutthagamani {'pdf': 11256796, 'zip': 10998495, 'n': 11}
-이야기 Dipavamsa/20-Tissa-to-Kutikannatissa {'pdf': 13501919, 'zip': 13232252, 'n': 13}
-이야기 Dipavamsa/21-Abhaya-to-Subha {'pdf': 11772740, 'zip': 11509399, 'n': 10}
-이야기 Dipavamsa/22-Vasabha-to-Mahasena {'pdf': 16497179, 'zip': 16228490, 'n': 15}
-책 Dipavamsa {'pdf': 295461821, 'pdfs': 33519433, 'zip': 295117496, 'stories': 22, 'n': 283}
-이야기 New-Jataka/015-Kharadiya {'pdf': 15568051, 'zip': 15387395, 'n': 19}
-이야기 New-Jataka/016-Tipallatthamiga {'pdf': 30936321, 'zip': 30746966, 'n': 39}
-책 New-Jataka {'pdf': 365447538, 'pdfs': 63870673, 'zip': 365169853, 'stories': 16, 'n': 442}
-이야기 Thupavamsa/SL-08-The-Beginning {'pdf': 22328592, 'zip': 22066200, 'n': 15}
-책 Thupavamsa {'pdf': 219870439, 'pdfs': 23915496, 'zip': 219568776, 'stories': 12, 'n': 156}
-이야기 Way-Beyond/00-Introduction {'pdf': 25945085, 'zip': 25679656, 'n': 38}
-이야기 Way-Beyond/01-Ajita {'pdf': 5960207, 'zip': 5699448, 'n': 10}
-이야기 Way-Beyond/05-Dhotaka {'pdf': 10251808, 'zip': 9988070, 'n': 15}
-이야기 Way-Beyond/09-Todeyya {'pdf': 5150821, 'zip': 4889550, 'n': 8}
-이야기 Way-Beyond/10-Kappa {'pdf': 7293235, 'zip': 7033519, 'n': 9}
-이야기 Way-Beyond/13-Udaya {'pdf': 8513741, 'zip': 8251788, 'n': 13}
-이야기 Way-Beyond/15-Mogharaja {'pdf': 6076473, 'zip': 5815200, 'n': 8}
-이야기 Way-Beyond/17-Verses-1 {'pdf': 10025137, 'zip': 9755122, 'n': 12}
-책 Way-Beyond {'pdf': 152521046, 'pdfs': 12964079, 'zip': 152191014, 'stories': 19, 'n': 223}
-이야기 New-Jataka/015-Kharadiya-en {'pdf': 15553536, 'zip': 15358047, 'n': 19}
-이야기 New-Jataka/016-Tipallatthamiga-en {'pdf': 30909772, 'zip': 30705479, 'n': 39}
-책 New-Jataka-en {'pdf': 365768958, 'pdfs': 64441399, 'zip': 365456302, 'stories': 16, 'n': 442}
-내려받기 파일: 40 묶음 새로 만듦
+Way-Beyond 02-Tissa-Metteyya 11 장
+자동 검수: 문제 의심 0 곳
+R2 에 올림: 69 개 / 한글판 이야기 399 편
+새 그림책: 올린 그림 0 장
+공개 주소 확인: 200 538029바이트
+이야기 Way-Beyond/02-Tissa-Metteyya {'pdf': 7768457, 'zip': 7503173, 'n': 11}
+책 Way-Beyond {'pdf': 152911281, 'pdfs': 12977271, 'zip': 152581249, 'stories': 19, 'n': 223}
+내려받기 파일: 2 묶음 새로 만듦
 글로 보기: 399 이야기
 18-Verses-2
 08-Light-of-Asia
