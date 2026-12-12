@@ -35,7 +35,13 @@
   "content_languages": [],
   "original_source": "The Wheel Publication No.425/427 Buddhist Publication Society Kandy, Sri Lanka, 1982",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0063/DL-0063_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "법륜 25",
   "main": [],
