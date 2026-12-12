@@ -1759,11 +1759,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 171,
-"pdf": 241458531,
-"pdfs": 26303932,
-"stories": 13,
-"zip": 241151292
+"n": 186,
+"pdf": 263740158,
+"pdfs": 28720624,
+"stories": 14,
+"zip": 263427311
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1829,6 +1829,11 @@
 "n": 15,
 "pdf": 21842582,
 "zip": 21582615
+},
+"Thupavamsa/SL-10-The-Enshrinement": {
+"n": 15,
+"pdf": 22535530,
+"zip": 22276147
 },
 "Vinaya-Stories": {
 "n": 706,
