@@ -85,10 +85,10 @@
         "created": ""
       },
       "epub": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "epub/DL-0067/DL-0067_초판.epub"
       },
       "hwp": {
         "mode": "none",
