@@ -133,10 +133,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "file",
-        "url": "pdf/DL-0062/DL-0062_1판1쇄.pdf",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0062/DL-0062_2판5쇄.pdf"
       },
       "pdf_print": {
         "mode": "none",
