@@ -27,7 +27,7 @@ ap.add_argument('--pin', action='append', default=[], help='짝을 손으로 정
 ap.add_argument('--spin', action='append', default=[], help='문장 짝을 손으로: "한국어 문장 첫머리=원서 문장 첫머리" — 그 두 문장을 반드시 짝지음, "한국어 첫머리=" 는 그 한국어 문장을 짝짓지 않음, "=원서 첫머리" 는 그 원서 문장을 짝짓지 않음 (DL-0023~25: 한국어판이 줄여 옮긴 이야기를 읽고 정함). 첫머리가 둘 이상 맞으면 "글~N"(N 번째)');
 ap.add_argument('--none-show', action='store_true', help='"=원서" 로 짝짓지 않은 원서 문단도 앞 묶음 원서 칸 끝에 원서만으로 보임(문장마다 보기에서도) — DL-0023~25: 한국어판이 줄여 옮긴 이야기의 원서 글');
 ap.add_argument('--fnpin', action='append', default=[], help='각주 짝을 손으로: "한국어 각주 번호=원서 각주 번호" (예 "40=33"), 짝 없음은 "14=" 또는 "=3"');
-ap.add_argument('--move', action='append', default=[], help='한국어판이 원서와 순서를 바꿔 옮긴 곳: "원서 A-B>C" — 원서 문단 A~B 를 C(번호 또는 @글 첫머리) 앞으로 옮겨 짝짓고, 그 묶음에 순서가 다르다는 메모(note)를 붙임 (DL-0001 Ⅳ장)')
+ap.add_argument('--move', action='append', default=[], help='한국어판이 원서와 순서를 바꿔 옮긴 곳: "원서 A-B>C" — 원서 문단 A~B 를 C(번호 또는 @글 첫머리, end 면 맨 뒤) 앞으로 옮겨 짝짓고, 그 묶음에 순서가 다르다는 메모(note)를 붙임 (DL-0001 Ⅳ장)')
 ap.add_argument('--base', type=float, default=0.0, help='짝짓기 점수에서 뺄 바탕 뜻 비슷함 — 미얀마어처럼 관계없는 문장도 뜻 비슷함이 높게 나오는 말에서, 줄여 옮긴 곳을 억지로 짝짓지 않고 건너뛰게 (DL-0001: 0.25)')
 ap.add_argument('--my-comma', action='store_true', help="미얀마어 원서의 말끝(…တယ်၊ …ဘူး၊ 등) 뒤 '၊' 에서도 문장을 나눔 — 법문을 받아 적은 책은 '။' 대신 '၊' 로 말을 이어 적어 한 문단이 한 문장이 됨 (DL-0001)")
 ap.add_argument('--en-semi', action='store_true', help="원서 문장을 쌍반점(;) 뒤에서도 나눔 — 보디 스님 니까야 번역처럼 되풀이 구절을 ; 로 길게 이은 원서를 한국어판이 여러 문장으로 옮긴 곳 (DL-0022)")
@@ -206,9 +206,10 @@ def _oi(x):
     L = [i for i in L if ORIG[i]['k'] != 'toc'] or L   # 원서 차례 줄보다 본문 제목을 먼저
     return L[n - 1]
 for mv in A.move:
-    ab, c = mv.split('>'); a, b = map(int, ab.split('-')); c = _oi(c)
+    ab, c = mv.split('>'); a, b = map(int, ab.split('-'))
     blk = [i for i in ORDER if a <= i <= b]; rest = [i for i in ORDER if not a <= i <= b]
-    k = rest.index(c); ORDER = rest[:k] + blk + rest[k:]
+    if c == 'end': ORDER = rest + blk   # 'A-B>end' — 원서 문단을 맨 뒤로 (DL-0062: 원서 Introduction 앞부분을 한국어판은 책 끝 부록으로)
+    else: c = _oi(c); k = rest.index(c); ORDER = rest[:k] + blk + rest[k:]
     for i in blk: MOVED[i] = (a, b)
 ES = []; EDROP = []
 # 원서 쪽만 '짝 없음'(--pin "=원서 번호 또는 @글 첫머리+…")도 짝짓기 전에 뺌 — 한국어판에 없는 원서 풀이 글이 둘레 문장을 끌어당기지 않게 (DL-0015)
