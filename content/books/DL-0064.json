@@ -35,7 +35,13 @@
   "content_languages": [],
   "original_source": "Buddhist Publication Society  Kandy, Sri Lanka (1969 Bodhi Leaves No. B6)",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0064/DL-0064_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "보리수잎 5",
   "main": [],
