@@ -1,0 +1,1282 @@
+[
+ {
+  "img": "images/SL-11-The-Great-Shrine-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     296,
+     138,
+     504,
+     190
+    ],
+    "ko": "대탑과\n왕의 마지막 여정",
+    "cover": [
+     244,
+     233,
+     205
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     296,
+     190,
+     504,
+     211
+    ],
+    "ko": "공덕·죽음·영적 유산의 이야기",
+    "cover": [
+     244,
+     233,
+     205
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     296,
+     211,
+     504,
+     326
+    ],
+    "ko": "둣타가마니 왕은 법을 기리는\n장엄한 기념물들을 세웠습니다.\n그러나 이제 죽을병에 걸려\n어떤 군대로도 이길 수 없는\n적을 마주했습니다.",
+    "cover": [
+     244,
+     233,
+     205
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     174,
+     21,
+     626,
+     64
+    ],
+    "ko": "완성된 모습을 보여 드리다",
+    "cover": [
+     241,
+     216,
+     194
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     174,
+     64,
+     626,
+     106
+    ],
+    "ko": "왕이 대탑이 다 지어질 때까지 버티지 못할 만큼 약해진 것을 알고,\n아우 삿다띳사는 사랑에서 우러난 속임수를 꾸몄습니다.",
+    "cover": [
+     241,
+     216,
+     194
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     560,
+     138,
+     706,
+     166
+    ],
+    "ko": "일산",
+    "cover": [
+     242,
+     217,
+     195
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     560,
+     166,
+     706,
+     210
+    ],
+    "ko": "대나무 갈대로\n서둘러 만들었습니다.",
+    "cover": [
+     242,
+     217,
+     195
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     202,
+     214,
+     230
+    ],
+    "ko": "둥근 탑신",
+    "cover": [
+     242,
+     217,
+     195
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     230,
+     214,
+     277
+    ],
+    "ko": "흰 천으로\n온통 덮었습니다.",
+    "cover": [
+     242,
+     217,
+     195
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     590,
+     238,
+     742,
+     266
+    ],
+    "ko": "장식",
+    "cover": [
+     241,
+     217,
+     195
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     590,
+     266,
+     742,
+     354
+    ],
+    "ko": "거친 천으로 만든\n해와 달 원판에\n락 물감과 금빛 흙을\n눈부시게 칠했습니다.",
+    "cover": [
+     241,
+     217,
+     195
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     132,
+     264,
+     668,
+     298
+    ],
+    "ko": "마지막 기쁨의 광경",
+    "cover": [
+     249,
+     239,
+     215
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     132,
+     298,
+     668,
+     418
+    ],
+    "ko": "• 왕은 가마에 실려 남쪽 문으로 나와 오른쪽으로 누웠습니다.\n• 오른쪽으로는 장엄한 대탑을, 왼쪽으로는 화려한\nㅤ청동 궁전을 바라보았습니다.\n• 신심으로 세운 기념물들에 둘러싸여, 왕의 마음은\nㅤ깊은 기쁨으로 가득했습니다.",
+    "cover": [
+     249,
+     239,
+     215
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     35,
+     348,
+     765,
+     370
+    ],
+    "ko": "이길 수 없는 적",
+    "cover": [
+     44,
+     33,
+     49
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     35,
+     370,
+     765,
+     430
+    ],
+    "ko": "96꼬띠의 비구와 비구니가 모였습니다. 왕이 테라뿟따바야 장로에게 두려움을 털어놓았습니다.\n“큰 싸움을 스물여덟 번 치르며 한 번도 물러서지 않았는데, 이제 홀로 죽음과 싸우고 있습니다.\n이 적은 이길 수가 없습니다.” 장로가 답했습니다. “인간의 왕이시여, 두려워 마십시오. 죽음은 이길 수 없습니다.”",
+    "cover": [
+     44,
+     33,
+     49
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     67,
+     294,
+     128
+    ],
+    "ko": "무상의 계층",
+    "cover": [
+     227,
+     169,
+     70
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     46,
+     128,
+     294,
+     395
+    ],
+    "ko": "죽음은 모든 존재에게 다가와\n앞길의 모든 것을 짓밟습니다.\n• 세속의 사람들: 귀족, 청소부,\nㅤ위대한 왕들.\n• 힘 있는 이들: 큰 부자와\nㅤ신통을 지닌 이들.\n• 깨달은 분들: 위없는 부처님들도\nㅤ죽음의 입으로 들어가십니다.\n안의 번뇌를 이기는 것만이\n궁극의 승리를 가져옵니다.",
+    "cover": [
+     227,
+     169,
+     70
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     389,
+     206,
+     731,
+     240
+    ],
+    "ko": "공덕의 책",
+    "cover": [
+     160,
+     181,
+     147
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     379,
+     240,
+     747,
+     382
+    ],
+    "ko": "왕을 위로하려고 서기들이 평생의\n보시를 적은 장부를 읽었습니다.\n• 마리짜왓띠 승원: 99꼬띠\n• 청동 궁전: 30꼬띠\n• 대탑의 보물: 1,024꼬띠\n• 공양: 꺼지지 않는 등불 수천 개와\nㅤ랑까 곳곳의 병자에게 베푼 큰 보시",
+    "cover": [
+     160,
+     181,
+     147
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     392,
+     382,
+     730,
+     398
+    ],
+    "ko": " ",
+    "cover": [
+     160,
+     181,
+     147
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     227,
+     26,
+     573,
+     53
+    ],
+    "ko": "공덕의 무게",
+    "cover": [
+     248,
+     192,
+     130
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     227,
+     53,
+     573,
+     94
+    ],
+    "ko": "막대한 왕실 보시를 했지만, 왕의 마음을\n기쁘게 한 것은 소박한 공양 둘뿐이었습니다.",
+    "cover": [
+     248,
+     192,
+     130
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     54,
+     250,
+     187,
+     280
+    ],
+    "ko": "막대한 재물",
+    "cover": [
+     247,
+     220,
+     140
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     54,
+     280,
+     187,
+     389
+    ],
+    "ko": "왕권이\n가장 드높던 때\n베푼 수십억의 금",
+    "cover": [
+     247,
+     220,
+     140
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     574,
+     149,
+     747,
+     178
+    ],
+    "ko": "소박한 죽",
+    "cover": [
+     188,
+     204,
+     157
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     574,
+     178,
+     747,
+     299
+    ],
+    "ko": "악카카이까 기근이\n혹독하던 때, 제 목숨을\n돌보지 않고 아라한\n다섯 분께 올린\n신 기장죽 한 그릇",
+    "cover": [
+     188,
+     204,
+     157
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     227,
+     22,
+     573,
+     53
+    ],
+    "ko": "완전한 보시의 다섯 요소",
+    "cover": [
+     242,
+     189,
+     129
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     227,
+     53,
+     573,
+     96
+    ],
+    "ko": "아바야 장로는 기근 때의 소박한 보시가\n훨씬 뛰어난 까닭을 설명했습니다.",
+    "cover": [
+     242,
+     189,
+     129
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     92,
+     210,
+     222
+    ],
+    "ko": "5. 랑까 곳곳\n수천 비구에게\n나누어\n먹였습니다.",
+    "cover": [
+     187,
+     200,
+     159
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "ellipse": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     595,
+     85,
+     712,
+     201
+    ],
+    "ko": "1. 남을\n해치지 않고\n바르게\n얻었습니다.",
+    "cover": [
+     247,
+     219,
+     146
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "ellipse": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     633,
+     205,
+     752,
+     321
+    ],
+    "ko": "2. 제가\n굶주리면서도\n망설임 없이\n주었습니다.",
+    "cover": [
+     186,
+     198,
+     159
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "ellipse": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     539,
+     307,
+     644,
+     410
+    ],
+    "ko": "3. 거룩한\n받는 분들을\n기쁘게\n했습니다.",
+    "cover": [
+     186,
+     198,
+     159
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "ellipse": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     82,
+     285,
+     201,
+     406
+    ],
+    "ko": "4. 굳센\n믿음으로\n주어 오래가는\n기쁨을\n낳았습니다.",
+    "cover": [
+     245,
+     218,
+     150
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "ellipse": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     158,
+     46,
+     645,
+     69
+    ],
+    "ko": "하늘 수레들이 내려오다",
+    "cover": [
+     228,
+     212,
+     191
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     158,
+     69,
+     645,
+     123
+    ],
+    "ko": "비구들이 함께 법을 외우자, 보이지 않던 세계가 드러났습니다.\n여섯 천상의 천신들이 빛나는 수레 여섯 대를 타고 내려와\n저마다 죽어 가는 왕에게 자기 천상에 태어나 달라고 간청했습니다.",
+    "cover": [
+     228,
+     212,
+     191
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     384,
+     83,
+     589,
+     181
+    ],
+    "ko": "수레가 진짜임을 보여 주려고\n왕이 꽃다발을 던지자, 꽃다발이\n보이지 않는 수레 끌채에 걸려\n허공에 매달렸습니다.",
+    "cover": [
+     237,
+     208,
+     180
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     75,
+     258,
+     326,
+     285
+    ],
+    "ko": "오해받은 손짓",
+    "cover": [
+     237,
+     209,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     75,
+     285,
+     326,
+     397
+    ],
+    "ko": "왕이 손을 들어 천신들에게\n“내가 법을 듣는 동안 기다려 주시오”\n하고 손짓했습니다. 비구들은 자신들에게\n한 말인 줄 알고 독송을 멈추었습니다.\n사람들은 왕이 죽음이 두려워\n허둥댄다고 여겼습니다.",
+    "cover": [
+     237,
+     209,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     59,
+     86,
+     240,
+     120
+    ],
+    "ko": "도솔천을 고르다",
+    "cover": [
+     238,
+     204,
+     175
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     59,
+     120,
+     240,
+     386
+    ],
+    "ko": "왕이 장로에게 어느 천상\n세계가 가장 즐거운지\n물었습니다.\n\n장로가 답했습니다.\n“도솔천이 즐겁습니다.\n자비로운 멧떼야 보살께서\n부처가 되실 때를\n기다리며 그곳에\n머무십니다.”\n\n이 말을 듣고 왕은\n도솔천에 마음을\n굳게 두었습니다.",
+    "cover": [
+     238,
+     204,
+     175
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     126,
+     302,
+     710,
+     336
+    ],
+    "ko": "마지막 승천",
+    "cover": [
+     29,
+     54,
+     66
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     126,
+     336,
+     710,
+     413
+    ],
+    "ko": "대탑을 바라보며 왕은 숨을 거두었습니다.\n잠에서 깨어나듯 곧바로 하늘 수레 안에 다시 태어났습니다.\n하늘의 장신구로 꾸민 그는 수레를 몰아 대탑을 세 번 돌며\n마지막 예경을 올린 뒤 도솔천으로 올라갔습니다.",
+    "cover": [
+     29,
+     54,
+     66
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     198,
+     168,
+     606,
+     202
+    ],
+    "ko": "땅 위의 완성과 애도",
+    "cover": [
+     244,
+     227,
+     207
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     198,
+     202,
+     606,
+     299
+    ],
+    "ko": "왕이 하늘로 오르는 동안 땅에서는 일이 이어졌습니다.\n아우 삿다띳사가 탑에 진짜 회반죽을 바르고 일산을\n올려 완성했습니다. 그사이 수많은 사람이 모여 손을\n뻗고 울었고, 위대한 왕의 유해는 라자말라까\n울타리 안에서 화장되었습니다.",
+    "cover": [
+     244,
+     227,
+     207
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     210,
+     16,
+     590,
+     46
+    ],
+    "ko": "멧떼야에 관한 예언",
+    "cover": [
+     237,
+     215,
+     191
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     180,
+     46,
+     620,
+     73
+    ],
+    "ko": "맺음말은 왕 가족의 먼 앞날을 예언합니다.",
+    "cover": [
+     236,
+     217,
+     194
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     85,
+     387,
+     115
+    ],
+    "ko": "왕의 가족",
+    "cover": [
+     244,
+     223,
+     196
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     427,
+     85,
+     702,
+     115
+    ],
+    "ko": "멧떼야 부처님 때의 역할",
+    "cover": [
+     244,
+     223,
+     198
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     131,
+     382,
+     179
+    ],
+    "ko": "• 둣타가마니 왕",
+    "cover": [
+     244,
+     201,
+     130
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     189,
+     382,
+     238
+    ],
+    "ko": "• 까까완나띳사 왕\nㅤ(아버지)",
+    "cover": [
+     242,
+     164,
+     135
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     248,
+     382,
+     298
+    ],
+    "ko": "• 위하라마하데위\nㅤ(어머니)",
+    "cover": [
+     167,
+     205,
+     218
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     307,
+     382,
+     354
+    ],
+    "ko": "• 삿다띳사 (아우)",
+    "cover": [
+     174,
+     194,
+     138
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     363,
+     382,
+     408
+    ],
+    "ko": "• 살리라자 왕자\nㅤ(아들)",
+    "cover": [
+     194,
+     163,
+     201
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     131,
+     600,
+     179
+    ],
+    "ko": "첫째 상수 제자",
+    "cover": [
+     245,
+     201,
+     129
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     189,
+     600,
+     238
+    ],
+    "ko": "멧떼야 부처님의\n아버지",
+    "cover": [
+     242,
+     166,
+     138
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     248,
+     600,
+     298
+    ],
+    "ko": "멧떼야 부처님의\n어머니",
+    "cover": [
+     168,
+     205,
+     220
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     307,
+     570,
+     354
+    ],
+    "ko": "둘째 상수 제자",
+    "cover": [
+     174,
+     194,
+     138
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     363,
+     570,
+     408
+    ],
+    "ko": "멧떼야 부처님의\n아들",
+    "cover": [
+     193,
+     163,
+     201
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-11-The-Great-Shrine-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     214,
+     323,
+     586,
+     346
+    ],
+    "ko": "지은이의 맺음말",
+    "cover": [
+     221,
+     206,
+     187
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     214,
+     346,
+     586,
+     434
+    ],
+    "ko": "“나는 발우와 가사로 살며\n모든 존재의 이익에 힘썼습니다.\n이렇게 『탑의 전설』이 혼란 없이 완성되었습니다.\n이 좋은 일로 내가 얻은 공덕이 무엇이든,\n그것으로 모든 존재가 평안하기를.” — 와짓사라 장로",
+    "cover": [
+     221,
+     206,
+     187
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
