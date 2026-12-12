@@ -1,12 +1,15 @@
+Thupavamsa SL-09-The-Relic-Chamber 15 장
 Way-Beyond 02-Tissa-Metteyya 11 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 69 개 / 한글판 이야기 399 편
+R2 에 올림: 99 개 / 한글판 이야기 400 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 538029바이트
+공개 주소 확인: 200 1582338바이트
+이야기 Thupavamsa/SL-09-The-Relic-Chamber {'pdf': 21842582, 'zip': 21582615, 'n': 15}
+책 Thupavamsa {'pdf': 241458531, 'pdfs': 26303932, 'zip': 241151292, 'stories': 13, 'n': 171}
 이야기 Way-Beyond/02-Tissa-Metteyya {'pdf': 7768457, 'zip': 7503173, 'n': 11}
 책 Way-Beyond {'pdf': 152911281, 'pdfs': 12977271, 'zip': 152581249, 'stories': 19, 'n': 223}
-내려받기 파일: 2 묶음 새로 만듦
-글로 보기: 399 이야기
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 400 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
