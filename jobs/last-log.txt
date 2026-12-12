@@ -1,4 +1,8 @@
 자동 검수: 문제 의심 0 곳
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
 R2 에 올림: 47 개 / 한글판 이야기 404 편
 새 그림책 올림: New-Jataka/018-Matakabhatta-en 28 장
 새 그림책 올림: New-Jataka/018-Matakabhatta 28 장
@@ -10,14 +14,6 @@ R2 에 올림: 47 개 / 한글판 이야기 404 편
 책 New-Jataka-en {'pdf': 402286568, 'pdfs': 71012326, 'zip': 401959437, 'stories': 18, 'n': 488}
 내려받기 파일: 4 묶음 새로 만듦
 글로 보기: 406 이야기
-To https://github.com/dhammapiya3-lab/dhammadana
- ! [rejected]        storybooks -> storybooks (fetch first)
-error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
@@ -29,3 +25,5 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 5-The-Complete-Emancipation-of-the-Elders
 22-Vasabha-to-Mahasena
 SL-11-The-Great-Shrine
+08-10-Three-Countries.htm: 그림 13 상자 3 상자밖글 228
+08-10-Three-Countries

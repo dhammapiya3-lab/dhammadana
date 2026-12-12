@@ -1,0 +1,517 @@
+[
+ {
+  "img": "images/02-Sri-Lanka-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     263,
+     345
+    ],
+    "bbox": [
+     843,
+     1065,
+     1805,
+     1481
+    ],
+    "shape": "box",
+    "en": "ore The Preservation servation of the Dhamma. An epic of faith, famine, and the written word in Sri Lanka.",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Sri-Lanka-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     317,
+     47
+    ],
+    "bbox": [
+     807,
+     36,
+     1838,
+     698
+    ],
+    "shape": "bubble",
+    "en": "The Divine Consecration. nsecration. The Supreme Buddha visited Sri Lanka thrice. He subdued the Yakkhas, pacified the Naga kings, and meditated with five monks, marking the island as future stronghold of the religion. religion.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Sri-Lanka-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     366,
+     183
+    ],
+    "bbox": [
+     876,
+     526,
+     1775,
+     1032
+    ],
+    "shape": "box",
+    "en": "Flight to the Island’ Island. Elder Mahinda and his disciples crossed the sky like royal swans. Alighting on mountain peak, they met young King Bpevana evanampiya mpiya Tissa, initiating the profound transmission of the Dhamma. eal",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Sri-Lanka-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Mango",
+   "Tree",
+   "Tes",
+   "test",
+   "the",
+   "King’s",
+   "wisdom,",
+   "Mahinda",
+   "posed",
+   "riddle",
+   "categories:",
+   "mangoes,",
+   "non-mangoes,",
+   "kinsmen,",
+   "and",
+   "strangers",
+   "King’s",
+   "flawless",
+   "logic",
+   "proved",
+   "him",
+   "wise",
+   "and",
+   "worthy",
+   "protector",
+   "the",
+   "Dhamma.",
+   "Kinsmen",
+   "ats",
+   "Strangers",
+   "Other",
+   "Mangoes",
+   "Non-Mangoes"
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     355,
+     279
+    ],
+    "bbox": [
+     992,
+     827,
+     1656,
+     1299
+    ],
+    "shape": "box",
+    "en": "The he Oral Lineage For generations, the profound texts were preserved entirely in the minds of Arahats. Passed flawlessly from teacher to disciple, the sacred words remained unbroken, glowing like shining lamp in the darkness.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "=_Al",
+   "(ai"
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     318,
+     173
+    ],
+    "bbox": [
+     850,
+     473,
+     1795,
+     1075
+    ],
+    "shape": "box",
+    "en": "The 4 The Crucible of Famine. Disaster struck. Rain failed, and twelve-year famine ravaged the land. Starving and weakened, the Arahats faced an impossible choice: flee the island or risk losing the oral tradition entirely.",
+    "conf": 45
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Sri-Lanka-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     366,
+     209
+    ],
+    "bbox": [
+     876,
+     579,
+     1779,
+     959
+    ],
+    "shape": "box",
+    "en": "de Heroic eroic Preservation Too weak to speak, the Arahats lay head-to-head on the sand. They silently recited the texts in their minds, preserving the Dhamma through sheer willpower and concentration amidst the brutal famine.",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Sri-Lanka-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Perfect",
+   "Reunion",
+   "When",
+   "the",
+   "famine",
+   "lifted,",
+   "monks",
+   "who",
+   "had",
+   "fled",
+   "India",
+   "returned",
+   "Reciting",
+   "the",
+   "texts",
+   "together,",
+   "their",
+   "memories",
+   "matched",
+   "perfectly,",
+   "blending",
+   "seamlessly",
+   "like",
+   "the",
+   "waters",
+   "the",
+   "Ganges",
+   "and",
+   "Yamuna",
+   "The"
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Fearing",
+   "future",
+   "decline,",
+   "five",
+   "hundred",
+   "Arahats",
+   "gathered",
+   "the",
+   "Aloka",
+   "cave.",
+   "Under",
+   "royal",
+   "patronage,",
+   "they",
+   "committed",
+   "the",
+   "vast",
+   "teachings",
+   "palm",
+   "leaves—the",
+   "historic",
+   "Fourth",
+   "ouncil,",
+   "ensuring",
+   "the",
+   "physical",
+   "The",
+   "Written",
+   "Word.",
+   "Word.",
+   "fle,",
+   "(OES"
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     375,
+     124
+    ],
+    "bbox": [
+     985,
+     307,
+     1670,
+     539
+    ],
+    "shape": "bubble",
+    "en": "Anotatta",
+    "conf": 92
+   },
+   {
+    "seed": [
+     302,
+     207
+    ],
+    "bbox": [
+     843,
+     549,
+     1809,
+     1051
+    ],
+    "shape": "bubble",
+    "en": "Schism. Chien Over centuries, the monastic order fractured. Like 4 be divergent rivers flowing from single great lake, “rival ival sects split away, distorting texts and threatenin reatenin re teachings chin gs of the Great Monastery.",
+    "conf": 30
+   }
+  ],
+  "loose": [
+   "Jetavan"
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "Righteous",
+   "kings",
+   "stepped",
+   "forward",
+   "protectors.",
+   "Like",
+   "goldsmith",
+   "removing",
+   "dross",
+   "from",
+   "pure",
+   "gold,",
+   "gardener",
+   "pulling",
+   "weeds,",
+   "they",
+   "banished",
+   "false",
+   "doctrines",
+   "restore",
+   "the",
+   "original",
+   "pure,"
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Voyage.",
+   "The",
+   "scholar",
+   "Buddhaghosa",
+   "sailed",
+   "Sri",
+   "Lanka",
+   "translate",
+   "the",
+   "island's",
+   "commentaries.",
+   "sea,",
+   "crossed",
+   "paths",
+   "with",
+   "Elder",
+   "Buddhadatta,",
+   "receiving",
+   "divine",
+   "brass",
+   "pen",
+   "undertake",
+   "the",
+   "monumental",
+   "task.",
+   "Epic",
+   "Epic"
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "test",
+   "his",
+   "brilliance,",
+   "the",
+   "king",
+   "gods",
+   "made",
+   "Buddhaghosa’s",
+   "manuscript",
+   "vanish",
+   "twice.",
+   "The",
+   "scholar",
+   "rewrote",
+   "flawlessly",
+   "each",
+   "time.",
+   "pared,",
+   "nota",
+   "single",
+   "syllable",
+   "differe",
+   "across",
+   "all",
+   "versions",
+   "three",
+   "The",
+   "Divine",
+   "When"
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     318,
+     133
+    ],
+    "bbox": [
+     860,
+     169,
+     1795,
+     1276
+    ],
+    "shape": "box",
+    "en": "The Golden Flowering. Translated and pure, the Dhamma illuminated Sri Lanka. The island became radiant paradise resembling the heavenly realms, teeming with Arahats who had realized the highest fruits of the path.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Sri-Lanka-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     317,
+     354
+    ],
+    "bbox": [
+     757,
+     400,
+     1891,
+     1322
+    ],
+    "shape": "bubble",
+    "en": "Ll NC WA SAS Wy, BY ZA, {25",
+    "conf": 50
+   },
+   {
+    "seed": [
+     273,
+     182
+    ],
+    "bbox": [
+     800,
+     602,
+     1848,
+     1118
+    ],
+    "shape": "box",
+    "en": "“The Enduring Banyan. Fortified by these great Arahats, the teachings grew vast and indestructible. Like mighty Banyan tree with deep roots and sheltering branches, the Dhamma was preserved to endure for all time.",
+    "conf": 63
+   }
+  ],
+  "loose": [
+   "AQ)"
+  ]
+ }
+]

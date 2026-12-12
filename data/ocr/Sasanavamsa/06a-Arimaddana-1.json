@@ -1,0 +1,510 @@
+[
+ {
+  "img": "images/06a-Arimaddana-1-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "History",
+   "the",
+   "Religion",
+   "Aparanta."
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     490,
+     316
+    ],
+    "bbox": [
+     681,
+     1008,
+     1997,
+     1349
+    ],
+    "shape": "bubble",
+    "en": "Gama any? Me In the Maramm circle, the Dhamma took root across five distinct eras. From the Buddha’s own footsteps to epic sieges for sacred texts, this is the story of how the religion stood firm. fee:",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06a-Arimaddana-1-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     341,
+     179
+    ],
+    "bbox": [
+     787,
+     552,
+     1967,
+     989
+    ],
+    "shape": "bubble",
+    "en": "The First ane The Founding» Two merchant brothers built the Red-Sandal- Monastery. onastery. The Buddha visited, offering the Dhamma’s flavor. Eighty-four thousand beings converted and the sage Saccabandha attained Arahatship",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06a-Arimaddana-1-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "235",
+   "years",
+   "after",
+   "the",
+   "Buddha,",
+   "Elder",
+   "arrived.",
+   "preached",
+   "the",
+   "Aggikkhandhopama",
+   "Sutta.",
+   "Seventy",
+   "thousand",
+   "tasted",
+   "the",
+   "Dhamma,",
+   "and",
+   "over",
+   "sixty",
+   "thousand",
+   "women",
+   "were",
+   "ordained.",
+   "Founding"
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Ascetics",
+   "Arimaddana,",
+   "thirty",
+   "thousand",
+   "sham",
+   "ascetics",
+   "taught",
+   "false",
+   "views.",
+   "They",
+   "sold",
+   "spells",
+   "erase",
+   "evil",
+   "deeds,",
+   "leading",
+   "the",
+   "people",
+   "Tambadipa",
+   "astray",
+   "for",
+   "generations."
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Third",
+   "Founding",
+   "King",
+   "Anuruddha",
+   "rejected",
+   "the",
+   "sham",
+   "ascetics.",
+   "The",
+   "great",
+   "Elder",
+   "Arahanta",
+   "arrived",
+   "from",
+   "the",
+   "forest,",
+   "preaching",
+   "the",
+   "The",
+   "King’s",
+   "mind",
+   "blossomed",
+   "like",
+   "lotus",
+   "reaching",
+   "the",
+   "sunshine.",
+   "Third"
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Burning",
+   "the",
+   "False",
+   "Books",
+   "The",
+   "sham",
+   "ascetics",
+   "forged",
+   "false",
+   "book,",
+   "hiding",
+   "trumpet-flower",
+   "tree.",
+   "King",
+   "Anuruddha",
+   "burned",
+   "the",
+   "text,",
+   "broke",
+   "their",
+   "power,",
+   "and",
+   "engaged",
+   "them",
+   "common",
+   "soldiers."
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Quest",
+   "for",
+   "Scripture",
+   "“Without",
+   "sacred",
+   "texts,",
+   "understanding",
+   "vanishes,”",
+   "Arahanta",
+   "warned.",
+   "urged",
+   "King",
+   "Anuruddha",
+   "seek",
+   "the",
+   "complete",
+   "Tipitaka",
+   "from",
+   "the",
+   "city",
+   "Sudhamma."
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Siege",
+   "Sudhamma",
+   "King",
+   "Manohari",
+   "refused",
+   "share",
+   "the",
+   "texts.",
+   "Anuruddha",
+   "marched",
+   "with",
+   "eighty",
+   "million",
+   "soldiers.",
+   "Using",
+   "ancient",
+   "Atharvaveda",
+   "magic",
+   "break",
+   "the",
+   "defenses,",
+   "breached",
+   "the",
+   "city",
+   "and",
+   "captured",
+   "the",
+   "king."
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Fourth",
+   "Founding",
+   "Anuruddha",
+   "claimed",
+   "the",
+   "Three",
+   "Pitakas",
+   "and",
+   "sacred",
+   "relics,",
+   "carrying",
+   "them",
+   "Arimaddana",
+   "thirty-two",
+   "elephants.",
+   "The",
+   "texts",
+   "were",
+   "housed",
+   "jewelled",
+   "palace",
+   "for",
+   "study"
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Purifying",
+   "the",
+   "Canon",
+   "Anuruddha",
+   "sent",
+   "warriors",
+   "Sri",
+   "Lanka",
+   "for",
+   "more",
+   "texts",
+   "Elder",
+   "Arahanta",
+   "compared",
+   "them",
+   "with",
+   "the",
+   "Sudhamma",
+   "texts.",
+   "They",
+   "matched",
+   "perfectly,",
+   "neither",
+   "deficient",
+   "nor",
+   "abundant,",
+   "like",
+   "the",
+   "waters",
+   "two",
+   "great",
+   "rivers.",
+   "Ganon"
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "hari’s",
+   "Captive",
+   "King",
+   "Manohari",
+   "lost",
+   "his",
+   "magical",
+   "lustre",
+   "but",
+   "sought",
+   "spiritual",
+   "freedom.",
+   "Selling",
+   "magic",
+   "stone,",
+   "funded",
+   "two",
+   "magnificent",
+   "Buddha",
+   "images",
+   "Arimaddana",
+   "that",
+   "stand",
+   "this",
+   "day."
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Fifth",
+   "Founding",
+   "Elder",
+   "Uttarajiva",
+   "journeyed",
+   "Arimaddana",
+   "With",
+   "him",
+   "was",
+   "Novice",
+   "Chapada,",
+   "who",
+   "traveled",
+   "onward",
+   "Sri",
+   "Lanka,",
+   "studying",
+   "the",
+   "sacred",
+   "texts",
+   "deeply",
+   "for",
+   "ten",
+   "years",
+   "before",
+   "returning",
+   "ifth",
+   "Iva"
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Raft",
+   "Ordination",
+   "returned",
+   "with",
+   "four",
+   "great",
+   "Elders.",
+   "Refusing",
+   "mix",
+   "with",
+   "local",
+   "monks,",
+   "they",
+   "performed",
+   "pure",
+   "ordinations",
+   "raft",
+   "the",
+   "river,",
+   "renewing",
+   "the",
+   "lineage",
+   "and",
+   "cementing",
+   "the",
+   "religion.",
+   "Chapada"
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     378,
+     175
+    ],
+    "bbox": [
+     1045,
+     493,
+     1604,
+     1051
+    ],
+    "shape": "bubble",
+    "en": "The Unbroken Lineage Through 5 divine visits, reformed 2 kings, epic sieges, and pure ordinations, the Dhamma prevailed. The Five Foundings secured the Religion in the Maramma circle forever.",
+    "conf": 47
+   }
+  ],
+  "loose": []
+ }
+]

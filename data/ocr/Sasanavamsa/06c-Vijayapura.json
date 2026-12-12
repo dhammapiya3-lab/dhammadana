@@ -1,0 +1,498 @@
+[
+ {
+  "img": "images/06c-Vijayapura-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     63,
+     58
+    ],
+    "bbox": [
+     145,
+     188,
+     1197,
+     1352
+    ],
+    "shape": "bubble",
+    "en": "Nee coal oar oleixjec JOOP secnee TOCE ik 4073 2a} re Sei00 mqgoucan Gay 1 Nita",
+    "conf": 30
+   },
+   {
+    "seed": [
+     360,
+     198
+    ],
+    "bbox": [
+     1041,
+     585,
+     1610,
+     1237
+    ],
+    "shape": "box",
+    "en": "The Histo of the Buddha’s Religion in Vyayapura. Adapted from the Sdsanavamsa",
+    "conf": 74
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     530,
+     69
+    ],
+    "bbox": [
+     1650,
+     169,
+     2526,
+     562
+    ],
+    "shape": "box",
+    "en": "Jn Kali Age 674, King Sihasura founded Vijayapura. Known as Ekasetibhinda for capturing white elephant, his city struggled early with corrupt sham ascetics hiding from previous kings.",
+    "conf": 79
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     249,
+     56
+    ],
+    "bbox": [
+     784,
+     155,
+     1865,
+     512
+    ],
+    "shape": "box",
+    "en": "The wu pure Dhamma oO revived 32] with Arahats fas] Cila, Arahanta, and Dibbacakkhu. Oo The king on offered daily alms and enshrined five sacred relics into the revered [<3 Cannah-khum 1S shrine. <3)",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     248,
+     56
+    ],
+    "bbox": [
+     784,
+     155,
+     1865,
+     512
+    ],
+    "shape": "box",
+    "en": "King Ujana built 77 Campaka-wood monasteries for modest Arahats from the pure lines of Chapada and Ananda. He planted great Bo-tree, sparking brief era of purity.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     212,
+     80
+    ],
+    "bbox": [
+     493,
+     188,
+     2162,
+     427
+    ],
+    "shape": "box",
+    "en": "Reval land grants sparked bitter quarrels over taxes. Appalled, the true upholders of the teaching retreated to the mountains as forest-dwellers. The village-dwellers remained to manage the wealth.",
+    "conf": 64
+   },
+   {
+    "seed": [
+     168,
+     160
+    ],
+    "bbox": [
+     503,
+     506,
+     909,
+     595
+    ],
+    "shape": "box",
+    "en": "lage Duel",
+    "conf": 52
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     435,
+     315
+    ],
+    "bbox": [
+     1402,
+     1015,
+     2506,
+     1346
+    ],
+    "shape": "box",
+    "en": "King Ujana exiled his brother, Prince Kyocva. Finding pleasure in hunting, Kyocva had divine dream: Sakka, king of gods, commanded him to observe the precepts to gain great rewards.",
+    "conf": 83
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     182,
+     68
+    ],
+    "bbox": [
+     225,
+     172,
+     2427,
+     476
+    ],
+    "shape": "box",
+    "en": "Observing the precepts, Kyocva miraculously obtained five white elephants, becoming Pajicasetibhinda. Terrified by this omen of royal power, King Ujana secretly abdicated, allowing Kyocva to seize the throne.",
+    "conf": 57
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     98,
+     72
+    ],
+    "bbox": [
+     225,
+     172,
+     2427,
+     476
+    ],
+    "shape": "box",
+    "en": "Sham ascetics persisted. One tricked King Kyocva by vanishing. guard discovered the ascetic’s wife had helped him flee, but lied to the king to increase royal faith and his own wealth",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     116,
+     356
+    ],
+    "bbox": [
+     225,
+     1061,
+     2427,
+     1365
+    ],
+    "shape": "box",
+    "en": "Corrupted monks openly flouted rules, even wrestling for horses in the royal arena. The sham ascetic Sanghaja famously defeated skilled Kamboja challenger with single, brutal blow.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "King",
+   "Kitti,",
+   "the",
+   "Nagita",
+   "into",
+   "thorns",
+   "boy",
+   "for",
+   "refusing",
+   "study,",
+   "fled",
+   "Arimaddana,",
+   "secretly",
+   "transforming",
+   "into",
+   "brilliant",
+   "scholar.",
+   "monk",
+   "emerged.",
+   "Thrown"
+  ]
+ },
+ {
+  "img": "images/06c-Vijayapura-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "test",
+   "Nagita,",
+   "the",
+   "king",
+   "sent",
+   "Minister",
+   "Caturangabala",
+   "with",
+   "hidden",
+   "riddles",
+   "Answering",
+   "flawlessly,",
+   "Nagita",
+   "was",
+   "gifted",
+   "grand",
+   "monastery",
+   "where",
+   "authored",
+   "the",
+   "famous",
+   "grammatical",
+   "text,",
+   "Nagita,"
+  ]
+ },
+ {
+  "img": "images/06c-Vijayapura-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     178,
+     88
+    ],
+    "bbox": [
+     152,
+     208,
+     903,
+     1342
+    ],
+    "shape": "box",
+    "en": "Vij Vijayapura ayapura became legendary center of learning. Over thousand monks practiced deep contemplation while brilliant Elders like Mahavijitavi authored profound treatises that endure today",
+    "conf": 60
+   }
+  ],
+  "loose": [
+   "(al"
+  ]
+ },
+ {
+  "img": "images/06c-Vijayapura-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     568,
+     85
+    ],
+    "bbox": [
+     1561,
+     205,
+     2503,
+     751
+    ],
+    "shape": "box",
+    "en": "Decades later, Vijayapura fell. In the new city of Ratanapura, pure Arahats arrived by boat, bringing five sacred bodily relics from Sri Lanka to begin the cycle anew.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     369,
+     74
+    ],
+    "bbox": [
+     1101,
+     195,
+     1501,
+     367
+    ],
+    "shape": "bubble",
+    "en": "1. Royal patronage",
+    "conf": 62
+   },
+   {
+    "seed": [
+     129,
+     220
+    ],
+    "bbox": [
+     324,
+     681,
+     830,
+     853
+    ],
+    "shape": "box",
+    "en": "4. oar Pure Arahats Retreat",
+    "conf": 39
+   },
+   {
+    "seed": [
+     558,
+     195
+    ],
+    "bbox": [
+     1752,
+     602,
+     2397,
+     721
+    ],
+    "shape": "box",
+    "en": "2. Wealth Accumulates",
+    "conf": 57
+   },
+   {
+    "seed": [
+     101,
+     325
+    ],
+    "bbox": [
+     155,
+     989,
+     1534,
+     1349
+    ],
+    "shape": "box",
+    "en": "The history of Aparanta reveals an endless cycle Kings patronize the religion with wealth. Wealth breeds corrupt sham ascetics. Pure Arahats retreat Eventually, new kings rise to restore balance",
+    "conf": 50
+   },
+   {
+    "seed": [
+     608,
+     348
+    ],
+    "bbox": [
+     1934,
+     1058,
+     2380,
+     1233
+    ],
+    "shape": "box",
+    "en": "3. Corrupt Ascetics Rise",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06c-Vijayapura-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     157,
+     369
+    ],
+    "bbox": [
+     341,
+     1075,
+     2314,
+     1435
+    ],
+    "shape": "box",
+    "en": "Kings fall and cities crumble, but the truth remains Through the unbroken lines of pure Arahats, sacred relics, and profound texts, the Buddha’s religion endures",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ }
+]
