@@ -1,6 +1,6 @@
 #!/bin/sh
 # DL-0064『거룩한 마음가짐』 원서 대조 (운영자 요청, 2026-12-13) — 원서: Nyanaponika Thera, The Four Sublime States
-#   (An Inward Journey Book IJ030/99, Inward Path, Penang 1999 — 처음 펴냄 BPS Wheel No. 6, 1958; 운영자가 준 BuddhaNet PDF 30쪽)
+#   (An Inward Journey Book IJ030/99, Inward Path, Penang 1999 — 처음 펴냄 BPS Wheel No. 6, 1958; 운영자가 준 BuddhaNet PDF 30쪽 — https://www.buddhanet.net/pdf_file/4sublime_states.pdf)
 #   sh tools/parallel/run_dl0064.sh [원서.pdf]   — 원서 PDF 를 주면 원서 글부터 다시 뽑음
 #   장 제목·소제목 짝: tools/parallel/dl0064_heads.txt (--pin·--seg), 문장 손 짝 dl0064_spins.txt, 짝 경계 repair_DL-0064.en.tsv
 #   한국어판이 자애·연민·더불어 기뻐함을 시처럼 줄마다 끊어 옮겨 --ko-nl(줄 바꿈은 문장 끝 부호 뒤에서만 나눔), '그렇다.' 같은 짧은 문장은 --ko-short 4
