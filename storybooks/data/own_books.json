@@ -76,6 +76,10 @@
    {
     "story": "017-Maluta.htm",
     "label": "17 Māluta Jātaka"
+   },
+   {
+    "story": "018-Matakabhatta.htm",
+    "label": "18 Matakabhatta Jātaka"
    }
   ],
   "stories": {
@@ -1571,6 +1575,98 @@
      },
      {
       "img": "images/017-Maluta-18.jpg"
+     }
+    ]
+   },
+   "018-Matakabhatta.htm": {
+    "file": "018-Matakabhatta.htm",
+    "title": "18 Matakabhatta Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/018-Matakabhatta-01.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-02.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-03.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-04.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-05.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-06.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-07.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-08.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-09.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-10.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-11.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-12.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-13.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-14.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-15.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-16.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-17.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-18.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-19.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-20.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-21.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-22.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-23.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-24.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-25.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-26.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-27.jpg"
+     },
+     {
+      "img": "images/018-Matakabhatta-28.jpg"
      }
     ]
    }
