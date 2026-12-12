@@ -2,7 +2,7 @@
   "id": "DL-0067",
   "title": "불교를 수호하는 재가신자들이 알아야 할 지침",
   "subtitle": "",
-  "cover": "/uploads/표지.jpg",
+  "cover": "/uploads/표지(낱장).jpg",
   "byline": "마하간다용 사야도",
   "translator": "담마삐야, Gemini AI",
   "teacher": "mahagandhayon",
@@ -85,10 +85,10 @@
         "created": ""
       },
       "epub": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "epub/DL-0067/DL-0067_초판.epub"
+        "url": "epub/DL-0067/DL-0067_초판.epub",
+        "site": "",
+        "created": ""
       },
       "hwp": {
         "mode": "none",
