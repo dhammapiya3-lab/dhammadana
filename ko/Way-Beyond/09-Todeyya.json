@@ -171,15 +171,14 @@
      200
     ],
     "ko": "건넘은 끝났습니다.\n더 찾을 해탈은 없습니다.",
-    "cover": [
-     250,
-     246,
-     235
-    ],
+    "cover": null,
     "align": "center",
     "em": 27,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "whole": true
    }
   ]
  }

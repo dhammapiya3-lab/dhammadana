@@ -29,15 +29,14 @@
      150
     ],
     "ko": "“세상에 있는 이들에게 이 수많은 괴로움은\n어떻게 생겨났습니까?”",
-    "cover": [
-     242,
-     238,
-     228
-    ],
+    "cover": null,
     "align": "center",
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "whole": true
    }
   ]
  },
@@ -52,15 +51,14 @@
      204
     ],
     "ko": "“괴로움은 모두 바탕(우빠디)에\n집착하는 데서 생긴다. 괴로움의\n참된 근원을 보아 집착하지 말아라.”",
-    "cover": [
-     243,
-     240,
-     230
-    ],
+    "cover": null,
     "align": "center",
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "whole": true
    }
   ]
  },
@@ -75,15 +73,14 @@
      152
     ],
     "ko": "어리석은 이\n바탕에 집착하고\n괴로움으로 돌아간다.",
-    "cover": [
-     241,
-     237,
-     226
-    ],
+    "cover": null,
     "align": "center",
     "em": 28,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "whole": true
    },
    {
     "rect": [
@@ -93,15 +90,14 @@
      152
     ],
     "ko": "지혜로운 이\n근원을 알고\n집착을 삼간다.",
-    "cover": [
-     241,
-     235,
-     224
-    ],
+    "cover": null,
     "align": "center",
     "em": 28,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "whole": true
    }
   ]
  },
@@ -154,15 +150,14 @@
      110
     ],
     "ko": "위와 아래와 그 사이 가운데의 것들, 그리고\n의식에 대한 즐김을 떨쳐 버려라.",
-    "cover": [
-     247,
-     245,
-     234
-    ],
+    "cover": null,
     "align": "center",
     "em": 26,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "whole": true
    }
   ]
  },
@@ -177,15 +172,14 @@
      156
     ],
     "ko": "사랑하는 것들을 버리고\n마음챙기며 살아가는 이는\n바로 여기서 슬픔과 괴로움을 버린다.",
-    "cover": [
-     249,
-     246,
-     235
-    ],
+    "cover": null,
     "align": "center",
     "em": 26,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "whole": true
    }
   ]
  },
