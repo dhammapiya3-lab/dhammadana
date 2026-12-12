@@ -35,7 +35,13 @@
   "content_languages": [],
   "original_source": "Translated from the Pāli with an Introduction by NYANAPONIKA THERA  (The Wheel Publication No. 303/304) Buddhist Publication Society Kandy, Sri Lanka 1983",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0062/DL-0062_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "법륜 12",
   "main": [
