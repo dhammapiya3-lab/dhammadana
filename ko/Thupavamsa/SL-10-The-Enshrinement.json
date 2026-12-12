@@ -1,0 +1,517 @@
+[
+ {
+  "img": "images/SL-10-The-Enshrinement-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     298,
+     166,
+     506,
+     230
+    ],
+    "ko": "탑의 전설",
+    "cover": [
+     243,
+     235,
+     208
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     298,
+     230,
+     506,
+     302
+    ],
+    "ko": "왕과 나가와 기적의\n대서사",
+    "cover": [
+     243,
+     235,
+     208
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     73,
+     93,
+     231,
+     170
+    ],
+    "ko": "둣타가마니 왕이\n큰 사리실을\n완성했습니다.",
+    "cover": [
+     210,
+     151,
+     41
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     73,
+     170,
+     231,
+     373
+    ],
+    "ko": "왕은 비구 승가를\n모아 소임을\n맡겼습니다.\n흩어진 부처님\n사리를 찾아와\n다음 날 웃따라살하\n별자리가 들기 전에\n탑에 모시라는\n것이었습니다.",
+    "cover": [
+     210,
+     151,
+     41
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     94,
+     330,
+     707,
+     372
+    ],
+    "ko": "승가는 육신통을 갖춘 열여섯 살 비구 소눗따라를 뽑았습니다.",
+    "cover": [
+     241,
+     232,
+     206
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     94,
+     372,
+     707,
+     430
+    ],
+    "ko": "그가 맡은 일은 막중했습니다. 나가 세계로 가서\n땀바빤니섬에 모시기로 된 거룩한 사리를 찾아오는 것이었습니다.",
+    "cover": [
+     241,
+     232,
+     206
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     106,
+     181,
+     696,
+     274
+    ],
+    "ko": "“오래전 꼴리야족이 세운 탑이 홍수에 무너졌습니다. 거룩한 사리 단지는\n바다로 떠내려갔고, 나가 왕 마하깔라가 그것을 자기 나라 만제리까로\n가져가 수많은 보배로 꾸미며 지극히 공경했습니다.”",
+    "cover": [
+     216,
+     157,
+     66
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     570,
+     83,
+     718,
+     152
+    ],
+    "ko": "땅 위에서는 왕이\n사리를 맞을 채비를\n했습니다.",
+    "cover": [
+     237,
+     228,
+     199
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     570,
+     152,
+     718,
+     387
+    ],
+    "ko": "땀바빤니섬은 천신들의\n전당처럼 꾸며졌습니다.\n다섯 빛깔 연꽃과\n황금 항아리와 값진\n꽃다발로 가득했습니다.\n왕은 흰 일산 아래\n수레에 올라 사리를\n기다렸습니다.",
+    "cover": [
+     237,
+     228,
+     199
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     372,
+     570,
+     445
+    ],
+    "ko": "소눗따라는 선정으로 땅속에 들어가 마하깔라에게\n대탑에 모실 사리를 청했습니다. 낙심한 나가 왕은\n아끼는 보물을 지키려고 몰래 꾀를 냈습니다.",
+    "cover": [
+     211,
+     144,
+     49
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     562,
+     260,
+     745,
+     374
+    ],
+    "ko": "사리를 내주기 싫은\n마하깔라의 눈짓에 조카\n와술라닷따가 사리 단지를\n삼키고 시네루산 기슭으로\n달아나 연기와 불꽃 고리로\n몸을 사려 지켰습니다.",
+    "cover": [
+     243,
+     236,
+     212
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     94,
+     382,
+     710,
+     446
+    ],
+    "ko": "마하깔라는 사리를 잃어버렸다고 거짓말을 했습니다.\n소눗따라는 물러서지 않고 신통을 썼습니다. 가느다란 신통의 팔을 만들어\n조카의 목구멍 속으로 곧장 뻗어, 나가가 알아채지도 못하게 사리 단지를 꺼냈습니다.",
+    "cover": [
+     208,
+     146,
+     52
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     67,
+     75,
+     198,
+     390
+    ],
+    "ko": "사리를 잃은 것을\n안 나가들은\n슬피 울었습니다.\n흐르는 눈물이\n푸르고 흰\n연꽃 같았습니다.\n승가는 깊은\n연민으로\n나가들에게\n사리 몇 과를\n돌려주어,\n계속 예경하여\n천상에 나게\n했습니다.",
+    "cover": [
+     240,
+     232,
+     205
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     61,
+     760,
+     110
+    ],
+    "ko": "“신들의 왕 삭까가 곧 사리 단지를 모실 보석 누각을 지었고 하늘이 기뻐했습니다.\n범천은 하늘 일산을 받쳐 들고, 악사들은 연주하고, 천신들은 하늘 향과 황금 꽃을 뿌렸습니다.”",
+    "cover": [
+     219,
+     153,
+     51
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     365,
+     605,
+     392
+    ],
+    "ko": "사리가 대탑에서 왕의 머리 위로 솟아올랐습니다.",
+    "cover": [
+     238,
+     225,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     392,
+     605,
+     445
+    ],
+    "ko": "사리는 육계를 갖춘 부처님의 빛나는 모습이 되어\n놀라는 대중 앞에서 불과 물의 쌍신변을 보였습니다.",
+    "cover": [
+     238,
+     225,
+     193
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     616,
+     61,
+     776,
+     402
+    ],
+    "ko": "대지가\n크게 흔들렸습니다.\n바다가 출렁이고\n하늘에 번개가\n번쩍였습니다.\n\n기쁨에 넘친 왕은\n향기로운 물로\n사리를 씻고\n왕의 장신구를\n바치고, 온 나라를\n부처님께\n바쳤습니다.",
+    "cover": [
+     217,
+     149,
+     47
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     67,
+     354,
+     755,
+     445
+    ],
+    "ko": "사리는 값진 평상 위에 고이 모셔졌습니다. 아라한들은 마지막 축원을 내렸습니다.\n“향은 결코 마르지 않고, 꽃은 시들지 않으며,\n황금 돌들은 영원히 흩어지지 않으리라.”",
+    "cover": [
+     242,
+     233,
+     210
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     611,
+     62,
+     753,
+     139
+    ],
+    "ko": "사리를 모신 일로\n온 세계가 하나로\n이어졌습니다.",
+    "cover": [
+     237,
+     230,
+     202
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     611,
+     139,
+     753,
+     403
+    ],
+    "ko": "• 하늘: 천신들이\nㅤ하늘의 보호와\nㅤ음악을\nㅤ베풀었습니다.\n• 땅: 왕과\nㅤ아라한들이\nㅤ영원한 탑을\nㅤ세웠습니다.\n• 깊은 물:\nㅤ나가들이\nㅤ오랜 세월\nㅤ사리를\nㅤ지켰습니다.",
+    "cover": [
+     237,
+     230,
+     202
+    ],
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-10-The-Enshrinement-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     178,
+     342,
+     634,
+     371
+    ],
+    "ko": "그날 사리 천 과가 모셔졌습니다.",
+    "cover": [
+     205,
+     149,
+     63
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     178,
+     371,
+     634,
+     445
+    ],
+    "ko": "대탑은 백성의 영원한 귀의처로 우뚝 섰습니다.\n신심과 신통, 그리고 깨달은 분이 남기신\n변치 않는 유산을 길이 증언하며.",
+    "cover": [
+     205,
+     149,
+     63
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
