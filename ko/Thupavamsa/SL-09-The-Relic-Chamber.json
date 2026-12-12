@@ -1,0 +1,912 @@
+[
+ {
+  "img": "images/SL-09-The Relic-Chamber-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     266,
+     262,
+     541,
+     330
+    ],
+    "ko": "사리실의 전설",
+    "cover": [
+     242,
+     221,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     266,
+     330,
+     541,
+     404
+    ],
+    "ko": "왕의 재물과 천신의 신통,\n수행의 힘으로 지은 대탑 속으로\n떠나는 그림 여행",
+    "cover": [
+     242,
+     221,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     186,
+     19,
+     616,
+     69
+    ],
+    "ko": "으뜸 벽돌공의 구상",
+    "cover": [
+     235,
+     205,
+     149
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     362,
+     346,
+     437
+    ],
+    "ko": "왕은 벽돌공 장인 오백 명을 모았습니다.\n모래를 쌓아 짓자고 한 이들은 물리쳤으니,\n물에 쓸려 나갈 것을 알았기 때문입니다.",
+    "cover": [
+     238,
+     209,
+     155
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     454,
+     362,
+     768,
+     437
+    ],
+    "ko": "마침내 윗사깜마 천신의 영감을 받은 벽돌공이\n황금 그릇에 물을 붓고 쳐서 물거품을 만들고\n말했습니다. \"대왕이시여, 이렇게 짓겠습니다.\"",
+    "cover": [
+     238,
+     210,
+     157
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     170,
+     549,
+     206
+    ],
+    "ko": "탑의 법도",
+    "cover": [
+     101,
+     159,
+     103
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     256,
+     206,
+     549,
+     362
+    ],
+    "ko": "왕은 엄한 명을 내렸습니다. 마땅한\n품삯 없이는 어떤 일도 시키지 않는다는\n것이었습니다. 네 문마다 넉넉한 품삯을\n두었으니, 일만 육천 까하빠나와 옷,\n향, 꽃다발, 꿀, 설탕이었습니다.\n\n\"일하는 이는 바라는 만큼 가져가라.\n여기서는 품삯 없이 일하지 않는다.\"",
+    "cover": [
+     101,
+     159,
+     103
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     453,
+     82,
+     763,
+     135
+    ],
+    "ko": "비밀스러운 공양",
+    "cover": [
+     225,
+     177,
+     78
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     453,
+     135,
+     763,
+     373
+    ],
+    "ko": "벽돌 하나하나에 값을 치르게 하여\n왕은 탑의 공덕을 지켰습니다.\n한 장로가 몰래 자기 진흙을 공사에\n섞어 넣었을 때 왕이 그 일을 알아냈습니다.\n\n명을 깨끗이 지키려고 관리들은 그 비구에게\n재스민 꽃과 옷을 넉넉히 주어, 값을 치르지\n않은 일이 하나도 남지 않게 했습니다.",
+    "cover": [
+     225,
+     177,
+     78
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     262,
+     149,
+     542,
+     186
+    ],
+    "ko": "천신들의 밤일",
+    "cover": [
+     233,
+     204,
+     153
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     186,
+     542,
+     322
+    ],
+    "ko": "재료 때문에 백성을 괴롭힐까 걱정하던\n왕의 근심에 하늘이 답했습니다.\n사람들이 쉬는 동안 천신들이 밤에 일하여\n날마다 그날 쓸 좋은 벽돌을 신기하게도\n넉넉히 쌓아 두었습니다. 천녀들은 믿는\n마음으로 품삯 받고 일한 것만으로 천상에\n나게 되었음을 알고 기뻐했습니다.",
+    "cover": [
+     233,
+     204,
+     153
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     258,
+     107,
+     550,
+     179
+    ],
+    "ko": "아라한들이 다진 기초",
+    "cover": [
+     243,
+     223,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     258,
+     179,
+     550,
+     315
+    ],
+    "ko": "대탑이 영원히 굳게 서려면 수행의 힘이\n필요했습니다. 왕은 꽃 공양을 올릴\n훌륭한 단 세 개를 놓았고, 아라한들은\n놀라운 신통으로 이 단들을 땅속 깊이\n아홉 번 가라앉혔습니다. 이 수행의 힘으로\n탑은 결코 기울거나 무너지지 않게\n되었습니다.",
+    "cover": [
+     243,
+     223,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     339,
+     614,
+     365
+    ],
+    "ko": "웃따라꾸루에서 온 돌",
+    "cover": [
+     116,
+     14,
+     32
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     190,
+     365,
+     614,
+     448
+    ],
+    "ko": "사리실에는 더없는 보배를 모실 만한 벽이 필요했습니다.\n승가는 웃따라와 수마나 두 아라한을 전설의 땅 웃따라꾸루로\n보내 흠 없는 금빛 돌 여섯 개를 가져오게 했습니다. 하나가\n팔십 완척인 이 돌들로 사리실의 바닥과 벽과 뚜껑을\n굳게 이루었습니다.",
+    "cover": [
+     116,
+     14,
+     32
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     104,
+     124,
+     258,
+     176
+    ],
+    "ko": "사리실의 중심:\n보석 나무",
+    "cover": [
+     240,
+     217,
+     174
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     181,
+     212,
+     282
+    ],
+    "ko": "사리실 한복판에\n왕은 보석으로만\n지은 눈부신\n보리수를\n심었습니다.",
+    "cover": [
+     240,
+     217,
+     174
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     110,
+     284,
+     310,
+     370
+    ],
+    "ko": "산호 받침 위의 굵은 은 줄기가\n보석 가지와 시든 황금 잎, 산호\n열매를 받쳤습니다. 그 위에는 진주\n방울 달린 황금 덮개가 걸렸습니다.",
+    "cover": [
+     240,
+     217,
+     174
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     646,
+     51,
+     718,
+     113
+    ],
+    "ko": "황금\n덮개와\n진주 방울",
+    "cover": [
+     241,
+     221,
+     181
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     646,
+     129,
+     716,
+     187
+    ],
+    "ko": "시든\n황금 잎",
+    "cover": [
+     238,
+     218,
+     182
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     643,
+     221,
+     706,
+     279
+    ],
+    "ko": "보석\n박힌\n가지",
+    "cover": [
+     240,
+     220,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     645,
+     302,
+     700,
+     334
+    ],
+    "ko": "은 줄기",
+    "cover": [
+     240,
+     222,
+     191
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     642,
+     337,
+     700,
+     390
+    ],
+    "ko": "산호\n뿌리와\n받침",
+    "cover": [
+     239,
+     218,
+     183
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     205,
+     180,
+     242,
+     207
+    ],
+    "ko": " ",
+    "cover": [
+     241,
+     219,
+     174
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     110,
+     280,
+     262,
+     294
+    ],
+    "ko": " ",
+    "cover": [
+     242,
+     219,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     703,
+     220,
+     714,
+     252
+    ],
+    "ko": " ",
+    "cover": [
+     236,
+     215,
+     178
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     330,
+     605,
+     362
+    ],
+    "ko": "황금 부처님상",
+    "cover": [
+     237,
+     216,
+     171
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     362,
+     605,
+     440
+    ],
+    "ko": "보석 나무 아래 동쪽을 향해 금덩이로 빚은 부처님상이\n앉아 계셨습니다. 하나하나가 걸작이었으니, 눈과 머리카락은\n짙은 사파이어로, 손바닥과 발바닥은 산호로,\n미간의 백호는 순은으로 만들었습니다.",
+    "cover": [
+     237,
+     216,
+     171
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     155,
+     306,
+     648,
+     346
+    ],
+    "ko": "온 세계가 모인 자리",
+    "cover": [
+     235,
+     213,
+     166
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     155,
+     346,
+     648,
+     442
+    ],
+    "ko": "왕은 사리실 안에 깨달음의 순간을 다시 꾸몄습니다.\n은 일산을 든 대범천과 삭까의 황금상이 늘 공경하며 서 있고,\n그 맞은편에는 힘센 마라가 패하는 순간의 모습으로, 사나운\n코끼리 기리메칼라를 타고 천 명의 군대와 함께\n황금으로 영원히 멈추어 있었습니다.",
+    "cover": [
+     235,
+     213,
+     166
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     258,
+     144,
+     549,
+     189
+    ],
+    "ko": "깨달은 삶의 벽화",
+    "cover": [
+     237,
+     214,
+     170
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     258,
+     189,
+     549,
+     229
+    ],
+    "ko": "안쪽 벽은 부처님의 길을\n담은 황금 연대기였습니다.",
+    "cover": [
+     237,
+     214,
+     170
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     258,
+     229,
+     549,
+     328
+    ],
+    "ko": "왕은 큰 일들을 모두 순금으로 나타내게\n했습니다. 놀라운 탄생과 일곱 걸음에서\n말을 타고 떠난 위대한 출가, 우유죽을\n받으심, 그리고 마침내 완전한 평화로\n고요히 드신 반열반까지.",
+    "cover": [
+     237,
+     214,
+     170
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     502,
+     301,
+     789,
+     334
+    ],
+    "ko": "전생의 메아리",
+    "cover": [
+     229,
+     176,
+     47
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     502,
+     334,
+     789,
+     438
+    ],
+    "ko": "마지막 생 너머로, 벽에는 오백오십\n전생 이야기가 가득했습니다. 특히 웻산따라\n자따까에 정성을 쏟아, 보살의 으뜸 보시\n바라밀을 보였으니, 큰 코끼리, 신두 말,\n수레, 아이들을 내어 주는 모습을\n숨 막히게 정교히 그렸습니다.",
+    "cover": [
+     229,
+     176,
+     47
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     274,
+     80,
+     530,
+     122
+    ],
+    "ko": "끝없는 빛",
+    "cover": [
+     233,
+     211,
+     166
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     274,
+     122,
+     530,
+     384
+    ],
+    "ko": "봉해진 사리실은 놀라움으로\n가득했습니다. 천녀들이 향기로운\n기름을 채운 커다란 황금 횃불을\n들어 안을 밝혔습니다.\n\n네 모퉁이에는 다이아몬드와 진주를\n박은 수정 아치가 있었습니다. 황금\n돌벽에는 번개 모양이 그려져, 세상\n사람의 생각으로는 헤아릴 수 없는\n끝없는 영광의 공간이 되었습니다.",
+    "cover": [
+     233,
+     211,
+     166
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     414,
+     107,
+     746,
+     167
+    ],
+    "ko": "바띠야 왕의 신심",
+    "cover": [
+     242,
+     225,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     414,
+     167,
+     746,
+     355
+    ],
+    "ko": "여러 대가 지난 뒤, 바띠야 왕은 봉해진\n탑 깊은 곳에서 아라한들이 독송하는\n소리를 들었습니다. 신심이 북받친 왕은\n땅에 엎드려, 감추어진 사리실을 볼 때까지\n먹지 않겠다고 맹세했습니다. 그 지극한\n신심에 감동한 삭까가 뚫을 수 없는 벽을\n열어, 왕이 안의 황금 보물들을 보게\n했습니다.",
+    "cover": [
+     242,
+     225,
+     184
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/SL-09-The Relic-Chamber-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     171,
+     19,
+     638,
+     66
+    ],
+    "ko": "탑을 이룬 세 가지 힘",
+    "cover": [
+     238,
+     216,
+     171
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     171,
+     66,
+     638,
+     110
+    ],
+    "ko": "마하시와 장로는 이 무너지지 않는 경이가\n세 가지 힘이 하나로 모여 이루어졌다고 설명했습니다.",
+    "cover": [
+     238,
+     216,
+     171
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     282,
+     258,
+     410
+    ],
+    "ko": "왕의 힘:\n왕의 막대한 재물과\n굳은 결심, 공정한\n품삯이라는 바른 명령.",
+    "cover": [
+     238,
+     214,
+     167
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     317,
+     282,
+     490,
+     410
+    ],
+    "ko": "천신의 힘:\n끝없는 재료와 하늘의\n설계도를 대어 준\n천신들의 신통력.",
+    "cover": [
+     239,
+     215,
+     171
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     546,
+     282,
+     722,
+     410
+    ],
+    "ko": "수행의 힘:\n기초를 다지고 전설의\n돌을 가져온\n아라한들의 신통.",
+    "cover": [
+     238,
+     215,
+     171
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
