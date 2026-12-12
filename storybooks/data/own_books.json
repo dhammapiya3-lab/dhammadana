@@ -72,6 +72,10 @@
    {
     "story": "016-Tipallatthamiga.htm",
     "label": "16 Tipallatthamiga Jātaka"
+   },
+   {
+    "story": "017-Maluta.htm",
+    "label": "17 Māluta Jātaka"
    }
   ],
   "stories": {
@@ -1505,6 +1509,68 @@
      },
      {
       "img": "images/016-Tipallatthamiga-39.jpg"
+     }
+    ]
+   },
+   "017-Maluta.htm": {
+    "file": "017-Maluta.htm",
+    "title": "17 Māluta Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/017-Maluta-01.jpg"
+     },
+     {
+      "img": "images/017-Maluta-02.jpg"
+     },
+     {
+      "img": "images/017-Maluta-03.jpg"
+     },
+     {
+      "img": "images/017-Maluta-04.jpg"
+     },
+     {
+      "img": "images/017-Maluta-05.jpg"
+     },
+     {
+      "img": "images/017-Maluta-06.jpg"
+     },
+     {
+      "img": "images/017-Maluta-07.jpg"
+     },
+     {
+      "img": "images/017-Maluta-08.jpg"
+     },
+     {
+      "img": "images/017-Maluta-09.jpg"
+     },
+     {
+      "img": "images/017-Maluta-10.jpg"
+     },
+     {
+      "img": "images/017-Maluta-11.jpg"
+     },
+     {
+      "img": "images/017-Maluta-12.jpg"
+     },
+     {
+      "img": "images/017-Maluta-13.jpg"
+     },
+     {
+      "img": "images/017-Maluta-14.jpg"
+     },
+     {
+      "img": "images/017-Maluta-15.jpg"
+     },
+     {
+      "img": "images/017-Maluta-16.jpg"
+     },
+     {
+      "img": "images/017-Maluta-17.jpg"
+     },
+     {
+      "img": "images/017-Maluta-18.jpg"
      }
     ]
    }
