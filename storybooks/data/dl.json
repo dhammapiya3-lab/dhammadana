@@ -1759,11 +1759,11 @@
 "zip": 12448545
 },
 "Thupavamsa": {
-"n": 156,
-"pdf": 219870439,
-"pdfs": 23915496,
-"stories": 12,
-"zip": 219568776
+"n": 171,
+"pdf": 241458531,
+"pdfs": 26303932,
+"stories": 13,
+"zip": 241151292
 },
 "Thupavamsa/IN-01-The-Aspiration": {
 "n": 13,
@@ -1824,6 +1824,11 @@
 "n": 15,
 "pdf": 22328592,
 "zip": 22066200
+},
+"Thupavamsa/SL-09-The-Relic-Chamber": {
+"n": 15,
+"pdf": 21842582,
+"zip": 21582615
 },
 "Vinaya-Stories": {
 "n": 706,
