@@ -4392,6 +4392,22 @@ function szApply(z) {
   document.documentElement.style.setProperty('--sz', z / 100);
   $$('.s-zoom [data-sz]').forEach(b => { const d = +b.dataset.sz; b.setAttribute('aria-disabled', d < 0 ? z <= SZ_STEPS[0] : z >= SZ_STEPS[SZ_STEPS.length - 1]); /* disabled 는 Tab 에서 빠지므로 aria-disabled */ const sp = b.querySelector('.s-zp'); if (sp) sp.textContent = ' (지금 ' + z + '%)';  /* 이름은 보이는 글 '작게'를 품게 aria-label 대신 숨은 글로 */ });
 }
+// 단순 화면 '빠알리어 공부' 줄 — 이 기기에서 고른 화면 색·글자 크기를 주소로 넘겨 그 사이트에서 다시 정하지 않게 (운영자 요청, 2026-12-13)
+// 고른 적 있는 것만 넘김(화면 모드 '자동'·글자 크기를 고른 적 없음은 넘기지 않음 — 그 사이트에서 따로 고른 값을 지키게).
+// 도서관 모드 → 그 사이트 화면 색: 기본 day → light(흰 바탕), 흑백 mono → mono, 밤 night → dark(검은 바탕), 고대비 contrast → hc.
+// &from=dd 를 보면 그 사이트 첫 화면 맨 위에 '▲ 위로, 한 단계 위: 법보시 도서관' 줄. 로그인은 사이트가 달라 넘기지 않음(그 사이트에서 같은 아이디로 한 번 로그인).
+function psHref(a) {  // a: 링크(href) 또는 키보드 목록 줄(data-href — sListbox 가 링크를 줄로 바꿈)
+  try {
+    const u = new URL(a.dataset.href || a.href); if (u.hostname !== 'palistudy.dhammadana.kr') return;
+    const th = { day: 'light', mono: 'mono', night: 'dark', contrast: 'hc' }[store.get('mode', 'auto')];
+    const z = +store.get('sfz', 0) || ({ 1: 115, 2: 130 }[+store.get('sitefs', 0)] || 0);
+    u.searchParams.set('from', 'dd');
+    if (th) u.searchParams.set('theme', th); else u.searchParams.delete('theme');
+    if (z) u.searchParams.set('zoom', z); else u.searchParams.delete('zoom');
+    if (a.dataset.href) a.dataset.href = u.href; else a.href = u.href;
+  } catch (e) {}
+}
+if (SIMPLE_UI) ['keydown', 'pointerdown', 'focusin', 'click'].forEach(t => document.addEventListener(t, () => $$('a[href^="https://palistudy.dhammadana.kr/"],[data-href^="https://palistudy.dhammadana.kr/"]').forEach(psHref), true));
 if (SIMPLE_UI) {
   document.addEventListener('click', e => {
     const b = e.target.closest('.s-zoom [data-sz]'); if (!b) return;
