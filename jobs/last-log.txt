@@ -1,14 +1,26 @@
 Thupavamsa SL-09-The-Relic-Chamber 15 장
+Way-Beyond 00-Introduction 38 장
+Way-Beyond 01-Ajita 10 장
 Way-Beyond 02-Tissa-Metteyya 11 장
+Way-Beyond 03-Punnaka 11 장
+Way-Beyond 04-Mettagu 10 장
+Way-Beyond 09-Todeyya 8 장
+Way-Beyond 15-Mogharaja 8 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 99 개 / 한글판 이야기 400 편
+R2 에 올림: 269 개 / 한글판 이야기 400 편
 새 그림책: 올린 그림 0 장
 공개 주소 확인: 200 1582338바이트
 이야기 Thupavamsa/SL-09-The-Relic-Chamber {'pdf': 21842582, 'zip': 21582615, 'n': 15}
 책 Thupavamsa {'pdf': 241458531, 'pdfs': 26303932, 'zip': 241151292, 'stories': 13, 'n': 171}
-이야기 Way-Beyond/02-Tissa-Metteyya {'pdf': 7768457, 'zip': 7503173, 'n': 11}
-책 Way-Beyond {'pdf': 152911281, 'pdfs': 12977271, 'zip': 152581249, 'stories': 19, 'n': 223}
-내려받기 파일: 4 묶음 새로 만듦
+이야기 Way-Beyond/00-Introduction {'pdf': 26980331, 'zip': 26714901, 'n': 38}
+이야기 Way-Beyond/01-Ajita {'pdf': 6398369, 'zip': 6137610, 'n': 10}
+이야기 Way-Beyond/02-Tissa-Metteyya {'pdf': 7768556, 'zip': 7503272, 'n': 11}
+이야기 Way-Beyond/03-Punnaka {'pdf': 7317108, 'zip': 7053863, 'n': 11}
+이야기 Way-Beyond/04-Mettagu {'pdf': 7240264, 'zip': 6978566, 'n': 10}
+이야기 Way-Beyond/09-Todeyya {'pdf': 5178245, 'zip': 4916974, 'n': 8}
+이야기 Way-Beyond/15-Mogharaja {'pdf': 6079875, 'zip': 5818602, 'n': 8}
+책 Way-Beyond {'pdf': 154794751, 'pdfs': 13032663, 'zip': 154464718, 'stories': 19, 'n': 223}
+내려받기 파일: 10 묶음 새로 만듦
 글로 보기: 400 이야기
 18-Verses-2
 08-Light-of-Asia
