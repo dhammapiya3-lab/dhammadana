@@ -1235,6 +1235,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     ...(audio.length ? [F('오디오북이 있는 책', '/simple/audio/', `${audio.length}권`)] : []),
     ...(brl.length ? [F('점자 파일이 있는 책', '/simple/braille/', `${brl.length}권`)] : []),
     F('법문 바로 듣기', '/simple/talks/', `선원 ${PLAYLISTS.length}곳`, '🎙'),
+    F('빠알리어 공부 (다른 사이트로 이동)', 'https://palistudy.dhammadana.kr/simple/?ui=simple', '빠알리 프라이머, 경전으로 배우기, 빠알리어 점자 배우기', '🌐', 'site', '사이트'),  // palistudy 단순 화면으로 (운영자 요청, 2026-12-13)
     F('소식', '/simple/news/', `글 ${NEWS.length}개`),
     F('로그인 · 회원가입', '/simple/account/', '다른 기기에서도 이어 읽기·듣기', '👤', 'acct', '회원'),  // 로그인했으면 app.js sAcctRow 가 '내 계정: 아이디'로 (운영자 요청, 2026-11-18 — 2026-11-19 맨 아래 소개 위로 내림, 위쪽 파란 줄에도 단추)
     F('법보시 도서관 소개', '/simple/about/', '도서관 소개·저작권 일러두기', 'ℹ️', 'about', '안내'),
