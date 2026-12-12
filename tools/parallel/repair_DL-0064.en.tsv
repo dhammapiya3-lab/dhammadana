@@ -1,0 +1,14 @@
+# DL-0064『거룩한 마음가짐』 ↔ 영어 원서 — 문장 짝 경계 바로잡기 (2026-12-13 내용 검수 1회차)
+# 16쪽 '이런 식으로 한 걸음 한 걸음…'은 앞 원서 문장('…then the higher jhānas')의 끝 — 공간 확장부터 새 짝
+cut	공간적인 확장의 경우에도	For spatial expansion
+# 21쪽 '이런 좋지 않은 마음은…들뜸이라는 장애'는 앞 원서 문장('…hindrance of restlessness')의 뒤쪽
+cut	우리의 일상생활과 상념이	Our everyday life
+# 48쪽 '세상이란, 중생들이…'부터가 원서 'A world where…' 문장, 49쪽 '이런 세상에서 평온함…'까지
+cut	세상이란, 중생들이	A world where that little
+cut	그러나 우리가 필요로 하는 평온은	But the kind of equanimity
+# 51쪽 '업(행동)은 … 모태kamma-yoni'는 원서 'Kamma is the womb…(kamma-yoni)' 문장
+cut	업(행동)은 현재	Kamma is the womb
+# 위 cut 뒤 혼자 남은 한국어 문장은 앞 문장 짝에 합침 (원서 한 문장을 한국어판이 둘로 나눔)
+join	이런 식으로 한 걸음 한 걸음
+join	이런 좋지 않은 마음은 비록
+join	이런 세상에서 평온함, 그것은

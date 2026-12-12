@@ -34,7 +34,16 @@
   ],
   "content_languages": [],
   "original_source": "Buddhist Publication Society  Kandy, Sri Lanka (1969 Bodhi Leaves No. B6)",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "The Four Sublime States — Contemplation on Love, Compassion, Sympathetic Joy, and Equanimity",
+      "by": "Nyanaponika Thera",
+      "edition": "An Inward Journey Book (IJ030/99) · Published by Inward Path, Penang, Malaysia · This edition 1999 (Copyright © 1999 Buddhist Publication Society) · First published by Buddhist Publication Society, Kandy (1958) as Wheel Publication No. 6 · BuddhaNet PDF 30쪽",
+      "url": "",
+      "note": "한국어판 원서 정보는 ‘1969, Wheel No. 6, Buddhist Publication Society’ — 이 PDF 는 Inward Path 재판(1999)이라 출판사 머리글(5쪽)과 ‘The Simile of the Saw’(30쪽, 출판사가 빈 쪽에 넣은 글)는 한국어판에 없음. PDF 쪽 = 인쇄 쪽."
+    }
+  ],
   "originals": [
     {
       "lang": "영어",

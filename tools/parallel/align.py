@@ -34,6 +34,7 @@ ap.add_argument('--en-semi', action='store_true', help="원서 문장을 쌍반�
 ap.add_argument('--en-drop', action='append', default=[], help='한국어판에 없는 원서 문장(정규식, 문장 첫머리부터)은 짝짓기에서 빼고 원서만 있는 줄로 둠 — 예 MN10 의 선반공 비유 (DL-0022)')
 ap.add_argument('--ko-join', action='store_true', help='쪽이 넘어가며 한국어 문장이 두 문단으로 갈라진 곳(앞 문단이 문장 끝 부호 없이 끝남)은 한 문장으로 짝지음 (DL-0022)')
 ap.add_argument('--ko-dots', action='store_true', help="한국어의 줄임표 '...'·'…' 뒤에서는 문장이 끝난 말(…다·…요·…까 등) 뒤가 아니면 나누지 않음 — 되풀이를 줄임표로 줄인 번역 (DL-0022)")
+ap.add_argument('--ko-nl', action='store_true', help="한국어 문단 안 줄 바꿈에서는 앞 줄이 문장 끝 부호(. ? ! … 따옴표·괄호·** 뒤도)로 끝날 때만 문장을 나눔 — 원서 산문을 한국어판이 시처럼 줄마다 끊어 옮긴 책 (DL-0064 자애·연민·더불어 기뻐함)")
 ap.add_argument('--band', type=int, default=40, help='2단계 짝짓기 띠 너비(문장 수)')
 ap.add_argument('--seg', action='append', default=[], help='짝짓기를 넘지 않을 경계: "한국어 열쇠=원서 번호 또는 @글 첫머리" — 여러 권을 묶은 책에서 권마다 따로 짝지음 (DL-0001)')
 ap.add_argument('--ko-skip', action='append', default=[], help="원서에 없는 한국어 부분을 짝짓기에서 뺌: '시작 정규식|끝 정규식' (끝 문단은 남김, 끝을 비우면 책 끝까지) — 예 DL-0012 부록 2~역자 후기")
@@ -156,6 +157,7 @@ def __sents(t, lang):
     for m in SPL.finditer(t):
         b = m.start() if t[m.start()] == '\n' else m.end()
         seg = t[a:b].strip()
+        if lang == 'ko' and A.ko_nl and m.group(0) == '\n' and not re.search(r'[.?!。…][”’"\')\]]*(?:\[\^[^\]]+\])*(?:\*\*|°°)?\s*$', t[a:m.start()]): continue
         if A.my_comma and t[m.start() - 1:m.start()] == '၊' and (lang == 'ko' or not MYEND.search(t[a:m.start()])): continue
         if m.group(0) != '\n' and re.fullmatch(r'(## |%% )?(\*\*|°°)?[0-9IVXⅠ-Ⅻ]+\.', seg): continue
         if lang == 'ko' and A.ko_dots and m.group(0) != '\n':
