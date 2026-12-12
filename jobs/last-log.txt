@@ -4,17 +4,20 @@ Your branch is up to date with 'origin/storybooks-qa'.
 
 nothing to commit, working tree clean
 R2 에 올림: 47 개 / 한글판 이야기 401 편
+새 그림책 올림: New-Jataka/016-Tipallatthamiga-en 39 장
+새 그림책 올림: New-Jataka/016-Tipallatthamiga 39 장
 새 그림책 올림: New-Jataka/017-Maluta-en 18 장
 새 그림책 올림: New-Jataka/017-Maluta 18 장
-새 그림책: 올린 그림 36 장
+새 그림책: 올린 그림 114 장
 공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/016-Tipallatthamiga {'pdf': 30912304, 'zip': 30722949, 'n': 39}
 이야기 New-Jataka/017-Maluta {'pdf': 14781806, 'zip': 14606601, 'n': 18}
-책 New-Jataka {'pdf': 380060742, 'pdfs': 66469533, 'zip': 379777650, 'stories': 17, 'n': 460}
+책 New-Jataka {'pdf': 380036724, 'pdfs': 66465906, 'zip': 379753633, 'stories': 17, 'n': 460}
+이야기 New-Jataka/016-Tipallatthamiga-en {'pdf': 30885321, 'zip': 30681028, 'n': 39}
 이야기 New-Jataka/017-Maluta-en {'pdf': 14753452, 'zip': 14558617, 'n': 18}
-책 New-Jataka-en {'pdf': 380334268, 'pdfs': 67054945, 'zip': 380015882, 'stories': 17, 'n': 460}
-내려받기 파일: 4 묶음 새로 만듦
+책 New-Jataka-en {'pdf': 380309817, 'pdfs': 67051330, 'zip': 379991431, 'stories': 17, 'n': 460}
+내려받기 파일: 6 묶음 새로 만듦
 글로 보기: 403 이야기
-Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="lR1pSqi'
 18-Verses-2
 Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="F9cdR4E'
 08-Light-of-Asia
