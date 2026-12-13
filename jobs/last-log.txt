@@ -4,14 +4,14 @@ Your branch is up to date with 'origin/storybooks-qa'.
 
 nothing to commit, working tree clean
 R2 에 올림: 47 개 / 한글판 이야기 407 편
-새 그림책 올림: New-Jataka/018-Matakabhatta-en 28 장
-새 그림책 올림: New-Jataka/018-Matakabhatta 28 장
-새 그림책: 올린 그림 56 장
+새 그림책 올림: New-Jataka/011-Lakkhana-en 20 장
+새 그림책 올림: New-Jataka/011-Lakkhana 20 장
+새 그림책: 올린 그림 40 장
 공개 주소 확인: 404 27150바이트
-이야기 New-Jataka/018-Matakabhatta {'pdf': 22419053, 'zip': 22237838, 'n': 28}
-책 New-Jataka {'pdf': 402285305, 'pdfs': 70446612, 'zip': 401994027, 'stories': 18, 'n': 488}
-이야기 New-Jataka/018-Matakabhatta-en {'pdf': 22375331, 'zip': 22176225, 'n': 28}
-책 New-Jataka-en {'pdf': 402496875, 'pdfs': 71052338, 'zip': 402169743, 'stories': 18, 'n': 488}
+이야기 New-Jataka/011-Lakkhana {'pdf': 17541380, 'zip': 17363478, 'n': 20}
+책 New-Jataka {'pdf': 402090931, 'pdfs': 70447050, 'zip': 401799655, 'stories': 18, 'n': 488}
+이야기 New-Jataka/011-Lakkhana-en {'pdf': 17591561, 'zip': 17396854, 'n': 20}
+책 New-Jataka-en {'pdf': 402303240, 'pdfs': 71052824, 'zip': 401976109, 'stories': 18, 'n': 488}
 내려받기 파일: 4 묶음 새로 만듦
 글로 보기: 407 이야기
 18-Verses-2
