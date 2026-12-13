@@ -1,18 +1,31 @@
+Light-of-Asia 01-Light-of-Asia 15 장
+Light-of-Asia 02-Light-of-Asia 15 장
+Light-of-Asia 03-Light-of-Asia 14 장
+Light-of-Asia 04-Light-of-Asia 14 장
+Light-of-Asia 05-Light-of-Asia 15 장
+Light-of-Asia 06-Light-of-Asia 15 장
+Light-of-Asia 07-Light-of-Asia 15 장
+Light-of-Asia 08-Light-of-Asia 15 장
 자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 407 편
+R2 에 올림: 283 개 / 한글판 이야기 407 편
 새 그림책 올림: New-Jataka/019-Ayacitabhatta-en 23 장
 새 그림책 올림: New-Jataka/019-Ayacitabhatta 23 장
 새 그림책: 올린 그림 46 장
-공개 주소 확인: 404 27150바이트
+공개 주소 확인: 200 525436바이트
+이야기 Light-of-Asia/01-Light-of-Asia {'pdf': 9500211, 'zip': 9239181, 'n': 15}
+이야기 Light-of-Asia/02-Light-of-Asia {'pdf': 9072537, 'zip': 8810112, 'n': 15}
+이야기 Light-of-Asia/03-Light-of-Asia {'pdf': 8891518, 'zip': 8629451, 'n': 14}
+이야기 Light-of-Asia/04-Light-of-Asia {'pdf': 7370694, 'zip': 7108902, 'n': 14}
+이야기 Light-of-Asia/05-Light-of-Asia {'pdf': 8246068, 'zip': 7983796, 'n': 15}
+이야기 Light-of-Asia/06-Light-of-Asia {'pdf': 15106985, 'zip': 14844433, 'n': 15}
+이야기 Light-of-Asia/07-Light-of-Asia {'pdf': 15046208, 'zip': 14784177, 'n': 15}
+이야기 Light-of-Asia/08-Light-of-Asia {'pdf': 13542313, 'zip': 13279594, 'n': 15}
+책 Light-of-Asia {'pdf': 84974256, 'pdfs': 10985757, 'zip': 84675761, 'stories': 8, 'n': 118}
 이야기 New-Jataka/019-Ayacitabhatta {'pdf': 19264819, 'zip': 19084509, 'n': 23}
 책 New-Jataka {'pdf': 421184107, 'pdfs': 73858290, 'zip': 420886245, 'stories': 19, 'n': 511}
 이야기 New-Jataka/019-Ayacitabhatta-en {'pdf': 19264149, 'zip': 19066048, 'n': 23}
 책 New-Jataka-en {'pdf': 421378039, 'pdfs': 74477997, 'zip': 421044231, 'stories': 19, 'n': 511}
-내려받기 파일: 4 묶음 새로 만듦
+내려받기 파일: 13 묶음 새로 만듦
 글로 보기: 409 이야기
 18-Verses-2
 08-Light-of-Asia
