@@ -33,7 +33,9 @@
   "originals": [],
   "braille": [],
   "series": "",
-  "main": [],
+  "main": [
+    "부처님의 생애"
+  ],
   "topics": [
     "업과 윤회",
     "삼보 공덕",
@@ -62,10 +64,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0071/DL-0071_초판.pdf"
+        "url": "pdf/DL-0071/DL-0071_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
