@@ -180,7 +180,7 @@ for href in spine:
                 if href == 'Text/Section0012.xhtml':
                     add(':: ' + '\n'.join(lines), href)        # 회향 — 인쇄본처럼 가운데
                 elif pali or lab:
-                    add('\n'.join(lines), href, lab=lab)       # 빠알리 원문·해석·대역 — 인쇄본처럼 들여 쓰지 않음
+                    add('\n'.join(lines), href, lab=lab, pal=not lab)       # 빠알리 원문·해석·대역 — 인쇄본처럼 들여 쓰지 않음
                 else:
                     add('++ ' + '\n'.join(lines), href)        # 한국어 게송 — 들여쓰기
             continue
@@ -318,9 +318,9 @@ for k, u in enumerate(units):
     if not cuts: items.append(('u', u)); continue
     pre = (PRE.match(t) or [''])[0]; s0 = 0
     for j, lab in cuts:
-        items.append(('u', dict(u, t=t[s0:j].rstrip()) if s0 == 0 else dict(u, t=pre + t[s0:j].strip(), ch=None, sub=None, newfile=False)))
+        items.append(('u', dict(u, t=t[s0:j].rstrip()) if s0 == 0 else dict(u, t=pre + t[s0:j].strip(), ch=None, sub=None, newfile=False, cont=True)))
         items.append(('page', lab)); s0 = j
-    items.append(('u', dict(u, t=pre + t[s0:].strip(), ch=None, sub=None, newfile=False)))
+    items.append(('u', dict(u, t=pre + t[s0:].strip(), ch=None, sub=None, newfile=False, cont=True)))
 items = [('page', v) if kind == 'pend' else (kind, v) for kind, v in items]
 
 # ── 4) 쪽 만들기 ──
@@ -371,7 +371,10 @@ imgs = []
 for src, name, cap in IMAGES:
     Image.open(BytesIO(z.read('OEBPS/Images/' + src))).convert('RGB').save('public' + name, quality=88)
     imgs.append({'image': name, 'caption': cap})
-outj = {'book': bk, 'edition': ED, 'pli_small': True, 'q_gap': True, 'toc': toc, 'images': imgs, 'body': body}
+# 쪽을 넘어간 빠알리·해석·대역 조각 — 화면에서 묶음 간격을 한 묶음으로 (q_cont, 운영자 요청 2026-12-13)
+qcont = {f'{i}:{k}': ('L' if u.get('lab') else 'P') for i, (_, us, _, _) in enumerate(pages, 1) for k, u in enumerate(us)
+         if u.get('cont') and (u.get('lab') or u.get('pal'))}
+outj = {'book': bk, 'edition': ED, 'pli_small': True, 'q_gap': True, 'q_cont': qcont, 'toc': toc, 'images': imgs, 'body': body}
 with open(f'content/texts/{bk}.json', 'w') as f:
     json.dump(outj, f, ensure_ascii=False, indent=2); f.write('\n')
 print(len(pages), '쪽', len(FN), '각주', len([t for t in toc if not t['sub']]), '장', sum(t['sub'] for t in toc), '소제목')

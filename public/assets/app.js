@@ -528,16 +528,20 @@ function hl(text, terms) {
 }
 // 찾은 말을 이미 그린 글(원서 칸·문장마다 줄)에도 표시 — 글자마다 norm 해서(ā=a) 한 글 조각 안에서 찾음 (운영자 요청, 2026-12-05)
 // 텍스트 JSON q_gap: 빠알리 원문 + '해석'·'대역' 묶음을 위·아래 간격으로 본문과 구분 — 『어려운 것 네 가지』 (운영자 요청, 2026-12-13)
-function qGap(root) {
+function qGap(root, cont) {
   if (!root) return;
-  const isLab = e => e && e.tagName === 'P' && e.firstElementChild && e.firstElementChild.tagName === 'STRONG' && /^(해석|대역)$/.test(e.firstElementChild.textContent.trim()) && e.firstElementChild.nextSibling && e.firstElementChild.nextSibling.nodeName === 'BR' && !e.firstChild.nodeValue;
-  const isPali = e => e && e.tagName === 'P' && !isLab(e) && !/[가-힣]/.test(e.textContent.replace(/[❶-❿①-⑳]/g, '')) && /[A-Za-zā-ž]/.test(e.textContent);
-  $$('p', root).forEach(e => {
-    if (!isLab(e)) return;
+  cont = cont || {};
+  const isLab = e => e.firstElementChild && e.firstElementChild.tagName === 'STRONG' && /^(해석|대역)$/.test(e.firstElementChild.textContent.trim()) && e.firstElementChild.nextSibling && e.firstElementChild.nextSibling.nodeName === 'BR' && !e.firstChild.nodeValue;
+  const isPali = e => !/[가-힣]/.test(e.textContent.replace(/[❶-❿①-⑳]/g, '')) && /[A-Za-zā-ž]/.test(e.textContent);
+  // 쪽 표시·각주는 건너뛰고 문단만 차례로 — 쪽을 넘어간 조각(q_cont)도 같은 묶음으로
+  const ps = $$('p', root).filter(e => !e.classList.contains('fn'));
+  const kind = e => { const c = cont[e.dataset.pg + ':' + e.dataset.s]; return c || (isLab(e) ? 'L' : isPali(e) ? 'P' : ''); };
+  const ks = ps.map(kind);
+  ps.forEach((e, i) => {
+    if (ks[i] !== 'L') return;
     e.classList.add('q-lab');
-    let prev = e.previousElementSibling;
-    if (!isLab(prev)) { let top = e; while (isPali(prev)) { top = prev; prev = prev.previousElementSibling; } top.classList.add('q-top'); }
-    if (!isLab(e.nextElementSibling)) e.classList.add('q-bot');
+    if (ks[i - 1] !== 'L') { let t = i; while (ks[t - 1] === 'P') t--; ps[t].classList.add('q-top'); }
+    if (ks[i + 1] !== 'L') e.classList.add('q-bot');
   });
 }
 function hlDom(root, terms) {
@@ -823,7 +827,7 @@ async function initReaderPage() {
      // say: 그림·표를 소리로 읽을 글 (그림 주소 → 글, 운영자 요청 2026-11-10)
    
     i: Math.min(Math.max(want || (last > 1 ? last : 0) || firstContent(pages, man.toc || []), 1), pages.length) - 1,
-    view: 'text', zoom: store.get('rzoom', 1), fs: store.get('rfs', 1), bold: store.get('rbold', false), lh: store.get('rlh', 1.9), font: RFONTS.some(f => f[0] === store.get('rfont', 'serif')) ? store.get('rfont', 'serif') : 'serif', mw: store.get('rmw', 36), spread: store.get('rspread2-' + id, !!man.spread), centerHeads: !!man.center_heads, spkSmall: !!man.spk_small, pliSmall: !!man.pli_small, qGap: !!man.q_gap,  // 텍스트 JSON pli_small: °°빠알리 풀이°° 를 인쇄본처럼 작은 바로 선 글씨로 — 『통나무 비유경』 (운영자 요청, 2026-12-13) // 텍스트 JSON spk_small: §§말하는 이§§ 를 인쇄본처럼 작은 보통 글씨로 — 『쉐우민의 스승들』 (운영자 요청, 2026-11-28) // 텍스트 JSON center_heads: 본문 소제목(## )을 가운데로 — 『불자수첩』 (운영자 요청, 2026-11-16)
+    view: 'text', zoom: store.get('rzoom', 1), fs: store.get('rfs', 1), bold: store.get('rbold', false), lh: store.get('rlh', 1.9), font: RFONTS.some(f => f[0] === store.get('rfont', 'serif')) ? store.get('rfont', 'serif') : 'serif', mw: store.get('rmw', 36), spread: store.get('rspread2-' + id, !!man.spread), centerHeads: !!man.center_heads, spkSmall: !!man.spk_small, pliSmall: !!man.pli_small, qGap: !!man.q_gap, qCont: man.q_cont || null,  // 텍스트 JSON pli_small: °°빠알리 풀이°° 를 인쇄본처럼 작은 바로 선 글씨로 — 『통나무 비유경』 (운영자 요청, 2026-12-13) // 텍스트 JSON spk_small: §§말하는 이§§ 를 인쇄본처럼 작은 보통 글씨로 — 『쉐우민의 스승들』 (운영자 요청, 2026-11-28) // 텍스트 JSON center_heads: 본문 소제목(## )을 가운데로 — 『불자수첩』 (운영자 요청, 2026-11-16)
      // 책마다 따로 — 『테라와다 불교의범』처럼 spread 가 있는 책은 처음부터 양쪽으로, 다른 책은 한쪽씩 (운영자 요청, 2026-11-14)
    
     hl: hlp ? hlp.split('|').filter(Boolean) : [], speaking: false,
@@ -1315,7 +1319,7 @@ function renderReader() {
   el._fkey = null;
   if (fkey) { const f = $(fkey, el); if (f && f.offsetParent !== null) f.focus({ preventScroll: true }); else el._fkey = fkey; }  // 닫힌 창 안의 단추면 창을 다시 연 뒤(reopen)에 커서를 되돌림
   sprBar(); spreadWas = spreadOn();  // 화면을 돌리면 처음 한 번부터 바로 다시 그리게
-  if (R.qGap && R.view === 'text') qGap($('#rBody .reflow'));
+  if (R.qGap && R.view === 'text') qGap($('#rBody .reflow'), R.qCont);
   parApply();
   if (R.hl.length && R.view === 'text') hlDom($('#rBody .reflow'), R.hl);   // 차례·표·제목 등 본문 문단 밖에서도 찾은 말 표시 (2026-12-05)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
@@ -3991,7 +3995,7 @@ async function initSimpleRead() {
   const id = root.dataset.book, title = root.dataset.title;
   let man; try { man = await manifest(root.dataset.manifest); } catch (e) { root.innerHTML = '<p>읽기 자료를 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</p>'; return; }
   const pages = man.pages.map((p, i) => ({ n: i + 1, label: p.label || '', img: '', big: '', text: p.text || '' }));
-  SR.r = { id, title, by: root.dataset.by, pages, toc: man.toc || [], say: man.say || {}, ph: man.ph || null, tdl: man.table_dl || {}, fnSite: man.fn_site || {}, pSite: man.p_site || [], spreadOk: false, spread: false, ly: null, i: 0, view: 'text', zoom: 1, fs: 1, bold: false, lh: 1.9, font: 'serif', mw: 40, centerHeads: !!man.center_heads, spkSmall: !!man.spk_small, pliSmall: !!man.pli_small, qGap: !!man.q_gap, hl: [], speaking: false, par: [], parMode: 'off', parD: null, parEd: [], ix: man.index || null, ixPart: 0, ixQ: '', simple: true };
+  SR.r = { id, title, by: root.dataset.by, pages, toc: man.toc || [], say: man.say || {}, ph: man.ph || null, tdl: man.table_dl || {}, fnSite: man.fn_site || {}, pSite: man.p_site || [], spreadOk: false, spread: false, ly: null, i: 0, view: 'text', zoom: 1, fs: 1, bold: false, lh: 1.9, font: 'serif', mw: 40, centerHeads: !!man.center_heads, spkSmall: !!man.spk_small, pliSmall: !!man.pli_small, qGap: !!man.q_gap, qCont: man.q_cont || null, hl: [], speaking: false, par: [], parMode: 'off', parD: null, parEd: [], ix: man.index || null, ixPart: 0, ixQ: '', simple: true };
   SR.id = id; SR.title = title; SR.cs = withR(() => chapters());
   if (!SR.scrollHook) { SR.scrollHook = 1; let tt = 0; addEventListener('scroll', () => { if (SR.speaking || scrollY <= 40 || !$('#sRead .s-text')) return; clearTimeout(tt); tt = setTimeout(() => { const head = (STALK.el && STALK.el.isConnected ? STALK.el.getBoundingClientRect().bottom : sBarH()) + 4; const el = $$('.s-text [data-pg][data-s]').find(x => x.getBoundingClientRect().bottom > head); if (el) SR.anchor = +el.dataset.pg; }, 250); }, { passive: true }); }  // 마지막으로 보던 쪽
   const q = new URLSearchParams(location.search), c = +q.get('c') || 0, listen = q.has('listen'), audio = q.has('audio') && root.dataset.audio;
@@ -4031,7 +4035,7 @@ function srChapter(ci, page, push, then) {
   const html = full.replace(/<div class="ch-head">[\s\S]*?<\/div>/, '').replace(/<nav class="ch-nav"[\s\S]*?<\/nav>/, '');
   const nav = where => `<nav class="s-chnav" aria-label="장 이동 (${where})"><a href="./" class="s-btn"><span aria-hidden="true">▤</span> 장 목록</a>${ci > 0 ? `<a class="s-btn" href="?c=${ci}" data-c="${ci - 1}"><span aria-hidden="true">◀</span> 앞 장: ${esc(srName(cs[ci - 1], ci - 1))}</a>` : ''}${ci < cs.length - 1 ? `<a class="s-btn" href="?c=${ci + 2}" data-c="${ci + 1}">다음 장: ${esc(srName(cs[ci + 1], ci + 1))} <span aria-hidden="true">▶</span></a>` : '<span class="s-sub">책의 끝입니다.</span>'}${where === '위' ? `<button type="button" class="s-btn" id="sSpeak" aria-keyshortcuts="Alt+Shift+P">${SR.speaking ? '<span aria-hidden="true">■</span> 듣기 멈춤' : '<span aria-hidden="true">▶</span> TTS 듣기'}</button><button type="button" class="s-btn" id="sTtsBtn" aria-keyshortcuts="Alt+Shift+S" aria-expanded="false" aria-controls="sTts">듣기 설정</button><button type="button" class="s-btn s-sent" id="sPrevS" aria-label="앞 문장 듣기"${SR.speaking ? '' : ' hidden'}>◀ 앞 문장</button><button type="button" class="s-btn s-sent" id="sNextS" aria-label="다음 문장 듣기"${SR.speaking ? '' : ' hidden'}>다음 문장 ▶</button><button type="button" class="s-btn" id="sBmBtn" aria-keyshortcuts="Alt+Shift+B" aria-label="지금 쪽에 책갈피 넣기·빼기">🔖 책갈피</button><button type="button" class="s-btn" id="sWhereBtn" aria-keyshortcuts="Alt+Shift+K" aria-label="지금 위치 알리기">📍 지금 위치</button><button type="button" class="s-btn" id="sGoPg" aria-expanded="false" aria-controls="sPgForm"><span aria-hidden="true">📄</span> 쪽으로 가기</button>` : ''}</nav>`;
   root.innerHTML = nav('위') + `<form id="sPgForm" class="s-pgform" hidden><label for="sPgIn">몇 쪽으로 갈까요? (책에 인쇄된 쪽 번호)</label> <input id="sPgIn" type="text" inputmode="numeric" autocomplete="off" size="6"> <button type="submit" class="s-btn">가기</button> <button type="button" class="s-btn" id="sPgX">닫기</button></form><section id="sTts" class="s-tts" hidden aria-labelledby="sTtsH"></section><div class="s-text">${html}</div>` + nav('아래');
-  if (SR.r.qGap) qGap($('.s-text', root) || root);
+  if (SR.r.qGap) qGap($('.s-text', root) || root, SR.r.qCont);
   $$('.s-text [aria-level]', root).forEach(h => h.setAttribute('aria-level', Math.max(2, +h.getAttribute('aria-level') - 2)));  // 단순 화면은 장 제목이 h1 이라 소제목 단계를 맞춤
   $$('.s-chnav a[data-c]', root).forEach(a => a.onclick = e => { e.preventDefault(); const go = +a.dataset.c, was = SR.speaking; srStop(); srChapter(go, 0, true); if (was) srSpeak(); });
   $('#sSpeak').onclick = () => SR.speaking ? srStop() : srSpeak();

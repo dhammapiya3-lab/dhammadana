@@ -244,9 +244,9 @@ for k, u in enumerate(units):
         items.append(('u', u)); continue
     pre = (PRE.match(t) or [''])[0]; s0 = 0
     for j, lab in cuts:
-        items.append(('u', dict(u, t=t[s0:j].rstrip()) if s0 == 0 else dict(u, t=pre + t[s0:j].strip(), ch=None, sub=None)))
+        items.append(('u', dict(u, t=t[s0:j].rstrip()) if s0 == 0 else dict(u, t=pre + t[s0:j].strip(), ch=None, sub=None, cont=qkind(t))))
         items.append(('page', lab)); s0 = j
-    items.append(('u', dict(u, t=pre + t[s0:].strip(), ch=None, sub=None)))
+    items.append(('u', dict(u, t=pre + t[s0:].strip(), ch=None, sub=None, cont=qkind(t))))
 
 # 'pend' — 쪽이 문단 끝 다음에서 바뀜 → 다음 문단 앞으로
 fix = []
@@ -257,6 +257,12 @@ items = fix
 for k in range(len(items) - 1):
     if items[k][0] == 'u' and items[k][1]['t'] == '**대역**' and items[k + 1][0] == 'page':
         items[k], items[k + 1] = items[k + 1], items[k]
+
+# 쪽을 넘어간 조각이 빠알리 원문(P)·해석/대역(L) 묶음의 일부인지 — 화면 묶음 간격 q_cont (운영자 요청 2026-12-13)
+def qkind(t):
+    if re.match(r'\*\*(해석|대역)\*\*\n', t): return 'L'
+    if not re.search(r'[가-힣]', re.sub(r'[❶-❿①-⑳]', '', t)) and re.search(r'[A-Za-zā-ž]', t): return 'P'
+    return ''
 
 # ── 4) 쪽 만들기: 장이 바뀌면 늘 새 쪽(같은 쪽 이름을 한 번 더) ──
 pages = []   # [쪽 이름 or '', [문단]]
@@ -305,7 +311,8 @@ for pg in pages:
 assert sorted(used, key=int) == sorted(FN, key=int) and len(used) == len(set(used)), (used, sorted(FN))
 
 body = ''.join((f'=== {lab}쪽 ===\n' if lab else '=== ===\n') + '\n\n'.join([u['t'] for u in us] + fns) + '\n\n' for lab, us, _, fns in pages).rstrip() + '\n'
-out = {'book': bk, 'edition': ED, 'pli_small': True, 'q_gap': True, 'toc': toc, 'images': [], 'body': body}
+qcont = {f'{i}:{k}': u['cont'] for i, (_, us, _, _) in enumerate(pages, 1) for k, u in enumerate(us) if u.get('cont')}
+out = {'book': bk, 'edition': ED, 'pli_small': True, 'q_gap': True, 'q_cont': qcont, 'toc': toc, 'images': [], 'body': body}
 with open(f'content/texts/{bk}.json', 'w') as f:
     json.dump(out, f, ensure_ascii=False, indent=2); f.write('\n')
 print(len(pages), '쪽', len(FN), '각주', len([t for t in toc if not t['sub']]), '장')
