@@ -1,0 +1,47 @@
+import json,re
+src=open('/home/claude/jataka_new/012-nigrodhamiga/make.py').read()
+exec(src.split('cast={')[0])   # STY, header 그대로
+cast={
+"BUDDHA":"the Buddha (a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"MONKS":"monks (shaved bare heads, clean-shaven, Indian faces with brown South Asian skin, NOT East Asian, the SAME ORANGE Theravada robes, right shoulder bare, no forehead marks; EACH MONK CARRIES AT MOST ONE ALMS BOWL)",
+"NOVICES":"novice monks (boys about 10-14 years old, shaved bare heads, brown Indian skin, NOT East Asian, the SAME ORANGE robes, right shoulder bare, no forehead marks)",
+"KING":"the monkey king, the Bodhisatta (a BIG monkey as large as a young deer, much bigger than the others, sleek GOLDEN-BROWN fur, a pale cream chest, a calm, wise, kind face with gentle dark eyes, a long tail; a real animal, NO clothes, NO crown, ABSOLUTELY NO halo)",
+"MONKEYS":"his troop of monkeys (very many ordinary GREY-BROWN monkeys of all ages, mothers with babies; real animals, NO clothes)",
+"OGRE":"the water ogre (a huge, hideous but NOT gory demon of the lake: a swollen DARK-BLUE belly, a chalk-WHITE face with bulging eyes and a wide grim mouth, bright RED hands and feet with long claws, wet tangled black hair, water streaming off him; NO blood, NO weapons)",
+}
+POND="a deep, still forest lotus pond surrounded by thick clumps of tall green reeds (naḷa) and screw-pine (ketaka) bushes"
+S=[
+(["BUDDHA","MONKS"],"Touring the Kosala country, the BUDDHA walks at the head of a long line of MONKS along a country road and arrives at the village of Nalakapana: thatched houses, palms and fields. Wide diagonal view, morning light."),
+(["BUDDHA","MONKS"],"COMPLETELY DIFFERENT COMPOSITION: the BUDDHA and MONKS stay in a grove of screw-pine (ketaka) bushes beside the Nalakapana lotus pond: simple leaf-thatched shelters, monks sweeping and setting out mats; the wide pond with tall green reeds beyond. High view over the grove."),
+(["MONKS","NOVICES"],"MONKS have bathed in the lotus pond and stand on the bank wringing out their robes; on the bank the NOVICES cut long stems of the tall green reeds with small knives to make needle-cases, carrying bundles of them. Low view from the reeds at the water's edge."),
+(["MONKS","NOVICES"],"Close view: a MONK holds a cut reed stem up to his eye and looks through it like a tube — he sees clear daylight through the whole length; the NOVICES split other reeds and show that they are HOLLOW from root to tip with NO joints or knots inside; puzzled faces."),
+(["BUDDHA","MONKS"],"The MONKS kneel before the seated BUDDHA in the screw-pine grove with joined palms, one of them holding out a hollow reed stem, asking, 'Venerable sir, these reeds are hollow from root to tip — what is this?' Seen from behind the kneeling monks toward the Buddha."),
+(["BUDDHA","MONKS"],"COMPLETELY DIFFERENT COMPOSITION: close three-quarter view of the BUDDHA, one hand gently raised as he begins to tell a story of the past, saying 'Monks, this was my resolution long ago'; the MONKS in front listen intently. The crown of the BUDDHA's head is a smooth ROUNDED dome of tight black curls with NOTHING on top of it."),
+(["OGRE"],"Long ago this place was a wild, dense forest. In "+POND+" lived the OGRE: we see him as a dark shape lurking deep under the dark water, only his white face and bulging eyes half-visible below the surface among the lotus leaves, waiting. Eerie, quiet, low view at the water line. NO victims shown."),
+(["KING","MONKEYS"],"In that forest lived the KING with his huge troop of MONKEYS: he sits on a broad tree branch while countless MONKEYS fill the surrounding trees and the forest floor, as far as the eye can see. Grand wide view from below looking up into the canopy."),
+(["KING","MONKEYS"],"COMPLETELY DIFFERENT COMPOSITION: the KING, sitting on a rock, gives advice to the MONKEYS gathered around him; he points with one hand toward a strange tree with odd fruits and toward a dark pond in the distance, warning them, 'Ask me before you eat fruit you have never eaten or drink water you have never drunk.' The monkeys listen attentively. Seen from behind the listening monkeys."),
+(["MONKEYS"],"One day the MONKEYS travel to a part of the forest they have never been to; they roam a long time under the hot sun, tired and thirsty, tongues out, looking for water. Wide diagonal view through the trees, hot hazy light."),
+(["MONKEYS"],"The MONKEYS come upon "+POND+"; they do NOT drink, but sit down in rows on the bank, looking back along the path, waiting for their king. Seen from across the pond over the water."),
+(["KING","MONKEYS"],"The KING arrives and asks, 'Why do you not drink, my dears?' The MONKEYS answer, 'We are waiting for you.' The king nods approvingly. Close group view at monkey eye level on the bank."),
+(["KING"],"COMPLETELY DIFFERENT COMPOSITION: the KING walks slowly all around the edge of the pond, bending low to study the muddy bank: MANY footprints of animals and birds lead DOWN into the water, but NOT ONE footprint comes back out. Close view of the footprints in the mud in the foreground, the king's attentive face behind."),
+(["KING","MONKEYS"],"The KING, with a grave face, turns to the MONKEYS and says, 'You did well not to drink, my dears — this pond belongs to a non-human being.' The monkeys draw back from the water, frightened. Seen from the water side looking at the bank."),
+(["OGRE","KING","MONKEYS"],"Suddenly the OGRE rises out of the middle of the pond, splitting the water in two, towering and hideous, and calls, 'Why are you sitting there? Come down and drink!' The MONKEYS cling together in fright; the KING stands calm at the front. Dramatic low view from behind the monkeys."),
+(["KING","OGRE"],"COMPLETELY DIFFERENT COMPOSITION: the KING stands boldly on a rock at the water's edge, questioning the OGRE, who leans forward in the water with a greedy grin, boasting, 'Whatever comes down into my pond, even a little bird, I never let go. I will eat you all!' Side view across the water, the two facing each other."),
+(["KING","OGRE"],"Close view over the OGRE's shoulder: the KING, calm and clever, holds up one long green reed stem and says, 'We will drink, yet never fall into your power: each of us will drink through a reed, as one sips through a lotus stalk.' The ogre's white face in the foreground looks puzzled."),
+(["KING"],"COMPLETELY DIFFERENT COMPOSITION: on the bank among the tall reeds the KING sits holding a long reed stem to his lips, eyes closed in deep concentration, making an act of truth, and BLOWS into it; a gentle breath of air passes right through the whole reed. Close quiet view, soft light through the reeds."),
+(["KING","MONKEYS"],"The MONKEYS bring the KING one reed after another; he blows through each one and hands it back; a small pile of hollow reeds grows, but the troop is so huge that the line of waiting monkeys stretches far away into the forest. Wide view along the endless line."),
+(["KING"],"COMPLETELY DIFFERENT COMPOSITION: the KING stands on a high rock above the pond with one hand raised, making a great resolution: 'Let all the reeds growing around this pond have a single hollow from root to tip!' — all around the pond the tall clumps of reeds sway together in a soft wind. Grand wide view from above."),
+(["KING","MONKEYS"],"The KING sits on the bank holding one reed; the MONKEYS each take a reed and sit down in a great ring all around the pond, on the bank, NOT in the water. Bird's-eye view of the whole round pond ringed by monkeys."),
+(["KING","MONKEYS"],"COMPLETELY DIFFERENT COMPOSITION: close view at water level: the KING and rows of MONKEYS sit safely on the bank and drink the clear water through their long reed stems dipped into the pond, happily refreshed; ripples on the water. Nobody touches the water with hands or feet."),
+(["OGRE"],"The OGRE, having caught nothing at all, sulks and sinks back down into the depths of the pond with an angry, disappointed face, only his red hands and the top of his head still showing above the ripples. Low view at the water line."),
+(["KING","MONKEYS"],"The KING leads his whole troop of MONKEYS away into the forest, mothers carrying babies, all safe; the pond with its reeds behind them. Wide view from behind the troop, warm evening light."),
+(["BUDDHA","MONKS"],"Closing scene in the screw-pine grove beside the Nalakapana pond: the BUDDHA, finishing the story, explains that the single hollow of these reeds is his own resolution of long ago, and identifies who was who; the gathered MONKS bow with joined palms; tall reeds and the pond behind. High view from behind the Buddha over the assembly at sunset. The crown of the BUDDHA's head is a smooth ROUNDED dome of tight black curls with NOTHING on top of it."),
+]
+R={}
+for k,v in R.items(): S[k-1]=v
+n=len(S); P=[]
+for i,(cs,sc) in enumerate(S,1):
+    P.append(STY+header+"\n\nCharacters in this picture: "+"; ".join(f"{c} = {cast[c]}" for c in cs)+f"\n\nSCENE {i}/{n} — "+sc)
+json.dump({"header":header,"cast":cast,"scenes":[f"{i} — {s[1]}" for i,s in enumerate(S,1)],"prompts":P},open('scenes.json','w'),ensure_ascii=False,indent=1)
+json.dump({"C":cast,"S":S},open('/tmp/cs20.json','w'),ensure_ascii=False)
+print(n)
