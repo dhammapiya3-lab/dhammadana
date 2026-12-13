@@ -305,7 +305,7 @@ for pg in pages:
 assert sorted(used, key=int) == sorted(FN, key=int) and len(used) == len(set(used)), (used, sorted(FN))
 
 body = ''.join((f'=== {lab}쪽 ===\n' if lab else '=== ===\n') + '\n\n'.join([u['t'] for u in us] + fns) + '\n\n' for lab, us, _, fns in pages).rstrip() + '\n'
-out = {'book': bk, 'edition': ED, 'pli_small': True, 'toc': toc, 'images': [], 'body': body}
+out = {'book': bk, 'edition': ED, 'pli_small': True, 'q_gap': True, 'toc': toc, 'images': [], 'body': body}
 with open(f'content/texts/{bk}.json', 'w') as f:
     json.dump(out, f, ensure_ascii=False, indent=2); f.write('\n')
 print(len(pages), '쪽', len(FN), '각주', len([t for t in toc if not t['sub']]), '장')

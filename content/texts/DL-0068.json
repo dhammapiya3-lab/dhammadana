@@ -2,6 +2,7 @@
   "book": "DL-0068",
   "edition": "전자책 초판",
   "pli_small": true,
+  "q_gap": true,
   "toc": [
     {
       "title": "예경문",

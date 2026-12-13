@@ -371,7 +371,7 @@ imgs = []
 for src, name, cap in IMAGES:
     Image.open(BytesIO(z.read('OEBPS/Images/' + src))).convert('RGB').save('public' + name, quality=88)
     imgs.append({'image': name, 'caption': cap})
-outj = {'book': bk, 'edition': ED, 'pli_small': True, 'toc': toc, 'images': imgs, 'body': body}
+outj = {'book': bk, 'edition': ED, 'pli_small': True, 'q_gap': True, 'toc': toc, 'images': imgs, 'body': body}
 with open(f'content/texts/{bk}.json', 'w') as f:
     json.dump(outj, f, ensure_ascii=False, indent=2); f.write('\n')
 print(len(pages), '쪽', len(FN), '각주', len([t for t in toc if not t['sub']]), '장', sum(t['sub'] for t in toc), '소제목')
