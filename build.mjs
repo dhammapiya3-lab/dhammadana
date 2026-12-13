@@ -245,7 +245,7 @@ function bookSections(b, e, t) {
   const has = x => x && String(x).trim();
   const secs = [];
   if (has(b.description)) secs.push({ id: 'intro', name: '책 소개', html: `<div class="desc lead-first">${marked.parse(b.description)}</div>` });
-  const person = text => `<div class="person-card"><div class="desc">${tMention(marked.parse(text))}</div></div>`;
+  const person = text => `<div class="person-card"><div class="desc">${marked.parse(text)}</div></div>`;  // 책 소개의 저자·옮긴이 소개 안 이름은 링크하지 않음 (운영자 요청, 2026-12-13)
   if (has(b.author_intro)) secs.push({ id: 'author', name: '저자 소개', html: person(b.author_intro) });
   if (has(b.translator_intro)) secs.push({ id: 'translator', name: b.translator_intro_title || '옮긴이 소개', html: person(b.translator_intro) });
   if (e.reader) secs.push({ id: 'toc', name: '목차', html: `<div id="tocMount" data-manifest="${esc(readerManifest(b))}" data-book="${b.id}"></div>` });
