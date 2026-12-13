@@ -1,0 +1,122 @@
+{
+  "id": "DL-0071",
+  "title": "붓다의 열두 불선한 과보",
+  "subtitle": "",
+  "cover": "/uploads/붓다의 열두 불선한 과보 표지.jpg",
+  "byline": "우 레와따 반떼 법문",
+  "translator": "담마다야다 빅쿠 옮김",
+  "teacher": "revata",
+  "co_teachers": [],
+  "country": [
+    "미얀마"
+  ],
+  "trad_set": [
+    "paauk"
+  ],
+  "trad_none": false,
+  "provider": "senani",
+  "press": false,
+  "provider_chip": false,
+  "partner_chips": [],
+  "paper": "",
+  "paper_url": "",
+  "stores": [],
+  "videos": [],
+  "book_type": "법문집",
+  "original_title": "",
+  "original_language": [
+    "영어"
+  ],
+  "content_languages": [],
+  "original_source": "",
+  "parallel_editions": [],
+  "originals": [],
+  "braille": [],
+  "series": "",
+  "main": [
+    "부처님의 생애"
+  ],
+  "topics": [
+    "업과 윤회",
+    "삼보 공덕",
+    "바라밀"
+  ],
+  "description": "이 책은 2009년, 우 레와따 반떼께서 한국에 오셔서 집중 수행을 이끄시면서 하신 법문, 'The twelve unwholesome vipāka(results) of the Buddha'를 역자가 통역하여 만든 법문집니다.",
+  "author_intro": "우 레와따 반떼 Bhante U Revata \n\n우 레와따 사야도는 1971년 미얀마 몰라먀인에서 태어났다. 1994년 양곤대학교에서 학사 학위를 받았고, 이후 5년 동안 혼자 컴퓨터 기술을 가르쳤다. 1999년 파욱 또야에서 파욱 사야도이신 우 아찐나 큰스님을 은사로 모시고 테라와다 빅쿠가 되었다. 빠알리 삼장과 주석서를 공부했으며, 미얀마어·영어·태국어를 한다.\n\n스님은 파욱 사야도와 사야도 우 찟따라, 사야도 우 실라의 지도를 받으며 수행했다. 2002년부터는 출가자와 재가자, 미얀마 사람과 외국인 가리지 않고 수행자들에게 명상을 가르치기 시작했다. 지금은 파욱 사야도의 보조 지도 스승으로서 미얀마와 해외에서 온 수행자들을 가르친다. 또한 수행을 잘 성취한 사람들이 직접 명상을 지도할 수 있도록 길러 내는 일을 맡고 있다.",
+  "translator_intro": "빅쿠 담마다야다 \n\n세나니 승원의 지도법사이신 담마다야다 반떼는 2004년도부터 미얀마 파욱 국제 승원에서 수행을 해오시다가 2005년도에 파욱 사야도지를 은사로 하여 출가하셨습니다. 그 뒤로 파욱 사야도지, 우 꼬위다 반떼, 우 레와따 반떼를 스승으로 하여 계율과 수행의 가르침을 받아오셨습니다. 파욱 국제 승원에 계시는 동안 한국인 수행자를 위해 오랫동안 통역을 맡아오셨습니다. 한국에 계시는 동안에도 파욱 사야도지, 우 꼬위다 반떼, 우 레와따 반떼 등 파욱의 스승이 한국에 초청받아 오실 때마다 통역을 맡아오시고 지금까지 한국인들에게 수행을 지도하고 계십니다.",
+  "translator_intro_title": "",
+  "contents": "",
+  "editions": [
+    {
+      "label": "초판",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 232,
+      "published": "2022년 5월 3일",
+      "publisher_print": "초기불교 세나니승원",
+      "publisher_print_show": "",
+      "isbn": "",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "file",
+        "url": "pdf/DL-0071/DL-0071_초판.pdf",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": true,
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "https://m.cafe.daum.net/senani/bSmv/19",
+          "checked": "2026년 12월 13일",
+          "archive": ""
+        }
+      ],
+      "collection": "세나니승원 카페",
+      "collected": "",
+      "permission_status": "confirmed",
+      "notice": "법보시 게시를 허락해주신 담마다야다 스님께 감사드립니다.",
+      "permission_note": "\"이 책들은 법을 보시할 목적으로 저자의 허락 없이 출간하실 수 있으나, 책의 내용은 임의로 바꾸거나 수정할 수 없습니다.\"",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    }
+  ],
+  "audiobook": null,
+  "license": "CC BY-NC-ND",
+  "added": "2026-12-13",
+  "order": null,
+  "hidden": false,
+  "no_copy": false,
+  "hide_update": false
+}

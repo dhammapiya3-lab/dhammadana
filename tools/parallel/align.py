@@ -20,18 +20,21 @@ ap = argparse.ArgumentParser()
 ap.add_argument('book'); ap.add_argument('lang'); ap.add_argument('orig')
 ap.add_argument('--gl-start', default=None, help='용어 풀이가 시작하는 한국어 문단(정규식, 예: "^\\*\\*깜마\\[")');
 ap.add_argument('--gl-end', default=None, help='용어 풀이가 끝난 뒤 첫 한국어 문단(정규식) — 그 뒤(역자 후기·판권지 등)는 짝짓지 않음')
+ap.add_argument('--gl-mid', action='store_true', help='용어 풀이가 책 가운데(앞쪽)에 있음 — --gl-end 뒤 한국어 문단도 본문으로 짝지음 (DL-0063: 시작하며 → 용어 설명 → 본문)')
+ap.add_argument('--gl-dash', action='store_true', help="용어 풀이가 '**낱말**roman (…) - 풀이' 모양 (DL-0063) — 굵은 낱말 뒤 ' - '·' – ' 앞의 로마자로 원서 낱말을 찾음, 'Practice of Dhamma' ↔ 'Dhamma, practice of' 도")
 ap.add_argument('--gl-nl', action='store_true', help="용어 풀이가 '낱말(roman)⏎풀이' 모양(DL-0011) — 쪽에서 잘린 낱말 조각('**웨**' + '**다나(vedanā)**')도 이어 읽음")
 ap.add_argument('--pin', action='append', default=[], help='짝을 손으로 정함: "한국어 열쇠+…=원서 번호+…" (예 "1:0=0+1" 속표지 ↔ 원서 제목·지은이). 원서 쪽을 비우면("2:0+2:1=") 그 한국어 문단은 짝 없음');
 ap.add_argument('--spin', action='append', default=[], help='문장 짝을 손으로: "한국어 문장 첫머리=원서 문장 첫머리" — 그 두 문장을 반드시 짝지음, "한국어 첫머리=" 는 그 한국어 문장을 짝짓지 않음, "=원서 첫머리" 는 그 원서 문장을 짝짓지 않음 (DL-0023~25: 한국어판이 줄여 옮긴 이야기를 읽고 정함). 첫머리가 둘 이상 맞으면 "글~N"(N 번째)');
 ap.add_argument('--none-show', action='store_true', help='"=원서" 로 짝짓지 않은 원서 문단도 앞 묶음 원서 칸 끝에 원서만으로 보임(문장마다 보기에서도) — DL-0023~25: 한국어판이 줄여 옮긴 이야기의 원서 글');
 ap.add_argument('--fnpin', action='append', default=[], help='각주 짝을 손으로: "한국어 각주 번호=원서 각주 번호" (예 "40=33"), 짝 없음은 "14=" 또는 "=3"');
-ap.add_argument('--move', action='append', default=[], help='한국어판이 원서와 순서를 바꿔 옮긴 곳: "원서 A-B>C" — 원서 문단 A~B 를 C(번호 또는 @글 첫머리) 앞으로 옮겨 짝짓고, 그 묶음에 순서가 다르다는 메모(note)를 붙임 (DL-0001 Ⅳ장)')
+ap.add_argument('--move', action='append', default=[], help='한국어판이 원서와 순서를 바꿔 옮긴 곳: "원서 A-B>C" — 원서 문단 A~B 를 C(번호 또는 @글 첫머리, end 면 맨 뒤) 앞으로 옮겨 짝짓고, 그 묶음에 순서가 다르다는 메모(note)를 붙임 (DL-0001 Ⅳ장)')
 ap.add_argument('--base', type=float, default=0.0, help='짝짓기 점수에서 뺄 바탕 뜻 비슷함 — 미얀마어처럼 관계없는 문장도 뜻 비슷함이 높게 나오는 말에서, 줄여 옮긴 곳을 억지로 짝짓지 않고 건너뛰게 (DL-0001: 0.25)')
 ap.add_argument('--my-comma', action='store_true', help="미얀마어 원서의 말끝(…တယ်၊ …ဘူး၊ 등) 뒤 '၊' 에서도 문장을 나눔 — 법문을 받아 적은 책은 '။' 대신 '၊' 로 말을 이어 적어 한 문단이 한 문장이 됨 (DL-0001)")
 ap.add_argument('--en-semi', action='store_true', help="원서 문장을 쌍반점(;) 뒤에서도 나눔 — 보디 스님 니까야 번역처럼 되풀이 구절을 ; 로 길게 이은 원서를 한국어판이 여러 문장으로 옮긴 곳 (DL-0022)")
 ap.add_argument('--en-drop', action='append', default=[], help='한국어판에 없는 원서 문장(정규식, 문장 첫머리부터)은 짝짓기에서 빼고 원서만 있는 줄로 둠 — 예 MN10 의 선반공 비유 (DL-0022)')
 ap.add_argument('--ko-join', action='store_true', help='쪽이 넘어가며 한국어 문장이 두 문단으로 갈라진 곳(앞 문단이 문장 끝 부호 없이 끝남)은 한 문장으로 짝지음 (DL-0022)')
 ap.add_argument('--ko-dots', action='store_true', help="한국어의 줄임표 '...'·'…' 뒤에서는 문장이 끝난 말(…다·…요·…까 등) 뒤가 아니면 나누지 않음 — 되풀이를 줄임표로 줄인 번역 (DL-0022)")
+ap.add_argument('--ko-nl', action='store_true', help="한국어 문단 안 줄 바꿈에서는 앞 줄이 문장 끝 부호(. ? ! … 따옴표·괄호·** 뒤도)로 끝날 때만 문장을 나눔 — 원서 산문을 한국어판이 시처럼 줄마다 끊어 옮긴 책 (DL-0064 자애·연민·더불어 기뻐함)")
 ap.add_argument('--band', type=int, default=40, help='2단계 짝짓기 띠 너비(문장 수)')
 ap.add_argument('--seg', action='append', default=[], help='짝짓기를 넘지 않을 경계: "한국어 열쇠=원서 번호 또는 @글 첫머리" — 여러 권을 묶은 책에서 권마다 따로 짝지음 (DL-0001)')
 ap.add_argument('--ko-skip', action='append', default=[], help="원서에 없는 한국어 부분을 짝짓기에서 뺌: '시작 정규식|끝 정규식' (끝 문단은 남김, 끝을 비우면 책 끝까지) — 예 DL-0012 부록 2~역자 후기")
@@ -77,7 +80,7 @@ GL0 = next((i + 2 for i, p in enumerate(KO) if re.match(r'## IV\.', p['t'])), le
 if A.gl_start: GL0 = next((i for i, p in enumerate(KO) if re.search(A.gl_start, p['t'])), len(KO))
 GLE = len(KO)
 if A.gl_end: GLE = next((i for i, p in enumerate(KO) if i > GL0 and re.search(A.gl_end, p['t'])), len(KO))
-KO_GL = KO[GL0:GLE]; KO_DP = KO[:GL0]
+KO_GL = KO[GL0:GLE]; KO_DP = KO[:GL0] + (KO[GLE:] if A.gl_mid else [])
 for sk in A.ko_skip:   # 원서에 없는 부분(--ko-skip)
     s0, _, s1 = sk.partition('|')
     i0 = next((i for i, p in enumerate(KO_DP) if re.search(s0, p['t'])), None)
@@ -154,6 +157,7 @@ def __sents(t, lang):
     for m in SPL.finditer(t):
         b = m.start() if t[m.start()] == '\n' else m.end()
         seg = t[a:b].strip()
+        if lang == 'ko' and A.ko_nl and m.group(0) == '\n' and not re.search(r'[.?!。…][”’"\')\]]*(?:\[\^[^\]]+\])*(?:\*\*|°°)?\s*$', t[a:m.start()]): continue
         if A.my_comma and t[m.start() - 1:m.start()] == '၊' and (lang == 'ko' or not MYEND.search(t[a:m.start()])): continue
         if m.group(0) != '\n' and re.fullmatch(r'(## |%% )?(\*\*|°°)?[0-9IVXⅠ-Ⅻ]+\.', seg): continue
         if lang == 'ko' and A.ko_dots and m.group(0) != '\n':
@@ -204,9 +208,10 @@ def _oi(x):
     L = [i for i in L if ORIG[i]['k'] != 'toc'] or L   # 원서 차례 줄보다 본문 제목을 먼저
     return L[n - 1]
 for mv in A.move:
-    ab, c = mv.split('>'); a, b = map(int, ab.split('-')); c = _oi(c)
+    ab, c = mv.split('>'); a, b = map(int, ab.split('-'))
     blk = [i for i in ORDER if a <= i <= b]; rest = [i for i in ORDER if not a <= i <= b]
-    k = rest.index(c); ORDER = rest[:k] + blk + rest[k:]
+    if c == 'end': ORDER = rest + blk   # 'A-B>end' — 원서 문단을 맨 뒤로 (DL-0062: 원서 Introduction 앞부분을 한국어판은 책 끝 부록으로)
+    else: c = _oi(c); k = rest.index(c); ORDER = rest[:k] + blk + rest[k:]
     for i in blk: MOVED[i] = (a, b)
 ES = []; EDROP = []
 # 원서 쪽만 '짝 없음'(--pin "=원서 번호 또는 @글 첫머리+…")도 짝짓기 전에 뺌 — 한국어판에 없는 원서 풀이 글이 둘레 문장을 끌어당기지 않게 (DL-0015)
@@ -494,6 +499,15 @@ for p in KO_GL:
     pt = ''.join(plain(f['t']) for f in frag) + plain(p['t'])
     m3 = (re.match(r'[^\n(]*?\(([^)]*[a-zāīūṃṅñṭḍṇḷ][^)]*)\)\s*\n', pt) or re.match(r'[^\n(]+\n[a-z]\) ([a-zāīūṃṅñṭḍṇḷ]+)\n', pt)) if A.gl_nl else None
     m = m3 or re.match(r'[^\n(]*?\(([^)]*[a-zāīūṃṅñṭḍṇḷ][^)]*)\)\s*:', plain(p['t'])) or re.match(r'[^\n\[]*?\[([^\]]*[a-zāīūṃṅñṭḍṇḷ][^\]]*)\]\s*\n', plain(p['t']))   # '낱말(roman) : 풀이' 또는 '낱말[roman]⏎풀이'(DL-0013)
+    if A.gl_dash and not m:   # '**붓다**°°Buddha°° - …', '**담마의 실천**Practice of °°Dhamma°° - …', '**개념**Concept – …' (DL-0063)
+        m4 = re.match(r'\*\*[^*\n]+\*\*\s*([^\n]*?)\s+[-–]\s', p['t'])
+        if m4:
+            c4 = re.sub(r'°°', '', re.sub(r'\s*\(.*$', '', m4.group(1))).strip()
+            m5 = re.fullmatch(r'(\w+) of (\w+)', c4)
+            class _M:
+                def __init__(s, g): s.g = g
+                def group(s, k): return s.g
+            m = _M(c4 + (',' + m5.group(2) + m5.group(1) + 'of' if m5 else ''))
     if m:
         j = None
         for c in m.group(1).split(','):          # 'pāramī, pāramita' 처럼 여러 표기

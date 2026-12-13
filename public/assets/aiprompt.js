@@ -11,7 +11,7 @@ export const AI_MODELS = ['gemini-3.6-flash', 'gemini-flash-latest', 'gemini-3.5
 export const AI_THINK = ['minimal', 'low', null];
 // 'minimal' 을 받지 않는 모델은 처음부터 'low'(AI_THINK 의 1번)로 — 거절당하고 다시 묻느라 한 번 더 기다리던 것 (2026-12-07)
 export const AI_THINK_START = { 'gemini-flash-latest': 1 };
-export const AI_LIMIT = { text: 2500, ko: 2500, gloss: 6000, dpd: 9000, book: 200 };
+export const AI_LIMIT = { text: 2500, ko: 2500, gloss: 6000, dpd: 9000, book: 200, terms: 3000, learn: 4000 };
 
 const cut = (s, n) => String(s || '').replace(/\u0000/g, '').slice(0, n);
 
@@ -78,22 +78,41 @@ const MY_GLOSS = [['တစ်','하나(1)'],['နှစ်','둘(2), 또는 해�
  ['ရဟန်းပြု','출가하다(비구가 되다 — 아라한이 되다가 아님)'],['ရဟန်း','비구'],['ကိုရင်','사미'],['ရဟန္တာ','아라한'],['မင်းသား','왕자'],['မင်းသမီး','공주'],['ညီငယ်','어린 동생'],['ညီမ','여동생'],['ညီ','(남자의) 아우·남동생'],['အစ်ကို','형·오빠'],['အစ်မ','누나·언니'],['မိခင်','어머니'],['ဖခင်','아버지'],['သမီး','딸'],
  ['အိမ်ထောင်ချ','결혼시키다(장가·시집 보내다)'],['အိမ်ထောင်ပြု','결혼하다'],['တရားဟော','법문하다'],['ဘုရားရှင်','부처님'],['ဆွမ်းခံ','탁발하다'],['ကုသိုလ်','공덕·선업'],['အကုသိုလ်','불선업'],['ပျံလွန်','(스님이) 입적하다'],['တွေး','생각하다']];
 export function myGloss(text) { const t = String(text || ''); return /[\u1000-\u109F]/.test(t) ? MY_GLOSS.filter(([m]) => t.includes(m)).map(([m, k]) => `${m} = ${k}`) : []; }
+const MY_TIPS = `[미얀마어 번역 요령]
+- 문어체와 구어체를 알아봅니다: 문어체(သည်·၏·၌·များ·သော·ပေသည်)는 글말 문장으로, 구어체(တယ်·ရဲ့·မှာ·တွေ·တဲ့·ပါတယ်)는 법문을 그대로 받아 적은 말이므로 말하는 흐름을 살려 자연스럽게 옮깁니다. 어느 쪽이든 서술 말투는 위 말투 규칙(책마다 정한 말투)을 따릅니다.
+- 구어 첨사(ဗျာ·ခင်ဗျာ·ရှင့်·နော်·ပေါ့·ကွ·လေ 등)는 낱말로 옮기지 않고 한국어 어조·높임으로 녹입니다.
+- 대명사·호칭: ကျွန်တော်·ကျွန်မ·ကျုပ် → '저'(문맥에 따라 '나'), ကိုယ်တော်·ဘုန်းဘုန်း·ဦးဇင်း(스님이 자신을 가리킬 때) → '저'·'스님'을 문맥대로, ဒကာ·ဒကာမ → '신도님'(재가 신자), ယောဂီ → '수행자'. အစ်ကို·အစ်မ·ညီလေး·ဦးလေး·အဒေါ် 같은 친족 호칭은 한국어 관계 말(형님·언니·아우·아저씨·아주머니)로 자연스럽게 옮기거나, 부르는 말일 뿐이면 덜어 냅니다.
+- 한국어와 미얀마어는 어순(주어-목적어-서술어)이 같아도 미얀마어는 ပြီး·လို့·ရင်·သော်လည်း·ဖြစ်တဲ့အတွက် 등으로 문장을 길게 잇습니다. 한국어로 읽기 쉽게 알맞게 나누되 뜻은 하나도 빼거나 더하지 않습니다.
+- 원문에 오식이 분명하면 문맥으로 바른 뜻을 옮기고, 용어 메모에 '[확인 필요] 원문 ○○ — △△의 오식으로 보임'처럼 짧게 적습니다.`;
+// 책마다 말투 (운영자 요청, 2026-12-08 '『마음가짐이 바르게 되었을 때 수행하십시오』는 ~합니다·~입니다', '말투는 책마다 어울리는 말투') —
+// 'polite' 인 책은 서술도 합쇼체, 나머지는 해라체. 처음 값은 그 책 한국어 번역서의 서술 말투(합쇼체 문장이 75% 넘는 책 — build.mjs 가 ai-books.json 에 비율을 적음),
+// 운영자가 /admin/ai/ 책 목록에서 바꾸면 서버 PAPER ai/style.json 이 이김. 지시문(system)에 들어가므로 저장본 열쇠도 말투마다 따로(ai.js cacheKey).
+export const BOOK_STYLE = Object.fromEntries('DL-0001 DL-0005 DL-0006 DL-0010 DL-0011 DL-0012 DL-0013 DL-0014 DL-0032 DL-0045 DL-0048 DL-0055'.split(' ').map(id => [id, 'polite']));
+const POLITE = '\n\n[이 책의 말투 — 위 말투 규칙보다 먼저] 이 책은 법문을 옮긴 책이라 서술·설명·풀이 문장도 모두 합쇼체(~합니다·~입니다·~했습니다)로 씁니다. 해라체(~했다·~이다·~한다)로 서술하지 않습니다. 따옴표 안의 대화·인용은 원문의 높임 그대로, 독송·법회에서 함께 읊자고 이끄는 말과 귀의·예경 정형구는 위 규칙대로 둡니다. 용어 메모의 번역어는 낱말 꼴(~하다)로 적습니다.';
 export function buildPrompt(q) {
   const mode = q.mode === 'gr' ? 'gr' : 'tr';
   const LN = { en: '영어', my: '미얀마어', pi: '빠알리어', th: '태국어', si: '싱할라어', ko: '한국어' };
   const parts = [];
   if (q.book) parts.push(`[책] ${cut(q.book, AI_LIMIT.book)}`);
   parts.push(`[원문 언어] ${LN[q.lang] || '자동 판별 (영어·빠알리어·미얀마어 등)'}`);
-  if (/[\u1000-\u109F]/.test(String(q.text || ''))) parts.push('[미얀마어 원문 주의] 용어 메모·문법 분석의 낱말은 미얀마 문자 그대로 적습니다(로마자로 옮겨 적지 않음 — 로마자는 빠알리 원어 괄호에만).');
+  // 미얀마어 번역 요령 (운영자 요청, 2026-12-08 '미얀마어 번역 스킬 파일을 반영해줘' — 운영자가 준 한-미얀마 번역 지침에서 미얀마어 → 한국어 법보시 책에 맞는 것만:
+  // 문어체·구어체 알아보기, 대명사·호칭·높임 첨사, 긴 문장 나누기, 오식 처리. 한국어 → 미얀마어 쪽·발음 표기·대안 표현 노트는 넣지 않음(출력 꼴·음역 규칙이 따로 있음))
+  if (/[\u1000-\u109F]/.test(String(q.text || ''))) parts.push('[미얀마어 원문 주의] 용어 메모·문법 분석의 낱말은 미얀마 문자 그대로 적습니다(로마자로 옮겨 적지 않음 — 로마자는 빠알리 원어 괄호에만).\n' + MY_TIPS);
   if (q.ko) parts.push(`[이 책의 한국어 번역 — 같은 자리의 기존 번역, 참고만]\n${cut(q.ko, AI_LIMIT.ko)}\n(기존 번역을 베끼지 말고 고른 원문을 새로 정확히 옮깁니다. 기존 번역과 뜻이 다르게 읽히는 곳이 있으면 용어 메모에 짧게 적습니다.)`);
   if (q.gloss) parts.push(`[용어집 — 빠알리 용어 출판사 번역어]\n${cut(q.gloss, AI_LIMIT.gloss)}`);
+  // 책 안 용어 통일 (운영자 요청, 2026-12-08): 같은 책의 다른 문단을 번역할 때 쓴 번역어 — 서버(ai.js termsFor)가 이 문단 원문에 든 낱말만 골라 줌
+  if (q.terms) parts.push(`[이 책에서 앞서 정한 번역어 — 같은 책의 다른 문단에서 쓴 말. 같은 낱말·이름은 반드시 이 번역어 그대로 쓰고 용어 메모에도 같은 번역어로 적습니다. 원문 뜻이 분명히 다른 자리만 다르게 옮기고 용어 메모에 '[확인 필요]'로 짧게 까닭을 적습니다]\n${cut(q.terms, AI_LIMIT.terms)}`);
+  // 운영자 고침 배우기 (운영자 요청, 2026-12-08) — 서버(ai.js learnFor)가 같은 책·같은 말의 최근 고침을 골라 줌
+  if (q.learn) parts.push(`[운영자가 고친 번역 보기 — 앞서 AI 번역을 운영자가 이렇게 고쳤습니다. 고친 까닭(용어·말투·어순·표현)을 헤아려 이번 번역에도 같은 방식으로 반영합니다. 보기의 글을 베끼지 말고 고친 방향만 따릅니다]\n${cut(q.learn, AI_LIMIT.learn)}`);
   if (mode === 'gr' && q.dpd) parts.push(`[DPD 사전 자료 — Digital Pāḷi Dictionary]\n${cut(q.dpd, AI_LIMIT.dpd)}`);
   const pw = paliWords(q.text, q.lang, q.pali);
   if (pw.length) parts.push(`[빠알리 음역 표 — 규칙표대로 컴퓨터가 정한 것. 이 낱말을 이름·음역으로 옮길 때는 반드시 이 꼴 그대로 쓰고(격 변화한 꼴도 기본형의 음역으로 — revato·revataṃ 도 늘 '레와따'), 뜻이 있는 말(kumāra 왕자·소년, nibbāna 열반 등)은 뜻으로 옮깁니다]\n${pw.map(x => x.st ? `${x.w} (기본형 ${x.st}) = ${x.k}` : `${x.w} = ${x.k}`).join('\n')}`);
   const mg = myGloss(q.text); if (mg.length) parts.push(`[미얀마어 낱말 풀이 — 컴퓨터가 원문에서 찾은 말. 숫자·나이·햇수와 이 낱말들의 뜻을 틀리지 않게 참고]\n${mg.join('\n')}`);
+  // 음역 꼴 (2026-12-08 '아쿠살라 짓, akusala-citta' — 지시문 틀(system)은 저장본 열쇠라 건드리지 않고 여기에): 화면·저장 때 fixPali 가 다시 바로잡음
+  parts.push("[빠알리 용어 적는 꼴 — 운영자 요청 2026-12-08] 빠알리 용어는 대부분 뜻으로 옮기고 원어를 괄호에 붙입니다: 불선한 마음(akusala-citta), 집중(samādhi), 대상(ārammaṇa). 한글 음역은 꼭 필요한 경우에만 씁니다 — 사람·땅·경전·책 이름, 그리고 용어집 번역어가 음역인 말(위빳사나 등)뿐입니다. 음역할 때는 '음역(로마자)' 꼴로 붙여 적고(쉼표로 잇지 않음), 줄표 겹낱말은 낱말마다 음역해 띄어 씁니다. 미얀마어 속 빠알리 차용어(အကုသိုလ်စိတ်·ကုသိုလ်·သမာဓိ)는 미얀마 소리가 아니라 빠알리 원어로 적습니다. 용어 메모의 번역어도 뜻으로 적습니다(အကုသိုလ်စိတ် (akusala-citta): 불선한 마음).");
   parts.push(`[고른 원문]\n${cut(q.text, AI_LIMIT.text)}`);
   parts.push(mode === 'gr' ? '위 원문을 번역하고 문법을 분석해 주세요.' : '위 원문을 번역해 주세요.');
-  return { system: RULES + '\n\n' + (mode === 'gr' ? OUT_GR : OUT_TR), user: parts.join('\n\n') };
+  return { system: RULES + '\n\n' + (mode === 'gr' ? OUT_GR : OUT_TR) + (q.style === 'polite' ? POLITE : ''), user: parts.join('\n\n'), style: q.style === 'polite' ? 'polite' : '' };
 }
 
 // Gemini generateContent 요청 본문
@@ -270,8 +289,44 @@ function keyOf(h) {
 }
 // AI 답의 음역을 표대로 바로잡기: ① '한글(로마자)' 짝 — 로마자의 규칙 음역과 소리가 거의 같은데 다르게 적었으면 바꿈
 // (뜻으로 옮긴 '열반(nibbāna)' 은 소리가 달라 그대로) ② 원문 빠알리 낱말의 바른 음역(3음절 넘게)과 소리 열쇠가 같은 다른 꼴을 글 전체에서 바꿈
+// 2026-12-08 운영자 알림 '아쿠살라 짓, akusala-citta → 아꾸살라 찟따(akusala-citta)': ① 미얀마어 원문(အကုသိုလ်စိတ်)에는 로마자가 없어
+// 원문에서 뽑은 낱말 목록(words)이 비었고 ② AI 가 '한글, 로마자' 꼴로 적어 '한글(로마자)' 짝 찾기에 걸리지 않았고 ③ 줄표로 이은 겹낱말
+// (akusala-citta)은 통째로는 음역되지 않았고 ④ '짓'처럼 음절이 빠진 음역은 소리 열쇠가 달라 바꾸지 못했음.
+// 고친 것: AI 답 속 로마자(괄호 안·쉼표 뒤)도 낱말 목록에 넣고, '한글, 로마자'·'한글 (로마자)' 를 '한글(로마자)' 로 모으고,
+// 낱말마다 첫 음절 소리가 같으면(아쿠살라~아꾸살라, 짓~찟따) 규칙 음역으로 바꿈. 뜻으로 옮긴 말(불선·마음)은 첫 음절이 달라 그대로.
+const ROM = "A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ";
+const head1 = h => keyOf(String(h || '').slice(0, 1));
+// 한글이 로마자 빠알리 낱말의 음역인지 (낱말마다 첫 음절 소리가 같음) — 용어 기억에 음역을 번역어로 쌓지 않으려고 씀 (2026-12-08)
+export function isTranslit(h, r) {
+  const parts = String(r || '').trim().split(/[\s-]+/).filter(Boolean), hs = String(h || '').trim().split(/\s+/);
+  if (!parts.length || /^[A-ZĀĪŪ]/.test(parts[0]) || hs.length !== parts.length) return false;
+  return parts.every((w, i) => { const k = PALI_LET.test(w) && PEND(w) ? paliKo(w) : null; return k && (head1(hs[i]) === head1(k)) && Math.abs(hs[i].length - k.length) <= 1; });
+}
+const PEND = w => /[aāiīuūeoṃṁ]$/i.test(w);   // 빠알리 낱말 꼴(모음·ṃ 으로 끝남)만 — 'arahant'(아라한) 같은 영어식 꼴은 '아라한뜨'로 바꾸지 않음
 export function fixPali(t, text, lang, extra) {
-  let s = String(t || ''); const words = paliWords(text, lang, extra);
+  let s = String(t || '');
+  const s0 = s;
+  // '한글, 로마자' · '한글 (로마자)' → '한글(로마자)' — 한글 낱말 수와 로마자 낱말 수가 같고 낱말마다 첫 음절 소리가 같을 때만
+  s = s.replace(new RegExp('([가-힣]+(?: [가-힣]+)*)(\\s*[,，]\\s*| \\()([' + ROM + "' -]{3,60}?)(\\))?(?=[\\s.,;:!?)\\]]|$)", 'g'), (m, h, sep, r, close, off) => {
+    if (sep.includes('(') && !close) return m;
+    const parts = r.trim().split(/[\s-]+/).filter(Boolean), ko = parts.map(w => PALI_LET.test(w) && PEND(w) ? paliKo(w) : null);
+    if (!parts.length || ko.some(x => !x)) return m;
+    const hs = h.split(' '); if (hs.length < parts.length) return m;
+    const take = hs.slice(-parts.length); if (!take.every((x, i) => head1(x) === head1(ko[i]))) return m;
+    const hk = hs.slice(0, -parts.length).concat(ko).join(' ').replace(/^ /, '');
+    // 괄호 안 '뜻(음역, 로마자)' 꼴(운영자가 고친 꼴 — '해로운 마음(아꾸살라 찟따, akusala-citta)')은 쉼표를 두고 음역만 바로잡음
+    if (!sep.includes('(') && s0.slice(0, off).lastIndexOf('(') > s0.slice(0, off).lastIndexOf(')')) return hk + sep + r;
+    return hk + '(' + r.trim() + ')';
+  });
+  // 용어 메모 '낱말 (로마자): 한글' — 한글이 음역이면(낱말마다 첫 음절 소리가 같으면) 규칙 음역으로
+  s = s.replace(new RegExp('\\(([' + ROM + "' -]{3,60})\\)(\\s*[:：]\\s*)([가-힣]+(?: [가-힣]+)*)(?=\\s*(?:$|\\n|[(,;]))", 'gm'), (m, r, sep, h) => {
+    const parts = r.trim().split(/[\s-]+/).filter(Boolean), ko = parts.map(w => PALI_LET.test(w) && PEND(w) ? paliKo(w) : null), hs = h.split(' ');
+    if (!parts.length || ko.some(x => !x) || hs.length !== parts.length || !hs.every((x, i) => head1(x) === head1(ko[i]))) return m;
+    return '(' + r + ')' + sep + ko.join(' ');
+  });
+  const outWords = [];   // AI 답 속 괄호 안 로마자 낱말 (줄표 겹낱말은 낱말마다)
+  for (const m of s.matchAll(new RegExp('\\(([' + ROM + "' -]{3,60})\\)", 'g'))) for (const w of m[1].split(/[\s-]+/)) if (w.length >= 3 && PALI_LET.test(w) && PEND(w)) outWords.push(w.toLowerCase());
+  const words = paliWords(text, lang, [...(Array.isArray(extra) ? extra : []), ...outWords]);
   const wrong = new Map();   // 틀린 꼴 → 바른 꼴
   s = s.replace(/([가-힣]+(?: [가-힣]+)*)\(([A-Za-zĀāĪīŪūṬṭḌḍṆṇṄṅÑñṂṃṀṁḶḷ' -]{3,60})\)/g, (m, h, r) => {
     const parts = r.trim().split(/[\s-]+/), ko = parts.map(w => PALI_LET.test(w) ? paliKo(w) : null);
@@ -282,7 +337,7 @@ export function fixPali(t, text, lang, extra) {
       if (last !== one && keyOf(last) === keyOf(one)) { wrong.set(last, one); return hs.slice(0, -1).concat(one).join(' ') + '(' + r + ')'; }
       return m;
     }
-    if (keyOf(take.join('')) !== keyOf(ko.join(''))) return m;
+    if (keyOf(take.join('')) !== keyOf(ko.join('')) && !(parts.every(PEND) && take.every((x, i) => head1(x) === head1(ko[i])))) return m;
     take.forEach((x, i) => { if (x !== ko[i] && x.length >= 2) wrong.set(x, ko[i]); });
     return hs.slice(0, -parts.length).concat(ko).join(' ') + '(' + r + ')';
   });

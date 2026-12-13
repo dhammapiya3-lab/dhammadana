@@ -34,8 +34,23 @@
   ],
   "content_languages": [],
   "original_source": "Buddhist Publication Society Kandy, Sri Lanka (1969 Bodhi Leaves No. 150)",
-  "parallel_editions": [],
-  "originals": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "Five Visions of a Dying Man",
+      "by": "Ven. Rastrapal Mahathera",
+      "edition": "Bodhi Leaves No. 150 · Copyright © Kandy, Buddhist Publication Society, (2000) · BPS Online Edition © (2006) (PDF 10쪽)",
+      "url": "",
+      "note": "원서에 쪽 번호가 인쇄되어 있지 않아 '영어 원서 N쪽'은 PDF 쪽. 한국어판 '원서 속표지'에는 '1969, Bodhi Leaves No.150'으로 적혀 있음 — 이 PDF 는 BPS 판권 2000년·온라인판 2006년. 원서 2쪽 빠알리 게송과 편집자 각주(Editor's note)는 한국어판에 없음(게송은 번역만 실림). 원서 3쪽 'When I reached his house, …' 문단은 원서에 두 번 거듭 인쇄되어 있어 뒤의 것은 짝짓지 않음. 원서 끝 BPS 안내·다른 책 소개는 한국어판에 없음"
+    }
+  ],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0065/DL-0065_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "보리수잎 36",
   "main": [],
@@ -122,10 +137,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0065/DL-0065_2판2쇄.pdf"
       },
       "pdf_print": {
         "mode": "none",

@@ -116,7 +116,7 @@ function initPage() {
   if (p === 'book') initBook();
   if (p === 'members') initMembers();
   if (p === 'account') initAccount();
-  if (p === 'home') { initSbNew(); initTopicRot(); }
+  if (p === 'home') { initSbNew(); initTopicRot(); const hq = $('#hq'); if (hq) hq.addEventListener('focus', () => data().then(bodyIx).catch(() => {}), { once: true }); }   // 첫 화면 찾기 칸을 누르면 본문 찾기 파일을 미리 받기 시작 (2026-12-14)
   acctBtn();
   $$('[data-permit]').forEach(b => b.onclick = () => lightbox(b.dataset.permit, b.dataset.title));
 }
@@ -527,6 +527,33 @@ function hl(text, terms) {
   return out + esc(text.slice(p));
 }
 // 찾은 말을 이미 그린 글(원서 칸·문장마다 줄)에도 표시 — 글자마다 norm 해서(ā=a) 한 글 조각 안에서 찾음 (운영자 요청, 2026-12-05)
+// 텍스트 JSON fn_gap [각주 번호…]: 그 각주의 첫 줄 바꿈 자리를 한 줄쯤 띄워 이어지는 인용·원문 문단을 구분 — 전자책에서 '▸'로 표시하던 것 (『불교를 수호하는 재가신자들이 알아야 할 지침』, 운영자 요청 2026-12-13). 글자는 그대로
+function fnGap(root, list) {
+  if (!root || !list) return;
+  const want = new Set(list.map(String));
+  $$('p.fn', root).forEach(p => {
+    const no = p.querySelector('.fn-no'); if (!no || !want.has(no.dataset.fnno) || p.querySelector('.fn-gap')) return;
+    const br = p.querySelector('br'); if (!br) return;
+    const g = document.createElement('span'); g.className = 'fn-gap'; g.setAttribute('aria-hidden', 'true'); br.replaceWith(g);
+  });
+}
+// 텍스트 JSON q_gap: 빠알리 원문 + '해석'·'대역' 묶음을 위·아래 간격으로 본문과 구분 — 『어려운 것 네 가지』 (운영자 요청, 2026-12-13)
+function qGap(root, cont) {
+  if (!root) return;
+  cont = cont || {};
+  const isLab = e => e.firstElementChild && e.firstElementChild.tagName === 'STRONG' && /^(해석|대역)$/.test(e.firstElementChild.textContent.trim()) && e.firstElementChild.nextSibling && e.firstElementChild.nextSibling.nodeName === 'BR' && !e.firstChild.nodeValue;
+  const isPali = e => !/[가-힣]/.test(e.textContent.replace(/[❶-❿①-⑳]/g, '')) && /[A-Za-zā-ž]/.test(e.textContent);
+  // 쪽 표시·각주는 건너뛰고 문단만 차례로 — 쪽을 넘어간 조각(q_cont)도 같은 묶음으로
+  const ps = $$('p', root).filter(e => !e.classList.contains('fn'));
+  const kind = e => { const c = cont[e.dataset.pg + ':' + e.dataset.s]; return c || (isLab(e) ? 'L' : isPali(e) ? 'P' : ''); };
+  const ks = ps.map(kind);
+  ps.forEach((e, i) => {
+    if (ks[i] !== 'L') return;
+    e.classList.add('q-lab');
+    if (ks[i - 1] !== 'L') { let t = i; while (ks[t - 1] === 'P') t--; ps[t].classList.add('q-top'); }
+    if (ks[i + 1] !== 'L') e.classList.add('q-bot');
+  });
+}
 function hlDom(root, terms) {
   terms = (terms || []).filter(Boolean); if (!root || !terms.length) return;
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: nd => nd.parentNode.closest('mark, sup, button, .sr, .ph-say, script, style') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
@@ -554,18 +581,47 @@ async function initSearch() {
   $('#sq').value = q.get('q') || ''; $('#scope').value = q.get('scope') || 'all';
   exact = q.get('exact') === '1';
   $('#sForm').onsubmit = e => { e.preventDefault(); const p = new URLSearchParams({ q: $('#sq').value.trim(), scope: $('#scope').value }); if (exact) p.set('exact', '1'); history.replaceState(null, '', '/search/?' + p); runSearch(); };
-  if ($('#sq').value) runSearch(); else $('#sq').focus();
+  // 로마자·미얀마·태국 글자를 넣기 시작하면 그 원서 찾기 파일을 미리 받아 둠 (2026-12-14 'sati 가 느림')
+  $('#sq').addEventListener('input', () => { const og = ogOf($('#sq').value); if (og && ['all', 'body'].includes($('#scope').value)) data().then(D => origIx(og, D)).catch(() => {}); });
+  if ($('#sq').value) runSearch(); else { $('#sq').focus(); if (['all', 'body'].includes($('#scope').value)) data().then(bodyIx).catch(() => {}); }  // 찾을 말을 넣는 동안 본문 찾기 파일을 미리 받아 둠
 }
-const ORIG_IX = {};   // 전체 검색용 원서 글 (글자 종류마다 한 번만 받음)
+// 본문 찾기 파일 search/body-N.json (2026-12-13): 한 번 받으면 이 화면에서 다시 받지 않음. 주소 끝 ?v= 가 바뀔 때만 새로 받고, 서비스 워커가 기기에 저장해 둠.
+// 견줄 글은 받은 뒤 한 번만 만듦 — 빠알리 부호 등이 있는 쪽(표시 2)만 norm, 나머지는 소문자로만 (norm 과 결과가 같음, 빌드가 확인)
+let BODY_IX = null, BODY_OK = false;
+function bodyIx(D) {
+  const V = D.searchV;   // {v: 판 표시, n: 조각 수} — 25MB 넘는 파일을 올릴 수 없어 몇 조각으로 나눔, 한꺼번에 받음
+  return BODY_IX || (BODY_IX = (V && V.n ? Promise.all(Array.from({ length: V.n }, (_, i) => fetch(`/search/body-${i}.json?v=${V.v}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))) : Promise.reject(new Error('no index')))
+    .then(js => { const m = new Map(); for (const b of js.flatMap(j => j.books || [])) { for (const r of b.p) r.push(r[3] & 2 ? norm(r[2]) : r[2].toLowerCase()); m.set(b.id, b); } BODY_OK = true; return m; })
+    .catch(() => { BODY_IX = null; return null; }));
+}
+const ORIG_IX = {};   // 전체 검색용 원서 글 (글자 종류마다 한 번만 받음) — {p: 받는 중, j: 받은 것, done}
+// 견줄 글(r[6])은 받은 뒤 한 번만 만들어 둠 — 찾을 때마다 원서 글 전체를 다시 다듬으면 느림 (2026-12-13)
+const ogOf = q => /[\u1000-\u109f]/.test(q) ? 'my' : /[\u0e00-\u0e7f]/.test(q) ? 'th' : /[A-Za-z\u00c0-\u024f\u1e00-\u1eff]/.test(q) && !/[\uac00-\ud7a3\u3131-\u318e]/.test(q) ? 'lat' : '';
+function origIx(og, D) {
+  const X = ORIG_IX[og] || (ORIG_IX[og] = {});
+  return X.p || (X.p = fetch(`/search/orig-${og}.json` + (D.origV && D.origV[og] ? '?v=' + D.origV[og] : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(j => { for (const x of j.books || []) for (const r of x.o) r[6] = norm(plainT(r[3])); X.j = j; X.done = true; return j; })
+    .catch(() => { delete ORIG_IX[og]; return null; }));
+}
+// 찾기 (2026-12-14): 본문 찾기 파일이 아직 없으면(처음 찾을 때) 먼저 책 정보(제목·저자·주제)에서 찾은 것을 바로 보이고, 본문·원서 결과는 파일이 오는 대로 채움
 async function runSearch() {
   const box = $('#sResult'), q = $('#sq').value.trim(), scope = $('#scope').value;
   if (!q) return;
+  const tok = (runSearch.tok = (runSearch.tok || 0) + 1);
   box.innerHTML = '<p class="muted">찾는 중…</p>';
+  if ((scope === 'all' || scope === 'body') && !BODY_OK) await searchPass(tok, true);
+  await searchPass(tok, false);
+}
+async function searchPass(tok, quick) {
+  const box = $('#sResult'), q = $('#sq').value.trim(), scope = $('#scope').value;
   const D = await data();
   const { terms, group } = expand(q, D.variants);
   const has = s => { const n = norm(s); return terms.some(t => n.includes(t)); };
-  // 책 본문들을 한꺼번에(동시에) 받아 둠 — 하나씩 차례로 받으면 책이 많아질수록 느려짐
-  if (scope === 'all' || scope === 'body') await Promise.all(D.books.filter(b => b.manifest).map(b => manifest(b.manifest).catch(() => null)));
+  // 본문 찾기 파일(빌드가 만든 search/body.json — 견줄 글을 미리 다듬어 둠) 하나만 받음 (2026-12-13 '검색이 느림'), 안 되면 예전처럼 책 본문들
+  const og = ogOf(q);
+  if (og && (scope === 'all' || scope === 'body')) origIx(og, D);   // 원서 찾기 파일도 본문 찾기 파일과 함께(동시에) 받기 시작 (2026-12-14)
+  const IX = !quick && (scope === 'all' || scope === 'body') ? await bodyIx(D) : null;
+  if (!quick && !IX && (scope === 'all' || scope === 'body')) await Promise.all(D.books.filter(b => b.manifest).map(b => manifest(b.manifest).catch(() => null)));
   const res = [];
   const isToc = t => { const ls = String(t || '').split('\n').map(x => x.trim()).filter(Boolean); return /^(차례|목차|contents)$/i.test(ls[0] || '') || (ls.length > 3 && ls.filter(x => /[|·.\s]\s*\d{1,3}$/.test(x)).length / ls.length > 0.5); };
   for (const b of D.books) {
@@ -577,7 +633,16 @@ async function runSearch() {
     const qd = q.replace(/[^0-9xX]/g, ''); if (scope === 'all' && qd.length >= 10 && (b.isbn || []).some(x => x.replace(/[^0-9xX]/g, '') === qd)) why.push('ISBN');
     if ((scope === 'all' || scope === 'topic') && [...b.topics, ...b.main].some(has)) why.push('주제');
     let body = [];
-    if ((scope === 'all' || scope === 'body') && b.manifest) {
+    const bx = IX && IX.get(b.id);
+    if (bx) {   // 본문 찾기 파일로 — 쪽마다 견줄 글(r[4])은 받을 때 한 번만 만들어 둠
+      const fit = nt => terms.some(t => nt.includes(t));
+      const hits = bx.p.filter(r => fit(r[4]));
+      if (hits.some(r => r[3] & 1) && scope === 'all') why.push('목차');
+      body = hits.filter(r => !(r[3] & 1)).slice(0, 60).map(r => ({ n: r[0], label: r[1] ? r[1] + '쪽' : r[0] + '번째', get s() { return snippet(r[2], terms); } }));   // 결과 글은 보일 때만 만듦
+      const sh = (bx.sn || []).filter(h => has(h[2])).map(h => ({ n: h[0], label: (h[1] ? h[1] + '쪽' : h[0] + '번째') + ' · 사이트 안내', get s() { return snippet(h[2], terms) || h[2].slice(0, 80); } }));
+      body = [...sh, ...body].slice(0, 60);
+      if (bx.ix) body = [...bx.ix.r.filter(r => fit(r[1])).slice(0, 40).map(r => ({ n: bx.ix.n, label: '색인', s: r[0] })), ...body].slice(0, 60);
+    } else if (!quick && (scope === 'all' || scope === 'body') && b.manifest) {
       try {
         const m = await manifest(b.manifest);
         const hits = (m.pages || []).map((p, i) => ({ ...p, n: i + 1 })).filter(p => p.text && has(plainT(p.text)));
@@ -600,16 +665,17 @@ async function runSearch() {
     if (why.length || body.length) res.push({ b, why, body });
   }
   // 원서 글에서도 찾음 — 찾는 말의 글자 종류로 그 언어 원서만 받아 옴: 미얀마 글자 → 미얀마어, 태국 글자 → 태국어, 한글 없는 로마자 → 영어·빠알리어 (운영자 요청, 2026-12-05)
-  const og = /[\u1000-\u109f]/.test(q) ? 'my' : /[\u0e00-\u0e7f]/.test(q) ? 'th' : /[A-Za-z\u00c0-\u024f\u1e00-\u1eff]/.test(q) && !/[\uac00-\ud7a3\u3131-\u318e]/.test(q) ? 'lat' : '';
-  const orRes = [];
-  if (og && (scope === 'all' || scope === 'body')) {
-    try { ORIG_IX[og] = ORIG_IX[og] || await (await fetch(`/search/orig-${og}.json`)).json(); } catch (e) { ORIG_IX[og] = null; }
-    const bk = new Map(D.books.map(b => [b.id, b]));
-    for (const x of (ORIG_IX[og] && ORIG_IX[og].books) || []) { const b = bk.get(x.id); if (!b) continue;
-      const hits = x.o.filter(r => has(plainT(r[3]))).slice(0, 60).map(r => ({ i: r[0], pg: r[1], pdf: r[2], n: r[4], k: r[5], s: snippet(plainT(r[3]).replace(/\s+/g, ' '), terms) || plainT(r[3]).slice(0, 80) }));
-      if (hits.length) orRes.push({ b, l: x.l, hits }); }
-  }
-  const nOr = orRes.reduce((a, r) => a + r.hits.length, 0);
+  // 원서 찾기 파일이 아직 준비되지 않았으면 본문 결과를 먼저 보이고, 원서 결과는 준비되는 대로 그 아래에 더함 (2026-12-14 'sati 가 느림')
+  const oP = !quick && og && (scope === 'all' || scope === 'body') ? origIx(og, D) : null;
+  const orFind = J => { const out = [], bk = new Map(D.books.map(b => [b.id, b]));
+    for (const x of (J && J.books) || []) { const b = bk.get(x.id); if (!b) continue;
+      const hits = x.o.filter(r => terms.some(t => r[6].includes(t))).slice(0, 60).map(r => ({ i: r[0], pg: r[1], pdf: r[2], n: r[4], k: r[5], get s() { return snippet(plainT(r[3]).replace(/\s+/g, ' '), terms) || plainT(r[3]).slice(0, 80); } }));
+      if (hits.length) out.push({ b, l: x.l, hits }); }
+    return out; };
+  const oReady = oP && ORIG_IX[og] && ORIG_IX[og].done;
+  const orRes = oReady ? orFind(ORIG_IX[og].j) : [];
+  const orWait = !!oP && !oReady;
+  const NONE = `<p class="muted">찾는 자료가 없습니다. 다른 표기나 더 짧은 말로 찾아보세요. <a href="/library/">도서관에서 둘러보기 →</a></p>`;
   const hq = encodeURIComponent(terms.join('|'));
   const info = res.filter(r => r.why.length), inBody = res.filter(r => r.body.length);
   const nBody = inBody.reduce((a, r) => a + r.body.length, 0);
@@ -619,22 +685,39 @@ async function runSearch() {
       <div class="sr-m">${hl(b.byline, terms)}${b.tr ? ' | ' + hl(b.tr, terms) : ''}</div>
       ${[...b.topics].some(t => terms.some(x => norm(t).includes(x))) ? `<div class="sr-m">주제: ${b.topics.map(t => hl(t, terms)).join(', ')}</div>` : ''}
       <div class="sr-why">${why.map(w => `<span>${w}에서 찾음</span>`).join('')}</div></div></div>`).join('');
+  // 결과 줄은 처음 4곳만 그리고, 나머지는 '더 보기'를 누를 때 그림 (2026-12-13 '검색이 느림' — 책마다 60곳까지 한꺼번에 그리면 휴대폰에서 몇 초)
+  const MORE = [];
+  const bodyLi = (b, x) => `<li><a href="/read/${b.id}/${x.n}?hl=${hq}"><span class="sr-pg">${esc(x.label)}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`;
+  const orLi = (b, l, ln, x) => `<li><a href="/read/${b.id}/${x.n}?ol=${l}&oi=${x.i}&ok=${x.k}&hl=${hq}"><span class="sr-pg" lang="ko">${esc(ln)} 원서${x.pg !== '' ? ' ' + esc(x.pg) + '쪽' : ''}${x.pdf !== '' && x.pdf !== x.pg ? ` (PDF ${esc(x.pdf)}쪽)` : ''}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`;
+  const moreBtn = (n, f) => n > 4 ? `<button class="sr-more" data-m="${MORE.push(f) - 1}">${n - 4}곳 더 보기</button>` : '';
   const bodyHtml = inBody.map(({ b, body }) => `<div class="sr-group">
       <div class="sr-gh">${thumb(b)}<div><a class="sr-t" href="/book/${b.id}/">${esc(b.title)}</a><div class="sr-m">${body.length}${body.length >= 60 ? '곳 이상' : '곳'}</div></div></div>
-      <ol class="sr-hits">${body.map((x, i) => `<li${i >= 4 ? ' hidden' : ''}><a href="/read/${b.id}/${x.n}?hl=${hq}"><span class="sr-pg">${esc(x.label)}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`).join('')}</ol>
-      ${body.length > 4 ? `<button class="sr-more">${body.length - 4}곳 더 보기</button>` : ''}</div>`).join('');
-  const orHtml = orRes.map(({ b, l, hits }) => { const ln = PAR_LN[l] || l; return `<div class="sr-group">
+      <ol class="sr-hits">${body.slice(0, 4).map(x => bodyLi(b, x)).join('')}</ol>
+      ${moreBtn(body.length, () => body.slice(4).map(x => bodyLi(b, x)).join(''))}</div>`).join('');
+  const orHtmlOf = R => R.map(({ b, l, hits }) => { const ln = PAR_LN[l] || l; return `<div class="sr-group">
       <div class="sr-gh">${thumb(b)}<div><a class="sr-t" href="/book/${b.id}/">${esc(b.title)}</a><div class="sr-m">${esc(ln)} 원서 · ${hits.length}${hits.length >= 60 ? '곳 이상' : '곳'}</div></div></div>
-      <ol class="sr-hits" lang="${esc(l)}">${hits.map((x, i) => `<li${i >= 4 ? ' hidden' : ''}><a href="/read/${b.id}/${x.n}?ol=${l}&oi=${x.i}&ok=${x.k}&hl=${hq}"><span class="sr-pg" lang="ko">${esc(ln)} 원서${x.pg !== '' ? ' ' + esc(x.pg) + '쪽' : ''}${x.pdf !== '' && x.pdf !== x.pg ? ` (PDF ${esc(x.pdf)}쪽)` : ''}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`).join('')}</ol>
-      ${hits.length > 4 ? `<button class="sr-more">${hits.length - 4}곳 더 보기</button>` : ''}</div>`; }).join('');
+      <ol class="sr-hits" lang="${esc(l)}">${hits.slice(0, 4).map(x => orLi(b, l, ln, x)).join('')}</ol>
+      ${moreBtn(hits.length, () => hits.slice(4).map(x => orLi(b, l, ln, x)).join(''))}</div>`; }).join('');
+  const orSec = R => R.length ? `<section id="srOrig" class="sr-sec"><h2 class="sr-h">🌐 원서에서 찾음 <small>누르면 원서 대조를 켜고 그 원서 문장으로 갑니다</small></h2>${orHtmlOf(R)}</section>` : '';
+  const orSum = R => { const n = R.reduce((a, r) => a + r.hits.length, 0); return R.length ? `<a href="#srOrig">원서 <b>${n}</b>곳${R.some(r => r.hits.length >= 60) ? ' 이상' : ''}</a>` : ''; };
+  const WAIT = '<section id="srOrig" class="sr-sec"><p class="muted" role="status">🌐 원서에서도 찾는 중…</p></section>';
+  if (tok !== runSearch.tok) return;   // 그사이 다른 말을 찾았으면 그만
+  const QW = '<section class="sr-sec"><p class="muted" role="status">📖 책 본문' + (og ? '·원서' : '') + '에서도 찾는 중… 처음 한 번은 찾기 자료를 이 기기에 받느라 시간이 걸립니다.</p></section>';
   box.innerHTML = (group ? `<div class="variant-note"><span>‘${esc(q)}’와 같은 말인 ${group.filter(x => norm(x) !== norm(q)).map(x => `‘${esc(x)}’`).join(', ')}도 함께 찾았습니다.</span><button id="exactBtn">입력한 표기만 찾기</button></div>`
       : exact ? `<div class="variant-note"><span>입력한 표기 ‘${esc(q)}’만 찾았습니다.</span><button id="exactBtn">비슷한 표기도 찾기</button></div>` : '')
-    + (res.length || orRes.length ? `<div class="sr-sum">${info.length ? `<a href="#srInfo">책 <b>${info.length}</b>권</a>` : ''}${inBody.length ? `<a href="#srBody">본문 <b>${nBody}</b>곳${inBody.some(r => r.body.length >= 60) ? ' 이상' : ''}</a>` : ''}${orRes.length ? `<a href="#srOrig">원서 <b>${nOr}</b>곳${orRes.some(r => r.hits.length >= 60) ? ' 이상' : ''}</a>` : ''}</div>`
+    + (res.length || orRes.length || orWait || quick ? `<div class="sr-sum">${info.length ? `<a href="#srInfo">책 <b>${info.length}</b>권</a>` : ''}${inBody.length ? `<a href="#srBody">본문 <b>${nBody}</b>곳${inBody.some(r => r.body.length >= 60) ? ' 이상' : ''}</a>` : ''}${orSum(orRes)}</div>`
       + (info.length ? `<section id="srInfo" class="sr-sec"><h2 class="sr-h">📚 책 정보에서 찾음 <small>제목·저자·옮긴이·주제</small></h2>${infoHtml}</section>` : '')
       + (inBody.length ? `<section id="srBody" class="sr-sec"><h2 class="sr-h">📖 책 본문에서 찾음 <small>누르면 그 쪽을 바로 엽니다</small></h2>${bodyHtml}</section>` : '')
-      + (orRes.length ? `<section id="srOrig" class="sr-sec"><h2 class="sr-h">🌐 원서에서 찾음 <small>누르면 원서 대조를 켜고 그 원서 문장으로 갑니다</small></h2>${orHtml}</section>` : '')
-      : `<p class="muted">찾는 자료가 없습니다. 다른 표기나 더 짧은 말로 찾아보세요. <a href="/library/">도서관에서 둘러보기 →</a></p>`);
-  $$('.sr-more', box).forEach(btn => btn.onclick = () => { $$('li[hidden]', btn.previousElementSibling).forEach(li => li.hidden = false); btn.remove(); });
+      + (quick ? QW : orWait ? WAIT : orSec(orRes))
+      : NONE);
+  const moreBind = root => $$('.sr-more', root).forEach(btn => { if (btn._b) return; btn._b = 1; btn.onclick = () => { const ol = btn.previousElementSibling; ol.insertAdjacentHTML('beforeend', MORE[+btn.dataset.m]()); const li = ol.children[4]; btn.remove(); if (li) { const a = li.querySelector('a'); if (a) a.focus(); } }; });
+  moreBind(box);
+  if (orWait) oP.then(J => { if (tok !== runSearch.tok) return;   // 그사이 다른 말을 찾았으면 그만
+    const R = orFind(J), w = $('#srOrig', box);
+    if (!res.length && !R.length) { box.querySelector('.sr-sum')?.remove(); if (w) w.outerHTML = NONE; return; }
+    if (w) w.outerHTML = orSec(R);
+    const sm = $('.sr-sum', box); if (sm && R.length) sm.insertAdjacentHTML('beforeend', orSum(R));
+    moreBind(box); });
   const eb = $('#exactBtn'); if (eb) eb.onclick = () => { exact = !exact; runSearch(); };
 }
 
@@ -810,7 +893,7 @@ async function initReaderPage() {
      // say: 그림·표를 소리로 읽을 글 (그림 주소 → 글, 운영자 요청 2026-11-10)
    
     i: Math.min(Math.max(want || (last > 1 ? last : 0) || firstContent(pages, man.toc || []), 1), pages.length) - 1,
-    view: 'text', zoom: store.get('rzoom', 1), fs: store.get('rfs', 1), bold: store.get('rbold', false), lh: store.get('rlh', 1.9), font: RFONTS.some(f => f[0] === store.get('rfont', 'serif')) ? store.get('rfont', 'serif') : 'serif', mw: store.get('rmw', 36), spread: store.get('rspread2-' + id, !!man.spread), centerHeads: !!man.center_heads, spkSmall: !!man.spk_small,  // 텍스트 JSON spk_small: §§말하는 이§§ 를 인쇄본처럼 작은 보통 글씨로 — 『쉐우민의 스승들』 (운영자 요청, 2026-11-28) // 텍스트 JSON center_heads: 본문 소제목(## )을 가운데로 — 『불자수첩』 (운영자 요청, 2026-11-16)
+    view: 'text', zoom: store.get('rzoom', 1), fs: store.get('rfs', 1), bold: store.get('rbold', false), lh: store.get('rlh', 1.9), font: RFONTS.some(f => f[0] === store.get('rfont', 'serif')) ? store.get('rfont', 'serif') : 'serif', mw: store.get('rmw', 36), spread: store.get('rspread2-' + id, !!man.spread), centerHeads: !!man.center_heads, spkSmall: !!man.spk_small, pliSmall: !!man.pli_small, qGap: !!man.q_gap, qCont: man.q_cont || null, fnGap: man.fn_gap || null,  // 텍스트 JSON pli_small: °°빠알리 풀이°° 를 인쇄본처럼 작은 바로 선 글씨로 — 『통나무 비유경』 (운영자 요청, 2026-12-13) // 텍스트 JSON spk_small: §§말하는 이§§ 를 인쇄본처럼 작은 보통 글씨로 — 『쉐우민의 스승들』 (운영자 요청, 2026-11-28) // 텍스트 JSON center_heads: 본문 소제목(## )을 가운데로 — 『불자수첩』 (운영자 요청, 2026-11-16)
      // 책마다 따로 — 『테라와다 불교의범』처럼 spread 가 있는 책은 처음부터 양쪽으로, 다른 책은 한쪽씩 (운영자 요청, 2026-11-14)
    
     hl: hlp ? hlp.split('|').filter(Boolean) : [], speaking: false,
@@ -1130,7 +1213,7 @@ function reflowHtml() {
   const nav = `<nav class="ch-nav" aria-label="장 이동">${ci > 0 ? `<button class="tbtn" data-go="${cs[ci - 1].from}" data-ci="${ci - 1}">← ${esc(cs[ci - 1].title || '이전 장')}</button>` : '<span></span>'}${ci < cs.length - 1 ? `<button class="tbtn" data-go="${cs[ci + 1].from}" data-ci="${ci + 1}">${esc(cs[ci + 1].title || '다음 장')} →</button>` : '<span></span>'}</nav>`;
   // 장 제목과 같아 숨긴 본문 제목에 각주 번호가 붙어 있으면(예: '보시의 실천⁷') 위의 큰 장 제목에 그 번호를 붙여 보임 (2026-11-11)
   const dupFn = [...body.matchAll(/<p [^>]*class="ch-dup"[^>]*>(.*?)<\/p>/g)].flatMap(m => m[1].match(/<sup class="fn-ref"[^>]*>[^<]*<\/sup>/g) || []).join('');
-  return `<div class="reflow ${fontCls()}${R.bold ? ' bold' : ''}${R.fs >= 1.75 ? ' big' : ''}${spreadOn() ? ' spread' : ''}${R.centerHeads ? ' chead' : ''}${R.spkSmall ? ' spks' : ''}${layCls()}" style="--fs:${R.fs};--fnfs:${fnfsNow()};--lh:${R.lh};--mw:${R.mw}em;--pgap:${pgapNow()}em">${c.title ? `<div class="ch-head"><span class="small muted">${ci + 1} / ${cs.length}</span><h3>${boxNum(esc(c.title))}${dupFn}</h3></div>` : ''}${spreadOn() ? `<div class="spr">${body}</div>` : body}${nav}</div>`;
+  return `<div class="reflow ${fontCls()}${R.bold ? ' bold' : ''}${R.fs >= 1.75 ? ' big' : ''}${spreadOn() ? ' spread' : ''}${R.centerHeads ? ' chead' : ''}${R.spkSmall ? ' spks' : ''}${R.pliSmall ? ' plis' : ''}${layCls()}" style="--fs:${R.fs};--fnfs:${fnfsNow()};--lh:${R.lh};--mw:${R.mw}em;--pgap:${pgapNow()}em">${c.title ? `<div class="ch-head"><span class="small muted">${ci + 1} / ${cs.length}</span><h3>${boxNum(esc(c.title))}${dupFn}</h3></div>` : ''}${spreadOn() ? `<div class="spr">${body}</div>` : body}${nav}</div>`;
 }
 // 이 장 안의 소제목 자리(화면의 문단) 목록
 // 굵은 글씨 한 줄만으로 된 짧은 문단(예: '[1. 사성제]', '수행이란 무엇인가?')도 소제목으로 봄 — 문장(. ! 로 끝남)·따옴표·괄호로 시작하는 강조 글은 빼고
@@ -1302,6 +1385,8 @@ function renderReader() {
   el._fkey = null;
   if (fkey) { const f = $(fkey, el); if (f && f.offsetParent !== null) f.focus({ preventScroll: true }); else el._fkey = fkey; }  // 닫힌 창 안의 단추면 창을 다시 연 뒤(reopen)에 커서를 되돌림
   sprBar(); spreadWas = spreadOn();  // 화면을 돌리면 처음 한 번부터 바로 다시 그리게
+  if (R.qGap && R.view === 'text') qGap($('#rBody .reflow'), R.qCont);
+  if (R.fnGap && R.view === 'text') fnGap($('#rBody .reflow'), R.fnGap);
   parApply();
   if (R.hl.length && R.view === 'text') hlDom($('#rBody .reflow'), R.hl);   // 차례·표·제목 등 본문 문단 밖에서도 찾은 말 표시 (2026-12-05)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
@@ -2263,7 +2348,7 @@ function blockHtml(s, n, k) {
 const tocLines = s => s.replace(/^%% /, '').split('\n').filter(l => l.trim()).map(l => { if (l.trim() === '~') return { sp: true, lv: 0, t: '', p: '' }; const m = l.match(/^(-*)\s*(.*?)(?:\s+\|\s*(\S+))?\s*$/); return { lv: m[1].length, t: m[2], p: m[3] || '' }; });
 const isFootnote = p => /^\[\^[^\]]+\]:/.test(p);
 // 장 첫 쪽에서 장 제목과 같은 글(소제목·가운데 제목)은 화면에서 숨기고 소리로도 두 번 읽지 않음 — 장 제목으로 통일
-const dupKey = t => headKey(String(t).replace(/^(::|\^\^|##|\+\+)\s*/, '').replace(/^[^┃\n]*┃/, '')).replace(/[.,:·\-–—－!?■□▣●○◆◇◎◉★☆▶▷◀◁※•_*/]/g, '');  // '*'·'/' 도 무시 (－·▣ 는 DL-0050 묶음 표지 '몸을 알아차림 / －들숨과…') — 녹취 법문집 장 첫 줄 '* 제2차결집_근본분열/분파…' (DL-0038·0039, 2026-11-21). '책 제목┃부록' 같은 쪽 머리 표시는 뒤쪽 이름만
+const dupKey = t => headKey(String(t).replace(/^(::|\^\^|##|\+\+)\s*/, '').replace(/^[^┃\n]*┃/, '')).replace(/[.,:·\-–—－!?■□▣●○◆◇◎◉★☆▶▷◀◁※•_*/|│]/g, '');  // '*'·'/' 도 무시 (－·▣ 는 DL-0050 묶음 표지 '몸을 알아차림 / －들숨과…') — 녹취 법문집 장 첫 줄 '* 제2차결집_근본분열/분파…' (DL-0038·0039, 2026-11-21). '책 제목┃부록' 같은 쪽 머리 표시는 뒤쪽 이름만. '| 약 어 |' 처럼 막대로 감싼 쪽 머리도 (DL-0070, 2026-12-13)
 // 장 첫머리의 문단 몇 개(예: 'Ⅰ' + '껍데기는 버리고…')를 이으면 장 제목과 같아지는지 → 그 문단들의 'n:k' 모음
 function chDups(c) {
   if (!c || !c.title) return new Set();
@@ -3977,7 +4062,7 @@ async function initSimpleRead() {
   const id = root.dataset.book, title = root.dataset.title;
   let man; try { man = await manifest(root.dataset.manifest); } catch (e) { root.innerHTML = '<p>읽기 자료를 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</p>'; return; }
   const pages = man.pages.map((p, i) => ({ n: i + 1, label: p.label || '', img: '', big: '', text: p.text || '' }));
-  SR.r = { id, title, by: root.dataset.by, pages, toc: man.toc || [], say: man.say || {}, ph: man.ph || null, tdl: man.table_dl || {}, fnSite: man.fn_site || {}, pSite: man.p_site || [], spreadOk: false, spread: false, ly: null, i: 0, view: 'text', zoom: 1, fs: 1, bold: false, lh: 1.9, font: 'serif', mw: 40, centerHeads: !!man.center_heads, spkSmall: !!man.spk_small, hl: [], speaking: false, par: [], parMode: 'off', parD: null, parEd: [], ix: man.index || null, ixPart: 0, ixQ: '', simple: true };
+  SR.r = { id, title, by: root.dataset.by, pages, toc: man.toc || [], say: man.say || {}, ph: man.ph || null, tdl: man.table_dl || {}, fnSite: man.fn_site || {}, pSite: man.p_site || [], spreadOk: false, spread: false, ly: null, i: 0, view: 'text', zoom: 1, fs: 1, bold: false, lh: 1.9, font: 'serif', mw: 40, centerHeads: !!man.center_heads, spkSmall: !!man.spk_small, pliSmall: !!man.pli_small, qGap: !!man.q_gap, qCont: man.q_cont || null, fnGap: man.fn_gap || null, hl: [], speaking: false, par: [], parMode: 'off', parD: null, parEd: [], ix: man.index || null, ixPart: 0, ixQ: '', simple: true };
   SR.id = id; SR.title = title; SR.cs = withR(() => chapters());
   if (!SR.scrollHook) { SR.scrollHook = 1; let tt = 0; addEventListener('scroll', () => { if (SR.speaking || scrollY <= 40 || !$('#sRead .s-text')) return; clearTimeout(tt); tt = setTimeout(() => { const head = (STALK.el && STALK.el.isConnected ? STALK.el.getBoundingClientRect().bottom : sBarH()) + 4; const el = $$('.s-text [data-pg][data-s]').find(x => x.getBoundingClientRect().bottom > head); if (el) SR.anchor = +el.dataset.pg; }, 250); }, { passive: true }); }  // 마지막으로 보던 쪽
   const q = new URLSearchParams(location.search), c = +q.get('c') || 0, listen = q.has('listen'), audio = q.has('audio') && root.dataset.audio;
@@ -4017,6 +4102,8 @@ function srChapter(ci, page, push, then) {
   const html = full.replace(/<div class="ch-head">[\s\S]*?<\/div>/, '').replace(/<nav class="ch-nav"[\s\S]*?<\/nav>/, '');
   const nav = where => `<nav class="s-chnav" aria-label="장 이동 (${where})"><a href="./" class="s-btn"><span aria-hidden="true">▤</span> 장 목록</a>${ci > 0 ? `<a class="s-btn" href="?c=${ci}" data-c="${ci - 1}"><span aria-hidden="true">◀</span> 앞 장: ${esc(srName(cs[ci - 1], ci - 1))}</a>` : ''}${ci < cs.length - 1 ? `<a class="s-btn" href="?c=${ci + 2}" data-c="${ci + 1}">다음 장: ${esc(srName(cs[ci + 1], ci + 1))} <span aria-hidden="true">▶</span></a>` : '<span class="s-sub">책의 끝입니다.</span>'}${where === '위' ? `<button type="button" class="s-btn" id="sSpeak" aria-keyshortcuts="Alt+Shift+P">${SR.speaking ? '<span aria-hidden="true">■</span> 듣기 멈춤' : '<span aria-hidden="true">▶</span> TTS 듣기'}</button><button type="button" class="s-btn" id="sTtsBtn" aria-keyshortcuts="Alt+Shift+S" aria-expanded="false" aria-controls="sTts">듣기 설정</button><button type="button" class="s-btn s-sent" id="sPrevS" aria-label="앞 문장 듣기"${SR.speaking ? '' : ' hidden'}>◀ 앞 문장</button><button type="button" class="s-btn s-sent" id="sNextS" aria-label="다음 문장 듣기"${SR.speaking ? '' : ' hidden'}>다음 문장 ▶</button><button type="button" class="s-btn" id="sBmBtn" aria-keyshortcuts="Alt+Shift+B" aria-label="지금 쪽에 책갈피 넣기·빼기">🔖 책갈피</button><button type="button" class="s-btn" id="sWhereBtn" aria-keyshortcuts="Alt+Shift+K" aria-label="지금 위치 알리기">📍 지금 위치</button><button type="button" class="s-btn" id="sGoPg" aria-expanded="false" aria-controls="sPgForm"><span aria-hidden="true">📄</span> 쪽으로 가기</button>` : ''}</nav>`;
   root.innerHTML = nav('위') + `<form id="sPgForm" class="s-pgform" hidden><label for="sPgIn">몇 쪽으로 갈까요? (책에 인쇄된 쪽 번호)</label> <input id="sPgIn" type="text" inputmode="numeric" autocomplete="off" size="6"> <button type="submit" class="s-btn">가기</button> <button type="button" class="s-btn" id="sPgX">닫기</button></form><section id="sTts" class="s-tts" hidden aria-labelledby="sTtsH"></section><div class="s-text">${html}</div>` + nav('아래');
+  if (SR.r.qGap) qGap($('.s-text', root) || root, SR.r.qCont);
+  if (SR.r.fnGap) fnGap($('.s-text', root) || root, SR.r.fnGap);
   $$('.s-text [aria-level]', root).forEach(h => h.setAttribute('aria-level', Math.max(2, +h.getAttribute('aria-level') - 2)));  // 단순 화면은 장 제목이 h1 이라 소제목 단계를 맞춤
   $$('.s-chnav a[data-c]', root).forEach(a => a.onclick = e => { e.preventDefault(); const go = +a.dataset.c, was = SR.speaking; srStop(); srChapter(go, 0, true); if (was) srSpeak(); });
   $('#sSpeak').onclick = () => SR.speaking ? srStop() : srSpeak();
@@ -4392,6 +4479,22 @@ function szApply(z) {
   document.documentElement.style.setProperty('--sz', z / 100);
   $$('.s-zoom [data-sz]').forEach(b => { const d = +b.dataset.sz; b.setAttribute('aria-disabled', d < 0 ? z <= SZ_STEPS[0] : z >= SZ_STEPS[SZ_STEPS.length - 1]); /* disabled 는 Tab 에서 빠지므로 aria-disabled */ const sp = b.querySelector('.s-zp'); if (sp) sp.textContent = ' (지금 ' + z + '%)';  /* 이름은 보이는 글 '작게'를 품게 aria-label 대신 숨은 글로 */ });
 }
+// 단순 화면 '빠알리어 공부' 줄 — 이 기기에서 고른 화면 색·글자 크기를 주소로 넘겨 그 사이트에서 다시 정하지 않게 (운영자 요청, 2026-12-13)
+// 고른 적 있는 것만 넘김(화면 모드 '자동'·글자 크기를 고른 적 없음은 넘기지 않음 — 그 사이트에서 따로 고른 값을 지키게).
+// 도서관 모드 → 그 사이트 화면 색: 기본 day → light(흰 바탕), 흑백 mono → mono, 밤 night → dark(검은 바탕), 고대비 contrast → hc.
+// &from=dd 를 보면 그 사이트 첫 화면 맨 위에 '▲ 위로, 한 단계 위: 법보시 도서관' 줄. 로그인은 사이트가 달라 넘기지 않음(그 사이트에서 같은 아이디로 한 번 로그인).
+function psHref(a) {  // a: 링크(href) 또는 키보드 목록 줄(data-href — sListbox 가 링크를 줄로 바꿈)
+  try {
+    const u = new URL(a.dataset.href || a.href); if (u.hostname !== 'palistudy.dhammadana.kr') return;
+    const th = { day: 'light', mono: 'mono', night: 'dark', contrast: 'hc' }[store.get('mode', 'auto')];
+    const z = +store.get('sfz', 0) || ({ 1: 115, 2: 130 }[+store.get('sitefs', 0)] || 0);
+    u.searchParams.set('from', 'dd');
+    if (th) u.searchParams.set('theme', th); else u.searchParams.delete('theme');
+    if (z) u.searchParams.set('zoom', z); else u.searchParams.delete('zoom');
+    if (a.dataset.href) a.dataset.href = u.href; else a.href = u.href;
+  } catch (e) {}
+}
+if (SIMPLE_UI) ['keydown', 'pointerdown', 'focusin', 'click'].forEach(t => document.addEventListener(t, () => $$('a[href^="https://palistudy.dhammadana.kr/"],[data-href^="https://palistudy.dhammadana.kr/"]').forEach(psHref), true));
 if (SIMPLE_UI) {
   document.addEventListener('click', e => {
     const b = e.target.closest('.s-zoom [data-sz]'); if (!b) return;
@@ -4581,7 +4684,7 @@ function aiCtx(text, node, orig) {
   return { text: t, lang: aiLangOf(t, orig), book: `『${R.title}』 ${R.by || ''}`.trim(), ko: ko.trim(), bk: R.id, ox };
 }
 let aiLoad = null;
-function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261207d'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
+function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261208d'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
 function aiOpen(mode) {
   const pop = $('#selPop'), q = pop && pop._ai; if (!q || !q.text) return;
   pop.classList.remove('show'); window.ddToast = toast;
@@ -4706,4 +4809,8 @@ addEventListener('dd-synced', ev => {
   });
   addEventListener('pageshow', off); addEventListener('pagehide', () => setTimeout(off, 0));
 })();
+
+/* 글 속 크기를 정한 그림(.pimg)은 누르거나 Enter 로 크게 보기 (운영자 요청, 2026-12-13) */
+document.addEventListener('click', e => { const im = e.target.closest && e.target.closest('img.pimg'); if (im) zoomView(`<img src="${esc(im.getAttribute('src'))}" alt="${esc(im.alt)}">`, im.alt || '그림'); });
+document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img.pimg')) { e.preventDefault(); e.target.click(); } });
 })();

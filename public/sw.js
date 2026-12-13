@@ -35,6 +35,15 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (url.origin !== location.origin || SKIP.test(url.pathname)) return;
+  if (url.pathname.startsWith('/search/') && /^\?v=/.test(url.search)) { // 판 표시가 붙은 찾기 파일(본문·원서, 수 MB): 저장해 둔 것을 먼저, 기다림 제한 없이, 옛 판은 지움 (2026-12-13 '검색이 느림')
+    e.respondWith(caches.open(CACHE).then(async c => {
+      const key = url.origin + url.pathname + url.search, hit = await c.match(key); if (hit) return hit;
+      const r = await fetch(req);
+      if (r.ok) { c.put(key, r.clone()); for (const k of await c.keys()) { const u = new URL(k.url); if (u.pathname === url.pathname && u.search !== url.search) c.delete(k); } }
+      return r;
+    }));
+    return;
+  }
   if (url.pathname.startsWith('/assets/') && url.search) { // 버전이 붙은 디자인·동작 파일: 저장해 둔 것을 먼저
     e.respondWith(caches.open(CACHE).then(async c => (await c.match(keyOf(url))) || fetch(req).then(r => { if (r.ok) c.put(keyOf(url), r.clone()); return r; })));
     return;

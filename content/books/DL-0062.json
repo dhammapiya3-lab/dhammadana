@@ -23,7 +23,7 @@
   "stores": [
     {
       "name": "",
-      "url": "aladin.co.kr/search/wsearchresult.aspx?SearchTarget=All&SearchWord=염수경"
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193877906"
     }
   ],
   "videos": [],
@@ -34,8 +34,26 @@
   ],
   "content_languages": [],
   "original_source": "Translated from the Pāli with an Introduction by NYANAPONIKA THERA  (The Wheel Publication No. 303/304) Buddhist Publication Society Kandy, Sri Lanka 1983",
-  "parallel_editions": [],
-  "originals": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "Contemplation of Feeling — The Discourse-Grouping on the Feelings (Vedanā-Saṃyutta)",
+      "by": "Translated from the Pali and with an Introduction by Nyanaponika Thera",
+      "edition": "Buddhist Publication Society, Kandy · Sri Lanka · The Wheel Publication No. 303–304 · Copyright © 1983 (First Edition: 1983) · BPS Online Edition © (2008) · Digital Transcription Source: Access to Insight and Buddhist Publication Society · PDF (26쪽)",
+      "url": "https://urbandharma.org/pdf5/wh303.pdf",
+      "note": "한국어판은 PTS 본 차례(29경)를 따르고, 원서(6차 결집본 차례 31경)가 줄이거나 '…'로 건너뛴 되풀이 구절도 모두 옮김 — 원서에 없는 한국어 문장은 원서 칸이 비어 있음(원서의 '17–18'·'Texts 23–29'·'Text 30' 같은 풀이 한 줄은 해당 경 첫머리에 짝지음). 원서 Introduction 앞부분(느낌의 정의·촉·여섯 감각·심소, 원서 3~4쪽 네 문단)은 한국어판이 책 끝 부록 〈아비담마에서 본 느낌[受]의 위치〉로 옮겨 실어, 그 부록에 짝지음(원서 칸 아래 원서 위치 메모). 한국어판에만 있는 부분: 속표지·일러두기·머리말(〈고요한소리〉 편집실), 들어가는 말·부록 끝 서명, 판권지, 역주."
+    }
+  ],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0062/DL-0062_원서_영어.pdf",
+      "sources": [
+        "https://urbandharma.org/pdf5/wh303.pdf"
+      ]
+    }
+  ],
   "braille": [],
   "series": "법륜 12",
   "main": [
@@ -133,10 +151,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "file",
-        "url": "pdf/DL-0062/DL-0062_1판1쇄.pdf",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0062/DL-0062_2판5쇄.pdf"
       },
       "pdf_print": {
         "mode": "none",

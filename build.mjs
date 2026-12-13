@@ -3,6 +3,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
+// 글 속 그림 크기 정하기 (운영자 요청, 2026-12-13 — 소식 글 영수증 사진이 너무 큼): 그림 설명 끝에 '|작게'·'|중간'·'|크게'·'|300'(px)·'|50%'
+// 예: ![영수증|작게](/uploads/1.png). 크기를 정한 그림은 왼쪽에 놓이고 누르면 크게 보기(app.js .pimg). 설명 글에서 크기 말은 빠짐.
+const IMG_SZ = { '작게': '260px', '중간': '420px', '크게': '640px', '아주 작게': '160px' };
+marked.use({ renderer: { image({ href, title, text }) {
+  const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const m = String(text || '').match(/^(.*?)\s*\|\s*(작게|중간|크게|아주 작게|\d{2,4}(?:px)?|\d{1,3}%)\s*$/);
+  if (!m) return false; // 크기 말이 없으면 예전 그대로
+  const w = IMG_SZ[m[2]] || (/%$/.test(m[2]) ? m[2] : parseInt(m[2], 10) + 'px');
+  return `<img class="pimg" src="${e(href)}" alt="${e(m[1])}"${title ? ` title="${e(title)}"` : ''} style="width:${w}" loading="lazy" tabindex="0" role="button" aria-label="${e(m[1] || '그림')} — 누르면 크게 보기">`;
+} } });
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const C = p => path.join(ROOT, 'content', p);
@@ -59,7 +69,7 @@ if (fs.existsSync(C('texts'))) for (const f of fs.readdirSync(C('texts')).filter
   while ((m = re.exec(body))) { if (last) last.text = body.slice(last.start, m.index).trim(); last = { label: m[1].replace(/\s*쪽$/, ''), start: re.lastIndex }; pages.push(last); }
   if (last) last.text = body.slice(last.start).trim();
   if (!pages.length) pages.push({ label: '', text: body.trim() });
-  TEXTS[t.book] = { spread: !!t.spread, center_heads: !!t.center_heads, spk_small: !!t.spk_small, ly: t.ly || null, say: t.say || null, ph: t.ph || null, table_dl: t.table_dl || null, fn_site: t.fn_site || null, p_site: Array.isArray(t.p_site) ? t.p_site : null, edition: t.edition || '', pages: pages.map(p => ({ label: p.label, text: p.text })), toc: (t.toc || []).filter(x => x && x.title && x.page).map(x => ({ title: (x.sub ? '  ' : '') + String(x.title).replace(/\[\^[^\]]*\]/g, '').trimEnd(), page: +x.page, label: (pages[+x.page - 1] || {}).label || '', ...(x.at ? { at: String(x.at) } : {}), ...(x.toc_title ? { list: String(x.toc_title) } : {}), ...(x.bold ? { bold: true } : {}), ...(x.fig ? { fig: true } : {}) })) };
+  TEXTS[t.book] = { spread: !!t.spread, center_heads: !!t.center_heads, spk_small: !!t.spk_small, pli_small: !!t.pli_small, q_gap: !!t.q_gap, q_cont: t.q_cont || null, fn_gap: Array.isArray(t.fn_gap) && t.fn_gap.length ? t.fn_gap.map(String) : null, ly: t.ly || null, say: t.say || null, ph: t.ph || null, table_dl: t.table_dl || null, fn_site: t.fn_site || null, p_site: Array.isArray(t.p_site) ? t.p_site : null, edition: t.edition || '', pages: pages.map(p => ({ label: p.label, text: p.text })), toc: (t.toc || []).filter(x => x && x.title && x.page).map(x => ({ title: (x.sub ? '  ' : '') + String(x.title).replace(/\[\^[^\]]*\]/g, '').trimEnd(), page: +x.page, label: (pages[+x.page - 1] || {}).label || '', ...(x.at ? { at: String(x.at) } : {}), ...(x.toc_title ? { list: String(x.toc_title) } : {}), ...(x.bold ? { bold: true } : {}), ...(x.fig ? { fig: true } : {}) })) };
 }
 // 원서 대조 짝 자료 (운영자 요청, 2026-11-15): content/parallel/<ID>.<말>.json — 읽기 화면 '⇄ 원서 대조'
 const PARALLEL = {};
@@ -75,6 +85,15 @@ const NEWS = fs.readdirSync(C('news')).filter(f => f.endsWith('.md')).map(f => {
 const PAGES = Object.fromEntries(fs.readdirSync(C('pages')).filter(f => f.endsWith('.md')).map(f => [f.replace(/\.md$/, ''), readMd(C('pages/' + f))]));
 
 const teacherById = id => TEACHERS.find(t => t.id === id);
+// 소개 글 속 스승 이름을 그 스승 페이지 링크로 — 스승 목록에서 link_mentions 가 켜진 분만 (운영자 요청, 2026-12-13: '우 소다나 사야도' → 한국마하시 사야도)
+// 이미 링크 안에 있는 글과 그 스승 자기 페이지(self)는 건드리지 않음, 글자는 그대로
+const tMention = (html, self) => {
+  const L = TEACHERS.filter(t => t.link_mentions && t.id !== self).flatMap(t => [t.name, ...(t.aliases || [])].filter(n => /[가-힣]/.test(n) && n.length > 4).map(n => [esc(n), t.id])).sort((x, y) => y[0].length - x[0].length);
+  if (!L.length) return html;
+  const re = new RegExp(L.map(x => x[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g'), M = new Map(L);
+  let inA = 0;
+  return String(html).split(/(<[^>]+>)/).map(c => { if (c.startsWith('<')) { if (/^<a[\s>]/i.test(c)) inA++; else if (/^<\/a>/i.test(c)) inA = Math.max(0, inA - 1); return c; } return inA ? c : c.replace(re, m => `<a class="plink" href="/teacher/${M.get(m)}/">${m}</a>`); }).join('');
+};
 const tradById = id => TRADS.find(t => t.id === id);
 const tradOfTeacher = id => tradById(teacherById(id)?.tradition);
 const tradIdsOf = x => x ? [x.tradition, ...(x.traditions_also || [])].filter(Boolean) : [];  // 수행전통 여럿 (traditions_also — 운영자 요청 2026-11-17, 예: 묘원 법사 = 마하시·쉐우민)
@@ -226,7 +245,7 @@ function bookSections(b, e, t) {
   const has = x => x && String(x).trim();
   const secs = [];
   if (has(b.description)) secs.push({ id: 'intro', name: '책 소개', html: `<div class="desc lead-first">${marked.parse(b.description)}</div>` });
-  const person = text => `<div class="person-card"><div class="desc">${marked.parse(text)}</div></div>`;
+  const person = text => `<div class="person-card"><div class="desc">${marked.parse(text)}</div></div>`;  // 책 소개의 저자·옮긴이 소개 안 이름은 링크하지 않음 (운영자 요청, 2026-12-13)
   if (has(b.author_intro)) secs.push({ id: 'author', name: '저자 소개', html: person(b.author_intro) });
   if (has(b.translator_intro)) secs.push({ id: 'translator', name: b.translator_intro_title || '옮긴이 소개', html: person(b.translator_intro) });
   if (e.reader) secs.push({ id: 'toc', name: '목차', html: `<div id="tocMount" data-manifest="${esc(readerManifest(b))}" data-book="${b.id}"></div>` });
@@ -778,8 +797,9 @@ put('press/support/index.html', layout({ title: '후원계좌', nav: 'press', pa
 
 // 도서관
 // 출판사 이름은 제공처의 filter_name(찾아보기에 따로 보일 이름)이 있으면 그것으로 (운영자 요청, 2026-11-15)
-const PUBS = () => { const m = new Map(); for (const b of LIB()) for (const p of pubsAll(b)) { const o = m.get(p.key) || { key: p.key, names: {}, n: 0 }; o.names[p.name] = (o.names[p.name] || 0) + 1; o.n++; m.set(p.key, o); }
-  return [...m.values()].filter(o => { const p = provOfPub(o.key); return !(p && p.coop === false); })  // 협력 단체가 아닌 출판사(불교시대사 등)는 찾아보기에 안 넣음 (운영자 요청, 2026-11-12)
+const PUBS = (all = false) => { const m = new Map(); for (const b of LIB()) for (const p of pubsAll(b)) { const o = m.get(p.key) || { key: p.key, names: {}, n: 0 }; o.names[p.name] = (o.names[p.name] || 0) + 1; o.n++; m.set(p.key, o); }
+  return [...m.values()].filter(o => { const p = provOfPub(o.key); return all || !(p && p.coop === false); })  // all: 단순 화면 '출판사·단체별로 보기'는 협력 단체가 아니어도 모두 (운영자 요청, 2026-12-11)
+     // 협력 단체가 아닌 출판사(불교시대사 등)는 찾아보기에 안 넣음 (운영자 요청, 2026-11-12)
     .map(o => ({ key: o.key, name: provOfPub(o.key)?.filter_name || Object.entries(o.names).sort((a, b) => b[1] - a[1])[0][0], n: o.n })).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name, 'ko')); };
 const BTYPES = ['경전', '예불집', '법문집', '해설서', '잠언집', '수행기', '일대기', '사전'];
 const LANGS = ['빠알리어', '영어', '미얀마어', '태국어', '싱할라어', '한국어', '기타'].filter(l => LIB().some(b => langsOf(b).includes(l)));
@@ -917,7 +937,7 @@ for (const t of TEACHERS) {
     simple: countTeacher(t.id) ? `/simple/teacher/${t.id}/` : '/simple/teachers/', title: t.name, nav: 'library', page: 'teacher', body: `<div class="wrap"><div class="teacher-head"><div class="portrait" aria-hidden="true">${t.photo ? `<img src="${esc(t.photo)}" alt=""${whAttr(t.photo)} loading="lazy">` : esc(t.name[0])}</div>
     <div>${trAll.length ? `<div class="small muted">${trAll.map(tr => `<a href="/library/?trad=${tr.id}">${esc(tr.region)} · ${esc(tr.name)}</a>${(tr.representatives || []).includes(t.id) ? ' · 대표 스승' : ''}`).join(' · ')}</div>` : ''}
     <h1 class="h-page">${esc(t.name)}</h1>${t.roman ? `<div class="pali muted">${esc(t.roman)}</div>` : ''}
-    ${t.bio ? `<div class="desc small">${marked.parse(t.bio)}</div>` : ''}
+    ${t.bio ? `<div class="desc small">${tMention(marked.parse(t.bio), t.id)}</div>` : ''}
     ${(t.urls || []).filter(Boolean).length ? `<p style="margin:8px 0 0">${t.urls.filter(Boolean).map(x => { const m = String(x).match(/^(.*?)\s*\|\s*(https?:\/\/\S+)$/); return m ? [m[2], m[1]] : [x, '']; }).map(([u, nm]) => `<a class="btn sm ghost pub-site" href="${esc(u)}" target="_blank" rel="noopener">${nm ? esc(nm) + (/cafe\.(naver|daum)\.net/.test(u) ? ' · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : '') : /youtube\.com|youtu\.be/.test(u) ? '▶ 유튜브 채널' : /cafe\.naver\.com/.test(u) ? '네이버 카페 · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : /cafe\.daum\.net/.test(u) ? '다음 카페 · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>`).join(' ')}</p>` : ''}
     ${pl ? `<p style="margin:8px 0 0"><a class="btn sm ghost" href="/dhammatalk/?pl=${pl.id}">▶ ${esc(t.name)}의 법문 듣기</a></p>` : ''}</div></div>
     ${list.length || !trans.length ? `<div class="section-head" style="margin-top:20px"><h2>${esc(teacherBooksHead(t, list))}</h2></div>
@@ -940,7 +960,7 @@ for (const t of TEACHERS) {
     title: p.name, nav: 'library', page: 'teacher', desc: `${p.name}${rel ? ' 관련 책' : '에서 펴낸 책'} ${books.length}권 — 붓다담마 법보시 도서관`, body: `<div class="wrap"><div class="teacher-head">${p.logo ? `<div class="pub-logo${p.logo_small ? ' sm' : ''}"><img src="${esc(p.logo)}" alt="${esc(p.name)} 로고"${whAttr(p.logo)}></div>` : `<div class="portrait" aria-hidden="true">${p.image ? `<img src="${esc(p.image)}" alt=""${whAttr(p.image)}>` : esc(p.name.replace(/^\(.*?\)/, '')[0])}</div>`}
     <div><div class="small muted"><a href="/library/">법보시 도서관</a> · ${p.coop === false ? '출판사' : '협력 단체'}</div>
     <h1 class="h-page">${esc(p.name)}</h1>
-    ${p.bio ? `<div class="desc small">${marked.parse(p.bio)}</div>` : '<p class="small muted">소개 글은 준비 중입니다.</p>'}
+    ${p.bio ? `<div class="desc small">${tMention(marked.parse(p.bio))}</div>` : '<p class="small muted">소개 글은 준비 중입니다.</p>'}
     ${(p.urls || []).length ? `<p style="margin:8px 0 0">${p.urls.map((x, i) => { const m = String(x).match(/^(.*?)\s*\|\s*(https?:\/\/\S+)$/); const u = m ? m[2] : x, nm = m ? m[1] : ''; return `<a class="btn sm ghost pub-site" href="${esc(u)}" target="_blank" rel="noopener">${/youtube\.com|youtu\.be/.test(u) ? '▶ ' + (nm ? esc(nm) + ' ' : '') + '유튜브 채널' : nm ? esc(nm) : esc((!i && p.note) || u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>`; }).join(' ')}</p>` : ''}</div></div>
     <div class="section-head" style="margin-top:20px"><h2>${esc(p.name)}${rel ? ' 관련 책' : '에서 펴낸 책'} ${books.length}권</h2></div>
     ${cardList(books)}
@@ -1214,7 +1234,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
   // 스승·전통·출판사·주제 묶음
   const tList = TEACHERS.filter(t => countTeacher(t.id));
   const trList = TRADS.filter(t => countTrad(t.id));
-  const pList = PUBS();
+  const pList = PUBS(true);  // 단순 화면은 협력 단체가 아닌 출판사도 모두 (운영자 요청, 2026-12-11)
   const topList = [...new Set(lib.flatMap(b => b.topics || []))].map(l => ({ l, n: lib.filter(b => (b.topics || []).includes(l)).length })).sort((a, b) => b.n - a.n || a.l.localeCompare(b.l, 'ko'));
   const audio = lib.filter(b => AUDIO[b.id] && curEd(b).reader);
   const brl = lib.filter(b => brlOf(b).length);  // 점자 파일이 있는 책 (운영자 요청, 2026-11-20)
@@ -1227,13 +1247,14 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     F('최근 올라온 책', '/simple/recent/', `${lib.length}권`),
     ...(COURSES.length ? [F('추천 코스', '/simple/courses/', `코스 ${COURSES.length}개`, '📚')] : []),  // 운영자 요청, 2026-12-06
     ...(mList.length ? [F('주요 자료', '/simple/main/', `${mList.length}가지`)] : []),
-    F('스승별로 보기', '/simple/teachers/', `${tList.length}분`),
+    F('저자별로 보기', '/simple/teachers/', `${tList.length}분`),
     F('수행전통별로 보기', '/simple/trads/', `${trList.length}곳`),
     F('출판사·단체별로 보기', '/simple/pubs/', `${pList.length}곳`),
     F('주제별로 보기', '/simple/topics/', `${topList.length}가지`),
     ...(audio.length ? [F('오디오북이 있는 책', '/simple/audio/', `${audio.length}권`)] : []),
     ...(brl.length ? [F('점자 파일이 있는 책', '/simple/braille/', `${brl.length}권`)] : []),
     F('법문 바로 듣기', '/simple/talks/', `선원 ${PLAYLISTS.length}곳`, '🎙'),
+    F('빠알리어 공부 (다른 사이트로 이동)', 'https://palistudy.dhammadana.kr/simple/?ui=simple', '빠알리 프라이머, 경전으로 배우기, 빠알리어 점자 배우기', '🌐', 'site', '사이트'),  // palistudy 단순 화면으로 (운영자 요청, 2026-12-13)
     F('소식', '/simple/news/', `글 ${NEWS.length}개`),
     F('로그인 · 회원가입', '/simple/account/', '다른 기기에서도 이어 읽기·듣기', '👤', 'acct', '회원'),  // 로그인했으면 app.js sAcctRow 가 '내 계정: 아이디'로 (운영자 요청, 2026-11-18 — 2026-11-19 맨 아래 소개 위로 내림, 위쪽 파란 줄에도 단추)
     F('법보시 도서관 소개', '/simple/about/', '도서관 소개·저작권 일러두기', 'ℹ️', 'about', '안내'),
@@ -1254,9 +1275,9 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
       rows: mList.map((m, i) => F(m, `/simple/main/${i + 1}/`, `책 ${countMain(m)}권`, '📚')) });
     mList.forEach((m, i) => sBooksPage(`simple/main/${i + 1}/index.html`, { title: m, path: [['주요 자료', '/simple/main/'], [m, '']], up: '/simple/main/', normal: `/library/?main=${slugT(m)}`, books: lib.filter(b => (b.main || []).includes(m)) }));
   }
-  sFolderPage('simple/teachers/index.html', { title: '스승별로 보기', path: [['스승별로 보기', '/simple/teachers/']], up: '/simple/', normal: '/library/', what: '스승',
+  sFolderPage('simple/teachers/index.html', { title: '저자별로 보기', path: [['저자별로 보기', '/simple/teachers/']], up: '/simple/', normal: '/library/', what: '저자',
     rows: tList.map(t => F(t.name, `/simple/teacher/${t.id}/`, `책 ${countTeacher(t.id)}권`, t.lay ? '👤' : '🙏')) });
-  for (const t of tList) sBooksPage(`simple/teacher/${t.id}/index.html`, { title: t.name, path: [['스승별로 보기', '/simple/teachers/'], [t.name, '']], up: '/simple/teachers/', normal: `/teacher/${t.id}/`, books: lib.filter(b => tIds(b).includes(t.id)) });
+  for (const t of tList) sBooksPage(`simple/teacher/${t.id}/index.html`, { title: t.name, path: [['저자별로 보기', '/simple/teachers/'], [t.name, '']], up: '/simple/teachers/', normal: `/teacher/${t.id}/`, books: lib.filter(b => tIds(b).includes(t.id)) });
   sFolderPage('simple/trads/index.html', { title: '수행전통별로 보기', path: [['수행전통별로 보기', '/simple/trads/']], up: '/simple/', normal: '/library/', what: '전통',
     rows: trList.map(t => F(`${t.region} ${t.name}`, `/simple/trad/${t.id}/`, `책 ${countTrad(t.id)}권`)) });
   for (const t of trList) sBooksPage(`simple/trad/${t.id}/index.html`, { title: `${t.region} ${t.name}`, path: [['수행전통별로 보기', '/simple/trads/'], [t.name, '']], up: '/simple/trads/', normal: `/library/?trad=${t.id}`, books: lib.filter(b => bookTradIds(b).includes(t.id)) });
@@ -1301,8 +1322,8 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     if (hasText(b)) rows.push({ href: `/simple/book/${b.id}/read/?listen=1`, ic: '🔊', kind: 'listen', cols: ['듣기 (TTS)', 'TTS로 듣던 곳(없으면 읽던 곳, 처음이면 첫 장)을 열고 ‘▶ 듣기’ 단추로 — Enter 를 누르면 기기 목소리가 읽어 줌'] });
     if (hasText(b) && AUDIO[b.id]) rows.push({ href: `/simple/book/${b.id}/read/?audio=1`, ic: '🎧', kind: 'audio', cols: [AUDIO[b.id].human ? '오디오북 (사람이 읽은 녹음)' : '오디오북 (기계 음성 녹음)', '듣던 장(처음이면 첫 장)을 열고 ‘🎧 오디오북’ 단추로 — 맨 위 재생기에서 재생, 듣는 문단을 따라감'] });
     for (const x of brlOf(b)) rows.push({ href: x.url, ic: '⠿', kind: 'file', dl: !x.ext, ext: x.ext, cols: [x.label + (x.ext ? ' (다른 사이트에서)' : ''), x.info.map(([k, v]) => `${k}: ${v}`).join(', ').replace(/\n/g, ' ')] });
-    if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기 — 쪽수 있음', '본문 글만 담은 파일, 쪽마다 [N쪽] 표시가 있음 — 점자정보단말기·데이지 플레이어·메모장에서 읽기, 쪽 번호를 찾을 때'] });
     if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b, true))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기 — 쪽수 없음, 듣기용', '쪽 표시를 뺀 본문 글 — 화면 낭독기로 들을 때 쪽 번호가 끼어들지 않음'] });  // 운영자 요청, 2026-12-07
+    if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기 — 쪽수 있음', '본문 글만 담은 파일, 쪽마다 [N쪽] 표시가 있음 — 점자정보단말기·데이지 플레이어·메모장에서 읽기, 쪽 번호를 찾을 때'] });
     for (const x of f) rows.push({ href: x.url, ic: x.k === 'PDF' ? '📄' : x.k === 'EPUB' ? '📘' : '📝', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.name} ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? x.site : '파일'] });
     for (const x of origsOf(b)) rows.push({ href: x.url, ic: '🌐', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.label} ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? (x.site || '다른 사이트') : '번역의 바탕이 된 원서 파일'] });  // 원서 파일 — 일반 화면처럼 PDF·EPUB·HWP 다음 (2026-11-19 검수: 단순 화면에 빠져 있던 것)
     for (const x of vidsOf(b)) rows.push({ href: x.url, ic: '🎬', kind: 'file', ext: true, cols: [x.label + ' (다른 사이트에서)', (() => { try { return new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) { return ''; } })()] });  // 법문 영상 (2026-11-23)
@@ -1389,6 +1410,21 @@ fs.writeFileSync(path.join(OUT, 'data/study-config.json'), studyCfgJson);  // �
 fs.writeFileSync(path.join(OUT, 'data/downloads.json'), JSON.stringify(DOWNLOADS));
 fs.mkdirSync(path.join(OUT, 'texts'), { recursive: true });
 if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { recursive: true }); for (const f of fs.readdirSync(C('parallel')).filter(f => /\.json$/.test(f))) fs.copyFileSync(C('parallel/' + f), path.join(OUT, 'parallel', f)); }
+// 운영자 화면 /admin/ai/ 책 고르기 목록 — 책마다 원서 말별 '번역할 문단 수'(밤 미리 번역 tools/ai_pretranslate.mjs 와 같은 기준) (운영자 요청, 2026-12-08)
+{ const AB = {}, cl = t => String(t || '').replace(/\[\^[^\]]*\]/g, '').replace(/\*\*|__/g, '').trim();
+  for (const id of Object.keys(PARALLEL)) for (const l of PARALLEL[id]) {
+    let P; try { P = JSON.parse(fs.readFileSync(C(`parallel/${id}.${l}.json`), 'utf8')); } catch (e) { continue; }
+    const n = (P.orig || []).filter(o => ['p', 'v', 'pv'].includes(o.k || 'p') && (cl(o.t).match(/[\p{L}\p{M}]/gu) || []).length >= 20 && cl(o.t).length <= 3000).length;
+    let t = id; try { t = JSON.parse(fs.readFileSync(C(`books/${id}.json`), 'utf8')).title || id; } catch (e) {}
+    (AB[id] = AB[id] || { t, l: {} }).l[l] = n;
+  }
+  // 한국어 번역서의 서술 말투 — 합쇼체(~습니다) 문장 비율 %, 따옴표·괄호·각주는 빼고 셈 (책마다 말투의 처음 값, aiprompt.js BOOK_STYLE 은 75% 넘는 책)
+  for (const id of Object.keys(AB)) { let b = ''; try { b = JSON.parse(fs.readFileSync(C(`texts/${id}.json`), 'utf8')).body || ''; } catch (e) {}
+    b = b.replace(/^\[\^[^\]]+\]:.*$/gm, '').replace(/“[^”]*”|‘[^’]*’|"[^"\n]*"|\([^)]*\)/g, ' '); let p = 0, q = 0;
+    for (const w of b.match(/[가-힣]+(?=[.!?…]|\s*$)/gm) || []) { if (/(니다|니까|세요|시오|에요|예요|해요|지요|죠)$/.test(w)) p++; else if (/(다|라|냐|가|자|지|네)$/.test(w)) q++; }
+    AB[id].pp = p + q ? Math.round(p / (p + q) * 100) : null; }
+  fs.writeFileSync(path.join(OUT, 'data/ai-books.json'), JSON.stringify(AB)); }
+const ORIG_V = {};   // 원서 찾기 파일의 판 표시(?v=) — 아래에서 site.json 에 넣음
 // 사이트 전체 검색용 원서 글 — 글자 종류마다 한 파일(로마자 = 영어·빠알리어, 미얀마 글자, 태국 글자), 짝 정보는 빼고 원서 글·쪽·번역 자리만 (운영자 요청, 2026-12-05)
 { const SG = { lat: [], my: [], th: [] };
   for (const id of Object.keys(PARALLEL)) for (const l of PARALLEL[id]) {
@@ -1399,7 +1435,7 @@ if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { r
     if (o.length) SG[g].push({ id, l, o });
   }
   fs.mkdirSync(path.join(OUT, 'search'), { recursive: true });
-  for (const g in SG) fs.writeFileSync(path.join(OUT, 'search', `orig-${g}.json`), JSON.stringify({ books: SG[g] })); }
+  for (const g in SG) { const j = JSON.stringify({ books: SG[g] }); fs.writeFileSync(path.join(OUT, 'search', `orig-${g}.json`), j); ORIG_V[g] = crypto.createHash('sha1').update(j).digest('hex').slice(0, 10); } }
 // 색인처럼 표로 된 자료: content/indexes/<자료번호>.json (본문의 [[색인]] 자리에 찾기·순서 바꾸기가 되는 표로 보임)
 const indexOf = id => { const f = C('indexes/' + id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; };
 // 관리자 화면 '법문 강의자료 올리기'가 강의를 고를 때 쓰는 목록 (2026-11-23)
@@ -1407,7 +1443,11 @@ fs.writeFileSync(path.join(OUT, 'data/courses.json'), JSON.stringify(COURSES.map
 fs.writeFileSync(path.join(OUT, 'data/talk-eps.json'), JSON.stringify(PLAYLISTS.map(p => ({ id: p.id, name: p.name, subs: p.subs.map(x => ({ id: x.id, name: x.name, ...(x.id !== 'all' || x.asc ? { asc: 1 } : {}), eps: [{ k: 's-' + x.id, t: `(시리즈 전체 자료) ${x.name}`, d: '', ser: 1 }, ...x.list.map(e => ({ k: epKey(e), t: e.title, d: e.date || '' }))] })) }))));
 fs.mkdirSync(path.join(OUT, 'data/audio'), { recursive: true });
 for (const [id, a] of Object.entries(AUDIO)) fs.writeFileSync(path.join(OUT, 'data/audio', id + '.json'), JSON.stringify({ book: id, voice: a.voice || '', chapters: a.chapters.map(c => ({ ...c, url: fileUrl(c.file) + '?v=' + (c.size || '') + (a.up && a.up[c.n] ? '-' + a.up[c.n] : '') }))  /* 같은 이름으로 새 파일을 올려도 옛 파일을 저장해 둔 기기·저장소가 새 파일을 받게 */ }));
-for (const [id, t] of Object.entries(TEXTS)) { const ix = indexOf(id); fs.writeFileSync(path.join(OUT, 'texts', id + '.json'), JSON.stringify({ book: id, edition: t.edition, pages: t.pages, toc: t.toc, ...(t.say ? { say: t.say } : {}), ...(t.ph ? { ph: t.ph } : {}), ...(t.table_dl ? { table_dl: t.table_dl } : {}), ...(t.fn_site ? { fn_site: t.fn_site } : {}), ...(t.p_site ? { p_site: pSiteOf(id) } : {}), ...(t.spread ? { spread: true } : {}), ...(t.center_heads ? { center_heads: true } : {}), ...(t.spk_small ? { spk_small: true } : {}), ...(t.ly ? { ly: t.ly } : {}), ...(ix ? { index: { colnames: ix.colnames, parts: ix.parts } } : {}) })); }
+for (const [id, t] of Object.entries(TEXTS)) { const ix = indexOf(id); fs.writeFileSync(path.join(OUT, 'texts', id + '.json'), JSON.stringify({ book: id, edition: t.edition, pages: t.pages, toc: t.toc, ...(t.say ? { say: t.say } : {}), ...(t.ph ? { ph: t.ph } : {}), ...(t.table_dl ? { table_dl: t.table_dl } : {}), ...(t.fn_site ? { fn_site: t.fn_site } : {}), ...(t.p_site ? { p_site: pSiteOf(id) } : {}), ...(t.spread ? { spread: true } : {}), ...(t.center_heads ? { center_heads: true } : {}), ...(t.spk_small ? { spk_small: true } : {}), ...(t.pli_small ? { pli_small: true } : {}), ...(t.q_gap ? { q_gap: true } : {}), ...(t.fn_gap ? { fn_gap: t.fn_gap } : {}), ...(t.q_cont ? { q_cont: t.q_cont } : {}), ...(t.ly ? { ly: t.ly } : {}), ...(ix ? { index: { colnames: ix.colnames, parts: ix.parts } } : {}) })); }
+// 사이트 전체 검색용 본문 찾기 파일 search/body-N.json (2026-12-13 '검색이 느림' — tools/search_index.mjs) + 찾기 파일 판 표시를 site.json 에
+{ const { writeSearchIndex } = await import('./tools/search_index.mjs');
+  site.searchV = writeSearchIndex({ OUT, books: site.books }); site.origV = ORIG_V;
+  fs.writeFileSync(path.join(OUT, 'data/site.json'), JSON.stringify(site)); }
 for (const b of LIB().filter(txtOk)) { const d = path.join(OUT, 'txt', b.id); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, txtName(b)), bookTxt(b)); fs.writeFileSync(path.join(d, txtName(b, true)), bookTxt(b, true)); }
 // 앱 연동 목록 (운영자 요청, 2026-11-17): /api/v1/catalog.json — 규격은 public/api/v1/README.md
 await import('./tools/mcp_data.mjs').then(m => m.writeMcpData({ OUT, S, BOOKS, TEXTS, PARALLEL, AUDIO, curEd, hasText, txtOk, bookTxt, txtUndeco, teacherById, tradById, bookTradIds, tIds, langsOf, C }));

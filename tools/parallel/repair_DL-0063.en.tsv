@@ -1,0 +1,19 @@
+# DL-0063 en — 짝짓기를 다시 돌리지 않고 고치는 목록 (repair.py)
+# 7쪽: 'I assure the reader I am not.' 은 앞 문장(물리학 전문가가 아니니 양해)과 짝
+cut	이 글은 ‘붓다의 원음’과	As the background to this essay
+absorb	물리학의 예를 여럿
+# 19쪽: 한국어판이 세 문장 차례를 바꿔 옮김(서구적 관점·파멸 → 붓다는 물질주의를 인정하지 않으셨으며) — 세 문장을 한 짝으로
+cut	이러한 서구적 관점은	The Buddha rejected this materialistic
+cut	물질주의가 본래부터	The materialistic theory is not
+join	선하거나 불선한 행위는
+join	붓다는 이러한 물질주의적
+# 26쪽: '이와 같이 업에 대해 간략하게 설명해보았다' ↔ 'This model of kamma is just a rough sketch'
+cut	이와 같이 업에 대해	This model of kamma
+# 65쪽: 쪽을 넘으며 나뉜 '…똑같다.’ / 하는 잘못된 생각도 모두 아만에서…' 는 'It is worth noting…modes of conceit' 와 짝
+cut	이러한 세 가지 태도는	The error in the
+join	하는 잘못된 생각도 모두
+# 82쪽: '내가 태어난 지 3주…웃음을 터뜨린다' 는 앞 원서 문장(사진첩·웃음)과 짝
+cut	어제나 몇 해 전의	Just as we accept
+join	내가 태어난 지 3주
+# 126쪽 게송: 한국어판이 줄 차례를 바꿔 옮김 — 앞 두 줄 묶음을 한 짝으로
+join	한낱 침 뱉는

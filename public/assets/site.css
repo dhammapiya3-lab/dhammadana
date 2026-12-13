@@ -1762,7 +1762,7 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .r-toc .tl-or:lang(th){font-family:'Noto Sans Thai','Leelawadee UI','Thonburi',var(--sans)}
 
 /* 원서 대조: 게송·인용 줄(pv)·원서 제목(h) 따로 구분 — 문장마다 보기에도 (운영자 요청, 2026-12-05 『초전법륜경』 미얀마어 게송) */
-.par-sent .ps-ov{display:block;font-weight:600;color:var(--robe);padding:.15em 0 .15em .7em;border-left:3px solid var(--robe-soft);margin:.15em 0}
+.par-sent .ps-ov{display:block;font-weight:600;color:var(--robe);padding:.15em 0 .15em .7em;border-left:3px solid var(--robe-soft);margin:.15em 0;text-align:start}   /* 게송 줄은 양쪽 정렬하지 않음 (2026-12-13 — 줄 안 낱말 사이가 크게 벌어지던 것) */
 .par-sent .ps-oh{display:block;font-weight:700;color:var(--ink)}
 .par-or:lang(my) .par-pv,.par-or:lang(th) .par-pv{font-style:normal;color:var(--robe);padding-left:.7em;border-left:3px solid var(--robe-soft)}
 
@@ -1853,3 +1853,22 @@ html.nav-busy, html.nav-busy a{cursor:progress}
 .courses-home .section-head h2 .h-main,.courses-home .section-head h2 .h-sub{white-space:nowrap}
 .courses-home .section-head .more{white-space:nowrap}
 @media (max-width:600px){.courses-home .section-head{align-items:last baseline}.courses-home .section-head h2{line-height:1.35}.courses-home .section-head h2 .h-sub{display:block;margin-top:2px}}
+
+/* 표 칸 안에서 낱말 가운데 줄을 바꾸지 않음 (운영자 요청 2026-12-08 — '세 가지 굴레'가 '세 가 / 지 굴 / 레'로 갈라지던 것) */
+.r-tbl th,.r-tbl td{word-break:keep-all;overflow-wrap:break-word}
+/* 각주 바로 뒤에 이름 없는 쪽(전자책 화면)이 이어지면 한 줄 띄움 — 다음 화면 첫 글이 각주에 붙어 보이지 않게 (운영자 요청, 2026-12-13 — DL-0067 '※ 참고 게송') */
+.reflow .fn + .pmark.nolabel{margin-top:2.4em}
+/* DL-0067: 미얀마어 제목 줄 + 한국어 제목 줄(## 두 줄) 뒤에 한 줄 띄워 본문과 구분 (운영자 요청, 2026-12-13) */
+#reader[data-book="DL-0067"] .reflow p.sub-h{margin-bottom:1.6em}
+/* 글 속 크기를 정한 그림 '|작게' 등 (운영자 요청, 2026-12-13) — 왼쪽 정렬(운영자 요청 같은 날), 화면보다 넓으면 줄임, 누르면 크게 보기 */
+.prose img.pimg{display:block;margin:10px 0;max-width:100%;height:auto;cursor:zoom-in}
+
+/* 빠알리 풀이(°°…°°)를 인쇄본처럼 작은 바로 선 글씨로 — 텍스트 JSON pli_small (『통나무 비유경』, 운영자 요청 2026-12-13) */
+:root .reflow.plis .pli{font-style:normal;font-size:.8em}
+
+/* 빠알리 원문 + 해석·대역 묶음을 위·아래 간격으로 구분 — 텍스트 JSON q_gap (운영자 요청, 2026-12-13, DL-0069) */
+.reflow p.q-top{margin-top:calc(var(--pgap,1em) + 1em)}
+.reflow p.q-bot{margin-bottom:calc(var(--pgap,1em) + 2em)}
+
+/* 텍스트 JSON fn_gap: 각주 안 이어지는 인용·원문 문단 앞을 한 줄쯤 띄움 — 『불교를 수호하는 재가신자들이 알아야 할 지침』 (운영자 요청, 2026-12-13) */
+.fn-gap{display:block;height:.55em}

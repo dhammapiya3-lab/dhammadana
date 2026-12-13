@@ -15,6 +15,9 @@
       그 한국어 문장으로 시작하는 짝을 바로 앞 짝에 합침 (쪽이 넘어가며 갈린 목록 등)
   absorb  <한국어 첫머리>
       그 짝 바로 뒤의 '원서만 있는 짝'들을 그 짝에 합침
+  addor   <한국어 첫머리>  <원서 문단 번호>
+      문장 짝에 들지 않은 원서 문단 하나(한국어판이 옮기지 않은 빠알리 게송 등)를 그 한국어 문장 짝의 원서 칸 맨 앞에 더함
+      — '문장마다' 보기에서도 원서 글이 보이게 (DL-0065 원서 2쪽 빠알리 게송, 2026-12-13)
   ok      <한국어 첫머리>  <원서 첫머리>
       check_pairs ① 이 번호가 달라 보인다고 고른 짝이지만 읽어 보니 맞는 짝 (판 차이로 번호가 다르거나 '첫째'가 번호가 아님 등)
   regroup <한국어 첫머리>  <한국어 끝 첫머리>
@@ -227,6 +230,15 @@ while i < len(ops):
         g = G[gi]; a, b2 = g['s'][si - 1], g['s'][si]
         g['s'][si - 1:si + 1] = [{'ko': a['ko'] + b2['ko'], 'or': a['or'] + b2['or']}]; n += 1
         print(f'앞 짝에 합침: {o[1][:20]!r}')
+        i += 1; continue
+    if o[0] == 'addor':
+        kp = kfind(o[1]); oi = int(o[2])
+        if not kp: sys.exit(f'멈춤: 한국어 "{o[1]}" 를 찾지 못함')
+        if any(r[0] == oi for g in G for x in g.get('s', []) for r in x['or']): i += 1; continue
+        gi, si = owner(True, kp)
+        G[gi]['s'][si]['or'].insert(0, [oi, 0, len(O[oi]['t'])])
+        if oi not in G[gi]['or']: G[gi]['or'] = sorted(G[gi]['or'] + [oi])
+        n += 1; print(f'원서 {oi} 를 짝에 더함: {o[1][:20]!r}')
         i += 1; continue
     if o[0] == 'absorb':
         # 한국어 첫머리로 시작하는 문장 짝에, 바로 뒤에 이어지는 '한국어 없는 짝'(원서만)을 모두 합침 (묶음을 넘으면 묶음도 합침)

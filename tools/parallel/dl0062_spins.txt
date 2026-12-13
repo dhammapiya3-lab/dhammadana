@@ -1,0 +1,84 @@
+# DL-0062『염수경』 문장 손 짝 — run_dl0062.sh 가 --spin 으로 넘김. '한국어 문장 첫머리=원서 문장 첫머리', 짝 없음은 '한국어=' 또는 '=원서', N 번째는 '~N'.
+# 한국어판은 원서가 줄이거나 '…'로 건너뛴 되풀이 구절을 모두 옮겨, 뜻 비교만으로는 짝이 밀리는 곳을 잡아 줌 (2026-12-13 내용 검수)
+# 들어가는 말
+그러나 느낌은 아직 첫 단계=Since feeling, in its primary state
+매일매일 이처럼=A life lived in this way
+# 3경 버림 — 한국어 3절(세 가지 느낌)은 원서에 없음
+4. 비구들이여, 즐거움을 느낄 때=In the case of pleasant feelings
+5. 비구가 즐거운 느낌을 대하여=If a monk has given up the tendency
+또 느낌들을 꿰뚫어 보았기에~1=And having done so
+# 4경
+그러나 바로 자신의 목숨이=But one who bears
+# 6경 화살 — 한국어 6절(비구들의 대답)·12절 게송은 원서에 없음
+6. 존자시여, 우리들의 법은=
+7. (법을) 배우지 못한 범부는=When an untaught worldling is touched
+그는 결코 괴로움에 매여 있지 않다고=He is not fettered to suffering
+11. 비구들이여, 이것이 잘 배운=This, O monks, is the distinction
+12. 느낌에 동요되지 않나니=
+# 7경·8경 병실에서
+비구들이여, 비구는 걸어갈 때나~1=He applies clear comprehension~1
+비구들이여, 비구는 걸어갈 때나~2=He applies clear comprehension~2
+10. 즐거운 느낌을 느낄 경우~1=If he experiences a pleasant feeling, he feels it~1
+10. 즐거운 느낌을 느낄 경우~2=If he experiences a pleasant feeling, he feels it~2
+9. 만약 즐거운 느낌을 느끼면~2=If he experiences a pleasant feeling, he knows it~2
+# 11경 한적한 곳
+상수멸想受滅에 들면 인식과 느낌이 그친다=Having attained the cessation of perception and feeling, perception and feeling have ceased~1
+번뇌가 다한 비구에게서는 탐욕[貪]이=In a taint-free monk greed has ceased
+# 12경 허공(1) 게송
+그는 느낌을 두루 통찰함으로써=And having penetrated them~2
+# 13경 허공(2) — 원서는 '산문 부분을 되풀이' 한 줄
+비구들이여, 허공 중에는 가지각색의 바람이=(This text repeats the prose
+# 15경 아아난다(1) — 한국어 6·7절(가라앉음·고요함)은 원서에 없음
+느낌에 있어 달콤함이란 무엇입니까~1=What is the gratification in feelings
+상수멸에 들면 인식과 느낌이 그친다~1=Having attained the cessation of perception and feeling, perception and feeling have ceased~2
+번뇌가 다한 비구에게서는 탐욕이 그치고, 성냄이 그치고~1=In a taint-free monk greed, hatred, and delusion are quietened
+# 16경 아아난다(2) — 원서는 풀이 한 줄
+3. 그렇게 앉은 아아난다 장로에게=(In this discourse, the Buddha himself
+# 17·18경 비구 다중 — 원서는 '17–18' 풀이 한 줄
+3. 존자시여, 느낌이란 무엇입니까=(Here, again, the same questions
+3. 그렇게 앉은 비구들에게=The introductory parts correspond
+# 19경 목수 빤짜깡가(《중부》 59경) — 원서는 두 번째·세 번째 되풀이와 선정 2~8단계를 줄임
+우다이 존자시여, 세존께서는 몇 가지=“How many kinds of feelings
+오, 목수여, 세존께서는 세 가지=“Three kinds of feelings, Carpenter
+이들이 세존께서 가르치신 세 가지 느낌입니다=These are the three feelings taught
+4. 이 말을 듣고 목수=After these words, Carpenter Fivetools said
+세존께서 설하신 것은 두 가지 느낌입니다~1=It is two kinds of feelings
+존자시여, 괴롭지도 즐겁지도 않은 느낌은 적정~1=The neutral feeling was said
+5. 다시 우다이 장로가=But the Venerable Udāyi replied
+그러나 우다이 장로는 목수 빤짜깡가를=(This exchange of views
+12. 그런데 아아난다여, 만일 어떤 자들이=“Now, if someone were to say
+13. 아아난다여, 만일 어떤 자들이=“If someone were to say~1
+아아난다여, 여기 비구가 있어 생각 일으킴과 추론적 사유가 가라앉으면서=Here, with the stilling of thought conception
+20. 아아난다여, 만일 어떤 자들이=“If someone were to say~2
+21. 그런데 아아난다여, 때로는=“It may happen, Ānanda
+# 20경 비구들 — 원서는 풀이 한 줄
+3. 나는 방편에 따라 느낌을 두 가지로=(This Discourse, addressed to Bhikkhus
+# 21경 시이와까 — 원서는 담즙 뒤 일곱 원인을 한 문장으로, 반박은 끝에 한 번
+4. 시이와까여, 어떤 느낌은 담즙=“Produced by (disorders of the) bile
+5. 시이와까여, 어떤 느낌들은 점액=Produced by (disorders of) phlegm
+시이와까여, 그런데도 이에 대해서 어떤 사문과 바라문들은~8=“Now when these ascetics
+그렇게 되면, 자신이 스스로~8=Therefore, I say that this is wrong
+# 23~28경 — 원서는 'Texts 23–29' 풀이 한 줄
+4. 비구여, 이 세 가지가 느낌이나니=(Repeat the paras 3 and 4
+# 29경 청정한 출세간 — 첫 절은 원서 'Text 30'
+2. 비구들이여, 느낌에는 세 가지가 있나니~2=(Contains only an enumeration
+3. 비구들이여, 세간적 희열=There is, O monks, worldly joy
+# 부록 성구들
+여섯 가지 기본요소[六界]=Based on the six elements
+# 부록 아비담마에서 본 느낌 (원서 Introduction 앞부분)
+느낌은 감각기관(내처)과 대상(외처)과=Feeling arises whenever there is the meeting
+이들 느낌과 같이 일어나는=It is the quality of those other mental functions
+# 2회차 더함 — 11경·15경 선정 목록(한국어는 한 문장, 원서는 단계마다 한 문장 → 뒤에 repair absorb)
+5. 비구여, 나는 더 나아가서=“I have further taught, monk, the gradual cessation
+초선初禪에 들면 말=In him who has attained the first meditative absorption (jhāna)
+6. 비구여, 다시 더 나아가=“I have further taught, monk the gradual stilling
+초선에 든 자에게서는~1=In him who has attained the first meditative absorption, speech has been stilled~1
+상수멸에 들면 인식과 느낌이 가라앉는다~1=(Continued as above
+7. 비구여, 무릇 여섯 가지 고요함=“There are, monk, these six quietenings
+번뇌가 다한 비구에게서는 탐욕이 고요해지며~1=In a taint-free monk greed is quietened
+5. 아아난다여, 더 나아가서=“I have further taught, Ānanda
+초선에 들면 말이 그치며~1=In him who has attained the first meditative absorption, speech has been stilled~2
+# 19경 선정 2~8단계(원서 한 문단 '…')는 한국어 13절에, 상수멸은 20절에
+아아난다여, 이 즐거움을 능가하는 한결 수승한 또 다른 즐거움이 있기 때문이다~1=Because there is another kind of pleasure~2
+그러면 아아난다여, 무엇이 이 즐거움을 능가하는 한결 수승한 또~1=And what is this pleasure?~2
+아아난다여, 여기 비구가 있어 일체 비상비비상처를 완전히 초월하여=Here, by completely surmounting
