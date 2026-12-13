@@ -144,7 +144,13 @@ miss = sorted(set(FN) - set(fnused), key=int)
 if miss: raise SystemExit('본문에 없는 각주: ' + ', '.join(miss))
 if len(fnused) != len(set(fnused)): raise SystemExit('각주 번호 겹침')
 body = ''.join(f'=== ===\n{p}\n\n' for p in pages).rstrip() + '\n'
-out = {'book': bk, 'edition': '초판', 'toc': toc, 'images': [{'image': u, 'caption': ''} for u in dict.fromkeys(imgs)], 'body': body}
+# 각주 안 '▸ ' 줄(전자책에서 이어지는 각주 문단 표시)은 표시를 빼고, 그 각주는 fn_gap 에 적어 화면에서 한 줄 띄워 보이게 (운영자 요청, 2026-12-13 — PDF 와 같은 꼴)
+fn_gap = []
+for bl in re.split(r'\n\s*\n', body):
+    m = re.match(r'\[\^(\d+)\]:', bl)
+    if m and re.search(r'(?m)^▸ ', bl): fn_gap.append(m.group(1))
+body = re.sub(r'(?m)^▸ ', '', body)
+out = {'book': bk, 'edition': '초판', 'toc': toc, 'images': [{'image': u, 'caption': ''} for u in dict.fromkeys(imgs)], 'fn_gap': fn_gap, 'body': body}
 json.dump(out, open(f'content/texts/{bk}.json', 'w'), ensure_ascii=False, indent=2)
 open(f'content/texts/{bk}.json', 'a').write('\n')
 print(len(pages), '화면', len(FN), '각주', [t['title'] for t in toc])
@@ -161,6 +167,7 @@ if '--verify' in sys.argv:
         s = re.sub(r'<a [^>]*class="q_no[^"]*"[^>]*>\d+</a>', '', s)
         s = s.replace('<p class="quarry fn-head">[역주]</p>', '')
         src += bare(clean(re.sub(r'<[^>]+>', '', s)))
+    src = src.replace('▸', '')   # 이어지는 각주 문단 표시는 뺐음 (fn_gap)
     got = body
     got = re.sub(r'^=== .*?===$', '', got, flags=re.M)
     got = re.sub(r'^\[\^\d+\]: ', '', got, flags=re.M)
@@ -179,6 +186,6 @@ if '--verify' in sys.argv:
     nofn = bare(re.sub(r'^(## |:: |%% )', '', nofn, flags=re.M).replace('**', ''))
     fsrc = fs[fs.index('<body'):]
     fsrc = re.sub(r'<a [^>]*class="q_no[^"]*"[^>]*>\d+</a>', '', fsrc).replace('<p class="quarry fn-head">[역주]</p>', '')
-    fsrc = bare(clean(re.sub(r'<[^>]+>', '', fsrc)))
+    fsrc = bare(clean(re.sub(r'<[^>]+>', '', fsrc))).replace('▸', '')
     main = src.replace(fsrc, '', 1)
     print('각주 빼고 차례대로 같음:', main == nofn)
