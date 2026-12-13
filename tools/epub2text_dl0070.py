@@ -17,6 +17,7 @@
 - 위첨자 원어·출처(<sup>Āḷavakasutta</sup>, <sup>(Dhp.게송303)</sup>) → °°…°°(기울임). 로마자가 없는 위첨자('(1)'·'(부처님 일대기)')는
   표시 없이 그대로. span.pal_italic → °°…°°, 굵은 이름(span.dotum bold, span.pal_bold, p.dotum bold, p.bold) → **…**.
 - 인용 상자(blockquote.quote) → '++ '(들여쓰기). 상자 안 빈 줄로 묶음을 나눔, 출처 줄(p.right) → '>> '.
+  '해석'·'대역' 꼬리표(p.quote_kr)는 '**해석**' 굵게 따로 줄 + 텍스트 JSON q_gap: true (불방일 책 지침, 2026-12-13).
 - 가운데 맞춤 → ':: ', 오른쪽 맞춤 → '>> ', 표제지 큰 제목(head4) → '^^ ', 표제지 head3 → ':: **…**',
   판권지 책 제목(head3) → 굵게, 쪽 머리(head2: 차례·| 약 어 |·| 일 러 두 기 |) → '## '.
 - 차례 → '%% '(쪽 번호 없음), 법문 묶음과 번역·게송 사이 '~'. 약어 표 → '|---|---|' 로 시작하는 머리 줄 없는 표.
@@ -156,8 +157,10 @@ for href in spine:
                 if 'class="right"' in a:
                     flush(); P.append('>> ' + t); continue
                 if 'bold' in a and 'dotum' in a:
-                    if cur not in (['해석'], ['대역']): flush()   # '해석' 머리 다음 바로 말하는 이면 머리와 한 묶음
+                    if cur not in (['**해석**'], ['**대역**']): flush()   # '해석' 머리 다음 바로 말하는 이면 머리와 한 묶음
                     cur.append('**' + t + '**'); continue
+                if 'quote_kr' in a and t in ('해석', '대역'):
+                    flush(); cur.append('**' + t + '**'); continue   # 해석·대역 꼬리표: 굵게 따로 줄 (불방일 책 지침 2026-12-13)
                 if href == 'Text/DharmaPatronsList.xhtml' and re.search(r'class="[^"]*\bpal\b', a):
                     flush()      # 법보시 회향: 빠알리 줄 + 한국어 줄 = 한 문단
                 cur.append(t)
@@ -227,7 +230,7 @@ for pg, h in zip(pages, scr_file):
 
 toc = [{'title': ch, 'page': i, 'sub': False} for i, (ch, _) in enumerate(pages, 1)]
 body = ''.join('=== ===\n' + '\n\n'.join(p) + '\n\n' for _, p in pages).rstrip() + '\n'
-out = {'book': bk, 'edition': ED, 'toc': toc,
+out = {'book': bk, 'edition': ED, 'q_gap': True, 'toc': toc,
        'images': [{'image': '/uploads/DL-0070-img01.jpg', 'caption': ''}, {'image': '/uploads/DL-0070-img02.jpg', 'caption': ''}],
        'body': body}
 with open(f'content/texts/{bk}.json', 'w') as f:
