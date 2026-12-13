@@ -59,13 +59,14 @@
      322,
      196
     ],
-    "ko": "견딜 수 있는 끝에 이르렀습니다. 지칠 대로\n지친 왕자는 숨도 못 쉬고 기진하여 죽은 듯\n쓰러졌습니다. 한 목동 소년이 ‘이름 모를\n고통의 주름’을 보고 나뭇가지로 그늘막을 엮어\n뜨거운 해를 가려 드렸습니다. 목숨은 실낱\n같았습니다.",
+    "ko": "견딜 수 있는 끝에 이르렀습니다. 지칠 대로\n지친 왕자는 숨도 못 쉬고 기진하여 죽은 듯\n쓰러졌습니다. 한 목동 소년이 ‘이름 모를\n고통의 주름’을 보고 나뭇가지로 그늘막을 엮어\n뜨거운 해를 가려 드렸습니다.\n목숨은 실낱 같았습니다.",
     "cover": null,
     "align": "center",
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -94,13 +95,14 @@
      250,
      216
     ],
-    "ko": "소년은 자기 손이 거룩한\n분을 더럽힐까 두려워\n말했습니다. ‘저는 수드라라\n제 손이 닿으면\n더러워집니다!’ 그러나\n세상이 존경하는 분은\n말했습니다.",
+    "ko": "소년은 자기 손이 거룩한\n분을 더럽힐까 두려워\n말했습니다. ‘저는 수드라라\n제 손이 닿으면\n더러워집니다!’\n그러나 세상이 존경하는\n분은 말했습니다.",
     "cover": null,
     "align": "center",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -115,7 +117,20 @@
     "whole": true,
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       120,
+       388,
+       659,
+       450
+      ],
+      "ko": "연민과 필요는 모든 몸을 한 겨레로 만든다. 피에는 계급이 없어\n같은 빛깔로 흐른다. 나에게 물을 다오, 내 형제여.",
+      "align": "center"
+     }
+    ]
    }
   ]
  },
@@ -150,7 +165,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -165,7 +181,20 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       138,
+       370,
+       209
+      ],
+      "ko": "줄을 너무 조이면 끊어져 음악이 날아가고\n줄을 너무 늦추면 소리 없이 음악이 죽네.\n시타르를 너무 낮지도 높지도 않게 맞춰 다오.",
+      "align": "center"
+     }
+    ]
    }
   ]
  },
@@ -200,7 +229,8 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -270,7 +300,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -305,7 +336,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -325,7 +357,8 @@
     "whole": true,
     "em": 32,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -334,13 +367,26 @@
      500,
      186
     ],
-    "ko": "밤이 내립니다. 어둠의 왕자 마라가 졸개들을 풀어 놓습니다.\n우울과 두려움과 욕정의 무리입니다. 그들은 폭풍과 천둥과\n‘보랏빛 분노의 들쭉날쭉한 창’으로 덤빕니다. 앗따와다(자아)가\n이끄는 열 가지 큰 죄가 그의 마음을 흔들려 합니다.",
+    "ko": "밤이 내립니다. 어둠의 왕자 마라가 졸개들을\n풀어 놓습니다. 우울과 두려움과 욕정의 무리입니다.\n그들은 폭풍과 천둥과 ‘보랏빛 분노의 들쭉날쭉한\n창’으로 덤빕니다. 앗따와다(자아)가 이끄는\n열 가지 큰 죄가 그의 마음을 흔들려 합니다.",
     "cover": null,
     "align": "center",
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       16,
+       72,
+       420,
+       176
+      ],
+      "ko": "밤이 내립니다. 어둠의 왕자 마라가 졸개들을\n풀어 놓습니다. 우울과 두려움과 욕정의 무리입니다.\n그들은 폭풍과 천둥과 ‘보랏빛 분노의 들쭉날쭉한\n창’으로 덤빕니다. 앗따와다(자아)가 이끄는\n열 가지 큰 죄가 그의 마음을 흔들려 합니다.",
+      "align": "center"
+     }
+    ]
    }
   ]
  },
@@ -375,7 +421,8 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -390,7 +437,20 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       12,
+       178,
+       204,
+       264
+      ],
+      "ko": "왕자가 답합니다.\n“곱고도 거짓된 그림자여!\n네 허공으로 다시\n녹아 사라져라!”",
+      "align": "center"
+     }
+    ]
    }
   ]
  },
@@ -425,7 +485,8 @@
     "whole": true,
     "em": 13,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -460,7 +521,20 @@
     "whole": true,
     "em": 13,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       12,
+       76,
+       361,
+       206
+      ],
+      "ko": "그는 우주를 꿰뚫어 봅니다. 수많은 세계,\n‘사파이어 바다의 은빛 섬들’이 쉼 없는 변화의\n물결 속에 움직이는 것을 봅니다. 그는 업의\n법칙을 꿰뚫어 봅니다. 쌓고 허무는 힘,\n덕과 아름다움과 쓰임에 따라 모든 것을\n다스리는 힘을.",
+      "align": "center"
+     }
+    ]
    }
   ]
  },
@@ -480,7 +554,9 @@
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "halo": 5,
+    "grow": 3
    },
    {
     "rect": [
@@ -495,7 +571,8 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [

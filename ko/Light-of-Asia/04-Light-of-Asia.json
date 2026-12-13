@@ -150,7 +150,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -165,7 +166,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -235,7 +237,8 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -264,7 +267,7 @@
      300,
      440
     ],
-    "ko": "그는 삶의 슬픈 울음을 듣습니다. 하루살이\n부터 신에 이르기까지 모두가 변화의 바퀴에\n묶여 있음을 봅니다. 기도에는 의지처가\n없습니다. 신들조차 약하기 때문입니다.",
+    "ko": "그는 삶의 슬픈 울음을 듣습니다. 하루살이부터\n신에 이르기까지 모두가 변화의 바퀴에 묶여\n있음을 봅니다. 기도에는 의지처가 없습니다.\n신들조차 약하기 때문입니다.",
     "cover": null,
     "align": "center",
     "whole": true,
@@ -305,7 +308,8 @@
     "whole": true,
     "em": 32,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -456,6 +460,22 @@
     "em": 14,
     "shape": "box",
     "manual": true
+   },
+   {
+    "rect": [
+     784,
+     372,
+     800,
+     400
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 25,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
    }
   ]
  },
@@ -475,7 +495,8 @@
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -525,7 +546,20 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       22,
+       131,
+       395,
+       350
+      ],
+      "ko": "아노마 강 위로 새벽이 밝습니다.\n왕자의 여정은 끝나고 구도자의\n여정이 시작됩니다.\n\n“그는 흰 깐타까의 두 귀 사이에\n입 맞추고 찬나에게 다정히 말했습니다.\n‘네가 한 일은 네게 복이 되리라…\n네 사랑 때문에 나는 너를 언제나\n사랑하리라.’”",
+      "align": "center"
+     }
+    ]
    }
   ]
  },
@@ -545,7 +579,8 @@
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -560,7 +595,20 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       6,
+       330,
+       230,
+       446
+      ],
+      "ko": "왕께 모두 드리고, 싯닷타가\n왕다운 지혜를 얻어 열 배나\n나은 왕자로 돌아올 때까지\n자기를 잊어 달라고\n청한다고 전해 다오.",
+      "align": "center"
+     }
+    ]
    },
    {
     "rect": [

@@ -34,7 +34,7 @@
    },
    {
     "rect": [
-     210,
+     249,
      188,
      590,
      280
@@ -45,7 +45,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -135,7 +136,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -240,7 +242,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -269,7 +272,7 @@
      770,
      412
     ],
-    "ko": "데와닷따가 백조를 쏘았으나\n싯닷타가 받아 안았습니다. 왕자는\n새를 달래고 쇠 화살을 뽑았습니다.\n새의 아픔을 알려고 그는 화살촉을\n자기 손목에 눌러 보고 ‘따가움에\n움찔했습니다’. 그는 새를 내주지\n않고, 죽인 이는 죽은 것을 가질 수\n있어도 생명은 살린 이의 것이라고\n말했습니다.",
+    "ko": "데와닷따가 백조를 쏘았으나\n싯닷타가 받아 안았습니다. 왕자는\n새를 달래고 쇠 화살을 뽑았습니다.\n새의 아픔을 알려고 그는 화살촉을\n자기 손목에 눌러 보고\n‘따가움에 움찔했습니다’. 그는 새를\n내주지 않고, 죽인 이는 죽은 것을\n가질 수 있어도 생명은 살린 이의\n것이라고 말했습니다.",
     "cover": null,
     "align": "center",
     "whole": true,
@@ -309,7 +312,8 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -329,7 +333,8 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -413,13 +418,14 @@
      300,
      412
     ],
-    "ko": "첫 선정\n\n잠부나무 아래 앉아 그는\n‘삶의 깊은 병’을 명상했습니다.\n큰 연민으로 감각과 자아를\n씻어 내고, 깨달음으로 가는\n첫걸음인 선정(jhāna)에\n들었습니다.",
+    "ko": "첫 선정\n\n잠부나무 아래 앉아 그는\n‘삶의 깊은 병’을 명상했습니다.\n큰 연민으로 감각과 자아를\n씻어 내고, 깨달음으로 가는 첫걸음인\n선정(jhāna)에 들었습니다.",
     "cover": null,
     "align": "center",
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -439,7 +445,8 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -459,7 +466,8 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  }

@@ -15,7 +15,8 @@
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -45,7 +46,8 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -140,7 +142,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -160,13 +163,26 @@
     "whole": true,
     "em": 26,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       110,
+       30,
+       476,
+       86
+      ],
+      "align": "center",
+      "ko": "우리를 만드는 이는 우리 자신"
+     }
+    ]
    },
    {
     "rect": [
      210,
      176,
-     470,
+     484,
      250
     ],
     "ko": "“사람은 저마다 자기 감옥을 짓나니…\n지난 일이 다가올 일을 낳는다.”",
@@ -175,7 +191,20 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       258,
+       184,
+       500,
+       232
+      ],
+      "align": "center",
+      "ko": "“사람은 저마다 자기 감옥을 짓나니…\n지난 일이 다가올 일을 낳는다.”"
+     }
+    ]
    },
    {
     "rect": [
@@ -190,7 +219,8 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -276,6 +306,22 @@
     "em": 14,
     "shape": "box",
     "manual": true
+   },
+   {
+    "rect": [
+     730,
+     128,
+     750,
+     152
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 25,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
    }
   ]
  },
@@ -295,7 +341,8 @@
     "whole": true,
     "em": 24,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -310,7 +357,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -326,6 +374,22 @@
     "em": 16,
     "shape": "box",
     "manual": true
+   },
+   {
+    "rect": [
+     96,
+     318,
+     118,
+     344
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 25,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
    }
   ]
  },
@@ -395,7 +459,8 @@
     "whole": true,
     "em": 24,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -416,7 +481,7 @@
     "rect": [
      14,
      174,
-     388,
+     376,
      338
     ],
     "ko": "높은 걸음:\n5. 바른 생계: 마음을 깨끗이 함.\n6. 바른 정진: 생각을 다스림.\n7. 바른 마음챙김: ‘바른 홀로 있음’,\n   둥지를 떠남.\n8. 바른 삼매: 감각의 사슬을 끊음.",
@@ -440,7 +505,8 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -491,6 +557,22 @@
     "em": 14,
     "shape": "box",
     "manual": true
+   },
+   {
+    "rect": [
+     548,
+     124,
+     574,
+     176
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 25,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
    }
   ]
  },
@@ -589,7 +671,7 @@
      792,
      190
     ],
-    "ko": "‘높은 길을 걷기에 발이 너무\n약한’ 이들에게도 공덕의\n길이 있습니다.\n여섯 방향: 하늘에 쌀을 뿌리는\n대신 이들에게 사랑을 바쳐라.",
+    "ko": "‘높은 길을 걷기에 발이 너무 약한’\n이들에게도 공덕의 길이 있습니다.\n여섯 방향: 하늘에 쌀을 뿌리는 대신\n이들에게 사랑을 바쳐라.",
     "cover": null,
     "align": "center",
     "whole": true,
@@ -710,7 +792,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -725,7 +808,8 @@
     "whole": true,
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  }

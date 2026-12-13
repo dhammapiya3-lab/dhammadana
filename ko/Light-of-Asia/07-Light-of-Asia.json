@@ -120,7 +120,20 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       570,
+       98,
+       790,
+       407
+      ],
+      "ko": "보리수 아래에서 그분은\n‘육신의 덫’을 이기셨습니다.\n진리는 어렵고 세상은 깊이\n잘못되어 있었지만, 그분은\n법을 설하기로 하셨습니다.\n그분은 법의 바퀴를 굴려,\n태어남과 죽음은 부술 수\n있으며 사람에게는 지난\n업 말고 다른 운명이\n없다고 가르치셨습니다.",
+      "align": "center"
+     }
+    ]
    }
   ]
  },
@@ -225,7 +238,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -260,7 +274,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -280,7 +295,8 @@
     "whole": true,
     "em": 24,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -394,7 +410,7 @@
      796,
      334
     ],
-    "ko": "“아들아! 백 개 왕좌의 후계자여! 너는 빛나는\n창과 말발굽 소리와 함께 왔어야 했다. 어찌\n이러느냐?” “아버지,” 답이 왔습니다. “이것이\n저희 가문의 관습입니다.” “네 가문은 왕들을\n헤아리지만, 이런 일은 없었다.” 왕이 답했습니다.",
+    "ko": "“아들아! 백 개 왕좌의 후계자여! 너는 빛나는\n창과 말발굽 소리와 함께 왔어야 했다. 어찌\n이러느냐?” “아버지,” 답이 왔습니다. “이것이\n저희 가문의 관습입니다.” “네 가문은 왕들을\n헤아리지만, 이런 일은\n없었다.” 왕이 답했습니다.",
     "cover": null,
     "align": "center",
     "whole": true,
@@ -505,7 +521,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  }

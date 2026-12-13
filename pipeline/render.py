@@ -198,6 +198,20 @@ def render(src_path, boxes):
             text_px = ((g > bg + 45) & (inner > 0)).astype(np.uint8) * 255
         else:  # 상자 안쪽에서 바탕보다 뚜렷이 어두운 픽셀 = 글자
             text_px = ((g < bg - b.get("thr", 35)) & (inner > 0)).astype(np.uint8) * 255
+        if b.get("halo") and dark:  # 밝은 글자 둘레의 어두운 그림자도 함께 지움 — 둘레보다 halo 만큼 어두운 곳 (2026-12-13, 아시아의 빛 6편 13쪽)
+            lb_ = cv2.blur(g, (max(31, (W // 13) | 1),) * 2).astype(np.int16)
+            text_px |= ((g.astype(np.int16) < lb_ - b["halo"]) & (inner > 0)).astype(np.uint8) * 255
+        if b.get("nobig"):  # 글자보다 훨씬 큰 덩어리(상자에 걸친 그림: 사람·창틀·구름)는 지우지 않음 (2026-12-13, 아시아의 빛)
+            n0_, l0_, s0_, _ = cv2.connectedComponentsWithStats(text_px, 8)
+            h0_ = [s0_[q, 3] for q in range(1, n0_) if s0_[q, 4] > 6]
+            if h0_:
+                md_ = float(np.median(h0_)); ka_ = (W / 800) ** 2; f_ = b["nobig"] if not isinstance(b["nobig"], bool) else 2.5
+                bigq = [q for q in range(1, n0_) if s0_[q, 4] > 400 * ka_ and (s0_[q, 3] > f_ * md_ or (s0_[q, 2] > 6 * md_ and s0_[q, 3] < 0.5 * md_))]  # 키 큰 그림 조각, 또는 가늘고 긴 선 (붙은 영어 낱말은 키가 글자만 해서 지움)
+                if bigq:  # 큰 덩어리라도 영어 글자 곁(글자 높이만큼)은 지움 — 붙어 있는 낱말·글자에 닿은 그림 끝
+                    bm_ = np.isin(l0_, bigq); sm_ = ((text_px > 0) & ~bm_).astype(np.uint8)
+                    kd_ = max(3, int(md_ * 1.2)) | 1
+                    near_ = cv2.dilate(sm_, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kd_, kd_))) > 0
+                    text_px[bm_ & ~near_] = 0
         # 글자 자리 재기는 테두리에서 더 떨어진 안쪽에서만 (울퉁불퉁한 테두리를 글자로 잘못 재지 않게)
         deep = cv2.erode(inner, np.ones((max(5, W // 160),) * 2, np.uint8))
         ys, xs = np.where((text_px > 0) & (deep > 0))
