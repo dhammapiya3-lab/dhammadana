@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
 // 글 속 그림 크기 정하기 (운영자 요청, 2026-12-13 — 소식 글 영수증 사진이 너무 큼): 그림 설명 끝에 '|작게'·'|중간'·'|크게'·'|300'(px)·'|50%'
-// 예: ![영수증|작게](/uploads/1.png). 크기를 정한 그림은 가운데에 놓이고 누르면 크게 보기(app.js .pimg). 설명 글에서 크기 말은 빠짐.
+// 예: ![영수증|작게](/uploads/1.png). 크기를 정한 그림은 왼쪽에 놓이고 누르면 크게 보기(app.js .pimg). 설명 글에서 크기 말은 빠짐.
 const IMG_SZ = { '작게': '260px', '중간': '420px', '크게': '640px', '아주 작게': '160px' };
 marked.use({ renderer: { image({ href, title, text }) {
   const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
