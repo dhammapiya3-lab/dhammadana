@@ -1,18 +1,47 @@
+Manimekhalai 00-Synopsis-of-the-Story 12 장
+Manimekhalai 01-02-The-Setting 14 장
+Manimekhalai 03-04-In-the-Garden 12 장
+Manimekhalai 05-06-Impermanence 11 장
+Manimekhalai 07-08-On-an-Island 11 장
+Manimekhalai 09-10-Her-Previous-Life 10 장
+Manimekhalai 11-12-The-Miraculous-Bowl 15 장
+Manimekhalai 13-14-Aputra 15 장
+Manimekhalai 15-16-Adirai 10 장
+Manimekhalai 17-18-Kayasandikai 13 장
+Manimekhalai 19-20-The-Prison 11 장
+Manimekhalai 21-22-Conversion-of-the-Queen 11 장
+Manimekhalai 23-24-The-Queen-and-Karma 15 장
+Manimekhalai 25-26-Karma-and-Rebirth 13 장
+Manimekhalai 27-28-Dharma-and-Compassion 15 장
+Manimekhalai 29-30-Escape-from-Samsara 16 장
 자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 407 편
+R2 에 올림: 455 개 / 한글판 이야기 407 편
 새 그림책 올림: New-Jataka/011-Lakkhana-en 20 장
 새 그림책 올림: New-Jataka/011-Lakkhana 20 장
 새 그림책: 올린 그림 40 장
-공개 주소 확인: 404 27150바이트
+공개 주소 확인: 200 1585781바이트
+이야기 Manimekhalai/00-Synopsis-of-the-Story {'pdf': 15534928, 'zip': 15271301, 'n': 12}
+이야기 Manimekhalai/01-02-The-Setting {'pdf': 17154005, 'zip': 16884589, 'n': 14}
+이야기 Manimekhalai/03-04-In-the-Garden {'pdf': 14268888, 'zip': 14000720, 'n': 12}
+이야기 Manimekhalai/05-06-Impermanence {'pdf': 10179793, 'zip': 9915834, 'n': 11}
+이야기 Manimekhalai/07-08-On-an-Island {'pdf': 12248400, 'zip': 11982850, 'n': 11}
+이야기 Manimekhalai/09-10-Her-Previous-Life {'pdf': 12340119, 'zip': 12072722, 'n': 10}
+이야기 Manimekhalai/11-12-The-Miraculous-Bowl {'pdf': 14985365, 'zip': 14716583, 'n': 15}
+이야기 Manimekhalai/13-14-Aputra {'pdf': 18102868, 'zip': 17836070, 'n': 15}
+이야기 Manimekhalai/15-16-Adirai {'pdf': 12894693, 'zip': 12630349, 'n': 10}
+이야기 Manimekhalai/17-18-Kayasandikai {'pdf': 15695545, 'zip': 15426885, 'n': 13}
+이야기 Manimekhalai/19-20-The-Prison {'pdf': 12217294, 'zip': 11953528, 'n': 11}
+이야기 Manimekhalai/21-22-Conversion-of-the-Queen {'pdf': 13398168, 'zip': 13130523, 'n': 11}
+이야기 Manimekhalai/23-24-The-Queen-and-Karma {'pdf': 16008599, 'zip': 15739839, 'n': 15}
+이야기 Manimekhalai/25-26-Karma-and-Rebirth {'pdf': 16549261, 'zip': 16278126, 'n': 13}
+이야기 Manimekhalai/27-28-Dharma-and-Compassion {'pdf': 18716691, 'zip': 18448481, 'n': 15}
+이야기 Manimekhalai/29-30-Escape-from-Samsara {'pdf': 18753087, 'zip': 18479285, 'n': 16}
+책 Manimekhalai {'pdf': 235092519, 'pdfs': 25186039, 'zip': 234763766, 'stories': 16, 'n': 204}
 이야기 New-Jataka/011-Lakkhana {'pdf': 17541380, 'zip': 17363478, 'n': 20}
 책 New-Jataka {'pdf': 402090931, 'pdfs': 70447050, 'zip': 401799655, 'stories': 18, 'n': 488}
 이야기 New-Jataka/011-Lakkhana-en {'pdf': 17591561, 'zip': 17396854, 'n': 20}
 책 New-Jataka-en {'pdf': 402303240, 'pdfs': 71052824, 'zip': 401976109, 'stories': 18, 'n': 488}
-내려받기 파일: 4 묶음 새로 만듦
+내려받기 파일: 21 묶음 새로 만듦
 글로 보기: 407 이야기
 18-Verses-2
 08-Light-of-Asia
