@@ -221,7 +221,11 @@
       "id": "dhammaganda",
       "name": "담마간다 스님",
       "roman": "",
-      "aliases": [],
+      "aliases": [
+        "비구 일창 담마간다",
+        "일창 담마간다",
+        "담마간다"
+      ],
       "country": [
         "한국"
       ],
