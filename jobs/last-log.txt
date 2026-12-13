@@ -1,11 +1,18 @@
-Sasanavamsa 01-Nine-Places 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 77 개 / 한글판 이야기 407 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1015532바이트
-이야기 Sasanavamsa/01-Nine-Places {'pdf': 17022181, 'zip': 16763637, 'n': 15}
-책 Sasanavamsa {'pdf': 17014240, 'pdfs': 1697014, 'zip': 16764126, 'stories': 1, 'n': 15}
-내려받기 파일: 2 묶음 새로 만듦
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 407 편
+새 그림책 올림: New-Jataka/018-Matakabhatta-en 28 장
+새 그림책 올림: New-Jataka/018-Matakabhatta 28 장
+새 그림책: 올린 그림 56 장
+공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/018-Matakabhatta {'pdf': 22206375, 'zip': 22025160, 'n': 28}
+책 New-Jataka {'pdf': 402072628, 'pdfs': 70406213, 'zip': 401781349, 'stories': 18, 'n': 488}
+이야기 New-Jataka/018-Matakabhatta-en {'pdf': 22165574, 'zip': 21966468, 'n': 28}
+책 New-Jataka-en {'pdf': 402287118, 'pdfs': 71012139, 'zip': 401959986, 'stories': 18, 'n': 488}
+내려받기 파일: 4 묶음 새로 만듦
 글로 보기: 407 이야기
 18-Verses-2
 08-Light-of-Asia
