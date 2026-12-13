@@ -1858,3 +1858,5 @@ html.nav-busy, html.nav-busy a{cursor:progress}
 .r-tbl th,.r-tbl td{word-break:keep-all;overflow-wrap:break-word}
 /* 각주 바로 뒤에 이름 없는 쪽(전자책 화면)이 이어지면 한 줄 띄움 — 다음 화면 첫 글이 각주에 붙어 보이지 않게 (운영자 요청, 2026-12-13 — DL-0067 '※ 참고 게송') */
 .reflow .fn + .pmark.nolabel{margin-top:2.4em}
+/* DL-0067: 미얀마어 제목 줄 + 한국어 제목 줄(## 두 줄) 뒤에 한 줄 띄워 본문과 구분 (운영자 요청, 2026-12-13) */
+#reader[data-book="DL-0067"] .reflow p.sub-h{margin-bottom:1.6em}
