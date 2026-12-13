@@ -1868,4 +1868,4 @@ html.nav-busy, html.nav-busy a{cursor:progress}
 
 /* 빠알리 원문 + 해석·대역 묶음을 위·아래 간격으로 구분 — 텍스트 JSON q_gap (운영자 요청, 2026-12-13, DL-0069) */
 .reflow p.q-top{margin-top:calc(var(--pgap,1em) + 1em)}
-.reflow p.q-bot{margin-bottom:calc(var(--pgap,1em) + 1em)}
+.reflow p.q-bot{margin-bottom:calc(var(--pgap,1em) + 2em)}
