@@ -20,7 +20,12 @@
 - [각주N] → [^N], '[각주N] 풀이' 줄 → '[^N]: 풀이'(그 번호가 있는 쪽 끝으로),
   풀이 뒤 줄이 [각주 끝]으로 끝나면 같은 각주에 이어 붙임(각주 26).
 - 226~228쪽(회향·법보시 공덕)은 인쇄본처럼 가운데 맞춤 ::, 226·227쪽 머리는 ## 제목.
-- 글자는 데이지 파일 그대로. 바꾸는 것은 표시뿐이고, 한컴 글꼴 전용 글자
+- 인쇄본 PDF 기준 (운영자 결정, 2026-12-14 'PDF가 더 최신판일 거야 PDF 기준으로 맞춰줘'):
+  색 표시 없이 인쇄본과 다른 곳은 인쇄본대로 — tools/dl0071_pdf_fixes.json
+  ({line: 데이지 줄 번호(1부터), old: 그 줄 글, new: 바꿀 글(\n 이면 줄을 나눔)}).
+  담마다야다 반떼가 색으로 표시한 교정은 그대로 둠. 인쇄본 오자로 보이는 곳
+  (쩨따와나·보디삿다·'보는가??'·각주 37 '봉사는'·각주 62 'Mantān')은 운영자께 여쭘.
+- 그 밖의 글자는 데이지 파일 그대로. 바꾸는 것은 표시뿐이고, 한컴 글꼴 전용 글자
   U+F09E(가운뎃점 그림 글자, '계정혜')는 '·'로.
 """
 import json, re, subprocess, sys
@@ -28,9 +33,17 @@ import json, re, subprocess, sys
 ID = 'DL-0071'
 ED = '초판'
 
+FIXES = 'tools/dl0071_pdf_fixes.json'
+
 def lines_of(path):
     t = subprocess.run(['hwp5txt', path], capture_output=True, text=True, check=True).stdout
-    return [l.rstrip() for l in t.split('\n')]
+    L = [l.rstrip() for l in t.split('\n')]
+    for f in json.load(open(FIXES)):
+        i = f['line'] - 1
+        if L[i] != f['old'].rstrip():
+            sys.exit(f'인쇄본 고침 목록 {f["line"]}째 줄이 데이지 파일과 다름: {L[i][:60]}')
+        L[i] = f['new']
+    return '\n'.join(L).split('\n')
 
 def convert(path):
     L = lines_of(path)
