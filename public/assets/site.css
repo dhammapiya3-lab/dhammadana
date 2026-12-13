@@ -1862,3 +1862,6 @@ html.nav-busy, html.nav-busy a{cursor:progress}
 #reader[data-book="DL-0067"] .reflow p.sub-h{margin-bottom:1.6em}
 /* 글 속 크기를 정한 그림 '|작게' 등 (운영자 요청, 2026-12-13) — 왼쪽 정렬(운영자 요청 같은 날), 화면보다 넓으면 줄임, 누르면 크게 보기 */
 .prose img.pimg{display:block;margin:10px 0;max-width:100%;height:auto;cursor:zoom-in}
+
+/* 빠알리 풀이(°°…°°)를 인쇄본처럼 작은 바로 선 글씨로 — 텍스트 JSON pli_small (『통나무 비유경』, 운영자 요청 2026-12-13) */
+:root .reflow.plis .pli{font-style:normal;font-size:.8em}
