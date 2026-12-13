@@ -80,6 +80,10 @@
    {
     "story": "018-Matakabhatta.htm",
     "label": "18 Matakabhatta Jātaka"
+   },
+   {
+    "story": "019-Ayacitabhatta.htm",
+    "label": "19 Āyācitabhatta Jātaka"
    }
   ],
   "stories": {
@@ -1667,6 +1671,83 @@
      },
      {
       "img": "images/018-Matakabhatta-28.jpg"
+     }
+    ]
+   },
+   "019-Ayacitabhatta.htm": {
+    "file": "019-Ayacitabhatta.htm",
+    "title": "19 Āyācitabhatta Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/019-Ayacitabhatta-01.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-02.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-03.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-04.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-05.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-06.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-07.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-08.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-09.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-10.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-11.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-12.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-13.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-14.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-15.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-16.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-17.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-18.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-19.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-20.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-21.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-22.jpg"
+     },
+     {
+      "img": "images/019-Ayacitabhatta-23.jpg"
      }
     ]
    }
