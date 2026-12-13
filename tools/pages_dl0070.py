@@ -155,6 +155,14 @@ PRE = re.compile(r'^(?:## |:: |\+\+ |>> |\^\^ )')
 LABEL = re.compile(r'(?:\+\+ )?\*\*[^*\n]+\*\*\s*')
 noch = lambda h: not re.sub(r'[\s|]', '', re.sub(r'^(?:## |:: |\+\+ |>> |\^\^ |%% )|\*\*|°°', '', h))   # 견줄 글자가 없음
 
+# 쪽을 넘어간 조각이 빠알리 원문(P)·해석/대역(L) 묶음의 일부인지 — 화면 묶음 간격 q_cont (지침, 2026-12-13 — DL-0068·0069 와 같게)
+def qkind(t):
+    if re.match(r'(?:\+\+ )?\*\*(해석|대역)\*\*\n', t): return 'L'
+    if not re.search(r'[가-힣]', re.sub(r'[❶-❿①-⑳]', '', t)) and re.search(r'[A-Za-zā-ž]', t): return 'P'
+    return ''
+CONT = set()   # (조각 글, 종류)
+id_ = lambda frag, whole: (frag, qkind(whole))
+
 # ── 쪽 나누기 ──
 pages = []   # [쪽 이름, [문단], 장 번호]
 toc_at = {}
@@ -189,8 +197,10 @@ for ci, c in enumerate(CH):
         pre = (PRE.match(t) or [''])[0]; s0 = 0; pend = None
         for j, lab in cuts:
             if j is None: pend = lab; continue
+            if s0: CONT.add(id_(pre + t[s0:j].strip(), t))
             pages[-1][1].append(t[s0:j].rstrip() if s0 == 0 else pre + t[s0:j].strip())
             pages.append([lab, [], ci]); label = lab; s0 = j
+        if s0: CONT.add(id_(pre + t[s0:].strip(), t))
         pages[-1][1].append(t if s0 == 0 else pre + t[s0:].strip())
         if pend: pages.append([pend, [], ci]); label = pend
 pages = [p for p in pages if p[1]]
@@ -222,8 +232,13 @@ want = [(ci, n) for ci, c in enumerate(CH) for n in c['fn']]
 assert sorted(used) == sorted(want) and len(used) == len(set(used)), '각주 짝이 맞지 않음'
 
 toc = [{'title': c['title'], 'page': toc_at[c['title']], 'sub': False} for c in CH]
-out = dict(J); out['body'] = body; out['toc'] = toc; out['pli_small'] = True
-keys = ['book', 'edition', 'pli_small', 'q_gap', 'toc', 'images', 'body']
+qcont = {}
+for k, (lab, ps, ci) in enumerate(pages, 1):
+    for i, p in enumerate(ps):
+        for frag, kd in CONT:
+            if kd and frag == p: qcont[f'{k}:{i}'] = kd
+out = dict(J); out['body'] = body; out['toc'] = toc; out['pli_small'] = True; out['q_cont'] = qcont
+keys = ['book', 'edition', 'pli_small', 'q_gap', 'q_cont', 'toc', 'images', 'body']
 out = {k: out[k] for k in keys if k in out} | {k: v for k, v in out.items() if k not in keys}
 with open(SRC, 'w') as f:
     json.dump(out, f, ensure_ascii=False, indent=2); f.write('\n')
@@ -233,5 +248,6 @@ FND = re.compile(r'^\[\^\d+\]: .*?(?=\n\n|\Z)', re.M | re.S)
 bare = lambda s: re.sub(r'\s+', '', re.sub(r'^=== .*?===$|^(?:## |:: |\+\+ |>> |\^\^ |%% )| \| \d+$|\*\*', '', FND.sub('', s), flags=re.M))
 same = bare(J['body']) == bare(body) and sorted(FND.findall(J['body'])) == sorted(FND.findall(body))
 labs = [lab for lab, _, _ in pages if lab]
+print('q_cont', qcont)
 print(len(pages), '쪽', '이름 있는 쪽', len(labs), labs[0], '~', labs[-1], '| 글자 같음:', same, '| 각주', len(used))
 assert same
