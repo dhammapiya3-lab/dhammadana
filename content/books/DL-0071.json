@@ -62,10 +62,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0071/DL-0071_초판.pdf"
       },
       "pdf_print": {
         "mode": "none",
