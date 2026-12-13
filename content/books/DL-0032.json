@@ -10,6 +10,8 @@
   "country": [
     "한국"
   ],
+  "trad_set": [],
+  "trad_none": false,
   "provider": "senani",
   "press": false,
   "provider_chip": false,
@@ -17,6 +19,7 @@
   "paper": "",
   "paper_url": "",
   "stores": [],
+  "videos": [],
   "book_type": "예불집",
   "original_title": "Daily Chants",
   "original_language": [
@@ -34,6 +37,19 @@
       "note": "빠알리 원문(6차 결집본)과 영어 번역. 3판은 Āṭānāṭiya·Girimānanda·Mahāsamaya 경의 영어 번역을 더함"
     }
   ],
+  "originals": [
+    {
+      "lang": "영어",
+      "name": "",
+      "mode": "file",
+      "url": "orig/DL-0032/DL-0032_원서_영어.pdf",
+      "site": "",
+      "sources": [
+        "https://pamc.org.sg/ebooktawyadailychant"
+      ]
+    }
+  ],
+  "braille": [],
   "series": "",
   "main": [
     "예불 독송집"
@@ -109,7 +125,7 @@
       "collected": "",
       "permission_status": "confirmed",
       "notice": "법보시 게시를 허락해주신 담마다야다 스님께 감사드립니다.",
-      "permission_note": "",
+      "permission_note": "\"이 책들은 법을 보시할 목적으로 저자의 허락 없이 출간하실 수 있으나, 책의 내용은 임의로 바꾸거나 수정할 수 없습니다.\"",
       "permission_image": "",
       "permissions": [],
       "note": ""
@@ -121,15 +137,5 @@
   "order": null,
   "hidden": false,
   "no_copy": false,
-  "hide_update": false,
-  "originals": [
-    {
-      "lang": "영어",
-      "mode": "file",
-      "url": "orig/DL-0032/DL-0032_원서_영어.pdf",
-      "sources": [
-        "https://pamc.org.sg/ebooktawyadailychant"
-      ]
-    }
-  ]
+  "hide_update": false
 }
