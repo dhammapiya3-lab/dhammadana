@@ -85,6 +85,15 @@ const NEWS = fs.readdirSync(C('news')).filter(f => f.endsWith('.md')).map(f => {
 const PAGES = Object.fromEntries(fs.readdirSync(C('pages')).filter(f => f.endsWith('.md')).map(f => [f.replace(/\.md$/, ''), readMd(C('pages/' + f))]));
 
 const teacherById = id => TEACHERS.find(t => t.id === id);
+// 소개 글 속 스승 이름을 그 스승 페이지 링크로 — 스승 목록에서 link_mentions 가 켜진 분만 (운영자 요청, 2026-12-13: '우 소다나 사야도' → 한국마하시 사야도)
+// 이미 링크 안에 있는 글과 그 스승 자기 페이지(self)는 건드리지 않음, 글자는 그대로
+const tMention = (html, self) => {
+  const L = TEACHERS.filter(t => t.link_mentions && t.id !== self).flatMap(t => [t.name, ...(t.aliases || [])].filter(n => /[가-힣]/.test(n) && n.length > 4).map(n => [esc(n), t.id])).sort((x, y) => y[0].length - x[0].length);
+  if (!L.length) return html;
+  const re = new RegExp(L.map(x => x[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g'), M = new Map(L);
+  let inA = 0;
+  return String(html).split(/(<[^>]+>)/).map(c => { if (c.startsWith('<')) { if (/^<a[\s>]/i.test(c)) inA++; else if (/^<\/a>/i.test(c)) inA = Math.max(0, inA - 1); return c; } return inA ? c : c.replace(re, m => `<a class="plink" href="/teacher/${M.get(m)}/">${m}</a>`); }).join('');
+};
 const tradById = id => TRADS.find(t => t.id === id);
 const tradOfTeacher = id => tradById(teacherById(id)?.tradition);
 const tradIdsOf = x => x ? [x.tradition, ...(x.traditions_also || [])].filter(Boolean) : [];  // 수행전통 여럿 (traditions_also — 운영자 요청 2026-11-17, 예: 묘원 법사 = 마하시·쉐우민)
@@ -236,7 +245,7 @@ function bookSections(b, e, t) {
   const has = x => x && String(x).trim();
   const secs = [];
   if (has(b.description)) secs.push({ id: 'intro', name: '책 소개', html: `<div class="desc lead-first">${marked.parse(b.description)}</div>` });
-  const person = text => `<div class="person-card"><div class="desc">${marked.parse(text)}</div></div>`;
+  const person = text => `<div class="person-card"><div class="desc">${tMention(marked.parse(text))}</div></div>`;
   if (has(b.author_intro)) secs.push({ id: 'author', name: '저자 소개', html: person(b.author_intro) });
   if (has(b.translator_intro)) secs.push({ id: 'translator', name: b.translator_intro_title || '옮긴이 소개', html: person(b.translator_intro) });
   if (e.reader) secs.push({ id: 'toc', name: '목차', html: `<div id="tocMount" data-manifest="${esc(readerManifest(b))}" data-book="${b.id}"></div>` });
@@ -928,7 +937,7 @@ for (const t of TEACHERS) {
     simple: countTeacher(t.id) ? `/simple/teacher/${t.id}/` : '/simple/teachers/', title: t.name, nav: 'library', page: 'teacher', body: `<div class="wrap"><div class="teacher-head"><div class="portrait" aria-hidden="true">${t.photo ? `<img src="${esc(t.photo)}" alt=""${whAttr(t.photo)} loading="lazy">` : esc(t.name[0])}</div>
     <div>${trAll.length ? `<div class="small muted">${trAll.map(tr => `<a href="/library/?trad=${tr.id}">${esc(tr.region)} · ${esc(tr.name)}</a>${(tr.representatives || []).includes(t.id) ? ' · 대표 스승' : ''}`).join(' · ')}</div>` : ''}
     <h1 class="h-page">${esc(t.name)}</h1>${t.roman ? `<div class="pali muted">${esc(t.roman)}</div>` : ''}
-    ${t.bio ? `<div class="desc small">${marked.parse(t.bio)}</div>` : ''}
+    ${t.bio ? `<div class="desc small">${tMention(marked.parse(t.bio), t.id)}</div>` : ''}
     ${(t.urls || []).filter(Boolean).length ? `<p style="margin:8px 0 0">${t.urls.filter(Boolean).map(x => { const m = String(x).match(/^(.*?)\s*\|\s*(https?:\/\/\S+)$/); return m ? [m[2], m[1]] : [x, '']; }).map(([u, nm]) => `<a class="btn sm ghost pub-site" href="${esc(u)}" target="_blank" rel="noopener">${nm ? esc(nm) + (/cafe\.(naver|daum)\.net/.test(u) ? ' · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : '') : /youtube\.com|youtu\.be/.test(u) ? '▶ 유튜브 채널' : /cafe\.naver\.com/.test(u) ? '네이버 카페 · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : /cafe\.daum\.net/.test(u) ? '다음 카페 · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>`).join(' ')}</p>` : ''}
     ${pl ? `<p style="margin:8px 0 0"><a class="btn sm ghost" href="/dhammatalk/?pl=${pl.id}">▶ ${esc(t.name)}의 법문 듣기</a></p>` : ''}</div></div>
     ${list.length || !trans.length ? `<div class="section-head" style="margin-top:20px"><h2>${esc(teacherBooksHead(t, list))}</h2></div>
@@ -951,7 +960,7 @@ for (const t of TEACHERS) {
     title: p.name, nav: 'library', page: 'teacher', desc: `${p.name}${rel ? ' 관련 책' : '에서 펴낸 책'} ${books.length}권 — 붓다담마 법보시 도서관`, body: `<div class="wrap"><div class="teacher-head">${p.logo ? `<div class="pub-logo${p.logo_small ? ' sm' : ''}"><img src="${esc(p.logo)}" alt="${esc(p.name)} 로고"${whAttr(p.logo)}></div>` : `<div class="portrait" aria-hidden="true">${p.image ? `<img src="${esc(p.image)}" alt=""${whAttr(p.image)}>` : esc(p.name.replace(/^\(.*?\)/, '')[0])}</div>`}
     <div><div class="small muted"><a href="/library/">법보시 도서관</a> · ${p.coop === false ? '출판사' : '협력 단체'}</div>
     <h1 class="h-page">${esc(p.name)}</h1>
-    ${p.bio ? `<div class="desc small">${marked.parse(p.bio)}</div>` : '<p class="small muted">소개 글은 준비 중입니다.</p>'}
+    ${p.bio ? `<div class="desc small">${tMention(marked.parse(p.bio))}</div>` : '<p class="small muted">소개 글은 준비 중입니다.</p>'}
     ${(p.urls || []).length ? `<p style="margin:8px 0 0">${p.urls.map((x, i) => { const m = String(x).match(/^(.*?)\s*\|\s*(https?:\/\/\S+)$/); const u = m ? m[2] : x, nm = m ? m[1] : ''; return `<a class="btn sm ghost pub-site" href="${esc(u)}" target="_blank" rel="noopener">${/youtube\.com|youtu\.be/.test(u) ? '▶ ' + (nm ? esc(nm) + ' ' : '') + '유튜브 채널' : nm ? esc(nm) : esc((!i && p.note) || u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>`; }).join(' ')}</p>` : ''}</div></div>
     <div class="section-head" style="margin-top:20px"><h2>${esc(p.name)}${rel ? ' 관련 책' : '에서 펴낸 책'} ${books.length}권</h2></div>
     ${cardList(books)}
