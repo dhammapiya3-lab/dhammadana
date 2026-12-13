@@ -4722,4 +4722,8 @@ addEventListener('dd-synced', ev => {
   });
   addEventListener('pageshow', off); addEventListener('pagehide', () => setTimeout(off, 0));
 })();
+
+/* 글 속 크기를 정한 그림(.pimg)은 누르거나 Enter 로 크게 보기 (운영자 요청, 2026-12-13) */
+document.addEventListener('click', e => { const im = e.target.closest && e.target.closest('img.pimg'); if (im) zoomView(`<img src="${esc(im.getAttribute('src'))}" alt="${esc(im.alt)}">`, im.alt || '그림'); });
+document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img.pimg')) { e.preventDefault(); e.target.click(); } });
 })();

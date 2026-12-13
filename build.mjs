@@ -3,6 +3,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
+// 글 속 그림 크기 정하기 (운영자 요청, 2026-12-13 — 소식 글 영수증 사진이 너무 큼): 그림 설명 끝에 '|작게'·'|중간'·'|크게'·'|300'(px)·'|50%'
+// 예: ![영수증|작게](/uploads/1.png). 크기를 정한 그림은 가운데에 놓이고 누르면 크게 보기(app.js .pimg). 설명 글에서 크기 말은 빠짐.
+const IMG_SZ = { '작게': '260px', '중간': '420px', '크게': '640px', '아주 작게': '160px' };
+marked.use({ renderer: { image({ href, title, text }) {
+  const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const m = String(text || '').match(/^(.*?)\s*\|\s*(작게|중간|크게|아주 작게|\d{2,4}(?:px)?|\d{1,3}%)\s*$/);
+  if (!m) return false; // 크기 말이 없으면 예전 그대로
+  const w = IMG_SZ[m[2]] || (/%$/.test(m[2]) ? m[2] : parseInt(m[2], 10) + 'px');
+  return `<img class="pimg" src="${e(href)}" alt="${e(m[1])}"${title ? ` title="${e(title)}"` : ''} style="width:${w}" loading="lazy" tabindex="0" role="button" aria-label="${e(m[1] || '그림')} — 누르면 크게 보기">`;
+} } });
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const C = p => path.join(ROOT, 'content', p);
