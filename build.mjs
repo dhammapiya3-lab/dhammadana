@@ -1424,6 +1424,7 @@ if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { r
     for (const w of b.match(/[가-힣]+(?=[.!?…]|\s*$)/gm) || []) { if (/(니다|니까|세요|시오|에요|예요|해요|지요|죠)$/.test(w)) p++; else if (/(다|라|냐|가|자|지|네)$/.test(w)) q++; }
     AB[id].pp = p + q ? Math.round(p / (p + q) * 100) : null; }
   fs.writeFileSync(path.join(OUT, 'data/ai-books.json'), JSON.stringify(AB)); }
+const ORIG_V = {};   // 원서 찾기 파일의 판 표시(?v=) — 아래에서 site.json 에 넣음
 // 사이트 전체 검색용 원서 글 — 글자 종류마다 한 파일(로마자 = 영어·빠알리어, 미얀마 글자, 태국 글자), 짝 정보는 빼고 원서 글·쪽·번역 자리만 (운영자 요청, 2026-12-05)
 { const SG = { lat: [], my: [], th: [] };
   for (const id of Object.keys(PARALLEL)) for (const l of PARALLEL[id]) {
@@ -1434,7 +1435,7 @@ if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { r
     if (o.length) SG[g].push({ id, l, o });
   }
   fs.mkdirSync(path.join(OUT, 'search'), { recursive: true });
-  for (const g in SG) fs.writeFileSync(path.join(OUT, 'search', `orig-${g}.json`), JSON.stringify({ books: SG[g] })); }
+  for (const g in SG) { const j = JSON.stringify({ books: SG[g] }); fs.writeFileSync(path.join(OUT, 'search', `orig-${g}.json`), j); ORIG_V[g] = crypto.createHash('sha1').update(j).digest('hex').slice(0, 10); } }
 // 색인처럼 표로 된 자료: content/indexes/<자료번호>.json (본문의 [[색인]] 자리에 찾기·순서 바꾸기가 되는 표로 보임)
 const indexOf = id => { const f = C('indexes/' + id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null; };
 // 관리자 화면 '법문 강의자료 올리기'가 강의를 고를 때 쓰는 목록 (2026-11-23)
@@ -1443,6 +1444,10 @@ fs.writeFileSync(path.join(OUT, 'data/talk-eps.json'), JSON.stringify(PLAYLISTS.
 fs.mkdirSync(path.join(OUT, 'data/audio'), { recursive: true });
 for (const [id, a] of Object.entries(AUDIO)) fs.writeFileSync(path.join(OUT, 'data/audio', id + '.json'), JSON.stringify({ book: id, voice: a.voice || '', chapters: a.chapters.map(c => ({ ...c, url: fileUrl(c.file) + '?v=' + (c.size || '') + (a.up && a.up[c.n] ? '-' + a.up[c.n] : '') }))  /* 같은 이름으로 새 파일을 올려도 옛 파일을 저장해 둔 기기·저장소가 새 파일을 받게 */ }));
 for (const [id, t] of Object.entries(TEXTS)) { const ix = indexOf(id); fs.writeFileSync(path.join(OUT, 'texts', id + '.json'), JSON.stringify({ book: id, edition: t.edition, pages: t.pages, toc: t.toc, ...(t.say ? { say: t.say } : {}), ...(t.ph ? { ph: t.ph } : {}), ...(t.table_dl ? { table_dl: t.table_dl } : {}), ...(t.fn_site ? { fn_site: t.fn_site } : {}), ...(t.p_site ? { p_site: pSiteOf(id) } : {}), ...(t.spread ? { spread: true } : {}), ...(t.center_heads ? { center_heads: true } : {}), ...(t.spk_small ? { spk_small: true } : {}), ...(t.pli_small ? { pli_small: true } : {}), ...(t.q_gap ? { q_gap: true } : {}), ...(t.fn_gap ? { fn_gap: t.fn_gap } : {}), ...(t.q_cont ? { q_cont: t.q_cont } : {}), ...(t.ly ? { ly: t.ly } : {}), ...(ix ? { index: { colnames: ix.colnames, parts: ix.parts } } : {}) })); }
+// 사이트 전체 검색용 본문 찾기 파일 search/body-N.json (2026-12-13 '검색이 느림' — tools/search_index.mjs) + 찾기 파일 판 표시를 site.json 에
+{ const { writeSearchIndex } = await import('./tools/search_index.mjs');
+  site.searchV = writeSearchIndex({ OUT, books: site.books }); site.origV = ORIG_V;
+  fs.writeFileSync(path.join(OUT, 'data/site.json'), JSON.stringify(site)); }
 for (const b of LIB().filter(txtOk)) { const d = path.join(OUT, 'txt', b.id); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, txtName(b)), bookTxt(b)); fs.writeFileSync(path.join(d, txtName(b, true)), bookTxt(b, true)); }
 // 앱 연동 목록 (운영자 요청, 2026-11-17): /api/v1/catalog.json — 규격은 public/api/v1/README.md
 await import('./tools/mcp_data.mjs').then(m => m.writeMcpData({ OUT, S, BOOKS, TEXTS, PARALLEL, AUDIO, curEd, hasText, txtOk, bookTxt, txtUndeco, teacherById, tradById, bookTradIds, tIds, langsOf, C }));

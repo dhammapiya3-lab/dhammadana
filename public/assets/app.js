@@ -581,7 +581,16 @@ async function initSearch() {
   $('#sq').value = q.get('q') || ''; $('#scope').value = q.get('scope') || 'all';
   exact = q.get('exact') === '1';
   $('#sForm').onsubmit = e => { e.preventDefault(); const p = new URLSearchParams({ q: $('#sq').value.trim(), scope: $('#scope').value }); if (exact) p.set('exact', '1'); history.replaceState(null, '', '/search/?' + p); runSearch(); };
-  if ($('#sq').value) runSearch(); else $('#sq').focus();
+  if ($('#sq').value) runSearch(); else { $('#sq').focus(); if (['all', 'body'].includes($('#scope').value)) data().then(bodyIx).catch(() => {}); }  // 찾을 말을 넣는 동안 본문 찾기 파일을 미리 받아 둠
+}
+// 본문 찾기 파일 search/body-N.json (2026-12-13): 한 번 받으면 이 화면에서 다시 받지 않음. 주소 끝 ?v= 가 바뀔 때만 새로 받고, 서비스 워커가 기기에 저장해 둠.
+// 견줄 글은 받은 뒤 한 번만 만듦 — 빠알리 부호 등이 있는 쪽(표시 2)만 norm, 나머지는 소문자로만 (norm 과 결과가 같음, 빌드가 확인)
+let BODY_IX = null;
+function bodyIx(D) {
+  const V = D.searchV;   // {v: 판 표시, n: 조각 수} — 25MB 넘는 파일을 올릴 수 없어 몇 조각으로 나눔, 한꺼번에 받음
+  return BODY_IX || (BODY_IX = (V && V.n ? Promise.all(Array.from({ length: V.n }, (_, i) => fetch(`/search/body-${i}.json?v=${V.v}`).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }))) : Promise.reject(new Error('no index')))
+    .then(js => { const m = new Map(); for (const b of js.flatMap(j => j.books || [])) { for (const r of b.p) r.push(r[3] & 2 ? norm(r[2]) : r[2].toLowerCase()); m.set(b.id, b); } return m; })
+    .catch(() => { BODY_IX = null; return null; }));
 }
 const ORIG_IX = {};   // 전체 검색용 원서 글 (글자 종류마다 한 번만 받음)
 async function runSearch() {
@@ -591,8 +600,9 @@ async function runSearch() {
   const D = await data();
   const { terms, group } = expand(q, D.variants);
   const has = s => { const n = norm(s); return terms.some(t => n.includes(t)); };
-  // 책 본문들을 한꺼번에(동시에) 받아 둠 — 하나씩 차례로 받으면 책이 많아질수록 느려짐
-  if (scope === 'all' || scope === 'body') await Promise.all(D.books.filter(b => b.manifest).map(b => manifest(b.manifest).catch(() => null)));
+  // 본문 찾기 파일(빌드가 만든 search/body.json — 견줄 글을 미리 다듬어 둠) 하나만 받음 (2026-12-13 '검색이 느림'), 안 되면 예전처럼 책 본문들
+  const IX = (scope === 'all' || scope === 'body') ? await bodyIx(D) : null;
+  if (!IX && (scope === 'all' || scope === 'body')) await Promise.all(D.books.filter(b => b.manifest).map(b => manifest(b.manifest).catch(() => null)));
   const res = [];
   const isToc = t => { const ls = String(t || '').split('\n').map(x => x.trim()).filter(Boolean); return /^(차례|목차|contents)$/i.test(ls[0] || '') || (ls.length > 3 && ls.filter(x => /[|·.\s]\s*\d{1,3}$/.test(x)).length / ls.length > 0.5); };
   for (const b of D.books) {
@@ -604,7 +614,16 @@ async function runSearch() {
     const qd = q.replace(/[^0-9xX]/g, ''); if (scope === 'all' && qd.length >= 10 && (b.isbn || []).some(x => x.replace(/[^0-9xX]/g, '') === qd)) why.push('ISBN');
     if ((scope === 'all' || scope === 'topic') && [...b.topics, ...b.main].some(has)) why.push('주제');
     let body = [];
-    if ((scope === 'all' || scope === 'body') && b.manifest) {
+    const bx = IX && IX.get(b.id);
+    if (bx) {   // 본문 찾기 파일로 — 쪽마다 견줄 글(r[4])은 받을 때 한 번만 만들어 둠
+      const fit = nt => terms.some(t => nt.includes(t));
+      const hits = bx.p.filter(r => fit(r[4]));
+      if (hits.some(r => r[3] & 1) && scope === 'all') why.push('목차');
+      body = hits.filter(r => !(r[3] & 1)).slice(0, 60).map(r => ({ n: r[0], label: r[1] ? r[1] + '쪽' : r[0] + '번째', get s() { return snippet(r[2], terms); } }));   // 결과 글은 보일 때만 만듦
+      const sh = (bx.sn || []).filter(h => has(h[2])).map(h => ({ n: h[0], label: (h[1] ? h[1] + '쪽' : h[0] + '번째') + ' · 사이트 안내', get s() { return snippet(h[2], terms) || h[2].slice(0, 80); } }));
+      body = [...sh, ...body].slice(0, 60);
+      if (bx.ix) body = [...bx.ix.r.filter(r => fit(r[1])).slice(0, 40).map(r => ({ n: bx.ix.n, label: '색인', s: r[0] })), ...body].slice(0, 60);
+    } else if ((scope === 'all' || scope === 'body') && b.manifest) {
       try {
         const m = await manifest(b.manifest);
         const hits = (m.pages || []).map((p, i) => ({ ...p, n: i + 1 })).filter(p => p.text && has(plainT(p.text)));
@@ -630,10 +649,11 @@ async function runSearch() {
   const og = /[\u1000-\u109f]/.test(q) ? 'my' : /[\u0e00-\u0e7f]/.test(q) ? 'th' : /[A-Za-z\u00c0-\u024f\u1e00-\u1eff]/.test(q) && !/[\uac00-\ud7a3\u3131-\u318e]/.test(q) ? 'lat' : '';
   const orRes = [];
   if (og && (scope === 'all' || scope === 'body')) {
-    try { ORIG_IX[og] = ORIG_IX[og] || await (await fetch(`/search/orig-${og}.json`)).json(); } catch (e) { ORIG_IX[og] = null; }
+    // 견줄 글(r[6])은 받은 뒤 한 번만 만들어 둠 — 찾을 때마다 원서 글 전체를 다시 다듬으면 느림 (2026-12-13)
+    try { ORIG_IX[og] = ORIG_IX[og] || await (await fetch(`/search/orig-${og}.json` + (D.origV && D.origV[og] ? '?v=' + D.origV[og] : ''))).json().then(j => { for (const x of j.books || []) for (const r of x.o) r[6] = norm(plainT(r[3])); return j; }); } catch (e) { ORIG_IX[og] = null; }
     const bk = new Map(D.books.map(b => [b.id, b]));
     for (const x of (ORIG_IX[og] && ORIG_IX[og].books) || []) { const b = bk.get(x.id); if (!b) continue;
-      const hits = x.o.filter(r => has(plainT(r[3]))).slice(0, 60).map(r => ({ i: r[0], pg: r[1], pdf: r[2], n: r[4], k: r[5], s: snippet(plainT(r[3]).replace(/\s+/g, ' '), terms) || plainT(r[3]).slice(0, 80) }));
+      const hits = x.o.filter(r => terms.some(t => r[6].includes(t))).slice(0, 60).map(r => ({ i: r[0], pg: r[1], pdf: r[2], n: r[4], k: r[5], get s() { return snippet(plainT(r[3]).replace(/\s+/g, ' '), terms) || plainT(r[3]).slice(0, 80); } }));
       if (hits.length) orRes.push({ b, l: x.l, hits }); }
   }
   const nOr = orRes.reduce((a, r) => a + r.hits.length, 0);
@@ -646,14 +666,19 @@ async function runSearch() {
       <div class="sr-m">${hl(b.byline, terms)}${b.tr ? ' | ' + hl(b.tr, terms) : ''}</div>
       ${[...b.topics].some(t => terms.some(x => norm(t).includes(x))) ? `<div class="sr-m">주제: ${b.topics.map(t => hl(t, terms)).join(', ')}</div>` : ''}
       <div class="sr-why">${why.map(w => `<span>${w}에서 찾음</span>`).join('')}</div></div></div>`).join('');
+  // 결과 줄은 처음 4곳만 그리고, 나머지는 '더 보기'를 누를 때 그림 (2026-12-13 '검색이 느림' — 책마다 60곳까지 한꺼번에 그리면 휴대폰에서 몇 초)
+  const MORE = [];
+  const bodyLi = (b, x) => `<li><a href="/read/${b.id}/${x.n}?hl=${hq}"><span class="sr-pg">${esc(x.label)}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`;
+  const orLi = (b, l, ln, x) => `<li><a href="/read/${b.id}/${x.n}?ol=${l}&oi=${x.i}&ok=${x.k}&hl=${hq}"><span class="sr-pg" lang="ko">${esc(ln)} 원서${x.pg !== '' ? ' ' + esc(x.pg) + '쪽' : ''}${x.pdf !== '' && x.pdf !== x.pg ? ` (PDF ${esc(x.pdf)}쪽)` : ''}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`;
+  const moreBtn = (n, f) => n > 4 ? `<button class="sr-more" data-m="${MORE.push(f) - 1}">${n - 4}곳 더 보기</button>` : '';
   const bodyHtml = inBody.map(({ b, body }) => `<div class="sr-group">
       <div class="sr-gh">${thumb(b)}<div><a class="sr-t" href="/book/${b.id}/">${esc(b.title)}</a><div class="sr-m">${body.length}${body.length >= 60 ? '곳 이상' : '곳'}</div></div></div>
-      <ol class="sr-hits">${body.map((x, i) => `<li${i >= 4 ? ' hidden' : ''}><a href="/read/${b.id}/${x.n}?hl=${hq}"><span class="sr-pg">${esc(x.label)}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`).join('')}</ol>
-      ${body.length > 4 ? `<button class="sr-more">${body.length - 4}곳 더 보기</button>` : ''}</div>`).join('');
+      <ol class="sr-hits">${body.slice(0, 4).map(x => bodyLi(b, x)).join('')}</ol>
+      ${moreBtn(body.length, () => body.slice(4).map(x => bodyLi(b, x)).join(''))}</div>`).join('');
   const orHtml = orRes.map(({ b, l, hits }) => { const ln = PAR_LN[l] || l; return `<div class="sr-group">
       <div class="sr-gh">${thumb(b)}<div><a class="sr-t" href="/book/${b.id}/">${esc(b.title)}</a><div class="sr-m">${esc(ln)} 원서 · ${hits.length}${hits.length >= 60 ? '곳 이상' : '곳'}</div></div></div>
-      <ol class="sr-hits" lang="${esc(l)}">${hits.map((x, i) => `<li${i >= 4 ? ' hidden' : ''}><a href="/read/${b.id}/${x.n}?ol=${l}&oi=${x.i}&ok=${x.k}&hl=${hq}"><span class="sr-pg" lang="ko">${esc(ln)} 원서${x.pg !== '' ? ' ' + esc(x.pg) + '쪽' : ''}${x.pdf !== '' && x.pdf !== x.pg ? ` (PDF ${esc(x.pdf)}쪽)` : ''}</span><span class="sr-s">${hl(x.s, terms)}</span></a></li>`).join('')}</ol>
-      ${hits.length > 4 ? `<button class="sr-more">${hits.length - 4}곳 더 보기</button>` : ''}</div>`; }).join('');
+      <ol class="sr-hits" lang="${esc(l)}">${hits.slice(0, 4).map(x => orLi(b, l, ln, x)).join('')}</ol>
+      ${moreBtn(hits.length, () => hits.slice(4).map(x => orLi(b, l, ln, x)).join(''))}</div>`; }).join('');
   box.innerHTML = (group ? `<div class="variant-note"><span>‘${esc(q)}’와 같은 말인 ${group.filter(x => norm(x) !== norm(q)).map(x => `‘${esc(x)}’`).join(', ')}도 함께 찾았습니다.</span><button id="exactBtn">입력한 표기만 찾기</button></div>`
       : exact ? `<div class="variant-note"><span>입력한 표기 ‘${esc(q)}’만 찾았습니다.</span><button id="exactBtn">비슷한 표기도 찾기</button></div>` : '')
     + (res.length || orRes.length ? `<div class="sr-sum">${info.length ? `<a href="#srInfo">책 <b>${info.length}</b>권</a>` : ''}${inBody.length ? `<a href="#srBody">본문 <b>${nBody}</b>곳${inBody.some(r => r.body.length >= 60) ? ' 이상' : ''}</a>` : ''}${orRes.length ? `<a href="#srOrig">원서 <b>${nOr}</b>곳${orRes.some(r => r.hits.length >= 60) ? ' 이상' : ''}</a>` : ''}</div>`
@@ -661,7 +686,7 @@ async function runSearch() {
       + (inBody.length ? `<section id="srBody" class="sr-sec"><h2 class="sr-h">📖 책 본문에서 찾음 <small>누르면 그 쪽을 바로 엽니다</small></h2>${bodyHtml}</section>` : '')
       + (orRes.length ? `<section id="srOrig" class="sr-sec"><h2 class="sr-h">🌐 원서에서 찾음 <small>누르면 원서 대조를 켜고 그 원서 문장으로 갑니다</small></h2>${orHtml}</section>` : '')
       : `<p class="muted">찾는 자료가 없습니다. 다른 표기나 더 짧은 말로 찾아보세요. <a href="/library/">도서관에서 둘러보기 →</a></p>`);
-  $$('.sr-more', box).forEach(btn => btn.onclick = () => { $$('li[hidden]', btn.previousElementSibling).forEach(li => li.hidden = false); btn.remove(); });
+  $$('.sr-more', box).forEach(btn => btn.onclick = () => { const ol = btn.previousElementSibling; ol.insertAdjacentHTML('beforeend', MORE[+btn.dataset.m]()); const li = ol.children[4]; btn.remove(); if (li) { const a = li.querySelector('a'); if (a) a.focus(); } });
   const eb = $('#exactBtn'); if (eb) eb.onclick = () => { exact = !exact; runSearch(); };
 }
 
