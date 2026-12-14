@@ -92,7 +92,7 @@
         "site": "",
         "created": ""
       },
-      "reader": false,
+      "reader": true,
       "sources": [
         {
           "file": "pdf",
