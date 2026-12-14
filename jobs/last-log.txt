@@ -1,17 +1,23 @@
-Dhammapada 01-05 14 장
-검수 Dhammapada/01-06 04번 그림 상자2 [자리] 한글이 원래 글 자리(176,945-531,1030)에서 벗어남 (707,985)
-검수 Dhammapada/01-06 04번 그림 상자4 [자리] 한글이 원래 글 자리(1441,945-1788,1030)에서 벗어남 (1987,985)
-Dhammapada 01-06 15 장
-Dhammapada 01-07 15 장
-자동 검수: 문제 의심 2 곳
-R2 에 올림: 135 개 / 한글판 이야기 413 편
+Thupavamsa IN-01-The-Aspiration 13 장
+Thupavamsa IN-03-Diadem-and-Garments 13 장
+Thupavamsa IN-04-Ten-Thupas 12 장
+Thupavamsa IN-05-Depositing-the-Relics 12 장
+Thupavamsa SL-02-04-The-Bodhi-Tree 12 장
+Thupavamsa SL-09-The-Relic-Chamber 15 장
+Thupavamsa SL-10-The-Enshrinement 15 장
+자동 검수: 문제 의심 0 곳
+R2 에 올림: 231 개 / 한글판 이야기 413 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 375662바이트
-이야기 Dhammapada/01-05 {'pdf': 7169711, 'zip': 6893519, 'n': 14}
-이야기 Dhammapada/01-06 {'pdf': 7606707, 'zip': 7323627, 'n': 15}
-이야기 Dhammapada/01-07 {'pdf': 8913946, 'zip': 8638635, 'n': 15}
-책 Dhammapada {'pdf': 49452614, 'pdfs': 6870050, 'zip': 49169018, 'stories': 7, 'n': 104}
-내려받기 파일: 4 묶음 새로 만듦
+공개 주소 확인: 200 1561787바이트
+이야기 Thupavamsa/IN-01-The-Aspiration {'pdf': 16060758, 'zip': 15807524, 'n': 13}
+이야기 Thupavamsa/IN-03-Diadem-and-Garments {'pdf': 17934104, 'zip': 17673821, 'n': 13}
+이야기 Thupavamsa/IN-04-Ten-Thupas {'pdf': 15842085, 'zip': 15585083, 'n': 12}
+이야기 Thupavamsa/IN-05-Depositing-the-Relics {'pdf': 15431890, 'zip': 15173057, 'n': 12}
+이야기 Thupavamsa/SL-02-04-The-Bodhi-Tree {'pdf': 17595721, 'zip': 17337054, 'n': 12}
+이야기 Thupavamsa/SL-09-The-Relic-Chamber {'pdf': 21840038, 'zip': 21580071, 'n': 15}
+이야기 Thupavamsa/SL-10-The-Enshrinement {'pdf': 22548323, 'zip': 22288940, 'n': 15}
+책 Thupavamsa {'pdf': 284924335, 'pdfs': 31000543, 'zip': 284605728, 'stories': 15, 'n': 201}
+내려받기 파일: 8 묶음 새로 만듦
 글로 보기: 413 이야기
 18-Verses-2
 08-Light-of-Asia
