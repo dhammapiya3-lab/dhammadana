@@ -10,16 +10,15 @@
      114
     ],
     "ko": "열 개 탑의 전설",
-    "cover": [
-     243,
-     229,
-     204
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 38,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    },
    {
     "rect": [
@@ -29,16 +28,15 @@
      174
     ],
     "ko": "깨달은 분께서 남기신 놀라운 유산, 마지막 장례의 기적,\n그리고 전쟁이 일어날 뻔했던 거룩한 사리의 나눔",
-    "cover": [
-     242,
-     229,
-     208
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    }
   ]
  },
@@ -96,15 +94,14 @@
      84
     ],
     "ko": " ",
-    "cover": [
-     243,
-     214,
-     167
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    },
    {
     "rect": [
@@ -114,16 +111,15 @@
      74
     ],
     "ko": "꾸시나라에서의 반열반",
-    "cover": [
-     244,
-     214,
-     167
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 22,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    },
    {
     "rect": [
@@ -133,16 +129,15 @@
      151
     ],
     "ko": "웨사카 달 보름날, 세존께서 한 쌍의 살라\n나무 사이에 누우셨습니다. 깊이 공경한\n나무들이 때 아닌 꽃을 피워, 완전한\n열반에 드시는 세존께 꽃잎을 뿌렸습니다.",
-    "cover": [
-     243,
-     214,
-     168
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    }
   ]
  },
@@ -487,35 +482,34 @@
      92
     ],
     "ko": "인욕의 목소리",
-    "cover": [
-     244,
-     227,
-     200
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 36,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    },
    {
     "rect": [
-     48,
-     100,
+     70,
+     106,
      290,
      254
     ],
     "ko": "무기를 뽑아 들었을 때, 지혜로운\n도나 바라문이 나섰습니다. 성난\n왕들 앞 높은 곳에 서서, 깨달은\n분께서는 다툼을 싫어하시고 완전한\n인욕을 가르치셨음을 일깨우고,\n사리를 사이좋게 나누자고\n간청했습니다.",
-    "cover": [
-     244,
-     228,
-     200
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9,
+    "nobig": true
    },
    {
     "rect": [
@@ -525,15 +519,14 @@
      198
     ],
     "ko": " ",
-    "cover": [
-     245,
-     230,
-     202
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    }
   ]
  },
@@ -548,16 +541,15 @@
      199
     ],
     "ko": "여덟 몫으로 나누다",
-    "cover": [
-     239,
-     222,
-     192
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    },
    {
     "rect": [
@@ -567,16 +559,15 @@
      315
     ],
     "ko": "왕들은 무기를 내리고 뜻을 모았습니다.\n도나는 황금 되 단지로 사리를 정성껏\n똑같이 여덟 몫으로 나누었습니다.\n부족마다 거룩한 몫을 받아 고향으로\n가져가 제 땅에 모셨습니다.",
-    "cover": [
-     241,
-     225,
-     195
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 35,
+    "grow": 4,
+    "blurbox": 9
    }
   ]
  },
