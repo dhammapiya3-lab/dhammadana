@@ -4,39 +4,15 @@ Your branch is up to date with 'origin/storybooks-qa'.
 
 nothing to commit, working tree clean
 R2 에 올림: 47 개 / 한글판 이야기 409 편
-새 그림책 올림: New-Jataka/006-Devadhamma-en 29 장
-새 그림책 올림: New-Jataka/006-Devadhamma 29 장
-새 그림책 올림: New-Jataka/010-Sukhavihari-en 22 장
-새 그림책 올림: New-Jataka/010-Sukhavihari 22 장
-새 그림책 올림: New-Jataka/014-Vatamiga-en 37 장
-새 그림책 올림: New-Jataka/014-Vatamiga 37 장
 새 그림책 올림: New-Jataka/016-Tipallatthamiga-en 39 장
 새 그림책 올림: New-Jataka/016-Tipallatthamiga 39 장
-새 그림책 올림: New-Jataka/017-Maluta-en 18 장
-새 그림책 올림: New-Jataka/017-Maluta 18 장
-새 그림책 올림: New-Jataka/018-Matakabhatta-en 28 장
-새 그림책 올림: New-Jataka/018-Matakabhatta 28 장
-새 그림책 올림: New-Jataka/019-Ayacitabhatta-en 23 장
-새 그림책 올림: New-Jataka/019-Ayacitabhatta 23 장
-새 그림책: 올린 그림 392 장
+새 그림책: 올린 그림 78 장
 공개 주소 확인: 404 27150바이트
-이야기 New-Jataka/006-Devadhamma {'pdf': 23130123, 'zip': 22954435, 'n': 29}
-이야기 New-Jataka/010-Sukhavihari {'pdf': 19078270, 'zip': 18902903, 'n': 22}
-이야기 New-Jataka/014-Vatamiga {'pdf': 32057496, 'zip': 31869199, 'n': 37}
-이야기 New-Jataka/016-Tipallatthamiga {'pdf': 30917291, 'zip': 30727936, 'n': 39}
-이야기 New-Jataka/017-Maluta {'pdf': 14730859, 'zip': 14555654, 'n': 18}
-이야기 New-Jataka/018-Matakabhatta {'pdf': 22388208, 'zip': 22206994, 'n': 28}
-이야기 New-Jataka/019-Ayacitabhatta {'pdf': 19236263, 'zip': 19055953, 'n': 23}
-책 New-Jataka {'pdf': 420613728, 'pdfs': 73848436, 'zip': 420315867, 'stories': 19, 'n': 511}
-이야기 New-Jataka/006-Devadhamma-en {'pdf': 23362996, 'zip': 23162634, 'n': 29}
-이야기 New-Jataka/010-Sukhavihari-en {'pdf': 19057847, 'zip': 18859937, 'n': 22}
-이야기 New-Jataka/014-Vatamiga-en {'pdf': 32247359, 'zip': 32045535, 'n': 37}
-이야기 New-Jataka/016-Tipallatthamiga-en {'pdf': 30889408, 'zip': 30685115, 'n': 39}
-이야기 New-Jataka/017-Maluta-en {'pdf': 14703117, 'zip': 14508282, 'n': 18}
-이야기 New-Jataka/018-Matakabhatta-en {'pdf': 22344402, 'zip': 22145296, 'n': 28}
-이야기 New-Jataka/019-Ayacitabhatta-en {'pdf': 19236109, 'zip': 19038009, 'n': 23}
-책 New-Jataka-en {'pdf': 420806637, 'pdfs': 74468623, 'zip': 420472831, 'stories': 19, 'n': 511}
-내려받기 파일: 16 묶음 새로 만듦
+이야기 New-Jataka/016-Tipallatthamiga {'pdf': 30879759, 'zip': 30690404, 'n': 39}
+책 New-Jataka {'pdf': 420576195, 'pdfs': 73840948, 'zip': 420278335, 'stories': 19, 'n': 511}
+이야기 New-Jataka/016-Tipallatthamiga-en {'pdf': 30852572, 'zip': 30648279, 'n': 39}
+책 New-Jataka-en {'pdf': 420769800, 'pdfs': 74461085, 'zip': 420435995, 'stories': 19, 'n': 511}
+내려받기 파일: 4 묶음 새로 만듦
 글로 보기: 409 이야기
 18-Verses-2
 08-Light-of-Asia
