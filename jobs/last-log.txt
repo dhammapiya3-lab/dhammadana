@@ -1,17 +1,30 @@
+Four-Rich-Men 01-Jotika-the-Householder 15 장
+Four-Rich-Men 02-Mendaka-the-Householder 15 장
+Four-Rich-Men 04-Kalavaliya-the-Treasurer 13 장
 Light-of-Asia 01-Light-of-Asia 15 장
 Light-of-Asia 05-Light-of-Asia 15 장
 Light-of-Asia 06-Light-of-Asia 15 장
 Light-of-Asia 08-Light-of-Asia 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 167 개 / 한글판 이야기 409 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 525436바이트
+R2 에 올림: 253 개 / 한글판 이야기 409 편
+새 그림책 올림: New-Jataka/016-Tipallatthamiga-en 39 장
+새 그림책 올림: New-Jataka/016-Tipallatthamiga 39 장
+새 그림책: 올린 그림 78 장
+공개 주소 확인: 200 1393783바이트
+이야기 Four-Rich-Men/01-Jotika-the-Householder {'pdf': 19168717, 'zip': 18900106, 'n': 15}
+이야기 Four-Rich-Men/02-Mendaka-the-Householder {'pdf': 16420893, 'zip': 16152313, 'n': 15}
+이야기 Four-Rich-Men/04-Kalavaliya-the-Treasurer {'pdf': 18138687, 'zip': 17864598, 'n': 13}
+책 Four-Rich-Men {'pdf': 70757929, 'pdfs': 7382786, 'zip': 70481706, 'stories': 4, 'n': 55}
 이야기 Light-of-Asia/01-Light-of-Asia {'pdf': 9490566, 'zip': 9229536, 'n': 15}
 이야기 Light-of-Asia/05-Light-of-Asia {'pdf': 8234472, 'zip': 7972200, 'n': 15}
 이야기 Light-of-Asia/06-Light-of-Asia {'pdf': 15108627, 'zip': 14846075, 'n': 15}
 이야기 Light-of-Asia/08-Light-of-Asia {'pdf': 13536935, 'zip': 13274216, 'n': 15}
 책 Light-of-Asia {'pdf': 84949279, 'pdfs': 10980217, 'zip': 84650784, 'stories': 8, 'n': 118}
-내려받기 파일: 5 묶음 새로 만듦
+이야기 New-Jataka/016-Tipallatthamiga {'pdf': 30987524, 'zip': 30798169, 'n': 39}
+책 New-Jataka {'pdf': 420683960, 'pdfs': 73862514, 'zip': 420386100, 'stories': 19, 'n': 511}
+이야기 New-Jataka/016-Tipallatthamiga-en {'pdf': 30958801, 'zip': 30754508, 'n': 39}
+책 New-Jataka-en {'pdf': 420876029, 'pdfs': 74482358, 'zip': 420542224, 'stories': 19, 'n': 511}
+내려받기 파일: 13 묶음 새로 만듦
 글로 보기: 409 이야기
 To https://github.com/dhammapiya3-lab/dhammadana
  ! [rejected]        storybooks -> storybooks (fetch first)
