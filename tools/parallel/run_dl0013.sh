@@ -8,3 +8,4 @@ python3 tools/parallel/align.py DL-0013 en tools/out/parallel/DL-0013.en.paras.j
   --gl-start '^\*\*깜마\[' --gl-end '^- 이 세상에' \
   --pin "3:0=@Don’t Look Down+@ASHIN TEJANIYA" \
   --pin "5:0=@NAMO TASSA" --pin "5:1+5:2=@Homage to Him"
+python3 tools/parallel/pdf_pages.py DL-0013 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

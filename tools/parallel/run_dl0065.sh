@@ -23,3 +23,4 @@ python3 tools/parallel/align.py DL-0065 en "$P" \
   --title "Five Visions of a Dying Man" --by "Ven. Rastrapal Mahathera" \
   --source "Five Visions of a Dying Man, by Ven. Rastrapal Mahathera — Bodhi Leaves No. 150, Buddhist Publication Society, Kandy (2000), BPS Online Edition (2006)" \
   $ALIGN_EXTRA
+python3 tools/parallel/pdf_pages.py DL-0065 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

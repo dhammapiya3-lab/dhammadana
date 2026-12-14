@@ -19,3 +19,4 @@ python3 tools/parallel/align.py DL-0015 en "$P" --toc "$@" \
   --pin "17:0=@CONTENTS" --base 0.25 --ko-none '^>> 《' --kind-base note=0.15 \
   --pin "=@In Visuddhi Magga XIII, 2+@When a butcher rears" \
   --pin "=@Self-Illusion (sakkāya-diṭṭhi) may reveal+@1. ‘Eternalism’+@2. ‘Annihilationism’+@For further details about Satipaṭṭhāna+@These four contemplations of Satipaṭṭhāna"
+python3 tools/parallel/pdf_pages.py DL-0015 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

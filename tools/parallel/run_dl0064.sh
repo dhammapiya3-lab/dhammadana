@@ -26,3 +26,4 @@ python3 tools/parallel/align.py DL-0064 en "$P" --toc "$@" \
 for t in fix_heads ofn_fix repair mark_verse; do python3 tools/parallel/$t.py DL-0064 en --write; done
 python3 tools/parallel/toc.py DL-0064 en
 python3 tools/parallel/check_pairs.py DL-0064
+python3 tools/parallel/pdf_pages.py DL-0064 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

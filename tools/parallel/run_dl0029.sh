@@ -20,3 +20,4 @@ python3 tools/parallel/align.py DL-0029 en "$P" "$@" \
   --pin "2:4+2:5+2:6=@Copyright+@BPS Online+@Digital Transcription" \
   --pin "=@The Buddha~2" --pin "=@Notes" \
   --fnpin "14=13" --fnpin "28=16" --fnpin "29=" --fnpin "46=29" --fnpin "95=50" --fnpin "100=56" --fnpin "107=" --fnpin "=61" --ko-short 7 $ALIGN_EXTRA
+python3 tools/parallel/pdf_pages.py DL-0029 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

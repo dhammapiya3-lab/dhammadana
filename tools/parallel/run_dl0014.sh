@@ -12,3 +12,4 @@ python3 tools/parallel/align.py DL-0014 en tools/out/parallel/DL-0014.en.paras.j
   --pin "3:1+3:2+3:3=" \
   --pin "4:0=@Acknowledgements" --pin "4:4=@Ashin Tejaniya" --pin "5:0=@We Practise Because" \
   --pin "6:0=@Table of Contents"
+python3 tools/parallel/pdf_pages.py DL-0014 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)
