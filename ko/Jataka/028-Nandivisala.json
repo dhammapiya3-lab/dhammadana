@@ -121,9 +121,9 @@
    },
    {
     "rect": [
-     236,
-     314,
-     308,
+     252,
+     316,
+     306,
      341
     ],
     "ko": "끌채",
@@ -132,7 +132,8 @@
     "em": 14,
     "manual": true,
     "whole": true,
-    "cover": true
+    "thr": 120,
+    "grow": 3
    },
    {
     "rect": [
@@ -147,7 +148,8 @@
     "em": 14,
     "manual": true,
     "whole": true,
-    "cover": true
+    "thr": 120,
+    "grow": 3
    },
    {
     "rect": [
@@ -162,7 +164,8 @@
     "em": 14,
     "manual": true,
     "whole": true,
-    "cover": true
+    "thr": 120,
+    "grow": 3
    }
   ]
  },

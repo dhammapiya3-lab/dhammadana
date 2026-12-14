@@ -218,7 +218,7 @@
     "en": "The psychological deterrence worked anit instantly. instantly. Not single cif persisted 7 old wickedness. Throughout the Bodhisatta’s reign, not one man was convicted of transgressing.",
     "ko": "마음을 겨냥한 이 경고는 곧바로 효과를 냈습니다. 예전의 악행을 이어 간 사람은 하나도 없었습니다. 보살이 다스리는 동안 계를 어겨 벌을 받은 사람은 한 명도 없었습니다.",
     "rect": [
-     67,
+     91,
      340,
      732,
      385
@@ -304,14 +304,17 @@
     "rect": [
      435,
      272,
-     550,
+     547,
      310
     ],
     "align": "center",
     "ko": "마음의 경고",
     "shape": "box",
     "manual": true,
-    "em": 15
+    "em": 15,
+    "keepline": {
+     "r": 4
+    }
    },
    {
     "rect": [
@@ -336,7 +339,7 @@
     "en": "At the close of life filled with ith gene osity and 1600 neil works, rks, the Bodhisatta and his peaceful followers passed away to throng the heavenly city of the Devas.",
     "ko": "보시와 선행으로 가득한 삶을 마치고, 보살과 그를 따른 평화로운 백성들은 세상을 떠나 데와들의 하늘 도시를 가득 채웠습니다.",
     "rect": [
-     67,
+     96,
      340,
      731,
      385

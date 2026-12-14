@@ -151,14 +151,17 @@
     "ko": "코끼리가 미쳤다는 소식이 궁에 전해졌습니다.",
     "rect": [
      142,
-     52,
+     57,
      290,
      104
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "t": 4
+    }
    },
    {
     "seed": [
@@ -293,13 +296,16 @@
     "en": "Just as before, the elephant internalized his environment. Believing this to be his new instruction, he shed his cruelty and embraced peace.",
     "ko": "이번에도 코끼리는 들은 말을 그대로 받아들였습니다. 그것이 새 가르침이라 믿고 잔인함을 버리고 평화를 품었습니다.",
     "rect": [
-     112,
+     115,
      61,
      566,
      98
     ],
     "whole": true,
-    "cover": true
+    "cover": true,
+    "keepline": {
+     "l": 4
+    }
    },
    {
     "rect": [

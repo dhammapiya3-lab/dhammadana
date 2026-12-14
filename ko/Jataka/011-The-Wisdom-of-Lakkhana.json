@@ -73,15 +73,19 @@
     "en": "When crops stand thick in Magadha, the fields become deadly. Peasants protect their harvest with pitfalls, fixed stakes, and hidden snares.",
     "ko": "마가다에 곡식이 무르익으면 들판은 죽음의 땅이 됩니다. 농부들은 함정과 말뚝과 숨긴 올가미로 곡식을 지킵니다.",
     "rect": [
-     78,
-     48,
+     82,
+     52,
      420,
-     100
+     93
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "t": 4,
+     "l": 4
+    }
    }
   ]
  },
@@ -123,13 +127,16 @@
     "rect": [
      82,
      50,
-     416,
+     411,
      106
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "r": 4
+    }
    }
   ]
  },
@@ -260,7 +267,7 @@
     "en": "Repeating his folly 0 on the homeward way, the stag Kala lost the last of his survivors. The stag Lakkhana sately ly brought back his entire herd of five hundred.",
     "ko": "돌아오는 길에도 같은 어리석음을 되풀이한 깔라는 남은 사슴마저 모두 잃었습니다. 락카나는 오백 마리 무리를 모두 무사히 데리고 돌아왔습니다.",
     "rect": [
-     220,
+     225,
      376,
      580,
      436
@@ -268,7 +275,10 @@
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "l": 4
+    }
    }
   ]
  },
@@ -279,13 +289,16 @@
     "rect": [
      168,
      30,
-     633,
+     631,
      82
     ],
     "align": "center",
     "ko": "덕 있고 다정하게 사는 이는 번영한다. 친족에 둘러싸인 락카나를 보라. 그리고 모두를 잃은 깔라를 보라.",
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "keepline": {
+     "r": 4
+    }
    }
   ]
  }

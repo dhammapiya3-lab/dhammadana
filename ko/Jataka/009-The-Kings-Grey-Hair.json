@@ -197,8 +197,8 @@
     "rect": [
      556,
      364,
-     772,
-     420
+     769,
+     417
     ],
     "whole": true,
     "cover": true,
@@ -357,14 +357,18 @@
     "ko": "그날로 그는 왕위를 내려놓았습니다.",
     "rect": [
      270,
-     336,
+     339,
      530,
-     368
+     365
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "t": 4,
+     "b": 4
+    }
    },
    {
     "shape": "box",

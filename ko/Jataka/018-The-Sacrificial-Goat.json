@@ -116,14 +116,17 @@
     "ko": "그러나 기쁨은 곧 깊은 슬픔으로 바뀌었습니다.",
     "rect": [
      66,
-     64,
+     68,
      290,
      124
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "t": 4
+    }
    },
    {
     "seed": [
@@ -260,15 +263,19 @@
     "en": "suffered 499 beh eadings. Today is my 500th and final birth. laughed for freedom.",
     "ko": "나는 오백 번에서 한 번 모자라게 목이 잘렸소. 오늘이 오백 번째, 마지막 생이오. 해방되어 웃었소.",
     "rect": [
-     62,
-     334,
+     65,
+     339,
      392,
-     388
+     383
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "b": 4,
+     "l": 4
+    }
    },
    {
     "shape": "box",

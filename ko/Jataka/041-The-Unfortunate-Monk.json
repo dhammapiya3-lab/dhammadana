@@ -8,18 +8,22 @@
     "ko": "밋따윈다까의 업의 장부",
     "rect": [
      187,
-     71,
+     75,
      613,
-     108
+     105
     ],
     "whole": true,
     "cover": true,
-    "align": "center"
+    "align": "center",
+    "keepline": {
+     "t": 4,
+     "b": 4
+    }
    },
    {
     "rect": [
      180,
-     110,
+     113,
      620,
      138
     ],
@@ -29,7 +33,10 @@
     "em": 14,
     "manual": true,
     "whole": true,
-    "cover": true
+    "cover": true,
+    "keepline": {
+     "t": 4
+    }
    }
   ]
  },
@@ -94,23 +101,32 @@
     "manual": true,
     "rect": [
      96,
-     340,
+     343,
      228,
-     372
+     369
+    ],
+    "whole": true,
+    "cover": true,
+    "em": 14,
+    "keepline": {
+     "t": 5,
+     "b": 4
+    }
+   },
+   {
+    "ko": "땅: 까마귀가 모여듦",
+    "align": "center",
+    "shape": "box",
+    "manual": true,
+    "rect": [
+     567,
+     345,
+     707,
+     368
     ],
     "whole": true,
     "cover": true,
     "em": 14
-   },
-   {
-    "seed": [
-     568,
-     347
-    ],
-    "ko": "땅: 까마귀가 모여듦",
-    "align": "left",
-    "shape": "box",
-    "manual": true
    }
   ]
  },

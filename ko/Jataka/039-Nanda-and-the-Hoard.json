@@ -137,7 +137,7 @@
    },
    {
     "rect": [
-     62,
+     65,
      60,
      350,
      98
@@ -146,7 +146,10 @@
     "shape": "box",
     "manual": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "l": 4
+    }
    }
   ]
  },
@@ -272,23 +275,20 @@
   "img": "images/039-Nanda-and-the-Hoard-08-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     356,
-     62
-    ],
     "shape": "box",
     "en": "The Bodhisatta instantly deduced the truth: proximity to hidden wealth unconsciously inflates the ego.",
     "ko": "보살은 곧바로 진실을 알아냈습니다.\n숨은 재물 가까이 있으면 저도 모르게 교만해지는 것입니다.",
     "rect": [
-     104,
-     40,
+     106,
+     43,
      458,
      84
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 16
+    "em": 16,
+    "outline": true
    },
    {
     "seed": [
@@ -318,9 +318,9 @@
    {
     "rect": [
      230,
-     8,
+     6,
      576,
-     42
+     38
     ],
     "ko": "교만의 해부",
     "shape": "box",
@@ -350,7 +350,7 @@
    {
     "rect": [
      140,
-     66,
+     78,
      672,
      298
     ],
@@ -378,13 +378,16 @@
     "rect": [
      50,
      50,
-     338,
+     335,
      100
     ],
     "align": "center",
     "ko": "보살의 조언대로 아들은 다시 숲으로 갔습니다. 난다가 어김없이 욕을 하기 시작하자, 아들은 참지 않았습니다.",
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "keepline": {
+     "r": 4
+    }
    }
   ]
  },

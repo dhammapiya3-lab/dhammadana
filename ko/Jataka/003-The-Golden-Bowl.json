@@ -169,7 +169,7 @@
     "en": "The hawker turned the bowl over. Suspecting its true nature, he secretly scratched it with needle Pure gold. Consumed by greed, he plotted to take the treasure without giving them single cain",
     "ko": "행상인은 그릇을 뒤집어 보았습니다. 진짜 정체를 눈치챈 그는 몰래 바늘로 긁어 보았습니다. 순금이었습니다.\n탐욕에 사로잡힌 그는 동전 한 닢 주지 않고 보물을 차지할 꾀를 냈습니다.",
     "rect": [
-     68,
+     76,
      320,
      746,
      396
@@ -267,9 +267,9 @@
     "en": "peeing the WE the uth,",
     "ko": "금을 본 보살은 사실대로 말했습니다.",
     "rect": [
-     40,
+     49,
      63,
-     348,
+     339,
      95
     ],
     "whole": true
@@ -334,13 +334,16 @@
     "shape": "box",
     "manual": true,
     "rect": [
-     36,
+     37,
      62,
      246,
      100
     ],
     "align": "center",
-    "em": 13
+    "em": 13,
+    "keepline": {
+     "l": 4
+    }
    }
   ]
  },

@@ -182,13 +182,16 @@
    {
     "rect": [
      294,
-     342,
+     352,
      306,
      390
     ],
     "ko": " ",
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "keepline": {
+     "t": 7
+    }
    },
    {
     "rect": [

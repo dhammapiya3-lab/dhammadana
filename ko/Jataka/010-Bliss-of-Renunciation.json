@@ -62,15 +62,18 @@
     "en": "When the monsoon rains set in, the Bodhisatta led his disciples on an alms pilgrimage. They traveled from the harsh Himalayas down to the great city of Benares.",
     "ko": "우기가 시작되자 보살은 제자들을 이끌고 탁발 길에 나섰습니다. 일행은 험한 히말라야를 내려와 큰 도시 바라나시에 이르렀습니다.",
     "rect": [
-     380,
-     76,
+     395,
+     79,
      724,
      150
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "t": 4
+    }
    }
   ]
  },
@@ -265,7 +268,7 @@
     "en": "He who others do not guard, also so he who does not guard others, lives easily, king, not having desire for sensual pleasures.",
     "ko": "남이 지켜 주지 않아도,\n남을 지키지 않아도,\n감각적 욕망을 바라지 않는 이는\n대왕이여, 편안히 잠듭니다.",
     "rect": [
-     256,
+     259,
      260,
      550,
      372

@@ -113,12 +113,15 @@
     "en": "Selling the flowers grew his capital to eight pennies.",
     "ko": "꽃을 팔아 밑천이 8닢으로 늘었습니다.",
     "rect": [
-     530,
+     538,
      355,
      756,
      406
     ],
-    "whole": true
+    "whole": true,
+    "keepline": {
+     "l": 4
+    }
    }
   ]
  },
@@ -204,14 +207,17 @@
     "shape": "box",
     "manual": true,
     "rect": [
-     32,
+     45,
      336,
      266,
      421
     ],
     "whole": true,
     "cover": true,
-    "align": "center"
+    "align": "center",
+    "keepline": {
+     "l": 4
+    }
    }
   ]
  },

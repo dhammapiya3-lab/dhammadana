@@ -7,9 +7,9 @@
     "en": "In the days when King Brahmadate Brahmadatta ruled led Benares, stray dog haunted the royal stables. Drawn by hunger, he ate the sweet rice that fell from the state elephant’s mouth.",
     "ko": "브라흐마닷따 왕 때, 떠돌이 개 한 마리가 왕실 마구간을 맴돌았습니다. 배고픈 개는 코끼리 입에서 떨어지는 밥을 먹었습니다.",
     "rect": [
-     112,
+     115,
      52,
-     320,
+     308,
      118
     ],
     "align": "center",
@@ -19,7 +19,10 @@
      209,
      166
     ],
-    "whole": true
+    "whole": true,
+    "keepline": {
+     "l": 4
+    }
    }
   ]
  },
@@ -31,16 +34,19 @@
     "en": "grew inseparable. The elephant Qo refused to eat without his companion. The dog disported himself, swinging joyfully back and forth on the mighty elephant's trunk.",
     "ko": "둘은 떨어질 수 없는 사이가 되었습니다. 코끼리는 개가 없으면 먹지 않았고, 개는 큰 코끼리의 코에 매달려 신나게 그네를 탔습니다.",
     "rect": [
-     456,
+     462,
      316,
-     696,
+     680,
      386
     ],
     "fill": true,
     "align": "center",
     "whole": true,
     "cover": true,
-    "em": 14
+    "em": 14,
+    "keepline": {
+     "l": 4
+    }
    }
   ]
  },
@@ -52,7 +58,7 @@
     "en": "Tragedy struck when passing villager, charmed by the dog, bought him from the mahout. The dog was dragged away to an unknown home.",
     "ko": "그런데 불행한 일이 생겼습니다. 지나가던 마을 사람이 개에게 반해 코끼리 조련사에게서 개를 사서, 낯선 집으로 끌고 갔습니다.",
     "rect": [
-     296,
+     299,
      186,
      510,
      270
@@ -63,7 +69,10 @@
      231,
      205,
      166
-    ]
+    ],
+    "keepline": {
+     "l": 4
+    }
    }
   ]
  },

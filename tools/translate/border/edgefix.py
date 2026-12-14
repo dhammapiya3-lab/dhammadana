@@ -82,7 +82,7 @@ def fix_box(b, ot, gone, o):
         sh = {'t': nr[1] - y0, 'b': y1 - nr[3], 'l': nr[0] - x0, 'r': x1 - nr[2]}
         b['keepline'] = {s: int(max(4, d - sh[s] + 4)) for s, d in inner.items()}
     if nr != [x0, y0, x1, y1] or inner:
-        b['rect'] = nr
+        b['rect'] = [int(v) for v in nr]
     return dict(found=found, enl=enl, inner=inner, tag=tag)
 
 
@@ -103,6 +103,9 @@ def run(book, story, pages_sel=None, dry=False):
             im, _ = rend(src, p['boxes'], o.shape)
             os.makedirs(f'/tmp/ef/{story}', exist_ok=True); im.save(f'/tmp/ef/{story}/{i:02d}.jpg', quality=90)
     if out and not dry:
+        for p_ in pages:
+            for b_ in p_['boxes']:
+                for k_ in [k for k in b_ if k.startswith('_')]: b_.pop(k_)
         json.dump(pages, open(f'{SB}/ko/{book}/{story}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return out
 

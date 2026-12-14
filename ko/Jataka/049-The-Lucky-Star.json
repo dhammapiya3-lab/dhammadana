@@ -69,12 +69,15 @@
      160,
      336,
      640,
-     398
+     397
     ],
     "ko": "고행자는 거짓말을 했습니다. 그대로 밀고 나가면 큰 불행이 닥칠 것이라고.",
     "align": "center",
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "keepline": {
+     "b": 4
+    }
    }
   ]
  },
@@ -249,7 +252,7 @@
     "ko": "Nakkhattaṃ patimānentaṃ attho bālaṃ upaccagā.\n행운의 별을 기다리는 사이, 이익은 어리석은 이를 지나쳐 간다.",
     "align": "center",
     "rect": [
-     90,
+     107,
      325,
      714,
      378
@@ -268,7 +271,7 @@
     "ko": "Attho atthassa nakkhattaṃ, kiṃ karissanti tārakā ti?\n이익이 곧 이익의 행운의 별, 별들이 무엇을 해 주겠는가?",
     "align": "center",
     "rect": [
-     89,
+     105,
      326,
      712,
      377
