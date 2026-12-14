@@ -511,7 +511,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
 <!-- 사이트 안 링크에 마우스를 올리거나 누르기 시작하면 다음 화면을 미리 받아 둠 (지원하는 브라우저만, 운영자 알림 2026-12-07) -->
 <script type="speculationrules">{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/admin/*","/api/*","/download/*","/account/*","/archive/*","/study/*","/members/*","/simple/*"]}},{"not":{"selector_matches":"[download],[target],[data-ui]"}}]},"eagerness":"moderate"}]}</script>
 <script>try{var u=new URLSearchParams(location.search).get('ui');if(u==='normal'||u==='simple')localStorage.setItem('dd-ui',JSON.stringify(u));else if(${simple ? `JSON.parse(localStorage.getItem('dd-ui')||'""')==='simple'&&!(function(){try{var r=new URL(document.referrer);return r.origin===location.origin&&!/^\\/(simple|read)\\//.test(r.pathname)}catch(e){return false}})()` : 'false'})location.replace(${JSON.stringify(simple)})}catch(e){}</script>
-<script>try{var m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m!=='auto')document.documentElement.classList.add('mode-'+m);var f=JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(f>0)document.documentElement.classList.add('sfs-'+f)}catch(e){}</script>
+<script>try{var m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m!=='auto')document.documentElement.classList.add('mode-'+m);if(m==='bday')document.documentElement.classList.add('mode-day');if(m==='bnight')document.documentElement.classList.add('mode-night');var f=JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(f>0)document.documentElement.classList.add('sfs-'+f)}catch(e){}</script>
 </head>
 <body data-page="${page}" data-simple="${esc(simple || '/simple/')}">
 <a class="skip" href="#app">본문으로 건너뛰기</a>
@@ -1185,7 +1185,7 @@ function simpleLayout({ title, path = [], up = '', normal = '/', body, status = 
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#1f3b8a">
 <link rel="stylesheet" href="/assets/site.css?v=${V.css}">
-<script>try{if(new URLSearchParams(location.search).get('ui')==='simple')localStorage.setItem('dd-ui',JSON.stringify('simple'));var m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m!=='auto')document.documentElement.classList.add('mode-'+m);var z=JSON.parse(localStorage.getItem('dd-sfz')||'0');if(!z){var f=+JSON.parse(localStorage.getItem('dd-sitefs')||'0');z=f==2?130:f==1?115:100}if(z!=100)document.documentElement.style.setProperty('--sz',z/100)}catch(e){}</script>
+<script>try{if(new URLSearchParams(location.search).get('ui')==='simple')localStorage.setItem('dd-ui',JSON.stringify('simple'));var m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m!=='auto')document.documentElement.classList.add('mode-'+m);if(m==='bday')document.documentElement.classList.add('mode-day');if(m==='bnight')document.documentElement.classList.add('mode-night');var z=JSON.parse(localStorage.getItem('dd-sfz')||'0');if(!z){var f=+JSON.parse(localStorage.getItem('dd-sitefs')||'0');z=f==2?130:f==1?115:100}if(z!=100)document.documentElement.style.setProperty('--sz',z/100)}catch(e){}</script>
 </head>
 <body data-page="${page}" class="simple-ui">
 <div class="s-bar" role="banner">

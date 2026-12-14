@@ -1872,3 +1872,51 @@ html.nav-busy, html.nav-busy a{cursor:progress}
 
 /* 텍스트 JSON fn_gap: 각주 안 이어지는 인용·원문 문단 앞을 한 줄쯤 띄움 — 『불교를 수호하는 재가신자들이 알아야 할 지침』 (운영자 요청, 2026-12-13) */
 .fn-gap{display:block;height:.55em}
+
+/* ---------- 큰글씨 낮·밤 (노안·저시력 — 운영자 요청 2026-12-14, 명세 '주간/야간 분리 광학 가독성 모드') ----------
+   읽기 화면(#reader)에서만 — 읽기 화면 밖은 :root 에 함께 붙은 mode-day·mode-night 색.
+   색은 위 메뉴·아래 바·설정 창·각주 창까지 같은 값(변수)을 써서 한 몸으로. 글자 크기는 bigFs 가 22px(130%)로 시작. */
+:root.mode-bday #reader{
+  --paper:#F5EFE1; --paper-2:#EAE1CE; --ink:#1D1915; --ink-soft:#4E4336; --line:#CFC3AC;
+  --robe:#7C3A12; --robe-soft:#F1DEAC; --leaf:#3B3126; --leaf-soft:#EAE1CE; --card:#FBF7ED;
+  --bh:#5B320D; --bpli:#29221A; color-scheme:light;
+}
+:root.mode-bnight #reader{
+  --paper:#171512; --paper-2:#12100D; --ink:#E2D9CA; --ink-soft:#BEB3A2; --line:#3C362F;
+  --robe:#F0BE59; --robe-soft:#342A18; --leaf:#CCC2B1; --leaf-soft:#201D18; --card:#201D18;
+  --bh:#F0BE59; --bpli:#D5C9B6; color-scheme:dark;
+}
+:root:is(.mode-bday,.mode-bnight) #reader{color:var(--ink)}
+:root:is(.mode-bday,.mode-bnight) #reader .reflow{
+  word-break:keep-all; overflow-wrap:anywhere; font-variant-numeric:tabular-nums; text-rendering:optimizeLegibility;
+}
+/* 낮: 굵게 보강 600 · 편안함 간격 (줄 1.78 · 글자 0.020em · 낱말 0.045em · 문단 22px) */
+:root.mode-bday #reader .reflow{font-weight:600;line-height:1.78;letter-spacing:.020em;word-spacing:.045em;-webkit-font-smoothing:subpixel-antialiased}
+:root.mode-bday #reader .reflow:not(.pgap) :where(p:not([class])){margin-bottom:22px}
+/* 밤: 부드럽게 400 · 낮보다 한 단계 넓게 (줄 1.84 · 글자 0.026em · 낱말 0.060em · 문단 24px) */
+:root.mode-bnight #reader .reflow{font-weight:400;line-height:1.84;letter-spacing:.026em;word-spacing:.060em;-webkit-font-smoothing:antialiased}
+:root.mode-bnight #reader .reflow:not(.pgap) :where(p:not([class])){margin-bottom:24px}
+:root:is(.mode-bday,.mode-bnight) #reader .reflow :is(h2,h3,h4,.ch-head h3){color:var(--bh)}
+/* 빠알리 로마자: 보조 원문 색, 크기는 max(17px, 본문 × 0.84) — 각주·표 안에서도 17px 아래로 내려가지 않음 */
+:root:is(.mode-bday,.mode-bnight) #reader .reflow :is(.lat,.pli){color:var(--bpli);font-size:max(17px,calc(17px * var(--fs,1) * .84))}
+:root:is(.mode-bday,.mode-bnight) #reader .reflow p:not(.fn) .lat{font-size:max(17px,1em)}
+/* 형광펜(밑줄) — 앰버 */
+:root.mode-bday #reader u.ul{background:#F1DEAC;color:#1D1915;text-decoration-color:#92400E}
+:root.mode-bnight #reader u.ul{background:#342A18;color:#F0E8DA;text-decoration-color:#E6B34C}
+/* 듣는 문단 — 옅은 바탕 + 왼쪽 5px 줄 */
+:root.mode-bday #reader :is(.speaking,.ab-now){background:rgba(180,83,9,.14);color:#17120C;box-shadow:inset 5px 0 0 #92400E;padding-left:10px;border-radius:3px}
+:root.mode-bnight #reader :is(.speaking,.ab-now){background:rgba(229,169,60,.15);color:#EFE7DA;box-shadow:inset 5px 0 0 #E6B34C;padding-left:10px;border-radius:3px}
+/* 화면 모드 단추 6개 — 3칸씩 두 줄 */
+#p-mode .seg-modes{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+#p-mode .seg-modes button{height:auto;min-height:44px;padding:4px 6px}
+#p-mode .seg-modes button:nth-child(3n+1){border-left:0}
+#p-mode .seg-modes button:nth-child(n+4){border-top:1px solid var(--line)}
+#p-mode .seg-modes button+button{border-left:1px solid var(--line)}
+#p-mode .seg-modes button:nth-child(4){border-left:0}
+
+/* ---------- 듣는 중 다른 문단 흐리게 (줄 놓침 막기 — 듣기 설정에서 켬, 운영자 요청 2026-12-14) ---------- */
+html.tts-dim #reader .reflow:has(.speaking,.ab-now) [data-pg]:not(.speaking):not(.ab-now){opacity:.78;transition:opacity .25s}
+html.tts-dim:is(.mode-night,.mode-bnight,.mode-contrast) #reader .reflow:has(.speaking,.ab-now) [data-pg]:not(.speaking):not(.ab-now){opacity:.68}
+@media (prefers-reduced-motion:reduce){html.tts-dim #reader .reflow [data-pg]{transition:none}}
+/* 큰글씨 모드는 낱말 단위로만 줄을 바꾸므로(keep-all) 양쪽 정렬이면 휴대폰에서 낱말 사이가 크게 벌어짐 — 늘 왼쪽 정렬 */
+:root:is(.mode-bday,.mode-bnight) #reader .reflow.al-just :is(p:not([class]),p.ch-dup,p.par-k,.par-or p:not([class]),.ps-k,.ps-o){text-align:start}

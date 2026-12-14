@@ -41,8 +41,9 @@ const norm = s => String(s || '').replace(/[\u302c\u302d\u1dc0-\u1dff\u2033\u02b
 
 /* ---------- 화면 모드 ---------- */
 function applyMode(m) {
-  const r = document.documentElement; r.classList.remove('mode-day', 'mode-mono', 'mode-night', 'mode-contrast');
-  if (m !== 'auto') r.classList.add('mode-' + m);
+  const r = document.documentElement; r.classList.remove('mode-day', 'mode-mono', 'mode-night', 'mode-contrast', 'mode-bday', 'mode-bnight');
+  // 큰글씨 낮·밤 (노안·저시력, 운영자 요청 2026-12-14): 읽기 화면에서만 큰글씨 색·간격(site.css :root.mode-bday #reader) — 읽기 화면 밖은 기본·밤 색
+  if (m === 'bday') r.classList.add('mode-day', 'mode-bday'); else if (m === 'bnight') r.classList.add('mode-night', 'mode-bnight'); else if (m !== 'auto') r.classList.add('mode-' + m);
   store.set('mode', m); $$('#modePop button').forEach(b => { b.classList.toggle('on', b.dataset.mode === m); b.setAttribute('role', 'menuitemradio'); b.setAttribute('aria-checked', b.dataset.mode === m); });
 }
 function initHeader() {
@@ -50,7 +51,7 @@ function initHeader() {
   btn.onclick = e => { e.stopPropagation(); const o = pop.classList.toggle('open'); btn.setAttribute('aria-expanded', o); };
   $$('button', pop).forEach(b => b.onclick = () => { applyMode(b.dataset.mode); pop.classList.remove('open'); btn.setAttribute('aria-expanded', false); });
   document.addEventListener('click', () => pop.classList.remove('open'));
-  applyMode(store.get('mode', 'auto'));
+  applyMode(store.get('mode', 'auto')); ttsDimApply();
   const fb = $('#fsBtn'), fp = $('#fsPop');
   const setFs = n => { const r = document.documentElement; r.classList.remove('sfs-1', 'sfs-2'); if (n > 0) r.classList.add('sfs-' + n); store.set('sitefs', n); $$('button', fp).forEach(b => { b.classList.toggle('on', +b.dataset.sfs === n); b.setAttribute('aria-checked', +b.dataset.sfs === n); }); };
   if (fb) {
@@ -1364,7 +1365,7 @@ function renderReader() {
       <h5 class="parl-h">대조본</h5><div class="seg" role="group" aria-label="대조할 원서 (여러 개 고를 수 있음)">${R.par.map(l => `<button data-parl="${l}" class="${parSel().includes(l) ? 'on' : ''}">${esc(PAR_LN[l] || l)} 원서</button>`).join('')}</div>
       <p class="note">여러 원서를 함께 고르면 넓은 화면의 '문단 나란히'는 원서마다 한 칸씩, 휴대폰·'문장마다'는 원서 줄이 차례로 나옵니다. 고른 원서는 이 기기에 기억됩니다.</p>` : ''}
       <p class="note">문단 나란히: 한국어 문단 옆(휴대폰은 아래)에 원서 문단. 문장마다: 한국어 문장과 원서 문장을 번갈아. 짝은 자동으로 맞춘 것이라 조금 어긋난 곳이 있을 수 있습니다.</p></div>` : ''}
-    <div class="panel" id="p-mode"><h5>화면 모드</h5><div class="seg">${[['day', '기본'], ['mono', '흑백'], ['night', '밤'], ['contrast', '고대비']].map(([k, v]) => `<button data-rmode="${k}" class="${store.get('mode', 'auto') === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">고른 모드는 사이트 전체에 적용되고 다음에 와도 유지됩니다.</p>${R.view === 'page' && hasImg ? '' : `<div class="row mw-row">글 너비 <span class="seg">${[[28, '좁게'], [36, '보통'], [46, '넓게'], [70, '화면 가득']].map(([v, l]) => `<button data-mw="${v}" class="${R.mw === v ? 'on' : ''}">${l}</button>`).join('')}</span></div>
+    <div class="panel" id="p-mode"><h5>화면 모드</h5><div class="seg seg-modes">${MODES.map(([k, v]) => `<button data-rmode="${k}" class="${store.get('mode', 'auto') === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">고른 모드는 사이트 전체에 적용되고 다음에 와도 유지됩니다. 큰글씨 낮·밤은 노안·저시력 분을 위한 읽기 화면 모드입니다(읽기 화면 밖은 기본·밤 색).</p>${R.view === 'page' && hasImg ? '' : `<div class="row mw-row">글 너비 <span class="seg">${[[28, '좁게'], [36, '보통'], [46, '넓게'], [70, '화면 가득']].map(([v, l]) => `<button data-mw="${v}" class="${R.mw === v ? 'on' : ''}">${l}</button>`).join('')}</span></div>
        <div class="row">문단 정렬 <span class="seg" role="group" aria-label="문단 정렬"><button data-ral="left" class="${alignNow() === 'left' ? 'on' : ''}">왼쪽 정렬</button><button data-ral="just" class="${alignNow() === 'just' ? 'on' : ''}">양쪽 정렬</button></span></div>
        <div class="row">문단 사이 <span class="seg" role="group" aria-label="문단 사이 간격">${PGAPS.map(([v, l]) => `<button data-pgap="${v}" class="${pgapNow() === v ? 'on' : ''}" aria-label="문단 사이 ${l}">${l}</button>`).join('')}</span></div>${R.spreadOk && spreadWide() ? `
        <div class="row">쪽 보기 <span class="seg"><button data-spread="0" class="${R.spread ? '' : 'on'}">한쪽씩</button><button data-spread="1" class="${R.spread ? 'on' : ''}">양쪽으로</button></span></div>` : ''}`}${R.view === 'text' ? `<h5 class="rstep-h">‹ › 넘기는 단위</h5><div class="seg" role="group" aria-label="‹ › 넘기는 단위">${STEP_UNITS.map(([k, v]) => `<button data-rstep="${k}" class="${stepUnit() === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">아래 바의 ‹ › 단추를 누르면 이 단위로 넘어갑니다.</p>` : ''}</div>
@@ -1784,7 +1785,7 @@ function bindReader() {
     if (R.spread && !spreadWide() && screen.orientation && screen.orientation.lock) { try { if (!document.fullscreenElement) { await document.documentElement.requestFullscreen(); R.spreadFs = true; } await screen.orientation.lock('landscape'); R.spreadLock = true; } catch (e) {} }
     if (!R.spread && R.spreadLock) { try { screen.orientation.unlock(); } catch (e) {} R.spreadLock = false; if (R.spreadFs && document.fullscreenElement) { try { await document.exitFullscreen(); } catch (e) {} } R.spreadFs = false; } const pn = R.i + 1; renderReader(); const m = $('#pm-' + pn); if (m) m.scrollIntoView(); if (immersive() && $('#reader')) $('#reader').classList.add('chrome-off'); setTimeout(() => R && toast(R.spread && !spreadWide() ? '휴대폰을 가로로 돌려 주세요 — 가로 화면에서 양쪽으로 보입니다' : R.spread ? (R.spreadPali ? '양쪽으로 봅니다 (왼쪽 빠알리 · 오른쪽 번역)' : '양쪽으로 봅니다 (짝수 쪽 왼쪽 · 홀수 쪽 오른쪽)') : '한쪽씩 봅니다'), 700); };
   $$('[data-spread]', el).forEach(b => b.onclick = () => { R.spread = b.dataset.spread === '1'; store.set('rspread2-' + R.id, R.spread); renderReader(); reopen('p-mode'); });
-  $$('[data-rmode]', el).forEach(b => b.onclick = () => { applyMode(b.dataset.rmode); renderReader(); reopen('p-mode'); });
+  $$('[data-rmode]', el).forEach(b => b.onclick = () => { applyMode(b.dataset.rmode); bigFs(); renderReader(); reopen('p-mode'); });
   const cur = () => R.pages[R.i];
   $('#rMark').onclick = () => { const l = bms(), n = cur().n, k = l.findIndex(m => m.id === R.id && m.p === n); if (k > -1) { l.splice(k, 1); toast('책갈피를 지웠습니다'); } else { l.push({ id: R.id, t: R.title, p: n, pl: cur().label, note: '', d: today() }); toast(`${pageName(cur())}에 책갈피를 달았습니다`); } store.set('bm', l); renderReader(); };
   $('#bmSave').onclick = () => { const l = bms(), n = cur().n; let m = l.find(m => m.id === R.id && m.p === n); if (!m) { m = { id: R.id, t: R.title, p: n, pl: cur().label, d: today() }; l.push(m); } m.note = $('#bmNote').value.trim(); store.set('bm', l); renderReader(); reopen('p-bm'); toast('메모를 저장했습니다'); };
@@ -1798,7 +1799,7 @@ function bindReader() {
     const save = () => {
       const o = store.get('tts', {}), k = inp.dataset.tts;
       o[k] = inp.type === 'checkbox' ? inp.checked : (inp.type === 'range' || k === 'pause' || k === 'sleep') ? +inp.value : inp.value;
-      store.set('tts', o);
+      store.set('tts', o); if (k === 'dim') ttsDimApply();
       if (['rate', 'pitch', 'enRate'].includes(k)) inp.setAttribute('aria-valuetext', k === 'rate' ? (+inp.value).toFixed(1) + '배' : k === 'enRate' ? Math.round(+inp.value * 100) + '%' : (+inp.value).toFixed(1));  // 화면 낭독기가 '1.2배'처럼 읽게
       if (k === 'rate') $('#ttsRateV').textContent = (+inp.value).toFixed(1) + '배';
       if (k === 'pitch') $('#ttsPitchV').textContent = (+inp.value).toFixed(1);
@@ -1819,7 +1820,7 @@ function bindReader() {
     if (R.speaking && R.ttsPos && R.ttsPos.i === R.i) { speak(R.ttsPos.k); toast('설정을 적용했습니다. 지금 문단부터 새 설정으로 읽습니다'); }
     else toast('설정을 적용했습니다');
   };
-  const trs = $('#ttsReset'); if (trs) trs.onclick = () => { store.set('tts', {}); renderReader(); $('#p-tts').classList.add('open'); toast('처음 설정으로 돌렸습니다'); };
+  const trs = $('#ttsReset'); if (trs) trs.onclick = () => { store.set('tts', {}); ttsDimApply(); renderReader(); $('#p-tts').classList.add('open'); toast('처음 설정으로 돌렸습니다'); };
   const body = $('#rBody');
   // 밀어서 넘기기 (쪽 보기)
   let sx = null; body.addEventListener('touchstart', e => { if (R.view === 'page' && R.zoom <= 1) sx = e.touches[0].clientX; }, { passive: true });
@@ -2140,13 +2141,15 @@ function ttsPanel() {
     <div class="tts-sub">읽는 방식</div>
     <div class="tts-row"><label>문단 사이 쉼</label>${sel('pause', [[0, '쉬지 않음'], [0.3, '짧게'], [0.8, '보통'], [1.5, '길게']], '문단 사이 쉼')}</div>
     <div class="tts-row"><label>꺼짐 예약</label>${sel('sleep', [[0, '끄지 않음'], [15, '15분 뒤'], [30, '30분 뒤'], [60, '1시간 뒤']], '꺼짐 예약')}</div>
-    ${ck('keySay', '단축키를 누르면 소리로 알려 주기', '화면 바꾸기·쪽 넘기기·지금 위치 등')}${ck('chapterStop', '한 장이 끝나면 멈추기')}${ck('follow', '읽는 곳을 따라 화면 움직이기')}${ck('shake', '밀어서 다시·다음 듣기 (휴대폰)', '듣는 중에 화면 가운데를 왼쪽으로 밀면 지금 문장 다시, 오른쪽으로 밀면 다음 문장 (두 손가락이면 문단)')}
+    ${ck('keySay', '단축키를 누르면 소리로 알려 주기', '화면 바꾸기·쪽 넘기기·지금 위치 등')}${ck('chapterStop', '한 장이 끝나면 멈추기')}${ck('follow', '읽는 곳을 따라 화면 움직이기')}${ck('dim', '듣는 중 다른 문단 흐리게', '읽는 문단만 또렷하게 두어 줄을 놓치지 않게 — TTS 듣기·오디오북')}${ck('shake', '밀어서 다시·다음 듣기 (휴대폰)', '듣는 중에 화면 가운데를 왼쪽으로 밀면 지금 문장 다시, 오른쪽으로 밀면 다음 문장 (두 손가락이면 문단)')}
     <div class="row"><button class="tbtn" id="ttsTry">▶ 미리 듣기</button><button class="tbtn" id="ttsReset">처음 설정으로</button></div>
     <p class="note">목소리는 이 기기에 깔린 한국어 목소리 가운데서 고릅니다. 남성 목소리가 목록에 없으면 ‘낮은 목소리’를 고르거나, 컴퓨터에서는 마이크로소프트 엣지(Edge) 브라우저로 열면 남성 목소리(InJoon, Hyunsu)를 고를 수 있습니다. 설정은 이 기기의 브라우저에 저장되고, 듣는 중에 바꾸면 다음 문단부터 적용됩니다. 빨리어 낱말 목록: Digital Pāḷi Dictionary (CC BY-NC-SA 4.0).</p>
     <div class="tts-apply"><button class="tbtn main" id="ttsApply">✓ 적용하고 닫기</button></div>`;
 }
 // 듣기 설정 (이 브라우저에 저장)
-const TTS_DEF = { voice: '', rate: 1, pitch: 1, gloss: false, sym: false, en: true, pali: true, hanja: true, fn: false, table: false, enVoice: false, enRate: 0.85, paren: true, brack: true, pause: 0.3, chapterStop: false, sleep: 0, follow: true, keySay: true, shake: true };
+const TTS_DEF = { voice: '', rate: 1, pitch: 1, gloss: false, sym: false, en: true, pali: true, hanja: true, fn: false, table: false, enVoice: false, enRate: 0.85, paren: true, brack: true, pause: 0.3, chapterStop: false, sleep: 0, follow: true, keySay: true, shake: true, dim: false };
+// 듣는 중 다른 문단 흐리게 (줄 놓침 막기 — 운영자 요청 2026-12-14): 듣는 문단(.speaking·.ab-now) 말고 다른 문단을 낮 0.78·밤 0.68 로(site.css html.tts-dim)
+function ttsDimApply() { document.documentElement.classList.toggle('tts-dim', !!ttsOpt().dim); }
 const ttsOpt = () => Object.assign({}, TTS_DEF, store.get('tts', {}));
 const SYM_NAME = { '(': '괄호 열고', ')': '괄호 닫고', '[': '대괄호 열고', ']': '대괄호 닫고', '‘': '작은따옴표', '’': '작은따옴표', '“': '큰따옴표', '”': '큰따옴표', '"': '큰따옴표', "'": '작은따옴표', '「': '낫표', '」': '낫표', '『': '겹낫표', '』': '겹낫표', '《': '겹화살괄호', '》': '겹화살괄호', '〈': '홑화살괄호', '〉': '홑화살괄호', '<': '홑화살괄호', '>': '홑화살괄호', '＜': '홑화살괄호', '＞': '홑화살괄호', '·': '가운뎃점', 'ㆍ': '가운뎃점', '…': '줄임표', '~': '물결표', '*': '별표', '/': '빗금', '|': '세로줄', '—': '줄표', '–': '줄표', '－': '붙임표' };
 const SYM_RE = /[()\[\]‘’“”"'「」『』《》〈〉<>＜＞·ㆍ…~*/|—–－]/g;
@@ -2244,7 +2247,7 @@ let LAT_RUN = null, LAT_COMP = null;
 function latMark(h) {
   if (!/[A-Za-z]/.test(h)) return h;
   if (!LAT_RUN) { LAT_RUN = new RegExp(`[${LATIN}]+(?:[\\s,;:.!?'’‘\\-]+[${LATIN}]+)*`, 'g'); LAT_COMP = new RegExp(`[${LATIN}]+(?:-[${LATIN}]+)*`, 'g'); }
-  const hide = (comp, say) => `<span aria-hidden="true">${comp}</span><span class="ph-say" data-say="${esc(say)}"></span>`;
+  const hide = (comp, say) => `<span class="lat" aria-hidden="true">${comp}</span><span class="ph-say" data-say="${esc(say)}"></span>`;
   return h.replace(/(<[^>]*>)|(&[#a-z0-9]+;)|([^<&]+)/gi, (m, tag, ent, txt) => tag || ent || txt.replace(LAT_RUN, run => {
     const comps = run.match(LAT_COMP) || [];
     const lab = comps.map(c => { const ls = c.split('-').map(langOf); return ls.includes('P') ? 'P' : ls.includes('E') ? 'E' : ls.includes('B') ? 'B' : '?'; });
@@ -3594,7 +3597,7 @@ function panelA11y(el) {
   const mk = $('#rMark'); if (mk) mk.setAttribute('aria-keyshortcuts', 'Alt+Shift+B');
 }
 // 단축키: 브라우저·화면 낭독기 키와 겹치지 않게 Alt+Shift+글자 (WCAG 2.1.4 — 한 글자 키는 쓰지 않음)
-const KEYS = [['→', '다음 쪽'], ['←', '앞 쪽'], ['↓', '다음 목차 (소제목·장)'], ['↑', '앞 목차 (소제목·장)'], ['M', '메뉴 열기 (닫기 단추로 커서)'], ['P', '토글: 듣기 시작·멈춤 (듣는 동안 커서가 읽는 문단을 따라감)'], ['C', '지금 읽는 문단을 클립보드에 복사'], ['', '듣는 중에 → ← (Alt·Shift 없이): 다음 문장·앞 문장'], ['S', '토글: 듣기 설정 창 열기·닫기'], ['V', '토글: 화면 바꾸기 (누를 때마다 기본 → 흑백 → 밤 → 고대비)'], ['F', '토글: 글씨 창 열기·닫기 (크기·굵기·줄 간격·글꼴)'], ['N', '토글: 목차 창 열기·닫기'], ['B', '토글: 이 쪽에 책갈피 넣기·빼기'], ['L', '토글: 책갈피 목록 열기·닫기'], ['K', '지금 읽는 곳 알리기'], ['U', '아래 바 ‹ › 넘기는 단위 바꾸기 (누를 때마다 문장 → 문단 → 쪽 → 소제목 → 장)'], ['A', '토글: 오디오북 재생기로 가기 (오디오북이 있는 책 — 재생을 시작하고 커서를 재생 단추로, 다시 누르면 본문으로)'], ['H', '토글: 단축키 안내 열기·닫기']];
+const KEYS = [['→', '다음 쪽'], ['←', '앞 쪽'], ['↓', '다음 목차 (소제목·장)'], ['↑', '앞 목차 (소제목·장)'], ['M', '메뉴 열기 (닫기 단추로 커서)'], ['P', '토글: 듣기 시작·멈춤 (듣는 동안 커서가 읽는 문단을 따라감)'], ['C', '지금 읽는 문단을 클립보드에 복사'], ['', '듣는 중에 → ← (Alt·Shift 없이): 다음 문장·앞 문장'], ['S', '토글: 듣기 설정 창 열기·닫기'], ['V', '토글: 화면 바꾸기 (누를 때마다 기본 → 흑백 → 밤 → 고대비 → 큰글씨 낮 → 큰글씨 밤)'], ['F', '토글: 글씨 창 열기·닫기 (크기·굵기·줄 간격·글꼴)'], ['N', '토글: 목차 창 열기·닫기'], ['B', '토글: 이 쪽에 책갈피 넣기·빼기'], ['L', '토글: 책갈피 목록 열기·닫기'], ['K', '지금 읽는 곳 알리기'], ['U', '아래 바 ‹ › 넘기는 단위 바꾸기 (누를 때마다 문장 → 문단 → 쪽 → 소제목 → 장)'], ['A', '토글: 오디오북 재생기로 가기 (오디오북이 있는 책 — 재생을 시작하고 커서를 재생 단추로, 다시 누르면 본문으로)'], ['H', '토글: 단축키 안내 열기·닫기']];
 // 듣는 동안 커서(포커스)가 읽는 문단을 따라감 (운영자 요청, 2026-11-18 — 시각장애인 이용자: 듣던 문장을 바로 Shift+→ 로 골라 복사할 수 있게).
 // 커서가 본문·듣기 단추·앞서 읽던 문단에 있을 때만 옮김 — 설정 창 등 다른 곳에서 일하는 중이면 건드리지 않음
 // TTS(기기 목소리 '▶ 듣기')로 듣던 자리 — 책마다 하나, 읽던 자리(pos-·hist)·오디오북 자리(abpos-)와 따로 기억 (운영자 요청, 2026-11-18: 한 책이라도 TTS 로 듣던 곳과 오디오북으로 듣던 곳을 각각 이어 듣게)
@@ -3662,7 +3665,14 @@ function kbToc(d) {
   const ci = chapterOf(R.i + 1); R.pinEl = null; el._stepSub(d);
   setTimeout(() => { const e = R.pinEl && document.contains(R.pinEl) ? R.pinEl : null, t = e || (chapterOf(R.i + 1) !== ci ? $('.ch-head h3') : null); kbFocus(t); if (t) sayKey(t.textContent.replace(/\s+/g, ' ').trim()); }, 160);
 }
-const MODES = [['day', '기본'], ['mono', '흑백'], ['night', '밤'], ['contrast', '고대비']];
+const MODES = [['day', '기본'], ['mono', '흑백'], ['night', '밤'], ['contrast', '고대비'], ['bday', '큰글씨 낮'], ['bnight', '큰글씨 밤']];
+// 큰글씨 모드를 고르면 글자 크기를 명세 기본 22px(130%)로 — 이미 100% 넘게 키운 분은 그대로 (운영자 요청, 2026-12-14).
+// 큰글씨 모드에서 다른 모드로 돌아가면, 그사이 크기를 바꾸지 않았으면 예전 크기로 되돌림(dd-rfs-prebig).
+function bigFs() {
+  if (!R) return; const m = store.get('mode', 'auto'), big = m === 'bday' || m === 'bnight', pre = store.get('rfs-prebig', 0);
+  if (big && R.fs <= 1.001) { store.set('rfs-prebig', R.fs); R.fs = 1.3; store.set('rfs', R.fs); }
+  else if (!big && pre) { if (Math.abs(R.fs - 1.3) < 0.001) { R.fs = pre; store.set('rfs', R.fs); } store.set('rfs-prebig', 0); }
+}
 // 단축키를 누르면 알림 글을 '▶ 듣기' 목소리로 읽어 줌 (운영자 요청, 2026-11-18 — 시각장애인 이용자: 화면 낭독기와 겹쳐도 됨).
 // 듣는 중이면 알림을 읽은 뒤 읽던 문장부터 다시. after 가 있으면 다 읽은 뒤(또는 2.5초 뒤) 실행 — 다른 화면으로 갈 때
 // 소리 알림은 Alt+Shift 단축키를 누른 뒤(3초 안)에만 — 화면 단추·고르기·쪽 찾기 칸 등은 알림 글만(화면 낭독기가 알림 글을 읽으므로 같은 말을 두 번 듣지 않게, 운영자 요청 2026-11-19)
@@ -3690,9 +3700,9 @@ function abFocus() {
   if (!AB.on || !bar || bar.offsetParent === null) abStart();
   setTimeout(() => { const b = $('#abPlay'); if (b) { b.focus(); sayKey('오디오북 재생기'); } }, 300);
 }
-function cycleMode() {
-  const c = store.get('mode', 'auto'); const i = MODES.findIndex(m => m[0] === c), n = MODES[(i + 1) % MODES.length];
-  applyMode(n[0]); sayKey(`${n[1]} 화면`); return n;
+function cycleMode(list = MODES) {  // 단순 화면은 큰글씨 모드를 빼고 돎(큰글씨는 읽기 화면 모드)
+  const c = store.get('mode', 'auto'); const i = list.findIndex(m => m[0] === c), n = list[(i + 1) % list.length];
+  applyMode(n[0]); bigFs(); sayKey(`${n[1]} 화면`); return n;
 }
 function readerKey(e) {
   KEYNOW = Date.now();
@@ -4503,7 +4513,7 @@ function szApply(z) {
 function psHref(a, from = 'dd') {  // a: 링크(href) 또는 키보드 목록 줄(data-href — sListbox 가 링크를 줄로 바꿈); from: dd 단순 화면에서, ddn 일반 화면 주 메뉴에서(그쪽 '▲ 위로'가 도서관 첫 화면으로 — 2026-12-14)
   try {
     const u = new URL(a.dataset.href || a.href); if (u.hostname !== 'palistudy.dhammadana.kr') return;
-    const th = { day: 'light', mono: 'mono', night: 'dark', contrast: 'hc' }[store.get('mode', 'auto')];
+    const th = { day: 'light', mono: 'mono', night: 'dark', contrast: 'hc', bday: 'light', bnight: 'dark' }[store.get('mode', 'auto')];
     const z = +store.get('sfz', 0) || ({ 1: 115, 2: 130 }[+store.get('sitefs', 0)] || 0);
     u.searchParams.set('from', from);
     if (th) u.searchParams.set('theme', th); else u.searchParams.delete('theme');
@@ -4560,7 +4570,7 @@ function simpleKey(e) {
   const k = (e.code || '').replace(/^Key/, ''), reading = !!(SR.r && $('#sSpeak'));
   if (/^Arrow/.test(k)) { if (!reading) { sayKey('쪽·장 넘기기는 책의 장 글 화면에서 쓸 수 있습니다'); return true; } ({ ArrowRight: () => sPage(1), ArrowLeft: () => sPage(-1), ArrowDown: () => sChap(1), ArrowUp: () => sChap(-1) })[k](); return true; }
   switch (k) {
-    case 'V': cycleMode(); return true;
+    case 'V': cycleMode(MODES.slice(0, 4)); return true;
     case 'A': {  // 법문 재생기로 바로 가기 — 다시 누르면 원래 있던 곳으로 (운영자 요청, 2026-11-18)
       const pb = STALK.el && STALK.list.length && $('#sPlay', STALK.el);
       if (!pb) { const ab = $('#sAb'); if (ab) { ab.focus(); sayKey('오디오북 단추. Enter 를 누르면 재생합니다'); return true; } sayKey('듣는 것이 없습니다. 법문 목록이나 오디오북이 있는 책에서 고르세요'); return true; }
