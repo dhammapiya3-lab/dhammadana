@@ -4500,18 +4500,29 @@ function szApply(z) {
 // 고른 적 있는 것만 넘김(화면 모드 '자동'·글자 크기를 고른 적 없음은 넘기지 않음 — 그 사이트에서 따로 고른 값을 지키게).
 // 도서관 모드 → 그 사이트 화면 색: 기본 day → light(흰 바탕), 흑백 mono → mono, 밤 night → dark(검은 바탕), 고대비 contrast → hc.
 // &from=dd 를 보면 그 사이트 첫 화면 맨 위에 '▲ 위로, 한 단계 위: 법보시 도서관' 줄. 로그인은 사이트가 달라 넘기지 않음(그 사이트에서 같은 아이디로 한 번 로그인).
-function psHref(a) {  // a: 링크(href) 또는 키보드 목록 줄(data-href — sListbox 가 링크를 줄로 바꿈)
+function psHref(a, from = 'dd') {  // a: 링크(href) 또는 키보드 목록 줄(data-href — sListbox 가 링크를 줄로 바꿈); from: dd 단순 화면에서, ddn 일반 화면 주 메뉴에서(그쪽 '▲ 위로'가 도서관 첫 화면으로 — 2026-12-14)
   try {
     const u = new URL(a.dataset.href || a.href); if (u.hostname !== 'palistudy.dhammadana.kr') return;
     const th = { day: 'light', mono: 'mono', night: 'dark', contrast: 'hc' }[store.get('mode', 'auto')];
     const z = +store.get('sfz', 0) || ({ 1: 115, 2: 130 }[+store.get('sitefs', 0)] || 0);
-    u.searchParams.set('from', 'dd');
+    u.searchParams.set('from', from);
     if (th) u.searchParams.set('theme', th); else u.searchParams.delete('theme');
     if (z) u.searchParams.set('zoom', z); else u.searchParams.delete('zoom');
     if (a.dataset.href) a.dataset.href = u.href; else a.href = u.href;
   } catch (e) {}
 }
 if (SIMPLE_UI) ['keydown', 'pointerdown', 'focusin', 'click'].forEach(t => document.addEventListener(t, () => $$('a[href^="https://palistudy.dhammadana.kr/"],[data-href^="https://palistudy.dhammadana.kr/"]').forEach(psHref), true));
+// 일반 화면 주 메뉴 '빠알리어 공부 ↗' — 화면 색·글자 크기와 돌아올 곳(from=ddn)을 넘김, 주 메뉴 링크는 Space 로도 열림
+// (운영자 요청, 2026-12-14 — 이용자 시험: Space 를 누르면 화면만 내려가던 것, 넘어간 palistudy 단순 화면에 '▲ 위로' 줄이 없던 것)
+if (!SIMPLE_UI) {
+  const psNav = () => $$('nav.main a[href^="https://palistudy.dhammadana.kr/"]').forEach(a => psHref(a, 'ddn'));
+  ['pointerdown', 'focusin'].forEach(t => document.addEventListener(t, e => { if (e.target.closest && e.target.closest('nav.main')) psNav(); }, true));
+  document.addEventListener('keydown', e => {
+    const a = e.target.closest && e.target.closest('nav.main a[href]');
+    if (!a || e.key !== ' ' || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault(); psNav(); a.click();
+  });
+}
 if (SIMPLE_UI) {
   document.addEventListener('click', e => {
     const b = e.target.closest('.s-zoom [data-sz]'); if (!b) return;
