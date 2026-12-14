@@ -28,7 +28,13 @@
   "content_languages": [],
   "original_source": "The Buddhist Monastic Code, Volumes I & II, translated and explained by Ṭhānissaro Bhikkhu. (revised Sept. 10, 2025)",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "빠알리어",
+      "mode": "file",
+      "url": "orig/DL-0072/DL-0072_원서_빠알리어.pdf"
+    }
+  ],
   "braille": [],
   "series": "",
   "main": [],
