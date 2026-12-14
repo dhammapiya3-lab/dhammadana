@@ -1924,3 +1924,17 @@ html.tts-dim:is(.mode-night,.mode-bnight,.mode-contrast) #reader .reflow:has(.sp
 @media (prefers-reduced-motion:reduce){html.tts-dim #reader .reflow [data-pg]{transition:none}}
 /* 큰글씨 모드는 낱말 단위로만 줄을 바꾸므로(keep-all) 양쪽 정렬이면 휴대폰에서 낱말 사이가 크게 벌어짐 — 늘 왼쪽 정렬 */
 :root:is(.mode-bday,.mode-bnight) #reader .reflow.al-just :is(p:not([class]),p.ch-dup,p.par-k,.par-or p:not([class]),.ps-k,.ps-o){text-align:start}
+
+/* ---------- 큰글씨 낮·밤 — 읽기 화면 밖도 눈에 띄게 (운영자 요청 2026-12-14 같은 날 '사이트 전체에서 큰 변화가 없네') ----------
+   ① 사이트 글자 한 단계 크게: 위 메뉴 '가가'를 따로 고르지 않았으면 '크게'(sfs-1)와 같은 크기로 — 단순 화면은 그대로
+   ② 글꼴 KoddiUD 온고딕(읽기 화면 본문은 '글씨' 창 글꼴을 따름) ③ 큰글씨 낮은 굵게(600 → KoddiUD Bold), 밤은 번짐을 막으려 보통 굵기 */
+:root:is(.mode-bday,.mode-bnight):not(.sfs-1):not(.sfs-2) body:not(.simple-ui){zoom:1.2}
+:root:is(.mode-bday,.mode-bnight):not(.sfs-1):not(.sfs-2) body:not(.simple-ui) .reflow{zoom:calc(1 / 1.2)}
+:root:is(.mode-bday,.mode-bnight) body{font-family:'KoddiUD OnGothic',var(--sans);word-break:keep-all;font-variant-numeric:tabular-nums}
+:root:is(.mode-bday,.mode-bnight) :where(h1,h2,h3):not(.reflow *){font-family:'KoddiUD OnGothic',var(--sans)}
+:root.mode-bday body{font-weight:600}
+:root.mode-bday body :where(h1,h2,h3,b,strong){font-weight:700}
+/* 휴대폰에서 글자를 키우면(가가 크게·큰글씨 모드) 첫 화면 찾기 칸·제목 줄이 화면 밖으로 밀리던 것 (2026-12-14) */
+.hero-search input{min-width:0}
+.section-head{flex-wrap:wrap;row-gap:4px}
+.section-head > :first-child{min-width:0}
