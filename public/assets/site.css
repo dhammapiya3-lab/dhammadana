@@ -1182,8 +1182,12 @@ ul.grid,ul.upd,ul.trad-grid{list-style:none;margin:0;padding:0}
 .reflow.f-nanum-gothic{font-family:'Nanum Gothic',var(--sans)}
 .reflow.f-kopub-batang{font-family:'KoPubWorld Batang',var(--serif)}
 .reflow.f-kopub-dotum{font-family:'KoPubWorld Dotum',var(--sans)}
+/* KoddiUD 온고딕 (한국장애인개발원, public/fonts/koddiud/LICENSE.md — 원본 그대로), 쓸 때만 받음 (운영자 요청 2026-12-14) */
+@font-face{font-family:'KoddiUD OnGothic';font-weight:400;font-display:swap;src:url(/fonts/koddiud/KoddiUDOnGothic-Regular.woff2) format('woff2')}
+@font-face{font-family:'KoddiUD OnGothic';font-weight:700;font-display:swap;src:url(/fonts/koddiud/KoddiUDOnGothic-Bold.woff2) format('woff2')}
+.reflow.f-koddiud{font-family:'KoddiUD OnGothic',var(--sans)}
 .seg.seg-font{grid-template-columns:repeat(3,1fr)}
-.seg.seg-font button:nth-child(4){border-left:0}
+.seg.seg-font button:nth-child(3n+1){border-left:0}
 .seg.seg-font button:nth-child(n+4){border-top:1px solid var(--line)}
 
 /* ---------- 단순 화면 (시각장애인용, 운영자 요청 2026-11-18) — 센스월드 '내 콘텐츠'처럼 한 줄씩 고르는 목록 ---------- */

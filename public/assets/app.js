@@ -902,6 +902,7 @@ async function initReaderPage() {
     ix: man.index || null, ixPart: store.get('ixp-' + id, 0), ixQ: hlp ? hlp.split('|')[0] : ''
   };
   if (!pages.some(p => p.text)) R.view = 'page';
+  bigFs();  // 사이트 머리 메뉴에서 큰글씨 모드를 고른 뒤 처음 책을 열 때도 22px 로 (2026-12-14)
   renderReader();
   if (root.dataset.audio) abLoad(root.dataset.audio);  // 오디오북이 있는 책만 🎧 단추
   // 내 서재 'TTS 이어 듣기' 줄: ?listen=1&s=문단 → 그 문단을 보여 주고 '▶ 듣기'에 커서, 누르면 그 문단부터 (운영자 요청, 2026-11-19)
@@ -1359,7 +1360,7 @@ function renderReader() {
        <div class="row row-col">빨리 고르기 <span class="seg seg-grid">${[1, 1.5, 2, 3, 4].map(v => `<button data-fs="${v}" class="${R.fs === v ? 'on' : ''}" aria-label="글자 ${v * 100}%">${v * 100}%</button>`).join('')}</span></div>
        <div class="row">글자 굵기 <span class="seg"><button data-bold="0" class="${R.bold ? '' : 'on'}">보통</button><button data-bold="1" class="${R.bold ? 'on' : ''}">굵게</button></span></div>
        <div class="row">줄 간격 <span class="seg">${[[1.6, '좁게'], [1.9, '보통'], [2.2, '넓게']].map(([v, l]) => `<button data-lh="${v}" class="${R.lh === v ? 'on' : ''}">${l}</button>`).join('')}</span></div>
-       <div class="row row-col">글꼴 <span class="seg seg-grid seg-font">${RFONTS.map(([k, l, ff]) => `<button data-font="${k}" class="${R.font === k ? 'on' : ''}" style="font-family:${ff}">${l}</button>`).join('')}</span></div>`}</div>
+       <div class="row row-col">글꼴 <span class="seg seg-grid seg-font">${RFONTS.map(([k, l, ff]) => `<button data-font="${k}" class="${rfontNow() === k ? 'on' : ''}" style="font-family:${ff}">${l}</button>`).join('')}</span></div>`}</div>
     <div class="panel" id="p-tts">${ttsPanel()}</div>
     ${R.par.length ? `<div class="panel" id="p-par"><h5>⇄ 원서 대조</h5><div class="seg">${[['off', '끄기'], ['para', '문단 나란히'], ['sent', '문장마다']].map(([k, v]) => `<button data-parm="${k}" class="${R.parMode === k ? 'on' : ''}">${v}</button>`).join('')}</div>${R.par.length > 1 ? `
       <h5 class="parl-h">대조본</h5><div class="seg" role="group" aria-label="대조할 원서 (여러 개 고를 수 있음)">${R.par.map(l => `<button data-parl="${l}" class="${parSel().includes(l) ? 'on' : ''}">${esc(PAR_LN[l] || l)} 원서</button>`).join('')}</div>
@@ -3670,7 +3671,7 @@ const MODES = [['day', '기본'], ['mono', '흑백'], ['night', '밤'], ['contra
 // 큰글씨 모드에서 다른 모드로 돌아가면, 그사이 크기를 바꾸지 않았으면 예전 크기로 되돌림(dd-rfs-prebig).
 function bigFs() {
   if (!R) return; const m = store.get('mode', 'auto'), big = m === 'bday' || m === 'bnight', pre = store.get('rfs-prebig', 0);
-  if (big && R.fs <= 1.001) { store.set('rfs-prebig', R.fs); R.fs = 1.3; store.set('rfs', R.fs); }
+  if (big && !pre && R.fs <= 1.001) { store.set('rfs-prebig', R.fs); R.fs = 1.3; store.set('rfs', R.fs); }  // 한 번만 — 큰글씨 모드에서 일부러 줄인 크기는 그대로
   else if (!big && pre) { if (Math.abs(R.fs - 1.3) < 0.001) { R.fs = pre; store.set('rfs', R.fs); } store.set('rfs-prebig', 0); }
 }
 // 단축키를 누르면 알림 글을 '▶ 듣기' 목소리로 읽어 줌 (운영자 요청, 2026-11-18 — 시각장애인 이용자: 화면 낭독기와 겹쳐도 됨).
@@ -3733,13 +3734,16 @@ function readerKey(e) {
 
 /* ---------- 읽기 글꼴 (저시력, 운영자 요청 2026-11-17): 명조·고딕 + 나눔명조·나눔고딕(구글 글꼴) + KoPub 바탕·돋움(public/fonts/kopub, 한국출판인회의 무료 글꼴 — 원본 그대로, LICENSE.md) ---------- */
 // 단추 이름은 그 글꼴로 보임 — 이름 글자만 담은 작은 글꼴(나눔은 구글 text=, KoPub 은 label-*.woff2). 본문 글꼴은 고를 때만 받음
-const RFONTS = [['serif', '명조', 'var(--serif)'], ['sans', '고딕', 'var(--sans)'], ['nanum-myeongjo', '나눔명조', "'Nanum Myeongjo',var(--serif)"], ['nanum-gothic', '나눔고딕', "'Nanum Gothic',var(--sans)"], ['kopub-batang', 'KoPub 바탕', "'dd-kpb-label','KoPubWorld Batang',var(--serif)"], ['kopub-dotum', 'KoPub 돋움', "'dd-kpd-label','KoPubWorld Dotum',var(--sans)"]];
+const RFONTS = [['serif', '명조', 'var(--serif)'], ['sans', '고딕', 'var(--sans)'], ['nanum-myeongjo', '나눔명조', "'Nanum Myeongjo',var(--serif)"], ['nanum-gothic', '나눔고딕', "'Nanum Gothic',var(--sans)"], ['kopub-batang', 'KoPub 바탕', "'dd-kpb-label','KoPubWorld Batang',var(--serif)"], ['kopub-dotum', 'KoPub 돋움', "'dd-kpd-label','KoPubWorld Dotum',var(--sans)"], ['koddiud', 'KoddiUD 온고딕', 'var(--sans)']];
+// KoddiUD 온고딕 (한국장애인개발원 유니버설디자인 글꼴, public/fonts/koddiud — 원본 그대로, 글꼴을 고칠 수 없어 단추 이름용 작은 글꼴은 만들지 않음; 운영자 요청 2026-12-14).
+// 큰글씨 낮·밤 모드에서는 읽기 글꼴을 따로 고른 적이 없으면 KoddiUD 가 처음 값(명세: 한글 모음 ㅓ/ㅕ·ㅗ/ㅛ 가리기 쉬운 UD 글꼴)
+function rfontNow() { const m = store.get('mode', 'auto'); return (m === 'bday' || m === 'bnight') && !store.get('rfont', '') ? 'koddiud' : R.font; }
 // 문단 정렬·문단 사이 간격 (운영자 요청, 2026-11-21) — 이 기기에 기억, 모든 책 같음, 단순 화면 글도 같게
 const PGAPS = [[0.5, '좁게'], [1, '보통'], [1.6, '넓게']];
 function alignNow() { return store.get('ralign', 'just') === 'left' ? 'left' : 'just'; }  // 처음 값은 양쪽 정렬 (운영자 요청, 2026-11-22)
 function pgapNow() { const v = +store.get('rpgap', 1); return PGAPS.some(g => g[0] === v) ? v : 1; }
 function layCls() { return (alignNow() === 'just' ? ' al-just' : '') + (pgapNow() !== 1 ? ' pgap' : ''); }
-function fontCls() { return R.font === 'sans' ? 'sans' : R.font && R.font !== 'serif' ? 'f-' + R.font : ''; }
+function fontCls() { const f = rfontNow(); return f === 'sans' ? 'sans' : f && f !== 'serif' ? 'f-' + f : ''; }
 function addCss(id, href) { if (document.getElementById(id)) return; const l = document.createElement('link'); l.id = id; l.rel = 'stylesheet'; l.href = href; document.head.appendChild(l); }
 function loadReadFont(f) {
   if (/^nanum/.test(f || '')) addCss('rf-nanum', 'https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700&family=Nanum+Myeongjo:wght@400;700&display=swap');
