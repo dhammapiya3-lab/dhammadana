@@ -325,10 +325,10 @@
    },
    {
     "rect": [
-     616,
-     122,
+     626,
+     120,
      770,
-     146
+     148
     ],
     "ko": "곳간 1,250채",
     "cover": null,
@@ -336,7 +336,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fill": true
    },
    {
     "rect": [
@@ -351,7 +352,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fill": true
    },
    {
     "rect": [
@@ -366,7 +368,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fill": true
    },
    {
     "rect": [
@@ -381,14 +384,15 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fill": true
    },
    {
     "rect": [
      630,
-     388,
+     382,
      770,
-     414
+     409
     ],
     "ko": "일곱 고랑 쟁기",
     "cover": null,
@@ -396,7 +400,8 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fill": true
    }
   ]
  },
@@ -489,7 +494,7 @@
     "rect": [
      94,
      122,
-     216,
+     205,
      168
     ],
     "ko": "솜마개",
@@ -498,14 +503,15 @@
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fill": true
    },
    {
     "rect": [
-     250,
-     284,
-     352,
-     344
+     262,
+     290,
+     349,
+     342
     ],
     "ko": "옷·금·은·\n버터기름",
     "cover": null,
@@ -513,14 +519,15 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fill": true
    },
    {
     "rect": [
-     626,
-     336,
+     638,
+     334,
      722,
-     384
+     377
     ],
     "ko": "황금 땅에\n뿌리내림",
     "cover": null,
@@ -528,7 +535,8 @@
     "whole": true,
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fill": true
    }
   ]
  },
