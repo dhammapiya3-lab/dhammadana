@@ -84,6 +84,10 @@
    {
     "story": "019-Ayacitabhatta.htm",
     "label": "19 Āyācitabhatta Jātaka"
+   },
+   {
+    "story": "020-Nalapana.htm",
+    "label": "20 Naḷapāna Jātaka"
    }
   ],
   "stories": {
@@ -1748,6 +1752,89 @@
      },
      {
       "img": "images/019-Ayacitabhatta-23.jpg"
+     }
+    ]
+   },
+   "020-Nalapana.htm": {
+    "file": "020-Nalapana.htm",
+    "title": "20 Naḷapāna Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/020-Nalapana-01.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-02.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-03.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-04.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-05.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-06.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-07.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-08.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-09.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-10.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-11.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-12.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-13.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-14.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-15.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-16.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-17.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-18.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-19.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-20.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-21.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-22.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-23.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-24.jpg"
+     },
+     {
+      "img": "images/020-Nalapana-25.jpg"
      }
     ]
    }
