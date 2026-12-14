@@ -410,7 +410,8 @@
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
@@ -550,7 +551,8 @@
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    }
   ]
  },
