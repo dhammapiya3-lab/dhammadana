@@ -177,8 +177,8 @@ for href in spine:
                 if isinstance(g, str): add(g, href); continue
                 pali = any('pal' in c for c, _ in g); lab = 'quote_kr' in g[0][0]
                 lines = ['**' + t + '**' if 'quote_kr' in c else t for c, t in g]
-                if href == 'Text/Section0012.xhtml':
-                    add(':: ' + '\n'.join(lines), href)        # 회향 — 인쇄본처럼 가운데
+                if href in ('Text/Section0012.xhtml', BACK):
+                    add(':: ' + '\n'.join(lines), href)        # 회향·뒤표지 게송 — 가운데 (뒤표지는 운영자 요청 2026-12-14)
                 elif pali or lab:
                     add('\n'.join(lines), href, lab=lab, pal=not lab)       # 빠알리 원문·해석·대역 — 인쇄본처럼 들여 쓰지 않음
                 else:
@@ -211,7 +211,7 @@ for href in spine:
         elif href == 'Text/Section0012.xhtml' and re.match(r'[^|]{1,12} \| ', t):
             k, _, v = t.partition(' | '); add('**' + k + '** | ' + v, href)   # 법보시 명단 앞말 굵게
         else:
-            add(t, href)
+            add((':: ' if href == BACK else '') + t, href)   # 뒤표지 게송 아래 두 줄 — 가운데 (운영자 요청 2026-12-14)
         after_head1 = False
     if len(units) > first_in_file: units[first_in_file]['newfile'] = True
 
