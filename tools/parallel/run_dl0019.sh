@@ -17,3 +17,4 @@ python3 tools/parallel/align.py DL-0019 en "$P" --toc "$@" \
   --pin "3:2=@The Wheel Publication+@First published+@ISBN+@BPS Online" --pin "3:3=@Buddhist Publication Society" \
   --pin "5:0=@Contents" --pin "81:3=@Dhp 53" --pin "103:1=" \
   --pin "=@About the Contributors+@Notes" --fnpin "25=6"
+python3 tools/parallel/pdf_pages.py DL-0019 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

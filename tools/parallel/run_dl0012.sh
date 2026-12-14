@@ -21,3 +21,4 @@ python3 tools/parallel/align.py DL-0012 en "$P" --toc \
   --pin "11:3=@Ashin Janakabhivamsa" \
   --pin "145:2+145:3+145:4+145:5+146:0=" --pin "143:7=@• Note sleepiness" \
   --pin "146:1=@Interview Sessions" --fnpin "=3"
+python3 tools/parallel/pdf_pages.py DL-0012 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

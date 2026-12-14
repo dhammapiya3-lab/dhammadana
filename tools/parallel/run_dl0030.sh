@@ -28,3 +28,4 @@ python3 tools/parallel/align.py DL-0030 en "$P" "$@" \
   --fnpin "170=12.20" --fnpin "181=14.2" --fnpin "28=11.7" \
   --toc --ko-short 7 --en-semi $ALIGN_EXTRA
 python3 tools/parallel/dl0030_fixpairs.py   # 310쪽·90쪽 문장 짝 손질 (2026-11-28)
+python3 tools/parallel/pdf_pages.py DL-0030 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

@@ -20,3 +20,4 @@ python3 tools/parallel/align.py DL-0037 en "$P" "$@" \
   --ko-skip '^부처님께서는 〈대전기경|^부처님께서는 승가의 여러 비구들에게 두 상수제자' \
   --ko-skip '^This translation was possible|' \
   --ko-short 7 --fnpin 7=38 --fnpin 17= $ALIGN_EXTRA
+python3 tools/parallel/pdf_pages.py DL-0037 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

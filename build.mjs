@@ -1431,7 +1431,7 @@ const ORIG_V = {};   // 원서 찾기 파일의 판 표시(?v=) — 아래에서
     const g = l === 'my' ? 'my' : l === 'th' ? 'th' : 'lat';
     let P; try { P = JSON.parse(fs.readFileSync(C(`parallel/${id}.${l}.json`), 'utf8')); } catch (e) { continue; }
     const own = {}; for (const gr of P.groups || []) { if (gr.toc || !(gr.ko || []).length) continue; for (const i of gr.or || []) if (!(i in own)) own[i] = gr.ko[0]; }
-    const o = []; (P.orig || []).forEach((x, i) => { if (!(i in own) || !x.t || x.k === 'fn') return; const [n, k] = own[i].split(':').map(Number); o.push([i, x.pg == null ? '' : x.pg, x.pdf == null ? '' : x.pdf, x.t, n, k]); });
+    const o = []; (P.orig || []).forEach((x, i) => { if (!(i in own) || !x.t || x.k === 'fn') return; const [n, k] = own[i].split(':').map(Number); o.push([i, x.pg == null || P.pg_none ? '' : x.pg, x.pdf == null ? (P.pg_none && x.pg != null ? x.pg : '') : x.pdf, x.t, n, k]); });   // 쪽 번호가 인쇄되지 않은 원서(pg_none)는 쪽 이름을 비우고 PDF 쪽만 (2026-12-14)
     if (o.length) SG[g].push({ id, l, o });
   }
   fs.mkdirSync(path.join(OUT, 'search'), { recursive: true });

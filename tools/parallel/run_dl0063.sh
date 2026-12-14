@@ -19,3 +19,4 @@ python3 tools/parallel/align.py DL-0063 en "$P" --toc "$@" \
   --pin "7:1+7:2+7:3=50" --pin "=13" --pin "=306" \
   --spin "이 글은 ‘붓다의 원음’과=As the background" --spin "이와 같이 업에 대해=This model of kamma" \
   --spin "‘내가 더 낫다.’=It is worth noting" --spin "어제나 몇 해 전의=Just as we accept"
+python3 tools/parallel/pdf_pages.py DL-0063 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

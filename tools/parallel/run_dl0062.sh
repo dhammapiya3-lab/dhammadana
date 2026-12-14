@@ -27,3 +27,4 @@ python3 tools/parallel/align.py DL-0062 en "$P" "$@" \
   --seg '109:0=@Texts 23' --seg '122:0=@Text 30' --seg '129:0=@Miscellaneous Texts' --seg '139:0=46' \
   --fnpin 30=13 --fnpin 27=14 --fnpin 53=21 \
   --toc $ALIGN_EXTRA
+python3 tools/parallel/pdf_pages.py DL-0062 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

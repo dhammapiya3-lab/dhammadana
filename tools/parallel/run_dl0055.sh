@@ -33,3 +33,4 @@ d['fn'] = {'2': ix('p31-1'), '4': ix('p31-2'), '21': ix('p115-1')}; d['fnpg'] = 
 json.dump(d, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
 PY
 python3 tools/parallel/dl0055_cross.py --write   # 한국어판이 문장 차례를 바꿔 옮긴 곳 (dl0055_cross.txt)
+python3 tools/parallel/pdf_pages.py DL-0055 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

@@ -27,3 +27,4 @@ python3 tools/parallel/align.py DL-0020 en "$P" --toc "$@" \
   --pin "238:1=@Nyanaponika Thera. The Heart" --pin "238:2=@Nyanaponika Thera. The Power" --pin "238:3=@Nyanasatta Thera" --pin "238:4=@Soma Thera. The Way" \
   --pin "238:6=@Buddhaghosa" --pin "238:7=@Khantipālo" --pin "238:8=@Ledi Sayadaw. A Manual" --pin "238:9=@Nyanatiloka Thera. The Buddha’s Path" \
   --pin "238:10=@Solé-Leris" --pin "238:11=@Vajirañāṇa, Paravahera"
+python3 tools/parallel/pdf_pages.py DL-0020 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

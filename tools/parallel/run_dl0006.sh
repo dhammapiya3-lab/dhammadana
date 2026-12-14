@@ -17,3 +17,4 @@ python3 tools/parallel/align.py DL-0006 en tools/out/parallel/DL-0006.en.paras.j
   --pin "$C:0+$C:4+$C:5+$C:6+$C:7+$C:8+$C:9=" \
   --fnpin "40=33" \
   --pin "$C:1=@First edition+@Published by+@© Abhidhamma" --pin "$C:2+$C:3=@For free distribution"
+python3 tools/parallel/pdf_pages.py DL-0006 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)

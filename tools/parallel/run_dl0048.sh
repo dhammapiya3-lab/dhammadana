@@ -25,3 +25,4 @@ python3 tools/parallel/align.py DL-0048 en "$P" "$@" \
   --ko-skip '^## 역주|^## 제2장' --ko-skip '^## 역주|^## 제3장' --ko-skip '^## 역주|^## 제4장' --ko-skip '^## 역주|^## 제5장' \
   --ko-skip '^## 역주|^## 제6장' --ko-skip '^## 역주|^## 제7장' --ko-skip '^## 역주|^## 제8장' --ko-skip '^## 역주|' \
   --fn-cost 9 --toc $ALIGN_EXTRA
+python3 tools/parallel/pdf_pages.py DL-0048 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)
