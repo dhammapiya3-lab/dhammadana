@@ -88,7 +88,7 @@ def toc_group(body, orig, groups, enc, log=print, book=None):
     NOPAIR = set()
     def _nth(t):   # '제목~2' — 같은 제목이 여럿일 때 몇 번째인지 (DL-0034)
         m = re.match(r'^(.*)~(\d+)$', t); return (m.group(1), int(m.group(2))) if m else (t, 0)
-    for kp, ep in [p for p in pins if p[0] != "@move"]:   # 손으로 정한 짝(toc_pins.json) — 원서 쪽이 빈 글("")이면 그 한국어 줄은 짝 없음
+    for kp, ep in [p for p in pins if p[0] not in ("@move", "@strict")]:   # 손으로 정한 짝(toc_pins.json) — 원서 쪽이 빈 글("")이면 그 한국어 줄은 짝 없음
         kp, kn = _nth(kp)
         ki = [i for i, x in enumerate(KT) if _plain(x[3]).strip() == kp]
         if kn: ki = ki[kn - 1:kn]
@@ -100,6 +100,8 @@ def toc_group(body, orig, groups, enc, log=print, book=None):
         if en: ej = ej[en - 1:en]
         for i, j in zip(ki, ej): TS[i, :] = -1.0; TS[:, j] = -1.0; TS[i, j] = 1.0; log('  손으로 정한 짝:', kp, '↔', ep)
     TS0 = TS.copy()
+    STRICT = any(p[0] == '@strict' for p in pins)   # ["@strict", ""] — 본문 소제목 짝(0.95)과 손 짝(1.0)만 (DL-0055 미얀마어: 차례가 한국어판과 크게 달라 뜻 비교만으로는 엉뚱한 짝이 많음, 2026-12-06)
+    if STRICT: TS[TS < 0.95] = -1.0
     TS[TS < 0.2] = -1.0      # 뜻이 거의 안 닮은 줄은 짝짓지 않음 (원서 'About the publisher' ↔ '다섯 행선지' 같은 것)
     # 순서를 지키는 1:1 짝짓기 (건너뛰기 −0.15)
     SKIP = -0.15; N, M = len(KT), len(ET); V = {(0, 0): 0.0}; B = {}
@@ -121,7 +123,7 @@ def toc_group(body, orig, groups, enc, log=print, book=None):
     for st in tb + [None]:
         if st is not None and not (st[1] > st[0] and st[3] > st[2]): run.append(st); continue
         ks = [r for r in run if r[1] > r[0] and r[0] not in NOPAIR]; es = [r for r in run if r[3] > r[2] and not ET[r[2]][3].startswith('Table ')]
-        if 1 <= len(ks) == len(es) <= 2 and out:
+        if 1 <= len(ks) == len(es) <= 2 and out and not STRICT:
             for a, b in zip(ks, es):
                 out.append((a[0], a[1], b[2], b[3])); TS[a[0], b[2]] = max(float(TS0[a[0], b[2]]), 0.0)
                 log('  [차례 끼움]', KT[a[0]][3], '↔', ET[b[2]][3])
@@ -162,7 +164,8 @@ if __name__ == '__main__':
     from sentence_transformers import SentenceTransformer
     model = SentenceTransformer('sentence-transformers/LaBSE')
     enc = lambda xs: model.encode(xs, batch_size=64, normalize_embeddings=True, show_progress_bar=False)
-    g = toc_group(body, D['orig'], D['groups'], enc, book=book)
+    _pk = f'{book}.{lang}' if f'{book}.{lang}' in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'toc_pins.json'))) else book   # 말마다 따로 정한 손 짝 ('DL-0055.my')
+    g = toc_group(body, D['orig'], D['groups'], enc, book=_pk)
     put_toc(D['groups'], g)
     json.dump(D, open(pp, 'w'), ensure_ascii=False, separators=(',', ':'))
     print('→', pp)
