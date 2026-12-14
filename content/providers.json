@@ -397,13 +397,16 @@
       "id": "osolgil",
       "name": "명상선원 오솔길",
       "kind": "승원·사원",
-      "urls": [],
+      "urls": [
+        "https://cafe.daum.net/msosolgil"
+      ],
       "partner": true,
-      "note": "",
+      "note": "다음 카페 · cafe.daum.net/msosolgil",
       "aliases": [
         "오솔길 명상선원",
         "오솔길"
-      ]
+      ],
+      "image": "/uploads/partner-osolgil.jpg"
     }
   ]
 }
