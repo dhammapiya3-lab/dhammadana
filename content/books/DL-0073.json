@@ -61,10 +61,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0073/DL-0073_교정판.pdf"
+        "url": "pdf/DL-0073/DL-0073_교정판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
@@ -85,13 +85,26 @@
         "created": ""
       },
       "hwp": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "hwp/DL-0073/DL-0073_교정판.hwp"
+        "url": "hwp/DL-0073/DL-0073_교정판.hwp",
+        "site": "",
+        "created": ""
       },
       "reader": false,
-      "sources": [],
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "https://m.cafe.daum.net/samatavipassana/Gvml/54?searchView=Y",
+          "checked": "2026년 12월 15일",
+          "archive": ""
+        },
+        {
+          "file": "hwp",
+          "url": "https://m.cafe.daum.net/samatavipassana/Gvml/55?searchView=Y",
+          "checked": "2026년 12월 15일",
+          "archive": ""
+        }
+      ],
       "collection": "",
       "collected": "",
       "permission_status": "confirmed",
