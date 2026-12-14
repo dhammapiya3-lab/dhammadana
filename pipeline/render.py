@@ -255,6 +255,17 @@ def render(src_path, boxes):
             elif b.get("fill"):  # 단색 이름표: 바탕색으로 칠함 (메우기가 번지는 작은 흰 딱지)
                 col = np.median(img[(inner > 0) & (text_px == 0)], axis=0)
                 out[(cv2.dilate(mk, np.ones((3, 3), np.uint8)) > 0) & (inner > 0)] = col
+            elif b.get("smooth"):  # 둘레 색을 넓게 흐려서 메움(줄무늬 없이 부드럽게) — smooth: 흐림 폭(800px 기준) (2026-12-14, 아시아의 빛 6편 13쪽 제목 그림자)
+                ks_ = max(5, int(b["smooth"] * W / 800) | 1)
+                m2_ = max(ks_, 24); a0, b0, a1, b1 = max(0, xx.min() - m2_), max(0, yy.min() - m2_), min(W, xx.max() + m2_ + 1), min(H, yy.max() + m2_ + 1)
+                sub_ = out[b0:b1, a0:a1].astype(np.float32); v_ = (mk[b0:b1, a0:a1] == 0).astype(np.float32)
+                num_ = cv2.GaussianBlur(sub_ * v_[..., None], (ks_, ks_), 0); den_ = cv2.GaussianBlur(v_, (ks_, ks_), 0)[..., None]
+                fl_ = num_ / np.maximum(den_, 1e-3)
+                k3_ = ks_ * 3 | 1; num3_ = cv2.GaussianBlur(sub_ * v_[..., None], (k3_, k3_), 0); den3_ = cv2.GaussianBlur(v_, (k3_, k3_), 0)[..., None]
+                fl_ = np.where(den_ > 0.05, fl_, num3_ / np.maximum(den3_, 1e-3))  # 둘레가 멀어 비는 곳은 더 넓게
+                kf_ = max(5, int(12 * W / 800) | 1)
+                mm_ = np.maximum(1 - v_, cv2.GaussianBlur(cv2.dilate(1 - v_, np.ones((kf_ // 2 | 1,) * 2, np.uint8)), (kf_, kf_), 0))[..., None]  # 가장자리 넓게 섞어 네모 자국 없앰
+                out[b0:b1, a0:a1] = np.clip(sub_ * (1 - mm_) + fl_ * mm_, 0, 255).astype(np.uint8)
             else:
                 out[b0:b1, a0:a1] = cv2.inpaint(out[b0:b1, a0:a1], mk[b0:b1, a0:a1], max(3, W // 300), cv2.INPAINT_TELEA)
                 # 말풍선·상자 테두리 지키기 (2026-11-15): 테두리 선과 바깥은 원래 그림 그대로 되돌림
@@ -275,6 +286,14 @@ def render(src_path, boxes):
                             out[m_ok] = img[m_ok]
                     except Exception:
                         pass
+        if b.get("blurbox") and b.get("rect"):  # 지운 뒤 상자 안을 크게 흐려 남은 그림자 얼룩을 고른 띠로 (가장자리는 부드럽게 섞음) (2026-12-14, 아시아의 빛 6편 13쪽)
+            kk_ = W / 800; x0_, y0_, x1_, y1_ = [int(round(v * kk_)) for v in b["rect"]]
+            kb_ = max(5, int(b["blurbox"] * kk_) | 1); pd_ = kb_
+            a0, b0, a1, b1 = max(0, x0_ - pd_), max(0, y0_ - pd_), min(W, x1_ + pd_), min(H, y1_ + pd_)
+            sub_ = out[b0:b1, a0:a1].astype(np.float32); bl_ = cv2.GaussianBlur(sub_, (kb_, kb_), 0)
+            m_ = np.zeros(sub_.shape[:2], np.float32); m_[y0_ - b0:y1_ - b0, x0_ - a0:x1_ - a0] = 1
+            kf_ = max(5, int(14 * kk_) | 1); m_ = cv2.GaussianBlur(cv2.erode(m_, np.ones((kf_ // 2 | 1,) * 2, np.uint8)), (kf_, kf_), 0)[..., None]
+            out[b0:b1, a0:a1] = np.clip(sub_ * (1 - m_) + bl_ * m_, 0, 255).astype(np.uint8)
         if b.get("keepline") and b.get("rect"):  # 덮은 뒤 원본 상자 테두리의 곧은 선(가는 겹선·이름표 테두리)을 되살림 (2026-12-06 운영자: 테두리 지워짐)
             out[:] = keep_lines(img, out, b["rect"], W, 18 if b["keepline"] is True else b["keepline"])
         full = inner

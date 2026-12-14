@@ -4,7 +4,7 @@
   "boxes": [
    {
     "rect": [
-     200,
+     212,
      100,
      600,
      196
@@ -48,6 +48,38 @@
     "shape": "box",
     "manual": true,
     "nobig": true
+   },
+   {
+    "rect": [
+     427,
+     399,
+     451,
+     415
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 20,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
+   },
+   {
+    "rect": [
+     477,
+     397,
+     497,
+     414
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 20,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
    }
   ]
  },
@@ -176,7 +208,8 @@
       "align": "center",
       "ko": "우리를 만드는 이는 우리 자신"
      }
-    ]
+    ],
+    "smooth": 25
    },
    {
     "rect": [

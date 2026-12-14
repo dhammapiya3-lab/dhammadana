@@ -61,6 +61,22 @@
     "em": 15,
     "shape": "box",
     "manual": true
+   },
+   {
+    "rect": [
+     362,
+     84,
+     386,
+     98
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 20,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
    }
   ]
  },
@@ -358,7 +374,19 @@
     "em": 14,
     "shape": "box",
     "manual": true,
-    "nobig": true
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       258,
+       28,
+       518,
+       150
+      ],
+      "align": "center",
+      "ko": "해가 강을 금빛으로 물들일 때 그들은\n도성에 들어섰습니다. 대장장이는 망치를,\n베 짜는 이는 베틀을, 서기는 두루마리를\n놓았습니다. 장터의 말다툼도\n멈추고 그 온화한 얼굴을\n바라보았습니다."
+     }
+    ]
    },
    {
     "rect": [
@@ -409,7 +437,19 @@
     "em": 14,
     "shape": "box",
     "manual": true,
-    "nobig": true
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       16,
+       86,
+       200,
+       304
+      ],
+      "align": "center",
+      "ko": "왕이 당에 서 있었습니다.\n\n바라문들은\n만뜨라를 중얼거리며\n불에 버터기름과\n향료를 부었습니다.\n\n느릿하고 진한\n붉은 물줄기가\n연기를 내며\n흘렀습니다."
+     }
+    ]
    },
    {
     "rect": [
@@ -619,6 +659,22 @@
     "shape": "box",
     "manual": true,
     "nobig": true
+   },
+   {
+    "rect": [
+     728,
+     116,
+     750,
+     138
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 20,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
    }
   ]
  },
