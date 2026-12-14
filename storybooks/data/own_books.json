@@ -88,6 +88,10 @@
    {
     "story": "020-Nalapana.htm",
     "label": "20 Naḷapāna Jātaka"
+   },
+   {
+    "story": "021-Kurungamiga.htm",
+    "label": "21 Kuruṅgamiga Jātaka"
    }
   ],
   "stories": {
@@ -1835,6 +1839,74 @@
      },
      {
       "img": "images/020-Nalapana-25.jpg"
+     }
+    ]
+   },
+   "021-Kurungamiga.htm": {
+    "file": "021-Kurungamiga.htm",
+    "title": "21 Kuruṅgamiga Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/021-Kurungamiga-01.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-02.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-03.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-04.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-05.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-06.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-07.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-08.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-09.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-10.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-11.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-12.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-13.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-14.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-15.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-16.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-17.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-18.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-19.jpg"
+     },
+     {
+      "img": "images/021-Kurungamiga-20.jpg"
      }
     ]
    }
