@@ -408,9 +408,9 @@
    },
    {
     "rect": [
-     122,
-     98,
-     208,
+     124,
+     99,
+     207,
      166
     ],
     "ko": "1.\n순수한 의도\n(남김없는\n보시)",
@@ -419,37 +419,40 @@
     "whole": true,
     "em": 13,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
-     578,
-     100,
-     692,
+     584,
+     116,
+     690,
      164
     ],
-    "ko": "2.\n업의 축복\n(예언)",
+    "ko": "업의 축복\n(예언)",
     "cover": null,
     "align": "center",
     "whole": true,
-    "em": 13,
+    "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
      578,
-     256,
+     285,
      692,
-     324
+     326
     ],
-    "ko": "3.\n두려움 없는\n행동\n(밤길)",
+    "ko": "3. 두려움 없는\n행동 (밤길)",
     "cover": null,
     "align": "center",
     "whole": true,
     "em": 13,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -464,7 +467,8 @@
     "whole": true,
     "em": 13,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true
    },
    {
     "rect": [
@@ -484,6 +488,39 @@
     "em": 15,
     "shape": "box",
     "manual": true
+   },
+   {
+    "rect": [
+     627,
+     262,
+     647,
+     285
+    ],
+    "ko": " ",
+    "cover": null,
+    "whole": true,
+    "thr": 20,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "speck": true
+   },
+   {
+    "rect": [
+     608,
+     97,
+     666,
+     121
+    ],
+    "ko": "2.",
+    "cover": null,
+    "whole": true,
+    "thr": 20,
+    "grow": 2,
+    "shape": "box",
+    "manual": true,
+    "em": 14,
+    "align": "center"
    }
   ]
  }
