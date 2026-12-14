@@ -1403,6 +1403,9 @@ function renderReader() {
 }
 function go(n, ci) { if (!R) return; if (R.ttsLocked) { toast('듣기가 잠겨 있습니다. 🔒 잠김 단추를 눌러 풀어 주세요'); return; } if (AB.on) AB.detached = true; /* 직접 다른 곳으로 가면 오디오북 따라가기를 멈춤 (📍 로 다시) */ R.chForce = ci == null || isNaN(ci) ? null : ci; R.i = Math.max(0, Math.min(R.pages.length - 1, n - 1)); stopSpeak(); renderReader(); if (R.view === 'page') $('#rBody').scrollTop = 0; }
 // 휴대폰·태블릿(손가락 화면)은 가로로 눕혀 넓어져도(양쪽으로 보기 등) 같은 방식으로 메뉴를 숨김 (운영자 요청, 2026-11-14)
+// 사이트 글자 크게(가가)·큰글씨 모드는 body 에 zoom 을 줌 — 그때 getBoundingClientRect 는 zoom 곱한 값, scrollTop·offsetHeight 는 곱하기 전 값이라
+// 화면 자리를 스크롤 자리로 바꿀 때 이 값으로 나눔 (› 가 소제목 위로 지나쳐 보통 문단에 멈추던 것 — 운영자 요청 2026-12-14)
+const zf = b => { const h = b && b.offsetHeight; const z = h ? b.getBoundingClientRect().height / h : 1; return z > 0.2 && z < 5 ? z : 1; };
 const immersive = () => matchMedia('(max-width:700px)').matches || matchMedia('(hover:none) and (pointer:coarse)').matches;
 function bindReader() {
   const el = $('#reader');
@@ -1417,14 +1420,14 @@ function bindReader() {
   const navOff = () => { const t = $('.r-top', el), hb = $('.hl-bar', el); return 8 + (t && !el.classList.contains('chrome-off') ? t.offsetHeight : 0) + (hb ? hb.offsetHeight : 0); };  // 찾은 말 표시 띠 아래로도 (2026-12-08)
   const pin = e => {
     const body = $('#rBody'); if (!body || !e) return;
-    const place = () => { body.scrollTop = Math.max(0, e.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - navOff()); };
+    const place = () => { body.scrollTop = Math.max(0, (e.getBoundingClientRect().top - body.getBoundingClientRect().top) / zf(body) + body.scrollTop - navOff()); };
     place(); const until = Date.now() + 6000; R.pinEl = e; R.lastPin = e;
     // 그림이 늦게 받아지거나 글꼴(한글 글꼴은 필요한 글자 묶음을 나중에 받음)이 바뀌어 글 높이가 달라지면 소제목 자리를 다시 맞춤.
     // 읽는 분이 직접 넘기면(휠·터치·스크롤 막대·키보드) 그만 — stop
     const fix = () => { if (R && R.pinEl === e && Date.now() < until) place(); };
     $$('#rBody img').forEach(im => { if (!im.complete) im.addEventListener('load', fix, { once: true }); });
     // 처음 2초는 화면을 그릴 때마다 자리를 다시 확인(글꼴·그림으로 글이 밀리는 것을 바로 따라잡음)
-    const t0 = Date.now(); const tick = () => { if (!R || R.pinEl !== e || Date.now() - t0 > 2000) return; const want = Math.max(0, e.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - navOff()); if (Math.abs(want - body.scrollTop) > 2) body.scrollTop = want; requestAnimationFrame(tick); };
+    const t0 = Date.now(); const tick = () => { if (!R || R.pinEl !== e || Date.now() - t0 > 2000) return; const want = Math.max(0, (e.getBoundingClientRect().top - body.getBoundingClientRect().top) / zf(body) + body.scrollTop - navOff()); if (Math.abs(want - body.scrollTop) > 2) body.scrollTop = want; requestAnimationFrame(tick); };
     requestAnimationFrame(tick);
     let ro = null; const box = e.closest('.reflow') || body.firstElementChild;
     if (window.ResizeObserver && box) { ro = new ResizeObserver(fix); ro.observe(box); setTimeout(() => ro && ro.disconnect(), 6000); }
@@ -1436,7 +1439,7 @@ function bindReader() {
     const body = $('#rBody'), cs = chapters(), ci = chapterOf(R.i + 1), c = cs[Math.max(0, ci)];
     const top0 = body.getBoundingClientRect().top, cur = body.scrollTop;
     // 서로 아주 가까운 자리(40px 안)는 하나로 — 같은 소제목에 두 번 멈추지 않게 (운영자 요청, 2026-11-10)
-    const ts = subTargets(c).map(e => ({ e, y: e.getBoundingClientRect().top - top0 + body.scrollTop - navOff() }))
+    const ts = subTargets(c).map(e => ({ e, y: (e.getBoundingClientRect().top - top0) / zf(body) + body.scrollTop - navOff() }))
       .filter((v, i, a) => !i || v.y - a[i - 1].y > 40);
     // 방금 멈춘 소제목이 늦게 받아진 그림 때문에 조금 내려가 있어도 다시 멈추지 않음
     const last = R.lastPin, near = v => v.e === last && Math.abs(v.y - cur) < body.clientHeight * 0.6;
@@ -1456,7 +1459,7 @@ function bindReader() {
   el._pin = pin;  // 목차 창 소제목 누르기가 씀 (2026-12-07)
   // ‹ › 넘기는 단위 — 문장·문단·쪽·소제목·장 (운영자 요청, 2026-11-19: '화면' 창에서 고름, 처음 값 소제목, 이 기기에 기억)
   const body0 = () => $('#rBody');
-  const yOf = e => { const b = body0(); return e.getBoundingClientRect().top - b.getBoundingClientRect().top + b.scrollTop - navOff(); };
+  const yOf = e => { const b = body0(); return (e.getBoundingClientRect().top - b.getBoundingClientRect().top) / zf(b) + b.scrollTop - navOff(); };
   const paraEls = () => $$('#rBody .reflow [data-pg][data-s]').filter(x => x.matches('p,div.r-toc,div.tbl,table,figure,div') && !x.matches('.fn,.ch-dup,.orn,[data-skip]') && !x.closest('.fn,.ch-dup') && x.getClientRects().length && (x.textContent || '').trim());
   // 원서 대조 '문장마다' 보기: 한국어 문단이 숨고 문장 줄(.ps)만 보임 — ‹ › 문단·문장 단위는 문장 줄로 옮김 (운영자 알림, 2026-11-30 『초전법륜경』)
   const psKey = r => { const k = ((r && r.dataset && r.dataset.k) || '').split(' ')[0].split(':'); return k.length === 2 ? $(`#rBody .reflow [data-pg="${k[0]}"][data-s="${k[1]}"]`) : null; };
@@ -1745,7 +1748,7 @@ function bindReader() {
   $$('.panel', el).forEach(p => { if (p.querySelector(':scope > .p-close')) return; const x = document.createElement('button'); x.className = 'p-close'; x.type = 'button'; x.setAttribute('aria-label', '닫기'); x.textContent = '✕'; x.onclick = () => p.classList.remove('open'); p.prepend(x); });
   $$('[data-panel]', el).forEach(b => b.onclick = () => openPanel(b.dataset.panel, true));  // 열면 그 창으로 커서를 옮김 (화면 낭독기, 2026-11-17)
   $('#rKeys').onclick = () => openPanel('keys');
-  loadReadFont(R.font); loadFontLabels();
+  loadReadFont(rfontNow()); loadFontLabels();
   panelA11y(el);
   // 목차 창의 소제목 줄은 그 쪽 처음이 아니라 소제목 자리로 — 원서 대조를 켜면 한 쪽이 길어져 앞 소제목 글에 멈추던 것 (운영자 알림, 2026-12-07 『초전법륜경』 휴대폰)
   $$('[data-go]', el).forEach(b => b.onclick = () => { go(+b.dataset.go, b.dataset.ci != null ? +b.dataset.ci : null);
@@ -1762,7 +1765,7 @@ function bindReader() {
   // 각주 크기만 따로 (운영자 요청, 2026-11-20) — 본문 글자 크기에 곱함, 쪽 아래 각주와 각주 창 모두
   $$('[data-fnd]', el).forEach(b => b.onclick = () => { const cur = fnfsNow(), up = +b.dataset.fnd > 0; const v = up ? FNFS.find(x => x > cur + 0.001) : [...FNFS].reverse().find(x => x < cur - 0.001); if (v) { store.set('rfnfs', v); fnfsApply(); renderReader(); reopen('p-font'); toast('각주 크기 ' + Math.round(v * 100) + '%'); } });
   $$('[data-lh]', el).forEach(b => b.onclick = () => { R.lh = +b.dataset.lh; store.set('rlh', R.lh); renderReader(); reopen('p-font'); });
-  $$('[data-font]', el).forEach(b => b.onclick = () => { R.font = b.dataset.font; loadReadFont(R.font); store.set('rfont', R.font); renderReader(); reopen('p-font'); });
+  $$('[data-font]', el).forEach(b => b.onclick = () => { if (bigMode()) { store.set('rfont-big', b.dataset.font); loadReadFont(b.dataset.font); } else { R.font = b.dataset.font; loadReadFont(R.font); store.set('rfont', R.font); } renderReader(); reopen('p-font'); });
   $$('[data-mw]', el).forEach(b => b.onclick = () => { R.mw = +b.dataset.mw; store.set('rmw', R.mw); renderReader(); reopen('p-mode'); });
   $$('[data-ral]', el).forEach(b => b.onclick = () => { store.set('ralign', b.dataset.ral); renderReader(); reopen('p-mode'); toast(b.dataset.ral === 'just' ? '양쪽 정렬' : '왼쪽 정렬'); });
   $$('[data-pgap]', el).forEach(b => b.onclick = () => { store.set('rpgap', +b.dataset.pgap); renderReader(); reopen('p-mode'); toast('문단 사이 ' + b.textContent); });
@@ -3737,7 +3740,9 @@ function readerKey(e) {
 const RFONTS = [['serif', '명조', 'var(--serif)'], ['sans', '고딕', 'var(--sans)'], ['nanum-myeongjo', '나눔명조', "'Nanum Myeongjo',var(--serif)"], ['nanum-gothic', '나눔고딕', "'Nanum Gothic',var(--sans)"], ['kopub-batang', 'KoPub 바탕', "'dd-kpb-label','KoPubWorld Batang',var(--serif)"], ['kopub-dotum', 'KoPub 돋움', "'dd-kpd-label','KoPubWorld Dotum',var(--sans)"], ['koddiud', 'KoddiUD 온고딕', 'var(--sans)']];
 // KoddiUD 온고딕 (한국장애인개발원 유니버설디자인 글꼴, public/fonts/koddiud — 원본 그대로, 글꼴을 고칠 수 없어 단추 이름용 작은 글꼴은 만들지 않음; 운영자 요청 2026-12-14).
 // 큰글씨 낮·밤 모드에서는 읽기 글꼴을 따로 고른 적이 없으면 KoddiUD 가 처음 값(명세: 한글 모음 ㅓ/ㅕ·ㅗ/ㅛ 가리기 쉬운 UD 글꼴)
-function rfontNow() { const m = store.get('mode', 'auto'); return (m === 'bday' || m === 'bnight') && !store.get('rfont', '') ? 'koddiud' : R.font; }
+// 큰글씨 낮·밤에서는 늘 KoddiUD 온고딕 — 예전에 다른 글꼴을 골라 둔 기기도 (운영자 요청 2026-12-14). 큰글씨 모드에서 글꼴을 고르면 그것은 따로 기억(rfont-big), 다른 모드 글꼴(rfont)은 그대로
+const bigMode = () => { const m = store.get('mode', 'auto'); return m === 'bday' || m === 'bnight'; };
+function rfontNow() { if (bigMode()) { const f = store.get('rfont-big', 'koddiud'); return RFONTS.some(x => x[0] === f) ? f : 'koddiud'; } return R.font; }
 // 문단 정렬·문단 사이 간격 (운영자 요청, 2026-11-21) — 이 기기에 기억, 모든 책 같음, 단순 화면 글도 같게
 const PGAPS = [[0.5, '좁게'], [1, '보통'], [1.6, '넓게']];
 function alignNow() { return store.get('ralign', 'just') === 'left' ? 'left' : 'just'; }  // 처음 값은 양쪽 정렬 (운영자 요청, 2026-11-22)
@@ -4797,7 +4802,7 @@ function posGo(v, msg) {
   POS.until = Date.now() + 6000; const b0 = $('#rBody'); cancelAnimationFrame(POS.raf);
   const step = () => {
     const b = $('#rBody'); if (!b || !R || Date.now() > POS.until) return;
-    const e = posEl(v); if (e) { const q = e.getBoundingClientRect(), y = b.getBoundingClientRect().top + 4, d = q.top + q.height * (v.f || 0) - y; if (Math.abs(d) > 2) b.scrollTop += d; }
+    const e = posEl(v); if (e) { const q = e.getBoundingClientRect(), y = b.getBoundingClientRect().top + 4, d = q.top + q.height * (v.f || 0) - y; if (Math.abs(d) > 2) b.scrollTop += d / zf(b); }
     POS.raf = requestAnimationFrame(step);
   };
   step(); if (msg) toast(msg);

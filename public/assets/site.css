@@ -1938,3 +1938,9 @@ html.tts-dim:is(.mode-night,.mode-bnight,.mode-contrast) #reader .reflow:has(.sp
 .hero-search input{min-width:0}
 .section-head{flex-wrap:wrap;row-gap:4px}
 .section-head > :first-child{min-width:0}
+/* 읽기 화면은 사이트 zoom(가가 크게·아주 크게, 큰글씨 낮·밤)을 빼고 제 크기로 — 휴대폰에서 위 메뉴가 화면 절반을 덮고 아래 바 › 단추가 화면 밖으로 밀리던 것 (2026-12-14).
+   본문 글자는 원래도 zoom 을 되돌려 '글씨' 창 크기로만 보였음 (.reflow zoom) — 그대로 */
+:root.sfs-1 body:not(.simple-ui) #reader{zoom:calc(1 / 1.2)}
+:root.sfs-2 body:not(.simple-ui) #reader{zoom:calc(1 / 1.45)}
+:root:is(.mode-bday,.mode-bnight):not(.sfs-1):not(.sfs-2) body:not(.simple-ui) #reader{zoom:calc(1 / 1.2)}
+:root:is(.sfs-1,.sfs-2,.mode-bday,.mode-bnight) body:not(.simple-ui) #reader .reflow{zoom:1}
