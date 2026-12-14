@@ -1874,14 +1874,14 @@ html.nav-busy, html.nav-busy a{cursor:progress}
 .fn-gap{display:block;height:.55em}
 
 /* ---------- 큰글씨 낮·밤 (노안·저시력 — 운영자 요청 2026-12-14, 명세 '주간/야간 분리 광학 가독성 모드') ----------
-   읽기 화면(#reader)에서만 — 읽기 화면 밖은 :root 에 함께 붙은 mode-day·mode-night 색.
-   색은 위 메뉴·아래 바·설정 창·각주 창까지 같은 값(변수)을 써서 한 몸으로. 글자 크기는 bigFs 가 22px(130%)로 시작. */
-:root.mode-bday #reader{
+   색은 사이트 전체(머리 '화면' 메뉴에서도 고름 — 운영자 요청 2026-12-14 같은 날), 굵기·간격·22px 시작은 읽기 화면(#reader)에서만.
+   :root 에 mode-day·mode-night 도 함께 붙어 그 모드의 다른 규칙(밤 글자색 등)을 그대로 씀. */
+:root.mode-bday{
   --paper:#F5EFE1; --paper-2:#EAE1CE; --ink:#1D1915; --ink-soft:#4E4336; --line:#CFC3AC;
   --robe:#7C3A12; --robe-soft:#F1DEAC; --leaf:#3B3126; --leaf-soft:#EAE1CE; --card:#FBF7ED;
   --bh:#5B320D; --bpli:#29221A; color-scheme:light;
 }
-:root.mode-bnight #reader{
+:root.mode-bnight{
   --paper:#171512; --paper-2:#12100D; --ink:#E2D9CA; --ink-soft:#BEB3A2; --line:#3C362F;
   --robe:#F0BE59; --robe-soft:#342A18; --leaf:#CCC2B1; --leaf-soft:#201D18; --card:#201D18;
   --bh:#F0BE59; --bpli:#D5C9B6; color-scheme:dark;
