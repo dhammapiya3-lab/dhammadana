@@ -392,6 +392,18 @@
         "망갈라 위하라"
       ],
       "image": "/uploads/partner-mangalavihara.png"
+    },
+    {
+      "id": "osolgil",
+      "name": "명상선원 오솔길",
+      "kind": "승원·사원",
+      "urls": [],
+      "partner": true,
+      "note": "",
+      "aliases": [
+        "오솔길 명상선원",
+        "오솔길"
+      ]
     }
   ]
 }
