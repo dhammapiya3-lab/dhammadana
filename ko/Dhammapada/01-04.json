@@ -15,7 +15,8 @@
     "whole": true,
     "em": 40,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120
    },
    {
     "rect": [
@@ -116,7 +117,7 @@
       "rect": [
        216,
        93,
-       600,
+       586,
        187
       ],
       "align": "center",
@@ -219,7 +220,7 @@
     "em": 17,
     "shape": "box",
     "manual": true,
-    "thr": 60,
+    "thr": 120,
     "grow": 3,
     "smooth": 25
    }
@@ -316,7 +317,7 @@
     "em": 17,
     "shape": "box",
     "manual": true,
-    "thr": 60,
+    "thr": 120,
     "grow": 3,
     "smooth": 25
    }
@@ -468,7 +469,7 @@
     "em": 17,
     "shape": "box",
     "manual": true,
-    "thr": 60,
+    "thr": 120,
     "grow": 3,
     "smooth": 25
    }

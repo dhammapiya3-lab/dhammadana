@@ -389,7 +389,7 @@
     "em": 40,
     "shape": "box",
     "manual": true,
-    "thr": 60,
+    "thr": 120,
     "grow": 3,
     "smooth": 25
    },
@@ -407,7 +407,7 @@
     "em": 19,
     "shape": "box",
     "manual": true,
-    "thr": 60,
+    "thr": 120,
     "grow": 3,
     "smooth": 25
    }
@@ -560,17 +560,15 @@
      404
     ],
     "ko": "나라다의 힘: 큰 신통을 지닌\n나라다는 저주가 데왈라에게\n떨어질 것을 알았습니다.",
-    "cover": [
-     73,
-     60,
-     49
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 15,
     "dark": true,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "smooth": 25,
+    "grow": 3
    },
    {
     "rect": [
@@ -580,17 +578,15 @@
      404
     ],
     "ko": "연민의 행위: 동료 고행자를\n지키려고 신통으로\n해가 뜨지 못하게 했습니다.",
-    "cover": [
-     48,
-     38,
-     29
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 15,
     "dark": true,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "smooth": 25,
+    "grow": 3
    },
    {
     "rect": [
@@ -600,17 +596,15 @@
      424
     ],
     "ko": "어둠에 잠긴 세상: 생업을 잇지\n못한 백성들이 왕궁 앞에 모여\n울부짖었습니다. \"대왕이시여,\n해가 뜨지 않습니다… 해가\n뜨게 해 주십시오.\"",
-    "cover": [
-     72,
-     59,
-     49
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 15,
     "dark": true,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "smooth": 25,
+    "grow": 3
    }
   ]
  },
