@@ -610,20 +610,20 @@
 },
 "Four-Rich-Men": {
 "n": 55,
-"pdf": 70740120,
-"pdfs": 7381108,
+"pdf": 70757929,
+"pdfs": 7382786,
 "stories": 4,
-"zip": 70463899
+"zip": 70481706
 },
 "Four-Rich-Men/01-Jotika-the-Householder": {
 "n": 15,
-"pdf": 19165860,
-"zip": 18897249
+"pdf": 19168717,
+"zip": 18900106
 },
 "Four-Rich-Men/02-Mendaka-the-Householder": {
 "n": 15,
-"pdf": 16419020,
-"zip": 16150440
+"pdf": 16420893,
+"zip": 16152313
 },
 "Four-Rich-Men/03-Jatila-the-Treasurer": {
 "n": 12,
@@ -632,8 +632,8 @@
 },
 "Four-Rich-Men/04-Kalavaliya-the-Treasurer": {
 "n": 13,
-"pdf": 18125608,
-"zip": 17851521
+"pdf": 18138687,
+"zip": 17864598
 },
 "Jataka": {
 "n": 422,
@@ -1115,17 +1115,17 @@
 },
 "New-Jataka": {
 "n": 511,
-"pdf": 420576195,
-"pdfs": 73840948,
+"pdf": 420683960,
+"pdfs": 73862514,
 "stories": 19,
-"zip": 420278335
+"zip": 420386100
 },
 "New-Jataka-en": {
 "n": 511,
-"pdf": 420769800,
-"pdfs": 74461085,
+"pdf": 420876029,
+"pdfs": 74482358,
 "stories": 19,
-"zip": 420435995
+"zip": 420542224
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
@@ -1279,13 +1279,13 @@
 },
 "New-Jataka/016-Tipallatthamiga": {
 "n": 39,
-"pdf": 30879759,
-"zip": 30690404
+"pdf": 30987524,
+"zip": 30798169
 },
 "New-Jataka/016-Tipallatthamiga-en": {
 "n": 39,
-"pdf": 30852572,
-"zip": 30648279
+"pdf": 30958801,
+"zip": 30754508
 },
 "New-Jataka/017-Maluta": {
 "n": 18,
