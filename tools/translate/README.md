@@ -13,3 +13,13 @@
 - `examples/` — 실제로 쓴 대본 보기
 - `sizes.py 이야기 책` — 쪽마다 실제로 그려진 글자 크기(800px 기준) 목록. 16 목표, 12 아래면 고침
 - `examples/common_sas.py` — 바탕 판 위 글(사사나왕사처럼)용: E·EL = 덮개 없이 영어 글자만 지우고(바탕 무늬·빛줄기 그대로) 한글을 씀, EW·EK = 남은 자국 지우기만, LB = 이름표, P = 판 하나 한 색 덮개. 금빛 테두리 글자 속이 남으면 grow=4~5. 보기: `examples/Sasanavamsa-01.py`
+
+## review/ — 되풀이 검수 도구 (2026-12-14, 아시아의 빛·네 부자)
+`cd /home/claude/sb` 에서 `python3 tools/translate/review/<도구>` 로 실행.
+- `rall.py 책 [이야기..]` — ko 파일로 모든 쪽을 다시 그림(/tmp/r/책/이야기/NN.jpg) + 여섯 장씩 모아 보기(/tmp/r/책/six_이야기_K.jpg)
+- `cmp.py 책 out.jpg "이야기:쪽:x0,y0,x1,y1" ...` — 원본(위)·지금(아래)을 잘라 크게(rall 뒤에)
+- `try.py 책 이야기 쪽 상자N '{json}' ... x0,y0,x1,y1` — 상자 하나의 설정을 여러 가지로 바꿔 그려 비교(/tmp/try.jpg, 위부터 원본·지금·바꾼 것들). null 은 그 열쇠 빼기
+- `bigerase.py 책` — 상자가 함께 지우는 큰 그림 덩어리 찾기(nobig 을 켰을 때 달라지는 곳)
+- `specks2.py 책` — specks.py 에서 원래 그림 그대로인 곳은 빼고 '새로 생긴' 점·얼룩만(tools/translate 에서 PYTHONPATH=.:../../pipeline 로)
+- `stampchk.py 책` — data/rendered_stamp.json 이 지금 ko 파일과 맞는지(다시 그리기가 끝났는지)
+render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 흐려 메움 — 어두운 그림자·수채 바탕에서 줄무늬 없이), `blurbox: N`(지운 뒤 상자 안을 고른 띠로).
