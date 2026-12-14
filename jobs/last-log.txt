@@ -1,18 +1,19 @@
 자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 409 편
+R2 에 올림: 167 개 / 한글판 이야기 409 편
 새 그림책 올림: New-Jataka/020-Nalapana-en 25 장
 새 그림책 올림: New-Jataka/020-Nalapana 25 장
 새 그림책: 올린 그림 50 장
-공개 주소 확인: 404 27150바이트
+공개 주소 확인: 200 430287바이트
+이야기 Dhammapada/01-01 {'pdf': 7671146, 'zip': 7395225, 'n': 15}
+이야기 Dhammapada/01-02 {'pdf': 6173250, 'zip': 5898410, 'n': 15}
+이야기 Dhammapada/01-03 {'pdf': 5598705, 'zip': 5320013, 'n': 16}
+이야기 Dhammapada/01-04 {'pdf': 7970110, 'zip': 7696174, 'n': 14}
+책 Dhammapada {'pdf': 48938681, 'pdfs': 6844750, 'zip': 48655085, 'stories': 7, 'n': 104}
 이야기 New-Jataka/020-Nalapana {'pdf': 21465574, 'zip': 21283756, 'n': 25}
 책 New-Jataka {'pdf': 441977215, 'pdfs': 77678394, 'zip': 441672389, 'stories': 20, 'n': 536}
 이야기 New-Jataka/020-Nalapana-en {'pdf': 21459736, 'zip': 21261053, 'n': 25}
 책 New-Jataka-en {'pdf': 442146665, 'pdfs': 78310142, 'zip': 441805894, 'stories': 20, 'n': 536}
-내려받기 파일: 4 묶음 새로 만듦
+내려받기 파일: 9 묶음 새로 만듦
 글로 보기: 411 이야기
 18-Verses-2
 08-Light-of-Asia
