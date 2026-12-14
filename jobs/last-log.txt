@@ -1,12 +1,61 @@
-자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 413 편
+Jataka 002-The-Well-of-Perseverance 15 장
+Jataka 003-The-Golden-Bowl 14 장
+검수 Jataka/004-The-Dead-Mouse 09번 그림 상자2 [자리] 한글 글(2228,1294)이 상자 점(2030,1107)에서 멀리 그려짐
+Jataka 004-The-Dead-Mouse 15 장
+Jataka 005-The-Measure-of-Rice 14 장
+Jataka 006-The-Water-Rakkhasa 15 장
+Jataka 009-The-Kings-Grey-Hair 14 장
+Jataka 010-Bliss-of-Renunciation 14 장
+Jataka 011-The-Wisdom-of-Lakkhana 10 장
+Jataka 012-The-Golden-Deer 14 장
+Jataka 014-The-Wind-Deer 9 장
+Jataka 018-The-Sacrificial-Goat 14 장
+Jataka 022-The-Teaching-of-the-Dog 14 장
+Jataka 023-The-Noble-Warhorse 14 장
+검수 Jataka/026-The-State-Elephant 10번 그림 상자2 [자리] 한글이 원래 글 자리(1178,1205-1275,1254)에서 벗어남 (836,1239)
+Jataka 026-The-State-Elephant 13 장
+Jataka 027-Elephant-and-Dog 13 장
+Jataka 028-Nandivisala 12 장
+Jataka 029-Grannys-Blackie 12 장
+Jataka 034-The-Amorous-Fish 13 장
+Jataka 037-The-Senior-Partridge 12 장
+Jataka 039-Nanda-and-the-Hoard 12 장
+Jataka 041-The-Unfortunate-Monk 15 장
+Jataka 044-The-Son-and-the-Mosquito 13 장
+Jataka 046-The-Folly-of-the-Monkeys 13 장
+Jataka 049-The-Lucky-Star 14 장
+Jataka 050-The-Kings-Stratagem 15 장
+자동 검수: 문제 의심 2 곳
+R2 에 올림: 713 개 / 한글판 이야기 413 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 404 27150바이트
-내려받기 파일: 0 묶음 새로 만듦
+공개 주소 확인: 200 1430172바이트
+이야기 Jataka/002-The-Well-of-Perseverance {'pdf': 17766326, 'zip': 17498203, 'n': 15}
+이야기 Jataka/003-The-Golden-Bowl {'pdf': 15735642, 'zip': 15470654, 'n': 14}
+이야기 Jataka/004-The-Dead-Mouse {'pdf': 17337520, 'zip': 17074085, 'n': 15}
+이야기 Jataka/005-The-Measure-of-Rice {'pdf': 17189055, 'zip': 16925671, 'n': 14}
+이야기 Jataka/006-The-Water-Rakkhasa {'pdf': 18977850, 'zip': 18711428, 'n': 15}
+이야기 Jataka/009-The-Kings-Grey-Hair {'pdf': 15450790, 'zip': 15183925, 'n': 14}
+이야기 Jataka/010-Bliss-of-Renunciation {'pdf': 16971462, 'zip': 16705074, 'n': 14}
+이야기 Jataka/011-The-Wisdom-of-Lakkhana {'pdf': 12195019, 'zip': 11931050, 'n': 10}
+이야기 Jataka/012-The-Golden-Deer {'pdf': 18814521, 'zip': 18550304, 'n': 14}
+이야기 Jataka/014-The-Wind-Deer {'pdf': 9611236, 'zip': 9349818, 'n': 9}
+이야기 Jataka/018-The-Sacrificial-Goat {'pdf': 16374015, 'zip': 16103630, 'n': 14}
+이야기 Jataka/022-The-Teaching-of-the-Dog {'pdf': 17707472, 'zip': 17442274, 'n': 14}
+이야기 Jataka/023-The-Noble-Warhorse {'pdf': 17007020, 'zip': 16741726, 'n': 14}
+이야기 Jataka/026-The-State-Elephant {'pdf': 16508203, 'zip': 16242034, 'n': 13}
+이야기 Jataka/027-Elephant-and-Dog {'pdf': 16828099, 'zip': 16563267, 'n': 13}
+이야기 Jataka/028-Nandivisala {'pdf': 14836557, 'zip': 14568380, 'n': 12}
+이야기 Jataka/029-Grannys-Blackie {'pdf': 13769771, 'zip': 13502006, 'n': 12}
+이야기 Jataka/034-The-Amorous-Fish {'pdf': 15160784, 'zip': 14891721, 'n': 13}
+이야기 Jataka/037-The-Senior-Partridge {'pdf': 15673658, 'zip': 15409814, 'n': 12}
+이야기 Jataka/046-The-Folly-of-the-Monkeys {'pdf': 15930818, 'zip': 15658663, 'n': 13}
+이야기 Jataka/039-Nanda-and-the-Hoard {'pdf': 13805693, 'zip': 13536275, 'n': 12}
+이야기 Jataka/041-The-Unfortunate-Monk {'pdf': 17795295, 'zip': 17529403, 'n': 15}
+이야기 Jataka/044-The-Son-and-the-Mosquito {'pdf': 14995085, 'zip': 14725668, 'n': 13}
+이야기 Jataka/049-The-Lucky-Star {'pdf': 16395716, 'zip': 16130842, 'n': 14}
+이야기 Jataka/050-The-Kings-Stratagem {'pdf': 18947812, 'zip': 18682156, 'n': 15}
+책 Jataka {'pdf': 494201854, 'pdfs': 50579295, 'zip': 493792097, 'stories': 32, 'n': 422}
+내려받기 파일: 26 묶음 새로 만듦
 글로 보기: 413 이야기
 18-Verses-2
 08-Light-of-Asia
