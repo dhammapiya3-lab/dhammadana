@@ -23,3 +23,6 @@
 - `specks2.py 책` — specks.py 에서 원래 그림 그대로인 곳은 빼고 '새로 생긴' 점·얼룩만(tools/translate 에서 PYTHONPATH=.:../../pipeline 로)
 - `stampchk.py 책` — data/rendered_stamp.json 이 지금 ko 파일과 맞는지(다시 그리기가 끝났는지)
 render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 흐려 메움 — 어두운 그림자·수채 바탕에서 줄무늬 없이), `blurbox: N`(지운 뒤 상자 안을 고른 띠로).
+- `review/conv.py 책 이야기..` — 밝은 바탕 덮개(cover 색) 상자를 '영어만 지우기'(cover:null whole)로, 글씨 크기·줄 수 같을 때만. 금빛 글은 thr 60 + smooth 25 가 깨끗(법구경 12-14), 회색 그림 위 검은 글은 thr 120 + nobig
+- `review/covchk.py 책 [이야기..]` — 덮개 색과 둘레 색 차이·둘레 표준편차
+- 주황·단색 바탕 이름표는 `fill: true`(바탕색으로 칠하기)가 가장 깨끗(네 부자 2편 11쪽)

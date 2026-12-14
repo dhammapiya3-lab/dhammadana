@@ -23,6 +23,6 @@ for f in sorted(glob.glob(f'{SB}/ko/{book}/*.json')):
             nc,lab,st,_=cv2.connectedComponentsWithStats(d)
             for c in range(1,nc):
                 x,y,w,h,ar=st[c]
-                if 3*k*k<=ar<=400*k*k: out.append((sid[:2],n,i,round((x0+m+x)/k),round((y0+m+y)/k),round(w/k),round(h/k),ar))
+                if 3*k*k<=ar<=400*k*k: out.append((sid,n,i,round((x0+m+x)/k),round((y0+m+y)/k),round(w/k),round(h/k),ar))
 for o in out: print(*o)
 print('합계',len(out),file=sys.stderr)

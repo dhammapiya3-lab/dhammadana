@@ -10,16 +10,15 @@
      80
     ],
     "ko": "원한의 해부",
-    "cover": [
-     249,
-     249,
-     244
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -29,16 +28,15 @@
      284
     ],
     "ko": "\"그가 나를 욕하고, 나를 때리고,\n나를 이기고, 내 것을 빼앗았다…\"",
-    "cover": [
-     249,
-     249,
-     244
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -48,16 +46,15 @@
      428
     ],
     "ko": "악의가 마음을 갉아먹는 성질과\n그것을 그치는 길에 관한 부처님의 가르침",
-    "cover": [
-     249,
-     249,
-     244
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -72,16 +69,15 @@
      85
     ],
     "ko": "법당 한가운데 앉은 장로",
-    "cover": [
-     250,
-     249,
-     244
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -91,16 +87,15 @@
      427
     ],
     "ko": "• 누구: 부처님의 친척으로\n  늙어서 출가한 툴라 띳사 장로.\n\n• 모습: 몸이 몹시 뚱뚱했고,\n  부처님께 바쳐지는 이익과\n  공경을 누리며, 법당에서\n  늘 가장 눈에 띄는 자리에\n  앉았습니다.\n\n• 태도: 크샤트리아(무사 계급)\n  출신이라는 자만을\n  지니고 있었습니다.",
-    "cover": [
-     251,
-     251,
-     245
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -115,16 +110,15 @@
      86
     ],
     "ko": "시중을 청했으나 돌아온 침묵",
-    "cover": [
-     250,
-     250,
-     244
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -134,16 +128,15 @@
      412
     ],
     "ko": "객비구들이 띳사를 큰 장로로 알고, 시중을 들고\n발을 주물러 드리겠다고 했습니다.\n\n띳사는 대꾸하지 않았습니다.\n\n한 젊은 비구가 그의 무례함과 뉘우침 없음을\n따졌습니다. \"안거를 몇 번 지내셨습니까?\"\n띳사의 대답은 \"한 번도 없네.\"였습니다.\n\n자존심이 상한 띳사는 \"너희 일족을 뿌리째\n없애 버리겠다\" 하고는 울며 스승께 갔습니다.",
-    "cover": [
-     249,
-     249,
-     244
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -158,16 +151,15 @@
      87
     ],
     "ko": "스승 앞에 가져온 하소연",
-    "cover": [
-     249,
-     250,
-     244
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 32,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -177,16 +169,16 @@
      129
     ],
     "ko": "띳사: \"세존이시여, 이 비구들이",
-    "cover": [
-     248,
-     249,
-     242
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "smooth": 25,
+    "nobig": true
    },
    {
     "rect": [
@@ -196,16 +188,16 @@
      155
     ],
     "ko": "저를 욕합니다.\"",
-    "cover": [
-     247,
-     247,
-     237
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "smooth": 25,
+    "nobig": true
    },
    {
     "rect": [
@@ -215,16 +207,16 @@
      183
     ],
     "ko": "스승: \"그대는 어디 앉아 있었는가?\"",
-    "cover": [
-     248,
-     249,
-     242
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "smooth": 25,
+    "nobig": true
    },
    {
     "rect": [
@@ -234,16 +226,16 @@
      227
     ],
     "ko": "띳사: \"정사 한가운데 앉아 있었습니다…\"",
-    "cover": [
-     248,
-     249,
-     241
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "smooth": 25,
+    "nobig": true
    },
    {
     "rect": [
@@ -253,16 +245,16 @@
      323
     ],
     "ko": "스승: \"비구들이 왔을 때 그들을 보았는가?\n일어나 맞이했는가? 발우와 가사를\n받아 주겠다고 했는가? 자리를 내주었는가?\"",
-    "cover": [
-     248,
-     249,
-     240
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "smooth": 25,
+    "nobig": true
    },
    {
     "rect": [
@@ -272,16 +264,16 @@
      367
     ],
     "ko": "띳사: \"아닙니다, 세존이시여.\"",
-    "cover": [
-     248,
-     249,
-     241
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 120,
+    "grow": 3,
+    "smooth": 25,
+    "nobig": true
    },
    {
     "rect": [
@@ -291,16 +283,15 @@
      437
     ],
     "ko": "\"띳사여, 그대가 그 모든 시중을 들었어야 했다. …\n잘못은 그대에게만 있으니 비구들에게 용서를 구하라.\"",
-    "cover": [
-     248,
-     249,
-     241
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -315,16 +306,15 @@
      88
     ],
     "ko": "고집에서 나온 거절",
-    "cover": [
-     251,
-     248,
-     241
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -334,16 +324,15 @@
      144
     ],
     "ko": "\"하지만 저들이 저를 욕했습니다, 세존이시여. 저는 용서를 구하지 않겠습니다.\"",
-    "cover": [
-     251,
-     248,
-     241
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -353,16 +342,15 @@
      186
     ],
     "ko": "\"세존이시여, 저는 용서를 구하지 않겠습니다.\"",
-    "cover": [
-     250,
-     248,
-     241
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -372,16 +360,15 @@
      394
     ],
     "ko": "\"비구들이여, 그가 고집을 부린 것은 이번이 처음이 아니다.\n지난 생에도 고집을 부렸다.\"",
-    "cover": [
-     251,
-     248,
-     240
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -396,16 +383,15 @@
      247
     ],
     "ko": "지금을 알려면\n지난날을 보아야 한다",
-    "cover": [
-     250,
-     243,
-     230
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 40,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -415,16 +401,15 @@
      339
     ],
     "ko": "바라나시 왕국. 데왈라와 나라다 두 고행자가\n히말라야 지방에서 여덟 달 동안 홀로 지내다\n돌아왔습니다.",
-    "cover": [
-     250,
-     243,
-     229
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -439,16 +424,15 @@
      72
     ],
     "ko": "옹기장이 집에서 두 번의 실수",
-    "cover": [
-     252,
-     249,
-     242
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 32,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -458,16 +442,15 @@
      244
     ],
     "ko": "첫 번째 일\n데왈라가 문간에 가로누웠습니다. 밤에 밖으로\n나가던 나라다가 실수로 그의 땋은 머리를 밟았습니다.\n데왈라가 외쳤습니다. \"가짜 고행자여… 내 머리를\n밟는구나.\" 나라다는 실수였다며 사과했습니다.",
-    "cover": [
-     252,
-     249,
-     243
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -477,16 +460,15 @@
      440
     ],
     "ko": "두 번째 일\n데왈라가 머리 방향을 바꾸어 누웠습니다. 조심하려\n애쓰며 들어오던 나라다가 실수로 그의 목을 밟았습니다.\n데왈라는 다시 외치며 사과를 받지 않았습니다.\n\"처음엔 내 머리를 밟더니 이번엔 내 목을 밟는구나.\n너를 저주하리라.\"",
-    "cover": [
-     252,
-     249,
-     244
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -501,16 +483,15 @@
      79
     ],
     "ko": "죄 없는 이에게 저주, 죄 있는 이에게 저주",
-    "cover": [
-     252,
-     249,
-     240
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -520,16 +501,15 @@
      338
     ],
     "ko": "천 개의 빛살,\n백 개의 불꽃으로\n해가 어둠을 걷으리니,\n아침에 해가 뜨면\n네 머리가\n일곱 조각 나라.",
-    "cover": [
-     251,
-     249,
-     240
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -539,16 +519,15 @@
      299
     ],
     "ko": "…죄 있는 자의 머리가\n일곱 조각 나고,\n죄 없는 이의 머리는\n그러지 않기를.",
-    "cover": [
-     251,
-     249,
-     239
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -563,16 +542,15 @@
      90
     ],
     "ko": "해가 뜨지 않다",
-    "cover": [
-     250,
-     247,
-     240
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -647,16 +625,15 @@
      91
     ],
     "ko": "왕이 사정을 묻다",
-    "cover": [
-     251,
-     249,
-     240
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -666,16 +643,15 @@
      311
     ],
     "ko": "\"잠부디빠에서 생업을\n이어 갈 수 없소. 나라다여,\n어찌하여 세상이\n어두워졌소? 묻거든\n대답해 주시오.\"",
-    "cover": [
-     251,
-     248,
-     240
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 24,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -685,16 +661,15 @@
      410
     ],
     "ko": "나라다는 일의 전말을 다 이야기하고 해결책을\n밝혔습니다. \"저에게 용서를 빌면 그는 죽음을\n면할 수 있습니다.\"",
-    "cover": [
-     251,
-     248,
-     238
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -709,16 +684,15 @@
      90
     ],
     "ko": "죽음 앞에서도 꺾이지 않는 고집",
-    "cover": [
-     251,
-     248,
-     237
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 32,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -728,16 +702,15 @@
      420
     ],
     "ko": "\"대왕이시여, 이자가 제 땋은 머리와 목을 밟았습니다.\n저는 이 가짜 고행자에게 용서를 빌지 않겠습니다.\"\n\n\"대왕이시여, 저는 그에게 용서를 빌지 않겠습니다.\"\n\n\"그래도 저는 그에게 용서를 빌지 않겠습니다.\"\n\n데왈라가 스스로는 하지 않으리라 여긴 왕은\n그의 손과 발, 배와 목을 붙잡아 나라다의 발 앞에\n억지로 엎드리게 했습니다.",
-    "cover": [
-     251,
-     248,
-     237
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -752,16 +725,15 @@
      91
     ],
     "ko": "쪼개진 진흙 덩이",
-    "cover": [
-     251,
-     249,
-     237
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -771,16 +743,15 @@
      415
     ],
     "ko": "나라다의 지시\n\"이 고행자가 스스로 용서를 구하지 않으니…\"\n나라다는 왕에게 데왈라를 호수로 데려가\n머리에 진흙 덩이를 얹고 목까지 물에\n잠기게 세우라고 일렀습니다.\n\n빠져나갈 길\n나라다가 데왈라에게 말했습니다. \"[해가 뜨는]\n그 순간 물속으로 잠겼다가 다른 곳에서\n떠올라 그대의 길을 가시오.\"",
-    "cover": [
-     251,
-     249,
-     237
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -795,16 +766,15 @@
      86
     ],
     "ko": "세월을 건너 드러난 인물들",
-    "cover": [
-     250,
-     247,
-     241
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 32,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -814,16 +784,15 @@
      132
     ],
     "ko": "\"비구들이여, 그때…\"",
-    "cover": [
-     252,
-     249,
-     244
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -833,16 +802,15 @@
      218
     ],
     "ko": "데왈라\n(고집 센 고행자)",
-    "cover": [
-     249,
-     245,
-     238
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -852,16 +820,15 @@
      204
     ],
     "ko": "띳사였고",
-    "cover": [
-     248,
-     246,
-     240
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 20,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -871,16 +838,15 @@
      294
     ],
     "ko": "왕\n(올바른 통치자)",
-    "cover": [
-     241,
-     237,
-     231
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -890,16 +856,15 @@
      284
     ],
     "ko": "아난다였고",
-    "cover": [
-     240,
-     238,
-     233
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 20,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -909,16 +874,15 @@
      372
     ],
     "ko": "나라다\n(연민 깊은 현자)",
-    "cover": [
-     241,
-     237,
-     230
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -928,16 +892,15 @@
      360
     ],
     "ko": "바로 나였다.",
-    "cover": [
-     240,
-     238,
-     232
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 20,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -947,16 +910,15 @@
      428
     ],
     "ko": "\"…그때에도 그는 고집을 부렸다.\"",
-    "cover": [
-     249,
-     246,
-     240
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -971,16 +933,15 @@
      197
     ],
     "ko": "증오의 사슬",
-    "cover": [
-     250,
-     248,
-     242
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 32,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -990,16 +951,15 @@
      306
     ],
     "ko": "\"그가 나를 욕하고, 나를 때리고,\n나를 이기고, 내 것을 빼앗았다.\"\n이렇게 원한을 품는 이들에게\n증오는 결코 가라앉지 않는다.",
-    "cover": [
-     250,
-     247,
-     241
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -1014,16 +974,15 @@
      228
     ],
     "ko": "증오가\n가라앉음",
-    "cover": [
-     249,
-     246,
-     241
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -1033,16 +992,15 @@
      324
     ],
     "ko": "\"그가 나를 욕하고, 나를 때리고,\n나를 이기고, 내 것을 빼앗았다.\"\n이렇게 원한을 품지 않는 이들에게\n증오는 반드시 가라앉는다.",
-    "cover": [
-     250,
-     248,
-     241
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -1057,16 +1015,15 @@
      85
     ],
     "ko": "시대를 넘는 가르침의 힘",
-    "cover": [
-     250,
-     247,
-     242
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -1076,16 +1033,15 @@
      138
     ],
     "ko": "이 가르침이 끝나자 비구 십만 명이 수다원과를 얻어\n이 통찰이 얼마나 큰 변화를 가져오는지 보여 주었습니다.",
-    "cover": [
-     250,
-     248,
-     242
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -1095,16 +1051,15 @@
      437
     ],
     "ko": "이것이 말을 듣지 않는 이와 말을 잘 듣는 이의 이야기입니다.",
-    "cover": [
-     252,
-     250,
-     245
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  }

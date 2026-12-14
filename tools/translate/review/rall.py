@@ -16,5 +16,5 @@ for f in sorted(glob.glob(f'{SB}/ko/{book}/*.json')):
         g=ims[k:k+6]; w=600; h=max(round(i.height*w/800) for i in g)
         s=Image.new('RGB',(w*2+6,(h+6)*3),'white')
         for j,i in enumerate(g): s.paste(i.resize((w,round(i.height*w/800))),((j%2)*(w+6),(j//2)*(h+6)))
-        s.save(f'/tmp/r/{book}/six_{sid[:2]}_{k//6+1}.jpg',quality=85)
+        s.save(f'/tmp/r/{book}/six_{sid}_{k//6+1}.jpg',quality=85)
     print(sid,len(ims))

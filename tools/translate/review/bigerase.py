@@ -14,4 +14,4 @@ for f in sorted(glob.glob(f'{SB}/ko/{book}/*.json')):
             e=dict(b,ko=' ')
             a=np.asarray(render(src,[e]).convert('L')).astype(np.int16); c=np.asarray(render(src,[dict(e,nobig=True)]).convert('L')).astype(np.int16)
             k=(a.shape[1]/800)**2; d=int((np.abs(a-c)>30).sum()/k)
-            if d>150: print(sid[:2],n,i,b['rect'],d)
+            if d>150: print(sid,n,i,b["rect"],d)

@@ -45,16 +45,15 @@
      61
     ],
     "ko": "안식처를 향한 필사의 도주",
-    "cover": [
-     248,
-     246,
-     238
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -64,16 +63,15 @@
      171
     ],
     "ko": "젊은 어머니가 겁에 질린 얼굴로 갓난 아들을\n안고 제따와나 정사 문을 향해 달립니다.\n무서운 약키니가 바짝 뒤쫓는데, 또렷한 모습보다는\n어두운 빛깔의 소용돌이와 사나운 눈으로 보입니다.\n멀리 정사가 고요한 등불처럼 서 있습니다.",
-    "cover": [
-     248,
-     245,
-     237
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -88,22 +86,21 @@
      82
     ],
     "ko": "\"이 아이를 드립니다. 목숨을 살려 주십시오.\"",
-    "cover": [
-     247,
-     248,
-     243
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 28,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
      216,
      93,
-     620,
+     590,
      187
     ],
     "ko": "법회에 이른 어머니는 고요히 앉으신 부처님 발치에\n아기를 내려놓습니다. 약키니는 문턱에서 멈춥니다.\n그곳의 깊은 고요가 사나운 기세를 막아 세웠습니다.\n문을 지키는 수마나 천신이 들어오지 못하게 막습니다.",
@@ -112,7 +109,20 @@
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       216,
+       93,
+       600,
+       187
+      ],
+      "align": "center",
+      "ko": "법회에 이른 어머니는 고요히 앉으신 부처님 발치에\n아기를 내려놓습니다. 약키니는 문턱에서 멈춥니다.\n그곳의 깊은 고요가 사나운 기세를 막아 세웠습니다.\n문을 지키는 수마나 천신이 들어오지 못하게 막습니다."
+     }
+    ]
    }
   ]
  },
@@ -127,16 +137,15 @@
      61
     ],
     "ko": "아이 못 낳는 여인에게서 시작된 원한",
-    "cover": [
-     248,
-     246,
-     237
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -146,16 +155,15 @@
      147
     ],
     "ko": "이야기는 지난 생에서 시작됩니다. 한 장자의 첫째 아내는\n아이를 못 낳아 버림받을까 두려워, 아이를 낳을 수 있는\n둘째 아내를 남편에게 들였습니다. 질투에 사로잡힌\n첫째 아내는 몰래 약을 써서 둘째 아내를 세 번 유산시켰습니다.",
-    "cover": [
-     246,
-     244,
-     232
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -165,15 +173,14 @@
      158
     ],
     "ko": " ",
-    "cover": [
-     247,
-     244,
-     232
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -188,16 +195,15 @@
      82
     ],
     "ko": "잡아먹겠다는 서원",
-    "cover": [
-     247,
-     247,
-     243
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -207,16 +213,15 @@
      320
     ],
     "ko": "세 번째 임신 때는 약이 유산시키지 못하고\n아이를 옆으로 걸리게 하여, 어머니는\n극심한 고통을 겪었습니다. 죽어 가며\n그녀는 강한 서원을 세웠습니다.\n\"이 생을 마치면 약키니로 태어나\n네 아이들을 잡아먹을 수 있기를.\"\n그녀는 같은 집에 고양이로 태어났고,\n경쟁자였던 아이 못 낳는 아내는 남편에게\n맞아 죽어 암탉으로 태어났습니다.",
-    "cover": [
-     244,
-     244,
-     240
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -246,16 +251,15 @@
      435
     ],
     "ko": "고양이와 암탉 — 고양이(아이를 낳은 아내)가\n암탉의 알을 세 번 먹어 치웁니다. 죽기 전에\n암탉은 이번엔 고양이의 새끼를 먹겠다고 맹세합니다.",
-    "cover": [
-     246,
-     246,
-     240
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -265,16 +269,15 @@
      446
     ],
     "ko": "표범과 암사슴 — 암탉은 표범(아이 못 낳는 아내)으로\n태어나 암사슴(아이를 낳은 아내)의 새끼를 거듭\n사냥해 죽입니다. 죽어 가는 암사슴은 복수할 힘을\n얻게 해 달라고 마지막으로 간절히 서원합니다.",
-    "cover": [
-     245,
-     245,
-     239
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -289,16 +292,15 @@
      82
     ],
     "ko": "증오가 몸을 얻다",
-    "cover": [
-     246,
-     247,
-     242
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -308,16 +310,15 @@
      322
     ],
     "ko": "마지막 생에서 두 사람은 지금의 대결에\n이릅니다. 암사슴은 힘센 약키니 깔리로,\n표범은 사왓티의 사람 여인으로\n태어났습니다. 여러 생 쌓인 증오에\n내몰린 약키니는 이미 그 여인이 낳은\n첫 두 아들을 잡아먹었습니다. 그래서\n여인은 셋째 아들을 안고 부처님께\n필사적으로 달아난 것입니다.",
-    "cover": [
-     243,
-     243,
-     237
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -402,16 +403,15 @@
      66
     ],
     "ko": "움켜쥔 주먹이 풀리다",
-    "cover": [
-     248,
-     248,
-     244
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 28,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -421,16 +421,15 @@
      158
     ],
     "ko": "게송을 듣자 약키니의 분노가 녹아내리고,\n그녀는 깨달음의 첫 단계, 수다원과를 얻었습니다.\n부처님께서 어머니에게 이르십니다. \"그대의 아이를\n이 약키니에게 주어라.\" 어머니는 두려워 망설입니다.",
-    "cover": [
-     248,
-     248,
-     243
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -445,16 +444,15 @@
      63
     ],
     "ko": "믿음의 행동, 북받치는 뉘우침",
-    "cover": [
-     248,
-     248,
-     243
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 26,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -464,16 +462,15 @@
      129
     ],
     "ko": "어머니가 아이를 건네자 약키니는 해치지 않고 입 맞추고 어루만진 뒤\n살며시 돌려줍니다. 분노가 사라진 그녀는 울기 시작합니다. 화가 나서가\n아니라, 뉘우침과 이제 어찌 살지 모르는 막막함 때문입니다.",
-    "cover": [
-     247,
-     247,
-     241
-    ],
+    "cover": null,
     "align": "left",
     "whole": true,
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -488,16 +485,15 @@
      64
     ],
     "ko": "원수에서 수호자로",
-    "cover": [
-     246,
-     245,
-     241
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 34,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -507,16 +503,15 @@
      165
     ],
     "ko": "부처님께서는 어머니에게 약키니를 집으로 데려가 돌보라고 이르십니다. 그 보답으로\n약키니는 앞을 내다보는 힘으로 그 집 농사가 잘되도록 돕습니다. \"올해는 비가 많이 올 테니\n마른 땅에 심으세요. 올해는 가물 테니 젖은 땅에 심으세요.\"",
-    "cover": [
-     245,
-     244,
-     240
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  },
@@ -566,16 +561,15 @@
      181
     ],
     "ko": "이것은 영원한 진리이다.",
-    "cover": [
-     249,
-     248,
-     244
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 42,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    },
    {
     "rect": [
@@ -585,16 +579,15 @@
      381
     ],
     "ko": "\"증오는 증오로 가라앉지 않는다…\n증오 없음으로만 가라앉는다.\"",
-    "cover": [
-     249,
-     248,
-     244
-    ],
+    "cover": null,
     "align": "center",
     "whole": true,
     "em": 26,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "thr": 60,
+    "grow": 3,
+    "smooth": 25
    }
   ]
  }
