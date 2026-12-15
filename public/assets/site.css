@@ -2036,3 +2036,5 @@ h4.t-hd{font-size:21px}
 #tPg:empty{display:none}
 #tPg span[aria-hidden]{color:var(--ink-soft);padding:0 2px}
 @media (max-width:520px){.t-abc button{min-width:30px;height:32px;padding:0 6px;font-size:14px}}
+.t-aim{border:1px solid var(--line);border-left:4px solid var(--robe);border-radius:10px;background:var(--card);padding:12px 16px;margin:14px 0;font-size:15px;line-height:1.7}
+.t-aim p{margin:0 0 6px}.t-aim p:last-child{margin:0}
