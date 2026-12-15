@@ -4130,6 +4130,7 @@ async function initSimpleRead() {
   const q = new URLSearchParams(location.search), c = +q.get('c') || 0, listen = q.has('listen'), audio = q.has('audio') && root.dataset.audio;
   // 책 폴더의 '듣기' 줄(?listen=1): 이 기기에서 읽던 곳(없으면 첫 장)을 열고 커서를 '▶ 듣기' 단추에 — Enter 한 번이면 읽기 시작 (운영자 요청, 2026-11-18)
   let pp = +q.get('p') || 0, ps = q.has('s') ? +q.get('s') : null;
+  SR.tlWant = c && /^\d+$/.test(q.get('tl') || '') ? +q.get('tl') : null;   // 용어 설명 화면의 '◀ 읽던 장으로 돌아가기'(?c=장&tl=용어 번호) — 용어 목록을 펼치고 그 용어 줄에 커서 (2026-12-15)
   if (listen && !c && !pp) { const tp = store.get('ttspos-' + SR.id, null); if (tp && tp.p) { pp = tp.p; ps = tp.s; } else { const h = store.get('hist', []).find(x => x.id === SR.id); pp = h && h.p || 1; } }  // TTS 로 듣던 곳이 있으면 거기부터 (없으면 읽던 곳)
   // 오디오북(?audio=1): 이어 듣던 장(없으면 첫 장)을 열고 커서를 '🎧 오디오북' 단추에 — Enter 한 번이면 재생 (운영자 요청, 2026-11-18)
   if (audio && !c && !pp) { let ap = store.get('abpos-' + SR.id, null); pp = 1; if (ap) { try { const j = await sAbData(SR.id, root.dataset.audio); ap = abPosGet(SR.id, j.chapters); const ch = j.chapters[ap.ci]; if (ch) pp = ch.page; } catch (e) {} } }
@@ -4163,7 +4164,7 @@ function srChapter(ci, page, push, then) {
   const headFn = (hd.match(/<sup class="fn-ref"[^>]*>[^<]*<\/sup>/g) || []).join('');  // 장 제목에 붙은 각주 번호 — 숨긴 같은 제목 줄에서 옮겨 온 것 (2026-11-18: 단순 화면에서 빠져 그 각주를 열 수 없었음)
   const html = full.replace(/<div class="ch-head">[\s\S]*?<\/div>/, '').replace(/<nav class="ch-nav"[\s\S]*?<\/nav>/, '');
   const nav = where => `<nav class="s-chnav" aria-label="장 이동 (${where})"><a href="./" class="s-btn"><span aria-hidden="true">▤</span> 장 목록</a>${ci > 0 ? `<a class="s-btn" href="?c=${ci}" data-c="${ci - 1}"><span aria-hidden="true">◀</span> 앞 장: ${esc(srName(cs[ci - 1], ci - 1))}</a>` : ''}${ci < cs.length - 1 ? `<a class="s-btn" href="?c=${ci + 2}" data-c="${ci + 1}">다음 장: ${esc(srName(cs[ci + 1], ci + 1))} <span aria-hidden="true">▶</span></a>` : '<span class="s-sub">책의 끝입니다.</span>'}${where === '위' ? `<button type="button" class="s-btn" id="sSpeak" aria-keyshortcuts="Alt+Shift+P">${SR.speaking ? '<span aria-hidden="true">■</span> 듣기 멈춤' : '<span aria-hidden="true">▶</span> TTS 듣기'}</button><button type="button" class="s-btn" id="sTtsBtn" aria-keyshortcuts="Alt+Shift+S" aria-expanded="false" aria-controls="sTts">듣기 설정</button><button type="button" class="s-btn s-sent" id="sPrevS" aria-label="앞 문장 듣기"${SR.speaking ? '' : ' hidden'}>◀ 앞 문장</button><button type="button" class="s-btn s-sent" id="sNextS" aria-label="다음 문장 듣기"${SR.speaking ? '' : ' hidden'}>다음 문장 ▶</button><button type="button" class="s-btn" id="sBmBtn" aria-keyshortcuts="Alt+Shift+B" aria-label="지금 쪽에 책갈피 넣기·빼기">🔖 책갈피</button><button type="button" class="s-btn" id="sWhereBtn" aria-keyshortcuts="Alt+Shift+K" aria-label="지금 위치 알리기">📍 지금 위치</button><button type="button" class="s-btn" id="sGoPg" aria-expanded="false" aria-controls="sPgForm"><span aria-hidden="true">📄</span> 쪽으로 가기</button>` : ''}</nav>`;
-  root.innerHTML = nav('위') + `<form id="sPgForm" class="s-pgform" hidden><label for="sPgIn">몇 쪽으로 갈까요? (책에 인쇄된 쪽 번호)</label> <input id="sPgIn" type="text" inputmode="numeric" autocomplete="off" size="6"> <button type="submit" class="s-btn">가기</button> <button type="button" class="s-btn" id="sPgX">닫기</button></form><section id="sTts" class="s-tts" hidden aria-labelledby="sTtsH"></section><div class="s-text">${html}</div>` + nav('아래');
+  root.innerHTML = nav('위') + `<form id="sPgForm" class="s-pgform" hidden><label for="sPgIn">몇 쪽으로 갈까요? (책에 인쇄된 쪽 번호)</label> <input id="sPgIn" type="text" inputmode="numeric" autocomplete="off" size="6"> <button type="submit" class="s-btn">가기</button> <button type="button" class="s-btn" id="sPgX">닫기</button></form><section id="sTts" class="s-tts" hidden aria-labelledby="sTtsH"></section>${TV ? '<div id="sChTerms" class="s-chterms" hidden></div>' : ''}<div class="s-text">${html}</div>` + nav('아래');
   if (SR.r.qGap) qGap($('.s-text', root) || root, SR.r.qCont);
   if (SR.r.fnGap) fnGap($('.s-text', root) || root, SR.r.fnGap);
   $$('.s-text [aria-level]', root).forEach(h => h.setAttribute('aria-level', Math.max(2, +h.getAttribute('aria-level') - 2)));  // 단순 화면은 장 제목이 h1 이라 소제목 단계를 맞춤
@@ -4185,6 +4186,7 @@ function srChapter(ci, page, push, then) {
   sStat(`${ci + 1} / ${cs.length} 장`);
   if (push) { try { history.pushState({}, '', `?c=${ci + 1}`); } catch (e) {} lastDoc = location.pathname + location.search; }
   srSavePos(R0.i + 1, ch);
+  if (TV) sChTerms(ci);
   if (then) { then(); return; }
   const go = () => { const t = page && $('#pm-' + page); if (t) t.scrollIntoView(); else scrollTo(0, 0); SRP.base = scrollY; h1.focus({ preventScroll: true }); };
   if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
@@ -4534,12 +4536,16 @@ async function initSimpleTerm() {
   await loadLex().catch(() => {});
   if (!document.contains(box) || location.search !== here) return;   // 그사이 다른 화면으로 옮겼으면 그만
   const hd = e.hd || e.ko, P = s => latMark(esc(String(s || ''))), fl = e.fl || {}, num = n => Number(n).toLocaleString('ko-KR');
-  const lk = (id, h) => `<a href="/simple/terms/one/?id=${encodeURIComponent(id)}">${h}</a>`;
+  // 장 글 화면 '이 장에 나오는 용어'에서 왔으면(?back=) 돌아갈 장 — 이 사이트 단순 화면 책 읽기 주소만 받음 (2026-12-15)
+  const bk = (sp.get('back') || '').match(/^\/simple\/book\/[^/?#]+\/read\/\?c=\d+(?:&tl=\d+)?$/) ? sp.get('back') : '';
+  const bq = bk ? '&back=' + encodeURIComponent(bk) : '';
+  const bkLink = bk ? `<p><a class="s-link" id="sTermBack" href="${esc(bk)}">◀ 읽던 장으로 돌아가기</a></p>` : '';
+  const lk = (id, h) => `<a href="/simple/terms/one/?id=${encodeURIComponent(id)}${bq}">${h}</a>`;
   const ids = [...new Set([...(e.see || []).map(s => s.id).filter(Boolean)])], have = new Set((await T.listFor(ids)).map(x => x.id));
   const tb = () => (store.get('tbm', []) || []).some(x => x.id === e.id);
   const tbBtn = on => `<span aria-hidden="true">${on ? '★' : '☆'} </span>용어 책갈피${on ? '<span aria-hidden="true"> (넣음)</span>' : ''}`;
   const L = e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
-  box.innerHTML = `<p class="s-sub">빠알리어 <span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? ` (${esc(e.say)})` : ''}${e.orig ? ` · ${esc(e.kind || '')} <span${L ? ` lang="${L}"` : ''}>${esc(e.orig)}</span>` : ''}</p>
+  box.innerHTML = `${bkLink}<p class="s-sub">빠알리어 <span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? ` (${esc(e.say)})` : ''}${e.orig ? ` · ${esc(e.kind || '')} <span${L ? ` lang="${L}"` : ''}>${esc(e.orig)}</span>` : ''}</p>
 <p><button type="button" class="s-btn" id="sTbmBtn" aria-pressed="${tb()}">${tbBtn(tb())}</button></p>
 <h2>쉬운 설명</h2><p>${P(e.easy)}</p>
 ${e.word ? `<h2>낱말 뜻</h2><p>${P(e.word)}</p>` : ''}
@@ -4550,8 +4556,9 @@ ${e.more && e.more.length ? `<h2>더 자세히 — 뜻이 ${e.more.length}가지
 ${e.ref && e.ref.length ? `<h2>참고 자료</h2><ul>${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul>` : ''}
 ${e.see && e.see.length ? `<h2>함께 보기</h2><ul>${e.see.map(s => `<li>${s.id && have.has(s.id) ? lk(s.id, esc(s.label)) : `${esc(s.label)} <span class="s-sub">(아직 쓰지 않은 말)</span>`}</li>`).join('')}</ul>` : ''}
 <p class="s-sub">설명은 AI가 원전과 사전 자료를 바탕으로 쓰고 사람이 고쳐 가는 중이라 틀린 곳이 있을 수 있습니다.</p>
-<p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로</a> · <a class="s-link" href="/simple/terms/find/">🔍 용어 찾기</a></p>`;
+${bkLink}<p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로</a> · <a class="s-link" href="/simple/terms/find/">🔍 용어 찾기</a></p>`;
   $('.s-h1').textContent = hd;
+  if (bk) { const up = $('#sUp'); if (up) up.setAttribute('href', bk); }   // Backspace·'위로'도 읽던 장으로
   document.title = document.title.replace(/^용어 설명/, hd);
   const cur = $('.s-path [aria-current]'); if (cur) cur.textContent = hd;
   const tog = $('.s-tog a[data-ui]'); if (tog) tog.setAttribute('href', `/terms/?ui=normal#t${i}`);
@@ -4572,6 +4579,59 @@ async function initSimpleTbm() {
   if (!document.contains(box)) return;
   box.innerHTML = sTermTbl(`내 용어 책갈피, 용어 ${L.length}개, 최근에 넣은 차례`, L);
   sStat(`용어 ${L.length}`); sFocusFirst();
+}
+// ── 단순 화면 장 글 화면 '📚 이 장에 나오는 용어 N개' (운영자 요청, 2026-12-15) ──
+//   장 글을 그린 뒤 그 장 글(.s-text)에서 용어 사전 용어를 찾아(읽기 화면 '용어 설명 보기'와 같은 찾기 — 긴 표기 먼저, 낱말 가운데는 빼고)
+//   나오는 차례대로 목록을 만듦. 줄을 펼치면 목록(listbox) → 줄을 고르면 용어 설명 새 화면(/simple/terms/one/?i=&back=)
+//   → 그 화면 '◀ 읽던 장으로 돌아가기'(?c=장&tl=용어 번호)로 오면 이 목록을 펼치고 본 용어 줄에 커서.
+//   목록에서 Esc·Backspace 는 목록을 접고 줄 단추로(장 목록으로 가지 않게). 0개면 줄을 보이지 않음.
+const sTermsBlock = el => el && el.closest('p,li,h1,h2,h3,h4,h5,h6,td,th,blockquote,figcaption,div');
+function sChText(box) {
+  const tw = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement && n.parentElement.closest('.ph-say,.sr,.fn-ref,sup,script,style') ? 3 : 1 });
+  let t = '', last = null, n;
+  while ((n = tw.nextNode())) { const b = sTermsBlock(n.parentElement); if (b !== last) { t += '\n'; last = b; } t += n.nodeValue; }
+  return t;
+}
+let sPliMap = null;
+async function sChTerms(ci) {
+  const wrap = $('#sChTerms'); if (!wrap) return;
+  let T, L; try { T = await termsPre(); L = await T.load(); } catch (e) { return; }
+  const box = $('#sRead .s-text'); if (!box || SR.ci !== ci || !$('#sChTerms')) return;   // 그사이 다른 장으로 옮겼으면 그만
+  // 로마자 빠알리 낱말은 사전 원어로 바로 찾고(발음 기호 무시), 한글 찾기에서는 빼 둠 — terms.js find 의 로마자 찾기는 낱말마다 사전 전체를 훑어 긴 장에서 느림
+  if (!sPliMap) { sPliMap = new Map(); for (const e of L) for (const k of [e.pali, e.id]) { const f = T.fold(k); if (f && !sPliMap.has(f)) sPliMap.set(f, e.i); } }
+  let t = sChText(box); const hits = [];
+  t = t.replace(/[A-Za-zĀĪŪāīūṃṁṅñṭḍṇḷṄÑṬḌṆḶ\-]{2,}/g, (w, k) => { const i = sPliMap.get(T.fold(w)); if (i != null) hits.push([k, i]); return ' '.repeat(w.length); });
+  for (const h of T.find(t)) hits.push([h[0], h[1]]);
+  hits.sort((a, b) => a[0] - b[0]); const seen = new Set(), ids = hits.map(h => h[1]).filter(i => !seen.has(i) && seen.add(i));
+  if (!ids.length) { wrap.hidden = true; return; }
+  const E = ids.map(i => L[i]).filter(Boolean), n = E.length, cs = SR.cs, chn = srName(cs[ci], ci);
+  const back = i => `/simple/book/${encodeURIComponent(SR.id)}/read/?c=${ci + 1}&tl=${i}`;
+  const rows = E.map(e => sTermRow(e).replace(`href="/simple/terms/one/?i=${e.i}"`, `href="/simple/terms/one/?i=${e.i}&amp;back=${encodeURIComponent(back(e.i))}"`).replace('<li class="s-row k-term">', `<li class="s-row k-term" data-ti="${e.i}">`));
+  wrap.innerHTML = `<button type="button" class="s-btn s-chterms-b" id="sChTermsBtn" aria-expanded="false" aria-controls="sChTermsList"><span aria-hidden="true">📚 </span>이 장에 나오는 용어 ${n}개</button>
+<div id="sChTermsList" class="s-chterms-l" hidden><p class="s-sub">‘${esc(chn)}’에 나오는 불교 용어입니다(나오는 차례). 줄을 고르면 쉬운 설명 화면으로 가고, 그 화면의 ‘◀ 읽던 장으로 돌아가기’로 이 자리에 돌아옵니다. Esc 키는 목록 닫기.</p>
+<div class="s-tbl" style="--cols:minmax(0,3fr) 190px minmax(0,2fr)">${sHead(['용어', '빠알리어', '도서관 책에 나온 곳'])}<ul class="s-list" data-label="이 장에 나오는 용어 ${n}개, 나오는 차례. Enter 로 설명 화면, Esc 로 목록 닫기"><li class="s-row k-up k-tclose"><span class="s-a"><span class="s-ic" aria-hidden="true">▲</span><span class="s-c s-c1">용어 목록 닫고 장 글로</span></span></li>${rows.join('')}</ul></div></div>`;
+  wrap.hidden = false;
+  const btn = $('#sChTermsBtn'), lst = $('#sChTermsList'), ul = $('.s-list', lst); let lb = null;
+  const openL = want => {
+    lst.hidden = false; btn.setAttribute('aria-expanded', 'true');
+    if (!lb) lb = sListbox(ul);
+    const k = want != null ? $$(':scope > li', ul).findIndex(li => li.dataset.ti === String(want)) : -1;
+    lb.pick(k > 0 ? k : 1);   // 목록 이름(낭독기가 읽음)에 쓰는 법이 들어 있어 알림 글은 따로 내지 않음 — 같은 말을 두 번 듣지 않게
+  };
+  const closeL = () => { lst.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); };
+  btn.onclick = () => lst.hidden ? openL(null) : closeL();
+  // 목록 안 Esc·Backspace·'닫기' 줄 — 장 목록(#sUp)으로 가지 않고 목록만 접음(sListbox 보다 먼저 받음)
+  lst.addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const li = e.target.closest && e.target.closest('li');
+    if (e.key === 'Escape' || e.key === 'Backspace' || ((e.key === 'Enter' || e.key === ' ') && li && li.classList.contains('k-tclose'))) { e.preventDefault(); e.stopPropagation(); closeL(); }
+  }, true);
+  lst.addEventListener('click', e => { if (e.target.closest('li.k-tclose')) { e.stopPropagation(); closeL(); } }, true);
+  if (SR.tlWant != null) {   // 용어 설명 화면에서 돌아옴 — 목록을 펼치고 본 용어 줄에 커서(장 제목에 커서를 두는 것보다 나중에)
+    const w = SR.tlWant; SR.tlWant = null;
+    const go = () => setTimeout(() => { if ($('#sChTermsList') === lst) { openL(w); toast('읽던 장으로 돌아왔습니다'); } }, 120);
+    if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+  }
 }
 // 단순 화면 단축키 안내 — 묶음으로 나눠 지금 화면에 맞는 묶음을 먼저 펼쳐 보임 (운영자 요청, 2026-11-24 — 이용자 의견):
 // 기본(모든 화면) · 책 읽기 · 법문·오디오북 · 내 서재 여러 개 고르기(내 서재 폴더에서만). 접힌 묶음은 'OO 단축키 보기' 단추로 펼침
