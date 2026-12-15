@@ -2027,3 +2027,12 @@ h4.t-hd{font-size:21px}
 .t-basis q{quotes:"“" "”";font-family:var(--serif);font-size:16px}
 .t-basis q::before{content:open-quote}.t-basis q::after{content:close-quote}
 :root.mode-night .t-basis,:root[data-theme="dark"]:not(.mode-mono):not(.mode-day):not(.mode-contrast) .t-basis,:root.mode-contrast .t-basis{--basis-bg:#33291f}
+/* 용어 사전 첫 글자 줄 (운영자 요청 2026-12-15) */
+.t-abc{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:8px 0 6px}
+.t-abc-h{font-size:13px;color:var(--ink-soft);margin-right:4px}
+.t-abc button{min-width:34px;height:34px;padding:0 8px;border:1px solid var(--line);border-radius:7px;background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer;touch-action:manipulation}
+.t-abc button[lang=pi]{font-family:'Noto Serif',var(--serif)}
+.t-abc button[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
+#tPg:empty{display:none}
+#tPg span[aria-hidden]{color:var(--ink-soft);padding:0 2px}
+@media (max-width:520px){.t-abc button{min-width:30px;height:32px;padding:0 6px;font-size:14px}}

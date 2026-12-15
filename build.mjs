@@ -991,9 +991,12 @@ put('search/index.html', layout({
   <p class="lead">법보시 도서관 책에 실제로 나오는 불교 용어를 쉬운 말로 풀었습니다. 같은 원어를 책마다 다르게 옮긴 말(예: 육입처 · 여섯 감각 장소)은 한 곳에 모았고, 빠알리 원어와 6차 결집본 원전의 근거 문장을 함께 실었습니다.</p>
   <p class="muted small">지금 용어 ${TL.length.toLocaleString('ko-KR')}개 · 책 속 표기 ${nForms.toLocaleString('ko-KR')}개 — 계속 늘어납니다. 책을 읽다가 글을 고르면 ‘📚 용어 설명 보기’로도 볼 수 있습니다. 이 사전은 AI가 원전·사전 자료를 바탕으로 쓰고 사람이 고쳐 가는 중이라, 틀린 곳이 있을 수 있습니다.</p>
   <div class="t-find"><label for="tq">용어 찾기 (한국어·빠알리어 — 발음 기호는 없어도 됨)</label><input id="tq" type="search" autocomplete="off" placeholder="예: 마음챙김, 위빳사나, sati, sikkhapada">
-  <div class="t-modes" role="group" aria-label="목록 보기"><button type="button" id="tbk" aria-pressed="true">번역어로</button><button type="button" id="tbp" aria-pressed="false">빠알리어로</button></div></div>
+  <div class="t-modes" role="group" aria-label="목록 보기"><button type="button" id="tbk" aria-pressed="true">번역어로</button><button type="button" id="tbp" aria-pressed="false">빠알리어로</button></div>
+  <div class="t-modes" role="group" aria-label="늘어놓는 차례"><button type="button" id="tsa" aria-pressed="true">가나다순</button><button type="button" id="tsf" aria-pressed="false">자주 나오는 순</button></div></div>
+  <div class="t-abc" id="tAbc" role="group" aria-label="첫 글자로 찾기"></div>
   <p id="tCnt" class="muted small" role="status" aria-live="polite"></p>
   <ul id="tList" class="t-list">${stat.map(x => `<li><a href="#t${x.i}" data-ti="${x.i}"><b>${esc(x.hd)}</b><span>${esc(x.pali)}</span></a></li>`).join('')}</ul>
+  <nav class="pager" id="tPg" aria-label="목록 쪽 넘기기"></nav>
   <p class="muted small">용어를 누르면 화면 아래에서 설명 창이 올라옵니다.</p>
   <p class="muted small" style="margin-top:28px">기준 문헌은 VRI 6차 결집본 빠알리 원전(경·율·논, 주석서·복주석서)입니다. 참고 자료(사전 등)는 기준 문헌과 따로 적었습니다. 이용 조건 CC BY-NC-SA 4.0.</p></div>`
     }));

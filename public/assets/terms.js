@@ -156,34 +156,66 @@ ${more}${ref}${see}</article>`;
   async function initPage() {
     const list = document.getElementById('tList'), q = document.getElementById('tq'), view = document.getElementById('tView'), cnt = document.getElementById('tCnt');
     if (!list) return;
-    let mode = 'k';
+    let mode = 'k', letter = '', page = 1, freq = false;
+    const PER = 200, abc = document.getElementById('tAbc'), pg = document.getElementById('tPg');
     try { await load(); } catch (e) { list.innerHTML = '<li>용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.</li>'; return; }
-    const draw = () => {
+    // 첫 글자 줄 (운영자 요청 2026-12-15): 번역어는 ㄱ ㄴ ㄷ…(된소리는 예사소리와 함께), 빠알리어는 로마자 a b c…(발음 기호는 빼고)
+    const KO = ['ㄱ', 'ㄴ', 'ㄷ', 'ㄹ', 'ㅁ', 'ㅂ', 'ㅅ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
+    const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', BASE = { 'ㄲ': 'ㄱ', 'ㄸ': 'ㄷ', 'ㅃ': 'ㅂ', 'ㅆ': 'ㅅ', 'ㅉ': 'ㅈ' };
+    const PI = 'a b c d e g h i j k l m n o p r s t u v y'.split(' ');
+    const first = t => { const c = (t || '').trim().charCodeAt(0); if (c >= 0xAC00 && c <= 0xD7A3) { const j = CHO[Math.floor((c - 0xAC00) / 588)]; return BASE[j] || j; } return fold((t || '').trim()).charAt(0); };
+    const drawAbc = () => {
+      const L = mode === 'k' ? KO : PI;
+      abc.innerHTML = `<span class="t-abc-h">${mode === 'k' ? '번역어 첫 글자' : '빠알리어 첫 글자'}</span>` + ['', ...L].map(x => `<button type="button" data-l="${x}" aria-pressed="${x === letter}"${mode === 'p' && x ? ' lang="pi"' : ''}>${x || '전체'}</button>`).join('');
+    };
+    abc.addEventListener('click', ev => { const b = ev.target.closest('button[data-l]'); if (!b) return; letter = b.dataset.l; if (letter) q.value = ''; page = 1; drawAbc(); draw(true); });
+    const draw = (jump) => {
       const f = fold(q.value), rows = [];
+      if (f && letter) { letter = ''; drawAbc(); }
       for (const e of IDX) {
         const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...Object.values(e.fl || {}), ...(e.pub || [])];
         if (f && !keys.some(k => fold(k).includes(f))) continue;
+        // 자주 나오는 순(운영자 요청 2026-12-15): 용어 하나에 한 줄 — 도서관 책에 나온 횟수·책 수
+        if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; rows.push(mode === 'k' ? [e.hd, e.pali + c, e.i, '', e.n || 0] : [e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
         if (mode === 'k') { for (const k of e.forms || []) rows.push([(e.fl || {})[k] || k, (k === (e.forms || [])[0] ? '' : '→ ' + e.hd + ' · ') + e.pali + (e.orig ? ' · ' + e.orig : ''), e.i, '']); }
         else rows.push([e.pali, (e.forms || []).join(' · '), e.i, 'pi']);
       }
+      const all = letter ? rows.filter(r => first(r[0]) === letter) : rows;
       const main = r => /^→ /.test(r[1]) ? 1 : 0;   // 대표 표기 줄 먼저
-      if (f) rows.sort((a, b) => (fold(a[0]).startsWith(f) ? 0 : 1) - (fold(b[0]).startsWith(f) ? 0 : 1) || main(a) - main(b) || a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
-      else rows.sort((a, b) => a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
-      const shown = rows.slice(0, 400);
+      if (freq) all.sort((a, b) => b[4] - a[4] || a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
+      else if (f) all.sort((a, b) => (fold(a[0]).startsWith(f) ? 0 : 1) - (fold(b[0]).startsWith(f) ? 0 : 1) || main(a) - main(b) || a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
+      else all.sort((a, b) => a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
+      const np = Math.max(1, Math.ceil(all.length / PER)); if (page > np) page = np;
+      const shown = all.slice((page - 1) * PER, page * PER);
       list.innerHTML = shown.map(r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ' lang="pi"' : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`).join('') || '<li class="muted">찾은 용어가 없습니다.</li>';
-      cnt.textContent = f ? `찾은 표기 ${num(rows.length)}개${rows.length > shown.length ? ` (처음 ${shown.length}개만 보임)` : ''}` : `용어 ${num(IDX.length)}개 · 표기 ${num(rows.length)}개${rows.length > shown.length ? ` (처음 ${shown.length}개 — 찾기 칸에 넣으면 모두 찾음)` : ''}`;
+      const where = np > 1 ? ` · ${num((page - 1) * PER + 1)}~${num((page - 1) * PER + shown.length)}번째 (${page} / ${np}쪽)` : '';
+      cnt.textContent = (freq ? `${f ? '찾은 용어' : letter ? `첫 글자 ‘${letter}’ 용어` : '용어'} ${num(all.length)}개 · 책에 자주 나오는 순` : f ? `찾은 표기 ${num(all.length)}개` : letter ? `첫 글자 ‘${letter}’ 표기 ${num(all.length)}개` : `용어 ${num(IDX.length)}개 · 표기 ${num(all.length)}개`) + where;
+      // 쪽 넘기기: 이전 · 쪽 번호(지금 쪽 둘레, 처음·끝) · 다음
+      if (np < 2) { pg.innerHTML = ''; }
+      else {
+        const nums = new Set([1, np]); for (let k = page - 2; k <= page + 2; k++) if (k >= 1 && k <= np) nums.add(k);
+        const arr = [...nums].sort((a, b) => a - b); let h = `<button type="button" data-p="${page - 1}"${page === 1 ? ' disabled' : ''}>‹ 이전</button>`, prev = 0;
+        for (const k of arr) { if (k - prev > 1) h += '<span aria-hidden="true">…</span>'; h += k === page ? `<span class="pg-now" aria-current="page">${k}</span>` : `<button type="button" data-p="${k}" aria-label="${k}쪽">${k}</button>`; prev = k; }
+        h += `<button type="button" data-p="${page + 1}"${page === np ? ' disabled' : ''}>다음 ›</button>`;
+        pg.innerHTML = h;
+      }
+      if (jump) { list.scrollTop = 0; }
     };
+    pg.addEventListener('click', ev => { const b = ev.target.closest('button[data-p]'); if (!b || b.disabled) return; page = +b.dataset.p; draw(true); const top = list.getBoundingClientRect().top; if (top < 0 || top > innerHeight * .5) abc.scrollIntoView({ block: 'start' }); });
     // 용어를 고르면 화면 아래에서 설명 창이 올라옴 (검토용 미리보기와 같은 방식 — 운영자 요청 2026-12-15)
     const showOne = async (i, from) => { const x = IDX[i]; if (!x) return; await openId(i, from || list, x.hd, 0); document.title = `${x.hd} — 불교 용어 사전 · 법보시 도서관`; };
     const bk = document.getElementById('tbk'), bp = document.getElementById('tbp');
-    const setMode = m => { mode = m; bk.setAttribute('aria-pressed', m === 'k'); bp.setAttribute('aria-pressed', m === 'p'); draw(); };
+    const setMode = m => { mode = m; letter = ''; page = 1; bk.setAttribute('aria-pressed', m === 'k'); bp.setAttribute('aria-pressed', m === 'p'); drawAbc(); draw(true); };
     bk.onclick = () => setMode('k'); bp.onclick = () => setMode('p');
+    const sa = document.getElementById('tsa'), sf = document.getElementById('tsf');
+    const setSort = v => { freq = v; page = 1; sa.setAttribute('aria-pressed', !v); sf.setAttribute('aria-pressed', v); draw(true); };
+    if (sa && sf) { sa.onclick = () => setSort(false); sf.onclick = () => setSort(true); }
     const qs = new URLSearchParams(location.search).get('q'); if (qs) q.value = qs;
-    q.addEventListener('input', draw);
+    q.addEventListener('input', () => { page = 1; draw(true); });
     list.addEventListener('click', ev => { const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, a); });
     const fromHash = () => { const m = location.hash.match(/^#t(\d+)$/) || location.hash.match(/^#id=(.+)$/); if (!m) return; const i = /^\d+$/.test(m[1]) ? +m[1] : (BYID.get(decodeURIComponent(m[1])) || {}).i; if (i != null) showOne(i); };
     window.addEventListener('hashchange', fromHash);
-    draw(); fromHash();
+    drawAbc(); draw(); fromHash();
   }
 
   /* ── 사이트 검색(/search/) 칸: 용어 사전에서 찾은 것 ── */
