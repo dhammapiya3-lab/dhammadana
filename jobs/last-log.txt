@@ -1,14 +1,29 @@
+Jataka 011-The-Wisdom-of-Lakkhana 10 장
+Jataka 029-Grannys-Blackie 12 장
+Jataka 034-The-Amorous-Fish 13 장
+Jataka 037-The-Senior-Partridge 12 장
+Jataka 041-The-Unfortunate-Monk 15 장
+Jataka 043-The-Monk-and-the-Viper 10 장
+Jataka 048-The-Rain-of-Ruin 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 47 개 / 한글판 이야기 413 편
+R2 에 올림: 221 개 / 한글판 이야기 413 편
 새 그림책 올림: New-Jataka/022-Kukkura-en 39 장
 새 그림책 올림: New-Jataka/022-Kukkura 39 장
 새 그림책: 올린 그림 78 장
-공개 주소 확인: 404 27150바이트
+공개 주소 확인: 200 1390366바이트
+이야기 Jataka/011-The-Wisdom-of-Lakkhana {'pdf': 12192527, 'zip': 11928559, 'n': 10}
+이야기 Jataka/029-Grannys-Blackie {'pdf': 13769171, 'zip': 13501406, 'n': 12}
+이야기 Jataka/034-The-Amorous-Fish {'pdf': 15150794, 'zip': 14881732, 'n': 13}
+이야기 Jataka/037-The-Senior-Partridge {'pdf': 15671899, 'zip': 15408055, 'n': 12}
+이야기 Jataka/041-The-Unfortunate-Monk {'pdf': 17851650, 'zip': 17585759, 'n': 15}
+이야기 Jataka/043-The-Monk-and-the-Viper {'pdf': 11070847, 'zip': 10807556, 'n': 10}
+이야기 Jataka/048-The-Rain-of-Ruin {'pdf': 16681775, 'zip': 16417296, 'n': 15}
+책 Jataka {'pdf': 494241854, 'pdfs': 50583033, 'zip': 493832097, 'stories': 32, 'n': 422}
 이야기 New-Jataka/022-Kukkura {'pdf': 30918066, 'zip': 30732482, 'n': 39}
 책 New-Jataka {'pdf': 489725473, 'pdfs': 86271575, 'zip': 489403786, 'stories': 22, 'n': 595}
 이야기 New-Jataka/022-Kukkura-en {'pdf': 30891348, 'zip': 30687232, 'n': 39}
 책 New-Jataka-en {'pdf': 489852957, 'pdfs': 86955879, 'zip': 489494860, 'stories': 22, 'n': 595}
-내려받기 파일: 4 묶음 새로 만듦
+내려받기 파일: 12 묶음 새로 만듦
 글로 보기: 415 이야기
 18-Verses-2
 08-Light-of-Asia
