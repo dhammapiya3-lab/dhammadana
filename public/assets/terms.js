@@ -19,10 +19,11 @@
     .replace(/([MV])(\d+)\.(\d{3,4})(?:~(\d{3,4}))?/g, (m, ed, v, a, b) => `${ed === 'M' ? '미얀마 판' : 'VRI 판'} ${+v ? +v + '권 ' : ''}${+a}쪽${b ? `부터 ${+b}쪽` : ''}`)
     .replace(/§\s?(\d+)(?:[-–](\d+))?/g, (m, a, b) => { if (!b) return `${a}번 문단`; if (b.length < a.length) b = a.slice(0, a.length - b.length) + b; return `${a}번부터 ${b}번 문단`; })
     .replace(/\s+·\s+/g, ', ').replace(/(쪽|문단) (?=(?:미얀마|VRI) 판|\d+번)/g, '$1, ');
-  const srcHtml = t => `<span aria-hidden="true">${esc(t)}</span><span class="sr">${esc(srcSay(t))}</span>`;
+  const srcHtml = t => `<span aria-hidden="true">${esc(t)}</span><span class="sr">${H.lat(esc(srcSay(t)))}</span>`;
+  const P = t => H.lat(esc(t));   // 화면은 그대로, 로마자 빠알리어는 낭독기에 한글 소리(단순 화면 용어 설명과 같게)
   let IDX = null, BYID = null, FORMS = null, idxP = null;
   const full = new Map();
-  let H = { store: null, toast: m => {}, sync: () => {} };
+  let H = { store: null, toast: m => {}, sync: () => {}, lat: h => h, lex: () => Promise.resolve() };   // lat·lex: app.js 의 latMark·loadLex — 글 속 로마자 빠알리어를 낭독기에 한글 소리로 (2026-12-15)
 
   function load() {
     return idxP || (idxP = fetch('/terms/idx.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => {
@@ -68,22 +69,23 @@
   function card(e, lv = 0) {
     const L = lang(e), fl = e.fl || {};
     const hom = (e.homl || []).map(h => `<div class="t-hom"><b>같은 표기, 다른 원어 — ‘${esc(h.w)}’</b>${h.all.map(x => x.id === e.id
-      ? `<span class="cur">${esc(h.w)}${x.no} <span class="pi" lang="pi">${esc(x.pali)}</span> (이 용어)${x.n != null ? ` · ${num(x.n)}회` : ''}</span>`
-      : `<button type="button" data-tgo="${esc(x.id)}">${esc(h.w)}${x.no} <span class="pi" lang="pi">${esc(x.pali)}</span>${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''}${x.n != null ? ` · ${num(x.n)}회` : ''}</button>`).join('')}<span class="muted small">${h.unk == null ? '한 글자 표기라 뜻별로 세지 않았습니다.' : `책 문맥으로 뜻을 가리지 못한 곳 ${num(h.unk)}회`}</span></div>`).join('');
-    const basis = (e.basis || []).map(b => `<q>${esc(String(b.t).replace(/^"|"$/g, ''))}</q>${b.pi ? `<p class="pi" lang="pi">${esc(b.pi)}</p>` : ''}<cite>${srcHtml(b.src)}</cite>`).join('');
-    const more = e.more && e.more.length ? `<details class="t-more"><summary>더 자세히 알아보기 — 뜻이 ${e.more.length}가지</summary><ul>${e.more.map((m, i) => `<li>${esc(m)}${e.more_src && e.more_src[i] && e.more_src[i].length ? `<span class="t-msrc">근거: ${e.more_src[i].map(srcHtml).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[i] ? `<span class="t-msrc">참고: ${esc(e.more_ref[i])}</span>` : ''}</li>`).join('')}</ul></details>` : '';
-    const ref = e.ref && e.ref.length ? `<div class="t-sec"><h4>참고 자료</h4><ul class="t-ref">${e.ref.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : '';
+      ? `<span class="cur">${esc(h.w)}${x.no} <span class="pi">${P(x.pali)}</span> (이 용어)${x.n != null ? ` · ${num(x.n)}회` : ''}</span>`
+      : `<button type="button" data-tgo="${esc(x.id)}">${esc(h.w)}${x.no} <span class="pi">${P(x.pali)}</span>${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''}${x.n != null ? ` · ${num(x.n)}회` : ''}</button>`).join('')}<span class="muted small">${h.unk == null ? '한 글자 표기라 뜻별로 세지 않았습니다.' : `책 문맥으로 뜻을 가리지 못한 곳 ${num(h.unk)}회`}</span></div>`).join('');
+    // 근거마다 한 묶음(우리말 · 빠알리어 · 출처) — 출처 끝과 다음 근거 문장이 낭독기에서 이어 읽히지 않게 (2026-12-15)
+    const basis = (e.basis || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(String(b.t).replace(/^"|"$/g, ''))}</q></p>${b.pi ? `<p class="pi">${P(b.pi)}</p>` : ''}<p class="t-src"><cite>${srcHtml(b.src)}</cite></p></div>`).join('');
+    const more = e.more && e.more.length ? `<details class="t-more"><summary>더 자세히 알아보기 — 뜻이 ${e.more.length}가지</summary><ul>${e.more.map((m, i) => `<li>${P(m)}${e.more_src && e.more_src[i] && e.more_src[i].length ? `<span class="t-msrc">근거: ${e.more_src[i].map(srcHtml).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[i] ? `<span class="t-msrc">참고: ${P(e.more_ref[i])}</span>` : ''}</li>`).join('')}</ul></details>` : '';
+    const ref = e.ref && e.ref.length ? `<div class="t-sec"><h4>참고 자료</h4><ul class="t-ref">${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul></div>` : '';
     const see = e.see && e.see.length && lv < 3 ? `<div class="t-sec"><h4>함께 보기 <span class="muted small">— 누르면 바로 아래에 펼쳐집니다</span></h4><div class="t-see">${e.see.map(s => `<button type="button" aria-expanded="false" data-tsee="${esc(s.id || '')}">${esc(s.label)}</button>`).join('')}</div><div class="t-subs"></div></div>` : '';
     const H4 = lv ? 'h4' : 'h3';
     return `<article class="t-card" data-tid="${esc(e.id)}"><div class="t-head"><${H4} class="t-hd" tabindex="-1">${esc(e.hd || e.ko)}${e.kind ? `<span class="t-kind">${esc(e.kind)}</span>` : ''}</${H4}><button type="button" class="t-tbm" data-tbm="${esc(e.id)}" aria-pressed="${tbHas(e.id)}" aria-label="${esc(e.hd || e.ko)} 용어 책갈피">${tbHas(e.id) ? '★ 책갈피됨' : '☆ 책갈피'}</button></div>
-<div class="t-pl">${e.orig ? `<span lang="${L}">${esc(e.orig)}</span> · 빠알리 어원 ` : ''}<span class="pi" lang="pi">${esc(e.pali)}</span> <span class="muted">(${esc(e.say)})</span></div>
+<div class="t-pl">${e.orig ? `<span lang="${L}">${esc(e.orig)}</span> · 빠알리 어원 ` : ''}<span class="pi" lang="pi" aria-hidden="true">${esc(e.pali)}</span> <span class="sr">빠알리어 </span><span class="muted">(${esc(e.say)})</span></div>
 <div class="t-forms muted">책 속 표기: ${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ')}${e.n ? ` — 도서관 책 ${num(e.n)}회${e.nb ? ` · ${e.nb}권` : ''}` : ''}</div>${hom}
-<p class="t-easy">${esc(e.easy)}</p>
-${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${esc(e.word)}</div></div>` : ''}
+<p class="t-easy">${P(e.easy)}</p>
+${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${P(e.word)}</div></div>` : ''}
 <div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>
 ${more}${ref}${see}</article>`;
   }
-  const cardFor = (i, lv) => getE(i).then(e => card(e, lv));
+  const cardFor = (i, lv) => Promise.all([getE(i), H.lex().catch(() => {})]).then(([e]) => card(e, lv));
 
   /* ── 설명 창(아래에서 올라오는 창) ── */
   let pop, popB, back = null;

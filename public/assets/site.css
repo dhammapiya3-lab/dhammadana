@@ -2055,3 +2055,7 @@ h4.t-hd{font-size:21px}
 /* 단순 화면 밤·고대비: 작은 설명 글(.s-sub)·글 속 링크(.s-link)가 검은 바탕에 어두운 글씨로 거의 안 보이던 것 (2026-12-15 용어 사전 검사에서 찾음 — 책 찾기·도서관 소개 화면도) */
 :root.mode-night .simple-ui .s-sub,:root.mode-contrast .simple-ui .s-sub{color:#d6d6d6}
 :root.mode-night .simple-ui .s-link,:root.mode-contrast .simple-ui .s-link{color:#ffe36b}
+/* 용어 사전 기준 문헌 — 근거마다 한 묶음(우리말·빠알리어·출처) (2026-12-15) */
+.t-basis .t-b1{margin-top:8px}
+.t-basis .t-b1 p{margin:0}
+.t-basis .t-b1 p.pi{margin:2px 0}
