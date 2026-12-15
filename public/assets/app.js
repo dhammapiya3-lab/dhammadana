@@ -10,6 +10,8 @@ const store = {
   set(k, v) { try { localStorage.setItem('dd-' + k, JSON.stringify(v)); } catch (e) {} try { syncMark(k); } catch (e) {} }
 };
 const SITE = 'dhammadana.kr';
+const TV = document.body.dataset.tv || '';   // 불교 용어 사전 판 표시(빌드가 <body data-tv>에 넣음) — 없으면 용어 사전 기능을 보이지 않음
+let termsLoad = null;
 // 카카오톡·네이버·인스타그램 등 앱 안 브라우저는 음성 읽기(speechSynthesis)를 막아 둠 → 크롬·삼성 인터넷·사파리로 열도록 안내
 const inApp = () => /KAKAOTALK|NAVER\(inapp|Instagram|FBAN|FBAV|Line\/|everytimeApp|BAND\//i.test(navigator.userAgent);
 function openOutside() {
@@ -113,6 +115,7 @@ function initPage() {
   if (p === 'talks') initTalks();
   if (p === 'mynotes') { renderNotes(); courseProg(); }
   if (p === 'courses') initCourses();
+  if (p === 'terms') termsPre().then(T => T.initPage()).catch(() => { const l = $('#tList'); if (l) l.insertAdjacentHTML('beforebegin', '<p>용어 사전을 불러오지 못했습니다.</p>'); });
   if (p === 'reader') initReaderPage();
   if (p === 'book') initBook();
   if (p === 'members') initMembers();
@@ -713,6 +716,9 @@ async function searchPass(tok, quick) {
       : NONE);
   const moreBind = root => $$('.sr-more', root).forEach(btn => { if (btn._b) return; btn._b = 1; btn.onclick = () => { const ol = btn.previousElementSibling; ol.insertAdjacentHTML('beforeend', MORE[+btn.dataset.m]()); const li = ol.children[4]; btn.remove(); if (li) { const a = li.querySelector('a'); if (a) a.focus(); } }; });
   moreBind(box);
+  // 불교 용어 사전에서 찾은 것 — 맨 위에 따로 (운영자 요청, 2026-12-07 '검색 결과에 용어집 칸')
+  if (TV && scope === 'all') termsPre().then(T => T.search(q, 8)).then(L => { if (tok !== runSearch.tok || !L.length) return; const o = $('#srTerms', box); if (o) o.remove();
+    box.insertAdjacentHTML('afterbegin', `<section id="srTerms" class="sr-terms"><h2>📚 불교 용어 사전 <span class="muted small">${L.length}개</span></h2><ul>${L.map(e => `<li><a href="/terms/#t${e.i}"><b>${esc(e.hd)}</b> <span lang="pi">${esc(e.pali)}</span>${(e.forms || []).length > 1 ? ` <span class="muted small">· ${esc(e.forms.slice(0, 4).join(' · '))}</span>` : ''}</a></li>`).join('')}</ul></section>`); }).catch(() => {});
   if (orWait) oP.then(J => { if (tok !== runSearch.tok) return;   // 그사이 다른 말을 찾았으면 그만
     const R = orFind(J), w = $('#srOrig', box);
     if (!res.length && !R.length) { box.querySelector('.sr-sum')?.remove(); if (w) w.outerHTML = NONE; return; }
@@ -1367,6 +1373,7 @@ function renderReader() {
       <p class="note">여러 원서를 함께 고르면 넓은 화면의 '문단 나란히'는 원서마다 한 칸씩, 휴대폰·'문장마다'는 원서 줄이 차례로 나옵니다. 고른 원서는 이 기기에 기억됩니다.</p>` : ''}
       <p class="note">문단 나란히: 한국어 문단 옆(휴대폰은 아래)에 원서 문단. 문장마다: 한국어 문장과 원서 문장을 번갈아. 짝은 자동으로 맞춘 것이라 조금 어긋난 곳이 있을 수 있습니다.</p></div>` : ''}
     <div class="panel" id="p-mode"><h5>화면 모드</h5><div class="seg seg-modes">${MODES.map(([k, v]) => `<button data-rmode="${k}" class="${store.get('mode', 'auto') === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">고른 모드는 사이트 전체에 적용되고 다음에 와도 유지됩니다. 큰글씨 낮·밤은 노안·저시력 분을 위한 모드로, 읽기 화면에서는 글자를 크고 넓게 보여 줍니다.</p>${R.view === 'page' && hasImg ? '' : `<div class="row mw-row">글 너비 <span class="seg">${[[28, '좁게'], [36, '보통'], [46, '넓게'], [70, '화면 가득']].map(([v, l]) => `<button data-mw="${v}" class="${R.mw === v ? 'on' : ''}">${l}</button>`).join('')}</span></div>
+       ${TV ? `<div class="row">불교 용어집 <span class="seg" role="group" aria-label="불교 용어집 표시"><button data-tgl="0" class="${store.get('tgl', 0) ? '' : 'on'}">끄기</button><button data-tgl="1" class="${store.get('tgl', 0) ? 'on' : ''}">켜기</button></span></div>` : ''}
        <div class="row">문단 정렬 <span class="seg" role="group" aria-label="문단 정렬"><button data-ral="left" class="${alignNow() === 'left' ? 'on' : ''}">왼쪽 정렬</button><button data-ral="just" class="${alignNow() === 'just' ? 'on' : ''}">양쪽 정렬</button></span></div>
        <div class="row">문단 사이 <span class="seg" role="group" aria-label="문단 사이 간격">${PGAPS.map(([v, l]) => `<button data-pgap="${v}" class="${pgapNow() === v ? 'on' : ''}" aria-label="문단 사이 ${l}">${l}</button>`).join('')}</span></div>${R.spreadOk && spreadWide() ? `
        <div class="row">쪽 보기 <span class="seg"><button data-spread="0" class="${R.spread ? '' : 'on'}">한쪽씩</button><button data-spread="1" class="${R.spread ? 'on' : ''}">양쪽으로</button></span></div>` : ''}`}${R.view === 'text' ? `<h5 class="rstep-h">‹ › 넘기는 단위</h5><div class="seg" role="group" aria-label="‹ › 넘기는 단위">${STEP_UNITS.map(([k, v]) => `<button data-rstep="${k}" class="${stepUnit() === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">아래 바의 ‹ › 단추를 누르면 이 단위로 넘어갑니다.</p>` : ''}</div>
@@ -1378,7 +1385,7 @@ function renderReader() {
     <div class="panel" id="p-uledit"><h5>밑줄</h5><div class="quote" id="ulText" style="font-size:13.5px"></div>
       <div class="row"><input id="ulNote" placeholder="메모 한 줄" aria-label="밑줄 메모" style="flex:1;height:34px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:var(--paper)"></div>
       <div class="row"><button class="tbtn" id="ulSave">메모 저장</button>${R.noCopy ? '' : '<button class="tbtn" id="ulCopy">출처와 함께 복사</button>'}<button class="tbtn" id="ulDel">밑줄 지우기</button></div></div>
-    <div class="sel-pop" id="selPop" role="toolbar" aria-label="고른 글"><button id="selUl">밑줄 긋기</button><button id="selNote">밑줄+메모</button>${R.noCopy ? '' : '<button id="selCopy">복사</button>'}<button id="selShare">공유</button>${R.pages.some(x => x.text) ? '<button id="selPlay">▶ 여기부터 TTS 듣기</button>' : ''}${R.ab ? '<button id="selAb">🎧 여기부터 오디오북</button>' : ''}<button id="selAi" class="sel-ai">🌐 AI 번역</button><button id="selAiG" class="sel-ai">📖 문법 분석과 함께 번역</button></div>
+    <div class="sel-pop" id="selPop" role="toolbar" aria-label="고른 글"><button id="selUl">밑줄 긋기</button><button id="selNote">밑줄+메모</button>${R.noCopy ? '' : '<button id="selCopy">복사</button>'}<button id="selShare">공유</button>${R.pages.some(x => x.text) ? '<button id="selPlay">▶ 여기부터 TTS 듣기</button>' : ''}${R.ab ? '<button id="selAb">🎧 여기부터 오디오북</button>' : ''}${TV ? '<button id="selTerm">📚 용어 설명 보기</button>' : ''}<button id="selAi" class="sel-ai">🌐 AI 번역</button><button id="selAiG" class="sel-ai">📖 문법 분석과 함께 번역</button></div>
     <div class="panel" id="p-bm"><h5>내 책갈피</h5><ul>${bms().map((m, k) => `<li><span><a class="link" href="/read/${m.id}/${m.p}">『${esc(m.t)}』 ${esc(m.pl || m.p)}쪽</a>${m.note ? `<br><span class="muted small">${esc(m.note)}</span>` : ''}</span><button class="link" data-bmdel="${k}" aria-label="책갈피 지우기">지우기</button></li>`).join('') || '<li class="muted">아직 책갈피가 없습니다.</li>'}</ul>
       <div class="row" style="margin-top:12px"><input id="bmNote" placeholder="이 쪽에 한 줄 메모" aria-label="책갈피 메모" style="flex:1;height:34px;border:1px solid var(--line);border-radius:8px;padding:0 8px;background:var(--paper)"><button class="tbtn" id="bmSave">저장</button></div>
       <p class="note">회원가입 없이 이 기기의 브라우저에만 저장됩니다. 다른 기기로 옮길 때는 내 서재의 ‘옮기기’를 쓰세요.</p></div>
@@ -1391,6 +1398,7 @@ function renderReader() {
   if (R.fnGap && R.view === 'text') fnGap($('#rBody .reflow'), R.fnGap);
   parApply();
   if (R.hl.length && R.view === 'text') hlDom($('#rBody .reflow'), R.hl);   // 차례·표·제목 등 본문 문단 밖에서도 찾은 말 표시 (2026-12-05)
+  if (TV && R.view === 'text' && store.get('tgl', 0)) termsPre().then(T => { const rf = $('#rBody .reflow'); if (rf) T.mark(rf); }).catch(() => {});   // 불교 용어집 켜기 — 용어를 span.tg 로 (2026-12-14)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
   if (R.view === 'text') { const c = chapters()[Math.max(0, chapterOf(n))]; const pm = $('#pm-' + n); if (pm && n !== c.from) pm.scrollIntoView({ block: 'start' }); else $('#rBody').scrollTop = 0; }
   // 다음 쪽 그림 미리 받기
@@ -1702,7 +1710,7 @@ function bindReader() {
   // 휴대폰: 전자책 앱처럼 글을 읽거나 손가락으로 밀어 올리면 위 메뉴·아래 바를 숨기고, 화면을 한 번 누르면 다시 보임 (운영자 요청, 2026-11-09)
   if (!el._tapBound) {
     el._tapBound = true;
-    const tapOk = t => t.closest('#rBody') && !t.closest('a,button,input,select,textarea,label,sup,u,img,summary,[role=button],[data-go],[data-find],[data-zoom-img],[data-zoom-tbl],.ix-bar');
+    const tapOk = t => t.closest('#rBody') && !t.closest('a,button,input,select,textarea,label,sup,u,img,summary,[role=button],[data-go],[data-find],[data-zoom-img],[data-zoom-tbl],.ix-bar,.tg');
     // 손가락으로 누른 직후(0.8초)는 휴대폰 방식으로 — 화면이 넓거나 기기가 마우스가 있다고 알려도 (운영자 요청, 2026-11-14: 가로 양쪽 보기에서 눌러도 메뉴가 안 뜨던 것)
     let lastTouch = 0; const touchNow = () => Date.now() - lastTouch < 800;
     el.addEventListener('touchstart', () => { lastTouch = Date.now(); }, { passive: true, capture: true });
@@ -1767,6 +1775,7 @@ function bindReader() {
   $$('[data-lh]', el).forEach(b => b.onclick = () => { R.lh = +b.dataset.lh; store.set('rlh', R.lh); renderReader(); reopen('p-font'); });
   $$('[data-font]', el).forEach(b => b.onclick = () => { if (bigMode()) { store.set('rfont-big', b.dataset.font); loadReadFont(b.dataset.font); } else { R.font = b.dataset.font; loadReadFont(R.font); store.set('rfont', R.font); } renderReader(); reopen('p-font'); });
   $$('[data-mw]', el).forEach(b => b.onclick = () => { R.mw = +b.dataset.mw; store.set('rmw', R.mw); renderReader(); reopen('p-mode'); });
+  $$('[data-tgl]', el).forEach(b => b.onclick = () => { store.set('tgl', +b.dataset.tgl); renderReader(); reopen('p-mode'); toast(+b.dataset.tgl ? '불교 용어집을 켰습니다. 용어에 마우스·손가락을 대면 표시되고, 누르면 설명이 나옵니다' : '불교 용어집을 껐습니다'); });
   $$('[data-ral]', el).forEach(b => b.onclick = () => { store.set('ralign', b.dataset.ral); renderReader(); reopen('p-mode'); toast(b.dataset.ral === 'just' ? '양쪽 정렬' : '왼쪽 정렬'); });
   $$('[data-pgap]', el).forEach(b => b.onclick = () => { store.set('rpgap', +b.dataset.pgap); renderReader(); reopen('p-mode'); toast('문단 사이 ' + b.textContent); });
   $$('[data-parm]', el).forEach(b => b.onclick = async () => {
@@ -1842,7 +1851,7 @@ function bindReader() {
     if (!(para && body.contains(para)) && !(head && body.contains(head)) && !(orig && body.contains(orig))) { pop.classList.remove('show'); return; }
     pop.classList.toggle('on-head', !!head); pop.classList.toggle('on-orig', !!orig);
     pop.classList.toggle('ai-on', aiTextOk(s.toString()));
-    if (pop.classList.contains('ai-on')) aiPre();   // 단추가 보이면 도우미·용어집을 미리 받아 둠(누를 때 빨리)
+    if (pop.classList.contains('ai-on')) aiPre(); if (TV) termsPre().catch(() => {});   // 단추가 보이면 도우미·용어집을 미리 받아 둠(누를 때 빨리)
     pop._ai = aiCtx(s.toString(), node, orig);
     const z = bodyZoom(), r = s.getRangeAt(0).getBoundingClientRect(), pw = (pop.offsetWidth || 240) * z, ph = 46 * z;
     pop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) / z + 'px';
@@ -1895,6 +1904,7 @@ function bindReader() {
   };
   if ($('#selCopy')) $('#selCopy').onclick = () => { const d = $('#selPop')._sel; if (d) copy(`“${d.text}” — ${R.by}, 『${R.title}』 ${ulPl(d, plabel(d.p) || d.p)} (${SITE})`, '고른 글을 출처와 함께 복사했습니다'); $('#selPop').classList.remove('show'); };
   $('#selShare').onclick = () => { const d = $('#selPop')._sel; $('#selPop').classList.remove('show'); if (d) openShare(d, d.o ? ulPl(d, plabel(d.p) || d.p).replace(/쪽$/, '') : plabel(d.p)); };
+  if ($('#selTerm')) $('#selTerm').onclick = () => { const d = $('#selPop')._sel; $('#selPop').classList.remove('show'); if (d) termsPre().then(T => T.openText(d.text, $('#rBody'))).catch(() => toast('용어 사전을 불러오지 못했습니다')); };   // 불교 용어 사전 (2026-12-14)
   $('#selAi').onclick = () => aiOpen('tr'); $('#selAiG').onclick = () => aiOpen('gr');
   $$('u.ul', el).forEach(u => u.onclick = e => { e.stopPropagation(); openUl(+u.dataset.hid); });
 }
@@ -2795,12 +2805,20 @@ function renderNotes() {
       <div class="acts"><a class="btn sm" href="${esc(sbAbs(r.url))}">그림책에서 이어 읽기 ↗</a></div></div></div>`).join('')}</div>`
     : `<p class="muted">${store.get('acct-x', null) === null && (() => { try { return localStorage.getItem('dd-acct'); } catch (e) { return ''; } })() ? '아직 그림책 사이트에서 읽은 기록이 없습니다.' : '그림책 사이트에서 읽은 기록은 같은 아이디로 로그인하면 여기에도 보입니다.'}</p>`)
     + `<p class="small muted" style="margin-top:14px">그림책 사이트(<a href="${SBU}/">storybooks.dhammadana.kr ↗</a>)에서 같은 아이디로 로그인하고 읽은 책이 보입니다. 기록 지우기는 그림책 사이트의 내 서재에서 해 주세요.</p>`;
-  root.innerHTML = `<div class="tabs" role="tablist"><button role="tab" data-ntb="read" class="${notesTab === 'read' ? 'on' : ''}">읽은 책 ${H.length}</button><button role="tab" data-ntb="listen" class="${notesTab === 'listen' ? 'on' : ''}">이어 듣기 ${LS.length}</button><button role="tab" data-ntb="ul" class="${notesTab === 'ul' ? 'on' : ''}">밑줄 ${U.length}</button><button role="tab" data-ntb="bm" class="${notesTab === 'bm' ? 'on' : ''}">책갈피 ${B.length}</button><button role="tab" data-ntb="sb" class="${notesTab === 'sb' ? 'on' : ''}">그림책 ${SBL.length}</button></div>
-   <div style="max-width:760px">${notesTab === 'read' ? pkBar(H.length) + histHtml : notesTab === 'listen' ? pkBar(LS.length) + lsHtml : notesTab === 'ul' ? (U.some(h => !h.nc) ? `<div style="margin:12px 0"><button class="btn sm ghost" id="copyAll">밑줄 모두 복사 (출처 포함)</button></div>` : '') + ulHtml : notesTab === 'bm' ? bmHtml : notesTab === 'sb' ? sbHtml :
+  // 불교 용어 책갈피 (운영자 요청, 2026-12-07 — 용어 설명 카드의 ☆ 책갈피, dd-tbm [{id, at}], 회원 동기화 tbm) — 새로 넣은 것부터
+  const TBM = (Array.isArray(store.get('tbm', [])) ? store.get('tbm', []) : []).slice().sort((a, c) => (c.at || 0) - (a.at || 0));
+  const tmHtml = TBM.length ? `<ul class="tm-list" id="tmList">${TBM.map(x => `<li data-tmid="${esc(x.id)}"><button type="button" class="link" data-tmgo="${esc(x.id)}">${esc(x.id)}</button> <span class="small muted">${x.at ? esc(new Date(x.at).toLocaleDateString('ko-KR')) : ''}</span> <button type="button" class="btn sm ghost" data-tmdel="${esc(x.id)}">빼기</button></li>`).join('')}</ul><p class="small muted"><a href="/terms/">불교 용어 사전 전체 보기 →</a></p>`
+    : `<p class="muted">아직 넣은 용어가 없습니다. 읽기 화면에서 글을 골라 ‘📚 용어 설명 보기’를 누르거나 <a href="/terms/">불교 용어 사전</a>에서 용어 설명의 ‘☆ 책갈피’를 누르면 여기에 모입니다.</p>`;
+  root.innerHTML = `<div class="tabs" role="tablist"><button role="tab" data-ntb="read" class="${notesTab === 'read' ? 'on' : ''}">읽은 책 ${H.length}</button><button role="tab" data-ntb="listen" class="${notesTab === 'listen' ? 'on' : ''}">이어 듣기 ${LS.length}</button><button role="tab" data-ntb="ul" class="${notesTab === 'ul' ? 'on' : ''}">밑줄 ${U.length}</button><button role="tab" data-ntb="bm" class="${notesTab === 'bm' ? 'on' : ''}">책갈피 ${B.length}</button>${TV ? `<button role="tab" data-ntb="tm" class="${notesTab === 'tm' ? 'on' : ''}">용어 ${TBM.length}</button>` : ''}<button role="tab" data-ntb="sb" class="${notesTab === 'sb' ? 'on' : ''}">그림책 ${SBL.length}</button></div>
+   <div style="max-width:760px">${notesTab === 'read' ? pkBar(H.length) + histHtml : notesTab === 'listen' ? pkBar(LS.length) + lsHtml : notesTab === 'ul' ? (U.some(h => !h.nc) ? `<div style="margin:12px 0"><button class="btn sm ghost" id="copyAll">밑줄 모두 복사 (출처 포함)</button></div>` : '') + ulHtml : notesTab === 'bm' ? bmHtml : notesTab === 'tm' ? tmHtml : notesTab === 'sb' ? sbHtml :
     `<h2 class="io-h">다른 기기로 기록 옮기기</h2><p>다른 기기로 옮길 때: 아래 ‘내보내기’로 복사한 글을 다른 기기의 이 칸에 붙여넣고 ‘가져오기’를 누르세요. 가져오면 이미 있는 것과 합쳐집니다.</p>
     <div style="display:flex;gap:8px;margin:10px 0"><button class="btn sm ghost" id="ioExport">내보내기 (복사)</button><button class="btn sm" id="ioImport">가져오기</button></div>
     <label for="ioText" class="small muted">붙여넣을 곳</label><textarea class="io" id="ioText"></textarea>`}</div>
    <div class="notes-io">${notesTab === 'io' ? `<button class="btn sm ghost" data-ntb="read">← 내 서재로 돌아가기</button>` : `<button class="btn sm ghost" data-ntb="io">📦 다른 기기로 기록 옮기기 (내보내기·가져오기)</button>`}</div>`;
+  if (notesTab === 'tm' && TBM.length) termsPre().then(T => T.listFor(TBM.map(x => x.id))).then(L => { const m = new Map(L.map(e => [e.id, e])); $$('[data-tmgo]', root).forEach(b => { const e = m.get(b.dataset.tmgo); if (e) b.innerHTML = `<b>${esc(e.hd)}</b> <span class="small muted" lang="pi">${esc(e.pali)}</span>`; }); }).catch(() => {});
+  $$('[data-tmgo]', root).forEach(b => b.onclick = () => termsPre().then(T => T.openId(b.dataset.tmgo, b)));
+  $$('[data-tmdel]', root).forEach(b => b.onclick = () => { store.set('tbm', store.get('tbm', []).filter(x => x.id !== b.dataset.tmdel)); renderNotes(); toast('용어 책갈피를 뺐습니다'); });
+  window.ddTermsTbChanged = () => { if ($('#notesRoot') && notesTab === 'tm') renderNotes(); };
   $$('[data-ntb]', root).forEach(b => b.onclick = () => { if (notesTab !== b.dataset.ntb) { nPicked.clear(); notesPg = 1; } notesTab = b.dataset.ntb; renderNotes(); });
   $$('[data-npg]', root).forEach(b => b.onclick = () => { notesPg = +b.dataset.npg; nPicked.clear(); renderNotes(); const t = $('.pg-now', root); if (t) { const r = $('.tabs', root); (r || root).scrollIntoView({ block: 'start' }); t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); } });
   // 여러 개 골라 지우기 (운영자 요청, 2026-11-19) — 한꺼번에 지울 때는 한 번 더 물음
@@ -2855,7 +2873,7 @@ function renderNotes() {
 
 /* ---------- 회원 (독서 기록 이어 보기) ---------- */
 // 이어 보는 것: 책갈피(bm)·밑줄(ul)·내 서재 기록(hist)·읽던 쪽(pos-)·법문 재생 위치(ppos-·plast·pl·sub-)
-const SYNC_RE = /^(bm|ul|hist|plast|pl|pos-.+|ppos-.+|sub-.+|ttspos-.+|abpos-.+|stalk-hist)$/;  // ttspos-·abpos-·stalk-hist: TTS·오디오북·법문 이어 듣기도 (운영자 요청, 2026-11-18)
+const SYNC_RE = /^(bm|ul|hist|tbm|plast|pl|pos-.+|ppos-.+|sub-.+|ttspos-.+|abpos-.+|stalk-hist)$/;  // ttspos-·abpos-·stalk-hist: TTS·오디오북·법문 이어 듣기도 (운영자 요청, 2026-11-18)
 const ACC = { get token() { try { return localStorage.getItem('dd-acct') || ''; } catch (e) { return ''; } }, get id() { try { return localStorage.getItem('dd-acct-id') || ''; } catch (e) { return ''; } } };
 const syncT = () => { try { return JSON.parse(localStorage.getItem('dd-synct') || '{}'); } catch (e) { return {}; } };
 let syncTimer = null;
@@ -3560,7 +3578,7 @@ function parTocGrid(two, N) {
 
 /* ---------- 화면 낭독기: 고른 단추 알리기 (운영자 요청, 2026-11-17 — 화면은 그대로) ---------- */
 (function a11yPressed() {
-  const SEL = '.seg button, [data-spread], [data-bold], [data-font], [data-lh], [data-mw], [data-ral], [data-pgap], [data-parm], [data-rmode]';
+  const SEL = '.seg button, [data-spread], [data-bold], [data-font], [data-lh], [data-mw], [data-ral], [data-pgap], [data-parm], [data-rmode], [data-tgl]';
   const sync = root => { if (!root || !root.querySelectorAll) return; (root.matches && root.matches(SEL) ? [root] : []).concat([...root.querySelectorAll(SEL)]).forEach(b => { if (b.tagName !== 'BUTTON' || b.getAttribute('role')) return; const v = String(b.classList.contains('on')); if (b.getAttribute('aria-pressed') !== v) b.setAttribute('aria-pressed', v); }); };
   sync(document.body);
   new MutationObserver(ms => { for (const m of ms) { if (m.type === 'attributes') { if (m.target.matches && m.target.matches(SEL)) sync(m.target); } else m.addedNodes.forEach(n => n.nodeType === 1 && sync(n)); } })
@@ -4731,6 +4749,10 @@ function aiCtx(text, node, orig) {
   return { text: t, lang: aiLangOf(t, orig), book: `『${R.title}』 ${R.by || ''}`.trim(), ko: ko.trim(), bk: R.id, ox };
 }
 let aiLoad = null;
+/* ---------- 불교 용어 사전 (운영자 요청 2026-12-07, 공개 2026-12-14) — 화면은 public/assets/terms.js(처음 쓸 때만 받음) ---------- */
+function termsPre() { if (!TV) return Promise.reject(); return termsLoad || (termsLoad = new Promise((res, rej) => { if (window.ddTerms) return res(window.ddTerms); const sc = document.createElement('script'); sc.src = '/assets/terms.js?v=' + TV; sc.onload = () => { window.ddTerms.init({ store, toast }); res(window.ddTerms); }; sc.onerror = () => { termsLoad = null; rej(); }; document.head.appendChild(sc); })); }
+// 읽기 화면에서 용어집을 켰을 때 용어를 누르면 설명 — 위 메뉴를 숨기거나 보이게 하지 않음(tapOk 에서 .tg 를 뺌)
+document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('#rBody span.tg'); if (!t || String(window.getSelection() || '').trim()) return; e.stopPropagation(); termsPre().then(T => T.openId(+t.dataset.ti, t, t.textContent)); }, true);
 function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261208d'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
 function aiOpen(mode) {
   const pop = $('#selPop'), q = pop && pop._ai; if (!q || !q.text) return;

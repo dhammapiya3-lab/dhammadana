@@ -140,7 +140,7 @@ const TOOLS = [
   {
     name: 'lookup_term',
     title: '불교 용어 찾기',
-    description: '도서관 책에 나오는 불교 용어를 쉬운 한국어로 풀어 줍니다(한국어 표기·빠알리 원어·근거가 되는 빠알리 원문·참고 자료를 나눠서). 용어 사전은 아직 만드는 중이라 준비되지 않았으면 그렇게 알려 줍니다.',
+    description: '도서관 책에 나오는 불교 용어(2,000개 넘음, 계속 늘어남)를 쉬운 한국어로 풀어 줍니다 — 책 속 표기·빠알리 원어·기준 문헌(VRI 6차 결집본 원문과 우리말, 출처 쪽)·여러 뜻과 근거·참고 자료를 나눠서. 한국어·빠알리 로마자(발음 기호 없어도 됨)·한글 소리·예전 표제어로 찾습니다.',
     inputSchema: { type: 'object', required: ['term'], properties: {
       term: { type: 'string', description: '용어 (한국어·빠알리 로마자·한글 소리 모두 — 예: 마음, citta, 찟따)' },
       limit: { type: 'integer', description: '비슷한 항목 최대 몇 개 (처음 값 3)' } } },
@@ -271,22 +271,30 @@ async function call(name, a, env, request) {
   if (name === 'lookup_term') {
     const T = await termsData(env, request);
     if (!T) return '용어 사전은 아직 만드는 중입니다(도서관 책에 나오는 용어를 쉬운 한국어로 푸는 사전). 준비되면 이 도구로 찾을 수 있습니다. 지금은 search_in_book 으로 책 본문에서 그 말이 쓰인 곳을 찾아 보세요.';
-    const q = fold(a.term); if (!q) return '찾을 용어를 넣어 주세요.';
-    const keys = e => [e.id, e.ko, e.pali, e.say, ...(e.forms || [])].filter(Boolean).map(fold);
+    // 찾기는 사이트 용어 사전과 같게: 발음 기호·대소문자·띄어쓰기·줄표·가운뎃점 무시, 옛 표제어(prev)·번호 붙은 표제어(마음1)·원어 글자(ဆရာတော်)로도 (2026-12-15)
+    const tf = x => fold(x).replace(/[\s\-·‐–]+/g, '');
+    const q = tf(a.term); if (!q) return '찾을 용어를 넣어 주세요.';
+    const keys = e => [e.id, e.ko, e.hd, e.pali, e.say, e.orig, ...(e.forms || []), ...(e.prev || []), ...Object.values(e.fl || {})].filter(Boolean).map(tf);
     const exact = T.filter(e => keys(e).includes(q)), part = T.filter(e => !exact.includes(e) && keys(e).some(k => k.includes(q) || (q.length >= 2 && q.includes(k) && k.length >= 2)));
-    const list = [...exact, ...part].slice(0, lim(a.limit, 3, 10));
+    const byN = (x, y) => (y.n || 0) - (x.n || 0);
+    const list = [...exact.sort(byN), ...part.sort(byN)].slice(0, lim(a.limit, 3, 10));
     if (!list.length) return `'${a.term}'은(는) 용어 사전에 없습니다. search_in_book 으로 책 본문에서 찾아 보세요.`;
-    return list.map(e => {
-      const o = [`${e.ko || e.id}${e.pali ? ` (${e.pali}${e.say ? ', ' + e.say : ''})` : ''}`];
-      if (e.forms && e.forms.length) o.push(`책에 쓰인 다른 표기: ${e.forms.join(', ')}`);
+    const cards = list.map(e => {
+      const o = [`${e.hd || e.ko || e.id}${e.pali ? ` (${e.pali}${e.say ? ', ' + e.say : ''})` : ''}${e.orig ? ` — ${e.kind || ''} ${e.orig}`.replace(/\s+/g, ' ') : ''}`];
+      if (e.n) o.push(`도서관 책에 나온 횟수: ${e.n}번${e.nb ? ` (${e.nb}권)` : ''}`);
+      if (e.prev && e.prev.length) o.push(`예전 표제어(이 말로도 찾음): ${e.prev.join(', ')}`);
+      if (e.forms && e.forms.length) o.push(`책 속 표기: ${e.forms.join(', ')}`);
+      for (const h of e.homl || []) o.push(`같은 표기 '${h.w}', 다른 원어: ${(h.all || []).map(x => `${h.w}${x.no} = ${x.pali}${x.id === e.id ? ' (이 항목)' : ''}`).join(' / ')}`);
       if (e.easy) o.push(`쉬운 풀이: ${e.easy}`);
       if (e.word) o.push(`낱말 뜻: ${e.word}`);
-      if (e.more && e.more.length) o.push('여러 뜻:\n' + e.more.map(x => '  ' + x).join('\n'));
-      if (e.basis && e.basis.length) o.push('기준 문헌 (빠알리 원전):\n' + e.basis.map(x => `  ${x.t}${x.src ? ' — ' + x.src : ''}`).join('\n'));
-      if (e.ref && e.ref.length) o.push('참고 자료:\n' + e.ref.map(x => '  ' + (typeof x === 'string' ? x : x.t || '')).join('\n'));
+      if (e.basis && e.basis.length) o.push('기준 문헌 (VRI 6차 결집본 빠알리 원전):\n' + e.basis.map(x => `  ${x.t}${x.pi ? `\n    원문: ${x.pi}` : ''}${x.src ? `\n    출처: ${x.src}` : ''}`).join('\n'));
+      if (e.more && e.more.length) o.push('더 자세히 (여러 뜻):\n' + e.more.map((x, i) => { const src = (e.more_src || [])[i], rf = (e.more_ref || [])[i]; return `  ${x}${src && src.length ? `\n    근거: ${[].concat(src).join(', ')}` : ''}${rf ? `\n    참고: ${rf}` : ''}`; }).join('\n'));
+      if (e.ref && e.ref.length) o.push('참고 자료 (기준 문헌이 아님):\n' + e.ref.map(x => '  ' + (typeof x === 'string' ? x : x.t || '')).join('\n'));
       if (e.see && e.see.length) o.push(`함께 볼 말: ${e.see.map(x => typeof x === 'string' ? x : x.label || x.id).join(', ')}`);
+      o.push(`사이트에서 보기: https://dhammadana.kr/terms/#id=${encodeURIComponent(e.id)}`);
       return o.join('\n');
-    }).join('\n\n');
+    });
+    return cards.join('\n\n') + '\n\n(이 사전은 번역어를 새로 정하려는 것이 아니라, 도서관 책들이 쓴 번역어를 그대로 싣고 독자가 그 말뜻을 쉽게 이해하도록 돕기 위한 것입니다. 표제어는 도서관 책에 가장 많이 쓰인 표기일 뿐입니다. AI가 원전·사전 자료를 바탕으로 쓰고 사람이 고쳐 가는 중이라 틀린 곳이 있을 수 있습니다. 이용 조건 CC BY-NC-SA 4.0)';
   }
   if (name === 'pali_to_hangul') {
     const src = String(a.text || '').slice(0, 4000); if (!src.trim()) return '바꿀 글을 넣어 주세요.';
