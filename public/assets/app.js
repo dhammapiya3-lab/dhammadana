@@ -618,6 +618,14 @@ async function runSearch() {
 }
 async function searchPass(tok, quick) {
   const box = $('#sResult'), q = $('#sq').value.trim(), scope = $('#scope').value;
+  // 검색 범위 '용어 사전' (운영자 요청 2026-12-15): 책은 찾지 않고 용어 사전만, 많이(60개까지)
+  if (scope === 'terms') {
+    if (!TV) { box.innerHTML = '<p class="muted">용어 사전을 쓸 수 없습니다.</p>'; return; }
+    const L = await termsPre().then(T => T.search(q, 60)).catch(() => null); if (tok !== runSearch.tok) return;
+    box.innerHTML = L && L.length ? `<section id="srTerms" class="sr-terms"><h2>📚 불교 용어 사전 <span class="muted small">${L.length >= 60 ? '60개 넘음' : L.length + '개'}</span></h2><ul>${L.map(e => `<li><a href="/terms/#t${e.i}"><b>${esc(e.hd)}</b> <span lang="pi">${esc(e.pali)}</span>${(e.forms || []).length > 1 ? ` <span class="muted small">· ${esc(e.forms.slice(0, 4).join(' · '))}</span>` : ''}</a></li>`).join('')}</ul>${L.length >= 60 ? `<p class="muted small"><a href="/terms/?q=${encodeURIComponent(q)}">용어 사전에서 모두 보기 →</a></p>` : ''}</section>`
+      : `<p class="muted">용어 사전에서 ‘${esc(q)}’을(를) 찾지 못했습니다. 다른 표기나 빠알리 원어로 찾아보세요. <a href="/terms/">용어 사전 둘러보기 →</a></p>`;
+    return;
+  }
   const D = await data();
   const { terms, group } = expand(q, D.variants);
   const has = s => { const n = norm(s); return terms.some(t => n.includes(t)); };
