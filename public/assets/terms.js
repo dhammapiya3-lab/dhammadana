@@ -104,7 +104,7 @@ ${more}${ref}${see}</article>`;
       if (!hs.length) { show('용어 설명', `<p>고른 글 ‘${esc(t.length > 40 ? t.slice(0, 40) + '…' : t)}’에서 용어 사전에 있는 불교 용어를 찾지 못했습니다.</p><p><a class="btn ghost" href="/terms/?q=${encodeURIComponent(t.slice(0, 30))}">용어 사전에서 찾아보기</a></p>`); return; }
       const top = hs.slice(0, 12), cards = await Promise.all(top.map(h => cardFor(h[1], 1)));
       if (hs.length === 1) show(`‘${hs[0][2]}’ 용어 설명`, cards[0]);
-      else show(`고른 글의 불교 용어 ${hs.length}개`, `<p class="t-chips">${hs.map((h, k) => `<a href="#tc-${k}">${esc(h[2])}</a>`).join('')}</p>` + cards.map((c, k) => `<div id="tc-${k}" class="t-one">${c}</div>`).join('') + (hs.length > top.length ? `<p class="muted">처음 ${top.length}개만 보였습니다.</p>` : ''));
+      else show(`고른 글의 불교 용어 ${hs.length}개`, `<p class="t-chips">${hs.map((h, k) => k < top.length ? `<button type="button" data-tgo="${k}">${esc(h[2])}</button>` : '').join('')}</p>` + cards.map((c, k) => `<div id="tc-${k}" class="t-one" tabindex="-1">${c}</div>`).join('') + (hs.length > top.length ? `<p class="muted">처음 ${top.length}개만 보였습니다.</p>` : ''));
     } catch (e) { fail(); }
   }
   async function openId(key, from, label, lv = 1) {
@@ -115,6 +115,9 @@ ${more}${ref}${see}</article>`;
 
   // 함께 보기·같은 표기 단추·책갈피 (창 안과 /terms/ 쪽 모두)
   document.addEventListener('click', async ev => {
+    // 위쪽 용어 단추: 주소를 바꾸지 않고(읽기 화면을 떠나지 않게) 창 안에서 그 설명으로 (운영자 요청 2026-12-15)
+    const go = ev.target.closest('[data-tgo]');
+    if (go) { ev.preventDefault(); const box = go.closest('.t-pop') || document, el = box.querySelector('#tc-' + go.dataset.tgo); if (el) { el.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); el.focus({ preventScroll: true }); } return; }
     const tb = ev.target.closest('[data-tbm]'); if (tb) { ev.preventDefault(); tbToggle(tb.dataset.tbm); return; }
     const sb = ev.target.closest('[data-tsee]');
     if (sb) {
