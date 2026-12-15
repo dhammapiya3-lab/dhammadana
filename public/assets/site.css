@@ -1986,9 +1986,8 @@ h4.t-hd{font-size:18px}
 .t-chips a{border:1px solid var(--line);border-radius:14px;padding:2px 10px;font-size:14px;text-decoration:none}
 .t-one+.t-one{border-top:1px solid var(--line);margin-top:10px}
 span.tg{cursor:pointer;border-radius:3px}
-span.tg:hover,span.tg:focus{background:rgba(180,110,30,.30);color:var(--robe);text-decoration:underline solid var(--robe);text-decoration-thickness:2px;text-underline-offset:4px;box-shadow:0 0 0 2px rgba(180,110,30,.30)}
-@media (hover:none){span.tg:active{background:rgba(180,110,30,.34);color:var(--robe)}}
-:root.mode-night span.tg:hover,:root.mode-night span.tg:focus,:root[data-theme="dark"] span.tg:hover{background:rgba(240,190,90,.26);box-shadow:0 0 0 2px rgba(240,190,90,.26)}
+span.tg:hover,span.tg:focus{background:rgba(180,120,40,.16);text-decoration:underline dotted;text-underline-offset:4px}
+@media (hover:none){span.tg:active{background:rgba(180,120,40,.22)}}
 .terms-page .lead{font-size:16.5px}
 .t-find{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 4px}
 .t-find label{width:100%;font-size:14px;color:var(--ink-soft)}
