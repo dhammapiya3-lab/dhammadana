@@ -2041,3 +2041,6 @@ h4.t-hd{font-size:21px}
 .t-chips button{border:1px solid var(--line);border-radius:14px;padding:2px 10px;font:inherit;font-size:14px;background:var(--card);color:var(--robe,inherit);cursor:pointer;touch-action:manipulation}
 .t-chips button:hover{border-color:var(--robe)}
 .t-one{scroll-margin-top:8px}.t-one:focus{outline:none}
+
+/* 용어 사전 제목 위 간격 — 다른 쪽(.prose)처럼 36px (운영자 요청 2026-12-15) */
+.terms-page{padding-top:36px}
