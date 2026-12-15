@@ -147,7 +147,7 @@ ${more}${ref}${see}</article>`;
       for (const [f, i] of FORMS) { if (f.length > t.length) continue; let k = 0; while ((k = t.indexOf(f, k)) >= 0) { if (!/[가-힣]/.test(t[k - 1] || '') && !used.subarray(k, k + f.length).some(Boolean)) { used.fill(1, k, k + f.length); hit.push([k, f, i]); } k += f.length; } }
       if (!hit.length) continue; hit.sort((a, b) => a[0] - b[0]);
       const frag = document.createDocumentFragment(); let j = 0;
-      for (const [k, f, i] of hit) { if (k > j) frag.appendChild(document.createTextNode(t.slice(j, k))); const s = document.createElement('span'); s.className = 'tg'; s.dataset.ti = i; s.textContent = f; frag.appendChild(s); j = k + f.length; cnt++; }
+      for (const [k, f, i] of hit) { if (k > j) frag.appendChild(document.createTextNode(t.slice(j, k))); const s = document.createElement('span'); s.className = 'tg'; s.dataset.ti = i; s.textContent = f; s.title = `‘${f}’ 용어 설명 보기 (누르세요)`; frag.appendChild(s); j = k + f.length; cnt++; }
       if (j < t.length) frag.appendChild(document.createTextNode(t.slice(j)));
       node.parentNode.replaceChild(frag, node);
     }
