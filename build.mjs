@@ -986,7 +986,7 @@ put('search/index.html', layout({
     const nForms = TL.reduce((a, e) => a + (e.forms || []).length, 0);
     const stat = [...TL].map((e, i) => ({ i, hd: e.hd || e.ko, pali: e.pali })).sort((a, b) => a.hd.localeCompare(b.hd, 'ko'));
     put('terms/index.html', layout({
-      title: '불교 용어 사전', nav: 'terms', page: 'terms', desc: `법보시 도서관 책에 나오는 불교 용어 ${TL.length.toLocaleString('ko-KR')}개를 쉬운 말로 풀고, 빠알리 원어와 6차 결집본 원전 근거를 함께 보여 드립니다.`,
+      title: '불교 용어 사전', nav: 'terms', page: 'terms', simple: '/simple/terms/', desc: `법보시 도서관 책에 나오는 불교 용어 ${TL.length.toLocaleString('ko-KR')}개를 쉬운 말로 풀고, 빠알리 원어와 6차 결집본 원전 근거를 함께 보여 드립니다.`,
       body: `<div class="wrap terms-page"><h1>불교 용어 사전</h1>
   <p class="lead">법보시 도서관 책에 실제로 나오는 불교 용어를 쉬운 말로 풀었습니다. 같은 원어를 책마다 다르게 옮긴 말(예: 육입처 · 여섯 감각 장소)은 한 곳에 모았고, 빠알리 원어와 6차 결집본 원전의 근거 문장을 함께 실었습니다.</p>
   <div class="t-aim"><p>이 사전은 번역어를 새로 정하거나 어느 번역어가 옳다고 가리려는 것이 아닙니다. 법보시 도서관에 올라온 책들이 쓴 번역어를 <b>그대로</b> 싣고, 책을 읽는 분이 그 말뜻을 쉽게 이해하도록 돕기 위해 만들었습니다.</p><p>그래서 ‘책 속 표기’에는 도서관 책에 실제로 쓰인 표기만 싣습니다. 표제어는 도서관 책에 가장 많이 쓰인 표기를 골랐을 뿐이며, 다른 번역어보다 낫다는 뜻이 아닙니다. 책이 늘어 쓰임이 바뀌면 표제어도 바뀔 수 있고, 예전 표제어로도 찾을 수 있습니다.</p></div>
@@ -1213,7 +1213,7 @@ function simpleLayout({ title, path = [], up = '', normal = '/', body, status = 
 <link rel="stylesheet" href="/assets/site.css?v=${V.css}">
 <script>try{if(new URLSearchParams(location.search).get('ui')==='simple')localStorage.setItem('dd-ui',JSON.stringify('simple'));var m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m!=='auto')document.documentElement.classList.add('mode-'+m);if(m==='bday')document.documentElement.classList.add('mode-day');if(m==='bnight')document.documentElement.classList.add('mode-night');var z=JSON.parse(localStorage.getItem('dd-sfz')||'0');if(!z){var f=+JSON.parse(localStorage.getItem('dd-sitefs')||'0');z=f==2?130:f==1?115:100}if(z!=100)document.documentElement.style.setProperty('--sz',z/100)}catch(e){}</script>
 </head>
-<body data-page="${page}" class="simple-ui">
+<body data-page="${page}" class="simple-ui"${V.terms ? ` data-tv="${V.terms}"` : ''}>
 <div class="s-bar" role="banner">
   <span class="ui-tog s-tog" role="group" aria-label="화면 방식"><span class="on" aria-current="true">단순</span><a href="${esc(normal)}${normal.includes('?') ? '&' : '?'}ui=normal" data-ui="normal" aria-label="일반 모드로 보기">일반</a></span>
   ${up ? `<button type="button" class="s-btn" id="sBack" aria-label="뒤로 (이전 화면)">◀ 뒤로</button>` : `<a class="s-btn" href="/simple/account/" id="sAcctTop" aria-label="로그인 · 회원가입">👤 로그인</a>`}${/* 첫 화면(위 목록이 없는 화면)에는 '◀ 뒤로'를 두지 않음 — 운영자 요청 2026-11-18; 브라우저 뒤로 가기는 그대로 */''}
@@ -1238,7 +1238,7 @@ const shortDate = c => { const m = String(c).match(/(\d{4})-(\d{1,2})-(\d{1,2})/
 const sDateHtml = c => /\d{4}-\d{1,2}-\d{1,2}/.test(c) ? `<span aria-hidden="true" class="d-long">${esc(c)}</span><span aria-hidden="true" class="d-short">${esc(shortDate(c))}</span><span class="sr">${esc(sayDate(c))}</span>` : sSep(esc(c));
 // 칸 글의 ' | '·' · ' 는 화면에는 그대로, 화면 낭독기에는 쉼표로 — '세로 막대'·'가운뎃점'을 읽지 않게 (2026-11-19 검수)
 const sSep = h => h.replace(/ ([|·]) /g, ' <span aria-hidden="true">$1</span><span class="sr">,</span> ').replace(/(\d쪽)~(?=\d)/g, '$1<span aria-hidden="true">~</span><span class="sr">부터 </span>');  // '1쪽~6쪽' 은 '1쪽부터 6쪽' (물결표를 읽지 않게)
-const sCols = cols => cols.map((c, i) => `${i && c ? '<span class="sr">, </span>' : ''}<span class="s-c s-c${i + 1}">${sDateHtml(c || '')}</span>`).join('');
+const sCols = cols => cols.map((c, i) => `${i && c ? '<span class="sr">, </span>' : ''}<span class="s-c s-c${i + 1}">${c && c.h != null ? c.h : sDateHtml(c || '')}</span>`).join('');  // {h: html} 이면 그대로 (용어 사전 빠알리어 칸 — 2026-12-15)
 const S_COLS = { 2: 'minmax(0,2fr) minmax(0,3fr)', 3: 'minmax(0,3fr) 190px minmax(0,2fr)' };
 const sList = (label, head, rows, cols = S_COLS[head.length]) => `<div class="s-tbl"${cols ? ` style="--cols:${cols}"` : ''}><div class="s-head" aria-hidden="true">${head.map((h, i) => `<span class="s-c s-c${i + 1}">${esc(h)}</span>`).join('')}</div>
 <ul class="s-list" data-label="${esc(label)}">${rows.map(r => `<li class="s-row${r.kind ? ' k-' + r.kind : ''}"${r.data ? Object.entries(r.data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('') : ''}><a href="${esc(r.href)}"${r.dl ? ' download' : ''}${r.ext ? ' target="_blank" rel="noopener"' : ''}><span class="s-ic" aria-hidden="true">${r.ic || '📁'}</span>${sCols(r.cols)}</a></li>`).join('')}</ul></div>`;
@@ -1257,6 +1257,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
 {
   LIB_SIMPLE = true;  // 이 묶음(단순 화면) 안에서만 점자 파일만 있는 책도 목록에
   const lib = LIB();
+  const STERMS = V.terms ? (await import('./tools/terms_data.mjs')).termsList(C).map((e, i) => ({ ...e, i, hd: e.hd || e.ko })) : [];  // 불교 용어 사전 (2026-12-15)
   // 스승·전통·출판사·주제 묶음
   const tList = TEACHERS.filter(t => countTeacher(t.id));
   const trList = TRADS.filter(t => countTrad(t.id));
@@ -1280,6 +1281,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     ...(audio.length ? [F('오디오북이 있는 책', '/simple/audio/', `${audio.length}권`)] : []),
     ...(brl.length ? [F('점자 파일이 있는 책', '/simple/braille/', `${brl.length}권`)] : []),
     F('법문 바로 듣기', '/simple/talks/', `선원 ${PLAYLISTS.length}곳`, '🎙'),
+    ...(STERMS.length ? [F('불교 용어 사전', '/simple/terms/', `용어 ${STERMS.length.toLocaleString('ko-KR')}개`, '📖')] : []),  // '빠알리어 공부' 바로 위 (운영자 요청, 2026-12-15)
     F('빠알리어 공부 (다른 사이트로 이동)', 'https://palistudy.dhammadana.kr/simple/?ui=simple', '빠알리 프라이머, 경전으로 배우기, 빠알리어 점자 배우기', '🌐', 'site', '사이트'),  // palistudy 단순 화면으로 (운영자 요청, 2026-12-13)
     F('소식', '/simple/news/', `글 ${NEWS.length}개`),
     F('로그인 · 회원가입', '/simple/account/', '다른 기기에서도 이어 읽기·듣기', '👤', 'acct', '회원'),  // 로그인했으면 app.js sAcctRow 가 '내 계정: 아이디'로 (운영자 요청, 2026-11-18 — 2026-11-19 맨 아래 소개 위로 내림, 위쪽 파란 줄에도 단추)
@@ -1394,6 +1396,58 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
   const findData = JSON.stringify(sByAdded(lib).map(b => [b.id, b.title, sBy(b), b.added || '', sFmt(b), [b.subtitle, b.original_title, ...(b.topics || [])].filter(Boolean).join(' ')])).replace(/</g, '\\u003c');
   put('simple/find/index.html', simpleLayout({ title: '책 제목으로 찾기', path: [['책 제목으로 찾기', '']], up: '/simple/', normal: '/search/', page: 'simple-find',
     body: `<div class="s-find"><label for="sQ">찾을 말 (책 제목·지은이·옮긴이)</label><input id="sQ" type="search" autocomplete="off"><p id="sFindMsg" class="s-sub" role="status" aria-live="polite"></p></div><div id="sFindList"></div><script type="application/json" id="sFindData">${findData}</script>` }));
+  /* 불교 용어 사전 (운영자 요청, 2026-12-15 — 첫 화면 '빠알리어 공부' 위): 찾기 · 번역어 첫 글자로 보기 · 자주 나오는 용어 · 내 용어 책갈피 · 안내.
+     용어 설명은 팝업 창이 아니라 새 화면(/simple/terms/one/?i=번호 — app.js initSimpleTerm 이 /terms/e/<번호>.json 을 받아 그림).
+     목록은 100개씩 쪽으로 나누고 끝 줄 '▶ 다음 쪽'. 빠알리어 칸은 화면에 로마자, 낭독기에는 한글 소리(say). */
+  if (STERMS.length) {
+    const TU = '/simple/terms/', TP = [['불교 용어 사전', TU]], PER = 100, nf = n => Number(n).toLocaleString('ko-KR');
+    const tPali = e => ({ h: `<span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? `<span aria-hidden="true"> (${esc(e.say)})</span>` : ''}<span class="sr">빠알리어 ${esc(e.say || e.pali)}</span>` });
+    const tCnt = e => e.n ? `책 ${nf(e.nb || 0)}권 · ${nf(e.n)}번` : '';
+    const tRow = e => ({ href: `${TU}one/?i=${e.i}`, ic: '📗', kind: 'term', cols: [e.hd, tPali(e), tCnt(e)] });
+    const T_HEAD = ['용어', '빠알리어', '도서관 책에 나온 곳'];
+    // 쪽 나눈 목록: 끝 줄 '▶ 다음 쪽', 둘째 쪽부터는 첫 줄 '◀ 앞 쪽'
+    const tPages = (base, title, path, up, normal, list, what) => {
+      const np = Math.max(1, Math.ceil(list.length / PER));
+      for (let p = 1; p <= np; p++) {
+        const sl = list.slice((p - 1) * PER, p * PER), a = (p - 1) * PER + 1, b = a + sl.length - 1;
+        const rows = [...(p > 1 ? [{ href: `${base}${p - 1}/`, ic: '◀', kind: 'pg', cols: [`앞 쪽 · ${a - PER}~${a - 1}번째 용어`] }] : []), ...sl.map(tRow),
+          ...(p < np ? [{ href: `${base}${p + 1}/`, ic: '▶', kind: 'pg', cols: [`다음 쪽 · ${b + 1}~${Math.min(b + PER, list.length)}번째 용어`] }] : [])];
+        const tt = np > 1 ? `${title} (${p} / ${np}쪽)` : title;
+        put(`${base.slice(1)}${p}/index.html`, simpleLayout({ title: tt, path: [...path, [np > 1 ? `${p}쪽` : title, '']], up, normal, status: `${what} ${nf(list.length)}개 가운데 ${a}~${b}`,
+          body: sList(`${tt}, ${what} ${nf(list.length)}개 가운데 ${a}번째부터 ${b}번째`, T_HEAD, rows) }));
+      }
+    };
+    put('simple/terms/index.html', simpleLayout({ title: '불교 용어 사전', path: TP, up: '/simple/', normal: '/terms/', status: `용어 ${nf(STERMS.length)}`,
+      body: sList(`불교 용어 사전, 용어 ${nf(STERMS.length)}개`, ['이름', '유형', '내용'], [
+        F('용어 찾기', `${TU}find/`, '한글이나 빠알리어로 찾기 — 부호는 없어도 됩니다', '🔍', 'find', '찾기'),
+        F('번역어 첫 글자로 보기', `${TU}abc/`, 'ㄱ부터 ㅎ까지'),
+        F('자주 나오는 용어', `${TU}freq/1/`, '도서관 책에 많이 나온 차례'),
+        F('내 용어 책갈피', `${TU}bm/`, '책갈피한 용어', '⭐'),
+        F('용어 사전 안내', `${TU}about/`, '어떤 사전인지 · 만든 뜻 · 출처', 'ℹ️', 'about', '안내'),
+      ]) }));
+    // 첫 글자: 표제어 첫 소리(된소리는 예사소리와 함께), 한글이 아니면 '그 밖'
+    const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', BASE = { 'ㄲ': 'ㄱ', 'ㄸ': 'ㄷ', 'ㅃ': 'ㅂ', 'ㅆ': 'ㅅ', 'ㅉ': 'ㅈ' };
+    const cho = t => { const c = String(t || '').trim().charCodeAt(0); if (c >= 0xAC00 && c <= 0xD7A3) { const j = CHO[Math.floor((c - 0xAC00) / 588)]; return BASE[j] || j; } return '그 밖'; };
+    const byKo = [...STERMS].sort((a, b) => a.hd.localeCompare(b.hd, 'ko'));
+    const LET = ['ㄱ', 'ㄴ', 'ㄷ', 'ㄹ', 'ㅁ', 'ㅂ', 'ㅅ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ', '그 밖'].map((l, k) => ({ l, k: k + 1, list: byKo.filter(e => cho(e.hd) === l) })).filter(x => x.list.length);
+    put('simple/terms/abc/index.html', simpleLayout({ title: '번역어 첫 글자로 보기', path: [...TP, ['번역어 첫 글자로 보기', '']], up: TU, normal: '/terms/', status: `첫 글자 ${LET.length}`,
+      body: sList(`번역어 첫 글자로 보기, ${LET.length}가지`, ['이름', '유형', '내용'], LET.map(x => F(x.l === '그 밖' ? '그 밖 (한글이 아닌 글자로 시작)' : `${x.l}${'ㄱㄷㅂㅅㅈ'.includes(x.l) ? ` (${{ 'ㄱ': 'ㄲ', 'ㄷ': 'ㄸ', 'ㅂ': 'ㅃ', 'ㅅ': 'ㅆ', 'ㅈ': 'ㅉ' }[x.l]} 포함)` : ''}`, `${TU}abc/${x.k}/1/`, `용어 ${nf(x.list.length)}개`))) }));
+    for (const x of LET) tPages(`/simple/terms/abc/${x.k}/`, `첫 글자 ${x.l}`, [...TP, ['번역어 첫 글자로 보기', `${TU}abc/`]], `${TU}abc/`, '/terms/', x.list, '용어');
+    const byN = [...STERMS].sort((a, b) => (b.n || 0) - (a.n || 0) || a.hd.localeCompare(b.hd, 'ko'));
+    tPages('/simple/terms/freq/', '자주 나오는 용어', TP, TU, '/terms/', byN, '용어');
+    put('simple/terms/find/index.html', simpleLayout({ title: '용어 찾기', path: [...TP, ['용어 찾기', '']], up: TU, normal: '/terms/', page: 'simple-tfind',
+      body: `<div class="s-find"><label for="sQ">찾을 용어 (한글이나 빠알리어 — ā·ṃ 같은 부호, 띄어쓰기, 줄표는 없어도 됩니다)</label><input id="sQ" type="search" autocomplete="off"><p id="sFindMsg" class="s-sub" role="status" aria-live="polite"></p></div><div id="sFindList"></div>` }));
+    put('simple/terms/one/index.html', simpleLayout({ title: '용어 설명', path: [...TP, ['용어 설명', '']], up: TU, normal: '/terms/', page: 'simple-term',
+      body: `<div id="sTerm" class="s-term s-prose"><p>용어 설명을 불러오는 중입니다…</p></div>` }));
+    put('simple/terms/bm/index.html', simpleLayout({ title: '내 용어 책갈피', path: [...TP, ['내 용어 책갈피', '']], up: TU, normal: '/mynotes/', page: 'simple-tbm',
+      body: `<div id="sTbm"><p>이 기기에 저장된 용어 책갈피를 불러오는 중입니다…</p></div>` }));
+    put('simple/terms/about/index.html', simpleLayout({ title: '용어 사전 안내', path: [...TP, ['용어 사전 안내', '']], up: TU, normal: '/terms/', page: 'simple-text',
+      body: `<div class="s-prose"><p>법보시 도서관 책에 실제로 나오는 불교 용어 ${nf(STERMS.length)}개를 쉬운 말로 풀었습니다. 같은 원어를 책마다 다르게 옮긴 말은 한 곳에 모았고, 빠알리 원어와 6차 결집본 원전의 근거 문장을 함께 실었습니다.</p>
+<p>이 사전은 번역어를 새로 정하거나 어느 번역어가 옳다고 가리려는 것이 아닙니다. 도서관에 올라온 책들이 쓴 번역어를 그대로 싣고, 책을 읽는 분이 그 말뜻을 쉽게 이해하도록 돕기 위해 만들었습니다. 표제어는 도서관 책에 가장 많이 쓰인 표기를 골랐을 뿐이며, 다른 번역어보다 낫다는 뜻이 아닙니다. 예전 표제어로도 찾을 수 있습니다.</p>
+<p>기준 문헌은 VRI 6차 결집본 빠알리 원전(경·율·논, 주석서·복주석서)입니다. 사전 같은 참고 자료는 기준 문헌과 따로 적었습니다.</p>
+<p>설명은 AI가 원전과 사전 자료를 바탕으로 쓰고 사람이 고쳐 가는 중이라 틀린 곳이 있을 수 있습니다. 이용 조건은 CC BY-NC-SA 4.0입니다.</p>
+<p>용어 설명 화면의 ‘☆ 책갈피’를 누르면 ‘내 용어 책갈피’에 모입니다. 로그인하면 다른 기기에서도 이어집니다.</p></div><p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로 돌아가기</a></p>` }));
+  }
   LIB_SIMPLE = false;
 }
 

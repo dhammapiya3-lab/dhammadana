@@ -1576,6 +1576,14 @@ h1,h2,h3,.ch-head,.s-h1{word-break:keep-all;overflow-wrap:break-word}
 .simple-ui .s-keys .s-btn:hover,.simple-ui .s-keys .s-btn:focus-visible{background:#1f3b8a;color:#fff}
 :root.mode-night .simple-ui .s-keys .s-btn,:root.mode-contrast .simple-ui .s-keys .s-btn{color:#ffe36b;border-color:#ffe36b;background:#000}
 :root.mode-night .simple-ui .s-keys .s-btn:focus-visible,:root.mode-contrast .simple-ui .s-keys .s-btn:focus-visible{background:#ffe36b;color:#000}
+/* 단순 화면 용어 설명의 '용어 책갈피' 단추 — 파란 줄 밖이라 흰 글씨면 안 보임 (2026-12-15) */
+.simple-ui .s-term .s-btn{color:#1f3b8a;border:2px solid #1f3b8a;background:#fff;font-size:inherit}
+.simple-ui .s-term .s-btn[aria-pressed="true"]{background:#fff4d6}
+.simple-ui .s-term .s-btn:hover,.simple-ui .s-term .s-btn:focus-visible{background:#1f3b8a;color:#fff}
+:root.mode-night .simple-ui .s-term .s-btn,:root.mode-contrast .simple-ui .s-term .s-btn{color:#ffe36b;border-color:#ffe36b;background:#000}
+:root.mode-night .simple-ui .s-term .s-btn:focus-visible,:root.mode-contrast .simple-ui .s-term .s-btn:focus-visible{background:#ffe36b;color:#000}
+.simple-ui .s-term h2{margin-top:28px}
+.simple-ui .s-tbasis{border-left:4px solid #c9b48a;padding-left:12px;margin:12px 0 18px}
 .simple-ui .s-keys h2{font-size:1.2em}
 .simple-ui .s-keys h3{font-size:1.05em;margin-top:16px}
 
@@ -2044,3 +2052,6 @@ h4.t-hd{font-size:21px}
 
 /* 용어 사전 제목 위 간격 — 다른 쪽(.prose)처럼 36px (운영자 요청 2026-12-15) */
 .terms-page{padding-top:36px}
+/* 단순 화면 밤·고대비: 작은 설명 글(.s-sub)·글 속 링크(.s-link)가 검은 바탕에 어두운 글씨로 거의 안 보이던 것 (2026-12-15 용어 사전 검사에서 찾음 — 책 찾기·도서관 소개 화면도) */
+:root.mode-night .simple-ui .s-sub,:root.mode-contrast .simple-ui .s-sub{color:#d6d6d6}
+:root.mode-night .simple-ui .s-link,:root.mode-contrast .simple-ui .s-link{color:#ffe36b}

@@ -4496,6 +4496,83 @@ function initSimpleFind() {
   q.addEventListener('keydown', e => { if ((e.key === 'ArrowDown' || e.key === 'Enter') && $('.s-list', out)) { e.preventDefault(); $('.s-list', out)._lb.pick(0); } });
   run(); const go = () => q.focus(); if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
 }
+// 단순 화면 불교 용어 사전 (운영자 요청, 2026-12-15 — 첫 화면 '빠알리어 공부' 위 폴더):
+// 찾기(simple-tfind) · 용어 설명 새 화면(simple-term, ?i=번호 또는 ?id=원어 열쇠) · 내 용어 책갈피(simple-tbm). 목록·첫 글자·자주 나오는 순은 빌드가 만듦.
+// 빠알리어 칸은 화면에 로마자, 낭독기에는 한글 소리(say). 자료는 terms.js(termsPre)와 같은 /terms/idx.json·/terms/e/<i>.json
+const sTermPli = e => `<span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? `<span aria-hidden="true"> (${esc(e.say)})</span>` : ''}<span class="sr">빠알리어 ${esc(e.say || e.pali)}</span>`;
+const sTermRow = e => `<li class="s-row k-term"><a href="/simple/terms/one/?i=${e.i}"><span class="s-ic" aria-hidden="true">📗</span><span class="s-c s-c1">${esc(e.hd || e.ko)}</span><span class="sr">, </span><span class="s-c s-c2">${sTermPli(e)}</span>${e.n ? `<span class="sr">, </span><span class="s-c s-c3">책 ${(e.nb || 0).toLocaleString('ko-KR')}권<span aria-hidden="true"> · </span><span class="sr">, </span>${e.n.toLocaleString('ko-KR')}번</span>` : ''}</a></li>`;
+const sTermTbl = (label, L) => `<div class="s-tbl" style="--cols:minmax(0,3fr) 190px minmax(0,2fr)">${sHead(['용어', '빠알리어', '도서관 책에 나온 곳'])}<ul class="s-list" data-label="${esc(label)}">${L.map(sTermRow).join('')}</ul></div>`;
+const sH1Focus = () => { const go = () => { const h = $('.s-h1'); if (h) h.focus({ preventScroll: true }); }; if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true }); };
+function initSimpleTFind() {
+  const q = $('#sQ'); if (!q) return;
+  const out = $('#sFindList'), msg = $('#sFindMsg'); let t = 0, T = null, N = 0;
+  const run = async () => {
+    if (!T) return;
+    const v = q.value.trim();
+    if (!v) { out.innerHTML = ''; msg.textContent = `용어 ${N.toLocaleString('ko-KR')}개에서 찾습니다. 한글이나 빠알리어로 넣으면 아래에 결과가 나오고, ↓ 키로 결과 목록에 들어갑니다.`; sStat(''); return; }
+    const L = await T.search(v, 100); if (q.value.trim() !== v) return;
+    out.innerHTML = L.length ? sTermTbl(`찾은 용어 ${L.length}개`, L) : '';
+    const ul = $('.s-list', out); if (ul) ul._lb = sListbox(ul);
+    msg.textContent = L.length ? `${L.length === 100 ? '가장 맞는 용어 100개' : `${L.length}개`}를 찾았습니다. ↓ 키로 목록에 들어갑니다.` : '찾은 용어가 없습니다. 다른 표기로 넣어 보세요.'; sStat(L.length ? `찾은 용어 ${L.length}` : '');
+  };
+  q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 250); });
+  q.addEventListener('keydown', e => { if ((e.key === 'ArrowDown' || e.key === 'Enter') && $('.s-list', out)) { e.preventDefault(); $('.s-list', out)._lb.pick(0); } });
+  msg.textContent = '용어 사전을 불러오는 중입니다…';
+  termsPre().then(x => x.load().then(L => { T = x; N = L.length; run(); })).catch(() => { msg.textContent = '용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'; });
+  const go = () => q.focus(); if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+}
+async function initSimpleTerm() {
+  const box = $('#sTerm'); if (!box) return;
+  const sp = new URLSearchParams(location.search), here = location.search;
+  const fail = m => { box.innerHTML = `<p>${m}</p><p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로</a></p>`; sH1Focus(); };
+  let T, e;
+  try { T = await termsPre(); await T.load(); } catch (x) { fail('용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); return; }
+  let i = sp.get('i');
+  if (i == null && sp.get('id')) { const L = await T.listFor([sp.get('id')]); i = L[0] ? L[0].i : null; }
+  if (i == null || !/^\d+$/.test(String(i))) { fail('이 용어를 사전에서 찾지 못했습니다.'); return; }
+  try { e = await fetch('/terms/e/' + i + '.json?v=' + TV).then(r => { if (!r.ok) throw 0; return r.json(); }); } catch (x) { fail('이 용어 설명을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); return; }
+  await loadLex().catch(() => {});
+  if (!document.contains(box) || location.search !== here) return;   // 그사이 다른 화면으로 옮겼으면 그만
+  const hd = e.hd || e.ko, P = s => latMark(esc(String(s || ''))), fl = e.fl || {}, num = n => Number(n).toLocaleString('ko-KR');
+  const lk = (id, h) => `<a href="/simple/terms/one/?id=${encodeURIComponent(id)}">${h}</a>`;
+  const ids = [...new Set([...(e.see || []).map(s => s.id).filter(Boolean)])], have = new Set((await T.listFor(ids)).map(x => x.id));
+  const tb = () => (store.get('tbm', []) || []).some(x => x.id === e.id);
+  const tbBtn = on => `<span aria-hidden="true">${on ? '★' : '☆'} </span>용어 책갈피${on ? '<span aria-hidden="true"> (넣음)</span>' : ''}`;
+  const L = e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
+  box.innerHTML = `<p class="s-sub">빠알리어 <span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? ` (${esc(e.say)})` : ''}${e.orig ? ` · ${esc(e.kind || '')} <span${L ? ` lang="${L}"` : ''}>${esc(e.orig)}</span>` : ''}</p>
+<p><button type="button" class="s-btn" id="sTbmBtn" aria-pressed="${tb()}">${tbBtn(tb())}</button></p>
+<h2>쉬운 설명</h2><p>${P(e.easy)}</p>
+${e.word ? `<h2>낱말 뜻</h2><p>${P(e.word)}</p>` : ''}
+<h2>책 속 표기</h2><p>${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ') || '—'}</p>${e.n ? `<p>도서관 책 ${num(e.nb || 0)}권에 ${num(e.n)}번 나옵니다.</p>` : ''}
+${(e.homl || []).map(h => `<h2>같은 표기 ‘${esc(h.w)}’, 다른 원어</h2><ul>${h.all.map(x => `<li>${x.id === e.id ? `${esc(h.w)}${x.no} — 빠알리어 ${P(x.pali)} (지금 보는 용어)` : lk(x.id, `${esc(h.w)}${x.no}${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''} — 빠알리어 ${P(x.pali)}`)}${x.n != null ? ` · 책에 ${num(x.n)}번` : ''}</li>`).join('')}</ul>`).join('')}
+${(e.basis || []).length ? `<h2>기준 문헌 (빠알리 원전 — 6차 결집본)</h2>${e.basis.map(b => `<div class="s-tbasis"><p>${P(String(b.t).replace(/^"|"$/g, ''))}</p>${b.pi ? `<p class="s-sub">${P(b.pi)}</p>` : ''}<p class="s-sub">출처: ${esc(b.src)}</p></div>`).join('')}` : ''}
+${e.more && e.more.length ? `<h2>더 자세히 — 뜻이 ${e.more.length}가지</h2><ol>${e.more.map((m, k) => `<li>${P(m)}${e.more_src && e.more_src[k] && e.more_src[k].length ? `<br><span class="s-sub">근거: ${e.more_src[k].map(P).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[k] ? `<br><span class="s-sub">참고: ${P(e.more_ref[k])}</span>` : ''}</li>`).join('')}</ol>` : ''}
+${e.ref && e.ref.length ? `<h2>참고 자료</h2><ul>${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul>` : ''}
+${e.see && e.see.length ? `<h2>함께 보기</h2><ul>${e.see.map(s => `<li>${s.id && have.has(s.id) ? lk(s.id, esc(s.label)) : `${esc(s.label)} <span class="s-sub">(아직 쓰지 않은 말)</span>`}</li>`).join('')}</ul>` : ''}
+<p class="s-sub">설명은 AI가 원전과 사전 자료를 바탕으로 쓰고 사람이 고쳐 가는 중이라 틀린 곳이 있을 수 있습니다.</p>
+<p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로</a> · <a class="s-link" href="/simple/terms/find/">🔍 용어 찾기</a></p>`;
+  $('.s-h1').textContent = hd;
+  document.title = document.title.replace(/^용어 설명/, hd);
+  const cur = $('.s-path [aria-current]'); if (cur) cur.textContent = hd;
+  const tog = $('.s-tog a[data-ui]'); if (tog) tog.setAttribute('href', `/terms/?ui=normal#t${i}`);
+  $('#sTbmBtn').onclick = () => {
+    let Lb = store.get('tbm', []); if (!Array.isArray(Lb)) Lb = []; const on = !Lb.some(x => x.id === e.id);
+    Lb = on ? [...Lb, { id: e.id, at: Date.now() }] : Lb.filter(x => x.id !== e.id); store.set('tbm', Lb);
+    const b = $('#sTbmBtn'); b.setAttribute('aria-pressed', on); b.innerHTML = tbBtn(on);
+    toast(on ? '내 용어 책갈피에 넣었습니다' : '용어 책갈피를 뺐습니다');
+  };
+  sH1Focus();
+}
+async function initSimpleTbm() {
+  const box = $('#sTbm'); if (!box) return;
+  let Lb = store.get('tbm', []); if (!Array.isArray(Lb)) Lb = [];
+  Lb = [...Lb].sort((a, b) => (b.at || 0) - (a.at || 0));
+  if (!Lb.length) { box.innerHTML = '<p>아직 책갈피한 용어가 없습니다. 용어 설명 화면에서 ‘☆ 용어 책갈피’를 누르면 여기에 모입니다.</p><p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로</a></p>'; sStat('용어 0'); sH1Focus(); return; }
+  let L; try { L = await (await termsPre()).listFor(Lb.map(x => x.id)); } catch (x) { box.innerHTML = '<p>용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.</p>'; sH1Focus(); return; }
+  if (!document.contains(box)) return;
+  box.innerHTML = sTermTbl(`내 용어 책갈피, 용어 ${L.length}개, 최근에 넣은 차례`, L);
+  sStat(`용어 ${L.length}`); sFocusFirst();
+}
 // 단순 화면 단축키 안내 — 묶음으로 나눠 지금 화면에 맞는 묶음을 먼저 펼쳐 보임 (운영자 요청, 2026-11-24 — 이용자 의견):
 // 기본(모든 화면) · 책 읽기 · 법문·오디오북 · 내 서재 여러 개 고르기(내 서재 폴더에서만). 접힌 묶음은 'OO 단축키 보기' 단추로 펼침
 const S_KEYGROUPS = [
@@ -4674,6 +4751,7 @@ function sPageInit() {
   sResumeCount();
   if (pg === 'simple-talk') initSimpleTalk(); else sPlayerPlace();
   if (pg === 'simple-read') initSimpleRead(); else if (pg === 'simple-mine') initSimpleMine(); else if (pg === 'simple-find') initSimpleFind();
+  else if (pg === 'simple-tfind') initSimpleTFind(); else if (pg === 'simple-term') initSimpleTerm(); else if (pg === 'simple-tbm') initSimpleTbm();
   else if (pg === 'simple-text' || pg === 'simple-acct') { if (pg === 'simple-acct') initAccount();  // 로그인 화면도 열면 커서를 제목에 (2026-11-19 검수: 커서가 문서 맨 위에 남아 위쪽 메뉴부터 읽던 것)
     const go = () => $('.s-h1').focus({ preventScroll: true }); if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true }); }
   else sFocusFirst();
