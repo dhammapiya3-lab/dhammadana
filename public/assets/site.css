@@ -1986,6 +1986,7 @@ h4.t-hd{font-size:18px}
 .t-more li{margin:6px 0}
 .t-msrc{display:block;font-size:12.5px;color:var(--ink-soft)}
 .t-ref{margin:0;padding-left:20px;font-size:13.5px}
+.t-oeq li{line-height:1.75}.t-ol{font-size:12px;color:var(--ink-soft);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin:0 2px 0 6px}.t-opi{font-style:italic}.t-on{font-size:12px;color:var(--ink-soft);margin-left:3px}
 .t-see{display:flex;flex-wrap:wrap;gap:6px}
 .t-see button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:3px 11px;cursor:pointer;font-size:14px}
 .t-see button[aria-expanded="true"]{border-color:var(--robe);color:var(--robe)}
