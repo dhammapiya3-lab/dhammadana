@@ -92,6 +92,10 @@
    {
     "story": "021-Kurungamiga.htm",
     "label": "21 Kuruṅgamiga Jātaka"
+   },
+   {
+    "story": "022-Kukkura.htm",
+    "label": "22 Kukkura Jātaka"
    }
   ],
   "stories": {
@@ -1907,6 +1911,131 @@
      },
      {
       "img": "images/021-Kurungamiga-20.jpg"
+     }
+    ]
+   },
+   "022-Kukkura.htm": {
+    "file": "022-Kukkura.htm",
+    "title": "22 Kukkura Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/022-Kukkura-01.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-02.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-03.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-04.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-05.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-06.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-07.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-08.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-09.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-10.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-11.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-12.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-13.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-14.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-15.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-16.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-17.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-18.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-19.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-20.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-21.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-22.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-23.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-24.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-25.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-26.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-27.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-28.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-29.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-30.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-31.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-32.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-33.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-34.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-35.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-36.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-37.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-38.jpg"
+     },
+     {
+      "img": "images/022-Kukkura-39.jpg"
      }
     ]
    }
