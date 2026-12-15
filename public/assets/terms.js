@@ -107,10 +107,10 @@ ${more}${ref}${see}</article>`;
       else show(`고른 글의 불교 용어 ${hs.length}개`, `<p class="t-chips">${hs.map((h, k) => `<a href="#tc-${k}">${esc(h[2])}</a>`).join('')}</p>` + cards.map((c, k) => `<div id="tc-${k}" class="t-one">${c}</div>`).join('') + (hs.length > top.length ? `<p class="muted">처음 ${top.length}개만 보였습니다.</p>` : ''));
     } catch (e) { fail(); }
   }
-  async function openId(key, from, label) {
+  async function openId(key, from, label, lv = 1) {
     back = from || document.activeElement; busy();
     try { await load(); const x = typeof key === 'number' ? IDX[key] : BYID.get(key); if (!x) { show('용어 설명', '<p>아직 사전에 없는 말입니다.</p>'); return; }
-      show(`‘${label || x.hd}’ 용어 설명`, await cardFor(x.i, 1)); } catch (e) { fail(); }
+      show(`‘${label || x.hd}’ 용어 설명`, await cardFor(x.i, lv)); } catch (e) { fail(); }
   }
 
   // 함께 보기·같은 표기 단추·책갈피 (창 안과 /terms/ 쪽 모두)
@@ -173,14 +173,15 @@ ${more}${ref}${see}</article>`;
       list.innerHTML = shown.map(r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ' lang="pi"' : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`).join('') || '<li class="muted">찾은 용어가 없습니다.</li>';
       cnt.textContent = f ? `찾은 표기 ${num(rows.length)}개${rows.length > shown.length ? ` (처음 ${shown.length}개만 보임)` : ''}` : `용어 ${num(IDX.length)}개 · 표기 ${num(rows.length)}개${rows.length > shown.length ? ` (처음 ${shown.length}개 — 찾기 칸에 넣으면 모두 찾음)` : ''}`;
     };
-    const showOne = async (i, focus) => { const x = IDX[i]; if (!x) return; view.innerHTML = '<p class="muted">불러오는 중…</p>'; try { view.innerHTML = await cardFor(i, 0); document.title = `${x.hd} — 불교 용어 사전 · 법보시 도서관`; if (focus) { const h = view.querySelector('.t-hd'); h && h.focus({ preventScroll: true }); view.scrollIntoView({ block: 'start' }); } } catch (e) { view.innerHTML = '<p>불러오지 못했습니다.</p>'; } };
+    // 용어를 고르면 화면 아래에서 설명 창이 올라옴 (검토용 미리보기와 같은 방식 — 운영자 요청 2026-12-15)
+    const showOne = async (i, from) => { const x = IDX[i]; if (!x) return; await openId(i, from || list, x.hd, 0); document.title = `${x.hd} — 불교 용어 사전 · 법보시 도서관`; };
     const bk = document.getElementById('tbk'), bp = document.getElementById('tbp');
     const setMode = m => { mode = m; bk.setAttribute('aria-pressed', m === 'k'); bp.setAttribute('aria-pressed', m === 'p'); draw(); };
     bk.onclick = () => setMode('k'); bp.onclick = () => setMode('p');
     const qs = new URLSearchParams(location.search).get('q'); if (qs) q.value = qs;
     q.addEventListener('input', draw);
-    list.addEventListener('click', ev => { const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, true); });
-    const fromHash = () => { const m = location.hash.match(/^#t(\d+)$/) || location.hash.match(/^#id=(.+)$/); if (!m) return; const i = /^\d+$/.test(m[1]) ? +m[1] : (BYID.get(decodeURIComponent(m[1])) || {}).i; if (i != null) showOne(i, true); };
+    list.addEventListener('click', ev => { const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, a); });
+    const fromHash = () => { const m = location.hash.match(/^#t(\d+)$/) || location.hash.match(/^#id=(.+)$/); if (!m) return; const i = /^\d+$/.test(m[1]) ? +m[1] : (BYID.get(decodeURIComponent(m[1])) || {}).i; if (i != null) showOne(i); };
     window.addEventListener('hashchange', fromHash);
     draw(); fromHash();
   }

@@ -993,8 +993,8 @@ put('search/index.html', layout({
   <div class="t-find"><label for="tq">용어 찾기 (한국어·빠알리어 — 발음 기호는 없어도 됨)</label><input id="tq" type="search" autocomplete="off" placeholder="예: 마음챙김, 위빳사나, sati, sikkhapada">
   <div class="t-modes" role="group" aria-label="목록 보기"><button type="button" id="tbk" aria-pressed="true">번역어로</button><button type="button" id="tbp" aria-pressed="false">빠알리어로</button></div></div>
   <p id="tCnt" class="muted small" role="status" aria-live="polite"></p>
-  <div class="t-grid"><ul id="tList" class="t-list">${stat.map(x => `<li><a href="#t${x.i}" data-ti="${x.i}"><b>${esc(x.hd)}</b><span>${esc(x.pali)}</span></a></li>`).join('')}</ul>
-  <div id="tView" class="t-view" aria-live="polite"><p class="muted">왼쪽 목록에서 용어를 고르면 여기에 설명이 나옵니다.</p></div></div>
+  <ul id="tList" class="t-list">${stat.map(x => `<li><a href="#t${x.i}" data-ti="${x.i}"><b>${esc(x.hd)}</b><span>${esc(x.pali)}</span></a></li>`).join('')}</ul>
+  <p class="muted small">용어를 누르면 화면 아래에서 설명 창이 올라옵니다.</p>
   <p class="muted small" style="margin-top:28px">기준 문헌은 VRI 6차 결집본 빠알리 원전(경·율·논, 주석서·복주석서)입니다. 참고 자료(사전 등)는 기준 문헌과 따로 적었습니다. 이용 조건 CC BY-NC-SA 4.0.</p></div>`
     }));
   }

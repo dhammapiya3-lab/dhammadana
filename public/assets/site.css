@@ -2010,3 +2010,20 @@ span.tg:hover,span.tg:focus{background:rgba(180,120,40,.16);text-decoration:unde
 .tm-list{list-style:none;padding:0;margin:12px 0}
 .tm-list li{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
 .tm-list .link{background:none;border:0;padding:0;color:var(--robe);cursor:pointer;font-size:16px;text-align:left}
+
+/* 불교 용어 사전 화면 — 검토용 미리보기 모양으로 (운영자 요청 2026-12-15 '원래 미리보기의 레이아웃이 더 낫지 않을까'):
+   찾은 용어는 카드 여러 칸, 누르면 아래에서 설명 창(.t-pop), 원전 문장은 따옴표와 옅은 상자 */
+.terms-page .t-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;max-height:62vh;overflow:auto;overscroll-behavior:contain;border:0;border-radius:0;margin:8px 0 12px;padding:2px}
+.terms-page .t-list li a{height:100%;box-sizing:border-box;min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.terms-page .t-list li a:hover,.terms-page .t-list li a:focus-visible{border-color:var(--robe);background:var(--card)}
+.terms-page .t-list li a span{white-space:normal;font-size:13px}
+.terms-page .t-list li.muted{grid-column:1/-1}
+[data-page=terms] .t-pop .t-all{display:none}
+.t-pop{max-width:1000px}
+.t-hd{font-size:24px}
+h4.t-hd{font-size:21px}
+.t-pl{color:var(--robe)}
+.t-basis{background:var(--basis-bg,#f6ece0);border-radius:10px;padding:4px 14px 10px}
+.t-basis q{quotes:"“" "”";font-family:var(--serif);font-size:16px}
+.t-basis q::before{content:open-quote}.t-basis q::after{content:close-quote}
+:root.mode-night .t-basis,:root[data-theme="dark"]:not(.mode-mono):not(.mode-day):not(.mode-contrast) .t-basis,:root.mode-contrast .t-basis{--basis-bg:#33291f}
