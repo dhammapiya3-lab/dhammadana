@@ -92,7 +92,7 @@ ${more}${ref}${see}</article>`;
     document.documentElement.classList.add('t-pop-open');
     setTimeout(() => pop.querySelector('#tpT').focus({ preventScroll: true }), 30);
   }
-  function close() { if (!pop || !pop.classList.contains('on')) return; pop.classList.remove('on'); document.documentElement.classList.remove('t-pop-open'); if (back && back.focus && document.contains(back)) back.focus({ preventScroll: true }); back = null; }
+  function close() { if (!pop || !pop.classList.contains('on')) return; pop.classList.remove('on'); if (/^#(t\d+|id=)/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); /* 닫으면 주소의 #t번호를 지움 — 남아 있으면 F5(새로고침) 때 그 설명이 다시 열렸음 (2026-12-15) */ document.documentElement.classList.remove('t-pop-open'); if (back && back.focus && document.contains(back)) back.focus({ preventScroll: true }); back = null; }
   const isOpen = () => !!(pop && pop.classList.contains('on'));
   const busy = () => show('용어 설명', '<p class="muted">불러오는 중…</p>');
   const fail = () => show('용어 설명', '<p>용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.</p>');
