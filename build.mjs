@@ -454,7 +454,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const sayDate = d => String(d || '').replace(/(\d{4})-(\d{1,2})-(\d{1,2})/g, (m, y, mo, da) => `${y}년 ${+mo}월 ${+da}일`);
 const slugT = s => encodeURIComponent(s);
 // 주 메뉴. 맨 끝 '그림책'은 그림책 사이트(storybooks.dhammadana.kr), '빠알리어 공부'는 palistudy.dhammadana.kr 로 감 (운영자 요청, 2026-11-24·2026-12-07)
-const NAV = [['/about/', '소개', 'about'], ['/press/', '我無말들 출판사', 'press'], ['/library/', '법보시 도서관', 'library'], ['/dhammatalk/', '법문 바로 듣기', 'dhammatalk'], ['/links/', '추천·협력 사이트', 'links'], ['/news/', '소식', 'news'], ['https://storybooks.dhammadana.kr/', '그림책', 'storybooks'], ['https://palistudy.dhammadana.kr/', '빠알리어 공부', 'palistudy']];
+const NAV = [['/about/', '소개', 'about'], ['/press/', '我無말들 출판사', 'press'], ['/library/', '법보시 도서관', 'library'], ['/dhammatalk/', '법문 바로 듣기', 'dhammatalk'], ['/links/', '추천·협력 사이트', 'links'], ['/news/', '소식', 'news'], ['/terms/', '용어 사전', 'terms'], ['https://storybooks.dhammadana.kr/', '그림책', 'storybooks'], ['https://palistudy.dhammadana.kr/', '빠알리어 공부', 'palistudy']];
 const wheel = cls => `<svg class="${cls}" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>`;
 
 // 검색엔진용 책 정보 (schema.org Book). 책 JSON 에 있는 것만 씀 — 없는 정보는 넣지 않음
@@ -986,7 +986,7 @@ put('search/index.html', layout({
     const nForms = TL.reduce((a, e) => a + (e.forms || []).length, 0);
     const stat = [...TL].map((e, i) => ({ i, hd: e.hd || e.ko, pali: e.pali })).sort((a, b) => a.hd.localeCompare(b.hd, 'ko'));
     put('terms/index.html', layout({
-      title: '불교 용어 사전', page: 'terms', desc: `법보시 도서관 책에 나오는 불교 용어 ${TL.length.toLocaleString('ko-KR')}개를 쉬운 말로 풀고, 빠알리 원어와 6차 결집본 원전 근거를 함께 보여 드립니다.`,
+      title: '불교 용어 사전', nav: 'terms', page: 'terms', desc: `법보시 도서관 책에 나오는 불교 용어 ${TL.length.toLocaleString('ko-KR')}개를 쉬운 말로 풀고, 빠알리 원어와 6차 결집본 원전 근거를 함께 보여 드립니다.`,
       body: `<div class="wrap terms-page"><h1>불교 용어 사전</h1>
   <p class="lead">법보시 도서관 책에 실제로 나오는 불교 용어를 쉬운 말로 풀었습니다. 같은 원어를 책마다 다르게 옮긴 말(예: 육입처 · 여섯 감각 장소)은 한 곳에 모았고, 빠알리 원어와 6차 결집본 원전의 근거 문장을 함께 실었습니다.</p>
   <div class="t-aim"><p>이 사전은 번역어를 새로 정하거나 어느 번역어가 옳다고 가리려는 것이 아닙니다. 법보시 도서관에 올라온 책들이 쓴 번역어를 <b>그대로</b> 싣고, 책을 읽는 분이 그 말뜻을 쉽게 이해하도록 돕기 위해 만들었습니다.</p><p>그래서 ‘책 속 표기’에는 도서관 책에 실제로 쓰인 표기만 싣습니다. 표제어는 도서관 책에 가장 많이 쓰인 표기를 골랐을 뿐이며, 다른 번역어보다 낫다는 뜻이 아닙니다. 책이 늘어 쓰임이 바뀌면 표제어도 바뀔 수 있고, 예전 표제어로도 찾을 수 있습니다.</p></div>
