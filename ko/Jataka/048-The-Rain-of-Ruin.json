@@ -15,7 +15,7 @@
     "em": 26,
     "shape": "box",
     "manual": true,
-    "fill": true
+    "smooth": 25
    }
   ]
  },
