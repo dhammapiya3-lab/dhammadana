@@ -4555,7 +4555,7 @@ ${(e.basis || []).length ? `<h2>기준 문헌 (빠알리 원전 — 6차 결집�
 ${e.more && e.more.length ? `<h2>더 자세히 — 뜻이 ${e.more.length}가지</h2><ol>${e.more.map((m, k) => `<li>${P(m)}${e.more_src && e.more_src[k] && e.more_src[k].length ? `<br><span class="s-sub">근거: ${e.more_src[k].map(P).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[k] ? `<br><span class="s-sub">참고: ${P(e.more_ref[k])}</span>` : ''}</li>`).join('')}</ol>` : ''}
 ${e.ref && e.ref.length ? `<h2>참고 자료</h2><ul>${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul>` : ''}
 ${e.see && e.see.length ? `<h2>함께 보기</h2><ul>${e.see.map(s => `<li>${s.id && have.has(s.id) ? lk(s.id, esc(s.label)) : `${esc(s.label)} <span class="s-sub">(아직 쓰지 않은 말)</span>`}</li>`).join('')}</ul>` : ''}
-<p class="s-sub">설명은 AI가 원전과 사전 자료를 바탕으로 쓰고 사람이 고쳐 가는 중이라 틀린 곳이 있을 수 있습니다.</p>
+<p class="s-sub">이 사전은 빠알리 원전 자료와 미얀마 삼장 사전을 바탕으로 클로드 AI가 정리했습니다.</p>
 ${bkLink}<p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로</a> · <a class="s-link" href="/simple/terms/find/">🔍 용어 찾기</a></p>`;
   $('.s-h1').textContent = hd;
   if (bk) { const up = $('#sUp'); if (up) up.setAttribute('href', bk); }   // Backspace·'위로'도 읽던 장으로

@@ -294,7 +294,7 @@ async function call(name, a, env, request) {
       o.push(`사이트에서 보기: https://dhammadana.kr/terms/#id=${encodeURIComponent(e.id)}`);
       return o.join('\n');
     });
-    return cards.join('\n\n') + '\n\n(이 사전은 번역어를 새로 정하려는 것이 아니라, 도서관 책들이 쓴 번역어를 그대로 싣고 독자가 그 말뜻을 쉽게 이해하도록 돕기 위한 것입니다. 표제어는 도서관 책에 가장 많이 쓰인 표기일 뿐입니다. AI가 원전·사전 자료를 바탕으로 쓰고 사람이 고쳐 가는 중이라 틀린 곳이 있을 수 있습니다. 이용 조건 CC BY-NC-SA 4.0)';
+    return cards.join('\n\n') + '\n\n(이 사전은 번역어를 새로 정하려는 것이 아니라, 도서관 책들이 쓴 번역어를 그대로 싣고 독자가 그 말뜻을 쉽게 이해하도록 돕기 위한 것입니다. 표제어는 도서관 책에 가장 많이 쓰인 표기일 뿐입니다. 이 사전은 빠알리 원전 자료와 미얀마 삼장 사전을 바탕으로 클로드 AI가 정리했습니다. 이용 조건 CC BY-NC-SA 4.0)';
   }
   if (name === 'pali_to_hangul') {
     const src = String(a.text || '').slice(0, 4000); if (!src.trim()) return '바꿀 글을 넣어 주세요.';
