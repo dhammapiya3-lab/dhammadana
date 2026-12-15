@@ -1,40 +1,42 @@
-Jataka 011-The-Wisdom-of-Lakkhana 10 장
-Jataka 029-Grannys-Blackie 12 장
-Jataka 034-The-Amorous-Fish 13 장
-Jataka 037-The-Senior-Partridge 12 장
-Jataka 041-The-Unfortunate-Monk 15 장
-Jataka 043-The-Monk-and-the-Viper 10 장
-Jataka 048-The-Rain-of-Ruin 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 221 개 / 한글판 이야기 413 편
-새 그림책 올림: New-Jataka/022-Kukkura-en 39 장
-새 그림책 올림: New-Jataka/022-Kukkura 39 장
-새 그림책: 올린 그림 78 장
-공개 주소 확인: 200 1390366바이트
-이야기 Jataka/011-The-Wisdom-of-Lakkhana {'pdf': 12192527, 'zip': 11928559, 'n': 10}
-이야기 Jataka/029-Grannys-Blackie {'pdf': 13769171, 'zip': 13501406, 'n': 12}
-이야기 Jataka/034-The-Amorous-Fish {'pdf': 15150794, 'zip': 14881732, 'n': 13}
-이야기 Jataka/037-The-Senior-Partridge {'pdf': 15671899, 'zip': 15408055, 'n': 12}
-이야기 Jataka/041-The-Unfortunate-Monk {'pdf': 17851650, 'zip': 17585759, 'n': 15}
-이야기 Jataka/043-The-Monk-and-the-Viper {'pdf': 11070847, 'zip': 10807556, 'n': 10}
-이야기 Jataka/048-The-Rain-of-Ruin {'pdf': 16681775, 'zip': 16417296, 'n': 15}
-책 Jataka {'pdf': 494241854, 'pdfs': 50583033, 'zip': 493832097, 'stories': 32, 'n': 422}
-이야기 New-Jataka/022-Kukkura {'pdf': 30918066, 'zip': 30732482, 'n': 39}
-책 New-Jataka {'pdf': 489725473, 'pdfs': 86271575, 'zip': 489403786, 'stories': 22, 'n': 595}
-이야기 New-Jataka/022-Kukkura-en {'pdf': 30891348, 'zip': 30687232, 'n': 39}
-책 New-Jataka-en {'pdf': 489852957, 'pdfs': 86955879, 'zip': 489494860, 'stories': 22, 'n': 595}
-내려받기 파일: 12 묶음 새로 만듦
-글로 보기: 415 이야기
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 415 편
+새 그림책 올림: New-Jataka/023-Bhojajaniya-en 37 장
+새 그림책 올림: New-Jataka/023-Bhojajaniya 37 장
+새 그림책: 올린 그림 74 장
+공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/023-Bhojajaniya {'pdf': 29264234, 'zip': 29074973, 'n': 37}
+책 New-Jataka {'pdf': 518814906, 'pdfs': 91493509, 'zip': 518483800, 'stories': 23, 'n': 632}
+이야기 New-Jataka/023-Bhojajaniya-en {'pdf': 29182900, 'zip': 28978986, 'n': 37}
+책 New-Jataka-en {'pdf': 518846501, 'pdfs': 92198829, 'zip': 518478168, 'stories': 23, 'n': 632}
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 417 이야기
+Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="Fl+tqIT'
 18-Verses-2
+Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="H9TcB1i'
 08-Light-of-Asia
+Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="HWOTKO2'
 04-Kalavaliya-the-Treasurer
+Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="7it5x9x'
 34-Woodpecker
+Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="X0mDpbR'
 20-The-Brahmin-Soma
+Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="EHTjGxR'
 29-30-Escape-from-Samsara
+Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="26mUCWI'
 13-11
+Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="p9hfBoW'
 08-Last-Years
+Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="NYksp/i'
 5-The-Complete-Emancipation-of-the-Elders
+Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="m+ygKMy'
 22-Vasabha-to-Mahasena
+Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="+xwaT4s'
 SL-11-The-Great-Shrine
+Sasanavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="Xr7Fh8d'
 08-10-Three-Countries
+Jataka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="wErcwLs'
 050-The-Kings-Stratagem
