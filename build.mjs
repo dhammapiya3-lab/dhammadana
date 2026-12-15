@@ -21,6 +21,8 @@ const readJSON = p => JSON.parse(fs.readFileSync(C(p), 'utf8'));
 import crypto from 'node:crypto';
 const ver = f => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public', f))).digest('hex').slice(0, 8);
 const V = { css: ver('assets/site.css'), js: ver('assets/app.js') };
+// 불교 용어 사전 판 표시 — 화면 모듈(terms.js)과 자료(content/terms.json)가 바뀌면 바뀜 → <body data-tv>, app.js 가 terms.js?v= 로 받음
+V.terms = fs.existsSync(C('terms.json')) ? crypto.createHash('md5').update(fs.readFileSync(C('terms.json'))).update(fs.readFileSync(path.join(ROOT, 'public/assets/terms.js'))).digest('hex').slice(0, 8) : '';
 
 /* ---------- 자료 읽기 ---------- */
 function readMd(file) {
@@ -513,7 +515,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
 <script>try{var u=new URLSearchParams(location.search).get('ui');if(u==='normal'||u==='simple')localStorage.setItem('dd-ui',JSON.stringify(u));else if(${simple ? `JSON.parse(localStorage.getItem('dd-ui')||'""')==='simple'&&!(function(){try{var r=new URL(document.referrer);return r.origin===location.origin&&!/^\\/(simple|read)\\//.test(r.pathname)}catch(e){return false}})()` : 'false'})location.replace(${JSON.stringify(simple)})}catch(e){}</script>
 <script>try{var m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m!=='auto')document.documentElement.classList.add('mode-'+m);if(m==='bday')document.documentElement.classList.add('mode-day');if(m==='bnight')document.documentElement.classList.add('mode-night');var f=JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(f>0)document.documentElement.classList.add('sfs-'+f)}catch(e){}</script>
 </head>
-<body data-page="${page}" data-simple="${esc(simple || '/simple/')}">
+<body data-page="${page}" data-simple="${esc(simple || '/simple/')}"${V.terms ? ` data-tv="${V.terms}"` : ''}>
 <a class="skip" href="#app">본문으로 건너뛰기</a>
 <header class="site"><a class="skip" href="${esc(simple || '/simple/')}?ui=simple" data-ui="simple" id="uiSimple">시각장애인용 단순 모드로 보기</a><div class="wrap">
   <div class="head-row">
@@ -977,6 +979,26 @@ put('search/index.html', layout({
   <button class="btn" type="submit">찾기</button></form>
   <div id="sResult"><p class="muted">찾을 말을 넣어 보세요. 예: <a href="/search/?q=위빳사나">위빳사나</a>, <a href="/search/?q=마음챙김">마음챙김</a>, <a href="/search/?q=난다말라비왐사">난다말라비왐사</a>, <a href="/search/?q=쉐우민">쉐우민</a></p></div></div>`
 }));
+
+// 불교 용어 사전 (운영자 요청 2026-12-07, 공개 2026-12-14 결정 '2000개가 되면 일단 사이트에 공개') — 화면은 public/assets/terms.js, 자료는 tools/terms_data.mjs
+{ const TL = (await import('./tools/terms_data.mjs')).termsList(C);
+  if (TL.length) {
+    const nForms = TL.reduce((a, e) => a + (e.forms || []).length, 0);
+    const stat = [...TL].map((e, i) => ({ i, hd: e.hd || e.ko, pali: e.pali })).sort((a, b) => a.hd.localeCompare(b.hd, 'ko'));
+    put('terms/index.html', layout({
+      title: '불교 용어 사전', page: 'terms', desc: `법보시 도서관 책에 나오는 불교 용어 ${TL.length.toLocaleString('ko-KR')}개를 쉬운 말로 풀고, 빠알리 원어와 6차 결집본 원전 근거를 함께 보여 드립니다.`,
+      body: `<div class="wrap terms-page"><h1>불교 용어 사전</h1>
+  <p class="lead">법보시 도서관 책에 실제로 나오는 불교 용어를 쉬운 말로 풀었습니다. 같은 원어를 책마다 다르게 옮긴 말(예: 육입처 · 여섯 감각 장소)은 한 곳에 모았고, 빠알리 원어와 6차 결집본 원전의 근거 문장을 함께 실었습니다.</p>
+  <p class="muted small">지금 용어 ${TL.length.toLocaleString('ko-KR')}개 · 책 속 표기 ${nForms.toLocaleString('ko-KR')}개 — 계속 늘어납니다. 책을 읽다가 글을 고르면 ‘📚 용어 설명 보기’로도 볼 수 있습니다. 이 사전은 AI가 원전·사전 자료를 바탕으로 쓰고 사람이 고쳐 가는 중이라, 틀린 곳이 있을 수 있습니다.</p>
+  <div class="t-find"><label for="tq">용어 찾기 (한국어·빠알리어 — 발음 기호는 없어도 됨)</label><input id="tq" type="search" autocomplete="off" placeholder="예: 마음챙김, 위빳사나, sati, sikkhapada">
+  <div class="t-modes" role="group" aria-label="목록 보기"><button type="button" id="tbk" aria-pressed="true">번역어로</button><button type="button" id="tbp" aria-pressed="false">빠알리어로</button></div></div>
+  <p id="tCnt" class="muted small" role="status" aria-live="polite"></p>
+  <div class="t-grid"><ul id="tList" class="t-list">${stat.map(x => `<li><a href="#t${x.i}" data-ti="${x.i}"><b>${esc(x.hd)}</b><span>${esc(x.pali)}</span></a></li>`).join('')}</ul>
+  <div id="tView" class="t-view" aria-live="polite"><p class="muted">왼쪽 목록에서 용어를 고르면 여기에 설명이 나옵니다.</p></div></div>
+  <p class="muted small" style="margin-top:28px">기준 문헌은 VRI 6차 결집본 빠알리 원전(경·율·논, 주석서·복주석서)입니다. 참고 자료(사전 등)는 기준 문헌과 따로 적었습니다. 이용 조건 CC BY-NC-SA 4.0.</p></div>`
+    }));
+  }
+}
 
 // 법문 바로 듣기 (팟캐스트 RSS는 빌드 때 가져옴)
 async function fetchRss(url) {
@@ -1450,6 +1472,8 @@ for (const [id, t] of Object.entries(TEXTS)) { const ix = indexOf(id); fs.writeF
   fs.writeFileSync(path.join(OUT, 'data/site.json'), JSON.stringify(site)); }
 for (const b of LIB().filter(txtOk)) { const d = path.join(OUT, 'txt', b.id); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(d, txtName(b)), bookTxt(b)); fs.writeFileSync(path.join(d, txtName(b, true)), bookTxt(b, true)); }
 // 앱 연동 목록 (운영자 요청, 2026-11-17): /api/v1/catalog.json — 규격은 public/api/v1/README.md
+// 불교 용어 사전 자료 dist/terms/idx.json + e/<i>.json (tools/terms_data.mjs)
+await import('./tools/terms_data.mjs').then(m => { const r = m.writeTermsData({ OUT, C }); if (r.n) console.log(`[용어 사전] ${r.n}개`); });
 await import('./tools/mcp_data.mjs').then(m => m.writeMcpData({ OUT, S, BOOKS, TEXTS, PARALLEL, AUDIO, curEd, hasText, txtOk, bookTxt, txtUndeco, teacherById, tradById, bookTradIds, tIds, langsOf, C }));
 await import('./tools/app_catalog.mjs').then(m => m.writeCatalog({ OUT, C, S, BOOKS, TEXTS, PARALLEL, AUDIO, HEADS, LICENSES: LIC_URL, fileUrl, curEd, hasText, formats, teacherById, PAGES, dlName, langsOf }));
 // 관리자 화면이 예전 설정(config.yml)을 기억하지 않도록 바뀔 때마다 주소 끝에 표시를 붙입니다.

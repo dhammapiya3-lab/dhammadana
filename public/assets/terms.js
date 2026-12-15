@@ -1,0 +1,203 @@
+/* 불교 용어 사전 화면 (운영자 요청, 2026-12-07 — 공개: 2,000어가 되었을 때, 2026-12-14 운영자 결정)
+   app.js 가 처음 쓸 때만 받아 옴(aitr.js 처럼). 자료: /terms/idx.json(가벼운 목록) + /terms/e/<i>.json(항목 하나)
+   — 빌드 tools/terms_data.mjs 가 content/terms.json 으로 만듦. 정한 것(운영자):
+   · 글을 고르면 '📚 용어 설명 보기' — 문장이면 그 안의 용어 모두, 낱말 하나면 그 낱말만 (사전 먼저)
+   · 읽기 화면 '화면' 창 '불교 용어집' 켜기(처음엔 꺼짐) — 켜면 용어에 마우스·손가락이 갈 때만 표시, 누르면 설명
+   · 카드 순서: 머리 → 쉬운 설명 → 낱말 뜻 → 기준 문헌(빠알리 원전) → 더 자세히 → 참고 자료 → 함께 보기(맨 끝, 누르면 바로 아래에 펼침)
+   · 같은 표기 다른 원어는 번호(계목1·계목2), ☆ 책갈피 → 내 서재 '용어'(dd-tbm, 회원 동기화 tbm)
+   · 빠알리 찾기는 발음 기호·대소문자·띄어쓰기·줄표 무시 */
+(function () {
+  const V = (document.currentScript && (document.currentScript.src.match(/[?&]v=([^&]+)/) || [])[1]) || '';
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[\s\-·‐ṁ]+/g, m => /ṁ/.test(m) ? 'm' : '');
+  const lang = e => e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
+  const num = n => Number(n).toLocaleString('ko-KR');
+  let IDX = null, BYID = null, FORMS = null, idxP = null;
+  const full = new Map();
+  let H = { store: null, toast: m => {}, sync: () => {} };
+
+  function load() {
+    return idxP || (idxP = fetch('/terms/idx.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => {
+      IDX = L; BYID = new Map(L.map(e => [e.id, e]));
+      const F = [];
+      for (const e of L) for (const f of new Set([...(e.forms || []), String(e.ko || '').split(' · ')[0]])) if (f && f.length > 1) F.push([f, e.i]);
+      F.sort((a, b) => b[0].length - a[0].length); FORMS = F; return L;
+    }).catch(e => { idxP = null; throw e; }));
+  }
+  const getE = i => full.get(i) || (full.set(i, fetch('/terms/e/' + i + '.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { full.delete(i); throw e; })), full.get(i));
+
+  // 글 속 용어 찾기: 긴 표기부터, 앞 글자가 한글이 아닌 곳만(낱말 가운데는 빼고), 한 곳은 한 번만
+  function find(t) {
+    t = String(t || ''); const used = new Uint8Array(t.length), hit = [];
+    for (const [f, i] of FORMS) {
+      let k = 0; while ((k = t.indexOf(f, k)) >= 0) {
+        if (!/[가-힣]/.test(t[k - 1] || '') && !used.subarray(k, k + f.length).some(Boolean)) { used.fill(1, k, k + f.length); hit.push([k, i, f]); }
+        k += f.length;
+      }
+    }
+    // 로마자 빠알리 낱말(sati, kamma …)도 — 발음 기호 무시
+    if (/[a-zāīūṃṁṅñṭḍṇḷ]/i.test(t)) {
+      const words = t.match(/[A-Za-zĀĪŪāīūṃṁṅñṭḍṇḷṄÑṬḌṆḶ\-]{2,}/g) || [];
+      for (const w of words) { const fw = fold(w); const e = IDX.find(x => fold(x.pali) === fw || fold(x.id) === fw); if (e) hit.push([t.indexOf(w), e.i, w]); }
+    }
+    hit.sort((a, b) => a[0] - b[0]); const seen = new Set();
+    return hit.filter(h => !seen.has(h[1]) && seen.add(h[1]));
+  }
+
+  /* ── 책갈피 ── */
+  const tbl = () => { const v = H.store ? H.store.get('tbm', []) : []; return Array.isArray(v) ? v : []; };
+  const tbHas = id => tbl().some(x => x.id === id);
+  function tbToggle(id) {
+    let L = tbl(); const on = !L.some(x => x.id === id);
+    L = on ? [...L, { id, at: Date.now() }] : L.filter(x => x.id !== id);
+    if (H.store) H.store.set('tbm', L);
+    document.querySelectorAll(`[data-tbm="${CSS.escape(id)}"]`).forEach(x => { x.setAttribute('aria-pressed', on); x.textContent = on ? '★ 책갈피됨' : '☆ 책갈피'; });
+    H.toast(on ? '내 서재 ‘용어’에 넣었습니다' : '용어 책갈피를 뺐습니다');
+    if (window.ddTermsTbChanged) window.ddTermsTbChanged();
+  }
+
+  /* ── 카드 ── */
+  function card(e, lv = 0) {
+    const L = lang(e), fl = e.fl || {};
+    const hom = (e.homl || []).map(h => `<div class="t-hom"><b>같은 표기, 다른 원어 — ‘${esc(h.w)}’</b>${h.all.map(x => x.id === e.id
+      ? `<span class="cur">${esc(h.w)}${x.no} <span class="pi" lang="pi">${esc(x.pali)}</span> (이 용어)${x.n != null ? ` · ${num(x.n)}회` : ''}</span>`
+      : `<button type="button" data-tgo="${esc(x.id)}">${esc(h.w)}${x.no} <span class="pi" lang="pi">${esc(x.pali)}</span>${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''}${x.n != null ? ` · ${num(x.n)}회` : ''}</button>`).join('')}<span class="muted small">${h.unk == null ? '한 글자 표기라 뜻별로 세지 않았습니다.' : `책 문맥으로 뜻을 가리지 못한 곳 ${num(h.unk)}회`}</span></div>`).join('');
+    const basis = (e.basis || []).map(b => `<q>${esc(String(b.t).replace(/^"|"$/g, ''))}</q>${b.pi ? `<p class="pi" lang="pi">${esc(b.pi)}</p>` : ''}<cite>${esc(b.src)}</cite>`).join('');
+    const more = e.more && e.more.length ? `<details class="t-more"><summary>더 자세히 알아보기 — 뜻이 ${e.more.length}가지</summary><ul>${e.more.map((m, i) => `<li>${esc(m)}${e.more_src && e.more_src[i] && e.more_src[i].length ? `<span class="t-msrc">근거: ${e.more_src[i].map(esc).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[i] ? `<span class="t-msrc">참고: ${esc(e.more_ref[i])}</span>` : ''}</li>`).join('')}</ul></details>` : '';
+    const ref = e.ref && e.ref.length ? `<div class="t-sec"><h4>참고 자료</h4><ul class="t-ref">${e.ref.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : '';
+    const see = e.see && e.see.length && lv < 3 ? `<div class="t-sec"><h4>함께 보기 <span class="muted small">— 누르면 바로 아래에 펼쳐집니다</span></h4><div class="t-see">${e.see.map(s => `<button type="button" aria-expanded="false" data-tsee="${esc(s.id || '')}">${esc(s.label)}</button>`).join('')}</div><div class="t-subs"></div></div>` : '';
+    const H4 = lv ? 'h4' : 'h3';
+    return `<article class="t-card" data-tid="${esc(e.id)}"><div class="t-head"><${H4} class="t-hd" tabindex="-1">${esc(e.hd || e.ko)}${e.kind ? `<span class="t-kind">${esc(e.kind)}</span>` : ''}</${H4}><button type="button" class="t-tbm" data-tbm="${esc(e.id)}" aria-pressed="${tbHas(e.id)}" aria-label="${esc(e.hd || e.ko)} 용어 책갈피">${tbHas(e.id) ? '★ 책갈피됨' : '☆ 책갈피'}</button></div>
+<div class="t-pl">${e.orig ? `<span lang="${L}">${esc(e.orig)}</span> · 빠알리 어원 ` : ''}<span class="pi" lang="pi">${esc(e.pali)}</span> <span class="muted">(${esc(e.say)})</span></div>
+<div class="t-forms muted">책 속 표기: ${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ')}${e.n ? ` — 도서관 책 ${num(e.n)}회${e.nb ? ` · ${e.nb}권` : ''}` : ''}</div>${hom}
+<p class="t-easy">${esc(e.easy)}</p>
+${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${esc(e.word)}</div></div>` : ''}
+<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>
+${more}${ref}${see}</article>`;
+  }
+  const cardFor = (i, lv) => getE(i).then(e => card(e, lv));
+
+  /* ── 설명 창(아래에서 올라오는 창) ── */
+  let pop, popB, back = null;
+  function ensurePop() {
+    if (pop) return;
+    pop = document.createElement('div'); pop.id = 'termPop'; pop.className = 't-pop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-modal', 'false'); pop.setAttribute('aria-labelledby', 'tpT');
+    pop.innerHTML = `<div class="t-pop-bar"><h5 id="tpT" tabindex="-1">용어 설명</h5><a class="t-all" href="/terms/">용어 사전 전체 ↗</a><button type="button" class="t-x" aria-label="용어 설명 닫기">닫기</button></div><div class="t-pop-b"></div>`;
+    document.body.appendChild(pop); popB = pop.querySelector('.t-pop-b');
+    pop.querySelector('.t-x').onclick = close;
+    pop.addEventListener('keydown', ev => { if (ev.key === 'Escape') { ev.stopPropagation(); close(); } });
+  }
+  function show(title, html) {
+    ensurePop(); pop.querySelector('#tpT').textContent = title; popB.innerHTML = html; pop.classList.add('on'); popB.scrollTop = 0;
+    document.documentElement.classList.add('t-pop-open');
+    setTimeout(() => pop.querySelector('#tpT').focus({ preventScroll: true }), 30);
+  }
+  function close() { if (!pop || !pop.classList.contains('on')) return; pop.classList.remove('on'); document.documentElement.classList.remove('t-pop-open'); if (back && back.focus && document.contains(back)) back.focus({ preventScroll: true }); back = null; }
+  const isOpen = () => !!(pop && pop.classList.contains('on'));
+  const busy = () => show('용어 설명', '<p class="muted">불러오는 중…</p>');
+  const fail = () => show('용어 설명', '<p>용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.</p>');
+
+  async function openText(text, from) {
+    back = from || document.activeElement; busy();
+    try {
+      await load(); const t = String(text || '').replace(/\s+/g, ' ').trim(); const hs = find(t);
+      if (!hs.length) { show('용어 설명', `<p>고른 글 ‘${esc(t.length > 40 ? t.slice(0, 40) + '…' : t)}’에서 용어 사전에 있는 불교 용어를 찾지 못했습니다.</p><p><a class="btn ghost" href="/terms/?q=${encodeURIComponent(t.slice(0, 30))}">용어 사전에서 찾아보기</a></p>`); return; }
+      const top = hs.slice(0, 12), cards = await Promise.all(top.map(h => cardFor(h[1], 1)));
+      if (hs.length === 1) show(`‘${hs[0][2]}’ 용어 설명`, cards[0]);
+      else show(`고른 글의 불교 용어 ${hs.length}개`, `<p class="t-chips">${hs.map((h, k) => `<a href="#tc-${k}">${esc(h[2])}</a>`).join('')}</p>` + cards.map((c, k) => `<div id="tc-${k}" class="t-one">${c}</div>`).join('') + (hs.length > top.length ? `<p class="muted">처음 ${top.length}개만 보였습니다.</p>` : ''));
+    } catch (e) { fail(); }
+  }
+  async function openId(key, from, label) {
+    back = from || document.activeElement; busy();
+    try { await load(); const x = typeof key === 'number' ? IDX[key] : BYID.get(key); if (!x) { show('용어 설명', '<p>아직 사전에 없는 말입니다.</p>'); return; }
+      show(`‘${label || x.hd}’ 용어 설명`, await cardFor(x.i, 1)); } catch (e) { fail(); }
+  }
+
+  // 함께 보기·같은 표기 단추·책갈피 (창 안과 /terms/ 쪽 모두)
+  document.addEventListener('click', async ev => {
+    const tb = ev.target.closest('[data-tbm]'); if (tb) { ev.preventDefault(); tbToggle(tb.dataset.tbm); return; }
+    const sb = ev.target.closest('[data-tsee]');
+    if (sb) {
+      ev.preventDefault(); const sec = sb.closest('.t-sec'), subs = sec.querySelector('.t-subs'), id = sb.dataset.tsee;
+      const old = subs.querySelector(`.t-sub[data-for="${CSS.escape(id)}"]`);
+      if (old) { old.remove(); sb.setAttribute('aria-expanded', 'false'); return; }
+      const lv = sb.closest('.t-sub') ? +sb.closest('.t-sub').dataset.lv + 1 : 1;
+      const d = document.createElement('div'); d.className = 't-sub'; d.dataset.for = id; d.dataset.lv = lv; d.innerHTML = '<p class="muted">불러오는 중…</p>';
+      subs.appendChild(d); sb.setAttribute('aria-expanded', 'true');
+      try { await load(); const x = BYID.get(id); d.innerHTML = x ? await cardFor(x.i, lv + 1) : `<p class="muted">‘${esc(sb.textContent)}’ — 아직 쓰지 않은 말입니다.</p>`; }
+      catch (e) { d.innerHTML = '<p class="muted">불러오지 못했습니다.</p>'; }
+      const h = d.querySelector('.t-hd'); if (h) h.focus({ preventScroll: true }); d.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+      return;
+    }
+    const hb = ev.target.closest('[data-tgo]'); if (hb) { ev.preventDefault(); openId(hb.dataset.tgo, hb); }
+  });
+
+  /* ── 읽기 화면 '불교 용어집' 켜기: 글 속 용어를 <span class="tg"> 로 감쌈 (표시는 마우스·손가락이 갈 때만, CSS) ── */
+  const SKIP = 'a,button,input,textarea,select,sup,.tg,.fnref,.ph-say,[aria-hidden="true"],.pmark,.ch-head,.r-toc,script,style';
+  async function mark(root) {
+    await load(); if (!root) return 0;
+    const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeValue.trim().length > 1 && !(n.parentElement && n.parentElement.closest(SKIP)) ? 1 : 3 });
+    const nodes = []; let n; while ((n = tw.nextNode())) nodes.push(n);
+    let cnt = 0;
+    for (const node of nodes) {
+      const t = node.nodeValue, used = new Uint8Array(t.length), hit = [];
+      for (const [f, i] of FORMS) { if (f.length > t.length) continue; let k = 0; while ((k = t.indexOf(f, k)) >= 0) { if (!/[가-힣]/.test(t[k - 1] || '') && !used.subarray(k, k + f.length).some(Boolean)) { used.fill(1, k, k + f.length); hit.push([k, f, i]); } k += f.length; } }
+      if (!hit.length) continue; hit.sort((a, b) => a[0] - b[0]);
+      const frag = document.createDocumentFragment(); let j = 0;
+      for (const [k, f, i] of hit) { if (k > j) frag.appendChild(document.createTextNode(t.slice(j, k))); const s = document.createElement('span'); s.className = 'tg'; s.dataset.ti = i; s.textContent = f; frag.appendChild(s); j = k + f.length; cnt++; }
+      if (j < t.length) frag.appendChild(document.createTextNode(t.slice(j)));
+      node.parentNode.replaceChild(frag, node);
+    }
+    return cnt;
+  }
+  function unmark(root) { (root || document).querySelectorAll('span.tg').forEach(s => { const p = s.parentNode; p.replaceChild(document.createTextNode(s.textContent), s); p.normalize(); }); }
+
+  /* ── /terms/ 용어 사전 쪽 ── */
+  async function initPage() {
+    const list = document.getElementById('tList'), q = document.getElementById('tq'), view = document.getElementById('tView'), cnt = document.getElementById('tCnt');
+    if (!list) return;
+    let mode = 'k';
+    try { await load(); } catch (e) { list.innerHTML = '<li>용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.</li>'; return; }
+    const draw = () => {
+      const f = fold(q.value), rows = [];
+      for (const e of IDX) {
+        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...Object.values(e.fl || {}), ...(e.pub || [])];
+        if (f && !keys.some(k => fold(k).includes(f))) continue;
+        if (mode === 'k') { for (const k of e.forms || []) rows.push([(e.fl || {})[k] || k, (k === (e.forms || [])[0] ? '' : '→ ' + e.hd + ' · ') + e.pali + (e.orig ? ' · ' + e.orig : ''), e.i, '']); }
+        else rows.push([e.pali, (e.forms || []).join(' · '), e.i, 'pi']);
+      }
+      const main = r => /^→ /.test(r[1]) ? 1 : 0;   // 대표 표기 줄 먼저
+      if (f) rows.sort((a, b) => (fold(a[0]).startsWith(f) ? 0 : 1) - (fold(b[0]).startsWith(f) ? 0 : 1) || main(a) - main(b) || a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
+      else rows.sort((a, b) => a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
+      const shown = rows.slice(0, 400);
+      list.innerHTML = shown.map(r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ' lang="pi"' : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`).join('') || '<li class="muted">찾은 용어가 없습니다.</li>';
+      cnt.textContent = f ? `찾은 표기 ${num(rows.length)}개${rows.length > shown.length ? ` (처음 ${shown.length}개만 보임)` : ''}` : `용어 ${num(IDX.length)}개 · 표기 ${num(rows.length)}개${rows.length > shown.length ? ` (처음 ${shown.length}개 — 찾기 칸에 넣으면 모두 찾음)` : ''}`;
+    };
+    const showOne = async (i, focus) => { const x = IDX[i]; if (!x) return; view.innerHTML = '<p class="muted">불러오는 중…</p>'; try { view.innerHTML = await cardFor(i, 0); document.title = `${x.hd} — 불교 용어 사전 · 법보시 도서관`; if (focus) { const h = view.querySelector('.t-hd'); h && h.focus({ preventScroll: true }); view.scrollIntoView({ block: 'start' }); } } catch (e) { view.innerHTML = '<p>불러오지 못했습니다.</p>'; } };
+    const bk = document.getElementById('tbk'), bp = document.getElementById('tbp');
+    const setMode = m => { mode = m; bk.setAttribute('aria-pressed', m === 'k'); bp.setAttribute('aria-pressed', m === 'p'); draw(); };
+    bk.onclick = () => setMode('k'); bp.onclick = () => setMode('p');
+    const qs = new URLSearchParams(location.search).get('q'); if (qs) q.value = qs;
+    q.addEventListener('input', draw);
+    list.addEventListener('click', ev => { const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, true); });
+    const fromHash = () => { const m = location.hash.match(/^#t(\d+)$/) || location.hash.match(/^#id=(.+)$/); if (!m) return; const i = /^\d+$/.test(m[1]) ? +m[1] : (BYID.get(decodeURIComponent(m[1])) || {}).i; if (i != null) showOne(i, true); };
+    window.addEventListener('hashchange', fromHash);
+    draw(); fromHash();
+  }
+
+  /* ── 사이트 검색(/search/) 칸: 용어 사전에서 찾은 것 ── */
+  async function search(qs, max = 12) {
+    await load(); const f = fold(qs); if (!f) return [];
+    const out = [];
+    for (const e of IDX) {
+      const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || [])];
+      let sc = 9; for (const k of keys) { const fk = fold(k); if (fk === f) { sc = 0; break; } if (fk.startsWith(f)) sc = Math.min(sc, 1); else if (fk.includes(f)) sc = Math.min(sc, 2); }
+      if (sc < 9) out.push([sc, e]);
+    }
+    out.sort((a, b) => a[0] - b[0] || (b[1].n || 0) - (a[1].n || 0));
+    return out.slice(0, max).map(x => x[1]);
+  }
+  const listFor = ids => load().then(() => ids.map(id => BYID.get(id)).filter(Boolean));
+
+  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, listFor, card, fold };
+})();
