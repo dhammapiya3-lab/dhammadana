@@ -1269,7 +1269,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
   const F = (title, href, cnt, ic = '📁', kind = 'folder', type = '폴더') => ({ href, ic, kind, cols: [title, type, cnt] });
   sFolderPage('simple/index.html', { title: '단순 화면 첫 화면', normal: '/', rows: [
     // 가장 자주 쓰는 '내 서재'·'찾기'를 맨 위에 (운영자 요청, 2026-11-18)
-    F('내 서재 (이어 읽기·TTS 이어 듣기·음성 녹음 이어 듣기·책갈피)', '/simple/mine/', '이 기기에 저장된 기록'),
+    F('내 서재 (이어 읽기·TTS 이어 듣기·음성 녹음 이어 듣기·책갈피·용어 책갈피)', '/simple/mine/', '이 기기에 저장된 기록'),
     F('책 제목으로 찾기', '/simple/find/', '제목·지은이로 찾기', '🔍', 'find', '찾기'),
     F('최근 올라온 책', '/simple/recent/', `${lib.length}권`),
     ...(COURSES.length ? [F('추천 코스', '/simple/courses/', `코스 ${COURSES.length}개`, '📚')] : []),  // 운영자 요청, 2026-12-06
