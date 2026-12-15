@@ -4533,7 +4533,7 @@ async function initSimpleTerm() {
   try { e = await fetch('/terms/e/' + i + '.json?v=' + TV).then(r => { if (!r.ok) throw 0; return r.json(); }); } catch (x) { fail('이 용어 설명을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); return; }
   await loadLex().catch(() => {});
   if (!document.contains(box) || location.search !== here) return;   // 그사이 다른 화면으로 옮겼으면 그만
-  const hd = e.hd || e.ko, P = s => latMark(esc(String(s || ''))), fl = e.fl || {}, num = n => Number(n).toLocaleString('ko-KR');
+  const hd = e.hd || e.ko, P = s => latMark(esc(String(s || ''))), S = s => `<span aria-hidden="true">${esc(s)}</span><span class="sr">${P(T.srcSay(s))}</span>`,   /* 출처 쪽 표시는 낭독기에 '미얀마 판 1권 16쪽…'으로 (2026-12-15) */ fl = e.fl || {}, num = n => Number(n).toLocaleString('ko-KR');
   const lk = (id, h) => `<a href="/simple/terms/one/?id=${encodeURIComponent(id)}">${h}</a>`;
   const ids = [...new Set([...(e.see || []).map(s => s.id).filter(Boolean)])], have = new Set((await T.listFor(ids)).map(x => x.id));
   const tb = () => (store.get('tbm', []) || []).some(x => x.id === e.id);
@@ -4545,8 +4545,8 @@ async function initSimpleTerm() {
 ${e.word ? `<h2>낱말 뜻</h2><p>${P(e.word)}</p>` : ''}
 <h2>책 속 표기</h2><p>${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ') || '—'}</p>${e.n ? `<p>도서관 책 ${num(e.nb || 0)}권에 ${num(e.n)}번 나옵니다.</p>` : ''}
 ${(e.homl || []).map(h => `<h2>같은 표기 ‘${esc(h.w)}’, 다른 원어</h2><ul>${h.all.map(x => `<li>${x.id === e.id ? `${esc(h.w)}${x.no} — 빠알리어 ${P(x.pali)} (지금 보는 용어)` : lk(x.id, `${esc(h.w)}${x.no}${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''} — 빠알리어 ${P(x.pali)}`)}${x.n != null ? ` · 책에 ${num(x.n)}번` : ''}</li>`).join('')}</ul>`).join('')}
-${(e.basis || []).length ? `<h2>기준 문헌 (빠알리 원전 — 6차 결집본)</h2>${e.basis.map(b => `<div class="s-tbasis"><p>${P(String(b.t).replace(/^"|"$/g, ''))}</p>${b.pi ? `<p class="s-sub">${P(b.pi)}</p>` : ''}<p class="s-sub">출처: ${esc(b.src)}</p></div>`).join('')}` : ''}
-${e.more && e.more.length ? `<h2>더 자세히 — 뜻이 ${e.more.length}가지</h2><ol>${e.more.map((m, k) => `<li>${P(m)}${e.more_src && e.more_src[k] && e.more_src[k].length ? `<br><span class="s-sub">근거: ${e.more_src[k].map(P).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[k] ? `<br><span class="s-sub">참고: ${P(e.more_ref[k])}</span>` : ''}</li>`).join('')}</ol>` : ''}
+${(e.basis || []).length ? `<h2>기준 문헌 (빠알리 원전 — 6차 결집본)</h2>${e.basis.map(b => `<div class="s-tbasis"><p>${P(String(b.t).replace(/^"|"$/g, ''))}</p>${b.pi ? `<p class="s-sub">${P(b.pi)}</p>` : ''}<p class="s-sub">출처: ${S(b.src)}</p></div>`).join('')}` : ''}
+${e.more && e.more.length ? `<h2>더 자세히 — 뜻이 ${e.more.length}가지</h2><ol>${e.more.map((m, k) => `<li>${P(m)}${e.more_src && e.more_src[k] && e.more_src[k].length ? `<br><span class="s-sub">근거: ${e.more_src[k].map(S).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[k] ? `<br><span class="s-sub">참고: ${P(e.more_ref[k])}</span>` : ''}</li>`).join('')}</ol>` : ''}
 ${e.ref && e.ref.length ? `<h2>참고 자료</h2><ul>${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul>` : ''}
 ${e.see && e.see.length ? `<h2>함께 보기</h2><ul>${e.see.map(s => `<li>${s.id && have.has(s.id) ? lk(s.id, esc(s.label)) : `${esc(s.label)} <span class="s-sub">(아직 쓰지 않은 말)</span>`}</li>`).join('')}</ul>` : ''}
 <p class="s-sub">이 사전은 빠알리 원전 자료와 미얀마 삼장 사전을 바탕으로 클로드 AI가 정리했습니다.</p>

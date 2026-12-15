@@ -12,6 +12,14 @@
   const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[\s\-·‐ṁ]+/g, m => /ṁ/.test(m) ? 'm' : '');
   const lang = e => e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
   const num = n => Number(n).toLocaleString('ko-KR');
+  // 출처 쪽 표시를 낭독기용 글로 (운영자 요청 2026-12-15): 'M1.0016 · V1.0015 §14' → '미얀마 판 1권 16쪽, VRI 판 1권 15쪽, 14번 문단'
+  //   M = 미얀마 6차 결집본 인쇄 판 쪽, V = VRI 판 쪽(6차 결집본 CST 의 쪽 표시 ⟦M⟧·⟦V⟧ 와 같음), 앞 숫자 = 권(0 은 한 권짜리라 권을 읽지 않음), § = 문단 번호.
+  //   화면 글자는 그대로 두고(aria-hidden) 낭독기에만 이 글을 들려줌.
+  const srcSay = t => String(t || '')
+    .replace(/([MV])(\d+)\.(\d{3,4})(?:~(\d{3,4}))?/g, (m, ed, v, a, b) => `${ed === 'M' ? '미얀마 판' : 'VRI 판'} ${+v ? +v + '권 ' : ''}${+a}쪽${b ? `부터 ${+b}쪽` : ''}`)
+    .replace(/§\s?(\d+)(?:[-–](\d+))?/g, (m, a, b) => { if (!b) return `${a}번 문단`; if (b.length < a.length) b = a.slice(0, a.length - b.length) + b; return `${a}번부터 ${b}번 문단`; })
+    .replace(/\s+·\s+/g, ', ').replace(/(쪽|문단) (?=(?:미얀마|VRI) 판|\d+번)/g, '$1, ');
+  const srcHtml = t => `<span aria-hidden="true">${esc(t)}</span><span class="sr">${esc(srcSay(t))}</span>`;
   let IDX = null, BYID = null, FORMS = null, idxP = null;
   const full = new Map();
   let H = { store: null, toast: m => {}, sync: () => {} };
@@ -62,8 +70,8 @@
     const hom = (e.homl || []).map(h => `<div class="t-hom"><b>같은 표기, 다른 원어 — ‘${esc(h.w)}’</b>${h.all.map(x => x.id === e.id
       ? `<span class="cur">${esc(h.w)}${x.no} <span class="pi" lang="pi">${esc(x.pali)}</span> (이 용어)${x.n != null ? ` · ${num(x.n)}회` : ''}</span>`
       : `<button type="button" data-tgo="${esc(x.id)}">${esc(h.w)}${x.no} <span class="pi" lang="pi">${esc(x.pali)}</span>${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''}${x.n != null ? ` · ${num(x.n)}회` : ''}</button>`).join('')}<span class="muted small">${h.unk == null ? '한 글자 표기라 뜻별로 세지 않았습니다.' : `책 문맥으로 뜻을 가리지 못한 곳 ${num(h.unk)}회`}</span></div>`).join('');
-    const basis = (e.basis || []).map(b => `<q>${esc(String(b.t).replace(/^"|"$/g, ''))}</q>${b.pi ? `<p class="pi" lang="pi">${esc(b.pi)}</p>` : ''}<cite>${esc(b.src)}</cite>`).join('');
-    const more = e.more && e.more.length ? `<details class="t-more"><summary>더 자세히 알아보기 — 뜻이 ${e.more.length}가지</summary><ul>${e.more.map((m, i) => `<li>${esc(m)}${e.more_src && e.more_src[i] && e.more_src[i].length ? `<span class="t-msrc">근거: ${e.more_src[i].map(esc).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[i] ? `<span class="t-msrc">참고: ${esc(e.more_ref[i])}</span>` : ''}</li>`).join('')}</ul></details>` : '';
+    const basis = (e.basis || []).map(b => `<q>${esc(String(b.t).replace(/^"|"$/g, ''))}</q>${b.pi ? `<p class="pi" lang="pi">${esc(b.pi)}</p>` : ''}<cite>${srcHtml(b.src)}</cite>`).join('');
+    const more = e.more && e.more.length ? `<details class="t-more"><summary>더 자세히 알아보기 — 뜻이 ${e.more.length}가지</summary><ul>${e.more.map((m, i) => `<li>${esc(m)}${e.more_src && e.more_src[i] && e.more_src[i].length ? `<span class="t-msrc">근거: ${e.more_src[i].map(srcHtml).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[i] ? `<span class="t-msrc">참고: ${esc(e.more_ref[i])}</span>` : ''}</li>`).join('')}</ul></details>` : '';
     const ref = e.ref && e.ref.length ? `<div class="t-sec"><h4>참고 자료</h4><ul class="t-ref">${e.ref.map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>` : '';
     const see = e.see && e.see.length && lv < 3 ? `<div class="t-sec"><h4>함께 보기 <span class="muted small">— 누르면 바로 아래에 펼쳐집니다</span></h4><div class="t-see">${e.see.map(s => `<button type="button" aria-expanded="false" data-tsee="${esc(s.id || '')}">${esc(s.label)}</button>`).join('')}</div><div class="t-subs"></div></div>` : '';
     const H4 = lv ? 'h4' : 'h3';
@@ -235,5 +243,5 @@ ${more}${ref}${see}</article>`;
   }
   const listFor = ids => load().then(() => ids.map(id => BYID.get(id)).filter(Boolean));
 
-  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, listFor, card, fold };
+  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, listFor, card, fold, srcSay };
 })();
