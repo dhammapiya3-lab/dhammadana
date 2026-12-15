@@ -31,7 +31,16 @@
   ],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "Knowing and Seeing (Fifth Revised Edition) — Talks and Questions&Answers at a Meditation Retreat in Taiwan",
+      "by": "the Pa-Auk Tawya Sayadaw",
+      "edition": "Pa-Auk Meditation Centre, Singapore · 2019 (Fifth Revised Edition, 판권 면 ‘2019: a gift in the public domain, the material cannot be copyrighted.’) · PDF 332쪽 (운영자가 준 파일)",
+      "url": "",
+      "note": "'영어 원서 N쪽'은 인쇄 쪽, PDF 쪽 = 인쇄 쪽 + 17 (머리말 로마 숫자 쪽은 PDF 쪽 − 3, 속표지·판권 면은 쪽 번호 없음). 한국어판(2009 교정판, 역자 후기 불기 2547년=2003년)은 원서의 옛 판을 옮긴 것이라 제5 개정판에만 있는 문장·풀이가 있음. 원서 Introduction(1~28쪽)은 한국어판 책 끝 '저자 서문'으로 옮겨 실렸음. 원서의 Foreword(First Edition)·표 1a~3a·The Forty Meditation Subjects·Editorial Notes·약어·용어 풀이·연락처·찾아보기는 한국어판에 없고, 한국어판의 약어·일러두기·역자 서문·역자 후기·출간에 부쳐·파욱 명상센터 정보·법보시 공덕은 원서에 없음"
+    }
+  ],
   "originals": [
     {
       "lang": "영어",
