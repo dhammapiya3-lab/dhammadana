@@ -1381,7 +1381,7 @@ function renderReader() {
       <p class="note">여러 원서를 함께 고르면 넓은 화면의 '문단 나란히'는 원서마다 한 칸씩, 휴대폰·'문장마다'는 원서 줄이 차례로 나옵니다. 고른 원서는 이 기기에 기억됩니다.</p>` : ''}
       <p class="note">문단 나란히: 한국어 문단 옆(휴대폰은 아래)에 원서 문단. 문장마다: 한국어 문장과 원서 문장을 번갈아. 짝은 자동으로 맞춘 것이라 조금 어긋난 곳이 있을 수 있습니다.</p></div>` : ''}
     <div class="panel" id="p-mode"><h5>화면 모드</h5><div class="seg seg-modes">${MODES.map(([k, v]) => `<button data-rmode="${k}" class="${store.get('mode', 'auto') === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">고른 모드는 사이트 전체에 적용되고 다음에 와도 유지됩니다. 큰글씨 낮·밤은 노안·저시력 분을 위한 모드로, 읽기 화면에서는 글자를 크고 넓게 보여 줍니다.</p>${R.view === 'page' && hasImg ? '' : `<div class="row mw-row">글 너비 <span class="seg">${[[28, '좁게'], [36, '보통'], [46, '넓게'], [70, '화면 가득']].map(([v, l]) => `<button data-mw="${v}" class="${R.mw === v ? 'on' : ''}">${l}</button>`).join('')}</span></div>
-       ${TV ? `<div class="row">불교 용어집 <span class="seg" role="group" aria-label="불교 용어집 표시"><button data-tgl="0" class="${store.get('tgl', 0) ? '' : 'on'}">끄기</button><button data-tgl="1" class="${store.get('tgl', 0) ? 'on' : ''}">켜기</button></span></div>` : ''}
+       ${TV ? `<div class="row">불교 용어 사전 <span class="seg" role="group" aria-label="불교 용어 사전 표시"><button data-tgl="0" class="${store.get('tgl', 0) ? '' : 'on'}">끄기</button><button data-tgl="1" class="${store.get('tgl', 0) ? 'on' : ''}">켜기</button></span></div>` : ''}
        <div class="row">문단 정렬 <span class="seg" role="group" aria-label="문단 정렬"><button data-ral="left" class="${alignNow() === 'left' ? 'on' : ''}">왼쪽 정렬</button><button data-ral="just" class="${alignNow() === 'just' ? 'on' : ''}">양쪽 정렬</button></span></div>
        <div class="row">문단 사이 <span class="seg" role="group" aria-label="문단 사이 간격">${PGAPS.map(([v, l]) => `<button data-pgap="${v}" class="${pgapNow() === v ? 'on' : ''}" aria-label="문단 사이 ${l}">${l}</button>`).join('')}</span></div>${R.spreadOk && spreadWide() ? `
        <div class="row">쪽 보기 <span class="seg"><button data-spread="0" class="${R.spread ? '' : 'on'}">한쪽씩</button><button data-spread="1" class="${R.spread ? 'on' : ''}">양쪽으로</button></span></div>` : ''}`}${R.view === 'text' ? `<h5 class="rstep-h">‹ › 넘기는 단위</h5><div class="seg" role="group" aria-label="‹ › 넘기는 단위">${STEP_UNITS.map(([k, v]) => `<button data-rstep="${k}" class="${stepUnit() === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">아래 바의 ‹ › 단추를 누르면 이 단위로 넘어갑니다.</p>` : ''}</div>
@@ -1406,7 +1406,7 @@ function renderReader() {
   if (R.fnGap && R.view === 'text') fnGap($('#rBody .reflow'), R.fnGap);
   parApply();
   if (R.hl.length && R.view === 'text') hlDom($('#rBody .reflow'), R.hl);   // 차례·표·제목 등 본문 문단 밖에서도 찾은 말 표시 (2026-12-05)
-  if (TV && R.view === 'text' && store.get('tgl', 0)) termsPre().then(T => { const rf = $('#rBody .reflow'); if (rf) T.mark(rf); }).catch(() => {});   // 불교 용어집 켜기 — 용어를 span.tg 로 (2026-12-14)
+  if (TV && R.view === 'text' && store.get('tgl', 0)) termsPre().then(T => { const rf = $('#rBody .reflow'); if (rf) T.mark(rf); }).catch(() => {});   // 불교 용어 사전 켜기 — 용어를 span.tg 로 (2026-12-14)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
   if (R.view === 'text') { const c = chapters()[Math.max(0, chapterOf(n))]; const pm = $('#pm-' + n); if (pm && n !== c.from) pm.scrollIntoView({ block: 'start' }); else $('#rBody').scrollTop = 0; }
   // 다음 쪽 그림 미리 받기
@@ -1783,7 +1783,7 @@ function bindReader() {
   $$('[data-lh]', el).forEach(b => b.onclick = () => { R.lh = +b.dataset.lh; store.set('rlh', R.lh); renderReader(); reopen('p-font'); });
   $$('[data-font]', el).forEach(b => b.onclick = () => { if (bigMode()) { store.set('rfont-big', b.dataset.font); loadReadFont(b.dataset.font); } else { R.font = b.dataset.font; loadReadFont(R.font); store.set('rfont', R.font); } renderReader(); reopen('p-font'); });
   $$('[data-mw]', el).forEach(b => b.onclick = () => { R.mw = +b.dataset.mw; store.set('rmw', R.mw); renderReader(); reopen('p-mode'); });
-  $$('[data-tgl]', el).forEach(b => b.onclick = () => { store.set('tgl', +b.dataset.tgl); renderReader(); reopen('p-mode'); toast(+b.dataset.tgl ? '불교 용어집을 켰습니다. 용어에 마우스·손가락을 대면 표시되고, 누르면 설명이 나옵니다' : '불교 용어집을 껐습니다'); });
+  $$('[data-tgl]', el).forEach(b => b.onclick = () => { store.set('tgl', +b.dataset.tgl); renderReader(); reopen('p-mode'); toast(+b.dataset.tgl ? '불교 용어 사전을 켰습니다. 용어에 마우스·손가락을 대면 표시되고, 누르면 설명이 나옵니다' : '불교 용어 사전을 껐습니다'); });
   $$('[data-ral]', el).forEach(b => b.onclick = () => { store.set('ralign', b.dataset.ral); renderReader(); reopen('p-mode'); toast(b.dataset.ral === 'just' ? '양쪽 정렬' : '왼쪽 정렬'); });
   $$('[data-pgap]', el).forEach(b => b.onclick = () => { store.set('rpgap', +b.dataset.pgap); renderReader(); reopen('p-mode'); toast('문단 사이 ' + b.textContent); });
   $$('[data-parm]', el).forEach(b => b.onclick = async () => {
