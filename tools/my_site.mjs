@@ -6,6 +6,7 @@
 // 페이지: /my/ · /my/book/<ID>/ · /my/read/<ID>/<장 번호>/ · /my/learn/ · /my/learn/<과>/ (「경전으로 배우는 한국어」)
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const app = fs.readFileSync(path.join(root, 'public/assets/app.js'), 'utf8');
@@ -16,6 +17,8 @@ const { paras, unB } = new Function([line(/^const paras = .*$/m), line(/^const u
 // 화면(my.js)은 열 때 index.json 을 다시 받아 판이 바뀌었으면 TXT 를 받아 다시 그림(원본이 바뀌면 저절로 새 내용).
 // 로컬 시험: KM_TXT=<txt 파일> [KM_INDEX=<index.json 파일>] npm run build
 const KM_BASE = 'https://palistudy.dhammadana.kr/suttalog/kmbook/';
+// 디자인·동작 파일 주소에 내용 판(?v=)을 붙임 — 파일이 바뀌면 브라우저·sw.js 가 예전 것을 쓰지 않게 (2026-12-17, 운영자 화면에 예전 my.css 가 남아 법륜이 크게 보이던 것)
+const AV = f => crypto.createHash('md5').update(fs.readFileSync(path.join(root, 'public/assets', f))).digest('hex').slice(0, 8);
 const KMLIB = (() => { const sb = { self: {} }; new Function('self', fs.readFileSync(path.join(root, 'public/assets/kmbook.js'), 'utf8'))(sb.self); return sb.self.KMBOOK; })();
 export async function kmFetch() {
   const get = async (env, name, json) => {
@@ -104,7 +107,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
     list.push({ b, par, chapters, cover, orig });
   }
 
-  const WHEEL = '<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
+  const WHEEL = '<svg class="brand-mark" width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
   // 위 메뉴 — 한국어 도서관(build.mjs layout)처럼 이름 줄 + 메뉴 줄, 지금 보는 곳에 밑줄 (운영자 요청 2026-12-17)
   const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['learn', '/my/learn/', 'learn_sutta']];
   const navOf = cls => /km/.test(cls) ? 'learn' : cls === 'home' ? 'home' : 'books';
@@ -121,7 +124,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 <meta property="og:image" content="https://dhammadana.kr/images/og.jpg?v=2">
 <link rel="icon" href="/images/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/assets/my.css">
+<link rel="stylesheet" href="/assets/my.css?v=${AV('my.css')}">
 <script>try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko')}catch(e){}</script>
 </head>
 <body class="${cls}">
@@ -137,7 +140,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 ${body}
 </main>
 <footer class="foot"><div class="wrap"><p>${T('footer')}</p><p><a href="/my/">${T('site_name')}</a> · <a href="/" lang="ko">붓다담마 법보시 도서관 (한국어)</a></p></div></footer>
-${cls.includes('km') ? '<script src="/assets/kmbook.js" defer></script>\n' : ''}<script src="/assets/my.js" defer></script>
+${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" defer></script>\n` : ''}<script src="/assets/my.js?v=${AV('my.js')}" defer></script>
 </body>
 </html>`;
 
