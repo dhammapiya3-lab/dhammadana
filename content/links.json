@@ -11,6 +11,12 @@
       "url": "https://palistudy.dhammadana.kr/",
       "note": "빠알리 프라이머 · 경전으로 배우기 — 빠알리어를 문자부터 경전까지",
       "img": "https://palistudy.dhammadana.kr/og-image.png"
+    },
+    {
+      "name": "미얀마어 법보시 도서관",
+      "url": "https://dhammadana.kr/my/",
+      "note": "미얀마인을 위한 화면 — 미얀마어 원서와 한국어 번역을 나란히 읽기",
+      "img": "/uploads/own-my.jpg"
     }
   ],
   "groups": [
