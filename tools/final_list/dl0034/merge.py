@@ -33,7 +33,7 @@ for i,r in enumerate(rows,1):
     for c in ws[ws.max_row]:
         if isinstance(c.value,str) and c.value[:1] in '=+-@': c.data_type='s'
         c.font=F;c.alignment=W
-        if r['r']=='2차': c.fill=Y
+        if r['r'].startswith('2차'): c.fill=Y
 for i,w in enumerate([7,20,26,14,12,40,40,36,7,18],1): ws.column_dimensions[get_column_letter(i)].width=w
 ws.freeze_panes='A2'
 s2=wb.create_sheet('합계')
