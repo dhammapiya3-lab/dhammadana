@@ -70,7 +70,7 @@ export function myBook(id, par, text) {
   return chapters;
 }
 
-export function myPages({ OUT, BOOKS, TEXTS, S }) {
+export function myPages({ OUT, BOOKS, TEXTS, S, formats }) {
   const UI = JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8'));
   const T = (k, n) => esc((UI[k] || {}).my || k).replace('{n}', n == null ? '' : MYD(n));
   const pages = {};
@@ -147,7 +147,7 @@ ${kmbook()}</section>` });
 <dl class="meta"><dt>${T('author')}</dt><dd>${esc(par.by || '')}</dd>
 <dt>${T('korean_translation')}</dt><dd lang="ko">『${esc(b.title)}』${b.translator ? ' · ' + esc(b.translator) : ''}</dd>
 <dt>${T('contents')}</dt><dd>${T('chapter_count', n)}</dd></dl>
-<p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/orig_my">${T('download_orig')}</a>` : ''}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
+<p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/orig_my">${T('download_orig')}</a>` : ''}${(() => { const f = (formats ? formats(b) : []).find(f => f.k === 'PDF'); return f ? `<a class="btn" href="${esc(f.url)}"${f.ext ? ' target="_blank" rel="noopener"' : ''}>${T('download_ko_pdf')}${f.ext ? ' ↗' : ''}</a>` : ''; })()}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
 </div></div>
 <h2>${T('contents')}</h2>${toc}</div>` });
 
