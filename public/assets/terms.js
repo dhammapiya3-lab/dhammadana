@@ -74,6 +74,7 @@
     // 근거마다 한 묶음(우리말 · 빠알리어 · 출처) — 출처 끝과 다음 근거 문장이 낭독기에서 이어 읽히지 않게 (2026-12-15)
     const basis = (e.basis || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(String(b.t).replace(/^"|"$/g, ''))}</q></p>${b.pi ? `<p class="pi">${P(b.pi)}</p>` : ''}<p class="t-src"><cite>${srcHtml(b.src)}</cite></p></div>`).join('');
     const more = e.more && e.more.length ? `<details class="t-more"><summary>더 자세히 알아보기 — 뜻이 ${e.more.length}가지</summary><ul>${e.more.map((m, i) => `<li>${P(m)}${e.more_src && e.more_src[i] && e.more_src[i].length ? `<span class="t-msrc">근거: ${e.more_src[i].map(srcHtml).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[i] ? `<span class="t-msrc">참고: ${P(e.more_ref[i])}</span>` : ''}</li>`).join('')}</ul></details>` : '';
+    const oeq = e.oeq && e.oeq.length ? `<details class="t-more t-oeq"><summary>원서 대조 책의 영어·미얀마어 낱말 — 표기 ${e.oeq.length}가지</summary><p class="t-msrc">원서 대조가 있는 책에서 이 표기가 든 한국어 문장과 짝지은 원서 문장에 함께 나온 낱말입니다. 숫자는 짝지은 문장 수, 기울인 글씨는 원서에 그대로 쓴 빠알리어입니다.</p><ul>${e.oeq.map(([f, en, my]) => `<li><b>${esc(fl[f] || f)}</b>${en.length ? ` <span class="t-ol">영어</span> ${en.map(x => `<span class="t-ow${x[2] ? ' t-opi' : ''}" lang="${x[2] ? 'pi' : 'en'}">${esc(x[0])}</span><span class="t-on">${x[1].toLocaleString()}</span>`).join(' · ')}` : ''}${my.length ? ` <span class="t-ol">미얀마어</span> ${my.map(x => `<span class="t-ow" lang="my">${esc(x[0])}</span>${x[3] && x[2] ? ` <span class="t-on" lang="pi">(${esc(x[3])})</span>` : ''}<span class="t-on">${x[1].toLocaleString()}</span>`).join(' · ')}` : ''}</li>`).join('')}</ul></details>` : '';
     const ref = e.ref && e.ref.length ? `<div class="t-sec"><h4>참고 자료</h4><ul class="t-ref">${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul></div>` : '';
     const see = e.see && e.see.length && lv < 3 ? `<div class="t-sec"><h4>함께 보기 <span class="muted small">— 누르면 바로 아래에 펼쳐집니다</span></h4><div class="t-see">${e.see.map(s => `<button type="button" aria-expanded="false" data-tsee="${esc(s.id || '')}">${esc(s.label)}</button>`).join('')}</div><div class="t-subs"></div></div>` : '';
     const H4 = lv ? 'h4' : 'h3';
@@ -83,7 +84,7 @@
 <p class="t-easy">${P(e.easy)}</p>
 ${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${P(e.word)}</div></div>` : ''}
 <div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>
-${more}${ref}${see}</article>`;
+${more}${oeq}${ref}${see}</article>`;
   }
   const cardFor = (i, lv) => Promise.all([getE(i), H.lex().catch(() => {})]).then(([e]) => card(e, lv));
 
@@ -176,33 +177,50 @@ ${more}${ref}${see}</article>`;
     const KO = ['ㄱ', 'ㄴ', 'ㄷ', 'ㄹ', 'ㅁ', 'ㅂ', 'ㅅ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'];
     const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', BASE = { 'ㄲ': 'ㄱ', 'ㄸ': 'ㄷ', 'ㅃ': 'ㅂ', 'ㅆ': 'ㅅ', 'ㅉ': 'ㅈ' };
     const PI = 'a b c d e g h i j k l m n o p r s t u v y'.split(' ');
-    const first = t => { const c = (t || '').trim().charCodeAt(0); if (c >= 0xAC00 && c <= 0xD7A3) { const j = CHO[Math.floor((c - 0xAC00) / 588)]; return BASE[j] || j; } return fold((t || '').trim()).charAt(0); };
+    // 영어로·미얀마어로 (운영자 요청 2026-12-16): 원서 대조 책의 영어 낱말 a~z, 미얀마어 낱말 က ခ ဂ…(홀소리 글자 ဣ ဥ ဧ 등은 အ 에 함께)
+    const EN = 'a b c d e f g h i j k l m n o p q r s t u v w x y z'.split(' ');
+    const MY = [...'\u1000\u1001\u1002\u1003\u1004\u1005\u1006\u1007\u1008\u100A\u100B\u100C\u100D\u100E\u100F\u1010\u1011\u1012\u1013\u1014\u1015\u1016\u1017\u1018\u1019\u101A\u101B\u101C\u101D\u101E\u101F\u1020\u1021'];
+    const isMy = t => /[\u1000-\u109F]/.test(t || '');
+    const mf = t => (t || '').normalize('NFC').replace(/\s+/g, '');
+    const first = t => { t = (t || '').trim(); const c = t.charCodeAt(0); if (c >= 0xAC00 && c <= 0xD7A3) { const j = CHO[Math.floor((c - 0xAC00) / 588)]; return BASE[j] || j; } if (c >= 0x1000 && c <= 0x109F) return MY.includes(t[0]) ? t[0] : '\u1021'; return fold(t).charAt(0); };
     const drawAbc = () => {
-      const L = mode === 'k' ? KO : PI;
-      abc.innerHTML = `<span class="t-abc-h">${mode === 'k' ? '번역어 첫 글자' : '빠알리어 첫 글자'}</span>` + ['', ...L].map(x => `<button type="button" data-l="${x}" aria-pressed="${x === letter}"${mode === 'p' && x ? ' lang="pi"' : ''}>${x || '전체'}</button>`).join('');
+      const L = { k: KO, p: PI, e: EN, m: MY }[mode], LN = { k: '', p: 'pi', e: 'en', m: 'my' }[mode];
+      abc.innerHTML = `<span class="t-abc-h">${{ k: '번역어 첫 글자', p: '빠알리어 첫 글자', e: '영어 낱말 첫 글자', m: '미얀마어 낱말 첫 글자' }[mode]}</span>` + ['', ...L].map(x => `<button type="button" data-l="${x}" aria-pressed="${x === letter}"${LN && x ? ` lang="${LN}"` : ''}>${x || '전체'}</button>`).join('');
     };
     abc.addEventListener('click', ev => { const b = ev.target.closest('button[data-l]'); if (!b) return; letter = b.dataset.l; if (letter) q.value = ''; page = 1; drawAbc(); draw(true); });
     const draw = (jump) => {
-      const f = fold(q.value), rows = [];
+      const f = fold(q.value), qm = isMy(q.value) ? mf(q.value) : '', rows = [];
+      const hit = k => qm ? mf(k).includes(qm) : fold(k).includes(f);
       if (f && letter) { letter = ''; drawAbc(); }
       for (const e of IDX) {
-        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...Object.values(e.fl || {}), ...(e.pub || [])];
-        if (f && !keys.some(k => fold(k).includes(f))) continue;
+        // 영어로·미얀마어로: 낱말마다 한 줄 (같은 낱말이 여러 용어에 있으면 용어마다) — 숫자는 짝지은 원서 문장 수
+        if (mode === 'e' || mode === 'm') {
+          for (const w of (mode === 'e' ? e.en : e.my) || []) {
+            if (f && !hit(w[0])) continue;
+            rows.push([w[0], `${w[2] ? '(' + w[2] + ') ' : ''}→ ${e.hd} · ${e.pali} · 원서 ${num(w[1])}문장`, e.i, mode === 'e' ? 'en' : 'my', w[1]]);
+          }
+          continue;
+        }
+        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0])];
+        if (f && !keys.some(hit)) continue;
         // 자주 나오는 순(운영자 요청 2026-12-15): 용어 하나에 한 줄 — 도서관 책에 나온 횟수·책 수
         if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; rows.push(mode === 'k' ? [e.hd, e.pali + c, e.i, '', e.n || 0] : [e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
         if (mode === 'k') { for (const k of e.forms || []) rows.push([(e.fl || {})[k] || k, (k === (e.forms || [])[0] ? '' : '→ ' + e.hd + ' · ') + e.pali + (e.orig ? ' · ' + e.orig : ''), e.i, '']); }
         else rows.push([e.pali, (e.forms || []).join(' · '), e.i, 'pi']);
       }
       const all = letter ? rows.filter(r => first(r[0]) === letter) : rows;
+      const LOC = { k: 'ko', p: 'en', e: 'en', m: 'my' }[mode];
       const main = r => /^→ /.test(r[1]) ? 1 : 0;   // 대표 표기 줄 먼저
-      if (freq) all.sort((a, b) => b[4] - a[4] || a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
-      else if (f) all.sort((a, b) => (fold(a[0]).startsWith(f) ? 0 : 1) - (fold(b[0]).startsWith(f) ? 0 : 1) || main(a) - main(b) || a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
-      else all.sort((a, b) => a[0].localeCompare(b[0], mode === 'k' ? 'ko' : 'en'));
+      const st = r => (qm ? mf(r[0]).startsWith(qm) : fold(r[0]).startsWith(f)) ? 0 : 1;
+      if (freq) all.sort((a, b) => b[4] - a[4] || a[0].localeCompare(b[0], LOC));
+      else if (f) all.sort((a, b) => st(a) - st(b) || main(a) - main(b) || a[0].localeCompare(b[0], LOC));
+      else all.sort((a, b) => a[0].localeCompare(b[0], LOC));
       const np = Math.max(1, Math.ceil(all.length / PER)); if (page > np) page = np;
       const shown = all.slice((page - 1) * PER, page * PER);
-      list.innerHTML = shown.map(r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ' lang="pi"' : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`).join('') || '<li class="muted">찾은 용어가 없습니다.</li>';
+      list.innerHTML = shown.map(r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ` lang="${r[3]}"` : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`).join('') || '<li class="muted">찾은 용어가 없습니다.</li>';
       const where = np > 1 ? ` · ${num((page - 1) * PER + 1)}~${num((page - 1) * PER + shown.length)}번째 (${page} / ${np}쪽)` : '';
-      cnt.textContent = (freq ? `${f ? '찾은 용어' : letter ? `첫 글자 ‘${letter}’ 용어` : '용어'} ${num(all.length)}개 · 책에 자주 나오는 순` : f ? `찾은 표기 ${num(all.length)}개` : letter ? `첫 글자 ‘${letter}’ 표기 ${num(all.length)}개` : `용어 ${num(IDX.length)}개 · 표기 ${num(all.length)}개`) + where;
+      const WN = { e: '영어 낱말', m: '미얀마어 낱말' }[mode];
+      cnt.textContent = (WN ? `${f ? '찾은 ' : letter ? `첫 글자 ‘${letter}’ ` : ''}${WN} ${num(all.length)}개 · 원서 대조가 있는 책에서 모음${freq ? ' · 자주 나오는 순' : ''}` : freq ? `${f ? '찾은 용어' : letter ? `첫 글자 ‘${letter}’ 용어` : '용어'} ${num(all.length)}개 · 책에 자주 나오는 순` : f ? `찾은 표기 ${num(all.length)}개` : letter ? `첫 글자 ‘${letter}’ 표기 ${num(all.length)}개` : `용어 ${num(IDX.length)}개 · 표기 ${num(all.length)}개`) + where;
       // 쪽 넘기기: 이전 · 쪽 번호(지금 쪽 둘레, 처음·끝) · 다음
       if (np < 2) { pg.innerHTML = ''; }
       else {
@@ -218,11 +236,20 @@ ${more}${ref}${see}</article>`;
     // 용어를 고르면 화면 아래에서 설명 창이 올라옴 (검토용 미리보기와 같은 방식 — 운영자 요청 2026-12-15)
     const showOne = async (i, from) => { const x = IDX[i]; if (!x) return; await openId(i, from || list, x.hd, 0); document.title = `${x.hd} — 불교 용어 사전 · 법보시 도서관`; };
     const bk = document.getElementById('tbk'), bp = document.getElementById('tbp');
-    const setMode = m => { mode = m; letter = ''; page = 1; bk.setAttribute('aria-pressed', m === 'k'); bp.setAttribute('aria-pressed', m === 'p'); drawAbc(); draw(true); };
+    const be = document.getElementById('tbe'), bm = document.getElementById('tbm');
+    const sa = document.getElementById('tsa'), sf = document.getElementById('tsf'), se = document.getElementById('tse'), sm = document.getElementById('tsm');
+    const press = () => {
+      [[bk, 'k'], [bp, 'p'], [be, 'e'], [bm, 'm']].forEach(([b, m]) => b && b.setAttribute('aria-pressed', mode === m));
+      sa && sa.setAttribute('aria-pressed', !freq && (mode === 'k' || mode === 'p')); sf && sf.setAttribute('aria-pressed', freq);
+      se && se.setAttribute('aria-pressed', !freq && mode === 'e'); sm && sm.setAttribute('aria-pressed', !freq && mode === 'm');
+    };
+    const setMode = m => { mode = m; letter = ''; page = 1; press(); drawAbc(); draw(true); };
     bk.onclick = () => setMode('k'); bp.onclick = () => setMode('p');
-    const sa = document.getElementById('tsa'), sf = document.getElementById('tsf');
-    const setSort = v => { freq = v; page = 1; sa.setAttribute('aria-pressed', !v); sf.setAttribute('aria-pressed', v); draw(true); };
-    if (sa && sf) { sa.onclick = () => setSort(false); sf.onclick = () => setSort(true); }
+    if (be) be.onclick = () => setMode('e'); if (bm) bm.onclick = () => setMode('m');
+    const setSort = v => { freq = v; page = 1; press(); draw(true); };
+    // 휴대폰(찾기 칸이 좁아지지 않게 — 운영자 요청 2026-12-16): 차례 줄의 'ABC 순'·'က ခ ဂ 순'이 영어로·미얀마어로 목록, '가나다순'은 영어·미얀마어 목록에서 번역어 목록으로 돌아감
+    if (sa && sf) { sa.onclick = () => { freq = false; if (mode === 'e' || mode === 'm') setMode('k'); else setSort(false); }; sf.onclick = () => setSort(true); }
+    if (se) se.onclick = () => { freq = false; setMode('e'); }; if (sm) sm.onclick = () => { freq = false; setMode('m'); };
     const qs = new URLSearchParams(location.search).get('q'); if (qs) q.value = qs;
     q.addEventListener('input', () => { page = 1; draw(true); });
     list.addEventListener('click', ev => { const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, a); });

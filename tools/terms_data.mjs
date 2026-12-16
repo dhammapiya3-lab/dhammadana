@@ -1,6 +1,6 @@
 // 불교 용어 사전 (운영자 요청, 2026-12-07 — 2026-12-14 운영자 결정: 2,000어가 되면 공개)
 // content/terms.json(항목 배열 — 만드는 법·모양은 docs/guides/terms.md) → 빌드가 부름:
-//   dist/terms/idx.json  찾기·표시용 가벼운 목록 [항목마다 {i,id,hd,ko,pali,say,kind,orig,forms,fl,prev,pub,n,nb}]
+//   dist/terms/idx.json  찾기·표시용 가벼운 목록 [항목마다 {i,id,hd,ko,pali,say,kind,orig,forms,fl,prev,pub,n,nb,en,my}]
 //   dist/terms/e/<i>.json 항목 하나 전부(설명 카드를 열 때만 받음)
 // 화면은 public/assets/terms.js (처음 쓸 때만 받음). MCP 는 tools/mcp_data.mjs 가 같은 content/terms.json 을 그대로 씀.
 import fs from 'node:fs';
@@ -16,6 +16,17 @@ export function writeTermsData({ OUT, C }) {
     const o = { i, id: e.id, hd: e.hd || e.ko, ko: e.ko, pali: e.pali, say: e.say, forms: e.forms || [] };
     for (const k of ['kind', 'orig', 'prev', 'pub', 'n', 'nb']) if (e[k] != null && !(Array.isArray(e[k]) && !e[k].length)) o[k] = e[k];
     if (e.fl && Object.keys(e.fl).length) o.fl = e.fl;
+    // 원서 대조 책의 영어·미얀마어 낱말(oeq)을 찾기·목록용으로 모음 (운영자 요청 2026-12-16 — 영어로·미얀마어로 찾기).
+    // 영어 칸의 빠알리어(원서에 그대로 쓴 것)는 영어 목록에 넣지 않음 — 영어와 빠알리어가 섞이지 않게.
+    if (e.oeq && e.oeq.length) {
+      const en = new Map(), my = new Map();
+      for (const [, E, M] of e.oeq) {
+        for (const x of E || []) if (!x[2]) en.set(x[0], (en.get(x[0]) || 0) + x[1]);
+        for (const x of M || []) { const k = x[0], v = my.get(k) || [k, 0, x[2] && x[3] ? x[3] : '']; v[1] += x[1]; my.set(k, v); }
+      }
+      if (en.size) o.en = [...en].sort((a, b) => b[1] - a[1]);
+      if (my.size) o.my = [...my.values()].sort((a, b) => b[1] - a[1]).map(v => v[2] ? v : v.slice(0, 2));
+    }
     fs.writeFileSync(path.join(ed, i + '.json'), JSON.stringify({ ...e, i }));
     return o;
   });
