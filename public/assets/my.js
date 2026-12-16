@@ -13,19 +13,41 @@
     ko.checked = !root.classList.contains('no-ko');
     ko.addEventListener('change', () => { root.classList.toggle('no-ko', !ko.checked); set('dd-my-ko', ko.checked ? '1' : '0'); });
   }
-  // 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트의 index.json 으로 판마다 쪽 수·크기·만든 날을 채움(못 받으면 링크만)
-  const km = document.querySelector('.km[data-km]');
-  if (km && window.fetch) {
-    const md = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
-    fetch(km.dataset.km + 'index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(ix => {
-      if (!ix || !ix.books) return;
-      ix.books.forEach(b => {
-        const li = km.querySelector('[data-key="' + b.key + '"] .km-pg');
-        if (li) li.textContent = km.dataset.pg.replace('{n}', md(b.pages)) + ' · ' + md((b.bytes / 1048576).toFixed(1)) + ' MB';
+  // 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트의 index.json 을 받아 ① 내려받기 칸에 쪽 수·크기·만든 날 ② 판이 빌드 때와 다르면
+  // (원본 교재가 고쳐졌으면) TXT 를 받아 과 목록·일러두기·과 내용을 새로 그림(kmbook.js). 못 받으면 빌드 때 그린 것 그대로.
+  const kmR = document.getElementById('kmRoot');
+  if (kmR && window.fetch) {
+    const base = kmR.dataset.kmBase, md = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
+    const km = document.querySelector('.km[data-km]');
+    const waiting = () => !!kmR.querySelector('.km-wait');
+    const fail = () => kmR.querySelectorAll('.km-wait').forEach(w => { w.textContent = kmR.dataset.fail; });
+    fetch(base + 'index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(ix => {
+      if (!ix || !ix.books) { if (waiting()) fail(); return; }
+      if (km) {
+        ix.books.forEach(b => {
+          const li = km.querySelector('[data-key="' + b.key + '"] .km-pg');
+          if (li) li.textContent = km.dataset.pg.replace('{n}', md(b.pages)) + ' · ' + md((b.bytes / 1048576).toFixed(1)) + ' MB';
+        });
+      }
+      const key = [ix.edition].concat(ix.books.map(b => b.bytes)).join('|');
+      if (key === kmR.dataset.kmKey && !waiting()) return;
+      return fetch(base + 'korean-myanmar-full.txt', { cache: 'no-cache' }).then(r => r.ok ? r.text() : null).then(txt => {
+        const K = window.KMBOOK; if (!txt || !K) { if (waiting()) fail(); return; }
+        const D = K.parse(txt); if (!D.lessons.length) { if (waiting()) fail(); return; }
+        const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+        if (kmR.dataset.kmPage === 'list') {
+          const list = document.getElementById('kmList');
+          if (list) list.innerHTML = D.lessons.map(L => '<li><a href="/my/learn/' + L.no + '/"><span class="tn">' + md(L.no) + '</span><span class="tt">' + esc(L.title_my) + '</span><span class="tk" lang="ko">' + esc(L.title_ko) + '</span></a></li>').join('');
+          const fr = document.getElementById('kmFront'); if (fr) fr.innerHTML = K.renderFront(D.front);
+          const ed = kmR.querySelector('.km-ed'); if (ed && D.front.edition) ed.innerHTML = '(<span lang="ko">' + esc(D.front.edition) + ' 판</span>)';
+        } else {
+          const L = D.lessons.find(x => x.no === +kmR.dataset.no), box = document.getElementById('kmLesson');
+          if (box && L) { box.innerHTML = K.renderLesson(L); if (L.title_my) document.title = L.title_my + ' · ' + document.title.split(' · ').slice(-2).join(' · '); }
+          else if (waiting()) fail();
+        }
+        kmR.dataset.kmKey = key;
       });
-      const ed = km.querySelector('.km-ed');
-      if (ed && ix.edition) { ed.textContent = '(' + km.dataset.ed + ': '; const k = document.createElement('span'); k.lang = 'ko'; k.textContent = ix.edition; ed.append(k, ')'); }
-    }).catch(() => {});
+    }).catch(() => { if (waiting()) fail(); });
   }
   // 방문 통계 — 도서관과 같은 기기 번호(dd-vid), 관리자 기기(dd-notrack)는 보내지 않음
   try {

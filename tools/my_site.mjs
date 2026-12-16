@@ -3,7 +3,7 @@
 // 미얀마어 원서 차례대로 읽고, 문단마다 한국어 번역(원서 대조 짝)을 함께 보이게 함.
 // 메뉴 글자는 content/my-ui.json (미얀마어 자문 검토 후 my 값만 고치면 됨).
 // 글자는 원서·번역 모두 한 자도 바꾸지 않음 — 화면 꾸밈 표시([^n]·**·## 등)만 뺌.
-// 페이지: /my/ · /my/book/<ID>/ · /my/read/<ID>/<장 번호>/
+// 페이지: /my/ · /my/book/<ID>/ · /my/read/<ID>/<장 번호>/ · /my/learn/ · /my/learn/<과>/ (「경전으로 배우는 한국어」)
 import fs from 'fs';
 import path from 'path';
 
@@ -11,6 +11,24 @@ const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const app = fs.readFileSync(path.join(root, 'public/assets/app.js'), 'utf8');
 const line = re => { const m = app.match(re); if (!m) throw new Error('app.js 에서 찾지 못함: ' + re); return m[0]; };
 const { paras, unB } = new Function([line(/^const paras = .*$/m), line(/^const unB = .*$/m), 'return { paras, unB };'].join('\n'))();
+
+// 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트가 배포 때마다 다시 만드는 TXT·index.json 을 빌드 때 받아 미리 그림.
+// 화면(my.js)은 열 때 index.json 을 다시 받아 판이 바뀌었으면 TXT 를 받아 다시 그림(원본이 바뀌면 저절로 새 내용).
+// 로컬 시험: KM_TXT=<txt 파일> [KM_INDEX=<index.json 파일>] npm run build
+const KM_BASE = 'https://palistudy.dhammadana.kr/suttalog/kmbook/';
+const KMLIB = (() => { const sb = { self: {} }; new Function('self', fs.readFileSync(path.join(root, 'public/assets/kmbook.js'), 'utf8'))(sb.self); return sb.self.KMBOOK; })();
+export async function kmFetch() {
+  const get = async (env, name, json) => {
+    if (process.env[env]) { const t = fs.readFileSync(process.env[env], 'utf8'); return json ? JSON.parse(t) : t; }
+    try { const r = await fetch(KM_BASE + name, { signal: AbortSignal.timeout(20000) }); if (!r.ok) return null; return json ? await r.json() : await r.text(); } catch (e) { return null; }
+  };
+  const [txt, ix] = await Promise.all([get('KM_TXT', 'korean-myanmar-full.txt'), get('KM_INDEX', 'index.json', true)]);
+  let data = null;
+  try { if (txt) { data = KMLIB.parse(txt); if (!data.lessons.length) data = null; } } catch (e) { data = null; }
+  console.log(data ? `경전으로 배우는 한국어: ${data.lessons.length}과 (${data.front.edition} 판)` : '경전으로 배우는 한국어: 교재를 받지 못함 — 화면에서 받아 그림');
+  return { data, ix };
+}
+const kmKey = (KM) => KM && KM.ix ? [KM.ix.edition, ...(KM.ix.books || []).map(b => b.bytes)].join('|') : '';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const MYD = s => String(s).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
@@ -70,7 +88,7 @@ export function myBook(id, par, text) {
   return chapters;
 }
 
-export function myPages({ OUT, BOOKS, TEXTS, S, formats }) {
+export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
   const UI = JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8'));
   const T = (k, n) => esc((UI[k] || {}).my || k).replace('{n}', n == null ? '' : MYD(n));
   const pages = {};
@@ -106,26 +124,25 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats }) {
 <a class="skip" href="#main">${T('skip_main')}</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="/my/">${T('site_name')}</a>
-<nav aria-label="${T('home')}"><a href="/my/#books">${T('books')}</a><a href="/my/#learn">${T('learn_head')}</a><a class="ko-link" href="/" lang="ko">한국어</a></nav>
+<nav aria-label="${T('home')}"><a href="/my/#books">${T('books')}</a><a href="/my/learn/">${T('learn_sutta')}</a><a class="ko-link" href="/" lang="ko">한국어</a></nav>
 </div></header>
 <main id="main" tabindex="-1">
 ${body}
 </main>
 <footer class="foot"><div class="wrap"><p>${T('footer')}</p><p><a href="/my/">${T('site_name')}</a> · <a href="/" lang="ko">붓다담마 법보시 도서관 (한국어)</a></p></div></footer>
-<script src="/assets/my.js" defer></script>
+${cls.includes('km') ? '<script src="/assets/kmbook.js" defer></script>\n' : ''}<script src="/assets/my.js" defer></script>
 </body>
 </html>`;
 
   // 「경전으로 배우는 한국어」 (palistudy 저장소 scripts/kmbook — 그 사이트가 배포 때마다 다시 만듦).
   // 파일 이름은 늘 같아 원본이 바뀌면 이쪽 링크도 저절로 새 판. 쪽 수·만든 날은 화면에서 index.json 을 받아 채움(my.js).
-  const KM = 'https://palistudy.dhammadana.kr/suttalog/kmbook/';
-  const kmbook = () => `<div class="learn km" data-km="${KM}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
-<h3><span class="lt">${T('learn_sutta')}</span> <span class="lt-ko" lang="ko">경전으로 배우는 한국어</span></h3>
-<p>${T('learn_sutta_desc')}</p>
+  const KMU = KM_BASE;
+  const kmbook = () => `<div class="learn km" id="dl" data-km="${KMU}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
+<h2>${T('downloads')}</h2>
 <ul class="km-eds">${[['korean-myanmar-full', 'ed_full'], ['korean-myanmar-chant', 'ed_chant'], ['korean-myanmar-read', 'ed_read']].map(([f, k]) => `<li data-key="${f}"><span class="km-t">${T(k)}</span><span class="km-pg muted"></span>
-<a class="btn pri" href="${KM}${f}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KM}${f}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul>
+<a class="btn pri" href="${KMU}${f}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}${f}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul>
 <p class="muted small">${T('txt_note')}</p>
-<p class="muted small">${T('ai_note')} <span class="km-ed"></span></p>
+<p class="muted small">${T('ai_note')}</p>
 <p><a href="https://palistudy.dhammadana.kr/suttalog/" rel="noopener">${T('open_app')} ↗</a></p>
 </div>`;
 
@@ -135,7 +152,37 @@ ${body}
 <section class="wrap sec" id="books"><h2>${T('books_head')}</h2><p class="muted">${T('books_note')} · ${T('book_count', list.length)}</p>
 <ul class="bk-grid">${list.map(card).join('')}</ul></section>
 <section class="wrap sec" id="learn"><h2>${T('learn_head')}</h2>
-${kmbook()}</section>` });
+<div class="learn km-home"><h3><span class="lt">${T('learn_sutta')}</span> <span class="lt-ko" lang="ko">경전으로 배우는 한국어</span></h3><p>${T('learn_sutta_desc')}</p>
+<p class="btns"><a class="btn pri" href="/my/learn/">${T('read_online')}</a><a class="btn" href="/my/learn/#dl">${T('downloads')} (PDF · TXT)</a></p></div></section>` });
+
+  // 「경전으로 배우는 한국어」 — /my/learn/ (일러두기·과 목록·내려받기), /my/learn/<과>/
+  {
+    const D = KM && KM.data, key = kmKey(KM);
+    const nos = D ? D.lessons.map(L => L.no) : Array.from({ length: 13 }, (_, i) => i + 1);
+    const item = L => `<li><a href="/my/learn/${L.no}/"><span class="tn">${MYD(L.no)}</span><span class="tt">${esc(L.title_my)}</span><span class="tk" lang="ko">${esc(L.title_ko)}</span></a></li>`;
+    const listH = D ? D.lessons.map(item).join('') : '';
+    const wait = `<p class="km-wait muted">${T('km_loading')}</p>`;
+    const attrs = `data-km-base="${KM_BASE}" data-km-key="${esc(key)}" data-fail="${esc(UI.km_fail.my)}"`;
+    pages['my/learn/index.html'] = layout({ title: UI.learn_sutta.my, cls: 'km-page', body: `<section class="hero"><div class="wrap"><h1>${T('learn_sutta')}</h1><p><span lang="ko">경전으로 배우는 한국어</span></p><p>${T('learn_sutta_desc')}</p></div></section>
+<div class="wrap km-wrap" id="kmRoot" data-km-page="list" ${attrs}>
+<p class="muted small">${T('km_auto')} <span class="km-ed">${D && D.front.edition ? `(<span lang="ko">${esc(D.front.edition)} 판</span>)` : ''}</span></p>
+<h2>${T('lesson_list')}</h2><ol class="toc km-list" id="kmList">${listH || wait}</ol>
+<div id="kmFront">${D ? KMLIB.renderFront(D.front) : ''}</div>
+${kmbook()}
+</div>` });
+    for (const no of nos) {
+      const L = D && D.lessons.find(x => x.no === no), i = nos.indexOf(no);
+      const nav = `<nav class="chnav" aria-label="${T('lesson_list')}">${i > 0 ? `<a href="/my/learn/${nos[i - 1]}/" rel="prev">‹ ${T('prev_lesson')}</a>` : '<span></span>'}<a href="/my/learn/">${T('lesson_list')}</a>${i < nos.length - 1 ? `<a href="/my/learn/${nos[i + 1]}/" rel="next">${T('next_lesson')} ›</a>` : '<span></span>'}</nav>`;
+      pages[`my/learn/${no}/index.html`] = layout({ title: L ? `${L.title_my} · ${UI.learn_sutta.my}` : UI.learn_sutta.my, cls: 'km-page reader', body: `<div class="rbar"><div class="wrap">
+<a class="rb-book" href="/my/learn/">${T('learn_sutta')}</a>
+<span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button></span>
+</div></div>
+<article class="wrap km-wrap" id="kmRoot" data-km-page="lesson" data-no="${no}" ${attrs}>
+<div id="kmLesson">${L ? KMLIB.renderLesson(L) : wait}</div>
+${nav}
+</article>` });
+    }
+  }
 
   // 책 소개 + 장 읽기
   for (const x of list) {

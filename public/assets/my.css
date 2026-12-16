@@ -107,3 +107,39 @@ main:focus{outline:none}
 .km-t{font-weight:600;min-width:12em}
 .km-pg{font-size:.85em;flex:1 1 auto}
 .small{font-size:.85em}
+
+/* 「경전으로 배우는 한국어」 사이트에서 읽기 (/my/learn/) */
+.km-wrap{padding-top:22px;padding-bottom:34px}
+.km-home{display:block;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.km-home h3{margin:0 0 6px;font-size:1.1em}
+.km-list .tk{grid-column:2;font-size:14px;color:var(--ink-soft)}
+.km-lh{margin:6px 0 18px;border-bottom:2px solid var(--robe-soft);padding-bottom:10px}
+.km-no{margin:0;color:var(--robe);font-weight:600}
+.km-lh h1{margin:2px 0;font-size:1.6em;line-height:1.7}
+.km-tko{display:block;font-size:.7em;color:var(--ink-soft);font-weight:500}
+.km-src{margin:0;color:var(--ink-soft);font-size:.9em}
+.km-sec{margin:26px 0}
+.km-h{font-size:1.2em;line-height:1.8;margin:0 0 10px;padding:4px 10px;border-left:4px solid var(--robe);background:var(--paper-2);border-radius:0 6px 6px 0}
+.km-h .n{color:var(--robe)}
+.km-hm{font-size:.85em;color:var(--ink-soft);font-weight:500}
+.km-label{margin:22px 0 6px;font-weight:700;color:var(--robe)}
+.km-v{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:12px 0}
+.km-v dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:0}
+.km-v dt{color:var(--ink-soft);font-size:.82em;padding-top:.25em;white-space:nowrap}
+.km-v dd{margin:0}
+.km-pali{font-weight:600;font-size:1.05em}
+.km-ko{font-weight:500}
+.km-tr{color:var(--ink-soft);font-size:.92em}
+.km-tw{overflow-x:auto;margin:10px 0}
+.km-tw table{border-collapse:collapse;width:100%;font-size:.92em}
+.km-tw th,.km-tw td{border:1px solid var(--line);padding:3px 8px;text-align:left;vertical-align:top}
+.km-tw th{background:var(--paper-2);font-weight:600;white-space:nowrap}
+.km-words .c0,.km-vocab .c2,.km-cases .c0{font-style:italic}
+.km-note{color:var(--ink-soft)}
+.km-g{border-left:3px solid var(--robe-soft);padding:2px 0 2px 12px;margin:14px 0}
+.km-g h3{margin:0 0 4px;font-size:1.05em;line-height:1.8}
+.km-g p{margin:4px 0}
+.km-ex .k{color:var(--robe);font-weight:600;margin-right:6px}
+.km-notes{color:var(--ink-soft);font-size:.92em}
+.km-page .km-wrap{font-size:var(--fs)}
+@media (max-width:600px){.km-v dl{grid-template-columns:1fr}.km-v dt{padding-top:0}}
