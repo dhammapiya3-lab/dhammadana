@@ -18,6 +18,8 @@ const { paras, unB } = new Function([line(/^const paras = .*$/m), line(/^const u
 // 로컬 시험: KM_TXT=<txt 파일> [KM_INDEX=<index.json 파일>] npm run build
 const KM_BASE = 'https://palistudy.dhammadana.kr/suttalog/kmbook/';
 // 디자인·동작 파일 주소에 내용 판(?v=)을 붙임 — 파일이 바뀌면 브라우저·sw.js 가 예전 것을 쓰지 않게 (2026-12-17, 운영자 화면에 예전 my.css 가 남아 법륜이 크게 보이던 것)
+const KMNOTES = () => Object.fromEntries(((JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8')).km_notes || {}).items || []).map(x => [x.ko, x.my]));
+const KMN = KMNOTES();
 const AV = f => crypto.createHash('md5').update(fs.readFileSync(path.join(root, 'public/assets', f))).digest('hex').slice(0, 8);
 const KMLIB = (() => { const sb = { self: {} }; new Function('self', fs.readFileSync(path.join(root, 'public/assets/kmbook.js'), 'utf8'))(sb.self); return sb.self.KMBOOK; })();
 export async function kmFetch() {
@@ -177,7 +179,7 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
 <div class="wrap km-wrap" id="kmRoot" data-km-page="list" ${attrs}>
 <p class="muted small">${T('km_auto')} <span class="km-ed">${D && D.front.edition ? `(<span lang="ko">${esc(D.front.edition)} 판</span>)` : ''}</span></p>
 <h2>${T('lesson_list')}</h2><ol class="toc km-list" id="kmList">${listH || wait}</ol>
-<div id="kmFront">${D ? KMLIB.renderFront(D.front) : ''}</div>
+<div id="kmFront" data-tr="${esc(JSON.stringify(KMN))}">${D ? KMLIB.renderFront(D.front, KMN) : ''}</div>
 ${kmbook()}
 </div>` });
     for (const no of nos) {

@@ -160,5 +160,8 @@ main:focus{outline:none}
 .km-g p{margin:4px 0}
 .km-ex .k{color:var(--robe);font-weight:600;margin-right:6px}
 .km-notes{color:var(--ink-soft);font-size:.92em}
+.km-notes li{margin-bottom:6px}
+.km-nko{display:block;font-size:.85em;opacity:.8;line-height:1.6}
+.no-ko .km-nko{display:none}
 .km-page .km-wrap{font-size:var(--fs)}
 @media (max-width:600px){.km-v dl{grid-template-columns:1fr}.km-v dt{padding-top:0}}

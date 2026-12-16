@@ -38,7 +38,7 @@
         if (kmR.dataset.kmPage === 'list') {
           const list = document.getElementById('kmList');
           if (list) list.innerHTML = D.lessons.map(L => '<li><a href="/my/learn/' + L.no + '/"><span class="tn">' + md(L.no) + '</span><span class="tt">' + esc(L.title_my) + '</span><span class="tk" lang="ko">' + esc(L.title_ko) + '</span></a></li>').join('');
-          const fr = document.getElementById('kmFront'); if (fr) fr.innerHTML = K.renderFront(D.front);
+          const fr = document.getElementById('kmFront'); if (fr) { let tr = {}; try { tr = JSON.parse(fr.dataset.tr || '{}'); } catch (e) {} fr.innerHTML = K.renderFront(D.front, tr); }
           const ed = kmR.querySelector('.km-ed'); if (ed && D.front.edition) ed.innerHTML = '(<span lang="ko">' + esc(D.front.edition) + ' 판</span>)';
         } else {
           const L = D.lessons.find(x => x.no === +kmR.dataset.no), box = document.getElementById('kmLesson');

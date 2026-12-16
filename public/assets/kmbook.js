@@ -119,11 +119,13 @@
     return h;
   }
 
-  function renderFront(F) {
+  function renderFront(F, tr) {
     let h = `<section class="km-sec"><h2 class="km-h"><span lang="ko">일러두기</span> <span class="km-hm">ဖတ်ရှုရန်</span></h2>`;
     h += F.intro.map(p => `<p>${ml(p)}</p>`).join('');
     if (F.cases.length) { const [hd, ...rows] = F.cases; h += table('km-cases', hd, rows); }
-    if (F.notes.length) h += `<ul class="km-notes">${F.notes.map(n => `<li lang="ko">${esc(n)}</li>`).join('')}</ul>`;
+    // 알림 줄: 미얀마어 옮김(tr — content/my-ui.json km_notes)이 있으면 미얀마어를 위에, 한국어 원문은 작게 아래에 (운영자 요청 2026-12-17 '왜 한글로?')
+    const key = s => String(s).replace(/\s+/g, ''), T = {}; Object.keys(tr || {}).forEach(k => { T[key(k)] = tr[k]; });
+    if (F.notes.length) h += `<ul class="km-notes">${F.notes.map(n => { const m = T[key(n)]; return m ? `<li>${esc(m)}<span class="km-nko" lang="ko">${esc(n)}</span></li>` : `<li lang="ko">${esc(n)}</li>`; }).join('')}</ul>`;
     return h + `</section>`;
   }
 
