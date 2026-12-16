@@ -16,11 +16,11 @@ for s in f2:
     pp=s['pages']; first=pn(pp[0]) if pp else 0
     a=s['a'] if not s['re'] else s['ex']
     why=s['why']
-    if not s['re'] and s['a'] not in ('ṃ',' ; ') and s['n'] and s['a'].replace('\\','') not in baseC:
+    if not s['re'] and not s.get('note') and s['a'] not in ('ṃ',' ; ') and s['n'] and s['a'].replace('\\','') not in baseC:
         why=(why+' — ' if why else '')+'인쇄본은 1차 교정 전 꼴(지금 글은 1차에서 이미 한 번 고친 것)'
     if s['re']: why='[같은 꼴 여러 곳 — 첫 곳의 앞뒤 글] '+why
-    pdfs=', '.join(str(pn(p)+34) if pn(p) else '앞쪽' for p in pp)
-    rows.append(dict(k=(first,1),r='2차',g=s['g'],pg=', '.join(pp),pdf=pdfs,a=a,b=s['b'] if not s['re'] else s['b'].replace('\\1','…'),why=why,n=s['n'],d=''))
+    pdfs=', '.join('' if p=='여러 쪽' else str(pn(p)+34) if pn(p) else '앞쪽' for p in pp)
+    rows.append(dict(k=(first,1),r='2차',g=s['g'],pg=', '.join(pp),pdf=pdfs,a=a,b=s['b'] if not s['re'] else s['b'].replace('\\1','…'),why=why,n='' if s.get('note') else s['n'],d=''))
 rows.sort(key=lambda x:x['k'])
 F=Font(name='Arial',size=10);B=Font(name='Arial',size=10,bold=True);H=PatternFill('solid',fgColor='EFE6D8');Y=PatternFill('solid',fgColor='FFF7D6')
 W=Alignment(wrap_text=True,vertical='top')

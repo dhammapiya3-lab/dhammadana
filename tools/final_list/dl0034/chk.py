@@ -13,6 +13,7 @@ for m in MK.finditer(b):
 clean.append(b[i:]); mp.extend(range(i,len(b))); C=''.join(clean)
 spans=[]
 for k,(g,a,bb,w,rx) in enumerate(R):
+    if rx=='note': spans.append([]); continue
     pat=a if rx else re.escape(a)
     spans.append([(m.start(),m.end()) for m in re.finditer(pat,C)])
 for k in range(NOLD,len(R)):
@@ -27,6 +28,6 @@ for k in range(NOLD,len(R)):
     for s,e in spans[k]:
         p=pg(mp[s]); 
         if p not in pages: pages.append(p)
-    flag='' if spans[k] else ' ★못찾음'
+    flag='' if spans[k] or rx=='note' else ' ★못찾음'
     print(f'[{k}] n={len(spans[k])} {",".join(pages[:12])}{flag} | {a[:40]!r}')
     for j in sorted(ov): print('    ↳ 겹침',j, R[j][0][:4], repr(R[j][1][:50]),'→',repr(R[j][2][:40]))

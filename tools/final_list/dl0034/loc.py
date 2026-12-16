@@ -14,6 +14,8 @@ for m in MK.finditer(b):
 clean.append(b[i:]); mp.extend(range(i,len(b))); C=''.join(clean)
 out=[]
 for g,a,bb,w,rx in R:
+    if rx=='note':  # 정할 일만 적은 줄(번역 용어 등) — 본문에서 찾지 않음, 쪽은 '여러 쪽'
+        out.append(dict(g=g,a=a,b=bb,why=w,re=False,note=True,n=0,pages=['여러 쪽'],ex=''));continue
     pat=a if rx else re.escape(a)
     ms=list(re.finditer(pat,C))
     pages=[]
@@ -26,5 +28,5 @@ for g,a,bb,w,rx in R:
     out.append(dict(g=g,a=a,b=bb,why=w,re=rx,n=len(ms),pages=pages,ex=ex))
 json.dump(out,open('/home/claude/w/rows2.json','w'),ensure_ascii=False,indent=1)
 for o in out:
-    if o['n']==0: print('못찾음',o['g'][:3],o['a'])
+    if o['n']==0 and not o.get('note'): print('못찾음',o['g'][:3],o['a'])
 print(len(out), sum(o['n'] for o in out))
