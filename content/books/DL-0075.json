@@ -4,7 +4,7 @@
   "subtitle": "",
   "cover": "/uploads/대념처경 표지 보정.jpg",
   "byline": "파욱 사야도지 법문",
-  "translator": "",
+  "translator": "담마다야다 빅쿠 옮김",
   "teacher": "paauk",
   "co_teachers": [],
   "country": [
@@ -65,10 +65,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0075/DL-0075_초판.pdf"
+        "url": "pdf/DL-0075/DL-0075_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
