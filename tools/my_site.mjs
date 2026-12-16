@@ -116,13 +116,26 @@ ${body}
 </body>
 </html>`;
 
+  // 「경전으로 배우는 한국어」 (palistudy 저장소 scripts/kmbook — 그 사이트가 배포 때마다 다시 만듦).
+  // 파일 이름은 늘 같아 원본이 바뀌면 이쪽 링크도 저절로 새 판. 쪽 수·만든 날은 화면에서 index.json 을 받아 채움(my.js).
+  const KM = 'https://palistudy.dhammadana.kr/suttalog/kmbook/';
+  const kmbook = () => `<div class="learn km" data-km="${KM}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
+<h3><span class="lt">${T('learn_sutta')}</span> <span class="lt-ko" lang="ko">경전으로 배우는 한국어</span></h3>
+<p>${T('learn_sutta_desc')}</p>
+<ul class="km-eds">${[['korean-myanmar-full', 'ed_full'], ['korean-myanmar-chant', 'ed_chant'], ['korean-myanmar-read', 'ed_read']].map(([f, k]) => `<li data-key="${f}"><span class="km-t">${T(k)}</span><span class="km-pg muted"></span>
+<a class="btn pri" href="${KM}${f}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KM}${f}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul>
+<p class="muted small">${T('txt_note')}</p>
+<p class="muted small">${T('ai_note')} <span class="km-ed"></span></p>
+<p><a href="https://palistudy.dhammadana.kr/suttalog/" rel="noopener">${T('open_app')} ↗</a></p>
+</div>`;
+
   // 첫 화면
   const card = x => `<li class="bk"><a href="/my/book/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`;
   pages['my/index.html'] = layout({ title: '', cls: 'home', body: `<section class="hero"><div class="wrap"><h1>${T('site_name')}</h1><p>${T('tagline')}</p></div></section>
 <section class="wrap sec" id="books"><h2>${T('books_head')}</h2><p class="muted">${T('books_note')} · ${T('book_count', list.length)}</p>
 <ul class="bk-grid">${list.map(card).join('')}</ul></section>
 <section class="wrap sec" id="learn"><h2>${T('learn_head')}</h2>
-<ul class="learn"><li><span class="lt">${T('learn_sutta')}</span><span class="lt-ko" lang="ko">경전으로 배우는 한국어</span><span class="soon">${T('coming_soon')}</span></li></ul></section>` });
+${kmbook()}</section>` });
 
   // 책 소개 + 장 읽기
   for (const x of list) {

@@ -96,3 +96,14 @@ main:focus{outline:none}
 .foot{border-top:1px solid var(--line);margin-top:20px;padding:16px 0 26px;font-size:14px;color:var(--ink-soft)}
 .foot p{margin:4px 0}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* 「경전으로 배우는 한국어」 교재 내려받기 */
+.km{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:12px 0 30px}
+.km h3{margin:0 0 6px;font-size:1.1em}
+.km .lt-ko{font-size:.85em;color:var(--ink-soft);font-weight:normal}
+.km-eds{list-style:none;padding:0;margin:12px 0}
+.km-eds li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:8px 0;border-top:1px solid var(--line)}
+.km-eds li:first-child{border-top:0}
+.km-t{font-weight:600;min-width:12em}
+.km-pg{font-size:.85em;flex:1 1 auto}
+.small{font-size:.85em}
