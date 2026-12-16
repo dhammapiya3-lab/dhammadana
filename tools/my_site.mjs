@@ -1,0 +1,175 @@
+// 미얀마어 화면 /my/ (운영자 요청, 2026-12-17 — 미얀마인을 위한 법보시 도서관)
+// 첫 화면부터 모두 미얀마어로 된 별도 화면. 지금은 미얀마어 원서 글이 있는 책(content/parallel/<ID>.my.json)을
+// 미얀마어 원서 차례대로 읽고, 문단마다 한국어 번역(원서 대조 짝)을 함께 보이게 함.
+// 메뉴 글자는 content/my-ui.json (미얀마어 자문 검토 후 my 값만 고치면 됨).
+// 글자는 원서·번역 모두 한 자도 바꾸지 않음 — 화면 꾸밈 표시([^n]·**·## 등)만 뺌.
+// 페이지: /my/ · /my/book/<ID>/ · /my/read/<ID>/<장 번호>/
+import fs from 'fs';
+import path from 'path';
+
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const app = fs.readFileSync(path.join(root, 'public/assets/app.js'), 'utf8');
+const line = re => { const m = app.match(re); if (!m) throw new Error('app.js 에서 찾지 못함: ' + re); return m[0]; };
+const { paras, unB } = new Function([line(/^const paras = .*$/m), line(/^const unB = .*$/m), 'return { paras, unB };'].join('\n'))();
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const MYD = s => String(s).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
+
+// 한국어 번역 문단 → 화면 글 (꾸밈 표시만 뺌)
+function koClean(t) {
+  let s = String(t || '');
+  const toc = /^%% /.test(s);
+  s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[\^[^\]]*\]:\s?/g, '').replace(/\[\^[^\]]*\]/g, '');
+  s = s.split('\n').map(l => {
+    l = l.replace(/^(?:\^\^|::|>>|\+\+|\|\||%%|#{1,6}) /, '');
+    if (toc) l = l.replace(/^-+\s*/, '').replace(/\s+\|\s+[^|]*$/, '');
+    return l;
+  }).filter(l => l.trim() !== '~').join('\n');
+  return unB(s).trim();
+}
+// 미얀마어 원서 문단 → 화면 글
+function myClean(t) {
+  const fn = /^\[\^[^\]]*\]:\s?/.test(t);
+  return { fn, t: String(t || '').replace(/^\[\^([^\]]*)\]:\s?/, '').replace(/\[\^[^\]]*\]/g, '').trim() };
+}
+const br = s => esc(s).replace(/\n/g, '<br>');
+
+// 책 하나의 읽기 자료: 장마다 묶음(미얀마어 문단들 + 한국어 문단들)
+export function myBook(id, par, text) {
+  const pages = text.pages;
+  const ko = key => { const [p, j] = String(key).split(':').map(Number); const pg = pages[p - 1]; if (!pg) return ''; return paras(pg.text)[j] ?? ''; };
+  const top = (text.toc || []).filter(x => !/^\s/.test(x.title)).sort((a, b) => a.page - b.page);
+  const chOf = p => { let c = -1; top.forEach((x, i) => { if (x.page <= p) c = i; }); return Math.max(0, c); };
+  const gOf = {}; par.groups.forEach((g, gi) => (g.or || []).forEach(o => { if (!(o in gOf)) gOf[o] = gi; }));
+  const done = new Set(), blocks = [];
+  let cur = 0;
+  for (let i = 0; i < par.orig.length; i++) {
+    if (done.has(i)) continue;
+    const gi = gOf[i];
+    if (gi == null) { done.add(i); blocks.push({ ch: cur, my: [i], ko: [] }); continue; }
+    const g = par.groups[gi];
+    const ors = (g.or || []).filter(o => !done.has(o)).sort((a, b) => a - b); ors.forEach(o => done.add(o));
+    const kp = (g.ko || []).map(k => +String(k).split(':')[0]).filter(Boolean);
+    if (kp.length) cur = Math.max(cur, chOf(Math.min(...kp)));
+    g._b = blocks.length; blocks.push({ ch: cur, my: ors, ko: (g.ko || []).slice() });
+  }
+  // 원서 문단을 앞 묶음과 나눠 가진 짝(한 원서 문단에 한국어 짝이 둘 — 쪽이 넘어가며 갈린 것 등)은 그 원서 문단이 있는 묶음에 한국어를 더함
+  const bOf = {}; blocks.forEach((b, bi) => b.my.forEach(o => { bOf[o] = bi; }));
+  par.groups.forEach(g => { if (g._b != null || !(g.or || []).length || !(g.ko || []).length) return; const bi = bOf[Math.min(...g.or)]; if (bi != null) blocks[bi].ko.push(...g.ko); });
+  par.groups.forEach(g => { delete g._b; });
+  const chapters = [];
+  for (const b of blocks) {
+    let c = chapters[chapters.length - 1];
+    if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, ko_t: (top[b.ch] || {}).title || '', blocks: [] });
+    c.blocks.push({ my: b.my.map(o => ({ ...par.orig[o], ...myClean(par.orig[o].t) })), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean) });
+  }
+  for (const c of chapters) {
+    const h = c.blocks.flatMap(b => b.my).find(o => o.k === 'h' && o.t);
+    c.my_t = h ? h.t.replace(/\s*\n\s*/g, ' ') : '';
+  }
+  return chapters;
+}
+
+export function myPages({ OUT, BOOKS, TEXTS, S }) {
+  const UI = JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8'));
+  const T = (k, n) => esc((UI[k] || {}).my || k).replace('{n}', n == null ? '' : MYD(n));
+  const pages = {};
+  const list = [];
+  for (const b of BOOKS) {
+    const f = path.join(root, 'content/parallel', b.id + '.my.json');
+    if (!fs.existsSync(f) || !TEXTS[b.id] || b.hidden) continue;
+    const par = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const chapters = myBook(b.id, par, TEXTS[b.id]);
+    if (!chapters.length) continue;
+    const cover = b.cover && fs.existsSync(path.join(root, 'public', decodeURI(b.cover))) ? encodeURI(decodeURI(b.cover)) : fs.existsSync(path.join(root, 'public/covers', b.id + '.jpg')) ? `/covers/${b.id}.jpg` : '';
+    const orig = (b.originals || []).find(o => o.lang === '미얀마어' && o.mode === 'file' && o.url);
+    list.push({ b, par, chapters, cover, orig });
+  }
+
+  const layout = ({ title, body, desc = '', cls = '' }) => `<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title ? title + ' · ' + UI.site_name.my : UI.site_name.my)}</title>
+<meta name="description" content="${esc(desc || UI.tagline.my)}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${esc(title || UI.site_name.my)}">
+<meta property="og:description" content="${esc(desc || UI.tagline.my)}">
+<meta property="og:image" content="https://dhammadana.kr/images/og.jpg?v=2">
+<link rel="icon" href="/images/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/my.css">
+<script>try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko')}catch(e){}</script>
+</head>
+<body class="${cls}">
+<a class="skip" href="#main">${T('skip_main')}</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/my/">${T('site_name')}</a>
+<nav aria-label="${T('home')}"><a href="/my/#books">${T('books')}</a><a href="/my/#learn">${T('learn_head')}</a><a class="ko-link" href="/" lang="ko">한국어</a></nav>
+</div></header>
+<main id="main" tabindex="-1">
+${body}
+</main>
+<footer class="foot"><div class="wrap"><p>${T('footer')}</p><p><a href="/my/">${T('site_name')}</a> · <a href="/" lang="ko">붓다담마 법보시 도서관 (한국어)</a></p></div></footer>
+<script src="/assets/my.js" defer></script>
+</body>
+</html>`;
+
+  // 첫 화면
+  const card = x => `<li class="bk"><a href="/my/book/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`;
+  pages['my/index.html'] = layout({ title: '', cls: 'home', body: `<section class="hero"><div class="wrap"><h1>${T('site_name')}</h1><p>${T('tagline')}</p></div></section>
+<section class="wrap sec" id="books"><h2>${T('books_head')}</h2><p class="muted">${T('books_note')} · ${T('book_count', list.length)}</p>
+<ul class="bk-grid">${list.map(card).join('')}</ul></section>
+<section class="wrap sec" id="learn"><h2>${T('learn_head')}</h2>
+<ul class="learn"><li><span class="lt">${T('learn_sutta')}</span><span class="lt-ko" lang="ko">경전으로 배우는 한국어</span><span class="soon">${T('coming_soon')}</span></li></ul></section>` });
+
+  // 책 소개 + 장 읽기
+  for (const x of list) {
+    const { b, par, chapters } = x, id = b.id, n = chapters.length;
+    const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(c.my_t || c.ko_t)}</span>${c.ko_t ? `<span class="tk" lang="ko">${esc(c.ko_t.trim())}</span>` : ''}</a></li>`).join('')}</ol>`;
+    pages[`my/book/${id}/index.html`] = layout({ title: par.title, desc: `${par.title} — ${par.by || ''}`, body: `<div class="wrap book">
+<div class="bk-head">${x.cover ? `<img src="${x.cover}" alt="" width="200" height="283">` : ''}<div>
+<h1>${esc(par.title)}</h1>
+<dl class="meta"><dt>${T('author')}</dt><dd>${esc(par.by || '')}</dd>
+<dt>${T('korean_translation')}</dt><dd lang="ko">『${esc(b.title)}』${b.translator ? ' · ' + esc(b.translator) : ''}</dd>
+<dt>${T('contents')}</dt><dd>${T('chapter_count', n)}</dd></dl>
+<p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/orig_my">${T('download_orig')}</a>` : ''}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
+</div></div>
+<h2>${T('contents')}</h2>${toc}</div>` });
+
+    chapters.forEach((c, i) => {
+      let lastPg = null;
+      const same = (a, b) => String(a || '').replace(/\s+/g, '') === String(b || '').replace(/\s+/g, '');
+      const first = c.blocks[0];
+      if (first && first.my.length === 1 && first.my[0].k === 'h' && same(first.my[0].t, c.my_t) && (!first.ko.length || (first.ko.length === 1 && same(first.ko[0], c.ko_t)))) c.blocks = c.blocks.slice(1);
+      const blocks = c.blocks.map(bl => {
+        const pgs = bl.my.map(o => o.pg).filter(Boolean);
+        let mark = '';
+        if (pgs.length && pgs[0] !== lastPg) { mark = `<span class="opg">${T('orig_page', '§').replace('§', esc(MYD(pgs[0])))}</span>`; }
+        if (pgs.length) lastPg = pgs[pgs.length - 1];
+        const myH = bl.my.map(o => {
+          if (o.k === 'h') return `<h3 class="mh">${br(o.t)}</h3>`;
+          if (o.k === 'sep') return `<p class="sep" aria-hidden="true">${esc(o.t)}</p>`;
+          const cl = o.fn ? 'fn' : (o.k === 'pv' || o.k === 'v') ? 'pv' : o.k === 'toc' ? 'tl' : o.k === 'pq' ? 'pq' : '';
+          return `<p${cl ? ` class="${cl}"` : ''}>${o.fn ? `<span class="fnl">${T('footnote')}</span> ` : ''}${br(o.t)}</p>`;
+        }).join('');
+        const koH = bl.ko.length ? `<div class="ko" lang="ko">${bl.ko.map(t => `<p>${br(t)}</p>`).join('')}</div>` : '';
+        return `<div class="blk${bl.ko.length ? '' : ' solo'}"><div class="my">${mark}${myH}</div>${koH}</div>`;
+      }).join('\n');
+      const nav = `<nav class="chnav" aria-label="${T('contents')}">${i > 0 ? `<a href="/my/read/${id}/${i}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/book/${id}/">${T('contents')}</a>${i < n - 1 ? `<a href="/my/read/${id}/${i + 2}/" rel="next">${T('next')} ›</a>` : `<span class="muted">${T('end_of_book')}</span>`}</nav>`;
+      pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${c.my_t || c.ko_t} · ${par.title}`, cls: 'reader', body: `<div class="rbar"><div class="wrap">
+<a class="rb-book" href="/my/book/${id}/">${esc(par.title)}</a>
+<span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button>
+<label class="kot"><input type="checkbox" id="showKo" checked> ${T('show_ko')}</label></span>
+</div></div>
+<article class="wrap chap">
+<h1 class="ch-t"><span class="chn">${MYD(i + 1)}</span> ${esc(c.my_t || c.ko_t)}${c.ko_t ? `<small lang="ko">${esc(c.ko_t.trim())}</small>` : ''}</h1>
+<div class="cols-head" aria-hidden="true"><span>${T('myanmar_original')}</span><span class="kh">${T('korean_translation')}</span></div>
+${blocks}
+${nav}
+</article>` });
+    });
+  }
+  return pages;
+}
