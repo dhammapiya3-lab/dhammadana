@@ -104,6 +104,10 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
     list.push({ b, par, chapters, cover, orig });
   }
 
+  const WHEEL = '<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
+  // 위 메뉴 — 한국어 도서관(build.mjs layout)처럼 이름 줄 + 메뉴 줄, 지금 보는 곳에 밑줄 (운영자 요청 2026-12-17)
+  const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['learn', '/my/learn/', 'learn_sutta']];
+  const navOf = cls => /km/.test(cls) ? 'learn' : cls === 'home' ? 'home' : 'books';
   const layout = ({ title, body, desc = '', cls = '' }) => `<!DOCTYPE html>
 <html lang="my">
 <head>
@@ -123,8 +127,11 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 <body class="${cls}">
 <a class="skip" href="#main">${T('skip_main')}</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="/my/">${T('site_name')}</a>
-<nav aria-label="${T('home')}"><a href="/my/#books">${T('books')}</a><a href="/my/learn/">${T('learn_sutta')}</a><a class="ko-link" href="/" lang="ko">한국어</a></nav>
+<div class="head-row">
+<a class="brand" href="/my/">${WHEEL}<span><span class="brand-name">${T('site_name')}</span><span class="brand-sub">Buddha Dhamma · Dhammadāna Library</span></span></a>
+<a class="ko-link" href="/" lang="ko" aria-label="한국어 도서관">한국어</a>
+</div>
+<nav class="main" aria-label="${T('home')}">${NAVS.map(([k, h, l]) => `<a href="${h}"${k === navOf(cls) ? ' class="on" aria-current="page"' : ''}>${T(l)}</a>`).join('')}</nav>
 </div></header>
 <main id="main" tabindex="-1">
 ${body}
