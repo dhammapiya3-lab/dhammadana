@@ -2,7 +2,7 @@
    app.js 가 처음 쓸 때만 받아 옴(aitr.js 처럼). 자료: /terms/idx.json(가벼운 목록) + /terms/e/<i>.json(항목 하나)
    — 빌드 tools/terms_data.mjs 가 content/terms.json 으로 만듦. 정한 것(운영자):
    · 글을 고르면 '📚 용어 설명 보기' — 문장이면 그 안의 용어 모두, 낱말 하나면 그 낱말만 (사전 먼저)
-   · 읽기 화면 '화면' 창 '불교 용어집' 켜기(처음엔 꺼짐) — 켜면 용어에 마우스·손가락이 갈 때만 표시, 누르면 설명
+   · 읽기 화면 '화면' 창 '불교 용어 사전' 켜기(처음엔 꺼짐) — 켜면 용어에 마우스·손가락이 갈 때만 표시, 누르면 설명
    · 카드 순서: 머리 → 쉬운 설명 → 낱말 뜻 → 기준 문헌(빠알리 원전) → 더 자세히 → 참고 자료 → 함께 보기(맨 끝, 누르면 바로 아래에 펼침)
    · 같은 표기 다른 원어는 번호(계목1·계목2), ☆ 책갈피 → 내 서재 '용어'(dd-tbm, 회원 동기화 tbm)
    · 빠알리 찾기는 발음 기호·대소문자·띄어쓰기·줄표 무시 */
@@ -145,7 +145,7 @@ ${more}${ref}${see}</article>`;
     const hb = ev.target.closest('[data-tgo]'); if (hb) { ev.preventDefault(); openId(hb.dataset.tgo, hb); }
   });
 
-  /* ── 읽기 화면 '불교 용어집' 켜기: 글 속 용어를 <span class="tg"> 로 감쌈 (표시는 마우스·손가락이 갈 때만, CSS) ── */
+  /* ── 읽기 화면 '불교 용어 사전' 켜기: 글 속 용어를 <span class="tg"> 로 감쌈 (표시는 마우스·손가락이 갈 때만, CSS) ── */
   const SKIP = 'a,button,input,textarea,select,sup,.tg,.fnref,.ph-say,[aria-hidden="true"],.pmark,.ch-head,.r-toc,script,style';
   async function mark(root) {
     await load(); if (!root) return 0;
