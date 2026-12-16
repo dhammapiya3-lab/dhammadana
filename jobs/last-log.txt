@@ -3,40 +3,27 @@ On branch storybooks-qa
 Your branch is up to date with 'origin/storybooks-qa'.
 
 nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 419 편
+R2 에 올림: 47 개 / 한글판 이야기 421 편
 새 그림책 올림: New-Jataka/025-Tittha-en 33 장
 새 그림책 올림: New-Jataka/025-Tittha 33 장
 새 그림책: 올린 그림 66 장
 공개 주소 확인: 404 27150바이트
-이야기 New-Jataka/025-Tittha {'pdf': 25428254, 'zip': 25243489, 'n': 33}
-책 New-Jataka {'pdf': 565811316, 'pdfs': 100074868, 'zip': 565463517, 'stories': 25, 'n': 693}
-이야기 New-Jataka/025-Tittha-en {'pdf': 25361258, 'zip': 25160490, 'n': 33}
-책 New-Jataka-en {'pdf': 565694176, 'pdfs': 100815607, 'zip': 565308434, 'stories': 25, 'n': 693}
+이야기 New-Jataka/025-Tittha {'pdf': 25435498, 'zip': 25250733, 'n': 33}
+책 New-Jataka {'pdf': 565818560, 'pdfs': 100074387, 'zip': 565470761, 'stories': 25, 'n': 693}
+이야기 New-Jataka/025-Tittha-en {'pdf': 25367319, 'zip': 25166551, 'n': 33}
+책 New-Jataka-en {'pdf': 565700237, 'pdfs': 100815129, 'zip': 565314495, 'stories': 25, 'n': 693}
 내려받기 파일: 4 묶음 새로 만듦
 글로 보기: 421 이야기
-Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="VJ8i4vU'
 18-Verses-2
-Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="acXmBTr'
 08-Light-of-Asia
-Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="lgJPZjB'
 04-Kalavaliya-the-Treasurer
-Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="F3QUM7R'
 34-Woodpecker
-Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="nKlVSeo'
 20-The-Brahmin-Soma
-Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="fdeUFXk'
 29-30-Escape-from-Samsara
-Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="XXpLidc'
 13-11
-Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="ovIgl1l'
 08-Last-Years
-Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="BpP1KVZ'
 5-The-Complete-Emancipation-of-the-Elders
-Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="21onFhv'
 22-Vasabha-to-Mahasena
-Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="I5Du8Bd'
 SL-11-The-Great-Shrine
-Sasanavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="712CMiP'
 08-10-Three-Countries
-Jataka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="0FiMZoP'
 050-The-Kings-Stratagem
