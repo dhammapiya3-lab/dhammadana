@@ -104,6 +104,10 @@
    {
     "story": "024-Ajanna.htm",
     "label": "24 Ājañña Jātaka"
+   },
+   {
+    "story": "025-Tittha.htm",
+    "label": "25 Tittha Jātaka"
    }
   ],
   "stories": {
@@ -2255,6 +2259,113 @@
      },
      {
       "img": "images/024-Ajanna-28.jpg"
+     }
+    ]
+   },
+   "025-Tittha.htm": {
+    "file": "025-Tittha.htm",
+    "title": "25 Tittha Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/025-Tittha-01.jpg"
+     },
+     {
+      "img": "images/025-Tittha-02.jpg"
+     },
+     {
+      "img": "images/025-Tittha-03.jpg"
+     },
+     {
+      "img": "images/025-Tittha-04.jpg"
+     },
+     {
+      "img": "images/025-Tittha-05.jpg"
+     },
+     {
+      "img": "images/025-Tittha-06.jpg"
+     },
+     {
+      "img": "images/025-Tittha-07.jpg"
+     },
+     {
+      "img": "images/025-Tittha-08.jpg"
+     },
+     {
+      "img": "images/025-Tittha-09.jpg"
+     },
+     {
+      "img": "images/025-Tittha-10.jpg"
+     },
+     {
+      "img": "images/025-Tittha-11.jpg"
+     },
+     {
+      "img": "images/025-Tittha-12.jpg"
+     },
+     {
+      "img": "images/025-Tittha-13.jpg"
+     },
+     {
+      "img": "images/025-Tittha-14.jpg"
+     },
+     {
+      "img": "images/025-Tittha-15.jpg"
+     },
+     {
+      "img": "images/025-Tittha-16.jpg"
+     },
+     {
+      "img": "images/025-Tittha-17.jpg"
+     },
+     {
+      "img": "images/025-Tittha-18.jpg"
+     },
+     {
+      "img": "images/025-Tittha-19.jpg"
+     },
+     {
+      "img": "images/025-Tittha-20.jpg"
+     },
+     {
+      "img": "images/025-Tittha-21.jpg"
+     },
+     {
+      "img": "images/025-Tittha-22.jpg"
+     },
+     {
+      "img": "images/025-Tittha-23.jpg"
+     },
+     {
+      "img": "images/025-Tittha-24.jpg"
+     },
+     {
+      "img": "images/025-Tittha-25.jpg"
+     },
+     {
+      "img": "images/025-Tittha-26.jpg"
+     },
+     {
+      "img": "images/025-Tittha-27.jpg"
+     },
+     {
+      "img": "images/025-Tittha-28.jpg"
+     },
+     {
+      "img": "images/025-Tittha-29.jpg"
+     },
+     {
+      "img": "images/025-Tittha-30.jpg"
+     },
+     {
+      "img": "images/025-Tittha-31.jpg"
+     },
+     {
+      "img": "images/025-Tittha-32.jpg"
+     },
+     {
+      "img": "images/025-Tittha-33.jpg"
      }
     ]
    }
