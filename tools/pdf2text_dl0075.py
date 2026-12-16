@@ -324,7 +324,7 @@ def special(n, st):
                  '1997 ‘마하깜맛타나짜리야(위대한 명상 지도법사)’ 칭호를 받으심\n1999 ‘악가 마하깜맛타짜리야(최고의 위대한 명상 지도법사)’ 칭호를 정부로부터 받으심\n'
                  '2018 ‘아비다자 악가마하 삿담마 조띠까(수승한 상징-최고로 위대한 정법의 빛을 지닌)’ 칭호를 정부로부터 받으심', 'p'],
                 ['해외 법문 및 명상 지도: 대만, 독일, 라트비아, 러시아, 말레이시아, 미국, 베트남, 스리랑카, 싱가포르, 영국, 인도, 인도네시아, 일본, 중국, 태국, 한국', 'p'],
-                ['영문 법서\n『The only way for the realization of Nibbana, 닙바나 실현을 위한 유일한 길』\nThe workings of kamma, 업의 작용』\n『Knowing and Seeing, 앎과 봄』\n'
+                ['영문 법서\n『The only way for the realization of Nibbana, 닙바나 실현을 위한 유일한 길』\n『The workings of kamma, 업의 작용』\n『Knowing and Seeing, 앎과 봄』\n'
                  '『Āṇāpanasati, 들숨날숨 사띠(알아차림)』\n『Light of wisdom, 지혜의 빛』\n『Nibbānagāmini, 닙바나로 인도하는 길』\n『Samatha rūpa meditation, 사마타와 물질 명상』\n'
                  '『Vipassana, 위빳사나』\n『Nibbānagāminī, 닙바나로 가는 길』 전 5권\n『How to Make an End of Suffering, 괴로움을 끝내는 방법』 등 다수', 'p'],
                 ['역 자 **담마다야다 빅쿠**', 'p'], ['2005 파욱 사야도지를 계사로 빅쿠계를 받음', 'p']]
