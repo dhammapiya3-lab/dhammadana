@@ -21,5 +21,5 @@ out+="window.__STY="+json.dumps(STY,ensure_ascii=False)+";\nwindow.__H="+json.du
 for f in ['helpers.js','helpers_extra.js']:
     t=open(os.path.join(J,f),encoding='utf-8').read().replace("window.__KEY='__KEYNAME__';","window.__KEY=window.__KEY||'';")
     out+=t+"\n"
-out+=open(os.path.join(D,'zip.js'),encoding='utf-8').read()+build+"'helpers ok';\n"
+out+=open(os.path.join(D,'zip.js'),encoding='utf-8').read()+build+open(os.path.join(D,'ui2026.js'),encoding='utf-8').read()+"\n'helpers ok';\n"
 open(os.path.join(D,'all.js'),'w',encoding='utf-8').write(out); print(len(out))
