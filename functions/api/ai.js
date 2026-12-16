@@ -193,9 +193,15 @@ async function badMail(env, id, f, c, note) {
 async function fbAdmin(request, env, q) {   // 운영자 화면 /admin/ai/
   if (!(await canWriteToken((request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '')))) return J({ error: '허락되지 않았습니다.' }, 401);
   if (q.cache) {   // 저장된 번역 모아 보기 (운영자 요청, 2026-12-07) — 30개씩
-    const r = await env.PAPER.list({ prefix: CACHE_P, cursor: q.cursor || undefined, limit: 30 });
-    const items = (await Promise.all(r.objects.map(async o => { const c = await cacheGet(env, o.key); return c ? { id: o.key.slice(CACHE_P.length, -5), ...c } : null; }))).filter(Boolean);
-    return J({ items, cursor: r.truncated ? r.cursor : '' });
+    // 새로 저장한 것부터 (운영자 요청, 2026-12-17 '방금 번역한 것이 안 보임'): R2 목록은 열쇠(해시) 차례라 새 저장본이 아무 데나 끼었음 →
+    // 열쇠만 모두 받아(1000개씩, 본문은 안 읽음) 저장한 때(uploaded) 늦은 순으로 늘어놓고 cursor = 몇 번째부터(숫자)로 30개씩 읽음.
+    // ✎ 고치기·확인·의견으로 다시 저장된 저장본도 그때가 '저장한 때'라 위로 올라옴.
+    const all = []; let cur;
+    do { const r = await env.PAPER.list({ prefix: CACHE_P, cursor: cur, limit: 1000 }); for (const o of r.objects) all.push([o.key, +new Date(o.uploaded || 0)]); cur = r.truncated ? r.cursor : null; } while (cur);
+    all.sort((a, b) => b[1] - a[1]);
+    const from = Math.max(0, parseInt(q.cursor) || 0), page = all.slice(from, from + 30);
+    const items = (await Promise.all(page.map(async ([k]) => { const c = await cacheGet(env, k); return c ? { id: k.slice(CACHE_P.length, -5), ...c } : null; }))).filter(Boolean);
+    return J({ items, cursor: from + 30 < all.length ? String(from + 30) : '', total: all.length });
   }
   if (q.book) {   // 책별 모아 보기: 색인 + 저장본
     const bk = String(q.book); if (!BK_RE.test(bk)) return J({ error: '책 ID 가 올바르지 않습니다.' }, 400);

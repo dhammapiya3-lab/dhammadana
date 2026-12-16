@@ -218,7 +218,7 @@ async function load(more){
     const j=await call({admin:1,cache:1,cursor:CUR});
     if(j.error){ $('#list').innerHTML='<div class="msg err">'+esc(j.error)+'</div>'; return; }
     CACHE=CACHE.concat(j.items||[]); CUR=j.cursor||''; ITEMS=CACHE;
-    $('#sum').textContent='보이는 저장본 '+CACHE.length+'개'+(CUR?' (더 있음)':''); $('#more').hidden=!CUR;
+    $('#sum').textContent='저장된 번역 '+(j.total!=null?j.total+'개 가운데 ':'')+CACHE.length+'개 보임 · 새로 저장한 것부터'+(CUR?' (더 있음)':''); $('#more').hidden=!CUR;
   } else {
     const j=await call({admin:1,list:1});
     if(j.error){ $('#list').innerHTML='<div class="msg err">'+esc(j.error)+'</div>'; return; }
