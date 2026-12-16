@@ -54,7 +54,11 @@ S=[
 # ── 맺음
 (["BUDDHA","MONK","MONKS"],"COMPLETELY DIFFERENT COMPOSITION: back at Jetavana, the BUDDHA, having finished the story, explains the Four Noble Truths; the young MONK sits in front with joined palms, his face now bright, peaceful and fully awake — he has become an arahant; the MONKS sit around listening. View from behind the monks toward the Buddha."+JETA+NOBOWL+CROWN),
 ]
-R={}
+R={
+19:(["DRIVER","HORSE","BROTHER","OTHER"],"COMPLETELY DIFFERENT COMPOSITION from the earlier gate pictures — NOT the view with the gate on the left and the chariot on the right: a CLOSE view from the FRONT, low at the horses' chest height: the DRIVER stands between the two horses' heads, buckling the yoke strap on the white HORSE's neck as he yokes him to "+CHARIOT+" again beside the grey BROTHER; the white HORSE stands proud and steady, looking forward with determined eyes; in the background, out of focus, a groom leads the bay OTHER horse away. Only a corner of the red gate wall is seen behind."),
+21:(["DRIVER","EKINGS","ENEMY"],"COMPLETELY DIFFERENT COMPOSITION: a CLOSE view inside the seventh camp beside the stopped chariot: the DRIVER leans down from "+CHARIOT+" and grips the arm of the SEVENTH enemy king — a proud middle-aged king in a PURPLE turban with gold ornaments — pulling him up into the chariot; the king's hands are already bound in front with a rope, and he is unhurt. Behind them the enemy soldiers lower their spears and give up. The two horses are seen only partly at the edge. A wide open battlefield of dusty plains outside the walls of Benares. NO blood, NO wounds shown, NO dead bodies."),
+22:(["DRIVER","HORSE","BROTHER","MEN"],"COMPLETELY DIFFERENT COMPOSITION from the earlier gate pictures — NOT the view with the gate on the left and the chariot on the right: a HIGH view from ON TOP of the city wall, looking down: the MEN cheer from the battlements in the foreground with raised spears; below, in the courtyard before the royal gate, "+CHARIOT+" has come back, and the DRIVER has jumped down and is unyoking the exhausted white HORSE, whose head hangs low, beside the grey BROTHER. Golden late light, long shadows."),
+}
 for k,v in R.items(): S[k-1]=v
 n=len(S); P=[]
 for i,(cs,sc) in enumerate(S,1):
