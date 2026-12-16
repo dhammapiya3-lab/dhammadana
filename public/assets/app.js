@@ -2217,7 +2217,7 @@ function sayable(s, o = ttsOpt(), mark = false) {
   // 한글 뒤 괄호 안이 로마자·숫자뿐이면(원어 풀이) 뺌: 지도법사(Nāyaka Sayadaw)
   if (!o.gloss) t = t.replace(/([가-힣])\s?\(([^()가-힣]*)\)/g, (m, h, inner) => /[A-Za-zĀ-ž]/.test(inner) ? h : m);
   // 로마자 덩어리: 낱말 목록으로 빨리어·영어를 가름. 정하기 어려운 낱말은 덩어리의 다수를 따름
-  t = t.replace(new RegExp(`[${LATIN}]+(?:[\\s,;:.!?'’‘\\-]+[${LATIN}]+)*`, 'g'), run => {
+  t = t.replace(new RegExp(`[${LATIN}]+(?:[\\s,;:.!?'’‘\\-–—]+[${LATIN}]+)*`, 'g'), run => {
     const comps = run.match(new RegExp(`[${LATIN}]+(?:-[${LATIN}]+)*`, 'g')) || [];
     const lab = comps.map(c => { const ls = c.split('-').map(langOf); return ls.includes('P') ? 'P' : ls.includes('E') ? 'E' : ls.includes('B') ? 'B' : '?'; });
     const pc = lab.filter(x => x === 'P').length, ec = lab.filter(x => x === 'E').length;
@@ -2268,7 +2268,7 @@ const phMark0 = h => {
 let LAT_RUN = null, LAT_COMP = null;
 function latMark(h) {
   if (!/[A-Za-z]/.test(h)) return h;
-  if (!LAT_RUN) { LAT_RUN = new RegExp(`[${LATIN}]+(?:[\\s,;:.!?'’‘\\-]+[${LATIN}]+)*`, 'g'); LAT_COMP = new RegExp(`[${LATIN}]+(?:-[${LATIN}]+)*`, 'g'); }
+  if (!LAT_RUN) { LAT_RUN = new RegExp(`[${LATIN}]+(?:[\\s,;:.!?'’‘\\-–—]+[${LATIN}]+)*`, 'g'); LAT_COMP = new RegExp(`[${LATIN}]+(?:-[${LATIN}]+)*`, 'g'); }
   const hide = (comp, say) => `<span class="lat" aria-hidden="true">${comp}</span><span class="ph-say" data-say="${esc(say)}"></span>`;
   return h.replace(/(<[^>]*>)|(&[#a-z0-9]+;)|([^<&]+)/gi, (m, tag, ent, txt) => tag || ent || txt.replace(LAT_RUN, run => {
     const comps = run.match(LAT_COMP) || [];
@@ -4487,16 +4487,16 @@ function initSimpleFind() {
   const q = $('#sQ'); if (!q) return;
   let data = []; try { data = JSON.parse($('#sFindData').textContent); } catch (e) {}
   const out = $('#sFindList'), msg = $('#sFindMsg'), nz = s => norm(String(s || '')).toLowerCase().replace(/\s/g, '');
-  let t = 0;
+  let t = 0, shown = null;   // 같은 말로 이미 그린 결과는 다시 그리지 않음 — 한글 입력 중 ↓ 로 목록에 들어간 뒤 입력 알림이 한 번 더 와서 목록이 다시 그려져 커서가 사라지던 것 (2026-12-16, 용어 찾기와 같은 문제)
   const run = () => {
-    const w = nz(q.value); if (!w) { out.innerHTML = ''; msg.textContent = `책 ${data.length}권에서 찾습니다. 찾을 말을 넣으면 아래에 결과가 나오고, ↓ 키로 결과 목록에 들어갑니다.`; sStat(''); return; }
+    const w = nz(q.value); if (w === shown) return; shown = w; if (!w) { out.innerHTML = ''; msg.textContent = `책 ${data.length}권에서 찾습니다. 찾을 말을 넣으면 아래에 결과가 나오고, ↓ 키로 결과 목록에 들어갑니다.`; sStat(''); return; }
     const hit = data.filter(d => nz(d[1] + d[2] + d[5]).includes(w));
     out.innerHTML = hit.length ? '<div class="s-tbl">' + sHead(['이름', '지은이 · 옮긴이', '등록일', '형식']) + `<ul class="s-list" data-label="찾은 책 ${hit.length}권">${hit.map(d => sRow(`/simple/book/${d[0]}/`, [d[1], d[2], d[3] ? d[3] + ' 등록' : '', d[4]], '📕', 'book')).join('')}</ul></div>` : '';
     const ul = $('.s-list', out); if (ul) ul._lb = sListbox(ul);
     msg.textContent = hit.length ? `${hit.length}권을 찾았습니다. ↓ 키로 목록에 들어갑니다.` : '찾은 책이 없습니다.'; sStat(hit.length ? `찾은 책 ${hit.length}` : '');
   };
   q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 250); });
-  q.addEventListener('keydown', e => { if ((e.key === 'ArrowDown' || e.key === 'Enter') && $('.s-list', out)) { e.preventDefault(); $('.s-list', out)._lb.pick(0); } });
+  q.addEventListener('keydown', e => { if (e.isComposing || e.keyCode === 229) return; if ((e.key === 'ArrowDown' || e.key === 'Enter') && $('.s-list', out)) { e.preventDefault(); clearTimeout(t); run(); $('.s-list', out)._lb.pick(0); } });
   run(); const go = () => q.focus(); if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
 }
 // 단순 화면 불교 용어 사전 (운영자 요청, 2026-12-15 — 첫 화면 '빠알리어 공부' 위 폴더):
@@ -4506,23 +4506,51 @@ const sTermPli = e => `<span lang="pi" aria-hidden="true">${esc(e.pali)}</span>$
 const sTermRow = e => `<li class="s-row k-term"><a href="/simple/terms/one/?i=${e.i}"><span class="s-ic" aria-hidden="true">📗</span><span class="s-c s-c1">${esc(e.hd || e.ko)}</span><span class="sr">, </span><span class="s-c s-c2">${sTermPli(e)}</span>${e.n ? `<span class="sr">, </span><span class="s-c s-c3">책 ${(e.nb || 0).toLocaleString('ko-KR')}권<span aria-hidden="true"> · </span><span class="sr">, </span>${e.n.toLocaleString('ko-KR')}번</span>` : ''}</a></li>`;
 const sTermTbl = (label, L) => `<div class="s-tbl" style="--cols:minmax(0,3fr) 190px minmax(0,2fr)">${sHead(['용어', '빠알리어', '도서관 책에 나온 곳'])}<ul class="s-list" data-label="${esc(label)}">${L.map(sTermRow).join('')}</ul></div>`;
 const sH1Focus = () => { const go = () => { const h = $('.s-h1'); if (h) h.focus({ preventScroll: true }); }; if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true }); };
+// 찾기 결과도 100개씩 쪽으로 나눔 — 끝 줄 '▶ 다음 쪽', 둘째 쪽부터 첫 줄 '◀ 앞 쪽' (운영자 요청, 2026-12-16 — 이용자 의견 ''경''·''s'' 로 찾으면 100개에서 끊기던 것)
+// 찾은 말·쪽은 주소(?q=…&p=N)에 적어 둠 — 용어 설명에서 Backspace·뒤로 가기로 돌아오면 같은 결과·고르던 줄로
+// 같은 말로 이미 그린 결과는 다시 그리지 않음 (2026-12-16 이용자 의견 — 한글 입력 중 ↓ 를 누르면 글자가 확정되며 입력 알림이 한 번 더 와서
+// 목록을 다시 그려 커서가 목록 밖으로 사라지던 것), 글자를 조합하는 중에 누른 ↓·Enter 는 조합이 끝난 뒤 목록으로
 function initSimpleTFind() {
   const q = $('#sQ'); if (!q) return;
-  const out = $('#sFindList'), msg = $('#sFindMsg'); let t = 0, T = null, N = 0;
+  const out = $('#sFindList'), msg = $('#sFindMsg'), PER = 100, nf = n => Number(n).toLocaleString('ko-KR');
+  const sp = new URLSearchParams(location.search);
+  let t = 0, T = null, N = 0, shown = null, want = false, pg = Math.max(1, parseInt(sp.get('p'), 10) || 1), first = !!sp.get('q');
+  if (sp.get('q')) q.value = sp.get('q');
+  const href = (v, p) => `/simple/terms/find/?q=${encodeURIComponent(v)}${p > 1 ? '&p=' + p : ''}`;
+  const toList = () => { const ul = $('.s-list', out); if (ul && ul._lb) { ul._lb.focus(); return true; } return false; };
   const run = async () => {
     if (!T) return;
     const v = q.value.trim();
-    if (!v) { out.innerHTML = ''; msg.textContent = `용어 ${N.toLocaleString('ko-KR')}개에서 찾습니다. 한글이나 빠알리어로 넣으면 아래에 결과가 나오고, ↓ 키로 결과 목록에 들어갑니다.`; sStat(''); return; }
-    const L = await T.search(v, 100); if (q.value.trim() !== v) return;
-    out.innerHTML = L.length ? sTermTbl(`찾은 용어 ${L.length}개`, L) : '';
+    if (shown === v + '\u0000' + pg) { if (want) { want = false; toList(); } return; }   // 같은 결과는 다시 그리지 않음
+    if (!v) { shown = ''; out.innerHTML = ''; msg.textContent = `용어 ${nf(N)}개에서 찾습니다. 한글이나 빠알리어로 넣으면 아래에 결과가 나오고, ↓ 키로 결과 목록에 들어갑니다.`; sStat(''); try { history.replaceState(history.state, '', '/simple/terms/find/'); } catch (e) {} return; }
+    const L = await T.search(v, 1e6); if (q.value.trim() !== v) return;
+    const np = Math.max(1, Math.ceil(L.length / PER)); if (pg > np) pg = np;
+    const sl = L.slice((pg - 1) * PER, pg * PER), a = (pg - 1) * PER + 1, b = a + sl.length - 1;
+    const rows = (pg > 1 ? sRow(href(v, pg - 1), [`앞 쪽 · ${nf(a - PER)}~${nf(a - 1)}번째 용어`], '◀', 'pg') : '') + sl.map(sTermRow).join('')
+      + (pg < np ? sRow(href(v, pg + 1), [`다음 쪽 · ${nf(b + 1)}~${nf(Math.min(b + PER, L.length))}번째 용어`], '▶', 'pg') : '');
+    const lab = np > 1 ? `찾은 용어 ${nf(L.length)}개 가운데 ${nf(a)}번째부터 ${nf(b)}번째, ${pg} / ${np}쪽` : `찾은 용어 ${nf(L.length)}개`;
+    out.innerHTML = L.length ? `<div class="s-tbl" style="--cols:minmax(0,3fr) 190px minmax(0,2fr)">${sHead(['용어', '빠알리어', '도서관 책에 나온 곳'])}<ul class="s-list" data-label="${esc(lab)}">${rows}</ul></div>` : '';
+    shown = v + '\u0000' + pg;
+    try { history.replaceState(history.state, '', href(v, pg)); sessionStorage.setItem('dd-tlist', href(v, pg)); } catch (e) {}   // 먼저 주소를 맞춰야 목록이 고르던 줄을 주소별로 기억함
+    let had = null; try { had = sessionStorage.getItem('dd-ssel:' + location.pathname + location.search); } catch (e) {}
     const ul = $('.s-list', out); if (ul) ul._lb = sListbox(ul);
-    msg.textContent = L.length ? `${L.length === 100 ? '가장 맞는 용어 100개' : `${L.length}개`}를 찾았습니다. ↓ 키로 목록에 들어갑니다.` : '찾은 용어가 없습니다. 다른 표기로 넣어 보세요.'; sStat(L.length ? `찾은 용어 ${L.length}` : '');
+    if (ul && ul._lb && pg > 1 && had == null) ul._lb.pick(1, false);   // 둘째 쪽부터는 '◀ 앞 쪽' 다음 첫 용어에서 시작
+    msg.textContent = L.length ? `${nf(L.length)}개를 찾았습니다.${np > 1 ? ` 100개씩 ${np}쪽으로 나눠 ${pg}쪽을 보여 드립니다 — 목록 끝 줄 ‘다음 쪽’으로 넘깁니다.` : ''} ↓ 키로 목록에 들어갑니다.` : '찾은 용어가 없습니다. 다른 표기로 넣어 보세요.';
+    sStat(L.length ? (np > 1 ? `찾은 용어 ${nf(L.length)} · ${pg}/${np}쪽` : `찾은 용어 ${nf(L.length)}`) : '');
+    if (want) { want = false; toList(); }
   };
-  q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 250); });
-  q.addEventListener('keydown', e => { if ((e.key === 'ArrowDown' || e.key === 'Enter') && $('.s-list', out)) { e.preventDefault(); $('.s-list', out)._lb.pick(0); } });
+  q.addEventListener('input', () => { if (q.value.trim() !== (shown || '').split('\u0000')[0]) pg = 1; clearTimeout(t); t = setTimeout(run, 250); });
+  q.addEventListener('compositionend', () => { if (want) { clearTimeout(t); run(); } });
+  q.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowDown' && e.key !== 'Enter' && e.code !== 'ArrowDown') return;
+    if (e.isComposing || e.keyCode === 229) { want = true; return; }   // 한글 조합 중: 조합이 끝나 결과가 나오면 목록으로
+    e.preventDefault();
+    const v = q.value.trim(); if (shown === v + '\u0000' + pg && toList()) return;
+    want = true; clearTimeout(t); run();   // 아직 결과를 그리기 전이면 그린 뒤 목록으로
+  });
   msg.textContent = '용어 사전을 불러오는 중입니다…';
-  termsPre().then(x => x.load().then(L => { T = x; N = L.length; run(); })).catch(() => { msg.textContent = '용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'; });
-  const go = () => q.focus(); if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+  termsPre().then(x => x.load().then(L => { T = x; N = L.length; want = first; run(); })).catch(() => { msg.textContent = '용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'; });
+  if (!first) { const go = () => q.focus(); if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true }); }
 }
 async function initSimpleTerm() {
   const box = $('#sTerm'); if (!box) return;
@@ -4750,6 +4778,9 @@ function sPageInit() {
   szApply(szNow());
   const back = $('#sBack'); if (back) back.onclick = () => { if (history.length > 1 && (document.referrer.startsWith(location.origin) || STALK.playing())) history.back(); else sGo(($('#sUp') || {}).href || '/simple/'); };
   const pg = document.body.dataset.page;
+  // 용어 설명 화면에서 Backspace(위로)는 들어온 용어 목록(찾기 결과·첫 글자·자주 나오는 순·책갈피)으로 (운영자 요청, 2026-12-16 — 이용자 의견: 찾기 결과에서 연 설명에서 Backspace 를 누르면 용어 사전 첫 화면으로 가던 것)
+  if (/^\/simple\/terms\/(?!one\/)/.test(location.pathname)) { try { sessionStorage.setItem('dd-tlist', location.pathname + location.search); } catch (e) {} }
+  else if (pg === 'simple-term') { try { const u = sessionStorage.getItem('dd-tlist'), a = $('#sUp'); if (u && a && /^\/simple\/terms\//.test(u)) a.setAttribute('href', u); } catch (e) {} }
   STALK.pageList = null;
   sResumeCount();
   if (pg === 'simple-talk') initSimpleTalk(); else sPlayerPlace();
