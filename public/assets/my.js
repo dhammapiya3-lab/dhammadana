@@ -13,6 +13,13 @@
     ko.checked = !root.classList.contains('no-ko');
     ko.addEventListener('change', () => { root.classList.toggle('no-ko', !ko.checked); set('dd-my-ko', ko.checked ? '1' : '0'); });
   }
+  // 대조 방식: 문단마다 / 문장마다 — 이 기기에 기억(dd-my-vm), html.m-sent (운영자 요청 2026-12-17)
+  const vms = document.querySelectorAll('[data-vm]');
+  if (vms.length) {
+    const vmSet = v => { root.classList.toggle('m-sent', v === 'sent'); vms.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.vm === v))); };
+    vmSet(get('dd-my-vm') === 'sent' ? 'sent' : 'para');
+    vms.forEach(b => b.addEventListener('click', () => { vmSet(b.dataset.vm); set('dd-my-vm', b.dataset.vm); }));
+  }
   // 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트의 index.json 을 받아 ① 내려받기 칸에 쪽 수·크기·만든 날 ② 판이 빌드 때와 다르면
   // (원본 교재가 고쳐졌으면) TXT 를 받아 과 목록·일러두기·과 내용을 새로 그림(kmbook.js). 못 받으면 빌드 때 그린 것 그대로.
   const kmR = document.getElementById('kmRoot');

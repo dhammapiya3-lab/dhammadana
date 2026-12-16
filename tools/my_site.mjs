@@ -69,22 +69,41 @@ export function myBook(id, par, text) {
   for (let i = 0; i < par.orig.length; i++) {
     if (done.has(i)) continue;
     const gi = gOf[i];
-    if (gi == null) { done.add(i); blocks.push({ ch: cur, my: [i], ko: [] }); continue; }
+    if (gi == null) { done.add(i); blocks.push({ ch: cur, my: [i], ko: [], gs: [] }); continue; }
     const g = par.groups[gi];
     const ors = (g.or || []).filter(o => !done.has(o)).sort((a, b) => a - b); ors.forEach(o => done.add(o));
     const kp = (g.ko || []).map(k => +String(k).split(':')[0]).filter(Boolean);
     if (kp.length) cur = Math.max(cur, chOf(Math.min(...kp)));
-    g._b = blocks.length; blocks.push({ ch: cur, my: ors, ko: (g.ko || []).slice() });
+    g._b = blocks.length; blocks.push({ ch: cur, my: ors, ko: (g.ko || []).slice(), gs: [g] });
   }
   // 원서 문단을 앞 묶음과 나눠 가진 짝(한 원서 문단에 한국어 짝이 둘 — 쪽이 넘어가며 갈린 것 등)은 그 원서 문단이 있는 묶음에 한국어를 더함
   const bOf = {}; blocks.forEach((b, bi) => b.my.forEach(o => { bOf[o] = bi; }));
-  par.groups.forEach(g => { if (g._b != null || !(g.or || []).length || !(g.ko || []).length) return; const bi = bOf[Math.min(...g.or)]; if (bi != null) blocks[bi].ko.push(...g.ko); });
+  par.groups.forEach(g => { if (g._b != null || !(g.or || []).length || !(g.ko || []).length) return; const bi = bOf[Math.min(...g.or)]; if (bi != null) { blocks[bi].ko.push(...g.ko); blocks[bi].gs.push(g); } });
   par.groups.forEach(g => { delete g._b; });
+  // 문장마다 대조 (운영자 요청 2026-12-17): 짝 자료의 문장 짝(s)을 줄마다 [미얀마어 조각, 한국어 조각]으로 — 글자는 원서·번역 그대로 자르기만.
+  // 묶음 안의 원서·한국어 문단 글자(빈칸 빼고)를 문장 짝이 빠짐없이 덮을 때만 만들고, 아니면 null(그 묶음은 문단 보기 그대로).
+  const nsp = t => String(t).replace(/\s+/g, '');
+  function sentRows(b) {
+    if (!b.gs.length || b.gs.some(g => !(g.s || []).length)) return null;
+    const rows = [], cov = {};
+    const mark = (k, t, a, e) => { (cov[k] = cov[k] || []).push([a, e]); };
+    for (const g of b.gs) for (const x of g.s) {
+      const my = (x.or || []).map(([o, a, e]) => { const t = (par.orig[o] || {}).t || ''; mark('o' + o, t, a, e); return myClean(t.slice(a, e)).t; }).filter(Boolean).join(' ');
+      const kt = (x.ko || []).map(([k, a, e]) => { const t = ko(k); mark('k' + k, t, a, e); return koClean(t.slice(a, e)); }).filter(Boolean).join(' ');
+      const h = (x.or || []).length && (x.or || []).every(([o]) => (par.orig[o] || {}).k === 'h');
+      if (my || kt) rows.push([my, kt, h]);
+    }
+    const left = (key, t) => { const r = cov[key] || []; let l = ''; for (let i = 0; i < t.length; i++) if (!r.some(([a, e]) => i >= a && i < e)) l += t[i]; return l; };
+    // 원서: 구분 줄(sep)·각주는 문장 짝 밖이라 덮지 않아도 됨(문장 보기에서 그 묶음 끝에 그대로 보임) — 그 밖의 문단(제목 포함)은 모두 덮여야 함
+    for (const o of b.my) { const t = (par.orig[o] || {}).t || ''; if (par.orig[o].k === 'sep' || /^\[\^/.test(t)) continue; if (nsp(myClean(left('o' + o, t)).t)) return null; }
+    for (const k of b.ko) { if (nsp(koClean(left('k' + k, ko(k))))) return null; }
+    return rows.length ? rows : null;
+  }
   const chapters = [];
   for (const b of blocks) {
     let c = chapters[chapters.length - 1];
     if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, ko_t: (top[b.ch] || {}).title || '', blocks: [] });
-    c.blocks.push({ my: b.my.map(o => ({ ...par.orig[o], ...myClean(par.orig[o].t) })), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean) });
+    c.blocks.push({ my: b.my.map(o => ({ ...par.orig[o], ...myClean(par.orig[o].t) })), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents: sentRows(b) });
   }
   for (const c of chapters) {
     const h = c.blocks.flatMap(b => b.my).find(o => o.k === 'h' && o.t);
@@ -227,12 +246,15 @@ ${nav}
           return `<p${cl ? ` class="${cl}"` : ''}>${o.fn ? `<span class="fnl">${T('footnote')}</span> ` : ''}${br(o.t)}</p>`;
         }).join('');
         const koH = bl.ko.length ? `<div class="ko" lang="ko">${bl.ko.map(t => `<p>${br(t)}</p>`).join('')}</div>` : '';
-        return `<div class="blk${bl.ko.length ? '' : ' solo'}"><div class="my">${mark}${myH}</div>${koH}</div>`;
+        const extra = bl.my.filter(o => o.k === 'sep' || o.fn).map(o => o.k === 'sep' ? `<p class="sep" aria-hidden="true">${esc(o.t)}</p>` : `<p class="fn"><span class="fnl">${T('footnote')}</span> ${br(o.t)}</p>`).join('');
+        const sH = bl.sents ? `<div class="sents">${mark}${bl.sents.map(([m, k, h]) => h ? `<div class="srow sh"><h3 class="mh">${br(m)}</h3>${k ? `<p class="sk" lang="ko">${br(k)}</p>` : ''}</div>` : `<div class="srow"><p class="sm">${br(m)}</p>${k ? `<p class="sk" lang="ko">${br(k)}</p>` : ''}</div>`).join('')}${extra}</div>` : '';
+        return `<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${sH}</div>`;
       }).join('\n');
       const nav = `<nav class="chnav" aria-label="${T('contents')}">${i > 0 ? `<a href="/my/read/${id}/${i}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/book/${id}/">${T('contents')}</a>${i < n - 1 ? `<a href="/my/read/${id}/${i + 2}/" rel="next">${T('next')} ›</a>` : `<span class="muted">${T('end_of_book')}</span>`}</nav>`;
       pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${c.my_t || c.ko_t} · ${par.title}`, cls: 'reader', body: `<div class="rbar"><div class="wrap">
 <a class="rb-book" href="/my/book/${id}/">${esc(par.title)}</a>
 <span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button>
+<span class="vmode" role="group" aria-label="${T('view_mode')}"><button type="button" data-vm="para" aria-pressed="true">${T('by_para')}</button><button type="button" data-vm="sent" aria-pressed="false">${T('by_sent')}</button></span>
 <label class="kot"><input type="checkbox" id="showKo" checked> ${T('show_ko')}</label></span>
 </div></div>
 <article class="wrap chap">

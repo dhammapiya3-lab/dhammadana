@@ -165,3 +165,21 @@ main:focus{outline:none}
 .no-ko .km-nko{display:none}
 .km-page .km-wrap{font-size:var(--fs)}
 @media (max-width:600px){.km-v dl{grid-template-columns:1fr}.km-v dt{padding-top:0}}
+
+/* 문장마다 대조 (운영자 요청 2026-12-17) — 미얀마어 문장 아래 그 한국어 번역 */
+.vmode{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.rb-tools{flex-wrap:wrap;justify-content:flex-end}
+.kot{white-space:nowrap}
+.vmode button{white-space:nowrap;border:0;background:var(--card);color:var(--ink-soft);padding:2px 10px;font:inherit;font-size:14px;cursor:pointer}
+.vmode button[aria-pressed="true"]{background:var(--robe);color:#fff}
+.sents{display:none}
+.m-sent .blk.has-s{display:block}
+.m-sent .blk.has-s > .my,.m-sent .blk.has-s > .ko{display:none}
+.m-sent .blk.has-s > .sents{display:block}
+.srow{padding:6px 0;border-bottom:1px dotted var(--line)}
+.srow:last-child{border-bottom:0}
+.srow .sm{margin:0}
+.srow .sk{margin:2px 0 0;font-size:.88em;color:var(--ink);background:var(--paper-2);border-radius:4px;padding:2px 10px}
+.no-ko .srow .sk{display:none}
+.m-sent .cols-head{display:none}
+@media (max-width:600px){.rbar .wrap{gap:4px}.vmode button{padding:2px 7px;font-size:13px}.kot{font-size:13px}}
