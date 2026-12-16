@@ -158,6 +158,17 @@ html.sv-lock,html.sv-lock body{overflow:hidden}
 .sres li{padding:9px 12px;border-radius:8px}.sres li:hover{background:var(--paper-2)}
 .sres li a{color:var(--ink)}.sres li p{margin:3px 0 0;font-size:14px;color:var(--ink-soft)}
 .sres mark{background:#f3d9a4;color:inherit;padding:0 1px;border-radius:2px}
+.sbk{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px;font-size:13.5px}
+.sbk button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:3px 11px;cursor:pointer;font:inherit}
+.sbk button:hover{border-color:var(--robe)}
+.sbk button .n{color:var(--ink-soft);font-size:12px;margin-left:2px}
+.sbk button[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:var(--paper)}
+.sbk button[aria-pressed="true"] .n{color:inherit;opacity:.85}
+.sgrp{margin:18px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.sgrp:first-child{border-top:0;padding-top:0}
+.sgrp-h{font-size:17px;margin:0;color:var(--robe)}.sgrp-h .muted{font-size:13.5px;font-weight:400}
+.sgrp .smore{margin:4px 0 0 12px;border:1px dashed var(--line);background:none;color:var(--ink-soft);border-radius:999px;padding:3px 12px;cursor:pointer;font:inherit;font-size:13.5px}
+.sgrp .smore:hover{border-color:var(--robe);color:var(--ink)}
 .qex{margin:12px 0 0;font-size:13.5px}
 .qex .qrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px!important}
 .qex .qg{color:var(--ink-soft);margin:0 4px 0 0;min-width:2.6em;font-weight:600}

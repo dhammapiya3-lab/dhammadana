@@ -7,10 +7,10 @@
     const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\s·.,:;!?'"“”‘’()\[\]『』「」<>~—–-]+/g, '');
     const words = v => String(v).trim().split(/\s+/).map(norm).filter(Boolean);
     const cards = [...document.querySelectorAll('.bcard')].map(c => ({ c, n: norm(c.dataset.q) }));
-    const sres = document.getElementById('sres'), sol = sres.querySelector('ol');
+    const sres = document.getElementById('sres'), sol = document.getElementById('sgrps');
     const h = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     let IDX = null;
-    const load = () => IDX || (IDX = fetch('/search.json').then(r => r.json()).then(a => a.map(o => ({ ...o, nt: norm(o.t + ' ' + o.e), nb: norm(o.b), nx: norm(o.x) }))).catch(() => []));
+    const load = () => IDX || (IDX = fetch('/search.json').then(r => r.json()).then(a => a.map((o, i) => ({ ...o, i, nt: norm(o.t + ' ' + o.e), nb: norm(o.b), nx: norm(o.x) }))).catch(() => []));
     const snip = (x, ws) => { // 줄거리에서 찾은 낱말 둘레
       const raw = String(x || ''); if (!raw) return '';
       const lw = String(q.value).trim().split(/\s+/).filter(Boolean);
@@ -19,6 +19,21 @@
       const a = Math.max(0, i - 30), part = raw.slice(a, i + 60);
       return (a ? '…' : '') + h(part).replace(new RegExp(lw.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'gi'), m => `<mark>${m}</mark>`) + (i + 60 < raw.length ? '…' : '');
     };
+    let GR = [], SEL = '', OPEN = new Set();
+    const sbk = document.getElementById('sbk');
+    const item = o => `<li><a href="${h(o.u)}"><b>${h(o.t)}</b></a>${o.x ? `<p>${snip(o.x)}</p>` : ''}</li>`;
+    const draw = () => {
+      sbk.hidden = GR.length < 2;
+      sbk.innerHTML = GR.length < 2 ? '' : [{ bt: '', n: GR.reduce((t, g) => t + g.items.length, 0) }, ...GR.map(g => ({ bt: g.bt, n: g.items.length }))]
+        .map(({ bt, n }) => `<button type="button" data-b="${h(bt)}" aria-pressed="${bt === SEL}">${bt ? h(bt) : '모든 그림책'} <span class="n">${n}</span></button>`).join('');
+      sol.innerHTML = GR.filter(g => !SEL || g.bt === SEL).map(g => {
+        const all = SEL || OPEN.has(g.bt), show = all ? g.items : g.items.slice(0, 5), more = g.items.length - show.length;
+        return `<section class="sgrp"><h3 class="sgrp-h">${h(g.bt)} <span class="muted">${g.items.length}편</span></h3><ol class="sres">${show.map(item).join('')}</ol>`
+          + (more > 0 ? `<button type="button" class="smore" data-b="${h(g.bt)}">이 그림책에서 ${more}편 더 보기</button>` : '') + '</section>';
+      }).join('');
+    };
+    sbk.onclick = e => { const b = e.target.closest('button'); if (!b) return; SEL = b.dataset.b; draw(); sres.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+    sol.onclick = e => { const b = e.target.closest('.smore'); if (!b) return; OPEN.add(b.dataset.b); draw(); };
     let seq = 0;
     const run = async () => {
       const ws = words(q.value), my = ++seq;
@@ -31,8 +46,15 @@
       // 제목에서 찾은 것 먼저, 그다음 줄거리·책 이름
       const scored = idx.map(o => { const all = o.nt + o.nb + o.nx; if (!hit(all)) return null; return { o, s: (hit(o.nt) ? 0 : hit(o.nt + o.nb) ? 1 : 2) + (o.r ? 0 : 0.5) }; }).filter(Boolean).sort((a, b) => a.s - b.s);
       sres.hidden = !scored.length;
-      document.getElementById('sresN').textContent = scored.length + '편';
-      sol.innerHTML = scored.slice(0, 60).map(({ o }) => `<li><a href="${h(o.u)}"><b>${h(o.t)}</b> <span class="muted">— ${h(o.bt || o.b)}</span></a>${o.x ? `<p>${snip(o.x)}</p>` : ''}</li>`).join('') + (scored.length > 60 ? `<li class="muted">… 그 밖에 ${scored.length - 60}편. 낱말을 더 넣어 좁혀 보세요.</li>` : '');
+      // 그림책별로 나누어 보기 (운영자 요청, 2026-12-16): 찾은 이야기를 책마다 묶고, 위의 책 단추로 한 책만 볼 수 있게.
+      // 책 순서는 가장 잘 맞는 이야기가 있는 책부터, 책 안에서는 이야기 차례대로. 모두 볼 때는 책마다 5편까지 보이고 '더 보기'.
+      const gm = new Map();
+      scored.forEach(({ o }) => { let g = gm.get(o.bt); if (!g) gm.set(o.bt, g = { bt: o.bt, items: [] }); g.items.push(o); });
+      GR = [...gm.values()]; GR.forEach(g => g.items.sort((a, b) => a.i - b.i));
+      if (!gm.has(SEL)) SEL = '';
+      OPEN = new Set();
+      document.getElementById('sresN').textContent = scored.length + '편 · 그림책 ' + GR.length + '권';
+      draw();
       document.getElementById('noRes').hidden = any || scored.length > 0;
     };
     let tm; q.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 150); });
