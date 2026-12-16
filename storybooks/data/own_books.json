@@ -100,6 +100,10 @@
    {
     "story": "023-Bhojajaniya.htm",
     "label": "23 Bhojājānīya Jātaka"
+   },
+   {
+    "story": "024-Ajanna.htm",
+    "label": "24 Ājañña Jātaka"
    }
   ],
   "stories": {
@@ -2159,6 +2163,98 @@
      },
      {
       "img": "images/023-Bhojajaniya-37.jpg"
+     }
+    ]
+   },
+   "024-Ajanna.htm": {
+    "file": "024-Ajanna.htm",
+    "title": "24 Ājañña Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/024-Ajanna-01.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-02.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-03.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-04.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-05.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-06.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-07.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-08.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-09.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-10.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-11.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-12.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-13.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-14.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-15.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-16.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-17.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-18.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-19.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-20.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-21.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-22.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-23.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-24.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-25.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-26.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-27.jpg"
+     },
+     {
+      "img": "images/024-Ajanna-28.jpg"
      }
     ]
    }
