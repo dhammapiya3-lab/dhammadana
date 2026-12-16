@@ -2004,9 +2004,8 @@ span.tg:hover,span.tg:focus{background:rgba(180,120,40,.16);text-decoration:unde
 .t-modes{display:flex;gap:4px}
 .t-modes button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 12px;cursor:pointer;font-size:14px}
 .t-modes button[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
-/* 영어로·미얀마어로 찾기 (운영자 요청 2026-12-16): 컴퓨터는 찾기 칸 옆 네 단추, 휴대폰은 칸이 좁아지지 않게 차례 줄의 'ABC 순·က ခ ဂ 순' */
-.t-mob{display:none}
-@media (max-width:700px){.t-desk{display:none}.t-mob{display:inline-block}.t-find .t-modes{flex-wrap:wrap}.t-find input{flex-basis:100%}}
+/* 영어로·미얀마어로 찾기 (운영자 요청 2026-12-16): 컴퓨터·휴대폰 같은 단추 — '번역어로·빠알리어로·영어로·미얀마어로' + '가나다순·자주 나오는 순'. 휴대폰은 찾기 칸을 한 줄 전체로, 단추는 그 아래 줄 */
+@media (max-width:700px){.t-find input{flex-basis:100%}.t-find .t-modes{flex-wrap:wrap}.t-modes button{padding:8px 9px}}
 .t-list li a b.my,.t-abc button[lang=my]{font-family:'Noto Sans Myanmar','Myanmar Text','Padauk',sans-serif;font-weight:500}
 .t-list li a b.en{font-family:var(--sans,inherit)}
 .t-grid{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:22px;margin-top:10px;align-items:start}

@@ -237,19 +237,17 @@ ${more}${oeq}${ref}${see}</article>`;
     const showOne = async (i, from) => { const x = IDX[i]; if (!x) return; await openId(i, from || list, x.hd, 0); document.title = `${x.hd} — 불교 용어 사전 · 법보시 도서관`; };
     const bk = document.getElementById('tbk'), bp = document.getElementById('tbp');
     const be = document.getElementById('tbe'), bm = document.getElementById('tbm');
-    const sa = document.getElementById('tsa'), sf = document.getElementById('tsf'), se = document.getElementById('tse'), sm = document.getElementById('tsm');
+    const sa = document.getElementById('tsa'), sf = document.getElementById('tsf');
     const press = () => {
       [[bk, 'k'], [bp, 'p'], [be, 'e'], [bm, 'm']].forEach(([b, m]) => b && b.setAttribute('aria-pressed', mode === m));
-      sa && sa.setAttribute('aria-pressed', !freq && (mode === 'k' || mode === 'p')); sf && sf.setAttribute('aria-pressed', freq);
-      se && se.setAttribute('aria-pressed', !freq && mode === 'e'); sm && sm.setAttribute('aria-pressed', !freq && mode === 'm');
+      sa && sa.setAttribute('aria-pressed', !freq); sf && sf.setAttribute('aria-pressed', freq);
     };
     const setMode = m => { mode = m; letter = ''; page = 1; press(); drawAbc(); draw(true); };
     bk.onclick = () => setMode('k'); bp.onclick = () => setMode('p');
     if (be) be.onclick = () => setMode('e'); if (bm) bm.onclick = () => setMode('m');
     const setSort = v => { freq = v; page = 1; press(); draw(true); };
-    // 휴대폰(찾기 칸이 좁아지지 않게 — 운영자 요청 2026-12-16): 차례 줄의 'ABC 순'·'က ခ ဂ 순'이 영어로·미얀마어로 목록, '가나다순'은 영어·미얀마어 목록에서 번역어 목록으로 돌아감
-    if (sa && sf) { sa.onclick = () => { freq = false; if (mode === 'e' || mode === 'm') setMode('k'); else setSort(false); }; sf.onclick = () => setSort(true); }
-    if (se) se.onclick = () => { freq = false; setMode('e'); }; if (sm) sm.onclick = () => { freq = false; setMode('m'); };
+    // 컴퓨터·휴대폰 같은 단추 (운영자 요청 2026-12-16) — '가나다순'은 고른 목록 안에서 글자 차례(빠알리 a b c, 영어 ABC, 미얀마어 က ခ ဂ)
+    if (sa && sf) { sa.onclick = () => setSort(false); sf.onclick = () => setSort(true); }
     const qs = new URLSearchParams(location.search).get('q'); if (qs) q.value = qs;
     q.addEventListener('input', () => { page = 1; draw(true); });
     list.addEventListener('click', ev => { const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, a); });
