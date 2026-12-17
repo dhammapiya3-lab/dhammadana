@@ -47,7 +47,7 @@ ${credit}
 <button type="button" class="lb-btn" data-lb="1" aria-label="${T('lec_next')}">›</button></div>
 <p class="muted small lb-keys">${T('lec_keys')}</p></div>` : `<div class="lec-book none"><p>${T('lec_book_soon')}</p></div>`;
     const nav = `<nav class="chnav" aria-label="${T('lesson_list')}">${i > 0 ? `<a href="/my/lecture/${L[i - 1].no}/" rel="prev">‹ ${T('prev_lesson')}</a>` : '<span></span>'}<a href="/my/lecture/">${T('lesson_list')}</a>${i < L.length - 1 ? `<a href="/my/lecture/${L[i + 1].no}/" rel="next">${T('next_lesson')} ›</a>` : '<span></span>'}</nav>`;
-    pages[`my/lecture/${x.no}/index.html`] = layout({ title: `${UI.lec_lesson.my.replace('{n}', MYD(x.no))} ${x.title} · ${UI.ko_lecture.my}`, cls: 'lec-page lec-one', body: `<div class="wrap lec-wrap">
+    pages[`my/lecture/${x.no}/index.html`] = layout({ title: `${UI.lec_lesson.my.replace('{n}', MYD(x.no))} ${x.title} · ${UI.ko_lecture.my}`, cls: 'lec-page lec-one', body: `<div class="wrap lec-wrap lec-one">
 <p class="lec-crumb"><a href="/my/lecture/">${T('ko_lecture')}</a> › ${T(a.key)}</p>
 <h1 class="lec-h"><span class="chn">${ltn(x.no)}</span> <span lang="ko">${esc(x.title)}</span></h1>
 <div class="lec-grid${n ? '' : ' nobook'}">

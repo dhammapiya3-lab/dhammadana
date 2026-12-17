@@ -247,7 +247,10 @@ main:focus{outline:none}
 .lec-h{font-size:24px;line-height:1.7;margin:2px 0 14px}
 .lec-h .chn{color:var(--robe);margin-right:6px}
 .lec-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
-@media (min-width:1000px){.lec-grid{grid-template-columns:1fr 1fr}.lec-grid.nobook{grid-template-columns:minmax(0,760px) 1fr}}
+/* 영상 위·교재 아래, 둘 다 크게 — 컴퓨터에서도 한 칸 (운영자 요청 2026-12-17) */
+.lec-wrap.lec-one{max-width:1240px}
+.lec-video,.lec-bookcol{width:100%;max-width:1200px;margin:0 auto}
+@media (min-width:700px){.lec-video{max-width:min(1200px,calc((100vh - 120px) * 16 / 9))}}
 .lv-box{position:relative;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}
 .lv-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .lec-book{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}
