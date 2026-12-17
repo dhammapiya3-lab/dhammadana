@@ -998,6 +998,7 @@ put('search/index.html', layout({
   <p id="tCnt" class="muted small" role="status" aria-live="polite"></p>
   <ul id="tList" class="t-list">${stat.map(x => `<li><a href="#t${x.i}" data-ti="${x.i}"><b>${esc(x.hd)}</b><span>${esc(x.pali)}</span></a></li>`).join('')}</ul>
   <nav class="pager" id="tPg" aria-label="목록 쪽 넘기기"></nav>
+  <section id="tDesc" class="t-descbox" aria-live="polite" hidden></section>
   <p class="muted small">용어를 누르면 화면 아래에서 설명 창이 올라옵니다.</p>
   <p class="muted small" style="margin-top:28px">기준 문헌은 VRI 6차 결집본 빠알리 원전(경·율·논, 주석서·복주석서)입니다. 참고 자료(사전 등)는 기준 문헌과 따로 적었습니다. 이용 조건 CC BY-NC-SA 4.0.</p></div>`
     }));

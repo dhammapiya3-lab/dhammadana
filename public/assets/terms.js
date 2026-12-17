@@ -33,6 +33,9 @@
       F.sort((a, b) => b[0].length - a[0].length); FORMS = F; return L;
     }).catch(e => { idxP = null; throw e; }));
   }
+  // 설명 글 찾기 (운영자 요청 2026-12-17): 찾기 칸에 글을 넣으면 txt.json 을 한 번 받아, 표제어·표기 결과 아래에 '용어 설명에서 찾은 곳'을 따로 보임
+  let TXT = null, txtP = null;
+  const loadTxt = () => txtP || (txtP = fetch('/terms/txt.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => { TXT = L.map(t => [t, fold(t)]); return TXT; }).catch(e => { txtP = null; throw e; }));
   const getE = i => full.get(i) || (full.set(i, fetch('/terms/e/' + i + '.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { full.delete(i); throw e; })), full.get(i));
 
   // 글 속 용어 찾기: 긴 표기부터, 앞 글자가 한글이 아닌 곳만(낱말 가운데는 빼고), 한 곳은 한 번만
@@ -230,8 +233,38 @@ ${more}${oeq}${ref}${see}</article>`;
         h += `<button type="button" data-p="${page + 1}"${page === np ? ' disabled' : ''}>다음 ›</button>`;
         pg.innerHTML = h;
       }
+      drawDesc(f, qm, new Set(all.map(r => r[2])));
       if (jump) { list.scrollTop = 0; }
     };
+    // 용어 설명에서 찾은 곳 — 위 목록에 이미 나온 용어는 빼고, 설명 글 속 찾은 말 앞뒤를 보임 (번역어로·빠알리어로 찾을 때)
+    const desc = document.getElementById('tDesc');
+    let descMore = 30;
+    const drawDesc = (f, qm, seen) => {
+      if (!desc) return;
+      if (!f || qm || (mode !== 'k' && mode !== 'p') || [...q.value.trim()].length < 2) { desc.hidden = true; desc.innerHTML = ''; return; }
+      if (!TXT) { desc.hidden = false; desc.innerHTML = '<p class="muted small">용어 설명에서도 찾는 중…</p>'; loadTxt().then(() => draw()).catch(() => { desc.innerHTML = '<p class="muted small">용어 설명은 찾지 못했습니다(인터넷 연결을 확인해 주세요).</p>'; }); return; }
+      const raw = q.value.trim(), hits = [];
+      for (const e of IDX) {
+        const T = TXT[e.i]; if (!T || seen.has(e.i)) continue;
+        let k = T[0].indexOf(raw); if (k < 0) k = T[0].toLowerCase().indexOf(raw.toLowerCase());
+        if (k < 0 && !T[1].includes(f)) continue;
+        const st = Math.max(0, k - 30), line = T[0].slice(st, Math.max(k, 0) + raw.length + 50).replace(/\n/g, ' ');
+        hits.push([e, (st ? '…' : '') + line + '…']);
+      }
+      hits.sort((x, y) => (x[0].n || 0) < (y[0].n || 0) ? 1 : (x[0].n || 0) > (y[0].n || 0) ? -1 : 0);
+      if (!hits.length) { desc.hidden = false; desc.innerHTML = `<h2 class="t-desc-h">용어 설명에서 찾은 곳</h2><p class="muted small">다른 용어의 설명 글에서는 찾지 못했습니다.</p>`; return; }
+      const mark = h => { const t = h[1], k = t.toLowerCase().indexOf(raw.toLowerCase()); return k < 0 ? esc(t) : esc(t.slice(0, k)) + '<mark>' + esc(t.substr(k, raw.length)) + '</mark>' + esc(t.slice(k + raw.length)); };
+      desc.hidden = false;
+      desc.innerHTML = `<h2 class="t-desc-h">용어 설명에서 찾은 곳 <span class="muted small">${num(hits.length)}개 용어</span></h2><ul class="t-list t-desc">` +
+        hits.slice(0, descMore).map(h => `<li><a href="#t${h[0].i}" data-ti="${h[0].i}"><b>${esc(h[0].hd)}</b><span>${esc(h[0].pali)}</span><small>${mark(h)}</small></a></li>`).join('') + '</ul>' +
+        (hits.length > descMore ? `<p><button type="button" class="btn small" id="tDescMore">${num(hits.length - descMore)}개 더 보기</button></p>` : '');
+    };
+    if (desc) {
+      desc.addEventListener('click', ev => {
+        if (ev.target.id === 'tDescMore') { const n = descMore; descMore += 50; draw(); const li = desc.querySelectorAll('li a')[n]; li && li.focus(); return; }
+        const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, a);
+      });
+    }
     pg.addEventListener('click', ev => { const b = ev.target.closest('button[data-p]'); if (!b || b.disabled) return; page = +b.dataset.p; draw(true); const top = list.getBoundingClientRect().top; if (top < 0 || top > innerHeight * .5) abc.scrollIntoView({ block: 'start' }); });
     // 용어를 고르면 화면 아래에서 설명 창이 올라옴 (검토용 미리보기와 같은 방식 — 운영자 요청 2026-12-15)
     const showOne = async (i, from) => { const x = IDX[i]; if (!x) return; await openId(i, from || list, x.hd, 0); document.title = `${x.hd} — 불교 용어 사전 · 법보시 도서관`; };
@@ -249,7 +282,7 @@ ${more}${oeq}${ref}${see}</article>`;
     // 컴퓨터·휴대폰 같은 단추 (운영자 요청 2026-12-16) — '가나다순'은 고른 목록 안에서 글자 차례(빠알리 a b c, 영어 ABC, 미얀마어 က ခ ဂ)
     if (sa && sf) { sa.onclick = () => setSort(false); sf.onclick = () => setSort(true); }
     const qs = new URLSearchParams(location.search).get('q'); if (qs) q.value = qs;
-    q.addEventListener('input', () => { page = 1; draw(true); });
+    q.addEventListener('input', () => { page = 1; descMore = 30; draw(true); });
     list.addEventListener('click', ev => { const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, a); });
     const fromHash = () => { const m = location.hash.match(/^#t(\d+)$/) || location.hash.match(/^#id=(.+)$/); if (!m) return; const i = /^\d+$/.test(m[1]) ? +m[1] : (BYID.get(decodeURIComponent(m[1])) || {}).i; if (i != null) showOne(i); };
     window.addEventListener('hashchange', fromHash);
