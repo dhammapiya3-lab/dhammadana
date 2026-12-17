@@ -372,10 +372,6 @@ html.mode-night .my-acct .acct-msg.err{background:#3a1d1a;color:#f3b4ab}
 .my-acct .acct-code b{font-size:22px;letter-spacing:.08em;font-family:ui-monospace,monospace}
 .my-acct .acct-warn{background:#fff4dc;border:1px solid #e9c97a;color:#5b420a;border-radius:8px;padding:10px 12px;font-size:14px}
 html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-color:#7a6224}
-.my-acct .acct-g{margin:4px 0 6px}
-.my-acct .acct-g .g-btn{min-height:44px}
-.my-acct .acct-or{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:13.5px;margin:18px 0 4px}
-.my-acct .acct-or::before,.my-acct .acct-or::after{content:"";flex:1;border-top:1px solid var(--line)}
 .my-acct .btns{display:flex;gap:8px;flex-wrap:wrap}
 .my-acct button,.my-acct input{font-family:inherit}
 .my-acct .btn{font-size:15px;padding:6px 16px;cursor:pointer;background:var(--card);color:var(--ink)}

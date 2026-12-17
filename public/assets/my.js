@@ -83,14 +83,14 @@
   const acctLink = () => { const a = document.getElementById('myAcctLink'); if (!a) return; const l = a.querySelector('.hl'); if (!l) return; if (!a.dataset.off) a.dataset.off = l.textContent; const A = acc(); l.textContent = ' ' + (A.token ? A.id : a.dataset.off.trim()); a.setAttribute('aria-label', A.token ? '👤 ' + A.id : a.dataset.off.trim()); };
   acctLink();
   syncNote(); syncNow();
-  // 로그인 · 회원 가입 화면 (/my/account/) — 구글 계정(gsignin.js) 또는 아이디·비밀번호, 한국어 도서관과 같은 회원 (운영자 요청 2026-12-17)
+  // 로그인 · 회원 가입 화면 (/my/account/) — 아이디·비밀번호, 한국어 도서관과 같은 회원 (운영자 요청 2026-12-17)
   const ar = document.getElementById('myAcctRoot');
   if (ar) {
     let U = {}; try { U = JSON.parse(ar.dataset.ui || '{}'); } catch (e) {}
     const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const msg = (t, err) => '<div class="acct-msg' + (err ? ' err' : '') + '" role="' + (err ? 'alert' : 'status') + '">' + esc(t) + '</div>';
     // 서버의 한국어 안내를 미얀마어로 (모르는 것은 일반 안내 + 한국어 원문)
-    const ERR = [['아이디 또는 비밀번호', 'err_login'], ['이미 있는 아이디', 'err_taken'], ['아이디는', 'err_id'], ['비밀번호는 8자', 'err_pw'], ['이메일 주소', 'err_email'], ['잠겼습니다', 'err_locked'], ['가입이 많아', 'err_busy'], ['구글 로그인', 'err_google']];
+    const ERR = [['아이디 또는 비밀번호', 'err_login'], ['이미 있는 아이디', 'err_taken'], ['아이디는', 'err_id'], ['비밀번호는 8자', 'err_pw'], ['이메일 주소', 'err_email'], ['잠겼습니다', 'err_locked'], ['가입이 많아', 'err_busy']];
     const errOf = m => { const f = ERR.find(([k]) => String(m).includes(k)); return f ? U[f[1]] : U.acct_err + (m && /[가-힣]/.test(m) ? ' (' + m + ')' : ''); };
     const api = async (op, o = {}) => {
       const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ op, token: acc().token, ...o }) });
@@ -108,13 +108,13 @@
     const draw = () => {
       const A = acc();
       if (A.token) {
-        ar.innerHTML = '<div class="acct-card"><h2>👤 ' + esc(A.id) + '</h2><p>' + esc(U.acct_logged.replace('{id}', A.id)) + '</p><p class="small muted" id="maKind"></p><p class="btns"><button type="button" class="btn pri" id="maSync">' + esc(U.acct_sync_now) + '</button><button type="button" class="btn" id="maOut">' + esc(U.acct_logout) + '</button><a class="btn" href="/my/mynotes/">' + esc(U.my_notes) + ' →</a></p><div id="maOutMsg"></div><p class="small"><a href="/account/">' + esc(U.acct_more_ko) + ' ↗</a></p></div>';
-        api('me').then(me => { const k = document.getElementById('maKind'); if (k && me.google && !me.hasPw) k.textContent = U.acct_google_member; }).catch(() => { if (!acc().token) { acctLink(); syncNote(); draw(); } });
+        ar.innerHTML = '<div class="acct-card"><h2>👤 ' + esc(A.id) + '</h2><p>' + esc(U.acct_logged.replace('{id}', A.id)) + '</p><p class="btns"><button type="button" class="btn pri" id="maSync">' + esc(U.acct_sync_now) + '</button><button type="button" class="btn" id="maOut">' + esc(U.acct_logout) + '</button><a class="btn" href="/my/mynotes/">' + esc(U.my_notes) + ' →</a></p><div id="maOutMsg"></div><p class="small"><a href="/account/">' + esc(U.acct_more_ko) + ' ↗</a></p></div>';
+        api('me').catch(() => { if (!acc().token) { acctLink(); syncNote(); draw(); } });
         document.getElementById('maSync').onclick = async () => { await syncNow(); document.getElementById('maOutMsg').innerHTML = msg(U.acct_synced); };
         document.getElementById('maOut').onclick = async () => { try { await api('logout'); } catch (e) {} try { localStorage.removeItem('dd-acct'); localStorage.removeItem('dd-acct-id'); } catch (e) {} acctLink(); syncNote(); draw(); const m = ar.querySelector('#maMsg'); if (m) m.innerHTML = msg(U.acct_logged_out); };
         return;
       }
-      ar.innerHTML = '<div id="maMsg"></div><div class="acct-g" id="gBox" hidden><div class="g-btn"></div><p class="small muted">' + esc(U.acct_google_note) + '</p><div class="out"></div><p class="acct-or"><span>' + esc(U.acct_or) + '</span></p></div>' +
+      ar.innerHTML = '<div id="maMsg"></div>' +
         '<div class="mn-tabs" role="tablist"><button type="button" role="tab" data-at="in" aria-selected="true">' + esc(U.acct_do_login) + '</button><button type="button" role="tab" data-at="up" aria-selected="false">' + esc(U.acct_do_signup) + '</button></div><div id="maPane" role="tabpanel"></div>' +
         '<p class="small"><a href="/account/#find">' + esc(U.acct_find) + ' ↗</a></p>';
       const pane = t => {
@@ -136,9 +136,6 @@
       };
       ar.querySelectorAll('[data-at]').forEach(b => b.onclick = () => pane(b.dataset.at));
       pane(location.hash === '#signup' ? 'up' : 'in');
-      const gb = document.getElementById('gBox');
-      const gGo = () => window.ddGoogle(gb, { locale: 'my', done: () => after(), fail: m => { gb.querySelector('.out').innerHTML = msg(errOf(m), true); } });
-      if (window.ddGoogle) gGo(); else { const sc = document.createElement('script'); sc.src = '/assets/gsignin.js'; sc.onload = gGo; document.head.appendChild(sc); }
     };
     draw();
   }

@@ -5,7 +5,6 @@
 //   acct/data/<아이디>.json    { k: { v, t } }  읽던 곳·책갈피·밑줄·내 서재 (키마다 마지막으로 바꾼 시각)
 //   acct/resets/<열쇠>.json     { id, exp }      이메일 비밀번호 찾기 (1시간, 한 번)
 //   acct/emails/<이메일 해시>.json { ids, lastMail } 아이디 찾기용 색인 (이메일 자체는 적지 않고 되돌릴 수 없게 바꾼 값을 이름으로)
-//   acct/google/<구글 sub>.json  { id }            구글 계정으로 로그인 — 구글 계정 번호 ↔ 회원 아이디 (2026-12-17). 구글 회원은 비밀번호·복구 코드가 없고(pw:null), 구글 이메일은 저장하지 않음
 // 이메일은 비밀번호·아이디 찾기 메일을 보낼 때만 쓰고 다른 곳에 보내거나 보여 주지 않는다. 메일은 설정값 PAPER_NOTIFY_URL(운영자 Gmail Apps Script)로.
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
@@ -77,30 +76,6 @@ async function findBudget(env) {  // 아이디 찾기 메일: 사이트 전체 �
   c.n++; await putJ(env, k, c); return true;
 }
 
-// ---- 구글 계정으로 로그인 (운영자 요청, 2026-12-17 — 한국어 도서관·미얀마어 화면 모두) ----
-// 화면이 구글 'Sign in with Google'(GIS)로 받은 ID 토큰을 보내면, 구글 tokeninfo 로 확인(발급처·받는 곳 = Pages 환경 변수 GOOGLE_CLIENT_ID·만료·이메일 확인됨)
-async function googleClaims(env, cred) {
-  if (!env.GOOGLE_CLIENT_ID || typeof cred !== 'string' || cred.length > 4096) return null;
-  try {
-    const r = await fetch('https://oauth2.googleapis.com/tokeninfo?id_token=' + encodeURIComponent(cred));
-    if (!r.ok) return null; const c = await r.json();
-    if (c.aud !== env.GOOGLE_CLIENT_ID) return null;
-    if (c.iss !== 'accounts.google.com' && c.iss !== 'https://accounts.google.com') return null;
-    if (!c.sub || +c.exp * 1000 < Date.now()) return null;
-    return c;
-  } catch (e) { return null; }
-}
-// 새 구글 회원의 아이디: 이메일 앞부분(쓸 수 있는 글자만) — 이미 있으면 뒤에 숫자
-async function googleNewId(env, c) {
-  let base = String(c.email || '').split('@')[0].replace(/[^0-9A-Za-z_.\-]/g, '').replace(/^[._-]+|[._-]+$/g, '').slice(0, 16);
-  if (base.length < 2) base = 'g' + String(c.sub).slice(-6);
-  for (let i = 0; i < 50; i++) {
-    const id = i ? base.slice(0, 16) + '-' + (i + 1) : base;
-    if (okId(id) && !(await getJ(env, `acct/users/${keyOf(id)}.json`))) return id;
-  }
-  return 'g' + rnd(5);
-}
-
 const DATA_KEY = /^(bm|ul|hist|tbm|plast|pl|pos-[\w.-]{1,40}|ppos-[^\s]{1,300}|sub-[\w.-]{1,60}|sb-b-[\w.-]{1,60}|ttspos-[\w.-]{1,40}|abpos-[\w.-]{1,40}|stalk-hist|ps-(?:primer|sutta)|my-col-[swm])$/;  // ttspos-·abpos-·stalk-hist: TTS·오디오북·법문 이어 듣기 (2026-11-18)  // sb-b-<책>: 그림책 사이트 내 서재  // ps-primer·ps-sutta: 빠알리어 공부 두 앱 학습 기록 (2026-12-05)  // my-col-s·w·m: 미얀마어 화면 문장 수집·단어장·강의 메모 (2026-12-17)
 
 // 그림책 사이트(storybooks.dhammadana.kr)에서도 같은 회원으로 로그인·내 서재 이어 읽기 (운영자 요청, 2026-11-14)
@@ -126,18 +101,6 @@ async function handle({ request, env }, origin) {
   const op = String(b.op || '');
   if (SITE_ORIGINS.has(origin) && !SB_OPS.has(op)) return json({ error: '이 일은 법보시 도서관(dhammadana.kr)에서 해 주세요.' }, 403);
 
-  if (op === 'gcfg') return json({ ok: true, clientId: env.GOOGLE_CLIENT_ID || '' });   // 구글 로그인 단추를 보일지 (클라이언트 ID 는 공개 값)
-  if (op === 'google') {
-    const c = await googleClaims(env, b.cred);
-    if (!c) return json({ error: env.GOOGLE_CLIENT_ID ? '구글 로그인을 확인하지 못했습니다. 다시 해 주세요.' : '구글 로그인이 아직 준비되지 않았습니다.' }, 401);
-    const gk = `acct/google/${encodeURIComponent(c.sub)}.json`, g = await getJ(env, gk);
-    if (g) { const u = await getJ(env, `acct/users/${keyOf(g.id)}.json`); if (u) return json({ ok: true, id: u.id, token: await newSession(env, u.id), google: true }); }
-    if (!(await signupBudget(env))) return json({ error: '지금은 가입이 많아 잠시 뒤에 다시 해 주세요.' }, 429);
-    const id = await googleNewId(env, c);
-    await putJ(env, `acct/users/${keyOf(id)}.json`, { id, pw: null, rc: null, email: '', google: c.sub, created: new Date().toISOString() });
-    await putJ(env, gk, { id });
-    return json({ ok: true, id, token: await newSession(env, id), google: true, created: true });
-  }
   if (op === 'signup') {
     const id = normId(b.id), email = String(b.email || '').trim();
     if (!okId(id)) return json({ error: '아이디는 한글·영문·숫자(그리고 _ . -)로 2~20자로 정해 주세요.' }, 400);
@@ -214,7 +177,7 @@ async function handle({ request, env }, origin) {
   const me = await who(env, b.token);
   if (!me) return json({ error: '로그인이 필요합니다.', relogin: true }, 401);
   const u = me.u, ukey = `acct/users/${keyOf(u.id)}.json`;
-  if (op === 'me') return json({ ok: true, id: u.id, email: maskEmail(u.email), hasEmail: !!u.email, created: u.created, mail: !!env.PAPER_NOTIFY_URL, google: !!u.google, hasPw: !!u.pw });
+  if (op === 'me') return json({ ok: true, id: u.id, email: maskEmail(u.email), hasEmail: !!u.email, created: u.created, mail: !!env.PAPER_NOTIFY_URL });
   if (op === 'logout') { await env.PAPER.delete(`acct/sessions/${me.token}.json`); return json({ ok: true }); }
   if (op === 'sync') {  // 보낸 것과 저장된 것을 키마다 더 나중 것으로 합쳐서 돌려줌
     const dk = `acct/data/${keyOf(u.id)}.json`, cur = await getJ(env, dk, {});
@@ -230,13 +193,7 @@ async function handle({ request, env }, origin) {
     if (b.only === 'sb') return json({ ok: true, data: Object.fromEntries(Object.entries(cur).filter(([k]) => k.startsWith('sb-'))) });
     return json({ ok: true, data: cur });
   }
-  // 구글로만 가입한 회원(비밀번호 없음)은 탈퇴만 비밀번호 없이 — 로그인한 그 기기에서만 (2026-12-17)
-  if (op === 'delete' && u.google && !u.pw) {
-    await env.PAPER.delete([ukey, `acct/data/${keyOf(u.id)}.json`, `acct/sessions/${me.token}.json`, `acct/google/${encodeURIComponent(u.google)}.json`]);
-    return json({ ok: true });
-  }
   // 아래는 비밀번호를 한 번 더 확인
-  if (!u.pw) return json({ error: '구글 계정으로 가입한 회원은 비밀번호가 없습니다.' }, 400);
   if (locked(u)) return json({ error: LOCKMSG }, 429);
   if (!(await check(String(b.pw || ''), u.pw))) { await fail(env, u); return json({ error: '지금 비밀번호가 맞지 않습니다.' }, 401); }
   await ok(env, u);
@@ -254,7 +211,7 @@ async function handle({ request, env }, origin) {
   if (op === 'new_code') { const code = newCode(); u.rc = await makeHash(normCode(code)); await putJ(env, ukey, u); return json({ ok: true, recovery: code }); }
   if (op === 'delete') {
     try { await idxDel(env, u.email, u.id); } catch (e) {}
-    await env.PAPER.delete([ukey, `acct/data/${keyOf(u.id)}.json`, `acct/sessions/${me.token}.json`].concat(u.google ? [`acct/google/${encodeURIComponent(u.google)}.json`] : []));
+    await env.PAPER.delete([ukey, `acct/data/${keyOf(u.id)}.json`, `acct/sessions/${me.token}.json`]);
     return json({ ok: true });
   }
   return json({ error: '알 수 없는 요청입니다.' }, 400);
