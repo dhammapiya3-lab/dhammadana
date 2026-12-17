@@ -20,6 +20,34 @@
     vmSet(get('dd-my-vm') === 'sent' ? 'sent' : 'para');
     vms.forEach(b => b.addEventListener('click', () => { vmSet(b.dataset.vm); set('dd-my-vm', b.dataset.vm); }));
   }
+  // 「법문집으로 배우는 한국어」 문장 수집(☆)·단어장(＋) — 이 기기 localStorage dd-my-col-s · dd-my-col-w, 내 서재(/my/mynotes/)에서 모아 봄 (운영자 요청 2026-12-17)
+  const COLK = { s: 'dd-my-col-s', w: 'dd-my-col-w' };
+  const colGet = t => { try { return JSON.parse(get(COLK[t]) || '[]'); } catch (e) { return []; } };
+  const colSet = (t, a) => set(COLK[t], JSON.stringify(a));
+  const colKey = x => x.my + '\u0001' + x.ko;
+  document.querySelectorAll('.tl-add').forEach(b => {
+    const t = b.dataset.col, x = { my: b.dataset.my, ko: b.dataset.ko, src: b.dataset.src, url: b.dataset.url };
+    const on = () => colGet(t).some(y => colKey(y) === colKey(x));
+    const show = () => { const v = on(); b.setAttribute('aria-pressed', String(v)); if (t === 's') b.firstChild.textContent = v ? '★ ' : '☆ '; else b.textContent = v ? '✓' : '＋'; };
+    show();
+    b.addEventListener('click', () => { let a = colGet(t); if (on()) a = a.filter(y => colKey(y) !== colKey(x)); else a.unshift({ ...x, ts: Date.now() }); colSet(t, a); show(); });
+  });
+  const mn = document.getElementById('myNotes');
+  if (mn) {
+    const list = document.getElementById('mnList'), esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    let tab = 's';
+    const draw = () => {
+      mn.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
+      ['s', 'w'].forEach(t => { const n = mn.querySelector('[data-n="' + t + '"]'); if (n) n.textContent = '(' + colGet(t).length + ')'; });
+      const a = colGet(tab);
+      list.innerHTML = a.length ? a.map((x, i) => '<div class="mn-item"><div class="mn-t">' + (tab === 's' ? '<p style="margin:0">' + esc(x.my) + '</p><p lang="ko" style="margin:2px 0">' + esc(x.ko) + '</p>' : '<p style="margin:0"><b lang="ko">' + esc(x.ko) + '</b> — ' + esc(x.my) + '</p>') + '<a class="mn-src" href="' + esc(x.url) + '">' + esc(x.src) + '</a></div><button type="button" data-del="' + i + '">' + esc(mn.dataset.del) + '</button></div>').join('') : '<p class="muted">' + esc(mn.dataset.empty) + '</p>';
+    };
+    mn.addEventListener('click', e => {
+      const tb = e.target.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; draw(); return; }
+      const d = e.target.closest('[data-del]'); if (d) { const a = colGet(tab); a.splice(+d.dataset.del, 1); colSet(tab, a); draw(); }
+    });
+    draw();
+  }
   // 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트의 index.json 을 받아 ① 내려받기 칸에 쪽 수·크기·만든 날 ② 판이 빌드 때와 다르면
   // (원본 교재가 고쳐졌으면) TXT 를 받아 과 목록·일러두기·과 내용을 새로 그림(kmbook.js). 못 받으면 빌드 때 그린 것 그대로.
   const kmR = document.getElementById('kmRoot');

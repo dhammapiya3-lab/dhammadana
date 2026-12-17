@@ -183,3 +183,44 @@ main:focus{outline:none}
 .no-ko .srow .sk{display:none}
 .m-sent .cols-head{display:none}
 @media (max-width:600px){.rbar .wrap{gap:4px}.vmode button{padding:2px 7px;font-size:13px}.kot{font-size:13px}}
+
+/* 법문집으로 배우는 한국어 · 내 서재 (운영자 요청 2026-12-17) */
+.head-r{display:flex;gap:8px;align-items:center;flex:none}
+.mine-link{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}
+.mine-link:hover{border-color:var(--robe);text-decoration:none}
+@media (max-width:600px){.mine-link{padding:2px 9px;font-size:13px}}
+.tl-list .tt{display:block}.tl-list .tk{display:block;font-size:.85em;color:var(--ink-soft)}
+.tl-ok{color:var(--robe);font-weight:700;margin-left:auto;padding-left:8px}
+.tl{padding-top:16px;padding-bottom:30px}
+.tl-crumb{font-size:14px;margin:0 0 6px}
+.tl h2{font-size:19px;margin:26px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl-whole{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--robe);border-radius:6px;padding:10px 16px}
+.tl-wmy p{margin:.2em 0;font-size:1.1em;font-weight:600}
+.tl-wko p{margin:.2em 0;color:var(--ink-soft)}
+.tl-sents{list-style:none;padding:0;margin:0}
+.tl-s{border-bottom:1px dashed var(--line);padding:10px 0}
+.tl-my{margin:0;font-size:1.05em}
+.tl-ko{margin:2px 0 6px;background:var(--paper-2);border-radius:4px;padding:2px 10px}
+.tl-add{border:1px solid var(--line);background:var(--card);color:var(--ink-soft);border-radius:999px;padding:0 10px;font:inherit;font-size:13px;cursor:pointer;min-height:30px}
+.tl-add[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
+.tl-nis,.tl-voc{border-collapse:collapse;width:100%;margin:8px 0;font-size:.95em}
+.tl-nis caption{text-align:left;font-size:13px;color:var(--ink-soft);padding-bottom:2px}
+.tl-nis td,.tl-voc td,.tl-voc th{border:1px solid var(--line);padding:3px 10px;vertical-align:top;text-align:left}
+.tl-nis td:first-child,.tl-voc td:first-child{width:42%}
+.tl-voc th{background:var(--paper-2);font-weight:600;font-size:14px}
+.tl-voc td:last-child{width:3em;text-align:center}
+.tl-voc small{color:var(--ink-soft)}
+.tl-note{font-size:.9em;color:var(--ink-soft);margin:4px 0}
+.tl-gram{padding-left:1.2em}
+.tl-gram li{margin-bottom:12px}
+.tl-pt{margin:0;font-weight:700;color:var(--robe);font-family:var(--ko)}
+.tl-gram p{margin:.2em 0}
+.tl-ex{font-size:.92em;background:var(--paper-2);border-radius:4px;padding:2px 10px}
+.tl-ai{margin-top:24px}
+.mn-tabs{display:flex;gap:6px;margin-bottom:12px}
+.mn-tabs button{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:4px 14px;font:inherit;cursor:pointer}
+.mn-tabs button[aria-selected="true"]{background:var(--robe);color:#fff;border-color:var(--robe)}
+.mn-item{border-bottom:1px solid var(--line);padding:8px 0;display:flex;gap:10px;align-items:flex-start}
+.mn-item .mn-t{flex:1}
+.mn-item .mn-src{font-size:13px;color:var(--ink-soft)}
+.mn-item button{border:1px solid var(--line);background:var(--card);border-radius:6px;font:inherit;font-size:13px;cursor:pointer;flex:none}

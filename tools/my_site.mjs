@@ -7,6 +7,7 @@
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
+import { talkPages } from './my_talklearn.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const app = fs.readFileSync(path.join(root, 'public/assets/app.js'), 'utf8');
@@ -103,7 +104,7 @@ export function myBook(id, par, text) {
   for (const b of blocks) {
     let c = chapters[chapters.length - 1];
     if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, ko_t: (top[b.ch] || {}).title || '', blocks: [] });
-    c.blocks.push({ my: b.my.map(o => ({ ...par.orig[o], ...myClean(par.orig[o].t) })), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents: sentRows(b) });
+    c.blocks.push({ o: b.my[0], my: b.my.map(o => ({ ...par.orig[o], ...myClean(par.orig[o].t) })), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents: sentRows(b) });
   }
   for (const c of chapters) {
     const h = c.blocks.flatMap(b => b.my).find(o => o.k === 'h' && o.t);
@@ -130,8 +131,8 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 
   const WHEEL = '<svg class="brand-mark" width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
   // 위 메뉴 — 한국어 도서관(build.mjs layout)처럼 이름 줄 + 메뉴 줄, 지금 보는 곳에 밑줄 (운영자 요청 2026-12-17)
-  const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['learn', '/my/learn/', 'learn_sutta']];
-  const navOf = cls => /km/.test(cls) ? 'learn' : cls === 'home' ? 'home' : 'books';
+  const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['talk', '/my/talk/', 'learn_talk'], ['learn', '/my/learn/', 'learn_sutta']];
+  const navOf = cls => /km/.test(cls) ? 'learn' : /talk/.test(cls) ? 'talk' : /mine/.test(cls) ? '' : cls === 'home' ? 'home' : 'books';
   const layout = ({ title, body, desc = '', cls = '' }) => `<!DOCTYPE html>
 <html lang="my">
 <head>
@@ -153,7 +154,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 <header class="top"><div class="wrap">
 <div class="head-row">
 <a class="brand" href="/my/">${WHEEL}<span><span class="brand-name">${T('site_name')}</span><span class="brand-sub">Buddha Dhamma · Dhammadāna Library</span></span></a>
-<a class="ko-link" href="/" lang="ko" aria-label="한국어 도서관">한국어</a>
+<span class="head-r"><a class="mine-link" href="/my/mynotes/">${T('my_notes')}</a><a class="ko-link" href="/" lang="ko" aria-label="한국어 도서관">한국어</a></span>
 </div>
 <nav class="main" aria-label="${T('home')}">${NAVS.map(([k, h, l]) => `<a href="${h}"${k === navOf(cls) ? ' class="on" aria-current="page"' : ''}>${T(l)}</a>`).join('')}</nav>
 </div></header>
@@ -265,5 +266,7 @@ ${nav}
 </article>` });
     });
   }
+  // 「법문집으로 배우는 한국어」 — tools/my_talklearn.mjs (운영자 요청 2026-12-17)
+  Object.assign(pages, talkPages({ list, layout, T, UI, esc, br, MYD }));
   return pages;
 }

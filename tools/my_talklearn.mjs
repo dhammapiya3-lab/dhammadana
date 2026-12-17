@@ -1,0 +1,96 @@
+// 미얀마어 화면 「법문집으로 배우는 한국어」 (/my/talk/) — 운영자 요청 2026-12-17
+// 법문집(원서 대조가 있는 미얀마어 책)의 잠언(문단) 하나마다: 미얀마어 원문 · 한국어 번역 → 문장마다 대조 →
+// 문장마다 한국어 + 미얀마어 닛사야(대역) → 단어장(한국어 낱말 - 미얀마어 낱말) → 한국어 문법 해설.
+// 원문·번역 글자는 원서 대조 짝 자료(content/parallel/<ID>.my.json)의 문장 짝 그대로(my_site.mjs sentRows).
+// 닛사야·단어장·문법은 content/my-talklearn/<ID>.json (Claude 가 만든 초안 — 사람 검토 전, 화면에 그렇게 알림).
+// 각 잠언 자료의 ko_check(첫 한국어 문장)가 지금 본문과 다르면(본문을 고침) 그 잠언의 해설은 보이지 않고 '준비 중'.
+// MY_DUMP=1 npm run build → tools/out/my-talklearn/<ID>.units.json (해설을 만들 잠언 목록)
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+// 책마다: 잠언이 아닌 앞부분 장(머리말 등)은 한국어 장 이름으로 뺌
+const BOOKS = { 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'] } };
+
+export function talkUnits(x) {
+  const cfg = BOOKS[x.b.id] || {};
+  const units = [];
+  x.chapters.forEach((c, ci) => {
+    if ((cfg.skip || []).includes((c.ko_t || '').trim())) return;
+    for (const bl of c.blocks) {
+      if (!bl.sents) continue;
+      const rows = bl.sents.filter(r => !r[2] && r[0] && r[1]).map(r => [r[0], r[1]]);
+      if (!rows.length) continue;
+      const pg = (bl.my.find(o => o.pg) || {}).pg || '';
+      units.push({ key: 'o' + bl.o, ch: ci + 1, pg, rows });
+    }
+  });
+  return units;
+}
+
+const loadLearn = id => { const f = path.join(root, 'content/my-talklearn', id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { units: {} }; };
+// 품사 이름 (한국어 · 미얀마어)
+const POS = { 명사: 'နာမ်', 동사: 'ကြိယာ', 형용사: 'နာမဝိသေသန', 부사: 'ကြိယာဝိသေသန', 대명사: 'နာမ်စား', 의존명사: 'မှီခိုနာမ်', 조사: 'ပစ္စည်း' };
+const nsp = s => String(s || '').replace(/\s+/g, '');
+
+export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
+  const pages = {};
+  const books = list.filter(x => BOOKS[x.b.id]);
+  if (!books.length) return pages;
+  const hero = sub => `<section class="hero"><div class="wrap"><h1>${T('learn_talk')}</h1><p><span lang="ko">법문집으로 배우는 한국어</span></p>${sub || ''}</div></section>`;
+  const aiNote = `<p class="muted small tl-ai">${T('tl_ai_note')}</p>`;
+
+  pages['my/talk/index.html'] = layout({ title: UI.learn_talk.my, cls: 'talk', body: `${hero(`<p>${T('tl_desc')}</p>`)}
+<div class="wrap sec"><ul class="bk-grid">${books.map(x => `<li class="bk"><a href="/my/talk/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`).join('')}</ul>
+<p><a class="btn" href="/my/mynotes/">${T('my_notes')}</a></p></div>` });
+
+  for (const x of books) {
+    const id = x.b.id, units = talkUnits(x), L = loadLearn(id);
+    if (process.env.MY_DUMP) {
+      const out = path.join(root, 'tools/out/my-talklearn'); fs.mkdirSync(out, { recursive: true });
+      fs.writeFileSync(path.join(out, id + '.units.json'), JSON.stringify(units.map((u, i) => ({ n: i + 1, ...u })), null, 1));
+    }
+    const ok = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
+    const done = units.filter(ok).length;
+    pages[`my/talk/${id}/index.html`] = layout({ title: `${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk', body: `${hero(`<p>${esc(x.par.title)} · <span lang="ko">『${esc(x.b.title)}』</span></p>`)}
+<div class="wrap sec">
+<p class="muted">${T('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}
+<ol class="toc tl-list">${units.map((u, i) => `<li><a href="/my/talk/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(u.rows[0][0].slice(0, 60))}${u.rows[0][0].length > 60 ? '…' : ''}<span class="tk" lang="ko">${esc(u.rows[0][1].slice(0, 50))}${u.rows[0][1].length > 50 ? '…' : ''}</span></span>${ok(u) ? '<span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></li>`).join('')}</ol></div>` });
+
+    units.forEach((u, i) => {
+      const d = ok(u), n = i + 1, url = `/my/talk/${id}/${n}/`;
+      const src = `${x.par.title} · ${MYD(n)}`;
+      const colS = (my, ko) => `<button type="button" class="tl-add" data-col="s" data-my="${esc(my)}" data-ko="${esc(ko)}" data-src="${esc(src)}" data-url="${url}" aria-pressed="false">☆ <span>${T('tl_collect')}</span></button>`;
+      const sentH = u.rows.map(([my, ko], si) => {
+        const s = d && d.sents && d.sents[si];
+        const nis = s && s.nis && s.nis.length ? `<table class="tl-nis"><caption>${T('tl_nissaya')}</caption><tbody>${s.nis.map(([k, m]) => `<tr><td lang="ko">${esc(k)}</td><td>${esc(m)}</td></tr>`).join('')}</tbody></table>` : '';
+        const note = s && s.note ? `<p class="tl-note">${esc(s.note)}</p>` : '';
+        return `<li class="tl-s"><p class="tl-my">${br(my)}</p><p class="tl-ko" lang="ko">${br(ko)}</p>${colS(my, ko)}${nis}${note}</li>`;
+      }).join('');
+      const vocab = d && d.vocab && d.vocab.length ? `<table class="tl-voc"><thead><tr><th lang="ko">한국어</th><th>${T('tl_myanmar')}</th><th></th></tr></thead><tbody>${d.vocab.map(([k, m, pos]) => `<tr><td><b lang="ko">${esc(k)}</b>${pos ? ` <small>${esc(pos)}${POS[pos] ? ` · ${POS[pos]}` : ''}</small>` : ''}</td><td>${esc(m)}</td><td><button type="button" class="tl-add" data-col="w" data-ko="${esc(k)}" data-my="${esc(m)}" data-src="${esc(src)}" data-url="${url}" aria-pressed="false" aria-label="${T('tl_add_word')}: ${esc(k)}">＋</button></td></tr>`).join('')}</tbody></table>` : `<p class="muted">${T('tl_soon')}</p>`;
+      const gram = d && d.grammar && d.grammar.length ? `<ul class="tl-gram">${d.grammar.map(g => `<li><p class="tl-pt" lang="ko">${esc(g.pt)}</p><p>${esc(g.my)}</p>${g.ex ? `<p class="tl-ex">${esc(g.ex)}</p>` : ''}</li>`).join('')}</ul>` : `<p class="muted">${T('tl_soon')}</p>`;
+      const nav = `<nav class="chnav" aria-label="${T('tl_list')}">${n > 1 ? `<a href="/my/talk/${id}/${n - 1}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/talk/${id}/">${T('tl_list')}</a>${n < units.length ? `<a href="/my/talk/${id}/${n + 1}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
+      pages[`my/talk/${id}/${n}/index.html`] = layout({ title: `${MYD(n)} · ${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk tl-page', body: `<article class="wrap tl">
+<p class="tl-crumb"><a href="/my/talk/">${T('learn_talk')}</a> › <a href="/my/talk/${id}/">${esc(x.par.title)}</a></p>
+<h1 class="ch-t"><span class="chn">${MYD(n)}</span> ${T('tl_unit')}</h1>
+<section class="tl-whole"><div class="tl-wmy">${u.rows.map(r => `<p>${br(r[0])}</p>`).join('')}</div><div class="tl-wko" lang="ko">${u.rows.map(r => `<p>${br(r[1])}</p>`).join('')}</div>
+<p class="muted small">${T('orig_page', '§').replace('§', esc(MYD(u.pg)))} · <span lang="ko">『${esc(x.b.title)}』</span></p></section>
+<h2>① ${T('tl_by_sent')}</h2>${d ? '' : `<p class="muted">${T('tl_soon_nis')}</p>`}<ol class="tl-sents">${sentH}</ol>
+<h2>② ${T('tl_vocab')}</h2>${vocab}
+<h2>③ ${T('tl_grammar')}</h2>${gram}
+${aiNote}
+${nav}
+</article>` });
+    });
+  }
+
+  // 내 서재 — 문장 수집 · 단어장 (이 기기에 저장: localStorage dd-my-col-s · dd-my-col-w, my.js 가 그림)
+  pages['my/mynotes/index.html'] = layout({ title: UI.my_notes.my, cls: 'mine', body: `<section class="hero"><div class="wrap"><h1>${T('my_notes')}</h1><p>${T('mn_desc')}</p></div></section>
+<div class="wrap sec" id="myNotes" data-empty="${esc(UI.mn_empty.my)}" data-del="${esc(UI.mn_del.my)}">
+<div class="mn-tabs" role="tablist"><button type="button" role="tab" data-tab="s" aria-selected="true">${T('mn_sents')} <span class="mn-n" data-n="s"></span></button><button type="button" role="tab" data-tab="w" aria-selected="false">${T('mn_words')} <span class="mn-n" data-n="w"></span></button></div>
+<div id="mnList" role="tabpanel"></div>
+<p class="muted small">${T('mn_local')}</p>
+</div>` });
+  return pages;
+}
