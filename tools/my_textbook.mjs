@@ -61,6 +61,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
     const credit = `<section class="lec-credit tb-credit" aria-labelledby="tbCr"><h2 id="tbCr" class="sr">${T('tb_src')}</h2>
 <p>${T('tb_ai')}</p>
 <dl><dt>${T('tb_orig')}</dt><dd>${inl(bk.orig)}</dd>
+<dt>${T('tb_orig_license')}</dt><dd><a href="${esc(bk.orig_license_url || bk.license_url)}" rel="noopener">${esc(bk.orig_license || bk.license)} ↗</a></dd>
 <dt>${T('tb_license')}</dt><dd><a href="${esc(bk.license_url)}" rel="noopener">${esc(bk.license)} ↗</a></dd>
 <dt>${T('tb_src')}</dt><dd><a href="${esc(bk.source)}" rel="noopener">${esc(bk.source)} ↗</a></dd></dl>
 <p class="muted small">${T('tb_changed')}</p></section>`;

@@ -7,8 +7,8 @@ KyungAh Yoon
 • မူရင်းစာအုပ်: KyungAh Yoon, Korean Through Folktales. Portland State University Library, 2017 (© 2018 KyungAh Yoon)။ PDXOpen ထုတ်ဝေရေး အစီအစဉ်ဖြင့် ထုတ်ဝေသည်။
 • မူရင်းလိုင်စင်: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) — http://creativecommons.org/licenses/by-nc/4.0/
 • မူရင်းစာအုပ် ရယူရန်: https://pdxscholar.library.pdx.edu/pdxopen/11
-• ပြောင်းလဲထားသည်များ: မူရင်းစာအုပ်ရှိ အင်္ဂလိပ်စာ ရှင်းလင်းချက်၊ ညွှန်ကြားချက်နှင့် ဥပမာ ဘာသာပြန်များကို မြန်မာဘာသာသို့ ပြန်ဆိုထားသည်။ ကိုရီးယား ပုံပြင်စာသား၊ ဥပမာ ဝါကျနှင့် လေ့ကျင့်ခန်းများကို မူရင်းအတိုင်း ထားထားသည် (မူရင်းရှိ စာလုံးပေါင်း အမှားအချို့ကိုလည်း မပြင်ဘဲ ထားသည်)။ မျက်နှာဖုံး ဓာတ်ပုံနှင့် ရေးရန် ကွက်လပ် မျဉ်းကြောင်းများကို ချန်ထားပြီး စာမျက်နှာ ဖွဲ့စည်းပုံကို ဖတ်ရလွယ်အောင် ပြန်စီထားသည်။ ဗီဒီယိုနှင့် Quizlet လင့်ခ်များကို မူရင်းအတိုင်း ထည့်ထားသည် — ထိုလင့်ခ်များသည် ယခု ဖွင့်မရတော့ခြင်း ဖြစ်နိုင်သည်။
-• ဤဘာသာပြန်ကို CC BY-NC 4.0 လိုင်စင်ဖြင့် အခမဲ့ မျှဝေသည်။ စီးပွားဖြစ် အသုံးမပြုရပါ။
+• ပြောင်းလဲထားသည်များ: မူရင်းစာအုပ်ရှိ အင်္ဂလိပ်စာ ရှင်းလင်းချက်၊ ညွှန်ကြားချက်နှင့် ဥပမာ ဘာသာပြန်များကို မြန်မာဘာသာသို့ ပြန်ဆိုထားသည်။ ကိုရီးယား ပုံပြင်စာသား၊ ဥပမာ ဝါကျနှင့် လေ့ကျင့်ခန်းများကို မူရင်းအတိုင်း ထားထားသည် (မူရင်းရှိ စာလုံးပေါင်း အမှားအချို့ကိုလည်း မပြင်ဘဲ ထားသည်)။ မျက်နှာဖုံး ဓာတ်ပုံနှင့် ရေးရန် ကွက်လပ် မျဉ်းကြောင်းများကို ချန်ထားပြီး စာမျက်နှာ ဖွဲ့စည်းပုံကို ဖတ်ရလွယ်အောင် ပြန်စီထားသည်။ ဖွင့်မရတော့သော YouTube ဗီဒီယိုများကို တူညီသော ပုံပြင်၏ ဖွင့်ရသည့် ဗီဒီယိုဖြင့် အစားထိုးထားပြီး အစားထိုးစရာ မရှိသည်များကို ဖယ်ထားသည် (2026-12-17 တွင် စစ်ဆေးသည်)။ Quizlet နှင့် အခြား လင့်ခ်များကို မူရင်းအတိုင်း ထည့်ထားသည် — ထိုလင့်ခ်များသည် ယခု ဖွင့်မရတော့ခြင်း ဖြစ်နိုင်သည်။
+• ဤဘာသာပြန်ကို CC BY-NC-SA 4.0 လိုင်စင်ဖြင့် အခမဲ့ မျှဝေသည် — https://creativecommons.org/licenses/by-nc-sa/4.0/ ။ စီးပွားဖြစ် အသုံးမပြုရပါ။ ပြန်လည်ပြုပြင်၍ မျှဝေပါက တူညီသော လိုင်စင်ဖြင့် မျှဝေရမည်။ မူရင်းစာအုပ်မှ အပိုင်းများအတွက် မူရင်း CC BY-NC 4.0 လိုင်စင်လည်း ဆက်လက် သက်ရောက်သည်။
 • ဘာသာပြန်: 붓다담마 법보시 도서관 (dhammadana.kr) — AI ဖြင့် ဘာသာပြန်ထားပြီး လူက စစ်ဆေးဆဲ ဖြစ်သည်။ အမှားတွေ့ပါက အသိပေးပေးပါ။
 • မူရင်းစာရေးသူနှင့် Portland State University တို့က ဤဘာသာပြန်ကို ထောက်ခံထားခြင်း မဟုတ်ပါ။
 
@@ -88,15 +88,15 @@ Columbia University မှ ဘာသာစကား၊ စာတတ်မြေ�
 흥부와 놀부 (Heungbu and Nolbu) ပုံပြင်၏ ဗီဒီယိုကို ကိုရီးယားဘာသာနှင့် အင်္ဂလိပ်ဘာသာဖြင့် အနည်းဆုံး နှစ်ခု ကြည့်ပါ။
 
 [1. Videos in Korean 한국어 비디오 (ကိုရီးယားဘာသာ ဗီဒီယို)]
-• Nuri Nori Channel (3:46) — https://youtu.be/RFxmq0fViy0
+• Yearim TV (5:56) — https://www.youtube.com/watch?v=llUu8W0563o
 • Pink Pong Channel (4:17) — https://www.youtube.com/watch?v=vEbja_KLUYU
 • Junior Naver Channel (8:30) — http://jr.naver.com/s/tradition_story/view?contentsNo=2141
-• Kids TV OZ Channel (7:13) — https://youtu.be/l9MMxQ-5jlw
-• Aram Book Channel (12:23) — http://www.youtube.com/watch?v=7QKm9IUcYrA
+• Mirae-N i-seum (6:16) — https://www.youtube.com/watch?v=OXl7cc3aHaU
+• EBS Kids (8:03) — https://www.youtube.com/watch?v=idvo0KOtdBI
 
 [2. Videos in English 영어 비디오 (အင်္ဂလိပ်ဘာသာ ဗီဒီယို)]
 • Kids TV OZ Channel (1:54, သီချင်း) — https://youtu.be/Bsjc8_hnEqg
-• Hello Kids Channel (5:02) — https://www.youtube.com/watch?v=RQpgwh3OvU4
+• Nari Nari TV (5:42) — https://www.youtube.com/watch?v=C3uRV_VPC1Q
 • Bedtime Story Channel (12:14) — https://youtu.be/l-Zqd--LZxs
 
 ■ C. Warm-up Activities (အစပျိုး လေ့ကျင့်ခန်းများ)
@@ -105,7 +105,6 @@ Columbia University မှ ဘာသာစကား၊ စာတတ်မြေ�
 အောက်ပါ ဝေါဟာရများသည် ကိုရီးယား ရိုးရာယဉ်ကျေးမှုတွင် အရည်အသွေးနှင့် လက္ခဏာ အချို့နှင့် မကြာခဏ ဆက်စပ်နေသည် သို့မဟုတ် သင်္ကေတပြုသည်။ မရင်းနှီးလျှင် အင်တာနက်တွင် ပုံများကို အရင် ရှာကြည့်ပါ။ ထို့နောက် တစ်ခုချင်းစီ၏ လင့်ခ်များကို ဖွင့်၍ ပိုမိုလေ့လာပါ။ ယခု ဖတ်တော့မည့် ပုံပြင်ကိုသာမက ဤစာအုပ်ရှိ အခြား ပုံပြင် သုံးပုဒ်ကိုပါ ပိုမို ခံစားနားလည်နိုင်ရန် ကူညီပေးလိမ့်မည်!
 1) 초가집 — ကောက်ရိုး/သက်ကယ်မိုး အိမ်
 ကိုရီးယား ရိုးရာယဉ်ကျေးမှုတွင် ဆင်းရဲခြင်းနှင့် ဆက်စပ်သည်။
-• https://www.youtube.com/watch?v=A1gnsxutWrU
 • https://youtu.be/19fZIE3jEvU
 2) 기와집 — ကိုရီးယား ရိုးရာ အုတ်ကြွပ်မိုး အိမ်
 ကိုရီးယား ရိုးရာယဉ်ကျေးမှုတွင် ချမ်းသာကြွယ်ဝခြင်းကို သင်္ကေတပြုသည်။
@@ -121,7 +120,7 @@ Columbia University မှ ဘာသာစကား၊ စာတတ်မြေ�
 • http://cafe.naver.com/tgpia/26845
 5) 도깨비 — 도깨비 (ကိုရီးယား ပုံပြင်ထဲက နတ်ဆိုး/ဘီလူးငယ်)
 မကောင်းသူနှင့် မှားသူကို ဒဏ်ခတ်ပြီး ကောင်းသူကို ဆုချသော ဒဏ္ဍာရီလာ သတ္တဝါများ ဖြစ်သည်။
-• https://www.youtube.com/watch?v=mmjFsxMw4fM
+• https://www.youtube.com/watch?v=DTryFH8MaLk
 • http://www.arirang.co.kr/news/News_View.asp?nseq=68622
 
 [1-2. Proverbs & Idioms (စကားပုံနှင့် ဆိုရိုးစကား)]
@@ -468,11 +467,11 @@ Level 2 & Level 3:
 • Pink Pong Channel (3:32) — https://www.youtube.com/watch?v=c1n0G1qnBfk
 • Kids TV OZ (7:22) — https://www.youtube.com/watch?v=yRilEBoUGT0
 • S-Oil Korea-Arab Channel (8:20) — https://www.youtube.com/watch?v=8_wRH8gF_DQ
-• Hello Kids Channel (14:51) — https://www.youtube.com/watch?v=DF_HUu4XQ-g
+• Mongi Kids (12:32) — https://www.youtube.com/watch?v=VYw2mU2Na2A
 
 [2. Videos in English 영어 비디오 (အင်္ဂလိပ်ဘာသာ ဗီဒီယို)]
 • Kids TV OZ Channel (1:59, သီချင်း) — https://www.youtube.com/watch?v=_bIL8JO4gPY
-• Hello Kids Channel (4:38) — https://www.youtube.com/watch?v=jE3GXItibfc
+• Nari Nari TV (5:45) — https://www.youtube.com/watch?v=JuKyAgAx8KM
 
 ■ C. Warm-up Activities (အစပျိုး လေ့ကျင့်ခန်းများ)
 
@@ -734,7 +733,7 @@ Level 2 & Level 3:
 [4. Discussion (ဆွေးနွေးချက်)]
 Level 2 & Level 3:
 1) 콩쥐와 팥쥐 နှင့် ဆင်တူသော သို့မဟုတ် ဤပုံပြင်၏ အစိတ်အပိုင်း အချို့နှင့် ဆင်တူသော သင်သိသည့် နတ်သမီးပုံပြင် သို့မဟုတ် ရိုးရာပုံပြင် ရှိပါသလား။ ထိုပုံပြင်ကို မျှဝေပါ။
-2) ပုံပြင် ဗားရှင်း သုံးခုစလုံးတွင် 콩쥐 နှင့် မြို့ဝန် လက်ထပ်ပြီးနောက် ဖြစ်ပျက်ပုံ အသေးစိတ်ကို မပြောထားပါ။ ဤဗီဒီယို (https://youtu.be/DF_HUu4XQ-g) ကို ၁၀ မိနစ်မြောက်မှ စ၍ ကြည့်ပါ။ သို့မဟုတ် ဤလင့်ခ် (http://terms.naver.com/entry.nhn?docId=2120380&cid=50223&categoryId=51051) ကို ဖွင့်၍ ကိုရီးယား အမျိုးသား ရိုးရာပြတိုက် (The National Folk Museum of Korea) က ပေးထားသော အဆုံးသတ်ကို အသေးစိတ်ဖော်ပြသည့် အကျဉ်းချုပ်ကို ဖတ်ပါ။ ထို့နောက် အခန်း 1 ပုံပြင် 흥부와 놀부 ၏ အဆုံးသတ်နှင့် ကွာခြားသည့် အချက်များနှင့် တစ်ခုစီက မည်သည့် သင်ခန်းစာ ပြသည်ကို ဆွေးနွေးပါ။
+2) ပုံပြင် ဗားရှင်း သုံးခုစလုံးတွင် 콩쥐 နှင့် မြို့ဝန် လက်ထပ်ပြီးနောက် ဖြစ်ပျက်ပုံ အသေးစိတ်ကို မပြောထားပါ။ ဤလင့်ခ် (http://terms.naver.com/entry.nhn?docId=2120380&cid=50223&categoryId=51051) ကို ဖွင့်၍ ကိုရီးယား အမျိုးသား ရိုးရာပြတိုက် (The National Folk Museum of Korea) က ပေးထားသော အဆုံးသတ်ကို အသေးစိတ်ဖော်ပြသည့် အကျဉ်းချုပ်ကို ဖတ်ပါ။ ထို့နောက် အခန်း 1 ပုံပြင် 흥부와 놀부 ၏ အဆုံးသတ်နှင့် ကွာခြားသည့် အချက်များနှင့် တစ်ခုစီက မည်သည့် သင်ခန်းစာ ပြသည်ကို ဆွေးနွေးပါ။
 
 ========================================
 [CHAPTER 3] The Story of ShimCheong 심청전
@@ -752,12 +751,12 @@ Level 2 & Level 3:
 
 [1. Videos in Korean 한국어 비디오 (ကိုရီးယားဘာသာ ဗီဒီယို)]
 • Kids TV OZ (7:39) — https://www.youtube.com/watch?v=KjSTdw08cWE
-• Hello Kids Channel (9:04) — https://www.youtube.com/watch?v=J5DfY9fMKWU
+• Yearim TV (7:02) — https://www.youtube.com/watch?v=oqJi6N-4LcA
 • Book 21 Channel (20:42 — Level 3 အတွက် အကြံပြု) — https://youtu.be/z0yO9tErI-c
 
 [2. Videos in English 영어 비디오 (အင်္ဂလိပ်ဘာသာ ဗီဒီယို)]
 • Kids TV OZ Channel (2:26, သီချင်း) — https://www.youtube.com/watch?v=2Sg7lA8F6rc
-• Hello Kids Channel (5:03) — https://youtu.be/vsTvZw7odoc
+• Nari Nari TV (5:43) — https://www.youtube.com/watch?v=AnUYQ51Or8M
 
 ■ C. Warm-up Activities (အစပျိုး လေ့ကျင့်ခန်းများ)
 
@@ -1066,13 +1065,12 @@ Level 2 & Level 3:
 [1. Introductory videos and article in English (အင်္ဂလိပ်ဘာသာ မိတ်ဆက် ဗီဒီယိုနှင့် ဆောင်းပါး)]
 ဤအရင်းအမြစ်များက ပုံပြင်၏ နောက်ခံကို သိစေပြီး ပိုမို ခံစားနားလည်နိုင်ရန် ကူညီပေးလိမ့်မည် —
 • Arirang News (2:07) — https://youtu.be/Qo8XhuMOVpw
-• Arirang News (9:59) — https://youtu.be/IwcCLWzleWk
 • Korea.net (ဆောင်းပါး) — http://www.korea.net/NewsFocus/Culture/view?articleId=121092
 
 [2. Videos in Korean 한국어 비디오 (ကိုရီးယားဘာသာ ဗီဒီယို)]
 • EBS (5:10 — Level 1 အတွက် အကြံပြု) — http://terms.naver.com/entry.nhn?docId=2440805&cid=51704&categoryId=51713
 • EBS (8:10 — Level 2 နှင့် Level 3 အတွက် အကြံပြု။ 1:55 မှ စကြည့်နိုင်သည်။ ရှေ့ပိုင်းသည် ဇာတ်ကြောင်း မိတ်ဆက်သာ ဖြစ်သည်။) — http://terms.naver.com/entry.nhn?docId=2442239&cid=51704&categoryId=51713
-• JeonTu (8:39) — https://www.youtube.com/watch?v=5yVm4okcvvU
+• Mongi Kids (11:33) — https://www.youtube.com/watch?v=tV8q2juEvSs
 
 [3. Videos in English 영어 비디오 (အင်္ဂလိပ်ဘာသာ ဗီဒီယို)]
 • Won Kyung Lee (2:32) — https://youtu.be/drbCLk_wmcI
@@ -1330,7 +1328,6 @@ Level 2 & Level 3:
 [4. Discussion (ဆွေးနွေးချက်)]
 Level 2 & Level 3:
 1) ကိုရီးယား၏ တည်ထောင်ရေး အတွေးအခေါ် “홍익인간 (HongIk Ingan)” နှင့် ၎င်း၏ အသုံးချပုံအကြောင်း ပိုမိုလေ့လာနိုင်သော အရင်းအမြစ် သုံးခု ရှိသည်။ တစ်ခုကို ရွေး၍ အကြောင်းအရာကို ကိုယ်ပိုင် စကားဖြင့် ပြောပြပါ။
-• Arirang Culture (4:13) — https://youtu.be/NLjR6soVuPM
 • UNESCO-IBE (အင်္ဂလိပ် ဆောင်းပါး၏ ပထမ အပိုင်းကို ဖတ်ပါ) — http://goo.gl/PVeIg6
 • NAVER (အဆင့်မြင့် သို့မဟုတ် ထို့ထက် မြင့်သူများအတွက် အကြံပြု) — http://terms.naver.com/entry.nhn?docId=3339364&cid=47322&categoryId=47322
 2) မည်သည့်နိုင်ငံမဆို နှစ်နိုင်ငံ၏ တည်ထောင်ခြင်း ဒဏ္ဍာရီများကို ကိုယ်တိုင် ရှာဖွေလေ့လာပါ။ တွေ့ရှိချက်များကို အခြေခံ၍ ၎င်းတို့နှင့် 단군신화 ကြား တူညီချက် နှင့်/သို့မဟုတ် ကွာခြားချက်များကို ဆွေးနွေးပါ။
