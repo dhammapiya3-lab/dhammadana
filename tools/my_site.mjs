@@ -148,7 +148,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 <link rel="icon" href="/images/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/assets/my.css?v=${AV('my.css')}">
-<script>try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko')}catch(e){}</script>
+<script>try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko');if(localStorage.getItem('dd-my-lec')==='stack')document.documentElement.classList.add('lec-stack')}catch(e){}</script>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">${T('skip_main')}</a>

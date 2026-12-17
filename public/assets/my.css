@@ -247,10 +247,28 @@ main:focus{outline:none}
 .lec-h{font-size:24px;line-height:1.7;margin:2px 0 14px}
 .lec-h .chn{color:var(--robe);margin-right:6px}
 .lec-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
-/* 영상 위·교재 아래, 둘 다 크게 — 컴퓨터에서도 한 칸 (운영자 요청 2026-12-17) */
-.lec-wrap.lec-one{max-width:1240px}
-.lec-video,.lec-bookcol{width:100%;max-width:1200px;margin:0 auto}
-@media (min-width:700px){.lec-video{max-width:min(1200px,calc((100vh - 120px) * 16 / 9))}}
+/* 보기 방식 — 컴퓨터(1000px 넘게)에서 '나란히 보기'(처음 값: 영상 | 교재) · '위아래로 보기'(영상 위 크게, 교재 아래 크게)
+   를 고르고 이 기기에 기억(dd-my-lec, html.lec-stack). 휴대폰은 늘 위아래 (운영자 요청 2026-12-17) */
+.lec-wrap.lec-one{max-width:1340px}
+.lec-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.lec-lay{display:none;gap:0;border:1px solid var(--robe);border-radius:8px;overflow:hidden}
+.lec-lay button{border:0;background:var(--card);color:var(--robe);padding:4px 12px;font:inherit;font-size:14px;cursor:pointer}
+.lec-lay button+button{border-left:1px solid var(--robe)}
+.lec-lay button[aria-pressed=true]{background:var(--robe);color:#fff}
+.lec-lay button:focus-visible{outline:2px solid var(--ink);outline-offset:-3px}
+@media (min-width:1000px){
+  .lec-lay{display:inline-flex}
+  .lec-grid{grid-template-columns:1fr 1fr}
+  .lec-grid.nobook{grid-template-columns:minmax(0,860px) 1fr}
+  html.lec-stack .lec-grid{grid-template-columns:1fr}
+  html.lec-stack .lec-video,html.lec-stack .lec-bookcol{width:100%;max-width:1200px;margin:0 auto}
+  html.lec-stack .lec-video{max-width:min(1200px,calc((100vh - 120px) * 16 / 9))}
+}
+.lec-zip{margin-top:28px;padding:16px 18px;border:1px solid var(--robe);border-radius:8px;background:var(--card)}
+.lec-zip h2{margin:0 0 4px;font-size:19px}
+.lec-zip p{margin:4px 0}
+.lec-zipbtn{font:inherit;cursor:pointer;padding:6px 16px}
+.lec-zipbtn:disabled{opacity:.6;cursor:wait}
 .lv-box{position:relative;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}
 .lv-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .lec-book{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}

@@ -33,6 +33,10 @@ export function lecturePages({ layout, T, UI, esc, MYD }) {
   pages['my/lecture/index.html'] = layout({ title: UI.ko_lecture.my, cls: 'lec-page', desc: UI.lec_desc.my, body: `<section class="hero"><div class="wrap"><h1>${T('ko_lecture')}</h1><p><span lang="ko">${esc(D.title)} (미얀마어판)</span></p><p>${T('lec_desc')}</p></div></section>
 <div class="wrap lec-wrap">
 ${groups}
+<section class="lec-zip" aria-labelledby="lecZipH"><h2 id="lecZipH">${T('lec_zip_head')}</h2>
+<p class="muted">${T('lec_zip_note', (L.reduce((a, x) => a + (x.pdf_size || 0), 0) / 1048576).toFixed(1))}</p>
+<p><button type="button" class="btn pri lec-zipbtn" id="lecZip" data-name="${esc(D.zip_name)}" data-files="${esc(JSON.stringify(L.filter(x => x.pdf).map(x => [x.pdf, x.pdf_name])))}" data-busy="${esc(UI.lec_zip_busy.my)}" data-done="${esc(UI.lec_zip_done.my)}" data-fail="${esc(UI.lec_zip_fail.my)}">⬇ ${T('lec_zip')}</button> <span id="lecZipMsg" class="muted" aria-live="polite"></span></p>
+</section>
 ${credit}
 </div>` });
 
@@ -48,13 +52,13 @@ ${credit}
 <p class="muted small lb-keys">${T('lec_keys')}</p></div>` : `<div class="lec-book none"><p>${T('lec_book_soon')}</p></div>`;
     const nav = `<nav class="chnav" aria-label="${T('lesson_list')}">${i > 0 ? `<a href="/my/lecture/${L[i - 1].no}/" rel="prev">‹ ${T('prev_lesson')}</a>` : '<span></span>'}<a href="/my/lecture/">${T('lesson_list')}</a>${i < L.length - 1 ? `<a href="/my/lecture/${L[i + 1].no}/" rel="next">${T('next_lesson')} ›</a>` : '<span></span>'}</nav>`;
     pages[`my/lecture/${x.no}/index.html`] = layout({ title: `${UI.lec_lesson.my.replace('{n}', MYD(x.no))} ${x.title} · ${UI.ko_lecture.my}`, cls: 'lec-page lec-one', body: `<div class="wrap lec-wrap lec-one">
-<p class="lec-crumb"><a href="/my/lecture/">${T('ko_lecture')}</a> › ${T(a.key)}</p>
+<div class="lec-top"><p class="lec-crumb"><a href="/my/lecture/">${T('ko_lecture')}</a> › ${T(a.key)}</p>${n ? `<span class="lec-lay" role="group" aria-label="${T('lec_lay')}"><button type="button" data-lay="side" aria-pressed="true">▥ ${T('lec_side')}</button><button type="button" data-lay="stack" aria-pressed="false">▤ ${T('lec_stack')}</button></span>` : ''}</div>
 <h1 class="lec-h"><span class="chn">${ltn(x.no)}</span> <span lang="ko">${esc(x.title)}</span></h1>
 <div class="lec-grid${n ? '' : ' nobook'}">
 <div class="lec-video"><h2 class="sr">${T('lec_video')}</h2><div class="lv-box"><iframe src="https://www.youtube-nocookie.com/embed/${esc(x.yt)}?rel=0" title="${esc(UI.ko_lecture.my)} ${MYD(x.no)} — ${esc(x.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
 <div class="lec-bookcol"><h2 class="sr">${T('lec_book')}</h2>${book}</div>
 </div>
-<p class="btns lec-links"><a class="btn" href="https://youtu.be/${esc(x.yt)}" rel="noopener">${T('lec_watch_yt')} ↗</a><a class="btn" href="${esc(x.file)}" rel="noopener">${T('lec_dl_book')} ↗</a></p>
+<p class="btns lec-links"><a class="btn" href="https://youtu.be/${esc(x.yt)}" rel="noopener">${T('lec_watch_yt')} ↗</a>${x.pdf ? `<a class="btn" href="${esc(x.pdf)}" download="${esc(x.pdf_name)}">⬇ ${T('lec_pdf')}</a>` : `<a class="btn" href="${esc(x.file)}" rel="noopener">${T('lec_dl_book')} ↗</a>`}</p>
 ${nav}
 ${credit}
 </div>` });
