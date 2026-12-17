@@ -169,12 +169,16 @@
   const modeNow = () => { let m = jget('dd-mode', 'auto'); if (m === 'bday') m = 'day'; if (m === 'bnight') m = 'night'; return MODES.includes(m) ? m : 'auto'; };
   const modeSet = m => { MODES.forEach(x => root.classList.remove('mode-' + x)); if (m !== 'auto') root.classList.add('mode-' + m); set('dd-mode', JSON.stringify(m)); };
   const fsSet = n => { root.classList.remove('sfs-1', 'sfs-2'); if (n > 0) root.classList.add('sfs-' + n); set('dd-sitefs', JSON.stringify(n)); };
+  // 창이 화면 밖으로 나가지 않게 옆으로 옮김 (휴대폰에서 단추가 왼쪽에 있으면 창이 왼쪽 밖으로 잘리던 것 — 운영자 알림 2026-12-17)
+  const fit = pop => { pop.style.transform = ''; const r = pop.getBoundingClientRect(), W = document.documentElement.clientWidth, z = parseFloat(getComputedStyle(document.body).zoom) || 1, m = 8;
+    let dx = 0; if (r.left < m) dx = m - r.left; else if (r.right > W - m) dx = W - m - r.right; if (dx) pop.style.transform = 'translateX(' + (dx / z) + 'px)'; };
+  window.addEventListener('resize', () => document.querySelectorAll('.hpop:not([hidden])').forEach(fit));
   const menu = (btnId, popId, attr, now, apply) => {
     const btn = document.getElementById(btnId), pop = document.getElementById(popId); if (!btn || !pop) return;
     const items = [...pop.querySelectorAll('button')];
     const mark = () => { const v = String(now()); items.forEach(b => b.setAttribute('aria-checked', String(b.dataset[attr] === v))); };
     const close = f => { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); if (f) btn.focus(); };
-    const open = () => { document.querySelectorAll('.hpop').forEach(p => { if (p !== pop) { p.hidden = true; const b = p.previousElementSibling; if (b) b.setAttribute('aria-expanded', 'false'); } }); mark(); pop.hidden = false; btn.setAttribute('aria-expanded', 'true'); (items.find(b => b.getAttribute('aria-checked') === 'true') || items[0]).focus(); };
+    const open = () => { document.querySelectorAll('.hpop').forEach(p => { if (p !== pop) { p.hidden = true; const b = p.previousElementSibling; if (b) b.setAttribute('aria-expanded', 'false'); } }); mark(); pop.hidden = false; btn.setAttribute('aria-expanded', 'true'); fit(pop); (items.find(b => b.getAttribute('aria-checked') === 'true') || items[0]).focus(); };
     btn.addEventListener('click', e => { e.stopPropagation(); pop.hidden ? open() : close(); });
     items.forEach(b => b.addEventListener('click', e => { e.stopPropagation(); apply(b.dataset[attr]); mark(); close(true); }));
     pop.addEventListener('keydown', e => {

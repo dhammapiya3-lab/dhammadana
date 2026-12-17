@@ -335,3 +335,14 @@ html.sfs-2 body{zoom:1.32}
 .lec-credit,.lec-credit a,.lec-credit p{overflow-wrap:anywhere}
 .hico{vertical-align:-2px}
 html.mode-contrast .brand,html.mode-contrast .ko-link,html.mode-contrast .mine-link,html.mode-contrast .btn{text-decoration:none}
+/* 머리글자 조금씩 크게 (운영자 요청 2026-12-17) */
+.brand-name{font-size:17.5px}
+.brand-sub{font-size:11.5px}
+.brand-mark{width:27px;height:27px}
+.hbtn,.mine-link,.ko-link{font-size:15.5px}
+.hico{width:17px;height:17px}
+.top nav.main a{font-size:16.5px}
+@media (min-width:601px){.top nav.main a{padding:6px 10px 8px;font-size:16.5px}}
+/* 휴대폰은 예전 크기 그대로 (운영자 요청 — 컴퓨터에서만 크게) */
+@media (max-width:600px){.brand-name{font-size:14px}.brand-sub{font-size:10px}.brand-mark{width:20px;height:20px}.hbtn,.mine-link,.ko-link{font-size:13px}.hico{width:15px;height:15px}.top nav.main a{font-size:15px}}
+.hpop{max-width:calc(100vw - 16px)}
