@@ -148,14 +148,14 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 <link rel="icon" href="/images/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/assets/my.css?v=${AV('my.css')}">
-<script>try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko');if(localStorage.getItem('dd-my-lec')==='stack')document.documentElement.classList.add('lec-stack')}catch(e){}</script>
+<script>try{var r=document.documentElement,m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m==='bday')m='day';if(m==='bnight')m='night';if(m!=='auto')r.classList.add('mode-'+m);var z=+JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(z>0)r.classList.add('sfs-'+z)}catch(e){}try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko');if(localStorage.getItem('dd-my-lec')==='stack')document.documentElement.classList.add('lec-stack')}catch(e){}</script>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">${T('skip_main')}</a>
 <header class="top"><div class="wrap">
 <div class="head-row">
 <a class="brand" href="/my/">${WHEEL}<span><span class="brand-name">${T('site_name')}</span><span class="brand-sub">Buddha Dhamma · Dhammadāna Library</span></span></a>
-<span class="head-r"><a class="mine-link" href="/my/mynotes/">${T('my_notes')}</a><a class="ko-link" href="/" lang="ko" aria-label="한국어 도서관">한국어</a></span>
+<span class="head-r"><span class="hmenu"><button type="button" class="hbtn" id="myModeBtn" aria-haspopup="true" aria-expanded="false" aria-label="${T('screen_mode')}"><svg class="hico" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg><span class="hl"> ${T('screen_mode')}</span></button><span class="hpop" id="myModePop" role="menu" hidden>${['auto', 'day', 'mono', 'night', 'contrast'].map(m => `<button type="button" role="menuitemradio" aria-checked="false" data-mode="${m}">${T('mode_' + m)}</button>`).join('')}</span></span><span class="hmenu"><button type="button" class="hbtn" id="myFsBtn" aria-haspopup="true" aria-expanded="false" aria-label="${T('site_fs')}"><span aria-hidden="true">က<span style="font-size:1.25em">က</span></span></button><span class="hpop" id="myFsPop" role="menu" hidden>${[0, 1, 2].map(n => `<button type="button" role="menuitemradio" aria-checked="false" data-sfs="${n}" style="font-size:${15 + n * 2}px">${T('fs_' + n)}</button>`).join('')}</span></span><a class="mine-link" href="/my/mynotes/">${T('my_notes')}</a><a class="ko-link" href="/" lang="ko" aria-label="한국어 도서관">한국어</a></span>
 </div>
 <nav class="main" aria-label="${T('home')}">${NAVS.map(([k, h, l]) => `<a href="${h}"${k === navOf(cls) ? ' class="on" aria-current="page"' : ''}>${T(l)}</a>`).join('')}</nav>
 </div></header>

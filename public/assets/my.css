@@ -294,3 +294,44 @@ main:focus{outline:none}
 @media (max-width:600px){.lec-h{font-size:20px}.lb-btn{width:46px}.lec-credit dl{grid-template-columns:1fr}.lec-credit dd{margin-bottom:6px}}
 /* 메뉴가 다섯 개가 되어 넓은 화면에서도 한 줄에 — 간격만 조금 줄임 (2026-12-17) */
 @media (min-width:601px){.top nav.main a{padding:6px 11px 8px;font-size:15px}}
+
+/* 맨 위 '화면 모드'·'글자 크기' — 한국어 도서관과 같은 기억(dd-mode·dd-sitefs)을 함께 씀 (운영자 요청 2026-12-17)
+   기기 설정 따르기(처음 값) · 기본(밝게) · 흑백 · 밤 · 고대비. 큰글씨 낮·밤(한국어 도서관)은 여기서 기본·밤으로 */
+html.mode-day{--paper:#FAF7F0;--paper-2:#F3EEE3;--ink:#2B2622;--ink-soft:#6E655C;--line:#E6DFD3;--robe:#9C5A2E;--robe-soft:#F1E3D6;--card:#FFFDF8;color-scheme:light}
+html.mode-mono{--paper:#FFFFFF;--paper-2:#F2F2F2;--ink:#111111;--ink-soft:#4A4A4A;--line:#D0D0D0;--robe:#222222;--robe-soft:#E6E6E6;--card:#FFFFFF;color-scheme:light}
+html.mode-night{--paper:#1E1A17;--paper-2:#26211D;--ink:#ECE4D8;--ink-soft:#AFA496;--line:#3A332D;--robe:#D69A6A;--robe-soft:#3A2B20;--card:#231F1B;color-scheme:dark}
+html.mode-contrast{--paper:#000000;--paper-2:#0D0D0D;--ink:#FFE600;--ink-soft:#FFF4A3;--line:#FFE600;--robe:#FFE600;--robe-soft:#262200;--card:#000000;color-scheme:dark}
+html.mode-mono img{filter:grayscale(1)}
+html.mode-contrast .btn.pri,html.mode-contrast .lb-btn,html.mode-contrast .lec-lay button[aria-pressed=true]{color:#000}
+html.mode-contrast a{text-decoration:underline;text-underline-offset:3px}
+html.mode-contrast .top nav.main a{text-decoration:none}
+html.sfs-1 body{zoom:1.15}
+html.sfs-2 body{zoom:1.32}
+.head-r{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.hmenu{position:relative;display:inline-block}
+.hbtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:3px 12px;font:inherit;font-size:14px;line-height:1.7;cursor:pointer}
+.hbtn:hover,.hbtn[aria-expanded=true]{border-color:var(--robe)}
+.hbtn:focus-visible,.hpop button:focus-visible{outline:2px solid var(--robe);outline-offset:2px}
+.hpop{position:absolute;right:0;top:calc(100% + 6px);z-index:30;min-width:220px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 22px rgba(0,0,0,.18);padding:6px;display:flex;flex-direction:column}
+.hpop[hidden]{display:none}
+.hpop button{border:0;background:none;color:var(--ink);text-align:left;font:inherit;font-size:15px;padding:6px 10px;border-radius:6px;cursor:pointer;line-height:1.8}
+.hpop button:hover{background:var(--paper-2)}
+.hpop button[aria-checked=true]{color:var(--robe);font-weight:700}
+.hpop button[aria-checked=true]::before{content:'✓ '}
+@media (max-width:600px){.hbtn{padding:2px 9px;font-size:13px}.hbtn .hl{display:none}.hpop{min-width:200px}}
+/* 「경전으로 배우는 한국어」 내려받기 칸 — 교재 글 크기(--fs)를 물려받아 유독 크던 것, 다른 화면 글과 같은 크기로 (운영자 요청 2026-12-17) */
+.km-page .km-wrap #dl{font-size:16px}
+#dl h2{font-size:21px;margin:0 0 6px}
+.km-eds li,.learn .km-eds li{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:9px 0;align-items:center}
+.learn .km-eds li:first-child{border-top:0}
+.km-eds .btn{font-size:14.5px;padding:3px 12px}
+.km-t{font-size:16px}
+/* 글자 크게 했을 때 휴대폰 머리 줄이 화면 밖으로 밀리지 않게 */
+.head-row{flex-wrap:wrap;row-gap:6px}
+@media (max-width:600px){.head-r{flex:0 1 auto}.ko-link{padding:2px 9px}}
+.lec-grid{grid-template-columns:minmax(0,1fr)}
+.lec-grid>*{min-width:0}
+@media (min-width:1000px){.lec-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}html.lec-stack .lec-grid{grid-template-columns:minmax(0,1fr)}}
+.lec-credit,.lec-credit a,.lec-credit p{overflow-wrap:anywhere}
+.hico{vertical-align:-2px}
+html.mode-contrast .brand,html.mode-contrast .ko-link,html.mode-contrast .mine-link,html.mode-contrast .btn{text-decoration:none}

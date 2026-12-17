@@ -163,6 +163,31 @@
       zb.disabled = false;
     });
   }
+  // 맨 위 '화면 모드'·'글자 크기' — 한국어 도서관과 같은 기억(dd-mode·dd-sitefs, 값은 JSON) (운영자 요청 2026-12-17)
+  const jget = (k, d) => { try { const v = get(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
+  const MODES = ['day', 'mono', 'night', 'contrast'];
+  const modeNow = () => { let m = jget('dd-mode', 'auto'); if (m === 'bday') m = 'day'; if (m === 'bnight') m = 'night'; return MODES.includes(m) ? m : 'auto'; };
+  const modeSet = m => { MODES.forEach(x => root.classList.remove('mode-' + x)); if (m !== 'auto') root.classList.add('mode-' + m); set('dd-mode', JSON.stringify(m)); };
+  const fsSet = n => { root.classList.remove('sfs-1', 'sfs-2'); if (n > 0) root.classList.add('sfs-' + n); set('dd-sitefs', JSON.stringify(n)); };
+  const menu = (btnId, popId, attr, now, apply) => {
+    const btn = document.getElementById(btnId), pop = document.getElementById(popId); if (!btn || !pop) return;
+    const items = [...pop.querySelectorAll('button')];
+    const mark = () => { const v = String(now()); items.forEach(b => b.setAttribute('aria-checked', String(b.dataset[attr] === v))); };
+    const close = f => { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); if (f) btn.focus(); };
+    const open = () => { document.querySelectorAll('.hpop').forEach(p => { if (p !== pop) { p.hidden = true; const b = p.previousElementSibling; if (b) b.setAttribute('aria-expanded', 'false'); } }); mark(); pop.hidden = false; btn.setAttribute('aria-expanded', 'true'); (items.find(b => b.getAttribute('aria-checked') === 'true') || items[0]).focus(); };
+    btn.addEventListener('click', e => { e.stopPropagation(); pop.hidden ? open() : close(); });
+    items.forEach(b => b.addEventListener('click', e => { e.stopPropagation(); apply(b.dataset[attr]); mark(); close(true); }));
+    pop.addEventListener('keydown', e => {
+      const i = items.indexOf(document.activeElement);
+      if (e.key === 'Escape') { e.preventDefault(); close(true); }
+      else if (e.key === 'ArrowDown') { e.preventDefault(); items[(i + 1) % items.length].focus(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+    });
+    document.addEventListener('click', e => { if (!pop.hidden && !pop.contains(e.target)) close(); });
+    mark();
+  };
+  menu('myModeBtn', 'myModePop', 'mode', modeNow, modeSet);
+  menu('myFsBtn', 'myFsPop', 'sfs', () => +jget('dd-sitefs', 0) || 0, v => fsSet(+v));
   // 방문 통계 — 도서관과 같은 기기 번호(dd-vid), 관리자 기기(dd-notrack)는 보내지 않음
   try {
     if (navigator.sendBeacon && location.protocol === 'https:' && get('dd-notrack') !== 'true') {
