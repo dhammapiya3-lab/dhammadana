@@ -165,6 +165,19 @@ main:focus{outline:none}
 .no-ko .km-nko{display:none}
 .km-page .km-wrap{font-size:var(--fs)}
 @media (max-width:600px){.km-v dl{grid-template-columns:1fr}.km-v dt{padding-top:0}}
+.km-tw td[lang="ko"],.km-tw td [lang="ko"],.km-tw td:lang(ko){word-break:keep-all}
+/* 휴대폰: 낱말 표·낱말 목록·격 표는 줄마다 카드 — 첫 칸이 제목, 나머지는 '칸 이름 | 뜻' (2026-12-17 운영자 요청) */
+@media (max-width:600px){
+  .km-tw{overflow:visible}
+  .km-card,.km-card tbody,.km-card tr,.km-card td{display:block;width:auto}
+  .km-card thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .km-card tr{border:1px solid var(--line);border-radius:8px;background:var(--card);margin:8px 0;padding:8px 12px}
+  .km-card td{border:0;padding:2px 0;overflow-wrap:break-word}
+  .km-card td.c0{font-size:1.08em;font-weight:600;padding-bottom:4px;border-bottom:1px dashed var(--line);margin-bottom:4px}
+  .km-card td:not(.c0){position:relative;padding-left:5.4em;min-height:1.6em}
+  .km-card td:not(.c0)::before{content:attr(data-l);position:absolute;left:0;top:.35em;width:5em;color:var(--ink-soft);font-size:.78em;font-style:normal;font-weight:500;line-height:1.4}
+  .km-card td:empty{display:none}
+}
 
 /* 문장마다 대조 (운영자 요청 2026-12-17) — 미얀마어 문장 아래 그 한국어 번역 */
 .vmode{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}

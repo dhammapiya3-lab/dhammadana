@@ -88,7 +88,8 @@
   }
 
   const head2 = s => `<h2 class="km-h"><span class="n">${s.n}.</span> <span lang="ko">${esc(s.ko)}</span>${s.my ? ` <span class="km-hm">${esc(s.my)}</span>` : ''}</h2>`;
-  const table = (cls, heads, rows) => `<div class="km-tw"><table class="${cls}"><thead><tr>${heads.map(h => `<th>${ml(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => `<td class="c${i}">${ml(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  // 휴대폰(600px 아래)에서는 줄마다 카드로 보임(my.css .km-card) — 칸 이름은 data-l 로, 표의 뜻은 role 로 지킴
+  const table = (cls, heads, rows) => `<div class="km-tw"><table class="${cls} km-card" role="table"><thead role="rowgroup"><tr role="row">${heads.map(h => `<th role="columnheader">${ml(h)}</th>`).join('')}</tr></thead><tbody role="rowgroup">${rows.map(r => `<tr role="row">${r.map((c, i) => `<td role="cell" class="c${i}" data-l="${esc(String(heads[i] == null ? '' : heads[i]))}">${ml(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   const NOMY = '(미얀마어 번역 없음 · 확인 필요)';
 
   function renderLesson(L) {
