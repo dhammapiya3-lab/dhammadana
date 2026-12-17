@@ -4966,7 +4966,10 @@ function courseProg() {
       return { c, done, started: st.some(v => v), nx }; }).filter(x => x.started);
     if (!rows.length) { box.hidden = true; return; }
     box.hidden = false;
-    box.innerHTML = `<section class="course-mine" aria-labelledby="cmH"><h2 id="cmH">추천 코스 진행</h2>${rows.map(x => `<a class="cm-row" href="/courses/#${esc(x.c.id)}"><span class="cm-top"><b>${esc(x.c.name)}</b><span class="small muted">${x.done} / ${x.c.items.length}권${x.nx ? ` · 이어서 『${esc(x.nx.t)}』` : ' · 다 읽음'}</span></span><span class="course-bar" aria-hidden="true"><span style="width:${Math.round(x.done / x.c.items.length * 100)}%"></span></span></a>`).join('')}</section>`;
+    // 접어 두기 (운영자 요청, 2026-12-17 — 코스를 따라 읽지 않는 분께는 길게 떠서 불편): 이 기기에 기억(dd-cm-fold)
+    const fold = store.get('cm-fold', false);
+    box.innerHTML = `<section class="course-mine${fold ? ' folded' : ''}" aria-labelledby="cmH"><div class="cm-head"><h2 id="cmH">추천 코스 진행${fold ? ` <span class="small muted">· ${rows.length}개 코스</span>` : ''}</h2><button type="button" class="cm-fold" aria-expanded="${fold ? 'false' : 'true'}" aria-controls="cmList">${fold ? '펼치기 ▾' : '접기 ▴'}</button></div><div id="cmList"${fold ? ' hidden' : ''}>${rows.map(x => `<a class="cm-row" href="/courses/#${esc(x.c.id)}"><span class="cm-top"><b>${esc(x.c.name)}</b><span class="small muted">${x.done} / ${x.c.items.length}권${x.nx ? ` · 이어서 『${esc(x.nx.t)}』` : ' · 다 읽음'}</span></span><span class="course-bar" aria-hidden="true"><span style="width:${Math.round(x.done / x.c.items.length * 100)}%"></span></span></a>`).join('')}</div></section>`;
+    $('.cm-fold', box).addEventListener('click', () => { store.set('cm-fold', !fold); courseProg(); setTimeout(() => { const b = $('#courseProg .cm-fold'); if (b) b.focus(); }, 60); });
   }).catch(() => {});
 }
 

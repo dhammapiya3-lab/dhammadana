@@ -1826,6 +1826,12 @@ a,button,summary,label,select,input,[role="button"],[role="option"],[role="tab"]
 .course-next{text-align:right;margin:10px 0 0}
 .course-mine{margin:18px 0 6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
 .course-mine h2{font-size:18px;margin:0 0 8px}
+.cm-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cm-head h2{margin:0 0 8px}
+.course-mine.folded{padding:10px 16px}
+.course-mine.folded .cm-head h2{margin:0}
+.cm-fold{flex:none;font:inherit;font-size:14px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;touch-action:manipulation}
+.cm-fold:hover{background:var(--line)}
 .cm-row{display:block;padding:8px 0;color:var(--ink);text-decoration:none;border-top:1px solid var(--line)}
 .cm-row:first-of-type{border-top:0}
 .cm-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:5px}
