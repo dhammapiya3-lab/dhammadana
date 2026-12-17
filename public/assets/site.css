@@ -2075,3 +2075,6 @@ h4.t-hd{font-size:21px}
 .t-list.t-desc li a small{display:block;margin-top:3px;color:var(--ink-soft);font-size:.86em;line-height:1.5}
 .t-list.t-desc mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
 html.mode-night .t-list.t-desc mark,html.mode-contrast .t-list.t-desc mark,html.mode-bnight .t-list.t-desc mark{background:#7c5a12;color:#fff}
+/* 내 서재·이 책의 밑줄에서 찾아간 밑줄 — 잠깐 눈에 띄게 (2026-12-17) */
+u.ul.ul-at{outline:3px solid #E0A526;outline-offset:2px;background:#FBE7A6;transition:background 1.2s}
+:root.mode-night u.ul.ul-at,:root.mode-bnight #reader u.ul.ul-at{background:#5A4520}
