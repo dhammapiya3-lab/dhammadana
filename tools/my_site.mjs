@@ -9,6 +9,7 @@ import path from 'path';
 import crypto from 'crypto';
 import { talkPages } from './my_talklearn.mjs';
 import { lecturePages } from './my_lecture.mjs';
+import { textbookPages } from './my_textbook.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const app = fs.readFileSync(path.join(root, 'public/assets/app.js'), 'utf8');
@@ -132,8 +133,8 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 
   const WHEEL = '<svg class="brand-mark" width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
   // 위 메뉴 — 한국어 도서관(build.mjs layout)처럼 이름 줄 + 메뉴 줄, 지금 보는 곳에 밑줄 (운영자 요청 2026-12-17)
-  const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['talk', '/my/talk/', 'learn_talk'], ['learn', '/my/learn/', 'learn_sutta'], ['lecture', '/my/lecture/', 'ko_lecture']];
-  const navOf = cls => /lec-page/.test(cls) ? 'lecture' : /km/.test(cls) ? 'learn' : /talk/.test(cls) ? 'talk' : /mine/.test(cls) ? '' : cls === 'home' ? 'home' : 'books';
+  const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['talk', '/my/talk/', 'learn_talk'], ['learn', '/my/learn/', 'learn_sutta'], ['lecture', '/my/lecture/', 'ko_lecture'], ['textbook', '/my/textbook/', 'ko_textbook']];
+  const navOf = cls => /tb-page/.test(cls) ? 'textbook' : /lec-page/.test(cls) ? 'lecture' : /km/.test(cls) ? 'learn' : /talk/.test(cls) ? 'talk' : /mine/.test(cls) ? '' : cls === 'home' ? 'home' : 'books';
   const layout = ({ title, body, desc = '', cls = '' }) => `<!DOCTYPE html>
 <html lang="my">
 <head>
@@ -271,5 +272,7 @@ ${nav}
   Object.assign(pages, talkPages({ list, layout, T, UI, esc, br, MYD }));
   // 「한국어 강의」 — tools/my_lecture.mjs (한국해운조합 초급 한국어 미얀마어판, 운영자 요청 2026-12-17)
   Object.assign(pages, lecturePages({ layout, T, UI, esc, MYD }));
+  // 「한국어 교재」 — tools/my_textbook.mjs (CC 한국어 교재 미얀마어판, 운영자 요청 2026-12-17)
+  Object.assign(pages, textbookPages({ layout, T, UI, esc, MYD }));
   return pages;
 }
