@@ -340,6 +340,36 @@
   };
   menu('myModeBtn', 'myModePop', 'mode', modeNow, modeSet);
   menu('myFsBtn', 'myFsPop', 'sfs', () => +jget('dd-sitefs', 0) || 0, v => fsSet(+v));
+  // 「한국의 미얀마 절」 (/my/temples/) — 주소 복사 · '이 절 정보 고치기' · 알려 주기 보내기 (운영자 요청 2026-12-17)
+  // 보낸 글은 /api/mytemple 이 비공개 창고에 두고 운영자에게 메일 — 운영자가 확인한 뒤에만 페이지에 올라감
+  {
+    const form = document.getElementById('tpForm');
+    if (form) {
+      const M = JSON.parse(form.dataset.msg || '{}'), msg = document.getElementById('tpMsg'), t0 = Date.now();
+      const say = (t, bad) => { msg.textContent = t; msg.className = bad ? 'bad' : 'ok'; };
+      document.addEventListener('click', e => {
+        const c = e.target.closest('.tp-copy');
+        if (c) { const done = () => { const o = c.textContent; c.textContent = '✓'; setTimeout(() => { c.textContent = o; }, 1500); };
+          if (navigator.clipboard) navigator.clipboard.writeText(c.dataset.copy).then(done, () => {}); return; }
+        const f = e.target.closest('.tp-fix');
+        if (f) { form.kind.value = 'fix'; form.temple.value = f.dataset.temple || ''; setTimeout(() => form.body.focus(), 50); }
+      });
+      form.addEventListener('submit', async e => {
+        e.preventDefault();
+        const body = form.body.value.trim();
+        if (!body) { say(M.empty, 1); form.body.focus(); return; }
+        const btn = form.querySelector('button[type=submit]'); btn.disabled = true; say(M.busy);
+        try {
+          const r = await fetch('/api/mytemple', { method: 'POST', headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ action: 'create', kind: form.kind.value, temple: form.temple.value, body, contact: form.contact.value, website: form.website.value, t: t0 }) });
+          const j = await r.json().catch(() => ({}));
+          if (j.ok) { say(M.ok); form.reset(); }
+          else say(j.code === 'slow' ? M.slow : j.code === 'many' ? M.many : j.code === 'empty' ? M.empty : M.err, 1);
+        } catch (er) { say(M.err, 1); }
+        btn.disabled = false;
+      });
+    }
+  }
   // 방문 통계 — 도서관과 같은 기기 번호(dd-vid), 관리자 기기(dd-notrack)는 보내지 않음
   try {
     if (navigator.sendBeacon && location.protocol === 'https:' && get('dd-notrack') !== 'true') {

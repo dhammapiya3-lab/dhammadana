@@ -414,3 +414,33 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 .tb-idx p{margin:.15em 0;font-size:.95em}
 .tb-files{margin:20px 0 0}
 @media (max-width:600px){.tb-card{padding:14px}.tb-dlg{grid-template-columns:3.6em 1fr}.tb-body{line-height:1.8}}
+
+/* 한국의 미얀마 절 (/my/temples/) — 운영자 요청 2026-12-17 */
+.tp-wrap{padding-top:14px;padding-bottom:40px}
+.tp-warn{background:var(--robe-soft);border-radius:10px;padding:10px 14px;margin:0 0 8px}
+.tp-jump{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
+.tp-jump a{border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--card)}
+.tp-jump a:hover{border-color:var(--robe);text-decoration:none}
+.tp-reg{scroll-margin-top:10px}
+.tp-reg h2{margin:26px 0 10px;color:var(--robe);border-bottom:1px solid var(--line);padding-bottom:6px}
+.tp-reg h2 small,.tp h3 small,.tp-jump small{font-size:.72em;color:var(--ink-soft);font-weight:400}
+.tp-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px}
+.tp{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;scroll-margin-top:10px}
+.tp h3{margin:0 0 8px;font-size:1.08em;line-height:1.6}
+.tp dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0;font-size:15px;line-height:1.7}
+.tp dt{color:var(--ink-soft);white-space:nowrap}
+.tp dd{margin:0;overflow-wrap:anywhere}
+.tp-wait{color:var(--ink-soft);font-style:italic}
+.tp-copy{font:inherit;font-size:12.5px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;padding:1px 8px;margin-left:4px;cursor:pointer}
+.tp-foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:13.5px}
+.tp-chk{color:#2f6b3a}.tp-chk.no{color:var(--ink-soft)}
+.tp-report{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;scroll-margin-top:10px}
+.tp-report h2{margin:0 0 6px;color:var(--robe)}
+.tp-report fieldset{border:0;padding:0;margin:10px 0;display:flex;flex-wrap:wrap;gap:6px 18px}
+.tp-report legend{padding:0;margin-bottom:4px;font-weight:600}
+.tp-report .fl{display:block;margin:12px 0;font-weight:600}
+.tp-report input[type=text],.tp-report textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--paper);color:var(--ink);font:inherit;font-weight:400}
+.tp-report .fl small{display:block;font-weight:400;margin-top:3px}
+.tp-report .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#tpMsg.ok{color:#2f6b3a}#tpMsg.bad{color:#a23a22}
+@media (max-width:600px){.tp{padding:12px}.tp dl{grid-template-columns:1fr;gap:0}.tp dt{margin-top:6px;font-size:13.5px}}
