@@ -2068,3 +2068,8 @@ h4.t-hd{font-size:21px}
 /* 용어 사전: 표제어 옆 짧은 풀이 · 참고 번역어 (운영자 요청 2026-12-17) */
 .t-hd .t-gl{font-size:.62em;font-weight:400;margin-left:.35em;color:var(--muted,#666)}
 .t-alt{font-size:13.5px;margin:-4px 0 6px}
+/* 구글 계정으로 계속하기 (2026-12-17, gsignin.js) */
+.acct-g{max-width:420px;margin:8px 0 6px}
+.acct-g .g-btn{min-height:44px}
+.acct-or{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:13px;margin:18px 0 4px}
+.acct-or::before,.acct-or::after{content:"";flex:1;border-top:1px solid var(--line)}

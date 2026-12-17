@@ -64,7 +64,7 @@ ${credit}
 <div class="lm-bar">${n ? `<label class="lm-pg"><input type="checkbox" id="lecMemoPg" checked> ${T('lec_memo_with_pg')}</label>` : ''}<button type="button" class="btn pri" id="lecMemoSave">${T('lec_memo_save')}</button><span class="lm-msg muted small" id="lecMemoMsg" role="status"></span></div>
 <h3 class="lm-h">${T('lec_memo_list')}</h3>
 <div id="lecMemoList"></div>
-<p class="muted small">${T('mn_local')} <a href="/my/mynotes/#m">${T('my_notes')} →</a></p>
+<p class="muted small my-sync" data-on="${esc(UI.mn_sync_on.my)}"><span class="my-sync-t">${T('mn_local')} ${T('mn_sync_login')} <a href="/my/account/">${T('mn_login')}</a></span> · <a href="/my/mynotes/#m">${T('my_notes')} →</a></p>
 </section>
 <p class="btns lec-links"><a class="btn" href="https://youtu.be/${esc(x.yt)}" rel="noopener">${T('lec_watch_yt')} ↗</a>${x.pdf ? `<a class="btn" href="${esc(x.pdf)}" download="${esc(x.pdf_name)}">⬇ ${T('lec_pdf')}</a>` : `<a class="btn" href="${esc(x.file)}" rel="noopener">${T('lec_dl_book')} ↗</a>`}</p>
 ${nav}

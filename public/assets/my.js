@@ -23,13 +23,135 @@
   // 「법문집으로 배우는 한국어」 문장 수집(☆)·단어장(＋) — 이 기기 localStorage dd-my-col-s · dd-my-col-w, 내 서재(/my/mynotes/)에서 모아 봄 (운영자 요청 2026-12-17)
   const COLK = { s: 'dd-my-col-s', w: 'dd-my-col-w', m: 'dd-my-col-m' }; // m: 한국어 강의 공부 메모
   const colGet = t => { try { return JSON.parse(get(COLK[t]) || '[]'); } catch (e) { return []; } };
-  const colSet = (t, a) => set(COLK[t], JSON.stringify(a));
+  const redraws = [];   // 다른 기기에서 기록이 들어오면 다시 그릴 것들
+  const colSet = (t, a) => { set(COLK[t], JSON.stringify(a)); syncMark('my-col-' + t); };
   const colKey = x => x.my + '\u0001' + x.ko;
+  // 회원 동기화 (운영자 요청 2026-12-17): 한국어 도서관과 같은 로그인(dd-acct — 같은 주소라 함께 씀)으로 문장·단어·강의 메모를 서버 acct/data 의 my-col-s·w·m 에.
+  // 한국어 도서관 app.js syncNow 와 같은 방식 — 키마다 고친 때(dd-my-synct), 이 계정으로 이 기기에서 처음이면(dd-my-synced ≠ 아이디) 두 쪽 목록을 합치고, 그 뒤로는 나중에 고친 쪽.
+  const SK = ['my-col-s', 'my-col-w', 'my-col-m'];
+  const acc = () => ({ token: get('dd-acct') || '', id: get('dd-acct-id') || '' });
+  const syncT = () => { try { return JSON.parse(get('dd-my-synct') || '{}'); } catch (e) { return {}; } };
+  let sTimer = null, syncing = false, again = false;
+  function syncMark(k) {
+    const m = syncT(); m[k] = Date.now(); set('dd-my-synct', JSON.stringify(m));
+    if (!acc().token) return;
+    clearTimeout(sTimer); sTimer = setTimeout(() => { sTimer = null; syncNow(); }, 2000);
+  }
+  const itemKey = (k, x) => k === 'my-col-m' ? (x.lec + '\u0001' + x.ts + '\u0001' + x.text) : colKey(x);
+  async function syncNow() {
+    const A = acc(); if (!A.token || !window.fetch) return;
+    if (syncing) { again = true; return; } syncing = true;
+    try {
+      const m = syncT(), first = get('dd-my-synced') !== A.id, data = {};
+      const loc = k => { try { return JSON.parse(get('dd-' + k) || '[]'); } catch (e) { return []; } };
+      if (!first) SK.forEach(k => { if (m[k]) data[k] = { v: loc(k), t: m[k] }; });
+      const body = JSON.stringify({ op: 'sync', token: A.token, data });
+      const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: new Blob([body]).size < 60000 });
+      let j = {}; try { j = await r.json(); } catch (e) {}
+      if (j.relogin) { try { localStorage.removeItem('dd-acct'); localStorage.removeItem('dd-acct-id'); } catch (e) {} syncNote(); acctLink(); return; }
+      if (!r.ok || j.error || !j.data) return;
+      const mm = syncT(); let changed = false;
+      if (first) {   // 이 기기에서 처음: 이 기기 목록과 서버 목록을 합침(서버 것 먼저, 이 기기에만 있는 것을 뒤에)
+        const up = {};
+        SK.forEach(k => {
+          const sv = j.data[k], mine = loc(k), srv = sv && Array.isArray(sv.v) ? sv.v : [];
+          const seen = new Set(srv.map(x => itemKey(k, x))), add = mine.filter(x => !seen.has(itemKey(k, x)));
+          const v = srv.concat(add).sort((a, b) => (b.ts || 0) - (a.ts || 0));
+          if (add.length) up[k] = { v, t: Date.now() };
+          if (JSON.stringify(v) !== JSON.stringify(mine)) { set('dd-' + k, JSON.stringify(v)); changed = true; }
+          mm[k] = add.length ? up[k].t : (sv ? sv.t : (mm[k] || 0));
+        });
+        if (Object.keys(up).length) await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ op: 'sync', token: A.token, data: up }) });
+        set('dd-my-synced', A.id);
+      } else {
+        SK.forEach(k => {   // 서버 쪽이 더 나중에 고친 것이면 이 기기에 씀
+          const x = j.data[k]; if (!x || !Array.isArray(x.v) || x.t <= (mm[k] || 0)) return;
+          const nv = JSON.stringify(x.v); if (get('dd-' + k) !== nv) { set('dd-' + k, nv); changed = true; } mm[k] = x.t;
+        });
+      }
+      set('dd-my-synct', JSON.stringify(mm));
+      if (changed) redraws.forEach(f => { try { f(); } catch (e) {} });
+    } catch (e) {} finally { syncing = false; if (again) { again = false; syncNow(); } }
+  }
+  // 안내 줄: 로그인했으면 '○○ 아이디로 로그인되어…', 아니면 '이 기기에만 저장 · 로그인하면…' 그대로
+  const syncNote = () => document.querySelectorAll('.my-sync').forEach(p => {
+    const t = p.querySelector('.my-sync-t'), A = acc(); if (!t) return;
+    if (!t.dataset.off) t.dataset.off = t.innerHTML;
+    if (A.token) { t.textContent = p.dataset.on.replace('{id}', A.id); } else t.innerHTML = t.dataset.off;
+  });
+  // 맨 위 '로그인' 단추 — 로그인했으면 '👤 아이디'
+  const acctLink = () => { const a = document.getElementById('myAcctLink'); if (!a) return; const l = a.querySelector('.hl'); if (!l) return; if (!a.dataset.off) a.dataset.off = l.textContent; const A = acc(); l.textContent = ' ' + (A.token ? A.id : a.dataset.off.trim()); a.setAttribute('aria-label', A.token ? '👤 ' + A.id : a.dataset.off.trim()); };
+  acctLink();
+  syncNote(); syncNow();
+  // 로그인 · 회원 가입 화면 (/my/account/) — 구글 계정(gsignin.js) 또는 아이디·비밀번호, 한국어 도서관과 같은 회원 (운영자 요청 2026-12-17)
+  const ar = document.getElementById('myAcctRoot');
+  if (ar) {
+    let U = {}; try { U = JSON.parse(ar.dataset.ui || '{}'); } catch (e) {}
+    const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const msg = (t, err) => '<div class="acct-msg' + (err ? ' err' : '') + '" role="' + (err ? 'alert' : 'status') + '">' + esc(t) + '</div>';
+    // 서버의 한국어 안내를 미얀마어로 (모르는 것은 일반 안내 + 한국어 원문)
+    const ERR = [['아이디 또는 비밀번호', 'err_login'], ['이미 있는 아이디', 'err_taken'], ['아이디는', 'err_id'], ['비밀번호는 8자', 'err_pw'], ['이메일 주소', 'err_email'], ['잠겼습니다', 'err_locked'], ['가입이 많아', 'err_busy'], ['구글 로그인', 'err_google']];
+    const errOf = m => { const f = ERR.find(([k]) => String(m).includes(k)); return f ? U[f[1]] : U.acct_err + (m && /[가-힣]/.test(m) ? ' (' + m + ')' : ''); };
+    const api = async (op, o = {}) => {
+      const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ op, token: acc().token, ...o }) });
+      let j = {}; try { j = await r.json(); } catch (e) {}
+      if (j.relogin) { try { localStorage.removeItem('dd-acct'); localStorage.removeItem('dd-acct-id'); } catch (e) {} }
+      if (!r.ok || j.error) throw new Error(j.error || '');
+      return j;
+    };
+    const setAcc = j => { try { localStorage.setItem('dd-acct', j.token); localStorage.setItem('dd-acct-id', j.id); localStorage.removeItem('dd-synced'); } catch (e) {} };
+    const F = (n, l, t, x) => '<label>' + esc(l) + '<input name="' + n + '" type="' + (t || 'text') + '" ' + (x || '') + '></label>';
+    const form = (id, html, btn) => '<form id="' + id + '" class="acct-form">' + html + '<button class="btn pri" type="submit">' + esc(btn) + '</button><div class="out"></div></form>';
+    const on = (id, fn) => { const f = document.getElementById(id); if (!f) return; f.onsubmit = async ev => { ev.preventDefault(); const o = Object.fromEntries(new FormData(f)), out = f.querySelector('.out'), b = f.querySelector('button[type=submit]'); b.disabled = true; out.innerHTML = ''; try { await fn(o, out); } catch (e) { out.innerHTML = msg(e.isMine ? e.message : errOf(e.message), true); } b.disabled = false; }; };
+    const after = async () => { await syncNow(); acctLink(); syncNote(); draw(); };
+    const IDH = 'autocomplete="username" required minlength="2" maxlength="20" autocapitalize="off" spellcheck="false" lang="en"', PWH = 'autocomplete="new-password" required minlength="8"';
+    const draw = () => {
+      const A = acc();
+      if (A.token) {
+        ar.innerHTML = '<div class="acct-card"><h2>👤 ' + esc(A.id) + '</h2><p>' + esc(U.acct_logged.replace('{id}', A.id)) + '</p><p class="small muted" id="maKind"></p><p class="btns"><button type="button" class="btn pri" id="maSync">' + esc(U.acct_sync_now) + '</button><button type="button" class="btn" id="maOut">' + esc(U.acct_logout) + '</button><a class="btn" href="/my/mynotes/">' + esc(U.my_notes) + ' →</a></p><div id="maOutMsg"></div><p class="small"><a href="/account/">' + esc(U.acct_more_ko) + ' ↗</a></p></div>';
+        api('me').then(me => { const k = document.getElementById('maKind'); if (k && me.google && !me.hasPw) k.textContent = U.acct_google_member; }).catch(() => { if (!acc().token) { acctLink(); syncNote(); draw(); } });
+        document.getElementById('maSync').onclick = async () => { await syncNow(); document.getElementById('maOutMsg').innerHTML = msg(U.acct_synced); };
+        document.getElementById('maOut').onclick = async () => { try { await api('logout'); } catch (e) {} try { localStorage.removeItem('dd-acct'); localStorage.removeItem('dd-acct-id'); } catch (e) {} acctLink(); syncNote(); draw(); const m = ar.querySelector('#maMsg'); if (m) m.innerHTML = msg(U.acct_logged_out); };
+        return;
+      }
+      ar.innerHTML = '<div id="maMsg"></div><div class="acct-g" id="gBox" hidden><div class="g-btn"></div><p class="small muted">' + esc(U.acct_google_note) + '</p><div class="out"></div><p class="acct-or"><span>' + esc(U.acct_or) + '</span></p></div>' +
+        '<div class="mn-tabs" role="tablist"><button type="button" role="tab" data-at="in" aria-selected="true">' + esc(U.acct_do_login) + '</button><button type="button" role="tab" data-at="up" aria-selected="false">' + esc(U.acct_do_signup) + '</button></div><div id="maPane" role="tabpanel"></div>' +
+        '<p class="small"><a href="/account/#find">' + esc(U.acct_find) + ' ↗</a></p>';
+      const pane = t => {
+        ar.querySelectorAll('[data-at]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.at === t)));
+        const P = document.getElementById('maPane');
+        if (t === 'in') {
+          P.innerHTML = form('maIn', F('id', U.acct_id, 'text', 'autocomplete="username" required autocapitalize="off" spellcheck="false" lang="en"') + F('pw', U.acct_pw, 'password', 'autocomplete="current-password" required'), U.acct_do_login);
+          on('maIn', async o => { setAcc(await api('login', o)); await after(); });
+        } else {
+          P.innerHTML = '<p class="small">' + esc(U.acct_signup_note) + '</p>' + form('maUp', F('id', U.acct_id_rule, 'text', IDH) + F('pw', U.acct_pw_rule, 'password', PWH) + F('pw2', U.acct_pw2, 'password', PWH) + F('email', U.acct_email, 'email', 'autocomplete="email"'), U.acct_do_signup);
+          on('maUp', async o => {
+            if (o.pw !== o.pw2) { const e = new Error(U.acct_pw_mismatch); e.isMine = true; throw e; }
+            const j = await api('signup', { id: o.id, pw: o.pw, email: o.email }); setAcc(j); syncNow(); acctLink(); syncNote();
+            ar.innerHTML = '<div class="acct-card"><h2>' + esc(U.acct_done_signup) + '</h2><p>👤 ' + esc(j.id) + '</p><div class="acct-code"><b lang="en">' + esc(j.recovery) + '</b> <button type="button" class="btn" id="maCopy">' + esc(U.acct_copy) + '</button></div><p class="acct-warn">⚠ ' + esc(U.acct_code_warn) + '</p><p class="btns"><button type="button" class="btn pri" id="maDone">' + esc(U.acct_written) + '</button></p></div>';
+            document.getElementById('maCopy').onclick = () => { try { navigator.clipboard.writeText(j.recovery); document.getElementById('maCopy').textContent = U.acct_copied; } catch (e) {} };
+            document.getElementById('maDone').onclick = () => draw();
+          });
+        }
+      };
+      ar.querySelectorAll('[data-at]').forEach(b => b.onclick = () => pane(b.dataset.at));
+      pane(location.hash === '#signup' ? 'up' : 'in');
+      const gb = document.getElementById('gBox');
+      const gGo = () => window.ddGoogle(gb, { locale: 'my', done: () => after(), fail: m => { gb.querySelector('.out').innerHTML = msg(errOf(m), true); } });
+      if (window.ddGoogle) gGo(); else { const sc = document.createElement('script'); sc.src = '/assets/gsignin.js'; sc.onload = gGo; document.head.appendChild(sc); }
+    };
+    draw();
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (!acc().token) return;
+    if (document.visibilityState === 'visible') syncNow();
+    else if (sTimer) { clearTimeout(sTimer); sTimer = null; syncNow(); }   // 떠날 때 남은 것을 바로 보냄
+  });
   document.querySelectorAll('.tl-add').forEach(b => {
     const t = b.dataset.col, x = { my: b.dataset.my, ko: b.dataset.ko, src: b.dataset.src, url: b.dataset.url };
     const on = () => colGet(t).some(y => colKey(y) === colKey(x));
     const show = () => { const v = on(); b.setAttribute('aria-pressed', String(v)); if (t === 's') b.firstChild.textContent = v ? '★ ' : '☆ '; else b.textContent = v ? '✓' : '＋'; };
-    show();
+    show(); redraws.push(show);
     b.addEventListener('click', () => { let a = colGet(t); if (on()) a = a.filter(y => colKey(y) !== colKey(x)); else a.unshift({ ...x, ts: Date.now() }); colSet(t, a); show(); });
   });
   const mn = document.getElementById('myNotes');
@@ -48,7 +170,7 @@
       const d = e.target.closest('[data-del]'); if (d) { const a = colGet(tab); a.splice(+d.dataset.del, 1); colSet(tab, a); draw(); }
     });
     if (location.hash === '#m') tab = 'm';
-    draw();
+    draw(); redraws.push(draw);
   }
   // 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트의 index.json 을 받아 ① 내려받기 칸에 쪽 수·크기·만든 날 ② 판이 빌드 때와 다르면
   // (원본 교재가 고쳐졌으면) TXT 를 받아 과 목록·일러두기·과 내용을 새로 그림(kmbook.js). 못 받으면 빌드 때 그린 것 그대로.
@@ -142,7 +264,7 @@
       const g = e.target.closest('[data-go]'); if (g && lecGo) { lecGo(+g.dataset.go); return; }
       const d = e.target.closest('[data-del]'); if (d) { const a = colGet('m'); a.splice(+d.dataset.del, 1); colSet('m', a); draw(); }
     });
-    draw();
+    draw(); redraws.push(draw);
   }
   // 한국어 강의 보기 방식 — 나란히(처음 값) / 위아래, 이 기기에 기억 dd-my-lec (운영자 요청 2026-12-17)
   const lays = document.querySelectorAll('[data-lay]');

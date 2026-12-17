@@ -90,7 +90,12 @@ ${nav}
 <div class="wrap sec" id="myNotes" data-empty="${esc(UI.mn_empty.my)}" data-del="${esc(UI.mn_del.my)}" data-mempty="${esc(UI.mn_memo_empty.my)}" data-pg="${esc(UI.lec_memo_pg.my)}">
 <div class="mn-tabs" role="tablist"><button type="button" role="tab" data-tab="s" aria-selected="true">${T('mn_sents')} <span class="mn-n" data-n="s"></span></button><button type="button" role="tab" data-tab="w" aria-selected="false">${T('mn_words')} <span class="mn-n" data-n="w"></span></button><button type="button" role="tab" data-tab="m" aria-selected="false">${T('mn_memos')} <span class="mn-n" data-n="m"></span></button></div>
 <div id="mnList" role="tabpanel"></div>
-<p class="muted small">${T('mn_local')}</p>
+<p class="muted small my-sync" data-on="${esc(UI.mn_sync_on.my)}"><span class="my-sync-t">${T('mn_local')} ${T('mn_sync_login')} <a href="/my/account/">${T('mn_login')} →</a></span></p>
 </div>` });
+  // 로그인 · 회원 가입 — 한국어 도서관과 같은 회원(/api/account), 구글 계정 또는 아이디·비밀번호 (운영자 요청 2026-12-17, my.js 가 그림)
+  const AK = ['acct_google_note', 'acct_or', 'acct_id', 'acct_id_rule', 'acct_pw', 'acct_pw_rule', 'acct_pw2', 'acct_email', 'acct_do_login', 'acct_do_signup', 'acct_signup_note', 'acct_code_warn', 'acct_done_signup', 'acct_written', 'acct_copy', 'acct_copied', 'acct_find', 'acct_logged', 'acct_google_member', 'acct_sync_now', 'acct_synced', 'acct_logout', 'acct_logged_out', 'acct_more_ko', 'acct_pw_mismatch', 'acct_err', 'err_login', 'err_taken', 'err_id', 'err_pw', 'err_email', 'err_locked', 'err_busy', 'err_google', 'login', 'my_notes'];
+  const AU = Object.fromEntries(AK.map(k => [k, (UI[k] || {}).my || k]));
+  pages['my/account/index.html'] = layout({ title: UI.acct_title.my, cls: 'mine', body: `<section class="hero"><div class="wrap"><h1>${T('acct_title')}</h1><p>${T('acct_desc')}</p></div></section>
+<div class="wrap sec my-acct" id="myAcctRoot" data-ui="${esc(JSON.stringify(AU))}"><p class="muted">…</p></div>` });
   return pages;
 }
