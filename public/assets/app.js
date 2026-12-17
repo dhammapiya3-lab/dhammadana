@@ -2809,7 +2809,8 @@ function saveHistory(n) {
   h.unshift({ id: R.id, t: R.title, by: R.by, p: n, pl: (R.pages[n - 1] || {}).label || '', ch: c && c.title || '', pct: Math.round(n / R.pages.length * 100), first: (store.get('hist', []).find(x => x.id === R.id) || {}).first || today(), d: today(), ts: Date.now() });
   store.set('hist', h.slice(0, 100));
 }
-let notesTab = 'read', notesPg = 1;  // 읽은 책·이어 듣기는 10개씩 쪽으로 나눔 (운영자 요청, 2026-11-24)
+// 마지막으로 보던 칸으로 열기 (운영자 요청, 2026-12-17 — 이용자마다 자주 쓰는 칸이 다름): 이 기기에 기억(dd-notes-tab, 옮기기 칸은 빼고)
+let notesTab = (v => typeof v === 'string' && v !== 'io' ? v : 'read')(store.get('notes-tab', 'read')), notesPg = 1;  // 읽은 책·이어 듣기는 10개씩 쪽으로 나눔 (운영자 요청, 2026-11-24)
 const nPicked = new Set();
 const pkBar = n => n > 1 ? `<div class="pk-bar"><button class="btn sm ghost" id="pkAll">모두 고르기</button> <button class="btn sm" id="pkDel" disabled>고른 것 지우기 (0개)</button><div id="pkAsk" class="pk-ask" role="alertdialog" aria-labelledby="pkQ" hidden></div></div>` : '';
 function renderNotes() {
@@ -2855,6 +2856,7 @@ function renderNotes() {
   const TBM = (Array.isArray(store.get('tbm', [])) ? store.get('tbm', []) : []).slice().sort((a, c) => (c.at || 0) - (a.at || 0));
   const tmHtml = TBM.length ? `<ul class="tm-list" id="tmList">${TBM.map(x => `<li data-tmid="${esc(x.id)}"><button type="button" class="link" data-tmgo="${esc(x.id)}">${esc(x.id)}</button> <span class="small muted">${x.at ? esc(new Date(x.at).toLocaleDateString('ko-KR')) : ''}</span> <button type="button" class="btn sm ghost" data-tmdel="${esc(x.id)}">빼기</button></li>`).join('')}</ul><p class="small muted"><a href="/terms/">불교 용어 사전 전체 보기 →</a></p>`
     : `<p class="muted">아직 넣은 용어가 없습니다. 읽기 화면에서 글을 골라 ‘📚 용어 설명 보기’를 누르거나 <a href="/terms/">불교 용어 사전</a>에서 용어 설명의 ‘☆ 책갈피’를 누르면 여기에 모입니다.</p>`;
+  if (notesTab === 'tm' && !TV) notesTab = 'read';
   root.innerHTML = `<div class="tabs" role="tablist"><button role="tab" data-ntb="read" class="${notesTab === 'read' ? 'on' : ''}">읽은 책 ${H.length}</button><button role="tab" data-ntb="listen" class="${notesTab === 'listen' ? 'on' : ''}">이어 듣기 ${LS.length}</button><button role="tab" data-ntb="ul" class="${notesTab === 'ul' ? 'on' : ''}">밑줄 ${U.length}</button><button role="tab" data-ntb="bm" class="${notesTab === 'bm' ? 'on' : ''}">책갈피 ${B.length}</button>${TV ? `<button role="tab" data-ntb="tm" class="${notesTab === 'tm' ? 'on' : ''}">용어 ${TBM.length}</button>` : ''}<button role="tab" data-ntb="sb" class="${notesTab === 'sb' ? 'on' : ''}">그림책 ${SBL.length}</button></div>
    <div style="max-width:760px">${notesTab === 'read' ? pkBar(H.length) + histHtml : notesTab === 'listen' ? pkBar(LS.length) + lsHtml : notesTab === 'ul' ? (U.some(h => !h.nc) ? `<div style="margin:12px 0"><button class="btn sm ghost" id="copyAll">밑줄 모두 복사 (출처 포함)</button></div>` : '') + ulHtml : notesTab === 'bm' ? bmHtml : notesTab === 'tm' ? tmHtml : notesTab === 'sb' ? sbHtml :
     `<h2 class="io-h">다른 기기로 기록 옮기기</h2><p>다른 기기로 옮길 때: 아래 ‘내보내기’로 복사한 글을 다른 기기의 이 칸에 붙여넣고 ‘가져오기’를 누르세요. 가져오면 이미 있는 것과 합쳐집니다.</p>
@@ -2865,7 +2867,7 @@ function renderNotes() {
   $$('[data-tmgo]', root).forEach(b => b.onclick = () => termsPre().then(T => T.openId(b.dataset.tmgo, b)));
   $$('[data-tmdel]', root).forEach(b => b.onclick = () => { store.set('tbm', store.get('tbm', []).filter(x => x.id !== b.dataset.tmdel)); renderNotes(); toast('용어 책갈피를 뺐습니다'); });
   window.ddTermsTbChanged = () => { if ($('#notesRoot') && notesTab === 'tm') renderNotes(); };
-  $$('[data-ntb]', root).forEach(b => b.onclick = () => { if (notesTab !== b.dataset.ntb) { nPicked.clear(); notesPg = 1; } notesTab = b.dataset.ntb; renderNotes(); });
+  $$('[data-ntb]', root).forEach(b => b.onclick = () => { if (notesTab !== b.dataset.ntb) { nPicked.clear(); notesPg = 1; } notesTab = b.dataset.ntb; if (notesTab !== 'io') store.set('notes-tab', notesTab); renderNotes(); });
   $$('[data-npg]', root).forEach(b => b.onclick = () => { notesPg = +b.dataset.npg; nPicked.clear(); renderNotes(); const t = $('.pg-now', root); if (t) { const r = $('.tabs', root); (r || root).scrollIntoView({ block: 'start' }); t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); } });
   // 여러 개 골라 지우기 (운영자 요청, 2026-11-19) — 한꺼번에 지울 때는 한 번 더 물음
   const pkSync = () => { const n = nPicked.size, all = $$('[data-pk]', root); const g = $('#pkDel', root), a = $('#pkAll', root); if (g) { g.textContent = `고른 것 지우기 (${n}개)`; g.disabled = !n; } if (a) a.textContent = n && n === all.length ? '모두 풀기' : '모두 고르기'; };
