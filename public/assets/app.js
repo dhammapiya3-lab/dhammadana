@@ -980,13 +980,15 @@ function markUl(s, n) {
 // 한국어 본문 밑줄 (이용자 문의, 2026-12-17 — 『법구경 이야기』에서 밑줄이 본문에 안 보이던 것):
 // 예전에는 책 본문 글(원문 표시 [^7]·**·ㆍ 등이 든 글)에서 고른 글을 찾아, 각주 번호·가운뎃점(ㆍ→·)·굵게가 든 곳이나
 // 두 문단에 걸친 곳은 찾지 못해 밑줄이 저장만 되고 화면에는 안 보였음 → 화면에 보이는 글자(빈칸 빼고)에서 찾음
-function ulKo(root) {
+function ulKo(root, rows) {
   if (!root || !R) return;
   const L = uls().filter(h => h.id === R.id && !h.o && h.text); if (!L.length) return;
-  const ps = $$('p[data-pg]', root).filter(p => !p.classList.contains('ch-dup') && !p.closest('.par-or, .ps-o, .tl-or'));
+  // rows: 원서 대조 '문장마다' 보기 — 한국어 문단은 숨고 문장 줄(.ps-k)만 보이므로 그 줄에도 긋는다 (2026-12-17)
+  const ps = rows ? $$('.ps[data-k] > .ps-k', root).map(e => { const k = (e.parentNode.dataset.k || '').split(/\s+/)[0].split(':'); e._pg = +k[0]; e._s = +k[1]; return e; })
+    : $$('p[data-pg]', root).filter(p => !p.classList.contains('ch-dup') && !p.closest('.par-or, .ps-o, .tl-or'));
   const nrm = c => c === 'ㆍ' ? '·' : c;
   const build = skip => { const nodes = [], at = []; let flat = '';
-    ps.forEach(p => { const pg = +p.dataset.pg, ps0 = +p.dataset.s, w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, { acceptNode: nd => nd.parentNode.closest('.ph-say, script, style' + (skip ? ', sup, button, .sr' : '')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+    ps.forEach(p => { const pg = p._pg != null ? p._pg : +p.dataset.pg, ps0 = p._s != null ? p._s : +p.dataset.s, w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, { acceptNode: nd => nd.parentNode.closest('.ph-say, script, style' + (skip ? ', sup, button, .sr' : '')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
       let nd; while ((nd = w.nextNode())) { const ni = nodes.push(nd) - 1; for (let i = 0; i < nd.length; i++) { const c = nd.data[i]; if (/\s/.test(c)) continue; flat += nrm(c); at.push([ni, i, pg, ps0]); } } });
     return { nodes, at, flat }; };
   const A = build(false); let B = null;
@@ -1443,6 +1445,7 @@ function renderReader() {
   if (TV && R.view === 'text' && store.get('tgl', 0)) termsPre().then(T => { const rf = $('#rBody .reflow'); if (rf) T.mark(rf); }).catch(() => {});   // 불교 용어 사전 켜기 — 용어를 span.tg 로 (2026-12-14)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
   if (R.view === 'text') { const c = chapters()[Math.max(0, chapterOf(n))]; const pm = $('#pm-' + n); if (pm && n !== c.from) pm.scrollIntoView({ block: 'start' }); else $('#rBody').scrollTop = 0; }
+  if (R.ulT && Date.now() - R.ulT.t < 20000) setTimeout(() => { if (R && R.ulT) ulGo(R.ulT.k, true); }, 0);   // 밑줄로 찾아온 뒤 원서 대조 자료가 늦게 와서 화면을 다시 그려도 그 밑줄 자리로 (2026-12-17)
   // 다음 쪽 그림 미리 받기
   const nx = R.pages[R.i + 1]; if (nx && nx.img && R.view === 'page') { const im = new Image(); im.src = nx.img; }
   if (AB.on) { el.classList.add('ab-on'); abMark(!AB.detached && Date.now() - AB.userAt > 8000); }
@@ -3229,12 +3232,15 @@ function pSiteHtml(s) {
 // 다른 곳에서 문단으로 바로 온 링크(?s=문단, ?listen 없이): 그 문단을 보여 주고 잠시 노란 테두리, 커서도 거기에 (2026-11-22)
 // 밑줄 자리로 가기 (2026-12-17, 운영자 알림 '정확히 그 밑줄 친 곳으로 이동하지 않음'): 문단 가운데가 아니라 밑줄 글자를 화면 가운데에,
 // 그림·글꼴이 늦게 그려져 글이 밀려도 3초 동안 자리를 다시 맞추고(findAt), 다른 기기에서 온 읽던 자리가 덮어쓰지 않게(POS.user)
-function ulGo(k) {
-  if (!R) return; const sel = `#rBody u.ul[data-hid="${CSS.escape(String(k))}"]`, u = $(sel); if (!u) { toast('이 밑줄을 본문에서 찾지 못했습니다'); return; }
+function ulGo(k, again) {
+  if (!R) return; const sel = `#rBody u.ul[data-hid="${CSS.escape(String(k))}"]`, u = $(sel); if (!u) { if (!again) toast('이 밑줄을 본문에서 찾지 못했습니다'); return; }
+  if (!again) R.ulT = { k, t: Date.now() };
   try { POS.user = true; POS.until = 0; } catch (e) {}
+  const all = $$(sel), vis = all.filter(x => x.getClientRects().length), v = vis[0] || u;   // 보이는 밑줄(문장마다 보기는 문장 줄 쪽)
+  all.forEach(x => x.removeAttribute('data-ulgo')); v.setAttribute('data-ulgo', '1');
   const p = u.closest('p[data-pg]'); const n = p ? +p.dataset.pg : R.i + 1, s0 = p ? +p.dataset.s : 0;
-  if (R.findAt) R.findAt(n, s0, null, sel); else u.scrollIntoView({ block: 'center' });
-  $$(sel).forEach(x => { x.classList.add('ul-at'); setTimeout(() => x.classList.remove('ul-at'), 4000); });
+  if (R.findAt) R.findAt(n, s0, null, '#rBody u.ul[data-ulgo]'); else v.scrollIntoView({ block: 'center' });
+  (vis.length ? vis : all).forEach(x => { x.classList.add('ul-at'); setTimeout(() => x.classList.remove('ul-at'), 4000); });
 }
 function linkAt(sel) {
   const el = $(sel); if (!el) return;
@@ -3537,6 +3543,7 @@ function parApply() {
     }
   }
   ulDom(rf);   // 원서 글에 그은 밑줄 (2026-12-05)
+  if (R.parMode === 'sent') ulKo(rf, true);   // 문장마다 보기의 한국어 문장 줄에도 밑줄 (2026-12-17)
   if (R.hl.length) hlDom(rf, R.hl);   // 원서 대조에서도 찾은 말 표시 (2026-12-05)
 }
 
@@ -4994,7 +5001,7 @@ function posGo(v, msg) {
   step(); if (msg) toast(msg);
 }
 // 화면을 만졌는지 · 넘기다 멈추면 저장
-['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(t => addEventListener(t, e => { if (!R || !e.target.closest || !e.target.closest('#reader')) return; POS.user = true; POS.until = 0; cancelAnimationFrame(POS.raf); }, { passive: true, capture: true }));
+['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(t => addEventListener(t, e => { if (!R || !e.target.closest || !e.target.closest('#reader')) return; if (R.ulT && Date.now() - R.ulT.t > 300) R.ulT = null; POS.user = true; POS.until = 0; cancelAnimationFrame(POS.raf); }, { passive: true, capture: true }));
 addEventListener('scroll', e => { if (!R || !e.target || e.target.id !== 'rBody') return; clearTimeout(POS.t); POS.t = setTimeout(posSave, 1200); }, { passive: true, capture: true });
 // 떠날 때·화면을 끌 때는 기다리지 않고 바로 적어서 보냄
 const posFlush = () => { if (!R || !POS.user) return; clearTimeout(POS.t); const u = POS.until; POS.until = 0; posSave(); POS.until = u; if (ACC.token && syncTimer) { clearTimeout(syncTimer); syncTimer = null; syncNow(); } };
