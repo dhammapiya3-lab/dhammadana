@@ -927,6 +927,7 @@ async function initReaderPage() {
       const cur = parSel(); store.set('parl-' + R.id, R.par.filter(x => cur.includes(x) || x === ol));
       if (R.parMode === 'off') { R.parMode = 'para'; store.set('par-' + R.id, 'para'); }
       (async () => { try { await parLoad(); } catch (e) { return; } renderReader(); R.findTerms = R.hl; setTimeout(() => { if (R.findAt) R.findAt(R.i + 1, k, oi, null, ol); }, 300); })(); }
+    else if (q.has('ul')) { const k = q.get('ul'); history.replaceState(history.state, '', location.pathname); setTimeout(() => { const u = $(`#rBody u.ul[data-hid="${CSS.escape(k)}"]`), p = u && u.closest('p'); if (p) { p.id = p.id || 'ulAt'; linkAt('#' + p.id); } }, 400); }   // 내 서재 밑줄 '…에서 보기' → 그 밑줄 문단으로 (2026-12-17)
     else if (q.has('s')) { const k = +q.get('s') || 0; history.replaceState(history.state, '', location.pathname); setTimeout(() => linkAt(`#rBody p[data-pg="${R.i + 1}"][data-s="${k}"]`), 400); }
     else if (!q.has('hl') && !q.has('audio')) posOpen(want); }   // 읽던 자리(장 안의 문단까지)로 (2026-12-07)
   saveBookOffline(id, man);
@@ -973,10 +974,42 @@ function ulDom(root) {
   });
 }
 function markUl(s, n) {
-  if (R.hl.length) return hl(s, R.hl);
-  const rg = uls().filter(h => h.id === R.id && !h.o && h.p === n && h.text && s.includes(h.text) && !/\*\*/.test(h.text)).map(h => { const a = s.indexOf(h.text); return [a, a + h.text.length, h.k]; }).sort((x, y) => x[0] - y[0]);
-  let out = '', p = 0; rg.forEach(([a, b, k]) => { if (a < p) return; out += esc(s.slice(p, a)) + `<u class="ul" data-hid="${k}" title="밑줄 · 눌러서 메모나 지우기">` + esc(s.slice(a, b)) + '</u>'; p = b; });
-  return out + esc(s.slice(p));
+  // 한국어 본문 밑줄은 화면을 다 그린 뒤 ulKo 가 보이는 글자로 찾아 그음 (2026-12-17) — 여기서는 찾은 말 표시만
+  return R.hl.length ? hl(s, R.hl) : esc(s);
+}
+// 한국어 본문 밑줄 (이용자 문의, 2026-12-17 — 『법구경 이야기』에서 밑줄이 본문에 안 보이던 것):
+// 예전에는 책 본문 글(원문 표시 [^7]·**·ㆍ 등이 든 글)에서 고른 글을 찾아, 각주 번호·가운뎃점(ㆍ→·)·굵게가 든 곳이나
+// 두 문단에 걸친 곳은 찾지 못해 밑줄이 저장만 되고 화면에는 안 보였음 → 화면에 보이는 글자(빈칸 빼고)에서 찾음
+function ulKo(root) {
+  if (!root || !R) return;
+  const L = uls().filter(h => h.id === R.id && !h.o && h.text); if (!L.length) return;
+  const ps = $$('p[data-pg]', root).filter(p => !p.classList.contains('ch-dup') && !p.closest('.par-or, .ps-o, .tl-or'));
+  const nrm = c => c === 'ㆍ' ? '·' : c;
+  const build = skip => { const nodes = [], at = []; let flat = '';
+    ps.forEach(p => { const pg = +p.dataset.pg, ps0 = +p.dataset.s, w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, { acceptNode: nd => nd.parentNode.closest('.ph-say, script, style' + (skip ? ', sup, button, .sr' : '')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+      let nd; while ((nd = w.nextNode())) { const ni = nodes.push(nd) - 1; for (let i = 0; i < nd.length; i++) { const c = nd.data[i]; if (/\s/.test(c)) continue; flat += nrm(c); at.push([ni, i, pg, ps0]); } } });
+    return { nodes, at, flat }; };
+  const A = build(false); let B = null;
+  const segs = new Map(), used = new Set();   // 글자 마디마다 [시작, 끝, 밑줄 열쇠]
+  L.forEach(h => {
+    const ndl = [...String(h.text).replace(/\s+/g, '')].map(nrm).join(''); if (!ndl) return;
+    const find = X => { let j = X.flat.indexOf(ndl), first = -1; while (j >= 0) { if (X.at[j][2] === h.p && !used.has(j + '@' + (X === A ? 'a' : 'b'))) { if (h.s == null || X.at[j][3] === h.s) return j; if (first < 0) first = j; } j = X.flat.indexOf(ndl, j + 1); } return first; };   // 같은 쪽에 같은 글이 여럿이면 고른 문단(h.s)을 먼저
+    let X = A, j = find(A); if (j < 0) { B = B || build(true); X = B; j = find(B); } if (j < 0) return; used.add(j + '@' + (X === A ? 'a' : 'b'));
+    const a = X.at[j], b = X.at[j + ndl.length - 1];
+    const ia = A === X ? A.nodes.indexOf(X.nodes[a[0]]) : A.nodes.indexOf(X.nodes[a[0]]), ib = A.nodes.indexOf(X.nodes[b[0]]);
+    if (ia < 0 || ib < 0) return;
+    for (let ni = ia; ni <= ib; ni++) {
+      const nd = A.nodes[ni], s0 = ni === ia ? a[1] : 0, e0 = ni === ib ? b[1] + 1 : nd.length; if (e0 <= s0 || !nd.data.slice(s0, e0).trim()) continue;
+      if (X === B && nd.parentNode.closest('sup, button, .sr')) continue;
+      const key = ni + ':' + s0; if (used.has(key)) continue; used.add(key);
+      if (!segs.has(ni)) segs.set(ni, []); segs.get(ni).push([s0, e0, h.k]);
+    }
+  });
+  segs.forEach((L2, ni) => { const nd = A.nodes[ni]; let lim = nd.length;
+    L2.sort((x, y) => y[0] - x[0]).forEach(([s0, e0, k]) => { e0 = Math.min(e0, lim); if (e0 <= s0) return; lim = s0;   // 뒤에서부터 — 앞 글자 자리가 그대로 남음
+      const r = document.createRange(); r.setStart(nd, s0); r.setEnd(nd, e0);
+      const u = document.createElement('u'); u.className = 'ul'; u.dataset.hid = k; u.title = '밑줄 · 눌러서 메모나 지우기';
+      u.onclick = e => { e.stopPropagation(); openUl(k); }; r.surroundContents(u); }); });
 }
 function pageHtml(p) {
   if (!p.img) return `<div class="reflow ${fontCls()}${R.bold ? ' bold' : ''}${R.fs >= 1.75 ? ' big' : ''}${layCls()}" style="--fs:${R.fs};--fnfs:${fnfsNow()};--lh:${R.lh};--mw:${R.mw}em;--pgap:${pgapNow()}em">${paras(p.text).map((s, k) => `<p data-pg="${p.n}" data-s="${k}">${markUl(s, p.n)}</p>`).join('') || '<p class="muted">빈 쪽입니다.</p>'}</div>`;
@@ -1385,7 +1418,7 @@ function renderReader() {
        <div class="row">문단 정렬 <span class="seg" role="group" aria-label="문단 정렬"><button data-ral="left" class="${alignNow() === 'left' ? 'on' : ''}">왼쪽 정렬</button><button data-ral="just" class="${alignNow() === 'just' ? 'on' : ''}">양쪽 정렬</button></span></div>
        <div class="row">문단 사이 <span class="seg" role="group" aria-label="문단 사이 간격">${PGAPS.map(([v, l]) => `<button data-pgap="${v}" class="${pgapNow() === v ? 'on' : ''}" aria-label="문단 사이 ${l}">${l}</button>`).join('')}</span></div>${R.spreadOk && spreadWide() ? `
        <div class="row">쪽 보기 <span class="seg"><button data-spread="0" class="${R.spread ? '' : 'on'}">한쪽씩</button><button data-spread="1" class="${R.spread ? 'on' : ''}">양쪽으로</button></span></div>` : ''}`}${R.view === 'text' ? `<h5 class="rstep-h">‹ › 넘기는 단위</h5><div class="seg" role="group" aria-label="‹ › 넘기는 단위">${STEP_UNITS.map(([k, v]) => `<button data-rstep="${k}" class="${stepUnit() === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">아래 바의 ‹ › 단추를 누르면 이 단위로 넘어갑니다.</p>` : ''}</div>
-    <div class="panel" id="p-ul"><h5>이 책의 밑줄</h5><ul>${uls().filter(h => h.id === R.id).sort((a, b) => a.p - b.p).map(h => `<li style="display:block"><button class="link" data-go="${h.p}">${esc(ulPl(h, h.pl || h.p))}</button><div class="quote" style="font-size:13.5px">${esc(h.text)}</div>${h.note ? `<div class="small muted">${esc(h.note)}</div>` : ''}</li>`).join('') || '<li class="muted">글을 끌어서 고르면 밑줄을 그을 수 있습니다.</li>'}</ul>
+    <div class="panel" id="p-ul"><h5>이 책의 밑줄</h5><ul>${uls().filter(h => h.id === R.id).sort((a, b) => a.p - b.p).map(h => `<li style="display:block"><button class="link" data-go="${h.p}" data-ulk="${h.k}">${esc(ulPl(h, h.pl || h.p))}</button><div class="quote" style="font-size:13.5px">${esc(h.text)}</div>${h.note ? `<div class="small muted">${esc(h.note)}</div>` : ''}</li>`).join('') || '<li class="muted">글을 끌어서 고르면 밑줄을 그을 수 있습니다.</li>'}</ul>
       <div class="row"><a class="tbtn" href="/mynotes/">내 서재에서 모두 보기</a></div></div>
     <div class="panel" id="p-share"><h5>고른 글 공유하기</h5><div class="quote" id="shText" style="font-size:13.5px;white-space:pre-wrap"></div>
       <div class="share-btns">${navigator.share ? '<button class="sh-main" data-sh="app">📱 카카오톡·문자 등 앱으로 보내기</button>' : ''}<button data-sh="kakao">카카오톡</button><button data-sh="band">네이버 밴드</button><button data-sh="x">X(트위터)</button><button data-sh="fb">페이스북</button><button data-sh="mail">이메일</button>${R.noCopy ? '' : '<button data-sh="copy">복사</button>'}</div>
@@ -1404,6 +1437,7 @@ function renderReader() {
   sprBar(); spreadWas = spreadOn();  // 화면을 돌리면 처음 한 번부터 바로 다시 그리게
   if (R.qGap && R.view === 'text') qGap($('#rBody .reflow'), R.qCont);
   if (R.fnGap && R.view === 'text') fnGap($('#rBody .reflow'), R.fnGap);
+  if (R.view === 'text') ulKo($('#rBody .reflow'));   // 한국어 본문 밑줄 (2026-12-17)
   parApply();
   if (R.hl.length && R.view === 'text') hlDom($('#rBody .reflow'), R.hl);   // 차례·표·제목 등 본문 문단 밖에서도 찾은 말 표시 (2026-12-05)
   if (TV && R.view === 'text' && store.get('tgl', 0)) termsPre().then(T => { const rf = $('#rBody .reflow'); if (rf) T.mark(rf); }).catch(() => {});   // 불교 용어 사전 켜기 — 용어를 span.tg 로 (2026-12-14)
@@ -1769,7 +1803,8 @@ function bindReader() {
   // 목차 창의 소제목 줄은 그 쪽 처음이 아니라 소제목 자리로 — 원서 대조를 켜면 한 쪽이 길어져 앞 소제목 글에 멈추던 것 (운영자 알림, 2026-12-07 『초전법륜경』 휴대폰)
   $$('[data-go]', el).forEach(b => b.onclick = () => { go(+b.dataset.go, b.dataset.ci != null ? +b.dataset.ci : null);
     const t = b.dataset.tj != null && R && R.view === 'text' ? R.toc[+b.dataset.tj] : null, e = t && tocTarget(t);
-    const p = e && $('#reader') && $('#reader')._pin; if (p) p(e); });
+    const p = e && $('#reader') && $('#reader')._pin; if (p) p(e);
+    if (b.dataset.ulk) setTimeout(() => { const u = $(`#rBody u.ul[data-hid="${b.dataset.ulk}"]`); if (u) u.scrollIntoView({ block: 'center' }); }, 60); });   // 이 책의 밑줄 → 그 밑줄 자리로 (2026-12-17)
   // 목차 창의 그림·표 줄: 그 쪽으로 가서 그림·표에 커서 (2026-11-19)
   $$('[data-fgo]', el).forEach(b => b.onclick = () => { const pg = +b.dataset.fgo, k = +b.dataset.fk; go(pg); const land = () => { const t = $(`#rBody [data-pg="${pg}"][data-s="${k}"]`); if (!t) return; t.scrollIntoView({ block: 'start' }); const nav = $('.r-top'); if (nav && !$('#reader').classList.contains('chrome-off')) $('#rBody').scrollTop -= nav.offsetHeight + 8; t.classList.add('found'); setTimeout(() => t.classList.remove('found'), 1600); const f = $('button, a', t) || t; if (!f.matches('button,a')) f.tabIndex = -1; try { f.focus({ preventScroll: true }); } catch (e) {} }; setTimeout(land, 80); setTimeout(() => { if (!$('#rBody') || !$('#rBody').contains(document.activeElement)) land(); }, 450); });  // 쪽을 그린 뒤 한 번 더(장 바꾸기·자리 맞추기로 다시 그려 커서가 사라지면)
   { const fo = $('#figOnly', el), ul = $('#p-toc ul', el); if (fo && ul) { fo.checked = !!R.figOnly; ul.classList.toggle('figs-only', fo.checked); fo.onchange = () => { R.figOnly = fo.checked; ul.classList.toggle('figs-only', fo.checked); }; } }
@@ -1868,7 +1903,7 @@ function bindReader() {
     if (top < 8) top = r.bottom + 14;
     if (top > window.innerHeight - ph - 70) top = Math.max(8, r.top - ph - 50);
     pop.style.top = top / z + 'px';
-    pop.classList.add('show'); pop._sel = { text: s.toString().replace(/\s+/g, ' ').trim(), p: para ? sp0.pg : (orig && origPg(orig)) || (chapters()[chapterOf(R.i + 1)] || {}).from || R.i + 1 };
+    pop.classList.add('show'); pop._sel = { text: s.toString().replace(/\s+/g, ' ').trim(), ...(para && sp0.s != null ? { s: +sp0.s } : {}), p: para ? sp0.pg : (orig && origPg(orig)) || (chapters()[chapterOf(R.i + 1)] || {}).from || R.i + 1 };
     if (orig) { const ox = node.closest('[data-ox]'); pop._sel.ox = ox ? ox.dataset.ox.split(' ')[0] : ''; pop._sel.o = pop._sel.ox.split(':')[0] || orig.lang || 'en'; }
   };
   // 원서 글이 있는 한국어판 쪽: 문장마다 보기는 줄의 data-k, 아니면 바로 앞 한국어 문단
@@ -1882,7 +1917,7 @@ function bindReader() {
   const plabel = n => (R.pages[n - 1] || {}).label || '';
   const addUl = withNote => {
     const pop = $('#selPop'), d = pop._sel; if (!d) return; const l = uls(); const k = Date.now();
-    l.push({ k, id: R.id, t: R.title, by: R.by, p: d.p, pl: plabel(d.p), text: d.text, note: '', d: today(), ...(d.o ? { o: d.o, ox: d.ox } : {}), ...(R.noCopy ? { nc: 1 } : {}) }); store.set('ul', l);
+    l.push({ k, id: R.id, t: R.title, by: R.by, p: d.p, ...(d.s != null ? { s: d.s } : {}), pl: plabel(d.p), text: d.text, note: '', d: today(), ...(d.o ? { o: d.o, ox: d.ox } : {}), ...(R.noCopy ? { nc: 1 } : {}) }); store.set('ul', l);
     window.getSelection().removeAllRanges(); pop.classList.remove('show'); renderReader();
     if (withNote) openUl(k); else toast('밑줄을 그었습니다. ‘밑줄 모음’과 내 서재에서 모아 볼 수 있습니다');
   };
@@ -2779,7 +2814,7 @@ function renderNotes() {
   const U = uls(), B = bms();
   const groups = {}; U.forEach(h => (groups[h.id] = groups[h.id] || []).push(h));
   const ulHtml = Object.keys(groups).length ? Object.entries(groups).map(([id, l]) => `<div class="book-group"><h3>『${esc(l[0].t)}』</h3><div class="small muted">${esc(l[0].by)} · 밑줄 ${l.length}개</div>
-    ${l.sort((a, c) => a.p - c.p).map(h => `<div class="note-item"><div class="meta"><a href="/read/${id}/${h.p}">${esc(ulPl(h, h.pl || h.p))}에서 보기 →</a><span>${esc(h.d || '')}</span></div><div class="quote">${esc(h.text)}</div>${h.note ? `<div class="memo">메모: ${esc(h.note)}</div>` : ''}
+    ${l.sort((a, c) => a.p - c.p).map(h => `<div class="note-item"><div class="meta"><a href="/read/${id}/${h.p}${h.o ? '' : '?ul=' + h.k}">${esc(ulPl(h, h.pl || h.p))}에서 보기 →</a><span>${esc(h.d || '')}</span></div><div class="quote">${esc(h.text)}</div>${h.note ? `<div class="memo">메모: ${esc(h.note)}</div>` : ''}
     <div class="acts">${h.nc ? '' : `<button data-ncopy="${h.k}">출처와 함께 복사</button>`}<button data-ndel="${h.k}">지우기</button></div></div>`).join('')}</div>`).join('')
     : `<p class="muted">아직 밑줄이 없습니다. 읽기 화면에서 글을 끌어서 고르면 ‘밑줄 긋기’ 단추가 나옵니다.</p>`;
   const bmHtml = B.length ? B.map((m, k) => `<div class="note-item"><div class="meta"><a href="/read/${m.id}/${m.p}">『${esc(m.t)}』 ${esc(m.pl || m.p)}쪽 →</a><span>${esc(m.d || '')}</span></div>${m.note ? `<div class="memo">${esc(m.note)}</div>` : ''}<div class="acts"><button data-bdel="${k}">지우기</button></div></div>`).join('') : '<p class="muted">아직 책갈피가 없습니다.</p>';
