@@ -262,10 +262,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "2026년 11월 17일",
         "mode": "file",
-        "url": "pdf/DL-0034/DL-0034_전자책개정판.pdf"
+        "url": "pdf/DL-0034/DL-0034_전자책개정판.pdf",
+        "site": "",
+        "created": "2026년 12월 7일"
       },
       "pdf_print": {
         "mode": "none",
