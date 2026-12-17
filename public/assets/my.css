@@ -444,3 +444,6 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 .tp-report .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 #tpMsg.ok{color:#2f6b3a}#tpMsg.bad{color:#a23a22}
 @media (max-width:600px){.tp{padding:12px}.tp dl{grid-template-columns:1fr;gap:0}.tp dt{margin-top:6px;font-size:13.5px}}
+/* 아래 문의·제안 줄 (운영자 요청 2026-12-17) */
+.foot .contact{margin-top:8px}
+.foot .contact .nw{white-space:nowrap}
