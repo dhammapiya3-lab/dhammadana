@@ -18,7 +18,7 @@ export function templePages({ layout, T, UI, esc, MYD }) {
   const tel = p => `<a href="tel:${esc(p.replace(/[^\d+]/g, ''))}">${esc(p)}</a>`;
   const card = t => {
     const rows = [];
-    rows.push([T('t_monk'), t.monk_ko ? `<span lang="ko">${esc(t.monk_ko)}</span>` : wait]);
+    rows.push([T('t_monk'), t.monk_my ? `${esc(t.monk_my)}${t.monk_ko ? ` <small class="muted" lang="ko">${esc(t.monk_ko)}</small>` : ''}` : t.monk_ko ? `<span lang="ko">${esc(t.monk_ko)}</span>` : wait]);
     rows.push([T('t_addr'), t.addr ? `<span lang="ko" class="tp-addr">${esc(t.addr)}</span> <button type="button" class="tp-copy" data-copy="${esc(t.addr)}">${T('t_copy')}</button>` : wait]);
     if (t.station) rows.push([T('t_station'), `${t.station_my ? esc(t.station_my) + ' · ' : ''}<span lang="ko">${esc(t.station)}</span>`]);
     rows.push([T('t_phone'), t.phone && t.phone.length ? t.phone.map(tel).join(' · ') + (t.phone_note_ko ? ` <small class="muted" lang="ko">(${esc(t.phone_note_ko)})</small>` : '') : wait]);

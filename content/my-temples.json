@@ -1,40 +1,384 @@
 {
-  "_note": "미얀마어 화면 '한국의 미얀마 절'(/my/temples/) 자료 — 운영자 요청 2026-12-17. 종교 정보만 싣고 정치 활동은 적지 않는다. 빈 칸은 화면에 '확인 중'. checked = 운영자가 마지막으로 확인한 날(YYYY-MM-DD, 비우면 '확인 중'). 출처: 운영자가 준 테라와다 수행처 목록 + 운영자가 직접 알려 준 정보. 보류(확인 필요)한 곳: 부평 미얀마 불교선원(우 소다나 스님), 부평 라카인 담마야나사사나락키따 사원, 포천 붓다사야 선원 — 확인되면 넣음.",
+  "_note": "미얀마어 화면 '한국의 미얀마 절'(/my/temples/) 자료 — 운영자 요청 2026-12-17. 종교 정보만 싣고 정치 활동은 적지 않는다. 빈 칸은 화면에 '확인 중'. checked = 운영자가 마지막으로 확인한 날(YYYY-MM-DD, 비우면 '확인 중'). 출처: 운영자가 준 테라와다 수행처 목록 + 운영자가 직접 알려 준 정보. 보류(확인 필요)한 곳: 부평 미얀마 불교선원(우 소다나 스님), 부평 라카인 담마야나사사나락키따 사원, 포천 붓다사야 선원 — 확인되면 넣음. name_my·monk_my 는 Claude 가 옮긴 초안(2026-12-17) — 빠알리 이름은 미얀마 글자 빠알리 표기로, 한국 땅·절 이름은 소리대로. 절에서 쓰는 실제 미얀마어 이름·법명을 확인하면 고침(진미한 님 검토).",
   "regions": [
-    { "id": "incheon", "ko": "인천", "my": "အင်ချွန်း" },
-    { "id": "gyeonggi", "ko": "경기", "my": "ဂျောင်ဂီ" },
-    { "id": "chungnam", "ko": "세종·충남", "my": "ဆယ်ဂျုံး · ချုံနမ်" },
-    { "id": "gwangju", "ko": "광주", "my": "ဂွမ်ဂျူ" },
-    { "id": "daegu", "ko": "대구", "my": "ဒယ်ဂူ" },
-    { "id": "busan", "ko": "부산", "my": "ဘူဆန်" },
-    { "id": "gyeongnam", "ko": "울산·경남", "my": "အူလ်ဆန် · ဂျောင်နမ်" }
+    {
+      "id": "incheon",
+      "ko": "인천",
+      "my": "အင်ချွန်း"
+    },
+    {
+      "id": "gyeonggi",
+      "ko": "경기",
+      "my": "ဂျောင်ဂီ"
+    },
+    {
+      "id": "chungnam",
+      "ko": "세종·충남",
+      "my": "ဆယ်ဂျုံး · ချုံနမ်"
+    },
+    {
+      "id": "gwangju",
+      "ko": "광주",
+      "my": "ဂွမ်ဂျူ"
+    },
+    {
+      "id": "daegu",
+      "ko": "대구",
+      "my": "ဒယ်ဂူ"
+    },
+    {
+      "id": "busan",
+      "ko": "부산",
+      "my": "ဘူဆန်"
+    },
+    {
+      "id": "gyeongnam",
+      "ko": "울산·경남",
+      "my": "အူလ်ဆန် · ဂျောင်နမ်"
+    }
   ],
   "temples": [
-    { "id": "dongsu", "region": "incheon", "name_ko": "미얀마불교전법사원 '동수 선원'", "name_my": "", "monk_ko": "우 웃따라 스님", "addr": "인천 부평구 경인로 918 대원빌딩 6층", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "mon-bupyeong", "region": "incheon", "name_ko": "라만냐니까야 몬 사원", "name_my": "", "monk_ko": "와야 스님", "addr": "인천 부평구 동수북로 52", "station": "", "phone": ["032-517-1999"], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "karen-bupyeong", "region": "incheon", "name_ko": "써띳싸와디 카렌 사원", "name_my": "", "monk_ko": "꾸살라 스님", "addr": "인천 부평구 부평1동 534-155, 3~4층", "station": "", "phone": ["032-504-2841"], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "dhammayana-bupyeong", "region": "incheon", "name_ko": "담마야나 선원 부평 분원", "name_my": "", "monk_ko": "", "addr": "", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-
-    { "id": "koreamahasi", "region": "gyeonggi", "name_ko": "한국 마하시 선원 (안양)", "name_my": "", "monk_ko": "우 소다나 사야도, 우 담마간다 스님", "addr": "경기 안양시 만안구 경수대로1201번길 10", "station": "", "phone": ["031-474-2841", "010-8289-2841"], "phone_note_ko": "종무소", "service_ko": "", "service_my": "", "online": [{ "label": "koreamahasi.org", "url": "http://koreamahasi.org/" }, { "label": "Naver Cafe", "url": "https://cafe.naver.com/koreamahasi" }], "checked": "2026-12-17" },
-    { "id": "cittasukha-gimpo", "region": "gyeonggi", "name_ko": "찟따수카 김포 미얀마 사원", "name_my": "", "monk_ko": "웰루리야 스님", "addr": "경기 김포시 통진읍 서암로 99, 2층", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "ayusukha-siheung", "region": "gyeonggi", "name_ko": "아유수카 미얀마 사원", "name_my": "", "monk_ko": "인다짜라 스님", "addr": "경기 시흥시 정왕대로233번길 32, 5층", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "santikara-suwon", "region": "gyeonggi", "name_ko": "산띠까라 위하라 승원", "name_my": "", "monk_ko": "우 수완나 사야도", "addr": "경기 수원시 권선구 세권로108번길 88", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "dhammayana-pocheon", "region": "gyeonggi", "name_ko": "담마야나 선원 포천 분원", "name_my": "", "monk_ko": "", "addr": "", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "dhammayana-pyeongtaek", "region": "gyeonggi", "name_ko": "담마야나 선원 평택 분원", "name_my": "", "monk_ko": "", "addr": "", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-
-    { "id": "dhammayana-sejong", "region": "chungnam", "name_ko": "담마야나 선원 세종 분원", "name_my": "", "monk_ko": "", "addr": "", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "hodumaeul", "region": "chungnam", "name_ko": "호두마을 (천안)", "name_my": "", "monk_ko": "우 소다나 사야도, 우 담마간다 스님", "addr": "충남 천안시 동남구 광덕면 만복골1길 207", "station": "", "phone": ["041-567-2841", "010-5099-2841"], "phone_note_ko": "종무소", "service_ko": "", "service_my": "", "online": [{ "label": "vmcwv.org", "url": "http://www.vmcwv.org/" }], "checked": "2026-12-17" },
-
-    { "id": "neunghyeon", "region": "gwangju", "name_ko": "능현 선원", "name_my": "", "monk_ko": "디라왐사 스님", "addr": "광주 북구 우치로 232, 5층", "station": "", "phone": ["010-5914-9659"], "service_ko": "매월 셋째 주 일요일", "service_my": "လစဉ် တတိယ အပတ် တနင်္ဂနွေနေ့", "online": [], "checked": "" },
-    { "id": "dhammayana-gwangju", "region": "gwangju", "name_ko": "담마야나 선원 광주 분원", "name_my": "", "monk_ko": "", "addr": "", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "", "note_ko": "광주광역시인지 경기 광주시인지 확인 중" },
-
-    { "id": "cittasukha-daegu", "region": "daegu", "name_ko": "찟따수카 사원 (마나빠다이 불교센터)", "name_my": "", "monk_ko": "우 위수따 스님, 디라왐사 스님", "addr": "대구 달서구 달구벌대로276길 52", "station": "이곡역 3번 출구", "station_my": "အီဂုတ် ဘူတာ ထွက်ပေါက် ၃", "phone": [], "service_ko": "", "service_my": "", "online": [{ "label": "Naver Cafe", "url": "https://cafe.naver.com/kammassaka" }], "checked": "" },
-
-    { "id": "dhammayana-busan", "region": "busan", "name_ko": "담마야나 선원", "name_my": "", "monk_ko": "아신 만다라 스님 외", "addr": "부산 남구 유엔평화로 136-1, 용당 창조아파트상가 301호 (JC마트 건물 3층)", "station": "", "phone": ["051-622-3969"], "service_ko": "", "service_my": "", "online": [{ "label": "Naver Cafe", "url": "https://cafe.naver.com/dhammayaana" }], "checked": "2026-12-17" },
-    { "id": "myeongji", "region": "busan", "name_ko": "명지 선원", "name_my": "", "monk_ko": "디라왐사 스님", "addr": "부산 사하구 감천로 207 신도아파트상가 101호", "station": "", "phone": [], "service_ko": "매월 넷째 주 토요일", "service_my": "လစဉ် စတုတ္ထ အပတ် စနေနေ့", "online": [], "checked": "" },
-
-    { "id": "vimuttisukha-ulsan", "region": "gyeongnam", "name_ko": "위무띠수카 미얀마 사원 (울산)", "name_my": "", "monk_ko": "우 딴와라 스님", "addr": "울산 남구 달동 1301-9, 3층", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "bidou-gimhae", "region": "gyeongnam", "name_ko": "비도우 미얀마 사원 (김해, 담마야나 선원 분원)", "name_my": "", "monk_ko": "아신 오다따린까라 스님", "addr": "경남 김해시 분성로366번길 7", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" },
-    { "id": "dhammayana-geoje", "region": "gyeongnam", "name_ko": "담마야나 선원 거제 분원", "name_my": "", "monk_ko": "", "addr": "", "station": "", "phone": [], "service_ko": "", "service_my": "", "online": [], "checked": "" }
+    {
+      "id": "dongsu",
+      "region": "incheon",
+      "name_ko": "미얀마불교전법사원 '동수 선원'",
+      "name_my": "မြန်မာ ဗုဒ္ဓ သာသနာပြု ကျောင်း (ဒုံဆူ ရိပ်သာ)",
+      "monk_ko": "우 웃따라 스님",
+      "addr": "인천 부평구 경인로 918 대원빌딩 6층",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": "ဦးဥတ္တရ"
+    },
+    {
+      "id": "mon-bupyeong",
+      "region": "incheon",
+      "name_ko": "라만냐니까야 몬 사원",
+      "name_my": "ရာမညနိကာယ မွန်ကျောင်း",
+      "monk_ko": "와야 스님",
+      "addr": "인천 부평구 동수북로 52",
+      "station": "",
+      "phone": [
+        "032-517-1999"
+      ],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": "ဦးဝါယ"
+    },
+    {
+      "id": "karen-bupyeong",
+      "region": "incheon",
+      "name_ko": "써띳싸와디 카렌 사원",
+      "name_my": "ကရင်ကျောင်း",
+      "monk_ko": "꾸살라 스님",
+      "addr": "인천 부평구 부평1동 534-155, 3~4층",
+      "station": "",
+      "phone": [
+        "032-504-2841"
+      ],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": "ဦးကုသလ"
+    },
+    {
+      "id": "dhammayana-bupyeong",
+      "region": "incheon",
+      "name_ko": "담마야나 선원 부평 분원",
+      "name_my": "ဓမ္မယာန ရိပ်သာ ဘူပြောင် ဌာနခွဲ",
+      "monk_ko": "",
+      "addr": "",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": ""
+    },
+    {
+      "id": "koreamahasi",
+      "region": "gyeonggi",
+      "name_ko": "한국 마하시 선원",
+      "name_my": "ကိုရီးယား မဟာစည် ရိပ်သာ",
+      "monk_ko": "우 소다나 사야도, 우 담마간다 스님",
+      "addr": "경기 안양시 만안구 경수대로1201번길 10",
+      "station": "",
+      "phone": [
+        "031-474-2841",
+        "010-8289-2841"
+      ],
+      "phone_note_ko": "종무소",
+      "service_ko": "",
+      "service_my": "",
+      "online": [
+        {
+          "label": "koreamahasi.org",
+          "url": "http://koreamahasi.org/"
+        },
+        {
+          "label": "Naver Cafe",
+          "url": "https://cafe.naver.com/koreamahasi"
+        }
+      ],
+      "checked": "2026-12-17",
+      "monk_my": "ဦးသောဓန ဆရာတော်၊ ဦးဓမ္မဂန္ဓ"
+    },
+    {
+      "id": "cittasukha-gimpo",
+      "region": "gyeonggi",
+      "name_ko": "찟따수카 김포 미얀마 사원",
+      "name_my": "စိတ္တသုခ ဂင်ဖို မြန်မာကျောင်း",
+      "monk_ko": "웰루리야 스님",
+      "addr": "경기 김포시 통진읍 서암로 99, 2층",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": "ဦးဝေဠုရိယ"
+    },
+    {
+      "id": "ayusukha-siheung",
+      "region": "gyeonggi",
+      "name_ko": "아유수카 미얀마 사원",
+      "name_my": "အာယုသုခ မြန်မာကျောင်း",
+      "monk_ko": "인다짜라 스님",
+      "addr": "경기 시흥시 정왕대로233번길 32, 5층",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": "ဦးဣန္ဒာစာရ"
+    },
+    {
+      "id": "santikara-suwon",
+      "region": "gyeonggi",
+      "name_ko": "산띠까라 위하라 승원",
+      "name_my": "သန္တိကာရ ဝိဟာရ",
+      "monk_ko": "우 수완나 사야도",
+      "addr": "경기 수원시 권선구 세권로108번길 88",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": "ဦးသုဝဏ္ဏ ဆရာတော်"
+    },
+    {
+      "id": "dhammayana-pocheon",
+      "region": "gyeonggi",
+      "name_ko": "담마야나 선원 포천 분원",
+      "name_my": "ဓမ္မယာန ရိပ်သာ ဖိုချွန် ဌာနခွဲ",
+      "monk_ko": "",
+      "addr": "",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": ""
+    },
+    {
+      "id": "dhammayana-pyeongtaek",
+      "region": "gyeonggi",
+      "name_ko": "담마야나 선원 평택 분원",
+      "name_my": "ဓမ္မယာန ရိပ်သာ ပြောင်တက် ဌာနခွဲ",
+      "monk_ko": "",
+      "addr": "",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": ""
+    },
+    {
+      "id": "dhammayana-sejong",
+      "region": "chungnam",
+      "name_ko": "담마야나 선원 세종 분원",
+      "name_my": "ဓမ္မယာန ရိပ်သာ ဆယ်ဂျုံး ဌာနခွဲ",
+      "monk_ko": "",
+      "addr": "",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": ""
+    },
+    {
+      "id": "hodumaeul",
+      "region": "chungnam",
+      "name_ko": "호두마을",
+      "name_my": "ဟိုဒူမအူလ် ရိပ်သာ",
+      "monk_ko": "우 소다나 사야도, 우 담마간다 스님",
+      "addr": "충남 천안시 동남구 광덕면 만복골1길 207",
+      "station": "",
+      "phone": [
+        "041-567-2841",
+        "010-5099-2841"
+      ],
+      "phone_note_ko": "종무소",
+      "service_ko": "",
+      "service_my": "",
+      "online": [
+        {
+          "label": "vmcwv.org",
+          "url": "http://www.vmcwv.org/"
+        }
+      ],
+      "checked": "2026-12-17",
+      "monk_my": "ဦးသောဓန ဆရာတော်၊ ဦးဓမ္မဂန္ဓ"
+    },
+    {
+      "id": "neunghyeon",
+      "region": "gwangju",
+      "name_ko": "능현 선원",
+      "name_my": "နွင်ဟျွန် ရိပ်သာ",
+      "monk_ko": "디라왐사 스님",
+      "addr": "광주 북구 우치로 232, 5층",
+      "station": "",
+      "phone": [
+        "010-5914-9659"
+      ],
+      "service_ko": "매월 셋째 주 일요일",
+      "service_my": "လစဉ် တတိယ အပတ် တနင်္ဂနွေနေ့",
+      "online": [],
+      "checked": "",
+      "monk_my": "အရှင်ဓီရဝံသ"
+    },
+    {
+      "id": "dhammayana-gwangju",
+      "region": "gwangju",
+      "name_ko": "담마야나 선원 광주 분원",
+      "name_my": "ဓမ္မယာန ရိပ်သာ ဂွမ်ဂျူ ဌာနခွဲ",
+      "monk_ko": "",
+      "addr": "",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "note_ko": "광주광역시인지 경기 광주시인지 확인 중",
+      "monk_my": ""
+    },
+    {
+      "id": "cittasukha-daegu",
+      "region": "daegu",
+      "name_ko": "찟따수카 사원 (마나빠다이 불교센터)",
+      "name_my": "စိတ္တသုခ ကျောင်း (မနာပဒါယီ ဗုဒ္ဓဘာသာ စင်တာ)",
+      "monk_ko": "우 위수따 스님, 디라왐사 스님",
+      "addr": "대구 달서구 달구벌대로276길 52",
+      "station": "이곡역 3번 출구",
+      "station_my": "အီဂုတ် ဘူတာ ထွက်ပေါက် ၃",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [
+        {
+          "label": "Naver Cafe",
+          "url": "https://cafe.naver.com/kammassaka"
+        }
+      ],
+      "checked": "",
+      "monk_my": "ဦးဝိသုဒ္ဓ၊ အရှင်ဓီရဝံသ"
+    },
+    {
+      "id": "dhammayana-busan",
+      "region": "busan",
+      "name_ko": "담마야나 선원",
+      "name_my": "ဓမ္မယာန ရိပ်သာ",
+      "monk_ko": "아신 만다라 스님 외",
+      "addr": "부산 남구 유엔평화로 136-1, 용당 창조아파트상가 301호 (JC마트 건물 3층)",
+      "station": "",
+      "phone": [
+        "051-622-3969"
+      ],
+      "service_ko": "",
+      "service_my": "",
+      "online": [
+        {
+          "label": "Naver Cafe",
+          "url": "https://cafe.naver.com/dhammayaana"
+        }
+      ],
+      "checked": "2026-12-17",
+      "monk_my": "အရှင်မဏ္ဍလ အစရှိသော ဆရာတော်များ"
+    },
+    {
+      "id": "myeongji",
+      "region": "busan",
+      "name_ko": "명지 선원",
+      "name_my": "မြောင်ဂျီ ရိပ်သာ",
+      "monk_ko": "디라왐사 스님",
+      "addr": "부산 사하구 감천로 207 신도아파트상가 101호",
+      "station": "",
+      "phone": [],
+      "service_ko": "매월 넷째 주 토요일",
+      "service_my": "လစဉ် စတုတ္ထ အပတ် စနေနေ့",
+      "online": [],
+      "checked": "",
+      "monk_my": "အရှင်ဓီရဝံသ"
+    },
+    {
+      "id": "vimuttisukha-ulsan",
+      "region": "gyeongnam",
+      "name_ko": "위무띠수카 미얀마 사원",
+      "name_my": "ဝိမုတ္တိသုခ မြန်မာကျောင်း",
+      "monk_ko": "우 딴와라 스님",
+      "addr": "울산 남구 달동 1301-9, 3층",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": "ဦးသံဝရ"
+    },
+    {
+      "id": "bidou-gimhae",
+      "region": "gyeongnam",
+      "name_ko": "비도우 미얀마 사원 (담마야나 선원 분원)",
+      "name_my": "ဗီဒိုး မြန်မာကျောင်း (ဓမ္မယာန ရိပ်သာ ဌာနခွဲ)",
+      "monk_ko": "아신 오다따린까라 스님",
+      "addr": "경남 김해시 분성로366번길 7",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": "အရှင်ဩဒါတာလင်္ကာရ"
+    },
+    {
+      "id": "dhammayana-geoje",
+      "region": "gyeongnam",
+      "name_ko": "담마야나 선원 거제 분원",
+      "name_my": "ဓမ္မယာန ရိပ်သာ ဂေါ်ဂျဲ ဌာနခွဲ",
+      "monk_ko": "",
+      "addr": "",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [],
+      "checked": "",
+      "monk_my": ""
+    }
   ]
 }
