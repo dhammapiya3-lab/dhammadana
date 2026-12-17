@@ -372,12 +372,45 @@ html.mode-night .my-acct .acct-msg.err{background:#3a1d1a;color:#f3b4ab}
 .my-acct .acct-code b{font-size:22px;letter-spacing:.08em;font-family:ui-monospace,monospace}
 .my-acct .acct-warn{background:#fff4dc;border:1px solid #e9c97a;color:#5b420a;border-radius:8px;padding:10px 12px;font-size:14px}
 html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-color:#7a6224}
-.my-acct .acct-g{margin:4px 0 6px}
-.my-acct .acct-g .g-btn{min-height:44px}
-.my-acct .acct-or{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:13.5px;margin:18px 0 4px}
-.my-acct .acct-or::before,.my-acct .acct-or::after{content:"";flex:1;border-top:1px solid var(--line)}
 .my-acct .btns{display:flex;gap:8px;flex-wrap:wrap}
 .my-acct button,.my-acct input{font-family:inherit}
 .my-acct .btn{font-size:15px;padding:6px 16px;cursor:pointer;background:var(--card);color:var(--ink)}
 .my-acct .btn.pri{background:var(--robe);color:#fff}
 @media (max-width:600px){.acct-link .hl{display:none}}
+/* 한국어 교재 (/my/textbook/ — 운영자 요청 2026-12-17) */
+.tb-wrap{padding-top:18px;padding-bottom:30px}
+.tb-ai{margin:0 0 18px;padding:10px 14px;border-radius:8px;background:var(--robe-soft);font-size:15px}
+.tb-card{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:18px 20px;margin:0 0 20px}
+.tb-card h2{margin:0;font-size:1.35em}
+.tb-card .tb-ko{margin:2px 0 0;font-size:16px;color:var(--ink-soft)}
+.tb-card .tb-sub{margin:4px 0 6px;font-weight:600}
+.tb-card .btns{margin:12px 0}
+.tb-card .btn small,.tb-files .btn small{color:inherit;opacity:.75;font-size:12.5px}
+.tb-chs summary{cursor:pointer;color:var(--robe);font-weight:600;padding:4px 0}
+.tb-chs .toc a{grid-template-columns:2.4em 1fr}
+.tb-jump select{font:inherit;font-size:15px;max-width:100%;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);margin:6px 0 4px}
+.tb-h{font-size:1.5em;margin:10px 0 14px}
+.tb-body{font-size:var(--fs);line-height:1.9;overflow-wrap:anywhere}
+.tb-body h2{font-size:1.25em;margin:1.8em 0 .5em;padding-top:.6em;border-top:1px solid var(--line);color:var(--robe);scroll-margin-top:12px}
+.tb-body h3{font-size:1.08em;margin:1.4em 0 .4em}
+.tb-body p{margin:.5em 0}
+.tb-body p.ex{padding-left:.8em;border-left:3px solid var(--line)}
+.tb-body ul{padding-left:1.4em;margin:.4em 0}
+.tb-body li{margin:.2em 0}
+.tb-body [lang=ko]{font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+.tb-dlg{display:grid;grid-template-columns:4.2em 1fr;gap:0 10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.tb-dlg .sp{font-weight:700;color:var(--robe)}
+.tb-wr{display:flex;align-items:center;gap:12px;margin:8px 0}
+.tb-wr .m{font-size:1.05em}
+.tb-wr .b{flex:1;min-width:60px;border-bottom:1px solid var(--ink-soft);height:1.4em}
+.tb-tw{overflow-x:auto;margin:.6em 0}
+.tb-t{border-collapse:collapse;font-size:.92em}
+.tb-t td{border:1px solid var(--line);padding:4px 8px;vertical-align:top}
+.tb-t tr:first-child td{background:var(--paper-2);font-weight:600}
+.tb-toc{border-top:0}
+.tb-toc li.l1 a{font-weight:700;margin-top:6px}
+.tb-toc li.l2 a{padding-left:1.4em;font-size:.95em}
+.tb-toc a{display:block;padding:5px 4px}
+.tb-idx p{margin:.15em 0;font-size:.95em}
+.tb-files{margin:20px 0 0}
+@media (max-width:600px){.tb-card{padding:14px}.tb-dlg{grid-template-columns:3.6em 1fr}.tb-body{line-height:1.8}}

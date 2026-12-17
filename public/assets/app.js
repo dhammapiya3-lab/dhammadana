@@ -2974,15 +2974,13 @@ function initAccount() {
   if (ACC.token) {  // 로그인한 상태
     root.innerHTML = `<p class="muted">불러오는 중…</p>`;
     acctApi('me').then(me => {
-      const gOnly = me.google && !me.hasPw;   // 구글 계정으로만 가입한 회원: 비밀번호·이메일·복구 코드가 없음 (2026-12-17)
-      root.innerHTML = `<div class="acct-card"><h2>👤 ${esc(me.id)}</h2><p class="small muted">가입한 날: ${esc(me.created ? new Date(me.created).toLocaleDateString('ko-KR') : '')} · ${gOnly ? '구글 계정으로 로그인하는 회원' : '이메일: ' + (me.hasEmail ? esc(me.email) : '넣지 않음')}</p>
+      root.innerHTML = `<div class="acct-card"><h2>👤 ${esc(me.id)}</h2><p class="small muted">가입한 날: ${esc(me.created ? new Date(me.created).toLocaleDateString('ko-KR') : '')} · 이메일: ${me.hasEmail ? esc(me.email) : '넣지 않음'}</p>
         <p>이 기기의 책갈피·밑줄·읽던 곳·내 서재가 이 아이디에 저장되고, 다른 기기에서 같은 아이디로 로그인하면 이어집니다.</p>
         <div class="row"><button class="btn" id="aSync">지금 맞추기</button><button class="tbtn" id="aOut">로그아웃</button></div><div id="aSyncOut"></div></div>
-        ${gOnly ? `<p class="small muted">다른 기기에서도 '구글 계정으로 계속하기'를 누르면 이 아이디로 로그인됩니다.</p>
-        <details class="acct-more"><summary>회원 탈퇴</summary><p class="small">아이디와 저장소의 기록이 모두 지워집니다(이 기기에 있는 기록은 남습니다). 되돌릴 수 없습니다.</p>${form('fDel', '', '탈퇴하기')}</details>` : `<details class="acct-more"><summary>비밀번호 바꾸기</summary>${form('fPw', F('pw', '지금 비밀번호', 'password', 'autocomplete="current-password" required') + F('newPw', '새 비밀번호 (8자 이상)', 'password', PWH), '바꾸기')}</details>
+        <details class="acct-more"><summary>비밀번호 바꾸기</summary>${form('fPw', F('pw', '지금 비밀번호', 'password', 'autocomplete="current-password" required') + F('newPw', '새 비밀번호 (8자 이상)', 'password', PWH), '바꾸기')}</details>
         <details class="acct-more"><summary>이메일 (아이디·비밀번호 찾기용, 선택)</summary><p class="small">이메일을 넣어 두면 아이디나 비밀번호를 잊었을 때 메일로 찾을 수 있습니다. 아이디·비밀번호 찾기 메일을 보낼 때만 쓰고 다른 곳에 쓰지 않습니다. 비우고 저장하면 지워집니다.</p>${me.mail ? '' : '<p class="small muted">(지금은 메일 보내기가 준비 중이라, 복구 코드로 찾아 주세요.)</p>'}${form('fMail', F('email', '이메일', 'email', 'autocomplete="email"') + F('pw', '지금 비밀번호', 'password', 'autocomplete="current-password" required'), '저장')}</details>
         <details class="acct-more"><summary>복구 코드 새로 받기</summary><p class="small">복구 코드를 잃어버렸으면 새로 받으세요. 예전 코드는 못 쓰게 됩니다. 새 코드도 <b>만들어지는 순간 한 번만 표시</b>되니 잘 보관하세요.</p>${form('fCode', F('pw', '지금 비밀번호', 'password', 'autocomplete="current-password" required'), '새 복구 코드 받기')}</details>
-        <details class="acct-more"><summary>회원 탈퇴</summary><p class="small">아이디와 저장소의 기록이 모두 지워집니다(이 기기에 있는 기록은 남습니다). 되돌릴 수 없습니다.</p>${form('fDel', F('pw', '지금 비밀번호', 'password', 'autocomplete="current-password" required'), '탈퇴하기')}</details>`}`;
+        <details class="acct-more"><summary>회원 탈퇴</summary><p class="small">아이디와 저장소의 기록이 모두 지워집니다(이 기기에 있는 기록은 남습니다). 되돌릴 수 없습니다.</p>${form('fDel', F('pw', '지금 비밀번호', 'password', 'autocomplete="current-password" required'), '탈퇴하기')}</details>`;
       $('#aSync').onclick = async () => { await syncNow(); $('#aSyncOut').innerHTML = msg('맞췄습니다. 다른 기기의 기록도 이 기기에 들어왔습니다.'); };
       $('#aOut').onclick = async () => { try { await acctApi('logout'); } catch (e) {} acctClear(); initAccount(); goFocus(); toast('로그아웃했습니다. 이 기기의 기록은 그대로 남습니다'); };
       on('fPw', async (o, out) => { await acctApi('change_pw', o); out.innerHTML = msg('비밀번호를 바꿨습니다.'); });
@@ -2992,8 +2990,7 @@ function initAccount() {
     }).catch(e => { root.innerHTML = msg(e.message, true); if (!ACC.token) initAccount(); });
     return;
   }
-  // 구글 계정으로 계속하기 — 서버에 구글 클라이언트 ID 가 있을 때만 보임 (운영자 요청 2026-12-17, public/assets/gsignin.js — 미얀마어 화면과 같은 회원)
-  root.innerHTML = `<div class="acct-g" id="gBox" hidden><div class="g-btn"></div><p class="small muted">구글 계정으로 바로 가입·로그인합니다. 처음이면 아이디를 저절로 만들어 드립니다(구글 이메일은 저장하지 않습니다).</p><div class="out"></div><p class="acct-or"><span>또는 아이디로</span></p></div><div class="tabs acct-tabs"><a href="#login" data-t="login" class="on">로그인</a><a href="#signup" data-t="signup">회원 가입</a><a href="#find" data-t="find">아이디·비밀번호 찾기</a></div><div id="acctPane"></div>`;
+  root.innerHTML = `<div class="tabs acct-tabs"><a href="#login" data-t="login" class="on">로그인</a><a href="#signup" data-t="signup">회원 가입</a><a href="#find" data-t="find">아이디·비밀번호 찾기</a></div><div id="acctPane"></div>`;
   const pane = t => {
     $$('[data-t]', root).forEach(a => { a.classList.toggle('on', a.dataset.t === t); if (a.dataset.t === t) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     const P = $('#acctPane', root);
@@ -3017,10 +3014,6 @@ function initAccount() {
   };
   $$('[data-t]', root).forEach(a => a.onclick = ev => { ev.preventDefault(); pane(a.dataset.t); if (simple) { const f = $('#acctPane input, #acctPane h3', root); if (f) { if (!f.matches('input')) f.setAttribute('tabindex', '-1'); f.focus(); } } });  // 단순 화면: 고른 칸의 첫 입력 칸으로
   pane((location.hash || '#login').slice(1).replace(/[^a-z]/g, '') || 'login');
-  const gb = $('#gBox', root), gGo = () => window.ddGoogle(gb, { locale: 'ko',
-    done: async j => { await syncNow(); toast(j.id + ' 님, ' + (j.created ? '가입하고 ' : '') + '로그인했습니다'); acctBtn(); initAccount(); goFocus(); },
-    fail: m => { $('.out', gb).innerHTML = msg(m, true); } });
-  if (window.ddGoogle) gGo(); else { const sc = document.createElement('script'); sc.src = '/assets/gsignin.js'; sc.onload = gGo; document.head.appendChild(sc); }
 }
 
 /* ---------- 시작 ---------- */

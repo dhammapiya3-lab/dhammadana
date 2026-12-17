@@ -1,0 +1,64 @@
+{
+  "note": "미얀마어 화면 '한국어 교재'(/my/textbook/) 목록 — tools/my_textbook.mjs. 원고 tools/my_textbook/*.md → python3 tools/my_textbook/build.py <원고> <출력> 로 JSON·PDF·DOCX·TXT.",
+  "books": [
+    {
+      "slug": "one-bite",
+      "data": "content/my-textbooks/one-bite.json",
+      "title": "Korean in One Bite",
+      "title_ko": "한입에 쏙, 말과 맛으로 배우는 한국어",
+      "title_my": "အစားအစာနဲ့ အတူ လေ့လာတဲ့ ကိုရီးယားဘာသာ",
+      "by": "Kyuin Kim · Hyunjung Lee — University of Sheffield (2025)",
+      "desc_my": "ကိုရီးယား အစားအစာကို အကြောင်းပြုသော သင်ခန်းစာ ၁၈ ခန်းတွင် စကားပြော၊ ဝေါဟာရ၊ သဒ္ဒါနှင့် လေ့ကျင့်ခန်းများဖြင့် အခြေခံ ကိုရီးယားဘာသာကို သင်ယူနိုင်သော စာအုပ် ဖြစ်သည်။",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source": "https://open.umn.edu/opentextbooks/textbooks/1973",
+      "orig": "Kyuin Kim, Hyunjung Lee, *Korean in One Bite: Language and Food Together*. © 2025 University of Sheffield.",
+      "files": [
+        {
+          "kind": "PDF",
+          "url": "/my-textbook/korean-in-one-bite-my.pdf",
+          "name": "Korean in One Bite - Myanmar.pdf"
+        },
+        {
+          "kind": "DOCX",
+          "url": "/my-textbook/korean-in-one-bite-my.docx",
+          "name": "Korean in One Bite - Myanmar.docx"
+        },
+        {
+          "kind": "TXT",
+          "url": "/my-textbook/korean-in-one-bite-my.txt",
+          "name": "Korean in One Bite - Myanmar.txt"
+        }
+      ]
+    },
+    {
+      "slug": "folktales",
+      "data": "content/my-textbooks/folktales.json",
+      "title": "Korean Through Folktales",
+      "title_my": "ပုံပြင်များဖြင့် ကိုရီးယားဘာသာ",
+      "by": "KyungAh Yoon — Portland State University Library (2017)",
+      "desc_my": "흥부와 놀부၊ 콩쥐와 팥쥐၊ 심청전၊ 단군신화 — ကိုရီးယား ရိုးရာပုံပြင် လေးပုဒ်ကို အဆင့် (Level) ၃ ဆင့်ဖြင့် ဖတ်ရင်း ဝေါဟာရ၊ သဒ္ဒါနှင့် ယဉ်ကျေးမှုကို လေ့လာနိုင်သော စာအုပ် ဖြစ်သည်။",
+      "license": "CC BY-NC 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "source": "https://pdxscholar.library.pdx.edu/pdxopen/11",
+      "orig": "KyungAh Yoon, *Korean Through Folktales*. Portland State University Library (PDXOpen), 2017.",
+      "files": [
+        {
+          "kind": "PDF",
+          "url": "/my-textbook/korean-through-folktales-my.pdf",
+          "name": "Korean Through Folktales - Myanmar.pdf"
+        },
+        {
+          "kind": "DOCX",
+          "url": "/my-textbook/korean-through-folktales-my.docx",
+          "name": "Korean Through Folktales - Myanmar.docx"
+        },
+        {
+          "kind": "TXT",
+          "url": "/my-textbook/korean-through-folktales-my.txt",
+          "name": "Korean Through Folktales - Myanmar.txt"
+        }
+      ]
+    }
+  ]
+}

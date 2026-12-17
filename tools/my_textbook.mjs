@@ -1,0 +1,101 @@
+// 미얀마어 화면 '한국어 교재' (/my/textbook/) — 운영자 요청 2026-12-17
+// CC 라이선스 한국어 교재(영어 설명)를 미얀마어로 옮긴 것: 『Korean in One Bite』(셰필드대, CC BY-NC-SA 4.0)·
+// 『Korean Through Folktales』(포틀랜드 주립대, CC BY-NC 4.0). 한국어 본문·예문은 원서 그대로, 영어 설명만 미얀마어로.
+// 원고: tools/my_textbook/*.md (간단 표시) → tools/my_textbook/build.py → content/my-textbooks/<slug>.json (blocks)
+// + public/my-textbook/<파일>(PDF·DOCX·TXT). 목록·출처는 content/my-textbook.json.
+// 페이지: /my/textbook/ (교재 목록·내려받기) · /my/textbook/<slug>/<장 번호>/ (장마다 읽기, 0 = 앞부분)
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+export function textbookPages({ layout, T, UI, esc, MYD }) {
+  const f = path.join(root, 'content/my-textbook.json');
+  if (!fs.existsSync(f)) return {};
+  const D = JSON.parse(fs.readFileSync(f, 'utf8'));
+  const pages = {};
+  // 글 안 꾸밈: **굵게** · *기울임* · 주소 링크 · 한글 묶음은 lang=ko (화면 낭독기가 한국어로 읽게)
+  const ko = s => s.replace(/([가-힣ㄱ-ㅣ][가-힣ㄱ-ㅣ0-9 .,!?~·…()\-“”‘’'"/:;+=→_%]*[가-힣ㄱ-ㅣ.?!)”’]|[가-힣ㄱ-ㅣ])/g, '<span lang="ko">$1</span>');
+  const inl = t => {
+    const parts = String(t).split(/(https?:\/\/[^\s)]+)/);
+    return parts.map((p, i) => i % 2 ? `<a href="${esc(p)}" rel="noopener">${esc(p)}</a>` :
+      ko(esc(p)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^\w*])\*([^*]+?)\*(?![\w*])/g, '$1<i>$2</i>')).join('');
+  };
+  const sizeOf = p => { try { return fs.statSync(path.join(root, 'public', p)).size; } catch (e) { return 0; } };
+  const mb = n => (n / 1048576).toFixed(1) + ' MB';
+
+  for (const bk of D.books) {
+    const J = JSON.parse(fs.readFileSync(path.join(root, bk.data), 'utf8'));
+    // 장 나누기: 첫 # 앞은 앞부분(0), # 마다 한 장
+    const chs = [{ title: UI.tb_front.my, blocks: [] }];
+    for (const b of J.blocks) {
+      if (b[0] === 'h1') chs.push({ title: b[1], blocks: [] });
+      else chs[chs.length - 1].blocks.push(b);
+    }
+    bk._chs = chs;
+    // 소제목(##) 주소: 장 안 순번
+    const heads = []; // [장, 순번, 제목, 단계]
+    chs.forEach((c, ci) => { heads.push([ci, 0, c.title, 1]); let n = 0; c.blocks.forEach(b => { if (b[0] === 'h2') heads.push([ci, ++n, b[1], 2]); }); });
+    const url = (ci, n) => `/my/textbook/${bk.slug}/${ci}/${n ? '#s' + n : ''}`;
+    const render = (c, ci) => {
+      const out = []; let ul = 0, n = 0;
+      const close = () => { while (ul) { out.push('</ul>'); ul--; } };
+      for (const [k, d] of c.blocks) {
+        if (k !== 'li') close();
+        if (k === 'h2') out.push(`<h2 id="s${++n}">${inl(d)}</h2>`);
+        else if (k === 'h3') out.push(`<h3>${inl(d)}</h3>`);
+        else if (k === 'p') out.push(`<p${/^(예|A:|B:|\(\d+\)|\d+[.)])/.test(d) ? ' class="ex"' : ''}>${inl(d)}</p>`);
+        else if (k === 'li') { const [lv, t] = d; while (ul < lv + 1) { out.push('<ul>'); ul++; } while (ul > lv + 1) { out.push('</ul>'); ul--; } out.push(`<li>${inl(t)}</li>`); }
+        else if (k === 'dlg') out.push(`<div class="tb-dlg"><span class="sp" lang="ko">${esc(d[0])}</span><span class="tx">${inl(d[1])}</span></div>`);
+        else if (k === 'write') out.push(`<div class="tb-wr"><span class="m" lang="ko">${esc(d)}</span><span class="b" aria-hidden="true"></span></div>`);
+        else if (k === 'table') out.push(`<div class="tb-tw"><table class="tb-t">${d.map(r => '<tr>' + r.map(x => `<td>${inl(x)}</td>`).join('') + '</tr>').join('')}</table></div>`);
+        else if (k === 'toc') out.push(`<ol class="toc tb-toc">${heads.filter(h => h[0] > 0).map(h => `<li class="l${h[3]}"><a href="${url(h[0], h[1])}">${inl(h[2])}</a></li>`).join('')}</ol>`);
+        else if (k === 'index') out.push(`<div class="tb-idx">${J.index.map(([a, b]) => `<p><b lang="ko">${esc(a)}</b> — ${inl(b)}</p>`).join('')}</div>`);
+      }
+      close();
+      return out.join('\n');
+    };
+    const files = bk.files.map(x => `<a class="btn" href="${esc(x.url)}" download="${esc(x.name)}">⬇ ${esc(x.kind)} <small>(${mb(sizeOf(x.url))})</small></a>`).join('');
+    bk._files = files;
+    const credit = `<section class="lec-credit tb-credit" aria-labelledby="tbCr"><h2 id="tbCr" class="sr">${T('tb_src')}</h2>
+<p>${T('tb_ai')}</p>
+<dl><dt>${T('tb_orig')}</dt><dd>${inl(bk.orig)}</dd>
+<dt>${T('tb_license')}</dt><dd><a href="${esc(bk.license_url)}" rel="noopener">${esc(bk.license)} ↗</a></dd>
+<dt>${T('tb_src')}</dt><dd><a href="${esc(bk.source)}" rel="noopener">${esc(bk.source)} ↗</a></dd></dl>
+<p class="muted small">${T('tb_changed')}</p></section>`;
+    chs.forEach((c, ci) => {
+      const nav = `<nav class="chnav" aria-label="${T('tb_toc')}">${ci > 0 ? `<a href="/my/textbook/${bk.slug}/${ci - 1}/" rel="prev">‹ ${T('prev_lesson')}</a>` : '<span></span>'}<a href="/my/textbook/#${bk.slug}">${T('tb_toc')}</a>${ci < chs.length - 1 ? `<a href="/my/textbook/${bk.slug}/${ci + 1}/" rel="next">${T('next_lesson')} ›</a>` : '<span></span>'}</nav>`;
+      const sel = `<label class="tb-jump"><span class="sr">${T('tb_toc')}</span><select onchange="location.href=this.value">${chs.map((x, i) => `<option value="/my/textbook/${bk.slug}/${i}/"${i === ci ? ' selected' : ''}>${esc(x.title.replace(/\*\*/g, ''))}</option>`).join('')}</select></label>`;
+      pages[`my/textbook/${bk.slug}/${ci}/index.html`] = layout({ title: `${c.title.replace(/\*\*/g, '')} · ${bk.title}`, cls: 'tb-page', desc: bk.desc_my, body: `<div class="wrap tb-wrap">
+<p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
+${sel}
+<h1 class="tb-h">${inl(c.title)}</h1>
+<article class="tb-body">
+${render(c, ci)}
+</article>
+${nav}
+<p class="btns tb-files">${files}</p>
+${credit}
+</div>` });
+    });
+  }
+
+  // 교재 목록
+  const cards = D.books.map(bk => `<section class="tb-card" id="${bk.slug}" aria-labelledby="h-${bk.slug}">
+<h2 id="h-${bk.slug}"><span lang="${bk.lang_title || 'en'}">${esc(bk.title)}</span></h2>
+${bk.title_ko ? `<p class="tb-ko" lang="ko">${esc(bk.title_ko)}</p>` : ''}
+<p class="tb-sub">${inl(bk.title_my)}</p>
+<p class="muted">${inl(bk.by)}</p>
+<p>${inl(bk.desc_my)}</p>
+<p class="btns"><a class="btn pri" href="/my/textbook/${bk.slug}/0/">📖 ${T('tb_read')}</a>${bk._files}</p>
+<details class="tb-chs"><summary>${T('tb_toc')} (${MYD(bk._chs.length)})</summary><ol class="toc">${bk._chs.map((c, i) => `<li><a href="/my/textbook/${bk.slug}/${i}/"><span class="tn">${MYD(i)}</span><span class="tt">${inl(c.title)}</span></a></li>`).join('')}</ol></details>
+<p class="muted small">${T('tb_license')}: <a href="${esc(bk.license_url)}" rel="noopener">${esc(bk.license)}</a> · ${T('tb_src')}: <a href="${esc(bk.source)}" rel="noopener">${T('tb_orig_link')} ↗</a></p>
+</section>`).join('\n');
+  pages['my/textbook/index.html'] = layout({ title: UI.ko_textbook.my, cls: 'tb-page', desc: UI.tb_desc.my, body: `<section class="hero"><div class="wrap"><h1>${T('ko_textbook')}</h1><p>${T('tb_desc')}</p></div></section>
+<div class="wrap tb-wrap">
+<p class="tb-ai">${T('tb_ai')}</p>
+${cards}
+</div>` });
+  return pages;
+}
