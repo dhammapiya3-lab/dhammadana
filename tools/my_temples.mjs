@@ -24,11 +24,11 @@ export function templePages({ layout, T, UI, esc, MYD }) {
     rows.push([T('t_phone'), t.phone && t.phone.length ? t.phone.map(tel).join(' · ') + (t.phone_note_ko ? ` <small class="muted" lang="ko">(${esc(t.phone_note_ko)})</small>` : '') : wait]);
     rows.push([T('t_service'), t.service_my || t.service_ko ? `${esc(t.service_my || '')}${t.service_ko ? ` <small class="muted" lang="ko">${esc(t.service_ko)}</small>` : ''}` : wait]);
     if (t.addr) {
-      const q = encodeURIComponent(t.addr.replace(/\s*\(.*?\)\s*/g, ' ').replace(/,\s*\S+층.*$/, '').replace(/\s+\d+층.*$/, '').trim());
+      const q = encodeURIComponent(t.map_q || t.addr.replace(/\s*\(.*?\)\s*/g, ' ').replace(/,\s*\S+층.*$/, '').replace(/\s+\d+층.*$/, '').trim());
       rows.push([T('t_map'), `<a href="https://map.naver.com/p/search/${q}" rel="noopener">${T('t_map_naver')} ↗</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=${q}" rel="noopener">${T('t_map_google')} ↗</a>`]);
     }
     if (t.online && t.online.length) rows.push([T('t_online'), t.online.map(o => `<a href="${esc(o.url)}" rel="noopener">${esc(o.label)} ↗</a>`).join(' · ')]);
-    if (t.note_ko) rows.push([T('t_note'), `<span lang="ko">${esc(t.note_ko)}</span>`]);
+    if (t.note_ko || t.note_my) rows.push([T('t_note'), [t.note_my ? esc(t.note_my) : '', t.note_ko ? `<span lang="ko">${esc(t.note_ko)}</span>` : ''].filter(Boolean).join('<br>')]);
     const chk = myDate(t.checked);
     return `<li class="tp" id="t-${esc(t.id)}"><h3>${t.name_my ? `${esc(t.name_my)} <small lang="ko">${esc(t.name_ko)}</small>` : `<span lang="ko">${esc(t.name_ko)}</span>`}</h3>
 <dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>
