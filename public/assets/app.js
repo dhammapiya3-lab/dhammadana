@@ -927,7 +927,7 @@ async function initReaderPage() {
       const cur = parSel(); store.set('parl-' + R.id, R.par.filter(x => cur.includes(x) || x === ol));
       if (R.parMode === 'off') { R.parMode = 'para'; store.set('par-' + R.id, 'para'); }
       (async () => { try { await parLoad(); } catch (e) { return; } renderReader(); R.findTerms = R.hl; setTimeout(() => { if (R.findAt) R.findAt(R.i + 1, k, oi, null, ol); }, 300); })(); }
-    else if (q.has('ul')) { const k = q.get('ul'); history.replaceState(history.state, '', location.pathname); setTimeout(() => ulGo(k), 400); }   // 내 서재 밑줄 '…에서 보기' → 그 밑줄 문단으로 (2026-12-17)
+    else if (q.has('ul')) { const k = q.get('ul'); history.replaceState(history.state, '', location.pathname); setTimeout(() => ulOpen(k), 400); }   // 내 서재 밑줄 '…에서 보기' → 그 밑줄 문단으로 (2026-12-17)
     else if (q.has('s')) { const k = +q.get('s') || 0; history.replaceState(history.state, '', location.pathname); setTimeout(() => linkAt(`#rBody p[data-pg="${R.i + 1}"][data-s="${k}"]`), 400); }
     else if (!q.has('hl') && !q.has('audio')) posOpen(want); }   // 읽던 자리(장 안의 문단까지)로 (2026-12-07)
   saveBookOffline(id, man);
@@ -1807,7 +1807,7 @@ function bindReader() {
   $$('[data-go]', el).forEach(b => b.onclick = () => { go(+b.dataset.go, b.dataset.ci != null ? +b.dataset.ci : null);
     const t = b.dataset.tj != null && R && R.view === 'text' ? R.toc[+b.dataset.tj] : null, e = t && tocTarget(t);
     const p = e && $('#reader') && $('#reader')._pin; if (p) p(e);
-    if (b.dataset.ulk) setTimeout(() => ulGo(b.dataset.ulk), 60); });   // 이 책의 밑줄 → 그 밑줄 자리로 (2026-12-17)
+    if (b.dataset.ulk) setTimeout(() => ulOpen(b.dataset.ulk), 60); });   // 이 책의 밑줄 → 그 밑줄 자리로 (2026-12-17)
   // 목차 창의 그림·표 줄: 그 쪽으로 가서 그림·표에 커서 (2026-11-19)
   $$('[data-fgo]', el).forEach(b => b.onclick = () => { const pg = +b.dataset.fgo, k = +b.dataset.fk; go(pg); const land = () => { const t = $(`#rBody [data-pg="${pg}"][data-s="${k}"]`); if (!t) return; t.scrollIntoView({ block: 'start' }); const nav = $('.r-top'); if (nav && !$('#reader').classList.contains('chrome-off')) $('#rBody').scrollTop -= nav.offsetHeight + 8; t.classList.add('found'); setTimeout(() => t.classList.remove('found'), 1600); const f = $('button, a', t) || t; if (!f.matches('button,a')) f.tabIndex = -1; try { f.focus({ preventScroll: true }); } catch (e) {} }; setTimeout(land, 80); setTimeout(() => { if (!$('#rBody') || !$('#rBody').contains(document.activeElement)) land(); }, 450); });  // 쪽을 그린 뒤 한 번 더(장 바꾸기·자리 맞추기로 다시 그려 커서가 사라지면)
   { const fo = $('#figOnly', el), ul = $('#p-toc ul', el); if (fo && ul) { fo.checked = !!R.figOnly; ul.classList.toggle('figs-only', fo.checked); fo.onchange = () => { R.figOnly = fo.checked; ul.classList.toggle('figs-only', fo.checked); }; } }
@@ -2817,7 +2817,7 @@ function renderNotes() {
   const U = uls(), B = bms();
   const groups = {}; U.forEach(h => (groups[h.id] = groups[h.id] || []).push(h));
   const ulHtml = Object.keys(groups).length ? Object.entries(groups).map(([id, l]) => `<div class="book-group"><h3>『${esc(l[0].t)}』</h3><div class="small muted">${esc(l[0].by)} · 밑줄 ${l.length}개</div>
-    ${l.sort((a, c) => a.p - c.p).map(h => `<div class="note-item"><div class="meta"><a href="/read/${id}/${h.p}${h.o ? '' : '?ul=' + h.k}">${esc(ulPl(h, h.pl || h.p))}에서 보기 →</a><span>${esc(h.d || '')}</span></div><div class="quote">${esc(h.text)}</div>${h.note ? `<div class="memo">메모: ${esc(h.note)}</div>` : ''}
+    ${l.sort((a, c) => a.p - c.p).map(h => `<div class="note-item"><div class="meta"><a href="/read/${id}/${h.p}?ul=${h.k}">${esc(ulPl(h, h.pl || h.p))}에서 보기 →</a><span>${esc(h.d || '')}</span></div><div class="quote">${esc(h.text)}</div>${h.note ? `<div class="memo">메모: ${esc(h.note)}</div>` : ''}
     <div class="acts">${h.nc ? '' : `<button data-ncopy="${h.k}">출처와 함께 복사</button>`}<button data-ndel="${h.k}">지우기</button></div></div>`).join('')}</div>`).join('')
     : `<p class="muted">아직 밑줄이 없습니다. 읽기 화면에서 글을 끌어서 고르면 ‘밑줄 긋기’ 단추가 나옵니다.</p>`;
   const bmHtml = B.length ? B.map((m, k) => `<div class="note-item"><div class="meta"><a href="/read/${m.id}/${m.p}">『${esc(m.t)}』 ${esc(m.pl || m.p)}쪽 →</a><span>${esc(m.d || '')}</span></div>${m.note ? `<div class="memo">${esc(m.note)}</div>` : ''}<div class="acts"><button data-bdel="${k}">지우기</button></div></div>`).join('') : '<p class="muted">아직 책갈피가 없습니다.</p>';
@@ -3232,6 +3232,17 @@ function pSiteHtml(s) {
 // 다른 곳에서 문단으로 바로 온 링크(?s=문단, ?listen 없이): 그 문단을 보여 주고 잠시 노란 테두리, 커서도 거기에 (2026-11-22)
 // 밑줄 자리로 가기 (2026-12-17, 운영자 알림 '정확히 그 밑줄 친 곳으로 이동하지 않음'): 문단 가운데가 아니라 밑줄 글자를 화면 가운데에,
 // 그림·글꼴이 늦게 그려져 글이 밀려도 3초 동안 자리를 다시 맞추고(findAt), 다른 기기에서 온 읽던 자리가 덮어쓰지 않게(POS.user)
+// 원서 글에 그은 밑줄(h.o)은 원서 대조가 켜져 그 원서가 대조본에 있어야 보이므로, 먼저 켜고 원서 자료를 받은 뒤 그 밑줄로 (2026-12-17 — 운영자 알림 '영어에 밑줄 친 건 못 찾네')
+async function ulOpen(k) {
+  if (!R) return; const h = uls().find(x => String(x.k) === String(k));
+  if (h && h.o && R.par.includes(h.o)) {
+    const cur = parSel();
+    if (!cur.includes(h.o) || R.parMode === 'off') { store.set('parl-' + R.id, R.par.filter(x => cur.includes(x) || x === h.o)); if (R.parMode === 'off') { R.parMode = 'para'; store.set('par-' + R.id, 'para'); } }
+    R.ulT = { k, t: Date.now() };   // 원서 자료가 늦게 와서 다시 그려져도 renderReader 끝에서 그 밑줄로
+    try { await parLoad(); } catch (e) {} if (!R) return; renderReader(); return;
+  }
+  ulGo(k);
+}
 function ulGo(k, again) {
   if (!R) return; const sel = `#rBody u.ul[data-hid="${CSS.escape(String(k))}"]`, u = $(sel); if (!u) { if (!again) toast('이 밑줄을 본문에서 찾지 못했습니다'); return; }
   if (!again) R.ulT = { k, t: Date.now() };
