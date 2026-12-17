@@ -2064,3 +2064,7 @@ h4.t-hd{font-size:21px}
 .t-basis .t-b1{margin-top:8px}
 .t-basis .t-b1 p{margin:0}
 .t-basis .t-b1 p.pi{margin:2px 0}
+
+/* 용어 사전: 표제어 옆 짧은 풀이 · 참고 번역어 (운영자 요청 2026-12-17) */
+.t-hd .t-gl{font-size:.62em;font-weight:400;margin-left:.35em;color:var(--muted,#666)}
+.t-alt{font-size:13.5px;margin:-4px 0 6px}

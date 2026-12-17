@@ -274,16 +274,17 @@ async function call(name, a, env, request) {
     // 찾기는 사이트 용어 사전과 같게: 발음 기호·대소문자·띄어쓰기·줄표·가운뎃점 무시, 옛 표제어(prev)·번호 붙은 표제어(마음1)·원어 글자(ဆရာတော်)로도 (2026-12-15)
     const tf = x => fold(x).replace(/[\s\-·‐–]+/g, '');
     const q = tf(a.term); if (!q) return '찾을 용어를 넣어 주세요.';
-    const keys = e => [e.id, e.ko, e.hd, e.pali, e.say, e.orig, ...(e.forms || []), ...(e.prev || []), ...Object.values(e.fl || {})].filter(Boolean).map(tf);
+    const keys = e => [e.id, e.ko, e.hd, e.pali, e.say, e.orig, ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...Object.values(e.fl || {})].filter(Boolean).map(tf);
     const exact = T.filter(e => keys(e).includes(q)), part = T.filter(e => !exact.includes(e) && keys(e).some(k => k.includes(q) || (q.length >= 2 && q.includes(k) && k.length >= 2)));
     const byN = (x, y) => (y.n || 0) - (x.n || 0);
     const list = [...exact.sort(byN), ...part.sort(byN)].slice(0, lim(a.limit, 3, 10));
     if (!list.length) return `'${a.term}'은(는) 용어 사전에 없습니다. search_in_book 으로 책 본문에서 찾아 보세요.`;
     const cards = list.map(e => {
-      const o = [`${e.hd || e.ko || e.id}${e.pali ? ` (${e.pali}${e.say ? ', ' + e.say : ''})` : ''}${e.orig ? ` — ${e.kind || ''} ${e.orig}`.replace(/\s+/g, ' ') : ''}`];
+      const o = [`${e.hd || e.ko || e.id}${e.gl ? `(${e.gl})` : ''}${e.pali ? ` (${e.pali}${e.say ? ', ' + e.say : ''})` : ''}${e.orig ? ` — ${e.kind || ''} ${e.orig}`.replace(/\s+/g, ' ') : ''}`];
       if (e.n) o.push(`도서관 책에 나온 횟수: ${e.n}번${e.nb ? ` (${e.nb}권)` : ''}`);
       if (e.prev && e.prev.length) o.push(`예전 표제어(이 말로도 찾음): ${e.prev.join(', ')}`);
       if (e.forms && e.forms.length) o.push(`책 속 표기: ${e.forms.join(', ')}`);
+      if (e.alt && e.alt.length) o.push(`참고 번역어: ${e.alt.join(', ')}`);
       for (const h of e.homl || []) o.push(`같은 표기 '${h.w}', 다른 원어: ${(h.all || []).map(x => `${h.w}${x.no} = ${x.pali}${x.id === e.id ? ' (이 항목)' : ''}`).join(' / ')}`);
       if (e.easy) o.push(`쉬운 풀이: ${e.easy}`);
       if (e.word) o.push(`낱말 뜻: ${e.word}`);
