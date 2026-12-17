@@ -21,7 +21,7 @@
     vms.forEach(b => b.addEventListener('click', () => { vmSet(b.dataset.vm); set('dd-my-vm', b.dataset.vm); }));
   }
   // 「법문집으로 배우는 한국어」 문장 수집(☆)·단어장(＋) — 이 기기 localStorage dd-my-col-s · dd-my-col-w, 내 서재(/my/mynotes/)에서 모아 봄 (운영자 요청 2026-12-17)
-  const COLK = { s: 'dd-my-col-s', w: 'dd-my-col-w' };
+  const COLK = { s: 'dd-my-col-s', w: 'dd-my-col-w', m: 'dd-my-col-m' }; // m: 한국어 강의 공부 메모
   const colGet = t => { try { return JSON.parse(get(COLK[t]) || '[]'); } catch (e) { return []; } };
   const colSet = (t, a) => set(COLK[t], JSON.stringify(a));
   const colKey = x => x.my + '\u0001' + x.ko;
@@ -38,14 +38,16 @@
     let tab = 's';
     const draw = () => {
       mn.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
-      ['s', 'w'].forEach(t => { const n = mn.querySelector('[data-n="' + t + '"]'); if (n) n.textContent = '(' + colGet(t).length + ')'; });
-      const a = colGet(tab);
+      ['s', 'w', 'm'].forEach(t => { const n = mn.querySelector('[data-n="' + t + '"]'); if (n) n.textContent = '(' + colGet(t).length + ')'; });
+      const a = colGet(tab), md = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
+      if (tab === 'm') { list.innerHTML = a.length ? a.map((x, i) => '<div class="mn-item"><div class="mn-t"><p class="mn-memo">' + esc(x.text) + '</p><a class="mn-src" href="' + esc(x.url) + '">' + esc(x.src) + (x.pg ? ' · ' + esc(mn.dataset.pg.replace('{n}', md(x.pg))) : '') + '</a> <span class="mn-src">' + esc(new Date(x.ts).toLocaleDateString()) + '</span></div><button type="button" data-del="' + i + '">' + esc(mn.dataset.del) + '</button></div>').join('') : '<p class="muted">' + esc(mn.dataset.mempty) + '</p>'; return; }
       list.innerHTML = a.length ? a.map((x, i) => '<div class="mn-item"><div class="mn-t">' + (tab === 's' ? '<p style="margin:0">' + esc(x.my) + '</p><p lang="ko" style="margin:2px 0">' + esc(x.ko) + '</p>' : '<p style="margin:0"><b lang="ko">' + esc(x.ko) + '</b> — ' + esc(x.my) + '</p>') + '<a class="mn-src" href="' + esc(x.url) + '">' + esc(x.src) + '</a></div><button type="button" data-del="' + i + '">' + esc(mn.dataset.del) + '</button></div>').join('') : '<p class="muted">' + esc(mn.dataset.empty) + '</p>';
     };
     mn.addEventListener('click', e => {
       const tb = e.target.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; draw(); return; }
       const d = e.target.closest('[data-del]'); if (d) { const a = colGet(tab); a.splice(+d.dataset.del, 1); colSet(tab, a); draw(); }
     });
+    if (location.hash === '#m') tab = 'm';
     draw();
   }
   // 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트의 index.json 을 받아 ① 내려받기 칸에 쪽 수·크기·만든 날 ② 판이 빌드 때와 다르면
@@ -86,6 +88,7 @@
   }
   // 한국어 강의 교재 넘겨 보기 — ‹ › 단추·막대·← → 키·손가락 밀기, 앞뒤 쪽은 미리 받아 둠 (운영자 요청 2026-12-17)
   const lb = document.getElementById('lecBook');
+  let lecAt = () => 0, lecGo = null;
   if (lb) {
     const n = +lb.dataset.n, base = lb.dataset.base, img = document.getElementById('lbImg'), cur = document.getElementById('lbCur'), rng = document.getElementById('lbRange');
     const prev = lb.querySelector('[data-lb="-1"]'), next = lb.querySelector('[data-lb="1"]');
@@ -97,7 +100,8 @@
       prev.disabled = i === 1; next.disabled = i === n;
       [i + 1, i - 1].forEach(j => { if (j >= 1 && j <= n) { const p = new Image(); p.src = src(j); } });
     };
-    prev.disabled = true; go(1); { const p = new Image(); p.src = src(2); }
+    prev.disabled = true; { const h = /^#p=(\d+)$/.exec(location.hash); go(h ? +h[1] : 1); } { const p = new Image(); p.src = src(2); }
+    lecAt = () => at; lecGo = i => { go(i); lb.scrollIntoView({ block: 'nearest' }); };
     prev.addEventListener('click', () => go(at - 1));
     next.addEventListener('click', () => go(at + 1));
     rng.addEventListener('input', () => go(+rng.value));
@@ -114,6 +118,31 @@
       if (Math.abs(dx) > 40 && Math.abs(dy) < Math.abs(dx) * 0.6) go(at + (dx < 0 ? 1 : -1));
     });
     st.addEventListener('click', e => { const r = st.getBoundingClientRect(); go(at + (e.clientX - r.left < r.width / 3 ? -1 : 1)); });
+  }
+  // 한국어 강의 공부 메모 — 과마다 영상·교재 아래 칸에 적어 저장(이 기기 dd-my-col-m), 쓰던 글은 저장 전에도 남겨 둠(dd-my-lecdraft-<과>), 내 서재 '강의 메모'에서 모아 봄 (운영자 요청 2026-12-17)
+  const lm = document.getElementById('lecMemo');
+  if (lm) {
+    const no = +lm.dataset.no, ta = document.getElementById('lecMemoT'), pgc = document.getElementById('lecMemoPg'), msg = document.getElementById('lecMemoMsg'), lst = document.getElementById('lecMemoList');
+    const DK = 'dd-my-lecdraft-' + no, md = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
+    const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    ta.value = get(DK) || '';
+    ta.addEventListener('input', () => { set(DK, ta.value); msg.textContent = ''; });
+    const draw = () => {
+      const a = colGet('m').map((x, i) => [x, i]).filter(([x]) => x.lec === no);
+      lst.innerHTML = a.length ? a.map(([x, i]) => '<div class="mn-item"><div class="mn-t"><p class="mn-memo">' + esc(x.text) + '</p><span class="mn-src">' + (x.pg ? '<button type="button" class="lm-go" data-go="' + x.pg + '" title="' + esc(lm.dataset.go) + '">' + esc(lm.dataset.pg.replace('{n}', md(x.pg))) + '</button> · ' : '') + esc(new Date(x.ts).toLocaleString()) + '</span></div><button type="button" data-del="' + i + '">' + esc(lm.dataset.del) + '</button></div>').join('') : '';
+    };
+    document.getElementById('lecMemoSave').addEventListener('click', () => {
+      const t = ta.value.trim(); if (!t) { ta.focus(); return; }
+      const pg = pgc && pgc.checked ? lecAt() : 0;
+      const a = colGet('m'); a.unshift({ lec: no, title: lm.dataset.title, src: lm.dataset.src, url: '/my/lecture/' + no + '/' + (pg ? '#p=' + pg : ''), pg, text: t, ts: Date.now() }); colSet('m', a);
+      ta.value = ''; try { localStorage.removeItem(DK); } catch (e) {}
+      msg.textContent = lm.dataset.saved; draw();
+    });
+    lst.addEventListener('click', e => {
+      const g = e.target.closest('[data-go]'); if (g && lecGo) { lecGo(+g.dataset.go); return; }
+      const d = e.target.closest('[data-del]'); if (d) { const a = colGet('m'); a.splice(+d.dataset.del, 1); colSet('m', a); draw(); }
+    });
+    draw();
   }
   // 한국어 강의 보기 방식 — 나란히(처음 값) / 위아래, 이 기기에 기억 dd-my-lec (운영자 요청 2026-12-17)
   const lays = document.querySelectorAll('[data-lay]');

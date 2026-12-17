@@ -58,6 +58,14 @@ ${credit}
 <div class="lec-video"><h2 class="sr">${T('lec_video')}</h2><div class="lv-box"><iframe src="https://www.youtube-nocookie.com/embed/${esc(x.yt)}?rel=0" title="${esc(UI.ko_lecture.my)} ${MYD(x.no)} — ${esc(x.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
 <div class="lec-bookcol"><h2 class="sr">${T('lec_book')}</h2>${book}</div>
 </div>
+<section class="lec-memo" id="lecMemo" aria-labelledby="lecMemoH" data-no="${x.no}" data-title="${esc(x.title)}" data-src="${esc(UI.ko_lecture.my + ' · ' + UI.lec_lesson.my.replace('{n}', MYD(x.no)) + ' ' + x.title)}" data-saved="${esc(UI.lec_memo_saved.my)}" data-pg="${esc(UI.lec_memo_pg.my)}" data-del="${esc(UI.mn_del.my)}" data-go="${esc(UI.lec_memo_go.my)}">
+<h2 id="lecMemoH">✎ ${T('lec_memo')}</h2>
+<textarea id="lecMemoT" rows="4" placeholder="${esc(UI.lec_memo_ph.my)}" aria-labelledby="lecMemoH"></textarea>
+<div class="lm-bar">${n ? `<label class="lm-pg"><input type="checkbox" id="lecMemoPg" checked> ${T('lec_memo_with_pg')}</label>` : ''}<button type="button" class="btn pri" id="lecMemoSave">${T('lec_memo_save')}</button><span class="lm-msg muted small" id="lecMemoMsg" role="status"></span></div>
+<h3 class="lm-h">${T('lec_memo_list')}</h3>
+<div id="lecMemoList"></div>
+<p class="muted small">${T('mn_local')} <a href="/my/mynotes/#m">${T('my_notes')} →</a></p>
+</section>
 <p class="btns lec-links"><a class="btn" href="https://youtu.be/${esc(x.yt)}" rel="noopener">${T('lec_watch_yt')} ↗</a>${x.pdf ? `<a class="btn" href="${esc(x.pdf)}" download="${esc(x.pdf_name)}">⬇ ${T('lec_pdf')}</a>` : `<a class="btn" href="${esc(x.file)}" rel="noopener">${T('lec_dl_book')} ↗</a>`}</p>
 ${nav}
 ${credit}
