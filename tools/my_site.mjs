@@ -3,11 +3,12 @@
 // 미얀마어 원서 차례대로 읽고, 문단마다 한국어 번역(원서 대조 짝)을 함께 보이게 함.
 // 메뉴 글자는 content/my-ui.json (미얀마어 자문 검토 후 my 값만 고치면 됨).
 // 글자는 원서·번역 모두 한 자도 바꾸지 않음 — 화면 꾸밈 표시([^n]·**·## 등)만 뺌.
-// 페이지: /my/ · /my/book/<ID>/ · /my/read/<ID>/<장 번호>/ · /my/learn/ · /my/learn/<과>/ (「경전으로 배우는 한국어」)
+// 페이지: /my/ · /my/book/<ID>/ · /my/read/<ID>/<장 번호>/ · /my/learn/ · /my/learn/<과>/ (「경전으로 배우는 한국어」) · /my/lecture/ · /my/lecture/<과>/ (한국어 강의)
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
 import { talkPages } from './my_talklearn.mjs';
+import { lecturePages } from './my_lecture.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const app = fs.readFileSync(path.join(root, 'public/assets/app.js'), 'utf8');
@@ -131,8 +132,8 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 
   const WHEEL = '<svg class="brand-mark" width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
   // 위 메뉴 — 한국어 도서관(build.mjs layout)처럼 이름 줄 + 메뉴 줄, 지금 보는 곳에 밑줄 (운영자 요청 2026-12-17)
-  const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['talk', '/my/talk/', 'learn_talk'], ['learn', '/my/learn/', 'learn_sutta']];
-  const navOf = cls => /km/.test(cls) ? 'learn' : /talk/.test(cls) ? 'talk' : /mine/.test(cls) ? '' : cls === 'home' ? 'home' : 'books';
+  const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['talk', '/my/talk/', 'learn_talk'], ['learn', '/my/learn/', 'learn_sutta'], ['lecture', '/my/lecture/', 'ko_lecture']];
+  const navOf = cls => /lec-page/.test(cls) ? 'lecture' : /km/.test(cls) ? 'learn' : /talk/.test(cls) ? 'talk' : /mine/.test(cls) ? '' : cls === 'home' ? 'home' : 'books';
   const layout = ({ title, body, desc = '', cls = '' }) => `<!DOCTYPE html>
 <html lang="my">
 <head>
@@ -268,5 +269,7 @@ ${nav}
   }
   // 「법문집으로 배우는 한국어」 — tools/my_talklearn.mjs (운영자 요청 2026-12-17)
   Object.assign(pages, talkPages({ list, layout, T, UI, esc, br, MYD }));
+  // 「한국어 강의」 — tools/my_lecture.mjs (한국해운조합 초급 한국어 미얀마어판, 운영자 요청 2026-12-17)
+  Object.assign(pages, lecturePages({ layout, T, UI, esc, MYD }));
   return pages;
 }

@@ -84,6 +84,37 @@
       });
     }).catch(() => { if (waiting()) fail(); });
   }
+  // 한국어 강의 교재 넘겨 보기 — ‹ › 단추·막대·← → 키·손가락 밀기, 앞뒤 쪽은 미리 받아 둠 (운영자 요청 2026-12-17)
+  const lb = document.getElementById('lecBook');
+  if (lb) {
+    const n = +lb.dataset.n, base = lb.dataset.base, img = document.getElementById('lbImg'), cur = document.getElementById('lbCur'), rng = document.getElementById('lbRange');
+    const prev = lb.querySelector('[data-lb="-1"]'), next = lb.querySelector('[data-lb="1"]');
+    const src = i => base + String(i).padStart(2, '0') + '.webp';
+    let at = 1;
+    const go = i => {
+      i = Math.max(1, Math.min(n, i)); if (i === at && img.getAttribute('src') === src(i)) return;
+      at = i; img.src = src(i); img.alt = img.alt.replace(/\d+ \/ \d+$/, i + ' / ' + n); cur.textContent = i; rng.value = i;
+      prev.disabled = i === 1; next.disabled = i === n;
+      [i + 1, i - 1].forEach(j => { if (j >= 1 && j <= n) { const p = new Image(); p.src = src(j); } });
+    };
+    prev.disabled = true; go(1); { const p = new Image(); p.src = src(2); }
+    prev.addEventListener('click', () => go(at - 1));
+    next.addEventListener('click', () => go(at + 1));
+    rng.addEventListener('input', () => go(+rng.value));
+    document.addEventListener('keydown', e => {
+      if (e.altKey || e.ctrlKey || e.metaKey) return;
+      const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') { go(at + 1); e.preventDefault(); }
+      else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { go(at - 1); e.preventDefault(); }
+    });
+    const st = lb.querySelector('.lb-stage'); let sx = null, sy = 0;
+    st.addEventListener('touchstart', e => { if (e.touches.length === 1) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; } }, { passive: true });
+    st.addEventListener('touchend', e => {
+      if (sx == null) return; const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy; sx = null;
+      if (Math.abs(dx) > 40 && Math.abs(dy) < Math.abs(dx) * 0.6) go(at + (dx < 0 ? 1 : -1));
+    });
+    st.addEventListener('click', e => { const r = st.getBoundingClientRect(); go(at + (e.clientX - r.left < r.width / 3 ? -1 : 1)); });
+  }
   // 방문 통계 — 도서관과 같은 기기 번호(dd-vid), 관리자 기기(dd-notrack)는 보내지 않음
   try {
     if (navigator.sendBeacon && location.protocol === 'https:' && get('dd-notrack') !== 'true') {

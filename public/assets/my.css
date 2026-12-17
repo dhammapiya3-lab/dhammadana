@@ -237,3 +237,39 @@ main:focus{outline:none}
 .mn-item .mn-t{flex:1}
 .mn-item .mn-src{font-size:13px;color:var(--ink-soft)}
 .mn-item button{border:1px solid var(--line);background:var(--card);border-radius:6px;font:inherit;font-size:13px;cursor:pointer;flex:none}
+
+/* 한국어 강의 (/my/lecture/) — 영상 + 교재 넘겨 보기, 아래에 만든 곳·출처 (운영자 요청 2026-12-17) */
+.lec-wrap{padding-top:18px;padding-bottom:30px}
+.lec-wrap h2 small{font-size:14px;color:var(--ink-soft);font-weight:400;margin-left:6px}
+.lec-list .tt{font-size:16px}
+.lec-list .lec-has{color:var(--robe)}
+.lec-crumb{margin:0;font-size:14px;color:var(--ink-soft)}
+.lec-h{font-size:24px;line-height:1.7;margin:2px 0 14px}
+.lec-h .chn{color:var(--robe);margin-right:6px}
+.lec-grid{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+@media (min-width:1000px){.lec-grid{grid-template-columns:1fr 1fr}.lec-grid.nobook{grid-template-columns:minmax(0,760px) 1fr}}
+.lv-box{position:relative;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}
+.lv-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lec-book{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}
+.lec-book:focus{outline:none}
+.lec-book:focus-visible{outline:2px solid var(--robe);outline-offset:2px}
+.lec-book.none{padding:14px 16px;color:var(--ink-soft)}
+.lb-stage{aspect-ratio:1334/750;background:var(--paper-2);border-radius:4px;overflow:hidden;touch-action:pan-y;user-select:none}
+.lb-stage img{display:block;width:100%;height:100%;object-fit:contain}
+.lb-bar{display:flex;align-items:center;gap:10px;margin-top:8px}
+.lb-btn{flex:none;width:52px;height:44px;border:1px solid var(--robe);background:var(--robe);color:#fff;border-radius:8px;font-size:26px;line-height:1;cursor:pointer}
+.lb-btn:disabled{opacity:.35;cursor:default}
+.lb-btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.lb-n{flex:none;min-width:4.5em;text-align:center;font-family:var(--ko);font-variant-numeric:tabular-nums}
+.lb-bar input[type=range]{flex:1;min-width:0;accent-color:var(--robe)}
+.lb-keys{margin:4px 2px 0}
+.small{font-size:13.5px}
+.lec-links{margin:16px 0 0}
+.lec-credit{margin-top:30px;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--paper-2);font-size:14.5px}
+.lec-credit p{margin:0 0 6px}
+.lec-credit dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:6px 0}
+.lec-credit dt{color:var(--ink-soft)}
+.lec-credit dd{margin:0}
+@media (max-width:600px){.lec-h{font-size:20px}.lb-btn{width:46px}.lec-credit dl{grid-template-columns:1fr}.lec-credit dd{margin-bottom:6px}}
+/* 메뉴가 다섯 개가 되어 넓은 화면에서도 한 줄에 — 간격만 조금 줄임 (2026-12-17) */
+@media (min-width:601px){.top nav.main a{padding:6px 11px 8px;font-size:15px}}

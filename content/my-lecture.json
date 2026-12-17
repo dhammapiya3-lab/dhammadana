@@ -1,0 +1,237 @@
+{
+ "_note": "미얀마어 화면 '한국어 강의'(/my/lecture/) — 한국해운조합(KSA) 「외국인 선원들을 위한 초급 한국어」 미얀마어판. 과 제목은 원본 페이지 그대로. 교재 쪽 그림은 public/my-lecture/<과>/NN.webp (tools/my_lecture_pages.py 로 만듦) — 없으면 그 과는 영상 + 교재 내려받기 링크만.",
+ "title": "외국인 선원들을 위한 초급 한국어",
+ "maker": "한국해운조합 (KSA)",
+ "maker_url": "https://www.theksa.or.kr/",
+ "source": "https://www.theksa.or.kr/site/main/content/sub05_08_04",
+ "channel": "https://www.youtube.com/@KSA-my8tz",
+ "areas": [
+  {
+   "from": 1,
+   "ko": "자음과 모음",
+   "key": "lec_area1"
+  },
+  {
+   "from": 6,
+   "ko": "어휘와 문법",
+   "key": "lec_area2"
+  },
+  {
+   "from": 31,
+   "ko": "실전풀이 (TOPIK I)",
+   "key": "lec_area3"
+  }
+ ],
+ "lessons": [
+  {
+   "no": 1,
+   "title": "한글익히기(1)",
+   "yt": "cYE62sz7-EU",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42926"
+  },
+  {
+   "no": 2,
+   "title": "한글익히기(2)",
+   "yt": "YQPiO1BBOG8",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42935"
+  },
+  {
+   "no": 3,
+   "title": "한글익히기(3)",
+   "yt": "kg8MY86FoXs",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42934"
+  },
+  {
+   "no": 4,
+   "title": "한글익히기(4)",
+   "yt": "Sf6WbtFyiCI",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42933"
+  },
+  {
+   "no": 5,
+   "title": "한글익히기(5)",
+   "yt": "_RQyxGXt_bY",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42932"
+  },
+  {
+   "no": 6,
+   "title": "저는 투안입니다",
+   "yt": "5GlKGjP0B9M",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42931"
+  },
+  {
+   "no": 7,
+   "title": "여기가 사무실이에요",
+   "yt": "lva4pGQEkqY",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42930"
+  },
+  {
+   "no": 8,
+   "title": "12시 30분에 점심을 먹어요",
+   "yt": "Wz0dNzTJIS0",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42929"
+  },
+  {
+   "no": 9,
+   "title": "가족이 몇명이에요?",
+   "yt": "gR1WbYsRj8w",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42928"
+  },
+  {
+   "no": 10,
+   "title": "어제 도서관에서 한국어를 공부했어요.",
+   "yt": "hITgn3nAjjE",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42927"
+  },
+  {
+   "no": 11,
+   "title": "사과 다섯 개 주세요.",
+   "yt": "2ZddvnHPDHM",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42937"
+  },
+  {
+   "no": 12,
+   "title": "병원 옆에 약국이 있어요.",
+   "yt": "vvrv00NyjCA",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42946"
+  },
+  {
+   "no": 13,
+   "title": "시청 앞에서 일곱 시에 만나요.",
+   "yt": "81v0LKMA0Ag",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42945"
+  },
+  {
+   "no": 14,
+   "title": "저는 비빔밥을 먹을래요",
+   "yt": "iphsI-SFWk0",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42944"
+  },
+  {
+   "no": 15,
+   "title": "날씨가 맑아서 기분이 좋아요",
+   "yt": "ZAkMRr5p7sQ",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42943"
+  },
+  {
+   "no": 16,
+   "title": "시간이 있을 때 주로 테니스를 치러 가요",
+   "yt": "gzhYBf5w6Mc",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42942"
+  },
+  {
+   "no": 17,
+   "title": "휴가 때 제주도에 다녀올 거예요",
+   "yt": "eEp3Bz-tzwE",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42941"
+  },
+  {
+   "no": 18,
+   "title": "버스나 지하철을 타고 가요",
+   "yt": "DKhaF7pALxs",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42940"
+  },
+  {
+   "no": 19,
+   "title": "거기 한국가구지요?",
+   "yt": "u6ZxJ50AcSo",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42939"
+  },
+  {
+   "no": 20,
+   "title": "저는 설거지를 할게요",
+   "yt": "7JGMas5fB2I",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42938"
+  },
+  {
+   "no": 21,
+   "title": "상 차리는 것을 도와줄까요?",
+   "yt": "JWskkFdpDw0",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42947"
+  },
+  {
+   "no": 22,
+   "title": "무단 횡단을 하면 안 돼요",
+   "yt": "FMizd6tnfPA",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42956"
+  },
+  {
+   "no": 23,
+   "title": "어른께는 두 손으로 물건을 드려야 해요",
+   "yt": "PfkIiAumfmc",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42955"
+  },
+  {
+   "no": 24,
+   "title": "한국 영화를 보면서 공부해요",
+   "yt": "6Trl5HciVo0",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42954"
+  },
+  {
+   "no": 25,
+   "title": "일요일마다 교회에 가요",
+   "yt": "Wbj9Xoy2Qgw",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42953"
+  },
+  {
+   "no": 26,
+   "title": "밥을 먹은 후에 이 약을 드세요",
+   "yt": "NIeKd8UqB48",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42952"
+  },
+  {
+   "no": 27,
+   "title": "어디가 아프십니까?",
+   "yt": "pGkEQSUnkgU",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42951"
+  },
+  {
+   "no": 28,
+   "title": "통장을 만들려고 왔어요",
+   "yt": "P_-AL63ZIhw",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42950"
+  },
+  {
+   "no": 29,
+   "title": "필리핀으로 엽서를 보내고 싶은데요",
+   "yt": "_SFvXiyYHd4",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42949"
+  },
+  {
+   "no": 30,
+   "title": "거기에서 태권도를 배울 수 있어요?",
+   "yt": "WFQ9GD878SM",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42948"
+  },
+  {
+   "no": 31,
+   "title": "TOPIK I 듣기(1)",
+   "yt": "kzUK2AHN2m8",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42965"
+  },
+  {
+   "no": 32,
+   "title": "TOPIK I 듣기(2)",
+   "yt": "UzGFgBFPvvk",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42964"
+  },
+  {
+   "no": 33,
+   "title": "TOPIK I 읽기(1)",
+   "yt": "ejBwYqL79PY",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42963"
+  },
+  {
+   "no": 34,
+   "title": "TOPIK I 읽기(2)",
+   "yt": "HvTzBtEsUyo",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42962"
+  },
+  {
+   "no": 35,
+   "title": "TOPIK I 읽기(3)",
+   "yt": "yzspDOkgCC8",
+   "file": "https://www.theksa.or.kr/site/main/file/download/42961"
+  }
+ ]
+}
