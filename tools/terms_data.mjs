@@ -2,6 +2,7 @@
 // content/terms.json(항목 배열 — 만드는 법·모양은 docs/guides/terms.md) → 빌드가 부름:
 //   dist/terms/idx.json  찾기·표시용 가벼운 목록 [항목마다 {i,id,hd,ko,pali,say,kind,orig,forms,fl,prev,pub,n,nb,gl,alt,en,my}]
 //   dist/terms/e/<i>.json 항목 하나 전부(설명 카드를 열 때만 받음)
+//   dist/terms/txt.json  설명 글 찾기용 [항목 순서대로 '쉬운 설명·낱말 풀이·더 자세히' 글] — 찾기 칸에 글을 넣을 때만 받음 (운영자 요청 2026-12-17)
 // 화면은 public/assets/terms.js (처음 쓸 때만 받음). MCP 는 tools/mcp_data.mjs 가 같은 content/terms.json 을 그대로 씀.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -31,6 +32,7 @@ export function writeTermsData({ OUT, C }) {
     return o;
   });
   const s = JSON.stringify(idx); fs.writeFileSync(path.join(dir, 'idx.json'), s);
+  fs.writeFileSync(path.join(dir, 'txt.json'), JSON.stringify(L.map(e => [e.gl, e.easy, e.word, ...(e.more || []).map(m => typeof m === 'string' ? m : '')].filter(Boolean).join('\n'))));
   let h = 0; for (let k = 0; k < s.length; k++) h = (h * 31 + s.charCodeAt(k)) >>> 0;   // 판 표시 — 자료가 바뀌면 기기에 저장된 옛 목록을 버림
   return { n: L.length, v: h.toString(36), idx };
 }

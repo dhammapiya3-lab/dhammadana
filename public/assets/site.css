@@ -2068,3 +2068,10 @@ h4.t-hd{font-size:21px}
 /* 용어 사전: 표제어 옆 짧은 풀이 · 참고 번역어 (운영자 요청 2026-12-17) */
 .t-hd .t-gl{font-size:.62em;font-weight:400;margin-left:.35em;color:var(--muted,#666)}
 .t-alt{font-size:13.5px;margin:-4px 0 6px}
+/* 용어 사전 — 용어 설명에서 찾은 곳 (운영자 요청 2026-12-17): 표제어 결과 아래 따로 */
+.t-descbox{margin-top:22px}
+.t-desc-h{font-size:1.05rem;margin:0 0 8px}
+.t-list.t-desc{max-height:none}
+.t-list.t-desc li a small{display:block;margin-top:3px;color:var(--ink-soft);font-size:.86em;line-height:1.5}
+.t-list.t-desc mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
+html.mode-night .t-list.t-desc mark,html.mode-contrast .t-list.t-desc mark,html.mode-bnight .t-list.t-desc mark{background:#7c5a12;color:#fff}
