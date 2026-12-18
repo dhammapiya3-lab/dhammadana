@@ -22,7 +22,12 @@
   ],
   "paper": "",
   "paper_url": "",
-  "stores": [],
+  "stores": [
+    {
+      "name": "",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=402732134&start=pcsearch_auto"
+    }
+  ],
   "videos": [],
   "book_type": "법문집",
   "original_title": "Knowing and Seeing",
@@ -44,8 +49,10 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
       "url": "orig/DL-0073/DL-0073_원서_영어.pdf",
+      "site": "",
       "sources": [
         "https://static.sariputta.com/pdf/tipitaka/1221/1pas-01-knowing-and-seeing-5th-rev-ed-pamc-032019.pdf"
       ]
@@ -81,10 +88,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0073/DL-0073_교정판.pdf"
+        "url": "pdf/DL-0073/DL-0073_교정판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
