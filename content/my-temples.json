@@ -425,6 +425,33 @@
       "note_my": "ကိုရီးယား ရိပ်သာ ဖြစ်သော်လည်း ဆရာ အယျာ မနာပိကာ ဆရာလေးသည် မြန်မာဘာသာစကား ကျွမ်းကျင်ပါသည်။"
     },
     {
+      "id": "baengnyeonam-gimcheon",
+      "region": "gyeongbuk",
+      "name_ko": "백련암 (묘적선원)",
+      "name_my": "ဘက်ယွန် ကျောင်း (မျိုဂျော့ ရိပ်သာ)",
+      "monk_ko": "비구니 혜송 스님",
+      "monk_my": "ဘိက္ခုနီ ဟေဆုံး",
+      "monk_role": "teacher",
+      "addr": "경북 김천시 대항면 직지사길 95",
+      "station": "",
+      "phone": [],
+      "service_ko": "",
+      "service_my": "",
+      "online": [
+        {
+          "label": "Naver Blog",
+          "url": "https://blog.naver.com/satihyesong"
+        },
+        {
+          "label": "BAND",
+          "url": "https://www.band.us/band/80933945"
+        }
+      ],
+      "checked": "2026-12-20",
+      "note_ko": "한국인 선원이지만, 스승인 혜송 스님(한국 비구니 스님)이 미얀마어에 능통합니다.",
+      "note_my": "ကိုရီးယား ရိပ်သာ ဖြစ်သော်လည်း ဆရာ ဟေဆုံး (ကိုရီးယား ဘိက္ခုနီ) သည် မြန်မာဘာသာစကား ကျွမ်းကျင်ပါသည်။"
+    },
+    {
       "id": "dhammayana-busan",
       "region": "busan",
       "name_ko": "담마야나 선원",
