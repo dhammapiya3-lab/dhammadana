@@ -1,23 +1,12 @@
-Dhammapada 01-09 15 장
-Dhammapada 01-10 14 장
-Sanghamitta 2-The-Establishment-of-the-Great-Cloud-Monastery 15 장
-Sanghamitta 3-The-Acquisition-of-the-Great-Bodhi-Tree 15 장
-Sanghamitta 4-The-Journey-of-the-Great-Wisdom-Tree 15 장
-Sanghamitta 5-The-Complete-Emancipation-of-the-Elders 15 장
+Dhammapada 01-11 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 225 개 / 한글판 이야기 453 편
+R2 에 올림: 77 개 / 한글판 이야기 454 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 355047바이트
-이야기 Dhammapada/01-09 {'pdf': 7719675, 'zip': 7443926, 'n': 15}
-이야기 Dhammapada/01-10 {'pdf': 5605161, 'zip': 5328003, 'n': 14}
-책 Dhammapada {'pdf': 71750312, 'pdfs': 9922805, 'zip': 71451661, 'stories': 10, 'n': 150}
-이야기 Sanghamitta/2-The-Establishment-of-the-Great-Cloud-Monastery {'pdf': 10173125, 'zip': 9899597, 'n': 15}
-이야기 Sanghamitta/3-The-Acquisition-of-the-Great-Bodhi-Tree {'pdf': 10693363, 'zip': 10424139, 'n': 15}
-이야기 Sanghamitta/4-The-Journey-of-the-Great-Wisdom-Tree {'pdf': 11953302, 'zip': 11679225, 'n': 15}
-이야기 Sanghamitta/5-The-Complete-Emancipation-of-the-Elders {'pdf': 8744977, 'zip': 8470249, 'n': 15}
-책 Sanghamitta {'pdf': 51852163, 'pdfs': 6683946, 'zip': 51573482, 'stories': 5, 'n': 75}
-내려받기 파일: 8 묶음 새로 만듦
-글로 보기: 453 이야기
+공개 주소 확인: 200 343561바이트
+이야기 Dhammapada/01-11 {'pdf': 7875313, 'zip': 7597374, 'n': 15}
+책 Dhammapada {'pdf': 79353101, 'pdfs': 10942910, 'zip': 79049702, 'stories': 11, 'n': 165}
+내려받기 파일: 2 묶음 새로 만듦
+글로 보기: 454 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
