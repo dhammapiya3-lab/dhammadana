@@ -87,6 +87,8 @@
       ? `<span class="cur">${esc(h.w)}${x.no} <span class="pi">${P(x.pali)}</span> (이 용어)${x.n != null ? ` · ${num(x.n)}회` : ''}</span>`
       : `<button type="button" data-tgo="${esc(x.id)}">${esc(h.w)}${x.no} <span class="pi">${P(x.pali)}</span>${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''}${x.n != null ? ` · ${num(x.n)}회` : ''}</button>`).join('')}<span class="muted small">${h.unk == null ? '한 글자 표기라 뜻별로 세지 않았습니다.' : `책 문맥으로 뜻을 가리지 못한 곳 ${num(h.unk)}회`}</span></div>`).join('');
     // 근거마다 한 묶음(우리말 · 빠알리어 · 출처) — 출처 끝과 다음 근거 문장이 낭독기에서 이어 읽히지 않게 (2026-12-15)
+    const bHtml = b => `<div class="t-b1"><p class="t-q"><q>${P(String(b.t).replace(/^"|"$/g, ''))}</q></p>${b.pi ? `<p class="pi">${P(b.pi)}</p>` : ''}<p class="t-src"><cite>${srcHtml(b.src)}</cite></p></div>`;
+    const pvn = e.pvn ? Object.entries(e.pvn).map(([w, x]) => `<div class="t-pvn1"><p><b class="pi">${P(w)}</b> — ${P(x.note)}</p>${(x.basis || []).map(bHtml).join('')}</div>`).join('') : '';
     const basis = (e.basis || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(String(b.t).replace(/^"|"$/g, ''))}</q></p>${b.pi ? `<p class="pi">${P(b.pi)}</p>` : ''}<p class="t-src"><cite>${srcHtml(b.src)}</cite></p></div>`).join('');
     const more = e.more && e.more.length ? `<details class="t-more"><summary>더 자세히 알아보기 — 뜻이 ${e.more.length}가지</summary><ul>${e.more.map((m, i) => `<li>${P(m)}${e.more_src && e.more_src[i] && e.more_src[i].length ? `<span class="t-msrc">근거: ${e.more_src[i].map(srcHtml).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[i] ? `<span class="t-msrc">참고: ${P(e.more_ref[i])}</span>` : ''}</li>`).join('')}</ul></details>` : '';
     const oeq = e.oeq && e.oeq.length ? `<details class="t-more t-oeq"><summary>원서의 영어·미얀마어 낱말 — 표기 ${e.oeq.length}가지</summary><p class="t-msrc">원서 대조가 있는 책과 본문에 원문이 함께 실린 책에서 이 표기가 든 한국어 문장과 짝지은 원서 문장에 함께 나온 낱말입니다. 숫자는 짝지은 문장 수, 기울인 글씨는 원서에 그대로 쓴 빠알리어입니다.</p><ul>${e.oeq.map(([f, en, my]) => `<li><b>${esc(fl[f] || f)}</b>${en.length ? ` <span class="t-ol">영어</span> ${en.map(x => `<span class="t-ow${x[2] ? ' t-opi' : ''}" lang="${x[2] ? 'pi' : 'en'}">${esc(x[0])}</span><span class="t-on">${x[1].toLocaleString()}</span>`).join(' · ')}` : ''}${my.length ? ` <span class="t-ol">미얀마어</span> ${my.map(x => `<span class="t-ow" lang="my">${esc(x[0])}</span>${x[3] && x[2] ? ` <span class="t-on" lang="pi">(${esc(x[3])})</span>` : ''}<span class="t-on">${x[1].toLocaleString()}</span>`).join(' · ')}` : ''}</li>`).join('')}</ul></details>` : '';
@@ -95,10 +97,10 @@
     const H4 = lv ? 'h4' : 'h3';
     return `<article class="t-card" data-tid="${esc(e.id)}"><div class="t-head"><${H4} class="t-hd" tabindex="-1">${esc(e.hd || e.ko)}${e.gl ? `<span class="t-gl">(${esc(e.gl)})</span>` : ''}${e.kind ? `<span class="t-kind">${esc(e.kind)}</span>` : ''}</${H4}><button type="button" class="t-tbm" data-tbm="${esc(e.id)}" aria-pressed="${tbHas(e.id)}" aria-label="${esc(e.hd || e.ko)} 용어 책갈피">${tbHas(e.id) ? '★ 책갈피됨' : '☆ 책갈피'}</button></div>
 <div class="t-pl">${e.orig ? `<span lang="${L}">${esc(e.orig)}</span> · 빠알리 어원 ` : ''}<span class="pi" lang="pi" aria-hidden="true">${esc(e.pali)}</span> <span class="sr">빠알리어 </span><span class="muted">(${esc(e.say)})</span></div>
-<div class="t-forms muted">책 속 표기: ${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ')}${e.n ? ` — 도서관 책 ${num(e.n)}회${e.nb ? ` · ${e.nb}권` : ''}` : ''}</div>${e.alt && e.alt.length ? `<div class="t-alt muted">참고 번역어: ${e.alt.map(esc).join(' · ')}</div>` : ''}${e.pv && e.pv.length ? `<div class="t-pv muted">다른 빠알리 표기: <span class="pi">${e.pv.map(x => P(x)).join(' · ')}</span></div>` : ''}${hom}
+<div class="t-forms muted">책 속 표기: ${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ')}${e.n ? ` — 도서관 책 ${num(e.n)}회${e.nb ? ` · ${e.nb}권` : ''}` : ''}</div>${e.alt && e.alt.length ? `<div class="t-alt muted">참고 번역어: ${e.alt.map(esc).join(' · ')}</div>` : ''}${e.tlf && e.tlf.length ? `<div class="t-tlf muted">책 속 음역: ${e.tlf.map(esc).join(' · ')}</div>` : ''}${e.pv && e.pv.length ? `<div class="t-pv muted">다른 빠알리 표기: <span class="pi">${e.pv.map(x => P(x)).join(' · ')}</span></div>` : ''}${hom}
 <p class="t-easy">${P(e.easy)}</p>
 ${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${P(e.word)}</div></div>` : ''}
-<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>
+<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>${pvn ? `<div class="t-sec"><h4>비슷한 빠알리 말과 다른 점</h4><div class="t-basis">${pvn}</div></div>` : ''}
 ${more}${oeq}${ref}${see}</article>`;
   }
   const cardFor = (i, lv) => Promise.all([getE(i), H.lex().catch(() => {})]).then(([e]) => card(e, lv));
@@ -216,7 +218,7 @@ ${more}${oeq}${ref}${see}</article>`;
           }
           continue;
         }
-        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0])];
+        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0])];
         if (f && !keys.some(hit)) continue;
         // 자주 나오는 순(운영자 요청 2026-12-15): 용어 하나에 한 줄 — 도서관 책에 나온 횟수·책 수
         if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; rows.push(mode === 'k' ? [e.hd, e.pali + c, e.i, '', e.n || 0] : [e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
@@ -298,7 +300,7 @@ ${more}${oeq}${ref}${see}</article>`;
     await load(); const f = fold(qs); if (!f) return [];
     const out = [];
     for (const e of IDX) {
-      const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || [])];
+      const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || [])];
       let sc = 9; for (const k of keys) { const fk = fold(k); if (fk === f) { sc = 0; break; } if (fk.startsWith(f)) sc = Math.min(sc, 1); else if (fk.includes(f)) sc = Math.min(sc, 2); }
       if (sc < 9) out.push([sc, e]);
     }
