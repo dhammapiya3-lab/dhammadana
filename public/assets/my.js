@@ -376,6 +376,70 @@
       });
     }
   }
+  // 「한국어 교재」 영상·소리 그 자리에서 재생 + 따라 쓰기 (운영자 요청 2026-12-19) — tools/my_textbook.mjs 가 만든 .tb-media·.tb-tr
+  const tbBody = document.querySelector('.tb-body');
+  if (tbBody) {
+    const D = tbBody.dataset;
+    // ① 영상·소리: 단추를 누르면 그 자리에 재생기(iframe), 다시 누르면 닫음 — 한 번에 하나만 열어 둠
+    const closeM = box => { const m = box.closest('.tb-media'); m.classList.remove('on'); box.innerHTML = ''; const b = m.querySelector('.tb-mbtn'); b.textContent = b.dataset.t; b.setAttribute('aria-expanded', 'false'); };
+    tbBody.querySelectorAll('.tb-media').forEach(m => {
+      const b = m.querySelector('.tb-mbtn'), box = m.querySelector('.tb-mbox');
+      b.dataset.t = b.textContent; b.setAttribute('aria-expanded', 'false');
+      b.addEventListener('click', () => {
+        if (m.classList.contains('on')) { closeM(box); return; }
+        tbBody.querySelectorAll('.tb-media.on .tb-mbox').forEach(closeM);
+        const f = document.createElement('iframe');
+        f.src = m.dataset.src; f.title = (m.querySelector('.tb-mlab') || b).textContent.trim();
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        box.appendChild(f); m.classList.add('on');
+        b.textContent = '✕ ' + (D.mClose || 'Close'); b.setAttribute('aria-expanded', 'true');
+      });
+    });
+    // ② 따라 쓰기: 흐린 글자(data-g) 위를 손가락·마우스로 그림, 지우기 단추. 그린 선은 0~1 자리로 적어 두어 화면 크기가 바뀌어도 다시 그림.
+    const trs = tbBody.querySelectorAll('.tb-tr');
+    if (trs.length) {
+      const first = trs[0].closest('.tb-tw, .tb-wr');
+      if (first && D.trHint) { const h = document.createElement('p'); h.className = 'tb-trhint'; h.textContent = '✍ ' + D.trHint; first.before(h); }
+      const fontK = getComputedStyle(document.body).getPropertyValue('--ko-font') || '';
+      trs.forEach(el => {
+        const g = el.dataset.g || '';
+        const cv = document.createElement('canvas');
+        cv.setAttribute('role', 'img'); cv.setAttribute('aria-label', `${D.trLab || ''} — ${g}`);
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'tb-trclr'; btn.textContent = '⌫'; btn.title = D.trClear || ''; btn.setAttribute('aria-label', `${D.trClear || ''} — ${g}`);
+        el.append(cv, btn);
+        const strokes = []; let cur = null, W = 0, H = 0;
+        const ctx = cv.getContext('2d');
+        const draw = () => {
+          const r = cv.getBoundingClientRect(); const dpr = window.devicePixelRatio || 1;
+          W = r.width; H = r.height; if (!W || !H) return;
+          cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+          const col = getComputedStyle(el).color;
+          // 가운데 점선(쓰기 칸 느낌)
+          ctx.save(); ctx.strokeStyle = col; ctx.globalAlpha = .18; ctx.setLineDash([4, 4]); ctx.lineWidth = 1;
+          ctx.beginPath(); ctx.moveTo(0, H / 2); ctx.lineTo(W, H / 2); ctx.stroke(); ctx.restore();
+          // 흐린 본 글자 — 칸 높이의 70%, 넓이를 넘으면 줄임
+          let fs = H * .7; ctx.font = `500 ${fs}px ${fontK || ''} "Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif`;
+          const tw = ctx.measureText(g).width; if (tw > W * .92) { fs *= W * .92 / tw; ctx.font = ctx.font.replace(/[\d.]+px/, fs + 'px'); }
+          ctx.save(); ctx.fillStyle = col; ctx.globalAlpha = .2; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(g, W / 2, H / 2 + fs * .04); ctx.restore();
+          // 따라 쓴 선
+          ctx.save(); ctx.strokeStyle = getComputedStyle(el).getPropertyValue('--tr-ink').trim() || col; ctx.lineCap = ctx.lineJoin = 'round'; ctx.lineWidth = Math.max(3, fs / 12);
+          strokes.forEach(s => { ctx.beginPath(); s.forEach((p, i) => i ? ctx.lineTo(p[0] * W, p[1] * H) : ctx.moveTo(p[0] * W, p[1] * H)); if (s.length === 1) ctx.lineTo(s[0][0] * W + .1, s[0][1] * H); ctx.stroke(); });
+          ctx.restore();
+        };
+        const pt = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; };
+        cv.addEventListener('pointerdown', e => { e.preventDefault(); cv.setPointerCapture(e.pointerId); cur = [pt(e)]; strokes.push(cur); draw(); });
+        cv.addEventListener('pointermove', e => { if (!cur) return; e.preventDefault(); cur.push(pt(e)); draw(); });
+        const end = () => { cur = null; };
+        cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
+        btn.addEventListener('click', () => { strokes.length = 0; draw(); });
+        new ResizeObserver(draw).observe(cv);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+      });
+    }
+  }
   // 방문 통계 — 도서관과 같은 기기 번호(dd-vid), 관리자 기기(dd-notrack)는 보내지 않음
   try {
     if (navigator.sendBeacon && location.protocol === 'https:' && get('dd-notrack') !== 'true') {

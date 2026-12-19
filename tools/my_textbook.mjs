@@ -22,6 +22,22 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
     return parts.map((p, i) => i % 2 ? `<a href="${esc(p)}" rel="noopener">${esc(p)}</a>` :
       ko(esc(p)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^\w*])\*([^*]+?)\*(?![\w*])/g, '$1<i>$2</i>')).join('');
   };
+  // 영상·소리 그 자리에서 재생 (운영자 요청 2026-12-19): YouTube·SoundCloud 주소마다 '여기서 보기·듣기' 단추 —
+  // 누르면 my.js 가 그 자리에 재생기(iframe)를 넣음(링크가 많아 처음부터 다 불러오지 않음). 바깥 사이트로 여는 링크도 함께.
+  const ytId = u => { let m = u.match(/youtu\.be\/([\w-]{11})/) || u.match(/[?&]v=([\w-]{11})/); return m ? m[1] : ''; };
+  const mediaOf = u => {
+    const id = ytId(u);
+    if (id) return { k: 'yt', src: `https://www.youtube-nocookie.com/embed/${id}?rel=0&autoplay=1` };
+    if (/^https:\/\/soundcloud\.com\//.test(u)) return { k: 'sc', src: `https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%23b45309&auto_play=true&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false` };
+    return null;
+  };
+  const player = (u, lab) => {
+    const m = mediaOf(u); if (!m) return '';
+    const yt = m.k === 'yt';
+    return `<div class="tb-media ${m.k}" data-src="${esc(m.src)}"${lab ? '' : ' data-bare="1"'}>${lab ? `<p class="tb-mlab">${lab}</p>` : ''}<p class="tb-mrow"><button type="button" class="btn pri tb-mbtn">${yt ? '▶ ' + T('tb_play_v') : '🔊 ' + T('tb_play_a')}</button> <a class="tb-mout" href="${esc(u)}" rel="noopener" target="_blank">${yt ? T('tb_open_yt') : T('tb_open_sc')} ↗</a></p><div class="tb-mbox"></div></div>`;
+  };
+  const mediaLine = d => { const m = String(d).match(/^(▶|🔊) ([^:]+): (https:\/\/\S+)$/); return m && mediaOf(m[3]) ? player(m[3], `${m[1]} ${inl(m[2])}`) : ''; };
+  const mediaAfter = d => (String(d).match(/https?:\/\/[^\s)]+/g) || []).map(u => player(u, '')).join('');
   const sizeOf = p => { try { return fs.statSync(path.join(root, 'public', p)).size; } catch (e) { return 0; } };
   const mb = n => (n / 1048576).toFixed(1) + ' MB';
 
@@ -45,11 +61,15 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
         if (k !== 'li') close();
         if (k === 'h2') out.push(`<h2 id="s${++n}">${inl(d)}</h2>`);
         else if (k === 'h3') out.push(`<h3>${inl(d)}</h3>`);
-        else if (k === 'p') out.push(`<p${/^(예|A:|B:|\(\d+\)|\d+[.)])/.test(d) ? ' class="ex"' : ''}>${inl(d)}</p>`);
-        else if (k === 'li') { const [lv, t] = d; while (ul < lv + 1) { out.push('<ul>'); ul++; } while (ul > lv + 1) { out.push('</ul>'); ul--; } out.push(`<li>${inl(t)}</li>`); }
+        else if (k === 'p') { const ml = mediaLine(d); out.push(ml || `<p${/^(예|A:|B:|\(\d+\)|\d+[.)])/.test(d) ? ' class="ex"' : ''}>${inl(d)}</p>${mediaAfter(d)}`); }
+        else if (k === 'li') { const [lv, t] = d; while (ul < lv + 1) { out.push('<ul>'); ul++; } while (ul > lv + 1) { out.push('</ul>'); ul--; } out.push(`<li>${inl(t)}${mediaAfter(t)}</li>`); }
         else if (k === 'dlg') out.push(`<div class="tb-dlg"><span class="sp" lang="ko">${esc(d[0])}</span><span class="tx">${inl(d[1])}</span></div>`);
-        else if (k === 'write') out.push(`<div class="tb-wr"><span class="m" lang="ko">${esc(d)}</span><span class="b" aria-hidden="true"></span></div>`);
-        else if (k === 'table') out.push(`<div class="tb-tw"><table class="tb-t">${d.map(r => '<tr>' + r.map(x => `<td>${inl(x)}</td>`).join('') + '</tr>').join('')}</table></div>`);
+        else if (k === 'write') out.push(`<div class="tb-wr"><span class="m" lang="ko">${esc(d)}</span><div class="tb-tr" data-g="${esc(d)}"></div></div>`);
+        else if (k === 'table') {
+          // ✎ 칸: 머리 줄에 ✎ 가 있는 칸이 비어 있으면 바로 왼쪽 칸 글자를 흐리게 깔고 따라 그리기
+          const wi = d[0].findIndex(x => /✎/.test(x));
+          out.push(`<div class="tb-tw"><table class="tb-t${wi > 0 ? ' tb-twr' : ''}">${d.map((r, ri) => '<tr>' + r.map((x, ci) => ri && ci === wi && wi > 0 && !String(x).trim() && r[wi - 1] ? `<td class="tb-trc"><div class="tb-tr" data-g="${esc(String(r[wi - 1]).trim())}"></div></td>` : `<td>${inl(x)}</td>`).join('') + '</tr>').join('')}</table></div>`);
+        }
         else if (k === 'toc') out.push(`<ol class="toc tb-toc">${heads.filter(h => h[0] > 0).map(h => `<li class="l${h[3]}"><a href="${url(h[0], h[1])}">${inl(h[2])}</a></li>`).join('')}</ol>`);
         else if (k === 'index') out.push(`<div class="tb-idx">${J.index.map(([a, b]) => `<p><b lang="ko">${esc(a)}</b> — ${inl(b)}</p>`).join('')}</div>`);
       }
@@ -75,7 +95,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
 <p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
 ${sel}
 <h1 class="tb-h">${inl(c.title)}</h1>
-<article class="tb-body">
+<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}">
 ${render(c, ci)}
 </article>
 ${nav}

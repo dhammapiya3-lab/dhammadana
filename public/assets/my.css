@@ -435,7 +435,6 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 .tb-dlg .sp{font-weight:700;color:var(--robe)}
 .tb-wr{display:flex;align-items:center;gap:12px;margin:8px 0}
 .tb-wr .m{font-size:1.05em}
-.tb-wr .b{flex:1;min-width:60px;border-bottom:1px solid var(--ink-soft);height:1.4em}
 .tb-tw{overflow-x:auto;margin:.6em 0}
 .tb-t{border-collapse:collapse;font-size:.92em}
 .tb-t td{border:1px solid var(--line);padding:4px 8px;vertical-align:top}
@@ -484,3 +483,26 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 .tl-title-l{margin:0 0 10px}.tl-title-l a{display:flex;gap:10px;align-items:baseline;padding:10px 12px;border:1px solid var(--line,#ddd);border-radius:10px;text-decoration:none;color:inherit;background:var(--card,#fff)}
 .tl-title-l .tn{font-weight:700;color:var(--robe)}.tl-title-l .tt{display:block}.tl-title-l .tk{display:block;font-size:.85em;color:var(--ink-soft)}
 .tl-ptm{font-family:var(--my);line-height:inherit}
+
+/* 「한국어 교재」 영상·소리 그 자리에서 재생 · 따라 쓰기 (운영자 요청 2026-12-19) */
+.tb-media{margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper-2)}
+.tb-media[data-bare]{padding:6px 10px;margin:6px 0}
+.tb-mlab{margin:0 0 6px;font-weight:600}
+.tb-mrow{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.tb-mout{font-size:.88em}
+.tb-mbox:empty{display:none}
+.tb-mbox{margin-top:10px}
+.tb-mbox iframe{display:block;width:100%;border:0;border-radius:8px;background:#000}
+.tb-media.yt .tb-mbox iframe{aspect-ratio:16/9;height:auto}
+.tb-media.sc .tb-mbox iframe{height:166px;background:transparent}
+.tb-trhint{margin:10px 0 4px;color:var(--ink-soft);font-size:.92em}
+.tb-tr{--tr-ink:var(--robe);position:relative;flex:1;min-width:120px;height:84px;border:1px solid var(--line);border-radius:8px;background:var(--card, #fff);color:var(--ink)}
+.tb-tr canvas{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair;border-radius:8px}
+.tb-trclr{position:absolute;top:3px;right:3px;width:30px;height:30px;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--paper-2);color:var(--ink);font-size:15px;line-height:1;cursor:pointer;opacity:.8}
+.tb-trclr:hover,.tb-trclr:focus-visible{opacity:1}
+.tb-wr{flex-wrap:wrap}
+.tb-wr .tb-tr{min-width:min(100%,260px)}
+.tb-t td.tb-trc{padding:4px;min-width:110px;width:40%}
+.tb-t td.tb-trc .tb-tr{height:76px;min-width:0}
+.tb-media button,.tb-trclr{font-family:inherit;letter-spacing:0}
+.tb-mbox{max-width:760px}
