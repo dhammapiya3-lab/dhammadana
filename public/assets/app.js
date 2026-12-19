@@ -2814,6 +2814,7 @@ let notesTab = (v => typeof v === 'string' && v !== 'io' ? v : 'read')(store.get
 const nPicked = new Set();
 const pkBar = n => n > 1 ? `<div class="pk-bar"><button class="btn sm ghost" id="pkAll">모두 고르기</button> <button class="btn sm" id="pkDel" disabled>고른 것 지우기 (0개)</button><div id="pkAsk" class="pk-ask" role="alertdialog" aria-labelledby="pkQ" hidden></div></div>` : '';
 function renderNotes() {
+  histFix();
   const root = $('#notesRoot'); if (!root) return;
   const U = uls(), B = bms();
   const groups = {}; U.forEach(h => (groups[h.id] = groups[h.id] || []).push(h));
@@ -2947,6 +2948,15 @@ function acctSet(id, token) { try { localStorage.setItem('dd-acct', token); loca
 function acctClear() { try { localStorage.removeItem('dd-acct'); localStorage.removeItem('dd-acct-id'); localStorage.removeItem('dd-sbshelf'); } catch (e) {} acctBtn(); }
 function acctBtn() { const b = $('#acctBtn'); if (b) b.textContent = ACC.id ? '👤 ' + ACC.id : '로그인'; }
 const LISTS = ['bm', 'ul', 'hist'];
+// 내 서재 '읽은 책'은 책마다 한 줄 — 가장 나중에 읽은 기록만 남기고, 처음 읽은 날(first)은 가장 이른 날로 (이용자 문의, 2026-12-17 '읽은 책에 같은 책이 중복됨':
+// 기기에서 처음 로그인할 때 두 쪽 기록을 합치며 같은 책의 다른 쪽 기록을 둘 다 남겼음)
+function histUniq(a) {
+  if (!Array.isArray(a)) return a; const by = new Map();
+  a.slice().sort((x, y) => (y.ts || 0) - (x.ts || 0)).forEach(x => { if (!x || !x.id) return; const o = by.get(x.id);
+    if (!o) by.set(x.id, { ...x }); else if (x.first && (!o.first || x.first < o.first)) o.first = x.first; });
+  return [...by.values()].slice(0, 100);
+}
+function histFix() { const h = store.get('hist', []); if (!Array.isArray(h)) return; const u = histUniq(h); if (u.length !== h.length) store.set('hist', u); }
 let syncing = false;
 async function syncNow() {
   if (!ACC.token || syncing) return; syncing = true;
@@ -2969,7 +2979,8 @@ async function syncNow() {
         const sv = j.data[k];
         if (LISTS.includes(k) && sv && Array.isArray(sv.v) && Array.isArray(x.v)) {
           const seen = new Set(sv.v.map(y => JSON.stringify(y))), add = x.v.filter(y => !seen.has(JSON.stringify(y)));
-          if (add.length) up[k] = { v: sv.v.concat(add), t: Date.now() };
+          if (k === 'hist') { const v = histUniq(sv.v.concat(x.v)); if (JSON.stringify(v) !== JSON.stringify(sv.v)) up[k] = { v, t: Date.now() }; }   // 같은 책은 한 줄
+          else if (add.length) up[k] = { v: sv.v.concat(add), t: Date.now() };
         } else if (!sv || x.t > sv.t) up[k] = x;
       }
       if (Object.keys(up).length) j = await acctApi('sync', { data: up });
@@ -2983,6 +2994,7 @@ async function syncNow() {
     }
     if (got.length) try { dispatchEvent(new CustomEvent('dd-synced', { detail: got })); } catch (e) {}   // 읽기 화면이 다른 기기에서 온 읽던 자리를 알아채게 (2026-12-07)
     localStorage.setItem('dd-synct', JSON.stringify(mm));
+    if (got.includes('hist')) histFix();   // 이미 겹쳐 올라간 기록도 받으면 고쳐서 다시 보냄 (synct 를 적은 뒤 — 고친 때가 남게)
     // 그림책 사이트에서 읽던 책(sb-b-<책>, 책갈피 _marks 는 뺌)은 보기만 하는 사본으로 (운영자 요청, 2026-11-24)
     const sb = {}; for (const [k, x] of Object.entries(j.data || {})) if (k.startsWith('sb-b-') && k !== 'sb-b-_marks' && x && x.v && !x.v.del) sb[k.slice(5)] = x.v;
     { const nv = JSON.stringify(sb); if (localStorage.getItem('dd-sbshelf') !== nv) { localStorage.setItem('dd-sbshelf', nv); changed = true; } }
@@ -4401,7 +4413,7 @@ function initSimpleMine() {
   // 내 서재는 폴더 셋 (운영자 요청, 2026-11-18): 맨 위 '최근에 하던 것' 한 줄 + 📖 이어 읽기 · 🎧 이어 듣기(오디오북·법문) · 🔖 책갈피 — 폴더 안은 최근 것이 위
   if (sDelF !== (root.dataset.f || '')) { sDelF = root.dataset.f || ''; sDelOn = false; }  // 다른 폴더로 가면 지우기 고르기는 끔
   const f = root.dataset.f || '', when = x => x.ts || Date.parse(x.d || '') || 0, byRecent = (a, b) => when(b) - when(a);
-  const H = store.get('hist', []).slice().sort(byRecent), B = bms().slice().sort(byRecent), TL = store.get(SH, []).slice().sort(byRecent);
+  histFix(); const H = store.get('hist', []).slice().sort(byRecent), B = bms().slice().sort(byRecent), TL = store.get(SH, []).slice().sort(byRecent);
   const AL = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!/^dd-abpos-/.test(k)) continue; const v = JSON.parse(localStorage.getItem(k) || 'null'); if (v && v.b) AL.push({ id: k.slice(9), ...v }); } } catch (e) {}
   AL.sort(byRecent);
   const TS = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!/^dd-ttspos-/.test(k)) continue; const v = JSON.parse(localStorage.getItem(k) || 'null'); if (v && v.b && v.p) TS.push({ id: k.slice(10), ...v }); } } catch (e) {}
@@ -4947,7 +4959,7 @@ function aiOpen(mode) {
 
 /* ---------- 추천 코스 (운영자 요청, 2026-12-06) ---------- */
 // 읽은 책: 이 기기 읽은 책 기록(hist)의 마지막 쪽이 90% 넘으면 '다 읽음', 기록만 있으면 '읽는 중'
-function crState(ids) { const H = store.get('hist', []), st = ids.map(id => { const h = H.find(x => x.id === id); return !h ? 0 : (h.pct || 0) >= 90 ? 2 : 1; });
+function crState(ids) { const H = histUniq(store.get('hist', [])), st = ids.map(id => { const h = H.find(x => x.id === id); return !h ? 0 : (h.pct || 0) >= 90 ? 2 : 1; });
   return st.every(v => v === 2) ? 2 : st.some(v => v) ? 1 : 0; }
 function initCourses() {
   $$('[data-course]').forEach(sec => {
