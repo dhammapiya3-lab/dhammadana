@@ -36,6 +36,8 @@ const loadLearn = id => { const f = path.join(root, 'content/my-talklearn', id +
 // 품사 이름 (한국어 · 미얀마어)
 const POS = { 명사: 'နာမ်', 동사: 'ကြိယာ', 형용사: 'နာမဝိသေသန', 부사: 'ကြိယာဝိသေသန', 대명사: 'နာမ်စား', 의존명사: 'မှီခိုနာမ်', 조사: 'ပစ္စည်း' };
 const nsp = s => String(s || '').replace(/\s+/g, '');
+// 문법 제목 속 한국어 품사 이름은 미얀마어로 보임 (운영자 요청 2026-12-19 — 학습자가 '명사'를 읽지 못함)
+const ptMy = (s, esc) => esc(s).replace(/의존명사|대명사|명사|형용사|동사|부사/g, m => `<span class="tl-ptm" lang="my">${POS[m]}</span>`);
 
 export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
   const pages = {};
@@ -62,6 +64,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
 <p class="tl-title-l"><a href="/my/talk/${id}/title/"><span class="tn">${T('tl_title')}</span> <span class="tt">${esc(x.par.title)} <span class="tk" lang="ko">『${esc(x.b.title)}』</span></span>${ok(tu) ? ' <span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></p>
 <ol class="toc tl-list">${units.map((u, i) => `<li><a href="/my/talk/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(u.rows[0][0].slice(0, 60))}${u.rows[0][0].length > 60 ? '…' : ''}<span class="tk" lang="ko">${esc(u.rows[0][1].slice(0, 50))}${u.rows[0][1].length > 50 ? '…' : ''}</span></span>${ok(u) ? '<span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></li>`).join('')}</ol></div>` });
 
+    const seenG = new Set();   // 책 차례대로 나온 문법 이름
     const all = [tu, ...units], slug = i => i === 0 ? 'title' : String(i);
     all.forEach((u, i) => {
       const d = ok(u), n = i, url = `/my/talk/${id}/${slug(i)}/`;
@@ -71,14 +74,19 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
         const s = d && d.sents && d.sents[si];
         const nis = s && s.nis && s.nis.length ? `<table class="tl-nis"><caption>${T('tl_nissaya')}</caption><tbody>${s.nis.map(([k, m]) => `<tr><td lang="ko">${esc(k)}</td><td>${esc(m)}</td></tr>`).join('')}</tbody></table>` : '';
         const note = s && s.note ? `<p class="tl-note">${esc(s.note)}</p>` : '';
-        // 문장마다 단어 풀이·문법 (운영자 요청 2026-12-19 — 잠언 끝에 몰아 두지 않고 그 문장 바로 아래)
-        const sv = s && s.vocab && s.vocab.length ? `<h3 class="tl-sh">${T('tl_vocab')}</h3>${vocTable(s.vocab)}` : '';
-        const sg = s && s.grammar && s.grammar.length ? `<h3 class="tl-sh">${T('tl_grammar')}</h3>${gramList(s.grammar)}` : '';
-        return `<li class="tl-s"><p class="tl-my">${br(my)}</p><p class="tl-ko" lang="ko">${br(ko)}</p>${colS(my, ko)}${nis}${note}${sv || sg ? `<div class="tl-sx">${sv}${sg}</div>` : ''}</li>`;
+        // 문장마다 단어 풀이·문법 (운영자 요청 2026-12-19 — 잠언 끝에 몰아 두지 않고 그 문장 바로 아래, 처음엔 접어 두고 개수만)
+        const sv = s && s.vocab && s.vocab.length ? `<details class="tl-sd"><summary>${T('tl_vocab')} <span class="tl-n">(${MYD(s.vocab.length)})</span></summary>${wordCards(s.vocab)}</details>` : '';
+        const sg = s && s.grammar && s.grammar.length ? `<details class="tl-sd"><summary>${T('tl_grammar')} <span class="tl-n">(${MYD(s.grammar.length)})</span></summary>${gramList(s.grammar, true)}</details>` : '';
+        const rom = s && s.rom ? `<p class="tl-rom" lang="ko-Latn">${br(s.rom)}</p>` : '';
+        return `<li class="tl-s"><p class="tl-my">${br(my)}</p><p class="tl-ko" lang="ko">${br(ko)}${say(ko)}</p>${rom}${colS(my, ko)}${nis}${note}${sv || sg ? `<div class="tl-sx">${sv}${sg}</div>` : ''}</li>`;
       }).join('');
-      // 낱말: [기본형, 뜻, 품사] 또는 [기본형, 뜻, 품사, 문장 속 꼴, 풀이]
+      // 🔊 한국어 소리 (my.js 가 기기의 한국어 음성으로 읽음)
+      function say(k) { return ` <button type="button" class="tl-say" data-say="${esc(k)}" aria-label="${T('tl_listen')}: ${esc(k)}" hidden>🔊</button>`; }
+      // 낱말: [기본형, 뜻, 품사] 또는 [기본형, 뜻, 품사, 문장 속 꼴, 풀이, 로마자]
+      function wordCards(list) { return `<ul class="tl-wc">${list.map(([k, m, pos, f, ex, r]) => `<li><p class="tl-wh"><b lang="ko">${esc(k)}</b>${say(k)}${r ? ` <span class="tl-rom" lang="ko-Latn">${esc(r)}</span>` : ''}<button type="button" class="tl-add" data-col="w" data-ko="${esc(k)}" data-my="${esc(m)}" data-src="${esc(src)}" data-url="${url}" aria-pressed="false" aria-label="${T('tl_add_word')}: ${esc(k)}">＋</button></p>${pos ? `<p class="tl-wp">${POS[pos] || ''} <small lang="ko">${esc(pos)}</small></p>` : ''}<p class="tl-wm">${esc(m)}</p>${f ? `<p class="tl-f" lang="ko">${esc(f)}</p>` : ''}${ex ? `<p class="tl-wx">${esc(ex)}</p>` : ''}</li>`).join('')}</ul>`; }
       function vocTable(list) { return `<table class="tl-voc"><thead><tr><th lang="ko">한국어</th><th>${T('tl_myanmar')}</th><th></th></tr></thead><tbody>${list.map(([k, m, pos, f, ex]) => `<tr><td><b lang="ko">${esc(k)}</b>${pos ? ` <small>${esc(pos)}${POS[pos] ? ` · ${POS[pos]}` : ''}</small>` : ''}${f ? `<span class="tl-f" lang="ko">${esc(f)}</span>` : ''}</td><td>${esc(m)}${ex ? `<span class="tl-wx">${esc(ex)}</span>` : ''}</td><td><button type="button" class="tl-add" data-col="w" data-ko="${esc(k)}" data-my="${esc(m)}" data-src="${esc(src)}" data-url="${url}" aria-pressed="false" aria-label="${T('tl_add_word')}: ${esc(k)}">＋</button></td></tr>`).join('')}</tbody></table>`; }
-      function gramList(list) { return `<ul class="tl-gram">${list.map(g => `<li><p class="tl-pt" lang="ko">${esc(g.pt)}</p><p>${esc(g.my)}</p>${g.ex ? `<p class="tl-ex">${esc(g.ex)}</p>` : ''}</li>`).join('')}</ul>`; }
+      // 문법: 문장마다 꼴은 책에서 처음 나오는 이름만 설명을 펼쳐 두고, 다음부터는 이름·보기만 (누르면 설명)
+      function gramList(list, fold) { return `<ul class="tl-gram">${list.map(g => { const first = !seenG.has(g.pt); seenG.add(g.pt); const head = `<span class="tl-pt" lang="ko">${ptMy(g.pt, esc)}</span>`, ex = g.ex ? `<p class="tl-ex">${esc(g.ex)}${say(g.ex.split(/[(—]/)[0].replace(/.*→/, '').trim())}</p>` : ''; return fold ? `<li><details${first ? ' open' : ''}><summary>${head}</summary><p>${esc(g.my)}</p></details>${ex}</li>` : `<li><p class="tl-pt" lang="ko">${ptMy(g.pt, esc)}</p><p>${esc(g.my)}</p>${ex}</li>`; }).join('')}</ul>`; }
       const perSent = !!(d && (d.sents || []).some(s => (s.vocab && s.vocab.length) || (s.grammar && s.grammar.length)));
       const vocab = d && d.vocab && d.vocab.length ? vocTable(d.vocab) : `<p class="muted">${T('tl_soon')}</p>`;
       const gram = d && d.grammar && d.grammar.length ? gramList(d.grammar) : `<p class="muted">${T('tl_soon')}</p>`;

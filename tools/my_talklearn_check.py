@@ -10,7 +10,11 @@
 ko_check·문장 수, 단어장 품사 이름, 같은 낱말의 품사가 하나인지, 같은 문법 이름의 설명이 하나인지(2026-12-19)."""
 import json, re, sys, os
 # 낱말·문법은 잠언 끝(vocab·grammar) 또는 문장마다(sents[].vocab·grammar — 2026-12-19 운영자 요청) — 둘 다 읽음
-# 문장마다 낱말은 [기본형, 뜻, 품사, 문장 속 꼴, 풀이] 도 됨
+# 문장마다 낱말은 [기본형, 뜻, 품사, 문장 속 꼴, 풀이, 로마자] 도 됨
+# 해설 말투는 원서를 따름(운영자 결정 2026-12-19) — 책 파일의 _register('spoken' 구어체 | 'written' 문어체).
+# 같은 문법 이름 = 같은 설명은 한 책 안에서만, 다른 책 설명은 말투가 같은 책에서만 가져옴.
+# 바꾸는 동안에는 문장마다 해설(새 꼴)과 잠언 끝 해설(옛 꼴)을 따로 견줌.
+NEW = lambda u: any(s.get('vocab') or s.get('grammar') for s in u.get('sents', []))
 VOC = lambda u: list(u.get('vocab', [])) + [w for s in u.get('sents', []) for w in s.get('vocab', [])]
 GRA = lambda u: list(u.get('grammar', [])) + [g for s in u.get('sents', []) for g in s.get('grammar', [])]
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -20,7 +24,7 @@ UL = json.load(open(f'{R}/tools/out/my-talklearn/{ID}.units.json'))
 U = {x['key']: x for x in UL}
 POS = {'명사','동사','형용사','부사','대명사','의존명사','조사','관형사','수사','감탄사'}
 ns = lambda s: re.sub(r'[\s.,!?…·“”‘’"\'()\-–—:;「」『』]', '', s or '')
-load = lambda: json.load(open(F)) if os.path.exists(F) else {'_note': '', 'units': {}}
+load = lambda: json.load(open(F)) if os.path.exists(F) else {'_note': '', '_register': None, 'units': {}}
 def save(D):
     D['units'] = {k: D['units'][k] for k in U if k in D['units']}
     json.dump(D, open(F, 'w'), ensure_ascii=False, indent=1); open(F, 'a').write('\n')
@@ -41,7 +45,9 @@ elif cmd == 'merge':
     for u in D['units'].values(): learn(u)
     for f in sorted(glob.glob(f'{R}/content/my-talklearn/*.json')):
         if f != F:
-            for u in json.load(open(f)).get('units', {}).values(): learn(u)
+            O = json.load(open(f))
+            if O.get('_register') != D.get('_register'): continue
+            for u in O.get('units', {}).values(): learn(u)
     miss = 0
     for b in sys.argv[3:]:
         B = json.load(open(b))
@@ -73,11 +79,12 @@ elif cmd == 'check':
             for a, b in s['nis']:
                 if not b.strip() or re.search('[가-힣]', b): print(k, i, '미얀마어 칸', a, b); bad += 1
         for w in VOC(v):
-            if len(w) not in (3, 5) or w[2] not in POS or re.search('[가-힣]', w[1]): print(k, '단어', w); bad += 1
+            if len(w) not in (3, 5, 6) or w[2] not in POS or re.search('[가-힣]', w[1]): print(k, '단어', w); bad += 1
         for g in GRA(v):
             if not g.get('pt') or not g.get('my'): print(k, '문법', g.get('pt')); bad += 1
-    P, GM = {}, {}
+    P, GMS = {}, {True: {}, False: {}}
     for k, v in d.items():
+        GM = GMS[NEW(v)]
         for w in VOC(v):
             if w[0] in P and P[w[0]] != w[2]: print(k, '품사가 앞과 다름', w[0], P[w[0]], w[2]); bad += 1
             P.setdefault(w[0], w[2])

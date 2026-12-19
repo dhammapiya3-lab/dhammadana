@@ -236,6 +236,25 @@ main:focus{outline:none}
 .tl-f{display:block;font-size:.85em;color:var(--ink-soft);margin-top:2px}
 .tl-wx{display:block;font-size:.88em;color:var(--ink-soft);margin-top:3px}
 .tl-sx .tl-gram li{margin-bottom:8px}
+.tl-rom{margin:0 0 6px;padding:0 10px;font-size:.88em;color:var(--ink-soft);font-style:italic;letter-spacing:.01em}
+.tl-wh .tl-rom{padding:0;margin:0}
+.tl-say{border:1px solid var(--line);background:var(--card);border-radius:999px;font-size:13px;min-height:28px;min-width:32px;padding:0 6px;cursor:pointer;vertical-align:middle}
+.tl-sd{margin:6px 0;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.tl-sd>summary{cursor:pointer;padding:8px 12px;font-weight:600;color:var(--robe)}
+.tl-sd[open]>summary{border-bottom:1px solid var(--line)}
+.tl-sd .tl-n{color:var(--ink-soft);font-weight:400}
+.tl-wc{list-style:none;margin:0;padding:8px;display:grid;gap:8px;grid-template-columns:1fr}
+@media(min-width:760px){.tl-wc{grid-template-columns:1fr 1fr}}
+.tl-wc li{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--paper-2)}
+.tl-wc p{margin:2px 0}
+.tl-wh{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tl-wh b{font-size:1.15em}
+.tl-wh .tl-add{margin-left:auto}
+.tl-wp{font-size:13px;color:var(--ink-soft)}
+.tl-wm{font-weight:600}
+.tl-sd .tl-gram{padding:6px 10px 6px 1.6em}
+.tl-gram details>summary{cursor:pointer}
+.tl-gram details>p{margin:.3em 0}
 .mn-tabs{display:flex;gap:6px;margin-bottom:12px}
 .mn-tabs button{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:4px 14px;font:inherit;cursor:pointer}
 .mn-tabs button[aria-selected="true"]{background:var(--robe);color:#fff;border-color:var(--robe)}
@@ -456,3 +475,4 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 /* 「법문집으로 배우는 한국어」 책 제목 줄 (2026-12-19) */
 .tl-title-l{margin:0 0 10px}.tl-title-l a{display:flex;gap:10px;align-items:baseline;padding:10px 12px;border:1px solid var(--line,#ddd);border-radius:10px;text-decoration:none;color:inherit;background:var(--card,#fff)}
 .tl-title-l .tn{font-weight:700;color:var(--robe)}.tl-title-l .tt{display:block}.tl-title-l .tk{display:block;font-size:.85em;color:var(--ink-soft)}
+.tl-ptm{font-family:var(--my);line-height:inherit}

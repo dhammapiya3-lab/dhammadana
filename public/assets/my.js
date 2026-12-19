@@ -151,6 +151,12 @@
     show(); redraws.push(show);
     b.addEventListener('click', () => { let a = colGet(t); if (on()) a = a.filter(y => colKey(y) !== colKey(x)); else a.unshift({ ...x, ts: Date.now() }); colSet(t, a); show(); });
   });
+  // 🔊 한국어 소리 — 기기에 든 한국어 음성으로 (운영자 요청 2026-12-19, 「법문집으로 배우는 한국어」). 음성 읽기를 못 하는 기기면 단추를 숨긴 채 둠
+  const says = document.querySelectorAll('.tl-say');
+  if (says.length && 'speechSynthesis' in window) {
+    const speak = t => { const ss = window.speechSynthesis; ss.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.85; const v = ss.getVoices().find(x => /^ko/i.test(x.lang)); if (v) u.voice = v; ss.speak(u); };
+    says.forEach(b => { b.hidden = false; b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); speak(b.dataset.say); }); });
+  }
   const mn = document.getElementById('myNotes');
   if (mn) {
     const list = document.getElementById('mnList'), esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
