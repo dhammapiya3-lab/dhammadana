@@ -91,7 +91,14 @@
         "created": ""
       },
       "reader": true,
-      "sources": [],
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "https://cafe.naver.com/mangalavihara/2750",
+          "checked": "2026년 12월 20일",
+          "archive": ""
+        }
+      ],
       "collection": "저자에게서 직접 받음",
       "collected": "",
       "permission_status": "confirmed",
