@@ -78,6 +78,11 @@ elif cmd == 'check':
             if j != ns(r[1]): print(k, i, '대역 이음 다름:\n  ', j, '\n  ', ns(r[1])); bad += 1
             for a, b in s['nis']:
                 if not b.strip() or re.search('[가-힣]', b): print(k, i, '미얀마어 칸', a, b); bad += 1
+        if NEW(v):  # 문장마다 꼴: 문장마다 로마자, 낱말 6칸
+            for i, s in enumerate(v.get('sents', [])):
+                if not s.get('rom') or re.search('[가-힣]', s['rom']): print(k, i, '로마자 없음·한글 섞임'); bad += 1
+                for w in s.get('vocab', []):
+                    if len(w) != 6 or not w[5] or re.search('[가-힣]', w[5]): print(k, i, '낱말 6칸 아님', w[0]); bad += 1
         for w in VOC(v):
             if len(w) not in (3, 5, 6) or w[2] not in POS or re.search('[가-힣]', w[1]): print(k, '단어', w); bad += 1
         for g in GRA(v):
