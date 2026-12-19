@@ -4,6 +4,7 @@ import re,sys,json
 NUMW=r'[일이삼사오육칠팔구십백천만영공]+'
 PAT=re.compile(r'(?<![A-Za-z0-9.])(\d[\d:\-]*) (?=[가-힣])')
 def fix_line(l):
+    if "“10 분”" in l: return l  # 이 번역에 대하여 — 보기 글
     if len(re.findall(r'\d+ '+NUMW+r',',l))>=2: return l
     if re.match(r'^\s*\d\) \d+ '+NUMW+r'\s*$',l): return l
     def rep(m):
