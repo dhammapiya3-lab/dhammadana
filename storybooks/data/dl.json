@@ -637,10 +637,10 @@
 },
 "Jataka": {
 "n": 422,
-"pdf": 494246568,
-"pdfs": 50584254,
+"pdf": 494243470,
+"pdfs": 50584135,
 "stories": 32,
-"zip": 493836811
+"zip": 493833713
 },
 "Jataka/001-The-Waterless-Desert": {
 "n": 15,
@@ -789,8 +789,8 @@
 },
 "Jataka/048-The-Rain-of-Ruin": {
 "n": 15,
-"pdf": 16678901,
-"zip": 16414422
+"pdf": 16677875,
+"zip": 16413396
 },
 "Jataka/049-The-Lucky-Star": {
 "n": 14,
@@ -799,8 +799,8 @@
 },
 "Jataka/050-The-Kings-Stratagem": {
 "n": 15,
-"pdf": 18944206,
-"zip": 18678550
+"pdf": 18942134,
+"zip": 18676478
 },
 "Jatakamala": {
 "n": 500,
@@ -1114,18 +1114,18 @@
 "zip": 18479285
 },
 "New-Jataka": {
-"n": 693,
-"pdf": 565818560,
-"pdfs": 100074387,
-"stories": 25,
-"zip": 565470761
+"n": 729,
+"pdf": 594112365,
+"pdfs": 105141102,
+"stories": 26,
+"zip": 593755404
 },
 "New-Jataka-en": {
-"n": 693,
-"pdf": 565700237,
-"pdfs": 100815129,
-"stories": 25,
-"zip": 565314495
+"n": 729,
+"pdf": 594119098,
+"pdfs": 105932610,
+"stories": 26,
+"zip": 593723259
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
@@ -1376,6 +1376,16 @@
 "n": 33,
 "pdf": 25367319,
 "zip": 25166551
+},
+"New-Jataka/026-Mahilamukha": {
+"n": 36,
+"pdf": 28468877,
+"zip": 28279762
+},
+"New-Jataka/026-Mahilamukha-en": {
+"n": 36,
+"pdf": 28607333,
+"zip": 28404722
 },
 "Pannasa": {
 "n": 803,
