@@ -51,6 +51,23 @@
     return out;
   }
 
+  // 연습 문제 덩어리 ('연습 문제 — 제N과 …', palistudy kmbook_ex.py txt — 운영자 요청 2026-12-20)
+  // [n] 제목 / Q\t문제\t힌트\t보기…\t=정답 번호 / M\t문장\t미얀마어, O\t보기…, P\t한국어 조각\t미얀마어 / 정답 · … (사람이 읽는 줄 — 건너뜀)
+  function parseEx(c) {
+    const ex = []; let sec = null;
+    for (const l of c.slice(1)) {
+      if (/^정답 · /.test(l)) break;     // 아래는 사람이 읽는 정답 줄
+      const h = l.match(/^\[(\d+)\] (.*)$/); if (h) { const [ko, my] = splitKoMy(h[2]); sec = { n: +h[1], ko, my, qs: [], match: null }; ex.push(sec); continue; }
+      if (!sec) continue;
+      const f = l.split('\t');
+      if (f[0] === 'Q' && f.length >= 5) sec.qs.push({ q: f[1], hint: f[2], opts: f.slice(3, -1), a: +String(f[f.length - 1]).replace('=', '') - 1 });
+      else if (f[0] === 'M') sec.match = { ko: f[1] || '', my: f[2] || '', opts: [], pairs: [] };
+      else if (f[0] === 'O' && sec.match) sec.match.opts = f.slice(1);
+      else if (f[0] === 'P' && sec.match) sec.match.pairs.push([f[1] || '', f[2] || '']);
+    }
+    return ex;
+  }
+
   function parse(txt) {
     const lines = String(txt || '').replace(/\r/g, '').split('\n');
     const chunks = [[]];
@@ -65,9 +82,10 @@
       if (st === 'intro' && l.trim()) front.intro.push(l);
     }
     const em = front.head.join('\n').match(/(\d{4}년 \d{1,2}월 \d{1,2}일) 판/); if (em) front.edition = em[1];
-    const lessons = [], sentsOf = {};
+    const lessons = [], sentsOf = {}, exOf = {};
     for (const c of chunks.slice(1)) {
       const sm = (c[0] || '').match(/^문장마다 풀이 — 제(\d+)과 /); if (sm) { sentsOf[sm[1]] = parseSents(c); continue; }
+      const xm = (c[0] || '').match(/^연습 문제 — 제(\d+)과 /); if (xm) { exOf[xm[1]] = parseEx(c); continue; }
       const m = (c[0] || '').match(/^제(\d+)과 (.*)$/); if (!m) continue;
       const [tko, tmy] = splitKoMy(m[2]);
       const L = { no: +m[1], title_ko: tko, title_my: tmy, source: c[1] || '', secs: [] };
@@ -117,7 +135,7 @@
       if (sec && sec.kind === 'gram') closeG();
       lessons.push(L);
     }
-    for (const L of lessons) { const x = sentsOf[L.no]; L.sents = x ? x.sents : []; L.stars = x ? x.stars : []; }
+    for (const L of lessons) { const x = sentsOf[L.no]; L.sents = x ? x.sents : []; L.stars = x ? x.stars : []; L.ex = exOf[L.no] || []; }
     return { front, lessons };
   }
 
@@ -151,9 +169,14 @@
     if (d.pali) h += `<p class="km-spali">${esc(d.pali)}</p>`;
     h += `<p class="km-sko" lang="ko">${esc(d.ko)}${say(d.ko)}</p><p class="km-srom"><span class="k">အသံထွက်</span> ${romH(d.rom)}</p><p class="km-smy">${ml(d.my)}</p>`;
     if (d.nis.length) h += SUB('① 대역', 'နိဿယ') + `<div class="km-nis">${d.nis.map(([a, b]) => `<span class="ch"><span class="a" lang="ko">${esc(a)}</span><span class="b">${ml(b)}</span></span>`).join('')}</div>`;
-    if (d.vocab.length) h += SUB(`② 처음 나온 낱말 (${d.vocab.length})`, 'ဝေါဟာရ') + d.vocab.map(w =>
-      `<div class="km-w"><p class="km-wh"><b lang="ko">${esc(w.word)}</b>${say(w.word)} <span class="km-wr">${romH(w.rom)}</span> <span class="km-wp"><span lang="ko">${esc(w.pos)}</span> · ${esc(w.posMy)}</span></p>`
-      + `<p class="km-wm">${ml(w.mean)}</p>${w.form ? `<p class="km-wf">${ml(w.form)}</p>` : ''}${w.expl ? `<p class="km-we">${ml(w.expl)}</p>` : ''}</div>`).join('');
+    if (d.vocab.length) h += SUB(`② 낱말 (${d.vocab.length})`, 'ဝေါဟာရ') + d.vocab.map(w => {
+      // 다시 나온 낱말(TXT 셋째 줄 '↩ …' — palistudy kmbook_sent REP_TXT): 뜻·이 문장 꼴 + 처음 풀이로 가는 링크 (운영자 요청 2026-12-20 — 문장마다 모든 낱말)
+      if (/^↩/.test(w.expl || '') && R.word[w.word]) return `<div class="km-w km-wrep"><p class="km-wh"><b lang="ko">${esc(w.word)}</b>${say(w.word)} <span class="km-wr">${romH(w.rom)}</span> <span class="km-wp"><span lang="ko">${esc(w.pos)}</span> · ${esc(w.posMy)}</span></p>`
+        + `<p class="km-wm">${ml(w.mean)}${w.form ? ` · <span class="km-wf">${ml(w.form)}</span>` : ''} <a class="km-wl" href="#${R.word[w.word]}">↩ ရှေ့မှာ လေ့လာခဲ့ပြီး</a></p></div>`;
+      const wid = R.word[w.word] = `${id}-w${++R.n}`;
+      return `<div class="km-w" id="${wid}"><p class="km-wh"><b lang="ko">${esc(w.word)}</b>${say(w.word)} <span class="km-wr">${romH(w.rom)}</span> <span class="km-wp"><span lang="ko">${esc(w.pos)}</span> · ${esc(w.posMy)}</span></p>`
+        + `<p class="km-wm">${ml(w.mean)}</p>${w.form ? `<p class="km-wf">${ml(w.form)}</p>` : ''}${w.expl && !/^↩/.test(w.expl) ? `<p class="km-we">${ml(w.expl)}</p>` : ''}</div>`;
+    }).join('');
     if (d.gram.length) h += SUB('③ 문법', 'သဒ္ဒါ') + d.gram.map(g => {
       if (g.ref || R.gram[g.name]) return R.gram[g.name] ? `<p class="km-gref"><span lang="ko">${esc(g.name)}</span> → <a href="#${R.gram[g.name]}"><span lang="ko">앞 설명</span> · ရှေ့တွင် ကြည့်ပါ</a></p>` : `<p class="km-gref"><span lang="ko">${esc(g.name)}</span></p>`;
       const gid = R.gram[g.name] = `${id}-g${++R.n}`;
@@ -175,11 +198,11 @@
     });
     if (!h) return '';
     if (!full) return `<p class="km-same">↪ <span lang="ko">이 구절의 문장 풀이는 앞에 있습니다</span> · ဤစာပိုဒ်၏ ဝါကျ ရှင်းလင်းချက်သည် ရှေ့တွင် ရှိသည် — <a href="#${refs[0]}">ရှေ့တွင် ကြည့်ရန်</a></p>`;
-    return `<details class="km-ss"><summary><span lang="ko">문장마다 풀이</span> (${full}) · ဝါကျ တစ်ကြောင်းချင်း ရှင်းလင်းချက်</summary>${h}</details>`;
+    return `<details class="km-ss" open><summary><span lang="ko">문장마다 풀이</span> (${full}) · ဝါကျ တစ်ကြောင်းချင်း ရှင်းလင်းချက်</summary>${h}</details>`;
   }
 
   function renderLesson(L) {
-    const R = { by: {}, shown: {}, gram: {}, n: 0, done: new Set() };
+    const R = { by: {}, shown: {}, gram: {}, word: {}, n: 0, done: new Set() };
     (L.sents || []).forEach(d => { const k = nsKey(d.ko); if (!R.by[k]) R.by[k] = d; });
     let h = `<header class="km-lh"><p class="km-no">သင်ခန်းစာ ${String(L.no).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d])} · <span lang="ko">제${L.no}과</span></p><h1><span class="km-tmy">${esc(L.title_my)}</span> <span class="km-tko" lang="ko">${esc(L.title_ko)}</span></h1><p class="km-src">${ml(L.source)}</p></header>`;
     for (const s of L.secs) {
@@ -207,10 +230,32 @@
     }
     // 구절에 맞지 않은 문장(없어야 함 — 있으면 과 끝에 모음)
     const rest = (L.sents || []).filter(d => !R.done.has(d) && !R.shown[nsKey(d.ko)]);
-    if (rest.length) h += `<section class="km-sec"><details class="km-ss"><summary><span lang="ko">문장마다 풀이</span> (${rest.length})</summary>${rest.map(d => sentHtml(d, R.shown[nsKey(d.ko)] = `km-s${L.no}-${++R.n}`, R)).join('')}</details></section>`;
+    if (rest.length) h += `<section class="km-sec"><details class="km-ss" open><summary><span lang="ko">문장마다 풀이</span> (${rest.length})</summary>${rest.map(d => sentHtml(d, R.shown[nsKey(d.ko)] = `km-s${L.no}-${++R.n}`, R)).join('')}</details></section>`;
     if ((L.stars || []).length) h += `<section class="km-sec km-stars"><h2 class="km-h">☆ <span lang="ko">이 과의 외울 문장</span> <span class="km-hm">အလွတ်ကျက်ရန် ဝါကျများ</span></h2>`
       + L.stars.map(([ko, rom, my]) => `<div class="km-st"><p class="km-sko" lang="ko">${esc(ko)}${say(ko)}</p><p class="km-srom">${romH(rom || '')}</p><p class="km-smy">${ml(my || '')}</p></div>`).join('') + `</section>`;
+    if ((L.ex || []).length) h += exHtml(L);
     return h;
+  }
+
+  // 연습 문제 — 보기를 누르면 맞고 틀림을 바로 보임, 대역 맞추기는 고른 뒤 '정답 확인' (my.js 가 동작)
+  const NUMS = '①②③④⑤⑥⑦⑧⑨', LETS = 'ⓐⓑⓒⓓⓔⓕⓖⓗⓘ';
+  function exHtml(L) {
+    let h = `<section class="km-sec km-ex" id="km-ex"><h2 class="km-h">✎ <span lang="ko">연습 문제</span> <span class="km-hm">လေ့ကျင့်ခန်း</span></h2>`;
+    for (const s of L.ex) {
+      h += `<h3 class="km-exh">[${s.n}] <span lang="ko">${esc(s.ko)}</span>${s.my ? ` · ${ml(s.my)}` : ''}</h3>`;
+      s.qs.forEach((q, i) => {
+        const hint = /\(　\)/.test(q.hint) ? `<p class="km-qh">↳ ${ml(q.hint)}</p>` : `<span class="km-qr">${romH(q.hint)}</span>`;
+        h += `<div class="km-q" data-a="${q.a}"><p class="km-qq"><b>${i + 1}.</b> <span lang="ko">${esc(q.q)}</span>${/\(　\)/.test(q.q) ? '' : say(q.q)} ${/\(　\)/.test(q.hint) ? '' : hint}</p>${/\(　\)/.test(q.hint) ? hint : ''}`
+          + `<div class="km-opts" role="group">${q.opts.map((o, j) => `<button type="button" class="km-opt" data-i="${j}">${NUMS[j]} ${ml(o)}</button>`).join('')}</div><p class="km-qres" aria-live="polite"></p></div>`;
+      });
+      if (s.match) {
+        const m = s.match;
+        h += `<div class="km-mt"><p class="km-sko" lang="ko">${esc(m.ko)}${say(m.ko)}</p><p class="km-smy">${ml(m.my)}</p><ol class="km-mrows">`
+          + m.pairs.map(([k, my]) => `<li><span lang="ko">${esc(k)}</span> <select data-a="${m.opts.indexOf(my)}" aria-label="${esc(k)}"><option value="">—</option>${m.opts.map((o, j) => `<option value="${j}">${LETS[j]} ${esc(o)}</option>`).join('')}</select> <span class="km-mres"></span></li>`).join('')
+          + `</ol><button type="button" class="km-mcheck">✔ အဖြေ စစ်ရန် · <span lang="ko">정답 확인</span></button></div>`;
+      }
+    }
+    return h + `</section>`;
   }
 
   function renderFront(F, tr) {

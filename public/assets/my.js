@@ -197,6 +197,14 @@
           if (li) li.textContent = km.dataset.pg.replace('{n}', md(b.pages)) + ' · ' + md((b.bytes / 1048576).toFixed(1)) + ' MB';
         });
       }
+      // 과마다 내려받기 — palistudy index.json 에 lessons 가 있을 때만 보임 (운영자 요청 2026-12-20)
+      if (ix.lessons && ix.lessons.length) {
+        const pgT = (km && km.dataset.pg) || ((document.getElementById('kmLdl') || {}).dataset || {}).pg, pgOf = x => pgT ? pgT.replace('{n}', md(x.pages)) + ' · ' + md((x.bytes / 1048576).toFixed(1)) + ' MB' : '';
+        const one = document.getElementById('kmLdl');
+        if (one) { const x = ix.lessons.find(y => y.no === +one.dataset.no); if (x) { one.hidden = false; const pg = one.querySelector('.km-pg'); if (pg) pg.textContent = pgOf(x); if (!x.docx) one.querySelectorAll('a[href$=".docx"]').forEach(a => a.remove()); } }
+        const all = document.getElementById('kmLdlAll');
+        if (all) { all.hidden = false; all.querySelectorAll('li[data-no]').forEach(li => { const x = ix.lessons.find(y => y.no === +li.dataset.no); if (!x) { li.remove(); return; } const pg = li.querySelector('.km-pg'); if (pg) pg.textContent = pgOf(x); if (!x.docx) li.querySelectorAll('a[href$=".docx"]').forEach(a => a.remove()); }); }
+      }
       const key = [ix.edition].concat(ix.books.map(b => b.bytes)).join('|');
       if (key === kmR.dataset.kmKey && !waiting()) return;
       return fetch(base + 'korean-myanmar-full.txt', { cache: 'no-cache' }).then(r => r.ok ? r.text() : null).then(txt => {
@@ -217,6 +225,27 @@
       });
     }).catch(() => { if (waiting()) fail(); });
   }
+  // 「경전으로 배우는 한국어」 연습 문제 (kmbook.js exHtml — 운영자 요청 2026-12-20): 보기를 누르면 바로 맞고 틀림, 대역 맞추기는 '정답 확인'
+  document.addEventListener('click', ev => {
+    const o = ev.target.closest && ev.target.closest('.km-opt');
+    if (o) {
+      const q = o.closest('.km-q'), a = +q.dataset.a, i = +o.dataset.i, res = q.querySelector('.km-qres');
+      q.querySelectorAll('.km-opt').forEach(b => { b.classList.remove('ok', 'bad'); b.setAttribute('aria-pressed', 'false'); });
+      o.setAttribute('aria-pressed', 'true');
+      const good = q.querySelector(`.km-opt[data-i="${a}"]`);
+      if (i === a) { o.classList.add('ok'); res.textContent = '✓ မှန်ပါသည်'; res.className = 'km-qres ok'; }
+      else { o.classList.add('bad'); if (good) good.classList.add('ok'); res.textContent = '✗ မှားသည် — အဖြေ: ' + (good ? good.textContent : ''); res.className = 'km-qres bad'; }
+      return;
+    }
+    const c = ev.target.closest && ev.target.closest('.km-mcheck');
+    if (c) {
+      c.closest('.km-mt').querySelectorAll('select[data-a]').forEach(sel => {
+        const r = sel.parentNode.querySelector('.km-mres'), a = sel.dataset.a, ok = sel.value === a;
+        r.textContent = ok ? '✓' : '✗ ' + (sel.options[+a + 1] ? sel.options[+a + 1].textContent : '');
+        r.className = 'km-mres ' + (ok ? 'ok' : 'bad');
+      });
+    }
+  });
   // 문장마다 풀이의 '앞과 같음'·'앞 설명' 링크: 접힌 풀이 안이면 펼치고 그곳으로 (운영자 요청 2026-12-20)
   document.addEventListener('click', ev => {
     const a = ev.target.closest && ev.target.closest('a[href^="#km-s"]'); if (!a) return;

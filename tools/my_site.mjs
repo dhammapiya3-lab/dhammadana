@@ -237,10 +237,14 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
   const wcLink = s => s.replace('{wc}', '<a href="https://getartcraft.com/apps/wordcraft" rel="noopener">getartcraft.com/apps/wordcraft</a>');
   // 이용 조건 (운영자 요청 2026-12-20) — 「경전으로 배우는 한국어」 자료는 CC BY-NC-SA 4.0
   const kmLic = () => `<p class="small km-lic"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener license">CC BY-NC-SA 4.0</a> · ${T('km_license')}<br><span lang="ko">${esc(UI.km_license.ko)} (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko" rel="noopener">라이선스 전문</a>)</span></p>`;
+  // 한글을 아직 못 읽는 분께 — 『Beginning Korean 1』 0과(한글)·「한국어 강의」 1~5과로 (운영자 요청 2026-12-20, 사이트에만)
+  const kmHangul = (short) => `<div class="km-hangul${short ? ' short' : ''}"><p>ⓘ ${T('km_hangul')}${short ? '' : `<br><span lang="ko" class="muted small">${esc(UI.km_hangul.ko)}</span>`}</p><p class="btns"><a class="btn" href="/my/textbook/beginning-korean-1/1/">${T('km_hangul_bk')}</a><a class="btn" href="/my/lecture/1/">${T('km_hangul_lec')}</a></p></div>`;
   const kmbook = () => `<div class="learn km" id="dl" data-km="${KMU}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
 <h2>${T('downloads')}</h2>
 <ul class="km-eds">${[['korean-myanmar-full', 'ed_full'], ['korean-myanmar-chant', 'ed_chant'], ['korean-myanmar-read', 'ed_read']].map(([f, k]) => `<li data-key="${f}"><span class="km-t">${T(k)}</span><span class="km-pg muted"></span>
 <a class="btn pri" href="${KMU}${f}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}${f}.docx" rel="noopener">${T('dl_docx')}</a><a class="btn" href="${KMU}${f}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul>
+<details class="km-ldl-all" id="kmLdlAll" hidden><summary>${T('km_lessons_dl')} <span lang="ko">· ${esc(UI.km_lessons_dl.ko)}</span></summary><ul class="km-eds">${(KM && KM.data ? KM.data.lessons : Array.from({ length: 13 }, (_, i) => ({ no: i + 1, title_my: '', title_ko: '' }))).map(L => `<li data-no="${L.no}"><span class="km-t">${MYD(L.no)}. ${esc(L.title_my)} <span lang="ko" class="muted">${esc(L.title_ko)}</span></span><span class="km-pg muted"></span>
+<a class="btn pri" href="${KMU}korean-myanmar-lesson-${String(L.no).padStart(2, '0')}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}korean-myanmar-lesson-${String(L.no).padStart(2, '0')}.docx" rel="noopener">${T('dl_docx')}</a><a class="btn" href="${KMU}korean-myanmar-lesson-${String(L.no).padStart(2, '0')}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul></details>
 <p class="muted small">${T('txt_note')}</p>
 <p class="small km-docx-note">${wcLink(T('docx_note'))}<br><span lang="ko">${wcLink(esc(UI.docx_note.ko))}</span></p>
 <p class="muted small">${T('ai_note')}</p>
@@ -268,6 +272,7 @@ ${kmLic()}
     pages['my/learn/index.html'] = layout({ title: UI.learn_sutta.my, cls: 'km-page', body: `<section class="hero"><div class="wrap"><h1>${T('learn_sutta')}</h1><p><span lang="ko">경전으로 배우는 한국어</span></p><p>${T('learn_sutta_desc')}</p></div></section>
 <div class="wrap km-wrap" id="kmRoot" data-km-page="list" ${attrs}>
 <p class="muted small">${T('km_auto')} <span class="km-ed">${D && D.front.edition ? `(<span lang="ko">${esc(D.front.edition)} 판</span>)` : ''}</span></p>
+${kmHangul()}
 <h2>${T('lesson_list')}</h2><ol class="toc km-list" id="kmList">${listH || wait}</ol>
 <div id="kmFront" data-tr="${esc(JSON.stringify(KMN))}">${D ? KMLIB.renderFront(D.front, KMN) : ''}</div>
 ${kmbook()}
@@ -280,7 +285,10 @@ ${kmbook()}
 <span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button></span>
 </div></div>
 <article class="wrap km-wrap" id="kmRoot" data-km-page="lesson" data-no="${no}" ${attrs}>
+${no === nos[0] ? kmHangul(true) : ''}
 <div id="kmLesson">${L ? KMLIB.renderLesson(L) : wait}</div>
+<div class="km-ldl" id="kmLdl" data-no="${no}" data-pg="${esc(UI.pages_n.my)}" hidden><h2>${T('km_lesson_dl')} <span lang="ko" class="muted small">· ${esc(UI.km_lesson_dl.ko)}</span></h2><p class="btns"><span class="km-pg muted"></span>
+<a class="btn pri" href="${KMU}korean-myanmar-lesson-${String(no).padStart(2, '0')}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}korean-myanmar-lesson-${String(no).padStart(2, '0')}.docx" rel="noopener">${T('dl_docx')}</a><a class="btn" href="${KMU}korean-myanmar-lesson-${String(no).padStart(2, '0')}.txt" rel="noopener">${T('dl_txt')}</a></p></div>
 ${nav}
 <p class="small muted km-lic-s"><a href="/my/learn/#dl">CC BY-NC-SA 4.0</a></p>
 </article>` });

@@ -630,3 +630,34 @@ html.mode-night .km-srom b.cd,html.mode-night .km-wr b.cd{color:#FF8A7A}
 html.can-say .km-say{display:inline-block}
 .km-say:hover,.km-say:focus-visible{border-color:var(--accent,#b45309)}
 @media print{.km-say{display:none!important}}
+/* 「경전으로 배우는 한국어」 다시 나온 낱말·연습 문제·과마다 내려받기·한글 안내 (2026-12-20) */
+.km-wrep{padding:4px 0;opacity:.95}
+.km-wrep .km-wh,.km-wrep .km-wm{margin:0}
+.km-wrep .km-wm{font-size:.92em}
+.km-wl{font-size:.85em;white-space:nowrap}
+.km-ex{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.km-exh{font-size:1.02em;margin:18px 0 6px}
+.km-q{margin:10px 0 14px}
+.km-qq{margin:0 0 4px}
+.km-qh{margin:0 0 4px;font-size:.9em;color:var(--muted,#6b6158)}
+.km-qr{font-size:.85em;color:var(--muted,#6b6158)}
+.km-opts{display:flex;flex-wrap:wrap;gap:6px}
+.km-opt{border:1px solid var(--line);background:var(--bg,#fff);color:inherit;border-radius:10px;padding:6px 10px;min-height:38px;cursor:pointer;font:inherit;text-align:left}
+.km-opt.ok{border-color:#2f7d32;background:rgba(47,125,50,.12)}
+.km-opt.bad{border-color:#b3261e;background:rgba(179,38,30,.10)}
+.km-qres{margin:4px 0 0;font-size:.92em;min-height:1em}
+.km-qres.ok,.km-mres.ok{color:#2f7d32}
+.km-qres.bad,.km-mres.bad{color:#b3261e}
+.km-mrows li{margin:6px 0}
+.km-mrows select{font:inherit;max-width:100%;padding:4px}
+.km-mcheck{border:1px solid var(--line);background:var(--card);color:inherit;border-radius:10px;padding:6px 12px;cursor:pointer;font:inherit}
+.km-ldl{margin:18px 0;padding:10px 14px;border:1px solid var(--line);border-radius:12px}
+.km-ldl h2{font-size:1.05em;margin:0 0 8px}
+.km-ldl-all{margin:10px 0}
+.km-ldl-all summary{cursor:pointer;font-weight:600}
+.km-hangul{margin:12px 0;padding:10px 14px;border-left:4px solid var(--accent,#b45309);background:var(--card);border-radius:8px}
+.km-hangul p{margin:4px 0}
+.km-hangul.short{font-size:.95em}
+html.mode-night .km-opt.ok,html.mode-contrast .km-opt.ok{background:rgba(80,180,90,.18)}
+html.mode-night .km-qres.ok,html.mode-night .km-mres.ok{color:#7fd185}
+html.mode-night .km-qres.bad,html.mode-night .km-mres.bad{color:#ff8a80}
