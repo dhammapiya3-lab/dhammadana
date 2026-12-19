@@ -1,4 +1,4 @@
-// 미얀마어 화면 '한국의 미얀마 절' (/my/temples/) — 운영자 요청 2026-12-17
+// 미얀마어 화면 '한국의 미얀마 사원' (/my/temples/) — 운영자 요청 2026-12-17
 // 자료 content/my-temples.json (지역별 절: 이름·스님·주소·가까운 역·전화·법회 날·지도·온라인 모임·마지막 확인 날짜).
 // 빈 칸은 '확인 중'. 종교 정보만 — 정치 활동은 적지 않음.
 // 아래 '알려 주기' 칸: 새 절·틀린 정보를 보내면 functions/api/mytemple.js 가 비공개 창고(PAPER mytemple/)에 두고
@@ -53,7 +53,7 @@ export function templePages({ layout, T, UI, esc, MYD }) {
 </form></section>`;
   const n = D.temples.filter(t => !t.hidden).length;
   return {
-    'my/temples/index.html': layout({ title: UI.temples.my, cls: 'tp-page', desc: UI.t_desc.my, body: `<section class="hero"><div class="wrap"><h1>${T('temples')}</h1><p><span lang="ko">한국의 미얀마 절</span></p><p>${T('t_desc')}</p></div></section>
+    'my/temples/index.html': layout({ title: UI.temples.my, cls: 'tp-page', desc: UI.t_desc.my, body: `<section class="hero"><div class="wrap"><h1>${T('temples')}</h1><p><span lang="ko">한국의 미얀마 사원</span></p><p>${T('t_desc')}</p></div></section>
 <div class="wrap tp-wrap">
 <p class="tp-warn">${T('t_note_call')}</p>
 <p class="muted">${T('t_count', n)}</p>

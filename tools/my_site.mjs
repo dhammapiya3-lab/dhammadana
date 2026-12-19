@@ -275,7 +275,7 @@ ${nav}
   Object.assign(pages, lecturePages({ layout, T, UI, esc, MYD }));
   // 「한국어 교재」 — tools/my_textbook.mjs (CC 한국어 교재 미얀마어판, 운영자 요청 2026-12-17)
   Object.assign(pages, textbookPages({ layout, T, UI, esc, MYD }));
-  // 「한국의 미얀마 절」 — tools/my_temples.mjs (운영자 요청 2026-12-17)
+  // 「한국의 미얀마 사원」 — tools/my_temples.mjs (운영자 요청 2026-12-17)
   Object.assign(pages, templePages({ layout, T, UI, esc, MYD }));
   return pages;
 }

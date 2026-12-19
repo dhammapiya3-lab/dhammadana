@@ -346,7 +346,7 @@
   };
   menu('myModeBtn', 'myModePop', 'mode', modeNow, modeSet);
   menu('myFsBtn', 'myFsPop', 'sfs', () => +jget('dd-sitefs', 0) || 0, v => fsSet(+v));
-  // 「한국의 미얀마 절」 (/my/temples/) — 주소 복사 · '이 절 정보 고치기' · 알려 주기 보내기 (운영자 요청 2026-12-17)
+  // 「한국의 미얀마 사원」 (/my/temples/) — 주소 복사 · '이 절 정보 고치기' · 알려 주기 보내기 (운영자 요청 2026-12-17)
   // 보낸 글은 /api/mytemple 이 비공개 창고에 두고 운영자에게 메일 — 운영자가 확인한 뒤에만 페이지에 올라감
   {
     const form = document.getElementById('tpForm');

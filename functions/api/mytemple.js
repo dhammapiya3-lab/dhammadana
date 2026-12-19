@@ -1,5 +1,5 @@
 import { canWriteToken as canWrite } from './_auth.js';
-// 미얀마어 화면 '한국의 미얀마 절' 알려 주기 (운영자 요청 2026-12-17)
+// 미얀마어 화면 '한국의 미얀마 사원' 알려 주기 (운영자 요청 2026-12-17)
 // 새 절·틀린 정보를 받아 공개 주소 없는 R2 'PAPER' 창고 mytemple/<번호>.json 에 두고, 운영자 Gmail 로 알림(PAPER_NOTIFY_URL).
 // 화면(/my/temples/)에는 저절로 올라가지 않음 — 운영자가 /admin/mytemple/ 에서 읽고 확인한 뒤 content/my-temples.json 을 고침.
 // 연락처는 확인할 때만 쓰고 다른 곳에 보내거나 보여 주지 않음(관리 화면·운영자 메일에만).
@@ -24,12 +24,12 @@ async function limited(env, request, max, mins) {
 }
 async function notify(env, r) {
   if (!env.PAPER_NOTIFY_URL) return;
-  const body = [`[한국의 미얀마 절 · 알려 주기] ${KIND[r.kind]}`, '', `절 이름: ${r.temple || '(적지 않음)'}`, '', r.body, '',
+  const body = [`[한국의 미얀마 사원 · 알려 주기] ${KIND[r.kind]}`, '', `절 이름: ${r.temple || '(적지 않음)'}`, '', r.body, '',
     `연락처: ${r.contact || '(적지 않음)'}`, `보낸 때: ${r.created.replace('T', ' ').slice(0, 16)}`, '',
     '확인한 뒤 사이트에 올리려면 Claude 에게 이 내용을 주세요. 관리 화면: https://dhammadana.kr/admin/mytemple/'].join('\n');
   try {
     await fetch(env.PAPER_NOTIFY_URL, { method: 'POST', headers: { 'content-type': 'text/plain; charset=utf-8' },
-      body: JSON.stringify({ key: env.PAPER_NOTIFY_KEY || '', subject: `[한국의 미얀마 절] ${KIND[r.kind]} · ${r.temple || ''}`.slice(0, 160), body }) });
+      body: JSON.stringify({ key: env.PAPER_NOTIFY_KEY || '', subject: `[한국의 미얀마 사원] ${KIND[r.kind]} · ${r.temple || ''}`.slice(0, 160), body }) });
   } catch (e) {}
 }
 const token = request => (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
