@@ -1,0 +1,561 @@
+[
+ {
+  "img": "images/Sanghamitta-01-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     168,
+     34,
+     640,
+     142
+    ],
+    "ko": "교법의 등불:\n아라한 상가밋따와\n마힌다 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "nobig": true,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     150,
+     648,
+     198
+    ],
+    "ko": "정복의 폭력이 법의 평화로 바뀌는 모리야 왕가의 연대기.\n아소까 왕의 자녀들이 부처님의 참된 상속자가 된 이야기입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     578,
+     74,
+     778,
+     158
+    ],
+    "ko": "웨디사의\n인연",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     578,
+     176,
+     782,
+     432
+    ],
+    "ko": "아완띠의 부왕으로 있던\n아소까 왕자는 상인\n데와의 집에 머물렀습니다.\n그 딸의 상서로운 모습과\n상냥함에 반한 왕자는\n그녀를 아내로 맞았습니다.\n웃제니에서 그녀는\n잘생긴 아들 마힌다와\n딸 상가밋따를 낳았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     586,
+     74,
+     778,
+     158
+    ],
+    "ko": "왕좌의 값",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     580,
+     176,
+     782,
+     432
+    ],
+    "ko": "빈두사라 왕이 죽자\n아소까는 빠딸리뿟따로\n돌아왔습니다. 장례를\n치른 뒤 그는 배다른 형제\n아흔아홉을 죽이게 하여\n피로 왕권을 굳혔습니다.\n스스로 왕의 일산을 받친\n그를 사람들은 그때\n‘정의로운 아소까’가 아니라\n‘사나운 아소까’라 불렀습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     56,
+     420,
+     96
+    ],
+    "ko": "왕자와 사슴",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     106,
+     440,
+     246
+    ],
+    "ko": "띳사 왕자는 들에서 뛰노는 사슴을 보고\n생각했습니다. ‘풀을 먹고 사는 사슴도\n즐겁게 지내는데, 좋은 음식을 먹는\n비구들은 왜 삶을 즐기지 못할까?’ 그는\n이 의문을 왕에게 말하며 출가자들의\n행복을 의심했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     580,
+     74,
+     780,
+     160
+    ],
+    "ko": "이레 동안의\n왕",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     578,
+     176,
+     782,
+     432
+    ],
+    "ko": "그를 가르치려고 아소까는\n띳사에게 이레 동안\n왕권을 주며 무서운\n조건을 걸었습니다.\n‘젊은이여, 이레 동안\n왕권을 누려라. 그 뒤엔\n너를 죽이리라.’\n아흔아홉 형제가 맞은\n운명을 떠올리면, 그 위협은\n틀림없는 것이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     56,
+     340,
+     96
+    ],
+    "ko": "‘두려움의 가르침’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     106,
+     432,
+     244
+    ],
+    "ko": "이레가 지나자 띳사는 바싹 여위었습니다.\n‘죽음이 두려워 즐기지 못했습니다.’ 그가\n털어놓자 아소까가 답했습니다. ‘이레 뒤\n닥칠 죽음 때문에 왕위도 즐기지 못했는데,\n순간순간 죽음을 관하는 정진자들이\n어찌 즐길 수 있겠느냐?’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     580,
+     74,
+     780,
+     158
+    ],
+    "ko": "하늘을\n나는 장로",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     578,
+     176,
+     782,
+     432
+    ],
+    "ko": "뒷날 띳사는 번뇌 없는\n마하담마락키따 장로를\n보았습니다. 믿음을\n일으켜 주려고 장로는\n하늘로 솟아 가사를\n허공에 걸고 물 위에\n섰습니다. 이 신통을 본\n띳사는 ‘오늘 바로\n출가하리라!’ 하고\n마음먹었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     56,
+     430,
+     96
+    ],
+    "ko": "함께 떠난 왕족들",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     106,
+     440,
+     214
+    ],
+    "ko": "아소까는 띳사의 결심을 막지 못했습니다.\n사천 명쯤 되는 사람들이 그와 함께\n출가했고, 상가밋따의 남편 악기브라마와\n아들 수마나도 함께했습니다. 띳사는 곧\n여섯 신통을 갖춘 아라한이 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     32,
+     600,
+     70
+    ],
+    "ko": "팔만사천 승원",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     72,
+     748,
+     138
+    ],
+    "ko": "아소까는 여러 도시에 승원 팔만사천 곳을 지어 세 해 만에 마쳤습니다.\n‘세상 열기’ 신통으로 왕은 온 섬이 사방에서 열린 자신의 공양과\n축제로 환히 빛나는 것을 보았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     56,
+     370,
+     96
+    ],
+    "ko": "왕의 물음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     100,
+     486,
+     197
+    ],
+    "ko": "흡족한 아소까가 승가에 ‘나만큼 크게 보시한\n이가 있습니까?’ 하고 묻자, 목갈리뿟따 장로는\n부처님 당시에도 아소까만 한 보시자는 없었다고\n답했습니다. 용기를 얻은 왕이 다시 물었습니다.\n‘나처럼 교법의 상속자인 이가 있습니까?’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     186,
+     490,
+     210
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     258,
+     68,
+     710,
+     134
+    ],
+    "ko": "이토록 크게 보시하는 이라도\n교법의 상속자라 불리지 않습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     136,
+     730,
+     290
+    ],
+    "ko": "대왕이여, 땅바닥에서 범천 세계 꼭대기까지\n재물을 쌓아 올려 그 모두를 비구 승가에\n큰 보시로 바친다 해도, 그는 여전히\n필수품을 보시하는 후원자라고만\n불릴 뿐입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     56,
+     400,
+     96
+    ],
+    "ko": "참된 상속자",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     106,
+     418,
+     210
+    ],
+    "ko": "장로가 말을 이었습니다. ‘아들이나 딸을\n교법에 출가시키는 이야말로 참된 후원자,\n참된 상속자입니다.’ 그 자리를 바란\n아소까는 마힌다와 상가밋따에게\n물었습니다. ‘얘들아, 출가하겠느냐?’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     56,
+     470,
+     96
+    ],
+    "ko": "자녀들의 승낙",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     352,
+     106,
+     394,
+     206
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     106,
+     372,
+     212
+    ],
+    "ko": "본디 출가를 바라던 마힌다와,\n남편이 떠날 때 출가하기로\n마음먹었던 상가밋따가 답했습니다.\n‘오늘 출가하겠습니다. 저희에게도\n아버지께도 이익이 될 것입니다.’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     56,
+     400,
+     96
+    ],
+    "ko": "위대한 출가",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     106,
+     462,
+     212
+    ],
+    "ko": "아소까 재위 여섯째 해에 마힌다는\n구족계를 받고, 바로 그날 사무애해를\n갖춘 아라한이 되었습니다. 상가밋따는\n출가하여 은사 담마빨라 장로니\n아래에서 수행을 시작했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-01-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     310,
+     400,
+     348
+    ],
+    "ko": "해와 달",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     350,
+     792,
+     432
+    ],
+    "ko": "삼장에 통달한 마힌다는 교법의 해가 되었습니다. 모든 번뇌를 부순 상가밋따는\n달이 되었습니다. 오누이는 함께 깨달은 분의 교법을 밝히는 참된 등불이자\n랑까섬을 돕는 이들이 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
