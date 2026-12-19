@@ -447,3 +447,6 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 /* 아래 문의·제안 줄 (운영자 요청 2026-12-17) */
 .foot .contact{margin-top:8px}
 .foot .contact .nw{white-space:nowrap}
+/* 「법문집으로 배우는 한국어」 책 제목 줄 (2026-12-19) */
+.tl-title-l{margin:0 0 10px}.tl-title-l a{display:flex;gap:10px;align-items:baseline;padding:10px 12px;border:1px solid var(--line,#ddd);border-radius:10px;text-decoration:none;color:inherit;background:var(--card,#fff)}
+.tl-title-l .tn{font-weight:700;color:var(--robe)}.tl-title-l .tt{display:block}.tl-title-l .tk{display:block;font-size:.85em;color:var(--ink-soft)}

@@ -29,6 +29,9 @@ export function talkUnits(x) {
   return units;
 }
 
+// 책 제목 — 잠언 1 앞에 한 화면(/my/talk/<ID>/title/), 해설 열쇠 'title' (운영자 요청 2026-12-19 — 모든 책에서 제목부터)
+export const titleUnit = x => ({ key: 'title', ch: 0, pg: '', title: true, rows: [[x.par.title, x.b.title]] });
+
 const loadLearn = id => { const f = path.join(root, 'content/my-talklearn', id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { units: {} }; };
 // 품사 이름 (한국어 · 미얀마어)
 const POS = { 명사: 'နာမ်', 동사: 'ကြိယာ', 형용사: 'နာမဝိသေသန', 부사: 'ကြိယာဝိသေသန', 대명사: 'နာမ်စား', 의존명사: 'မှီခိုနာမ်', 조사: 'ပစ္စည်း' };
@@ -49,18 +52,21 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
     const id = x.b.id, units = talkUnits(x), L = loadLearn(id);
     if (process.env.MY_DUMP) {
       const out = path.join(root, 'tools/out/my-talklearn'); fs.mkdirSync(out, { recursive: true });
-      fs.writeFileSync(path.join(out, id + '.units.json'), JSON.stringify(units.map((u, i) => ({ n: i + 1, ...u })), null, 1));
+      fs.writeFileSync(path.join(out, id + '.units.json'), JSON.stringify([{ n: 'title', ...titleUnit(x) }, ...units.map((u, i) => ({ n: i + 1, ...u }))], null, 1));
     }
+    const tu = titleUnit(x);
     const ok = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
     const done = units.filter(ok).length;
     pages[`my/talk/${id}/index.html`] = layout({ title: `${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk', body: `${hero(`<p>${esc(x.par.title)} · <span lang="ko">『${esc(x.b.title)}』</span></p>`)}
 <div class="wrap sec">
 <p class="muted">${T('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}
+<p class="tl-title-l"><a href="/my/talk/${id}/title/"><span class="tn">${T('tl_title')}</span> <span class="tt">${esc(x.par.title)} <span class="tk" lang="ko">『${esc(x.b.title)}』</span></span>${ok(tu) ? ' <span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></p>
 <ol class="toc tl-list">${units.map((u, i) => `<li><a href="/my/talk/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(u.rows[0][0].slice(0, 60))}${u.rows[0][0].length > 60 ? '…' : ''}<span class="tk" lang="ko">${esc(u.rows[0][1].slice(0, 50))}${u.rows[0][1].length > 50 ? '…' : ''}</span></span>${ok(u) ? '<span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></li>`).join('')}</ol></div>` });
 
-    units.forEach((u, i) => {
-      const d = ok(u), n = i + 1, url = `/my/talk/${id}/${n}/`;
-      const src = `${x.par.title} · ${MYD(n)}`;
+    const all = [tu, ...units], slug = i => i === 0 ? 'title' : String(i);
+    all.forEach((u, i) => {
+      const d = ok(u), n = i, url = `/my/talk/${id}/${slug(i)}/`;
+      const src = u.title ? `${x.par.title} · ${UI.tl_title.my}` : `${x.par.title} · ${MYD(n)}`;
       const colS = (my, ko) => `<button type="button" class="tl-add" data-col="s" data-my="${esc(my)}" data-ko="${esc(ko)}" data-src="${esc(src)}" data-url="${url}" aria-pressed="false">☆ <span>${T('tl_collect')}</span></button>`;
       const sentH = u.rows.map(([my, ko], si) => {
         const s = d && d.sents && d.sents[si];
@@ -70,12 +76,12 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
       }).join('');
       const vocab = d && d.vocab && d.vocab.length ? `<table class="tl-voc"><thead><tr><th lang="ko">한국어</th><th>${T('tl_myanmar')}</th><th></th></tr></thead><tbody>${d.vocab.map(([k, m, pos]) => `<tr><td><b lang="ko">${esc(k)}</b>${pos ? ` <small>${esc(pos)}${POS[pos] ? ` · ${POS[pos]}` : ''}</small>` : ''}</td><td>${esc(m)}</td><td><button type="button" class="tl-add" data-col="w" data-ko="${esc(k)}" data-my="${esc(m)}" data-src="${esc(src)}" data-url="${url}" aria-pressed="false" aria-label="${T('tl_add_word')}: ${esc(k)}">＋</button></td></tr>`).join('')}</tbody></table>` : `<p class="muted">${T('tl_soon')}</p>`;
       const gram = d && d.grammar && d.grammar.length ? `<ul class="tl-gram">${d.grammar.map(g => `<li><p class="tl-pt" lang="ko">${esc(g.pt)}</p><p>${esc(g.my)}</p>${g.ex ? `<p class="tl-ex">${esc(g.ex)}</p>` : ''}</li>`).join('')}</ul>` : `<p class="muted">${T('tl_soon')}</p>`;
-      const nav = `<nav class="chnav" aria-label="${T('tl_list')}">${n > 1 ? `<a href="/my/talk/${id}/${n - 1}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/talk/${id}/">${T('tl_list')}</a>${n < units.length ? `<a href="/my/talk/${id}/${n + 1}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
-      pages[`my/talk/${id}/${n}/index.html`] = layout({ title: `${MYD(n)} · ${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk tl-page', body: `<article class="wrap tl">
+      const nav = `<nav class="chnav" aria-label="${T('tl_list')}">${i > 0 ? `<a href="/my/talk/${id}/${slug(i - 1)}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/talk/${id}/">${T('tl_list')}</a>${i < all.length - 1 ? `<a href="/my/talk/${id}/${slug(i + 1)}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
+      pages[`my/talk/${id}/${slug(i)}/index.html`] = layout({ title: `${u.title ? UI.tl_title.my : MYD(n)} · ${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk tl-page', body: `<article class="wrap tl">
 <p class="tl-crumb"><a href="/my/talk/">${T('learn_talk')}</a> › <a href="/my/talk/${id}/">${esc(x.par.title)}</a></p>
-<h1 class="ch-t"><span class="chn">${MYD(n)}</span> ${T('tl_unit')}</h1>
+<h1 class="ch-t">${u.title ? T('tl_title') : `<span class="chn">${MYD(n)}</span> ${T('tl_unit')}`}</h1>
 <section class="tl-whole"><div class="tl-wmy">${u.rows.map(r => `<p>${br(r[0])}</p>`).join('')}</div><div class="tl-wko" lang="ko">${u.rows.map(r => `<p>${br(r[1])}</p>`).join('')}</div>
-<p class="muted small">${T('orig_page', '§').replace('§', esc(MYD(u.pg)))} · <span lang="ko">『${esc(x.b.title)}』</span></p></section>
+${u.title ? '' : `<p class="muted small">${T('orig_page', '§').replace('§', esc(MYD(u.pg)))} · <span lang="ko">『${esc(x.b.title)}』</span></p>`}</section>
 <h2>① ${T('tl_by_sent')}</h2>${d ? '' : `<p class="muted">${T('tl_soon_nis')}</p>`}<ol class="tl-sents">${sentH}</ol>
 <h2>② ${T('tl_vocab')}</h2>${vocab}
 <h2>③ ${T('tl_grammar')}</h2>${gram}
