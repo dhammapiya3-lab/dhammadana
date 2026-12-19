@@ -407,7 +407,8 @@ def render(src_path, boxes):
             xx = x
             for a, g in f.runs(l):
                 dy = (f.ko.getmetrics()[0] - g.getmetrics()[0]) if g is not f.ko else 0
-                d.text((xx, y + dy), a, font=g, fill=(245, 240, 230) if dark else INK)
+                sw_ = int(round(dark * scale * W / 800)) if (type(dark) in (int, float) and dark > 1) else 0  # dark 에 숫자(2·3)를 주면 밝은 글자 둘레에 그만큼 어두운 테두리 (2026-12-19, 사사나왕사 05 13쪽: 밝은 달 위 글)
+                d.text((xx, y + dy), a, font=g, fill=(245, 240, 230) if dark else INK, **({"stroke_width": sw_, "stroke_fill": (60, 30, 15)} if sw_ else {}))
                 xx += d.textlength(a, font=g)
             drawn[-1].setdefault("lines", []).append((x / scale, (y + lh * .15) / scale, (x + lw) / scale, (y + lh * .85) / scale))
             y += lh
