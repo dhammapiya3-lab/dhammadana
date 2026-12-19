@@ -2084,3 +2084,12 @@ html.mode-night .t-list.t-desc mark,html.mode-contrast .t-list.t-desc mark,html.
 /* 내 서재·이 책의 밑줄에서 찾아간 밑줄 — 잠깐 눈에 띄게 (2026-12-17) */
 u.ul.ul-at{outline:3px solid #E0A526;outline-offset:2px;background:#FBE7A6;transition:background 1.2s}
 :root.mode-night u.ul.ul-at,:root.mode-bnight #reader u.ul.ul-at{background:#5A4520}
+
+/* 사이트 검색 — 용어 설명에서 찾은 곳 (접힌 채로, 누르면 펼침 — 운영자 요청 2026-12-19) */
+.sr-tdesc{margin:8px 0 4px;border-top:1px dashed var(--line);padding-top:6px}
+.sr-tdesc>summary{cursor:pointer;font-weight:600;padding:4px 0;touch-action:manipulation}
+.sr-tdesc ul{margin:4px 0 6px;padding-left:18px}
+.sr-tdesc li{margin:5px 0}
+.sr-tdesc li small{display:block;margin-top:2px;color:var(--ink-soft);font-size:.88em;line-height:1.5}
+.sr-tdesc mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
+html.mode-night .sr-tdesc mark,html.mode-contrast .sr-tdesc mark{background:#7a5c12;color:inherit}

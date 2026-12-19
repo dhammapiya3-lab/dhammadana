@@ -36,6 +36,18 @@
   // 설명 글 찾기 (운영자 요청 2026-12-17): 찾기 칸에 글을 넣으면 txt.json 을 한 번 받아, 표제어·표기 결과 아래에 '용어 설명에서 찾은 곳'을 따로 보임
   let TXT = null, txtP = null;
   const loadTxt = () => txtP || (txtP = fetch('/terms/txt.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => { TXT = L.map(t => [t, fold(t)]); return TXT; }).catch(e => { txtP = null; throw e; }));
+  // 설명 글에서 찾은 용어 [[항목, 앞뒤 글], …] — 책에 많이 나온 용어 먼저 (/terms/ 와 사이트 검색이 함께 씀)
+  const descHits = (raw, f, seen) => {
+    const hits = [];
+    for (const e of IDX) {
+      const T = TXT[e.i]; if (!T || seen.has(e.i)) continue;
+      let k = T[0].indexOf(raw); if (k < 0) k = T[0].toLowerCase().indexOf(raw.toLowerCase());
+      if (k < 0 && !T[1].includes(f)) continue;
+      const st = Math.max(0, k - 30), line = T[0].slice(st, Math.max(k, 0) + raw.length + 50).replace(/\n/g, ' ');
+      hits.push([e, (st ? '…' : '') + line + '…']);
+    }
+    return hits.sort((x, y) => (y[0].n || 0) - (x[0].n || 0));
+  };
   const getE = i => full.get(i) || (full.set(i, fetch('/terms/e/' + i + '.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { full.delete(i); throw e; })), full.get(i));
 
   // 글 속 용어 찾기: 긴 표기부터, 앞 글자가 한글이 아닌 곳만(낱말 가운데는 빼고), 한 곳은 한 번만
@@ -243,15 +255,7 @@ ${more}${oeq}${ref}${see}</article>`;
       if (!desc) return;
       if (!f || qm || (mode !== 'k' && mode !== 'p') || [...q.value.trim()].length < 2) { desc.hidden = true; desc.innerHTML = ''; return; }
       if (!TXT) { desc.hidden = false; desc.innerHTML = '<p class="muted small">용어 설명에서도 찾는 중…</p>'; loadTxt().then(() => draw()).catch(() => { desc.innerHTML = '<p class="muted small">용어 설명은 찾지 못했습니다(인터넷 연결을 확인해 주세요).</p>'; }); return; }
-      const raw = q.value.trim(), hits = [];
-      for (const e of IDX) {
-        const T = TXT[e.i]; if (!T || seen.has(e.i)) continue;
-        let k = T[0].indexOf(raw); if (k < 0) k = T[0].toLowerCase().indexOf(raw.toLowerCase());
-        if (k < 0 && !T[1].includes(f)) continue;
-        const st = Math.max(0, k - 30), line = T[0].slice(st, Math.max(k, 0) + raw.length + 50).replace(/\n/g, ' ');
-        hits.push([e, (st ? '…' : '') + line + '…']);
-      }
-      hits.sort((x, y) => (x[0].n || 0) < (y[0].n || 0) ? 1 : (x[0].n || 0) > (y[0].n || 0) ? -1 : 0);
+      const raw = q.value.trim(), hits = descHits(raw, f, seen);
       if (!hits.length) { desc.hidden = false; desc.innerHTML = `<h2 class="t-desc-h">용어 설명에서 찾은 곳</h2><p class="muted small">다른 용어의 설명 글에서는 찾지 못했습니다.</p>`; return; }
       const mark = h => { const t = h[1], k = t.toLowerCase().indexOf(raw.toLowerCase()); return k < 0 ? esc(t) : esc(t.slice(0, k)) + '<mark>' + esc(t.substr(k, raw.length)) + '</mark>' + esc(t.slice(k + raw.length)); };
       desc.hidden = false;
@@ -301,7 +305,12 @@ ${more}${oeq}${ref}${see}</article>`;
     out.sort((a, b) => a[0] - b[0] || (b[1].n || 0) - (a[1].n || 0));
     return out.slice(0, max).map(x => x[1]);
   }
+  // 사이트 검색(/search/)의 '용어 설명에서 찾은 곳' (운영자 요청 2026-12-19) — 위 용어 칸에 나온 용어(seen)는 뺌, 두 글자 넘을 때만
+  async function searchDesc(qs, seen = new Set()) {
+    const raw = String(qs || '').trim(), f = fold(raw); if (!f || [...raw].length < 2) return [];
+    await load(); await loadTxt(); return descHits(raw, f, seen);
+  }
   const listFor = ids => load().then(() => ids.map(id => BYID.get(id)).filter(Boolean));
 
-  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, listFor, card, fold, srcSay };
+  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, searchDesc, listFor, card, fold, srcSay };
 })();
