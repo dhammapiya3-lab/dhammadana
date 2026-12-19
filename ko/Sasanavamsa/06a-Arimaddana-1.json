@@ -1,0 +1,563 @@
+[
+ {
+  "img": "images/06a-Arimaddana-1-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     190,
+     568,
+     236
+    ],
+    "ko": "사사나왕사:",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "thr": 60,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     234,
+     648,
+     282
+    ],
+    "ko": "아빠란따에 세워진 교단의 역사",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "thr": 60,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     232,
+     312,
+     572,
+     397
+    ],
+    "ko": "므람마 지역에서 법은 다섯 시대에\n걸쳐 뿌리내렸습니다. 부처님의 발자취부터\n경전을 얻으려던 큰 포위전까지,\n교단이 굳건히 선 이야기입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     300,
+     184,
+     500,
+     212
+    ],
+    "ko": "첫 번째 세움",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     240,
+     210,
+     596,
+     293
+    ],
+    "ko": "두 상인 형제가 붉은 전단 승원을 지었습니다.\n부처님께서 찾아오셔서 법의 맛을 베푸셨습니다.\n팔만 사천 존재가 귀의하고,\n삿짜반다 선인은 아라한이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     226,
+     222,
+     246,
+     244
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "smooth": 10,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     288,
+     180,
+     512,
+     208
+    ],
+    "ko": "두 번째 세움",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     214,
+     210,
+     588,
+     276
+    ],
+    "ko": "부처님 이후 235년에 담마락키따 장로가 와서\n악기칸도빠마 경을 설했습니다. 칠만 명이 법의 맛을\n보았고, 여인 육만여 명이 출가했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     304,
+     183,
+     500,
+     211
+    ],
+    "ko": "가짜 수행자들",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 12,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     236,
+     210,
+     590,
+     293
+    ],
+    "ko": "아리맛다나에서 가짜 수행자 삼만 명이\n그릇된 견해를 가르쳤습니다. 악업을 지워 준다는\n주문을 팔아, 여러 대에 걸쳐 땀바디빠 사람들을\n그릇된 길로 이끌었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     228,
+     270,
+     548,
+     308
+    ],
+    "ko": "세 번째 세움",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     234,
+     312,
+     582,
+     416
+    ],
+    "ko": "아누룻다 왕은 가짜 수행자들을 물리쳤습니다.\n아라한따 장로가 숲에서 와서\n불방일의 가르침을 설했습니다.\n왕의 마음은 햇빛을 받은 연꽃처럼\n피어났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     184,
+     364,
+     212
+    ],
+    "ko": "거짓 책을 불사르다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     212,
+     396,
+     282
+    ],
+    "ko": "가짜 수행자들이 거짓 책을 지어\n빠딸리 나무 속에 숨겼습니다. 아누룻다 왕은\n그 책을 불태워 그들의 힘을 꺾고,\n그들을 평범한 군사로 삼았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     248,
+     296,
+     556,
+     329
+    ],
+    "ko": "경전을 찾아서",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     178,
+     330,
+     618,
+     395
+    ],
+    "ko": "“거룩한 경전이 없으면 바른 이해도 사라집니다.”\n아라한따 장로가 이렇게 일깨우며, 아누룻다 왕에게\n수담마 도성에서 온전한 삼장을 구해 오라고 권했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     268,
+     66,
+     536,
+     97
+    ],
+    "ko": "수담마 포위전",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     190,
+     96,
+     614,
+     171
+    ],
+    "ko": "마노하리 왕은 경전을 나누어 주지 않았습니다.\n아누룻다 왕은 군사 팔천만을 이끌고 나아갔습니다.\n옛 아타르와 베다의 주술로 방어를 깨뜨리고\n도성을 뚫어 왕을 사로잡았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     260,
+     296,
+     540,
+     329
+    ],
+    "ko": "네 번째 세움",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     180,
+     331,
+     620,
+     400
+    ],
+    "ko": "아누룻다 왕은 삼장과 거룩한 사리를 얻어\n코끼리 서른두 마리에 싣고 아리맛다나로 모셔 왔습니다.\n경전은 공부할 수 있도록 보석 궁전에 모셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     66,
+     520,
+     96
+    ],
+    "ko": "경전을 맑히다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     190,
+     96,
+     614,
+     171
+    ],
+    "ko": "아누룻다 왕은 경전을 더 얻으려고\n스리랑카에 무사들을 보냈습니다. 아라한따 장로가\n그것을 수담마 경전과 견주어 보니, 두 큰 강의 물처럼\n모자라지도 넘치지도 않고 꼭 맞았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     290,
+     62,
+     514,
+     96
+    ],
+    "ko": "마노하리 왕의 유산",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     288,
+     97,
+     516,
+     234
+    ],
+    "ko": "사로잡힌 마노하리 왕은\n신비한 위광을 잃었지만\n해탈을 구했습니다.\n신비한 돌을 팔아\n아리맛다나에 훌륭한\n불상 두 분을 모셨으니,\n지금까지 남아 있습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     284,
+     68,
+     520,
+     97
+    ],
+    "ko": "다섯 번째 세움",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     196,
+     96,
+     610,
+     171
+    ],
+    "ko": "웃따라지와 장로가 아리맛다나로 갔습니다. 함께 간\n차빠다 사미는 스리랑카까지 건너가 십 년 동안\n경전을 깊이 공부하고 돌아왔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     248,
+     60,
+     556,
+     96
+    ],
+    "ko": "뗏목 위의 구족계",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     98,
+     752,
+     142
+    ],
+    "ko": "차빠다는 장로 네 분과 함께 돌아왔습니다. 그들은 그 지역 비구들과 섞이지 않고\n강 위 뗏목에서 청정한 구족계를 주어, 계보를 새로 잇고 교단을 굳건히 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06a-Arimaddana-1-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     320,
+     150,
+     480,
+     318
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "smooth": 15,
+    "ellipse": true,
+    "parts": [
+     {
+      "rect": [
+       350,
+       158,
+       450,
+       217
+      ],
+      "ko": "끊이지 않는\n계보"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     320,
+     150,
+     480,
+     318
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "smooth": 15,
+    "ellipse": true,
+    "parts": [
+     {
+      "rect": [
+       315,
+       213,
+       485,
+       305
+      ],
+      "ko": "거룩한 방문, 마음을 돌린\n왕들, 큰 포위전, 청정한\n구족계로 법이 이겼습니다.\n다섯 번의 세움으로\n교단은 므람마 지역에\n영원히 굳게 섰습니다."
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
