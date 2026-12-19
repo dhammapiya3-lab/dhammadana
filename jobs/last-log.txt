@@ -1,29 +1,60 @@
-자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 421 편
-새 그림책 올림: New-Jataka/025-Tittha-en 33 장
-새 그림책 올림: New-Jataka/025-Tittha 33 장
-새 그림책: 올린 그림 66 장
-공개 주소 확인: 404 27150바이트
-이야기 New-Jataka/025-Tittha {'pdf': 25435498, 'zip': 25250733, 'n': 33}
-책 New-Jataka {'pdf': 565818560, 'pdfs': 100074387, 'zip': 565470761, 'stories': 25, 'n': 693}
-이야기 New-Jataka/025-Tittha-en {'pdf': 25367319, 'zip': 25166551, 'n': 33}
-책 New-Jataka-en {'pdf': 565700237, 'pdfs': 100815129, 'zip': 565314495, 'stories': 25, 'n': 693}
-내려받기 파일: 4 묶음 새로 만듦
-글로 보기: 421 이야기
+Jataka 009-The-Kings-Grey-Hair 14 장
+Jataka 012-The-Golden-Deer 14 장
+Jataka 018-The-Sacrificial-Goat 14 장
+Jataka 023-The-Noble-Warhorse 14 장
+검수 Jataka/026-The-State-Elephant 10번 그림 상자2 [자리] 한글이 원래 글 자리(1178,1205-1275,1254)에서 벗어남 (836,1239)
+Jataka 026-The-State-Elephant 13 장
+Jataka 032-The-Peacocks-Dance 12 장
+Jataka 041-The-Unfortunate-Monk 15 장
+Jataka 043-The-Monk-and-the-Viper 10 장
+Jataka 048-The-Rain-of-Ruin 15 장
+Jataka 050-The-Kings-Stratagem 15 장
+자동 검수: 문제 의심 1 곳
+R2 에 올림: 319 개 / 한글판 이야기 421 편
+새 그림책 올림: New-Jataka/026-Mahilamukha-en 36 장
+새 그림책 올림: New-Jataka/026-Mahilamukha 36 장
+새 그림책: 올린 그림 72 장
+공개 주소 확인: 200 1249348바이트
+이야기 Jataka/009-The-Kings-Grey-Hair {'pdf': 15451130, 'zip': 15184265, 'n': 14}
+이야기 Jataka/012-The-Golden-Deer {'pdf': 18817896, 'zip': 18553679, 'n': 14}
+이야기 Jataka/018-The-Sacrificial-Goat {'pdf': 16376485, 'zip': 16106100, 'n': 14}
+이야기 Jataka/023-The-Noble-Warhorse {'pdf': 17008953, 'zip': 16743659, 'n': 14}
+이야기 Jataka/026-The-State-Elephant {'pdf': 16507168, 'zip': 16240999, 'n': 13}
+이야기 Jataka/032-The-Peacocks-Dance {'pdf': 16729887, 'zip': 16465461, 'n': 12}
+이야기 Jataka/041-The-Unfortunate-Monk {'pdf': 17852347, 'zip': 17586455, 'n': 15}
+이야기 Jataka/043-The-Monk-and-the-Viper {'pdf': 11072543, 'zip': 10809253, 'n': 10}
+이야기 Jataka/048-The-Rain-of-Ruin {'pdf': 16677875, 'zip': 16413396, 'n': 15}
+이야기 Jataka/050-The-Kings-Stratagem {'pdf': 18942134, 'zip': 18676478, 'n': 15}
+책 Jataka {'pdf': 494243470, 'pdfs': 50584135, 'zip': 493833713, 'stories': 32, 'n': 422}
+이야기 New-Jataka/026-Mahilamukha {'pdf': 28468877, 'zip': 28279762, 'n': 36}
+책 New-Jataka {'pdf': 594112365, 'pdfs': 105141102, 'zip': 593755404, 'stories': 26, 'n': 729}
+이야기 New-Jataka/026-Mahilamukha-en {'pdf': 28607333, 'zip': 28404722, 'n': 36}
+책 New-Jataka-en {'pdf': 594119098, 'pdfs': 105932610, 'zip': 593723259, 'stories': 26, 'n': 729}
+내려받기 파일: 15 묶음 새로 만듦
+글로 보기: 423 이야기
+Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="HSwc3r9'
 18-Verses-2
+Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="ttjTrED'
 08-Light-of-Asia
+Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="Kx22rJ4'
 04-Kalavaliya-the-Treasurer
+Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="25e1yzt'
 34-Woodpecker
+Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="uDLV1GD'
 20-The-Brahmin-Soma
+Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="xV6FHOv'
 29-30-Escape-from-Samsara
+Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="3clq2lH'
 13-11
+Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="BcZoIN/'
 08-Last-Years
+Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="mEIGNMf'
 5-The-Complete-Emancipation-of-the-Elders
+Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="jKFzd98'
 22-Vasabha-to-Mahasena
+Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="M1d3u4w'
 SL-11-The-Great-Shrine
+Sasanavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="nKUW5vQ'
 08-10-Three-Countries
+Jataka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="OvypB4a'
 050-The-Kings-Stratagem
