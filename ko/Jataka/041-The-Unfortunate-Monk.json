@@ -72,46 +72,34 @@
     "align": "center"
    },
    {
-    "seed": [
-     542,
-     167
-    ],
     "shape": "box",
     "en": "Embers: Hidden completely.",
     "ko": "숯불: 완전히 숨겨짐",
     "rect": [
-     538,
-     156,
-     720,
-     186
+     542,
+     161,
+     716,
+     182
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 16
    },
    {
-    "seed": [
-     102,
-     347
-    ],
     "ko": "물: 버터기름이 뜸",
     "align": "center",
     "shape": "box",
     "manual": true,
     "rect": [
-     96,
-     343,
-     228,
-     369
+     101,
+     346,
+     222,
+     367
     ],
     "whole": true,
     "cover": true,
-    "em": 14,
-    "keepline": {
-     "t": 5,
-     "b": 4
-    }
+    "em": 16
    },
    {
     "ko": "땅: 까마귀가 모여듦",
