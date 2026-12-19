@@ -618,10 +618,10 @@ async function runSearch() {
 }
 // 사이트 검색의 용어 사전 칸 (운영자 요청 2026-12-19): 표제어·표기에서 찾은 용어 + 아래에 접힌 '용어 설명에서 찾은 곳'(누르면 펼침)
 const tLi = e => `<li><a href="/terms/#t${e.i}"><b>${esc(e.hd)}</b> <span lang="pi">${esc(e.pali)}</span>${(e.forms || []).length > 1 ? ` <span class="muted small">· ${esc(e.forms.slice(0, 4).join(' · '))}</span>` : ''}</a></li>`;
-const tDescHtml = (D, q) => { if (!D.length) return ''; const r = q.toLowerCase(), M = 40;
+const tDescHtml = (D, q, open) => { if (!D.length) return ''; const r = q.toLowerCase(), M = 40;
   const mk = t => { const k = t.toLowerCase().indexOf(r); return k < 0 ? esc(t) : esc(t.slice(0, k)) + '<mark>' + esc(t.substr(k, q.length)) + '</mark>' + esc(t.slice(k + q.length)); };
-  return `<details class="sr-tdesc"><summary>용어 설명에서 찾은 곳 <span class="muted small">${D.length}개 용어</span></summary><ul>${D.slice(0, M).map(([e, t]) => `<li><a href="/terms/#t${e.i}"><b>${esc(e.hd)}</b> <span lang="pi">${esc(e.pali)}</span><small>${mk(t)}</small></a></li>`).join('')}</ul>${D.length > M ? `<p class="muted small"><a href="/terms/?q=${encodeURIComponent(q)}">나머지 ${D.length - M}개는 용어 사전에서 보기 →</a></p>` : ''}</details>`; };
-const tSecHtml = (L, D, q, max) => (L.length || D.length) ? `<section id="srTerms" class="sr-terms"><h2>📚 불교 용어 사전 <span class="muted small">${L.length >= max ? max + '개 넘음' : L.length + '개'}</span></h2>${L.length ? `<ul>${L.map(tLi).join('')}</ul>` : '<p class="muted small">표제어·표기에서는 찾지 못했습니다.</p>'}${L.length >= max ? `<p class="muted small"><a href="/terms/?q=${encodeURIComponent(q)}">용어 사전에서 모두 보기 →</a></p>` : ''}${tDescHtml(D, q)}</section>` : '';
+  return `<details class="sr-tdesc"${open ? ' open' : ''}><summary>용어 설명에서 찾은 곳 <span class="muted small">${D.length}개 용어</span></summary><ul>${D.slice(0, M).map(([e, t]) => `<li><a href="/terms/#t${e.i}"><b>${esc(e.hd)}</b> <span lang="pi">${esc(e.pali)}</span><small>${mk(t)}</small></a></li>`).join('')}</ul>${D.length > M ? `<p class="muted small"><a href="/terms/?q=${encodeURIComponent(q)}">나머지 ${D.length - M}개는 용어 사전에서 보기 →</a></p>` : ''}</details>`; };
+const tSecHtml = (L, D, q, max, open) => (L.length || D.length) ? `<section id="srTerms" class="sr-terms"><h2>📚 불교 용어 사전 <span class="muted small">${L.length >= max ? max + '개 넘음' : L.length + '개'}</span></h2>${L.length ? `<ul>${L.map(tLi).join('')}</ul>` : '<p class="muted small">표제어·표기에서는 찾지 못했습니다.</p>'}${L.length >= max ? `<p class="muted small"><a href="/terms/?q=${encodeURIComponent(q)}">용어 사전에서 모두 보기 →</a></p>` : ''}${tDescHtml(D, q, open)}</section>` : '';
 async function termsFind(q, max) { const T = await termsPre(); const L = await T.search(q, max); const D = await T.searchDesc(q, new Set(L.map(e => e.i))).catch(() => []); return [L, D]; }
 async function searchPass(tok, quick) {
   const box = $('#sResult'), q = $('#sq').value.trim(), scope = $('#scope').value;
@@ -629,7 +629,7 @@ async function searchPass(tok, quick) {
   if (scope === 'terms') {
     if (!TV) { box.innerHTML = '<p class="muted">용어 사전을 쓸 수 없습니다.</p>'; return; }
     const R = await termsFind(q, 60).catch(() => null); if (tok !== runSearch.tok) return;
-    box.innerHTML = R && (R[0].length || R[1].length) ? tSecHtml(R[0], R[1], q, 60)
+    box.innerHTML = R && (R[0].length || R[1].length) ? tSecHtml(R[0], R[1], q, 60, true)
       : `<p class="muted">용어 사전에서 ‘${esc(q)}’을(를) 찾지 못했습니다. 다른 표기나 빠알리 원어로 찾아보세요. <a href="/terms/">용어 사전 둘러보기 →</a></p>`;
     return;
   }
