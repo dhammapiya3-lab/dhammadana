@@ -2,6 +2,8 @@
    - 화면 모드, 페이지 사이 부드러운 이동(법문 재생이 끊기지 않도록), 도서관 찾아보기, 검색(표기 사전), 읽기 화면, 내 서재, 법문 재생기 */
 (function () {
 'use strict';
+// 밑줄 링크(?ul=)로 열면 처음 그리기 전부터 본문을 가려 둠 — 쪽 맨 위가 잠깐 비치지 않게 (2026-12-19)
+try { if (/^\/read\//.test(location.pathname) && /[?&]ul=/.test(location.search)) document.documentElement.classList.add('ul-wait'); } catch (e) {}
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1453,7 +1455,7 @@ function renderReader() {
   if (TV && R.view === 'text' && store.get('tgl', 0)) termsPre().then(T => { const rf = $('#rBody .reflow'); if (rf) T.mark(rf); }).catch(() => {});   // 불교 용어 사전 켜기 — 용어를 span.tg 로 (2026-12-14)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
   if (R.view === 'text') { const c = chapters()[Math.max(0, chapterOf(n))]; const pm = $('#pm-' + n); if (pm && n !== c.from) pm.scrollIntoView({ block: 'start' }); else $('#rBody').scrollTop = 0; }
-  if (R.ulT && Date.now() - R.ulT.t < 20000) setTimeout(() => { if (R && R.ulT) ulGo(R.ulT.k, true); }, 0);   // 밑줄로 찾아온 뒤 원서 대조 자료가 늦게 와서 화면을 다시 그려도 그 밑줄 자리로 (2026-12-17)
+  if (R.ulT && Date.now() - R.ulT.t < 20000) { document.documentElement.classList.add('ul-wait'); ulGo(R.ulT.k, true); }   // 그리자마자 같은 틀에서 밑줄 자리로 — 다른 곳이 한 번 비쳤다가 옮겨 가는 깜빡임이 없게 (2026-12-19)   // 밑줄로 찾아온 뒤 원서 대조 자료가 늦게 와서 화면을 다시 그려도 그 밑줄 자리로 (2026-12-17)
   // 다음 쪽 그림 미리 받기
   const nx = R.pages[R.i + 1]; if (nx && nx.img && R.view === 'page') { const im = new Image(); im.src = nx.img; }
   if (AB.on) { el.classList.add('ab-on'); abMark(!AB.detached && Date.now() - AB.userAt > 8000); }
@@ -3269,6 +3271,12 @@ async function ulOpen(k) {
 let ulHideT = 0;
 function ulHide() { document.documentElement.classList.add('ul-wait'); clearTimeout(ulHideT); ulHideT = setTimeout(() => { if (document.documentElement.classList.contains('ul-wait')) { ulShow(); toast('이 밑줄을 본문에서 찾지 못했습니다'); } }, 6000); }
 function ulShow() { clearTimeout(ulHideT); document.documentElement.classList.remove('ul-wait'); }
+function ulShowSoon() {   // 밑줄 자리가 두 틀 잇달아 그대로일 때 보임(30틀까지) — 문장마다 보기에서 줄 높이가 늦게 정해져 한 틀 밀려 보이던 것 (2026-12-19)
+  clearTimeout(ulHideT); let last = null, same = 0, n = 0;
+  const tick = () => { const u = $('#rBody u.ul[data-ulgo]'); const y = u ? Math.round(u.getBoundingClientRect().top) : null;
+    same = (y !== null && y === last) ? same + 1 : 0; last = y; if (same >= 2 || ++n > 30) ulShow(); else requestAnimationFrame(tick); };
+  requestAnimationFrame(tick);
+}
 function ulGo(k, again) {
   if (!R) { ulShow(); return; } const sel = `#rBody u.ul[data-hid="${CSS.escape(String(k))}"]`, u = $(sel); if (!u) { if (!again) { ulShow(); toast('이 밑줄을 본문에서 찾지 못했습니다'); } return; }
   if (!again) R.ulT = { k, t: Date.now() };
@@ -3277,7 +3285,7 @@ function ulGo(k, again) {
   all.forEach(x => x.removeAttribute('data-ulgo')); v.setAttribute('data-ulgo', '1');
   const p = u.closest('p[data-pg]'); const n = p ? +p.dataset.pg : R.i + 1, s0 = p ? +p.dataset.s : 0;
   if (R.findAt) R.findAt(n, s0, null, '#rBody u.ul[data-ulgo]'); else v.scrollIntoView({ block: 'center' });
-  ulShow();
+  ulShowSoon();
   (vis.length ? vis : all).forEach(x => { x.classList.add('ul-at'); setTimeout(() => x.classList.remove('ul-at'), 4000); });
 }
 function linkAt(sel) {
