@@ -1,0 +1,668 @@
+[
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     104,
+     172,
+     700,
+     248
+    ],
+    "ko": "잘 이은 지붕 같은 마음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 44,
+    "nobig": true,
+    "thr": 120,
+    "grow": 2,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     128,
+     254,
+     672,
+     294
+    ],
+    "ko": "애욕에서 평화로 가는 난다의 여정",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "nobig": true,
+    "thr": 120,
+    "grow": 2,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     45,
+     376,
+     130
+    ],
+    "ko": "완벽한 삶을\n눈앞에 둔 왕자",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 40,
+    "grow": 3,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     159,
+     376,
+     389
+    ],
+    "ko": "부처님의 배다른 아우 난다 왕자는\n세 가지 큰 의식을 한꺼번에\n앞두고 있었습니다.\n귀족으로 책봉되는 의식,\n새 궁전에 드는 의식, 그리고\n아름다운 자나빠다깔랴니와의 혼인.\n그의 앞날은 세속의 행복과\n왕실의 의무로 채워질 것이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     46,
+     396,
+     132
+    ],
+    "ko": "말 없는 명령,\n거절할 수 없는 청",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 40,
+    "grow": 3,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     158,
+     388,
+     442
+    ],
+    "ko": "의식이 열리던 중에 부처님께서\n탁발하러 들어오셨습니다. 떠나실 때\n발우를 난다의 손에 쥐여 주시고는\n돌려받지 않은 채 걸어가셨습니다.\n깊이 공경했기에 난다는 차마\n\"세존이시여, 발우를 받으십시오.\"\n하고 말씀드리지 못했습니다.\n계단에서, 다음엔 궁전 뜰에서\n받으시려니 여기며 그저 따라갔지만,\n부처님께서는 끝내 받지 않으셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     45,
+     388,
+     130
+    ],
+    "ko": "가슴을\n떨리게 한 말",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 40,
+    "grow": 3,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     159,
+     332,
+     415
+    ],
+    "ko": "난다가 마지못해\n부처님을 따라가자,\n신부 자나빠다깔랴니가\n머리를 반만 빗은 채\n눈물을 줄줄 흘리며\n그를 뒤쫓아 왔습니다.\n그녀의 말은 그리움의 닻이 되어\n그가 떠나는 삶 쪽으로\n그를 끌어당겼습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     340,
+     175,
+     538,
+     339
+    ],
+    "ko": "\"서방님,\n어서\n돌아오세요.\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     44,
+     352,
+     130
+    ],
+    "ko": "몸은 출가했으나\n마음은 아니었네",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 40,
+    "grow": 3,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     158,
+     432,
+     416
+    ],
+    "ko": "출가했지만 난다는\n불만에 사로잡혀 있었습니다.\n그는 동료 비구들에게 털어놓았습니다.\n\"벗들이여, 나는 즐겁지 않습니다.\n더는 청정범행을 견딜 수 없습니다.\n높은 학계를 버리고 낮은 삶,\n곧 재가 신자의 삶으로 돌아가려 합니다.\"\n아내의 기억이 그를 떠나지 않았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     112,
+     279,
+     688,
+     323
+    ],
+    "ko": "욕망을 이기려면 먼저 알아야 한다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "thr": 40,
+    "grow": 3,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     331,
+     758,
+     439
+    ],
+    "ko": "난다의 괴로움을 들으신 부처님께서는 신통력으로 그를 데리고 가셨습니다.\n가는 길에 불탄 들판을 가리키셨는데, 그곳 그을린 그루터기 위에\n탐욕스러운 암원숭이 한 마리가 불에 귀와 코와 꼬리를 잃은 채 앉아 있었습니다.\n이미 타 버려 망가진 욕망에 매달리는 모습이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     262,
+     412,
+     300
+    ],
+    "ko": "천상의 아름다움을 엿보다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "nobig": true,
+    "thr": 120,
+    "grow": 2,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     306,
+     412,
+     442
+    ],
+    "ko": "불탄 들판을 지나 그들은 삼십삼천에\n이르렀습니다. 그곳에서 난다는\n천신들의 왕 삭까를 시중드는\n'분홍빛 발의 천녀' 오백 명을 보았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "nobig": true,
+    "thr": 120,
+    "grow": 2,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     306,
+     760,
+     442
+    ],
+    "ko": "부처님께서 물으셨습니다. \"난다여,\n그대의 고귀한 아내 자나빠다깔랴니와\n분홍빛 발의 천녀 오백 명 가운데\n누가 더 아름다운가?\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "nobig": true,
+    "thr": 120,
+    "grow": 2,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     50,
+     360,
+     95
+    ],
+    "ko": "천상의 품팔이꾼",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     107,
+     370,
+     410
+    ],
+    "ko": "난다는 아내가 천녀들에 못 미치는 것이\n그을린 원숭이가 아내에 못 미치는 것과\n같다고 인정했습니다. 그러자 부처님께서\n약속하셨습니다. \"기운을 내라, 난다여!\n분홍빛 발의 천녀 오백 명을\n얻게 해 주리라고 내가 보증한다.\"\n새 목표가 생기자 난다는\n힘써 수행하기로 했습니다.\n\n동료들 사이에서 그는 '품팔이꾼',\n'값으로 산 이'로 불렸습니다.\n깨달음이 아니라 천상의 상을 바라고\n수행하는 비구라는 뜻이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     44,
+     608,
+     90
+    ],
+    "ko": "부지런한 노력이 맺은 뜻밖의 열매",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     108,
+     308,
+     292
+    ],
+    "ko": "동료들의 비웃음을 받으면서도\n난다는 방일하지 않고 열심히\n정진했습니다. 홀로 지내며\n수행에 몰두한 그는 오래지 않아\n바라지도 않았던 최상의 목표,\n곧 아라한과를 이루었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     356,
+     680,
+     428
+    ],
+    "ko": "그는 스스로 알았습니다. '태어남은 다했고, 청정범행은 이루어졌으며,\n할 일은 다 해 마쳤고, 다시는 이 세상의 상태로 돌아오지 않는다.'\n그는 모든 갈애를 넘어선 평화에 이르렀습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     37,
+     336,
+     119
+    ],
+    "ko": "풀려난 약속,\n자유로워진 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     131,
+     404,
+     431
+    ],
+    "ko": "그날 밤 난다가 부처님께 가서 말씀드렸습니다.\n\"세존이시여, 분홍빛 발의 천녀 오백 명을\n얻게 해 주시겠다고 보증하신 약속에서\n세존을 놓아 드립니다.\"\n\n부처님께서는 당신의 지혜로,\n또 난다의 성취를 알려 준 천신에게서\n이미 알고 계셨다고 답하셨습니다.\n\n\"난다여, 그대가 세상의 것들에\n매달리지 않고 마음이 번뇌에서\n풀려났을 때, 바로 그때 나는\n그 약속에서 풀려났다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     44,
+     616,
+     86
+    ],
+    "ko": "잘 이은 지붕의 가르침",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     88,
+     756,
+     158
+    ],
+    "ko": "다른 비구들이 난다가 달라진 것을 두고 묻자, 부처님께서 설명하셨습니다.\n\"예전에 난다의 됨됨이는 지붕을 허술하게 이은 집 같았으나,\n이제는 지붕을 잘 이은 집처럼 되었다.\" 그리고 이 게송들을 읊으셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     360,
+     376,
+     436
+    ],
+    "ko": "지붕을 허술하게 이은 집에 비가 새듯,\n닦지 않은 마음에는\n탐욕이 스며든다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     420,
+     360,
+     756,
+     436
+    ],
+    "ko": "지붕을 잘 이은 집에 비가 새지 않듯,\n잘 닦은 마음에는\n탐욕이 스며들지 못한다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     39,
+     396,
+     163
+    ],
+    "ko": "시간을 넘어 울리는 메아리:\n깝빠따와 그의 당나귀",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     165,
+     372,
+     399
+    ],
+    "ko": "비구들은 부처님께서 욕망으로\n난다를 해탈로 이끄신 것에\n감탄했습니다. 부처님께서 말씀하셨습니다.\n\"난다가 여인의 유혹에 이끌려\n말을 따르게 된 것은\n이번이 처음이 아니다.\"\n그리고 당신이 바라나시의 상인\n깝빠따였던 지난 생의 이야기를\n들려주셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     46,
+     364,
+     88
+    ],
+    "ko": "당나귀의 거래",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     90,
+     366,
+     408
+    ],
+    "ko": "깝빠따의 당나귀는 암나귀를 만난 뒤\n불만에 차서 일하려 하지 않았습니다.\n을러대도 소용없자 깝빠따는\n익숙한 미끼를 썼습니다.\n고운 '진주 얼굴'의 짝을\n데려다주겠다고 약속한 것입니다.\n\n\"당나귀는 마음이 기뻐 대답했습니다.\n'깝빠따여, 저는 더 가겠습니다.\n하루에 열네 요자나라도 가겠습니다!'\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     45,
+     344,
+     130
+    ],
+    "ko": "갈애의 대가를\n깨닫다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     141,
+     376,
+     423
+    ],
+    "ko": "나중에 상인은 당나귀의 욕망이\n현실에서 무엇을 뜻하는지\n일러 주었습니다.\n\"나는 너 하나 먹을 것만 주겠다.\n그것이 너와 네 짝에게, 그리고\n네 새끼들에게도 넉넉할지 모자랄지는\n네가 알아서 정할 일이다.\"\n당나귀는 그 짐을 헤아려 보고는\n욕망이 사라졌습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-09-Elder-Nanda-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     44,
+     616,
+     90
+    ],
+    "ko": "애욕에서 평화로 가는 변함없는 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     90,
+     764,
+     166
+    ],
+    "ko": "부처님께서는 이야기를 맺으며 그때의 인물들이 누구인지 밝히셨습니다.\n\"그때의 암나귀는 자나빠다깔랴니였고, 수나귀는 난다였으며,\n상인은 바로 나였다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     240,
+     400,
+     424
+    ],
+    "ko": "욕망을 다스리는 여정은\n지혜로 가는 길의 근본입니다.\n그때나 지금이나\n집착의 본성을 이해해야만\n애욕의 폭풍이 스며들지 못하는\n지붕을 잘 이은 마음을\n지을 수 있습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
