@@ -1,0 +1,483 @@
+[
+ {
+  "img": "images/01-Antecedents-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     310,
+     536,
+     346
+    ],
+    "ko": "최초의 통일자",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     105,
+     346,
+     695,
+     374
+    ],
+    "ko": "짠다굿따 모리야의 내력과 흥기, 그리고 세속을 버림",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     300,
+     375,
+     500,
+     400
+    ],
+    "ko": "짧은 전기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     50,
+     608,
+     94
+    ],
+    "ko": "모리야 왕조 이전의 인도",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     82,
+     340,
+     340,
+     418
+    ],
+    "ko": "서쪽 지역(우디쨔):\n전통 베다 정통과\n바라문 질서에 뿌리를 둠.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     340,
+     738,
+     418
+    ],
+    "ko": "동쪽 지역(쁘라쨔): 마가다가 있는 곳.\n정통 밖의 신앙과 공격적인\n제국 팽창(사므라지야)을 키움.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     196,
+     53,
+     604,
+     90
+    ],
+    "ko": "난다 왕권의 역설",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     62,
+     356,
+     738,
+     419
+    ],
+    "ko": "다나난다는 큰 군대를 거느리고 엄청난 재물을 쌓았습니다.\n그러나 고전 기록에 따르면 그는 모두에게 미움받은, 낮은 신분의\n억압적인 찬탈자였고, 그래서 제국은 혁명 앞에 몹시 위태로웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     53,
+     540,
+     98
+    ],
+    "ko": "왕조의 뿌리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     526,
+     120,
+     740,
+     168
+    ],
+    "ko": "불교 전승: 공작 빛깔\n도시의 고귀한 무사 가문.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     526,
+     213,
+     740,
+     262
+    ],
+    "ko": "자이나 전승: 왕실 마을\n공작지기의 손자.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     526,
+     307,
+     740,
+     358
+    ],
+    "ko": "뿌라나 전승: 낮은 신분의\n왕비 무라에게서 나옴.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     394,
+     688,
+     422
+    ],
+    "ko": "대체로 보는 견해: 짠다굿따는 정치적으로 전혀 이름 없는 데서 일어났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     244,
+     48,
+     560,
+     86
+    ],
+    "ko": "제국들이 만나는 자리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     125,
+     347,
+     688,
+     420
+    ],
+    "ko": "기회를 찾아 서북쪽으로 간 젊은 짠다굿따는 알렉산드로스의 원정을 보았습니다.\n그 정복자가 미움받는 난다 왕조를 무너뜨릴 수 있겠다 여겼으나, 짠다굿따의\n대담한 무례가 알렉산드로스를 노하게 해 목숨을 걸고 달아나야 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     48,
+     564,
+     85
+    ],
+    "ko": "혁명의 동맹",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     140,
+     350,
+     666,
+     426
+    ],
+    "ko": "짠다굿따는 딱까실라 출신의 뛰어나고 복수심 강한 바라문 책략가\n짜낙까와 손을 잡았습니다. 지역의 불만을 이용하고 그곳의 금속 기술로\n자금을 마련해, 난다의 도읍을 노리는 막강한 혁명군을 일으켰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     400,
+     180,
+     486,
+     208
+    ],
+    "ko": "마가다",
+    "cover": [
+     214,
+     188,
+     144
+    ],
+    "align": "center",
+    "label": true,
+    "dark": false,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     50,
+     548,
+     86
+    ],
+    "ko": "빠딸리뿟따 함락",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     135,
+     343,
+     670,
+     422
+    ],
+    "ko": "굳게 버틴 난다 세력과의 전쟁은 처절하고 치열했습니다.\n마침내 짠다굿따의 뛰어난 전략이 이겨, 옛 정권을 뿌리 뽑고\n도읍을 차지하여 제국의 왕좌에 올랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     50,
+     540,
+     86
+    ],
+    "ko": "국경을 굳히다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     140,
+     342,
+     666,
+     425
+    ],
+    "ko": "셀레우코스 니카토르를 물리치고 역사적인 외교 협정을 맺었습니다.\n• 얻은 것: 서북쪽의 넓은 영토   • 준 것: 잘 훈련된 전투 코끼리 500마리\n이 협약은 정식 혼인 동맹으로 굳게 다져졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     268,
+     24,
+     532,
+     56
+    ],
+    "ko": "인도 대륙을 하나로",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     216,
+     388,
+     596,
+     435
+    ],
+    "ko": "60만 군사로 외국 수비대를 몰아내고 인도 대부분을\n복속시켰습니다. 『아르타샤스트라』에 따른 정교한\n통치로 흩어진 지역들을 한 제국으로 묶었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     244,
+     72,
+     560,
+     109
+    ],
+    "ko": "군주에서 수행자로",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     348,
+     742,
+     396
+    ],
+    "ko": "큰 기근을 맞아 황제는 중대한 결단을 내렸습니다. 비길 데 없는 세속의 권력을\n아들 빈두사라에게 넘기고, 궁정을 떠나 떠돌아다니는 수행자의 삶을 택했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Antecedents-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     308,
+     69,
+     496,
+     102
+    ],
+    "ko": "마지막 단식",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     116,
+     339,
+     690,
+     400
+    ],
+    "ko": "남쪽 슈라바나벨라골라로 간 짠다굿따는 오롯이 명상에 몰두했습니다.\n정치적 무명에서 제국의 정점까지 오른 그의 큰 생애는, 종교적 단식이라는\n의식(살레카나)을 통해 스스로 택한 출가 수행 속에서 끝났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
