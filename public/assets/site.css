@@ -2112,3 +2112,4 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 .reflow.hang p.r-hn{padding-left:1.6em;text-indent:-1.6em}
 .reflow.hang p.r-hs{padding-left:2.6em;text-indent:-2.6em}
 .reflow.hang p.r-bul-c{padding-left:1.6em}
+.t-mp{margin:10px 0;line-height:1.8}.t-mp .t-ol{margin-left:0}
