@@ -13,11 +13,13 @@
       (한 묶음 안에서만 — 두 자리가 다른 묶음이면 두 묶음을 하나로 합침)
   join    <한국어 첫머리>
       그 한국어 문장으로 시작하는 짝을 바로 앞 짝에 합침 (쪽이 넘어가며 갈린 목록 등)
-  absorb  <한국어 첫머리>
-      그 짝 바로 뒤의 '원서만 있는 짝'들을 그 짝에 합침
-  addor   <한국어 첫머리>  <원서 문단 번호>
+  absorb  <한국어 첫머리>  [N]
+      그 짝 바로 뒤의 '원서만 있는 짝'들을 그 짝에 합침 — N 을 주면 같은 묶음 안에서 N 개까지만 (2026-12-20)
+  addor   <한국어 첫머리>  <원서 문단 번호>  [end]
       문장 짝에 들지 않은 원서 문단 하나(한국어판이 옮기지 않은 빠알리 게송 등)를 그 한국어 문장 짝의 원서 칸 맨 앞에 더함
       — '문장마다' 보기에서도 원서 글이 보이게 (DL-0065 원서 2쪽 빠알리 게송, 2026-12-13)
+      셋째 칸에 end 를 적으면 맨 앞이 아니라 맨 끝에 더함 — 한국어판이 한 문단으로 옮긴 목록을 원서는
+      항목마다 문단으로 둔 곳(DL-0079 『위나야 II』 '동물적 기술' 목록, 2026-12-20)
   ok      <한국어 첫머리>  <원서 첫머리>
       check_pairs ① 이 번호가 달라 보인다고 고른 짝이지만 읽어 보니 맞는 짝 (판 차이로 번호가 다르거나 '첫째'가 번호가 아님 등)
   regroup <한국어 첫머리>  <한국어 끝 첫머리>
@@ -236,7 +238,9 @@ while i < len(ops):
         if not kp: sys.exit(f'멈춤: 한국어 "{o[1]}" 를 찾지 못함')
         if any(r[0] == oi for g in G for x in g.get('s', []) for r in x['or']): i += 1; continue
         gi, si = owner(True, kp)
-        G[gi]['s'][si]['or'].insert(0, [oi, 0, len(O[oi]['t'])])
+        rr = [oi, 0, len(O[oi]['t'])]
+        if len(o) > 3 and o[3] == 'end': G[gi]['s'][si]['or'].append(rr)
+        else: G[gi]['s'][si]['or'].insert(0, rr)
         if oi not in G[gi]['or']: G[gi]['or'] = sorted(G[gi]['or'] + [oi])
         n += 1; print(f'원서 {oi} 를 짝에 더함: {o[1][:20]!r}')
         i += 1; continue
@@ -246,10 +250,13 @@ while i < len(ops):
         if not kp: sys.exit(f'멈춤: 한국어 "{o[1]}" 를 찾지 못함')
         A = owner(True, kp); gi, si = A
         gj, sj = gi, si
+        lim = int(o[2]) if len(o) > 2 and o[2].strip() else None; cnt = 0
         while True:
+            if lim is not None and cnt >= lim: break
             ni, nj = (gj, sj + 1) if sj + 1 < len(G[gj]['s']) else (gj + 1, 0)
+            if lim is not None and ni != gi: break
             if ni >= len(G) or G[ni].get('toc') or not G[ni]['s'] or G[ni]['s'][nj]['ko'] or not G[ni]['s'][nj]['or']: break
-            gj, sj = ni, nj
+            gj, sj = ni, nj; cnt += 1
         if (gj, sj) == (gi, si): i += 1; continue
         if gj > gi:
             off = sum(len(G[x]['s']) for x in range(gi, gj)); merge_groups(gi, gj); sj += off

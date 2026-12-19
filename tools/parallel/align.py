@@ -35,6 +35,8 @@ ap.add_argument('--en-drop', action='append', default=[], help='한국어판에 
 ap.add_argument('--ko-join', action='store_true', help='쪽이 넘어가며 한국어 문장이 두 문단으로 갈라진 곳(앞 문단이 문장 끝 부호 없이 끝남)은 한 문장으로 짝지음 (DL-0022)')
 ap.add_argument('--ko-dots', action='store_true', help="한국어의 줄임표 '...'·'…' 뒤에서는 문장이 끝난 말(…다·…요·…까 등) 뒤가 아니면 나누지 않음 — 되풀이를 줄임표로 줄인 번역 (DL-0022)")
 ap.add_argument('--ko-nl', action='store_true', help="한국어 문단 안 줄 바꿈에서는 앞 줄이 문장 끝 부호(. ? ! … 따옴표·괄호·** 뒤도)로 끝날 때만 문장을 나눔 — 원서 산문을 한국어판이 시처럼 줄마다 끊어 옮긴 책 (DL-0064 자애·연민·더불어 기뻐함)")
+ap.add_argument('--seg-blocks', action='store_true', help='--seg 마디마다 따로 대강의 길을 찾음(뜻 비슷함 표를 책 전체로 만들지 않음 — 메모리가 모자라는 큰 책, DL-0078·0079 위나야: 한국어 2만 문장 넘게), 마디 전체를 띠에 넣지도 않음(띠는 대강의 길 둘레 ±band 만)')
+ap.add_argument('--gl-sp', action='store_true', help="용어 풀이가 '**한글 Roman** : 풀이' 모양 (DL-0078·0079 위나야) — 굵은 낱말 안의 로마자로 원서 낱말(k gl 의 term)을 찾음")
 ap.add_argument('--band', type=int, default=40, help='2단계 짝짓기 띠 너비(문장 수)')
 ap.add_argument('--seg', action='append', default=[], help='짝짓기를 넘지 않을 경계: "한국어 열쇠=원서 번호 또는 @글 첫머리" — 여러 권을 묶은 책에서 권마다 따로 짝지음 (DL-0001)')
 ap.add_argument('--ko-skip', action='append', default=[], help="원서에 없는 한국어 부분을 짝짓기에서 뺌: '시작 정규식|끝 정규식' (끝 문단은 남김, 끝을 비우면 책 끝까지) — 예 DL-0012 부록 2~역자 후기")
@@ -254,11 +256,12 @@ else:
     KE, EE = enc([x[3] for x in KS]), enc([x[3] for x in ES])
     np.savez(cache, ko=KE, en=EE, key=key)
 N, M = len(KS), len(ES)
-S = KE @ EE.T
-if _SEG: S[np.array(KSg)[:, None] != np.array(ESg)[None, :]] = -1.0
 KB = {k: float(v) for k, v in (x.split('=') for x in A.kind_base)}
 PEN = np.array([KB.get(ORIG[x[0]]['k'], 0.0) for x in ES]) if ES else np.zeros(0)
-S1 = S - A.base - PEN[None, :]   # 1단계(대강의 길)용
+if not A.seg_blocks:
+    S = KE @ EE.T
+    if _SEG: S[np.array(KSg)[:, None] != np.array(ESg)[None, :]] = -1.0
+    S1 = S - A.base - PEN[None, :]   # 1단계(대강의 길)용
 # --spin: 손으로 정한 문장 짝·짝 없음
 def _norm(t): return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC', t)).strip()   # 호환 한자(不 U+F967 등)도 같은 글자로
 def _find(L, x, what):
@@ -276,34 +279,61 @@ for x in A.spin:
     if ki is not None and ei is not None: SPIN[ki] = ei; SPINR.setdefault(ei, set()).add(ki)   # 한국어 여럿 → 원서 하나도 됨(2:1 묶음)
     elif ki is not None: NOK.add(ki)
     elif ei is not None: NOE.add(ei)
-for i in NOK: S1[i, :] = -1.0
-for j in NOE: S1[:, j] = -1.0
-for i, j in SPIN.items(): S1[i, :] = -1.0; S1[:, j] = -1.0
-for i, j in SPIN.items(): S1[i, j] = 2.0
 if SPFAIL: sys.exit('--spin 확인할 것:\n  ' + '\n  '.join(SPFAIL))
 if A.spin: print('손으로 정한 문장 짝', len(SPIN), '/ 짝 없음 한국어', len(NOK), '원서', len(NOE))
+def _spin_adj(S1, i0=0, j0=0):
+    n1, m1 = S1.shape
+    for i in NOK:
+        if i0 <= i < i0 + n1: S1[i - i0, :] = -1.0
+    for j in NOE:
+        if j0 <= j < j0 + m1: S1[:, j - j0] = -1.0
+    for i, j in SPIN.items():
+        if i0 <= i < i0 + n1: S1[i - i0, :] = -1.0
+        if j0 <= j < j0 + m1: S1[:, j - j0] = -1.0
+    for i, j in SPIN.items():
+        if i0 <= i < i0 + n1 and j0 <= j < j0 + m1: S1[i - i0, j - j0] = 2.0
+
 
 # ---------- 1단계: 대강의 길(1:1·건너뛰기)로 띠 찾기 ----------
 SK = 0.05
-D = np.full((N + 1, M + 1), -1e9); D[0, :] = -SK * np.arange(M + 1); D[:, 0] = -SK * np.arange(N + 1)
-for i in range(1, N + 1):
-    row = D[i]; prev = D[i - 1]; s = S1[i - 1]
-    diag = prev[:-1] + s; up = prev[1:] - SK
-    best = np.maximum(diag, up)
-    # 왼쪽(원서 건너뛰기): row[j] = max(best[j-1], row[j-1]-SK) — 누적 최댓값으로 한 번에 (DL-0023: 문장이 많아 줄마다 돌면 수십 분)
-    jj = np.arange(M + 1, dtype=float)
-    cand = np.empty(M + 1); cand[0] = row[0]; cand[1:] = best
-    row[:] = np.maximum.accumulate(cand + SK * jj) - SK * jj
-path = []; i, j = N, M
-while i > 0 and j > 0:
-    if abs(D[i, j] - (D[i - 1, j - 1] + S1[i - 1, j - 1])) < 1e-9: path.append((i - 1, j - 1)); i -= 1; j -= 1
-    elif abs(D[i, j] - (D[i - 1, j] - SK)) < 1e-9: i -= 1
-    else: j -= 1
+def _coarse(S1):
+    N, M = S1.shape
+    D = np.full((N + 1, M + 1), -1e9); D[0, :] = -SK * np.arange(M + 1); D[:, 0] = -SK * np.arange(N + 1)
+    for i in range(1, N + 1):
+        row = D[i]; prev = D[i - 1]; s = S1[i - 1]
+        diag = prev[:-1] + s; up = prev[1:] - SK
+        best = np.maximum(diag, up)
+        # 왼쪽(원서 건너뛰기): row[j] = max(best[j-1], row[j-1]-SK) — 누적 최댓값으로 한 번에 (DL-0023: 문장이 많아 줄마다 돌면 수십 분)
+        jj = np.arange(M + 1, dtype=float)
+        cand = np.empty(M + 1); cand[0] = row[0]; cand[1:] = best
+        row[:] = np.maximum.accumulate(cand + SK * jj) - SK * jj
+    path = []; i, j = N, M
+    while i > 0 and j > 0:
+        if abs(D[i, j] - (D[i - 1, j - 1] + S1[i - 1, j - 1])) < 1e-9: path.append((i - 1, j - 1)); i -= 1; j -= 1
+        elif abs(D[i, j] - (D[i - 1, j] - SK)) < 1e-9: i -= 1
+        else: j -= 1
+    return path
 center = np.zeros(N, dtype=int)
-pts = sorted(path)
-if pts:
-    pi = np.array([p[0] for p in pts]); pj = np.array([p[1] for p in pts])
-    center = np.interp(np.arange(N), pi, pj).astype(int)
+if not A.seg_blocks:
+    _spin_adj(S1)
+    pts = sorted(_coarse(S1))
+    if pts:
+        pi = np.array([p[0] for p in pts]); pj = np.array([p[1] for p in pts])
+        center = np.interp(np.arange(N), pi, pj).astype(int)
+else:   # 마디마다 따로 (DL-0078·0079)
+    KSa = np.array(KSg); ESa = np.array(ESg)
+    for g in sorted(set(KSg)):
+        ki = np.where(KSa == g)[0]; ej = np.where(ESa == g)[0]
+        if not len(ej):
+            nx = np.where(ESa > g)[0]; center[ki] = nx[0] if len(nx) else M; continue
+        i0, j0 = int(ki[0]), int(ej[0])
+        S1 = KE[ki] @ EE[ej].T - A.base - PEN[ej][None, :]
+        _spin_adj(S1, i0, j0)
+        pts = sorted(_coarse(S1))
+        if pts:
+            pi = np.array([p[0] for p in pts]) + i0; pj = np.array([p[1] for p in pts]) + j0
+            center[ki] = np.interp(ki, pi, pj).astype(int)
+        else: center[ki] = j0
 W = A.band
 
 # ---------- 2단계: 묶음까지 허용한 짝짓기 (띠 안에서) ----------
@@ -344,7 +374,7 @@ V[(0, 0)] = 0.0
 SEGR = {}
 if _SEG:
     for j, g in enumerate(ESg): SEGR.setdefault(g, [j, j + 1]); SEGR[g][1] = j + 1
-    SEGR = {g: r for g, r in SEGR.items() if r[1] - r[0] <= 600}
+    SEGR = {g: r for g, r in SEGR.items() if r[1] - r[0] <= 600 and not A.seg_blocks}
 def _sr(i):
     gs = {KSg[x] for x in (i - 1, i) if 0 <= x < N}
     rs = [SEGR[g] for g in gs if g in SEGR]
@@ -499,6 +529,13 @@ for p in KO_GL:
     pt = ''.join(plain(f['t']) for f in frag) + plain(p['t'])
     m3 = (re.match(r'[^\n(]*?\(([^)]*[a-zāīūṃṅñṭḍṇḷ][^)]*)\)\s*\n', pt) or re.match(r'[^\n(]+\n[a-z]\) ([a-zāīūṃṅñṭḍṇḷ]+)\n', pt)) if A.gl_nl else None
     m = m3 or re.match(r'[^\n(]*?\(([^)]*[a-zāīūṃṅñṭḍṇḷ][^)]*)\)\s*:', plain(p['t'])) or re.match(r'[^\n\[]*?\[([^\]]*[a-zāīūṃṅñṭḍṇḷ][^\]]*)\]\s*\n', plain(p['t']))   # '낱말(roman) : 풀이' 또는 '낱말[roman]⏎풀이'(DL-0013)
+    if A.gl_sp and not m:   # '**가루 담마 Garu-dhamma** : 풀이' (DL-0078·0079)
+        m6 = re.match(r'\*\*[^*\n]*?([A-Za-zĀĪŪṂṄÑṬḌṆḶāīūṃṁṅñṭḍṇḷ][^*\n]*?)\*\*\s*[:：]', p['t'])
+        if m6:
+            class _M6:
+                def __init__(s, g): s.g = g
+                def group(s, k): return s.g
+            m = _M6(m6.group(1))
     if A.gl_dash and not m:   # '**붓다**°°Buddha°° - …', '**담마의 실천**Practice of °°Dhamma°° - …', '**개념**Concept – …' (DL-0063)
         m4 = re.match(r'\*\*[^*\n]+\*\*\s*([^\n]*?)\s+[-–]\s', p['t'])
         if m4:

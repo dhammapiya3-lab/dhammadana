@@ -1,0 +1,141 @@
+# 『위나야 I』 영어 원서 짝 고치기 (repair.py) — 2026-12-20
+# ok: 읽어 보니 맞는 짝 — 원서 번호가 '1)'·'a)'·'(1)' 꼴이거나 원서에 번호가 없고 한국어판이 ①·1) 을 붙인 곳 (check_pairs ① 에서 뺌)
+ok	① 아침에 세면도구 준비.	Arrange his mentor’s toi
+ok	② 스승이 계율과 관련하여 어떤 근심을 느끼	If the preceptor begins 
+ok	① 주인과 아는 사이다.	The owner is an acquaint
+ok	③ 그 사람이 그 물건에 대해서 말했다.[^	He/she has spoken of the
+ok	④ 그 사람이 아직 살아있다.	He/she is still alive.
+ok	⑤ 빅쿠가 자신이 그것을 사용하는 것을 그 	One knows that he/she wi
+ok	위방가에서 제시한 방식은 범계와 나머지 아홉	Given the way in which t
+ok	1) 범계를 책략으로 사용하는 예입니다. 빅	1) An example of using a
+ok	1) 빅쿠에 의해 지정되는 경우	1) Indicated by the bhik
+ok	① 보시자가 빅쿠에게 깝삐야가 누구인지 묻고	a) The donor asks the bh
+ok	② 깝삐야가 빅쿠와 함께 있지 않을 때, 보	b) The donor, knowing th
+ok	2) 보시자는 그 돈을 그/그녀 또는 그/그	2) The donor says that t
+ok	또한 당좌예금이 승원 건축과 유지와 같은 비	Also, if a checking acco
+ok	5) 빅쿠가 거절한다.	5) The bhikkhu turns it 
+ok	5)번은 말이나 몸짓, 어떤 것으로도 거절함	Factor (5) is fulfilled 
+ok	1) 그 음식이 빅쿠에게 허용되는 것이다	1) The food is allowable
+ok	2) 그 음식이 ‘을’ 빅쿠를 제외한 어떤 	2) It has been formally 
+ok	3) ‘갑’ 빅쿠가 ‘을’ 빅쿠 앞에서 그 	3) Bhikkhu X lifts it up
+ok	1) 필수품을 지정하는 초대는 단지 보시하는	1) An invitation specify
+# 2026-12-20 내용 검수 2회차: 비범계 등 목록 — 한국어판은 한 문단(한 문장)에, 원서는 항목마다 문단 — 빠진 항목을 그 짝에 더함 (앞은 맨 앞, 뒤는 맨 끝)
+addor	생식기 사이에 콘돔과 같은	324	end
+addor	생식기 사이에 콘돔과 같은	325	end
+addor	그 열 가지는 ‘건강을 위	794
+addor	그 열 가지는 ‘건강을 위	793
+addor	그 열 가지는 ‘건강을 위	792
+addor	그 열 가지는 ‘건강을 위	791
+addor	그 열 가지는 ‘건강을 위	790
+addor	그 열 가지는 ‘건강을 위	789
+addor	그 열 가지는 ‘건강을 위	788
+addor	그 열 가지는 ‘건강을 위	797	end
+addor	알리기에 적당한 빅쿠	1370	end
+addor	알리기에 적당한 빅쿠	1371	end
+addor	알리기에 적당한 빅쿠	1372	end
+addor	친척 빅쿠니인 경우, 친척	1625
+addor	친척 빅쿠니인 경우, 친척	1624
+addor	친척 빅쿠니인 경우, 친척	1628	end
+addor	친척 빅쿠니인 경우, 친척	1629	end
+addor	친척 빅쿠니인 경우, 친척	1630	end
+addor	올바른 때에 요청하는 경우	1662
+addor	올바른 때에 요청하는 경우	1664	end
+addor	올바른 때에 요청하는 경우	1665	end
+addor	올바른 때에 요청하는 경우	1666	end
+addor	올바른 때에 요청하는 경우	1667	end
+addor	재가불자가 친척이거나 가사	1727
+addor	재가불자가 친척이거나 가사	1726
+addor	재가불자가 친척이거나 가사	1725
+addor	재가불자가 친척이거나 가사	1731	end
+addor	세 번 상기시키고 여섯 번	1831
+addor	보시자가 친적인 경우, 보	2296
+addor	보시자가 친적인 경우, 보	2295
+addor	보시자가 친적인 경우, 보	2294
+addor	보시자가 친적인 경우, 보	2293
+addor	보시자가 친적인 경우, 보	2292
+addor	지붕이 완전히 덥혀있으나	2595
+addor	무슨 말인지 이해하지 못해	2803	end
+addor	무슨 말인지 이해하지 못해	2804	end
+addor	무슨 말인지 이해하지 못해	2805	end
+addor	빅쿠니가 친척인 경우, 빅	3104
+addor	빅쿠니가 친척인 경우, 빅	3107	end
+addor	빅쿠니가 친척인 경우, 빅	3108	end
+addor	빅쿠니가 친척인 경우, 빅	3109	end
+addor	빅쿠니가 친척인 경우, 빅	3110	end
+addor	올바른 경우, 약속하지 않	3163
+addor	올바른 경우, 약속하지 않	3162
+addor	올바른 경우, 약속하지 않	3161
+addor	약속하지 않고 타는 경우,	3192
+addor	약속하지 않고 타는 경우,	3191
+addor	약속하지 않고 타는 경우,	3195	end
+addor	재가 불자가 사전에 마련한~3	3226
+addor	재가 불자가 사전에 마련한~3	3225
+addor	재가 불자가 사전에 마련한~3	3224
+addor	재가 불자가 사전에 마련한~3	3223
+addor	재가 불자가 사전에 마련한~3	3222
+addor	재가 불자가 사전에 마련한~3	3221
+addor	빅쿠가 그 음식을 받아서	3450
+addor	남은 음식을 다른 빅쿠가	3487
+addor	남은 음식을 다른 빅쿠가	3486
+addor	아플 때, 어떤 종류의 음	3556
+addor	아플 때, 어떤 종류의 음	3560	end
+addor	아플 때, 어떤 종류의 음	3561	end
+addor	아플 때, 어떤 종류의 음	3562	end
+addor	남자와 여자 모두 그 침실	3703
+addor	남자와 여자 모두 그 침실	3707	end
+addor	남자와 여자 모두 그 침실	3708	end
+addor	천을 보시하는 때, 가사~2	3781	end
+addor	천을 보시하는 때, 가사~2	3782	end
+addor	천을 보시하는 때, 가사~2	3783	end
+addor	업무 차 갔는데 군대를 보	3845
+addor	업무 차 갔는데 군대를 보	3844
+addor	업무 차 갔는데 군대를 보	3843
+addor	업무 차 갔는데 군대를 보	3842
+addor	업무차 갔는데 군대를 보는~2	3879
+addor	업무차 갔는데 군대를 보는~2	3878
+addor	업무차 갔는데 군대를 보는~2	3877
+addor	업무차 갔는데 군대를 보는~2	3876
+addor	‧ 무더운 시기는	4029
+addor	상대가 친구인 경우, 그	4093
+addor	상대가 친구인 경우, 그	4096	end
+addor	알리는 것이 상가의 분쟁이	4225	end
+addor	알리는 것이 상가의 분쟁이	4226	end
+addor	합의 없이 빅쿠와 도둑이	4278
+addor	합의 없이 빅쿠와 도둑이	4277
+addor	빅쿠와 여성이 합의를 하지	4302
+addor	빅쿠와 여성이 합의를 하지	4306	end
+addor	빅쿠니가 다른 사람을 시켜	4885	end
+addor	빅쿠니가 다른 사람을 시켜	4886	end
+addor	빅쿠니가 다른 사람을 시켜	4887	end
+addor	빅쿠니가 다른 사람을 시켜	4888	end
+addor	빅쿠니가 다른 사람을 시켜	4889	end
+addor	아픈 경우, 초대받은 경우	4909
+addor	아픈 경우, 초대받은 경우	4908
+addor	아픈 경우, 초대받은 경우	4907
+addor	아픈 경우, 초대받은 경우	4913	end
+addor	아프거나 사전에 알려진 음	4936
+addor	아프거나 사전에 알려진 음	4939	end
+addor	아프거나 사전에 알려진 음	4940	end
+addor	아픈 경우, 비가 올 것	5007
+addor	아픈 경우, 비가 올 것	5009	end
+addor	아픈 경우, 비가 올 것	5010	end
+addor	예, 반떼 봅니다.	5629
+addor	예, 반떼 봅니다.	5632	end
+addor	예, 반떼 봅니다.	5633	end
+addor	예, 반떼 봅니다.	5634	end
+# 원서 Summary 줄은 한국어판에 없음 — 비범계 목록 짝에서 떼어 냄
+cut	-	Summary: Watching a field army
+cut	-	Summary: Going to a battlefield
+cut	-	Summary: Eating any of the five staple foods that a lay
+# 원서가 둘로 나눈 비범계 머리글 — 뒤의 원서만 있는 짝을 합친 뒤 항목을 더함
+absorb	친척인 빅쿠니, 빅쿠니 자신이	1
+addor	친척인 빅쿠니, 빅쿠니 자	4863	end
+addor	친척인 빅쿠니, 빅쿠니 자	4864	end
+addor	친척인 빅쿠니, 빅쿠니 자	4865	end
+addor	친척인 빅쿠니, 빅쿠니 자	4866	end
+addor	친척인 빅쿠니, 빅쿠니 자	4867	end
+# 목록 항목이 따로 문단인 곳 — 짝짓기가 건너뛴 항목
+addor	③ 남녀추니	751
+addor	8) 번뇌	2427
+addor	9) 범계	2428
+addor	10) 저열한 표현	2429

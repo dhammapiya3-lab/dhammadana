@@ -30,7 +30,16 @@
   ],
   "content_languages": [],
   "original_source": "The Buddhist Monastic Code",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "The Buddhist Monastic Code I: The Pāṭimokkha Rules",
+      "by": "Translated & Explained by Ṭhānissaro Bhikkhu (Geoffrey DeGraff)",
+      "edition": "third edition, revised: 2013 · Metta Forest Monastery · Creative Commons Attribution-NonCommercial 3.0 Unported · 두 권을 한 파일로 묶은 The Buddhist Monastic Code, Volumes I & II — EPUB(2014-01-07 판 정보)·PDF 1,424쪽(2025-11-13 만듦) 가운데 1권(PDF 3~755쪽)",
+      "url": "https://www.dhammatalks.org/vinaya/bmc/",
+      "note": "원서 글은 EPUB 에서 그대로 옮기고 쪽은 PDF 로 맞춤 — PDF 쪽 = 인쇄 쪽 + 1. 한국어판은 『The Book of the Discipline』(I. B. Horner 영역)과 이 책을 저본으로 번역·편집한 책이라, 한국어판에만 있는 부분(계목 빠알리 원문, 제정 배경 이야기의 많은 부분, 질문 허락 등 앞부분, 인도 달력·참고 문헌 등)은 원서 칸이 비어 있고, 원서에만 있는 부분(지은이 머리말, 한국어판이 줄인 해설)은 한국어 칸이 비어 있음. 원서 용어 풀이(Glossary)는 한국어판 '용어 해설'과 짝지음. 비범계 목록처럼 원서가 항목마다 줄을 바꾼 곳은 한국어판의 한 문단과 한 짝으로 묶음."
+    }
+  ],
   "originals": [
     {
       "lang": "영어",
@@ -38,7 +47,9 @@
       "mode": "file",
       "url": "orig/DL-0078/DL-0078_원서_영어.pdf",
       "site": "",
-      "sources": []
+      "sources": [
+        "https://www.dhammatalks.org/vinaya/bmc/"
+      ]
     }
   ],
   "braille": [],

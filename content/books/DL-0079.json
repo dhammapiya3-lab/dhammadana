@@ -30,7 +30,16 @@
   ],
   "content_languages": [],
   "original_source": "The Buddhist Monastic Code",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "The Buddhist Monastic Code II: The Khandhaka Rules",
+      "by": "Translated & Explained by Ṭhānissaro Bhikkhu (Geoffrey DeGraff)",
+      "edition": "third edition, revised: 2013 · Metta Forest Monastery · Creative Commons Attribution-NonCommercial 3.0 Unported · 두 권을 한 파일로 묶은 The Buddhist Monastic Code, Volumes I & II — EPUB(2014-01-07 판 정보)·PDF 1,424쪽(2025-11-13 만듦) 가운데 2권(PDF 758~1406쪽)",
+      "url": "https://www.dhammatalks.org/vinaya/bmc/",
+      "note": "원서 글은 EPUB 에서 그대로 옮기고 쪽은 PDF 로 맞춤 — PDF 쪽 = 인쇄 쪽 + 1. 부록 2의 'Transaction statement: (Mv.I.38.4)' 일곱 문단은 EPUB 에만 있고 PDF 에는 빠져 있어 그 자리 쪽(영어 원서 1325쪽 (PDF 1326쪽))으로 둠. 원서가 '…'로 줄인 되풀이 구절과 목록을 한국어판은 항목마다 풀어 써서, 그런 한국어 줄은 원서 칸이 비어 있음. 부록 'E. Reconciliation'(영어 원서 1376쪽 (PDF 1377쪽))의 화해 깜마 영어 번역문은 원서에 다른 깜마(동행 빅쿠를 딸려 보내기) 문장으로 실려 있어, 짝은 자리대로 둠."
+    }
+  ],
   "originals": [
     {
       "lang": "영어",
@@ -38,7 +47,9 @@
       "mode": "file",
       "url": "orig/DL-0079/DL-0079_원서_영어.pdf",
       "site": "",
-      "sources": []
+      "sources": [
+        "https://www.dhammatalks.org/vinaya/bmc/"
+      ]
     }
   ],
   "braille": [],
