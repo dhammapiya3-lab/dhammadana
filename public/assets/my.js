@@ -522,7 +522,7 @@
       let A = {}; try { A = JSON.parse(get('dd-my-tb-ans') || '{}') || {}; } catch (e) {}
       const save = () => set('dd-my-tb-ans', JSON.stringify(A));
       chs.forEach(g => {
-        const k = location.pathname + '#ch' + g.dataset.grp + '-' + g.getAttribute('aria-label').replace(')', '');
+        const k = location.pathname + '#ch' + g.dataset.grp + '-' + g.dataset.i;
         const ops = [...g.querySelectorAll('.tb-opt')];
         const pick = (o, keep) => {
           ops.forEach(x => x.setAttribute('aria-checked', String(x === o)));

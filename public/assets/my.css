@@ -565,3 +565,13 @@ html.mode-night .tb-ckb.ok{color:#81c784}html.mode-night .tb-ckb.bad{color:#ef9a
 .tb-opt.ck-bad{border-color:#b91c1c;background:#fdecec}
 html.mode-night .tb-opt,html.mode-bnight .tb-opt{background:#201d18;box-shadow:inset 0 0 0 1px #5a5246}
 html.mode-night .tb-opt[aria-checked="true"],html.mode-bnight .tb-opt[aria-checked="true"]{background:#3a2a12}
+/* 고르기 문제 모양 (2026-12-19) — 맞아요/틀려요 줄, 세로 보기, ①~④ 자리 */
+.tb-ch.tb-tf{align-items:flex-start;padding:6px 0;border-bottom:1px solid #eadfcd}
+.tb-ch.tb-tf .q{flex:1 1 240px;padding-top:8px}
+.tb-ch .tb-opts{display:flex;flex-wrap:wrap;gap:8px}
+.tb-ch.tb-tf .tb-opt{font-size:1em;min-width:5em}
+.tb-ch.tb-ch-v{flex-direction:column;align-items:stretch;margin:4px 0 14px 1.6em}
+.tb-ch.tb-ch-v .tb-opt{text-align:left;border-radius:12px;font-size:1em;line-height:1.5;padding:8px 14px}
+.tb-ch.tb-ch-pos{margin:-4px 0 12px 1.6em}
+.tb-ch.tb-ch-v .tb-ckb,.tb-ch.tb-tf .tb-ckb{align-self:flex-start}
+html.mode-night .tb-ch.tb-tf,html.mode-bnight .tb-ch.tb-tf{border-color:#3a332a}

@@ -53,6 +53,62 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
   const sizeOf = p => { try { return fs.statSync(path.join(root, 'public', p)).size; } catch (e) { return 0; } };
   const mb = n => (n / 1048576).toFixed(1) + ' MB';
 
+  // 고르기 문제 (운영자 요청 2026-12-19 '하나를 체크해서 고를 수 있게'): 듣고 동그라미·맞아요/틀려요·번호 고르기·종류가 다른 낱말·①~④ 자리·a/b/c 뜻 고르기
+  //   묶음 열쇠 grp = '<장>-s<절>-<묶음>' (절 = 장 안 ## 순번, 묶음 = 그 절 안 고르기 무리 순번), 문항 순번 data-i — 정답은 content/my-textbook-answers.json [책][grp][i]
+  const CHOICES = [];
+  const choiceMap = (B, ci, bk) => {
+    const at = new Map(), after = new Map(), skip = new Set();
+    const ANSB = ANS[bk.slug] || {};
+    let n = 0, ex = 0, run = false, idx = 0, h2t = '', instr = '', media = '', grp = '', G = null;
+    const S = v => typeof v === 'string' ? v : '';
+    const optRe = /^(\d)\) (.+?)(?= \d\) |$)/;
+    const parseOpts = t => { const o = []; let m; t = t.trim(); while (t && (m = t.match(optRe))) { o.push(`${m[1]}) ${m[2]}`); t = t.slice(m[0].length).trim(); } return t ? null : o; };
+    const start = () => { if (!run) { ex++; idx = 0; grp = `${ci}-s${n}-${ex}`; G = { book: bk.slug, title: bk.title_ko || bk.title || bk.slug, ch: ci, sec: h2t, instr, media, grp, items: [] }; CHOICES.push(G); } run = true; };
+    const grpHtml = (no, opts, cls, q) => {
+      start(); const i = idx++, a = (ANSB[grp] || [])[i] || '';
+      G.items.push({ i, no, q: q || '', opts });
+      return `<div class="tb-ch${cls ? ' ' + cls : ''}" role="radiogroup" aria-label="${esc(no)}" data-grp="${grp}" data-i="${i}"${a ? ` data-ans="${esc(a)}"` : ''}>${cls === 'tb-ch-v' || cls === 'tb-ch-pos' ? '' : `<span class="m">${esc(no)}</span>`}${q ? `<span class="q" lang="ko">${inl(q)}</span><span class="tb-opts">` : ''}${opts.map(o => `<button type="button" class="tb-opt" role="radio" aria-checked="false"${/[가-힣]/.test(o) ? ' lang="ko"' : ''}>${inl(o)}</button>`).join('')}${q ? '</span>' : ''}</div>`;
+    };
+    for (let bi = 0; bi < B.length; bi++) {
+      const [k, d] = B[bi], t = S(d);
+      if (k === 'h2') { n++; h2t = t; ex = 0; run = false; instr = ''; media = ''; continue; }
+      if (k === 'h3') { run = false; continue; }
+      if (k === 'li') { const u = S(d[1]).match(/https:\/\/(soundcloud\.com|youtu)\S+/); if (u && !run) media = u[0]; continue; }
+      if (k !== 'p') { run = false; continue; }
+      const u = t.match(/https:\/\/(soundcloud\.com|youtu)\S+/); if (u) { if (!run) media = u[0]; run = false; continue; }
+      let m;
+      // 맞아요 / 틀려요
+      if ((m = t.match(/^(\d+)\. (.+?) — 맞아요 \/ 틀려요$/))) { at.set(bi, grpHtml(m[1] + '.', ['맞아요', '틀려요'], 'tb-tf', m[2])); continue; }
+      // 듣고 동그라미(0과)·종류가 다른 낱말: '1) 이 / 아', '1) 자다 많다 없다 크다'
+      if (/Listen and circle/.test(h2t) && /^\d+\) [가-힣]+( \/ | )[가-힣]+( [가-힣]+)*$/.test(t) || /စကားလုံးကို ဝိုင်း/.test(instr) && /^\d+\) \S/.test(t) && /[가-힣]/.test(t) && !/[_(]/.test(t)) {
+        m = t.match(/^(\d+)\) (.+)$/);
+        at.set(bi, grpHtml(m[1] + ')', m[2].split(/ \/ /.test(m[2]) ? ' / ' : ' ')));
+        continue;
+      }
+      // ①②③④ 자리 고르기
+      if ((m = t.match(/^(\d+)\) (?=.*①)(?=.*②)(?=.*③)(?=.*④)/))) { after.set(bi, grpHtml(m[1] + ')', ['①', '②', '③', '④'], 'tb-ch-pos')); continue; }
+      // 번호 문항 + 아래 li 보기 '1) … 2) …'
+      if (/^\d+\. /.test(t)) {
+        let j = bi + 1, opts = [], ok = true;
+        while (j < B.length && B[j][0] === 'li') { const o = parseOpts(S(B[j][1][1])); if (!o) { ok = false; break; } opts.push(...o); j++; }
+        if (ok && opts.length >= 3 && opts.length <= 5 && opts.every((o, x) => o.startsWith(`${x + 1}) `)) && !opts.some(o => /_{3,}|\(\s+\)/.test(o))) {
+          after.set(bi, grpHtml(t.match(/^\d+\./)[0], opts, 'tb-ch-v'));
+          for (let x = bi + 1; x < j; x++) skip.add(x);
+          bi = j - 1; continue;
+        }
+      }
+      // a. b. c. 뜻 고르기 (Folktales 속담)
+      if (/^\d+\) “/.test(t) && B[bi + 1] && B[bi + 1][0] === 'p' && /^a\. /.test(S(B[bi + 1][1]))) {
+        let j = bi + 1; const opts = [];
+        while (j < B.length && B[j][0] === 'p' && new RegExp('^' + 'abcde'[opts.length] + '\\. ').test(S(B[j][1]))) { opts.push(S(B[j][1])); j++; }
+        after.set(bi, grpHtml(t.match(/^\d+\)/)[0], opts, 'tb-ch-v'));
+        for (let x = bi + 1; x < j; x++) skip.add(x);
+        bi = j - 1; continue;
+      }
+      run = false; instr = t;
+    }
+    return { at, after, skip };
+  };
   for (const bk of D.books) {
     const J = JSON.parse(fs.readFileSync(path.join(root, bk.data), 'utf8'));
     // 장 나누기: 첫 # 앞은 앞부분(0), # 마다 한 장
@@ -67,18 +123,15 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
     chs.forEach((c, ci) => { heads.push([ci, 0, c.title, 1]); let n = 0; c.blocks.forEach(b => { if (b[0] === 'h2') heads.push([ci, ++n, b[1], 2]); }); });
     const url = (ci, n) => `/my/textbook/${bk.slug}/${ci}/${n ? '#s' + n : ''}`;
     const render = (c, ci) => {
-      const out = []; let ul = 0, n = 0, h2t = '';
+      const out = []; let ul = 0, n = 0;
       const close = () => { while (ul) { out.push('</ul>'); ul--; } };
-      for (const [k, d] of c.blocks) {
+      const CH = choiceMap(c.blocks, ci, bk);
+      c.blocks.forEach(([k, d], bi) => {
+        if (CH.skip.has(bi)) return;
+        if (CH.at.has(bi)) { close(); out.push(CH.at.get(bi)); return; }
         if (k !== 'li') close();
-        if (k === 'h2') { h2t = d; out.push(`<h2 id="s${++n}">${inl(d)}</h2>`); }
+        if (k === 'h2') out.push(`<h2 id="s${++n}">${inl(d)}</h2>`);
         else if (k === 'h3') out.push(`<h3>${inl(d)}</h3>`);
-        else if (k === 'p' && /Listen and circle/.test(h2t) && /^\d+\) [가-힣]+( \/ | )[가-힣]+( [가-힣]+)*$/.test(d)) { // 듣고 동그라미 → 하나 고르기 (운영자 요청 2026-12-19)
-          const no = d.match(/^(\d+)\)/)[1], sec = (h2t.match(/^(\d+)\./) || [])[1] || n;
-          const key = `${ci}-${sec}`, an = (ANS[bk.slug] || {})[key], a = an ? an[+no - 1] : '';
-          const opts = d.replace(/^\d+\) /, '').split(/ \/ | /);
-          out.push(`<div class="tb-ch" role="radiogroup" aria-label="${no})" data-grp="${key}"${a ? ` data-ans="${esc(a)}"` : ''}><span class="m">${no})</span>${opts.map(o => `<button type="button" class="tb-opt" role="radio" aria-checked="false" lang="ko">${esc(o)}</button>`).join('')}</div>`);
-        }
         else if (k === 'p' && /^\(\d+\)( ㅇ)+$/.test(d)) out.push(`<div class="tb-wr tb-wr-free"><span class="m" lang="ko">${esc(d)}</span><div class="tb-tr" data-g=""></div></div>`); // 0과 9: ㅇ 에 모음 더해 쓰기
         else if (k === 'p' && /^\d+\)$/.test(d)) out.push(`<p class="ex">${esc(d)} <input type="text" class="tb-blank tb-blank-l" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></p>`); // 번호만 있는 줄 = 문장 쓰기
         else if (k === 'p' && /(→|^\d+\) [^\s:]{1,8}:)$/.test(d)) out.push(`<p class="ex">${inl(d)} <input type="text" class="tb-blank tb-blank-l" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></p>`); // '… →'·'1) 과일:' 뒤 답 칸
@@ -121,7 +174,8 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
         }
         else if (k === 'toc') out.push(`<ol class="toc tb-toc">${heads.filter(h => h[0] > 0).map(h => `<li class="l${h[3]}"><a href="${url(h[0], h[1])}">${inl(h[2])}</a></li>`).join('')}</ol>`);
         else if (k === 'index') out.push(`<div class="tb-idx">${J.index.map(([a, b]) => `<p><b lang="ko">${esc(a)}</b> — ${inl(b)}</p>`).join('')}</div>`);
-      }
+        if (CH.after.has(bi)) { close(); out.push(CH.after.get(bi)); }
+      });
       close();
       return out.join('\n');
     };
@@ -170,5 +224,6 @@ ${bk.title_ko ? `<p class="tb-ko" lang="ko">${esc(bk.title_ko)}</p>` : ''}
 <p class="tb-ai">${T('tb_ai')}</p>
 ${cards}
 </div>` });
+  if (process.env.TB_DUMP) { fs.mkdirSync(path.join(root, 'tools/out'), { recursive: true }); fs.writeFileSync(path.join(root, 'tools/out/my-textbook-choices.json'), JSON.stringify(CHOICES, null, 1)); }
   return pages;
 }
