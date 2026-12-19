@@ -1,0 +1,445 @@
+[
+ {
+  "img": "images/06-Dharmavijaya-1-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     410,
+     30,
+     725,
+     66
+    ],
+    "ko": "아소까의 거듭남",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     70,
+     725,
+     132
+    ],
+    "ko": "깔링가의 잿더미에서\n담마에 의한 정복으로",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     332,
+     688,
+     420
+    ],
+    "ko": "관정 뒤 여덟 해에 아소까 황제는 깔링가를 정복했습니다. 사람이 치른 대가는\n엄청났습니다. 십만 명이 죽고 십오만 명이 끌려갔습니다. 이 끔찍한 피 흘림은\n모리야 제국이 나아갈 길을 영원히 바꾸어 놓았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     512,
+     90,
+     692,
+     392
+    ],
+    "ko": "참상을 지켜본 아소까는\n깊은 뉘우침\n(아누소짜나)에\n사로잡혔습니다.\n덕 높은 어른들과\n바라문들, 죄 없는\n가족들까지 겪은\n끔찍한 고통을\n깨달은 그는, 이런\n살육은 그 천분의\n일이라도 이제\n용납할 수 없다고\n선언했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     218,
+     22,
+     584,
+     70
+    ],
+    "ko": "아소까는 전통적인 제국주의를 버리고,\n무시무시한 전쟁 북소리를 담마의 소리로 바꾸었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     166,
+     205,
+     288,
+     284
+    ],
+    "ko": "아수라위자야\n(아수라의 정복):\n폭력과 슬픔으로\n굴복시킴.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     516,
+     205,
+     644,
+     286
+    ],
+    "ko": "담마위자야\n(정의로운 정복):\n윤리로 이루는 승리,\n이긴 이와 진 이\n모두에게 기쁨을 줌.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     504,
+     310,
+     708,
+     424
+    ],
+    "ko": "그는 모두를 위한 윤리 규범을\n세웠습니다. 이 담마는 복잡한\n의식 없이 실천하는 덕만을\n요구했습니다. 부모에게 순종하고,\n스승을 한결같이 공경하고, 산 것을\n결코 해치지 않고, 친척과 하인을\n부드럽게 대하는 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     424,
+     72,
+     708,
+     158
+    ],
+    "ko": "참된 개혁은 자기 궁궐 안에서 시작되었습니다.\n해치지 않겠다는 뜻을 보이려 아소까는 왕실\n부엌에서 잡는 짐승을 크게 줄였고, 마침내\n아예 없앴습니다. 황제가 몸소 보인 희생은\n백성의 본보기가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     82,
+     316,
+     720,
+     420
+    ],
+    "ko": "그는 제국의 기반 시설을 자비의 그물로 바꾸었습니다. 길가에는 그늘을 주는 반얀나무와\n망고 숲이 늘어섰습니다. 그는 반 꼬사마다 우물을 파게 하고, 지친 나그네와 짐승이\n쉬어 가도록 쉼터와 물 마시는 곳을 세웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     82,
+     312,
+     368
+    ],
+    "ko": "관정 뒤 열세 해에 아소까는\n담마마하맛따를 두었습니다.\n이 완전히 새로운 고위\n왕실 관리들은 제국을 두루\n다니며 윤리에 맞는 다스림을\n펴고, 약한 이들을 지키고,\n왕실의 보시가 고르게\n나누어지도록 살폈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     78,
+     66,
+     728,
+     142
+    ],
+    "ko": "담마마하맛따는 사람들의 고통을 힘써 덜어 주었습니다. 그들은 가난한 이를 지키고,\n노인을 돌보며, 억울하게 죄를 받았거나 속임을 당했거나 불운에 짓눌린\n갇힌 이들을 풀어 주라는 분명한 지시를 받았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     360,
+     730,
+     436
+    ],
+    "ko": "아소까의 다스림에서 너그러움은 나라의 방침이었습니다. 그는 고행자 아지와까들에게\n바위를 깎은 굴을 보시했고, 관리들에게 불교 사문과 바라문, 그 밖의 모든 종파의\n안녕을 똑같은 정성과 치우침 없는 마음으로 돌보라고 명했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     90,
+     228,
+     136
+    ],
+    "ko": "헬레니즘\n영토",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "nobig": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     173,
+     228,
+     252,
+     246
+    ],
+    "ko": "프톨레마이오스",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 10,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     301,
+     138,
+     321
+    ],
+    "ko": "안티오코스",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 10,
+    "nobig": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     424,
+     223,
+     484,
+     245
+    ],
+    "ko": "모리야",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "nobig": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     470,
+     269,
+     509,
+     283
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     502,
+     317,
+     541,
+     339
+    ],
+    "ko": "쫄라",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "nobig": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     398,
+     349,
+     447,
+     372
+    ],
+    "ko": "빤디야",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12,
+    "nobig": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     142,
+     286,
+     402,
+     380
+    ],
+    "ko": "담마위자야에는 국경이 없었습니다. 아소까는\n약품과 이로운 약초, 평화의 사절을 나라 밖으로\n보내 남쪽으로 쫄라·빤디야 같은 왕국에 이르고,\n서쪽으로 안티오코스와 프톨레마이오스의\n헬레니즘 영토까지 넓혀 갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     64,
+     728,
+     128
+    ],
+    "ko": "오랜 통치 끝에 아소까는 참된 도덕의 진보가 두 기둥에 달려 있다고 결론지었습니다.\n담마니야마(나라의 규제)는 해로움을 막을 수 있지만, 닛잣띠(내면의 명상과 스스로의\n확신)가 영적 변화를 오래 이루는 데 훨씬 더 강력하다는 것을 깨달았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     66,
+     350,
+     182
+    ],
+    "ko": "그는 백성이 언제든 자기를 만날 수\n있기를 바랐습니다. 아소까는 왕실\n보고관들에게 식사할 때든, 내실에\n있을 때든, 정원을 거닐 때든\n언제라도 나랏일을 알리라고\n명했습니다. 백성의 안녕은\n기다릴 수 없었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Dharmavijaya-1-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     98,
+     318,
+     734,
+     383
+    ],
+    "ko": "자신의 윤리적 뜻이 죽은 뒤에도 이어지도록, 아소까는 담마리삐(담마의 글)를\n바위 면과 돌기둥에 새기게 했습니다. 그의 마지막 바람은 자손들이 해와 달이\n있는 한 이 정의로운 정복을 지켜 가는 것이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
