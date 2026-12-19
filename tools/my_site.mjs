@@ -95,13 +95,18 @@ export function myBook(id, par, text) {
       const my = (x.or || []).map(([o, a, e]) => { const t = (par.orig[o] || {}).t || ''; mark('o' + o, t, a, e); return myClean(t.slice(a, e)).t; }).filter(Boolean).join(' ');
       const kt = (x.ko || []).map(([k, a, e]) => { const t = ko(k); mark('k' + k, t, a, e); return koClean(t.slice(a, e)); }).filter(Boolean).join(' ');
       const h = (x.or || []).length && (x.or || []).every(([o]) => (par.orig[o] || {}).k === 'h');
-      if (my || kt) rows.push([my, kt, h]);
+      // 원서 자리(문단 번호·글자 위치) — 미얀마어 화면은 원서가 기준이라 원서에 인쇄된 순서대로 늘어놓음 (2026-12-19)
+      const at = (x.or || []).length ? Math.min(...x.or.map(([o, a]) => o * 1e6 + a)) : null;
+      if (my || kt) rows.push([my, kt, h, at]);
     }
     const left = (key, t) => { const r = cov[key] || []; let l = ''; for (let i = 0; i < t.length; i++) if (!r.some(([a, e]) => i >= a && i < e)) l += t[i]; return l; };
     // 원서: 구분 줄(sep)·각주는 문장 짝 밖이라 덮지 않아도 됨(문장 보기에서 그 묶음 끝에 그대로 보임) — 그 밖의 문단(제목 포함)은 모두 덮여야 함
     for (const o of b.my) { const t = (par.orig[o] || {}).t || ''; if (par.orig[o].k === 'sep' || /^\[\^/.test(t)) continue; if (nsp(myClean(left('o' + o, t)).t)) return null; }
     for (const k of b.ko) { if (nsp(koClean(left('k' + k, ko(k))))) return null; }
-    return rows.length ? rows : null;
+    // 짝 자료의 문장 짝은 한국어 번역 순서로 적혀 있음 → 원서 순서로 다시 줄 세움 (원서 조각이 없는 줄은 바로 앞 줄 뒤에 그대로)
+    let prev = -1; rows.forEach((r, i) => { if (r[3] == null) r[3] = prev; else prev = r[3]; r[4] = i; });
+    rows.sort((x, y) => x[3] - y[3] || x[4] - y[4]);
+    return rows.length ? rows.map(([m, k, h]) => [m, k, h]) : null;
   }
   const chapters = [];
   for (const b of blocks) {
