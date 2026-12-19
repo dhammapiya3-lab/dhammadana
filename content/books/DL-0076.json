@@ -91,7 +91,14 @@
         "created": ""
       },
       "reader": true,
-      "sources": [],
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "https://theravada.co.kr/106/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjc6ImtleXdvcmQiO3M6OToi7JyE64KY7JW8Ijt9&bmode=view&idx=6428804&t=board",
+          "checked": "2026년 12월 20일",
+          "archive": ""
+        }
+      ],
       "collection": "인터넷 공개 자료",
       "collected": "",
       "permission_status": "confirmed",
