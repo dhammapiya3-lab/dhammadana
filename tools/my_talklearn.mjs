@@ -11,7 +11,8 @@ import { fileURLToPath } from 'url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 // 책마다: 잠언이 아닌 앞부분 장(머리말 등)은 한국어 장 이름으로 뺌
-const BOOKS = { 'DL-0001': { skip: [] }, 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'] } };
+// unit: 'p' 면 화면 이름을 '잠언(ဆုံးမစကား)' 대신 '단락(စာပိုဒ်)'으로 (my-ui.json 의 <열쇠>_p — 운영자 결정 2026-12-19, DL-0001)
+const BOOKS = { 'DL-0001': { skip: [], unit: 'p' }, 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'] } };
 
 export function talkUnits(x) {
   const cfg = BOOKS[x.b.id] || {};
@@ -51,6 +52,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
 
   for (const x of books) {
     const id = x.b.id, units = talkUnits(x), L = loadLearn(id);
+    const un = BOOKS[id].unit, TB = (k, n) => T(un && UI[k + '_' + un] ? k + '_' + un : k, n);
     if (process.env.MY_DUMP) {
       const out = path.join(root, 'tools/out/my-talklearn'); fs.mkdirSync(out, { recursive: true });
       fs.writeFileSync(path.join(out, id + '.units.json'), JSON.stringify([{ n: 'title', ...titleUnit(x) }, ...units.map((u, i) => ({ n: i + 1, ...u }))], null, 1));
@@ -60,7 +62,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
     const done = units.filter(ok).length;
     pages[`my/talk/${id}/index.html`] = layout({ title: `${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk', body: `${hero(`<p>${esc(x.par.title)} · <span lang="ko">『${esc(x.b.title)}』</span></p>`)}
 <div class="wrap sec">
-<p class="muted">${T('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}
+<p class="muted">${TB('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}
 <p class="tl-title-l"><a href="/my/talk/${id}/title/"><span class="tn">${T('tl_title')}</span> <span class="tt">${esc(x.par.title)} <span class="tk" lang="ko">『${esc(x.b.title)}』</span></span>${ok(tu) ? ' <span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></p>
 <ol class="toc tl-list">${units.map((u, i) => `<li><a href="/my/talk/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(u.rows[0][0].slice(0, 60))}${u.rows[0][0].length > 60 ? '…' : ''}<span class="tk" lang="ko">${esc(u.rows[0][1].slice(0, 50))}${u.rows[0][1].length > 50 ? '…' : ''}</span></span>${ok(u) ? '<span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></li>`).join('')}</ol></div>` });
 
@@ -90,13 +92,13 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
       const perSent = !!(d && (d.sents || []).some(s => (s.vocab && s.vocab.length) || (s.grammar && s.grammar.length)));
       const vocab = d && d.vocab && d.vocab.length ? vocTable(d.vocab) : `<p class="muted">${T('tl_soon')}</p>`;
       const gram = d && d.grammar && d.grammar.length ? gramList(d.grammar) : `<p class="muted">${T('tl_soon')}</p>`;
-      const nav = `<nav class="chnav" aria-label="${T('tl_list')}">${i > 0 ? `<a href="/my/talk/${id}/${slug(i - 1)}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/talk/${id}/">${T('tl_list')}</a>${i < all.length - 1 ? `<a href="/my/talk/${id}/${slug(i + 1)}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
+      const nav = `<nav class="chnav" aria-label="${TB('tl_list')}">${i > 0 ? `<a href="/my/talk/${id}/${slug(i - 1)}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/talk/${id}/">${TB('tl_list')}</a>${i < all.length - 1 ? `<a href="/my/talk/${id}/${slug(i + 1)}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
       pages[`my/talk/${id}/${slug(i)}/index.html`] = layout({ title: `${u.title ? UI.tl_title.my : MYD(n)} · ${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk tl-page', body: `<article class="wrap tl">
 <p class="tl-crumb"><a href="/my/talk/">${T('learn_talk')}</a> › <a href="/my/talk/${id}/">${esc(x.par.title)}</a></p>
-<h1 class="ch-t">${u.title ? T('tl_title') : `<span class="chn">${MYD(n)}</span> ${T('tl_unit')}`}</h1>
+<h1 class="ch-t">${u.title ? T('tl_title') : `<span class="chn">${MYD(n)}</span> ${TB('tl_unit')}`}</h1>
 <section class="tl-whole"><div class="tl-wmy">${u.rows.map(r => `<p>${br(r[0])}</p>`).join('')}</div><div class="tl-wko" lang="ko">${u.rows.map(r => `<p>${br(r[1])}</p>`).join('')}</div>
 ${u.title ? '' : `<p class="muted small">${T('orig_page', '§').replace('§', esc(MYD(u.pg)))} · <span lang="ko">『${esc(x.b.title)}』</span></p>`}</section>
-<h2>① ${T('tl_by_sent')}</h2>${d ? '' : `<p class="muted">${T('tl_soon_nis')}</p>`}<ol class="tl-sents">${sentH}</ol>
+<h2>① ${T('tl_by_sent')}</h2>${d ? '' : `<p class="muted">${TB('tl_soon_nis')}</p>`}<ol class="tl-sents">${sentH}</ol>
 ${perSent ? '' : `<h2>② ${T('tl_vocab')}</h2>${vocab}
 <h2>③ ${T('tl_grammar')}</h2>${gram}`}
 ${aiNote}

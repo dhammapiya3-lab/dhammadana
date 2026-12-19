@@ -5,6 +5,7 @@
 
 ## 무엇을 만드나
 - 미얀마어 원서가 있는 법문집(원서 대조 짝 자료 `content/parallel/<ID>.my.json`)의 잠언(원서 대조 문단) 하나마다 한 화면 `/my/talk/<ID>/<N>/`.
+- 화면 이름: 처음 값은 '잠언(ဆုံးမစကား)'. 잠언집이 아닌 책은 `tools/my_talklearn.mjs` BOOKS 에 `unit: 'p'` → '단락(စာပိုဒ်)'(my-ui.json 의 `<열쇠>_p` — tl_count·tl_unit·tl_list·tl_soon_nis). DL-0001 이 그렇다(운영자 결정 2026-12-19). 다른 이름이 필요하면 `unit` 값과 `<열쇠>_<값>` 을 더한다.
 - 화면: 잠언 전체(미얀마어·한국어) → ① 문장마다 대조 + 한국어→미얀마어 대역(닛사야) 표 ② 단어장 ③ 한국어 문법 해설.
 - 해설 자료 `content/my-talklearn/<ID>.json` — `units.<열쇠>` = `{ko_check, sents:[{nis:[[한국어 조각, 미얀마어 뜻]…], note?}], vocab:[[낱말, 미얀마어 뜻, 품사]…], grammar:[{pt, my, ex}…]}`.
 - **어느 책이든 책 제목부터**(열쇠 `title`, 화면 `/my/talk/<ID>/title/`) — 운영자 지침 2026-12-19.
