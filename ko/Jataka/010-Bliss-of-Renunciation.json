@@ -23,16 +23,17 @@
    },
    {
     "rect": [
-     232,
-     8,
-     572,
-     42
+     210,
+     3,
+     594,
+     45
     ],
     "ko": "출가의 기쁨",
     "shape": "box",
     "manual": true,
     "align": "center",
-    "em": 24
+    "em": 30,
+    "whole": true
    }
   ]
  },

@@ -5,7 +5,7 @@
    {
     "shape": "box",
     "en": "Nakkhatta Jataka In the past, when Brahmadatta reigned in Benares, two families forged promising alliance.",
-    "ko": "낙캇따 자따까\n\n옛날 브라흐마닷따 왕이 바라나시를 다스릴 때, 두 집안이 좋은 혼사를 맺기로 했습니다.",
+    "ko": " ",
     "align": "center",
     "rect": [
      76,
@@ -15,6 +15,34 @@
     ],
     "whole": true,
     "cover": true
+   },
+   {
+    "shape": "box",
+    "ko": "낙캇따 자따까",
+    "align": "center",
+    "rect": [
+     80,
+     268,
+     300,
+     302
+    ],
+    "whole": true,
+    "manual": true,
+    "em": 24
+   },
+   {
+    "shape": "box",
+    "ko": "옛날 브라흐마닷따 왕이\n바라나시를 다스릴 때, 두 집안이\n좋은 혼사를 맺기로 했습니다.",
+    "align": "center",
+    "rect": [
+     80,
+     302,
+     300,
+     372
+    ],
+    "whole": true,
+    "manual": true,
+    "em": 16
    }
   ]
  },

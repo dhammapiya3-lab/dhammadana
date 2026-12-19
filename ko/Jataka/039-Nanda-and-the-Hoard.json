@@ -317,16 +317,17 @@
    },
    {
     "rect": [
-     230,
-     6,
-     576,
-     38
+     220,
+     2,
+     586,
+     40
     ],
     "ko": "교만의 해부",
     "shape": "box",
     "manual": true,
     "align": "center",
-    "em": 24
+    "em": 30,
+    "whole": true
    }
   ]
  },

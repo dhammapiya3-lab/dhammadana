@@ -13,8 +13,38 @@
     "manual": true,
     "shape": "box",
     "align": "center",
-    "ko": "불의 시험\n흔들림 없는 결심 이야기\n바라나시의 자따까에서",
+    "ko": " ",
     "em": 24
+   },
+   {
+    "rect": [
+     240,
+     54,
+     560,
+     108
+    ],
+    "dark": true,
+    "manual": true,
+    "shape": "box",
+    "align": "center",
+    "ko": "불의 시험",
+    "em": 40,
+    "whole": true
+   },
+   {
+    "rect": [
+     250,
+     108,
+     550,
+     158
+    ],
+    "dark": true,
+    "manual": true,
+    "shape": "box",
+    "align": "center",
+    "ko": "흔들림 없는 결심 이야기\n바라나시의 자따까에서",
+    "em": 18,
+    "whole": true
    }
   ]
  },
