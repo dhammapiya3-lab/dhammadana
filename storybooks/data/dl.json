@@ -119,11 +119,11 @@
 "zip": 21848175
 },
 "Dhammapada": {
-"n": 104,
-"pdf": 49452614,
-"pdfs": 6870050,
-"stories": 7,
-"zip": 49169018
+"n": 121,
+"pdf": 58967961,
+"pdfs": 8197314,
+"stories": 8,
+"zip": 58678813
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -159,6 +159,11 @@
 "n": 15,
 "pdf": 8913946,
 "zip": 8638635
+},
+"Dhammapada/01-08": {
+"n": 17,
+"pdf": 9786105,
+"zip": 9509089
 },
 "Dipavamsa": {
 "n": 283,
@@ -1817,6 +1822,18 @@
 "n": 11,
 "pdf": 14454295,
 "zip": 14174870
+},
+"Sanghamitta": {
+"n": 15,
+"pdf": 11357303,
+"pdfs": 1487598,
+"stories": 1,
+"zip": 11099646
+},
+"Sanghamitta/1-The-Lights-of-the-Dispensation": {
+"n": 15,
+"pdf": 11365190,
+"zip": 11099070
 },
 "Sasanavamsa": {
 "n": 155,
