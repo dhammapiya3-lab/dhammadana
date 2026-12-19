@@ -301,32 +301,32 @@
    },
    {
     "rect": [
-     424,
-     223,
-     484,
-     245
+     420,
+     222,
+     490,
+     248
     ],
     "ko": "모리야",
     "cover": null,
     "align": "center",
     "whole": true,
-    "em": 13,
+    "em": 17,
     "nobig": true,
-    "smooth": 25,
     "shape": "box",
     "manual": true
    },
    {
     "rect": [
-     470,
-     269,
-     509,
-     283
+     469,
+     266,
+     519,
+     286
     ],
-    "ko": " ",
+    "ko": "라이추르",
     "cover": null,
     "align": "center",
     "whole": true,
+    "em": 13,
     "nobig": true,
     "shape": "box",
     "manual": true
