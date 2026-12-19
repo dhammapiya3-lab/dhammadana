@@ -413,7 +413,15 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 .tb-card .btn small,.tb-files .btn small{color:inherit;opacity:.75;font-size:12.5px}
 .tb-chs summary{cursor:pointer;color:var(--robe);font-weight:600;padding:4px 0}
 .tb-chs .toc a{grid-template-columns:2.4em 1fr}
-.tb-jump select{font:inherit;font-size:15px;max-width:100%;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);margin:6px 0 4px}
+.tb-jump{margin:10px 0 14px;padding:12px 14px 14px;border:2px solid var(--robe);border-radius:12px;background:var(--robe-soft)}
+.tb-jump-h{display:flex;align-items:center;gap:6px;font-weight:700;font-size:16px;color:var(--robe);margin:0 0 8px;cursor:pointer}
+.tb-jump-n{margin-left:auto;font-weight:600;font-size:14px;color:var(--ink-soft)}
+.tb-jump-row{display:flex;gap:8px;align-items:stretch}
+.tb-jump select{flex:1;min-width:0;font:inherit;font-size:17px;font-weight:600;padding:10px 12px;border:2px solid var(--robe);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.tb-jump select:focus-visible{outline:3px solid var(--robe);outline-offset:2px}
+.tb-step{display:flex;align-items:center;justify-content:center;min-width:46px;font-size:24px;font-weight:700;line-height:1;border:2px solid var(--robe);border-radius:8px;background:var(--card);color:var(--robe);text-decoration:none}
+.tb-step:hover{background:var(--robe);color:var(--card)}
+.tb-step.off{opacity:.3;border-style:dashed}
 .tb-h{font-size:1.5em;margin:10px 0 14px}
 .tb-body{font-size:var(--fs);line-height:1.9;overflow-wrap:anywhere}
 .tb-body h2{font-size:1.25em;margin:1.8em 0 .5em;padding-top:.6em;border-top:1px solid var(--line);color:var(--robe);scroll-margin-top:12px}

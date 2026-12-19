@@ -67,7 +67,10 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
 <p class="muted small">${T('tb_changed')}</p></section>`;
     chs.forEach((c, ci) => {
       const nav = `<nav class="chnav" aria-label="${T('tb_toc')}">${ci > 0 ? `<a href="/my/textbook/${bk.slug}/${ci - 1}/" rel="prev">‹ ${T('prev_lesson')}</a>` : '<span></span>'}<a href="/my/textbook/#${bk.slug}">${T('tb_toc')}</a>${ci < chs.length - 1 ? `<a href="/my/textbook/${bk.slug}/${ci + 1}/" rel="next">${T('next_lesson')} ›</a>` : '<span></span>'}</nav>`;
-      const sel = `<label class="tb-jump"><span class="sr">${T('tb_toc')}</span><select onchange="location.href=this.value">${chs.map((x, i) => `<option value="/my/textbook/${bk.slug}/${i}/"${i === ci ? ' selected' : ''}>${esc(x.title.replace(/\*\*/g, ''))}</option>`).join('')}</select></label>`;
+      const opts = chs.map((x, i) => `<option value="/my/textbook/${bk.slug}/${i}/"${i === ci ? ' selected' : ''}>${esc(x.title.replace(/\*\*/g, ''))}</option>`).join('');
+      const pv = ci > 0 ? `<a class="tb-step" href="/my/textbook/${bk.slug}/${ci - 1}/" rel="prev" aria-label="${T('prev_lesson')}">‹</a>` : '<span class="tb-step off" aria-hidden="true">‹</span>';
+      const nx = ci < chs.length - 1 ? `<a class="tb-step" href="/my/textbook/${bk.slug}/${ci + 1}/" rel="next" aria-label="${T('next_lesson')}">›</a>` : '<span class="tb-step off" aria-hidden="true">›</span>';
+      const sel = `<div class="tb-jump"><label for="tbSel${ci}" class="tb-jump-h"><span aria-hidden="true">📖</span> ${T('tb_toc')} <span class="tb-jump-n">${MYD(ci + 1)} / ${MYD(chs.length)}</span></label><div class="tb-jump-row">${pv}<select id="tbSel${ci}" onchange="location.href=this.value">${opts}</select>${nx}</div></div>`;
       pages[`my/textbook/${bk.slug}/${ci}/index.html`] = layout({ title: `${c.title.replace(/\*\*/g, '')} · ${bk.title}`, cls: 'tb-page', desc: bk.desc_my, body: `<div class="wrap tb-wrap">
 <p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
 ${sel}
