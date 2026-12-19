@@ -29,7 +29,8 @@
     return idxP || (idxP = fetch('/terms/idx.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => {
       IDX = L; BYID = new Map(L.map(e => [e.id, e]));
       const F = [];
-      for (const e of L) for (const f of new Set([...(e.forms || []), String(e.ko || '').split(' · ')[0]])) if (f && f.length > 1) F.push([f, e.i]);
+      // 띄어 쓴 표기는 붙여 쓴 꼴로도 찾음 — 색인 '양심없음'이 '양심'이 아니라 '양심 없음'(ahirika)으로 이어지게 (운영자 요청 2026-12-19)
+      for (const e of L) for (const f of new Set([...(e.forms || []), String(e.ko || '').split(' · ')[0]])) if (f && f.length > 1) { F.push([f, e.i]); if (/\s/.test(f)) F.push([f.replace(/\s+/g, ''), e.i]); }
       F.sort((a, b) => b[0].length - a[0].length); FORMS = F; return L;
     }).catch(e => { idxP = null; throw e; }));
   }
@@ -50,12 +51,15 @@
   };
   const getE = i => full.get(i) || (full.set(i, fetch('/terms/e/' + i + '.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { full.delete(i); throw e; })), full.get(i));
 
+  // 뒤에 붙은 말로 용어가 아닌 곳 빼기 — 불치병·불치의 병(amoha 아님), 부진한(adosa 아님) (2026-12-19)
+  const NOTNEXT = { '불치': /^\s?(의\s?)?병/, '부진': /^(한|하|해|했)/ };
+  const notNext = (f, t, k) => { const r = NOTNEXT[f]; return !!(r && r.test(t.slice(k + f.length, k + f.length + 4))); };
   // 글 속 용어 찾기: 긴 표기부터, 앞 글자가 한글이 아닌 곳만(낱말 가운데는 빼고), 한 곳은 한 번만
   function find(t) {
     t = String(t || ''); const used = new Uint8Array(t.length), hit = [];
     for (const [f, i] of FORMS) {
       let k = 0; while ((k = t.indexOf(f, k)) >= 0) {
-        if (!/[가-힣]/.test(t[k - 1] || '') && !used.subarray(k, k + f.length).some(Boolean)) { used.fill(1, k, k + f.length); hit.push([k, i, f]); }
+        if (!/[가-힣]/.test(t[k - 1] || '') && !notNext(f, t, k) && !used.subarray(k, k + f.length).some(Boolean)) { used.fill(1, k, k + f.length); hit.push([k, i, f]); }
         k += f.length;
       }
     }
@@ -168,17 +172,42 @@ ${more}${oeq}${ref}${see}</article>`;
   async function mark(root) {
     await load(); if (!root) return 0;
     const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeValue.trim().length > 1 && !(n.parentElement && n.parentElement.closest(SKIP)) ? 1 : 3 });
+    let cnt = ixMark(root);
     const nodes = []; let n; while ((n = tw.nextNode())) nodes.push(n);
-    let cnt = 0;
     for (const node of nodes) {
       const t = node.nodeValue, used = new Uint8Array(t.length), hit = [];
-      for (const [f, i] of FORMS) { if (f.length > t.length) continue; let k = 0; while ((k = t.indexOf(f, k)) >= 0) { if (!/[가-힣]/.test(t[k - 1] || '') && !used.subarray(k, k + f.length).some(Boolean)) { used.fill(1, k, k + f.length); hit.push([k, f, i]); } k += f.length; } }
+      for (const [f, i] of FORMS) { if (f.length > t.length) continue; let k = 0; while ((k = t.indexOf(f, k)) >= 0) { if (!/[가-힣]/.test(t[k - 1] || '') && !notNext(f, t, k) && !used.subarray(k, k + f.length).some(Boolean)) { used.fill(1, k, k + f.length); hit.push([k, f, i]); } k += f.length; } }
       if (!hit.length) continue; hit.sort((a, b) => a[0] - b[0]);
       const frag = document.createDocumentFragment(); let j = 0;
       for (const [k, f, i] of hit) { if (k > j) frag.appendChild(document.createTextNode(t.slice(j, k))); const s = document.createElement('span'); s.className = 'tg'; s.dataset.ti = i; s.textContent = f; frag.appendChild(s); j = k + f.length; cnt++; }
       if (j < t.length) frag.appendChild(document.createTextNode(t.slice(j)));
       node.parentNode.replaceChild(frag, node);
     }
+    return cnt;
+  }
+  // 색인 표(『빠알리어-한국어-영어 색인』 등)는 줄의 빠알리어로 항목을 찾아 그 줄의 번역어를 그 항목에 이음 — '양심없음'(ahirika)이 '양심'(hiri)으로,
+  // '두려움없음'(anottappa)이 '두려움'(ottappa)으로 잡히던 것 (운영자 요청 2026-12-19). 줄의 빠알리어 항목을 못 찾을 때만 번역어가 꼭 같은(빈칸 무시) 다른 항목으로.
+  function ixMark(root) {
+    let cnt = 0; const nsp = x => String(x || '').replace(/\s+/g, '');
+    if (!FORMS.ex) { FORMS.ex = new Map(); for (const [f, i] of FORMS) { const k = nsp(f); if (!FORMS.ex.has(k)) FORMS.ex.set(k, i); } }
+    if (!FORMS.pm) { FORMS.pm = new Map(); for (const x of IDX) for (const v of [x.pali, String(x.id).replace(/_\d+$/, ''), ...(x.pv || [])]) { const k = fold(v); if (k && !FORMS.pm.has(k)) FORMS.pm.set(k, x.i); } }
+    const byPali = p => { const fp = fold(p); return fp && FORMS.pm.has(fp) ? FORMS.pm.get(fp) : null; };
+    root.querySelectorAll('.ix-t tbody tr').forEach(tr => {
+      const pc = tr.querySelector('td.c-pali'); if (!pc) return;
+      const ri = byPali(pc.textContent); const kc = tr.querySelector('td.c-ko');
+      if (ri != null && !pc.querySelector('.tg')) { const s = document.createElement('span'); s.className = 'tg'; s.dataset.ti = ri; while (pc.firstChild) s.appendChild(pc.firstChild); pc.appendChild(s); cnt++; }
+      if (!kc || kc.querySelector('.tg')) return;
+      const t = kc.textContent; if (!t.trim()) return;
+      const frag = document.createDocumentFragment(); let any = false;
+      for (const part of t.split(/([.,;]\s*)/)) {
+        if (!part || /^[.,;]\s*$/.test(part)) { frag.appendChild(document.createTextNode(part)); continue; }
+        const key = nsp(part.replace(/\[[^\]]*\]|\([^)]*\)/g, ''));
+        const i = ri != null ? ri : (FORMS.ex.has(key) ? FORMS.ex.get(key) : null);   // 줄 항목이 있으면 늘 그 항목으로(두려움없음 → anottappa, abhaya 아님)
+        if (i == null) { frag.appendChild(document.createTextNode(part)); continue; }
+        const s = document.createElement('span'); s.className = 'tg'; s.dataset.ti = i; s.textContent = part; frag.appendChild(s); any = true; cnt++;
+      }
+      if (any) { kc.textContent = ''; kc.appendChild(frag); }
+    });
     return cnt;
   }
   function unmark(root) { (root || document).querySelectorAll('span.tg').forEach(s => { const p = s.parentNode; p.replaceChild(document.createTextNode(s.textContent), s); p.normalize(); }); }
