@@ -1,39 +1,27 @@
 Jataka 010-Bliss-of-Renunciation 14 장
-Jataka 014-The-Wind-Deer 9 장
-Jataka 023-The-Noble-Warhorse 14 장
-Jataka 033-The-Quails-and-the-Net 14 장
 Jataka 039-Nanda-and-the-Hoard 12 장
 Jataka 040-The-Fiery-Pit 12 장
 Jataka 049-The-Lucky-Star 14 장
-Sasanavamsa 04-Yonaka 11 장
-Sasanavamsa 05-Vanavasi 15 장
-Sasanavamsa 06a-Arimaddana-1 15 장
-Sasanavamsa 06b-Arimaddana-2 15 장
 Sasanavamsa 06c-Vijayapura 15 장
 Sasanavamsa 06d-Ratanapura 14 장
 Sasanavamsa 07-Kasmira-Gandhara 14 장
+Sasanavamsa 08-10-Three-Countries 13 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 423 개 / 한글판 이야기 436 편
+R2 에 올림: 263 개 / 한글판 이야기 437 편
 새 그림책: 올린 그림 0 장
 공개 주소 확인: 200 1221649바이트
 이야기 Jataka/010-Bliss-of-Renunciation {'pdf': 16968311, 'zip': 16701924, 'n': 14}
-이야기 Jataka/014-The-Wind-Deer {'pdf': 9601623, 'zip': 9340204, 'n': 9}
-이야기 Jataka/023-The-Noble-Warhorse {'pdf': 17013130, 'zip': 16747835, 'n': 14}
-이야기 Jataka/033-The-Quails-and-the-Net {'pdf': 15888900, 'zip': 15620746, 'n': 14}
 이야기 Jataka/039-Nanda-and-the-Hoard {'pdf': 13806459, 'zip': 13537041, 'n': 12}
 이야기 Jataka/040-The-Fiery-Pit {'pdf': 12576503, 'zip': 12312760, 'n': 12}
 이야기 Jataka/049-The-Lucky-Star {'pdf': 16419790, 'zip': 16154916, 'n': 14}
 책 Jataka {'pdf': 494282683, 'pdfs': 50589508, 'zip': 493872927, 'stories': 32, 'n': 422}
-이야기 Sasanavamsa/04-Yonaka {'pdf': 12664669, 'zip': 12409451, 'n': 11}
-이야기 Sasanavamsa/05-Vanavasi {'pdf': 15928766, 'zip': 15670838, 'n': 15}
-이야기 Sasanavamsa/06a-Arimaddana-1 {'pdf': 18766418, 'zip': 18505448, 'n': 15}
-이야기 Sasanavamsa/06b-Arimaddana-2 {'pdf': 17162291, 'zip': 16900514, 'n': 15}
 이야기 Sasanavamsa/06c-Vijayapura {'pdf': 18913028, 'zip': 18651720, 'n': 15}
 이야기 Sasanavamsa/06d-Ratanapura {'pdf': 13679884, 'zip': 13419531, 'n': 14}
 이야기 Sasanavamsa/07-Kasmira-Gandhara {'pdf': 17067204, 'zip': 16804458, 'n': 14}
-책 Sasanavamsa {'pdf': 163676934, 'pdfs': 16299343, 'zip': 163378632, 'stories': 10, 'n': 142}
-내려받기 파일: 16 묶음 새로 만듦
-글로 보기: 436 이야기
+이야기 Sasanavamsa/08-10-Three-Countries {'pdf': 13935806, 'zip': 13666407, 'n': 13}
+책 Sasanavamsa {'pdf': 177347955, 'pdfs': 17676769, 'zip': 177045266, 'stories': 11, 'n': 155}
+내려받기 파일: 10 묶음 새로 만듦
+글로 보기: 437 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
