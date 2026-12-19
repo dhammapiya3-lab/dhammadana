@@ -198,6 +198,10 @@ def render(src_path, boxes):
             text_px = ((g > bg + 45) & (inner > 0)).astype(np.uint8) * 255
         else:  # 상자 안쪽에서 바탕보다 뚜렷이 어두운 픽셀 = 글자
             text_px = ((g < bg - b.get("thr", 35)) & (inner > 0)).astype(np.uint8) * 255
+        if b.get("lift") and dark:  # 어두운 바탕에 흐릿하게 비친 밝은 글자(배경 무늬 글) — 둘레보다 lift 만큼 밝은 곳 (2026-12-20, 사사나왕사 06c 15쪽)
+            k2_ = b.get("lk") and max(9, round(b["lk"] * W / 800) | 1) or max(31, (W // 13) | 1)  # lk: 비교할 둘레 크기(800px 기준) — 작게 하면 넓고 밝은 빛줄기는 글자로 안 봄
+            lb2_ = cv2.blur(g, (k2_, k2_)).astype(np.int16)
+            text_px |= ((g.astype(np.int16) > lb2_ + b["lift"]) & (inner > 0)).astype(np.uint8) * 255
         if b.get("halo") and dark:  # 밝은 글자 둘레의 어두운 그림자도 함께 지움 — 둘레보다 halo 만큼 어두운 곳 (2026-12-13, 아시아의 빛 6편 13쪽)
             lb_ = cv2.blur(g, (max(31, (W // 13) | 1),) * 2).astype(np.int16)
             text_px |= ((g.astype(np.int16) < lb_ - b["halo"]) & (inner > 0)).astype(np.uint8) * 255
