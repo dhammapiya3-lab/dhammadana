@@ -506,3 +506,8 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 .tb-t td.tb-trc .tb-tr{height:76px;min-width:0}
 .tb-media button,.tb-trclr{font-family:inherit;letter-spacing:0}
 .tb-mbox{max-width:760px}
+
+/* 「한국어 교재」 빈칸 입력 칸 (운영자 요청 2026-12-19) */
+.tb-blank{font:inherit;font-size:.98em;padding:1px 6px;margin:0 2px;border:0;border-bottom:2px solid var(--robe);border-radius:4px 4px 0 0;background:var(--robe-soft);color:var(--ink);max-width:100%;min-width:4.5em;box-sizing:content-box;vertical-align:baseline}
+.tb-blank:focus{outline:2px solid var(--robe);outline-offset:1px;background:var(--card)}
+.tb-blhint{margin:10px 0 4px;color:var(--ink-soft);font-size:.92em}

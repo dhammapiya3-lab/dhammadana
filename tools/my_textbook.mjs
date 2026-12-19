@@ -20,7 +20,9 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
   const inl = t => {
     const parts = String(t).split(/(https?:\/\/[^\s)]+)/);
     return parts.map((p, i) => i % 2 ? `<a href="${esc(p)}" rel="noopener">${esc(p)}</a>` :
-      ko(esc(p)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^\w*])\*([^*]+?)\*(?![\w*])/g, '$1<i>$2</i>')).join('');
+      ko(esc(p)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^\w*])\*([^*]+?)\*(?![\w*])/g, '$1<i>$2</i>')
+        // 빈칸(___ 셋 넘게) → 입력 칸 (운영자 요청 2026-12-19). 적은 답은 my.js 가 이 기기에 저장(dd-my-tb-ans)
+        .replace(/_{3,}/g, m => `<input type="text" class="tb-blank" size="${Math.min(40, Math.max(5, Math.round(m.length * .6)))}" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko">`)).join('');
   };
   // 영상·소리 그 자리에서 재생 (운영자 요청 2026-12-19): YouTube·SoundCloud 주소마다 '여기서 보기·듣기' 단추 —
   // 누르면 my.js 가 그 자리에 재생기(iframe)를 넣음(링크가 많아 처음부터 다 불러오지 않음). 바깥 사이트로 여는 링크도 함께.
@@ -95,7 +97,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
 <p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
 ${sel}
 <h1 class="tb-h">${inl(c.title)}</h1>
-<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}">
+<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}">
 ${render(c, ci)}
 </article>
 ${nav}

@@ -396,6 +396,26 @@
         b.textContent = '✕ ' + (D.mClose || 'Close'); b.setAttribute('aria-expanded', 'true');
       });
     });
+    // ①-2 빈칸 입력 칸: 이 기기에 저장(dd-my-tb-ans {'주소#순번': 답}) — 원서에 정답이 없어 채점은 하지 않음
+    const bls = tbBody.querySelectorAll('input.tb-blank');
+    if (bls.length) {
+      let A = {}; try { A = JSON.parse(get('dd-my-tb-ans') || '{}') || {}; } catch (e) {}
+      const first = bls[0].closest('p, li, table, .tb-dlg, .tb-tw');
+      if (first && D.blHint && !tbBody.querySelector('.tb-blhint')) { const h = document.createElement('p'); h.className = 'tb-blhint'; h.textContent = '✏️ ' + D.blHint; first.before(h); }
+      let tmr = 0;
+      bls.forEach((el, i) => {
+        const k = location.pathname + '#' + i;
+        el.setAttribute('aria-label', `${D.blLab || ''} ${i + 1}`);
+        if (A[k]) el.value = A[k];
+        const fit = () => { el.style.width = el.value ? `max(${el.getAttribute('size')}ch, ${el.value.length * 1.15 + 1.5}em)` : ''; };
+        fit();
+        el.addEventListener('input', () => {
+          fit(); const v = el.value; if (v) A[k] = v; else delete A[k];
+          clearTimeout(tmr); tmr = setTimeout(() => set('dd-my-tb-ans', JSON.stringify(A)), 400);
+        });
+        el.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const n = bls[i + 1]; if (n) n.focus(); else el.blur(); } });
+      });
+    }
     // ② 따라 쓰기: 흐린 글자(data-g) 위를 손가락·마우스로 그림, 지우기 단추. 그린 선은 0~1 자리로 적어 두어 화면 크기가 바뀌어도 다시 그림.
     const trs = tbBody.querySelectorAll('.tb-tr');
     if (trs.length) {
