@@ -1,0 +1,826 @@
+[
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     28,
+     600,
+     78
+    ],
+    "ko": "핵심을 찾아서",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     96,
+     78,
+     704,
+     110
+    ],
+    "ko": "서원과 운명, 그리고 부처님의 두 상수제자에 관한 옛이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     112,
+     388,
+     688,
+     438
+    ],
+    "ko": "핵심을 핵심으로 알고, 핵심 아닌 것을 핵심 아닌 것으로 아는 이들,\n그들은 핵심에 이른다…",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "nobig": true,
+    "thr": 120,
+    "grow": 2,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     298,
+     400,
+     334
+    ],
+    "ko": "공덕에 관한 물음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     334,
+     795,
+     446
+    ],
+    "ko": "• 라자가하 가까운 웰루와나 승원에서 스승께서 제자들을 모으셨습니다.\n• 스승께서는 새로 온 사리뿟따와 목갈라나 두 사람에게 상수제자의 자리를 주셨습니다.\n• 훨씬 먼저 구족계를 받은 이가 많았던 다른 비구들은 불쾌해하며 수군거렸습니다.\n  \"스승께서 편애하신다… 이 모든 비구의 앞선 자격을 물리치고 가장 늦게\n  출가한 이들에게 상수제자의 자리를 주시다니, 스승께서 편애하신다.\"\n• 여기서 핵심 물음이 생깁니다. 왜 하필 이 두 사람이 뽑혔을까요?",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     418,
+     44,
+     780,
+     138
+    ],
+    "ko": "서원이\n펼쳐지다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     418,
+     142,
+     780,
+     290
+    ],
+    "ko": "\"비구들이여, 나는 이 지위를 주면서\n편애하지 않는다. 오히려 나는\n이 비구들에게도 다른 모든 이에게도\n저마다 서원한 바를 줄 뿐이다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     418,
+     290,
+     784,
+     446
+    ],
+    "ko": "의심을 풀어 주시려고 스승께서는\n지난 이야기를 들려주기 시작하셨습니다.\n새 상수제자들이 아니라, 소외되었다고\n느낀 바로 그 비구들의 이야기부터\n꺼내시어 그들 저마다의 운명에 담긴\n업의 뿌리를 드러내셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     240,
+     672,
+     282
+    ],
+    "ko": "으뜸 성취를 향한 서원",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     283,
+     608,
+     309
+    ],
+    "ko": "안냐 꼰단냐 (전생에 장자 쭐라 깔라)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     312,
+     794,
+     445
+    ],
+    "ko": "• 91겁 전 위빳시 부처님 때, 장자 쭐라 깔라는 수확한 첫 벼, 아직 덜 여문 벼를\n  공양하고 싶었습니다.\n• 그는 그것을 진한 우유·버터기름·꿀·설탕으로 지어 비구 대중에게 올렸습니다.\n• 그의 서원: 공양을 올리며 그는 이렇게 서원했습니다. \"세존이시여, 이 첫 수확을\n  올린 공덕으로 제가 가장 먼저 으뜸 경지, 곧 아라한과를 얻기를 바랍니다.\"\n• 부처님의 결론: \"이렇게 나는 그가 서원한 것만을 그에게 주었다. 나는 편애하지 않는다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     24,
+     680,
+     74
+    ],
+    "ko": "지난 행위의 갖가지 열매",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     21,
+     308,
+     282,
+     448
+    ],
+    "ko": "야사와 쉰네 명의 벗\n그들은 가난한 이들의\n주검을 거두는 일에 힘썼고,\n몸의 더러움을 관찰하여\n깊은 통찰을 일으키며\n아라한과를 서원했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     282,
+     308,
+     536,
+     448
+    ],
+    "ko": "행운의 무리 서른 명\n악행자로 태어났던 그들은\n훈계를 듣고 육만 년 동안\n오계를 지켰으며, 과거\n부처님들의 발아래에서\n아라한과를 서원했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     536,
+     308,
+     795,
+     448
+    ],
+    "ko": "깟사빠 삼형제\n92겁 전 세 왕자였던\n그들은 십계를 지니고\n석 달 동안 풋사 부처님을\n시봉하며 아라한과를\n서원했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     88,
+     115,
+     712,
+     187
+    ],
+    "ko": "깊은 시간 속으로",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     202,
+     712,
+     242
+    ],
+    "ko": "그렇다면 상수제자들은 어떤 공덕을 지었을까요?",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     263,
+     712,
+     367
+    ],
+    "ko": "그들은 1아승기 10만 겁 전에\n상수제자의 지위에 오르기를 서원했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     64,
+     40,
+     736,
+     90
+    ],
+    "ko": "고행자와 장자",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     345,
+     394,
+     448
+    ],
+    "ko": "사라다: 훗날의 사리뿟따로, 큰 재산을 지닌\n젊은 바라문으로 태어났습니다. 그는 생각했습니다.\n\"태어난 이는 모두 반드시 죽는다. 나는 출가하여…\n해탈의 길을 찾아야겠다.\" 그는 재산을 버리고\n7만 4천 제자를 거느린 큰 고행자가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     428,
+     345,
+     784,
+     436
+    ],
+    "ko": "시리왓다: 훗날의 목갈라나로, 부유한 장자로\n태어난 사라다의 어릴 적 벗입니다. 그는\n출가하지 않았지만 사라다의 변함없는\n벗으로 남았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     414,
+     35,
+     780,
+     115
+    ],
+    "ko": "아노마닷시 부처님께서\n나타나시다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     414,
+     122,
+     792,
+     296
+    ],
+    "ko": "• 어느 날 아노마닷시 부처님께서\n  세상을 살피시고 큰 가르침이 있을 것을\n  내다보셨습니다. 그리고 '사자처럼' 홀로\n  사라다의 암자로 가셨습니다.\n• 사라다는 부처님의 완전한 모습을 보고\n  대인의 특징에 관한 만뜨라를 떠올렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     414,
+     296,
+     792,
+     442
+    ],
+    "ko": "사라다가 알아본 것:\n\"이런 특징을 갖춘 이가 재가에 살면 왕,\n곧 전륜성왕이 된다. 출가하면 욕망의 장막을\n걷어 낸 일체지자 부처님이 된다. 이분은\n틀림없이 부처님이시다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     290,
+     560,
+     335
+    ],
+    "ko": "천 송이 꽃 공양",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     335,
+     404,
+     448
+    ],
+    "ko": "행위\n• 사라다와 7만 4천 제자는 부처님을 공경하여\n  \"밝은 빛깔과 향기로운\" 수많은 꽃으로 자리를 만들었습니다.\n• 부처님께는 1요자나 길이의 꽃자리를,\n• 두 상수제자에게는 3/4요자나 길이의 꽃자리를.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     335,
+     790,
+     448
+    ],
+    "ko": "헌신\n• 스승께서는 이레 낮 이레 밤 동안 선정에 드셨습니다.\n• 이레 내내 사라다는 탁발하러 가지 않고\n  부처님 위로 꽃 일산을 받쳐 들었으며,\n  그로써 큰 기쁨과 즐거움을 누렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     444,
+     43,
+     780,
+     119
+    ],
+    "ko": "상수제자가 되려는\n서원",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     444,
+     130,
+     784,
+     175
+    ],
+    "ko": "스승의 상수제자 니사바 장로에게 감화되어\n사라다는 자기 바람을 밝혔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     436,
+     179,
+     788,
+     439
+    ],
+    "ko": "• 사라다의 서원: \"세존이시여, 저는 이레 동안\n  여기 서서 당신 위로 꽃 일산을 받쳐 들었습니다…\n  이 공덕의 열매로 삭까나 범천으로 다시\n  태어나기를 바라지 않습니다. 다만 미래\n  어느 때 어떤 부처님의 상수제자가 되기를\n  바랍니다.\"\n• 부처님의 예언: 아노마닷시 부처님께서 미래를\n  살피시고 답하셨습니다. \"그대의 이 서원은\n  헛되지 않을 것이다. 1아승기 10만 겁이\n  끝날 무렵… 그대는 그분의 상수제자가 될 것이며…\n  그대의 이름은 사리뿟따일 것이다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     282,
+     448,
+     328
+    ],
+    "ko": "함께하는 운명",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     325,
+     795,
+     448
+    ],
+    "ko": "사라다가 벗 시리왓다에게 전했습니다. \"그대는 둘째 상수제자의 자리를 서원하게.\"\n시리왓다는 성대한 공양을 마련해 부처님과 모든 대중을 이레 동안 청했습니다.\n시리왓다의 서원: 이레가 끝나자 그가 아뢰었습니다. \"세존이시여, 제 벗 고행자\n사라다는 상수제자가 되기를 서원했습니다… 저도 그의 둘째 제자가 되기를 바랍니다.\"\n부처님의 예언: 스승께서 미래를 살피시고 예언하셨습니다.\n\"그대는 고따마 부처님의 둘째 상수제자가 될 것이다.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     245,
+     560,
+     291
+    ],
+    "ko": "불사를 찾아서",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     293,
+     794,
+     445
+    ],
+    "ko": "주인공: 우빠띳사(사리뿟따)와 꼴리따(목갈라나), 매우 뛰어난 두 젊은이.\n알아차림: 축제를 구경하던 두 사람에게 같은 생각이 떠올랐습니다.\n\"이것을 보아서 무엇하랴? 백 년이 지나기 전에 이 사람들은 모두 가 버릴 것이다…\n차라리 우리는 해탈의 길을 찾아야 한다.\"\n약속: 두 사람은 굳게 약속했습니다.\n\"벗 꼴리따여, 우리 가운데 먼저 불사에 이르는 이가 다른 이에게 알려 주세.\"",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     374,
+     28,
+     780,
+     98
+    ],
+    "ko": "원인에서 생겨난\n법들은…",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     374,
+     98,
+     784,
+     166
+    ],
+    "ko": "우빠띳사는 앗사지 장로를 보고 그 고요한\n모습에 감동했습니다. 그는 장로를 따라가\n가르침을 여쭈었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     374,
+     166,
+     784,
+     256
+    ],
+    "ko": "막 구족계를 받은 앗사지가 간추려 말하겠다고\n하자 우빠띳사가 답했습니다. \"적게든 많게든\n말씀하시되 요지만 일러 주십시오.\"\n장로가 게송을 읊었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     374,
+     256,
+     780,
+     367
+    ],
+    "ko": "\"원인에서 생겨난 법들,\n그 원인을 여래께서 설하셨고\n그것들의 소멸도 설하셨으니,\n대사문은 이렇게 가르치신다.\"",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     374,
+     367,
+     784,
+     446
+    ],
+    "ko": "첫 구절을 듣자마자 유행자는 수다원이\n되었습니다. 그가 꼴리따에게 게송을 전하자\n꼴리따도 수다원이 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     374,
+     26,
+     780,
+     99
+    ],
+    "ko": "배우려 하지 않은\n스승",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     374,
+     102,
+     795,
+     446
+    ],
+    "ko": "초대: 우빠띳사와 꼴리따는 옛 스승 산자야에게\n돌아가 부처님을 뵈러 가자고 권했습니다.\n산자야의 거절: \"자네들은 가게. 나는 못 가네…\n내가 제자로 산다면 물항아리가 국자가\n되는 꼴일세. 나는 제자로 살 수 없네.\"\n갈라섬:\n  산자야: \"벗들이여, 이 세상에 어리석은 이가\n  많은가, 지혜로운 이가 많은가?\"\n  제자들: \"스승님, 어리석은 이는 많고\n  지혜로운 이는 적습니다.\"\n  산자야: \"그렇다면 벗들이여, 지혜로운 이는\n  지혜로운 사문 고따마에게 가고,\n  어리석은 이는 어리석은 내게 오라고 하게.\"\n결말: 그렇게 말하고 그는 거절했습니다.\n그의 제자 250명이 그를 떠나 우빠띳사와\n꼴리따를 따라 부처님께 갔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     228,
+     768,
+     270
+    ],
+    "ko": "핵심과 핵심 아닌 것을 알다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     272,
+     780,
+     350
+    ],
+    "ko": "산자야가 거절했다는 말을 들으신 스승께서는, 산자야는 삿된 견해 때문에 거짓을\n진실로 여겼지만 사리뿟따와 목갈라나는 지혜로 그 반대로 했다고 설명하셨습니다.\n그리고 다음 게송을 읊으셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     350,
+     396,
+     442
+    ],
+    "ko": "핵심 아닌 것을 핵심이라 여기고\n핵심을 핵심 아닌 것으로 보는 이들,\n그릇된 사유의 영역에 머무는 그들은\n핵심에 이르지 못한다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     408,
+     350,
+     780,
+     442
+    ],
+    "ko": "핵심을 핵심으로 알고\n핵심 아닌 것을 핵심 아닌 것으로 아는 이들,\n바른 사유의 영역에 머무는 그들은\n핵심에 이른다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-16-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     8,
+     656,
+     62
+    ],
+    "ko": "복수로 빼앗긴 왕국",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     22,
+     339,
+     778,
+     446
+    ],
+    "ko": "죄 없는 반둘라를 죽인 것을 뉘우친 빠세나디 왕은 잠 못 이루는 밤을 보냈습니다.\n반둘라의 조카이자 새 장군인 디가 까라야나는 자기 나름의 복수를 꾀했습니다.\n여든 살 빠세나디가 부처님을 뵈러 간 사이, 까라야나는 왕권의 표지를 빼앗아\n위두다바를 왕으로 세우고 빠세나디를 버렸습니다. 지치고 홀로 된 늙은 왕은\n라자가하 성문 밖에서 죽었습니다. 이제 위두다바의 복수를 막을 것이 없었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-08-The-Chief-Disciples-17-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     208,
+     12,
+     592,
+     60
+    ],
+    "ko": "친족의 그늘",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     54,
+     296,
+     750,
+     444
+    ],
+    "ko": "원한을 잊지 않은 새 왕 위두다바가 군대를 이끌고 사꺄족의 도성으로 향했습니다.\n친족에게 닥칠 재앙을 보신 부처님께서는 국경으로 가시어\n그늘이 성긴 나무 아래 앉으셨습니다. 위두다바가 다가와 여쭈었습니다.\n\"세존이시여, 이렇게 더운데 어찌 그늘이 성긴 이 나무 아래 앉아 계십니까?\n그늘이 짙은 이 니그로다나무 아래 앉으십시오.\" 부처님께서 답하셨습니다.\n\"염려 마시오, 대왕이여. 친족의 그늘이 나를 시원하게 해 주오.\"\n그 뜻을 알아들은 위두다바는 군대를 돌렸습니다. 이런 일이 세 번 있었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
