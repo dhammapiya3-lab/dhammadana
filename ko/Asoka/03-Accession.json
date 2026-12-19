@@ -174,31 +174,31 @@
   "boxes": [
    {
     "rect": [
-     126,
-     322,
-     306,
-     372
+     124,
+     317,
+     308,
+     376
     ],
     "ko": "관정식 뒤 아소까는\n아우 띳사를\n부왕으로 삼았습니다.",
     "cover": null,
     "align": "center",
     "whole": true,
-    "em": 15,
+    "em": 16,
     "shape": "box",
     "manual": true
    },
    {
     "rect": [
-     494,
-     322,
-     680,
-     372
+     488,
+     317,
+     682,
+     376
     ],
     "ko": "왕위를 얻도록 도운\n꾀 많은 조언자 라다굿따는\n재상으로 올랐습니다.",
     "cover": null,
     "align": "center",
     "whole": true,
-    "em": 15,
+    "em": 16,
     "shape": "box",
     "manual": true
    }

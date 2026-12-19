@@ -250,16 +250,16 @@
   "boxes": [
    {
     "rect": [
-     264,
-     55,
-     328,
-     75
+     260,
+     52,
+     334,
+     78
     ],
     "ko": "간다라",
     "cover": null,
     "align": "center",
     "whole": true,
-    "em": 12,
+    "em": 16,
     "nobig": true,
     "smooth": 25,
     "shape": "box",
@@ -283,16 +283,16 @@
    },
    {
     "rect": [
-     360,
-     76,
-     414,
-     95
+     356,
+     74,
+     420,
+     98
     ],
     "ko": "까스미라",
     "cover": null,
     "align": "center",
     "whole": true,
-    "em": 11,
+    "em": 15,
     "nobig": true,
     "smooth": 25,
     "shape": "box",

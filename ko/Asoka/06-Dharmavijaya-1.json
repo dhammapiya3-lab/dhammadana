@@ -268,16 +268,16 @@
    },
    {
     "rect": [
-     173,
-     228,
-     252,
-     246
+     176,
+     226,
+     272,
+     248
     ],
     "ko": "프톨레마이오스",
     "cover": null,
     "align": "center",
     "whole": true,
-    "em": 10,
+    "em": 13,
     "nobig": true,
     "shape": "box",
     "manual": true
