@@ -201,8 +201,8 @@ def mkline(cs, pg):
 #   'col' : 칸 하나를 다 읽고 다음 칸 (①~⑯ 왼쪽, ⑰~㉜ 오른쪽)
 #   'item': 묻는 말(왼쪽)·답(오른쪽) 묶음마다 왼쪽 다음 오른쪽 (줄 사이가 17pt 넘게 벌어지면 다음 묶음)
 COLS = {44: ([210], 'col', 32), 126: ([235], 'col', 32, 500), 55: ([210], 'col', 60), 86: ([150, 245], 'col'), 88: ([210], 'col'), 290: ([220], 'col', 40),
-        149: ([240], 'item'), 151: ([265], 'item'), 152: ([265], 'item'), 154: ([245], 'item', 32, 430), 155: ([262], 'item'),
-        156: ([262], 'item')}
+        149: ([240], 'item'), 151: ([265], 'item'), 152: ([225, 265], 'item'), 154: ([245], 'item', 32, 430), 155: ([262], 'item'),
+        156: ([222, 262], 'item')}
 
 
 def split_row(l, cands, pg):
@@ -544,7 +544,9 @@ def build_page(pg, L, items):
         flush()
         pre = ''
         if l.get('colpart'): pass
-        elif centered(l, pg) and l['x1'] - l['x0'] < 300 and (li + 1 == len(L) or L[li + 1]['base'] - l['base'] >= 19.5
+        elif centered(l, pg) and l['x1'] - l['x0'] < 300 and not (li > 0 and l['base'] - L[li - 1]['base'] < 25
+                                                                   and abs(L[li - 1]['x0'] - l['x0']) < 3 and not centered(L[li - 1], pg)) \
+                and (li + 1 == len(L) or L[li + 1]['base'] - l['base'] >= 19.5
                                                                or (centered(L[li + 1], pg) and abs(L[li + 1]['x0'] - l['x0']) > 2.5)): pre = ':: '
         elif right(l, pg): pre = '>> '
         cur = pre + t; prev = l
@@ -720,6 +722,11 @@ def main():
         elif body[k].startswith('## '): body[k] = ':: **' + body[k][3:] + '**'
     if body[-1] == '## 세나니 승원(Senāni Vihāra)' and body[-2].startswith('발 행 처'):       # 판권지 발행처 둘째 줄
         body[-2] += '\n**세나니 승원**(Senāni Vihāra)'; body.pop()
+    # ── 절 제목 다음 괄호 원어 줄은 제목처럼 왼쪽에 (운영자 요청 2026-12-20 — 제목은 왼쪽, 원어 줄만 가운데라 어긋나 보이던 것)
+    #    장 제목(가운데 큰 제목으로 보이는 '제N장'·'부록 N.')은 그대로 가운데
+    for k in range(1, len(body)):
+        if body[k].startswith(':: (') and body[k - 1].startswith('## ') and not re.match(r'## (제\s*\d+\s*장|부록\s*\d)', body[k - 1]):
+            body[k] = body[k][3:]
     txt = '\n\n'.join(body)
     # ── 쪽 나누기
     segs = re.split(r'(?m)^(===.*?===)$', txt)
