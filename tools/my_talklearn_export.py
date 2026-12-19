@@ -27,6 +27,9 @@ ids = args or sorted(f[:-12] for f in os.listdir(OUT) if f.endswith('.export.jso
 MYD = lambda n: str(n).translate(str.maketrans('0123456789', '၀၁၂၃၄၅၆၇၈၉'))
 esc = lambda s: html.escape(str(s or ''), quote=False)
 MY_FONT_DOCX, KO_FONT_DOCX = 'Myanmar Text', 'Malgun Gothic'   # 윈도 기본 글꼴 (맥은 Word 가 비슷한 글꼴로 바꿈)
+ND_URL, SA_URL = 'https://creativecommons.org/licenses/by-nc-nd/4.0/', 'https://creativecommons.org/licenses/by-nc-sa/4.0/'
+# 이용 조건 (운영자 요청 2026-12-20): 한국어 번역 글 CC BY-NC-ND 4.0 · 대역·단어 풀이·문법 등 학습 자료 CC BY-NC-SA 4.0 — 표지(PDF·DOCX)·머리(TXT)에
+LIC_URLS = f'CC BY-NC-ND 4.0: {ND_URL}\nCC BY-NC-SA 4.0: {SA_URL}'
 SELF = hashlib.md5(open(__file__, 'rb').read()).hexdigest()[:10]
 
 
@@ -63,6 +66,7 @@ h2 small{font-size:10.5pt;color:#8c4a22;font-weight:400;margin-left:6pt}
 .cover{text-align:center;padding-top:60mm;break-after:page}
 .cover .ko{font-size:15pt;margin:4pt 0 14pt}.cover .by{font-size:12pt}
 .cover .lt{margin-top:24pt;font-size:13pt;color:#8c4a22}.cover .d{margin:18pt auto 0;max-width:140mm;font-size:10pt;color:#555}
+.cover .lic{margin-top:16pt;font-size:9pt;color:#444;border-top:0.6pt solid #e7d6b8;padding-top:8pt}
 .cover .u{margin-top:30pt;font-size:9.5pt;color:#666}
 .unit{margin-top:22pt;padding-top:4pt}
 .whole{background:#fbf6ec;border:0.6pt solid #e7d6b8;border-radius:4pt;padding:6pt 10pt;margin-bottom:10pt}
@@ -90,6 +94,7 @@ def to_html(D, ui):
          f"<p class='by'>{esc(D['by'])}<br><span lang='ko'>{esc(D['by_ko'])}</span></p>"
          f"<p class='lt'>{esc(ui('learn_talk'))}<br><span lang='ko'>{esc(ui('learn_talk', 'ko'))}</span></p>"
          f"<p class='d'>{esc(ui('tl_desc'))}</p><p class='d ai'>{esc(ui('tl_ai_note'))}<br><span lang='ko'>{esc(ui('tl_ai_note', 'ko'))}</span></p>"
+         f"<p class='d lic'>{esc(ui('tl_license'))}<br><span lang='ko'>{esc(ui('tl_license', 'ko'))}</span><br>{esc(LIC_URLS).replace(chr(10), '<br>')}</p>"
          f"<p class='u'>{esc(D['url'])}<br>{esc(D['date'])}</p></section>"]
     for u in D['units']:
         d = u['d'] or {}
@@ -130,7 +135,7 @@ def to_html(D, ui):
 # ---------------- TXT ----------------
 def to_txt(D, ui):
     o = [D['title_my'], f"『{D['title_ko']}』", D['by'], D['by_ko'], '', ui('learn_talk'), ui('learn_talk', 'ko'), '',
-         ui('tl_desc'), '', ui('tl_ai_note'), ui('tl_ai_note', 'ko'), '', D['url'], D['date'], '']
+         ui('tl_desc'), '', ui('tl_ai_note'), ui('tl_ai_note', 'ko'), '', ui('tl_license'), ui('tl_license', 'ko'), LIC_URLS, '', D['url'], D['date'], '']
     for u in D['units']:
         d = u['d'] or {}
         o += ['', '=' * 40, f"{u['head_my']}  ({u['head_ko']})", '=' * 40, '']
@@ -203,6 +208,9 @@ def to_docx(D, ui, path):
     para(doc, ui('learn_talk'), 13, False, '8C4A22', align=C); para(doc, ui('learn_talk', 'ko'), 12, False, '8C4A22', align=C, after=12)
     para(doc, ui('tl_desc'), 10, align=C, after=8)
     para(doc, ui('tl_ai_note'), 9, color='777777', align=C); para(doc, ui('tl_ai_note', 'ko'), 9, color='777777', align=C, after=16)
+    para(doc, ui('tl_license'), 9, color='444444', align=C); para(doc, ui('tl_license', 'ko'), 9, color='444444', align=C)
+    for ln in LIC_URLS.split('\n'): para(doc, ln, 8.5, color='666666', align=C, after=0)
+    para(doc, after=10)
     para(doc, D['url'], 9, color='666666', align=C); para(doc, D['date'], 9, color='666666', align=C)
     for u in D['units']:
         d = u['d'] or {}

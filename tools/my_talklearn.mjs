@@ -48,6 +48,10 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
   if (!books.length) return pages;
   const hero = sub => `<section class="hero"><div class="wrap"><h1>${T('learn_talk')}</h1><p><span lang="ko">법문집으로 배우는 한국어</span></p>${sub || ''}</div></section>`;
   const aiNote = `<p class="muted small tl-ai">${T('tl_ai_note')}</p>`;
+  // 이용 조건 (운영자 요청 2026-12-20) — 한국어 번역 글 CC BY-NC-ND 4.0 · 대역·단어 풀이·문법 등 학습 자료 CC BY-NC-SA 4.0
+  const ND = 'https://creativecommons.org/licenses/by-nc-nd/4.0/', SA = 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
+  const licNote = `<p class="small km-lic tl-lic">${T('tl_license')} (<a href="${ND}" rel="noopener license">CC BY-NC-ND 4.0</a> · <a href="${SA}" rel="noopener license">CC BY-NC-SA 4.0</a>)<br><span lang="ko">${esc(UI.tl_license.ko)}</span></p>`;
+  const licShort = `<p class="small muted km-lic-s"><a href="${ND}" rel="noopener">CC BY-NC-ND 4.0</a> (<span lang="ko">한국어 번역</span>) · <a href="${SA}" rel="noopener">CC BY-NC-SA 4.0</a> (${T('tl_nissaya')} · ${T('tl_vocab')} · ${T('tl_grammar')})</p>`;
   // 해설 전체 내려받기 (PDF·DOCX·TXT) — 파일은 public/my-talk/<ID>/ (tools/my_talklearn_export.py, 해설이 바뀌면 GitHub Actions 가 다시 만듦)
   const MD = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
   const wcLink = s => s.replace('{wc}', '<a href="https://getartcraft.com/apps/wordcraft" rel="noopener">getartcraft.com/apps/wordcraft</a>');
@@ -68,7 +72,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
   }
 
   pages['my/talk/index.html'] = layout({ title: UI.learn_talk.my, cls: 'talk', body: `${hero(`<p>${T('tl_desc')}</p>`)}
-<div class="wrap sec"><ul class="bk-grid">${books.map(x => `<li class="bk"><a href="/my/talk/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`).join('')}</ul></div>` });
+<div class="wrap sec"><ul class="bk-grid">${books.map(x => `<li class="bk"><a href="/my/talk/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`).join('')}</ul>${licNote}</div>` });
 
   for (const x of books) {
     const id = x.b.id, units = talkUnits(x), L = loadLearn(id);
@@ -83,7 +87,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
       const chk = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
       const UIx = k => (UI[un && UI[k + '_' + un] ? k + '_' + un : k] || {});
       fs.writeFileSync(path.join(out, id + '.export.json'), JSON.stringify({ id, title_my: x.par.title, title_ko: x.b.title, by: x.par.by || '', by_ko: x.b.byline || '', url: `https://dhammadana.kr/my/talk/${id}/`, register: L._register || '',
-        ui: Object.fromEntries(['learn_talk', 'tl_desc', 'tl_ai_note', 'tl_nissaya', 'tl_vocab', 'tl_grammar', 'tl_by_sent', 'tl_title', 'orig_page', 'tl_myanmar'].map(k => [k, UI[k] || {}]).concat([['tl_unit', UIx('tl_unit')], ['tl_count', UIx('tl_count')]])),
+        ui: Object.fromEntries(['learn_talk', 'tl_desc', 'tl_ai_note', 'tl_nissaya', 'tl_vocab', 'tl_grammar', 'tl_by_sent', 'tl_title', 'orig_page', 'tl_myanmar', 'tl_license'].map(k => [k, UI[k] || {}]).concat([['tl_unit', UIx('tl_unit')], ['tl_count', UIx('tl_count')]])),
         pos: POS, units: [titleUnit(x), ...units].map((u, i) => ({ n: i, title: !!u.title, pg: u.pg, rows: u.rows, d: chk(u) })) }, null, 0));
     }
     const tu = titleUnit(x);
@@ -91,7 +95,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
     const done = units.filter(ok).length;
     pages[`my/talk/${id}/index.html`] = layout({ title: `${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk', body: `${hero(`<p>${esc(x.par.title)} · <span lang="ko">『${esc(x.b.title)}』</span></p>`)}
 <div class="wrap sec">
-<p class="muted">${TB('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}${dlBox(x)}
+<p class="muted">${TB('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}${dlBox(x)}${licNote}
 <p class="tl-title-l"><a href="/my/talk/${id}/title/"><span class="tn">${T('tl_title')}</span> <span class="tt">${esc(x.par.title)} <span class="tk" lang="ko">『${esc(x.b.title)}』</span></span>${ok(tu) ? ' <span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></p>
 <ol class="toc tl-list">${units.map((u, i) => `<li><a href="/my/talk/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(u.rows[0][0].slice(0, 60))}${u.rows[0][0].length > 60 ? '…' : ''}<span class="tk" lang="ko">${esc(u.rows[0][1].slice(0, 50))}${u.rows[0][1].length > 50 ? '…' : ''}</span></span>${ok(u) ? '<span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></li>`).join('')}</ol></div>` });
 
@@ -131,6 +135,7 @@ ${u.title ? '' : `<p class="muted small">${T('orig_page', '§').replace('§', es
 ${perSent ? '' : `<h2>② ${T('tl_vocab')}</h2>${vocab}
 <h2>③ ${T('tl_grammar')}</h2>${gram}`}
 ${aiNote}
+${licShort}
 ${nav}
 </article>` });
     });

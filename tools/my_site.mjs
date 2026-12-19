@@ -235,6 +235,8 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
   const KMU = KM_BASE;
   // DOCX 안내 — 한워드는 미얀마 글자를 깨뜨리니 MS Word·WordCraft 를 쓰라는 줄(운영자 요청 2026-12-19), {wc} 자리에 링크
   const wcLink = s => s.replace('{wc}', '<a href="https://getartcraft.com/apps/wordcraft" rel="noopener">getartcraft.com/apps/wordcraft</a>');
+  // 이용 조건 (운영자 요청 2026-12-20) — 「경전으로 배우는 한국어」 자료는 CC BY-NC-SA 4.0
+  const kmLic = () => `<p class="small km-lic"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener license">CC BY-NC-SA 4.0</a> · ${T('km_license')}<br><span lang="ko">${esc(UI.km_license.ko)} (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko" rel="noopener">라이선스 전문</a>)</span></p>`;
   const kmbook = () => `<div class="learn km" id="dl" data-km="${KMU}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
 <h2>${T('downloads')}</h2>
 <ul class="km-eds">${[['korean-myanmar-full', 'ed_full'], ['korean-myanmar-chant', 'ed_chant'], ['korean-myanmar-read', 'ed_read']].map(([f, k]) => `<li data-key="${f}"><span class="km-t">${T(k)}</span><span class="km-pg muted"></span>
@@ -242,6 +244,7 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
 <p class="muted small">${T('txt_note')}</p>
 <p class="small km-docx-note">${wcLink(T('docx_note'))}<br><span lang="ko">${wcLink(esc(UI.docx_note.ko))}</span></p>
 <p class="muted small">${T('ai_note')}</p>
+${kmLic()}
 <p><a href="https://palistudy.dhammadana.kr/suttalog/" rel="noopener">${T('open_app')} ↗</a></p>
 </div>`;
 
@@ -279,6 +282,7 @@ ${kmbook()}
 <article class="wrap km-wrap" id="kmRoot" data-km-page="lesson" data-no="${no}" ${attrs}>
 <div id="kmLesson">${L ? KMLIB.renderLesson(L) : wait}</div>
 ${nav}
+<p class="small muted km-lic-s"><a href="/my/learn/#dl">CC BY-NC-SA 4.0</a></p>
 </article>` });
     }
   }
