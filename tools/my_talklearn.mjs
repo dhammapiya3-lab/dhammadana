@@ -87,7 +87,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
       const chk = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
       const UIx = k => (UI[un && UI[k + '_' + un] ? k + '_' + un : k] || {});
       fs.writeFileSync(path.join(out, id + '.export.json'), JSON.stringify({ id, title_my: x.par.title, title_ko: x.b.title, by: x.par.by || '', by_ko: x.b.byline || '', url: `https://dhammadana.kr/my/talk/${id}/`, register: L._register || '',
-        ui: Object.fromEntries(['learn_talk', 'tl_desc', 'tl_ai_note', 'tl_nissaya', 'tl_vocab', 'tl_grammar', 'tl_by_sent', 'tl_title', 'orig_page', 'tl_myanmar', 'tl_license'].map(k => [k, UI[k] || {}]).concat([['tl_unit', UIx('tl_unit')], ['tl_count', UIx('tl_count')]])),
+        ui: Object.fromEntries(['learn_talk', 'tl_desc', 'tl_ai_note', 'tl_nissaya', 'tl_vocab', 'tl_grammar', 'tl_by_sent', 'tl_title', 'orig_page', 'tl_myanmar', 'tl_license', 'tl_learned', 'tl_see', 'tl_pgno'].map(k => [k, UI[k] || {}]).concat([['tl_unit', UIx('tl_unit')], ['tl_count', UIx('tl_count')]])),
         pos: POS, units: [titleUnit(x), ...units].map((u, i) => ({ n: i, title: !!u.title, pg: u.pg, rows: u.rows, d: chk(u) })) }, null, 0));
     }
     const tu = titleUnit(x);

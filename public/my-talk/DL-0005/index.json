@@ -1,16 +1,16 @@
 {
- "src": "c9f5ccba8f-e710d4338d",
+ "src": "a541a569f4-47b8619ac6",
  "date": "2026-12-20",
  "units": 270,
  "done": 270,
  "pdf": {
-  "bytes": 10549657,
-  "pages": 480
+  "bytes": 15465245,
+  "pages": 646
  },
  "docx": {
-  "bytes": 397509
+  "bytes": 560686
  },
  "txt": {
-  "bytes": 1364579
+  "bytes": 2225866
  }
 }

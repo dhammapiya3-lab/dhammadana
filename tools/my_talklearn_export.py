@@ -10,6 +10,10 @@
 자료(export.json)와 이 도구가 그대로면 index.json 의 src 가 같아 다시 만들지 않는다(쓸데없는 커밋 막기).
 글자는 화면(/my/talk/)과 같은 자료 그대로 — 해설이 없는(ko_check 가 맞지 않는) 잠언은 원문·번역만.
 문법 설명은 화면처럼 책에서 처음 나온 곳에만 적고, 다음부터는 이름·보기와 '처음 설명한 곳'만.
+낱말도 (운영자 요청 2026-12-20 — 화면은 문장마다 모든 낱말·문법을 다시 보이되, 파일은 너무 길어지지 않게) 책에서 다시 나온 것은
+'낱말 · 로마자 · 품사 — 뜻 · 문장 속 꼴 (ရှေ့မှာ လေ့လာခဲ့ပြီး — 처음 자리 · 쪽)' 한 줄, 문법은 '(→ ရှေ့က ရှင်းလင်းချက်ကို ကြည့်ပါ — 처음 자리 · 쪽)'.
+쪽 번호는 PDF 에만 — 한 번 만들어 처음 자리 머리(h2 의 한국어 '12번째 잠언')가 몇 쪽인지 pdftotext 로 센 뒤 다시 만듦(바뀌지 않을 때까지, 네 번까지).
+DOCX·TXT 는 쪽이 고정되지 않아 처음 자리(잠언 번호)만.
 """
 import sys, os, re, json, html, hashlib, subprocess, datetime, tempfile
 from docx import Document
@@ -36,17 +40,30 @@ SELF = hashlib.md5(open(__file__, 'rb').read()).hexdigest()[:10]
 def prepare(D):
     """화면과 같은 차례로 문법 첫 설명 자리를 정함"""
     ui = lambda k, l='my': (D['ui'].get(k) or {}).get(l, '')
-    seen = {}
-    for u in D['units']:
+    seen = {}; seenv = {}
+    for ui_, u in enumerate(D['units']):
         u['head_my'] = ui('tl_title') if u['title'] else f"{MYD(u['n'])} {ui('tl_unit')}"
         u['head_ko'] = ui('tl_title', 'ko') if u['title'] else f"{u['n']}{ui('tl_unit', 'ko')}"
+        u['_i'] = ui_
         for s in ((u['d'] or {}).get('sents') or []):
             for g in s.get('grammar') or []:
                 if g['pt'] not in seen:
-                    seen[g['pt']] = u['head_my']; g['_first'] = True
+                    seen[g['pt']] = ui_; g['_first'] = True
                 else:
-                    g['_first'] = False; g['_at'] = seen[g['pt']]
+                    g['_first'] = False; g['_au'] = seen[g['pt']]; g['_at'] = D['units'][seen[g['pt']]]['head_my']
+            s['_vrep'] = []
+            for v in s.get('vocab') or []:
+                if v[0] in seenv: s['_vrep'].append(seenv[v[0]])
+                else: seenv[v[0]] = ui_; s['_vrep'].append(None)
     return ui
+
+
+def ref(D, ui, au, pages, lab):
+    """'(ရှေ့မှာ လေ့လာခဲ့ပြီး — ၁၂ ပိုဒ်မြောက် ဆုံးမစကား · စာမျက်နှာ ၄၅)' — pages 가 None 이면 쪽 없이"""
+    t = f"{ui(lab)} — {D['units'][au]['head_my']}"
+    if pages is not None:
+        t += ' · ' + ui('tl_pgno').replace('{n}', MYD(pages.get(au, 0) or '၀၀၀'))
+    return f'({t})'
 
 
 def pos_of(D, p):
@@ -88,7 +105,7 @@ table.nis td:first-child{background:#fbf3e4;white-space:nowrap}
 """
 
 
-def to_html(D, ui):
+def to_html(D, ui, pages=None):
     f = os.path.join(ROOT, 'public/fonts/noto-myanmar')
     o = [f"<section class='cover'><h1>{esc(D['title_my'])}</h1><p class='ko' lang='ko'>『{esc(D['title_ko'])}』</p>"
          f"<p class='by'>{esc(D['by'])}<br><span lang='ko'>{esc(D['by_ko'])}</span></p>"
@@ -115,16 +132,22 @@ def to_html(D, ui):
                 if s.get('note'): o.append(f"<p class='note'>{esc(s['note'])}</p>")
                 if s.get('vocab'):
                     o.append(f"<p class='lab'>{esc(ui('tl_vocab'))}</p>")
-                    for v in s['vocab']:
+                    for vi, v in enumerate(s['vocab']):
                         k, m, p = v[0], v[1], v[2] if len(v) > 2 else ''
                         fm, ex, r = (v[3] if len(v) > 3 else ''), (v[4] if len(v) > 4 else ''), (v[5] if len(v) > 5 else '')
+                        rp = (s.get('_vrep') or [None] * (vi + 1))[vi]
+                        if rp is not None:
+                            o.append(f"<div class='w'><b lang='ko'>{esc(k)}</b>{' <span class=rom>' + esc(r) + '</span>' if r else ''}"
+                                     f"{' · <span class=p>' + esc(pos_of(D, p)) + '</span>' if p else ''} — {esc(m)}"
+                                     f"{' · <span class=f lang=ko>' + esc(fm) + '</span>' if fm and fm != k else ''} <span class='at'>{esc(ref(D, ui, rp, pages, 'tl_learned'))}</span></div>")
+                            continue
                         o.append(f"<div class='w'><b lang='ko'>{esc(k)}</b>{' <span class=rom>' + esc(r) + '</span>' if r else ''}"
                                  f"{' · <span class=p>' + esc(pos_of(D, p)) + '</span>' if p else ''} — {esc(m)}"
                                  f"{'<br><span class=f lang=ko>' + esc(fm) + '</span>' if fm else ''}{'<br><span class=x>' + esc(ex) + '</span>' if ex else ''}</div>")
                 if s.get('grammar'):
                     o.append(f"<p class='lab'>{esc(ui('tl_grammar'))}</p>")
                     for g in s['grammar']:
-                        body = f"<br>{esc(g['my'])}" if g.get('_first') else f" <span class='at'>(→ {esc(g.get('_at', ''))})</span>"
+                        body = f"<br>{esc(g['my'])}" if g.get('_first') else f" <span class='at'>→ {esc(ref(D, ui, g['_au'], pages, 'tl_see'))}</span>"
                         o.append(f"<div class='g'><span class='pt' lang='ko'>{esc(g['pt'])}</span>{body}{'<br><span class=ex>' + esc(g['ex']) + '</span>' if g.get('ex') else ''}</div>")
             o.append('</li>')
         o.append('</ol></section>')
@@ -151,15 +174,18 @@ def to_txt(D, ui):
             if s.get('note'): o += ['', '※ ' + s['note']]
             if s.get('vocab'):
                 o += ['', f"[{ui('tl_vocab')}]"]
-                for v in s['vocab']:
+                for vi, v in enumerate(s['vocab']):
+                    rp = (s.get('_vrep') or [None] * (vi + 1))[vi]
                     v = list(v) + [''] * (6 - len(v))
-                    o.append(f"  • {v[0]}{' (' + v[5] + ')' if v[5] else ''}{' · ' + pos_of(D, v[2]) if v[2] else ''} — {v[1]}")
+                    o.append(f"  • {v[0]}{' (' + v[5] + ')' if v[5] else ''}{' · ' + pos_of(D, v[2]) if v[2] else ''} — {v[1]}"
+                             + (f"{' · ' + v[3] if v[3] and v[3] != v[0] else ''} {ref(D, ui, rp, None, 'tl_learned')}" if rp is not None else ''))
+                    if rp is not None: continue
                     if v[3]: o.append(f"    {v[3]}")
                     if v[4]: o.append(f"    {v[4]}")
             if s.get('grammar'):
                 o += ['', f"[{ui('tl_grammar')}]"]
                 for g in s['grammar']:
-                    o.append(f"  • {g['pt']}" + ('' if g.get('_first') else f" (→ {g.get('_at', '')})"))
+                    o.append(f"  • {g['pt']}" + ('' if g.get('_first') else f" → {ref(D, ui, g['_au'], None, 'tl_see')}"))
                     if g.get('_first'): o.append(f"    {g['my']}")
                     if g.get('ex'): o.append(f"    {g['ex']}")
     return '\ufeff' + re.sub(r'\n{3,}', '\n\n', '\n'.join(o)) + '\n'
@@ -241,20 +267,25 @@ def to_docx(D, ui, path):
                 if s.get('note'): para(doc, '※ ' + s['note'], 9.5, color='444444', indent=0.3)
                 if s.get('vocab'):
                     para(doc, ui('tl_vocab'), 9, True, '8C4A22', after=1)
-                    for v in s['vocab']:
+                    for vi, v in enumerate(s['vocab']):
+                        rp = (s.get('_vrep') or [None] * (vi + 1))[vi]
                         v = list(v) + [''] * (6 - len(v))
-                        p = para(doc, indent=0.4, after=0)
+                        p = para(doc, indent=0.4, after=0 if rp is None else 2)
                         fonts(p.add_run(v[0]), 10.5, True)
                         if v[5]: fonts(p.add_run('  ' + v[5]), 8.5, False, '666666')
                         if v[2]: fonts(p.add_run(' · ' + pos_of(D, v[2])), 9, False, '666666')
                         fonts(p.add_run(' — ' + v[1]), 9.5)
+                        if rp is not None:
+                            if v[3] and v[3] != v[0]: fonts(p.add_run(' · ' + v[3]), 9, False, '444444')
+                            fonts(p.add_run(' ' + ref(D, ui, rp, None, 'tl_learned')), 8.5, False, '777777')
+                            continue
                         if v[3]: para(doc, v[3], 9, color='444444', indent=0.9, after=0)
                         if v[4]: para(doc, v[4], 9, indent=0.9, after=2)
                 if s.get('grammar'):
                     para(doc, ui('tl_grammar'), 9, True, '8C4A22', after=1)
                     for g in s['grammar']:
                         p = para(doc, indent=0.4, after=0); fonts(p.add_run(g['pt']), 10, True)
-                        if not g.get('_first'): fonts(p.add_run(f"  (→ {g.get('_at', '')})"), 8.5, False, '777777')
+                        if not g.get('_first'): fonts(p.add_run(f"  → {ref(D, ui, g['_au'], None, 'tl_see')}"), 8.5, False, '777777')
                         else: para(doc, g['my'], 9.5, indent=0.9, after=0)
                         if g.get('ex'): para(doc, g['ex'], 9, color='444444', indent=0.9, after=2)
             para(doc, after=6)
@@ -264,6 +295,17 @@ def to_docx(D, ui, path):
     r._r.append(f1); r._r.append(it); r._r.append(f2)
     doc.core_properties.title = f"{D['title_my']} — {ui('learn_talk')}"; doc.core_properties.author = 'dhammadana.kr'
     doc.save(path)
+
+
+def head_pages(D, pdf):
+    """잠언마다 머리(h2 의 한국어 '12번째 잠언'·'책 제목')가 처음 보이는 쪽 — {잠언 차례: 쪽}"""
+    txt = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True).stdout.split('\f')
+    out = {}; pg = 0
+    for u in D['units']:
+        pat = re.compile(r'(?<![0-9])' + re.escape(u['head_ko']).replace('\\ ', '\\s*'))
+        for j in range(pg, len(txt)):
+            if pat.search(txt[j]): out[u['_i']] = j + 1; pg = j; break
+    return out
 
 
 def pdf_pages(p):
@@ -290,11 +332,17 @@ for bid in ids:
     base = os.path.join(dst, bid)
     open(base + '.txt', 'w', encoding='utf-8').write(to_txt(D, ui))
     to_docx(D, ui, base + '.docx')
-    with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf-8') as h:
-        h.write(to_html(D, ui)); hp = h.name
-    subprocess.run([chrome(), '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
-                    '--allow-file-access-from-files', '--print-to-pdf=' + base + '.pdf', 'file://' + hp], check=True, capture_output=True)
-    os.unlink(hp)
+    pages = {}; ok = False
+    for rnd in range(4):
+        with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf-8') as h:
+            h.write(to_html(D, ui, pages)); hp = h.name
+        subprocess.run([chrome(), '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
+                        '--allow-file-access-from-files', '--print-to-pdf=' + base + '.pdf', 'file://' + hp], check=True, capture_output=True)
+        os.unlink(hp)
+        new = head_pages(D, base + '.pdf')
+        if new == pages: ok = True; break
+        pages = new
+    print(bid, '쪽 번호', '맞음' if ok else '맞추지 못함(다시 돌려 보기)', rnd + 1, '번 만듦')
     meta = {'src': src, 'date': D['date'], 'units': len(D['units']), 'done': sum(1 for u in D['units'] if u['d']),
             'pdf': {'bytes': os.path.getsize(base + '.pdf'), 'pages': pdf_pages(base + '.pdf')},
             'docx': {'bytes': os.path.getsize(base + '.docx')}, 'txt': {'bytes': os.path.getsize(base + '.txt')}}
