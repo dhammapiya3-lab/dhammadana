@@ -1,5 +1,7 @@
 # 한국어 교재 미얀마어판 (미얀마어 화면 /my/textbook/)
 
+작업 순서·원칙 전체: [docs/guides/my-textbook.md](../../docs/guides/my-textbook.md)
+
 - `orig/` — 원서 PDF (영어 설명판, 받은 그대로)
   - `Korean_In_One_Bite.pdf` — Kyuin Kim·Hyunjung Lee, University of Sheffield 2025, CC BY-NC-SA 4.0, https://open.umn.edu/opentextbooks/textbooks/1973
   - `Korean_Through_Folktales.pdf` — KyungAh Yoon, Portland State University Library 2017, CC BY-NC 4.0, https://pdxscholar.library.pdx.edu/pdxopen/11
