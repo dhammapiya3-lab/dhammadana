@@ -126,9 +126,15 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
       const out = []; let ul = 0, n = 0;
       const close = () => { while (ul) { out.push('</ul>'); ul--; } };
       const CH = choiceMap(c.blocks, ci, bk);
+      // 고르기 묶음 뒤 같은 절의 빈칸(예: 전화번호 ___)은 그 묶음 정답 줄의 뒤쪽 값으로 (운영자 요청 2026-12-19)
+      let lastG = '', lastN = 0;
+      const ansIn = h => { const L = lastG && (ANS[bk.slug] || {})[lastG]; if (!L || L.length <= lastN) return h; return h.replace(/<input type="text" class="tb-blank/g, m => { const a = L[lastN++]; return a ? `<input data-ans="${esc(a)}" data-grp="${lastG}" type="text" class="tb-blank` : m; }); };
+      const seenG = h => { for (const m of h.matchAll(/data-grp="([^"]+)"/g)) { if (m[1] !== lastG) { lastG = m[1]; lastN = 0; } lastN++; } };
       c.blocks.forEach(([k, d], bi) => {
         if (CH.skip.has(bi)) return;
-        if (CH.at.has(bi)) { close(); out.push(CH.at.get(bi)); return; }
+        if (CH.at.has(bi)) { close(); out.push(CH.at.get(bi)); seenG(CH.at.get(bi)); return; }
+        if (k === 'h2') lastG = '';
+        const o0 = out.length;
         if (k !== 'li') close();
         if (k === 'h2') out.push(`<h2 id="s${++n}">${inl(d)}</h2>`);
         else if (k === 'h3') out.push(`<h3>${inl(d)}</h3>`);
@@ -174,7 +180,8 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
         }
         else if (k === 'toc') out.push(`<ol class="toc tb-toc">${heads.filter(h => h[0] > 0).map(h => `<li class="l${h[3]}"><a href="${url(h[0], h[1])}">${inl(h[2])}</a></li>`).join('')}</ol>`);
         else if (k === 'index') out.push(`<div class="tb-idx">${J.index.map(([a, b]) => `<p><b lang="ko">${esc(a)}</b> — ${inl(b)}</p>`).join('')}</div>`);
-        if (CH.after.has(bi)) { close(); out.push(CH.after.get(bi)); }
+        for (let x = o0; x < out.length; x++) out[x] = ansIn(out[x]);
+        if (CH.after.has(bi)) { close(); out.push(CH.after.get(bi)); seenG(CH.after.get(bi)); }
       });
       close();
       return out.join('\n');
