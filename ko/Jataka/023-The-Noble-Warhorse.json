@@ -260,20 +260,17 @@
     ],
     "shape": "box",
     "en": "Horse* Horse* The seventh camp holds. The knight is slain. Benares falls.",
-    "ko": "새 말 = 일곱째 진은 버티고, 기사는 죽고, 바라나시는 무너진다.",
+    "ko": "새 말 = 일곱째 진은 버티고,\n기사는 죽고, 바라나시는 무너진다.",
     "rect": [
-     316,
-     66,
-     600,
-     112
+     321,
+     67,
+     573,
+     104
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14,
-    "keepline": {
-     "t": 4
-    }
+    "em": 14
    },
    {
     "seed": [

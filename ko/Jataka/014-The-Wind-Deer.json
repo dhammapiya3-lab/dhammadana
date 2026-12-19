@@ -149,14 +149,19 @@
     "align": "center"
    },
    {
-    "seed": [
-     478,
-     254
-    ],
     "ko": "균형",
     "align": "center",
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "rect": [
+     436,
+     253,
+     548,
+     278
+    ],
+    "em": 17,
+    "whole": true,
+    "cover": true
    }
   ]
  },
