@@ -143,14 +143,19 @@
     "align": "center"
    },
    {
-    "seed": [
-     370,
-     365
-    ],
     "shape": "box",
     "en": "The ford was treacherous. Even yoking all his oxen into one massive team, they could not budge single cart",
     "ko": "여울은 험했습니다. 소를 모두 한데 묶어도 수레 한 대 움직이지 못했습니다.",
-    "align": "center"
+    "align": "center",
+    "rect": [
+     366,
+     366,
+     755,
+     408
+    ],
+    "cover": true,
+    "whole": true,
+    "em": 16
    }
   ]
  },
@@ -250,14 +255,19 @@
   "img": "images/029-Grannys-Blackie-08-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     52,
-     347
-    ],
     "shape": "box",
     "en": "Thinking ig he could cheat beast, the merchant tied ony five hundred coins around Kalaka’s neck.",
     "ko": "짐승쯤은 속일 수 있다고 생각한 상인은 깔라까의 목에 겨우 오백 닢만 매어 주었습니다.",
-    "align": "center"
+    "align": "center",
+    "rect": [
+     53,
+     347,
+     378,
+     391
+    ],
+    "cover": true,
+    "whole": true,
+    "em": 16
    },
    {
     "rect": [

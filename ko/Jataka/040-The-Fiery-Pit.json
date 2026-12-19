@@ -97,10 +97,6 @@
   "img": "images/040-The-Fiery-Pit-03-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     34,
-     57
-    ],
     "shape": "box",
     "en": "Rising from seven-day trance,",
     "ko": "이레 동안의 선정에서 일어나,",
@@ -108,12 +104,13 @@
      30,
      34,
      236,
-     64
+     61
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "outline": true
    },
    {
     "shape": "box",
@@ -121,36 +118,45 @@
     "ko": "아노땃따 호수의 물로 씻고 마노실라 고원에서 가사를 입은 뒤,",
     "align": "center",
     "rect": [
-     36,
-     379,
-     270,
-     417
+     35,
+     377,
+     271,
+     419
     ],
     "whole": true,
     "cover": true,
-    "em": 15
+    "em": 16
    },
    {
-    "seed": [
-     500,
-     376
-    ],
     "shape": "box",
     "en": "he called bowl into being through Supernormal Powers and passed through the air.",
-    "ko": "신통력으로 발우를 지어내 허공을 건너왔습니다."
+    "ko": "신통력으로 발우를 지어내 허공을 건너왔습니다.",
+    "rect": [
+     450,
+     377,
+     767,
+     419
+    ],
+    "cover": true,
+    "whole": true,
+    "align": "center",
+    "em": 16
    },
    {
     "rect": [
-     405,
-     36,
-     672,
-     62
+     404,
+     34,
+     671,
+     61
     ],
     "ko": "벽지불 한 분이 탁발을 나서려 했습니다.",
     "shape": "box",
     "manual": true,
     "align": "center",
-    "em": 14
+    "em": 14,
+    "outline": true,
+    "cover": true,
+    "whole": true
    }
   ]
  },

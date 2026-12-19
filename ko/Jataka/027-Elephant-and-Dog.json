@@ -258,14 +258,15 @@
     "en": "The King acted swiftly on the sage’s advice.",
     "ko": "왕은 현자의 조언대로 서둘러 움직였습니다.",
     "rect": [
-     533,
-     349,
-     686,
-     386
+     531,
+     347,
+     688,
+     389
     ],
     "whole": true,
     "cover": true,
-    "align": "center"
+    "align": "center",
+    "em": 16
    }
   ]
  },
