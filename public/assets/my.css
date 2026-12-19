@@ -553,3 +553,15 @@ input.tb-blank.ck-bad{border-bottom-color:#c62828;background:rgba(198,40,40,.10)
 html.mode-night .tb-ckb.ok{color:#81c784}html.mode-night .tb-ckb.bad{color:#ef9a9a}
 .tb-ckb.emp{color:var(--muted,#666);font-weight:500}
 .tb-tw .tb-ckb{display:block;margin:2px 0 0}
+/* 듣고 동그라미 = 하나 고르기 (2026-12-19) */
+.tb-ch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:8px 0}
+.tb-ch .m{min-width:2.2em;font-weight:600}
+.tb-opt{font:inherit;font-size:1.15em;min-width:3em;min-height:44px;padding:4px 14px;border:2px solid transparent;border-radius:999px;background:var(--card,#fff);box-shadow:inset 0 0 0 1px #c9bfae;color:inherit;cursor:pointer;touch-action:manipulation}
+.tb-opt:hover{box-shadow:inset 0 0 0 1px #8a6d3b}
+.tb-opt[aria-checked="true"]{border-color:#b45309;box-shadow:none;background:#fdf3e3;font-weight:700}
+.tb-opt[aria-checked="true"]::before{content:"◯ ";font-size:.75em;color:#b45309}
+.tb-opt.ck-right{box-shadow:inset 0 0 0 2px #15803d}
+.tb-opt.ck-ok{border-color:#15803d;background:#e8f5ec}
+.tb-opt.ck-bad{border-color:#b91c1c;background:#fdecec}
+html.mode-night .tb-opt,html.mode-bnight .tb-opt{background:#201d18;box-shadow:inset 0 0 0 1px #5a5246}
+html.mode-night .tb-opt[aria-checked="true"],html.mode-bnight .tb-opt[aria-checked="true"]{background:#3a2a12}

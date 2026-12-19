@@ -515,11 +515,38 @@
       });
     }
   }
+  // ②-5 듣고 동그라미 = 하나 고르기 (운영자 요청 2026-12-19): 누르면 그 글자에 동그라미, 다시 누르면 풂, ← → 로 옮김. 이 기기에 저장(dd-my-tb-ans '주소#ch<장-절>-<번호>')
+  if (tbBody) {
+    const chs = [...tbBody.querySelectorAll('.tb-ch')];
+    if (chs.length) {
+      let A = {}; try { A = JSON.parse(get('dd-my-tb-ans') || '{}') || {}; } catch (e) {}
+      const save = () => set('dd-my-tb-ans', JSON.stringify(A));
+      chs.forEach(g => {
+        const k = location.pathname + '#ch' + g.dataset.grp + '-' + g.getAttribute('aria-label').replace(')', '');
+        const ops = [...g.querySelectorAll('.tb-opt')];
+        const pick = (o, keep) => {
+          ops.forEach(x => x.setAttribute('aria-checked', String(x === o)));
+          ops.forEach(x => x.tabIndex = (o ? x === o : x === ops[0]) ? 0 : -1);
+          if (!keep) { if (o) A[k] = o.textContent; else delete A[k]; save(); }
+          g.dispatchEvent(new Event('tbpick'));
+        };
+        pick(ops.find(x => x.textContent === A[k]) || null, true);
+        ops.forEach((o, i) => {
+          o.addEventListener('click', () => pick(o.getAttribute('aria-checked') === 'true' ? null : o));
+          o.addEventListener('keydown', e => {
+            const d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
+            if (!d) return; e.preventDefault();
+            const t = ops[(i + d + ops.length) % ops.length]; pick(t); t.focus();
+          });
+        });
+      });
+    }
+  }
   // ③ 정답 확인 (운영자 요청 2026-12-19): 정답이 있는 쓰기 자리 묶음(연습 문제 절·음절 표)마다 '정답 확인' 단추 —
   //    자판 칸은 ✓·✗ 와 정답, 손글씨 칸은 정답 글자를 흐리게 깔아 스스로 견줌. 다시 누르면 숨김. 정답은 원서 부록·한글 짜임으로만(지어내지 않음).
   if (tbBody) {
     const D = tbBody.dataset;
-    const items = [...tbBody.querySelectorAll('[data-ans]')].filter(x => x.tagName === 'INPUT' || x.classList.contains('tb-tr'));
+    const items = [...tbBody.querySelectorAll('[data-ans]')].filter(x => x.tagName === 'INPUT' || x.classList.contains('tb-tr') || x.classList.contains('tb-ch'));
     const groups = new Map();
     items.forEach(x => {
       const box = x.closest('.tb-tw') || null;
@@ -534,7 +561,7 @@
     };
     groups.forEach(list => {
       const last = list[list.length - 1];
-      const at = last.closest('.tb-tw, p, li, .tb-wr, .tb-dlg') || last;
+      const at = last.closest('.tb-tw, p, li, .tb-wr, .tb-dlg, .tb-ch') || last;
       const bar = document.createElement('div'); bar.className = 'tb-ck';
       const b = document.createElement('button'); b.type = 'button'; b.textContent = '✔ ' + (D.ck || '');
       const out = document.createElement('span'); out.className = 'tb-ckout'; out.setAttribute('aria-live', 'polite');
@@ -543,6 +570,7 @@
       const clear = () => {
         list.forEach(x => {
           x.classList.remove('ck-ok', 'ck-bad');
+          x.querySelectorAll && x.querySelectorAll('.tb-opt').forEach(o => o.classList.remove('ck-ok', 'ck-bad', 'ck-right'));
           if (x._badge) { x._badge.remove(); x._badge = null; }
           if (x.classList.contains('tb-tr') && x._draw) { x.dataset.g = ''; x._draw(); }
         });
@@ -554,7 +582,15 @@
         list.forEach(x => {
           if (!x.offsetParent) return; // 숨은 짝 칸은 건너뜀
           const a = x.dataset.ans, show = a.split('|')[0];
-          if (x.tagName === 'INPUT') {
+          if (x.classList.contains('tb-ch')) {
+            const sel = x.querySelector('.tb-opt[aria-checked="true"]'), r = sel ? okAns(sel.textContent, a) : null; m++;
+            x.querySelectorAll('.tb-opt').forEach(o => { if (a.split('|').some(t => nrm(t) === nrm(o.textContent))) o.classList.add('ck-right'); });
+            if (sel) sel.classList.add(r ? 'ck-ok' : 'ck-bad');
+            if (r) n++;
+            const s = document.createElement('span'); s.className = 'tb-ckb ' + (r ? 'ok' : r === null ? 'emp' : 'bad');
+            s.textContent = r ? '✓' : r === null ? `${D.ckAns || ''}: ${show}` : `✗ ${D.ckAns || ''}: ${show}`; s.setAttribute('lang', 'ko');
+            x.append(s); x._badge = s;
+          } else if (x.tagName === 'INPUT') {
             const r = okAns(x.value, a); m++;
             if (r) { n++; x.classList.add('ck-ok'); }
             else x.classList.add('ck-bad');

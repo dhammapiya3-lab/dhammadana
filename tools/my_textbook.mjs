@@ -67,12 +67,18 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
     chs.forEach((c, ci) => { heads.push([ci, 0, c.title, 1]); let n = 0; c.blocks.forEach(b => { if (b[0] === 'h2') heads.push([ci, ++n, b[1], 2]); }); });
     const url = (ci, n) => `/my/textbook/${bk.slug}/${ci}/${n ? '#s' + n : ''}`;
     const render = (c, ci) => {
-      const out = []; let ul = 0, n = 0;
+      const out = []; let ul = 0, n = 0, h2t = '';
       const close = () => { while (ul) { out.push('</ul>'); ul--; } };
       for (const [k, d] of c.blocks) {
         if (k !== 'li') close();
-        if (k === 'h2') out.push(`<h2 id="s${++n}">${inl(d)}</h2>`);
+        if (k === 'h2') { h2t = d; out.push(`<h2 id="s${++n}">${inl(d)}</h2>`); }
         else if (k === 'h3') out.push(`<h3>${inl(d)}</h3>`);
+        else if (k === 'p' && /Listen and circle/.test(h2t) && /^\d+\) [가-힣]+( \/ | )[가-힣]+( [가-힣]+)*$/.test(d)) { // 듣고 동그라미 → 하나 고르기 (운영자 요청 2026-12-19)
+          const no = d.match(/^(\d+)\)/)[1], sec = (h2t.match(/^(\d+)\./) || [])[1] || n;
+          const key = `${ci}-${sec}`, an = (ANS[bk.slug] || {})[key], a = an ? an[+no - 1] : '';
+          const opts = d.replace(/^\d+\) /, '').split(/ \/ | /);
+          out.push(`<div class="tb-ch" role="radiogroup" aria-label="${no})" data-grp="${key}"${a ? ` data-ans="${esc(a)}"` : ''}><span class="m">${no})</span>${opts.map(o => `<button type="button" class="tb-opt" role="radio" aria-checked="false" lang="ko">${esc(o)}</button>`).join('')}</div>`);
+        }
         else if (k === 'p' && /^\(\d+\)( ㅇ)+$/.test(d)) out.push(`<div class="tb-wr tb-wr-free"><span class="m" lang="ko">${esc(d)}</span><div class="tb-tr" data-g=""></div></div>`); // 0과 9: ㅇ 에 모음 더해 쓰기
         else if (k === 'p' && /^\d+\)$/.test(d)) out.push(`<p class="ex">${esc(d)} <input type="text" class="tb-blank tb-blank-l" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></p>`); // 번호만 있는 줄 = 문장 쓰기
         else if (k === 'p' && /(→|^\d+\) [^\s:]{1,8}:)$/.test(d)) out.push(`<p class="ex">${inl(d)} <input type="text" class="tb-blank tb-blank-l" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></p>`); // '… →'·'1) 과일:' 뒤 답 칸
