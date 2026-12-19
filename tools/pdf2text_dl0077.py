@@ -137,6 +137,9 @@ def segs(cs, th=0.18):
 def txt(sg): return ''.join(ch for ch, _ in sg)
 
 
+def snd(t): return '@@' + t + '@@' if t.strip() else t     # 소리 줄(파란 글자) → @@…@@, 화면에서 다른 색 (텍스트 JSON pron_color, 운영자 요청 2026-12-20)
+
+
 def kind(l, pn):
     cnt = collections.Counter()
     for c in l['cs']: cnt[c['font'].split(',')[0]] += 1
@@ -193,7 +196,7 @@ def page14(L):
         r, s, t = body[i:i + 3]
         starts = [c['x0'] for c in r['cs'] if '①' <= c['c'] <= '⑳' or '㉑' <= c['c'] <= '㉔']
         for a, b, c in zip(cols_split(r['cs'], starts), cols_split(s['cs'], starts), cols_split(t['cs'], starts)):
-            out.append('\n'.join(txt(segs(x)) for x in (a, b, c)))
+            out.append('\n'.join([txt(segs(a)), snd(txt(segs(b))), txt(segs(c))]))
     return out
 
 
@@ -227,7 +230,7 @@ def build_page(pn):
     L = [l for l in L if kind(l, pn) != 'HDR']
     if pn == 14:
         heads = [l for l in L if kind(l, pn) in ('HEAD', 'SUBT')]
-        return [('## ' if kind(l, pn) == 'HEAD' else ':: ') + txt(segs(l['cs'])) for l in heads] + page14(L)
+        return [('## ' if kind(l, pn) == 'HEAD' else '') + txt(segs(l['cs'])) for l in heads] + page14(L)
     if pn == 3: return page3(L)
     if pn == 39: return page39(L)
     if pn == 40: return page40(L)
@@ -240,14 +243,14 @@ def build_page(pn):
     for i, l in enumerate(L):
         if i in boxat:
             num, cells = boxat[i]
-            lines = []
+            lines = []; kinds = []
             for k, cell in enumerate(cells):
                 for j, cs in enumerate(cell):
                     sg = segs(cs)
                     if k == 0 and j == 0 and num: sg = [(num[0]['c'], False), (' ', None)] + sg
-                    lines.append(sg)
+                    lines.append(sg); kinds.append(kind(dict(cs=cs), pn))
             grp = [g for g, _, _ in boxes if min(g) == i][0]
-            items.append(dict(k='BOX', lines=lines, x0=min(L[g]['x0'] for g in grp), x1=0, ytop=min(L[g]['y'] for g in grp),
+            items.append(dict(k='BOX', lines=lines, kinds=kinds, x0=min(L[g]['x0'] for g in grp), x1=0, ytop=min(L[g]['y'] for g in grp),
                               y=max(L[g]['y'] for g in grp)))
             continue
         if i in skip: continue
@@ -261,8 +264,8 @@ def build_page(pn):
         k = it['k']
         if k in ('HEAD', 'SEC'):
             flush(); paras.append(dict(t='## ' + txt(it['sg']))); continue
-        if k == 'SUBT': flush(); paras.append(dict(t=':: ' + txt(it['sg']))); continue
-        if k == 'TAG': flush(); paras.append(dict(t=':: ' + markup(it['sg']))); continue
+        if k == 'SUBT': flush(); paras.append(dict(t=txt(it['sg']))); continue     # 제목 아래 원어 줄 — 제목처럼 왼쪽 (운영자 요청 2026-12-20)
+        if k == 'TAG': flush(); paras.append(dict(t=markup(it['sg']))); continue    # 제목 위 꼬리표 — 왼쪽 (운영자 요청 2026-12-20)
         if k == 'NOTE': flush(); paras.append(dict(t=txt(it['sg']))); continue
         if k == 'LAB': flush(); paras.append(dict(t=markup(it['sg']))); continue
         if k == 'P':
@@ -282,16 +285,17 @@ def build_page(pn):
                 new = False                                    # 번호 게송·말하는 이(반 떼·후배…)의 이어지는 줄
                 LOG.append(f'{pn}\t묶음 이어감\t\t{txt(cur["lines"][0])[:20]} … {txt(it["sg"])[:20]}')
             if new:
-                flush(); cur = dict(k='C', lines=[], xs=[], last=None, full=False)
+                flush(); cur = dict(k='C', lines=[], xs=[], last=None, full=False, kinds=[])
             if k == 'BOX':
                 cur['lines'] += it['lines']; cur['xs'] += [it['x0']] * len(it['lines'])
+                cur['kinds'] += it['kinds']
             elif k == 'T' and cur['last'] == 'T' and cur['full']:
                 a, b = txt(cur['lines'][-1]), txt(it['sg'])
                 ns = any(pn == p and a.endswith(x) and b.startswith(y) for p, x, y in NOSPACE)
                 LOG.append(f'{pn}\t번역 줄 잇기\t{"붙임" if ns else "빈칸"}\t…{a[-10:]} | {b[:10]}…')
                 cur['lines'][-1] = cur['lines'][-1] + ([] if ns else [(' ', None)]) + it['sg']
             else:
-                cur['lines'].append(it['sg']); cur['xs'].append(it['x0'])
+                cur['lines'].append(it['sg']); cur['xs'].append(it['x0']); cur['kinds'].append(k)
                 cur.setdefault('cs', []).append(it.get('cs'))
             cur['last'] = k
             cur['full'] = k == 'T' and it['x1'] >= 518; cur['y'] = it['y']
@@ -303,10 +307,11 @@ def build_page(pn):
         if 't' in p: out.append(p['t']); continue
         if p['k'] == 'P':
             out.append(markup(p['sg'])); continue
-        body = '\n'.join(markup(sg) for sg in p['lines'])
+        body = '\n'.join(snd(markup(sg)) if kd == 'S' else markup(sg) for sg, kd in zip(p['lines'], p['kinds']))
         xs = p['xs']; pre = ''
         if len(xs) > 1 and max(xs) - min(xs) > 3 and min(xs) > 120: pre = ':: '
         elif xs[0] >= 105 and not MARK.match(body): pre = '++ '
+        elif xs[0] >= 81 and not MARK.match(body): pre = '|| '      # 쪽을 넘어 이어지는 번호 게송·번호 계의 다음 줄들 — 번호 뒤 자리만큼 들여 씀 (운영자 요청 2026-12-20)
         out.append(pre + body)
     return out
 
@@ -401,8 +406,8 @@ def build():
 
 def plain(s):
     s = re.sub(r'(?m)^=== .* ===$', '', s)
-    s = re.sub(r'(?m)^(## |:: |\+\+ |>> |%% |- |-- )', '', s)
-    s = re.sub(r'(?m)^~$', '', s).replace('**', '').replace(' | ', '')
+    s = re.sub(r'(?m)^(## |:: |\+\+ |>> |\|\| |%% |- |-- )', '', s)
+    s = re.sub(r'(?m)^~$', '', s).replace('**', '').replace('@@', '').replace(' | ', '')
     return re.sub(r'\s', '', s)
 
 
@@ -426,7 +431,7 @@ def verify(pages):
 
 if __name__ == '__main__':
     pages, toc, body = build()
-    out = {'book': ID, 'edition': ED, 'toc': toc, 'images': [], 'body': body}
+    out = {'book': ID, 'edition': ED, 'toc': toc, 'images': [], 'body': body, 'pron_color': True, 'hang': True}
     p = os.path.join(REPO, 'content/texts', ID + '.json')
     json.dump(out, open(p, 'w'), ensure_ascii=False, indent=1)
     print('쪽', len(pages), '목차', len(toc), '장', sum(not t['sub'] for t in toc), '글자', len(body))

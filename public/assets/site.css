@@ -2099,3 +2099,16 @@ html.mode-night .sr-tdesc mark,html.mode-contrast .sr-tdesc mark{background:#7a5
 /* 밑줄 링크로 열 때 밑줄 자리를 맞출 때까지 본문을 가림 (2026-12-19) */
 html.ul-wait #rBody .reflow{visibility:hidden}
 html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:absolute;left:0;right:0;top:40%;text-align:center;color:var(--muted,#777);font-size:15px}
+/* 빠알리 한글 소리 줄(@@…@@)을 인쇄본처럼 다른 색으로 — 텍스트 JSON pron_color (『집중수행 예경집』, 운영자 요청 2026-12-20 '눈이 피곤하지 않은 색')
+   글꼴·크기는 본문 그대로(DL-0027 의 둥근 글꼴 .pron 과 다름), 색만 차분한 남청색. 흑백·고대비 모드는 본문 색 그대로. */
+:root .reflow.pronc .pron{font-family:inherit;font-size:inherit;letter-spacing:inherit;color:#3D5A80}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not(.mode-mono):not(.mode-day):not(.mode-contrast) .reflow.pronc .pron{color:#9DB4D0}}
+:root[data-theme="dark"]:not(.mode-mono):not(.mode-day):not(.mode-contrast) .reflow.pronc .pron, :root.mode-night .reflow.pronc .pron{color:#9DB4D0}
+:root.mode-bday.mode-bday .reflow.pronc .pron{color:#2F4A6B}
+:root.mode-bnight.mode-bnight .reflow.pronc .pron{color:#A9BFD9}
+:root.mode-mono .reflow.pronc .pron, :root.mode-contrast .reflow.pronc .pron{color:inherit}
+/* 번호 게송·번호 계·말하는 이(반 떼·수계자·후배·선배) 묶음은 인쇄본처럼 둘째 줄부터 들여 씀 — 텍스트 JSON hang (『집중수행 예경집』, 운영자 요청 2026-12-20)
+   번호 묶음: 번호 뒤 자리(1.6em), 말하는 이 묶음: 2.6em, 쪽을 넘어 이어지는 줄(|| )도 번호 뒤 자리만큼. */
+.reflow.hang p.r-hn{padding-left:1.6em;text-indent:-1.6em}
+.reflow.hang p.r-hs{padding-left:2.6em;text-indent:-2.6em}
+.reflow.hang p.r-bul-c{padding-left:1.6em}
