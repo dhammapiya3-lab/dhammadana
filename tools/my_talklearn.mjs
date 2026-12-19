@@ -72,7 +72,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
   }
 
   pages['my/talk/index.html'] = layout({ title: UI.learn_talk.my, cls: 'talk', body: `${hero(`<p>${T('tl_desc')}</p>`)}
-<div class="wrap sec"><ul class="bk-grid">${books.map(x => `<li class="bk"><a href="/my/talk/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`).join('')}</ul>${licNote}</div>` });
+<div class="wrap sec"><ul class="bk-grid">${books.map(x => `<li class="bk"><a href="/my/talk/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`).join('')}</ul></div>` });
 
   for (const x of books) {
     const id = x.b.id, units = talkUnits(x), L = loadLearn(id);
