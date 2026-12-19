@@ -157,6 +157,12 @@
     const speak = t => { const ss = window.speechSynthesis; ss.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.85; const v = ss.getVoices().find(x => /^ko/i.test(x.lang)); if (v) u.voice = v; ss.speak(u); };
     says.forEach(b => { b.hidden = false; b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); speak(b.dataset.say); }); });
   }
+  // 「경전으로 배우는 한국어」 과 화면의 🔊 (kmbook.js .km-say) — 교재를 화면에서 다시 그려도 되게 문서 전체에서 받음 (운영자 요청 2026-12-20)
+  if ('speechSynthesis' in window) {
+    document.documentElement.classList.add('can-say');
+    const speakK = t => { const ss = window.speechSynthesis; ss.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.85; const v = ss.getVoices().find(x => /^ko/i.test(x.lang)); if (v) u.voice = v; ss.speak(u); };
+    document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.km-say'); if (!b) return; e.preventDefault(); e.stopPropagation(); speakK(b.dataset.say.replace(/\n/g, ' ')); });
+  }
   const mn = document.getElementById('myNotes');
   if (mn) {
     const list = document.getElementById('mnList'), esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

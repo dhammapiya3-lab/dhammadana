@@ -624,3 +624,9 @@ html.mode-night .km-srom,html.mode-night .km-wr{color:#E0B08A}
 html.mode-contrast .km-srom,html.mode-contrast .km-wr,html.mode-contrast .km-star{color:var(--ink)}
 html.mode-night .km-srom b.cd,html.mode-night .km-wr b.cd{color:#FF8A7A}
 @media (prefers-color-scheme: dark){html:not(.mode-day):not(.mode-mono) .km-srom,html:not(.mode-day):not(.mode-mono) .km-wr{color:#E0B08A}html:not(.mode-day):not(.mode-mono) b.cd{color:#FF8A7A}}
+
+/* 「경전으로 배우는 한국어」 🔊 — 음성을 읽을 수 있는 기기에서만 보임 (my.js can-say, 2026-12-20) */
+.km-say{display:none;border:1px solid var(--line);background:var(--card);border-radius:999px;font-size:13px;line-height:1;min-height:28px;min-width:32px;padding:0 6px;margin-left:4px;cursor:pointer;vertical-align:middle;color:inherit}
+html.can-say .km-say{display:inline-block}
+.km-say:hover,.km-say:focus-visible{border-color:var(--accent,#b45309)}
+@media print{.km-say{display:none!important}}
