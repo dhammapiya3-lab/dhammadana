@@ -1,0 +1,418 @@
+[
+ {
+  "img": "images/07-Kasmira-Gandhara-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     318,
+     536,
+     360
+    ],
+    "ko": "사사나왕사",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     148,
+     360,
+     656,
+     397
+    ],
+    "ko": "까스미라·간다라를 길들이다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     184,
+     406,
+     624,
+     434
+    ],
+    "ko": "맛잔띠까 장로와 나가 왕의 여정",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     54,
+     303,
+     744,
+     426
+    ],
+    "ko": "제3차 결집이 끝나자 띳사 장로는 맛잔띠까 장로를\n멀리 까스미라·간다라 나라로 보냈습니다.\n\n그 큰 임무는 이 새로운 땅에 가서\n부처님의 교단을 굳게 세우는 것이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     64,
+     298,
+     404
+    ],
+    "ko": "까스미라·간다라는\n중국 국경 가까이에\n있었습니다. 이곳\n사람들은 힘센 나가 왕\n아라왈라를 몹시\n두려워하며 우러렀습니다.\n\n사람들은 늘 그를 섬기며\n옷과 그릇에 뱀 모양을\n새겨 넣었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     485,
+     258,
+     770,
+     416
+    ],
+    "ko": "아라왈라는 잔혹한 주인이었습니다.\n곡식이 여물 때면 나가 왕은\n무서운 우박을 퍼부었습니다.\n\n밭을 망치고 큰물을 일으켜 거둘\n곡식을 큰 바다로 쓸어 갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     68,
+     320,
+     736,
+     412
+    ],
+    "ko": "맛잔띠까 장로는 네 동료와 함께 빠딸리뿟따에서\n히말라야까지 하늘을 날아갔습니다.\n거룩한 호수에 이르자 장로는 신통으로\n아라왈라의 물 위를 걷고, 서고, 머물렀습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     99,
+     298,
+     347
+    ],
+    "ko": "이를 본 어린 나가들이\n왕에게 달려갔습니다.\n“머리 깎고 노란 옷을\n입은 사람이 우리 물을\n더럽히고 있습니다!”\n\n불같은 분노에 휩싸인\n아라왈라는 겁 없는\n침입자에게 맞서러\n나왔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     68,
+     320,
+     740,
+     416
+    ],
+    "ko": "아라왈라는 공포를 풀어놓았습니다. 울부짖는 바람, 무너지는 산, 귀를 찢는 천둥.\n그러나 맛잔띠까는 이를 쉽게 물리치며 말했습니다.\n“온 땅과 바다를 들어 올린다 해도\n그대는 내게 두려움도 놀람도 일으킬 수 없다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     68,
+     59,
+     740,
+     143
+    ],
+    "ko": "무서운 힘이 쓸모없어지자 나가 왕은 슬픔에 잠겨 힘을 잃었습니다.\n그 절망을 본 장로는 솜씨 있게 법을 설했습니다.\n나가 왕의 마음을 가라앉히고 삼귀의와 오계에 굳게 세웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     381,
+     272,
+     765,
+     414
+    ],
+    "ko": "깊은 법문이 히말라야에\n울려 퍼졌습니다.\n\n나가 팔만사천과 수많은 산의 정령이\n가르침을 받아들였습니다.\n빤짜까라는 약카와 그 온 가족은\n수다원과를 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 2,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     58,
+     758,
+     213
+    ],
+    "ko": "맛잔띠까는 정령들에게 일렀습니다. ‘분노를 내려놓으시오.\n모든 존재는 행복을 바라니 곡식을 망치지 마시오.\n자애를 베풀고 사람들이 평화롭게 살게 하시오.’\n정령들은 절하고 가르친 대로 살아갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     70,
+     234,
+     400
+    ],
+    "ko": "마을 사람들이 나가\n왕을 달래러 왔다가\n기적을 보았습니다.\n\n무시무시한 아라왈라가\n공손히 서서\n맛잔띠까 장로에게\n부채질하고 있었습니다.\n비구의 힘이 훨씬\n크다는 것을 안 사람들은\n깊이 공경하며\n앉았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     67,
+     754,
+     205
+    ],
+    "ko": "모여든 많은 사람에게 장로는 아시위소빠마 경을 설했습니다.\n\n가르침이 그들의 마음에 스며들었습니다.\n팔만 명이 교단에 귀의했고, 선남자 십만 명이 출가했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "halo": 25,
+    "grow": 4,
+    "nobig": true,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     224,
+     50,
+     576,
+     218
+    ],
+    "ko": "까스미라·간다라가\n달라졌습니다.\n사악한 나가를 길들여\n맛잔띠까는 수많은 존재를\n속박에서 풀어 주었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "halo": 60,
+    "grow": 6,
+    "smooth": 40,
+    "nobig": false,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     224,
+     250,
+     576,
+     376
+    ],
+    "ko": "온 땅이 눈부신 노란 가사로\n환히 빛났고, 아라한들의\n평화로운 바람이 끊임없이\n그 가사를 나부끼게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "halo": 60,
+    "grow": 6,
+    "smooth": 40,
+    "nobig": false,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Kasmira-Gandhara-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     248,
+     63,
+     552,
+     130
+    ],
+    "ko": "그러나 세상의 모든 것은\n무상합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "halo": 40,
+    "grow": 6,
+    "smooth": 25,
+    "nobig": false,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     164,
+     253,
+     644,
+     421
+    ],
+    "ko": "오늘날 까스미라·간다라에서\n교단의 찬란한 빛은 더 이상 보이지 않습니다.\n지는 해처럼 사라져 갔습니다.\n이로써 그곳에 교단이 세워진 역사를 마칩니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "halo": 40,
+    "grow": 6,
+    "smooth": 25,
+    "nobig": false,
+    "dark": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
