@@ -1,5 +1,5 @@
 // 미얀마어 화면 '한국의 미얀마 사원' (/my/temples/) — 운영자 요청 2026-12-17
-// 자료 content/my-temples.json (지역별 절: 이름·스님·주소·가까운 역·전화·법회 날·지도·온라인 모임·마지막 확인 날짜).
+// 자료 content/my-temples.json (지역별 절: 이름·스님·주소·가까운 역·전화·지도·온라인 모임·마지막 확인 날짜).
 // 빈 칸은 '확인 중'. 종교 정보만 — 정치 활동은 적지 않음.
 // 아래 '알려 주기' 칸: 새 절·틀린 정보를 보내면 functions/api/mytemple.js 가 비공개 창고(PAPER mytemple/)에 두고
 // 운영자에게 메일 — 운영자가 /admin/mytemple/ 에서 확인한 뒤 이 자료 파일을 고쳐야 화면에 올라감.
@@ -18,11 +18,12 @@ export function templePages({ layout, T, UI, esc, MYD }) {
   const tel = p => `<a href="tel:${esc(p.replace(/[^\d+]/g, ''))}">${esc(p)}</a>`;
   const card = t => {
     const rows = [];
-    rows.push([T('t_monk'), t.monk_my ? `${esc(t.monk_my)}${t.monk_ko ? ` <small class="muted" lang="ko">${esc(t.monk_ko)}</small>` : ''}` : t.monk_ko ? `<span lang="ko">${esc(t.monk_ko)}</span>` : wait]);
+    rows.push([T(t.monk_role === 'teacher' ? 't_teacher' : 't_monk'), t.monk_my ? `${esc(t.monk_my)}${t.monk_ko ? ` <small class="muted" lang="ko">${esc(t.monk_ko)}</small>` : ''}` : t.monk_ko ? `<span lang="ko">${esc(t.monk_ko)}</span>` : wait]);
     rows.push([T('t_addr'), t.addr ? `<span lang="ko" class="tp-addr">${esc(t.addr)}</span> <button type="button" class="tp-copy" data-copy="${esc(t.addr)}">${T('t_copy')}</button>` : wait]);
     if (t.station) rows.push([T('t_station'), `${t.station_my ? esc(t.station_my) + ' · ' : ''}<span lang="ko">${esc(t.station)}</span>`]);
     rows.push([T('t_phone'), t.phone && t.phone.length ? t.phone.map(tel).join(' · ') + (t.phone_note_ko ? ` <small class="muted" lang="ko">(${esc(t.phone_note_ko)})</small>` : '') : wait]);
-    rows.push([T('t_service'), t.service_my || t.service_ko ? `${esc(t.service_my || '')}${t.service_ko ? ` <small class="muted" lang="ko">${esc(t.service_ko)}</small>` : ''}` : wait]);
+    // 법회 날 칸은 보이지 않음 (운영자 요청 2026-12-20 — 자료 service_* 는 남겨 둠)
+    if (0) rows.push([T('t_service'), t.service_my || t.service_ko ? `${esc(t.service_my || '')}${t.service_ko ? ` <small class="muted" lang="ko">${esc(t.service_ko)}</small>` : ''}` : wait]);
     if (t.addr) {
       const q = encodeURIComponent(t.map_q || t.addr.replace(/\s*\(.*?\)\s*/g, ' ').replace(/,\s*\S+층.*$/, '').replace(/\s+\d+층.*$/, '').trim());
       rows.push([T('t_map'), `<a href="https://map.naver.com/p/search/${q}" rel="noopener">${T('t_map_naver')} ↗</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=${q}" rel="noopener">${T('t_map_google')} ↗</a>`]);
