@@ -2,6 +2,38 @@
   "note": "미얀마어 화면 '한국어 교재'(/my/textbook/) 목록 — tools/my_textbook.mjs. 원고 tools/my_textbook/*.md → python3 tools/my_textbook/build.py <원고> <출력> 로 JSON·PDF·DOCX·TXT.",
   "books": [
     {
+      "slug": "beginning-korean-1",
+      "data": "content/my-textbooks/beginning-korean-1.json",
+      "title": "Beginning Korean 1",
+      "title_ko": "그림과 함께 배우는 초급 한국어 1",
+      "title_my": "အခြေခံ ကိုရီးယားဘာသာ ၁",
+      "by": "Sang-Seok Yoon · Joung-A Park · Jeehae Yoo — University of Iowa (2022)",
+      "desc_my": "ဟန်ဂူလ် (ကိုရီးယား စာလုံး) ကို သင်ခန်းစာ ၀ တွင် အခြေခံမှ စတင် လေ့လာပြီး ကျောင်းသား လီဆာ၊ ရှီးဝူ၊ မေ၊ ခရစ်တို့၏ တက္ကသိုလ် ဘဝ စကားပြောများဖြင့် သင်ခန်းစာ ၆ ခန်း (၁–၆) တွင် မိတ်ဆက်ခြင်း၊ ဂဏန်း၊ နေ့စဉ်ဘဝ၊ အချိန်နှင့် ရက်စွဲ စသည်တို့ကို ဝေါဟာရ၊ သဒ္ဒါ၊ လေ့ကျင့်ခန်း၊ ဖတ်စာ၊ အသံဖိုင်နှင့် ဗီဒီယိုများဖြင့် လေ့လာနိုင်သော အခြေခံအဆင့် ဖတ်စာအုပ် ဖြစ်သည်။",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source": "https://iro.uiowa.edu/esploro/outputs/textbook/Beginning-Korean-1/9984266053302771",
+      "orig": "Sang-Seok Yoon, Joung-A Park, Jeehae Yoo, *Beginning Korean 1* (그림과 함께 배우는 초급 한국어 1). University of Iowa, 2022. https://doi.org/10.25820/work.006180",
+      "files": [
+        {
+          "kind": "PDF",
+          "url": "/my-textbook/beginning-korean-1-my.pdf",
+          "name": "Beginning Korean 1 - Myanmar.pdf"
+        },
+        {
+          "kind": "DOCX",
+          "url": "/my-textbook/beginning-korean-1-my.docx",
+          "name": "Beginning Korean 1 - Myanmar.docx"
+        },
+        {
+          "kind": "TXT",
+          "url": "/my-textbook/beginning-korean-1-my.txt",
+          "name": "Beginning Korean 1 - Myanmar.txt"
+        }
+      ],
+      "orig_license": "CC BY-NC 4.0",
+      "orig_license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
       "slug": "beginning-korean-2",
       "data": "content/my-textbooks/beginning-korean-2.json",
       "title": "Beginning Korean 2",

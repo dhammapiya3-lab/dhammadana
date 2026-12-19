@@ -3,7 +3,8 @@ def norm(s):
     s=unicodedata.normalize('NFC',s)
     s=s.replace('à','→').replace('->','→')
     return re.sub(r'[\s_]+','',s)
-pairs=[('bite_my.md','bite_pages.txt'),('folk_my.md','folk_pages.txt')]
+pairs=[('bite_my.md','bite_pages.txt'),('folk_my.md','folk_pages.txt'),('bk2_my.md','bk2_pages.txt'),('bk1_my.md','bk1_pages.txt')]
+if len(sys.argv)>1: pairs=[p for p in pairs if p[0] in sys.argv[1:]]
 OK_EXTRA={'붓다담마','법보시','도서관','한국어','교재'}
 for md,src in pairs:
     S=norm(open(src).read())
