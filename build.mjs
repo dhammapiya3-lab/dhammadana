@@ -242,12 +242,14 @@ function contentsHtml(t) {
   return `<ol class="toc static">${rows.map(r => `<li class="lv${r.lv - min}"><span>${r.bold ? `<b>${boxNum(esc(r.x))}</b>` : boxNum(esc(r.x))}</span>${r.pg ? `<span>${esc(r.pg)}</span>` : ''}</li>`).join('')}</ol>`;
 }
 
+// 관리 화면에서 적는 소개 글(책 소개·저자/옮긴이 소개·스승/단체 소개)은 엔터 한 번도 줄 바꿈으로 (운영자 요청, 2026-12-20)
+const mdBr = x => marked.parse(String(x), { breaks: true });
 // 책 페이지 아래쪽: 책 소개 · 저자 소개 · 옮긴이 소개 · 목차
 function bookSections(b, e, t) {
   const has = x => x && String(x).trim();
   const secs = [];
-  if (has(b.description)) secs.push({ id: 'intro', name: '책 소개', html: `<div class="desc lead-first">${marked.parse(b.description)}</div>` });
-  const person = text => `<div class="person-card"><div class="desc">${marked.parse(text)}</div></div>`;  // 책 소개의 저자·옮긴이 소개 안 이름은 링크하지 않음 (운영자 요청, 2026-12-13)
+  if (has(b.description)) secs.push({ id: 'intro', name: '책 소개', html: `<div class="desc lead-first">${mdBr(b.description)}</div>` });
+  const person = text => `<div class="person-card"><div class="desc">${mdBr(text)}</div></div>`;  // 책 소개의 저자·옮긴이 소개 안 이름은 링크하지 않음 (운영자 요청, 2026-12-13)
   if (has(b.author_intro)) secs.push({ id: 'author', name: '저자 소개', html: person(b.author_intro) });
   if (has(b.translator_intro)) secs.push({ id: 'translator', name: b.translator_intro_title || '옮긴이 소개', html: person(b.translator_intro) });
   if (e.reader) secs.push({ id: 'toc', name: '목차', html: `<div id="tocMount" data-manifest="${esc(readerManifest(b))}" data-book="${b.id}"></div>` });
@@ -939,7 +941,7 @@ for (const t of TEACHERS) {
     simple: countTeacher(t.id) ? `/simple/teacher/${t.id}/` : '/simple/teachers/', title: t.name, nav: 'library', page: 'teacher', body: `<div class="wrap"><div class="teacher-head"><div class="portrait" aria-hidden="true">${t.photo ? `<img src="${esc(t.photo)}" alt=""${whAttr(t.photo)} loading="lazy">` : esc(t.name[0])}</div>
     <div>${trAll.length ? `<div class="small muted">${trAll.map(tr => `<a href="/library/?trad=${tr.id}">${esc(tr.region)} · ${esc(tr.name)}</a>${(tr.representatives || []).includes(t.id) ? ' · 대표 스승' : ''}`).join(' · ')}</div>` : ''}
     <h1 class="h-page">${esc(t.name)}</h1>${t.roman ? `<div class="pali muted">${esc(t.roman)}</div>` : ''}
-    ${t.bio ? `<div class="desc small">${tMention(marked.parse(t.bio), t.id)}</div>` : ''}
+    ${t.bio ? `<div class="desc small">${tMention(mdBr(t.bio), t.id)}</div>` : ''}
     ${(t.urls || []).filter(Boolean).length ? `<p style="margin:8px 0 0">${t.urls.filter(Boolean).map(x => { const m = String(x).match(/^(.*?)\s*\|\s*(https?:\/\/\S+)$/); return m ? [m[2], m[1]] : [x, '']; }).map(([u, nm]) => `<a class="btn sm ghost pub-site" href="${esc(u)}" target="_blank" rel="noopener">${nm ? esc(nm) + (/cafe\.(naver|daum)\.net/.test(u) ? ' · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : '') : /youtube\.com|youtu\.be/.test(u) ? '▶ 유튜브 채널' : /cafe\.naver\.com/.test(u) ? '네이버 카페 · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : /cafe\.daum\.net/.test(u) ? '다음 카페 · ' + esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')) : esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>`).join(' ')}</p>` : ''}
     ${pl ? `<p style="margin:8px 0 0"><a class="btn sm ghost" href="/dhammatalk/?pl=${pl.id}">▶ ${esc(t.name)}의 법문 듣기</a></p>` : ''}</div></div>
     ${list.length || !trans.length ? `<div class="section-head" style="margin-top:20px"><h2>${esc(teacherBooksHead(t, list))}</h2></div>
@@ -962,7 +964,7 @@ for (const t of TEACHERS) {
     title: p.name, nav: 'library', page: 'teacher', desc: `${p.name}${rel ? ' 관련 책' : '에서 펴낸 책'} ${books.length}권 — 붓다담마 법보시 도서관`, body: `<div class="wrap"><div class="teacher-head">${p.logo ? `<div class="pub-logo${p.logo_small ? ' sm' : ''}"><img src="${esc(p.logo)}" alt="${esc(p.name)} 로고"${whAttr(p.logo)}></div>` : `<div class="portrait" aria-hidden="true">${p.image ? `<img src="${esc(p.image)}" alt=""${whAttr(p.image)}>` : esc(p.name.replace(/^\(.*?\)/, '')[0])}</div>`}
     <div><div class="small muted"><a href="/library/">법보시 도서관</a> · ${p.coop === false ? '출판사' : '협력 단체'}</div>
     <h1 class="h-page">${esc(p.name)}</h1>
-    ${p.bio ? `<div class="desc small">${tMention(marked.parse(p.bio))}</div>` : '<p class="small muted">소개 글은 준비 중입니다.</p>'}
+    ${p.bio ? `<div class="desc small">${tMention(mdBr(p.bio))}</div>` : '<p class="small muted">소개 글은 준비 중입니다.</p>'}
     ${(p.urls || []).length ? `<p style="margin:8px 0 0">${p.urls.map((x, i) => { const m = String(x).match(/^(.*?)\s*\|\s*(https?:\/\/\S+)$/); const u = m ? m[2] : x, nm = m ? m[1] : ''; return `<a class="btn sm ghost pub-site" href="${esc(u)}" target="_blank" rel="noopener">${/youtube\.com|youtu\.be/.test(u) ? '▶ ' + (nm ? esc(nm) + ' ' : '') + '유튜브 채널' : nm ? esc(nm) : esc((!i && p.note) || u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>`; }).join(' ')}</p>` : ''}</div></div>
     <div class="section-head" style="margin-top:20px"><h2>${esc(p.name)}${rel ? ' 관련 책' : '에서 펴낸 책'} ${books.length}권</h2></div>
     ${cardList(books)}
@@ -1366,7 +1368,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     put(`simple/book/${b.id}/about/index.html`, simpleLayout({ title: `${b.title} – 책 소개`, path: [...P.slice(0, 1), [b.title, `/simple/book/${b.id}/`], ['책 소개', '']], up: `/simple/book/${b.id}/`, normal: `/book/${b.id}/`, page: 'simple-text',
       body: `<div class="s-prose"><dl class="s-dl">${[['제목', b.title + (b.subtitle ? ' – ' + b.subtitle : '')], ['지은이', b.byline], ['옮긴이', b.translator], ['펴낸 곳', pubLine(b)], ['판', edText(e)], ['원서', b.original_title]].filter(x => x[1]).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
       ${brlOf(b).map(x => `<h2>점자 파일${brlOf(b).length > 1 ? ` (${esc(x.F)})` : ''}</h2><dl class="s-dl">${x.info.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v).replace(/\n/g, '<br>')}</dd>`).join('')}</dl><p><a class="s-link" href="${esc(x.url)}"${x.ext ? ' target="_blank" rel="noopener"' : ' download'}>${esc(x.label)}${x.ext ? ' (다른 사이트, 새 창)' : ''}</a></p>`).join('')}
-      ${b.description ? `<h2>책 소개</h2>${marked.parse(String(b.description))}` : '<p>책 소개는 준비 중입니다.</p>'}${b.author_intro ? `<h2>지은이 소개</h2>${marked.parse(String(b.author_intro))}` : ''}${b.translator_intro ? `<h2>${esc(b.translator_intro_title || '옮긴이 소개')}</h2>${marked.parse(String(b.translator_intro))}` : ''}${toc}
+      ${b.description ? `<h2>책 소개</h2>${mdBr(b.description)}` : '<p>책 소개는 준비 중입니다.</p>'}${b.author_intro ? `<h2>지은이 소개</h2>${mdBr(b.author_intro)}` : ''}${b.translator_intro ? `<h2>${esc(b.translator_intro_title || '옮긴이 소개')}</h2>${mdBr(b.translator_intro)}` : ''}${toc}
       <p><a class="s-link" href="/simple/book/${b.id}/">◀ ${esc(b.title)} 목록으로 돌아가기</a></p></div>` }));
     { // 라이선스 (운영자 요청, 2026-11-18)
       const L = String(b.license || '').trim(), LI = LIC_INFO[L], perms = (e.permissions || []).map(permById).filter(Boolean);
