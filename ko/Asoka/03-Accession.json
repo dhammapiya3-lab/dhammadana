@@ -1,0 +1,362 @@
+[
+ {
+  "img": "images/03-Accession-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     309,
+     566,
+     345
+    ],
+    "ko": "아소까의 젊은 시절",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     248,
+     346,
+     554,
+     398
+    ],
+    "ko": "사나운 부왕에서 무자비한 황제로 — 깨닫기 전,\n인도에서 가장 위대한 군주의 알려지지 않은 역사",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     234,
+     28,
+     566,
+     124
+    ],
+    "ko": "왕관을 쓰기 전 아소까는 열 해 동안\n아완띠의 부왕으로 일했습니다. 딱까실라에서\n거둔 승리로 큰 명성과 왕실 경험,\n여러 지방에 걸친 충성스러운\n지지를 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     326,
+     229,
+     388,
+     249
+    ],
+    "ko": "아완띠",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     234,
+     348,
+     566,
+     428
+    ],
+    "ko": "웨디사에서 젊은 아소까는 데위와 혼인했습니다.\n두 아이 마힌다와 상가밋따가 태어났습니다.\n뒷날 아소까가 제국을 차지하러 떠날 때\n가족은 그곳에 남았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     108,
+     102,
+     374,
+     190
+    ],
+    "ko": "아소까는 왕위 계승자가 아니었습니다.\n빈두사라 왕이 위독하다는 소식을 듣자\n그는 자리를 버리고 도읍 빠딸리뿟따로\n서둘러 진군해 사태에 뛰어들었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     76,
+     634,
+     148
+    ],
+    "ko": "아버지가 죽기 전에 도읍을 차지한 아소까는\n스스로 왕이라 선언했습니다. 정당한 계승자인 배다른 형은\n왕위 다툼 속에서 붙잡혀 죽임을 당했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     204,
+     370,
+     604,
+     432
+    ],
+    "ko": "도읍을 차지한 것으로 끝나지 않았습니다. 네 해 동안\n피비린내 나는 계승 전쟁이 이어졌습니다. 아소까는 수많은\n배다른 형제와 적들을 없애 절대적인 우위를 굳혔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     372,
+     612,
+     432
+    ],
+    "ko": "폭력으로 왕위에 오르고 네 해 뒤, 아소까는 정식으로 관정식을 치렀습니다.\n서른네 살에 그는 마침내 바다에서 바다까지 펼쳐진\n모리야 대제국을 누구도 다툴 수 없게 다스렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     126,
+     322,
+     306,
+     372
+    ],
+    "ko": "관정식 뒤 아소까는\n아우 띳사를\n부왕으로 삼았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     322,
+     680,
+     372
+    ],
+    "ko": "왕위를 얻도록 도운\n꾀 많은 조언자 라다굿따는\n재상으로 올랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     184,
+     334,
+     618,
+     426
+    ],
+    "ko": "아소까는 큰 왕실을 거느렸습니다. 사랑받는 으뜸 왕비는\n아산디밋따였습니다. 영향력 있는 다른 왕비로는\n꾸날라의 어머니 빠두마와띠, 그리고\n띠왈라 왕자의 어머니 까루와끼가 있었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     86,
+     84,
+     372,
+     184
+    ],
+    "ko": "여러 해 뒤 띳사락카가\n으뜸 왕비가 되었습니다. 허영심 많고\n악의에 찬 그녀는 불교를 왕의 사랑을\n다투는 적으로 여겨, 끝내 거룩한\n보리수를 없애려 꾀했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     482,
+     128,
+     684,
+     318
+    ],
+    "ko": "역사는 그의 초기 통치를\n짠다소까, 곧 ‘사나운\n아소까’의 시대로\n기억합니다. 쉽게 노하는\n그는 파괴적인 명령에\n이의를 단 자기 대신\n오백 명의 목을 벤\n것으로 악명 높습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     162,
+     30,
+     640,
+     120
+    ],
+    "ko": "그의 무자비함은 악명 높은 고문의 집을 지으면서\n절정에 이르렀습니다. 겉은 아름답고 끌리게 지었지만,\n그곳은 누구도 살아 나오지 못하는 지옥이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     272,
+     98,
+     692,
+     180
+    ],
+    "ko": "관례에 따라 아소까는 날마다 바라문 고행자\n육만 명에게 음식을 베풀었습니다. 그러나 궁전 창으로\n그들의 어지러운 몸가짐과 절제 없는 모습을 본\n황제는 깊이 불만스러워했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     228,
+     92,
+     392,
+     228
+    ],
+    "ko": "깊은 영적 갈증이\n그를 사로잡았습니다.\n아소까는 수많은 교파\n사람들을 만나\n내면의 알맹이와\n참된 품위를\n찾았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     420,
+     116,
+     584,
+     214
+    ],
+    "ko": "그는 그들의\n가르침이 공허함을\n알고 궁정에서\n내보냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Accession-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     322,
+     604,
+     408
+    ],
+    "ko": "마침내 아소까는 테라와다 출가자들을 만났습니다.\n그들의 깊은 고요함과 절제, 성자다운 몸가짐에\n감동한 사나운 황제는 내면의 알맹이를 찾았고,\n이는 그의 큰 귀의로 이어졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
