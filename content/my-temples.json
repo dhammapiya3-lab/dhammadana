@@ -154,7 +154,12 @@
       "phone": [],
       "service_ko": "",
       "service_my": "",
-      "online": [],
+      "online": [
+        {
+          "label": "Naver Cafe",
+          "url": "https://cafe.naver.com/kammassaka"
+        }
+      ],
       "checked": "2025-12-31",
       "monk_my": "အရှင်ဝေဠုရိယ",
       "note_ko": "마나빠다이 사야도(우 위세이따)를 스승으로 모시는 미얀마 마나빠다이 상가의 한국 분원입니다.",
@@ -486,7 +491,12 @@
       "phone": [],
       "service_ko": "매월 넷째 주 토요일",
       "service_my": "လစဉ် စတုတ္ထ အပတ် စနေနေ့",
-      "online": [],
+      "online": [
+        {
+          "label": "Naver Cafe",
+          "url": "https://cafe.naver.com/kammassaka"
+        }
+      ],
       "checked": "2025-12-31",
       "monk_my": "အရှင်ဓီရဝံသ",
       "name_my_ok": true,
