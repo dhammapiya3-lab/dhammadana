@@ -28,3 +28,6 @@ ol.toc a { color: #222; text-decoration: none; }
 .idx { columns: 2; column-gap: 10mm; }
 .idx p { margin: 0 0 1.2mm; break-inside: avoid; }
 a { color: #8c4a22; word-break: break-all; }
+
+figure.fig{margin:10px 0 14px;text-align:center;break-inside:avoid}
+figure.fig img{max-width:100%;max-height:22cm}

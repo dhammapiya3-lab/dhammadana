@@ -38,6 +38,9 @@ while i < len(lines):
     m = re.match(r'^@([^:]+): (.*)', ln)
     if m:
         blocks.append(('dlg', (m.group(1), m.group(2)))); i += 1; continue
+    m = re.match(r'^!\[(.*?)\]\((\S+)\)$', ln)
+    if m:
+        blocks.append(('img', (m.group(1), m.group(2)))); i += 1; continue
     if ln.startswith('✎ '):
         blocks.append(('write', ln[2:])); i += 1; continue
     m = re.match(r'^( *)- (.*)', ln)
@@ -93,6 +96,8 @@ def to_html(for_pdf=True):
             out.append('<li>%s</li>' % inl_html(t))
         elif k == 'dlg':
             out.append('<div class="dlg"><span class="sp">%s</span><span class="tx">%s</span></div>' % (inl_html(d[0]), inl_html(d[1])))
+        elif k == 'img':
+            out.append('<figure class="fig"><img src="file://%s" alt="%s"></figure>' % (os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'public' + d[1])), html.escape(d[0])))
         elif k == 'write':
             out.append('<div class="wr"><span class="model" lang="ko">%s</span><span class="blank"></span></div>' % inl_html(d))
         elif k == 'table':
@@ -122,6 +127,7 @@ def to_txt():
         elif k == 'p': o.append(inl_txt(d))
         elif k == 'li': o.append('  ' * d[0] + '• ' + inl_txt(d[1]))
         elif k == 'dlg': o.append('%s: %s' % (d[0], inl_txt(d[1])))
+        elif k == 'img': o.append('[ပုံ — %s]' % d[0])
         elif k == 'write': o.append('✎ %s   → ____________________' % d)
         elif k == 'table': o += [' | '.join(inl_txt(c) for c in r) for r in d]
         elif k == 'toc':
@@ -189,6 +195,12 @@ def to_docx(path):
             p = doc.add_paragraph(); p.paragraph_format.left_indent = Cm(2.2); p.paragraph_format.first_line_indent = Cm(-2.2)
             set_fonts(p.add_run(d[0] + ':\t'), 11, True, False, '8C4A22'); add_inline(p, d[1])
             p.paragraph_format.tab_stops.add_tab_stop(Cm(2.2))
+        elif k == 'img':
+            from PIL import Image as _I
+            fp = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', 'public' + d[1]))
+            w, h = _I.open(fp).size
+            doc.add_picture(fp, width=Cm(min(15, 15 * w / 900)))
+            doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
         elif k == 'write':
             t = doc.add_table(rows=1, cols=2); t.style = 'Table Grid'
             c0, c1 = t.rows[0].cells

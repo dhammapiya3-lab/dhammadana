@@ -40,6 +40,8 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
   };
   const mediaLine = d => { const m = String(d).match(/^(▶|🔊) ([^:]+): (https:\/\/\S+)$/); return m && mediaOf(m[3]) ? player(m[3], `${m[1]} ${inl(m[2])}`) : ''; };
   const mediaAfter = d => (String(d).match(/https?:\/\/[^\s)]+/g) || []).map(u => player(u, '')).join('');
+  // 원서 그림(저자가 그린 연습 그림·대화 만화 — 운영자 요청 2026-12-19, tools/my_textbook/make_imgs.py)
+  const imgWH = src => { try { const b = fs.readFileSync(path.join(root, 'public', src)); return b.readUInt32BE(0) === 0x89504e47 ? ` width="${b.readUInt32BE(16)}" height="${b.readUInt32BE(20)}"` : ''; } catch (e) { return ''; } };
   const sizeOf = p => { try { return fs.statSync(path.join(root, 'public', p)).size; } catch (e) { return 0; } };
   const mb = n => (n / 1048576).toFixed(1) + ' MB';
 
@@ -66,6 +68,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
         else if (k === 'p') { const ml = mediaLine(d); out.push(ml || `<p${/^(예|A:|B:|\(\d+\)|\d+[.)])/.test(d) ? ' class="ex"' : ''}>${inl(d)}</p>${mediaAfter(d)}`); }
         else if (k === 'li') { const [lv, t] = d; while (ul < lv + 1) { out.push('<ul>'); ul++; } while (ul > lv + 1) { out.push('</ul>'); ul--; } out.push(`<li>${inl(t)}${mediaAfter(t)}</li>`); }
         else if (k === 'dlg') out.push(`<div class="tb-dlg"><span class="sp" lang="ko">${esc(d[0])}</span><span class="tx">${inl(d[1])}</span></div>`);
+        else if (k === 'img') { const wh = imgWH(d[1]); out.push(`<figure class="tb-fig"><a href="${esc(d[1])}" target="_blank" rel="noopener"><img src="${esc(d[1])}" alt="${esc(d[0])}" loading="lazy"${wh}></a></figure>`); }
         else if (k === 'write') out.push(`<div class="tb-wr"><span class="m" lang="ko">${esc(d)}</span><div class="tb-tr" data-g="${esc(d)}"></div></div>`);
         else if (k === 'table') {
           // ✎ 칸: 머리 줄에 ✎ 가 있는 칸이 비어 있으면 바로 왼쪽 칸 글자를 흐리게 깔고 따라 그리기

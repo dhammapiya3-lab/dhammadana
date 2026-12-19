@@ -511,3 +511,9 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 .tb-blank{font:inherit;font-size:.98em;padding:1px 6px;margin:0 2px;border:0;border-bottom:2px solid var(--robe);border-radius:4px 4px 0 0;background:var(--robe-soft);color:var(--ink);max-width:100%;min-width:4.5em;box-sizing:content-box;vertical-align:baseline}
 .tb-blank:focus{outline:2px solid var(--robe);outline-offset:1px;background:var(--card)}
 .tb-blhint{margin:10px 0 4px;color:var(--ink-soft);font-size:.92em}
+
+/* 「한국어 교재」 원서 그림 (2026-12-19) */
+.tb-fig{margin:12px 0 16px;text-align:center}
+.tb-fig img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.tb-fig a{display:inline-block;max-width:min(100%,760px)}
+html.mode-night .tb-fig img{filter:invert(.9) hue-rotate(180deg)}
