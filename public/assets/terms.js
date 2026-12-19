@@ -95,6 +95,7 @@
     const pvn = e.pvn ? Object.entries(e.pvn).map(([w, x]) => `<div class="t-pvn1"><p><b class="pi">${P(w)}</b> — ${P(x.note)}</p>${(x.basis || []).map(bHtml).join('')}</div>`).join('') : '';
     const basis = (e.basis || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(String(b.t).replace(/^"|"$/g, ''))}</q></p>${b.pi ? `<p class="pi">${P(b.pi)}</p>` : ''}<p class="t-src"><cite>${srcHtml(b.src)}</cite></p></div>`).join('');
     const more = e.more && e.more.length ? `<details class="t-more"><summary>더 자세히 알아보기 — 뜻이 ${e.more.length}가지</summary><ul>${e.more.map((m, i) => `<li>${P(m)}${e.more_src && e.more_src[i] && e.more_src[i].length ? `<span class="t-msrc">근거: ${e.more_src[i].map(srcHtml).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[i] ? `<span class="t-msrc">참고: ${P(e.more_ref[i])}</span>` : ''}</li>`).join('')}</ul></details>` : '';
+    const mpl = e.mp && e.mp.length ? `<p class="t-mp"><span class="t-ol">미얀마 글자 빠알리 표기</span> ${e.mp.map(x => `<span class="t-ow" lang="my">${esc(Array.isArray(x) ? x[0] : x)}</span>`).join(' · ')}</p>` : '';
     const oeq = e.oeq && e.oeq.length ? `<details class="t-more t-oeq"><summary>원서의 영어·미얀마어 낱말 — 표기 ${e.oeq.length}가지</summary><p class="t-msrc">원서 대조가 있는 책과 본문에 원문이 함께 실린 책에서 이 표기가 든 한국어 문장과 짝지은 원서 문장에 함께 나온 낱말입니다. 숫자는 짝지은 문장 수, 기울인 글씨는 원서에 그대로 쓴 빠알리어입니다.</p><ul>${e.oeq.map(([f, en, my]) => `<li><b>${esc(fl[f] || f)}</b>${en.length ? ` <span class="t-ol">영어</span> ${en.map(x => `<span class="t-ow${x[2] ? ' t-opi' : ''}" lang="${x[2] ? 'pi' : 'en'}">${esc(x[0])}</span><span class="t-on">${x[1].toLocaleString()}</span>`).join(' · ')}` : ''}${my.length ? ` <span class="t-ol">미얀마어</span> ${my.map(x => `<span class="t-ow" lang="my">${esc(x[0])}</span>${x[3] && x[2] ? ` <span class="t-on" lang="pi">(${esc(x[3])})</span>` : ''}<span class="t-on">${x[1].toLocaleString()}</span>`).join(' · ')}` : ''}</li>`).join('')}</ul></details>` : '';
     const ref = e.ref && e.ref.length ? `<div class="t-sec"><h4>참고 자료</h4><ul class="t-ref">${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul></div>` : '';
     const see = e.see && e.see.length && lv < 3 ? `<div class="t-sec"><h4>함께 보기 <span class="muted small">— 누르면 바로 아래에 펼쳐집니다</span></h4><div class="t-see">${e.see.map(s => `<button type="button" aria-expanded="false" data-tsee="${esc(s.id || '')}">${esc(s.label)}</button>`).join('')}</div><div class="t-subs"></div></div>` : '';
@@ -105,7 +106,7 @@
 <p class="t-easy">${P(e.easy)}</p>
 ${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${P(e.word)}</div></div>` : ''}
 <div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>${pvn ? `<div class="t-sec"><h4>비슷한 빠알리 말과 다른 점</h4><div class="t-basis">${pvn}</div></div>` : ''}
-${more}${oeq}${ref}${see}</article>`;
+${more}${mpl}${oeq}${ref}${see}</article>`;
   }
   const cardFor = (i, lv) => Promise.all([getE(i), H.lex().catch(() => {})]).then(([e]) => card(e, lv));
 
@@ -245,9 +246,13 @@ ${more}${oeq}${ref}${see}</article>`;
             if (f && !hit(w[0])) continue;
             rows.push([w[0], `${w[2] ? '(' + w[2] + ') ' : ''}→ ${e.hd} · ${e.pali} · 원서 ${num(w[1])}문장`, e.i, mode === 'e' ? 'en' : 'my', w[1]]);
           }
+          if (mode === 'm') for (const w of e.mp || []) {
+            if ((e.my || []).some(x => x[0] === w) || (f && !hit(w))) continue;
+            rows.push([w, `→ ${e.hd} · ${e.pali} · 빠알리 표기`, e.i, 'my', 0]);
+          }
           continue;
         }
-        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), e.say || '', ...(e.sk || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0])];
+        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), e.say || '', ...(e.sk || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0]), ...(e.mp || [])];
         if (f && !keys.some(hit)) continue;
         // 자주 나오는 순(운영자 요청 2026-12-15): 용어 하나에 한 줄 — 도서관 책에 나온 횟수·책 수
         if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; rows.push(mode === 'k' ? [e.hd, e.pali + c, e.i, '', e.n || 0] : [e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
