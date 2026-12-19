@@ -11,7 +11,7 @@ import { fileURLToPath } from 'url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 // 책마다: 잠언이 아닌 앞부분 장(머리말 등)은 한국어 장 이름으로 뺌
-const BOOKS = { 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'] } };
+const BOOKS = { 'DL-0001': { skip: [] }, 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'] } };
 
 export function talkUnits(x) {
   const cfg = BOOKS[x.b.id] || {};
