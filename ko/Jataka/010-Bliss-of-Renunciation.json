@@ -175,13 +175,18 @@
     "en": "happiness! Oh, happiness! ness!",
     "ko": "아, 행복하다!\n아, 행복하다!",
     "rect": [
-     292,
-     156,
-     400,
-     200
+     288,
+     157,
+     397,
+     199
     ],
     "whole": true,
-    "align": "center"
+    "align": "center",
+    "cover": [
+     247,
+     240,
+     220
+    ]
    }
   ]
  },
@@ -254,14 +259,14 @@
     "en": "Yan-ca arine na rakkhanti, yo ca anne na rakkhati, Sa ve raja sukham seti, kamesu anapekkhava ti.",
     "ko": "Yañ-ca aññe na rakkhanti,\nyo ca aññe na rakkhati,\nSa ve rāja sukhaṃ seti,\nkāmesu anapekkhavā ti.",
     "rect": [
-     280,
-     97,
-     539,
-     210
+     284,
+     98,
+     537,
+     209
     ],
     "whole": true,
     "align": "center",
-    "cover": true
+    "smooth": 8
    },
    {
     "shape": "box",
@@ -289,7 +294,8 @@
     ],
     "shape": "box",
     "en": "aes by the lesson in Dhamma thus taught him, the king made his salutation and returned to his palace. The disciple also took his leave and returned to the Himalayas.",
-    "ko": "이렇게 가르침을 받은 왕은 절을 올리고 궁으로 돌아갔습니다. 맏제자도 작별을 고하고 히말라야로 돌아갔습니다."
+    "ko": "이렇게 가르침을 받은 왕은 절을 올리고 궁으로 돌아갔습니다. 맏제자도 작별을 고하고 히말라야로 돌아갔습니다.",
+    "align": "center"
    }
   ]
  },

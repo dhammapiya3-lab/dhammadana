@@ -15,7 +15,11 @@
      383
     ],
     "whole": true,
-    "cover": true
+    "cover": [
+     48,
+     36,
+     26
+    ]
    }
   ]
  },

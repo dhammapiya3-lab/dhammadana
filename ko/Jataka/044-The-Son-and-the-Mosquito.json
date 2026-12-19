@@ -5,7 +5,7 @@
    {
     "shape": "box",
     "en": "The Mosquito and the Axe. hm tale of misplaced intentions awe from the Jataka.",
-    "ko": "모기와 도끼\n자따까에 나오는 빗나간 선의 이야기",
+    "ko": "모기와 도끼\n자따까에 나오는\n빗나간 선의 이야기",
     "rect": [
      214,
      338,
@@ -25,13 +25,12 @@
     "en": "the past, when Brahmadatta reigned in Benares, the Bodhisatta lived ved as traveling trader. His journeys brought him to village of carpenters ers in Kasi. See",
     "ko": "옛날 브라흐마닷따 왕이 바라나시를 다스리던 때, 보살은 떠돌이 장사꾼이었습니다. 장사 길에 그는 까시국의 목수 마을에 들렀습니다.",
     "rect": [
-     73,
-     70,
-     366,
-     158
+     80,
+     72,
+     360,
+     156
     ],
     "whole": true,
-    "cover": true,
     "align": "center"
    }
   ]
@@ -63,10 +62,10 @@
     "en": "Drawn to the gleam, mosquito settled on his scalp and struck with its dart-like sting",
     "ko": "반짝임에 이끌린 모기 한 마리가 그의 머리에 앉아 화살 같은 침을 꽂았습니다.",
     "rect": [
-     70,
-     329,
-     400,
-     383
+     78,
+     331,
+     392,
+     381
     ],
     "whole": true
    }
@@ -98,21 +97,20 @@
     "en": "Hold still then, father. One blow will settle it",
     "ko": "그럼 가만히 계세요,\n아버지. 한 방이면\n끝납니다.",
     "rect": [
-     234,
-     54,
-     416,
-     136
+     246,
+     65,
+     404,
+     126
     ],
     "whole": true,
     "ellipse": true,
-    "outline": true,
     "cover": [
-     255,
-     255,
-     255
+     232,
+     218,
+     180
     ],
     "align": "center",
-    "em": 15
+    "em": 14
    }
   ]
  },
@@ -148,25 +146,24 @@
     "ko": "어서 쫓아! 어서 쫓아!"
    },
    {
-    "seed": [
-     606,
-     338
-    ],
     "shape": "bubble",
     "en": "All right, father.",
     "ko": "알았어요, 아버지.",
-    "em": 15,
-    "parts": [
-     {
-      "rect": [
-       594,
-       322,
-       730,
-       378
-      ],
-      "ko": "알았어요, 아버지."
-     }
-    ]
+    "em": 14,
+    "rect": [
+     594,
+     333,
+     726,
+     374
+    ],
+    "ellipse": true,
+    "whole": true,
+    "cover": [
+     235,
+     220,
+     186
+    ],
+    "align": "center"
    }
   ]
  },

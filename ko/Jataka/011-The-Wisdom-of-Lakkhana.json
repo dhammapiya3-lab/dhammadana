@@ -65,27 +65,20 @@
   "img": "images/011-The-Wisdom-of-Lakkhana-03-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     83,
-     51
-    ],
     "shape": "box",
     "en": "When crops stand thick in Magadha, the fields become deadly. Peasants protect their harvest with pitfalls, fixed stakes, and hidden snares.",
     "ko": "마가다에 곡식이 무르익으면 들판은 죽음의 땅이 됩니다. 농부들은 함정과 말뚝과 숨긴 올가미로 곡식을 지킵니다.",
     "rect": [
-     82,
-     52,
-     420,
-     93
+     80,
+     49,
+     412,
+     96
     ],
     "whole": true,
     "cover": true,
     "align": "center",
     "em": 14,
-    "keepline": {
-     "t": 4,
-     "l": 4
-    }
+    "outline": true
    }
   ]
  },

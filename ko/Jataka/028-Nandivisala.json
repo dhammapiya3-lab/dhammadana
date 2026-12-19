@@ -369,13 +369,20 @@
     "en": "Now then, my fine fellow! Pull them along, my fine fellow!",
     "ko": "자, 착하구나!\n끌어라, 착하구나!",
     "rect": [
-     510,
-     84,
-     636,
+     505,
+     78,
+     637,
      130
     ],
     "whole": true,
-    "align": "center"
+    "align": "center",
+    "em": 15,
+    "ellipse": true,
+    "cover": [
+     238,
+     233,
+     214
+    ]
    }
   ]
  },

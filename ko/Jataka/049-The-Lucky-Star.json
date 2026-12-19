@@ -91,7 +91,8 @@
     ],
     "shape": "box",
     "en": "Paralyzed faith in the Soa by in ascetic and fear of the heavens, they stayed home.",
-    "ko": "고행자를 믿는 마음과 하늘에 대한 두려움에 꼼짝 못 하고, 그들은 집에 머물렀습니다."
+    "ko": "고행자를 믿는 마음과 하늘에 대한 두려움에 꼼짝 못 하고, 그들은 집에 머물렀습니다.",
+    "align": "center"
    }
   ]
  },
@@ -277,7 +278,7 @@
      377
     ],
     "whole": true,
-    "cover": true
+    "em": 16
    }
   ]
  },

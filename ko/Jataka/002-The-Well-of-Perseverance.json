@@ -140,7 +140,8 @@
     ],
     "shape": "box",
     "en": "Expecting death, the men flung themselves beneath their carts in absolute despair.",
-    "ko": "죽음을 예감한 사람들은 깊은 절망에 빠져 수레 밑에 몸을 던졌습니다."
+    "ko": "죽음을 예감한 사람들은 깊은 절망에 빠져 수레 밑에 몸을 던졌습니다.",
+    "align": "center"
    },
    {
     "seed": [

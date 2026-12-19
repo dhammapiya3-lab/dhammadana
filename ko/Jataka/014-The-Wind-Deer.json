@@ -91,13 +91,19 @@
   "img": "images/014-The-Wind-Deer-04-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     214,
-     374
-    ],
     "shape": "box",
     "en": "The Wind-Deer tastes the honied grass. een snared by the lust of taste, it becomes bound to the pleasure garden. The addiction takes root. It refuses to graze anywhere she",
-    "ko": "바람 사슴은 꿀 바른 풀을 맛보았습니다. 맛에 대한 욕망에 걸린 사슴은 정원을 떠나지 못하게 되었습니다. 중독이 뿌리내려, 이제 다른 곳에서는 풀을 뜯으려 하지 않았습니다."
+    "ko": "바람 사슴은 꿀 바른 풀을 맛보았습니다. 맛에 대한 욕망에 걸린 사슴은 정원을 떠나지 못하게 되었습니다. 중독이 뿌리내려, 이제 다른 곳에서는 풀을 뜯으려 하지 않았습니다.",
+    "align": "center",
+    "rect": [
+     208,
+     378,
+     592,
+     429
+    ],
+    "whole": true,
+    "cover": true,
+    "em": 14
    }
   ]
  },
@@ -125,7 +131,8 @@
     ],
     "shape": "box",
     "en": "Gradually, the gardener reveals himself. As craving for honey increases, the deer’s natural survival instincts dissolve. Familiarity breeds false trust. Soon, the wild creature eats directly from the man’s hand.",
-    "ko": "정원지기는 조금씩 모습을 드러냈습니다. 꿀에 대한 갈망이 커질수록 사슴이 타고난 생존 본능은 녹아 없어졌습니다.\n\n익숙해지자 그릇된 믿음이 생겼습니다.\n\n곧 야생 사슴은 사람 손에 든 먹이를 받아먹게 되었습니다."
+    "ko": "정원지기는 조금씩 모습을 드러냈습니다. 꿀에 대한 갈망이 커질수록 사슴이 타고난 생존 본능은 녹아 없어졌습니다.\n\n익숙해지자 그릇된 믿음이 생겼습니다.\n\n곧 야생 사슴은 사람 손에 든 먹이를 받아먹게 되었습니다.",
+    "align": "center"
    },
    {
     "shape": "box",
@@ -163,7 +170,8 @@
     ],
     "shape": "box",
     "en": "The final phase. Tying honey-gourd to his shoulder, Sanjaya drops wisps of sweet grass, creating trail Blinded by desire, the deer follows him step by step, leaving the wild",
-    "ko": "마지막 단계. 산자야는 꿀 박을 어깨에 매고 달콤한 풀을 조금씩 떨어뜨려 길을 냈습니다. 욕망에 눈먼 사슴은 한 걸음 한 걸음 그를 따라 숲을 떠났습니다."
+    "ko": "마지막 단계. 산자야는 꿀 박을 어깨에 매고 달콤한 풀을 조금씩 떨어뜨려 길을 냈습니다. 욕망에 눈먼 사슴은 한 걸음 한 걸음 그를 따라 숲을 떠났습니다.",
+    "align": "center"
    }
   ]
  },
@@ -203,7 +211,7 @@
     "en": "“This creature avoids human scent for week. Yet, ensnared by taste, this wild thing walked right into our halls. Truly, there is nothing viler in the world than this craving",
     "ko": "“이 사슴은 이레 동안이나 사람 냄새를 피해 다녔다. 그런데 맛에 붙들리자 제 발로 우리 궁에 걸어 들어왔구나. 참으로 세상에 이 갈망보다 더 나쁜 것은 없다.”",
     "rect": [
-     187,
+     182,
      123,
      470,
      202

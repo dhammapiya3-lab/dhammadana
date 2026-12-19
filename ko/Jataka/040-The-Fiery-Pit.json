@@ -122,7 +122,8 @@
     ],
     "shape": "box",
     "en": "Washing with water from Lake Anotatta and dressing at Manosila,",
-    "ko": "아노땃따 호수의 물로 씻고 마노실라 고원에서 가사를 입은 뒤,"
+    "ko": "아노땃따 호수의 물로 씻고 마노실라 고원에서 가사를 입은 뒤,",
+    "align": "center"
    },
    {
     "seed": [

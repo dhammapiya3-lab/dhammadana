@@ -77,24 +77,42 @@
     "align": "center"
    },
    {
-    "seed": [
-     78,
-     336
-    ],
     "ko": "1. 그물코에 머리를 내민다.",
     "align": "center",
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "rect": [
+     70,
+     332,
+     256,
+     357
+    ],
+    "whole": true,
+    "cover": [
+     232,
+     218,
+     183
+    ],
+    "em": 14
    },
    {
-    "seed": [
-     318,
-     336
-    ],
     "ko": "2. 다 함께 들어 올린다.",
     "align": "center",
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "rect": [
+     325,
+     333,
+     478,
+     357
+    ],
+    "whole": true,
+    "cover": [
+     242,
+     224,
+     186
+    ],
+    "em": 14
    },
    {
     "ko": "3. 그물을 가시덤불에 걸고\n아래로 빠져나온다.",
