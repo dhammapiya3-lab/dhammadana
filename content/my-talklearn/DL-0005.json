@@ -17887,8 +17887,8 @@
        "စိတ်ဓာတ်အင်အား",
        "명사",
        "정신력이 = 정신력 + 이",
-       "«စိတ်ဓာတ်အင်အား»။ 정신 (စိတ်) + 력 (အား)။ ㄴ နဲ့ ㄹ ဆုံလို့ [jeongsillyeok]။",
-       "jeongsillyeok"
+       "«စိတ်ဓာတ်အင်အား»။ 정신 (စိတ်) + 력 (အား)။ ㄴ နဲ့ ㄹ ဆုံပေမဲ့ ဒီ စကားလုံးမှာတော့ ㄹ က ㄴ အသံ ပြောင်းပြီး [jeongsinnyeok] လို့ ဖတ်တယ်။",
+       "jeongsinnyeok"
       ],
       [
        "위협하다",
@@ -17914,7 +17914,7 @@
        "ex": "위협하지 않습니다 (မခြိမ်းခြောက်ပါ)"
       }
      ],
-     "rom": "jeongsillyeogi ganghan sarameun dareun sarameul wihyeopaji anseumnida."
+     "rom": "jeongsinnyeogi ganghan sarameun dareun sarameul wihyeopaji anseumnida."
     }
    ],
    "hand": "2026-12-19"
@@ -19299,7 +19299,7 @@
        "ex": "약하다 → 약해지다 (အားနည်းလာသည်)"
       }
      ],
-     "rom": "hangsang dareun sarami barago joahaneun daero haejuneun sarameun sigani jinamyeon jeongsillyeogi yakaejil su itseumnida."
+     "rom": "hangsang dareun sarami barago joahaneun daero haejuneun sarameun sigani jinamyeon jeongsinnyeogi yakaejil su itseumnida."
     }
    ],
    "hand": "2026-12-19"
@@ -19970,7 +19970,7 @@
        "ex": "화를 내면서 (စိတ်တိုရင်း)"
       }
      ],
-     "rom": "geureona nalmada hachaneun ire hwareul naemyeonseo jeongsillyeokgwa malgeun maeumeul heobihaneun geoseun akkawohaji anseumnida."
+     "rom": "geureona nalmada hachaneun ire hwareul naemyeonseo jeongsinnyeokgwa malgeun maeumeul heobihaneun geoseun akkawohaji anseumnida."
     }
    ],
    "hand": "2026-12-19"
@@ -23005,7 +23005,7 @@
        "명사",
        "정신력이 = 정신력 + 이",
        "이 : ကတ္တားကို ပြတဲ့ ဝိဘတ် («…က»)",
-       "jeongsillyeok"
+       "jeongsinnyeok"
       ],
       [
        "약하다",
@@ -23057,7 +23057,7 @@
        "ex": "괴롭히는 사람이 됩니다 (အနိုင်ကျင့်တဲ့ လူ ဖြစ်လာပါတယ်)"
       }
      ],
-     "rom": "jeongsillyeogi yakago olbareun yonggiga eopseumyeon nameul goeropineun sarami doemnida."
+     "rom": "jeongsinnyeogi yakago olbareun yonggiga eopseumyeon nameul goeropineun sarami doemnida."
     }
    ]
   },
@@ -24515,7 +24515,7 @@
        "명사",
        "정신력이 = 정신력 + 이",
        "이 : ကတ္တားကို ပြတဲ့ ဝိဘတ် («…က»)",
-       "jeongsillyeok"
+       "jeongsinnyeok"
       ],
       [
        "생기다",
@@ -24538,7 +24538,7 @@
        "ex": "같아지면 (တူလာရင်)"
       }
      ],
-     "rom": "malgwa haengdongi gatajimyeon suseunghan jeongsillyeogi saenggimnida."
+     "rom": "malgwa haengdongi gatajimyeon suseunghan jeongsinnyeogi saenggimnida."
     }
    ]
   },
