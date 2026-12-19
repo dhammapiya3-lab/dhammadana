@@ -59,10 +59,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0078/DL-0078_초판.pdf"
       },
       "pdf_print": {
         "mode": "none",
