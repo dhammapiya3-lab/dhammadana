@@ -5,6 +5,7 @@
   "cover": "/uploads/20261217_004513.png",
   "byline": "빅쿠 알로까담미까 엮음",
   "translator": "",
+  "translator_my": "",
   "teacher": "alokadhammika",
   "co_teachers": [],
   "country": [
@@ -17,7 +18,9 @@
   "provider": "ariya",
   "press": false,
   "provider_chip": false,
-  "partner_chips": [],
+  "partner_chips": [
+    "ariya"
+  ],
   "paper": "",
   "paper_url": "",
   "stores": [
@@ -63,10 +66,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0074/DL-0074_초판.pdf"
+        "url": "pdf/DL-0074/DL-0074_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
