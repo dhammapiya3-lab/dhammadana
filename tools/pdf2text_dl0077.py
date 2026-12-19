@@ -391,6 +391,8 @@ def build():
             hit = [k for k, x in enumerate(ps) if old in x]
             if len(hit) != 1 or ps[hit[0]].count(old) != 1: raise SystemExit(f'교정 자리 못 찾음: {fp}쪽 {old}')
             ps[hit[0]] = ps[hit[0]].replace(old, new)
+    # '(3 번)'·'(절 1 번)' → '(3번)'·'(절 1번)' — 숫자와 '번' 사이 빈칸만 뺌 (운영자 요청, 2026-12-20; 6곳)
+    pages = [(pn, lab, [re.sub(r'(\d) 번\)', r'\1번)', x) for x in ps]) for pn, lab, ps in pages]
     idx = {pn: i + 1 for i, (pn, _, _) in enumerate(pages)}
     toc = []
     chap = dict(CHAPTERS)
