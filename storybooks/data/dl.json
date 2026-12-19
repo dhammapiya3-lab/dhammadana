@@ -637,10 +637,10 @@
 },
 "Jataka": {
 "n": 422,
-"pdf": 494286248,
-"pdfs": 50590111,
+"pdf": 494288720,
+"pdfs": 50590214,
 "stories": 32,
-"zip": 493876492
+"zip": 493878964
 },
 "Jataka/001-The-Waterless-Desert": {
 "n": 15,
@@ -694,8 +694,8 @@
 },
 "Jataka/014-The-Wind-Deer": {
 "n": 9,
-"pdf": 9602813,
-"zip": 9341394
+"pdf": 9601623,
+"zip": 9340204
 },
 "Jataka/018-The-Sacrificial-Goat": {
 "n": 14,
@@ -709,8 +709,8 @@
 },
 "Jataka/023-The-Noble-Warhorse": {
 "n": 14,
-"pdf": 17008049,
-"zip": 16742755
+"pdf": 17013130,
+"zip": 16747835
 },
 "Jataka/026-The-State-Elephant": {
 "n": 13,
@@ -744,8 +744,8 @@
 },
 "Jataka/033-The-Quails-and-the-Net": {
 "n": 14,
-"pdf": 15890317,
-"zip": 15622164
+"pdf": 15888900,
+"zip": 15620746
 },
 "Jataka/034-The-Amorous-Fish": {
 "n": 13,
@@ -1772,11 +1772,11 @@
 "zip": 14174870
 },
 "Sasanavamsa": {
-"n": 54,
-"pdf": 63692925,
-"pdfs": 6375121,
-"stories": 4,
-"zip": 63427776
+"n": 99,
+"pdf": 114785648,
+"pdfs": 11341366,
+"stories": 7,
+"zip": 114503414
 },
 "Sasanavamsa/01-Nine-Places": {
 "n": 15,
@@ -1795,8 +1795,23 @@
 },
 "Sasanavamsa/04-Yonaka": {
 "n": 11,
-"pdf": 12665177,
-"zip": 12409959
+"pdf": 12664669,
+"zip": 12409451
+},
+"Sasanavamsa/05-Vanavasi": {
+"n": 15,
+"pdf": 15928766,
+"zip": 15670838
+},
+"Sasanavamsa/06a-Arimaddana-1": {
+"n": 15,
+"pdf": 18766418,
+"zip": 18505448
+},
+"Sasanavamsa/06b-Arimaddana-2": {
+"n": 15,
+"pdf": 17162291,
+"zip": 16900514
 },
 "The-Great-Emancipation": {
 "n": 234,
