@@ -9,6 +9,10 @@
 검사: 대역(nis) 한국어 조각을 이으면(빈칸·문장부호 빼고) 그 문장 한국어와 같은지, 미얀마어 칸에 한글이 없는지,
 ko_check·문장 수, 단어장 품사 이름, 같은 낱말의 품사가 하나인지, 같은 문법 이름의 설명이 하나인지(2026-12-19)."""
 import json, re, sys, os
+# 낱말·문법은 잠언 끝(vocab·grammar) 또는 문장마다(sents[].vocab·grammar — 2026-12-19 운영자 요청) — 둘 다 읽음
+# 문장마다 낱말은 [기본형, 뜻, 품사, 문장 속 꼴, 풀이] 도 됨
+VOC = lambda u: list(u.get('vocab', [])) + [w for s in u.get('sents', []) for w in s.get('vocab', [])]
+GRA = lambda u: list(u.get('grammar', [])) + [g for s in u.get('sents', []) for g in s.get('grammar', [])]
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 ID, cmd = sys.argv[1], sys.argv[2]
 F = f'{R}/content/my-talklearn/{ID}.json'
@@ -29,9 +33,9 @@ if cmd == 'show':
 elif cmd == 'merge':
     D = load(); V, G = {}, {}
     def learn(u):
-        for w in u.get('vocab', []):
-            if len(w) == 3: V.setdefault(w[0], w)
-        for g in u.get('grammar', []):
+        for w in VOC(u):
+            if len(w) >= 3: V.setdefault(w[0], w[:3])
+        for g in GRA(u):
             if g.get('my'): G.setdefault(g['pt'], g['my'])
     import glob
     for u in D['units'].values(): learn(u)
@@ -68,16 +72,16 @@ elif cmd == 'check':
             if j != ns(r[1]): print(k, i, '대역 이음 다름:\n  ', j, '\n  ', ns(r[1])); bad += 1
             for a, b in s['nis']:
                 if not b.strip() or re.search('[가-힣]', b): print(k, i, '미얀마어 칸', a, b); bad += 1
-        for w in v.get('vocab', []):
-            if len(w) != 3 or w[2] not in POS or re.search('[가-힣]', w[1]): print(k, '단어', w); bad += 1
-        for g in v.get('grammar', []):
+        for w in VOC(v):
+            if len(w) not in (3, 5) or w[2] not in POS or re.search('[가-힣]', w[1]): print(k, '단어', w); bad += 1
+        for g in GRA(v):
             if not g.get('pt') or not g.get('my'): print(k, '문법', g.get('pt')); bad += 1
     P, GM = {}, {}
     for k, v in d.items():
-        for w in v.get('vocab', []):
+        for w in VOC(v):
             if w[0] in P and P[w[0]] != w[2]: print(k, '품사가 앞과 다름', w[0], P[w[0]], w[2]); bad += 1
             P.setdefault(w[0], w[2])
-        for g in v.get('grammar', []):
+        for g in GRA(v):
             if g.get('pt') in GM and GM[g['pt']] != g.get('my'): print(k, '문법 설명이 앞과 다름', g['pt']); bad += 1
             GM.setdefault(g.get('pt'), g.get('my'))
     print('해설', len(d), '/', len(U), '· 문제', bad); sys.exit(1 if bad else 0)

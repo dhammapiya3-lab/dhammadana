@@ -71,10 +71,17 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
         const s = d && d.sents && d.sents[si];
         const nis = s && s.nis && s.nis.length ? `<table class="tl-nis"><caption>${T('tl_nissaya')}</caption><tbody>${s.nis.map(([k, m]) => `<tr><td lang="ko">${esc(k)}</td><td>${esc(m)}</td></tr>`).join('')}</tbody></table>` : '';
         const note = s && s.note ? `<p class="tl-note">${esc(s.note)}</p>` : '';
-        return `<li class="tl-s"><p class="tl-my">${br(my)}</p><p class="tl-ko" lang="ko">${br(ko)}</p>${colS(my, ko)}${nis}${note}</li>`;
+        // 문장마다 단어 풀이·문법 (운영자 요청 2026-12-19 — 잠언 끝에 몰아 두지 않고 그 문장 바로 아래)
+        const sv = s && s.vocab && s.vocab.length ? `<h3 class="tl-sh">${T('tl_vocab')}</h3>${vocTable(s.vocab)}` : '';
+        const sg = s && s.grammar && s.grammar.length ? `<h3 class="tl-sh">${T('tl_grammar')}</h3>${gramList(s.grammar)}` : '';
+        return `<li class="tl-s"><p class="tl-my">${br(my)}</p><p class="tl-ko" lang="ko">${br(ko)}</p>${colS(my, ko)}${nis}${note}${sv || sg ? `<div class="tl-sx">${sv}${sg}</div>` : ''}</li>`;
       }).join('');
-      const vocab = d && d.vocab && d.vocab.length ? `<table class="tl-voc"><thead><tr><th lang="ko">한국어</th><th>${T('tl_myanmar')}</th><th></th></tr></thead><tbody>${d.vocab.map(([k, m, pos]) => `<tr><td><b lang="ko">${esc(k)}</b>${pos ? ` <small>${esc(pos)}${POS[pos] ? ` · ${POS[pos]}` : ''}</small>` : ''}</td><td>${esc(m)}</td><td><button type="button" class="tl-add" data-col="w" data-ko="${esc(k)}" data-my="${esc(m)}" data-src="${esc(src)}" data-url="${url}" aria-pressed="false" aria-label="${T('tl_add_word')}: ${esc(k)}">＋</button></td></tr>`).join('')}</tbody></table>` : `<p class="muted">${T('tl_soon')}</p>`;
-      const gram = d && d.grammar && d.grammar.length ? `<ul class="tl-gram">${d.grammar.map(g => `<li><p class="tl-pt" lang="ko">${esc(g.pt)}</p><p>${esc(g.my)}</p>${g.ex ? `<p class="tl-ex">${esc(g.ex)}</p>` : ''}</li>`).join('')}</ul>` : `<p class="muted">${T('tl_soon')}</p>`;
+      // 낱말: [기본형, 뜻, 품사] 또는 [기본형, 뜻, 품사, 문장 속 꼴, 풀이]
+      function vocTable(list) { return `<table class="tl-voc"><thead><tr><th lang="ko">한국어</th><th>${T('tl_myanmar')}</th><th></th></tr></thead><tbody>${list.map(([k, m, pos, f, ex]) => `<tr><td><b lang="ko">${esc(k)}</b>${pos ? ` <small>${esc(pos)}${POS[pos] ? ` · ${POS[pos]}` : ''}</small>` : ''}${f ? `<span class="tl-f" lang="ko">${esc(f)}</span>` : ''}</td><td>${esc(m)}${ex ? `<span class="tl-wx">${esc(ex)}</span>` : ''}</td><td><button type="button" class="tl-add" data-col="w" data-ko="${esc(k)}" data-my="${esc(m)}" data-src="${esc(src)}" data-url="${url}" aria-pressed="false" aria-label="${T('tl_add_word')}: ${esc(k)}">＋</button></td></tr>`).join('')}</tbody></table>`; }
+      function gramList(list) { return `<ul class="tl-gram">${list.map(g => `<li><p class="tl-pt" lang="ko">${esc(g.pt)}</p><p>${esc(g.my)}</p>${g.ex ? `<p class="tl-ex">${esc(g.ex)}</p>` : ''}</li>`).join('')}</ul>`; }
+      const perSent = !!(d && (d.sents || []).some(s => (s.vocab && s.vocab.length) || (s.grammar && s.grammar.length)));
+      const vocab = d && d.vocab && d.vocab.length ? vocTable(d.vocab) : `<p class="muted">${T('tl_soon')}</p>`;
+      const gram = d && d.grammar && d.grammar.length ? gramList(d.grammar) : `<p class="muted">${T('tl_soon')}</p>`;
       const nav = `<nav class="chnav" aria-label="${T('tl_list')}">${i > 0 ? `<a href="/my/talk/${id}/${slug(i - 1)}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/talk/${id}/">${T('tl_list')}</a>${i < all.length - 1 ? `<a href="/my/talk/${id}/${slug(i + 1)}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
       pages[`my/talk/${id}/${slug(i)}/index.html`] = layout({ title: `${u.title ? UI.tl_title.my : MYD(n)} · ${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk tl-page', body: `<article class="wrap tl">
 <p class="tl-crumb"><a href="/my/talk/">${T('learn_talk')}</a> › <a href="/my/talk/${id}/">${esc(x.par.title)}</a></p>
@@ -82,8 +89,8 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
 <section class="tl-whole"><div class="tl-wmy">${u.rows.map(r => `<p>${br(r[0])}</p>`).join('')}</div><div class="tl-wko" lang="ko">${u.rows.map(r => `<p>${br(r[1])}</p>`).join('')}</div>
 ${u.title ? '' : `<p class="muted small">${T('orig_page', '§').replace('§', esc(MYD(u.pg)))} · <span lang="ko">『${esc(x.b.title)}』</span></p>`}</section>
 <h2>① ${T('tl_by_sent')}</h2>${d ? '' : `<p class="muted">${T('tl_soon_nis')}</p>`}<ol class="tl-sents">${sentH}</ol>
-<h2>② ${T('tl_vocab')}</h2>${vocab}
-<h2>③ ${T('tl_grammar')}</h2>${gram}
+${perSent ? '' : `<h2>② ${T('tl_vocab')}</h2>${vocab}
+<h2>③ ${T('tl_grammar')}</h2>${gram}`}
 ${aiNote}
 ${nav}
 </article>` });

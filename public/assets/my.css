@@ -230,6 +230,12 @@ main:focus{outline:none}
 .tl-gram p{margin:.2em 0}
 .tl-ex{font-size:.92em;background:var(--paper-2);border-radius:4px;padding:2px 10px}
 .tl-ai{margin-top:24px}
+/* 문장마다 단어 풀이·문법 (2026-12-19) */
+.tl-sx{margin:6px 0 2px 0;padding:2px 0 0 12px;border-left:3px solid var(--line)}
+.tl-sh{font-size:15px;margin:10px 0 2px;color:var(--ink-soft)}
+.tl-f{display:block;font-size:.85em;color:var(--ink-soft);margin-top:2px}
+.tl-wx{display:block;font-size:.88em;color:var(--ink-soft);margin-top:3px}
+.tl-sx .tl-gram li{margin-bottom:8px}
 .mn-tabs{display:flex;gap:6px;margin-bottom:12px}
 .mn-tabs button{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:4px 14px;font:inherit;cursor:pointer}
 .mn-tabs button[aria-selected="true"]{background:var(--robe);color:#fff;border-color:var(--robe)}
