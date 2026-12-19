@@ -488,17 +488,38 @@ def check(img, out, QA, drawn, W, H):
     return bad
 
 
+def _orig_ok(sp):
+    return os.path.exists(sp) and os.path.getsize(sp) > 0 and cv2.imread(sp) is not None
+
+
 def main():
     slug, story = sys.argv[1], sys.argv[2]
     src = sys.argv[sys.argv.index("--src") + 1] if "--src" in sys.argv else "cache/orig"
     outd = sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else "out/img"
     pages = json.load(open(f"ko/{slug}/{story}.json", encoding="utf-8"))
-    for i, p in enumerate(pages, 1):
+    # 원본을 먼저 모두 확인: 보관함에 없거나 그림이 아니면(원 사이트의 '잠시 기다려 주세요' 쪽이 저장된 경우, 2026-12-19) 다시 받음.
+    # 끝내 못 받으면 이 이야기만 건너뜀 — 다른 이야기 그리기까지 멈추지 않게 (다음 작업 때 다시 시도됨)
+    for p in pages:
         sp = os.path.join(src, slug, p["img"])
-        if not os.path.exists(sp):  # 원본이 보관함에 없으면 받아 옴
+        if not _orig_ok(sp):
             from fetch_ocr import get, BASE
             os.makedirs(os.path.dirname(sp), exist_ok=True)
-            open(sp, "wb").write(get(BASE + slug + "/" + p["img"]))
+            for t in range(4):
+                try:
+                    data = get(BASE + slug + "/" + p["img"])
+                except Exception:
+                    data = b""
+                if data[:3] == b"\xff\xd8\xff" or data[:8] == b"\x89PNG\r\n\x1a\n":
+                    open(sp, "wb").write(data)
+                    break
+                import time; time.sleep(8 * (t + 1))
+            if not _orig_ok(sp):
+                if os.path.exists(sp):
+                    os.remove(sp)  # 잘못 받은 파일을 보관함에 남기지 않음
+                print(f"원본 못 받음 — 건너뜀: {slug}/{story} {p['img']}")
+                return
+    for i, p in enumerate(pages, 1):
+        sp = os.path.join(src, slug, p["img"])
         im = render(sp, p.get("boxes", []))
         for n, kind, msg in render.qa:  # 자동 검수 결과를 모아 둠 (jobs/run.sh 가 보고서로)
             print(f"검수 {slug}/{story} {i:02d}번 그림 상자{n} [{kind}] {msg}")
