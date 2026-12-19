@@ -1,0 +1,108 @@
+{
+  "id": "DL-0077",
+  "title": "집중수행 예경집",
+  "subtitle": "",
+  "cover": "",
+  "byline": "빅쿠 삿담마사라 엮음",
+  "translator": "",
+  "translator_my": "",
+  "teacher": "saddhammasara",
+  "co_teachers": [],
+  "country": [
+    "한국"
+  ],
+  "trad_set": [
+    "paauk"
+  ],
+  "trad_none": false,
+  "provider": "mangalavihara",
+  "press": false,
+  "provider_chip": false,
+  "partner_chips": [],
+  "paper": "",
+  "paper_url": "",
+  "stores": [],
+  "videos": [],
+  "book_type": "예불집",
+  "original_title": "",
+  "original_language": [],
+  "content_languages": [],
+  "original_source": "",
+  "parallel_editions": [],
+  "originals": [],
+  "braille": [],
+  "series": "",
+  "main": [],
+  "topics": [],
+  "description": "망갈라위하라 집중수행에서 사용하는 예경 독송집입니다.",
+  "author_intro": "빅쿠 삿담마사라 Bhikkhu Saddhammasāra\n\n청주국제명상센터, 망갈라위하라 지도법사",
+  "translator_intro": "",
+  "translator_intro_title": "",
+  "contents": "예불\n한없는 삶(aneka jāti pāḷi) ················································ 5\n십이연기(paṭicca samuppāda) ·········································· 7\n24가지 조건(catuvīsati paccayā) ···································· 13\n아침경(pubbaṇha sutta) ·················································· 15\n자애경(mettā sutta) ·························································· 18\n사무량심(catubrahma vihāra) ······································· 22\n축원 및 발원(āsīsa-patthanā) ······································· 26\n네가지 필수품에 대한 숙고(THE FOUR REQUISITES) ········ 28\n\n수계\n삼귀의와 팔계[오계] ·························································· 30\n공덕 회향(punnānumodanā) ··········································· 35\n공덕나눔과 용서구함 ························································· 37",
+  "editions": [
+    {
+      "label": "초판",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 40,
+      "published": "2023년 5월",
+      "publisher_print": "망갈라위하라",
+      "publisher_print_show": "",
+      "isbn": "",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [],
+      "collection": "저자에게서 직접 받음",
+      "collected": "",
+      "permission_status": "confirmed",
+      "notice": "",
+      "permission_note": "\"이 책은 법 보시용으로 누구든지 복사, 배포할 수 있습니다.\n책의 내용은 허락 없이 수정할 수 없습니다.\"",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    }
+  ],
+  "audiobook": null,
+  "license": "CC BY-NC-ND",
+  "added": "2026-12-20",
+  "order": null,
+  "hidden": false,
+  "no_copy": false,
+  "hide_update": false
+}
