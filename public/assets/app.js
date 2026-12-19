@@ -1455,7 +1455,7 @@ function renderReader() {
   if (TV && R.view === 'text' && store.get('tgl', 0)) termsPre().then(T => { const rf = $('#rBody .reflow'); if (rf) T.mark(rf); }).catch(() => {});   // 불교 용어 사전 켜기 — 용어를 span.tg 로 (2026-12-14)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
   if (R.view === 'text') { const c = chapters()[Math.max(0, chapterOf(n))]; const pm = $('#pm-' + n); if (pm && n !== c.from) pm.scrollIntoView({ block: 'start' }); else $('#rBody').scrollTop = 0; }
-  if (R.ulT && Date.now() - R.ulT.t < 20000) { document.documentElement.classList.add('ul-wait'); ulGo(R.ulT.k, true); }   // 그리자마자 같은 틀에서 밑줄 자리로 — 다른 곳이 한 번 비쳤다가 옮겨 가는 깜빡임이 없게 (2026-12-19)   // 밑줄로 찾아온 뒤 원서 대조 자료가 늦게 와서 화면을 다시 그려도 그 밑줄 자리로 (2026-12-17)
+  if (R.ulT && Date.now() - R.ulT.t < 20000) { if (!ulShown) document.documentElement.classList.add('ul-wait'); ulGo(R.ulT.k, true); }   // 한 번 보인 뒤에는 다시 가리지 않음 — 원서 자료가 와서 다시 그릴 때 화면이 새로 고침처럼 깜빡이던 것 (2026-12-19)   // 그리자마자 같은 틀에서 밑줄 자리로 — 다른 곳이 한 번 비쳤다가 옮겨 가는 깜빡임이 없게 (2026-12-19)   // 밑줄로 찾아온 뒤 원서 대조 자료가 늦게 와서 화면을 다시 그려도 그 밑줄 자리로 (2026-12-17)
   // 다음 쪽 그림 미리 받기
   const nx = R.pages[R.i + 1]; if (nx && nx.img && R.view === 'page') { const im = new Image(); im.src = nx.img; }
   if (AB.on) { el.classList.add('ab-on'); abMark(!AB.detached && Date.now() - AB.userAt > 8000); }
@@ -3265,12 +3265,24 @@ async function ulOpen(k) {
     R.ulT = { k, t: Date.now() };   // 원서 자료가 늦게 와서 다시 그려져도 renderReader 끝에서 그 밑줄로
     try { await parLoad(); } catch (e) {} if (!R) return; renderReader(); return;
   }
+  if (R.par.length && R.parMode !== 'off' && !parSel().every(l => R.parDs && R.parDs[l])) {   // 원서 대조를 켜 둔 책은 한국어 밑줄도 원서 자료가 온 뒤에 보임 — 먼저 보였다가 원서 상자가 들어오며 화면이 새로 그려져 깜빡이던 것 (2026-12-19)
+    R.ulT = { k, t: Date.now() }; try { await parLoad(); } catch (e) {} if (!R) return; renderReader(); return;
+  }
   ulGo(k);
 }
+var ulRO = null;
+function ulKeep(v) {   // 밑줄을 맞춘 뒤 1.5초 동안 글 높이가 바뀌면(문장마다 보기의 늦은 줄 높이·그림·글꼴) 그 틀을 그리기 전에 밑줄 자리를 그대로 붙잡음 (2026-12-19)
+  try { if (ulRO) ulRO.disconnect(); } catch (e) {}
+  const body = $('#rBody'), rf = $('#rBody .reflow'); if (!body || !rf || !window.ResizeObserver) return;
+  const y0 = v.getBoundingClientRect().top, t0 = Date.now();
+  ulRO = new ResizeObserver(() => { if (Date.now() - t0 > 1500 || !R || !R.ulT || !v.isConnected) { try { ulRO.disconnect(); } catch (e) {} return; }
+    const dy = v.getBoundingClientRect().top - y0; if (Math.abs(dy) > 2) body.scrollTop += dy; });
+  ulRO.observe(rf);
+}
 // 밑줄 링크로 열 때는 쪽 맨 위가 잠깐 보였다가 밑줄로 튕겨 가지 않게, 밑줄 자리를 맞출 때까지 본문을 가려 둠 (운영자 요청, 2026-12-19)
-let ulHideT = 0;
-function ulHide() { document.documentElement.classList.add('ul-wait'); clearTimeout(ulHideT); ulHideT = setTimeout(() => { if (document.documentElement.classList.contains('ul-wait')) { ulShow(); toast('이 밑줄을 본문에서 찾지 못했습니다'); } }, 6000); }
-function ulShow() { clearTimeout(ulHideT); document.documentElement.classList.remove('ul-wait'); }
+var ulHideT = 0, ulShown = false;
+function ulHide() { ulShown = false; document.documentElement.classList.add('ul-wait'); clearTimeout(ulHideT); ulHideT = setTimeout(() => { if (document.documentElement.classList.contains('ul-wait')) { ulShow(); toast('이 밑줄을 본문에서 찾지 못했습니다'); } }, 6000); }
+function ulShow() { clearTimeout(ulHideT); ulShown = true; document.documentElement.classList.remove('ul-wait'); }
 function ulShowSoon() {   // 밑줄 자리가 두 틀 잇달아 그대로일 때 보임(30틀까지) — 문장마다 보기에서 줄 높이가 늦게 정해져 한 틀 밀려 보이던 것 (2026-12-19)
   clearTimeout(ulHideT); let last = null, same = 0, n = 0;
   const tick = () => { const u = $('#rBody u.ul[data-ulgo]'); const y = u ? Math.round(u.getBoundingClientRect().top) : null;
@@ -3285,6 +3297,7 @@ function ulGo(k, again) {
   all.forEach(x => x.removeAttribute('data-ulgo')); v.setAttribute('data-ulgo', '1');
   const p = u.closest('p[data-pg]'); const n = p ? +p.dataset.pg : R.i + 1, s0 = p ? +p.dataset.s : 0;
   if (R.findAt) R.findAt(n, s0, null, '#rBody u.ul[data-ulgo]'); else v.scrollIntoView({ block: 'center' });
+  ulKeep(v);
   ulShowSoon();
   (vis.length ? vis : all).forEach(x => { x.classList.add('ul-at'); setTimeout(() => x.classList.remove('ul-at'), 4000); });
 }
@@ -3437,7 +3450,8 @@ function parSel() {
 }
 async function parLoad() {
   R.parDs = R.parDs || {};
-  for (const l of parSel()) if (!R.parDs[l]) R.parDs[l] = await (await fetch('/parallel/' + R.id + '.' + l + '.json')).json();
+  R.parPs = R.parPs || {};   // 같은 원서 자료를 두 곳(parEnsure·ulOpen)이 함께 부르면 한 번만 받아 함께 기다림 — 따로 받아 늦게 온 쪽이 화면을 한 번 더 그려 깜빡이던 것 (2026-12-19)
+  for (const l of parSel()) if (!R.parDs[l]) { const id = R.id; R.parPs[l] = R.parPs[l] || fetch('/parallel/' + id + '.' + l + '.json').then(r => r.json()).catch(e => { if (R) delete R.parPs[l]; throw e; }); const d = await R.parPs[l]; if (R) R.parDs[l] = d; }
   R.parD = R.parDs[parSel()[0]]; return R.parD;
 }
 async function parEnsure() { if (R && R.par.length && R.parMode !== 'off' && !parSel().every(l => R.parDs && R.parDs[l])) { try { await parLoad(); renderReader(); } catch (e) { R.parMode = 'off'; } } }
