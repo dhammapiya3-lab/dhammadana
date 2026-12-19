@@ -102,7 +102,15 @@
     ],
     "shape": "bubble",
     "en": "Agreed",
-    "ko": "좋다."
+    "ko": "좋다.",
+    "rect": [
+     580,
+     84,
+     655,
+     116
+    ],
+    "whole": true,
+    "em": 18
    },
    {
     "seed": [

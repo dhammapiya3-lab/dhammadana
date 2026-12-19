@@ -261,7 +261,14 @@
     ],
     "shape": "bubble",
     "en": "Order good men, sages and brahmins, to sit in his stall tonight and speak only of goodness.",
-    "ko": "오늘 밤 덕 있는 사람들, 현자와 바라문들을 우리에 앉히고 좋은 말만 하게 하십시오."
+    "ko": "오늘 밤 덕 있는 사람들, 현자와 바라문들을 우리에 앉히고 좋은 말만 하게 하십시오.",
+    "rect": [
+     343,
+     262,
+     503,
+     350
+    ],
+    "whole": true
    }
   ]
  },

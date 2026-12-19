@@ -108,6 +108,15 @@
   "boxes": [
    {
     "seed": [
+     136,
+     148
+    ],
+    "shape": "bubble",
+    "en": "Friend goat, your voice is loud in both laughter and weeping. Why?",
+    "ko": "염소야, 너는 웃을 때도 울 때도 소리가 크구나. 왜 그러니?"
+   },
+   {
+    "seed": [
      109,
      76
     ],
@@ -117,25 +126,13 @@
     "rect": [
      66,
      68,
-     290,
+     250,
      124
     ],
     "whole": true,
     "cover": true,
     "align": "center",
-    "em": 14,
-    "keepline": {
-     "t": 4
-    }
-   },
-   {
-    "seed": [
-     136,
-     148
-    ],
-    "shape": "bubble",
-    "en": "Friend goat, your voice is loud in both laughter and weeping. Why?",
-    "ko": "염소야, 너는 웃을 때도 울 때도 소리가 크구나. 왜 그러니?"
+    "em": 13
    },
    {
     "ko": "*흑흑*",

@@ -326,7 +326,15 @@
     ],
     "shape": "bubble",
     "en": "Why is the ki gof of the deer on the block? must tell the King!",
-    "ko": "사슴의 왕이 왜 도마 위에 있지? 임금님께 알려야겠다!"
+    "ko": "사슴의 왕이 왜 도마 위에 있지? 임금님께 알려야겠다!",
+    "rect": [
+     575,
+     95,
+     712,
+     152
+    ],
+    "whole": true,
+    "em": 17
    },
    {
     "ko": "니그로다는 몸소 처형장으로 갔습니다.",

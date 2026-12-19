@@ -336,7 +336,16 @@
     ],
     "shape": "box",
     "en": "By reason of the treasure, all had come to ruin",
-    "ko": "보물 때문에 모두가 파멸했습니다."
+    "ko": "보물 때문에 모두가 파멸했습니다.",
+    "rect": [
+     525,
+     358,
+     668,
+     392
+    ],
+    "whole": true,
+    "cover": true,
+    "align": "center"
    }
   ]
  },

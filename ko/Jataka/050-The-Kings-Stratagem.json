@@ -243,17 +243,24 @@
    },
    {
     "rect": [
-     503,
-     58,
-     648,
-     86
+     512,
+     60,
+     640,
+     85
     ],
     "dark": true,
     "align": "center",
     "ko": "현실",
     "shape": "box",
     "manual": true,
-    "em": 18
+    "em": 18,
+    "cover": [
+     86,
+     58,
+     34
+    ],
+    "label": true,
+    "whole": true
    }
   ]
  },

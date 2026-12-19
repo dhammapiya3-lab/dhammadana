@@ -271,7 +271,14 @@
     ],
     "shape": "bubble",
     "en": "My son, have had my fill of human joys, and fain would taste the joys divine. Take the sovereignty upon yourself",
-    "ko": "아들아, 나는 인간의 즐거움을 실컷 누렸으니 이제 천상의 즐거움을 맛보고 싶구나. 네가 나라를 맡아라."
+    "ko": "아들아, 나는 인간의 즐거움을 실컷 누렸으니 이제 천상의 즐거움을 맛보고 싶구나. 네가 나라를 맡아라.",
+    "rect": [
+     295,
+     72,
+     515,
+     188
+    ],
+    "whole": true
    },
    {
     "rect": [
