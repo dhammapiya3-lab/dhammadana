@@ -1,0 +1,342 @@
+[
+ {
+  "img": "images/04-Yonaka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     272,
+     650,
+     318
+    ],
+    "ko": "요나까에 교단이 여섯 번 세워지다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     322,
+     600,
+     358
+    ],
+    "ko": "사사나(교단)의 연대기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     96,
+     366,
+     704,
+     394
+    ],
+    "ko": "『사사나왕사』를 바탕으로, 여러 세기에 걸쳐 법이 동터 온 자취를 따라갑니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     344,
+     756,
+     418
+    ],
+    "ko": "부처님께서 라분자에 가셨을 때 노란 가리륵 열매를 공양받으셨습니다.\n버린 씨앗이 허공에 떠 있었습니다. 이 기적을 보고 미소 지으신\n부처님께서는 요나까 땅에 법이 오래도록 굳게 머물리라고 예언하셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     78,
+     342,
+     726,
+     416
+    ],
+    "ko": "바로 그 자리에서 마을의 우두머리가 일곱 살 난 아들을\n승가에 바쳤습니다. 아이는 열심히 수행하여 곧 아라한이\n되었고, 이로써 법이 처음으로 참되게 세워졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     344,
+     754,
+     418
+    ],
+    "ko": "235년에 마하락키따 장로가 하늘길로 요나까 땅에 날아갔습니다.\n장로는 깔라까라마 경을 설하여 십칠만 명을 도과로 장엄하고\n만 명을 출가시켜 믿음을 넓혔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     304,
+     762,
+     418
+    ],
+    "ko": "승리자께서 법륜을 굴리신 지 오백 년 뒤, 윗사깜마 신이\n나가세나 장로를 위해 보석 불상을 만들었습니다. 장로가\n서원하자 신비한 사리 일곱 과가 불상 안으로 내려와,\n밀린다 왕 때에 법이 굳게 섰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     66,
+     284,
+     766,
+     420
+    ],
+    "ko": "깔리 65년에 깟사빠 장로가 중부 인도에서 왔습니다.\n곧이어 다른 장로가 스리랑카에서 신비한 사리를\n모셔 왔습니다. 그 위력을 본 왕은 사리를 라분자에 모셨고,\n이로써 요나까에 교단이 네 번째로 세워졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     58,
+     340,
+     746,
+     438
+    ],
+    "ko": "찌나의 왕이 요나까를 정복하자 두 대장로가 스리랑카로 피했습니다.\n굶주림을 이겨 내고 헌신적인 비구들에게 의지하여 엄격히 수행한\n두 장로는, 계율을 온전히 갖추고 돌아와 시야마와 요나까 지역에\n다시 생기를 불어넣었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     162,
+     364,
+     640,
+     440
+    ],
+    "ko": "깔리 825년, 시리삿담마 왕은 라분자 탑을 크게 넓히고\n승원 네 곳을 지어 메당까라 장로와 사리뿟따 장로에게\n바쳤습니다. 비구들은 이곳에서 가르침을 맑혀,\n교단이 여섯 번째로 세워지는 일을 마무리했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     92,
+     324,
+     710,
+     424
+    ],
+    "ko": "수십 년 뒤, 아네까세띠빈다 왕이 요나까를 정복했습니다.\n왕은 그곳을 법의 옛 고향으로 공경하여 백성을 포로로\n끌고 가지 않았습니다. 왕은 삿담마짝까사미 장로를 보내\n교단을 더 맑혀, 요나까의 가르침이 믿음의 맑은 등불로\n남게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     310,
+     772,
+     426
+    ],
+    "ko": "맑아진 교단에서 신통과 깊은 지혜를 갖춘 장로들이 나왔습니다.\n그들은 훌륭한 주석서들을 지었습니다. 한 장로는 「웁빠따산띠」를\n외우는 것만으로 쳐들어온 군대를 신기하게 물리쳤습니다. 이들의\n빛나는 지혜로 요나까의 교단은 더없이 맑아졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Yonaka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     46,
+     600,
+     88
+    ],
+    "ko": "요나까의 여섯 기둥",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     221,
+     233,
+     249
+    ],
+    "ko": "1. 예언: 뜬 씨앗",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     328,
+     221,
+     473,
+     249
+    ],
+    "ko": "2. 하늘길: 많은 깨달음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     568,
+     221,
+     713,
+     249
+    ],
+    "ko": "3. 보석 불상: 신비한 사리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     389,
+     233,
+     417
+    ],
+    "ko": "4. 스리랑카 선물: 사리 봉안",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     328,
+     389,
+     473,
+     417
+    ],
+    "ko": "5. 귀환: 침략을 견딤",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     568,
+     389,
+     713,
+     417
+    ],
+    "ko": "6. 크게 넓힘: 승가 정화",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
