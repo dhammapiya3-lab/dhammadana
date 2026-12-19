@@ -34,7 +34,7 @@ export function templePages({ layout, T, UI, esc, MYD }) {
 <dl>${rows.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>
 <p class="tp-foot"><span class="tp-chk${chk ? '' : ' no'}">${T('t_checked')}: ${chk || T('t_checking')}</span> <a class="tp-fix" href="#report" data-temple="${esc(t.name_ko)}">${T('t_fix')}</a></p></li>`;
   };
-  const regs = D.regions.map(r => ({ r, l: D.temples.filter(t => t.region === r.id) })).filter(x => x.l.length);
+  const regs = D.regions.map(r => ({ r, l: D.temples.filter(t => t.region === r.id && !t.hidden) })).filter(x => x.l.length);
   const jump = `<nav class="tp-jump" aria-label="${T('t_regions')}">${regs.map(({ r, l }) => `<a href="#r-${r.id}">${esc(r.my)} <small lang="ko">${esc(r.ko)}</small> <span class="muted">(${MYD(l.length)})</span></a>`).join('')}</nav>`;
   const secs = regs.map(({ r, l }) => `<section class="tp-reg" id="r-${r.id}" aria-labelledby="rh-${r.id}"><h2 id="rh-${r.id}">${esc(r.my)} <small lang="ko">${esc(r.ko)}</small></h2>
 <ul class="tp-list">${l.map(card).join('\n')}</ul></section>`).join('\n');
@@ -51,7 +51,7 @@ export function templePages({ layout, T, UI, esc, MYD }) {
 <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
 <p><button type="submit" class="btn pri">${T('r_send')}</button> <span id="tpMsg" role="status" aria-live="polite"></span></p>
 </form></section>`;
-  const n = D.temples.length;
+  const n = D.temples.filter(t => !t.hidden).length;
   return {
     'my/temples/index.html': layout({ title: UI.temples.my, cls: 'tp-page', desc: UI.t_desc.my, body: `<section class="hero"><div class="wrap"><h1>${T('temples')}</h1><p><span lang="ko">한국의 미얀마 절</span></p><p>${T('t_desc')}</p></div></section>
 <div class="wrap tp-wrap">
