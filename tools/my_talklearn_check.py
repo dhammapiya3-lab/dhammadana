@@ -3,9 +3,11 @@
 먼저: MY_DUMP=1 npm run build  → tools/out/my-talklearn/<ID>.units.json (해설을 만들 목록, 맨 앞 'title')
   python3 tools/my_talklearn_check.py <ID> show 81 105      # 잠언 81~105 원문·번역 보기
   python3 tools/my_talklearn_check.py <ID> merge 묶음.json…  # {열쇠: {sents, vocab, grammar}} 를 넣음(ko_check 는 저절로)
+      낱말은 [낱말] 만 적으면 앞 해설(이 책 → 다른 책)의 [낱말, 뜻, 품사] 를, 문법은 my 를 비우면 앞 해설의 설명을 채움.
+      이미 있는 문법 이름에 다른 설명을 적어도 처음 설명으로 바꿈(운영자 규칙: 같은 문법 이름 = 같은 설명).
   python3 tools/my_talklearn_check.py <ID> check             # 검사
 검사: 대역(nis) 한국어 조각을 이으면(빈칸·문장부호 빼고) 그 문장 한국어와 같은지, 미얀마어 칸에 한글이 없는지,
-ko_check·문장 수, 단어장 품사 이름."""
+ko_check·문장 수, 단어장 품사 이름, 같은 낱말의 품사가 하나인지, 같은 문법 이름의 설명이 하나인지(2026-12-19)."""
 import json, re, sys, os
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 ID, cmd = sys.argv[1], sys.argv[2]
@@ -25,9 +27,34 @@ if cmd == 'show':
             print('##', x['n'], x['key'])
             for my, ko in x['rows']: print(' MY', my.replace('\n', ' / ')); print(' KO', ko.replace('\n', ' / '))
 elif cmd == 'merge':
-    D = load()
+    D = load(); V, G = {}, {}
+    def learn(u):
+        for w in u.get('vocab', []):
+            if len(w) == 3: V.setdefault(w[0], w)
+        for g in u.get('grammar', []):
+            if g.get('my'): G.setdefault(g['pt'], g['my'])
+    import glob
+    for u in D['units'].values(): learn(u)
+    for f in sorted(glob.glob(f'{R}/content/my-talklearn/*.json')):
+        if f != F:
+            for u in json.load(open(f)).get('units', {}).values(): learn(u)
+    miss = 0
     for b in sys.argv[3:]:
-        for k, v in json.load(open(b)).items(): D['units'][k] = {'ko_check': U[k]['rows'][0][1], **v}
+        B = json.load(open(b))
+        for v in B.values(): learn(v)
+        for k, v in B.items():
+            vv = []
+            for w in v.get('vocab', []):
+                if len(w) == 1 and w[0] not in V: print(k, '낱말 뜻 없음', w[0]); miss += 1; continue
+                vv.append(list(V[w[0]]) if len(w) == 1 else w)
+            v['vocab'] = vv
+            gg = []
+            for g in v.get('grammar', []):
+                if g['pt'] not in G: print(k, '문법 설명 없음', g['pt']); miss += 1; continue
+                gg.append({'pt': g['pt'], 'my': G[g['pt']], 'ex': g.get('ex', '')})
+            v['grammar'] = gg
+            D['units'][k] = {'ko_check': U[k]['rows'][0][1], **v}
+    if miss: print('빠진 것', miss, '— 넣지 않음'); sys.exit(1)
     save(D); print('해설', len(D['units']), '/', len(U))
 elif cmd == 'check':
     d = load()['units']; bad = 0
@@ -45,4 +72,12 @@ elif cmd == 'check':
             if len(w) != 3 or w[2] not in POS or re.search('[가-힣]', w[1]): print(k, '단어', w); bad += 1
         for g in v.get('grammar', []):
             if not g.get('pt') or not g.get('my'): print(k, '문법', g.get('pt')); bad += 1
+    P, GM = {}, {}
+    for k, v in d.items():
+        for w in v.get('vocab', []):
+            if w[0] in P and P[w[0]] != w[2]: print(k, '품사가 앞과 다름', w[0], P[w[0]], w[2]); bad += 1
+            P.setdefault(w[0], w[2])
+        for g in v.get('grammar', []):
+            if g.get('pt') in GM and GM[g['pt']] != g.get('my'): print(k, '문법 설명이 앞과 다름', g['pt']); bad += 1
+            GM.setdefault(g.get('pt'), g.get('my'))
     print('해설', len(d), '/', len(U), '· 문제', bad); sys.exit(1 if bad else 0)
