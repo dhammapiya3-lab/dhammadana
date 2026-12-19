@@ -64,9 +64,9 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
     const optRe = /^(\d)\) (.+?)(?= \d\) |$)/;
     const parseOpts = t => { const o = []; let m; t = t.trim(); while (t && (m = t.match(optRe))) { o.push(`${m[1]}) ${m[2]}`); t = t.slice(m[0].length).trim(); } return t ? null : o; };
     const start = () => { if (!run) { ex++; idx = 0; grp = `${ci}-s${n}-${ex}`; G = { book: bk.slug, title: bk.title_ko || bk.title || bk.slug, ch: ci, sec: h2t, instr, media, grp, items: [] }; CHOICES.push(G); } run = true; };
-    const grpHtml = (no, opts, cls, q) => {
+    const grpHtml = (no, opts, cls, q, dq) => {
       start(); const i = idx++, a = (ANSB[grp] || [])[i] || '';
-      G.items.push({ i, no, q: q || '', opts });
+      G.items.push({ i, no, q: q || dq || '', opts });
       return `<div class="tb-ch${cls ? ' ' + cls : ''}" role="radiogroup" aria-label="${esc(no)}" data-grp="${grp}" data-i="${i}"${a ? ` data-ans="${esc(a)}"` : ''}>${cls === 'tb-ch-v' || cls === 'tb-ch-pos' ? '' : `<span class="m">${esc(no)}</span>`}${q ? `<span class="q" lang="ko">${inl(q)}</span><span class="tb-opts">` : ''}${opts.map(o => `<button type="button" class="tb-opt" role="radio" aria-checked="false"${/[가-힣]/.test(o) ? ' lang="ko"' : ''}>${inl(o)}</button>`).join('')}${q ? '</span>' : ''}</div>`;
     };
     for (let bi = 0; bi < B.length; bi++) {
@@ -86,13 +86,13 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
         continue;
       }
       // ①②③④ 자리 고르기
-      if ((m = t.match(/^(\d+)\) (?=.*①)(?=.*②)(?=.*③)(?=.*④)/))) { after.set(bi, grpHtml(m[1] + ')', ['①', '②', '③', '④'], 'tb-ch-pos')); continue; }
+      if ((m = t.match(/^(\d+)\) (?=.*①)(?=.*②)(?=.*③)(?=.*④)/))) { after.set(bi, grpHtml(m[1] + ')', ['①', '②', '③', '④'], 'tb-ch-pos', '', t)); continue; }
       // 번호 문항 + 아래 li 보기 '1) … 2) …'
       if (/^\d+\. /.test(t)) {
         let j = bi + 1, opts = [], ok = true;
         while (j < B.length && B[j][0] === 'li') { const o = parseOpts(S(B[j][1][1])); if (!o) { ok = false; break; } opts.push(...o); j++; }
         if (ok && opts.length >= 3 && opts.length <= 5 && opts.every((o, x) => o.startsWith(`${x + 1}) `)) && !opts.some(o => /_{3,}|\(\s+\)/.test(o))) {
-          after.set(bi, grpHtml(t.match(/^\d+\./)[0], opts, 'tb-ch-v'));
+          after.set(bi, grpHtml(t.match(/^\d+\./)[0], opts, 'tb-ch-v', '', t));
           for (let x = bi + 1; x < j; x++) skip.add(x);
           bi = j - 1; continue;
         }
@@ -101,7 +101,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
       if (/^\d+\) “/.test(t) && B[bi + 1] && B[bi + 1][0] === 'p' && /^a\. /.test(S(B[bi + 1][1]))) {
         let j = bi + 1; const opts = [];
         while (j < B.length && B[j][0] === 'p' && new RegExp('^' + 'abcde'[opts.length] + '\\. ').test(S(B[j][1]))) { opts.push(S(B[j][1])); j++; }
-        after.set(bi, grpHtml(t.match(/^\d+\)/)[0], opts, 'tb-ch-v'));
+        after.set(bi, grpHtml(t.match(/^\d+\)/)[0], opts, 'tb-ch-v', '', t));
         for (let x = bi + 1; x < j; x++) skip.add(x);
         bi = j - 1; continue;
       }
