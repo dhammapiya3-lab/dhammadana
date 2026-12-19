@@ -22,14 +22,21 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
     return parts.map((p, i) => i % 2 ? `<a href="${esc(p)}" rel="noopener">${esc(p)}</a>` :
       ko(esc(p)).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[^\w*])\*([^*]+?)\*(?![\w*])/g, '$1<i>$2</i>')
         // 빈칸(___ 셋 넘게) → 입력 칸 (운영자 요청 2026-12-19). 적은 답은 my.js 가 이 기기에 저장(dd-my-tb-ans)
+        .replace(/\( {1,}\)/g, () => `(<input type="text" class="tb-blank tb-blank-s" size="4" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko">)`)
         .replace(/_{3,}/g, m => `<input type="text" class="tb-blank" size="${Math.min(40, Math.max(5, Math.round(m.length * .6)))}" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko">`)).join('');
   };
   // 영상·소리 그 자리에서 재생 (운영자 요청 2026-12-19): YouTube·SoundCloud 주소마다 '여기서 보기·듣기' 단추 —
   // 누르면 my.js 가 그 자리에 재생기(iframe)를 넣음(링크가 많아 처음부터 다 불러오지 않음). 바깥 사이트로 여는 링크도 함께.
+  const SCID = (() => { try { return JSON.parse(fs.readFileSync(path.join(root, 'tools/my_textbook/sc_ids.json'), 'utf8')); } catch (e) { return {}; } })();
   const ytId = u => { let m = u.match(/youtu\.be\/([\w-]{11})/) || u.match(/[?&]v=([\w-]{11})/); return m ? m[1] : ''; };
   const mediaOf = u => {
     const id = ytId(u);
     if (id) return { k: 'yt', src: `https://www.youtube-nocookie.com/embed/${id}?rel=0&autoplay=1` };
+    const sec = u.match(/\/(s-[A-Za-z0-9]+)$/);
+    if (sec) { // 비공개 소리: 트랙 번호 + secret_token 으로만 재생기에 들어감 (sc_ids.json) — 번호가 없으면 링크만
+      const tid = SCID[u]; if (!tid) { console.warn('사운드클라우드 비공개 주소의 트랙 번호 없음 — tools/my_textbook/sc_ids.json:', u); return null; }
+      return { k: 'sc', src: `https://w.soundcloud.com/player/?url=${encodeURIComponent(`https://api.soundcloud.com/tracks/${tid}?secret_token=${sec[1]}`)}&color=%23b45309&auto_play=true&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false` };
+    }
     if (/^https:\/\/soundcloud\.com\//.test(u)) return { k: 'sc', src: `https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%23b45309&auto_play=true&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false` };
     return null;
   };
@@ -65,6 +72,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
         if (k !== 'li') close();
         if (k === 'h2') out.push(`<h2 id="s${++n}">${inl(d)}</h2>`);
         else if (k === 'h3') out.push(`<h3>${inl(d)}</h3>`);
+        else if (k === 'p' && /^\d+\) *\( {3,}\)$/.test(d)) out.push(`<div class="tb-wr tb-wr-free"><span class="m">${esc(d.match(/^\d+\)/)[0])}</span><div class="tb-tr" data-g=""></div></div>`); // 듣고 적기 칸 → 손글씨 칸 (운영자 요청 2026-12-19)
         else if (k === 'p') { const ml = mediaLine(d); out.push(ml || `<p${/^(예|A:|B:|\(\d+\)|\d+[.)])/.test(d) ? ' class="ex"' : ''}>${inl(d)}</p>${mediaAfter(d)}`); }
         else if (k === 'li') { const [lv, t] = d; while (ul < lv + 1) { out.push('<ul>'); ul++; } while (ul > lv + 1) { out.push('</ul>'); ul--; } out.push(`<li>${inl(t)}${mediaAfter(t)}</li>`); }
         else if (k === 'dlg') out.push(`<div class="tb-dlg"><span class="sp" lang="ko">${esc(d[0])}</span><span class="tx">${inl(d[1])}</span></div>`);

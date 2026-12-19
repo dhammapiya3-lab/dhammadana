@@ -517,3 +517,5 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 .tb-fig img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
 .tb-fig a{display:inline-block;max-width:min(100%,760px)}
 html.mode-night .tb-fig img{filter:invert(.9) hue-rotate(180deg)}
+.tb-blank-s{min-width:2.5em;margin:0 1px}
+.tb-wr-free .tb-tr{min-width:min(100%,300px)}
