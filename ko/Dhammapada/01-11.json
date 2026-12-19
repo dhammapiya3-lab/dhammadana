@@ -1,0 +1,572 @@
+[
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     84,
+     188,
+     716,
+     238
+    ],
+    "ko": "하늘과 이야기한 재가 신자",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "smooth": 25,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     174,
+     244,
+     626,
+     274
+    ],
+    "ko": "담미까 이야기와 행위의 깨끗함",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     84,
+     320,
+     158
+    ],
+    "ko": "보시에\n뿌리내린 삶",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     163,
+     322,
+     386
+    ],
+    "ko": "사왓티에 담미까라는 신심 깊은\n재가 신자가 살았습니다.\n아내와 일곱 아들, 일곱 딸까지\n온 가족이 계행으로 이름났고\n베풀기를 깊이 기뻐했습니다.\n비구들께 날마다 올리는 공양부터\n포살일의 특별한 공양까지\n열여섯 가지 보시를 지칠 줄\n모르고 이어 가, 승가의\n든든한 버팀목이 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     84,
+     300,
+     150
+    ],
+    "ko": "법을 듣고 싶은\n마지막 바람",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     162,
+     322,
+     382
+    ],
+    "ko": "오랫동안 덕스럽게 살아온 담미까가\n병이 들었습니다. 기운이 사그라들수록\n부처님의 가르침을 듣고 싶은 마음은\n커졌습니다. 그는 승원에 사람을 보내\n비구 몇 분이 머리맡에 와 주시기를\n청했습니다. 그의 마지막 바람은\n편안함이 아니라 또렷함이었으니,\n「마음챙김의 확립 경」 독송을\n듣는 것이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     162,
+     320,
+     209
+    ],
+    "ko": "“비구들이여, 이 길은 중생들을\n청정하게 하는 유일한 길이다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     222,
+     322,
+     347
+    ],
+    "ko": "비구들이 모여 성스러운 경을\n독송하기 시작했습니다.\n깊은 말씀이 방을 채우자 온 집안에\n깊은 평화가 내려앉았습니다.\n법에 바친 한 삶에 올리는\n마지막 법의 공양이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     494,
+     304,
+     772,
+     332
+    ],
+    "ko": "여섯 천상에서 나타난 광경",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     495,
+     334,
+     784,
+     440
+    ],
+    "ko": "독송이 이어지는 동안 담미까에게만\n놀라운 광경이 보였습니다. 여섯 천상\n세계에서 천 마리 말이 끄는, 길이가\n백오십 요자나인 수레 여섯 대가\n내려왔습니다. 천신들은 그를 부르며\n저마다 기쁜 천상에 태어나라고 청했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     266,
+     50,
+     534,
+     92
+    ],
+    "ko": "“기다리시오! 기다리시오!”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     264,
+     114,
+     536,
+     392
+    ],
+    "ko": "성스러운 법을 끊고 싶지 않아\n담미까는 천신들에게\n기다려 달라고 말했습니다.\n그러나 그 말은 방 안의\n사람들에게도 들렸습니다.\n비구들은 자기들에게 하는 말인 줄\n알고 독송을 멈추었습니다.\n가족들은 죽어 가는 이가\n가르침을 마다하는 줄로만 알고\n울기 시작했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     446,
+     100,
+     742,
+     140
+    ],
+    "ko": "슬픔 속에 떠나다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     446,
+     184,
+     752,
+     358
+    ],
+    "ko": "비구들은 머물 때가 아니라 여기고\n조용히 떠났습니다. 담미까의\n아들딸들은 소리쳐 울었습니다.\n“예전에 아버지는 법을 아무리\n들어도 모자라 하셨는데… 하긴,\n죽음을 두려워하지 않는\n사람은 없지요.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     180,
+     322,
+     620,
+     357
+    ],
+    "ko": "천상의 초대에 얽힌 진실",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     363,
+     740,
+     428
+    ],
+    "ko": "잠시 뒤 담미까가 아이들에게 왜 우느냐고 묻자, 아이들은 까닭을 말했습니다.\n“얘들아, 나는 스님들께 말한 것이 아니란다. 여섯 대의 수레를 타고 천상에서 와\n나를 저희 세계로 부르던 천신들과 이야기하고 있었단다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     430,
+     28,
+     762,
+     80
+    ],
+    "ko": "보이지 않는 눈을 위한 시험",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     432,
+     86,
+     764,
+     256
+    ],
+    "ko": "수레를 보지 못하는 가족들은\n놀라워했습니다. 담미까가 어느\n천상이 가장 즐거우냐고 묻자,\n그들이 답했습니다.\n“미래의 부처님들이 머무시는\n도솔천입니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     460,
+     280,
+     762,
+     422
+    ],
+    "ko": "“그렇다면 이 꽃 화환을 던지며\n‘도솔천에서 온 수레에\n걸려라’ 하고 말하여라.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     320,
+     626,
+     362
+    ],
+    "ko": "두 세계 사이에 걸린 표시",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     58,
+     367,
+     744,
+     450
+    ],
+    "ko": "아이들이 화환을 하늘로 던지자, 화환은 떠올라 보이지 않는 수레의 채에 걸려\n모두가 볼 수 있게 꼼짝 않고 매달렸습니다. 사람들은 허공에 뜬 화환을 보았으니,\n천상의 존재가 거기 있다는 눈에 보이는 증거였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     206,
+     320,
+     594,
+     364
+    ],
+    "ko": "도솔천으로 가는 길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     369,
+     776,
+     447
+    ],
+    "ko": "“이 화환이 보이느냐?” 담미까가 물었습니다. “도솔천에서 온 수레에 걸려 있다.\n나는 그곳으로 간다. 나와 함께 태어나고 싶으면 나처럼 공덕을 지어라.”\n이 말을 마치고 그는 숨을 거두어, 곧바로 도솔천의 훌륭한 천신으로 태어났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     334,
+     610,
+     373
+    ],
+    "ko": "부처님께 올린 비구들의 보고",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     375,
+     758,
+     441
+    ],
+    "ko": "비구들이 승원으로 돌아오자 스승께서 담미까가 법을 잘 들었느냐고 물으셨습니다.\n비구들은 그가 “기다리시오! 기다리시오!” 하고 외친 일과, 그가 죽음 앞에서\n마음을 잃었다고 여겨 가족들이 우는 가운데 떠나온 일을 말씀드렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     290,
+     650,
+     334
+    ],
+    "ko": "“비구들이여, 그는 너희에게 말한 것이 아니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     114,
+     338,
+     686,
+     426
+    ],
+    "ko": "부처님께서 부드럽게 미소 지으시며 사실을 밝히셨습니다. “여섯 천상 세계에서\n천신들이 그 재가 신자를 데려가려고 다가왔다. 그는 법의 독송이 끊기는 것을\n원치 않아 그들에게 말한 것이다.” 그리고 놀란 비구들에게 일러 주셨습니다.\n“그는 방금 도솔천에 태어났다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     170,
+     298,
+     630,
+     341
+    ],
+    "ko": "방일하지 않는 이는 두 세계에서 기뻐한다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     110,
+     343,
+     690,
+     432
+    ],
+    "ko": "비구들이 놀라워하며 말씀드렸습니다. “세존이시여, 그는 조금 전까지 여기서\n친척들 가운데 기뻐하며 살았는데, 방금 또 기쁨의 자리로 갔습니다.”\n부처님께서 답하셨습니다. “그렇다, 비구들이여. 방일하지 않는 이들은\n재가자든 출가자든 두 곳에서 똑같이 기뻐한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-11-Dhammika-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     108,
+     288,
+     692,
+     404
+    ],
+    "ko": "여기서 기뻐하고 죽어서 기뻐하니,\n공덕을 지은 이는 두 곳에서 기뻐한다.\n그는 기뻐하고 그는 크게 기뻐한다,\n자기 업의 깨끗함을 보고서.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     318,
+     408,
+     490,
+     440
+    ],
+    "ko": "법구경 게송 16",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
