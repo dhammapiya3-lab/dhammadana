@@ -6,6 +6,19 @@
 // 화면은 public/assets/terms.js (처음 쓸 때만 받음). MCP 는 tools/mcp_data.mjs 가 같은 content/terms.json 을 그대로 씀.
 import fs from 'node:fs';
 import path from 'node:path';
+import { paliKo } from '../public/assets/aiprompt.js';
+// 빠알리 낱말(표제·다른 빠알리 표기·다른 점 칸의 말)마다 음역 규칙(aiprompt.js paliKo)대로 만든 한글 소리 — 찾기에만 씀
+// (운영자 요청 2026-12-19 '나라까라고 찾아도 찾을 수 있어야지' — 화면 찾기·MCP 모두)
+export function skOf(e) {
+  const have = new Set([e.say, e.ko, e.hd, ...(e.forms || []), ...(e.tlf || [])].filter(Boolean).map(x => x.replace(/\s/g, '')));
+  const sk = new Set();
+  for (const w of [e.pali, ...(e.pv || []), ...Object.keys(e.pvn || {})]) {
+    if (!w || !/[a-zāīūṃṁṅñṭḍṇḷ]/i.test(w)) continue;
+    let k = ''; try { k = paliKo(w.toLowerCase()); } catch { }
+    if (k && /[가-힣]/.test(k) && !have.has(k.replace(/\s/g, ''))) sk.add(k);
+  }
+  return [...sk];
+}
 export function termsList(C) {
   const f = C('terms.json'); if (!fs.existsSync(f)) return [];
   const t = JSON.parse(fs.readFileSync(f, 'utf8')); return Array.isArray(t) ? t : t.entries || [];
@@ -17,6 +30,7 @@ export function writeTermsData({ OUT, C }) {
     const o = { i, id: e.id, hd: e.hd || e.ko, ko: e.ko, pali: e.pali, say: e.say, forms: e.forms || [] };
     for (const k of ['kind', 'orig', 'prev', 'pub', 'n', 'nb', 'gl', 'alt', 'pv', 'tlf']) if (e[k] != null && !(Array.isArray(e[k]) && !e[k].length)) o[k] = e[k];
     if (e.fl && Object.keys(e.fl).length) o.fl = e.fl;
+    const sk = skOf(e); if (sk.length) o.sk = sk;
     // 원서 대조 책의 영어·미얀마어 낱말(oeq)을 찾기·목록용으로 모음 (운영자 요청 2026-12-16 — 영어로·미얀마어로 찾기).
     // 영어 칸의 빠알리어(원서에 그대로 쓴 것)는 영어 목록에 넣지 않음 — 영어와 빠알리어가 섞이지 않게.
     if (e.oeq && e.oeq.length) {

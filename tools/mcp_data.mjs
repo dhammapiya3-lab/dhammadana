@@ -3,6 +3,7 @@
 // 서버는 functions/mcp.js (주소 /mcp). 쓰는 법·규칙은 docs/guides/mcp.md, 스킬은 skills/dhammadana-library-mcp/.
 // 원칙: 책 글자는 바꾸지 않음. 장 글은 단순 화면 '듣기용 글 파일'(쪽 표시 없음, 줄 첫머리 꾸밈 기호 뺌)과 같은 글 — build.mjs bookTxt(b, true).
 // 복사를 막은 책(no_copy)은 글을 넣지 않음(글 파일 TXT 와 같은 규칙 txtOk).
+import { skOf } from './terms_data.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { paliKo } from '../public/assets/aiprompt.js';
@@ -87,6 +88,6 @@ export function writeMcpData({ OUT, S, BOOKS, TEXTS, PARALLEL, AUDIO, curEd, has
   // 용어 사전 — 다른 작업에서 만드는 중(2026-12-07). content/terms.json(항목 배열, 모양은 docs/guides/mcp.md)이 생기면 저절로 들어감.
   let nTerms = 0;
   const tf = C('terms.json');
-  if (fs.existsSync(tf)) { const t = JSON.parse(fs.readFileSync(tf, 'utf8')); const list = Array.isArray(t) ? t : t.entries || []; nTerms = list.length; fs.writeFileSync(path.join(dir, 'terms.json'), JSON.stringify(list)); }
+  if (fs.existsSync(tf)) { const t = JSON.parse(fs.readFileSync(tf, 'utf8')); const list = Array.isArray(t) ? t : t.entries || []; nTerms = list.length; fs.writeFileSync(path.join(dir, 'terms.json'), JSON.stringify(list.map(e => { const sk = skOf(e); return sk.length ? { ...e, sk } : e; }))); }
   console.log(`도서관 MCP 자료: 책 ${books.length}권, 장 글 ${nCh}개 (${(nBytes / 1048576).toFixed(1)}MB), 용어 ${nTerms ? nTerms + '개' : '아직 없음'} → /mcp/`);
 }
