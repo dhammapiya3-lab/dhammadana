@@ -528,3 +528,17 @@ html.mode-night .km-docx-note,html.mode-hc .km-docx-note{background:#2b2418}
 .tb-trc.sm .tb-trclr{width:22px;height:22px;font-size:12px;top:2px;right:2px}
 .tb-blank-l{width:min(100%,520px);max-width:100%}
 .tb-blank-c{width:100%;min-width:8em;box-sizing:border-box}
+/* 답 쓰는 방법 고르기 (2026-12-19) */
+.tb-wm{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:14px 0 6px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper-2)}
+.tb-wm-l{font-weight:600;margin-right:4px}
+.tb-wm button{font:inherit;letter-spacing:0;font-size:.92em;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card,#fff);color:var(--ink);cursor:pointer}
+.tb-wm button[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
+.tb-tr.tb-tr-in{display:none;vertical-align:middle;min-width:0;flex:none;height:60px;margin:2px}
+.tb-tr.tb-tr-in.wide{width:100%}
+.tb-tr-in .tb-trclr{width:22px;height:22px;font-size:12px;top:2px;right:2px}
+input.tb-free-in{display:none;width:100%;max-width:100%;box-sizing:border-box;min-width:0;font-size:1.05em;padding:6px 8px}
+.tb-wr-free input.tb-free-in{flex:1;min-width:min(100%,260px)}
+html.tb-pen input.tb-blank:not(.tb-free-in){display:none}
+html.tb-pen .tb-tr.tb-tr-in{display:inline-block}
+html.tb-key .tb-tr.tb-free{display:none}
+html.tb-key input.tb-free-in{display:inline-block}

@@ -397,29 +397,67 @@
       });
     });
     // ①-2 빈칸 입력 칸: 이 기기에 저장(dd-my-tb-ans {'주소#순번': 답}) — 원서에 정답이 없어 채점은 하지 않음
+    // ①-3 답 쓰는 방법 (운영자 요청 2026-12-19 '하얀 캔버스와 타자 두 가지 모두'): 쓰기 자리마다 손글씨 칸과 입력 칸을 둘 다 두고
+    //      기본(섞어서)·모두 손글씨·모두 자판 가운데 고름(dd-my-tb-wm: ''|'pen'|'key', html.tb-pen·tb-key 로 한쪽을 숨김). 흐린 글자가 있는 따라 쓰기 칸은 늘 손글씨.
+    const mk = (t, c) => { const e = document.createElement(t); if (c) e.className = c; return e; };
+    const orig = [...tbBody.querySelectorAll('input.tb-blank')];
+    orig.forEach((el, i) => {
+      el.dataset.k = location.pathname + '#' + i;
+      const c = mk('span', 'tb-tr tb-tr-in'); c.dataset.g = '';
+      const sz = +el.getAttribute('size') || 0;
+      if (el.classList.contains('tb-blank-l') || el.classList.contains('tb-blank-c')) c.classList.add('wide');
+      else c.style.width = `min(100%, ${Math.max(5, sz * 1.15 + 2.5)}em)`;
+      el.after(c);
+    });
+    const frees = [...tbBody.querySelectorAll('.tb-tr')].filter(el => !el.dataset.g && !el.classList.contains('tb-tr-in'));
+    frees.forEach((el, i) => {
+      el.classList.add('tb-free');
+      const inp = mk('input', 'tb-blank tb-free-in');
+      Object.assign(inp, { type: 'text', autocomplete: 'off', spellcheck: false });
+      inp.setAttribute('autocapitalize', 'off'); inp.lang = 'ko'; inp.dataset.k = location.pathname + '#c' + i;
+      el.after(inp);
+    });
     const bls = tbBody.querySelectorAll('input.tb-blank');
     if (bls.length) {
       let A = {}; try { A = JSON.parse(get('dd-my-tb-ans') || '{}') || {}; } catch (e) {}
-      const first = bls[0].closest('p, li, table, .tb-dlg, .tb-tw');
-      if (first && D.blHint && !tbBody.querySelector('.tb-blhint')) { const h = document.createElement('p'); h.className = 'tb-blhint'; h.textContent = '✏️ ' + D.blHint; first.before(h); }
+      const first = tbBody.querySelector('input.tb-blank, .tb-tr').closest('p, li, table, .tb-dlg, .tb-tw, .tb-wr');
+      if (first && !tbBody.querySelector('.tb-wm')) {
+        // 답 쓰는 방법 고르기 줄
+        const bar = mk('div', 'tb-wm'); bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', D.wmLab || '');
+        const lab = mk('span', 'tb-wm-l'); lab.textContent = D.wmLab || ''; bar.append(lab);
+        const WM = [['', D.wmMix], ['pen', D.wmPen], ['key', D.wmKey]];
+        const btns = WM.map(([v, t]) => { const x = mk('button'); x.type = 'button'; x.dataset.v = v; x.textContent = t || v; bar.append(x); return x; });
+        const apply = v => {
+          const h = document.documentElement; h.classList.toggle('tb-pen', v === 'pen'); h.classList.toggle('tb-key', v === 'key');
+          btns.forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v === v)));
+        };
+        let wm = ''; try { wm = JSON.parse(get('dd-my-tb-wm') || '""') || ''; } catch (e) {}
+        apply(wm);
+        btns.forEach(x => x.addEventListener('click', () => { apply(x.dataset.v); set('dd-my-tb-wm', JSON.stringify(x.dataset.v)); }));
+        first.before(bar);
+        if (D.blHint) { const h = mk('p', 'tb-blhint'); h.textContent = '✏️ ' + D.blHint; bar.after(h); }
+      }
       let tmr = 0;
       bls.forEach((el, i) => {
-        const k = location.pathname + '#' + i;
+        const k = el.dataset.k;
         el.setAttribute('aria-label', `${D.blLab || ''} ${i + 1}`);
         if (A[k]) el.value = A[k];
-        const fit = () => { el.style.width = el.value ? `max(${el.getAttribute('size')}ch, ${el.value.length * 1.15 + 1.5}em)` : ''; };
+        const fit = () => { if (el.classList.contains('tb-free-in')) return; el.style.width = el.value ? `max(${el.getAttribute('size')}ch, ${el.value.length * 1.15 + 1.5}em)` : ''; };
         fit();
         el.addEventListener('input', () => {
           fit(); const v = el.value; if (v) A[k] = v; else delete A[k];
           clearTimeout(tmr); tmr = setTimeout(() => set('dd-my-tb-ans', JSON.stringify(A)), 400);
         });
-        el.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); const n = bls[i + 1]; if (n) n.focus(); else el.blur(); } });
+        el.addEventListener('keydown', e => {
+          if (e.key !== 'Enter') return; e.preventDefault();
+          const vis = [...bls].filter(x => x.offsetParent); const n = vis[vis.indexOf(el) + 1]; if (n) n.focus(); else el.blur();
+        });
       });
     }
     // ② 따라 쓰기: 흐린 글자(data-g) 위를 손가락·마우스로 그림, 지우기 단추. 그린 선은 0~1 자리로 적어 두어 화면 크기가 바뀌어도 다시 그림.
     const trs = tbBody.querySelectorAll('.tb-tr');
     if (trs.length) {
-      const first = trs[0].closest('.tb-tw, .tb-wr');
+      const t0 = [...trs].find(x => x.dataset.g), first = t0 && t0.closest('.tb-tw, .tb-wr');
       if (first && D.trHint) { const h = document.createElement('p'); h.className = 'tb-trhint'; h.textContent = '✍ ' + D.trHint; first.before(h); }
       const fontK = getComputedStyle(document.body).getPropertyValue('--ko-font') || '';
       trs.forEach(el => {

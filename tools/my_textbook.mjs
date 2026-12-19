@@ -126,7 +126,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
 <p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
 ${sel}
 <h1 class="tb-h">${inl(c.title)}</h1>
-<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}">
+<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}" data-wm-lab="${esc(UI.tb_wm.my)}" data-wm-mix="${esc(UI.tb_wm_mix.my)}" data-wm-pen="${esc(UI.tb_wm_pen.my)}" data-wm-key="${esc(UI.tb_wm_key.my)}">
 ${render(c, ci)}
 </article>
 ${nav}
