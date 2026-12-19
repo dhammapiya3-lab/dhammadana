@@ -291,7 +291,8 @@ ${nav}
 <div class="bk-head">${x.cover ? `<img src="${x.cover}" alt="" width="200" height="283">` : ''}<div>
 <h1>${esc(par.title)}</h1>
 <dl class="meta"><dt>${T('author')}</dt><dd>${esc(par.by || '')}</dd>
-<dt>${T('korean_translation')}</dt><dd lang="ko">『${esc(b.title)}』${b.translator ? ' · ' + esc(b.translator) : ''}</dd>
+<dt>${T('korean_translation')}</dt><dd lang="ko">『${esc(b.title)}』</dd>
+${b.translator ? `<dt>${T('translator')}</dt><dd>${b.translator_my ? `${esc(b.translator_my)} <span class="tk" lang="ko">(${esc(b.translator)})</span>` : `<span lang="ko">${esc(b.translator)}</span>`}</dd>` : ''}
 <dt>${T('contents')}</dt><dd>${T('chapter_count', n)}</dd></dl>
 <p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/orig_my">${T('download_orig')}</a>` : ''}${(() => { const f = (formats ? formats(b) : []).find(f => f.k === 'PDF'); return f ? `<a class="btn" href="${esc(f.url)}"${f.ext ? ' target="_blank" rel="noopener"' : ''}>${T('download_ko_pdf')}${f.ext ? ' ↗' : ''}</a>` : ''; })()}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
 </div></div>

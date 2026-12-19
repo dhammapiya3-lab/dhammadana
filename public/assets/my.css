@@ -72,6 +72,7 @@ main:focus{outline:none}
 .bk-head h1{margin:0 0 8px;font-size:26px;line-height:1.8}
 .meta{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;margin:0 0 14px}
 .meta dt{color:var(--ink-soft)}.meta dd{margin:0}
+.meta .tk{font-size:.88em;color:var(--ink-soft)}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn{border:1px solid var(--robe);border-radius:6px;padding:4px 14px;display:inline-block}
 .btn.pri{background:var(--robe);color:#fff}

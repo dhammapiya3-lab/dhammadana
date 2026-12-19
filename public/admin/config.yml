@@ -42,6 +42,7 @@ collections:
       - { name: cover, label: 표지 그림, widget: image, required: false }
       - { name: byline, label: 책에 적힌 저자 표기, hint: "책에 인쇄된 그대로 (예: 난다말라비왐사 큰스님 지음)" }
       - { name: translator, label: 옮긴이·편자, required: false, hint: "책에 인쇄된 그대로 (예: 식카와띠 위뿔라냐니 옮김)" }
+      - { name: translator_my, label: 옮긴이 (미얀마어), required: false, hint: "미얀마어 화면(/my/) 책 소개의 옮긴이 칸에 보일 미얀마어 이름. 비우면 한국어 옮긴이 그대로." }
       - name: teacher
         label: 스승
         hint: 이 책의 가르침을 펴신 스승. 목록에 없으면 먼저 '목록 → 스승'에 더하세요. 사전처럼 스승이 없는 책은 비워 둡니다.
