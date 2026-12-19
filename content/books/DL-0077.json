@@ -90,7 +90,7 @@
         "site": "",
         "created": ""
       },
-      "reader": false,
+      "reader": true,
       "sources": [],
       "collection": "저자에게서 직접 받음",
       "collected": "",
