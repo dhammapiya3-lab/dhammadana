@@ -91,6 +91,7 @@
             if ((part.match(/\t/g) || []).length >= 2) { const [p, k, my] = part.split('\t'); v.words.push({ p, k, my: my || '' }); part = null; }
             continue;
           }
+          if (l.startsWith('အသံထွက် ')) { field = null; continue; }   // 구절 전체 로마자 줄은 보이지 않음(문장마다 풀이에 있음 — 운영자 요청 2026-12-20; 예전 TXT 에서는 한국어 칸에 붙어 보였음)
           const pre = [['pali', 'ပါဠိ '], ['ko', '한국어 '], ['my', 'မြန်မာ '], ['tr', 'ပိဋကတ် မြန်မာပြန် ']].find(([, p]) => l.startsWith(p));
           if (pre) {
             if (pre[0] === 'pali') { v = { pali: '', ko: '', my: '', tr: '', words: null }; sec.items.push(v); }
