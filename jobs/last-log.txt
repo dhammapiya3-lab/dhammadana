@@ -1,15 +1,16 @@
 Asoka 01-Antecedents 11 장
 Asoka 02-Viceroy 13 장
+Asoka 03-Accession 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 95 개 / 한글판 이야기 439 편
+R2 에 올림: 125 개 / 한글판 이야기 440 편
 새 그림책: 올린 그림 0 장
 공개 주소 확인: 200 1304922바이트
-이야기 Asoka/01-Antecedents {'pdf': 15526772, 'zip': 15255175, 'n': 11}
-이야기 Asoka/02-Viceroy {'pdf': 17474057, 'zip': 17200716, 'n': 13}
-책 Asoka {'pdf': 32719391, 'pdfs': 3270009, 'zip': 32456310, 'stories': 2, 'n': 24}
-내려받기 파일: 3 묶음 새로 만듦
-글로 보기: 439 이야기
-Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="++WOJ08'
+이야기 Asoka/01-Antecedents {'pdf': 15534005, 'zip': 15262408, 'n': 11}
+이야기 Asoka/02-Viceroy {'pdf': 17475422, 'zip': 17202082, 'n': 13}
+이야기 Asoka/03-Accession {'pdf': 20648179, 'zip': 20377067, 'n': 15}
+책 Asoka {'pdf': 53110503, 'pdfs': 5301913, 'zip': 52841737, 'stories': 3, 'n': 39}
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 440 이야기
 18-Verses-2
 Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="3LUWRYT'
 08-Light-of-Asia
