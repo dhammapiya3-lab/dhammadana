@@ -637,10 +637,10 @@
 },
 "Jataka": {
 "n": 422,
-"pdf": 494288720,
-"pdfs": 50590214,
+"pdf": 494282683,
+"pdfs": 50589508,
 "stories": 32,
-"zip": 493878964
+"zip": 493872927
 },
 "Jataka/001-The-Waterless-Desert": {
 "n": 15,
@@ -679,8 +679,8 @@
 },
 "Jataka/010-Bliss-of-Renunciation": {
 "n": 14,
-"pdf": 16973883,
-"zip": 16707496
+"pdf": 16968311,
+"zip": 16701924
 },
 "Jataka/011-The-Wisdom-of-Lakkhana": {
 "n": 10,
@@ -759,13 +759,13 @@
 },
 "Jataka/039-Nanda-and-the-Hoard": {
 "n": 12,
-"pdf": 13805049,
-"zip": 13535631
+"pdf": 13806459,
+"zip": 13537041
 },
 "Jataka/040-The-Fiery-Pit": {
 "n": 12,
-"pdf": 12580484,
-"zip": 12316742
+"pdf": 12576503,
+"zip": 12312760
 },
 "Jataka/041-The-Unfortunate-Monk": {
 "n": 15,
@@ -794,8 +794,8 @@
 },
 "Jataka/049-The-Lucky-Star": {
 "n": 14,
-"pdf": 16417683,
-"zip": 16152809
+"pdf": 16419790,
+"zip": 16154916
 },
 "Jataka/050-The-Kings-Stratagem": {
 "n": 15,
@@ -1772,11 +1772,11 @@
 "zip": 14174870
 },
 "Sasanavamsa": {
-"n": 99,
-"pdf": 114785648,
-"pdfs": 11341366,
-"stories": 7,
-"zip": 114503414
+"n": 142,
+"pdf": 163676934,
+"pdfs": 16299343,
+"stories": 10,
+"zip": 163378632
 },
 "Sasanavamsa/01-Nine-Places": {
 "n": 15,
@@ -1812,6 +1812,21 @@
 "n": 15,
 "pdf": 17162291,
 "zip": 16900514
+},
+"Sasanavamsa/06c-Vijayapura": {
+"n": 15,
+"pdf": 18913028,
+"zip": 18651720
+},
+"Sasanavamsa/06d-Ratanapura": {
+"n": 14,
+"pdf": 13679884,
+"zip": 13419531
+},
+"Sasanavamsa/07-Kasmira-Gandhara": {
+"n": 14,
+"pdf": 17067204,
+"zip": 16804458
 },
 "The-Great-Emancipation": {
 "n": 234,
