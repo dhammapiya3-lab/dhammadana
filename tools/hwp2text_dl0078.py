@@ -4,7 +4,7 @@
 
 글은 한글(HWP) 파일에서, 쪽은 PDF 에서 (DL-0073 과 같은 방식). 두 파일은 같은 판(한글 파일을 Hancom PDF 로 낸 938쪽, A4).
 - PDF 쪽 = 인쇄 쪽 + 6 (PDF 7쪽 '- 1 -' ~ 938쪽 '- 932 -', 쪽 아래 가운데). 1~6쪽(속표지·빈 쪽·일러두기·빈 쪽·목차 둘)은 이름 없는 쪽
-  — 목차 둘째 쪽(PDF 6)에는 '- 6 -' 이 찍혀 있지만 본문 번호(1쪽부터)와 이어지지 않아 이름 없이 둠.
+  — 단, 목차 둘째 쪽(PDF 6)은 인쇄된 '- 6 -' 대로 '6쪽'(운영자 결정 2026-12-20 — 본문 1쪽 앞이라 쪽 이름이 1씩 늘지 않는 것은 알고 둠).
 - 쪽 나눔: 한글 파일의 한글 글자(본문 / 각주)를 차례대로 PDF 쪽마다(쪽 아래 쪽 번호(780pt 아래) 뺌, 각주 구분선(너비 142pt) 아래는 각주)
   그 쪽 한글 글자 수만큼 나누고 쪽마다 글자 모음이 같은지 확인(다르면 멈춤). 문단은 시작한 쪽에, 각주 풀이는 풀이가 시작하는 쪽 끝에.
 - 줄 잇기: 이 책은 빠알리 경문(깜마와짜·계목 등)을 인쇄 줄마다 '엔터'로 나눠 적었다(한 낱말 가운데에서 나눈 곳도 — 'bhik' / 'khu').
@@ -137,7 +137,8 @@ import time; print(time.strftime('%X'));print('쪽마다 한글 글자 모음이
 
 # ---- 모든 글자를 PDF 줄에 맞추기 (줄 잇기용) ----
 COMPAT = {'\uf912': '裸', '\uf983': '旅'}
-KNOWN = {'ᅟᅳᆫ': '\uf000\uf000'}   # 각주 438 '그ᅟᅳᆫ' — 한글 파일의 옛 한글 자모 조합(PDF 는 글꼴에 없는 자리 두 개로 그려짐, 쪽 그림은 '그는'처럼 보임) — 한글 파일 글자 그대로 둠
+KNOWN = {'그는빅쿠니와': '그\uf000\uf000빅쿠니와'}   # 각주 438 — 한글 파일은 옛 한글 자모 조합 '그ᅟᅳᆫ'(PDF 는 글꼴에 없는 자리 두 개로 그려짐), 쪽 그림대로 '그는'으로 고침(FIX, 운영자 결정 2026-12-20)
+FIX = [('그\u115f\u1173\u11ab 빅쿠니와', '그는 빅쿠니와')]   # 본문을 다 만든 뒤 바꿈(글자 맞추기는 한글 파일 그대로)
 hs = []   # (문단, 글자)
 for i, q in enumerate(P):
     for s, c in q['segs']:
@@ -356,6 +357,8 @@ while i < len(P):
         blocks.append(i); i += 1; continue
     add(n, s.strip()); blocks.append(i); i += 1
 for n, xs in fnotes.items(): pages.setdefault(n, []).extend(xs)
+for n in pages:   # FIX — 쪽 그림대로 고친 곳(각주 438 '그는')
+    for a_, b_ in FIX: pages[n] = [x.replace(a_, b_) for x in pages[n]]
 for n in pages:   # 이어 붙여 생긴 굵게·기울임 표시 맞닿음 정리
     pages[n] = [re.sub(r'\*\*(\s*)\*\*', r'\1', re.sub(r'°°(\s*)°°', r'\1', x)) for x in pages[n]]
 
@@ -369,7 +372,7 @@ posd = {(nofn(t), idx[n] + 1): j for t, n, j, a in chapters + subs}
 toc.sort(key=lambda x: (x['page'], posd.get((x['title'], x['page']), 0), x['sub']))
 body = ''
 for n in order:
-    lab = f'{n - OFF}쪽' if n > OFF else ''
+    lab = f'{n - OFF}쪽' if n > OFF else ('6쪽' if n == 6 else '')   # PDF 6 목차 둘째 쪽 '- 6 -'(운영자 결정 2026-12-20)
     body += f"=== {lab} ===\n\n" + '\n\n'.join(pages[n]) + '\n\n'
 body = body.rstrip() + '\n'
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
