@@ -112,6 +112,10 @@
    {
     "story": "026-Mahilamukha.htm",
     "label": "26 Mahiḷāmukha Jātaka"
+   },
+   {
+    "story": "027-Abhinha.htm",
+    "label": "27 Abhiṇha Jātaka"
    }
   ],
   "stories": {
@@ -2486,6 +2490,98 @@
      },
      {
       "img": "images/026-Mahilamukha-36.jpg"
+     }
+    ]
+   },
+   "027-Abhinha.htm": {
+    "file": "027-Abhinha.htm",
+    "title": "27 Abhiṇha Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/027-Abhinha-01.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-02.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-03.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-04.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-05.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-06.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-07.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-08.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-09.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-10.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-11.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-12.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-13.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-14.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-15.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-16.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-17.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-18.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-19.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-20.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-21.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-22.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-23.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-24.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-25.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-26.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-27.jpg"
+     },
+     {
+      "img": "images/027-Abhinha-28.jpg"
      }
     ]
    }
