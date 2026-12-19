@@ -401,12 +401,26 @@
     //      기본(섞어서)·모두 손글씨·모두 자판 가운데 고름(dd-my-tb-wm: ''|'pen'|'key', html.tb-pen·tb-key 로 한쪽을 숨김). 흐린 글자가 있는 따라 쓰기 칸은 늘 손글씨.
     const mk = (t, c) => { const e = document.createElement(t); if (c) e.className = c; return e; };
     const orig = [...tbBody.querySelectorAll('input.tb-blank')];
+    // ①-4 정답 (운영자 요청 2026-12-19): 원서 부록에 실린 정답(data-ans: {절 번호: [빈칸 차례대로]})을 '연습 문제' 칸의 빈칸에, 음절 표는 빌드가 계산해 둔 data-ans
+    try {
+      const AN = D.ans ? JSON.parse(D.ans) : null;
+      if (AN) {
+        let key = '', prac = false, i = 0;
+        [...tbBody.children].forEach(n => {
+          if (n.tagName === 'H2') { const m = n.textContent.trim().match(/^(\d+-\d+)\s/); key = m ? m[1] : ''; prac = false; i = 0; return; }
+          if (n.tagName === 'H3') { prac = /^연습 문제/.test(n.textContent.trim()); return; }
+          if (!prac || !AN[key]) return;
+          n.querySelectorAll('input.tb-blank').forEach(inp => { const a = AN[key][i++]; if (a) { inp.dataset.ans = a; inp.dataset.grp = key; } });
+        });
+      }
+    } catch (e) {}
     orig.forEach((el, i) => {
       el.dataset.k = location.pathname + '#' + i;
       const c = mk('span', 'tb-tr tb-tr-in'); c.dataset.g = '';
       const sz = +el.getAttribute('size') || 0;
       if (el.classList.contains('tb-blank-l') || el.classList.contains('tb-blank-c')) c.classList.add('wide');
       else c.style.width = `min(100%, ${Math.max(5, sz * 1.15 + 2.5)}em)`;
+      if (el.dataset.ans) { c.dataset.ans = el.dataset.ans; c.dataset.grp = el.dataset.grp; }
       el.after(c);
     });
     const frees = [...tbBody.querySelectorAll('.tb-tr')].filter(el => !el.dataset.g && !el.classList.contains('tb-tr-in'));
@@ -415,6 +429,7 @@
       const inp = mk('input', 'tb-blank tb-free-in');
       Object.assign(inp, { type: 'text', autocomplete: 'off', spellcheck: false });
       inp.setAttribute('autocapitalize', 'off'); inp.lang = 'ko'; inp.dataset.k = location.pathname + '#c' + i;
+      if (el.dataset.ans) inp.dataset.ans = el.dataset.ans;
       el.after(inp);
     });
     const bls = tbBody.querySelectorAll('input.tb-blank');
@@ -470,6 +485,7 @@
         const strokes = []; let cur = null, W = 0, H = 0;
         const ctx = cv.getContext('2d');
         const draw = () => {
+          const g = el.dataset.g || '';
           const r = cv.getBoundingClientRect(); const dpr = window.devicePixelRatio || 1;
           W = r.width; H = r.height; if (!W || !H) return;
           cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
@@ -493,10 +509,65 @@
         const end = () => { cur = null; };
         cv.addEventListener('pointerup', end); cv.addEventListener('pointercancel', end);
         btn.addEventListener('click', () => { strokes.length = 0; draw(); });
+        el._draw = draw;
         new ResizeObserver(draw).observe(cv);
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
       });
     }
+  }
+  // ③ 정답 확인 (운영자 요청 2026-12-19): 정답이 있는 쓰기 자리 묶음(연습 문제 절·음절 표)마다 '정답 확인' 단추 —
+  //    자판 칸은 ✓·✗ 와 정답, 손글씨 칸은 정답 글자를 흐리게 깔아 스스로 견줌. 다시 누르면 숨김. 정답은 원서 부록·한글 짜임으로만(지어내지 않음).
+  if (tbBody) {
+    const D = tbBody.dataset;
+    const items = [...tbBody.querySelectorAll('[data-ans]')].filter(x => x.tagName === 'INPUT' || x.classList.contains('tb-tr'));
+    const groups = new Map();
+    items.forEach(x => {
+      const box = x.closest('.tb-tw') || null;
+      const gk = box ? box : 'g:' + (x.dataset.grp || '');
+      if (!groups.has(gk)) groups.set(gk, []);
+      groups.get(gk).push(x);
+    });
+    const nrm = v => String(v || '').normalize('NFC').replace(/[\s.,!?·~\-"“”'‘’()]/g, '');
+    const okAns = (v, a) => {
+      const u = nrm(v); if (!u) return null;
+      return a.split('|').some(x => { const t = nrm(x); return u === t || u.replace(/(이|가|은|는|을|를)$/, '') === t || (t.length > 1 && u.endsWith(t)); });
+    };
+    groups.forEach(list => {
+      const last = list[list.length - 1];
+      const at = last.closest('.tb-tw, p, li, .tb-wr, .tb-dlg') || last;
+      const bar = document.createElement('div'); bar.className = 'tb-ck';
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = '✔ ' + (D.ck || '');
+      const out = document.createElement('span'); out.className = 'tb-ckout'; out.setAttribute('aria-live', 'polite');
+      bar.append(b, out); at.after(bar);
+      let on = false;
+      const clear = () => {
+        list.forEach(x => {
+          x.classList.remove('ck-ok', 'ck-bad');
+          if (x._badge) { x._badge.remove(); x._badge = null; }
+          if (x.classList.contains('tb-tr') && x._draw) { x.dataset.g = ''; x._draw(); }
+        });
+        out.textContent = ''; b.textContent = '✔ ' + (D.ck || ''); on = false;
+      };
+      b.addEventListener('click', () => {
+        if (on) return clear();
+        let n = 0, m = 0, pen = 0;
+        list.forEach(x => {
+          if (!x.offsetParent) return; // 숨은 짝 칸은 건너뜀
+          const a = x.dataset.ans, show = a.split('|')[0];
+          if (x.tagName === 'INPUT') {
+            const r = okAns(x.value, a); m++;
+            if (r) { n++; x.classList.add('ck-ok'); }
+            else x.classList.add('ck-bad');
+            const s = document.createElement('span'), inT = !!x.closest('.tb-tw');
+            s.className = 'tb-ckb ' + (r ? 'ok' : r === null ? 'emp' : 'bad');
+            s.textContent = r ? '✓' : r === null ? (inT ? show : `${D.ckAns || ''}: ${show}`) : (inT ? `✗ ${show}` : `✗ ${D.ckAns || ''}: ${show}`); s.setAttribute('lang', 'ko');
+            x.after(s); x._badge = s;
+          } else if (x._draw) { x.dataset.g = show; x._draw(); pen++; }
+        });
+        out.textContent = [m ? (D.ckScore || '{n} / {m}').replace('{n}', n).replace('{m}', m) : '', pen ? (D.ckPen || '') : ''].filter(Boolean).join(' · ');
+        b.textContent = D.ckHide || ''; on = true;
+      });
+    });
   }
   // 방문 통계 — 도서관과 같은 기기 번호(dd-vid), 관리자 기기(dd-notrack)는 보내지 않음
   try {

@@ -11,6 +11,7 @@ import { fileURLToPath } from 'url';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export function textbookPages({ layout, T, UI, esc, MYD }) {
+  let ANS = {}; try { ANS = JSON.parse(fs.readFileSync(path.join(root, 'content/my-textbook-answers.json'), 'utf8')); } catch (e) {}
   const f = path.join(root, 'content/my-textbook.json');
   if (!fs.existsSync(f)) return {};
   const D = JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -91,11 +92,22 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
           const bank = d.slice(1, last).every(r => r.every(S)) && d[0].every(S); // 빈칸이 마지막 줄에만 → 낱말 상자
           const trail = (ri, ci) => bank && ri === last && d[last].slice(ci).every(x => !S(x));
           const fill = (r, ri, ci) => ri > 0 && ci > 0 && !info && !S(r[ci]) && !trail(ri, ci) && !/^\[/.test(S(r[0])) && r.some(S) || (ri > 0 && ci > 0 && !info && !S(r[ci]) && !r.some(S) && d[0].some(S));
+          // 음절 표 정답 (운영자 요청 2026-12-19 '정답 확인'): 왼쪽 칸 자음 + 머리 칸 모음 → 음절, 머리 칸이 받침 없는 음절이면 왼쪽 자음을 받침으로 — 한글 짜임으로 계산
+          const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ', JUNG = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ', JONG = ' ㄱㄲㄳㄴㄵㄶㄷㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅄㅅㅆㅇㅈㅊㅋㅌㅍㅎ';
+          const ansOf = (ri, ci) => {
+            const c = S(d[ri][0]), h = S(d[0][ci]);
+            if (c.length !== 1 || h.length !== 1) return '';
+            if (CHO.includes(c) && JUNG.includes(h)) return String.fromCharCode(0xAC00 + (CHO.indexOf(c) * 21 + JUNG.indexOf(h)) * 28);
+            const k = h.charCodeAt(0) - 0xAC00;
+            if (k >= 0 && k < 11172 && k % 28 === 0 && JONG.indexOf(c) > 0) return String.fromCharCode(0xAC00 + k + JONG.indexOf(c));
+            return '';
+          };
           const cell = (x, r, ri, ci) => {
             if (ri && ci === wi && wi > 0 && !S(x) && r[wi - 1]) return `<td class="tb-trc"><div class="tb-tr" data-g="${esc(S(r[wi - 1]))}"></div></td>`;
             if (wi < 0 && fill(r, ri, ci) || wi < 0 && ri > 0 && ci === 0 && !r.some(S) && d[0].some(S)) {
               const h = S(d[0][ci]);
-              return h.length <= 6 ? `<td class="tb-trc sm"><div class="tb-tr" data-g=""></div></td>` : `<td><input type="text" class="tb-blank tb-blank-c" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></td>`;
+              const an = ri > 0 && ci > 0 ? ansOf(ri, ci) : '';
+              return h.length <= 6 ? `<td class="tb-trc sm"><div class="tb-tr" data-g=""${an ? ` data-ans="${an}"` : ''}></div></td>` : `<td><input type="text" class="tb-blank tb-blank-c" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></td>`;
             }
             return `<td>${inl(x)}</td>`;
           };
@@ -126,7 +138,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
 <p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
 ${sel}
 <h1 class="tb-h">${inl(c.title)}</h1>
-<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}" data-wm-lab="${esc(UI.tb_wm.my)}" data-wm-mix="${esc(UI.tb_wm_mix.my)}" data-wm-pen="${esc(UI.tb_wm_pen.my)}" data-wm-key="${esc(UI.tb_wm_key.my)}">
+<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}" data-wm-lab="${esc(UI.tb_wm.my)}" data-wm-mix="${esc(UI.tb_wm_mix.my)}" data-wm-pen="${esc(UI.tb_wm_pen.my)}" data-wm-key="${esc(UI.tb_wm_key.my)}" data-ck="${esc(UI.tb_check.my)}" data-ck-hide="${esc(UI.tb_check_hide.my)}" data-ck-ans="${esc(UI.tb_check_ans.my)}" data-ck-score="${esc(UI.tb_check_score.my)}" data-ck-pen="${esc(UI.tb_check_pen.my)}"${ANS[bk.slug] ? ` data-ans="${esc(JSON.stringify(ANS[bk.slug]))}"` : ''}>
 ${render(c, ci)}
 </article>
 ${nav}

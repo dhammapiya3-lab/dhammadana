@@ -542,3 +542,14 @@ html.tb-pen input.tb-blank:not(.tb-free-in){display:none}
 html.tb-pen .tb-tr.tb-tr-in{display:inline-block}
 html.tb-key .tb-tr.tb-free{display:none}
 html.tb-key input.tb-free-in{display:inline-block}
+/* 정답 확인 (2026-12-19) */
+.tb-ck{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 18px}
+.tb-ck button{font:inherit;letter-spacing:0;font-size:.95em;padding:6px 14px;border:1px solid var(--robe);border-radius:999px;background:var(--card,#fff);color:var(--robe);cursor:pointer;font-weight:600}
+.tb-ckout{font-size:.92em;color:var(--muted,#555)}
+input.tb-blank.ck-ok{border-bottom-color:#2e7d32;background:rgba(46,125,50,.12)}
+input.tb-blank.ck-bad{border-bottom-color:#c62828;background:rgba(198,40,40,.10)}
+.tb-ckb{display:inline-block;margin:0 4px;font-size:.88em;font-weight:600;white-space:nowrap}
+.tb-ckb.ok{color:#2e7d32}.tb-ckb.bad{color:#c62828}
+html.mode-night .tb-ckb.ok{color:#81c784}html.mode-night .tb-ckb.bad{color:#ef9a9a}
+.tb-ckb.emp{color:var(--muted,#666);font-weight:500}
+.tb-tw .tb-ckb{display:block;margin:2px 0 0}
