@@ -47,7 +47,7 @@ D = fitz.open(PDF)
 
 WING = {'\x04': '①', '‚': '②', 'ƒ': '③', '„': '④', '…': '⑤', '†': '⑥', '‡': '⑦', 'ˆ': '⑧', '‰': '⑨', 'Š': '⑩',
         'Œ': '❶', '\r': '❷', 'Ž': '❸', '\x10': '❹', '\x11': '❺', '‘': '❻', '’': '❼', '“': '❽', '”': '❾', '•': '❿',
-        'v': '❖', '§': '▪', ' ': ' '}
+        'v': '❖', '§': '▪', ' ': ' ', '\x14': '❺'}
 SANG = {'à': 'ā', 'ã': 'ī', 'å': 'ū', 'ü': 'ṃ', 'ï': 'ṅ', 'õ': 'ṇ', 'ñ': 'ṭ', 'ó': 'ḍ', 'ë': 'ḷ', '¤': 'ñ', '§': 'ṁ',
         'ß': '“', 'û': '”', 'â': 'Ā'}
 SANGSET = set('àãåüïõóë¤§ßûâ')
@@ -61,11 +61,13 @@ FIX_F000 = {63: '㉑', 70: '”', 558: '”', 810: '”', 312: _circ(21, 32), 45
 
 
 FIG_X0 = {631: 213}
+# 인쇄본에서 줄마다 따로인 목록인데 줄이 오른쪽 끝 가까이까지 찬 곳 — 그 줄 앞에서 줄 바꿈 (쪽 그림을 보고 정함, 2026-12-20)
+BREAKS = {9: ('The Buddhist Monastic', 'The Manual of', 'A Bhikkhu’s', '전 재 성', '대림스님', '각묵스님')}
 
 
 def fk(f):
     if f.startswith('Type3'): return 'T3'
-    return f.split('-')[0].split(',')[0]
+    return f.split('-')[0].split(',')[0].replace(' ', '')
 
 
 # ───────────────────────── 1. 글자·그림·줄 ─────────────────────────
@@ -80,7 +82,7 @@ def load(pn):
         for l in b.get('lines', []):
             for s in l['spans']:
                 f = fk(s['font']); t = ''.join(c['c'] for c in s['chars'])
-                sang = f == 'SangayanaRegular' or (f == 'HaansoftBatang' and any(c in SANGSET for c in t))
+                sang = f == 'SangayanaRegular' or (f == 'HaansoftBatang' and (any(c in SANGSET for c in t) or 'ñh' in t))   # 'niññhito' (ṭṭh) — DL-0076 에서 옮김(2026-12-20)
                 for c in s['chars']:
                     ch = c['c']
                     if f.startswith('Wingdings'): ch = WING.get(ch, '�')
@@ -233,8 +235,10 @@ def split_row(l, cands, pg):
 
 def reorder_cols(pg, L):
     if pg.pn not in COLS: return L
-    cands, mode = COLS[pg.pn]
-    rows = [(l,) + split_row(l, cands, pg) for l in L]
+    cands, mode = COLS[pg.pn][:2]
+    GAP = COLS[pg.pn][2] if len(COLS[pg.pn]) > 2 else (32 if mode == 'item' else 19.5)
+    ymin = COLS[pg.pn][3] if len(COLS[pg.pn]) > 3 else 0
+    rows = [(l,) + (split_row(l, cands, pg) if l['base'] >= ymin else ('X', [l])) for l in L]
     out = []; i = 0
     while i < len(rows):
         l, kind, parts = rows[i]
@@ -242,7 +246,8 @@ def reorder_cols(pg, L):
             out.append(l); i += 1; continue
         # 묶음 시작: 바로 위 L 줄들(같은 칸 목록)도 넣음
         j = i
-        while j < len(rows) and rows[j][1] in ('S', 'L', 'R') and (j == i or rows[j][0]['base'] - rows[j - 1][0]['base'] < (32 if mode == 'item' else 19.5)):
+        while j < len(rows) and rows[j][1] in ('S', 'L', 'R') and (j == i or rows[j][0]['base'] - rows[j - 1][0]['base'] < GAP) \
+                and (rows[i][0]['box'] is None or rows[j][0]['box'] == rows[i][0]['box']):
             j += 1
         k0 = i
         while k0 - 1 >= 0 and out and rows[k0 - 1][1] == 'L' and rows[k0][0]['base'] - rows[k0 - 1][0]['base'] < 19.5 \
@@ -297,7 +302,7 @@ def markup(l, head=False):
                 j = i + 1 if not flags[i][1 + k] else i
                 while j < n and (flags[j][1 + k] or (flags[j][0] in NEU and nextv(j))): j += 1
                 seg = ''.join(f[0] for f in flags[i:j])
-                if re.search(r'[0-9A-Za-z가-힣À-ɏḀ-ỿ①-⑳❶-❿]', seg):
+                if re.search(r'[0-9A-Za-z가-힣À-ɏḀ-ỿ]', seg):          # 동그라미 숫자만 굵은 글꼴인 곳은 굵게 하지 않음(보기에 같음)
                     for x in range(i, j): m[x] = True
                 i = j
             else: i += 1
@@ -415,18 +420,35 @@ def join(a, b):
 
 
 # ───────────────────────── 3. 줄 → 문단 ─────────────────────────
-MARK = re.compile(r'^(?:\*\*|__)*(?:[①-⑳㉑-㉟❶-❿▪❖•※◎●■□◆◇▶►→]|\d+(?:\.\d+)*[.)](?!\d)|\(\d+\)|예\)|질문 *\d|<)')
+MARK = re.compile(r'^(?:\*\*|__)*(?:(?:빠찟띠야|세키야|상가디세사|빠라지까|닛삭기야|아니야따|빠띠데사니야)\s*\d|[①-⑳㉑-㉟❶-❿▪❖•※◎●■□◆◇▶►→]|\d+(?:\.\d+)*[.)](?!\d)|\(\d+\)|예\)|질문 *\d|<)')
+GS_NAME = re.compile(r'^(?:\*\*|__)*(?:빠찟띠야|세키야|상가디세사|빠라지까|닛삭기야|아니야따|빠띠데사니야)\s*\d')
+
+
+def mark(t, l):
+    """새 문단 표시로 시작하는 줄인가 — 계목 이름('빠찟띠야 44 …')은 제목 글꼴·굵은 글일 때만(본문 이어지는 줄은 아님)"""
+    if not MARK.match(t): return False
+    if GS_NAME.match(t):
+        v = [x for x in l['toks'] if x != ' ']
+        return bool(v) and (v[0]['f'] == 'YetR' or is_bold(v[0]))
+    return True
+
+
+SPK = re.compile(r'^[가-힣](?: ?[가-힣]){0,4} ?[:：]')     # '계 사：'·'수계자：' 말하는 이(굵은 글꼴) — 새 문단
 
 
 HEAD_GS = re.compile(r'^(빠찟띠야|세키야|상가디세사|빠라지까|닛삭기야|아니야따|빠띠데사니야)\s*\d')
 
 
 def is_head(l):
-    if re.match(r'^[가-힣]{1,4} ?: ', l['plain']):            # '교수사 : …' 말하는 이 표시 — 본문
-        nlab = len(l['plain'].split(':')[0].strip())
+    if re.match(r'^[가-힣](?: ?[가-힣]){0,4} ?[:：] ?', l['plain']):     # '교수사 : …'·'계 사：…' 말하는 이 표시 — 본문
+        nlab = len(re.split(r'[:：]', l['plain'])[0].replace(' ', ''))
         if sum(1 for t in l['toks'] if t != ' ' and t['f'] == 'YetR') <= nlab + 1: return False
     if l['box'] is not None and l['sz'] < 14: return False    # 상자 안 목록(장 첫머리 차례 상자 등)은 본문
     if l['plain'].startswith('(') and (l['x0'] > 150 or re.search(r'참조\)$', l['plain'])): return False   # '(… 참조)' 알림
+    m = HEAD_GS.match(l['plain'])
+    if m and len(re.findall(r'[가-힣]', ''.join(t['c'] for t in l['toks'] if t != ' ' and t['f'] != 'YetR' and t['col'] == 0))) >= 4:
+        return False      # '세키야 1. 아랫가사를…'·'빠라지까 3. 살인 어떤 비구가…' — 제목 글꼴 머리 + 본문 글 = 문단(항목)
+    if l['f0'] == 'YetR' and l['col0'] == 0 and l['sz'] < 12: return False   # 검은 본문 크기 줄('<스님이 선창하면…>')
     if l['f0'] == 'YetR': return True
     m = re.match(r'\(\d+\) ?', l['plain'])                      # '(164) 세키야 19. …' — 번호 뒤가 제목 글꼴
     if m:
@@ -476,7 +498,7 @@ def build_page(pg, L, items):
         l = L[i]
         if i + 1 >= len(L) or l['x1'] < 380 or l['plain'].startswith('질문'): return False
         n = L[i + 1]
-        return 0 < n['base'] - l['base'] < 19.5 and not is_head(n) and not MARK.match(n['plain']) and n['x0'] >= l['x0'] - 2 \
+        return 0 < n['base'] - l['base'] < 19.5 and not is_head(n) and not mark(n['plain'], n) and n['x0'] >= l['x0'] - 2 \
             and len(re.findall(r'[가-힣]', n['plain'])) >= 4
     for li, l in enumerate(L):
         while figs and figs[0].y0 < l['y0']:
@@ -507,11 +529,18 @@ def build_page(pg, L, items):
                     if tk == ' ': break
                     w += tk['x1'] - tk['x0']
                 room = (av if av < regright - 20 else rr) - prev['x1']
-                if w + 2.5 > room: full = True
+                # 문장 끝(. ) 』」)으로 끝난 줄은 다음 낱말이 안 들어가도 줄 바꿈(독송 번역 줄·목록) — 출전 표시(Cv.XII.2.8)는 이음
+                if w + 2.5 > room and (not re.search(r'[.)』」]$', unmark(cur.split('\n')[-1]))
+                                       or re.match(r'(?:Mv|Cv|Sv|Pv|AN|MN|DN|SN|Dhp|BMC|C)\b', unmark(t))): full = True
             same_reg = l['box'] == prev['box']
             pp = unmark(cur.split('\n')[-1])
             inline = full and re.match(r'(?:\*\*|__)*[①-⑳㉑-㉟❶-❿⓫-⓴]', t) and re.search(r'.[①-⑳㉑-㉟❶-❿⓫-⓴]', pp) \
                 and re.search(r'[,·가-힣]$', pp)
+            if inline:          # 문단 첫 번호의 다음 번호로 시작하면 새 항목(④ … 연식 / ⑤ 카다니야)
+                ld = re.match(r'(?:\*\*|__)*([①-⑳㉑-㉟❶-❿⓫-⓴])', unmark(cur.split('\n\n')[-1]).lstrip(':> '))
+                nx = re.match(r'(?:\*\*|__)*([①-⑳㉑-㉟❶-❿⓫-⓴])(?=\s|\*\*\s)', t)   # '⑤대마포'처럼 붙여 쓴 것은 문단 안 목록
+                if ld and nx and ord(nx.group(1)) == ord(ld.group(1)) + 1: inline = False
+            if any(unmark(t).startswith(x) for x in BREAKS.get(pg.pn, ())): full = False
             pt = unmark(t)
             # 로마자(빠알리) 줄 ↔ 한글 소리·번역 줄이 바뀌는 곳은 잇지 않음 — 한쪽은 한글이 하나도 없는 줄
             def cnt(x): return len(re.findall(r'[A-Za-zÀ-ɏḀ-ỿ]', x)), len(re.findall(r'[가-힣]', x))
@@ -522,8 +551,10 @@ def build_page(pg, L, items):
                 c = collections.Counter(t['f'] for t in x['toks'] if t != ' ')
                 return c.most_common(1)[0][0] if c else ''
             if (dom(prev) == 'GulimChe') != (dom(l) == 'GulimChe'): switch = True
+            if re.fullmatch(r'(?:Mv|Cv|Sv|Pv|AN|MN|DN|SN|Dhp|BMC|C)\b[\w.,\s]*', pt.strip()): switch = False    # 줄 끝에서 넘어간 출전 표시
             if switch: full = False
-            if same_reg and 0 < gap < 19.5 and (inline or not MARK.match(t)):
+            spk = SPK.match(l['plain']) and is_bold([x for x in l['toks'] if x != ' '][0])
+            if same_reg and 0 < gap < 19.5 and (inline or not mark(t, l)) and not spk:
                 if inline: cur = join(cur.rstrip() + ' ', t)
                 elif full: cur = join(cur, t)
                 else: cur = cur + '\n' + t
@@ -531,7 +562,11 @@ def build_page(pg, L, items):
         flush()
         pre = ''
         if l.get('colpart'): pass
-        elif centered(l, pg) and l['x1'] - l['x0'] < 300: pre = ':: '
+        elif centered(l, pg) and l['x1'] - l['x0'] < 300 and not (li > 0 and l['base'] - L[li - 1]['base'] < 25
+                                                                   and abs(L[li - 1]['x0'] - l['x0']) < 3 and not centered(L[li - 1], pg)) \
+                and (li + 1 == len(L) or L[li + 1]['base'] - l['base'] >= 19.5
+                                                               or (centered(L[li + 1], pg) and abs(L[li + 1]['x0'] - l['x0']) > 2.5)
+                                                               or (abs(L[li + 1]['x0'] + L[li + 1]['x1'] - l['x0'] - l['x1']) < 3)): pre = ':: '   # 다음 줄과 가운데가 같으면 가운데 맞춤 묶음
         elif right(l, pg): pre = '>> '
         cur = pre + t; prev = l
     flush()

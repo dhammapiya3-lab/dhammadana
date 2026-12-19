@@ -547,7 +547,8 @@ def build_page(pg, L, items):
         elif centered(l, pg) and l['x1'] - l['x0'] < 300 and not (li > 0 and l['base'] - L[li - 1]['base'] < 25
                                                                    and abs(L[li - 1]['x0'] - l['x0']) < 3 and not centered(L[li - 1], pg)) \
                 and (li + 1 == len(L) or L[li + 1]['base'] - l['base'] >= 19.5
-                                                               or (centered(L[li + 1], pg) and abs(L[li + 1]['x0'] - l['x0']) > 2.5)): pre = ':: '
+                                                               or (centered(L[li + 1], pg) and abs(L[li + 1]['x0'] - l['x0']) > 2.5)
+                                                               or (abs(L[li + 1]['x0'] + L[li + 1]['x1'] - l['x0'] - l['x1']) < 3)): pre = ':: '   # 다음 줄과 가운데가 같으면 가운데 맞춤 묶음
         elif right(l, pg): pre = '>> '
         cur = pre + t; prev = l
     flush()
