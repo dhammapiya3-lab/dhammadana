@@ -553,6 +553,8 @@ input.tb-blank.ck-bad{border-bottom-color:#c62828;background:rgba(198,40,40,.10)
 .tb-ckb.ok{color:#2e7d32}.tb-ckb.bad{color:#c62828}
 html.mode-night .tb-ckb.ok{color:#81c784}html.mode-night .tb-ckb.bad{color:#ef9a9a}
 .tb-ckb.emp{color:var(--muted,#666);font-weight:500}
+.tb-ckb.ex{color:#8a5a14;font-weight:500}html.mode-night .tb-ckb.ex{color:#e0b46a}
+.tb-ckb.ex,.tb-ckb.bad,.tb-ckb.emp{white-space:normal}
 .tb-tw .tb-ckb{display:block;margin:2px 0 0}
 /* 듣고 동그라미 = 하나 고르기 (2026-12-19) */
 .tb-ch{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:8px 0}

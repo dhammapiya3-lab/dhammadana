@@ -420,7 +420,7 @@
       const sz = +el.getAttribute('size') || 0;
       if (el.classList.contains('tb-blank-l') || el.classList.contains('tb-blank-c')) c.classList.add('wide');
       else c.style.width = `min(100%, ${Math.max(5, sz * 1.15 + 2.5)}em)`;
-      if (el.dataset.ans) { c.dataset.ans = el.dataset.ans; c.dataset.grp = el.dataset.grp; }
+      if (el.dataset.ans) { c.dataset.ans = el.dataset.ans; c.dataset.grp = el.dataset.grp; if (el.dataset.ex) c.dataset.ex = '1'; }
       el.after(c);
     });
     const frees = [...tbBody.querySelectorAll('.tb-tr')].filter(el => !el.dataset.g && !el.classList.contains('tb-tr-in'));
@@ -429,7 +429,7 @@
       const inp = mk('input', 'tb-blank tb-free-in');
       Object.assign(inp, { type: 'text', autocomplete: 'off', spellcheck: false });
       inp.setAttribute('autocapitalize', 'off'); inp.lang = 'ko'; inp.dataset.k = location.pathname + '#c' + i;
-      if (el.dataset.ans) inp.dataset.ans = el.dataset.ans;
+      if (el.dataset.ans) { inp.dataset.ans = el.dataset.ans; if (el.dataset.grp) inp.dataset.grp = el.dataset.grp; if (el.dataset.ex) inp.dataset.ex = '1'; }
       el.after(inp);
     });
     const bls = tbBody.querySelectorAll('input.tb-blank');
@@ -556,7 +556,9 @@
     });
     const nrm = v => String(v || '').normalize('NFC').replace(/[\s.,!?·~\-"“”'‘’()]/g, '');
     const okAns = (v, a) => {
-      const u = nrm(v); if (!u) return null;
+      const u = nrm(v);
+      if (a === '∅') return !u; // 비워 두는 것이 정답 (예: 시간 낱말 '오늘'·'내일' 뒤 '-에')
+      if (!u) return null;
       return a.split('|').some(x => { const t = nrm(x); return u === t || u.replace(/(이|가|은|는|을|를)$/, '') === t || (t.length > 1 && u.endsWith(t)); });
     };
     groups.forEach(list => {
@@ -581,7 +583,12 @@
         let n = 0, m = 0, pen = 0;
         list.forEach(x => {
           if (!x.offsetParent) return; // 숨은 짝 칸은 건너뜀
-          const a = x.dataset.ans, show = a.split('|')[0];
+          const a = x.dataset.ans, show = a === '∅' ? (D.ckNone || '∅') : a.split('|')[0];
+          // 예시 답 (운영자 결정 2026-12-20): 답이 여럿일 수 있는 칸은 맞고 틀림을 따지지 않고 보기 답만 보임
+          if (x.dataset.ex && x.tagName === 'INPUT') {
+            const s = document.createElement('span'); s.className = 'tb-ckb ex'; s.setAttribute('lang', 'ko');
+            s.textContent = `${D.ckEx || ''}: ${show}`; x.after(s); x._badge = s; return;
+          }
           if (x.classList.contains('tb-ch')) {
             const sel = x.querySelector('.tb-opt[aria-checked="true"]'), r = sel ? okAns(sel.textContent, a) : null; m++;
             x.querySelectorAll('.tb-opt').forEach(o => { if (a.split('|').some(t => nrm(t) === nrm(o.textContent))) o.classList.add('ck-right'); });

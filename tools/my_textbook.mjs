@@ -109,6 +109,21 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
     }
     return { at, after, skip };
   };
+  // 입력 칸·손글씨 칸 정답 (운영자 요청 2026-12-20 '타이핑으로 답을 넣는 문제도 정답 확인') — tools/my_textbook/blank_answers.py 가 만든
+  //   ANS[책]._blanks[장] = {n, nc, g: [{b: {칸 순번: 답}, c: {손글씨 칸 순번: 답}, ex}]}. 칸 순번은 장 페이지 안 차례(입력 칸 / data-g 가 빈 손글씨 칸).
+  //   칸 수(n·nc)가 다르면 원고가 바뀐 것이므로 그 장은 넣지 않고 알림. ex = 예시 답(맞고 틀림 없음), '∅' = 비워 두는 것이 정답.
+  const blankAns = (h, slug, ci) => {
+    const B = ((ANS[slug] || {})._blanks || {})[ci]; if (!B) return h;
+    const RB = /<input (?:data-ans="[^"]*" data-grp="[^"]*" )?type="text" class="tb-blank/g, RC = /<div class="tb-tr" data-g=""/g;
+    const nb = (h.match(RB) || []).length, nc = (h.match(RC) || []).length;
+    if (nb !== B.n || nc !== (B.nc || 0)) { console.warn(`  ! 한국어 교재 ${slug} ${ci}장: 칸 수가 정답 자료와 다름(입력 ${nb}/${B.n}, 손글씨 ${nc}/${B.nc || 0}) — 이 장 칸 정답은 넣지 않음 (blank_answers.py 를 고칠 것)`); return h; }
+    const mb = {}, mc = {};
+    B.g.forEach((g, gi) => { const v = { g: `B${ci}-${gi}`, ex: !!g.ex }; for (const [i, a] of Object.entries(g.b || {})) mb[i] = { ...v, a }; for (const [i, a] of Object.entries(g.c || {})) mc[i] = { ...v, a }; });
+    const at = o => ` data-ans="${esc(o.a)}" data-grp="${o.g}"${o.ex ? ' data-ex="1"' : ''}`;
+    let ib = 0, ic = 0;
+    return h.replace(RB, m => { const o = mb[ib++]; return o && !m.includes('data-ans') ? `<input${at(o)} type="text" class="tb-blank` : m; })
+      .replace(/<div class="tb-tr" data-g=""( data-ans="[^"]*")?/g, (m, had) => { const o = mc[ic++]; return o && !had ? `<div class="tb-tr" data-g=""${at(o)}` : m; });
+  };
   for (const bk of D.books) {
     const J = JSON.parse(fs.readFileSync(path.join(root, bk.data), 'utf8'));
     // 장 나누기: 첫 # 앞은 앞부분(0), # 마다 한 장
@@ -205,8 +220,8 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
 <p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
 ${sel}
 <h1 class="tb-h">${inl(c.title)}</h1>
-<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}" data-wm-lab="${esc(UI.tb_wm.my)}" data-wm-mix="${esc(UI.tb_wm_mix.my)}" data-wm-pen="${esc(UI.tb_wm_pen.my)}" data-wm-key="${esc(UI.tb_wm_key.my)}" data-ck="${esc(UI.tb_check.my)}" data-ck-hide="${esc(UI.tb_check_hide.my)}" data-ck-ans="${esc(UI.tb_check_ans.my)}" data-ck-score="${esc(UI.tb_check_score.my)}" data-ck-pen="${esc(UI.tb_check_pen.my)}"${ANS[bk.slug] ? ` data-ans="${esc(JSON.stringify(ANS[bk.slug]))}"` : ''}>
-${render(c, ci)}
+<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}" data-wm-lab="${esc(UI.tb_wm.my)}" data-wm-mix="${esc(UI.tb_wm_mix.my)}" data-wm-pen="${esc(UI.tb_wm_pen.my)}" data-wm-key="${esc(UI.tb_wm_key.my)}" data-ck="${esc(UI.tb_check.my)}" data-ck-hide="${esc(UI.tb_check_hide.my)}" data-ck-ans="${esc(UI.tb_check_ans.my)}" data-ck-score="${esc(UI.tb_check_score.my)}" data-ck-pen="${esc(UI.tb_check_pen.my)}"${ANS[bk.slug] ? ` data-ans="${esc(JSON.stringify({ ...ANS[bk.slug], _blanks: undefined }))}"` : ''} data-ck-ex="${esc(UI.tb_check_ex.my)}" data-ck-none="${esc(UI.tb_check_none.my)}">
+${blankAns(render(c, ci), bk.slug, ci)}
 </article>
 ${nav}
 <p class="btns tb-files">${files}</p>
