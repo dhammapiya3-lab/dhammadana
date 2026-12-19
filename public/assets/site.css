@@ -2074,6 +2074,8 @@ h4.t-hd{font-size:21px}
 /* 용어 사전: 표제어 옆 짧은 풀이 · 참고 번역어 (운영자 요청 2026-12-17) */
 .t-hd .t-gl{font-size:.62em;font-weight:400;margin-left:.35em;color:var(--muted,#666)}
 .t-alt{font-size:13.5px;margin:-4px 0 6px}
+.t-tlf{font-size:13.5px;margin:-4px 0 6px}
+.t-pvn1{margin:0 0 14px}.t-pvn1>p{margin:0 0 6px}
 /* 용어 사전 — 용어 설명에서 찾은 곳 (운영자 요청 2026-12-17): 표제어 결과 아래 따로 */
 .t-descbox{margin-top:22px}
 .t-desc-h{font-size:1.05rem;margin:0 0 8px}

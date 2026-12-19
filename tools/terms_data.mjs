@@ -15,7 +15,7 @@ export function writeTermsData({ OUT, C }) {
   const dir = path.join(OUT, 'terms'), ed = path.join(dir, 'e'); fs.mkdirSync(ed, { recursive: true });
   const idx = L.map((e, i) => {
     const o = { i, id: e.id, hd: e.hd || e.ko, ko: e.ko, pali: e.pali, say: e.say, forms: e.forms || [] };
-    for (const k of ['kind', 'orig', 'prev', 'pub', 'n', 'nb', 'gl', 'alt', 'pv']) if (e[k] != null && !(Array.isArray(e[k]) && !e[k].length)) o[k] = e[k];
+    for (const k of ['kind', 'orig', 'prev', 'pub', 'n', 'nb', 'gl', 'alt', 'pv', 'tlf']) if (e[k] != null && !(Array.isArray(e[k]) && !e[k].length)) o[k] = e[k];
     if (e.fl && Object.keys(e.fl).length) o.fl = e.fl;
     // 원서 대조 책의 영어·미얀마어 낱말(oeq)을 찾기·목록용으로 모음 (운영자 요청 2026-12-16 — 영어로·미얀마어로 찾기).
     // 영어 칸의 빠알리어(원서에 그대로 쓴 것)는 영어 목록에 넣지 않음 — 영어와 빠알리어가 섞이지 않게.
