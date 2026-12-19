@@ -108,6 +108,10 @@
    {
     "story": "025-Tittha.htm",
     "label": "25 Tittha Jātaka"
+   },
+   {
+    "story": "026-Mahilamukha.htm",
+    "label": "26 Mahiḷāmukha Jātaka"
    }
   ],
   "stories": {
@@ -2366,6 +2370,122 @@
      },
      {
       "img": "images/025-Tittha-33.jpg"
+     }
+    ]
+   },
+   "026-Mahilamukha.htm": {
+    "file": "026-Mahilamukha.htm",
+    "title": "26 Mahiḷāmukha Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/026-Mahilamukha-01.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-02.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-03.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-04.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-05.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-06.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-07.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-08.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-09.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-10.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-11.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-12.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-13.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-14.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-15.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-16.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-17.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-18.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-19.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-20.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-21.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-22.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-23.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-24.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-25.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-26.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-27.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-28.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-29.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-30.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-31.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-32.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-33.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-34.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-35.jpg"
+     },
+     {
+      "img": "images/026-Mahilamukha-36.jpg"
      }
     ]
    }
