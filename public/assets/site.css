@@ -2113,3 +2113,7 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 .reflow.hang p.r-hs{padding-left:2.6em;text-indent:-2.6em}
 .reflow.hang p.r-bul-c{padding-left:1.6em}
 .t-mp{margin:10px 0;line-height:1.8}.t-mp .t-ol{margin-left:0}
+
+/* 원서 대조를 켰을 때만 보이는 사이트 안내 (텍스트 JSON p_site 의 par: true — 원서 번역 이야기, 2026-12-20) */
+.p-site-par{display:none}
+.reflow.par-on .p-site-par{display:block}

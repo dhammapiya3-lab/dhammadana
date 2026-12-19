@@ -3243,7 +3243,7 @@ function pSiteIn(s, h, n) {
   const t = String(s).replace(/\*\*|°°|==/g, '');
   for (const x of L) {
     if (!x.line || !x.at || !t.startsWith(x.at)) continue;
-    const box = `<span class="fn-site p-site p-site-in" role="note" aria-label="사이트 안내"><span class="fn-site-tag" data-t="ⓘ 사이트 안내 —"></span><span data-t=" ${esc(x.text)}"></span>${x.href ? `<span class="p-site-link"><a href="${esc(R.simple && x.shref ? x.shref : x.href)}" data-t="→ ${esc(x.label)}" aria-label="${esc(x.label)}"></a></span>` : ''}</span>`;
+    const box = `<span class="fn-site p-site p-site-in${x.par ? ' p-site-par' : ''}" role="note" aria-label="사이트 안내"><span class="fn-site-tag" data-t="ⓘ 사이트 안내 —"></span><span data-t=" ${esc(x.text)}"></span>${x.href ? `<span class="p-site-link"><a href="${esc(R.simple && x.shref ? x.shref : x.href)}" data-t="→ ${esc(x.label)}" aria-label="${esc(x.label)}"></a></span>` : ''}</span>`;
     h = h.replace('<br>', '<br>' + box);
   }
   return h;
@@ -3251,7 +3251,7 @@ function pSiteIn(s, h, n) {
 function pSiteHtml(s) {
   const L = (R && R.pSite) || []; if (!L.length) return '';
   const t = String(s).replace(/\*\*|°°|==/g, '');
-  return L.filter(x => x.at && !x.line && t.startsWith(x.at)).map(x => `<aside class="fn-site p-site" role="note" aria-label="사이트 안내"><p><span class="fn-site-tag">ⓘ 사이트 안내 —</span> ${esc(x.text)}</p>${x.href ? `<p class="p-site-link"><a href="${esc(R.simple && x.shref ? x.shref : x.href)}">→ ${esc(x.label)}</a></p>` : ''}</aside>`).join('');
+  return L.filter(x => x.at && !x.line && t.startsWith(x.at)).map(x => `<aside class="fn-site p-site${x.par ? ' p-site-par' : ''}" role="note" aria-label="사이트 안내"><p><span class="fn-site-tag">ⓘ 사이트 안내 —</span> ${esc(x.text)}</p>${x.href ? `<p class="p-site-link"><a href="${esc(R.simple && x.shref ? x.shref : x.href)}">→ ${esc(x.label)}</a></p>` : ''}</aside>`).join('');
 }
 // 다른 곳에서 문단으로 바로 온 링크(?s=문단, ?listen 없이): 그 문단을 보여 주고 잠시 노란 테두리, 커서도 거기에 (2026-11-22)
 // 밑줄 자리로 가기 (2026-12-17, 운영자 알림 '정확히 그 밑줄 친 곳으로 이동하지 않음'): 문단 가운데가 아니라 밑줄 글자를 화면 가운데에,
