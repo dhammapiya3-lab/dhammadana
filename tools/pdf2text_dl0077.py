@@ -7,7 +7,7 @@
   --debug : tools/out/dl0077/ 에 줄마다 종류·자리, 줄 잇기 기록
 
 PDF: 한글 파일을 PScript5(인쇄 드라이버)로 낸 41쪽, A4. PDF 쪽 = 인쇄 쪽 (6쪽 머리글 '6' 부터, 차례의 '한없는 삶 5'
-  = PDF 5쪽). 1쪽 앞표지·41쪽 뒤표지(법구경 183 게송)는 넣지 않음, 2·4쪽은 빈 쪽. 3쪽 차례·39쪽 동참자·40쪽 정보는
+  = PDF 5쪽). 1쪽 앞표지는 넣지 않음, 41쪽 뒤표지(법구경 183 게송)는 '뒤표지' 장으로 넣음(운영자 요청, 2026-12-20), 2·4쪽은 빈 쪽. 3쪽 차례·39쪽 동참자·40쪽 정보는
   쪽 번호가 없고 앞뒤 번호 사이가 아니라 이름 없는 쪽, 5·13쪽(그림 위 글 쪽)은 번호 사이라 5쪽·13쪽.
 - 글자층이 깨져 있음: 번역 줄 글꼴 '함초롬바탕'(Custom 인코딩 쪽)의 한글이 엉뚱한 한자·기호로 나옴. 글자 모양 번호(gid)가
   한글 차례 그대로라 gid 39279 = '가' 부터 차례로 되살림(HG0). 같은 이름의 다른 글꼴(Identity-H)에 든 기호
@@ -43,8 +43,8 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ID, ED = 'DL-0077', '초판'
 D = fitz.open(PDF)
 
-PAGES = [3] + list(range(5, 41))
-NONAME = {3, 39, 40}
+PAGES = [3] + list(range(5, 42))
+NONAME = {3, 39, 40, 41}
 def label(pn): return '' if pn in NONAME else f'{pn}쪽'
 
 HG0 = 39279                                  # 함초롬바탕(Custom) 한글 첫 글자 '가'의 gid
@@ -58,8 +58,14 @@ CHAPTERS = [(3, '차례'), (5, '한없는 삶(aneka jāti pāḷi)'), (7, '십�
             (13, '빳타나 : 24가지 조건(catuvīsati paccayā)'), (15, '아침경(pubbaṇha sutta)'), (18, '자애경(mettā sutta)'),
             (22, '사무량심(catubrahma vihāra)'), (26, '축원 및 발원(āsīsa-patthanā)'),
             (28, '네가지 필수품에 대한 숙고(THE FOUR REQUISITES)'), (30, '삼귀의와 팔계[오계]'),
-            (35, '공덕 회향(punnānumodanā)'), (37, '공덕나눔과 용서구함'), (39, '법보시 동참자 / 법보시 찬탄 게송'), (40, '판권지')]
+            (35, '공덕 회향(punnānumodanā)'), (37, '공덕나눔과 용서구함'), (39, '법보시 동참자 / 법보시 찬탄 게송'), (40, '판권지'),
+            (41, '뒤표지')]
 LOG = []
+# 교정 (운영자 요청, 2026-12-20) — 인쇄본 오자: (PDF 쪽, 인쇄본, 고친 글)
+FIXES = [(13, '토대가 되며, ③', '토대가 되며, ③'), (13, '생기고, 사무애해와', '생기고, ②사무애해와'),
+         (37, '저게 나누어', '저에게 나누어'),
+         (40, 'https://cafe.naver.mangalavihara', 'https://cafe.naver.com/mangalavihara')]
+FIXES = [f for f in FIXES if f[1] != f[2]]
 MARK = re.compile(r'(\d+\.|[➀-➇]|반 떼|수계자|후배|선배)')
 
 
@@ -225,6 +231,7 @@ def build_page(pn):
     if pn == 3: return page3(L)
     if pn == 39: return page39(L)
     if pn == 40: return page40(L)
+    if pn == 41: return page41(L)
     # 상자 줄을 하나의 '줄 묶음' 항목으로 바꿈
     items = []; boxes = box_rows(L, pn) if pn in (30, 33, 34) else []
     skip = set(); boxat = {}
@@ -359,9 +366,26 @@ def page40(L):
     return out
 
 
+def page41(L):
+    """뒤표지(흰 글자): 빠알리 게송 4줄 / 우리말 4줄 / 공동체 이름 — 가운데 맞춤, 모두 굵은 글자"""
+    out = []; grp = []; prev = None
+    for l in L:
+        f = 'R' if l['cs'][0]['font'].startswith('Times') else 'K'
+        if prev and (f != prev[0] or l['y'] - prev[1] > 60): out.append(':: ' + '\n'.join(grp)); grp = []
+        grp.append(markup(segs(l['cs']))); prev = (f, l['y'])
+    if grp: out.append(':: ' + '\n'.join(grp))
+    return out
+
+
 # ───────────────────────── 4. 목차·저장 ─────────────────────────
 def build():
     pages = [(pn, label(pn), build_page(pn)) for pn in PAGES]
+    for fp, old, new in FIXES:
+        for pn, _, ps in pages:
+            if pn != fp: continue
+            hit = [k for k, x in enumerate(ps) if old in x]
+            if len(hit) != 1 or ps[hit[0]].count(old) != 1: raise SystemExit(f'교정 자리 못 찾음: {fp}쪽 {old}')
+            ps[hit[0]] = ps[hit[0]].replace(old, new)
     idx = {pn: i + 1 for i, (pn, _, _) in enumerate(pages)}
     toc = []
     chap = dict(CHAPTERS)
@@ -385,7 +409,10 @@ def plain(s):
 def verify(pages):
     bad = 0
     for pn, lab, ps in pages:
-        got = plain('\n'.join(ps))
+        t = '\n'.join(ps)
+        for fp, old, new in FIXES:
+            if fp == pn: t = t.replace(new, old)     # 교정한 곳은 인쇄본 글로 되돌려 대조
+        got = plain(t)
         want = ''.join(c['c'] for c in chars(pn) if not (c['font'].startswith('한컴솔잎') or c['c'] == '⊛'))
         want = re.sub(r'\s', '', want.replace('〮', '·'))
         if pn == 3: want = re.sub(r'·{3,}', '', want); got = re.sub(r'·{3,}', '', got)
