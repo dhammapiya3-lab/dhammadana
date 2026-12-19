@@ -12,7 +12,9 @@ import { fileURLToPath } from 'url';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 // 책마다: 잠언이 아닌 앞부분 장(머리말 등)은 한국어 장 이름으로 뺌
 // unit: 'p' 면 화면 이름을 '잠언(ဆုံးမစကား)' 대신 '단락(စာပိုဒ်)'으로 (my-ui.json 의 <열쇠>_p — 운영자 결정 2026-12-19, DL-0001)
-const BOOKS = { 'DL-0001': { skip: [], unit: 'p' }, 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'] } };
+// dl: true 면 목록 화면에 해설 전체 PDF·DOCX·TXT 내려받기 (운영자 요청 2026-12-20 — 파일은 tools/my_talklearn_export.py 가
+//   public/my-talk/<ID>/ 에 만들고, 해설·본문이 바뀌면 .github/workflows/my-talklearn-files.yml 이 저절로 다시 만듦)
+const BOOKS = { 'DL-0001': { skip: [], unit: 'p' }, 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'], dl: true } };
 
 export function talkUnits(x) {
   const cfg = BOOKS[x.b.id] || {};
@@ -46,6 +48,24 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
   if (!books.length) return pages;
   const hero = sub => `<section class="hero"><div class="wrap"><h1>${T('learn_talk')}</h1><p><span lang="ko">법문집으로 배우는 한국어</span></p>${sub || ''}</div></section>`;
   const aiNote = `<p class="muted small tl-ai">${T('tl_ai_note')}</p>`;
+  // 해설 전체 내려받기 (PDF·DOCX·TXT) — 파일은 public/my-talk/<ID>/ (tools/my_talklearn_export.py, 해설이 바뀌면 GitHub Actions 가 다시 만듦)
+  const MD = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
+  const wcLink = s => s.replace('{wc}', '<a href="https://getartcraft.com/apps/wordcraft" rel="noopener">getartcraft.com/apps/wordcraft</a>');
+  const mb = b => b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1024)) + ' KB';
+  function dlBox(x) {
+    const id = x.b.id, mf = path.join(root, 'public/my-talk', id, 'index.json');
+    if (!BOOKS[id].dl || !fs.existsSync(mf)) return '';
+    const m = JSON.parse(fs.readFileSync(mf, 'utf8')), base = `/my-talk/${id}/${id}`;
+    const nm = ext => esc(`${x.par.title} — ${x.b.title} (${UI.learn_talk.ko}).${ext}`);
+    const info = [m.pdf && m.pdf.pages ? T('pages_n', m.pdf.pages) : '', `${T('edition_date')} ${MD(m.date || '')}`].filter(Boolean).join(' · ');
+    return `<div class="learn km tl-dl" id="dl">
+<h2>${T('downloads')}</h2>
+<ul class="km-eds"><li><span class="km-t">${esc(x.par.title)} <span lang="ko">『${esc(x.b.title)}』</span></span><span class="km-pg muted">${info}</span>
+<span class="tl-dlb"><a class="btn pri" href="${base}.pdf?v=${m.src}" download="${nm('pdf')}">${T('dl_pdf')} <small>(${mb(m.pdf.bytes)})</small></a><a class="btn" href="${base}.docx?v=${m.src}" download="${nm('docx')}">${T('dl_docx')} <small>(${mb(m.docx.bytes)})</small></a><a class="btn" href="${base}.txt?v=${m.src}" download="${nm('txt')}">${T('dl_txt')} <small>(${mb(m.txt.bytes)})</small></a></span></li></ul>
+<p class="muted small">${T('txt_note')}<br><span lang="ko">${esc(UI.txt_note.ko)}</span></p>
+<p class="small km-docx-note">${wcLink(T('docx_note'))}<br><span lang="ko">${wcLink(esc(UI.docx_note.ko))}</span></p>
+</div>`;
+  }
 
   pages['my/talk/index.html'] = layout({ title: UI.learn_talk.my, cls: 'talk', body: `${hero(`<p>${T('tl_desc')}</p>`)}
 <div class="wrap sec"><ul class="bk-grid">${books.map(x => `<li class="bk"><a href="/my/talk/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`).join('')}</ul></div>` });
@@ -57,12 +77,21 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
       const out = path.join(root, 'tools/out/my-talklearn'); fs.mkdirSync(out, { recursive: true });
       fs.writeFileSync(path.join(out, id + '.units.json'), JSON.stringify([{ n: 'title', ...titleUnit(x) }, ...units.map((u, i) => ({ n: i + 1, ...u }))], null, 1));
     }
+    // 내려받기 파일용 자료 (MY_EXPORT=1 npm run build → tools/out/my-talklearn/<ID>.export.json → my_talklearn_export.py)
+    if (process.env.MY_EXPORT && BOOKS[id].dl) {
+      const out = path.join(root, 'tools/out/my-talklearn'); fs.mkdirSync(out, { recursive: true });
+      const chk = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
+      const UIx = k => (UI[un && UI[k + '_' + un] ? k + '_' + un : k] || {});
+      fs.writeFileSync(path.join(out, id + '.export.json'), JSON.stringify({ id, title_my: x.par.title, title_ko: x.b.title, by: x.par.by || '', by_ko: x.b.byline || '', url: `https://dhammadana.kr/my/talk/${id}/`, register: L._register || '',
+        ui: Object.fromEntries(['learn_talk', 'tl_desc', 'tl_ai_note', 'tl_nissaya', 'tl_vocab', 'tl_grammar', 'tl_by_sent', 'tl_title', 'orig_page', 'tl_myanmar'].map(k => [k, UI[k] || {}]).concat([['tl_unit', UIx('tl_unit')], ['tl_count', UIx('tl_count')]])),
+        pos: POS, units: [titleUnit(x), ...units].map((u, i) => ({ n: i, title: !!u.title, pg: u.pg, rows: u.rows, d: chk(u) })) }, null, 0));
+    }
     const tu = titleUnit(x);
     const ok = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
     const done = units.filter(ok).length;
     pages[`my/talk/${id}/index.html`] = layout({ title: `${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk', body: `${hero(`<p>${esc(x.par.title)} · <span lang="ko">『${esc(x.b.title)}』</span></p>`)}
 <div class="wrap sec">
-<p class="muted">${TB('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}
+<p class="muted">${TB('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}${dlBox(x)}
 <p class="tl-title-l"><a href="/my/talk/${id}/title/"><span class="tn">${T('tl_title')}</span> <span class="tt">${esc(x.par.title)} <span class="tk" lang="ko">『${esc(x.b.title)}』</span></span>${ok(tu) ? ' <span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></p>
 <ol class="toc tl-list">${units.map((u, i) => `<li><a href="/my/talk/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(u.rows[0][0].slice(0, 60))}${u.rows[0][0].length > 60 ? '…' : ''}<span class="tk" lang="ko">${esc(u.rows[0][1].slice(0, 50))}${u.rows[0][1].length > 50 ? '…' : ''}</span></span>${ok(u) ? '<span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></li>`).join('')}</ol></div>` });
 

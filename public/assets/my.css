@@ -586,3 +586,7 @@ html.mode-night .tb-opt[aria-checked="true"],html.mode-bnight .tb-opt[aria-check
 .tb-ch.tb-ch-pos{margin:-4px 0 12px 1.6em}
 .tb-ch.tb-ch-v .tb-ckb,.tb-ch.tb-tf .tb-ckb{align-self:flex-start}
 html.mode-night .tb-ch.tb-tf,html.mode-bnight .tb-ch.tb-tf{border-color:#3a332a}
+
+/* 「법문집으로 배우는 한국어」 해설 전체 내려받기 (2026-12-20) — 단추는 따로 한 줄 */
+.tl-dl .tl-dlb{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}
+.tl-dl .tl-dlb .btn{margin:0}

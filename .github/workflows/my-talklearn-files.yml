@@ -1,0 +1,44 @@
+# 미얀마어 화면 「법문집으로 배우는 한국어」 해설 전체 PDF·DOCX·TXT 다시 만들기 (운영자 요청 2026-12-20)
+# 해설(content/my-talklearn)·원서 대조 짝(content/parallel)·책 본문(content/texts)·만드는 도구가 바뀌어 main 에 올라오면
+# tools/my_talklearn_export.py 로 public/my-talk/<ID>/ 파일을 새로 만들어 올림 → Cloudflare Pages 가 다시 배포.
+# 자료가 그대로면(index.json 의 src 가 같음) 아무것도 올리지 않음. 손으로 돌리기: Actions → my-talklearn-files → Run workflow.
+name: my-talklearn-files
+on:
+  push:
+    branches: [main]
+    paths:
+      - content/my-talklearn/**
+      - content/parallel/**
+      - content/texts/**
+      - content/my-ui.json
+      - tools/my_talklearn.mjs
+      - tools/my_talklearn_export.py
+      - tools/my_site.mjs
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: my-talklearn-files, cancel-in-progress: true }
+jobs:
+  files:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 도구 설치
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q fonts-noto-cjk > /dev/null
+          pip install -q python-docx
+          npm install --no-audit --no-fund
+      - name: 해설 자료 뽑기
+        run: MY_EXPORT=1 npm run build > /tmp/build.log 2>&1 || (tail -40 /tmp/build.log; exit 1)
+      - name: PDF·DOCX·TXT 만들기
+        run: python3 tools/my_talklearn_export.py
+      - name: 바뀐 파일 올리기
+        run: |
+          git config user.name "my-talklearn-bot"; git config user.email "actions@users.noreply.github.com"
+          git add public/my-talk
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git commit -q -m "법문집으로 배우는 한국어: 해설 내려받기 파일 다시 만듦 ($(date +%F))"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
