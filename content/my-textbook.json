@@ -2,6 +2,38 @@
   "note": "미얀마어 화면 '한국어 교재'(/my/textbook/) 목록 — tools/my_textbook.mjs. 원고 tools/my_textbook/*.md → python3 tools/my_textbook/build.py <원고> <출력> 로 JSON·PDF·DOCX·TXT.",
   "books": [
     {
+      "slug": "beginning-korean-2",
+      "data": "content/my-textbooks/beginning-korean-2.json",
+      "title": "Beginning Korean 2",
+      "title_ko": "그림과 함께 배우는 초급 한국어 2",
+      "title_my": "အခြေခံ ကိုရီးယားဘာသာ ၂",
+      "by": "Sang-Seok Yoon · Joung-A Park · Jeehae Yoo — University of Iowa (2024)",
+      "desc_my": "ကျောင်းသား လီဆာ၊ မေ၊ ရှီးဝူ၊ ခရစ်တို့၏ ကိုရီးယား ခရီးစဉ်နှင့် ကျောင်းသားဘဝ စကားပြောများဖြင့် သင်ခန်းစာ ၆ ခန်း (၇–၁၂) တွင် ဝေါဟာရ၊ သဒ္ဒါ၊ လေ့ကျင့်ခန်း၊ ဖတ်စာနှင့် ကိုရီးယား ယဉ်ကျေးမှုကို လေ့လာနိုင်သော အခြေခံအဆင့် ဖတ်စာအုပ် ဖြစ်သည်။",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "source": "https://iro.uiowa.edu/esploro/outputs/textbook/Beginning-Korean-2/9984572928902771",
+      "orig": "Sang-Seok Yoon, Joung-A Park, Jeehae Yoo, *Beginning Korean 2* (그림과 함께 배우는 초급 한국어 2). University of Iowa, 2024. https://doi.org/10.25820/work.007028",
+      "files": [
+        {
+          "kind": "PDF",
+          "url": "/my-textbook/beginning-korean-2-my.pdf",
+          "name": "Beginning Korean 2 - Myanmar.pdf"
+        },
+        {
+          "kind": "DOCX",
+          "url": "/my-textbook/beginning-korean-2-my.docx",
+          "name": "Beginning Korean 2 - Myanmar.docx"
+        },
+        {
+          "kind": "TXT",
+          "url": "/my-textbook/beginning-korean-2-my.txt",
+          "name": "Beginning Korean 2 - Myanmar.txt"
+        }
+      ],
+      "orig_license": "CC BY-NC 4.0",
+      "orig_license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
       "slug": "one-bite",
       "data": "content/my-textbooks/one-bite.json",
       "title": "Korean in One Bite",
