@@ -119,11 +119,11 @@
 "zip": 21848175
 },
 "Dhammapada": {
-"n": 121,
-"pdf": 58967961,
-"pdfs": 8197314,
-"stories": 8,
-"zip": 58678813
+"n": 136,
+"pdf": 66417310,
+"pdfs": 9213831,
+"stories": 9,
+"zip": 66123174
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -164,6 +164,11 @@
 "n": 17,
 "pdf": 9786105,
 "zip": 9509089
+},
+"Dhammapada/01-09": {
+"n": 15,
+"pdf": 7719675,
+"zip": 7443926
 },
 "Dipavamsa": {
 "n": 283,
@@ -1824,16 +1829,26 @@
 "zip": 14174870
 },
 "Sanghamitta": {
-"n": 15,
-"pdf": 11357303,
-"pdfs": 1487598,
-"stories": 1,
-"zip": 11099646
+"n": 45,
+"pdf": 31691834,
+"pdfs": 4120919,
+"stories": 3,
+"zip": 31423521
 },
 "Sanghamitta/1-The-Lights-of-the-Dispensation": {
 "n": 15,
 "pdf": 11365190,
 "zip": 11099070
+},
+"Sanghamitta/2-The-Establishment-of-the-Great-Cloud-Monastery": {
+"n": 15,
+"pdf": 10173125,
+"zip": 9899597
+},
+"Sanghamitta/3-The-Acquisition-of-the-Great-Bodhi-Tree": {
+"n": 15,
+"pdf": 10693363,
+"zip": 10424139
 },
 "Sasanavamsa": {
 "n": 155,
