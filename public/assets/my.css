@@ -519,3 +519,7 @@ html.mode-night .my-acct .acct-warn{background:#3a2f14;color:#f1dca5;border-colo
 html.mode-night .tb-fig img{filter:invert(.9) hue-rotate(180deg)}
 .tb-blank-s{min-width:2.5em;margin:0 1px}
 .tb-wr-free .tb-tr{min-width:min(100%,300px)}
+/* DOCX 안내(한워드에서 미얀마 글자 깨짐) — 눈에 띄게 연한 주황 상자 (운영자 요청 2026-12-19) */
+.km-docx-note{background:#fdf3e3;border-left:4px solid #c9822b;padding:6px 10px;border-radius:4px;color:inherit}
+.km-docx-note a{word-break:break-all}
+html.mode-night .km-docx-note,html.mode-hc .km-docx-note{background:#2b2418}

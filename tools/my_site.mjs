@@ -172,11 +172,14 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
   // 「경전으로 배우는 한국어」 (palistudy 저장소 scripts/kmbook — 그 사이트가 배포 때마다 다시 만듦).
   // 파일 이름은 늘 같아 원본이 바뀌면 이쪽 링크도 저절로 새 판. 쪽 수·만든 날은 화면에서 index.json 을 받아 채움(my.js).
   const KMU = KM_BASE;
+  // DOCX 안내 — 한워드는 미얀마 글자를 깨뜨리니 MS Word·WordCraft 를 쓰라는 줄(운영자 요청 2026-12-19), {wc} 자리에 링크
+  const wcLink = s => s.replace('{wc}', '<a href="https://getartcraft.com/apps/wordcraft" rel="noopener">getartcraft.com/apps/wordcraft</a>');
   const kmbook = () => `<div class="learn km" id="dl" data-km="${KMU}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
 <h2>${T('downloads')}</h2>
 <ul class="km-eds">${[['korean-myanmar-full', 'ed_full'], ['korean-myanmar-chant', 'ed_chant'], ['korean-myanmar-read', 'ed_read']].map(([f, k]) => `<li data-key="${f}"><span class="km-t">${T(k)}</span><span class="km-pg muted"></span>
 <a class="btn pri" href="${KMU}${f}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}${f}.docx" rel="noopener">${T('dl_docx')}</a><a class="btn" href="${KMU}${f}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul>
 <p class="muted small">${T('txt_note')}</p>
+<p class="small km-docx-note">${wcLink(T('docx_note'))}<br><span lang="ko">${wcLink(esc(UI.docx_note.ko))}</span></p>
 <p class="muted small">${T('ai_note')}</p>
 <p><a href="https://palistudy.dhammadana.kr/suttalog/" rel="noopener">${T('open_app')} ↗</a></p>
 </div>`;
