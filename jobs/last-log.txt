@@ -1,16 +1,19 @@
-Jataka 018-The-Sacrificial-Goat 14 장
-Jataka 023-The-Noble-Warhorse 14 장
-Jataka 041-The-Unfortunate-Monk 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 133 개 / 한글판 이야기 423 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1397349바이트
-이야기 Jataka/018-The-Sacrificial-Goat {'pdf': 16378480, 'zip': 16108095, 'n': 14}
-이야기 Jataka/023-The-Noble-Warhorse {'pdf': 17008376, 'zip': 16743082, 'n': 14}
-이야기 Jataka/041-The-Unfortunate-Monk {'pdf': 17854286, 'zip': 17588395, 'n': 15}
-책 Jataka {'pdf': 494246828, 'pdfs': 50584547, 'zip': 493837071, 'stories': 32, 'n': 422}
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 423 편
+새 그림책 올림: New-Jataka/027-Abhinha-en 28 장
+새 그림책 올림: New-Jataka/027-Abhinha 28 장
+새 그림책: 올린 그림 56 장
+공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/027-Abhinha {'pdf': 23358372, 'zip': 23179608, 'n': 28}
+책 New-Jataka {'pdf': 617302723, 'pdfs': 109092283, 'zip': 616937348, 'stories': 27, 'n': 757}
+이야기 New-Jataka/027-Abhinha-en {'pdf': 23335906, 'zip': 23136718, 'n': 28}
+책 New-Jataka-en {'pdf': 617266645, 'pdfs': 109907713, 'zip': 616862396, 'stories': 27, 'n': 757}
 내려받기 파일: 4 묶음 새로 만듦
-글로 보기: 423 이야기
+글로 보기: 425 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
