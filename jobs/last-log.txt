@@ -15,7 +15,6 @@ Jataka 023-The-Noble-Warhorse 14 장
 Jataka 027-Elephant-and-Dog 13 장
 Jataka 028-Nandivisala 12 장
 Jataka 029-Grannys-Blackie 12 장
-검수 Jataka/033-The-Quails-and-the-Net 09번 그림 상자2 [자리] 한글 글(1343,693)이 상자 점(1167,538)에서 멀리 그려짐
 Jataka 033-The-Quails-and-the-Net 14 장
 Jataka 037-The-Senior-Partridge 12 장
 Jataka 039-Nanda-and-the-Hoard 12 장
@@ -25,8 +24,11 @@ Jataka 046-The-Folly-of-the-Monkeys 13 장
 Jataka 049-The-Lucky-Star 14 장
 Sasanavamsa 03-Suvannabhumi 13 장
 Sasanavamsa 04-Yonaka 11 장
-자동 검수: 문제 의심 2 곳
-R2 에 올림: 699 개 / 한글판 이야기 428 편
+Sasanavamsa 05-Vanavasi 15 장
+Sasanavamsa 06a-Arimaddana-1 15 장
+Sasanavamsa 06b-Arimaddana-2 15 장
+자동 검수: 문제 의심 1 곳
+R2 에 올림: 789 개 / 한글판 이야기 431 편
 새 그림책 올림: New-Jataka/028-Nandivisala-en 29 장
 새 그림책 올림: New-Jataka/028-Nandivisala 29 장
 새 그림책: 올린 그림 58 장
@@ -42,30 +44,33 @@ R2 에 올림: 699 개 / 한글판 이야기 428 편
 이야기 Jataka/005-The-Measure-of-Rice {'pdf': 17178620, 'zip': 16915236, 'n': 14}
 이야기 Jataka/010-Bliss-of-Renunciation {'pdf': 16973883, 'zip': 16707496, 'n': 14}
 이야기 Jataka/011-The-Wisdom-of-Lakkhana {'pdf': 12192518, 'zip': 11928550, 'n': 10}
-이야기 Jataka/014-The-Wind-Deer {'pdf': 9602813, 'zip': 9341394, 'n': 9}
+이야기 Jataka/014-The-Wind-Deer {'pdf': 9601623, 'zip': 9340204, 'n': 9}
 이야기 Jataka/018-The-Sacrificial-Goat {'pdf': 16378333, 'zip': 16107948, 'n': 14}
 이야기 Jataka/022-The-Teaching-of-the-Dog {'pdf': 17707669, 'zip': 17442469, 'n': 14}
-이야기 Jataka/023-The-Noble-Warhorse {'pdf': 17008049, 'zip': 16742755, 'n': 14}
+이야기 Jataka/023-The-Noble-Warhorse {'pdf': 17013130, 'zip': 16747835, 'n': 14}
 이야기 Jataka/027-Elephant-and-Dog {'pdf': 16842102, 'zip': 16577270, 'n': 13}
 이야기 Jataka/028-Nandivisala {'pdf': 14834239, 'zip': 14566062, 'n': 12}
 이야기 Jataka/029-Grannys-Blackie {'pdf': 13758943, 'zip': 13491179, 'n': 12}
-이야기 Jataka/033-The-Quails-and-the-Net {'pdf': 15890317, 'zip': 15622164, 'n': 14}
+이야기 Jataka/033-The-Quails-and-the-Net {'pdf': 15888900, 'zip': 15620746, 'n': 14}
 이야기 Jataka/037-The-Senior-Partridge {'pdf': 15671610, 'zip': 15407766, 'n': 12}
 이야기 Jataka/046-The-Folly-of-the-Monkeys {'pdf': 15932057, 'zip': 15659902, 'n': 13}
 이야기 Jataka/039-Nanda-and-the-Hoard {'pdf': 13805049, 'zip': 13535631, 'n': 12}
 이야기 Jataka/040-The-Fiery-Pit {'pdf': 12580484, 'zip': 12316742, 'n': 12}
 이야기 Jataka/044-The-Son-and-the-Mosquito {'pdf': 15008890, 'zip': 14739472, 'n': 13}
 이야기 Jataka/049-The-Lucky-Star {'pdf': 16417683, 'zip': 16152809, 'n': 14}
-책 Jataka {'pdf': 494286248, 'pdfs': 50590111, 'zip': 493876492, 'stories': 32, 'n': 422}
+책 Jataka {'pdf': 494288720, 'pdfs': 50590214, 'zip': 493878964, 'stories': 32, 'n': 422}
 이야기 New-Jataka/028-Nandivisala {'pdf': 23089266, 'zip': 22907729, 'n': 29}
 책 New-Jataka {'pdf': 640221608, 'pdfs': 113077172, 'zip': 639847812, 'stories': 28, 'n': 786}
 이야기 Sasanavamsa/03-Suvannabhumi {'pdf': 14698675, 'zip': 14439498, 'n': 13}
-이야기 Sasanavamsa/04-Yonaka {'pdf': 12665177, 'zip': 12409959, 'n': 11}
-책 Sasanavamsa {'pdf': 63692925, 'pdfs': 6375121, 'zip': 63427776, 'stories': 4, 'n': 54}
+이야기 Sasanavamsa/04-Yonaka {'pdf': 12664669, 'zip': 12409451, 'n': 11}
+이야기 Sasanavamsa/05-Vanavasi {'pdf': 15928766, 'zip': 15670838, 'n': 15}
+이야기 Sasanavamsa/06a-Arimaddana-1 {'pdf': 18766418, 'zip': 18505448, 'n': 15}
+이야기 Sasanavamsa/06b-Arimaddana-2 {'pdf': 17162291, 'zip': 16900514, 'n': 15}
+책 Sasanavamsa {'pdf': 114785648, 'pdfs': 11341366, 'zip': 114503414, 'stories': 7, 'n': 99}
 이야기 New-Jataka/028-Nandivisala-en {'pdf': 23058339, 'zip': 22857474, 'n': 29}
 책 New-Jataka-en {'pdf': 640135360, 'pdfs': 113916833, 'zip': 639722744, 'stories': 28, 'n': 786}
-내려받기 파일: 33 묶음 새로 만듦
-글로 보기: 430 이야기
+내려받기 파일: 36 묶음 새로 만듦
+글로 보기: 433 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
