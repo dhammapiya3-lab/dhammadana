@@ -1,15 +1,17 @@
+Asoka 02-Viceroy 13 장
+Asoka 03-Accession 15 장
+Asoka 05-Patron 15 장
 Asoka 06-Dharmavijaya-1 14 장
-Asoka 07-Dharmavijaya-2 9 장
-Asoka 08-Last-Years 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 123 개 / 한글판 이야기 445 편
+R2 에 올림: 161 개 / 한글판 이야기 445 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1332945바이트
-이야기 Asoka/06-Dharmavijaya-1 {'pdf': 20110231, 'zip': 19836597, 'n': 14}
-이야기 Asoka/07-Dharmavijaya-2 {'pdf': 13551047, 'zip': 13278371, 'n': 9}
-이야기 Asoka/08-Last-Years {'pdf': 22119134, 'zip': 21848175, 'n': 15}
-책 Asoka {'pdf': 144668053, 'pdfs': 14200398, 'zip': 144375427, 'stories': 8, 'n': 103}
-내려받기 파일: 4 묶음 새로 만듦
+공개 주소 확인: 200 1551538바이트
+이야기 Asoka/02-Viceroy {'pdf': 17490179, 'zip': 17216839, 'n': 13}
+이야기 Asoka/03-Accession {'pdf': 20652106, 'zip': 20380994, 'n': 15}
+이야기 Asoka/05-Patron {'pdf': 22694987, 'zip': 22422595, 'n': 15}
+이야기 Asoka/06-Dharmavijaya-1 {'pdf': 20110729, 'zip': 19837095, 'n': 14}
+책 Asoka {'pdf': 144683426, 'pdfs': 14205141, 'zip': 144390800, 'stories': 8, 'n': 103}
+내려받기 파일: 5 묶음 새로 만듦
 글로 보기: 445 이야기
 18-Verses-2
 08-Light-of-Asia
