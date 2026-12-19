@@ -935,7 +935,7 @@ async function initReaderPage() {
       const cur = parSel(); store.set('parl-' + R.id, R.par.filter(x => cur.includes(x) || x === ol));
       if (R.parMode === 'off') { R.parMode = 'para'; store.set('par-' + R.id, 'para'); }
       (async () => { try { await parLoad(); } catch (e) { return; } renderReader(); R.findTerms = R.hl; setTimeout(() => { if (R.findAt) R.findAt(R.i + 1, k, oi, null, ol); }, 300); })(); }
-    else if (q.has('ul')) { const k = q.get('ul'); history.replaceState(history.state, '', location.pathname); setTimeout(() => ulOpen(k), 400); }   // 내 서재 밑줄 '…에서 보기' → 그 밑줄 문단으로 (2026-12-17)
+    else if (q.has('ul')) { const k = q.get('ul'); history.replaceState(history.state, '', location.pathname); ulHide(); setTimeout(() => ulOpen(k), 400); }   // 내 서재 밑줄 '…에서 보기' → 그 밑줄 문단으로 (2026-12-17)
     else if (q.has('s')) { const k = +q.get('s') || 0; history.replaceState(history.state, '', location.pathname); setTimeout(() => linkAt(`#rBody p[data-pg="${R.i + 1}"][data-s="${k}"]`), 400); }
     else if (!q.has('hl') && !q.has('audio')) posOpen(want); }   // 읽던 자리(장 안의 문단까지)로 (2026-12-07)
   saveBookOffline(id, man);
@@ -3265,14 +3265,19 @@ async function ulOpen(k) {
   }
   ulGo(k);
 }
+// 밑줄 링크로 열 때는 쪽 맨 위가 잠깐 보였다가 밑줄로 튕겨 가지 않게, 밑줄 자리를 맞출 때까지 본문을 가려 둠 (운영자 요청, 2026-12-19)
+let ulHideT = 0;
+function ulHide() { document.documentElement.classList.add('ul-wait'); clearTimeout(ulHideT); ulHideT = setTimeout(() => { if (document.documentElement.classList.contains('ul-wait')) { ulShow(); toast('이 밑줄을 본문에서 찾지 못했습니다'); } }, 6000); }
+function ulShow() { clearTimeout(ulHideT); document.documentElement.classList.remove('ul-wait'); }
 function ulGo(k, again) {
-  if (!R) return; const sel = `#rBody u.ul[data-hid="${CSS.escape(String(k))}"]`, u = $(sel); if (!u) { if (!again) toast('이 밑줄을 본문에서 찾지 못했습니다'); return; }
+  if (!R) { ulShow(); return; } const sel = `#rBody u.ul[data-hid="${CSS.escape(String(k))}"]`, u = $(sel); if (!u) { if (!again) { ulShow(); toast('이 밑줄을 본문에서 찾지 못했습니다'); } return; }
   if (!again) R.ulT = { k, t: Date.now() };
   try { POS.user = true; POS.until = 0; } catch (e) {}
   const all = $$(sel), vis = all.filter(x => x.getClientRects().length), v = vis[0] || u;   // 보이는 밑줄(문장마다 보기는 문장 줄 쪽)
   all.forEach(x => x.removeAttribute('data-ulgo')); v.setAttribute('data-ulgo', '1');
   const p = u.closest('p[data-pg]'); const n = p ? +p.dataset.pg : R.i + 1, s0 = p ? +p.dataset.s : 0;
   if (R.findAt) R.findAt(n, s0, null, '#rBody u.ul[data-ulgo]'); else v.scrollIntoView({ block: 'center' });
+  ulShow();
   (vis.length ? vis : all).forEach(x => { x.classList.add('ul-at'); setTimeout(() => x.classList.remove('ul-at'), 4000); });
 }
 function linkAt(sel) {

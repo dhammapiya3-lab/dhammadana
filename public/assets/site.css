@@ -2093,3 +2093,7 @@ u.ul.ul-at{outline:3px solid #E0A526;outline-offset:2px;background:#FBE7A6;trans
 .sr-tdesc li small{display:block;margin-top:2px;color:var(--ink-soft);font-size:.88em;line-height:1.5}
 .sr-tdesc mark{background:#fde68a;color:inherit;padding:0 1px;border-radius:2px}
 html.mode-night .sr-tdesc mark,html.mode-contrast .sr-tdesc mark{background:#7a5c12;color:inherit}
+
+/* 밑줄 링크로 열 때 밑줄 자리를 맞출 때까지 본문을 가림 (2026-12-19) */
+html.ul-wait #rBody .reflow{visibility:hidden}
+html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:absolute;left:0;right:0;top:40%;text-align:center;color:var(--muted,#777);font-size:15px}
