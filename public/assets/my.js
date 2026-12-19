@@ -398,7 +398,7 @@
     });
     // ①-2 빈칸 입력 칸: 이 기기에 저장(dd-my-tb-ans {'주소#순번': 답}) — 원서에 정답이 없어 채점은 하지 않음
     // ①-3 답 쓰는 방법 (운영자 요청 2026-12-19 '하얀 캔버스와 타자 두 가지 모두'): 쓰기 자리마다 손글씨 칸과 입력 칸을 둘 다 두고
-    //      기본(섞어서)·모두 손글씨·모두 자판 가운데 고름(dd-my-tb-wm: ''|'pen'|'key', html.tb-pen·tb-key 로 한쪽을 숨김). 흐린 글자가 있는 따라 쓰기 칸은 늘 손글씨.
+    //      (2026-12-20: 맨 위 한꺼번에 바꾸기 줄은 없앰 — 아래 ①-3b 문제마다 단추). 흐린 글자가 있는 따라 쓰기 칸은 늘 손글씨.
     const mk = (t, c) => { const e = document.createElement(t); if (c) e.className = c; return e; };
     const orig = [...tbBody.querySelectorAll('input.tb-blank')];
     // ①-4 정답 (운영자 요청 2026-12-19): 원서 부록에 실린 정답(data-ans: {절 번호: [빈칸 차례대로]})을 '연습 문제' 칸의 빈칸에, 음절 표는 빌드가 계산해 둔 data-ans
@@ -435,23 +435,40 @@
     const bls = tbBody.querySelectorAll('input.tb-blank');
     if (bls.length) {
       let A = {}; try { A = JSON.parse(get('dd-my-tb-ans') || '{}') || {}; } catch (e) {}
-      const first = tbBody.querySelector('input.tb-blank, .tb-tr').closest('p, li, table, .tb-dlg, .tb-tw, .tb-wr');
-      if (first && !tbBody.querySelector('.tb-wm')) {
-        // 답 쓰는 방법 고르기 줄
-        const bar = mk('div', 'tb-wm'); bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', D.wmLab || '');
-        const lab = mk('span', 'tb-wm-l'); lab.textContent = D.wmLab || ''; bar.append(lab);
-        const WM = [['', D.wmMix], ['pen', D.wmPen], ['key', D.wmKey]];
-        const btns = WM.map(([v, t]) => { const x = mk('button'); x.type = 'button'; x.dataset.v = v; x.textContent = t || v; bar.append(x); return x; });
-        const apply = v => {
-          const h = document.documentElement; h.classList.toggle('tb-pen', v === 'pen'); h.classList.toggle('tb-key', v === 'key');
-          btns.forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v === v)));
-        };
-        let wm = ''; try { wm = JSON.parse(get('dd-my-tb-wm') || '""') || ''; } catch (e) {}
-        apply(wm);
-        btns.forEach(x => x.addEventListener('click', () => { apply(x.dataset.v); set('dd-my-tb-wm', JSON.stringify(x.dataset.v)); }));
-        first.before(bar);
-        if (D.blHint) { const h = mk('p', 'tb-blhint'); h.textContent = '✏️ ' + D.blHint; bar.after(h); }
+      const first0 = tbBody.querySelector('input.tb-blank, .tb-tr').closest('p, li, table, .tb-dlg, .tb-tw, .tb-wr');
+      const topOf = el => { let n = el; while (n && n.parentElement !== tbBody) n = n.parentElement; return n; };
+      const first = first0 && (topOf(first0) || first0);
+      // ①-3b 문제마다 손글씨·자판 바꾸기 (운영자 요청 2026-12-20): 제목(##·###) 사이를 한 문제로 보고, 쓰기 자리가 있는 문제마다 첫 쓰기 자리 앞에 '✎ 손으로 · ⌨️ 자판으로' 단추.
+      //      고른 것은 이 기기에 기억(dd-my-tb-qwm {'주소#q문제 순번': 'pen'|'key'}) — 짝 칸에 tb-qp·tb-qk.
+      const QS = []; {
+        const qOf = new Map(); let q = 0;
+        [...tbBody.children].forEach(n => { if (n.tagName === 'H2' || n.tagName === 'H3') q++; qOf.set(n, q); });
+        const M = new Map();
+        const add = (el, typ) => { const t = topOf(el); if (!t) return; const qi = qOf.get(t); if (!M.has(qi)) M.set(qi, { qi, s: [] }); M.get(qi).s.push([el, el.nextElementSibling, typ]); };
+        orig.forEach(el => add(el, 'in')); frees.forEach(el => add(el, 'free'));
+        M.forEach(o => { o.s.sort((x, y) => x[0].compareDocumentPosition(y[0]) & 4 ? -1 : 1); o.top = topOf(o.s[0][0]); QS.push(o); });
       }
+      let QW = {}; try { QW = JSON.parse(get('dd-my-tb-qwm') || '{}') || {}; } catch (e) {}
+      const qKey = o => location.pathname + '#q' + o.qi;
+            const qApply = o => {
+        const m = QW[qKey(o)] || '';
+        o.s.forEach(([a, b]) => [a, b].forEach(x => { if (!x) return; x.classList.toggle('tb-qp', m === 'pen'); x.classList.toggle('tb-qk', m === 'key'); }));
+        if (!o.bt) return;
+        let eff = m;
+        if (!eff) { const ins = o.s.filter(x => x[2] === 'in').length; eff = ins === o.s.length ? 'key' : ins === 0 ? 'pen' : ''; }
+        o.bt.forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v === eff)));
+      };
+      const qAll = () => QS.forEach(qApply);
+      // 2026-12-20 운영자 요청: 맨 위 '답 쓰는 방법'(모두 한꺼번에 바꾸기) 줄은 없앰 — 문제마다 단추로만 바꿈.
+      if (first && D.blHint && !tbBody.querySelector('.tb-blhint')) { const h = mk('p', 'tb-blhint'); h.textContent = '✏️ ' + D.blHint; first.before(h); }
+      QS.forEach(o => {
+        const box = mk('div', 'tb-qwm'); box.setAttribute('role', 'group'); box.setAttribute('aria-label', D.qwm || '');
+        o.bt = [['pen', D.qwmPen], ['key', D.qwmKey]].map(([v, t]) => { const x = mk('button'); x.type = 'button'; x.dataset.v = v; x.textContent = t || v; box.append(x); return x; });
+        o.bt.forEach(x => x.addEventListener('click', () => { QW[qKey(o)] = x.dataset.v; set('dd-my-tb-qwm', JSON.stringify(QW)); qApply(o); }));
+        const t = o.top;
+        t.before(box);
+      });
+      qAll();
       let tmr = 0;
       bls.forEach((el, i) => {
         const k = el.dataset.k;

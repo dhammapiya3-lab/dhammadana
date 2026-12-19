@@ -539,10 +539,18 @@ html.mode-night .km-docx-note,html.mode-hc .km-docx-note{background:#2b2418}
 .tb-tr-in .tb-trclr{width:22px;height:22px;font-size:12px;top:2px;right:2px}
 input.tb-free-in{display:none;width:100%;max-width:100%;box-sizing:border-box;min-width:0;font-size:1.05em;padding:6px 8px}
 .tb-wr-free input.tb-free-in{flex:1;min-width:min(100%,260px)}
-html.tb-pen input.tb-blank:not(.tb-free-in){display:none}
-html.tb-pen .tb-tr.tb-tr-in{display:inline-block}
-html.tb-key .tb-tr.tb-free{display:none}
-html.tb-key input.tb-free-in{display:inline-block}
+html.tb-pen input.tb-blank:not(.tb-free-in):not(.tb-qk){display:none}
+html.tb-pen .tb-tr.tb-tr-in:not(.tb-qk){display:inline-block}
+html.tb-key .tb-tr.tb-free:not(.tb-qp){display:none}
+html.tb-key input.tb-free-in:not(.tb-qp){display:inline-block}
+/* 문제마다 손글씨·자판 (2026-12-20): tb-qp = 이 문제는 손으로, tb-qk = 자판으로 — 위 '답 쓰는 방법'보다 먼저 */
+input.tb-blank.tb-qp:not(.tb-free-in){display:none}
+.tb-tr.tb-tr-in.tb-qp{display:inline-block}
+.tb-tr.tb-free.tb-qk{display:none}
+input.tb-free-in.tb-qk{display:inline-block}
+.tb-qwm{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;margin:8px 0 4px}
+.tb-qwm button{font:inherit;letter-spacing:0;font-size:.82em;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card,#fff);color:var(--ink);cursor:pointer}
+.tb-qwm button[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
 /* 정답 확인 (2026-12-19) */
 .tb-ck{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 18px}
 .tb-ck button{font:inherit;letter-spacing:0;font-size:.95em;padding:6px 14px;border:1px solid var(--robe);border-radius:999px;background:var(--card,#fff);color:var(--robe);cursor:pointer;font-weight:600}

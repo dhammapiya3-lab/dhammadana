@@ -35,7 +35,7 @@ export const titleUnit = x => ({ key: 'title', ch: 0, pg: '', title: true, rows:
 
 const loadLearn = id => { const f = path.join(root, 'content/my-talklearn', id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { units: {} }; };
 // 품사 이름 (한국어 · 미얀마어)
-const POS = { 명사: 'နာမ်', 동사: 'ကြိယာ', 형용사: 'နာမဝိသေသန', 부사: 'ကြိယာဝိသေသန', 대명사: 'နာမ်စား', 의존명사: 'မှီခိုနာမ်', 조사: 'ပစ္စည်း' };
+const POS = { 명사: 'နာမ်', 동사: 'ကြိယာ', 형용사: 'နာမဝိသေသန', 부사: 'ကြိယာဝိသေသန', 대명사: 'နာမ်စား', 의존명사: 'မှီခိုနာမ်', 조사: 'ပစ္စည်း', 관형사: 'နာမ်ရှေ့ထား စကားလုံး', 수사: 'ဂဏန်း', 감탄사: 'အာမေဍိတ်' };
 const nsp = s => String(s || '').replace(/\s+/g, '');
 // 문법 제목 속 한국어 품사 이름은 미얀마어로 보임 (운영자 요청 2026-12-19 — 학습자가 '명사'를 읽지 못함)
 const ptMy = (s, esc) => esc(s).replace(/의존명사|대명사|명사|형용사|동사|부사/g, m => `<span class="tl-ptm" lang="my">${POS[m]}</span>`);
