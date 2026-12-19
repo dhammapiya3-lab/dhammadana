@@ -1,0 +1,721 @@
+[
+ {
+  "img": "images/06d-Ratanapura-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     180,
+     368,
+     625,
+     406
+    ],
+    "ko": "라따나뿌라에 밝아 온 법",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     215,
+     408,
+     585,
+     433
+    ],
+    "ko": "왕실과 승가, 그리고 큰 분열의 연대기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     360,
+     700,
+     432
+    ],
+    "ko": "사띠와 왕이 스리랑카에서 몸 사리 다섯 과를 모셔 왔습니다. 라따나뿌라에\n닿자 대지가 크게 흔들리며 울렸습니다. 왕은 그 징조를 알아보았습니다.\n승리자의 가르침이 이곳에 길이 세워진 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     340,
+     94,
+     460,
+     126
+    ],
+    "ko": "아라한들",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "halo": 25,
+    "grow": 5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     310,
+     212,
+     490,
+     246
+    ],
+    "ko": "차빠다 계보",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 12,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     355,
+     306,
+     445,
+     340
+    ],
+    "ko": "스리랑카",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 12,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     290,
+     360,
+     510,
+     394
+    ],
+    "ko": "진리의 계보",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     110,
+     394,
+     690,
+     436
+    ],
+    "ko": "청정한 가르침은 스리랑카에서 흘러와 차빠다 계보에 뿌리내리고\n아라한들의 지혜로 꽃피었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     242,
+     300,
+     292
+    ],
+    "ko": "보호와\n후원",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "halo": 25,
+    "grow": 5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     480,
+     242,
+     640,
+     292
+    ],
+    "ko": "영적 정당성과\n법",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "halo": 25,
+    "grow": 5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     280,
+     360,
+     520,
+     394
+    ],
+    "ko": "영원한 공생",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     110,
+     394,
+     690,
+     436
+    ],
+    "ko": "왕실은 승가를 보호하고, 승가는 청정함과 학문으로\n왕실에 정당성을 줍니다. 가르침은 왕의 후원 아래 길이 이어집니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     260,
+     360,
+     540,
+     396
+    ],
+    "ko": "글의 황금시대",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     75,
+     394,
+     725,
+     438
+    ],
+    "ko": "비구들이 거룩한 경전을 므람마 말로 옮겼고, 그 영적인 힘은 대단했습니다.\n아리야왐사 장로는 진실의 서원과 자애의 물로 죽어 가던 왕의 코끼리를 살렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     290,
+     368,
+     510,
+     399
+    ],
+    "ko": "믿음의 시련",
+    "cover": [
+     26,
+     24,
+     35
+    ],
+    "align": "center",
+    "dark": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     398,
+     740,
+     440
+    ],
+    "ko": "승가는 잔혹한 박해를 견뎌 냈습니다. 이방의 왕이 비구 수천 명을 죽이고\n경전을 불태웠을 때, 법은 아라한들의 숨은 굳건함 덕분에 겨우 살아남았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     294,
+     370,
+     506,
+     403
+    ],
+    "ko": "큰 분열",
+    "cover": [
+     25,
+     22,
+     33
+    ],
+    "align": "center",
+    "dark": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     403,
+     730,
+     446
+    ],
+    "ko": "평화가 오자 새로운 위협, 안의 분열이 찾아왔습니다. 하나의 깊은 물음을 두고\n거센 논쟁이 일었습니다. 사미는 마을에 들어갈 때 가사를 어떻게 입어야 하는가?",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     255,
+     350,
+     550,
+     386
+    ],
+    "ko": "‘한쪽 어깨’ 파",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     65,
+     382,
+     735,
+     424
+    ],
+    "ko": "그들은 한쪽 어깨를 드러내고, 부채를 들고, 햇볕 가리개를 썼습니다.\n스리랑카에서 온 옛 전통이라고 주장했지만, 그 견해는 근거 없이 떠돌 뿐이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     278,
+     346,
+     522,
+     380
+    ],
+    "ko": "‘온몸 덮는’ 파",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     378,
+     722,
+     422
+    ],
+    "ko": "그들은 온몸을 덮고 마을에 들어갔습니다. 그 관습은 단단히 뿌리내린 것이었고,\n원전과 주석서, 아라한들의 끊이지 않은 전통이 뒷받침했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     320,
+     72,
+     470,
+     140
+    ],
+    "ko": "온몸 덮는 파\n(두 어깨를 덮음)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     482,
+     72,
+     636,
+     140
+    ],
+    "ko": "한쪽 어깨 파\n(한쪽 어깨를 드러냄)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     135,
+     162,
+     306,
+     206
+    ],
+    "ko": "원전이\n뒷받침함",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     135,
+     212,
+     306,
+     256
+    ],
+    "ko": "아라한들이\n뒷받침함",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     135,
+     268,
+     306,
+     312
+    ],
+    "ko": "율에 맞음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     85,
+     378,
+     718,
+     422
+    ],
+    "ko": "수십 년 동안 맞선 채 승가는 꼼짝하지 못했습니다. 잇달아 왕들이 논쟁을 풀려 했지만,\n참과 취향을 가려낼 만큼 경전에 밝지 못했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     272,
+     46,
+     528,
+     86
+    ],
+    "ko": "신의 경고",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     376,
+     752,
+     422
+    ],
+    "ko": "삭까가 왕의 꿈에 나타나, 얽힌 잡초에 뒤덮인 거룩한 발자국 탑을 보여 주었습니다.\n잡초는 앞선 왕들이 손대지 않은 그릇된 가르침으로, 뽑아내야 할 것이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     282,
+     48,
+     520,
+     82
+    ],
+    "ko": "왕의 회의",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "halo": 45,
+    "grow": 2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     75,
+     358,
+     728,
+     424
+    ],
+    "ko": "왕의 회의. 왕은 논쟁을 하라고 명했습니다.\n온몸 덮는 파는 옛 경문을 쉽게 들었습니다. “나는 온몸을 둥글게 둘러 입으리라.”\n한쪽 어깨 파는 근거 없는 전통을 지켜 내지 못하고 말없이 앉아 있었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     295,
+     46,
+     507,
+     86
+    ],
+    "ko": "마지막 칙령",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     376,
+     745,
+     422
+    ],
+    "ko": "진실이 드러나자 왕은 칙서를 내렸습니다. 모든 사미는 온몸을 덮고 마을에 들어가라는\n명이었습니다. 그릇된 관습은 쓸려 나가고 율이 다시 바로 섰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06d-Ratanapura-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     295,
+     48,
+     505,
+     88
+    ],
+    "ko": "하나 된 승가",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     55,
+     356,
+     748,
+     424
+    ],
+    "ko": "하나 된 승가\n아마라뿌라가 세워지며 새 시대가 열렸습니다. 가르침은 맑아졌습니다. 다시 한번\n왕실과 승가가 하나 되어 참된 법을 여러 세대에 걸쳐 지켜 나갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "halo": 25,
+    "grow": 4,
+    "smooth": 25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
