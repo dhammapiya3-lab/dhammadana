@@ -134,6 +134,9 @@ ${ONLY ? `<p class="muted soon">다른 그림책들도 우리말로 옮기는 �
 // 찾기용 이야기 목록 (공개한 책의 이야기: 제목·줄거리) — 첫 화면 찾기 칸이 받아 씀
 put('search.json', JSON.stringify([...PUB].flatMap(slug => { const B = CAT.books[slug], d = KO.book_detail[slug] || {}, bt = KO.books[slug]?.title || B.title;
   return Object.values(B.stories).map(s => { const k = d.stories?.[s.file] || {}; return { b: bt + ' ' + (KO.search_alias?.[slug] || ''), bt, t: storyTitle(slug, s), u: `/${slug}/${sid(s.file)}/`, x: k.intro || '', e: s.title, r: READY[`${slug}/${sid(s.file)}`] ? 1 : 0 }; }); })));
+// 본문 찾기 (운영자 요청, 2026-12-19 '주제어 말고도 제목과 본문 글 전체에서 검색'): search.json 과 같은 차례로 이야기마다 쪽별 그림 속 글(texts.json).
+// 크기가 커서 따로 두고, 찾기 칸을 누를 때 함께 받음. 한 쪽의 여러 글상자는 한 줄로 이음. 글이 없는 이야기는 빈 배열.
+put('search-text.json', JSON.stringify([...PUB].flatMap(slug => Object.values(CAT.books[slug].stories).map(s => (TEXTS[`${slug}/${sid(s.file)}`] || []).map(pg => (Array.isArray(pg) ? pg : [pg]).join(' ').replace(/\s+/g, ' ').trim())))));
 
 // 책 화면 · 이야기 화면
 for (const slug of Object.keys(CAT.books).filter(b => PUB.has(b))) {

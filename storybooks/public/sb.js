@@ -1,6 +1,6 @@
 // 붓다담마 그림책 — 목록 찾기 · 그림책 뷰어
 (() => {
-  // 첫 화면: 책·이야기 제목, 인물, 주제로 찾기 (운영자 요청, 2026-11-14)
+  // 첫 화면: 책·이야기 제목, 인물, 주제로 찾기 (운영자 요청, 2026-11-14) — 그림 속 본문 글까지 찾기 (2026-12-19)
   // 띄어쓰기·빠알리 발음 기호(ā=a)·대소문자는 무시, 낱말 여럿이면 모두 들어간 것만. 책 카드와 함께 이야기도 찾아 보여 줌
   const q = document.getElementById('q');
   if (q) {
@@ -10,7 +10,9 @@
     const sres = document.getElementById('sres'), sol = document.getElementById('sgrps');
     const h = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     let IDX = null;
-    const load = () => IDX || (IDX = fetch('/search.json').then(r => r.json()).then(a => a.map((o, i) => ({ ...o, i, nt: norm(o.t + ' ' + o.e), nb: norm(o.b), nx: norm(o.x) }))).catch(() => []));
+    // 본문(search-text.json)은 이야기마다 쪽별 글 — 받지 못하면 제목·줄거리만으로 찾음
+    const load = () => IDX || (IDX = Promise.all([fetch('/search.json').then(r => r.json()), fetch('/search-text.json').then(r => r.json()).catch(() => [])])
+      .then(([a, tx]) => a.map((o, i) => { const pg = tx[i] || []; return { ...o, i, nt: norm(o.t + ' ' + o.e), nb: norm(o.b), nx: norm(o.x), pg, np: pg.map(norm) }; })).catch(() => []));
     const snip = (x, ws) => { // 줄거리에서 찾은 낱말 둘레
       const raw = String(x || ''); if (!raw) return '';
       const lw = String(q.value).trim().split(/\s+/).filter(Boolean);
@@ -21,7 +23,10 @@
     };
     let GR = [], SEL = '', OPEN = new Set();
     const sbk = document.getElementById('sbk');
-    const item = o => `<li><a href="${h(o.u)}"><b>${h(o.t)}</b></a>${o.x ? `<p>${snip(o.x)}</p>` : ''}</li>`;
+    // 본문에서만 찾은 이야기는 그 쪽의 글을 보이고, 누르면 그 쪽으로 바로 감
+    const item = o => o.p >= 0
+      ? `<li><a href="${h(o.u)}#p${o.p + 1}"><b>${h(o.t)}</b></a><p><span class="spg">${o.p + 1}쪽</span> ${snip(o.pg[o.p])}</p></li>`
+      : `<li><a href="${h(o.u)}"><b>${h(o.t)}</b></a>${o.x ? `<p>${snip(o.x)}</p>` : ''}</li>`;
     const draw = () => {
       sbk.hidden = GR.length < 2;
       sbk.innerHTML = GR.length < 2 ? '' : [{ bt: '', n: GR.reduce((t, g) => t + g.items.length, 0) }, ...GR.map(g => ({ bt: g.bt, n: g.items.length }))]
@@ -43,8 +48,15 @@
       document.querySelectorAll('.cat, .tier').forEach(s => { s.hidden = ![...s.querySelectorAll('.bcard')].some(c => !c.hidden); });
       if (!ws.length) { sres.hidden = true; document.getElementById('noRes').hidden = true; return; }
       const idx = await load(); if (my !== seq) return;
-      // 제목에서 찾은 것 먼저, 그다음 줄거리·책 이름
-      const scored = idx.map(o => { const all = o.nt + o.nb + o.nx; if (!hit(all)) return null; return { o, s: (hit(o.nt) ? 0 : hit(o.nt + o.nb) ? 1 : 2) + (o.r ? 0 : 0.5) }; }).filter(Boolean).sort((a, b) => a.s - b.s);
+      // 제목에서 찾은 것 먼저, 그다음 책 이름·줄거리, 그다음 그림 속 본문 글
+      // 본문은 낱말이 모두 한 쪽에 있으면 그 쪽, 아니면 이야기 전체에 흩어져 있어도 찾고 첫 낱말이 나오는 쪽을 보임
+      const scored = idx.map(o => {
+        const head = o.nt + o.nb + o.nx;
+        if (hit(head)) return { o: { ...o, p: -1 }, s: (hit(o.nt) ? 0 : hit(o.nt + o.nb) ? 1 : 2) + (o.r ? 0 : 0.5) };
+        if (!o.np.length || !ws.every(w => head.includes(w) || o.np.some(n => n.includes(w)))) return null;
+        let p = o.np.findIndex(n => hit(n)); const one = p >= 0; if (!one) p = o.np.findIndex(n => ws.some(w => n.includes(w)));
+        return { o: { ...o, p }, s: (one ? 3 : 4) + (o.r ? 0 : 0.5) };  // 한 쪽에 다 있는 것을 흩어진 것보다 먼저
+      }).filter(Boolean).sort((a, b) => a.s - b.s);
       sres.hidden = !scored.length;
       // 그림책별로 나누어 보기 (운영자 요청, 2026-12-16): 찾은 이야기를 책마다 묶고, 위의 책 단추로 한 책만 볼 수 있게.
       // 책 순서는 가장 잘 맞는 이야기가 있는 책부터, 책 안에서는 이야기 차례대로. 모두 볼 때는 책마다 5편까지 보이고 '더 보기'.
