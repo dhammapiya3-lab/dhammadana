@@ -175,7 +175,7 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
   const kmbook = () => `<div class="learn km" id="dl" data-km="${KMU}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
 <h2>${T('downloads')}</h2>
 <ul class="km-eds">${[['korean-myanmar-full', 'ed_full'], ['korean-myanmar-chant', 'ed_chant'], ['korean-myanmar-read', 'ed_read']].map(([f, k]) => `<li data-key="${f}"><span class="km-t">${T(k)}</span><span class="km-pg muted"></span>
-<a class="btn pri" href="${KMU}${f}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}${f}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul>
+<a class="btn pri" href="${KMU}${f}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}${f}.docx" rel="noopener">${T('dl_docx')}</a><a class="btn" href="${KMU}${f}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul>
 <p class="muted small">${T('txt_note')}</p>
 <p class="muted small">${T('ai_note')}</p>
 <p><a href="https://palistudy.dhammadana.kr/suttalog/" rel="noopener">${T('open_app')} ↗</a></p>
