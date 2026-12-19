@@ -1,0 +1,862 @@
+[
+ {
+  "img": "images/02-Sri-Lanka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     262,
+     330,
+     548,
+     394
+    ],
+    "ko": "가르침을\n지켜 내다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     396,
+     548,
+     446
+    ],
+    "ko": "스리랑카에서 펼쳐진 신심과 기근,\n그리고 글로 새긴 말씀의 대서사",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     270,
+     42,
+     530,
+     67
+    ],
+    "ko": "거룩한 축성",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     264,
+     67,
+     536,
+     104
+    ],
+    "ko": "부처님께서 스리랑카에 세 번 오셨습니다.\n약카를 굴복시키고 나가 왕들을 달래셨으며,",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     104,
+     346,
+     152
+    ],
+    "ko": "비구 다섯과\n선정에 드시어",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     452,
+     104,
+     538,
+     152
+    ],
+    "ko": "이 섬을 교단의\n굳센 터전으로\n삼으셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     344,
+     106,
+     374,
+     122
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     343,
+     122,
+     357,
+     135
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     372,
+     100,
+     400,
+     111
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     424,
+     106,
+     456,
+     122
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     122,
+     456,
+     136
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     266,
+     200,
+     280,
+     304
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     524,
+     200,
+     538,
+     304
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     280,
+     170,
+     524,
+     200
+    ],
+    "ko": "섬으로 날아가다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     278,
+     200,
+     526,
+     304
+    ],
+    "ko": "마힌다 장로와 제자들은 왕실의\n백조처럼 하늘을 건넜습니다.\n산꼭대기에 내려앉아 젊은\n데와낭삐야띳사 왕을 만나니, 법을\n전하는 깊은 일이 시작되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     286,
+     196,
+     508,
+     226
+    ],
+    "ko": "망고나무 시험",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     274,
+     227,
+     526,
+     318
+    ],
+    "ko": "마힌다 장로는 망고나무와 망고\n아닌 나무, 친척과 남을 두고\n수수께끼를 내어 왕의 지혜를\n시험했습니다. 왕의 빈틈없는 대답은\n법을 지킬 만한 분임을 보였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     177,
+     220,
+     206
+    ],
+    "ko": "다른 망고나무",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     600,
+     177,
+     716,
+     206
+    ],
+    "ko": "망고 아닌 나무",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     353,
+     212,
+     382
+    ],
+    "ko": "친척",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     596,
+     353,
+     708,
+     382
+    ],
+    "ko": "남",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     348,
+     398,
+     458,
+     424
+    ],
+    "ko": "자신",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     304,
+     252,
+     496,
+     283
+    ],
+    "ko": "입으로 이은 계보",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     302,
+     284,
+     498,
+     392
+    ],
+    "ko": "여러 세대 동안 깊은 경전은\n오직 아라한들의 마음에\n간직되었습니다. 스승에게서\n제자로 흠 없이 전해진 말씀은\n끊어지지 않고 어둠 속\n등불처럼 빛났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     174,
+     524,
+     204
+    ],
+    "ko": "기근의 시련",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     268,
+     205,
+     550,
+     292
+    ],
+    "ko": "재앙이 닥쳤습니다. 비가 오지 않아\n열두 해 기근이 땅을 휩쓸었습니다.\n굶주려 쇠약해진 아라한들은 갈림길에\n섰습니다. 섬을 떠날 것인가, 입으로\n전해 온 가르침을 다 잃을 것인가.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     270,
+     176,
+     530,
+     212
+    ],
+    "ko": "목숨을 건 보존",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     212,
+     538,
+     284
+    ],
+    "ko": "말할 힘도 없던 아라한들은 모래 위에\n머리를 맞대고 누워, 마음속으로\n소리 없이 경전을 외웠습니다. 기근 속에서도\n굳은 의지와 집중으로 법을 지켜 냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     310,
+     86,
+     500,
+     118
+    ],
+    "ko": "다시 만나 하나가 되다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     306,
+     124,
+     504,
+     246
+    ],
+    "ko": "기근이 끝나자 인도로 떠났던\n비구들이 돌아왔습니다.\n함께 경전을 외워 보니\n서로의 기억이 꼭 들어맞아,\n강가 강과 야무나 강물처럼\n하나로 어우러졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     300,
+     178,
+     500,
+     204
+    ],
+    "ko": "글로 새긴 말씀",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     205,
+     540,
+     294
+    ],
+    "ko": "앞날에 가르침이 쇠할까 염려한\n아라한 오백 명이 알로까 동굴에 모여,\n왕의 후원 아래 방대한 가르침을\n야자 잎에 새겼습니다. 이것이 제4차\n결집이며, 법은 형체로도 남게 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     300,
+     176,
+     500,
+     210
+    ],
+    "ko": "큰 분열",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     266,
+     211,
+     536,
+     300
+    ],
+    "ko": "여러 세기가 지나며 승가가 갈라졌습니다.\n큰 호수에서 갈라져 흐르는 강물처럼\n맞서는 부파들이 떨어져 나가 경전을\n왜곡하고 마하위하라의 청정한\n가르침을 위협했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     358,
+     99,
+     444,
+     122
+    ],
+    "ko": "아노땃따",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     94,
+     220,
+     200,
+     256
+    ],
+    "ko": "아바야기리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     628,
+     222,
+     704,
+     252
+    ],
+    "ko": "제따와나",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     248,
+     184,
+     262,
+     306
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     542,
+     184,
+     558,
+     306
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     288,
+     148,
+     514,
+     182
+    ],
+    "ko": "승가를 맑히다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     260,
+     184,
+     544,
+     304
+    ],
+    "ko": "바른 왕들이 보호자로 나섰습니다.\n순금에서 찌꺼기를 걷어 내는 금세공인처럼,\n잡초를 뽑는 정원사처럼, 그들은\n그릇된 교리를 몰아내고\n본래의 청정한 계보를 되살렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     242,
+     300,
+     258,
+     394
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     548,
+     300,
+     564,
+     394
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     296,
+     264,
+     504,
+     298
+    ],
+    "ko": "바다 위의 만남",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     256,
+     300,
+     550,
+     392
+    ],
+    "ko": "학승 붓다고사는 섬의 주석서를 옮기려고\n스리랑카로 배를 타고 갔습니다. 바다에서\n붓다닷따 장로와 길이 엇갈리며, 그 큰 일을\n맡으라는 신묘한 놋쇠 철필을 받았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     248,
+     302,
+     262,
+     400
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     540,
+     302,
+     556,
+     400
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     270,
+     264,
+     530,
+     298
+    ],
+    "ko": "신들의 시험",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     260,
+     302,
+     542,
+     398
+    ],
+    "ko": "신들의 왕이 붓다고사의 뛰어남을\n시험하려고 그가 쓴 글을 두 번이나\n감추었습니다. 학승은 그때마다 흠 없이\n다시 썼습니다. 세 본을 견주어 보니\n한 음절도 다르지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     134,
+     520,
+     167
+    ],
+    "ko": "황금빛으로 꽃피다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     168,
+     556,
+     330
+    ],
+    "ko": "옮겨지고 청정해진 법이\n스리랑카를 밝혔습니다.\n섬은 천상 세계와도 같은\n빛나는 낙원이 되었고,\n도의 가장 높은 열매를 얻은\n아라한들로 가득했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Sri-Lanka-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     270,
+     190,
+     524,
+     228
+    ],
+    "ko": "오래 서 있는 반얀나무",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     250,
+     228,
+     550,
+     332
+    ],
+    "ko": "위대한 아라한들의 힘으로\n가르침은 넓어지고 무너지지 않게\n되었습니다. 깊은 뿌리와 그늘 드리운\n가지를 지닌 큰 반얀나무처럼, 법은\n오래도록 이어지도록 지켜졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
