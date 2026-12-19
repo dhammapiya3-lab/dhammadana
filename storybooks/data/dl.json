@@ -1762,16 +1762,21 @@
 "zip": 14174870
 },
 "Sasanavamsa": {
-"n": 15,
-"pdf": 17014240,
-"pdfs": 1697014,
-"stories": 1,
-"zip": 16764126
+"n": 30,
+"pdf": 36834995,
+"pdfs": 3695231,
+"stories": 2,
+"zip": 36579167
 },
 "Sasanavamsa/01-Nine-Places": {
 "n": 15,
 "pdf": 17022181,
 "zip": 16763637
+},
+"Sasanavamsa/02-Sri-Lanka": {
+"n": 15,
+"pdf": 20074256,
+"zip": 19815375
 },
 "The-Great-Emancipation": {
 "n": 234,
