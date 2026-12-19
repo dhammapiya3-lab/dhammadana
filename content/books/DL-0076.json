@@ -18,7 +18,9 @@
   "provider": "ariya",
   "press": false,
   "provider_chip": false,
-  "partner_chips": [],
+  "partner_chips": [
+    "ariya"
+  ],
   "paper": "",
   "paper_url": "",
   "stores": [],
