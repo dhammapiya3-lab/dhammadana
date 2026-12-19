@@ -1,0 +1,545 @@
+[
+ {
+  "img": "images/Sanghamitta-03-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     36,
+     384,
+     130
+    ],
+    "ko": "큰 보리수를\n얻다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     140,
+     336,
+     238
+    ],
+    "ko": "아라한 상가밋따 이야기.\n믿음과 희생, 그리고 거룩한 보리수가\n인도에서 랑까로 기적처럼 옮겨진\n여정입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     48,
+     404,
+     94
+    ],
+    "ko": "랑까의 그리움",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     108,
+     252,
+     404
+    ],
+    "ko": "랑까섬에서 아눌라 왕비와\n여인 천 명이 출가 생활을\n간절히 바랐습니다.\n그들은 십계를 지니고\n노란 옷을 입고서\n‘우빠시까 위하라’(재가녀의\n처소)에서 절제하며\n지냈습니다.\n그리고 상가밋따 장로니가\n와서 출가(수계)를 주기를\n간절히 기다렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     356,
+     42,
+     774,
+     92
+    ],
+    "ko": "사절의 약속",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     110,
+     794,
+     414
+    ],
+    "ko": "데와낭삐야띳사 왕은 왕비의\n바람을 이루어 주려고, 조카인\n대신 아릿타를 불러 인도의\n아소까 왕에게 가게 했습니다.\n아릿타는 한 가지 조건을 걸고\n험한 여정을 받아들였습니다.\n‘대왕이시여, 돌아와서 제가\n출가해도 된다면 그 두 가지를\n모셔 오겠습니다.’\n왕이 허락했습니다.\n‘가거라, 얘야.’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     286,
+     344,
+     332
+    ],
+    "ko": "기적의 바다 건너기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     334,
+     500,
+     436
+    ],
+    "ko": "아릿타는 앗사유자 달(10월) 상현 이튿날\n잠부꼴라 항구를 떠났습니다. 장로의 결의의\n힘으로 여정은 기적과 같았습니다. 배는 바다를\n건너, 떠난 바로 그날 아름다운 꽃의 도시\n빠딸리뿟따에 닿았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     46,
+     340,
+     92
+    ],
+    "ko": "두 가지 청",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     112,
+     292,
+     412
+    ],
+    "ko": "아릿타는 담마소까 왕에게\n전갈을 올렸습니다.\n‘대왕이시여, 아드님 마힌다가\n저를 보냈습니다. 출가를\n바라는 아눌라 왕비가 늘\n절제하며 지냅니다. 상가밋따\n장로니와 큰 보리수의 남쪽\n가지를 보내 주십시오.’\n이 청은 두 가지였습니다.\n하나는 비구니의 영적 계보,\n하나는 부처님 깨달음을\n잇는 나무의 계보였습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     506,
+     46,
+     774,
+     94
+    ],
+    "ko": "부름에 응하다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     110,
+     794,
+     404
+    ],
+    "ko": "아릿타는 이어 장로니께 나아가\n말씀드렸습니다. ‘스님, 오라버니\n마힌다께서 저를 보내셨습니다.\n아눌라 왕비와 여인 천 명이\n기다리고 있습니다. 부디 가셔서\n출가를 주십시오.’\n이 말을 들은 상가밋따는 곧바로\n아버지께 갔습니다. 많은 ‘좋은\n집안의 딸들’이 자신을 기다리고\n있음을 알았기에, 해야 할 일은\n분명했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     514,
+     46,
+     776,
+     92
+    ],
+    "ko": "아버지의 슬픔",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     114,
+     790,
+     220
+    ],
+    "ko": "아소까 왕은 가슴이 무너졌습니다.\n이미 아들 마힌다와 손자 수마나를\n랑까로 보낸 그는 딸마저 잃는 것을\n견딜 수 없었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     248,
+     794,
+     396
+    ],
+    "ko": "‘아들과 손자가 떠나니 나는 두 손이\n잘린 것만 같구나. 너마저 보지 못하면\n얘야, 이 슬픔을 어찌 떨치겠느냐?\n그만두어라, 얘야. 오늘 떠나면\n너도 돌아오지 못하리라.’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     46,
+     364,
+     126
+    ],
+    "ko": "지혜로운 이의\n말을 헤아리다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     146,
+     362,
+     394
+    ],
+    "ko": "상가밋따가 굳게 답했습니다.\n‘대왕이시여, 오라버니의 말씀은\n저에게 무겁습니다… 더욱이 많은\n이들이 출가를 기다리고 있고,\n저도 그들에게 출가를 주고\n싶습니다.’ 이 청의 영적 무게를\n알아본 아소까는 마침내\n허락했습니다. ‘가고 싶다면, 스님,\n으뜸 보리수의 가지를 모시고\n가십시오.’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     520,
+     48,
+     774,
+     124
+    ],
+    "ko": "거룩한 가지를\n모실 준비",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     148,
+     794,
+     384
+    ],
+    "ko": "깟띠까 달 상현 첫날, 아소까는\n아름다운 살라나무 뿌리의 동쪽에\n큰 보리수의 가지를 모셨습니다.\n그는 날마다 그 가지에 예경했습니다.\n이것은 여느 나무가 아니라 깨달음\n그 자체의 상징이었고, 랑까의\n‘구리빛 모래 섬’(땀바빤니)으로\n갈 운명이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     48,
+     336,
+     94
+    ],
+    "ko": "생명이 움트다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     146,
+     362,
+     394
+    ],
+    "ko": "열이렛날 기적이 일어났습니다.\n아름다운 보리수 줄기에 새싹이\n자리 잡고 돋아났습니다.\n이를 본 세상의 주인(아소까)은\n믿음이 가득 차, 열 손가락을\n머리 위로 모아 합장하며\n예경했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     500,
+     46,
+     774,
+     124
+    ],
+    "ko": "왕권을 바쳐\n관정하다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     494,
+     150,
+     794,
+     402
+    ],
+    "ko": "기적에 압도된 아소까가\n선언했습니다. ‘나는 이 나무에\n잠부디빠(장미사과 섬) 전체의\n왕권을 바치노라.’\n왕은 큰 보리수에 온전한 왕권을\n주는 관정을 하여, 한 그루 식물을\n영적 세계의 군주로 높였습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     48,
+     334,
+     126
+    ],
+    "ko": "하늘에서 온\n증인",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     146,
+     374,
+     394
+    ],
+    "ko": "그때 마힌다가 사리를 모셔 오라고\n보낸 수마나 사미가 하늘을 날아\n보름날 빠딸리뿟따에 닿았습니다.\n그는 축제를 지켜보았습니다. 큰\n보리수는 공양물과 호위병들,\n왕의 대신들로 둘러싸여 있었고,\n모두 거룩한 뿌리 곁에 머물고\n있었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     250,
+     342,
+     550,
+     382
+    ],
+    "ko": "궁정의 예경",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     382,
+     790,
+     440
+    ],
+    "ko": "왕궁의 여인들이 모두 상가밋따 장로니를 앞세우고 도성을 나섰습니다.\n그들은 왕과 함께 큰 보리수 곁에 머물며 갖가지 공양물로 예경하고 신심에 잠겼습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     250,
+     28,
+     550,
+     76
+    ],
+    "ko": "믿음의 꽃",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     278,
+     148,
+     516,
+     372
+    ],
+    "ko": "‘아름답고 고귀하며\n빼어난 보리수에 올린\n숭배는, 꼭대기에 많은\n깃발과 꽃과 열매가\n가득하여, 사람들과\n수호신들의 마음을\n열었습니다. 해의 빛살이\n애쓰지 않고도 연꽃을\n피우듯이.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Sanghamitta-03-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     488,
+     284,
+     792,
+     322
+    ],
+    "ko": "깨달은 분처럼",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     490,
+     322,
+     794,
+     438
+    ],
+    "ko": "빠딸리뿟따에 핀 꽃들이 사람들을\n기쁘게 했습니다. 나무는 여섯 빛깔\n빛살을 하늘과 땅으로 내뿜어 보는\n이마다 믿음을 일으켰고, 깨달은\n분처럼 고요히 빛나며 머물렀습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
