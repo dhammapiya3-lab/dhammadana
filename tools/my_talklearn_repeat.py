@@ -226,6 +226,12 @@ def covers(pt, text, sig):
 
 # 꼴만으로는 뜻을 가릴 수 없어 저절로 넣지 않는 이름 (손으로 넣은 자리에만)
 SKIP = {'‘…’ 하고', '-(으)라 (명령)', '-게 하다'}
+# 자리마다 넣지 않을 것 (미리 보기를 읽고 잘못 잡힌 것 — 2026-12-20): tools/my_talklearn_repeat_skip.tsv  책 ID<TAB>열쇠<TAB>문장<TAB>v|g<TAB>이름
+NOPE = set()
+if os.path.exists('tools/my_talklearn_repeat_skip.tsv'):
+    for ln in open('tools/my_talklearn_repeat_skip.tsv'):
+        c = ln.rstrip('\n').split('\t')
+        if len(c) >= 5 and c[0] == ID: NOPE.add((c[1], int(c[2]), c[3], c[4]))
 SIG = {}  # 꼴 → 이름 (그 꼴로 이름을 다 설명하는 것 가운데 이름이 짧은 것)
 SIGOF = {}; CH = {}
 def plain(pt): return len(re.sub(r'\(.*?\)|[^가-힣]', '', pt))
@@ -276,7 +282,7 @@ for k in order:
         for w in ws: pos.setdefault(w[0], w[1])
         newv = []
         for w in ws:
-            if w[0] in have: continue
+            if w[0] in have or (k, i, 'v', w[0]) in NOPE: continue
             have.add(w[0])
             v = V[w[0]]
             e, f, gls = form_of(text, toks, w)
@@ -316,7 +322,7 @@ for k in order:
                 gpos[g['pt']] = j * 1.0 if j >= 0 else 10 ** 6
         newg = []
         for a, b, pt, L in sorted(found):
-            if pt in haveg: continue
+            if pt in haveg or (k, i, 'g', pt) in NOPE: continue
             haveg.add(pt)
             g = {'pt': pt, 'my': G[pt], 'ex': ex_of(text, s['nis'], a, b), 'a': 1}
             newg.append(g); rows.append((k, i, 'g', pt, g['ex'], ''))
