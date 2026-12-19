@@ -72,6 +72,9 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
         if (k !== 'li') close();
         if (k === 'h2') out.push(`<h2 id="s${++n}">${inl(d)}</h2>`);
         else if (k === 'h3') out.push(`<h3>${inl(d)}</h3>`);
+        else if (k === 'p' && /^\(\d+\)( ㅇ)+$/.test(d)) out.push(`<div class="tb-wr tb-wr-free"><span class="m" lang="ko">${esc(d)}</span><div class="tb-tr" data-g=""></div></div>`); // 0과 9: ㅇ 에 모음 더해 쓰기
+        else if (k === 'p' && /^\d+\)$/.test(d)) out.push(`<p class="ex">${esc(d)} <input type="text" class="tb-blank tb-blank-l" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></p>`); // 번호만 있는 줄 = 문장 쓰기
+        else if (k === 'p' && /(→|^\d+\) [^\s:]{1,8}:)$/.test(d)) out.push(`<p class="ex">${inl(d)} <input type="text" class="tb-blank tb-blank-l" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></p>`); // '… →'·'1) 과일:' 뒤 답 칸
         else if (k === 'p' && /^\d+\) *\( {3,}\)$/.test(d)) out.push(`<div class="tb-wr tb-wr-free"><span class="m">${esc(d.match(/^\d+\)/)[0])}</span><div class="tb-tr" data-g=""></div></div>`); // 듣고 적기 칸 → 손글씨 칸 (운영자 요청 2026-12-19)
         else if (k === 'p') { const ml = mediaLine(d); out.push(ml || `<p${/^(예|A:|B:|\(\d+\)|\d+[.)])/.test(d) ? ' class="ex"' : ''}>${inl(d)}</p>${mediaAfter(d)}`); }
         else if (k === 'li') { const [lv, t] = d; while (ul < lv + 1) { out.push('<ul>'); ul++; } while (ul > lv + 1) { out.push('</ul>'); ul--; } out.push(`<li>${inl(t)}${mediaAfter(t)}</li>`); }
@@ -81,7 +84,22 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
         else if (k === 'table') {
           // ✎ 칸: 머리 줄에 ✎ 가 있는 칸이 비어 있으면 바로 왼쪽 칸 글자를 흐리게 깔고 따라 그리기
           const wi = d[0].findIndex(x => /✎/.test(x));
-          out.push(`<div class="tb-tw"><table class="tb-t${wi > 0 ? ' tb-twr' : ''}">${d.map((r, ri) => '<tr>' + r.map((x, ci) => ri && ci === wi && wi > 0 && !String(x).trim() && r[wi - 1] ? `<td class="tb-trc"><div class="tb-tr" data-g="${esc(String(r[wi - 1]).trim())}"></div></td>` : `<td>${inl(x)}</td>`).join('') + '</tr>').join('')}</table></div>`);
+          // 빈칸 채우기 표 (운영자 요청 2026-12-19): 그 밖의 빈 칸은 머리 칸이 짧으면(글자·낱말 칸) 손글씨 칸, 길면(문장 칸) 입력 칸.
+          // 빼는 것: 낱말 상자의 마지막 줄 끝 빈칸, '[…]' 묶음 이름 줄, 설명 표(VCS+서)
+          const S = v => String(v ?? '').trim();
+          const last = d.length - 1, info = d[0].some(x => /VCS\+서/.test(S(x)));
+          const bank = d.slice(1, last).every(r => r.every(S)) && d[0].every(S); // 빈칸이 마지막 줄에만 → 낱말 상자
+          const trail = (ri, ci) => bank && ri === last && d[last].slice(ci).every(x => !S(x));
+          const fill = (r, ri, ci) => ri > 0 && ci > 0 && !info && !S(r[ci]) && !trail(ri, ci) && !/^\[/.test(S(r[0])) && r.some(S) || (ri > 0 && ci > 0 && !info && !S(r[ci]) && !r.some(S) && d[0].some(S));
+          const cell = (x, r, ri, ci) => {
+            if (ri && ci === wi && wi > 0 && !S(x) && r[wi - 1]) return `<td class="tb-trc"><div class="tb-tr" data-g="${esc(S(r[wi - 1]))}"></div></td>`;
+            if (wi < 0 && fill(r, ri, ci) || wi < 0 && ri > 0 && ci === 0 && !r.some(S) && d[0].some(S)) {
+              const h = S(d[0][ci]);
+              return h.length <= 6 ? `<td class="tb-trc sm"><div class="tb-tr" data-g=""></div></td>` : `<td><input type="text" class="tb-blank tb-blank-c" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></td>`;
+            }
+            return `<td>${inl(x)}</td>`;
+          };
+          out.push(`<div class="tb-tw"><table class="tb-t${wi > 0 ? ' tb-twr' : ''}">${d.map((r, ri) => '<tr>' + r.map((x, ci) => cell(x, r, ri, ci)).join('') + '</tr>').join('')}</table></div>`);
         }
         else if (k === 'toc') out.push(`<ol class="toc tb-toc">${heads.filter(h => h[0] > 0).map(h => `<li class="l${h[3]}"><a href="${url(h[0], h[1])}">${inl(h[2])}</a></li>`).join('')}</ol>`);
         else if (k === 'index') out.push(`<div class="tb-idx">${J.index.map(([a, b]) => `<p><b lang="ko">${esc(a)}</b> — ${inl(b)}</p>`).join('')}</div>`);

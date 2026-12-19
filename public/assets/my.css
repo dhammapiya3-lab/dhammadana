@@ -523,3 +523,8 @@ html.mode-night .tb-fig img{filter:invert(.9) hue-rotate(180deg)}
 .km-docx-note{background:#fdf3e3;border-left:4px solid #c9822b;padding:6px 10px;border-radius:4px;color:inherit}
 .km-docx-note a{word-break:break-all}
 html.mode-night .km-docx-note,html.mode-hc .km-docx-note{background:#2b2418}
+.tb-t td.tb-trc.sm{min-width:62px;width:auto}
+.tb-t td.tb-trc.sm .tb-tr{height:62px}
+.tb-trc.sm .tb-trclr{width:22px;height:22px;font-size:12px;top:2px;right:2px}
+.tb-blank-l{width:min(100%,520px);max-width:100%}
+.tb-blank-c{width:100%;min-width:8em;box-sizing:border-box}
