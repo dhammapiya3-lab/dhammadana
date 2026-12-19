@@ -593,3 +593,34 @@ html.mode-night .tb-ch.tb-tf,html.mode-bnight .tb-ch.tb-tf{border-color:#3a332a}
 /* 「경전으로 배우는 한국어」 이용 조건 (2026-12-20) */
 .km-lic{margin-top:14px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);line-height:1.7}
 .km-lic-s{text-align:center;margin-top:10px}
+/* 「경전으로 배우는 한국어」 문장마다 풀이 (운영자 요청 2026-12-20 — kmbook.js verseSents·sentHtml, 구절 아래 접어 둠) */
+.km-ss{margin:12px 0 2px;border-top:1px dashed var(--line);padding-top:8px}
+.km-ss>summary{cursor:pointer;font-weight:600;color:var(--robe);padding:6px 0;min-height:44px;display:flex;align-items:center;touch-action:manipulation}
+.km-s{border-top:2px solid var(--robe-soft);margin:14px 0 6px;padding-top:8px;scroll-margin-top:90px}
+.km-s p{margin:3px 0}
+.km-sh{font-size:.85em;color:var(--ink-soft);font-weight:600}
+.km-star{color:#B07D10;margin-left:8px}
+.km-spali{font-style:italic;color:var(--ink-soft);font-size:.92em}
+.km-sko{font-weight:700;font-size:1.08em;word-break:keep-all}
+.km-srom{color:#7A4A2A;font-size:.92em;font-family:"Noto Sans",system-ui,sans-serif;overflow-wrap:anywhere}
+.km-srom .k{color:var(--ink-soft);font-size:.8em;margin-right:4px}
+.km-srom b.cd,.km-wr b.cd{color:#C0392B;font-weight:400}
+.km-sub{margin:10px 0 4px;font-size:.9em;color:var(--robe)}
+.km-nis{display:flex;flex-wrap:wrap;gap:6px}
+.km-nis .ch{display:inline-flex;flex-direction:column;border:1px solid var(--line);border-radius:6px;padding:3px 8px;background:var(--paper-2)}
+.km-nis .a{font-weight:600}.km-nis .b{font-size:.9em;color:var(--ink-soft)}
+.km-w{border-left:3px solid var(--robe-soft);padding:2px 0 2px 10px;margin:8px 0}
+.km-wr{color:#7A4A2A;font-size:.88em;margin:0 4px}
+.km-wp{font-size:.8em;color:var(--ink-soft)}
+.km-wm{font-weight:600}
+.km-wf,.km-we{font-size:.92em;color:var(--ink-soft)}
+.km-sg{border-left:3px solid var(--robe);padding:2px 0 2px 10px;margin:8px 0;scroll-margin-top:90px}
+.km-sgh{font-weight:700}
+.km-gref,.km-sref,.km-snote{font-size:.92em}
+.km-sref,.km-same{color:var(--ink-soft)}
+.km-same{margin:10px 0 0;font-size:.92em}
+.km-st{border:1px solid #E8C66A;background:var(--card);border-radius:8px;padding:8px 12px;margin:8px 0}
+html.mode-night .km-srom,html.mode-night .km-wr{color:#E0B08A}
+html.mode-contrast .km-srom,html.mode-contrast .km-wr,html.mode-contrast .km-star{color:var(--ink)}
+html.mode-night .km-srom b.cd,html.mode-night .km-wr b.cd{color:#FF8A7A}
+@media (prefers-color-scheme: dark){html:not(.mode-day):not(.mode-mono) .km-srom,html:not(.mode-day):not(.mode-mono) .km-wr{color:#E0B08A}html:not(.mode-day):not(.mode-mono) b.cd{color:#FF8A7A}}

@@ -211,6 +211,15 @@
       });
     }).catch(() => { if (waiting()) fail(); });
   }
+  // 문장마다 풀이의 '앞과 같음'·'앞 설명' 링크: 접힌 풀이 안이면 펼치고 그곳으로 (운영자 요청 2026-12-20)
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest && ev.target.closest('a[href^="#km-s"]'); if (!a) return;
+    const t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (!t) return;
+    ev.preventDefault();
+    for (let d = t.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
+    t.scrollIntoView({ block: 'start' }); history.replaceState(null, '', a.getAttribute('href'));
+    if (!t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true });
+  });
   // 한국어 강의 교재 넘겨 보기 — ‹ › 단추·막대·← → 키·손가락 밀기, 앞뒤 쪽은 미리 받아 둠 (운영자 요청 2026-12-17)
   const lb = document.getElementById('lecBook');
   let lecAt = () => 0, lecGo = null;
