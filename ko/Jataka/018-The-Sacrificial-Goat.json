@@ -102,6 +102,26 @@
     "whole": true,
     "cover": true,
     "em": 14
+   },
+   {
+    "rect": [
+     540,
+     338,
+     640,
+     368
+    ],
+    "ko": "하하하!",
+    "shape": "box",
+    "manual": true,
+    "label": true,
+    "align": "center",
+    "cover": [
+     236,
+     226,
+     204
+    ],
+    "em": 16,
+    "dark": false
    }
   ]
  },
@@ -137,7 +157,7 @@
     "em": 13
    },
    {
-    "ko": "*흑흑*",
+    "ko": "흑흑",
     "align": "center",
     "shape": "bubble",
     "manual": true,
