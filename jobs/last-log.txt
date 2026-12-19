@@ -1,37 +1,11 @@
-검수 Sasanavamsa/02-Sri-Lanka 02번 그림 상자7 [작음] 글자 크기 12 (원래 26)
-Sasanavamsa 02-Sri-Lanka 15 장
-자동 검수: 문제 의심 1 곳
-R2 에 올림: 77 개 / 한글판 이야기 424 편
-새 그림책 올림: New-Jataka/027-Abhinha-en 28 장
-새 그림책 올림: New-Jataka/027-Abhinha 28 장
-새 그림책: 올린 그림 56 장
-공개 주소 확인: 200 1401873바이트
-이야기 New-Jataka/027-Abhinha {'pdf': 23358372, 'zip': 23179608, 'n': 28}
-책 New-Jataka {'pdf': 617302723, 'pdfs': 109092283, 'zip': 616937348, 'stories': 27, 'n': 757}
-이야기 Sasanavamsa/02-Sri-Lanka {'pdf': 20074256, 'zip': 19815375, 'n': 15}
-책 Sasanavamsa {'pdf': 36834995, 'pdfs': 3695231, 'zip': 36579167, 'stories': 2, 'n': 30}
-이야기 New-Jataka/027-Abhinha-en {'pdf': 23335906, 'zip': 23136718, 'n': 28}
-책 New-Jataka-en {'pdf': 617266645, 'pdfs': 109907713, 'zip': 616862396, 'stories': 27, 'n': 757}
-내려받기 파일: 6 묶음 새로 만듦
-글로 보기: 426 이야기
-To https://github.com/dhammapiya3-lab/dhammadana
- ! [rejected]        storybooks -> storybooks (fetch first)
-error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-18-Verses-2
-08-Light-of-Asia
-04-Kalavaliya-the-Treasurer
-34-Woodpecker
-20-The-Brahmin-Soma
-29-30-Escape-from-Samsara
-13-11
-08-Last-Years
-5-The-Complete-Emancipation-of-the-Elders
-22-Vasabha-to-Mahasena
-SL-11-The-Great-Shrine
-08-10-Three-Countries
-050-The-Kings-Stratagem
+Dipavamsa 02-The-Conquering-of-the-Nagas 15 장
+Traceback (most recent call last):
+  File "/home/runner/work/dhammadana/dhammadana/pipeline/render.py", line 518, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/dhammadana/dhammadana/pipeline/render.py", line 502, in main
+    im = render(sp, p.get("boxes", []))
+  File "/home/runner/work/dhammadana/dhammadana/pipeline/render.py", line 172, in render
+    H, W = img.shape[:2]
+           ^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'shape'
