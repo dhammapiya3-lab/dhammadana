@@ -83,10 +83,10 @@
         "created": ""
       },
       "hwp": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "hwp/DL-0078/DL-0078_초판.hwp"
       },
       "reader": false,
       "sources": [
