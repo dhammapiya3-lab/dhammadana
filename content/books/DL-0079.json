@@ -24,16 +24,21 @@
   "stores": [],
   "videos": [],
   "book_type": "해설서",
-  "original_title": "",
-  "original_language": [],
+  "original_title": "The Buddhist Monastic Code",
+  "original_language": [
+    "영어"
+  ],
   "content_languages": [],
   "original_source": "The Buddhist Monastic Code",
   "parallel_editions": [],
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
-      "url": "orig/DL-0079/DL-0079_원서_영어.pdf"
+      "url": "orig/DL-0079/DL-0079_원서_영어.pdf",
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
@@ -65,10 +70,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0079/DL-0079_초판.pdf"
+        "url": "pdf/DL-0079/DL-0079_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
@@ -89,10 +94,10 @@
         "created": ""
       },
       "hwp": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "hwp/DL-0079/DL-0079_초판.hwp"
+        "url": "hwp/DL-0079/DL-0079_초판.hwp",
+        "site": "",
+        "created": ""
       },
       "reader": true,
       "sources": [
