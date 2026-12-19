@@ -32,8 +32,12 @@
   "originals": [],
   "braille": [],
   "series": "",
-  "main": [],
-  "topics": [],
+  "main": [
+    "예불 독송집"
+  ],
+  "topics": [
+    "재가자의 삶"
+  ],
   "description": "망갈라위하라 집중수행에서 사용하는 예경 독송집입니다.",
   "author_intro": "빅쿠 삿담마사라 Bhikkhu Saddhammasāra\n\n청주국제명상센터, 망갈라위하라 지도법사",
   "translator_intro": "",
@@ -57,10 +61,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0077/DL-0077_초판.pdf"
+        "url": "pdf/DL-0077/DL-0077_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
