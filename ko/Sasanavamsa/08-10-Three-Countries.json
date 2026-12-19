@@ -1,0 +1,491 @@
+[
+ {
+  "img": "images/08-10-Three-Countries-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     309,
+     690,
+     397
+    ],
+    "ko": "사사나왕사\n교단이 크게 퍼져 나가다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     108,
+     264,
+     720,
+     419
+    ],
+    "ko": "제3차 결집이 끝나자 띳사 장로는 큰 비구들을\n변방 나라로 보내며 명했습니다.\n“이 나라에 가서 그곳에 교단을 세우시오.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     136,
+     264,
+     672,
+     413
+    ],
+    "ko": "레와따 장로는 비구 다섯과 함께\n마힝사까 지역으로 갔습니다.\n사람들을 속박에서 풀어 주려고\n데와두따 경을 설했습니다.",
+    "cover": [
+     168,
+     88,
+     53
+    ],
+    "align": "center",
+    "dark": false,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     70,
+     298,
+     738,
+     418
+    ],
+    "ko": "사만 명이 지혜의 눈을 얻어 아라한이 되었습니다.\n그러나 오늘날 그곳 교단의 빛은\n구름에 가린 해처럼 희미합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     304,
+     756,
+     416
+    ],
+    "ko": "담마락키따 장로는 마하랏타로 갔습니다.\n그곳 사람들은 예전에 불에 제물을 바쳤습니다. 장로는\n그들을 이끌려고 마하나라다깟사빠 자따까를 설했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     74,
+     310,
+     734,
+     418
+    ],
+    "ko": "팔만사천 명이 도를 얻었습니다. 사람들은 자따까 법문을\n깊이 사랑하게 되었고, 특히 웻산따라 자따까에\n푸짐한 보시를 올리며 공경했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     171,
+     256,
+     197
+    ],
+    "ko": "마하랏타",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     531,
+     170,
+     618,
+     198
+    ],
+    "ko": "시야마",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     266,
+     726,
+     394
+    ],
+    "ko": "마하랏타는 시야마 나라와 맞닿아 있습니다. 담마락키따\n장로의 가르침은 시야마에 이르러 교단을 굳게 세웠습니다.\n뒷날 비구들이 스리랑카와 시야마를 오가며 신심을 길렀습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     310,
+     758,
+     418
+    ],
+    "ko": "2290년, 스리랑카의 낏띠시리라자시하 왕이 비구들을 청했습니다.\n우빨리 장로가 섬으로 건너가, 두 큰 갈래로 이루어진\n이름난 우빨리 계보를 세웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     210,
+     517,
+     245
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "nobig": true,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     245,
+     362,
+     298
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     62,
+     74,
+     571,
+     240
+    ],
+    "ko": "맛지마 장로와 비구 넷은\n히말라야의 다섯 찌나 나라로\n갔습니다. 그곳 사람들은\n사납고 힘센 약카들을\n섬기고 있었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     62,
+     306,
+     738,
+     418
+    ],
+    "ko": "그들은 약카 무리에게 담마짝깝빠왓따나 경을 설했습니다.\n팔억이 도를 얻었고, 나라마다 천 명씩 출가했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     62,
+     306,
+     742,
+     411
+    ],
+    "ko": "수많은 이가 귀의했지만 찌나의 교단은 약하고 굳게 서지 못했습니다.\n오늘날 그 교단은 바람에 흩어진 구름처럼\n그림자로만 남아 있습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     102,
+     86,
+     246,
+     118
+    ],
+    "ko": "지역",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     306,
+     86,
+     494,
+     118
+    ],
+    "ko": "중요한 경",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     530,
+     86,
+     738,
+     118
+    ],
+    "ko": "남긴 자취",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     160,
+     266,
+     195
+    ],
+    "ko": "마힝사까",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     238,
+     266,
+     278
+    ],
+    "ko": "마하랏타",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     317,
+     266,
+     354
+    ],
+    "ko": "찌나",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     306,
+     160,
+     494,
+     195
+    ],
+    "ko": "데와두따 경",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     306,
+     238,
+     494,
+     278
+    ],
+    "ko": "자따까",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     306,
+     317,
+     494,
+     354
+    ],
+    "ko": "담마짝까 경",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     582,
+     149,
+     734,
+     202
+    ],
+    "ko": "약함\n(구름에 가린 해)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     582,
+     229,
+     734,
+     285
+    ],
+    "ko": "굳건함\n(시야마로 퍼짐)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     582,
+     309,
+     734,
+     365
+    ],
+    "ko": "약함\n(흩어진 구름)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-10-Three-Countries-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     62,
+     302,
+     742,
+     402
+    ],
+    "ko": "1223년, 빤냐사미 비구가 이 책\n『사사나왕삽빠디삐까』를 마쳤습니다. 스리랑카 비구들의\n청을 받아, 정법이 길이 머물도록 이 책을 썼습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
