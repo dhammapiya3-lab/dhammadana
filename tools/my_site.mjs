@@ -62,7 +62,7 @@ function myClean(t) {
 const br = s => esc(s).replace(/\n/g, '<br>');
 
 // 책 하나의 읽기 자료: 장마다 묶음(미얀마어 문단들 + 한국어 문단들)
-export function myBook(id, par, text) {
+export function myBook(id, par, text, extra = null) {
   const pages = text.pages;
   const ko = key => { const [p, j] = String(key).split(':').map(Number); const pg = pages[p - 1]; if (!pg) return ''; return paras(pg.text)[j] ?? ''; };
   const top = (text.toc || []).filter(x => !/^\s/.test(x.title)).sort((a, b) => a.page - b.page);
@@ -84,6 +84,53 @@ export function myBook(id, par, text) {
   const bOf = {}; blocks.forEach((b, bi) => b.my.forEach(o => { bOf[o] = bi; }));
   par.groups.forEach(g => { if (g._b != null || !(g.or || []).length || !(g.ko || []).length) return; const bi = bOf[Math.min(...g.or)]; if (bi != null) { blocks[bi].ko.push(...g.ko); blocks[bi].gs.push(g); } });
   par.groups.forEach(g => { delete g._b; });
+  // 미얀마어 화면 차례·빠진 원서 문단 (content/my-extra/<ID>.json — tools/parallel/my_extra.py 가 만듦, 운영자 결정 2026-12-19):
+  // 짝 자료는 그대로 두고, 화면에서만 ① 짝 자료에 없는 원서 문단(앞쪽·각주·부록 참고 줄 등)을 인쇄 자리에 끼우고
+  // ② 짝 자료 끝에 놓여 책 끝에 보이던 차례·각주·제목 묶음을 인쇄 자리로 옮김. f = 앞쪽 장 번호.
+  const O = par.orig.slice();
+  const fixes = {};
+  if (extra) {
+    for (const x of extra.fix || []) (fixes[x.o] = fixes[x.o] || []).push(x);
+    const sp = new Set(extra.split || []);
+    if (sp.size) {   // 여러 권 책의 차례 묶음을 권마다 나눔 — 문장 짝은 그 조각의 원서 문단 것만
+      const nb = [];
+      for (const b of blocks) {
+        if (!b.my.some(o => sp.has(o))) { nb.push(b); continue; }
+        let part = null; const parts = [];
+        b.my.forEach(o => { if (!part || sp.has(o)) { part = { ch: b.ch, my: [], ko: [], gs: b.gs, sub: new Set() }; parts.push(part); nb.push(part); } part.my.push(o); part.sub.add(o); });
+        // 한국어 짝은 원서 문단이 가장 많은 조각에 (문단 보기) — 원서 없는 한국어 문장 줄도 그 조각에 (문장 보기)
+        const big = parts.reduce((a, x) => x.my.length > a.my.length ? x : a); big.ko = b.ko; big.first = true;
+      }
+      blocks.length = 0; blocks.push(...nb);
+    }
+    const byFirst = new Map(blocks.map(b => [b.my[0], b]));
+    const used = new Set(), out = [];
+    let run = null;
+    for (const it of extra.seq || []) {
+      if (it.b != null) {
+        const b = byFirst.get(it.b); run = null;
+        if (!b || used.has(b)) throw new Error(`${id} my-extra: 묶음 ${it.b} 을 찾지 못했거나 두 번 나옴`);
+        used.add(b); b.f = it.f; out.push(b); continue;
+      }
+      const o = O.length; O.push({ ...it, fn: it.k === 'fn' });
+      if (!run || run.f !== it.f) { run = { ch: 0, my: [], ko: [], gs: [], f: it.f, extra: true }; out.push(run); }
+      run.my.push(o);
+    }
+    const left = blocks.filter(b => !used.has(b));
+    if (left.length) throw new Error(`${id} my-extra: 차례에 없는 묶음 ${left.length}개 (첫 원서 문단 ${left[0].my[0]}) — python3 tools/parallel/my_extra.py ${id} 를 다시 돌릴 것`);
+    // 장 다시 정함 — 앞쪽 장은 f, 본문은 한국어 짝의 쪽으로(앞 장보다 뒤로만)
+    // 첫 한국어 짝보다 앞에 놓인 본문 문단(1장 첫머리 제목 등)은 그 첫 짝의 장으로
+    const kp0 = out.find(b => b.f == null && (b.ko || []).length);
+    let c2 = kp0 ? chOf(Math.min(...kp0.ko.map(k => +String(k).split(':')[0]).filter(Boolean))) : 0;
+    for (const b of out) {
+      if (b.f != null) { b.ch = 'f' + b.f; continue; }
+      const kp = (b.ko || []).map(k => +String(k).split(':')[0]).filter(Boolean);
+      if (kp.length) c2 = Math.max(c2, chOf(Math.min(...kp)));
+      b.ch = c2;
+    }
+    blocks.length = 0; blocks.push(...out);
+  }
+  const fixT = (o, s) => { for (const x of fixes[o] || []) s = s.split(x.from).join(x.to); return s; };
   // 문장마다 대조 (운영자 요청 2026-12-17): 짝 자료의 문장 짝(s)을 줄마다 [미얀마어 조각, 한국어 조각]으로 — 글자는 원서·번역 그대로 자르기만.
   // 묶음 안의 원서·한국어 문단 글자(빈칸 빼고)를 문장 짝이 빠짐없이 덮을 때만 만들고, 아니면 null(그 묶음은 문단 보기 그대로).
   const nsp = t => String(t).replace(/\s+/g, '');
@@ -92,13 +139,16 @@ export function myBook(id, par, text) {
     const rows = [], cov = {};
     const mark = (k, t, a, e) => { (cov[k] = cov[k] || []).push([a, e]); };
     for (const g of b.gs) for (const x of g.s) {
-      const my = (x.or || []).map(([o, a, e]) => { const t = (par.orig[o] || {}).t || ''; mark('o' + o, t, a, e); return myClean(t.slice(a, e)).t; }).filter(Boolean).join(' ');
+      // 나눈 조각(sub — 두 권에 걸친 묶음): 그 조각의 원서 문단 짝만, 원서 없는 한국어 줄은 한국어 짝을 가진 조각에
+      if (b.sub && ((x.or || []).length ? !(x.or || []).every(([o]) => b.sub.has(o)) : !b.first)) continue;
+      const my = (x.or || []).map(([o, a, e]) => { const t = (par.orig[o] || {}).t || ''; mark('o' + o, t, a, e); return fixT(o, myClean(t.slice(a, e)).t); }).filter(Boolean).join(' ');
       const kt = (x.ko || []).map(([k, a, e]) => { const t = ko(k); mark('k' + k, t, a, e); return koClean(t.slice(a, e)); }).filter(Boolean).join(' ');
       const h = (x.or || []).length && (x.or || []).every(([o]) => (par.orig[o] || {}).k === 'h');
       // 원서 자리(문단 번호·글자 위치) — 미얀마어 화면은 원서가 기준이라 원서에 인쇄된 순서대로 늘어놓음 (2026-12-19)
       const at = (x.or || []).length ? Math.min(...x.or.map(([o, a]) => o * 1e6 + a)) : null;
       if (my || kt) rows.push([my, kt, h, at]);
     }
+    if (b.sub) { let prev = -1; rows.forEach((r, i) => { if (r[3] == null) r[3] = prev; else prev = r[3]; r[4] = i; }); rows.sort((x, y) => x[3] - y[3] || x[4] - y[4]); return rows.length ? rows.map(([m, k, h]) => [m, k, h]) : null; }
     const left = (key, t) => { const r = cov[key] || []; let l = ''; for (let i = 0; i < t.length; i++) if (!r.some(([a, e]) => i >= a && i < e)) l += t[i]; return l; };
     // 원서: 구분 줄(sep)·각주는 문장 짝 밖이라 덮지 않아도 됨(문장 보기에서 그 묶음 끝에 그대로 보임) — 그 밖의 문단(제목 포함)은 모두 덮여야 함
     for (const o of b.my) { const t = (par.orig[o] || {}).t || ''; if (par.orig[o].k === 'sep' || /^\[\^/.test(t)) continue; if (nsp(myClean(left('o' + o, t)).t)) return null; }
@@ -111,12 +161,15 @@ export function myBook(id, par, text) {
   const chapters = [];
   for (const b of blocks) {
     let c = chapters[chapters.length - 1];
-    if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, ko_t: (top[b.ch] || {}).title || '', blocks: [] });
-    c.blocks.push({ o: b.my[0], my: b.my.map(o => ({ ...par.orig[o], ...myClean(par.orig[o].t) })), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents: sentRows(b) });
+    const fr = typeof b.ch === 'string' ? (extra.front || [])[+b.ch.slice(1)] || {} : null;
+    if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, ko_t: fr ? fr.ko_t || '' : (top[b.ch] || {}).title || '', my_t0: fr ? fr.my_t || '' : '', blocks: [] });
+    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn }; }), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents: b.extra ? null : sentRows(b), x: !!b.extra });
   }
   for (const c of chapters) {
-    const h = c.blocks.flatMap(b => b.my).find(o => o.k === 'h' && o.t);
-    c.my_t = h ? h.t.replace(/\s*\n\s*/g, ' ') : '';
+    // 장 이름 = 그 장 첫 원서 제목 (짝 자료의 제목 먼저 — 넣은 문단(책 제목 줄 등)은 짝 자료 제목이 없을 때만)
+    const h = c.blocks.filter(b => !b.x).flatMap(b => b.my).find(o => o.k === 'h' && o.t) || c.blocks.flatMap(b => b.my).find(o => o.k === 'h' && o.t);
+    c.my_t = c.my_t0 || (h ? h.t.replace(/\s*\n\s*/g, ' ') : '');
+    delete c.my_t0;
   }
   return chapters;
 }
@@ -130,7 +183,8 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
     const f = path.join(root, 'content/parallel', b.id + '.my.json');
     if (!fs.existsSync(f) || !TEXTS[b.id] || b.hidden) continue;
     const par = JSON.parse(fs.readFileSync(f, 'utf8'));
-    const chapters = myBook(b.id, par, TEXTS[b.id]);
+    const xf = path.join(root, 'content/my-extra', b.id + '.json');
+    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null);
     if (!chapters.length) continue;
     const cover = b.cover && fs.existsSync(path.join(root, 'public', decodeURI(b.cover))) ? encodeURI(decodeURI(b.cover)) : fs.existsSync(path.join(root, 'public/covers', b.id + '.jpg')) ? `/covers/${b.id}.jpg` : '';
     const orig = (b.originals || []).find(o => o.lang === '미얀마어' && o.mode === 'file' && o.url);
@@ -246,6 +300,7 @@ ${nav}
       const same = (a, b) => String(a || '').replace(/\s+/g, '') === String(b || '').replace(/\s+/g, '');
       const first = c.blocks[0];
       if (first && first.my.length === 1 && first.my[0].k === 'h' && same(first.my[0].t, c.my_t) && (!first.ko.length || (first.ko.length === 1 && same(first.ko[0], c.ko_t)))) c.blocks = c.blocks.slice(1);
+      else if (first && first.my.length > 1 && !first.ko.length && !first.sents && first.my[0].k === 'h' && same(first.my[0].t, c.my_t)) c.blocks[0] = { ...first, my: first.my.slice(1) };   // 넣은 앞쪽 장(머리말·차례) 첫 제목 = 장 제목
       const blocks = c.blocks.map(bl => {
         const pgs = bl.my.map(o => o.pg).filter(Boolean);
         let mark = '';
