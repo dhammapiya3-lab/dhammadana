@@ -200,10 +200,28 @@
       if (km) {
         // index.json 에 아직 없는 판(새로 더한 판이 만들어지기 전)은 숨김 — 누르면 없는 파일이 되지 않게 (2026-12-20)
         km.querySelectorAll('li[data-key]').forEach(li => { li.hidden = !ix.books.some(b => b.key === li.dataset.key); });
-        ix.books.forEach(b => {
-          const li = km.querySelector('[data-key="' + b.key + '"] .km-pg');
-          if (li) li.textContent = km.dataset.pg.replace('{n}', md(b.pages)) + ' · ' + md((b.bytes / 1048576).toFixed(1)) + ' MB';
-        });
+        // 미얀마어 번역 고르기 (운영자 요청 2026-12-20) — 판에 variants(easy·pitaka)가 있으면 고르기 줄을 보이고, 고른 번역에 맞춰 PDF 주소·쪽 수를 바꿈
+        const kv = document.getElementById('kmVar'), pgTx = x => km.dataset.pg.replace('{n}', md(x.pages)) + ' · ' + md((x.bytes / 1048576).toFixed(1)) + ' MB';
+        let kvSel = ''; try { kvSel = localStorage.getItem('dd-my-kmvar') || ''; } catch (e) {}
+        const kmDraw = () => {
+          ix.books.forEach(b => {
+            const li = km.querySelector('[data-key="' + b.key + '"]'); if (!li) return;
+            const x = (kvSel && b.variants && b.variants[kvSel]) || b;
+            const pg = li.querySelector('.km-pg'); if (pg) pg.textContent = pgTx(x);
+            const a = li.querySelector('a.pri'); if (a) a.href = base + (x.pdf || b.key + '.pdf');
+          });
+          if (kv) kv.querySelectorAll('.km-vb').forEach(bt => bt.setAttribute('aria-checked', bt.dataset.v === kvSel ? 'true' : 'false'));
+        };
+        if (kv && ix.books.some(b => b.variants)) {
+          kv.hidden = false;
+          kv.addEventListener('click', ev => { const bt = ev.target.closest('.km-vb'); if (!bt) return; kvSel = bt.dataset.v; try { localStorage.setItem('dd-my-kmvar', kvSel); } catch (e) {} kmDraw(); });
+          kv.addEventListener('keydown', ev => { // 고르기 줄 안 ← → 로 옮기기 (radiogroup)
+            if (ev.key !== 'ArrowRight' && ev.key !== 'ArrowLeft') return;
+            const bs = [...kv.querySelectorAll('.km-vb')], i = bs.indexOf(document.activeElement); if (i < 0) return;
+            const n = bs[(i + (ev.key === 'ArrowRight' ? 1 : bs.length - 1)) % bs.length]; n.focus(); n.click(); ev.preventDefault();
+          });
+        } else kvSel = '';
+        kmDraw();
       }
       // 과마다 내려받기 — palistudy index.json 에 lessons 가 있을 때만 보임 (운영자 요청 2026-12-20)
       if (ix.lessons && ix.lessons.length) {

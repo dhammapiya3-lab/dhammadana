@@ -304,8 +304,14 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
     return `(${T('km_lessons_word')} ${my} · <span lang="ko" class="nw">${ko}</span>)`; };
   // 받기 단추 — 단추에는 PDF·Word·TXT 만(미얀마어 '내려받기'가 붙으면 한 줄에 못 들어감), 낭독기용 이름은 aria-label 로 (운영자 요청 2026-12-20 가안)
   const kmBtns = b => `<span class="km-bs"><a class="btn pri" href="${KMU}${b}.pdf" rel="noopener" aria-label="${T('dl_pdf')}">PDF</a><a class="btn" href="${KMU}${b}.docx" rel="noopener" aria-label="${T('dl_docx')}">Word</a><a class="btn" href="${KMU}${b}.txt" rel="noopener" aria-label="${T('dl_txt')}">TXT</a></span>`;
+  // 미얀마어 번역 고르기 (운영자 요청 2026-12-20 — A안): 둘 다·쉬운 번역만·종교부 번역만 → 판 4개의 PDF 단추 주소·쪽 수가 바뀜.
+  // palistudy index.json 판에 variants 가 있을 때만 my.js 가 보임(그 전에는 숨김). Word·TXT·과마다 받기는 두 번역 함께 그대로
+  const kmVar = () => `<div class="km-var" id="kmVar" hidden><div class="km-var-row" role="radiogroup" aria-label="${T('km_var')}"><span class="km-var-l">${T('km_var')} <span lang="ko" class="muted">· ${esc(UI.km_var.ko)}</span></span>${
+    [['', 'km_var_both'], ['easy', 'km_var_easy'], ['pitaka', 'km_var_pitaka']].map(([v, k], i) => `<button type="button" role="radio" class="km-vb" data-v="${v}" aria-checked="${i ? 'false' : 'true'}">${T(k)} <span lang="ko">· ${esc(UI[k].ko)}</span></button>`).join('')
+  }</div><p class="muted small km-var-n">${T('km_var_note')}<br><span lang="ko">${esc(UI.km_var_note.ko)}</span></p></div>`;
   const kmbook = () => `<div class="learn km" id="dl" data-km="${KMU}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
 <h2>${T('downloads')}</h2>
+${kmVar()}
 <ul class="km-eds km-tree">${KM_EDS.map(([f, k, d, br, nos]) => `<li data-key="${f}" class="km-d${d}"><span class="km-info"><span class="km-t">${br ? `<span class="km-br" aria-hidden="true">${br}</span> ` : ''}${T(k)} <span class="km-rg muted">${kmRange(nos)}</span></span><span class="km-pg muted"></span></span>
 ${kmBtns(f)}</li>`).join('')}</ul>
 <details class="km-ldl-all" id="kmLdlAll" hidden><summary>${T('km_lessons_dl')} <span lang="ko">· ${esc(UI.km_lessons_dl.ko)}</span></summary><ul class="km-eds">${(KM && KM.data ? KM.data.lessons : Array.from({ length: 13 }, (_, i) => ({ no: i + 1, title_my: '', title_ko: '' }))).map(L => `<li data-no="${L.no}"><span class="km-info"><span class="km-t">${MYD(L.no)}. ${esc(L.title_my)} <span lang="ko" class="muted">${esc(L.title_ko)}</span></span><span class="km-pg muted"></span></span>

@@ -743,3 +743,13 @@ html.mode-contrast .srch-res mark,html.mode-contrast mark.q-hl{background:#ff0;c
 .km-lic h2{font-size:1.05em;margin:0 0 6px}
 @media (max-width:1099px){.cols-head .eh2{display:none}}
 .bk-srcl{margin:0}.bk-srcl dt{font-weight:600;margin-top:8px}.bk-srcl dd{margin:2px 0 0}.bk-srcl dd p{margin:.2em 0}
+
+/* 「경전으로 배우는 한국어」 미얀마어 번역 고르기 (운영자 요청 2026-12-20 — A안) */
+.km-var{margin:10px 0 4px;padding:10px 12px;background:var(--paper-2);border:1px solid var(--line);border-radius:10px}
+.km-var[hidden]{display:none}
+.km-var-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.km-var-l{font-weight:600;margin-right:4px}
+.km-vb{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--robe);background:var(--card);color:inherit;font:inherit;font-size:14px;cursor:pointer;touch-action:manipulation}
+.km-vb[aria-checked="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
+.km-vb [lang=ko]{font-size:.92em}
+.km-var-n{margin:8px 0 0}
