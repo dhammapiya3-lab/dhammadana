@@ -3,6 +3,57 @@
   const root = document.documentElement;
   const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const set = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  // ── 저지(Zawgyi) 글꼴 (운영자 요청 2026-12-21) ── 이 기기 글꼴 확인 → 저지면 맨 위 안내 띠(닫으면 이 기기에 기억 dd-my-zg-off),
+  // /my/font/ 의 '이 기기 확인'·저지 글 → 유니코드 바꾸기, 검색어가 저지면 유니코드로 바꿔 찾기. 바꾸기 도구는 필요할 때만 받음(public/assets/zawgyi.js — Google myanmar-tools).
+  const ZGSRC = ((document.currentScript || document.querySelector('script[data-zg]') || {}).dataset || {}).zg || '/assets/zawgyi.js';
+  let zgP = null;
+  // 유니코드 미얀마어에는 나오지 않는 저지 글자 짜임 — 낱말 첫머리의 ေ·ျ(저지는 자음 앞에 먼저 침), 저지 겹글자 자리(U+1060–1097), 뒤에 자음이 없는 ္(저지의 ်), ံ+ု 순서, ်+모음(저지의 ျ)
+  const ZGSIG = s => /(^|[^\u1000-\u102a\u103b-\u103e\u105a-\u105d\u1061\u1065\u1066\u106e-\u1070\u1075-\u1081\u108e])[\u1031\u103b]/.test(s) || /[\u1060-\u1097]/.test(s) || /\u1039(?![\u1000-\u1021])/.test(s) || /\u1036\u102f/.test(s) || /\u103a[\u102b-\u102e\u1032]/.test(s);
+  const zgLoad = () => zgP || (zgP = new Promise((ok, no) => { if (window.ddZawgyi) return ok(window.ddZawgyi); const sc = document.createElement('script'); sc.src = ZGSRC; sc.onload = () => window.ddZawgyi ? ok(window.ddZawgyi) : no(); sc.onerror = () => { zgP = null; no(); }; document.head.appendChild(sc); }));
+  // 기기 글꼴: 사이트 글꼴이 아닌 기기 글꼴(sans-serif)로 'က္က' 를 그려 폭을 잼 — 유니코드는 겹쳐 그려 좁고(≈ က 하나), 저지는 ္ 를 따로 그려 'ကက' 만큼 넓음.
+  // 세 글자 폭이 모두 같으면 미얀마 글꼴이 없어 네모(□)로 그린 것.
+  function devFont() {
+    try {
+      const c = document.createElement('canvas').getContext('2d'); c.font = '40px sans-serif';
+      const w = t => c.measureText(t).width, k = w('\u1000'), kk = w('\u1000\u1000'), st = w('\u1000\u1039\u1000');
+      if (!k) return '';
+      if (Math.abs(w('\u1001') - k) < 0.01 && Math.abs(w('\u1010') - k) < 0.01 && Math.abs(w('\u101d') - k) < 0.01) return 'none';
+      return st < kk * 0.8 ? 'uni' : 'zg';
+    } catch (e) { return ''; }
+  }
+  const DEVF = devFont();
+  root.dataset.font = DEVF;
+  (function () {
+    const bar = document.getElementById('zgBar');
+    if (!bar || DEVF !== 'zg' || get('dd-my-zg-off') || document.getElementById('myFont')) return;
+    bar.hidden = false;
+    bar.querySelector('.zg-x').addEventListener('click', () => { bar.hidden = true; set('dd-my-zg-off', '1'); });
+  })();
+  (function () {
+    const F = document.getElementById('myFont'); if (!F) return;
+    const say = JSON.parse(F.dataset.say || '{}');
+    const ck = F.querySelector('.font-check');
+    ck.textContent = say['font_check_' + (DEVF || 'uni')] || '';
+    ck.classList.toggle('zg', DEVF === 'zg');
+    const inp = document.getElementById('zgIn'), out = document.getElementById('zgOut'), msg = F.querySelector('.zg-msg');
+    let t = 0;
+    async function go() {
+      const v = inp.value; msg.textContent = '';
+      if (!v.trim()) { out.value = ''; return; }
+      let Z; try { Z = await zgLoad(); } catch (e) { return; }
+      if (v !== inp.value) return;
+      const p = Z.prob(v);
+      if (p >= 0 && (p < 0.05 || (!ZGSIG(v) && p < 0.95))) { out.value = v; msg.textContent = say.font_conv_uni || ''; } else out.value = Z.z2u(v);
+    }
+    inp.addEventListener('input', () => { clearTimeout(t); t = setTimeout(go, 300); });
+    inp.addEventListener('focus', () => { zgLoad().catch(() => {}); }, { once: true });
+    document.getElementById('zgGo').addEventListener('click', () => { clearTimeout(t); go(); });
+    document.getElementById('zgCopy').addEventListener('click', async () => {
+      if (!out.value) return;
+      try { await navigator.clipboard.writeText(out.value); } catch (e) { out.select(); try { document.execCommand('copy'); } catch (e2) {} }
+      msg.textContent = say.font_copied || '';
+    });
+  })();
   document.querySelectorAll('[data-fs]').forEach(b => b.addEventListener('click', () => {
     const now = parseFloat(get('dd-my-fs')) || 18;
     const fs = Math.max(14, Math.min(32, now + 2 * +b.dataset.fs));
@@ -878,6 +929,7 @@
         if (seenF.length) ex.push((say.search_also || '{w}').replace('{w}', seenF.slice(0, 12).join('၊ ') + (seenF.length > 12 ? ' …' : '')));
         ex.forEach(t => { const d = document.createElement('span'); d.className = 'srch-also'; d.textContent = t; sum.append(document.createElement('br'), d); });
       }
+      if (last.zg) { const d = document.createElement('span'); d.className = 'srch-also'; d.textContent = (say.search_zg || '{w}').replace('{w}', last.zg); sum.append(document.createElement('br'), d); }
       if (cat && !by[cat]) cat = '';
       chips.hidden = !out.length;
       chips.innerHTML = [['', say.search_all, out.length], ...cats.filter(([k]) => by[k]).map(([k, l]) => [k, l, by[k].length])]
@@ -915,7 +967,14 @@
       if (!IX) { sum.textContent = say.search_loading; try { await load(); } catch (e) { sum.textContent = say.search_fail; return; } }
       if (q !== inp.value) return;
       if (!ROM && romGroups(q)) { sum.textContent = say.search_loading; await new Promise(r => setTimeout(r, 30)); if (q !== inp.value) return; }   // 처음 로마자로 찾을 때 미얀마 글을 로마자로 바꾸는 동안
-      last = search(q); draw(); url();
+      // 저지 자판으로 친 말이면 유니코드로 바꿔 찾음 (운영자 요청 2026-12-21) — 바꾼 말로 하나도 없으면 친 말 그대로
+      // 저지로 보는 것: 알아보기 점수 > 0.5 이고 유니코드에는 없는 글자 짜임이 있을 때(ZGSIG) — 짧은 유니코드 낱말을 저지로 잘못 보는 일이 많아서.
+      // 그래도 바꾼 말로 찾은 곳이 친 말 그대로 찾은 곳보다 적으면 친 말 그대로.
+      let zq = '';
+      if (/[\u1000-\u109f]/.test(q) && ZGSIG(q)) { try { const Z = await zgLoad(); if (Z.prob(q) > 0.5) { const c = Z.z2u(q); if (c !== q) zq = c; } } catch (e) {} if (q !== inp.value) return; }
+      last = search(q);
+      if (zq) { const r = search(zq), n = x => x ? x.out.reduce((a, y) => a + Math.max(1, y.hits.length), 0) : 0; if (r && n(r) > n(last)) { r.zg = zq; last = r; } }
+      draw(); url();
     }
     inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 250); });
     inp.addEventListener('focus', () => { load().catch(() => {}); }, { once: true });

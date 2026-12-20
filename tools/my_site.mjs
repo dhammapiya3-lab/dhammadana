@@ -257,7 +257,12 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title || UI.site_name.my)}">
 <meta property="og:description" content="${esc(desc || UI.tagline.my)}">
-<meta property="og:image" content="https://dhammadana.kr/images/og.jpg?v=2">
+<meta property="og:site_name" content="${esc(UI.site_name.my)}">
+<meta property="og:locale" content="my_MM">
+<meta property="og:image" content="https://dhammadana.kr/uploads/own-my.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="450">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/images/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -274,11 +279,12 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
 </div>
 <nav class="main" aria-label="${T('home')}">${NAVS.map(([k, h, l]) => `<a href="${h}"${k === navOf(cls) ? ' class="on" aria-current="page"' : ''}>${T(l)}</a>`).join('')}</nav>
 </div></header>
+<div class="zg-bar" id="zgBar" role="note" hidden><div class="wrap"><p>ⓘ ${T('zg_bar')} <a href="/my/font/">${T('zg_bar_more')} →</a></p><button type="button" class="zg-x" aria-label="${T('zg_close')}">✕</button></div></div>
 <main id="main" tabindex="-1">
 ${body}
 </main>
-<footer class="foot"><div class="wrap"><p>${T('footer')}</p><p class="contact"><b>${T('contact_label')}</b> · <span class="nw">${T('contact_admin')}</span> · <span class="nw">${T('contact_email')} <a href="mailto:dhammapiya3@gmail.com">dhammapiya3@gmail.com</a></span> · <span class="nw">${T('contact_phone')} <a href="tel:+821032395401">010-3239-5401</a></span></p><p><a href="/my/">${T('site_name')}</a> · <a href="/" lang="ko">붓다담마 법보시 도서관 (한국어)</a></p></div></footer>
-${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" defer></script>\n` : ''}<script src="/assets/my.js?v=${AV('my.js')}" defer></script>
+<footer class="foot"><div class="wrap"><p>${T('footer')}</p><p class="contact"><b>${T('contact_label')}</b> · <span class="nw">${T('contact_admin')}</span> · <span class="nw">${T('contact_email')} <a href="mailto:dhammapiya3@gmail.com">dhammapiya3@gmail.com</a></span> · <span class="nw">${T('contact_phone')} <a href="tel:+821032395401">010-3239-5401</a></span></p><p class="font-help"><a href="/my/font/">ⓘ ${T('font_link')}</a></p><p><a href="/my/">${T('site_name')}</a> · <a href="/" lang="ko">붓다담마 법보시 도서관 (한국어)</a></p></div></footer>
+${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" defer></script>\n` : ''}<script src="/assets/my.js?v=${AV('my.js')}" data-zg="/assets/zawgyi.js?v=${AV('zawgyi.js')}" defer></script>
 </body>
 </html>`;
 
@@ -467,6 +473,23 @@ ${nav}
   Object.assign(pages, textbookPages({ layout, T, UI, esc, MYD }));
   // 「한국의 미얀마 사원」 — tools/my_temples.mjs (운영자 요청 2026-12-17)
   Object.assign(pages, templePages({ layout, T, UI, esc, MYD }));
+  // 저지(Zawgyi)·유니코드 안내 /my/font/ (운영자 요청 2026-12-21) — 이 기기 확인·바꾸는 법·저지 글 → 유니코드 바꾸기(이 기기 안에서만, public/assets/zawgyi.js)
+  {
+    const KO = k => `<br><span lang="ko" class="muted small">${esc(UI[k].ko)}</span>`;
+    pages['my/font/index.html'] = layout({ title: UI.font_title.my, desc: UI.font_p1.my, cls: 'font-page', body: `<section class="hero"><div class="wrap"><h1>${T('font_title')}</h1><p lang="ko" class="muted small">${esc(UI.font_title.ko)}</p></div></section>
+<div class="wrap font-wrap" id="myFont" data-say="${esc(JSON.stringify(['font_check_zg', 'font_check_uni', 'font_check_none', 'font_conv_uni', 'font_copied'].reduce((o, k) => (o[k] = UI[k].my, o), {})))}">
+<section class="fbox"><h2>${T('font_check_h')}</h2><p class="font-check" aria-live="polite">${T('font_check_wait')}</p></section>
+<section class="fbox"><h2>${T('font_about_h')}</h2><p>${T('font_p1')}${KO('font_p1')}</p><p>${T('font_p2')}${KO('font_p2')}</p>
+<ul><li>${T('font_li1')}${KO('font_li1')}</li><li>${T('font_li2')}${KO('font_li2')}</li><li>${T('font_li3')}${KO('font_li3')}</li></ul></section>
+<section class="fbox" id="how"><h2>${T('font_how_h')}</h2><ol><li>${T('font_how1')}${KO('font_how1')}</li><li>${T('font_how2')}${KO('font_how2')}</li><li>${T('font_how3')}${KO('font_how3')}</li></ol></section>
+<section class="fbox" id="conv"><h2>${T('font_conv_h')}</h2><p>${T('font_conv_p')}${KO('font_conv_p')}</p>
+<label class="fl" for="zgIn">${T('font_conv_in')}</label><textarea id="zgIn" class="zg-in" rows="5" spellcheck="false"></textarea>
+<p><button type="button" class="btn" id="zgGo">${T('font_conv_btn')} ↓</button> <span class="zg-msg muted small" aria-live="polite"></span></p>
+<label class="fl" for="zgOut">${T('font_conv_out')}</label><textarea id="zgOut" class="zg-out" rows="5" readonly></textarea>
+<p><button type="button" class="btn" id="zgCopy">${T('font_copy')}</button></p>
+<p class="muted small">${T('font_credit')} · <a href="https://github.com/google/myanmar-tools" rel="noopener">github.com/google/myanmar-tools</a></p></section>
+</div>` });
+  }
   // 검색 — tools/my_search.mjs 가 위에서 만든 페이지 글로 찾기 파일을 만듦 (운영자 요청 2026-12-20)
   {
     let en = {}; try { en = JSON.parse(fs.readFileSync(path.join(root, 'content/my-search-en.json'), 'utf8')); } catch (e) {}
@@ -474,7 +497,7 @@ ${nav}
     pages['my/search.json'] = ix.json;
     console.log(`미얀마어 검색: ${ix.pages}쪽 · ${ix.lines}줄 · ${(ix.json.length / 1048576).toFixed(1)}MB`);
     const cats = SEARCH_CATS.map(([k, l]) => [k, UI[l].my]);
-    const say = ['search_n', 'search_none', 'search_more', 'search_loading', 'search_fail', 'search_all', 'search_pages', 'search_also', 'search_en'].reduce((o, k) => (o[k] = UI[k].my, o), {});
+    const say = ['search_n', 'search_none', 'search_more', 'search_loading', 'search_fail', 'search_all', 'search_pages', 'search_also', 'search_en', 'search_zg'].reduce((o, k) => (o[k] = UI[k].my, o), {});
     pages['my/search/index.html'] = layout({ title: UI.search.my, cls: 'srch', body: `<section class="hero"><div class="wrap"><h1>${T('search')}</h1><p>${T('search_desc')}<br><span lang="ko" class="muted small">${esc(UI.search_desc.ko)}</span></p></div></section>
 <div class="wrap srch-wrap" id="mySearch" data-src="/my/search.json?v=${ix.v}" data-cats="${esc(JSON.stringify(cats))}" data-say="${esc(JSON.stringify(say))}">
 ${srchForm('srch-main')}
@@ -483,5 +506,6 @@ ${srchForm('srch-main')}
 <div class="srch-res"></div>
 </div>` });
   }
+  for (const k of ['my/search/index.html', 'my/account/index.html', 'my/mynotes/index.html']) if (pages[k]) pages[k] = pages[k].replace('</head>', '<meta name="robots" content="noindex">\n</head>');
   return pages;
 }

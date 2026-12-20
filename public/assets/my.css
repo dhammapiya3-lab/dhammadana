@@ -760,3 +760,23 @@ html.mode-contrast .srch-res mark,html.mode-contrast mark.q-hl{background:#ff0;c
 .km-vb[aria-checked="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
 .km-vb [lang=ko]{font-size:.92em}
 .km-var-n{margin:8px 0 0}
+/* 저지(Zawgyi) 안내 띠·/my/font/ (운영자 요청 2026-12-21) */
+.zg-bar{background:#fff4d6;border-bottom:1px solid #e6cf8a;color:#4a3b10}
+.zg-bar .wrap{display:flex;gap:10px;align-items:flex-start;padding-top:8px;padding-bottom:8px}
+.zg-bar p{margin:0;flex:1;font-size:14.5px;line-height:1.85}
+.zg-bar a{font-weight:600;white-space:nowrap}
+.zg-x{flex:none;border:0;background:transparent;font-size:18px;line-height:1;padding:6px 8px;cursor:pointer;color:inherit;border-radius:6px}
+.zg-x:focus-visible{outline:2px solid var(--robe)}
+html.mode-night .zg-bar,html.mode-contrast .zg-bar{background:#3a3218;border-color:#6b5a26;color:#f3e6b8}
+.foot .font-help a{font-weight:600}
+.font-wrap{max-width:760px;padding-bottom:40px}
+.font-wrap .fbox{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:6px 18px 14px;margin:16px 0}
+.font-wrap .fbox h2{font-size:19px;margin:12px 0 6px}
+.font-wrap li{margin:6px 0}
+.font-check{font-weight:600}
+.font-check.zg{color:#9a3d12}
+.font-wrap .fl{display:block;font-weight:600;margin-top:10px}
+.font-wrap textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.9}
+.font-wrap .zg-in{font-family:sans-serif}   /* 저지 글은 기기 글꼴로 — 저지 휴대폰에서 친 그대로 보이게 */
+.font-wrap .zg-out{font-family:var(--my)}
+@media (prefers-color-scheme: dark){html:not(.mode-day):not(.mode-mono) .zg-bar{background:#3a3218;border-color:#6b5a26;color:#f3e6b8}}

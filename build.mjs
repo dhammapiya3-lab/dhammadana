@@ -1497,7 +1497,10 @@ for (const [p, html] of Object.entries(pages)) {
     .map(([p]) => SITE + '/' + p.replace(/index\.html$/, '')).sort();
   const xe = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${xe(encodeURI(u))}</loc></url>`).join('\n')}\n</urlset>\n`);
-  fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /account/\nDisallow: /mynotes/\nDisallow: /study/\nDisallow: /archive/\nDisallow: /download/\nDisallow: /search/\nDisallow: /mcp\nDisallow: /mcp/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+  // 미얀마어 화면만 따로 모은 사이트맵 — Search Console 에서 미얀마어 쪽이 얼마나 등록됐는지 따로 보려고 (운영자 요청 2026-12-21)
+  const myUrls = urls.filter(u => u.startsWith(SITE + '/my/'));
+  fs.writeFileSync(path.join(OUT, 'sitemap-my.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${myUrls.map(u => `  <url><loc>${xe(encodeURI(u))}</loc></url>`).join('\n')}\n</urlset>\n`);
+  fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /account/\nDisallow: /mynotes/\nDisallow: /study/\nDisallow: /archive/\nDisallow: /download/\nDisallow: /search/\nDisallow: /my/search/\nDisallow: /my/account/\nDisallow: /my/mynotes/\nDisallow: /mcp\nDisallow: /mcp/\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/sitemap-my.xml\n`);
 }
 // 검색·내 서재·읽기에 쓰는 자료
 const site = {

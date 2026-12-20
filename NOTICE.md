@@ -31,6 +31,7 @@
 
 - 글꼴: `public/fonts/` — Gothic A1·Jua(SIL Open Font License 1.1, 같은 폴더의 LICENSE 파일), KoPub World(`public/fonts/kopub/LICENSE.md`), KoddiUD 온고딕(한국장애인개발원 — `public/fonts/koddiud/LICENSE.md`, 원본 그대로·판매 금지·수정 금지), PaliHangul(나눔명조를 바탕으로 빠알리어 한글 표기 부호를 더한 글꼴 — 나눔명조와 같은 SIL Open Font License 1.1, `public/fonts/PaliHangul-LICENSE.txt`), Noto Sans Myanmar(미얀마어 화면 /my/ — SIL Open Font License 1.1, `public/fonts/noto-myanmar/OFL.txt`)
 - `public/admin/cm-editor.js` — CodeMirror 6 묶음(MIT)
+- `public/assets/zawgyi.js`·`tools/zawgyi/src/` — Google myanmar-tools 1.2.0 의 저지(Zawgyi) 알아보기·바꾸기(Apache License 2.0, `tools/zawgyi/LICENSE-myanmar-tools.md`)
 - npm 꾸러미 `marked`(MIT), 브라우저에서 불러 쓰는 `fflate`(MIT)
 
 ---
