@@ -282,6 +282,7 @@ async function call(name, a, env, request) {
     const cards = list.map(e => {
       const o = [`${e.hd || e.ko || e.id}${e.gl ? `(${e.gl})` : ''}${e.pali ? ` (${e.pali}${e.say ? ', ' + e.say : ''})` : ''}${e.orig ? ` — ${e.kind || ''} ${e.orig}`.replace(/\s+/g, ' ') : ''}`];
       if (e.n) o.push(`도서관 책에 나온 횟수: ${e.n}번${e.nb ? ` (${e.nb}권)` : ''}`);
+      if (e.sb) o.push('그림책 사이트(https://storybooks.dhammadana.kr/)에도 나오는 말 (도서관 책 횟수에는 넣지 않음)');
       if (e.prev && e.prev.length) o.push(`예전 표제어(이 말로도 찾음): ${e.prev.join(', ')}`);
       if (e.tlf && e.tlf.length) o.push(`책 속 음역: ${e.tlf.join(', ')}`);
       if (e.pv && e.pv.length) o.push(`다른 빠알리 표기: ${e.pv.join(', ')}`);

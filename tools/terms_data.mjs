@@ -30,6 +30,8 @@ export function writeTermsData({ OUT, C }) {
   // {표기: [바로 뒤에 오면 용어로 잡지 않을 글, …]} — 손으로 고치는 파일(terms.json 과 달리 덮어쓰지 않음). 찾는 도구 tools/terms_notnext.py.
   const NN = fs.existsSync(C('terms-notnext.json')) ? JSON.parse(fs.readFileSync(C('terms-notnext.json'), 'utf8')) : {};
   // {용어 id: [표기…]} — 겹쳐서 책 속 표기에서 뺀 표기를 찾기에만 넣음 (운영자 요청 2026-12-21, 지침 — docs/guides/terms.md)
+  // {용어 id: {n, b}} — 그림책 사이트에도 나오는 용어 (tools/terms_storybooks.py 가 만듦, 운영자 결정 2026-12-21: 카드에 '나옴'만, 횟수는 아직 안 보임)
+  const SB = fs.existsSync(C('terms-sb.json')) ? JSON.parse(fs.readFileSync(C('terms-sb.json'), 'utf8')) : {};
   const SO = fs.existsSync(C('terms-searchonly.json')) ? JSON.parse(fs.readFileSync(C('terms-searchonly.json'), 'utf8')) : {};
   const ids = new Set(L.map(e => e.id)); for (const k of Object.keys(SO)) if (!k.startsWith('_') && !ids.has(k)) console.warn(`[용어 사전] terms-searchonly.json: '${k}' 는 없는 용어 id`);
   const own = new Map(); L.forEach((e, i) => { for (const f of [...(e.forms || []), String(e.ko || '').split(' · ')[0]]) if (f && !own.has(f)) own.set(f, i); });
@@ -54,7 +56,7 @@ export function writeTermsData({ OUT, C }) {
     }
     // 미얀마 글자로 적은 빠알리 표기(mp) — 미얀마어로 찾기에 넣음, 횟수 없음 (운영자 요청 2026-12-19)
     if (e.mp && e.mp.length) o.mp = e.mp.map(x => Array.isArray(x) ? x[0] : x);
-    fs.writeFileSync(path.join(ed, i + '.json'), JSON.stringify({ ...e, i }));
+    fs.writeFileSync(path.join(ed, i + '.json'), JSON.stringify({ ...e, i, ...(SB[e.id] ? { sb: 1 } : {}) }));
     return o;
   });
   const s = JSON.stringify(idx); fs.writeFileSync(path.join(dir, 'idx.json'), s);

@@ -1,0 +1,3397 @@
+{
+"_설명": "그림책 사이트(storybooks.dhammadana.kr)에도 나오는 용어 {id: {n 횟수, b 묶음}} — tools/terms_storybooks.py 가 만듦(손으로 고치지 않음). 화면에는 '그림책 사이트에도 나옴'만 보이고 횟수는 아직 보이지 않음 (운영자 결정 2026-12-21).",
+"Sāriputta": {
+"n": 119,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"New-Jataka",
+"Pannasa",
+"Sasanavamsa",
+"Vinaya-Stories"
+]
+},
+"Sāvatthī": {
+"n": 111,
+"b": [
+"Dhammapada",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"abbhuta": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"abhidhamma": {
+"n": 6,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Nuns",
+"New-Jataka"
+]
+},
+"aciravatī": {
+"n": 3,
+"b": [
+"Foremost-Monks",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"ajātasattu": {
+"n": 24,
+"b": [
+"Asoka",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Monks",
+"Four-Rich-Men",
+"New-Jataka",
+"Pannasa",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"akitti": {
+"n": 1,
+"b": [
+"Jatakamala"
+]
+},
+"allakappa": {
+"n": 1,
+"b": [
+"Thupavamsa"
+]
+},
+"alīnacittajātaka": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"amanussa": {
+"n": 1,
+"b": [
+"Jataka"
+]
+},
+"ambapālī": {
+"n": 9,
+"b": [
+"The-Great-Emancipation",
+"Vinaya-Stories"
+]
+},
+"amitodana": {
+"n": 4,
+"b": [
+"Dipavamsa",
+"Foremost-Monks"
+]
+},
+"anamatagga": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"andhavana": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"annabhāra": {
+"n": 13,
+"b": [
+"Foremost-Monks"
+]
+},
+"anojā": {
+"n": 7,
+"b": [
+"Foremost-Monks",
+"Pannasa"
+]
+},
+"anomadassī": {
+"n": 13,
+"b": [
+"Dhammapada",
+"Foremost-Monks",
+"Thupavamsa"
+]
+},
+"anomā": {
+"n": 3,
+"b": [
+"Foremost-Monks",
+"Light-of-Asia",
+"Thupavamsa"
+]
+},
+"anotatta": {
+"n": 7,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Jataka",
+"Pannasa",
+"Sasanavamsa"
+]
+},
+"anumāna": {
+"n": 2,
+"b": [
+"Manimekhalai"
+]
+},
+"anupiya": {
+"n": 7,
+"b": [
+"Foremost-Monks",
+"New-Jataka"
+]
+},
+"anuruddha": {
+"n": 69,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Monks",
+"New-Jataka",
+"Pannasa",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Vinaya-Stories"
+]
+},
+"anurādha": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"anurādhapura": {
+"n": 10,
+"b": [
+"Dipavamsa",
+"Thupavamsa"
+]
+},
+"anussava": {
+"n": 1,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"anāthapiṇḍika": {
+"n": 39,
+"b": [
+"Dhammapada",
+"Foremost-Laymen",
+"Foremost-Monks",
+"New-Jataka",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"aparantaka": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"arahant": {
+"n": 246,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Jataka",
+"Jatakamala",
+"Light-of-Asia",
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"Sanghamitta",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"aravāḷa": {
+"n": 6,
+"b": [
+"Sasanavamsa"
+]
+},
+"arindama": {
+"n": 6,
+"b": [
+"Pannasa"
+]
+},
+"ariya": {
+"n": 11,
+"b": [
+"Pannasa",
+"Sasanavamsa"
+]
+},
+"ariṭṭha": {
+"n": 20,
+"b": [
+"Dipavamsa",
+"Sanghamitta",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"ariṭṭhapura": {
+"n": 2,
+"b": [
+"Foremost-Nuns",
+"New-Jataka"
+]
+},
+"asita": {
+"n": 2,
+"b": [
+"Light-of-Asia"
+]
+},
+"asoka": {
+"n": 163,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Foremost-Monks",
+"Light-of-Asia",
+"Sanghamitta",
+"Sasanavamsa",
+"Thupavamsa"
+]
+},
+"assaji": {
+"n": 11,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Foremost-Monks",
+"Vinaya-Stories"
+]
+},
+"assattha": {
+"n": 3,
+"b": [
+"Dipavamsa",
+"Thupavamsa"
+]
+},
+"asura": {
+"n": 12,
+"b": [
+"Asoka",
+"Dhammapada",
+"Jatakamala"
+]
+},
+"atula": {
+"n": 1,
+"b": [
+"Thupavamsa"
+]
+},
+"avantī": {
+"n": 17,
+"b": [
+"Asoka",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Sanghamitta",
+"Vinaya-Stories"
+]
+},
+"avijjā": {
+"n": 1,
+"b": [
+"Light-of-Asia"
+]
+},
+"avīci": {
+"n": 10,
+"b": [
+"Dhammapada",
+"Jatakamala",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"aṅgulimāla": {
+"n": 1,
+"b": [
+"Pannasa"
+]
+},
+"aṅguttaranikāya": {
+"n": 1,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"aṅgīrasa": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"aṅkura": {
+"n": 5,
+"b": [
+"Pannasa"
+]
+},
+"aṭṭhakavagga": {
+"n": 2,
+"b": [
+"Foremost-Monks"
+]
+},
+"aṭṭhissara": {
+"n": 1,
+"b": [
+"Dhammapada"
+]
+},
+"bahuputtikā": {
+"n": 2,
+"b": [
+"Foremost-Nuns"
+]
+},
+"bandhumatī": {
+"n": 7,
+"b": [
+"Foremost-Monks",
+"Pannasa",
+"Rasavahini"
+]
+},
+"bhaddasāla": {
+"n": 3,
+"b": [
+"Sanghamitta",
+"Vinaya-Stories"
+]
+},
+"bhaddavatī": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"bhaddiya": {
+"n": 38,
+"b": [
+"After-Awakening",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"New-Jataka",
+"Vinaya-Stories"
+]
+},
+"bhaddākāpilānī": {
+"n": 6,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"bhadrāvudha": {
+"n": 2,
+"b": [
+"Way-Beyond"
+]
+},
+"bhallika": {
+"n": 6,
+"b": [
+"After-Awakening",
+"Foremost-Laymen"
+]
+},
+"bhikkhunī": {
+"n": 3,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"bhoganagara": {
+"n": 2,
+"b": [
+"The-Great-Emancipation",
+"Way-Beyond"
+]
+},
+"bimbisāra": {
+"n": 40,
+"b": [
+"After-Awakening",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Light-of-Asia",
+"Vinaya-Stories"
+]
+},
+"bindusāra": {
+"n": 9,
+"b": [
+"Asoka",
+"Sanghamitta"
+]
+},
+"brahma": {
+"n": 18,
+"b": [
+"Manimekhalai",
+"Pannasa",
+"The-Great-Emancipation",
+"Thupavamsa"
+]
+},
+"brahmadatta": {
+"n": 57,
+"b": [
+"Jataka",
+"Jatakamala",
+"New-Jataka",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"brāhmaṇa": {
+"n": 1,
+"b": [
+"Pannasa"
+]
+},
+"buddhadatta": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"buddhaghosa": {
+"n": 2,
+"b": [
+"Sasanavamsa"
+]
+},
+"bāhiya": {
+"n": 23,
+"b": [
+"Dipavamsa",
+"Foremost-Monks"
+]
+},
+"bākula": {
+"n": 12,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"bārāṇasī": {
+"n": 173,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Jataka",
+"Jatakamala",
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"bāvarī": {
+"n": 38,
+"b": [
+"Foremost-Monks",
+"Way-Beyond"
+]
+},
+"cakkavatti": {
+"n": 2,
+"b": [
+"Pannasa"
+]
+},
+"cakkavāḷa": {
+"n": 4,
+"b": [
+"Foremost-Monks",
+"Manimekhalai"
+]
+},
+"cakkhupāla": {
+"n": 5,
+"b": [
+"Dhammapada"
+]
+},
+"candapadumā": {
+"n": 2,
+"b": [
+"Four-Rich-Men"
+]
+},
+"candābha": {
+"n": 4,
+"b": [
+"Foremost-Monks",
+"Rasavahini"
+]
+},
+"caraṇa": {
+"n": 1,
+"b": [
+"Manimekhalai"
+]
+},
+"caṇḍapajjota": {
+"n": 4,
+"b": [
+"Foremost-Laymen",
+"Foremost-Monks"
+]
+},
+"cetiya": {
+"n": 9,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Sanghamitta",
+"Thupavamsa"
+]
+},
+"cittahattha": {
+"n": 2,
+"b": [
+"Dhammapada"
+]
+},
+"cālikā": {
+"n": 1,
+"b": [
+"Dhammapada"
+]
+},
+"cāpāla": {
+"n": 3,
+"b": [
+"The-Great-Emancipation"
+]
+},
+"cūḷapanthaka": {
+"n": 13,
+"b": [
+"Foremost-Monks",
+"New-Jataka"
+]
+},
+"cūḷasubhaddā": {
+"n": 1,
+"b": [
+"Dhammapada"
+]
+},
+"dabba": {
+"n": 1,
+"b": [
+"New-Jataka"
+]
+},
+"deva": {
+"n": 4,
+"b": [
+"Dhammapada",
+"Jataka"
+]
+},
+"devadaha": {
+"n": 1,
+"b": [
+"Foremost-Nuns"
+]
+},
+"devadatta": {
+"n": 117,
+"b": [
+"Dhammapada",
+"Jataka",
+"Light-of-Asia",
+"New-Jataka",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"devadūta": {
+"n": 3,
+"b": [
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"devaputta": {
+"n": 2,
+"b": [
+"Rasavahini"
+]
+},
+"dhammacakka": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"dhammacakkappavattana": {
+"n": 3,
+"b": [
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"dhammadinnā": {
+"n": 12,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"dhammapada": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"dhammika": {
+"n": 18,
+"b": [
+"Dhammapada",
+"Pannasa"
+]
+},
+"dhanañjaya": {
+"n": 8,
+"b": [
+"Foremost-Laywomen",
+"Four-Rich-Men"
+]
+},
+"dhanañjānī": {
+"n": 1,
+"b": [
+"Foremost-Nuns"
+]
+},
+"dhataraṭṭha": {
+"n": 1,
+"b": [
+"Jatakamala"
+]
+},
+"dhotaka": {
+"n": 3,
+"b": [
+"Way-Beyond"
+]
+},
+"dibbacakkhu": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"doṇa": {
+"n": 1,
+"b": [
+"Thupavamsa"
+]
+},
+"doṇavatthu": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"dukkaṭa": {
+"n": 1,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"duṭṭhagāmaṇī": {
+"n": 18,
+"b": [
+"Dipavamsa",
+"Thupavamsa"
+]
+},
+"dīghanikāya": {
+"n": 1,
+"b": [
+"Dhammapada"
+]
+},
+"dīghāvu": {
+"n": 14,
+"b": [
+"Dhammapada",
+"Vinaya-Stories"
+]
+},
+"dīghīti": {
+"n": 5,
+"b": [
+"Dhammapada",
+"Vinaya-Stories"
+]
+},
+"dīpaṅkara": {
+"n": 15,
+"b": [
+"Pannasa",
+"Thupavamsa"
+]
+},
+"erāvaṇa": {
+"n": 2,
+"b": [
+"Dhammapada",
+"Pannasa"
+]
+},
+"gaggarā": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"gambhīra": {
+"n": 1,
+"b": [
+"Thupavamsa"
+]
+},
+"gandhabba": {
+"n": 2,
+"b": [
+"Jatakamala"
+]
+},
+"gandhamādana": {
+"n": 12,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Pannasa"
+]
+},
+"gandhāra": {
+"n": 13,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Foremost-Monks",
+"New-Jataka",
+"Sasanavamsa",
+"Thupavamsa"
+]
+},
+"gavampati": {
+"n": 2,
+"b": [
+"After-Awakening",
+"Sasanavamsa"
+]
+},
+"gayākassapa": {
+"n": 1,
+"b": [
+"After-Awakening"
+]
+},
+"gayāsīsa": {
+"n": 11,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Foremost-Monks",
+"New-Jataka",
+"Vinaya-Stories"
+]
+},
+"gaṅgā": {
+"n": 21,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Pannasa",
+"Sasanavamsa",
+"Vinaya-Stories"
+]
+},
+"ghaṭikāra": {
+"n": 3,
+"b": [
+"Thupavamsa"
+]
+},
+"ghosaka": {
+"n": 9,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"ghosita": {
+"n": 3,
+"b": [
+"Dhammapada",
+"Vinaya-Stories"
+]
+},
+"gijjhakūṭa": {
+"n": 3,
+"b": [
+"Foremost-Laymen",
+"Foremost-Monks",
+"Vinaya-Stories"
+]
+},
+"gotama": {
+"n": 139,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Pannasa",
+"Rasavahini",
+"Sanghamitta",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"hatthaka": {
+"n": 6,
+"b": [
+"Foremost-Laymen"
+]
+},
+"hatthigāma": {
+"n": 2,
+"b": [
+"Foremost-Laymen"
+]
+},
+"hemaka": {
+"n": 3,
+"b": [
+"Way-Beyond"
+]
+},
+"hemavata": {
+"n": 2,
+"b": [
+"Foremost-Laywomen",
+"Foremost-Monks"
+]
+},
+"hemavatika": {
+"n": 1,
+"b": [
+"Dipavamsa"
+]
+},
+"hiraññavatī": {
+"n": 1,
+"b": [
+"The-Great-Emancipation"
+]
+},
+"isigili": {
+"n": 2,
+"b": [
+"Foremost-Monks",
+"Vinaya-Stories"
+]
+},
+"isipatana": {
+"n": 9,
+"b": [
+"After-Awakening",
+"Asoka",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"The-Great-Emancipation"
+]
+},
+"itivuttaka": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"jambudīpa": {
+"n": 58,
+"b": [
+"Asoka",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Jataka",
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"Sanghamitta",
+"The-Great-Emancipation",
+"Thupavamsa"
+]
+},
+"jatukaṇṇī": {
+"n": 3,
+"b": [
+"Way-Beyond"
+]
+},
+"jayasena": {
+"n": 4,
+"b": [
+"Dipavamsa",
+"Thupavamsa"
+]
+},
+"jaṭila": {
+"n": 6,
+"b": [
+"Four-Rich-Men"
+]
+},
+"jeta": {
+"n": 4,
+"b": [
+"Foremost-Laymen",
+"Vinaya-Stories"
+]
+},
+"jetavana": {
+"n": 112,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"Sasanavamsa"
+]
+},
+"jotika": {
+"n": 13,
+"b": [
+"Four-Rich-Men"
+]
+},
+"jālinī": {
+"n": 2,
+"b": [
+"Foremost-Monks"
+]
+},
+"jātaka": {
+"n": 129,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Monks",
+"Jataka",
+"Jatakamala",
+"Pannasa",
+"Sasanavamsa",
+"Thupavamsa"
+]
+},
+"jīvaka": {
+"n": 48,
+"b": [
+"Foremost-Laymen",
+"New-Jataka",
+"Vinaya-Stories"
+]
+},
+"kadamba": {
+"n": 2,
+"b": [
+"Sanghamitta"
+]
+},
+"kahāpaṇa": {
+"n": 35,
+"b": [
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"Thupavamsa"
+]
+},
+"kakudhā": {
+"n": 2,
+"b": [
+"Vinaya-Stories"
+]
+},
+"kakusandha": {
+"n": 6,
+"b": [
+"Dipavamsa",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"kaliṅga": {
+"n": 2,
+"b": [
+"Asoka"
+]
+},
+"kamboja": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"kanthaka": {
+"n": 7,
+"b": [
+"Foremost-Monks",
+"Light-of-Asia",
+"Pannasa",
+"Thupavamsa"
+]
+},
+"kapilavatthu": {
+"n": 26,
+"b": [
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Light-of-Asia",
+"Manimekhalai",
+"New-Jataka",
+"Pannasa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"kappaṭa": {
+"n": 5,
+"b": [
+"Dhammapada"
+]
+},
+"kasiṇa": {
+"n": 4,
+"b": [
+"Foremost-Monks",
+"New-Jataka",
+"Thupavamsa"
+]
+},
+"kassapa": {
+"n": 114,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Jataka",
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"kathāvatthu": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"kattika": {
+"n": 2,
+"b": [
+"Dipavamsa",
+"Sanghamitta"
+]
+},
+"kaṇṇakujja": {
+"n": 2,
+"b": [
+"Vinaya-Stories"
+]
+},
+"kaṭhina": {
+"n": 18,
+"b": [
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"keṇiya": {
+"n": 7,
+"b": [
+"Vinaya-Stories"
+]
+},
+"khandhaka": {
+"n": 1,
+"b": [
+"Dipavamsa"
+]
+},
+"khantivādī": {
+"n": 2,
+"b": [
+"Jatakamala"
+]
+},
+"khattiya": {
+"n": 2,
+"b": [
+"Dhammapada",
+"Jatakamala"
+]
+},
+"khemā": {
+"n": 11,
+"b": [
+"Foremost-Nuns"
+]
+},
+"khujjasobhita": {
+"n": 1,
+"b": [
+"Dipavamsa"
+]
+},
+"khujjuttarā": {
+"n": 15,
+"b": [
+"Dhammapada",
+"Foremost-Laywomen"
+]
+},
+"kimbila": {
+"n": 2,
+"b": [
+"Vinaya-Stories"
+]
+},
+"kimila": {
+"n": 1,
+"b": [
+"New-Jataka"
+]
+},
+"kisāgotamī": {
+"n": 8,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns",
+"Thupavamsa"
+]
+},
+"kokālika": {
+"n": 3,
+"b": [
+"Vinaya-Stories"
+]
+},
+"koliya": {
+"n": 11,
+"b": [
+"Foremost-Laywomen",
+"Foremost-Monks",
+"The-Great-Emancipation",
+"Thupavamsa"
+]
+},
+"kosambī": {
+"n": 36,
+"b": [
+"Dhammapada",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"New-Jataka",
+"Rasavahini",
+"The-Great-Emancipation",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"koṇāgamana": {
+"n": 9,
+"b": [
+"Dipavamsa",
+"Foremost-Nuns",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"koṇḍañña": {
+"n": 34,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Foremost-Monks",
+"Pannasa"
+]
+},
+"kuddāla": {
+"n": 6,
+"b": [
+"Dhammapada"
+]
+},
+"kukkuṭa": {
+"n": 2,
+"b": [
+"Sasanavamsa"
+]
+},
+"kukkuṭavatī": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"kukkuṭārāma": {
+"n": 1,
+"b": [
+"Asoka"
+]
+},
+"kumārakassapa": {
+"n": 7,
+"b": [
+"Foremost-Monks",
+"New-Jataka"
+]
+},
+"kuraraghara": {
+"n": 8,
+"b": [
+"Foremost-Laywomen",
+"Foremost-Monks"
+]
+},
+"kusala": {
+"n": 1,
+"b": [
+"Pannasa"
+]
+},
+"kusinārā": {
+"n": 26,
+"b": [
+"Asoka",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"kuṇḍadhāna": {
+"n": 5,
+"b": [
+"Foremost-Monks"
+]
+},
+"kuṇḍalakesī": {
+"n": 2,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"kāsi": {
+"n": 6,
+"b": [
+"Jataka"
+]
+},
+"kātiyānī": {
+"n": 9,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"kāḷasilā": {
+"n": 3,
+"b": [
+"Foremost-Monks"
+]
+},
+"kāḷudāyī": {
+"n": 11,
+"b": [
+"Foremost-Monks",
+"Pannasa"
+]
+},
+"kāḷāsoka": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"kīṭāgiri": {
+"n": 7,
+"b": [
+"Vinaya-Stories"
+]
+},
+"lakkhaṇa": {
+"n": 12,
+"b": [
+"Jataka",
+"New-Jataka"
+]
+},
+"licchavī": {
+"n": 11,
+"b": [
+"Dhammapada",
+"The-Great-Emancipation",
+"Vinaya-Stories"
+]
+},
+"lumbinī": {
+"n": 3,
+"b": [
+"Asoka",
+"The-Great-Emancipation"
+]
+},
+"lāḷudāyī": {
+"n": 4,
+"b": [
+"New-Jataka"
+]
+},
+"macchikāsaṇḍa": {
+"n": 4,
+"b": [
+"Foremost-Laymen",
+"Vinaya-Stories"
+]
+},
+"magadha": {
+"n": 25,
+"b": [
+"After-Awakening",
+"Asoka",
+"Foremost-Monks",
+"Jataka",
+"Manimekhalai",
+"New-Jataka",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"mahinda": {
+"n": 83,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Foremost-Monks",
+"Sanghamitta",
+"Sasanavamsa",
+"Thupavamsa"
+]
+},
+"mahiḷāmukha": {
+"n": 7,
+"b": [
+"Jataka",
+"New-Jataka"
+]
+},
+"mahābrahmā": {
+"n": 2,
+"b": [
+"Foremost-Monks"
+]
+},
+"mahādhammarakkhita": {
+"n": 3,
+"b": [
+"Dipavamsa",
+"Sanghamitta"
+]
+},
+"mahākaccāna": {
+"n": 11,
+"b": [
+"Foremost-Monks",
+"Vinaya-Stories"
+]
+},
+"mahākassapa": {
+"n": 38,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Pannasa",
+"Rasavahini",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"mahākoṭṭhita": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"mahāli": {
+"n": 7,
+"b": [
+"Dhammapada",
+"Dipavamsa"
+]
+},
+"mahāmāyā": {
+"n": 24,
+"b": [
+"Foremost-Nuns",
+"New-Jataka",
+"Pannasa",
+"Thupavamsa"
+]
+},
+"mahānāma": {
+"n": 17,
+"b": [
+"After-Awakening",
+"Foremost-Laymen",
+"New-Jataka",
+"Vinaya-Stories"
+]
+},
+"mahāpajāpatī": {
+"n": 23,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"mahāpanthaka": {
+"n": 7,
+"b": [
+"Foremost-Monks",
+"New-Jataka"
+]
+},
+"mahārakkhita": {
+"n": 4,
+"b": [
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"mahāraṭṭha": {
+"n": 7,
+"b": [
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"mahāroruva": {
+"n": 2,
+"b": [
+"Jatakamala"
+]
+},
+"mahāsammata": {
+"n": 1,
+"b": [
+"Dipavamsa"
+]
+},
+"mahāsubhaddā": {
+"n": 1,
+"b": [
+"Dhammapada"
+]
+},
+"mahāsudassana": {
+"n": 4,
+"b": [
+"Pannasa",
+"The-Great-Emancipation"
+]
+},
+"mahāsīva": {
+"n": 1,
+"b": [
+"Thupavamsa"
+]
+},
+"mahātittha": {
+"n": 2,
+"b": [
+"Dipavamsa",
+"Foremost-Monks"
+]
+},
+"mahāvattani": {
+"n": 1,
+"b": [
+"Rasavahini"
+]
+},
+"mahāvihāra": {
+"n": 11,
+"b": [
+"Dipavamsa",
+"Sanghamitta",
+"Sasanavamsa"
+]
+},
+"majjhantika": {
+"n": 11,
+"b": [
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"makuṭabandhana": {
+"n": 1,
+"b": [
+"The-Great-Emancipation"
+]
+},
+"malla": {
+"n": 6,
+"b": [
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"mallikā": {
+"n": 1,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"mandārava": {
+"n": 3,
+"b": [
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"maṅgala": {
+"n": 3,
+"b": [
+"Dipavamsa",
+"Thupavamsa"
+]
+},
+"maṇimekhalā": {
+"n": 94,
+"b": [
+"Manimekhalai",
+"Pannasa",
+"Rasavahini"
+]
+},
+"maṭṭhakuṇḍalī": {
+"n": 13,
+"b": [
+"Dhammapada"
+]
+},
+"medhaṅkara": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"meghiya": {
+"n": 7,
+"b": [
+"Dhammapada"
+]
+},
+"mettagū": {
+"n": 2,
+"b": [
+"Way-Beyond"
+]
+},
+"metteyya": {
+"n": 9,
+"b": [
+"Thupavamsa",
+"Way-Beyond"
+]
+},
+"meṇḍaka": {
+"n": 10,
+"b": [
+"Foremost-Laywomen",
+"Four-Rich-Men"
+]
+},
+"migāra": {
+"n": 14,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"milinda": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"mithilā": {
+"n": 8,
+"b": [
+"Dipavamsa",
+"Jataka",
+"New-Jataka",
+"Pannasa"
+]
+},
+"moggaliputtatissa": {
+"n": 7,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"moggallāna": {
+"n": 48,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"New-Jataka",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"mogharāja": {
+"n": 19,
+"b": [
+"Foremost-Monks",
+"Way-Beyond"
+]
+},
+"moriya": {
+"n": 14,
+"b": [
+"Asoka",
+"Sanghamitta",
+"The-Great-Emancipation",
+"Thupavamsa"
+]
+},
+"mucalinda": {
+"n": 4,
+"b": [
+"After-Awakening"
+]
+},
+"muñja": {
+"n": 1,
+"b": [
+"Light-of-Asia"
+]
+},
+"māgandiya": {
+"n": 15,
+"b": [
+"Dhammapada",
+"Foremost-Laywomen"
+]
+},
+"māsaka": {
+"n": 4,
+"b": [
+"New-Jataka",
+"Vinaya-Stories"
+]
+},
+"mātali": {
+"n": 5,
+"b": [
+"Jatakamala",
+"Pannasa"
+]
+},
+"mātikamātā": {
+"n": 6,
+"b": [
+"Dhammapada"
+]
+},
+"mātikā": {
+"n": 5,
+"b": [
+"Dhammapada",
+"Vinaya-Stories"
+]
+},
+"nadīkassapa": {
+"n": 1,
+"b": [
+"After-Awakening"
+]
+},
+"nakulamātā": {
+"n": 5,
+"b": [
+"Foremost-Laymen",
+"Foremost-Laywomen"
+]
+},
+"nakulapitā": {
+"n": 6,
+"b": [
+"Foremost-Laymen",
+"Foremost-Laywomen"
+]
+},
+"nanda": {
+"n": 4,
+"b": [
+"Dhammapada",
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"nandaka": {
+"n": 12,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns",
+"Jataka"
+]
+},
+"nandiya": {
+"n": 8,
+"b": [
+"Rasavahini",
+"Vinaya-Stories"
+]
+},
+"nerañjarā": {
+"n": 4,
+"b": [
+"After-Awakening",
+"Foremost-Laywomen",
+"Thupavamsa"
+]
+},
+"nibbāna": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"nigamavāsītissa": {
+"n": 2,
+"b": [
+"Dhammapada"
+]
+},
+"nigaṇṭha": {
+"n": 2,
+"b": [
+"Dipavamsa",
+"Manimekhalai"
+]
+},
+"nigrodha": {
+"n": 32,
+"b": [
+"After-Awakening",
+"Asoka",
+"Dipavamsa",
+"Foremost-Monks",
+"Jataka",
+"Jatakamala",
+"New-Jataka",
+"Pannasa",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"nigrodhakappa": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"nikāya": {
+"n": 6,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laywomen",
+"Vinaya-Stories"
+]
+},
+"niraya": {
+"n": 1,
+"b": [
+"Dhammapada"
+]
+},
+"nirodha": {
+"n": 1,
+"b": [
+"Foremost-Laymen"
+]
+},
+"nisabha": {
+"n": 2,
+"b": [
+"Dhammapada",
+"Foremost-Monks"
+]
+},
+"nāgadīpa": {
+"n": 3,
+"b": [
+"Dipavamsa",
+"Pannasa"
+]
+},
+"nāgasamāla": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"nāgasena": {
+"n": 2,
+"b": [
+"Dhammapada",
+"Sasanavamsa"
+]
+},
+"nāgita": {
+"n": 3,
+"b": [
+"Sasanavamsa"
+]
+},
+"nālaka": {
+"n": 4,
+"b": [
+"Foremost-Monks",
+"New-Jataka"
+]
+},
+"nāḷandā": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"nāḷāgiri": {
+"n": 5,
+"b": [
+"Dhammapada",
+"Vinaya-Stories"
+]
+},
+"nīlavāhā": {
+"n": 1,
+"b": [
+"New-Jataka"
+]
+},
+"okkāka": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"ottappa": {
+"n": 2,
+"b": [
+"Jataka",
+"New-Jataka"
+]
+},
+"paccakkha": {
+"n": 2,
+"b": [
+"Manimekhalai"
+]
+},
+"padaparama": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"padumavatī": {
+"n": 12,
+"b": [
+"Asoka",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Pannasa"
+]
+},
+"padumuttara": {
+"n": 100,
+"b": [
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Pannasa",
+"Rasavahini"
+]
+},
+"paramattha": {
+"n": 2,
+"b": [
+"Pannasa"
+]
+},
+"parivāra": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"pasenadi": {
+"n": 15,
+"b": [
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"New-Jataka",
+"Pannasa"
+]
+},
+"pasāda": {
+"n": 1,
+"b": [
+"Dipavamsa"
+]
+},
+"patiṭṭhā": {
+"n": 1,
+"b": [
+"Way-Beyond"
+]
+},
+"pavāraṇā": {
+"n": 2,
+"b": [
+"Vinaya-Stories"
+]
+},
+"paṇḍava": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"paṭācārā": {
+"n": 8,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"pilindagāma": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"pilindavaccha": {
+"n": 5,
+"b": [
+"Vinaya-Stories"
+]
+},
+"piyadassī": {
+"n": 1,
+"b": [
+"Asoka"
+]
+},
+"piṅgiya": {
+"n": 21,
+"b": [
+"Foremost-Monks",
+"Way-Beyond"
+]
+},
+"piṇḍapāta": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"piṇḍola": {
+"n": 9,
+"b": [
+"Foremost-Monks",
+"Vinaya-Stories"
+]
+},
+"pubbārāma": {
+"n": 2,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"puggala": {
+"n": 1,
+"b": [
+"Foremost-Nuns"
+]
+},
+"pukkusa": {
+"n": 6,
+"b": [
+"The-Great-Emancipation"
+]
+},
+"pukkusāti": {
+"n": 2,
+"b": [
+"Foremost-Monks"
+]
+},
+"puṇṇavaḍḍhana": {
+"n": 1,
+"b": [
+"Foremost-Laywomen"
+]
+},
+"pācittiya": {
+"n": 4,
+"b": [
+"New-Jataka",
+"Vinaya-Stories"
+]
+},
+"pārājika": {
+"n": 13,
+"b": [
+"Vinaya-Stories"
+]
+},
+"pātimokkha": {
+"n": 17,
+"b": [
+"Dipavamsa",
+"Vinaya-Stories"
+]
+},
+"pāṭaliputta": {
+"n": 26,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Pannasa",
+"Rasavahini",
+"Sanghamitta",
+"Sasanavamsa",
+"Thupavamsa"
+]
+},
+"rakkhita": {
+"n": 5,
+"b": [
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"rammavatī": {
+"n": 1,
+"b": [
+"Pannasa"
+]
+},
+"raṭṭhapāla": {
+"n": 12,
+"b": [
+"Foremost-Monks",
+"New-Jataka"
+]
+},
+"revata": {
+"n": 52,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Pannasa",
+"Sasanavamsa",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"rohiṇī": {
+"n": 4,
+"b": [
+"Foremost-Monks"
+]
+},
+"rādha": {
+"n": 2,
+"b": [
+"Foremost-Monks"
+]
+},
+"rāhula": {
+"n": 54,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Light-of-Asia",
+"Manimekhalai",
+"New-Jataka",
+"Pannasa",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"rājagaha": {
+"n": 98,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Jataka",
+"Light-of-Asia",
+"New-Jataka",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"rājāyatana": {
+"n": 4,
+"b": [
+"After-Awakening",
+"Foremost-Laymen"
+]
+},
+"rūpanandā": {
+"n": 3,
+"b": [
+"Foremost-Nuns"
+]
+},
+"rūpasārī": {
+"n": 7,
+"b": [
+"Foremost-Monks"
+]
+},
+"sabbakāmī": {
+"n": 14,
+"b": [
+"Dipavamsa",
+"Vinaya-Stories"
+]
+},
+"sabhiya": {
+"n": 2,
+"b": [
+"Foremost-Monks"
+]
+},
+"saccakiriyā": {
+"n": 1,
+"b": [
+"Rasavahini"
+]
+},
+"saddhamma": {
+"n": 2,
+"b": [
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"sahajāti": {
+"n": 3,
+"b": [
+"Vinaya-Stories"
+]
+},
+"sahampati": {
+"n": 5,
+"b": [
+"After-Awakening",
+"The-Great-Emancipation"
+]
+},
+"sakya": {
+"n": 38,
+"b": [
+"Dhammapada",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Light-of-Asia",
+"New-Jataka",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"samaṇa": {
+"n": 4,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"sambala": {
+"n": 2,
+"b": [
+"Sanghamitta"
+]
+},
+"sambhūtasāṇavāsī": {
+"n": 3,
+"b": [
+"Vinaya-Stories"
+]
+},
+"sammāsambuddha": {
+"n": 6,
+"b": [
+"Way-Beyond"
+]
+},
+"samudda": {
+"n": 10,
+"b": [
+"Asoka",
+"Pannasa"
+]
+},
+"sandiṭṭhika": {
+"n": 1,
+"b": [
+"Rasavahini"
+]
+},
+"santusita": {
+"n": 1,
+"b": [
+"Thupavamsa"
+]
+},
+"sappurisa": {
+"n": 3,
+"b": [
+"Rasavahini"
+]
+},
+"sarada": {
+"n": 23,
+"b": [
+"Dhammapada",
+"Foremost-Monks"
+]
+},
+"saraṇa": {
+"n": 3,
+"b": [
+"Rasavahini"
+]
+},
+"saraṇaṅkara": {
+"n": 5,
+"b": [
+"Pannasa"
+]
+},
+"sassata": {
+"n": 1,
+"b": [
+"Way-Beyond"
+]
+},
+"sañjīva": {
+"n": 1,
+"b": [
+"Pannasa"
+]
+},
+"saṅghabheda": {
+"n": 1,
+"b": [
+"Dhammapada"
+]
+},
+"saṅghamittā": {
+"n": 35,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Sanghamitta",
+"Thupavamsa"
+]
+},
+"saṅkassa": {
+"n": 3,
+"b": [
+"New-Jataka",
+"Vinaya-Stories"
+]
+},
+"saṅkhāra": {
+"n": 1,
+"b": [
+"Light-of-Asia"
+]
+},
+"seniya": {
+"n": 10,
+"b": [
+"After-Awakening",
+"Foremost-Laywomen",
+"Vinaya-Stories"
+]
+},
+"senānī": {
+"n": 1,
+"b": [
+"Light-of-Asia"
+]
+},
+"seriva": {
+"n": 4,
+"b": [
+"Jataka",
+"New-Jataka"
+]
+},
+"siddhattha": {
+"n": 34,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Light-of-Asia",
+"Pannasa",
+"Thupavamsa"
+]
+},
+"sikhī": {
+"n": 4,
+"b": [
+"Foremost-Laymen",
+"Rasavahini"
+]
+},
+"sineru": {
+"n": 6,
+"b": [
+"Pannasa",
+"Thupavamsa"
+]
+},
+"sirimā": {
+"n": 11,
+"b": [
+"Foremost-Laywomen",
+"Pannasa"
+]
+},
+"sirivaḍḍha": {
+"n": 11,
+"b": [
+"Dhammapada",
+"Foremost-Monks"
+]
+},
+"sirīsa": {
+"n": 1,
+"b": [
+"Dipavamsa"
+]
+},
+"sivi": {
+"n": 3,
+"b": [
+"Jatakamala"
+]
+},
+"sobhana": {
+"n": 2,
+"b": [
+"Dipavamsa",
+"Foremost-Monks"
+]
+},
+"sobhita": {
+"n": 9,
+"b": [
+"Foremost-Monks",
+"Thupavamsa"
+]
+},
+"somadatta": {
+"n": 7,
+"b": [
+"Rasavahini"
+]
+},
+"sotāpatti": {
+"n": 2,
+"b": [
+"Dhammapada"
+]
+},
+"soṇakoḷivisa": {
+"n": 2,
+"b": [
+"Foremost-Monks"
+]
+},
+"soṇakuṭikaṇṇa": {
+"n": 11,
+"b": [
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Vinaya-Stories"
+]
+},
+"subhadda": {
+"n": 29,
+"b": [
+"Pannasa",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Vinaya-Stories"
+]
+},
+"subhūti": {
+"n": 11,
+"b": [
+"Foremost-Monks"
+]
+},
+"subāhu": {
+"n": 1,
+"b": [
+"After-Awakening"
+]
+},
+"suddhodana": {
+"n": 41,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Light-of-Asia",
+"New-Jataka",
+"Pannasa",
+"Thupavamsa"
+]
+},
+"sudhammā": {
+"n": 42,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Jatakamala",
+"Pannasa",
+"Sasanavamsa",
+"Vinaya-Stories"
+]
+},
+"sudinna": {
+"n": 22,
+"b": [
+"Vinaya-Stories"
+]
+},
+"sujātā": {
+"n": 29,
+"b": [
+"Dhammapada",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Light-of-Asia",
+"Pannasa",
+"Thupavamsa"
+]
+},
+"sumana": {
+"n": 57,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Four-Rich-Men",
+"Sanghamitta",
+"Thupavamsa"
+]
+},
+"sumedha": {
+"n": 11,
+"b": [
+"Foremost-Nuns",
+"Pannasa",
+"Thupavamsa"
+]
+},
+"sumittā": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"sundarī": {
+"n": 4,
+"b": [
+"Pannasa"
+]
+},
+"suppabuddha": {
+"n": 1,
+"b": [
+"Foremost-Nuns"
+]
+},
+"suppavāsā": {
+"n": 7,
+"b": [
+"Foremost-Laywomen",
+"Foremost-Monks"
+]
+},
+"suppiyā": {
+"n": 14,
+"b": [
+"Foremost-Laywomen",
+"Vinaya-Stories"
+]
+},
+"suppāraka": {
+"n": 11,
+"b": [
+"Foremost-Monks",
+"Jatakamala"
+]
+},
+"suramma": {
+"n": 1,
+"b": [
+"Light-of-Asia"
+]
+},
+"suttanipāta": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"suvaṇṇabhūmi": {
+"n": 15,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Foremost-Monks",
+"Pannasa",
+"Sasanavamsa"
+]
+},
+"suññatā": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"sāgala": {
+"n": 3,
+"b": [
+"Foremost-Monks",
+"Foremost-Nuns"
+]
+},
+"sāgata": {
+"n": 13,
+"b": [
+"Foremost-Monks"
+]
+},
+"sāketa": {
+"n": 13,
+"b": [
+"Foremost-Laywomen",
+"Pannasa",
+"The-Great-Emancipation",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"sālavatī": {
+"n": 5,
+"b": [
+"Foremost-Laymen",
+"Vinaya-Stories"
+]
+},
+"sāmāvatī": {
+"n": 39,
+"b": [
+"Dhammapada",
+"Foremost-Laywomen"
+]
+},
+"sāsana": {
+"n": 9,
+"b": [
+"Sasanavamsa"
+]
+},
+"sītavana": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"sīvali": {
+"n": 14,
+"b": [
+"Dipavamsa",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Sasanavamsa"
+]
+},
+"sūkaramaddava": {
+"n": 3,
+"b": [
+"The-Great-Emancipation"
+]
+},
+"takkasilā": {
+"n": 23,
+"b": [
+"Asoka",
+"Foremost-Laymen",
+"Foremost-Monks",
+"Four-Rich-Men",
+"Jataka",
+"New-Jataka",
+"Pannasa",
+"Vinaya-Stories"
+]
+},
+"tapussa": {
+"n": 6,
+"b": [
+"After-Awakening",
+"Foremost-Laymen"
+]
+},
+"theravāda": {
+"n": 18,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Foremost-Monks",
+"Sasanavamsa",
+"Vinaya-Stories"
+]
+},
+"tipiṭakadhara": {
+"n": 2,
+"b": [
+"Pannasa"
+]
+},
+"tusita": {
+"n": 2,
+"b": [
+"Thupavamsa"
+]
+},
+"tuṇḍila": {
+"n": 4,
+"b": [
+"Rasavahini"
+]
+},
+"tāvatiṃsa": {
+"n": 12,
+"b": [
+"Foremost-Monks",
+"New-Jataka",
+"Pannasa"
+]
+},
+"udena": {
+"n": 13,
+"b": [
+"Dhammapada",
+"Foremost-Laywomen",
+"The-Great-Emancipation",
+"Vinaya-Stories"
+]
+},
+"udāna": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"ugga": {
+"n": 2,
+"b": [
+"Foremost-Laymen"
+]
+},
+"uggata": {
+"n": 12,
+"b": [
+"Foremost-Laymen"
+]
+},
+"ujjenī": {
+"n": 15,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Foremost-Monks",
+"Sanghamitta",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"ukkalā": {
+"n": 1,
+"b": [
+"After-Awakening"
+]
+},
+"ummādantī": {
+"n": 4,
+"b": [
+"Foremost-Nuns",
+"Jatakamala"
+]
+},
+"upadhi": {
+"n": 1,
+"b": [
+"Way-Beyond"
+]
+},
+"upaka": {
+"n": 1,
+"b": [
+"Rasavahini"
+]
+},
+"upariṭṭha": {
+"n": 4,
+"b": [
+"Foremost-Monks"
+]
+},
+"upasena": {
+"n": 16,
+"b": [
+"Foremost-Monks"
+]
+},
+"upasīva": {
+"n": 4,
+"b": [
+"Way-Beyond"
+]
+},
+"upavattana": {
+"n": 3,
+"b": [
+"The-Great-Emancipation"
+]
+},
+"upavāṇa": {
+"n": 2,
+"b": [
+"The-Great-Emancipation"
+]
+},
+"uppalavaṇṇā": {
+"n": 21,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns",
+"New-Jataka",
+"Pannasa",
+"Thupavamsa"
+]
+},
+"upāli": {
+"n": 34,
+"b": [
+"Dipavamsa",
+"Foremost-Monks",
+"New-Jataka",
+"Sasanavamsa",
+"Vinaya-Stories"
+]
+},
+"upāsaka": {
+"n": 1,
+"b": [
+"Asoka"
+]
+},
+"upāsikā": {
+"n": 1,
+"b": [
+"Sanghamitta"
+]
+},
+"uruvelakassapa": {
+"n": 3,
+"b": [
+"Foremost-Monks"
+]
+},
+"uruvelā": {
+"n": 24,
+"b": [
+"After-Awakening",
+"Dipavamsa",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Light-of-Asia",
+"The-Great-Emancipation",
+"Thupavamsa"
+]
+},
+"uttarakuru": {
+"n": 5,
+"b": [
+"Foremost-Monks",
+"Four-Rich-Men",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"uttarā": {
+"n": 31,
+"b": [
+"Dipavamsa",
+"Foremost-Laywomen",
+"Pannasa",
+"Sasanavamsa",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"uttiya": {
+"n": 15,
+"b": [
+"Dipavamsa",
+"Sanghamitta",
+"Thupavamsa"
+]
+},
+"vajjiputtaka": {
+"n": 4,
+"b": [
+"Sasanavamsa",
+"Vinaya-Stories"
+]
+},
+"vakkali": {
+"n": 13,
+"b": [
+"Foremost-Monks",
+"Way-Beyond"
+]
+},
+"vasabha": {
+"n": 7,
+"b": [
+"Dipavamsa",
+"Rasavahini",
+"Vinaya-Stories"
+]
+},
+"vassakāra": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"vaṅgīsa": {
+"n": 17,
+"b": [
+"Foremost-Monks"
+]
+},
+"vaṭṭagāmaṇi": {
+"n": 8,
+"b": [
+"Dipavamsa"
+]
+},
+"vebhāra": {
+"n": 1,
+"b": [
+"Light-of-Asia"
+]
+},
+"vejayanta": {
+"n": 1,
+"b": [
+"Jatakamala"
+]
+},
+"verañjā": {
+"n": 15,
+"b": [
+"Foremost-Laymen",
+"Vinaya-Stories"
+]
+},
+"vessabhū": {
+"n": 1,
+"b": [
+"Vinaya-Stories"
+]
+},
+"vessantara": {
+"n": 7,
+"b": [
+"Dipavamsa",
+"Jatakamala",
+"Thupavamsa"
+]
+},
+"vessantarajātaka": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"vessavaṇa": {
+"n": 2,
+"b": [
+"Jataka",
+"New-Jataka"
+]
+},
+"vesākha": {
+"n": 6,
+"b": [
+"Dipavamsa",
+"Foremost-Laywomen",
+"Manimekhalai",
+"Thupavamsa"
+]
+},
+"vesālī": {
+"n": 44,
+"b": [
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories",
+"Way-Beyond"
+]
+},
+"veḷuvana": {
+"n": 22,
+"b": [
+"After-Awakening",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Monks",
+"Foremost-Nuns",
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"Sanghamitta"
+]
+},
+"veṭhadīpaka": {
+"n": 3,
+"b": [
+"Pannasa",
+"The-Great-Emancipation"
+]
+},
+"vibhaṅga": {
+"n": 1,
+"b": [
+"Dipavamsa"
+]
+},
+"vihāra": {
+"n": 11,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Manimekhalai",
+"Sanghamitta",
+"Thupavamsa"
+]
+},
+"vikālabhojana": {
+"n": 1,
+"b": [
+"Rasavahini"
+]
+},
+"vimāna": {
+"n": 2,
+"b": [
+"Dipavamsa",
+"Jataka"
+]
+},
+"vipassanā": {
+"n": 18,
+"b": [
+"Dhammapada",
+"Foremost-Laymen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"New-Jataka",
+"Rasavahini",
+"Sanghamitta"
+]
+},
+"vipassī": {
+"n": 21,
+"b": [
+"Dhammapada",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Four-Rich-Men",
+"Pannasa",
+"Rasavahini",
+"Vinaya-Stories"
+]
+},
+"viriya": {
+"n": 11,
+"b": [
+"Pannasa"
+]
+},
+"vissakamma": {
+"n": 10,
+"b": [
+"Foremost-Monks",
+"Sasanavamsa",
+"Thupavamsa"
+]
+},
+"visākhā": {
+"n": 71,
+"b": [
+"Dipavamsa",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"New-Jataka",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"vivāda": {
+"n": 1,
+"b": [
+"Pannasa"
+]
+},
+"vodāna": {
+"n": 1,
+"b": [
+"Dipavamsa"
+]
+},
+"vāsabhakhattiyā": {
+"n": 5,
+"b": [
+"New-Jataka"
+]
+},
+"vāseṭṭha": {
+"n": 2,
+"b": [
+"The-Great-Emancipation",
+"Vinaya-Stories"
+]
+},
+"vāsuladattā": {
+"n": 1,
+"b": [
+"Thupavamsa"
+]
+},
+"yakkhinī": {
+"n": 20,
+"b": [
+"Dhammapada",
+"Jataka",
+"Pannasa",
+"Sasanavamsa"
+]
+},
+"yasa": {
+"n": 2,
+"b": [
+"Sasanavamsa",
+"Vinaya-Stories"
+]
+},
+"yojana": {
+"n": 107,
+"b": [
+"Asoka",
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Jataka",
+"Jatakamala",
+"Manimekhalai",
+"New-Jataka",
+"Pannasa",
+"Rasavahini",
+"Sanghamitta",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"yonaka": {
+"n": 13,
+"b": [
+"Dipavamsa",
+"Sasanavamsa"
+]
+},
+"yāmā": {
+"n": 1,
+"b": [
+"Foremost-Nuns"
+]
+},
+"ācāra": {
+"n": 1,
+"b": [
+"Thupavamsa"
+]
+},
+"ājīvaka": {
+"n": 3,
+"b": [
+"Asoka",
+"Dipavamsa",
+"Manimekhalai"
+]
+},
+"āloka": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
+"ānanda": {
+"n": 237,
+"b": [
+"Dhammapada",
+"Dipavamsa",
+"Foremost-Laymen",
+"Foremost-Laywomen",
+"Foremost-Monks",
+"Foremost-Nuns",
+"Jataka",
+"New-Jataka",
+"Pannasa",
+"Sasanavamsa",
+"The-Great-Emancipation",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"ārāma": {
+"n": 2,
+"b": [
+"Dipavamsa"
+]
+},
+"āsandī": {
+"n": 2,
+"b": [
+"Asoka"
+]
+},
+"āsāḷha": {
+"n": 3,
+"b": [
+"Foremost-Laywomen",
+"Thupavamsa",
+"Vinaya-Stories"
+]
+},
+"āyusaṅkhāra": {
+"n": 1,
+"b": [
+"Foremost-Monks"
+]
+},
+"āḷavaka": {
+"n": 4,
+"b": [
+"Foremost-Laymen"
+]
+},
+"āḷavī": {
+"n": 2,
+"b": [
+"Foremost-Laymen",
+"New-Jataka"
+]
+}
+}
