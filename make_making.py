@@ -34,6 +34,7 @@ STORIES = [
     ('27 아빈하 자따까 — 개를 그리워한 코끼리', 'Abhiṇha Jātaka (Ja 27)', J + '027-abhinha/scenes.json', J + 'captions_027.json', J + 'en/captions_027_en.json'),
     ('28 난디위살라 자따까 — 좋은 말에 힘을 낸 소', 'Nandivisāla Jātaka (Ja 28)', J + '028-nandivisala/scenes.json', J + 'captions_028.json', J + 'en/captions_028_en.json'),
     ('29 깐하 자따까 — 할머니를 위해 품을 판 검은 소', 'Kaṇha Jātaka (Ja 29)', J + '029-kanha/scenes.json', J + 'captions_029.json', J + 'en/captions_029_en.json'),
+    ('30 무니까 자따까 — 죽음의 밥을 먹은 돼지', 'Munika Jātaka (Ja 30)', J + '030-munika/scenes.json', J + 'captions_030.json', J + 'en/captions_030_en.json'),
 ]
 def pre(t): return f'<pre class="prompt">{E(t)}</pre>'
 
