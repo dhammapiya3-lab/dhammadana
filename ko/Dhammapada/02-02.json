@@ -1,0 +1,338 @@
+[
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     180,
+     67,
+     620,
+     145
+    ],
+    "ko": "부자의 목소리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 44,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     196,
+     145,
+     604,
+     174
+    ],
+    "ko": "숨은 가치와 정당한 명성 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     256,
+     394,
+     544,
+     448
+    ],
+    "ko": "얘야, 달아나거라. 목숨을 구하거라.\n우리 재물은 너의 앞날이란다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "nobig": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     210,
+     214,
+     468,
+     250
+    ],
+    "ko": "홀로 지낸 열두 해.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     544,
+     47,
+     756,
+     110
+    ],
+    "ko": "사억의 재산.\n알기에 더 무거운 짐.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "nobig": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     228,
+     389,
+     572,
+     435
+    ],
+    "ko": "드러나지 않게 사는 것이 평안히 사는 길.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     72,
+     464,
+     122
+    ],
+    "ko": "왕의 귀는 눈에 보이지 않는 것을 듣습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     148,
+     386,
+     656,
+     427
+    ],
+    "ko": "한 사람의 참모습을 밝혀낼 천 닢의 돈.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     10,
+     600,
+     54
+    ],
+    "ko": "친절이 가장 날카로운 칼이 되기도 합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     382,
+     600,
+     430
+    ],
+    "ko": "한 올 한 올 풀려 가는 한 삶.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     204,
+     13,
+     596,
+     50
+    ],
+    "ko": "침묵의 벽에 난 첫 틈.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     214,
+     664,
+     254
+    ],
+    "ko": "그늘에서 끌려 나와 왕의 빛 앞으로.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     335,
+     534,
+     438
+    ],
+    "ko": "그의 가난은 스스로 고른 것.\n그의 재산은 엄연한 사실.\n그의 성품은 오롯이 그의 것.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     64,
+     110,
+     420,
+     189
+    ],
+    "ko": "왕은 이야기를 아뢰었고,\n부처님께서는 그 뜻을 밝히셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     136,
+     117,
+     664,
+     303
+    ],
+    "ko": "애써 노력하고 마음챙기며,\n행위가 깨끗하고 신중하게 행하며,\n자신을 다스리고 법답게 살며,\n방일하지 않는 이의 명성은 늘어난다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     256,
+     333,
+     552,
+     373
+    ],
+    "ko": "— 법구경 게송 24",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-02-Kumbhaghosaka-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     84,
+     400,
+     716,
+     442
+    ],
+    "ko": "결국 명예는 무엇을 가졌느냐가 아니라 어떤 사람이냐입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
