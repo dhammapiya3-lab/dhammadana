@@ -1,0 +1,186 @@
+{
+  "id": "DL-0084",
+  "title": "다르마빨라",
+  "subtitle": "불교 중흥의 기수",
+  "cover": "/uploads/20261220_221228.png",
+  "byline": "상가라크쉬따 스님 지음",
+  "translator": "류시화·이경숙 편역",
+  "translator_my": "",
+  "teacher": "",
+  "co_teachers": [],
+  "country": [
+    "서양"
+  ],
+  "trad_set": [
+    "scholar"
+  ],
+  "trad_none": false,
+  "provider": "calmvoice",
+  "press": false,
+  "provider_chip": false,
+  "partner_chips": [],
+  "paper": "",
+  "paper_url": "",
+  "stores": [
+    {
+      "name": "",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=259464239"
+    }
+  ],
+  "videos": [],
+  "book_type": "일대기",
+  "original_title": "Anagārika Dharmapala",
+  "original_language": [
+    "영어"
+  ],
+  "content_languages": [],
+  "original_source": "",
+  "parallel_editions": [],
+  "originals": [],
+  "braille": [],
+  "series": "법륜 3",
+  "main": [],
+  "topics": [
+    "재가자의 삶",
+    "바라밀",
+    "공덕행",
+    "삼보 공덕"
+  ],
+  "description": "어둠 속에 한 줄기 서광처럼 나타나 기독교화되어 가던 20세기 스리랑카에 불교 부흥의 물결을 일으키고 마하보디 협회와 마하보디 저널을 창간한 대 원력 보살의 일대기",
+  "author_intro": "상가라크쉬따 스님Bhikkhu Saṅgharakshita\n\n상가라크쉬따(Saṅgharakshita, 1925–2018)는 영국 출신의 불교 교사이자 저술가로, 본명은 데니스 링우드(Dennis Lingwood)이다. 제2차 세계대전 이후 인도와 히말라야 일대에서 활동하며 불교 교학과 수행을 수학했고, 1967년 영국으로 돌아와 서구불교도회(FWBO, 현 트리라트나 불교공동체)를 창립했다. 평생 교리 해설, 시, 회고록, 전기 등 70권이 넘는 저술을 남겼으며, BPS의 _The Wheel_ 시리즈(70/71/72호)로 아나가리까 다르마빨라 평전을 펴냈다.",
+  "translator_intro": "",
+  "translator_intro_title": "",
+  "contents": "머리말 9\n\nI. 아나가아리까 다르마빨라 13\n어둠 속 한 줄기 서광 13\n위대한 애국자의 어린 시절 17\n빠아나두라에서의 대 토론회 32\n올코트 대령과 블라바츠키 여사를 만나다 33\n신지학회와 인연을 맺다 41\n집을 떠나 브라흐마차리Brahmachari가 되다 45\n실론 순례 48\n아나가아리까 다르마빨라가 되다 50\n일본 방문 51\n성지 순례 54\n마하보디 협회를 설립하다 60\n《마하보디 저널》을 창간하다 64\n시카고의 ‘세계종교대회’ 69\n메어리 포스터 부인을 만나다 75\n일본, 태국, 인도 방문 76\n두 번째 미국 방문 84\n신지학회에서 탈퇴하다 88\n인도 여행 91\n세 번째 미국 방문 93\n사르나트에 실업학교를 짓다 94\n《싱할라 바우다야》의 간행 95\n부다가야 소송의 패소 97\n실론에서의 민족중흥운동 98\n영국에서의 포교활동 103\n인도에서의 활동 105\n위대한 생애를 마감하다 109\n\nII. 부록\n아나가아리까 다르마빨라의 어록 115\n《불교》지를 통해 본 한국불교와의 인연 120\n- 담마빨라의 편지 123\n- 담마빨라의 서거에 부쳐 126\n- 조곡시弔哭詩 (김소하) 134",
+  "editions": [
+    {
+      "label": "초판 1쇄",
+      "label_display": "",
+      "current": false,
+      "public": false,
+      "page_count": 132,
+      "published": "1989년 5월 25일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "978-89-85186-18-6",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_more": [],
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [],
+      "collection": "",
+      "collected": "",
+      "permission_status": "",
+      "notice": "",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    },
+    {
+      "label": "3판 3쇄",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 144,
+      "published": "2024년 6월 10일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "978-89-85186-18-6",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_more": [],
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "http://www.calmvoice.org/book/view.asp?idx=9&cate=1",
+          "checked": "2026년 12월 20일",
+          "archive": ""
+        }
+      ],
+      "collection": "고요한소리 홈페이지",
+      "collected": "",
+      "permission_status": "confirmed",
+      "notice": "법보시 게시를 허락해주신 고요한소리에 감사드립니다.",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    }
+  ],
+  "audiobook": null,
+  "license": "CC BY-NC-ND",
+  "added": "2026-12-20",
+  "order": null,
+  "hidden": false,
+  "no_copy": false,
+  "hide_update": false
+}
