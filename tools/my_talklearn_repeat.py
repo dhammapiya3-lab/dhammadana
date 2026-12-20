@@ -225,7 +225,7 @@ def covers(pt, text, sig):
     toks = K.tokenize(text); return cov(pt, text, toks, [key(t) for t in toks], sig)
 
 # 꼴만으로는 뜻을 가릴 수 없어 저절로 넣지 않는 이름 (손으로 넣은 자리에만)
-SKIP = {'‘…’ 하고', '-(으)라 (명령)', '-게 하다'}
+SKIP = {'-(으)라는 + 명사', '‘…’ 하고', '-(으)라 (명령)', '-게 하다'}
 # 자리마다 넣지 않을 것 (미리 보기를 읽고 잘못 잡힌 것 — 2026-12-20): tools/my_talklearn_repeat_skip.tsv  책 ID<TAB>열쇠<TAB>문장<TAB>v|g<TAB>이름
 NOPE = set()
 if os.path.exists('tools/my_talklearn_repeat_skip.tsv'):
