@@ -1,12 +1,19 @@
-Dhammapada 02-04 14 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 75 개 / 한글판 이야기 463 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 675514바이트
-이야기 Dhammapada/02-04 {'pdf': 8633355, 'zip': 8353087, 'n': 14}
-책 Dhammapada {'pdf': 133596681, 'pdfs': 18062976, 'zip': 133260003, 'stories': 18, 'n': 266}
-내려받기 파일: 2 묶음 새로 만듦
-글로 보기: 463 이야기
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 463 편
+새 그림책 올림: New-Jataka/030-Munika-en 24 장
+새 그림책 올림: New-Jataka/030-Munika 24 장
+새 그림책: 올린 그림 48 장
+공개 주소 확인: 404 27150바이트
+이야기 New-Jataka/030-Munika {'pdf': 18995543, 'zip': 18818307, 'n': 24}
+책 New-Jataka {'pdf': 681453319, 'pdfs': 120313627, 'zip': 681064170, 'stories': 30, 'n': 839}
+이야기 New-Jataka/030-Munika-en {'pdf': 18923798, 'zip': 18726163, 'n': 24}
+책 New-Jataka-en {'pdf': 681095529, 'pdfs': 121184535, 'zip': 680667348, 'stories': 30, 'n': 839}
+내려받기 파일: 4 묶음 새로 만듦
+글로 보기: 465 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
