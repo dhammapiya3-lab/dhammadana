@@ -305,7 +305,7 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
   // 받기 단추 — 단추에는 PDF·Word·TXT 만(미얀마어 '내려받기'가 붙으면 한 줄에 못 들어감), 낭독기용 이름은 aria-label 로 (운영자 요청 2026-12-20 가안)
   const kmBtns = b => `<span class="km-bs"><a class="btn pri" href="${KMU}${b}.pdf" rel="noopener" aria-label="${T('dl_pdf')}">PDF</a><a class="btn" href="${KMU}${b}.docx" rel="noopener" aria-label="${T('dl_docx')}">Word</a><a class="btn" href="${KMU}${b}.txt" rel="noopener" aria-label="${T('dl_txt')}">TXT</a></span>`;
   // 미얀마어 번역 고르기 (운영자 요청 2026-12-20 — A안): 둘 다·쉬운 번역만·종교성 번역만 → 판 4개와 과마다 받기의 PDF 단추 주소·쪽 수가 한꺼번에 바뀜.
-  // palistudy index.json 판에 variants 가 있을 때만 my.js 가 보임(그 전에는 숨김). 과 화면 '이 과 내려받기'도 기억한 번역을 따름. Word·TXT 는 두 번역 함께 그대로
+  // palistudy index.json 판에 variants 가 있을 때만 my.js 가 보임(그 전에는 숨김). 과 화면 '이 과 내려받기'도 기억한 번역을 따름. Word·TXT 도 번역별로(2026-12-21 — variants 에 docx·txt 가 있으면 my.js 가 바꿈)
   const kmVar = () => `<div class="km-var" id="kmVar" hidden><div class="km-var-row" role="radiogroup" aria-label="${T('km_var')}"><span class="km-var-l">${T('km_var')} <span lang="ko" class="muted">· ${esc(UI.km_var.ko)}</span></span>${
     [['', 'km_var_both'], ['easy', 'km_var_easy'], ['pitaka', 'km_var_pitaka']].map(([v, k], i) => `<button type="button" role="radio" class="km-vb" data-v="${v}" aria-checked="${i ? 'false' : 'true'}">${T(k)} <span lang="ko">· ${esc(UI[k].ko)}</span></button>`).join('')
   }</div><p class="muted small km-var-n">${T('km_var_note')}<br><span lang="ko">${esc(UI.km_var_note.ko)}</span></p></div>`;

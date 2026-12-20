@@ -200,6 +200,8 @@
       // 고른 미얀마어 번역 — /my/learn/ 의 고르기 줄에서 고르고 이 기기에 기억, 과 화면 '이 과 내려받기'도 따름
       let kvSel = ''; try { kvSel = localStorage.getItem('dd-my-kmvar') || ''; } catch (e) {}
       const vOf = x => (kvSel && x.variants && x.variants[kvSel]) || x;
+      // Word·TXT 도 고른 번역을 따름 (운영자 요청 2026-12-21) — 번역 하나 판에 docx·txt 가 있으면 그 파일, 없으면 두 번역 함께 판
+      const kmWT = (el, x, v) => ['docx', 'txt'].forEach(t => { const a = el.querySelector('a[href$=".' + t + '"]'); const f = v[t] || x[t]; if (a && f) a.href = base + f; });
       // 과마다 내려받기 — palistudy index.json 에 lessons 가 있을 때만 보임 (운영자 요청 2026-12-20). 과마다 PDF 도 고른 번역을 따름(같은 날)
       const lessonDraw = () => {
         if (!ix.lessons || !ix.lessons.length) return;
@@ -208,6 +210,7 @@
           const v = vOf(x), pg = el.querySelector('.km-pg'); if (pg) pg.textContent = pgOf(v);
           const a = el.querySelector('a.pri'); if (a) a.href = base + (v.pdf || x.pdf);
           if (!x.docx) el.querySelectorAll('a[href$=".docx"]').forEach(a => a.remove());
+          kmWT(el, x, v);
         };
         const one = document.getElementById('kmLdl');
         if (one) {
@@ -228,6 +231,7 @@
             const x = vOf(b);
             const pg = li.querySelector('.km-pg'); if (pg) pg.textContent = pgTx(x);
             const a = li.querySelector('a.pri'); if (a) a.href = base + (x.pdf || b.key + '.pdf');
+            kmWT(li, b, x);
           });
           if (kv) kv.querySelectorAll('.km-vb').forEach(bt => bt.setAttribute('aria-checked', bt.dataset.v === kvSel ? 'true' : 'false'));
           lessonDraw();
