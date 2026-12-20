@@ -1,0 +1,331 @@
+[
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     152,
+     352,
+     648,
+     405
+    ],
+    "ko": "한 조각 천의 길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     240,
+     405,
+     560,
+     437
+    ],
+    "ko": "쭐라 빤타까 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     341,
+     740,
+     419
+    ],
+    "ko": "깟사빠 부처님 때, 지혜가 뛰어난 한 비구가 둔한 동료 비구를 비웃었습니다.\n부끄러워진 그 비구는 성스러운 말씀을 배우지도 외우지도 못했습니다.\n이 행위의 씨앗은 훗날의 삶에서 익게 됩니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     460,
+     116,
+     772,
+     370
+    ],
+    "ko": "넉 달 동안 쭐라 빤타까는\n게송 하나를 외우지 못했습니다.\n\n“연꽃처럼, 향기로운 붉은 연꽃이\n새벽에 피어나\n향기를 풍기듯…”\n\n한 구절을 외우면\n앞 구절이 마음에서 사라졌습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     460,
+     135,
+     792,
+     221
+    ],
+    "ko": "형이 말했습니다. “너에게는\n이 교법을 익힐 힘이 없다…\n어찌 목표에 이르기를 바라겠느냐?\n당장 여기서 떠나거라.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     462,
+     118,
+     772,
+     346
+    ],
+    "ko": "스승께서 세상을 두루 살피시다가\n그를 보셨습니다.\n\n“쭐라 빤타까여, 너는 내게서\n출가하였다. 형이 너를 내쫓았을 때\n왜 나에게 오지 않았느냐?\n너는 나와 함께 지내거라.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     373,
+     756,
+     443
+    ],
+    "ko": "“바로 여기 머물러 동쪽을 향해 이 천을 문지르며\n이렇게 말하거라. ‘때를 닦는다! 때를 닦는다!’”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     112,
+     406,
+     688,
+     446
+    ],
+    "ko": "천 조각을 문지르자 천이 더러워졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     418,
+     343,
+     794,
+     445
+    ],
+    "ko": "그는 생각했습니다. “이 천은 전에는\n아주 깨끗했다. 그런데 이 몸 때문에\n본래 모습을 잃고 더러워졌다.\n‘참으로 형성된 것은 모두 무상하구나!’”\n그는 쇠퇴와 죽음을 마음에 새겼습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     380,
+     720,
+     450
+    ],
+    "ko": "스승께서는 그의 마음에 통찰이 생긴 것을 아시고 빛나는 모습을 보내어\n말씀하셨습니다. “천 조각만 더러워졌다고 생각하지 마라.\n네 안에는 탐욕과 더러움과 다른 번뇌들이 있으니, 그것들을 없애라.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     276,
+     82,
+     676,
+     179
+    ],
+    "ko": "때라 하는 것은 탐욕이지 먼지나 흙이 아니다.\n탐욕을 일러 때라 한다.\n출가자들은 이 때를 버리고\n때 없이 교법 안에서 산다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     276,
+     219,
+     660,
+     270
+    ],
+    "ko": "때라 하는 것은 성냄이지 먼지나 흙이 아니다.\n성냄을 일러 때라 한다…",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     276,
+     328,
+     676,
+     379
+    ],
+    "ko": "때라 하는 것은 어리석음이지 먼지나 흙이 아니다.\n어리석음을 일러 때라 한다…",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     12,
+     760,
+     96
+    ],
+    "ko": "게송이 끝나자 쭐라 빤타까는 아라한이 되었고,\n무애해와 삼장에 대한 지혜도 함께 갖추었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     386,
+     91,
+     748,
+     150
+    ],
+    "ko": "“형은 ‘정사에 비구가 없다’고 한다. 정사에\n비구가 있음을 보여 주리라.” 그는 곧 망고 숲을\n저마다 다른 천 명의 비구로 가득 채웠습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     420,
+     124,
+     756,
+     330
+    ],
+    "ko": "쭐라 빤타까 장로는\n어린 사자가 사자후를 토하듯\n삼장 전체를 두루 넘나들며\n축원의 말씀을 하였습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     64,
+     394,
+     736,
+     449
+    ],
+    "ko": "“노력과 방일하지 않음으로, 절제와 길들임으로, 지혜로운 이는\n거센 물결이 넘칠 수 없는 섬을 만들어야 한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-03-Elder-Culla-Panthaka-15-Original.jpg",
+  "boxes": []
+ }
+]
