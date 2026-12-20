@@ -120,6 +120,10 @@
    {
     "story": "028-Nandivisala.htm",
     "label": "28 Nandivisāla Jātaka"
+   },
+   {
+    "story": "029-Kanha.htm",
+    "label": "29 Kaṇha Jātaka"
    }
   ],
   "stories": {
@@ -2681,6 +2685,101 @@
      },
      {
       "img": "images/028-Nandivisala-29.jpg"
+     }
+    ]
+   },
+   "029-Kanha.htm": {
+    "file": "029-Kanha.htm",
+    "title": "29 Kaṇha Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/029-Kanha-01.jpg"
+     },
+     {
+      "img": "images/029-Kanha-02.jpg"
+     },
+     {
+      "img": "images/029-Kanha-03.jpg"
+     },
+     {
+      "img": "images/029-Kanha-04.jpg"
+     },
+     {
+      "img": "images/029-Kanha-05.jpg"
+     },
+     {
+      "img": "images/029-Kanha-06.jpg"
+     },
+     {
+      "img": "images/029-Kanha-07.jpg"
+     },
+     {
+      "img": "images/029-Kanha-08.jpg"
+     },
+     {
+      "img": "images/029-Kanha-09.jpg"
+     },
+     {
+      "img": "images/029-Kanha-10.jpg"
+     },
+     {
+      "img": "images/029-Kanha-11.jpg"
+     },
+     {
+      "img": "images/029-Kanha-12.jpg"
+     },
+     {
+      "img": "images/029-Kanha-13.jpg"
+     },
+     {
+      "img": "images/029-Kanha-14.jpg"
+     },
+     {
+      "img": "images/029-Kanha-15.jpg"
+     },
+     {
+      "img": "images/029-Kanha-16.jpg"
+     },
+     {
+      "img": "images/029-Kanha-17.jpg"
+     },
+     {
+      "img": "images/029-Kanha-18.jpg"
+     },
+     {
+      "img": "images/029-Kanha-19.jpg"
+     },
+     {
+      "img": "images/029-Kanha-20.jpg"
+     },
+     {
+      "img": "images/029-Kanha-21.jpg"
+     },
+     {
+      "img": "images/029-Kanha-22.jpg"
+     },
+     {
+      "img": "images/029-Kanha-23.jpg"
+     },
+     {
+      "img": "images/029-Kanha-24.jpg"
+     },
+     {
+      "img": "images/029-Kanha-25.jpg"
+     },
+     {
+      "img": "images/029-Kanha-26.jpg"
+     },
+     {
+      "img": "images/029-Kanha-27.jpg"
+     },
+     {
+      "img": "images/029-Kanha-28.jpg"
+     },
+     {
+      "img": "images/029-Kanha-29.jpg"
      }
     ]
    }
