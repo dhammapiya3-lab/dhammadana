@@ -1,23 +1,32 @@
+Dhammapada 01-13 14 장
+Dhammapada 01-14 15 장
 자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 455 편
+R2 에 올림: 105 개 / 한글판 이야기 457 편
 새 그림책 올림: New-Jataka/028-Nandivisala-en 29 장
 새 그림책 올림: New-Jataka/028-Nandivisala 29 장
 새 그림책 올림: New-Jataka/029-Kanha-en 29 장
 새 그림책 올림: New-Jataka/029-Kanha 29 장
 새 그림책: 올린 그림 116 장
-공개 주소 확인: 404 27150바이트
+공개 주소 확인: 200 548060바이트
+이야기 Dhammapada/01-13 {'pdf': 6762378, 'zip': 6487242, 'n': 14}
+이야기 Dhammapada/01-14 {'pdf': 8501331, 'zip': 8225479, 'n': 15}
+책 Dhammapada {'pdf': 101348977, 'pdfs': 13833340, 'zip': 101030922, 'stories': 14, 'n': 209}
 이야기 New-Jataka/028-Nandivisala {'pdf': 23209155, 'zip': 23027618, 'n': 29}
 이야기 New-Jataka/029-Kanha {'pdf': 22456025, 'zip': 22273272, 'n': 29}
 책 New-Jataka {'pdf': 662625919, 'pdfs': 117046382, 'zip': 662243936, 'stories': 29, 'n': 815}
 이야기 New-Jataka/028-Nandivisala-en {'pdf': 23097847, 'zip': 22896983, 'n': 29}
 이야기 New-Jataka/029-Kanha-en {'pdf': 22373392, 'zip': 22174086, 'n': 29}
 책 New-Jataka-en {'pdf': 662360189, 'pdfs': 117904811, 'zip': 661939271, 'stories': 29, 'n': 815}
-내려받기 파일: 6 묶음 새로 만듦
-글로 보기: 457 이야기
+내려받기 파일: 9 묶음 새로 만듦
+글로 보기: 459 이야기
+To https://github.com/dhammapiya3-lab/dhammadana
+ ! [rejected]        storybooks -> storybooks (fetch first)
+error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
