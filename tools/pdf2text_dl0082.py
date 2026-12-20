@@ -10,7 +10,7 @@ PDF 194쪽 (InDesign CC, 재단선 표시가 있는 인쇄용 PDF). **PDF 쪽 = 
 장 9개: 속표지(PDF 3) · 일러두기(5) · 차례(6~7, `%% `) · Ⅰ 펴내는 글(9~17) · Ⅱ 경 해설(19~71) · Ⅲ 초전법륜경(73~95)
 · Ⅳ 빠알리-한글 대역對譯(97~183) · 해설‧감수 활성 스님 · 옮긴이 백도수(185) · 판권지(194).
  - 장 표지(9·19·73·97): 금빛 법륜 그림(DL-0082-wheel-gold.png) + `^^ Ⅰ` `^^ 펴내는 글` (19쪽은 `:: 활성 스님`).
- - 법륜 구분 쪽(17·71·95·100·111·117…183): 회색 법륜 그림(DL-0082-wheel.png) + `:: **°°Dhammacakkappavattanasutta°°**`.
+ - 법륜 구분 쪽(17·71·95·100·111·117…183): 쪽 이름만 두고 그림·'Dhammacakkappavattanasutta' 줄은 넣지 않음(운영자 요청 2026-12-20).
  - 본문 KoPubBatangLight 11.9, 첫 줄 들여쓰기(+11.4)나 벌어진 줄 사이로 새 문단. 소제목 KoPubBatangPM 12.4 → `## `(두 줄 제목은 이음).
    굵은 글(KoPubBatangPB) → **…**, 로마자 기울임(Times Italic) → °°…°°.
  - Ⅰ·Ⅱ 의 경 인용(경기바탕 B, 11.4 들여 쓴 묶음) → `++ **…**`, 덜 찬 줄 다음은 줄 바꿈(3전12행상 줄들).
@@ -167,7 +167,7 @@ for d in src[16].get_drawings():
     r = d['rect']
     if 60 < r.x0 and r.x1 < 380 and 60 < r.y0 and r.y1 < 540: R0 |= r
 GREY = render_img(17, R0 + (-3, -3, 3, 3), f'{BK}-wheel.png', 400)
-images += [GOLD, GREY]
+images += [GOLD]
 TBL = render_img(TABLE[0], TABLE[1], f'{BK}-3gye26cheon.png', 300); images.append(TBL)
 
 # ---------- 앞쪽 ----------
@@ -260,12 +260,14 @@ for n in range(9, 184):
     P = newpage(lab + '쪽' if lab else '', n); pi = len(PAGES) - 1
     if n in DIVS:
         addtxt(n, body)
-        P['paras'] = [f'![#법륜]({GOLD})'] + [('^^ ' if r[3][0]['size'] > 15 else ':: ') + render(toks(r, allbold=True)).strip() for r in body]
+        P['paras'] = ([f'![#법륜]({GOLD})'] if n == 97 else []) + [(   # 법륜 그림은 Ⅳ 표지(약어표 위)에만 (운영자 요청 2026-12-20)
+            '^^ ' + render(toks(r, allbold=True)).strip()) if r[3][0]['size'] > 15 else
+            (':: **' + render(toks(r, allbold=True)).strip().strip('*') + '**') for r in body]   # 19쪽 '활성 스님' — 경기바탕 B(굵은 글꼴)라 굵게 (운영자 요청 2026-12-20)
         chapters.append((DIVS[n], pi, None)); continue
     if n in SEPS:
         addtxt(n, body)
         assert len(body) == 1 and raw(body[0]).strip() == 'Dhammacakkappavattanasutta', n
-        P['paras'] = [f'![#법륜]({GREY})', ':: **°°Dhammacakkappavattanasutta°°**']; continue
+        P['paras'] = []; continue   # 법륜 구분 쪽: 그림·Dhammacakkappavattanasutta 줄은 넣지 않음 (운영자 요청 2026-12-20 '반복되는 이거는 지워줘')
     if n == 99:   # 약어표 — 두 칸 상자, 칸마다 위에서 아래로
         addtxt(n, body)
         lab0 = [r for r in body if 'Dotum' in r[3][0]['font']]
@@ -448,6 +450,6 @@ if WRAP:
 
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
 say = {TBL: SAY_TABLE}
-json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [{'image': u, 'caption': ''} for u in images], 'say': say, 'body': body},
+json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [{'image': u, 'caption': ''} for u in images], 'say': say, 'word_list': True, 'body': body},
           open(out, 'w'), ensure_ascii=False, indent=1)
 print(dict(log), '쪽', len(PAGES), '장', len(chapters), '각주', len(FN), '줄 잇기', len(WRAPS), '→', out)
