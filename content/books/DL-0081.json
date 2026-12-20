@@ -36,7 +36,13 @@
   "content_languages": [],
   "original_source": "A Treasury of the  Buddha's Words from the Majjhimanikāya (Middle Collection)   VOLUMEⅡ",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0081/DL-0081_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "금구의 말씀·하나",
   "main": [
