@@ -1,0 +1,379 @@
+[
+ {
+  "img": "images/Dhp-a-02-01-Udena-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     224,
+     352,
+     576,
+     395
+    ],
+    "ko": "두 왕비 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     144,
+     395,
+     656,
+     424
+    ],
+    "ko": "방일하지 않음과 불사의 길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     176,
+     423,
+     624,
+     448
+    ],
+    "ko": "법구경 주석서에서 전하는 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     347,
+     744,
+     410
+    ],
+    "ko": "방일하지 않음은 불사의 길, 방일은 죽음의 길.\n방일하지 않는 이는 죽지 않고, 방일한 이는 죽은 자와 같다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     224,
+     408,
+     576,
+     439
+    ],
+    "ko": "— 부처님 (법구경 21)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     156,
+     380,
+     308
+    ],
+    "ko": "꼬삼비 왕국은\n우데나 왕이 다스렸습니다.\n그의 궁정은 전혀 다른\n두 길이 갈리는 도가니가\n됩니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     319,
+     760,
+     448
+    ],
+    "ko": "모든 것을 잃은 고귀한 피난민 사마와띠는\n왕비가 되었습니다. 괴로움으로 단련된\n그녀의 마음은 법을 향해 열려 있었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     308,
+     760,
+     449
+    ],
+    "ko": "시녀 쿳줏따라는 부처님의 가르침을 듣고 수다원과를 얻었고,\n그녀를 통해 사마와띠와 따르는 여인 오백 명은\n불사의 감로인 법을 받아들였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     309,
+     764,
+     448
+    ],
+    "ko": "빼어난 미인인 바라문의 딸 마간디야가 부처님께 바쳐졌습니다.\n부처님께서는 몸의 아름다움을 물리치셨습니다.\n“똥오줌으로 가득한 이것이 무엇인가? 발로도 건드리고 싶지 않다.”\n이 말에 그녀 안에서 독한 미움이 타올랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     592,
+     92,
+     780,
+     126
+    ],
+    "ko": "우데나 왕",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     580,
+     128,
+     794,
+     376
+    ],
+    "ko": "함께 왕비가 된\n마간디야의 질투는\n곪아 갔습니다. 그녀는\n끊임없이 사마와띠를\n해치려 꾀했습니다.\n왕을 두고 다투는 상대가\n아니라, 자기를 물리친\n분의 제자로 보았기\n때문입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     307,
+     760,
+     448
+    ],
+    "ko": "반역이라 믿은 왕은 사마와띠에게 독화살을 쏘았습니다.\n그러나 그녀의 한량없는 자애의 힘으로 화살이 되돌아왔습니다.\n분별없는 무기도 그녀의 덕을 알았건만, 왕은 몰랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     312,
+     760,
+     449
+    ],
+    "ko": "마간디야의 마지막 음모가 이루어졌습니다. 그녀는 사마와띠의\n처소에 불을 지르게 했습니다. 갇힌 사마와띠의 마지막 말은\n방일하지 말라는 당부였습니다. 그들은 깊은 선정 속에서\n더 높은 깨달음의 경지를 얻으며 생을 마쳤습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     12,
+     111,
+     328,
+     367
+    ],
+    "ko": "그녀의 배신을 알게 된\n왕은 무서운 벌을\n내렸습니다.\n마간디야와 그 친척들은\n자기들의 음모에 휩쓸려\n악한 행위의 열매를\n남김없이 받았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     312,
+     760,
+     449
+    ],
+    "ko": "비구들이 부처님께 여쭈었습니다. 그토록 믿음 깊은 제자들이\n어찌 불에 타 죽어야 했습니까? 스승께서 설명하셨습니다.\n그들이 받은 것은 이번 생의 행위 때문만이 아니라,\n오래전 잊힌 과거에 지은 행위가 익은 것이라고.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     311,
+     760,
+     448
+    ],
+    "ko": "전생에 사마와띠와 따르는 여인들은 왕궁의 여인들이었는데,\n못된 마음으로 벽지불을 불태우려 했습니다.\n그 일로 그들은 백 번이나 불 속에 태어났습니다.\n이번 생은 그 무서운 업이 마지막으로 다한 것이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     366,
+     768,
+     449
+    ],
+    "ko": "쿳줏따라의 굽은 등은 거룩한 이를 놀린 데서 왔고,\n깊은 지혜는 정성껏 시중든 데서 왔습니다.\n마음과 말과 몸으로 지은 모든 행위는 저마다 열매를 맺습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     367,
+     768,
+     448
+    ],
+    "ko": "“마간디야는 살아 있으나 이미 죽었고, 사마와띠와 따르는 이들은\n죽었으나 살아 있다. 비구들이여, 방일하지 않는 이는 결코 죽지 않는다.”\n— 부처님",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-01-Udena-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     334,
+     720,
+     411
+    ],
+    "ko": "“지혜로운 이들은 이것을 잘 알아… 방일하지 않음을 기뻐하며\n성자들의 경지를 즐긴다. 선정을 닦는 이들은… 굳게 정진하여…\n속박에서 벗어난 위없는 안온, 열반에 이른다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     288,
+     414,
+     512,
+     444
+    ],
+    "ko": "— 법구경 22-23",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
