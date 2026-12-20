@@ -32,6 +32,16 @@ BOOKS = {
     ('왕경(', '불타는 경', 's0202m', 'Raṭṭhapālasuttaṃ', 'mn82', {'pi_from': 'Passāmi loke sadhane'}),
     ('불타는 경', '법의 공덕', 's0304m', 'Ādittasuttaṃ', 'sn35.28'),
    ]},
+ # 『구도의 마음, 자유』 — 「관련 있는 경전 말씀」 인용 둘(SN 12.68 일부·SN 35.153 일부)과 본문 까알라아마 경(AN 3.65, VRI 3.66).
+ # 영어 원서(이 책 부록 Ⅰ) 짝을 다리로 씀(bridge). 인용은 장 제목을 경 제목과 짝짓지 않음(nohead). (운영자 요청, 2026-12-20)
+ 'DL-0080': {'title': 'Aṅguttaranikāya · Saṃyuttanikāya (경마다)', 'bridge': 'en',
+   'suttas': [
+    ('관련 있는 경전 말씀', '구도의 마음, 자유', 's0302m', 'Kosambisuttaṃ', 'sn12.68',
+     {'nohead': True, 'ko_to': '태어남에 의해서 늙음과 죽음이', 'pi_from': 'Aññatreva, āvuso paviṭṭha', 'pi_to': 'jātipaccayā'}),
+    ('관련 있는 경전 말씀', '구도의 마음, 자유', 's0304m', 'Atthinukhopariyāyasuttaṃ', 'sn35.153',
+     {'nohead': True, 'ko_from': '++ **비구들이여, 여기에', 'ko_to': '깨달음을 선포하는', 'pi_from': 'Idha, bhikkhave, bhikkhu cakkhunā', 'pi_to': 'vusitaṃ brahmacariyaṃ'}),
+    ('구도의 마음, 자유', '부록 Ⅰ', 's0402m2', 'Kesamuttisuttaṃ', 'an3.65'),
+   ]},
 }
 # 되풀이 정형구 짝 규칙: (한국어 문장 정규식, 빠알리 분절 정규식) — 한국어 문장이 앞 식에 맞으면 뒤 식에 맞는 분절과만 짝
 PATS = {'DL-0035': [
@@ -621,6 +631,7 @@ ENTRIES = []
 if CFG:
     for start, end, vf, vt, sid, *opt in CFG['suttas']:
         ENTRIES.append({'start': start, 'end': end, 'vf': vf, 'vt': vt, 'sids': [sid], 'opt': opt[0] if opt else {}})
+    if CFG.get('bridge'): load_bridge(CFG['bridge'])   # 영어 원서 짝을 다리로 (DL-0080)
 else:
     ENTRIES = BUILD[ID]()
     if META_B[ID].get('bridge'): load_bridge(META_B[ID]['bridge'])
@@ -779,7 +790,7 @@ if not USEMAP:
             tk = keys[0]; keys = keys[1:]; ka = KT[tk].lstrip('#^: ')
         if 'ko_from' in opt: keys = keys[next(n for n, kk in enumerate(keys) if KT[kk].startswith(opt['ko_from'])):]
         if 'ko_to' in opt: keys = keys[:next(n for n, kk in enumerate(keys) if opt['ko_to'] in KT[kk]) + 1]
-        if tk: groups.append({'ko': [tk], 'or': [base], 's': [{'ko': [[tk, 0, len(KT[tk])]], 'or': [[base, 0, len(SO[0]['t'])]], 'sc': 1}], 'ka': ka})
+        if tk and not opt.get('nohead'): groups.append({'ko': [tk], 'or': [base], 's': [{'ko': [[tk, 0, len(KT[tk])]], 'or': [[base, 0, len(SO[0]['t'])]], 'sc': 1}], 'ka': ka})
         vt = SO[0]['t']
         ks = [s for kk in keys for s in ksents(kk)]
         if LISTDIR:
@@ -996,7 +1007,7 @@ out = {'book': ID, 'lang': 'pi', 'title': META['title'], 'by': 'Chaṭṭha Sa�
        'source': 'Chaṭṭha Saṅgāyana Tipiṭaka (Vipassana Research Institute), github.com/VipassanaTech/tipitaka-xml romn/' + '·'.join(sorted(VUSED)) + '.mul.xml',
        'made': datetime.date.today().isoformat(),
        'method': '경마다 — VRI 경 글 ↔ SuttaCentral 빠알리 분절을 낱말로 맞대어 분절마다 VRI 글자 자리를 얻고, 한국어 문장 ↔ 분절을 분절의 영역(Bhikkhu Sujato)을 다리로 LaBSE 뜻 비교 + 순서 지키는 짝짓기',
-       'note': '원서 쪽(pg)은 PTS 판 쪽(VRI 파일의 쪽 표시 ed="P"). 원서 글자는 XML 그대로, 판본 주석은 [ ]. 문장 짝은 대략 맞춘 것. 한국어판에만 있는 글은 짝 없음.',
+       'note': '원서 쪽(pg)은 PTS 판 쪽(VRI 파일의 쪽 표시 ed="P"). 원서 글자는 XML 그대로, 판본 주석은 [ ]. ' + ('문장 짝은 손으로 정함(' + os.path.basename(_bf) + '). ' if BOUNDS and all(E['sids'][0] in BOUNDS for E in ENTRIES) else '문장 짝은 대략 맞춘 것. ') + '한국어판에만 있는 글은 짝 없음.',
        'orig': O2, 'groups': mg}
 json.dump(out, open(os.path.join(REPO, 'content/parallel', ID + '.pi.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 open(os.path.join(REPO, 'tools/out/parallel', ID + '.pi.report.txt'), 'w').write('\n'.join(rep) + '\n')

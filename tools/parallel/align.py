@@ -74,7 +74,7 @@ def plain(s):
 KO = []   # {key:'n:s', t: 원문(본문 글 그대로), kind}
 for n, (lab, _, txt) in enumerate(pages, 1):
     for s, para in enumerate(paras(txt)):
-        if re.match(r'\[\^[^\]]+\]:', para) or para.startswith('%%') or para.startswith('![') or para.startswith('|'): continue
+        if re.match(r'\[\^[^\]]+\]:', para) or para.startswith('%%') or para.startswith('![') or (para.startswith('|') and not para.startswith('|| ')): continue   # '|| ' 는 쪽을 넘어 이어지는 항목 표시(본문 문단) — 표가 아님 (DL-0080)
         KO.append({'key': f'{n}:{s}', 'pg': lab, 't': para, 'h': para.startswith('## ')})
 
 # 빠알리 용어 풀이(가나다순으로 다시 늘어놓아 원서와 순서가 다름) — 차례 짝짓기에서 빼고 낱말(로마자)로 따로 짝지음

@@ -1,0 +1,16 @@
+# DL-0080『구도의 마음, 자유』 ↔ 영어 원문(이 책 부록 Ⅰ) — 문장 짝 경계 바로잡기 (2026-12-20 내용 검수 1회차)
+# 머리말 9쪽: 원장스님의 설명은 원서 다음 문장(The Nāyaka Thera explained …)
+cut	원장스님은 두 사람에게	The Nāyaka Thera explained
+# 관련 있는 경전 말씀 11쪽: [ ] 안 대화는 영역본에 없음(각주 5) — 한국어만, 그 뒤 문장이 원서 Bhikkhus, this even …
+cut	[그렇다면 비구들이여	-
+cut	비구들이여, 한 비구가 ‘나는 이제	- “Bhikkhus, this even
+# 8. 묻고 답하기: 원서 Bad, venerable sir 뒤에 마침표가 없어 다음 물음과 한 문장으로 나뉨
+cut	“좋지 않은 것입니다	- “Bad, venerable sir”
+cut	“비난받을 일인가, 그렇지 않을 일인가?”	- “Blameable or not blameable?”
+# 16. 네 가지 고귀한 삶: 끝 문장은 원서 문장 가운데(because of the existence in it of all living beings)
+join	거기에는 온갖 중생들이 살고 있기에
+join	거기에는 온갖 중생들이 살고 있기에~2
+join	거기에는 온갖 중생들이 살고 있기에~3
+join	거기에는 온갖 중생들이 살고 있기에~4
+# 끝 29쪽: 훌륭하십니다 두 번 ↔ Marvellous, venerable sir! 두 번 — 한 짝으로
+join	존자시여, 훌륭하십니다. 존자시여

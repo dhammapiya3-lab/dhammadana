@@ -35,12 +35,32 @@
   ],
   "content_languages": [],
   "original_source": "The Wheel Publication No. 8 BUDDHIST PUBLICATION SOCIETY, Kandy․Sri Lanka",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "Kālāma Sutta — The Buddha’s Charter of Free Inquiry",
+      "by": "Soma Thera",
+      "edition": "The Wheel Publication No. 8, Buddhist Publication Society, Kandy, Sri Lanka (1987, © Buddhist Publication Society) — 이 책 부록 Ⅰ 「영어 원문」(30~49쪽)",
+      "url": "https://accesstoinsight.org/lib/authors/soma/wheel008.html",
+      "note": "한국어판의 저본(소마 스님 영역본)을 이 책 부록 Ⅰ 에 실린 글 그대로 원서로 씀(따로 원서 파일 없음). 원서 쪽은 이 책의 쪽. 펴낸 해(1987)와 출처는 Access to Insight 판(1994년 DharmaNet 이 BPS 허락으로 옮겨 적음, 2013-11-30 고침) — BPS 이용 조건: 무료로만, 다시 찍을 때는 50부까지, 파생물은 출처를 밝히고 이용 조건 전문을 함께. 두 글은 조금씩 다름: 부록은 1절에 ‘He makes known this world…’ 문장이 더 있고, ATI 는 「관련 있는 경전 말씀」 첫 인용이 ‘I know this, I see this’(부록은 ‘I see this’), 5~7·11~13절 ‘Will that be long for his harm and ill?’(부록 ‘Will that be conducive … for a long time?’) 등 — 대조 글은 부록 그대로."
+    },
+    {
+      "lang": "pi",
+      "title": "Aṅguttaranikāya · Saṃyuttanikāya (경마다)",
+      "by": "Chaṭṭha Saṅgāyana Tipiṭaka",
+      "edition": "VRI 6차 결집본 (Vipassana Research Institute) — tipitaka-xml romn/s0302m·s0304m·s0402m2.mul.xml",
+      "url": "https://github.com/VipassanaTech/tipitaka-xml/tree/main/romn",
+      "note": "본문 까알라아마 경(AN 3.65 — VRI 판은 3법집 66번 Kesamuttisuttaṃ)과 「관련 있는 경전 말씀」의 인용 둘(SN 12.68 Kosambisuttaṃ, SN 35.153 Atthinukhopariyāyasuttaṃ — 인용한 대목만). 문장 짝은 SuttaCentral 분절을 기준으로 손으로 정함, 빠알리가 …pe… 로 줄인 곳은 한국어 여러 문장을 한 짝으로. 원서 쪽은 PTS 판 쪽. 이 책 부록 Ⅱ 의 빠알리 원문(PTS본)과는 판이 다름(VRI 판은 마을 이름 Kesamutta 등)."
+    }
+  ],
   "originals": [
     {
       "lang": "영어",
       "mode": "file",
-      "url": "orig/DL-0080/DL-0080_원서_영어.pdf"
+      "url": "orig/DL-0080/DL-0080_원서_영어.pdf",
+      "sources": [
+        "https://accesstoinsight.org/lib/authors/soma/wheel008.html"
+      ]
     }
   ],
   "braille": [],
