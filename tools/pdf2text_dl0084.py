@@ -33,6 +33,8 @@ src = fitz.open(pdf)
 log = collections.Counter()
 UP = os.path.join(REPO, 'public/uploads')
 WRAPS = []
+# 운영자 결정으로 고친 글자 (찾을 글, 바꿀 글) — 2026-12-20 각주 14 닫는 괄호(본문 87쪽 '〈마하망갈라경 Mahā Maṅgala Sutta〉' 와 같게)
+FIX_TXT = [('〈마하망갈라경 °°Mahā Maṅgala Sutta°° 大吉祥經:', '〈마하망갈라경 °°Mahā Maṅgala Sutta°°〉 大吉祥經:')]
 # 쪽을 넘어 이어지는 문단·줄 이음을 손으로 바로잡는 곳 (쪽 이름, 첫머리, 'new'|'join')
 FIX_PARA = []
 
@@ -324,6 +326,8 @@ for P in PAGES:
         if kinds.get(j) == 'Q': p = '++ **' + p.strip().replace('\n', '**\n**') + '**'
         P['paras'][j] = p
     for f in P['fns']:
+        for a, b in FIX_TXT:
+            if a in FN[f]: FN[f] = FN[f].replace(a, b); log['고친 글자(운영자 결정)'] += 1
         P['paras'].append(f'[^{f}]: ' + re.sub(r'[  ]+(\n|$)', r'\1', re.sub(r'(?<=\S)[ ]{2,}(?=\S)', ' ', FN[f])).strip())
 
 toc = []
