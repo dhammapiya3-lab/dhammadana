@@ -1,0 +1,284 @@
+[
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     210,
+     600,
+     258
+    ],
+    "ko": "사왓티, 두 갈래 길의 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     544,
+     391,
+     788,
+     429
+    ],
+    "ko": "이레 동안 열린 바보들의 축제",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     20,
+     388,
+     528,
+     448
+    ],
+    "ko": "그들은 온갖 상스러운 말을 하고 다니며\n친척도 친구도 비구도 공경하지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     472,
+     107,
+     684,
+     183
+    ],
+    "ko": "상스러운 말을\n견디지 못한 이들은\n돈을 주어 그들을 보냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     524,
+     66,
+     792,
+     388
+    ],
+    "ko": "성스러운 제자들이\n스승께 말씀을 올렸습니다.\n\n“세존께서는 이레 동안\n도시에 들어오지\n마시기를 청합니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     379,
+     680,
+     427
+    ],
+    "ko": "그래서 세존과 비구들은 정사에 머무셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     358,
+     752,
+     428
+    ],
+    "ko": "이레 동안 성스러운 제자들은 비구 승가를 위해\n음식을 마련하게 하여 보내 드렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     383,
+     680,
+     442
+    ],
+    "ko": "여드레째 날 축제가 끝나자\n그들은 승가를 손님으로 모셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     384,
+     752,
+     442
+    ],
+    "ko": "“세존이시여, 지난 이레 동안 참으로 괴로웠습니다.\n어리석은 이들의 상스러운 말을 듣느라 귀가 터질 것 같았습니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     288,
+     283,
+     788,
+     429
+    ],
+    "ko": "스승께서 들으시고 답하셨습니다.\n“어리석고 지혜 없는 사람들은\n이렇게 행동한다. 그러나 슬기로운 이들은\n방일하지 않음을 가장 귀한 재물로 지킨다…”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     371,
+     720,
+     442
+    ],
+    "ko": "어리석고 지혜 없는 사람들은 방일에 빠지고\n슬기로운 이는 방일하지 않음을 가장 귀한 재물처럼 지킨다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     72,
+     378,
+     728,
+     446
+    ],
+    "ko": "방일에 빠지지 말라, 감각적 즐거움을 가까이하지 말라.\n방일하지 않고 선정을 닦는 이는 큰 행복을 얻는다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     380,
+     752,
+     442
+    ],
+    "ko": "게송이 끝나자 많은 이가 수다원이 되었고,\n법문은 많은 사람에게 이익이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-04-Fools-Festival-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     248,
+     317,
+     552,
+     387
+    ],
+    "ko": "방일하지 않음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 46,
+    "thr": 100,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
