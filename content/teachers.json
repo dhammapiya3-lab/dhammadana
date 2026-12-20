@@ -171,6 +171,22 @@
       "rank": 385
     },
     {
+      "id": "soma",
+      "name": "소마 스님",
+      "roman": "Soma Thera",
+      "aliases": [
+        "소마 테라",
+        "Soma"
+      ],
+      "country": [
+        "서양"
+      ],
+      "tradition": "srilanka-etc",
+      "bio": "",
+      "photo": "",
+      "rank": 386
+    },
+    {
       "id": "nanamoli",
       "name": "냐나몰리 스님",
       "roman": "Ñāṇamoli",
