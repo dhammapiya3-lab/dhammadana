@@ -1,0 +1,187 @@
+{
+  "id": "DL-0081",
+  "title": "염신경",
+  "subtitle": "念身經",
+  "cover": "/uploads/8985186108_1.jpg",
+  "byline": "냐아나몰리 스님 영역",
+  "translator": "현음스님 옮김",
+  "translator_my": "",
+  "teacher": "nanamoli",
+  "co_teachers": [],
+  "country": [
+    "서양"
+  ],
+  "trad_set": [
+    "srilanka-etc"
+  ],
+  "trad_none": false,
+  "provider": "calmvoice",
+  "press": false,
+  "provider_chip": false,
+  "partner_chips": [],
+  "paper": "",
+  "paper_url": "",
+  "stores": [
+    {
+      "name": "",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=252625948"
+    }
+  ],
+  "videos": [],
+  "book_type": "경전",
+  "original_title": "Kāyagatāsati Sutta (Mindfulness of the Body)",
+  "original_language": [
+    "영어"
+  ],
+  "content_languages": [],
+  "original_source": "A Treasury of the  Buddha's Words from the Majjhimanikāya (Middle Collection)   VOLUMEⅡ",
+  "parallel_editions": [],
+  "originals": [],
+  "braille": [],
+  "series": "금구의 말씀·하나",
+  "main": [
+    "니까야 경전"
+  ],
+  "topics": [
+    "사마타",
+    "위빳사나",
+    "수행을 돕는 법들",
+    "호흡 명상",
+    "죽음관·부정관"
+  ],
+  "description": "부처님께서 선정공부를 지어가는 방법에 대해 설하신 경은 여럿이 있다. 그중 잘 알려져 있는 대표적인 것으로 〈염처경〉과 〈출입식념경〉 등을 들 수 있다. 〈염신경〉이 짧은 가운데 주요한 점을 망라하고 있다는 점에서 이 경부터 먼저 독자에게 소개해드리는 것이 마땅하다고 생각되어 이번에 옮기기로 하였다.\n\n주로 참조한 서적들은 다음과 같다.\n\n《A Treasury of the Buddha’s Words》 \n냐나몰리 스님의 유고, 칸띠빨로 스님 편저\n《The Heart of Buddhist Meditation》    냐나뽀니까 스님 지음\n《Middle Length Sayings》I. B. 호너의 영역(P.T.S판)     《중아함中阿含》의 〈염신경念身經〉  《남전대장경》 일본  《The Jhānas》(Wheel Publication No.351∼353)\n구나라따나 스님 지음 《The Path of Purification》 냐나몰리 스님 영역    그 외의 여러 역자들에 의한〈염처경〉역본들.",
+  "author_intro": "**비구 냐아나몰리**\n\n비구 냐아나몰리(1905-1960)의 속명은 오스버트 무어이고 영국 태생으로 옥스퍼드 대학을 졸업했다. 1949년 스리랑카 아일랜드 허미티지에서 사미계를 받고, 이듬해 콜롬보의 와지라라마 승원에서 비구계를 받았다.《청정도론》, 《자비관 수행》, 《붓다의 세 가지 주요 설법》등을 영역하였다. 그의 번역서들은 철저하고 엄밀한 학자 정신과 철학적으로 단련된 예리하고 섬세한 지성을 보여주고 있다.",
+  "translator_intro": "",
+  "translator_intro_title": "",
+  "contents": "편집자 서 4\n\n염신경 8",
+  "editions": [
+    {
+      "label": "1판 1쇄",
+      "label_display": "",
+      "current": false,
+      "public": false,
+      "page_count": 41,
+      "published": "1991년 3월 25일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "978-89-85186-10-0",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [],
+      "collection": "",
+      "collected": "",
+      "permission_status": "",
+      "notice": "",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    },
+    {
+      "label": "2판 2쇄",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 48,
+      "published": "2021년 1월 30일",
+      "publisher_print": "고요한소리",
+      "publisher_print_show": "",
+      "isbn": "978-89-85186-10-0",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "http://www.calmvoice.org/book/view.asp?idx=87&cate=3",
+          "checked": "2026년 12월 20일",
+          "archive": ""
+        }
+      ],
+      "collection": "고요한소리 홈페이지",
+      "collected": "",
+      "permission_status": "confirmed",
+      "notice": "법보시 게시를 허락해주신 고요한소리에 감사드립니다.",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    }
+  ],
+  "audiobook": null,
+  "license": "CC BY-NC-ND",
+  "added": "2026-12-20",
+  "order": null,
+  "hidden": false,
+  "no_copy": false,
+  "hide_update": false
+}
