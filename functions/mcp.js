@@ -291,6 +291,7 @@ async function call(name, a, env, request) {
       for (const h of e.homl || []) o.push(`같은 표기 '${h.w}', 다른 원어: ${(h.all || []).map(x => `${h.w}${x.no} = ${x.pali}${x.id === e.id ? ' (이 항목)' : ''}`).join(' / ')}`);
       if (e.easy) o.push(`쉬운 풀이: ${e.easy}`);
       if (e.word) o.push(`낱말 뜻: ${e.word}`);
+      if (e.modern) o.push('원전 근거 없음 — 현대 이름 (6차 결집본에 나오지 않음). 도서관 책 속 설명:\n' + (e.bk || []).map(x => `  ${x.t} (${x.src})`).join('\n'));
       if (e.basis && e.basis.length) o.push('기준 문헌 (VRI 6차 결집본 빠알리 원전):\n' + e.basis.map(x => `  ${x.t}${x.pi ? `\n    원문: ${x.pi}` : ''}${x.src ? `\n    출처: ${x.src}` : ''}`).join('\n'));
       if (e.more && e.more.length) o.push('더 자세히 (여러 뜻):\n' + e.more.map((x, i) => { const src = (e.more_src || [])[i], rf = (e.more_ref || [])[i]; return `  ${x}${src && src.length ? `\n    근거: ${[].concat(src).join(', ')}` : ''}${rf ? `\n    참고: ${rf}` : ''}`; }).join('\n'));
       if (e.ref && e.ref.length) o.push('참고 자료 (기준 문헌이 아님):\n' + e.ref.map(x => '  ' + (typeof x === 'string' ? x : x.t || '')).join('\n'));
