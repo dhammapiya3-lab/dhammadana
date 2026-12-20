@@ -29,7 +29,7 @@ jobs:
       - name: 도구 설치
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q fonts-noto-cjk poppler-utils > /dev/null   # poppler-utils: pdftotext (쪽 번호 맞추기)
-          pip install -q python-docx
+          pip install -q python-docx pypdf   # pypdf: PDF 두 권으로 나누기
           npm install --no-audit --no-fund
       - name: 해설 자료 뽑기
         run: MY_EXPORT=1 npm run build > /tmp/build.log 2>&1 || (tail -40 /tmp/build.log; exit 1)

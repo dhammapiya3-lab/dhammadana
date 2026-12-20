@@ -590,6 +590,10 @@ html.mode-night .tb-ch.tb-tf,html.mode-bnight .tb-ch.tb-tf{border-color:#3a332a}
 /* 「법문집으로 배우는 한국어」 해설 전체 내려받기 (2026-12-20) — 단추는 따로 한 줄 */
 .tl-dl .tl-dlb{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}
 .tl-dl .tl-dlb .btn{margin:0}
+/* PDF 두 권 나눠 받기 (2026-12-20 — 추가 선택) */
+.tl-dl .tl-dlp{display:flex;flex-wrap:wrap;align-items:center;gap:8px;flex-basis:100%;margin-top:4px;padding-top:8px;border-top:1px dashed var(--line)}
+.tl-dl .tl-dlp .btn{margin:0}
+.tl-dl .tl-dlp-h{flex-basis:100%;font-size:.92em;line-height:1.5}
 /* 「경전으로 배우는 한국어」 이용 조건 (2026-12-20) */
 .km-lic{margin-top:14px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);line-height:1.7}
 .km-lic-s{text-align:center;margin-top:10px}

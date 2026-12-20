@@ -62,10 +62,14 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
     const m = JSON.parse(fs.readFileSync(mf, 'utf8')), base = `/my-talk/${id}/${id}`;
     const nm = ext => esc(`${x.par.title} — ${x.b.title} (${UI.learn_talk.ko}).${ext}`);
     const info = [m.pdf && m.pdf.pages ? T('pages_n', m.pdf.pages) : '', `${T('edition_date')} ${MD(m.date || '')}`].filter(Boolean).join(' · ');
+    // PDF 두 권 나눠 받기 (운영자 요청 2026-12-20 — 추가 선택): index.json 의 parts, 파일 <ID>-1.pdf·<ID>-2.pdf
+    const un = BOOKS[id].unit, U = k => (UI[un && UI[k + '_' + un] ? k + '_' + un : k] || {});
+    const rng = q => `${MD(Math.max(1, q.a))}–${MD(q.b)} ${esc(U('tl_unit').my || '')}`;
+    const partsHtml = (m.parts || []).length ? `<span class="tl-dlp"><span class="tl-dlp-h">${T('dl_pdf_split')}<br><span lang="ko" class="muted small">${esc(UI.dl_pdf_split.ko)}</span></span>${m.parts.map(q => `<a class="btn" href="${base}-${q.n}.pdf?v=${m.src}" download="${esc(`${x.par.title} — ${x.b.title} (${UI.learn_talk.ko}) ${q.n}.pdf`)}">${T('dl_pdf_part', q.n)} <small>(${rng(q)} · ${T('pages_n', q.pages)} · ${mb(q.bytes)})</small></a>`).join('')}</span>` : '';
     return `<div class="learn km tl-dl" id="dl">
 <h2>${T('downloads')}</h2>
 <ul class="km-eds"><li><span class="km-t">${esc(x.par.title)} <span lang="ko">『${esc(x.b.title)}』</span></span><span class="km-pg muted">${info}</span>
-<span class="tl-dlb"><a class="btn pri" href="${base}.pdf?v=${m.src}" download="${nm('pdf')}">${T('dl_pdf')} <small>(${mb(m.pdf.bytes)})</small></a><a class="btn" href="${base}.docx?v=${m.src}" download="${nm('docx')}">${T('dl_docx')} <small>(${mb(m.docx.bytes)})</small></a><a class="btn" href="${base}.txt?v=${m.src}" download="${nm('txt')}">${T('dl_txt')} <small>(${mb(m.txt.bytes)})</small></a></span></li></ul>
+<span class="tl-dlb"><a class="btn pri" href="${base}.pdf?v=${m.src}" download="${nm('pdf')}">${T('dl_pdf')} <small>(${mb(m.pdf.bytes)})</small></a><a class="btn" href="${base}.docx?v=${m.src}" download="${nm('docx')}">${T('dl_docx')} <small>(${mb(m.docx.bytes)})</small></a><a class="btn" href="${base}.txt?v=${m.src}" download="${nm('txt')}">${T('dl_txt')} <small>(${mb(m.txt.bytes)})</small></a></span>${partsHtml}</li></ul>
 <p class="muted small">${T('txt_note')}<br><span lang="ko">${esc(UI.txt_note.ko)}</span></p>
 <p class="small km-docx-note">${wcLink(T('docx_note'))}<br><span lang="ko">${wcLink(esc(UI.docx_note.ko))}</span></p>
 </div>`;

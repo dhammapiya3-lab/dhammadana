@@ -9,11 +9,12 @@
 .github/workflows/my-talklearn-files.yml 이 이 순서를 저절로 돌려 파일을 새로 올린다.
 자료(export.json)와 이 도구가 그대로면 index.json 의 src 가 같아 다시 만들지 않는다(쓸데없는 커밋 막기).
 글자는 화면(/my/talk/)과 같은 자료 그대로 — 해설이 없는(ko_check 가 맞지 않는) 잠언은 원문·번역만.
-문법 설명은 화면처럼 책에서 처음 나온 곳에만 적고, 다음부터는 이름·보기와 '처음 설명한 곳'만.
-낱말도 (운영자 요청 2026-12-20 — 화면은 문장마다 모든 낱말·문법을 다시 보이되, 파일은 너무 길어지지 않게) 책에서 다시 나온 것은
-'낱말 · 로마자 · 품사 — 뜻 · 문장 속 꼴 (ရှေ့မှာ လေ့လာခဲ့ပြီး — 처음 자리 · 쪽)' 한 줄, 문법은 '(→ ရှေ့က ရှင်းလင်းချက်ကို ကြည့်ပါ — 처음 자리 · 쪽)'.
-쪽 번호는 PDF 에만 — 한 번 만들어 처음 자리 머리(h2 의 한국어 '12번째 잠언')가 몇 쪽인지 pdftotext 로 센 뒤 다시 만듦(바뀌지 않을 때까지, 네 번까지).
-DOCX·TXT 는 쪽이 고정되지 않아 처음 자리(잠언 번호)만.
+낱말·문법은 앞에서 나왔어도 문장마다 모두 그 자리에 다시 적는다 (운영자 결정 2026-12-20 '그냥 다 반복해서 쓰는 걸로' —
+한때 다시 나온 것을 '(ရှေ့မှာ လေ့လာခဲ့ပြီး — 처음 자리 · 쪽)'·'→ (ရှေ့က ရှင်းလင်းချက်ကို ကြည့်ပါ …)' 한 줄로 줄였으나
+문법 설명이 대부분 한두 줄이라 줄이는 효과보다 앞쪽을 찾아가는 불편이 커서 되돌림; 쪽 번호도 잠언 머리 쪽이라 어긋났음).
+PDF 두 권 나눠 받기 (운영자 요청 2026-12-20 — 추가 선택, 전체 PDF 도 그대로): 내용 양이 반쯤 되는 잠언 앞에서
+새 쪽으로 시작하게(break-before) 전체 PDF 를 만들고 그 쪽에서 잘라 <ID>-1.pdf(표지~앞 잠언) · <ID>-2.pdf(표지 + 그 잠언~끝).
+쪽 번호는 전체 PDF 그대로 이어짐. index.json 의 parts.
 """
 import sys, os, re, json, html, hashlib, subprocess, datetime, tempfile
 from docx import Document
@@ -38,32 +39,13 @@ SELF = hashlib.md5(open(__file__, 'rb').read()).hexdigest()[:10]
 
 
 def prepare(D):
-    """화면과 같은 차례로 문법 첫 설명 자리를 정함"""
+    """잠언 머리 글"""
     ui = lambda k, l='my': (D['ui'].get(k) or {}).get(l, '')
-    seen = {}; seenv = {}
     for ui_, u in enumerate(D['units']):
         u['head_my'] = ui('tl_title') if u['title'] else f"{MYD(u['n'])} {ui('tl_unit')}"
         u['head_ko'] = ui('tl_title', 'ko') if u['title'] else f"{u['n']}{ui('tl_unit', 'ko')}"
         u['_i'] = ui_
-        for s in ((u['d'] or {}).get('sents') or []):
-            for g in s.get('grammar') or []:
-                if g['pt'] not in seen:
-                    seen[g['pt']] = ui_; g['_first'] = True
-                else:
-                    g['_first'] = False; g['_au'] = seen[g['pt']]; g['_at'] = D['units'][seen[g['pt']]]['head_my']
-            s['_vrep'] = []
-            for v in s.get('vocab') or []:
-                if v[0] in seenv: s['_vrep'].append(seenv[v[0]])
-                else: seenv[v[0]] = ui_; s['_vrep'].append(None)
     return ui
-
-
-def ref(D, ui, au, pages, lab):
-    """'(ရှေ့မှာ လေ့လာခဲ့ပြီး — ၁၂ ပိုဒ်မြောက် ဆုံးမစကား · စာမျက်နှာ ၄၅)' — pages 가 None 이면 쪽 없이"""
-    t = f"{ui(lab)} — {D['units'][au]['head_my']}"
-    if pages is not None:
-        t += ' · ' + ui('tl_pgno').replace('{n}', MYD(pages.get(au, 0) or '၀၀၀'))
-    return f'({t})'
 
 
 def pos_of(D, p):
@@ -86,6 +68,7 @@ h2 small{font-size:10.5pt;color:#8c4a22;font-weight:400;margin-left:6pt}
 .cover .lic{margin-top:16pt;font-size:9pt;color:#444;border-top:0.6pt solid #e7d6b8;padding-top:8pt}
 .cover .u{margin-top:30pt;font-size:9.5pt;color:#666}
 .unit{margin-top:22pt;padding-top:4pt}
+.unit.brk{break-before:page;margin-top:0}
 .whole{background:#fbf6ec;border:0.6pt solid #e7d6b8;border-radius:4pt;padding:6pt 10pt;margin-bottom:10pt}
 .whole p{margin:2pt 0}.whole .ko{color:#333}.pg{font-size:8.5pt;color:#777}
 ol.ss{padding-left:0;list-style:none;counter-reset:s}
@@ -105,7 +88,7 @@ table.nis td:first-child{background:#fbf3e4;white-space:nowrap}
 """
 
 
-def to_html(D, ui, pages=None):
+def to_html(D, ui):
     f = os.path.join(ROOT, 'public/fonts/noto-myanmar')
     o = [f"<section class='cover'><h1>{esc(D['title_my'])}</h1><p class='ko' lang='ko'>『{esc(D['title_ko'])}』</p>"
          f"<p class='by'>{esc(D['by'])}<br><span lang='ko'>{esc(D['by_ko'])}</span></p>"
@@ -115,7 +98,7 @@ def to_html(D, ui, pages=None):
          f"<p class='u'>{esc(D['url'])}<br>{esc(D['date'])}</p></section>"]
     for u in D['units']:
         d = u['d'] or {}
-        o.append(f"<section class='unit'><h2>{esc(u['head_my'])}<small lang='ko'>{esc(u['head_ko'])}</small></h2><div class='whole'>")
+        o.append(f"<section class='unit{' brk' if u['_i'] == D.get('_split') else ''}'><h2>{esc(u['head_my'])}<small lang='ko'>{esc(u['head_ko'])}</small></h2><div class='whole'>")
         o += [f"<p>{esc(r[0])}</p>".replace('\n', '<br>') for r in u['rows']]
         o += [f"<p class='ko' lang='ko'>{esc(r[1])}</p>".replace('\n', '<br>') for r in u['rows']]
         if u['pg']:
@@ -135,19 +118,13 @@ def to_html(D, ui, pages=None):
                     for vi, v in enumerate(s['vocab']):
                         k, m, p = v[0], v[1], v[2] if len(v) > 2 else ''
                         fm, ex, r = (v[3] if len(v) > 3 else ''), (v[4] if len(v) > 4 else ''), (v[5] if len(v) > 5 else '')
-                        rp = (s.get('_vrep') or [None] * (vi + 1))[vi]
-                        if rp is not None:
-                            o.append(f"<div class='w'><b lang='ko'>{esc(k)}</b>{' <span class=rom>' + esc(r) + '</span>' if r else ''}"
-                                     f"{' · <span class=p>' + esc(pos_of(D, p)) + '</span>' if p else ''} — {esc(m)}"
-                                     f"{' · <span class=f lang=ko>' + esc(fm) + '</span>' if fm and fm != k else ''} <span class='at'>{esc(ref(D, ui, rp, pages, 'tl_learned'))}</span></div>")
-                            continue
                         o.append(f"<div class='w'><b lang='ko'>{esc(k)}</b>{' <span class=rom>' + esc(r) + '</span>' if r else ''}"
                                  f"{' · <span class=p>' + esc(pos_of(D, p)) + '</span>' if p else ''} — {esc(m)}"
                                  f"{'<br><span class=f lang=ko>' + esc(fm) + '</span>' if fm else ''}{'<br><span class=x>' + esc(ex) + '</span>' if ex else ''}</div>")
                 if s.get('grammar'):
                     o.append(f"<p class='lab'>{esc(ui('tl_grammar'))}</p>")
                     for g in s['grammar']:
-                        body = f"<br>{esc(g['my'])}" if g.get('_first') else f" <span class='at'>→ {esc(ref(D, ui, g['_au'], pages, 'tl_see'))}</span>"
+                        body = f"<br>{esc(g['my'])}" if g.get('my') else ''
                         o.append(f"<div class='g'><span class='pt' lang='ko'>{esc(g['pt'])}</span>{body}{'<br><span class=ex>' + esc(g['ex']) + '</span>' if g.get('ex') else ''}</div>")
             o.append('</li>')
         o.append('</ol></section>')
@@ -175,18 +152,15 @@ def to_txt(D, ui):
             if s.get('vocab'):
                 o += ['', f"[{ui('tl_vocab')}]"]
                 for vi, v in enumerate(s['vocab']):
-                    rp = (s.get('_vrep') or [None] * (vi + 1))[vi]
                     v = list(v) + [''] * (6 - len(v))
-                    o.append(f"  • {v[0]}{' (' + v[5] + ')' if v[5] else ''}{' · ' + pos_of(D, v[2]) if v[2] else ''} — {v[1]}"
-                             + (f"{' · ' + v[3] if v[3] and v[3] != v[0] else ''} {ref(D, ui, rp, None, 'tl_learned')}" if rp is not None else ''))
-                    if rp is not None: continue
+                    o.append(f"  • {v[0]}{' (' + v[5] + ')' if v[5] else ''}{' · ' + pos_of(D, v[2]) if v[2] else ''} — {v[1]}")
                     if v[3]: o.append(f"    {v[3]}")
                     if v[4]: o.append(f"    {v[4]}")
             if s.get('grammar'):
                 o += ['', f"[{ui('tl_grammar')}]"]
                 for g in s['grammar']:
-                    o.append(f"  • {g['pt']}" + ('' if g.get('_first') else f" → {ref(D, ui, g['_au'], None, 'tl_see')}"))
-                    if g.get('_first'): o.append(f"    {g['my']}")
+                    o.append(f"  • {g['pt']}")
+                    if g.get('my'): o.append(f"    {g['my']}")
                     if g.get('ex'): o.append(f"    {g['ex']}")
     return '\ufeff' + re.sub(r'\n{3,}', '\n\n', '\n'.join(o)) + '\n'
 
@@ -268,25 +242,19 @@ def to_docx(D, ui, path):
                 if s.get('vocab'):
                     para(doc, ui('tl_vocab'), 9, True, '8C4A22', after=1)
                     for vi, v in enumerate(s['vocab']):
-                        rp = (s.get('_vrep') or [None] * (vi + 1))[vi]
                         v = list(v) + [''] * (6 - len(v))
-                        p = para(doc, indent=0.4, after=0 if rp is None else 2)
+                        p = para(doc, indent=0.4, after=0)
                         fonts(p.add_run(v[0]), 10.5, True)
                         if v[5]: fonts(p.add_run('  ' + v[5]), 8.5, False, '666666')
                         if v[2]: fonts(p.add_run(' · ' + pos_of(D, v[2])), 9, False, '666666')
                         fonts(p.add_run(' — ' + v[1]), 9.5)
-                        if rp is not None:
-                            if v[3] and v[3] != v[0]: fonts(p.add_run(' · ' + v[3]), 9, False, '444444')
-                            fonts(p.add_run(' ' + ref(D, ui, rp, None, 'tl_learned')), 8.5, False, '777777')
-                            continue
                         if v[3]: para(doc, v[3], 9, color='444444', indent=0.9, after=0)
                         if v[4]: para(doc, v[4], 9, indent=0.9, after=2)
                 if s.get('grammar'):
                     para(doc, ui('tl_grammar'), 9, True, '8C4A22', after=1)
                     for g in s['grammar']:
                         p = para(doc, indent=0.4, after=0); fonts(p.add_run(g['pt']), 10, True)
-                        if not g.get('_first'): fonts(p.add_run(f"  → {ref(D, ui, g['_au'], None, 'tl_see')}"), 8.5, False, '777777')
-                        else: para(doc, g['my'], 9.5, indent=0.9, after=0)
+                        if g.get('my'): para(doc, g['my'], 9.5, indent=0.9, after=0)
                         if g.get('ex'): para(doc, g['ex'], 9, color='444444', indent=0.9, after=2)
             para(doc, after=6)
     fp = sec.footer.paragraphs[0]; fp.alignment = C
@@ -305,6 +273,37 @@ def head_pages(D, pdf):
         pat = re.compile(r'(?<![0-9])' + re.escape(u['head_ko']).replace('\\ ', '\\s*'))
         for j in range(pg, len(txt)):
             if pat.search(txt[j]): out[u['_i']] = j + 1; pg = j; break
+    return out
+
+
+def split_at(D):
+    """두 권으로 나눌 자리 — 자료 글 양이 반을 넘는 잠언의 차례"""
+    w = [len(json.dumps(u['rows'], ensure_ascii=False)) + len(json.dumps(u['d'] or {}, ensure_ascii=False)) for u in D['units']]
+    half, acc = sum(w) / 2, 0
+    for i, x in enumerate(w):
+        if acc + x / 2 >= half and i >= 2: return i
+        acc += x
+    return len(w) // 2
+
+
+def write_parts(D, base):
+    """전체 PDF 를 나눔: 1권 = 1쪽~나눌 잠언 앞, 2권 = 표지(1쪽) + 나눌 잠언~끝 — 나눌 잠언 쪽은 머리 글로 찾고 그 쪽 첫머리인지 확인"""
+    from pypdf import PdfReader, PdfWriter
+    k = D['_split']; pk = head_pages(D, base + '.pdf').get(k)
+    if not pk: sys.exit('나눌 잠언의 쪽을 찾지 못함')
+    txt = subprocess.run(['pdftotext', '-f', str(pk), '-l', str(pk), '-layout', base + '.pdf', '-'], capture_output=True, text=True).stdout
+    top = ' '.join([ln.strip() for ln in txt.splitlines() if ln.strip()][:3])
+    if not re.search(r'(?<![0-9])' + re.escape(D['units'][k]['head_ko']).replace('\\ ', '\\s*'), top):
+        sys.exit(f'나눌 쪽 {pk} 이 잠언 머리로 시작하지 않음: {top[:60]}')
+    src = PdfReader(base + '.pdf'); n = len(src.pages); out = []
+    for no, rng in ((1, list(range(0, pk - 1))), (2, [0] + list(range(pk - 1, n)))):
+        w = PdfWriter()
+        for i in rng: w.add_page(src.pages[i])
+        w.add_metadata({'/Title': f"{D['title_my']} ({no}/2)"})
+        p = f'{base}-{no}.pdf'
+        with open(p, 'wb') as f: w.write(f)
+        us = D['units'][:k] if no == 1 else D['units'][k:]
+        out.append({'n': no, 'a': us[0]['n'], 'b': us[-1]['n'], 'pages': len(rng), 'bytes': os.path.getsize(p)})
     return out
 
 
@@ -329,22 +328,18 @@ for bid in ids:
     D = json.loads(raw)
     D['date'] = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime('%Y-%m-%d')
     ui = prepare(D)
+    D['_split'] = split_at(D)
     base = os.path.join(dst, bid)
     open(base + '.txt', 'w', encoding='utf-8').write(to_txt(D, ui))
     to_docx(D, ui, base + '.docx')
-    pages = {}; ok = False
-    for rnd in range(4):
-        with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf-8') as h:
-            h.write(to_html(D, ui, pages)); hp = h.name
-        subprocess.run([chrome(), '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
-                        '--allow-file-access-from-files', '--print-to-pdf=' + base + '.pdf', 'file://' + hp], check=True, capture_output=True)
-        os.unlink(hp)
-        new = head_pages(D, base + '.pdf')
-        if new == pages: ok = True; break
-        pages = new
-    print(bid, '쪽 번호', '맞음' if ok else '맞추지 못함(다시 돌려 보기)', rnd + 1, '번 만듦')
+    with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf-8') as h:
+        h.write(to_html(D, ui)); hp = h.name
+    subprocess.run([chrome(), '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
+                    '--allow-file-access-from-files', '--print-to-pdf=' + base + '.pdf', 'file://' + hp], check=True, capture_output=True)
+    os.unlink(hp)
+    parts = write_parts(D, base)
     meta = {'src': src, 'date': D['date'], 'units': len(D['units']), 'done': sum(1 for u in D['units'] if u['d']),
-            'pdf': {'bytes': os.path.getsize(base + '.pdf'), 'pages': pdf_pages(base + '.pdf')},
+            'pdf': {'bytes': os.path.getsize(base + '.pdf'), 'pages': pdf_pages(base + '.pdf')}, 'parts': parts,
             'docx': {'bytes': os.path.getsize(base + '.docx')}, 'txt': {'bytes': os.path.getsize(base + '.txt')}}
     json.dump(meta, open(mf, 'w'), ensure_ascii=False, indent=1)
     print(bid, meta)
