@@ -260,7 +260,7 @@ for n in range(9, 184):
     P = newpage(lab + '쪽' if lab else '', n); pi = len(PAGES) - 1
     if n in DIVS:
         addtxt(n, body)
-        P['paras'] = ([f'![#법륜]({GOLD})'] if n == 97 else []) + [(   # 법륜 그림은 Ⅳ 표지(약어표 위)에만 (운영자 요청 2026-12-20)
+        P['paras'] = [f'![#법륜]({GOLD})'] + [(
             '^^ ' + render(toks(r, allbold=True)).strip()) if r[3][0]['size'] > 15 else
             (':: **' + render(toks(r, allbold=True)).strip().strip('*') + '**') for r in body]   # 19쪽 '활성 스님' — 경기바탕 B(굵은 글꼴)라 굵게 (운영자 요청 2026-12-20)
         chapters.append((DIVS[n], pi, None)); continue

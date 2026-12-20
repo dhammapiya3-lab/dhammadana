@@ -552,7 +552,7 @@ function wordList(root) {
   let prev = false;
   ps.forEach(e => {
     let w = isW(e) ? 'w' : '';
-    if (!w && prev && e.dataset.s === '0' && !allB(e)) w = 'c';   // 쪽을 넘어 이어진 항목 조각
+    if (!w && prev && e.dataset.s === '0' && !e.className && !allB(e)) w = 'c';   // 쪽을 넘어 이어진 항목 조각
     if (w === 'w') e.classList.add('r-wl'), prev || e.classList.add('r-wl-top');
     else if (w === 'c') e.classList.add('r-wl', 'r-wl-c');
     prev = !!w;

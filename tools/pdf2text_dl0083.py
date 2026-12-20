@@ -462,7 +462,7 @@ for n in range(13, 222):
     if n in SEPS:
         addtxt(n, body)
         assert len(body) == 1 and raw(body[0]).strip() == 'Dhammacakkappavattanasutta', n
-        P['paras'] = [f'![#법륜]({GREY})', ':: **°°Dhammacakkappavattanasutta°°**']; continue
+        P['paras'] = [f'![#법륜]({GREY})', ':: **°°Dhammacakkappavattanasutta°°**'] if n == 219 else []; continue   # 법륜 구분 쪽: 그림·Dhammacakkappavattanasutta 줄은 펴내는 글 끝(PDF 219)에만 (운영자 요청 2026-12-20)
     if n == 67:   # 약어표 — 두 칸 상자, 칸마다 위에서 아래로
         addtxt(n, body)
         P['paras'].append('## 약어표'); subs.append(('약어표', pi, '약어표')); P['kinds'][0] = 'X'
@@ -704,6 +704,6 @@ if WRAP:
 
 out = os.path.join(REPO, 'content/texts', f'{BK}.json')
 say = {TBL: SAY_TABLE}
-json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [{'image': u, 'caption': ''} for u in images], 'say': say, 'body': body},
+json.dump({'book': BK, 'edition': ED, 'toc': toc, 'images': [{'image': u, 'caption': ''} for u in images], 'say': say, 'word_list': True, 'body': body},
           open(out, 'w'), ensure_ascii=False, indent=1)
 print(dict(log), '쪽', len(PAGES), '장', len(chapters), '각주', len(FN), '줄 잇기', len(WRAPS), '→', out)
