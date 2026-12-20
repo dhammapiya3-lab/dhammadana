@@ -26,8 +26,14 @@ export function termsList(C) {
 export function writeTermsData({ OUT, C }) {
   const L = termsList(C); if (!L.length) return { n: 0, v: '' };
   const dir = path.join(OUT, 'terms'), ed = path.join(dir, 'e'); fs.mkdirSync(ed, { recursive: true });
+  // 글 속 용어 찾기에서 뺄 '뒤 글자' (운영자 요청 2026-12-20 — '바구니'가 '바구'(bhagu)로 잡히던 것): content/terms-notnext.json
+  // {표기: [바로 뒤에 오면 용어로 잡지 않을 글, …]} — 손으로 고치는 파일(terms.json 과 달리 덮어쓰지 않음). 찾는 도구 tools/terms_notnext.py.
+  const NN = fs.existsSync(C('terms-notnext.json')) ? JSON.parse(fs.readFileSync(C('terms-notnext.json'), 'utf8')) : {};
+  const own = new Map(); L.forEach((e, i) => { for (const f of [...(e.forms || []), String(e.ko || '').split(' · ')[0]]) if (f && !own.has(f)) own.set(f, i); });
+  const nnOf = new Map(); for (const [f, a] of Object.entries(NN)) { if (f.startsWith('_')) continue; const i = own.get(f); if (i == null) { console.warn(`[용어 사전] terms-notnext.json: '${f}' 는 어느 용어의 표기도 아님`); continue; } (nnOf.get(i) || nnOf.set(i, {}).get(i))[f] = a; }
   const idx = L.map((e, i) => {
     const o = { i, id: e.id, hd: e.hd || e.ko, ko: e.ko, pali: e.pali, say: e.say, forms: e.forms || [] };
+    if (nnOf.has(i)) o.nn = nnOf.get(i);
     for (const k of ['kind', 'orig', 'prev', 'pub', 'n', 'nb', 'gl', 'alt', 'pv', 'tlf']) if (e[k] != null && !(Array.isArray(e[k]) && !e[k].length)) o[k] = e[k];
     if (e.fl && Object.keys(e.fl).length) o.fl = e.fl;
     const sk = skOf(e); if (sk.length) o.sk = sk;

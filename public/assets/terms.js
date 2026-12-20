@@ -28,6 +28,7 @@
   function load() {
     return idxP || (idxP = fetch('/terms/idx.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => {
       IDX = L; BYID = new Map(L.map(e => [e.id, e]));
+      for (const e of L) if (e.nn) for (const [f, a] of Object.entries(e.nn)) NOTNEXT[f] = (NOTNEXT[f] || []).concat(a);
       const F = [];
       // 띄어 쓴 표기는 붙여 쓴 꼴로도 찾음 — 색인 '양심없음'이 '양심'이 아니라 '양심 없음'(ahirika)으로 이어지게 (운영자 요청 2026-12-19)
       for (const e of L) for (const f of new Set([...(e.forms || []), String(e.ko || '').split(' · ')[0]])) if (f && f.length > 1) { F.push([f, e.i]); if (/\s/.test(f)) F.push([f.replace(/\s+/g, ''), e.i]); }
@@ -66,8 +67,9 @@
   })().catch(e => { full.delete(i); throw e; })), full.get(i));
 
   // 뒤에 붙은 말로 용어가 아닌 곳 빼기 — 불치병·불치의 병(amoha 아님), 부진한(adosa 아님) (2026-12-19)
-  const NOTNEXT = { '불치': /^\s?(의\s?)?병/, '부진': /^(한|하|해|했)/, '바구': /^니/ };   // 바구니(삼장의 '세 바구니' — bhagu 아님, 2026-12-20)
-  const notNext = (f, t, k) => { const r = NOTNEXT[f]; return !!(r && r.test(t.slice(k + f.length, k + f.length + 4))); };
+  // 목록은 content/terms-notnext.json (idx 항목의 nn — {표기: [뒤에 오는 글…]}), 찾는 도구 tools/terms_notnext.py (2026-12-20 원리적으로: '바구니'≠bhagu 같은 곳을 책 전체에서 찾아 넣음)
+  const NOTNEXT = {};
+  const notNext = (f, t, k) => { const a = NOTNEXT[f]; if (!a) return false; const r = t.slice(k + f.length, k + f.length + 8); return a.some(x => r.startsWith(x)); };
   // 글 속 용어 찾기: 긴 표기부터, 앞 글자가 한글이 아닌 곳만(낱말 가운데는 빼고), 한 곳은 한 번만
   function find(t) {
     t = String(t || ''); const used = new Uint8Array(t.length), hit = [];
