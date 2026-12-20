@@ -126,10 +126,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0083/DL-0083_개정판4쇄.pdf"
       },
       "pdf_print": {
         "mode": "none",
