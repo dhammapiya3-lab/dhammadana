@@ -1,0 +1,528 @@
+[
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     66,
+     536,
+     130
+    ],
+    "ko": "지혜의 무기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 46,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     132,
+     400,
+     190
+    ],
+    "ko": "비구 오백 명과\n자애의 힘 이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     570,
+     47,
+     788,
+     114
+    ],
+    "ko": "안식처를\n찾아서",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     570,
+     139,
+     790,
+     411
+    ],
+    "ko": "사왓티에서 비구 오백 명이\n스승께 직접 아라한과로\n이끄는 명상 주제를\n받았습니다.\n석 달 안거를 깊은 고요\n속에서 지내고자, 수행에\n알맞은 곳을 찾아\n백 요자나 길을 떠났습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     30,
+     376,
+     70
+    ],
+    "ko": "너그러운 환대",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     74,
+     380,
+     186
+    ],
+    "ko": "큰 마을에 이르자 사람들이 비구들을\n따뜻하게 맞았습니다. ‘좋은 쌀죽과\n여러 음식’을 올리고, 가까운 크고\n고요한 숲에서 석 달 안거를 지내\n달라고 청했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     536,
+     122,
+     778,
+     165
+    ],
+    "ko": "불안한 신들",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     536,
+     168,
+     778,
+     419
+    ],
+    "ko": "그 숲에는 이미 나무에 사는\n천신들(데와따)이 있었습니다.\n비구들이 오자 천신들은\n살 곳을 잃었습니다.\n천신들은 생각했습니다.\n“이제 우리가 아들과 아내를\n데리고 나무에 올라가 사는 것은\n옳지 않다.”\n그들은 비구들이 떠나기를\n바라며 보름 동안 땅에서\n지냈습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     339,
+     560,
+     376
+    ],
+    "ko": "공포의 공격",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     377,
+     776,
+     446
+    ],
+    "ko": "천신들은 비구들을 쫓아내려고 무서운 모습과 소리를 나타냈습니다.\n처소에 “몸 없는 머리, 머리 없는 몸통”이 나타나고 “비인간의 목소리”가 들렸습니다.\n비구들은 재채기와 기침으로 앓았고, 두려움이 온통 그들을 덮었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     544,
+     125,
+     778,
+     191
+    ],
+    "ko": "‘이곳은 우리에게\n맞지 않는 곳이다.’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     544,
+     199,
+     778,
+     395
+    ],
+    "ko": "마음을 모을 수도, 무서운\n환경을 견딜 수도 없어\n비구들은 숲을 떠났습니다.\n더 머물 수 없다고 여기고\n부처님께 돌아가 일이\n잘되지 않은 까닭을\n말씀드리고 가르침을\n청하기로 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     104,
+     6,
+     696,
+     67
+    ],
+    "ko": "‘그대들은 무기 없이 갔다.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     72,
+     69,
+     728,
+     149
+    ],
+    "ko": "비구들이 겪은 일을 말씀드리자 부처님께서는 자비로 들으시고,\n문제의 뿌리를 간단하고도 힘 있게 짚어 주셨습니다.\n그들은 알맞은 보호 없이 다툼이 있는 곳에 들어간 것이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     328,
+     640,
+     373
+    ],
+    "ko": "자애라는 무기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     374,
+     736,
+     448
+    ],
+    "ko": "부처님께서 무기를 주셨습니다. 바로 모든 존재를 향한 조건 없는\n자애의 가르침, 자애경입니다. 숲에 다가가 들어설 때 이 경을\n외우라고 이르셨습니다. 그러면 둘레의 기운까지 바뀔 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     14,
+     640,
+     56
+    ],
+    "ko": "‘어머니가 외아들을 지키듯…’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     352,
+     640,
+     445
+    ],
+    "ko": "“…이처럼 모든 존재를 향해\n한량없는 자애의 마음을 닦아야 한다.\n위로, 아래로, 옆으로 온 세상을 향해\n걸림 없이, 미움 없이, 적의 없이.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     43,
+     464,
+     82
+    ],
+    "ko": "보이지 않는 방패를 들고 돌아가다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     85,
+     440,
+     199
+    ],
+    "ko": "자애경을 지닌 비구들은 같은 숲으로\n돌아갔습니다. 다가가면서 한목소리로\n게송을 외웠습니다. 함께 닦은 자애가\n숲에 발을 들이기도 전에 숲속으로\n퍼져 나갔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     208,
+     27,
+     592,
+     72
+    ],
+    "ko": "화목한 환영",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     80,
+     720,
+     149
+    ],
+    "ko": "자애로 마음이 가득해진 천신들이 비구들을 맞으러 나왔습니다. 그들은\n“발우와 가사를 받아 들고, 손발을 주물러 드리겠다 하고, 사방에 든든한\n파수를 세워”, 비구들이 아주 고요하고 안전하게 명상하도록 지켰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     24,
+     656,
+     75
+    ],
+    "ko": "‘이 몸은 항아리처럼 깨지기 쉽다.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     82,
+     720,
+     173
+    ],
+    "ko": "보호받는 숲의 깊은 고요 속에서 비구들의 마음은 맑아지고\n집중되었습니다. 그들은 몸에 깃든 늙음과 죽음을 깊이 관하며\n깨달았습니다. “깨지기 쉽고 견고하지 않은 성품 때문에\n이 몸은 옹기장이의 그릇과 같다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "smooth": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     370,
+     656,
+     408
+    ],
+    "ko": "백 요자나를 건너온 가르침",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     16,
+     408,
+     784,
+     450
+    ],
+    "ko": "사왓티 향실의 부처님께서는 비구들이 마지막 걸음을 내디딜 때가 되었음을 아셨습니다.\n눈앞에 계신 듯 빛나는 모습을 나투시어 “여섯 빛깔 광명을 놓으시며” 통찰을 확인해 주셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     112,
+     187,
+     704,
+     237
+    ],
+    "ko": "‘지혜의 무기로 마라와 싸우라.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     192,
+     240,
+     624,
+     357
+    ],
+    "ko": "이 몸이 항아리처럼 깨지기 쉬운 줄 알고\n이 마음을 성채처럼 굳게 세워\n지혜의 무기로 마라와 싸우라.\n이긴 것을 지키고, 거기에 집착하지 말라.\n— 법구경 40",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-06-500-Bhikkhus-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     152,
+     42,
+     400,
+     83
+    ],
+    "ko": "“아라한 오백 명”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     90,
+     744,
+     182
+    ],
+    "ko": "빛나는 모습의 부처님께 이 게송을 듣고, 비구 오백 명의\n마음이 모두 완전히 해탈했습니다. 한때 공포의 숲이었던 곳에\n함께 앉아 “사무애해와 함께” 아라한과를 얻었으니,\n여정의 가장 높은 목표였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
