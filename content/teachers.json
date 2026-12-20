@@ -894,6 +894,20 @@
       "lay": true
     },
     {
+      "id": "baekdosu",
+      "name": "백도수",
+      "roman": "",
+      "aliases": [],
+      "country": [
+        "한국"
+      ],
+      "tradition": "scholar",
+      "bio": "",
+      "photo": "",
+      "rank": 366,
+      "lay": true
+    },
+    {
       "id": "jootla",
       "name": "수잔 엘바움 주틀라",
       "roman": "Susan Elbaum Jootla",
@@ -960,6 +974,21 @@
       "bio": "",
       "photo": "",
       "rank": 363
+    },
+    {
+      "id": "hwalseong",
+      "name": "활성 스님",
+      "roman": "",
+      "aliases": [
+        "활성"
+      ],
+      "country": [
+        "한국"
+      ],
+      "tradition": "scholar",
+      "bio": "",
+      "photo": "",
+      "rank": 364
     },
     {
       "id": "myowon",
