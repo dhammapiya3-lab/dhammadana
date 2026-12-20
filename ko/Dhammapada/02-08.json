@@ -1,0 +1,345 @@
+[
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     56,
+     284,
+     160
+    ],
+    "ko": "지혜의 불",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 48,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     164,
+     284,
+     216
+    ],
+    "ko": "법구경에 나오는\n방일하지 않음 이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     442,
+     163,
+     760,
+     202
+    ],
+    "ko": "해탈을 향한 분투",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     442,
+     206,
+     788,
+     335
+    ],
+    "ko": "한 비구가 부처님께 명상 주제를 받아\n숲으로 수행하러 갔습니다.\n있는 힘을 다해 애쓰고 또 애썼지만\n아라한과를 향해 조금도\n나아가지 못했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     376,
+     768,
+     448
+    ],
+    "ko": "자기가 고른 길이 맞지 않는다고 여긴 그는 애쓰기를 그만두기로 했습니다.\n“스승께 제게 더 맞는 명상 주제를 청해야겠다.”\n그래서 그는 부처님께 돌아가려고 길을 나섰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     152,
+     400,
+     652,
+     442
+    ],
+    "ko": "가는 길에 그는 큰 산불이 맹렬히 타오르는 것을 보았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     132,
+     29,
+     664,
+     75
+    ],
+    "ko": "그는 달아나지 않았습니다. 대신 민둥산 꼭대기에 올라가 앉아\n불길이 숲을 삼키는 것을 지켜보았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     504,
+     91,
+     772,
+     139
+    ],
+    "ko": "그 광경에 마음을 모으자\n강렬한 비유가 떠올랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     504,
+     147,
+     772,
+     355
+    ],
+    "ko": "‘이 불이 크고 작은\n모든 걸림돌을 태우며\n나아가듯이, 나도\n성스러운 도의 지혜의 불로\n크고 작은 모든 걸림돌을\n태우며 나아가야 한다.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     368,
+     736,
+     440
+    ],
+    "ko": "스승께서는 향실에 계시면서 그 비구의 생각을 아셨습니다.\n그리고 빛나는 모습을 나투시어 그 앞에 앉아 계신 듯 나타나셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     24,
+     368,
+     776,
+     438
+    ],
+    "ko": "부처님께서 그 비구의 깨달음을 확인해 주셨습니다. “비구여, 참으로 그러하다.\n불이 모든 걸림돌을 태우듯, 지혜의 불로 이 중생들 안에서 일어나는\n모든 집착을 태워 완전히 없애야 한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     316,
+     269,
+     484,
+     296
+    ],
+    "ko": "법구경 31",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     300,
+     75,
+     768,
+     191
+    ],
+    "ko": "방일하지 않음(Appamāda)을 기뻐하고\n방일에서 두려움을 보는 비구는\n크고 작은 족쇄(Saṃyojanaṃ)를\n불처럼 태우며 나아간다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     52,
+     309,
+     512,
+     423
+    ],
+    "ko": "족쇄란 우리를 묶어 두는 집착들로\n미세한 것도 있고 거친 것도 있습니다.\n방일하지 않음은 부지런히 깨어 있는\n알아차림으로, 불처럼 그것들을 태워 없앱니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     52,
+     379,
+     752,
+     432
+    ],
+    "ko": "게송이 끝나자, 그 자리에 앉은 채로 그 비구는 모든 집착을 태워 없앴습니다.\n그는 무애해(분석적 지혜)와 함께 아라한과를 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     248,
+     139,
+     552,
+     227
+    ],
+    "ko": "불길이 지나갑니다.\n숲이 걷혔습니다.\n걸림돌은 탁 트인 땅이 됩니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     379,
+     536,
+     438
+    ],
+    "ko": "그는 족쇄에서 풀려났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-08-A-Certain-Bhikkhu-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     108,
+     320,
+     698,
+     438
+    ],
+    "ko": "그리고 곧바로 허공을 날아 스승께 다가가\n여래의 금빛 몸을 찬탄하고 기렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
