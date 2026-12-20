@@ -128,6 +128,10 @@
    {
     "story": "030-Munika.htm",
     "label": "30 Munika Jātaka"
+   },
+   {
+    "story": "031-Kulavaka.htm",
+    "label": "31 Kulāvaka Jātaka"
    }
   ],
   "stories": {
@@ -2864,6 +2868,203 @@
      },
      {
       "img": "images/030-Munika-24.jpg"
+     }
+    ]
+   },
+   "031-Kulavaka.htm": {
+    "file": "031-Kulavaka.htm",
+    "title": "31 Kulāvaka Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/031-Kulavaka-01.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-02.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-03.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-04.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-05.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-06.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-07.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-08.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-09.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-10.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-11.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-12.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-13.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-14.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-15.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-16.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-17.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-18.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-19.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-20.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-21.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-22.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-23.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-24.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-25.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-26.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-27.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-28.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-29.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-30.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-31.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-32.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-33.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-34.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-35.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-36.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-37.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-38.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-39.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-40.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-41.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-42.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-43.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-44.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-45.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-46.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-47.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-48.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-49.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-50.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-51.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-52.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-53.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-54.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-55.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-56.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-57.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-58.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-59.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-60.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-61.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-62.jpg"
+     },
+     {
+      "img": "images/031-Kulavaka-63.jpg"
      }
     ]
    }
