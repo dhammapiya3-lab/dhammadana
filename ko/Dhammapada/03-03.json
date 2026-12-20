@@ -1,0 +1,477 @@
+[
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     64,
+     90,
+     736,
+     156
+    ],
+    "ko": "지킨 마음은 행복을 가져온다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     112,
+     158,
+     688,
+     189
+    ],
+    "ko": "(아누뿝바 이야기와 법구경 게송 36)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     32,
+     444,
+     82
+    ],
+    "ko": "진실한 마음으로 길을 찾다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     117,
+     334,
+     357
+    ],
+    "ko": "사왓티에 괴로움에서 벗어나기를\n바라는 부잣집 아들이 살았습니다.\n그는 한 장로께 가서 여쭈었습니다.\n“존자시여, 제가 벗어날 수 있는\n길을 일러 주십시오.”\n\n장로는 그를 이끌어 공덕을 쌓는\n길을 걷게 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     36,
+     680,
+     96
+    ],
+    "ko": "차근차근 나아가는 길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     326,
+     768,
+     446
+    ],
+    "ko": "그는 장로의 가르침을 빈틈없이 부지런히 따랐습니다. 음식과 거처와\n가사를 보시하고, 삼귀의를, 다음에는 오계를, 다음에는 십계를 받았습니다.\n이렇게 공덕을 차례차례(anupubbena) 지었기에 ‘차례로 나아가는 이’,\n아누뿝바라고 불렸습니다. 마침내 장로가 말했습니다. “그래, 출가하여라.”\n그리고 그는 출가했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     37,
+     680,
+     87
+    ],
+    "ko": "끝없이 자세한 세계",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     90,
+     768,
+     168
+    ],
+    "ko": "구족계를 받은 뒤 아누뿝바의 공부가 시작되었습니다. 은사는 그에게 행동의\n복잡한 규칙인 율을 가르쳤고, 스승은 실재를 깊이 분석하는 아비담마를\n가르쳤습니다. 두 분 모두 자기 분야에 통달한 분이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     38,
+     680,
+     92
+    ],
+    "ko": "좋은 뜻으로 지은 감옥",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     102,
+     260,
+     384
+    ],
+    "ko": "스승들을 찾아갈 때마다\n그는 규칙의 홍수를\n만났습니다.\n‘부처님의 교법에서는\n이것은 해도 되고\n저것은 안 된다.\n이것은 알맞고\n이것은 알맞지 않다.’\n\n얼마 뒤 그는\n생각했습니다.\n‘아, 참으로 고되구나!’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     88,
+     1,
+     712,
+     43
+    ],
+    "ko": "여기서는 손을 뻗을 자리조차 없구나",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     376,
+     792,
+     448
+    ],
+    "ko": "“그는 불만스럽고 싫증이 나 수행도 공부도 그만두었습니다. 지침이 그를 짓눌러\n살갗은 쭈그러들고 온몸에 딱지가 앉았습니다. 벗어나려고 출가했지만 그는 결론지었습니다.\n‘재가자로 살아도 괴로움에서 벗어날 수 있다. 다시 재가자가 되는 것이 낫겠다.’”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     40,
+     640,
+     92
+    ],
+    "ko": "마음의 병",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     128,
+     404,
+     404
+    ],
+    "ko": "젊은 비구들과 사미들이 그의\n모습을 보았습니다. “벗이여,\n어찌 그리 야위고 병들었습니까?”\n그가 대답했습니다.\n“벗들이여, 나는 불만스럽습니다.”\n그들은 이 일을 그의 스승과\n은사에게 알렸고, 두 분은 그를\n도울 수 있는 오직 한 분께\n데려갔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     24,
+     640,
+     61
+    ],
+    "ko": "스승을 뵙다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     64,
+     714,
+     147
+    ],
+    "ko": "그들은 아누뿝바를 제따와나 승원으로 데려갔습니다. 스승께서 물으셨습니다.\n“비구여, 네가 이 교법에 불만스러워한다는 것이 사실이냐?”\n“그렇습니다, 세존이시여.” 그는 대답하고 끝없는 규칙에 지쳤다고 말씀드렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     22,
+     624,
+     68
+    ],
+    "ko": "지켜야 할 단 하나",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     112,
+     772,
+     410
+    ],
+    "ko": "부처님께서 말씀하셨습니다.\n“비구여, 하나만 지킬 수 있다면\n나머지는 지킬 필요가 없다.”\n\n“그것이 무엇입니까, 세존이시여?”\n\n“네 생각을 지킬 수 있겠느냐?”\n\n“지킬 수 있습니다, 세존이시여.”\n\n“그렇다면 네 생각만 지켜라.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     376,
+     752,
+     450
+    ],
+    "ko": "보기 어렵고 아주 미묘하며 원하는 곳 어디에나 내려앉는 마음을\n슬기로운 이는 지켜야 한다. 지킨 마음은 행복을 가져온다.\n(법구경 36)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     22,
+     640,
+     72
+    ],
+    "ko": "다스리기 힘든 마음의 성품",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     96,
+     404,
+     428
+    ],
+    "ko": "이 가르침은 어려운 점을 밝혀 줍니다.\n• Sududdasaṁ — 보기 어렵다. 생각은\n우리가 다 알아차리기도 전에\n일어났다 사라진다.\n• Sunipuṇaṁ — 아주 미묘하다. 그 움직임은\n얽혀 있어 쉽게 알아차리지 못한다.\n• Yatthakāmanipātinaṁ — 원하는 곳\n어디에나 내려앉는다. 마음은 욕망과\n혐오와 충동에 이끌려, 우리가 뜻하지\n않아도 이 대상에서 저 대상으로\n뛰어다닌다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     29,
+     640,
+     85
+    ],
+    "ko": "큰 짐을 내려놓다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     354,
+     796,
+     430
+    ],
+    "ko": "가르침이 끝나자 백만 가지 규칙의 짐이 내려졌습니다.\n생각을 지키는 단 하나의 일에 마음을 모으자 지친 비구의 마음이 맑아졌습니다.\n그 순간 그는 깨달음의 첫 단계인 수다원과를 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     3,
+     600,
+     46
+    ],
+    "ko": "많은 이를 위한 가르침",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     112,
+     379,
+     688,
+     448
+    ],
+    "ko": "원전은 변화한 이가 아누뿝바만이 아니었다고 전합니다. 이 가르침을 듣고\n“다른 많은 이들도 수다원과 같은 경지에 이르렀고, 많은 사람이 이익을 얻었습니다.”\n복잡함에서 단순함으로 가는 길은 누구에게나 같습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-03-Dissatified-Bhikkhu-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     136,
+     11,
+     664,
+     96
+    ],
+    "ko": "길은 쌓아 가는 것이 아니라\n걷어 내는 것",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     390,
+     600,
+     448
+    ],
+    "ko": "참된 계율은 끝없는 규칙에 통달하는 것이 아니라\n제 마음을 단순하게, 늘 지키는 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
