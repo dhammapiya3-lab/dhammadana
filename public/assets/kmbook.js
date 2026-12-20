@@ -228,7 +228,7 @@
             + `<dt>ပါဠိ</dt><dd class="km-pali">${mlb(it.pali)}</dd>`
             + `<dt lang="ko">한국어</dt><dd class="km-ko" lang="ko">${esc(it.ko).replace(/\n/g, '<br>')}${say(it.ko)}</dd>`
             + `<dt>မြန်မာ</dt><dd class="km-my">${it.my === NOMY ? `<span class="muted">${ml(it.my)}</span>` : mlb(it.my)}</dd>`
-            + `<dd class="km-trw"><details class="km-trd"><summary>ပိဋကတ် မြန်မာပြန် <span lang="ko" class="muted">· 종교부 번역</span></summary><div class="km-tr">${mlb(it.tr)}</div></details></dd></dl>`; // 종교부 번역은 처음엔 접어 둠 — 펼쳐서 봄 (운영자 요청 2026-12-20)
+            + `<dd class="km-trw"><details class="km-trd"><summary>ပိဋကတ် မြန်မာပြန် <span lang="ko" class="muted">· 종교성 번역</span></summary><div class="km-tr">${mlb(it.tr)}</div></details></dd></dl>`; // 종교성 번역은 처음엔 접어 둠 — 펼쳐서 봄 (운영자 요청 2026-12-20)
           if (it.words && it.words.length) h += table('km-words', ['ပါဠိ', '한국어', 'မြန်မာ'], it.words.map(w => [w.p, w.k, w.my]), 1);
           h += verseSents(L, it.ko, R) + `</div>`;
         }

@@ -687,7 +687,7 @@ html.mode-night .km-qres.bad,html.mode-night .km-mres.bad{color:#ff8a80}
 @media (max-width:520px){.km-eds li,.learn .km-eds li{grid-template-columns:1fr}}
 /* 「법문집으로 배우는 한국어」 내려받기 칸(/my/talk/<ID>/ #dl.tl-dl)은 위 두 칸 격자를 쓰지 않음 — 제목·쪽 수·단추 줄·나눠 받기 줄이 차례로(flex-basis:100%) 놓여야 함 (운영자 알림 2026-12-20 '깨져서 나와': 격자가 걸려 단추가 좁은 칸에 세로로 몰리고 글이 겹침) */
 .learn.tl-dl .km-eds li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
-/* 「경전으로 배우는 한국어」 구절 상자의 종교부 번역 — 처음엔 접힘, 눌러 펼침 (운영자 요청 2026-12-20) */
+/* 「경전으로 배우는 한국어」 구절 상자의 종교성 번역 — 처음엔 접힘, 눌러 펼침 (운영자 요청 2026-12-20) */
 .km-v dd.km-trw{grid-column:1/-1;margin-top:2px}
 .km-trd>summary{cursor:pointer;color:var(--ink-soft);font-size:.82em;padding:.2em 0;list-style-position:inside}
 .km-trd>summary:hover{color:var(--robe)}
