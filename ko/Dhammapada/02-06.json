@@ -1,0 +1,367 @@
+[
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     76,
+     362,
+     724,
+     410
+    ],
+    "ko": "날랜 말과 지친 늙은 말",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     100,
+     412,
+     700,
+     445
+    ],
+    "ko": "방일하지 않음에 대한 부처님의 가르침",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     354,
+     560,
+     387
+    ],
+    "ko": "두 벗",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     84,
+     390,
+     716,
+     437
+    ],
+    "ko": "벗인 두 비구가 스승께 명상 주제를 받았습니다.\n두 사람은 함께 숲속 거처로 가서 수행을 시작했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     112,
+     358,
+     688,
+     390
+    ],
+    "ko": "고요한 숲에서 두 사람의 길이 갈라졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     391,
+     640,
+     438
+    ],
+    "ko": "한 사람은 자잘한 일과 어울림의 편안함을 골랐고\n다른 사람은 홀로 머물며 명상하는 정진을 골랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     363,
+     720,
+     414
+    ],
+    "ko": "첫째 비구는 땔나무를 가져와 초저녁 내내 다른 이들과 이야기하며 앉아 있었습니다.\n나머지 시간은 깊은 잠을 쉼으로 여기며 완전히 방일하게 보냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     358,
+     756,
+     406
+    ],
+    "ko": "둘째 비구는 방일하지 않음에 머물며 초저녁에 경행을 했습니다.\n쉬고 난 뒤 새벽에 일어나, 남들이 자는 동안 깨어 수행에 힘썼습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     323,
+     720,
+     395
+    ],
+    "ko": "부지런한 비구가 벗을 타일렀습니다. “벗이여, 그러지 말게.\n방일한 비구에게는 네 가지 악처가 제 집과 같다네.”\n그러나 게으른 비구는 귀담아듣지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     395,
+     760,
+     438
+    ],
+    "ko": "벗을 이끌려 해도 게으른 비구는 방일의 그늘에 싸여 따르지 않습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     389,
+     720,
+     446
+    ],
+    "ko": "방일하지 않는 삶을 살아 그는 오래지 않아\n무애해와 함께 아라한과를 얻었습니다. 수행의 길이 완성된 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     128,
+     66,
+     680,
+     120
+    ],
+    "ko": "안거를 마치자 두 비구는\n수행한 바를 아뢰려고 스승께 돌아갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     392,
+     760,
+     446
+    ],
+    "ko": "방일한 비구가 말했습니다. “세존이시여, 이 비구가 어찌 방일하지 않다 하겠습니까?\n세존 곁을 떠난 뒤로 누워 잠만 잤을 뿐입니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     308,
+     263,
+     770,
+     434
+    ],
+    "ko": "스승께서 게으른 비구에게 말씀하셨습니다.\n“그대는 방일하게 시간을 보내고서\n‘나는 방일하지 않다’고 말하는구나.\n방일을 방일하지 않음으로 착각하는구나.\n내 아들에 견주면 그대는 늙고 지친 말이고\n그대에 견주면 그는 날랜 말이다.”",
+    "cover": null,
+    "align": "right",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     76,
+     128,
+     724,
+     298
+    ],
+    "ko": "방일한 이들 가운데 방일하지 않고\n잠든 이들 가운데 깨어 있으니\n날랜 말이 약한 말을 두고 앞서가듯\n참된 현자는 앞으로 나아간다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     256,
+     304,
+     544,
+     338
+    ],
+    "ko": "- 법구경 게송 29",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     362,
+     608,
+     398
+    ],
+    "ko": "게송이 끝나자",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     398,
+     760,
+     442
+    ],
+    "ko": "많은 이가 깊이 감동하여 수다원과를 얻고 마음이 진리에 눈떴습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-06-Two-Bhikkhus-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     360,
+     656,
+     395
+    ],
+    "ko": "방일은 머무르는 길입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     76,
+     395,
+     724,
+     442
+    ],
+    "ko": "방일은 머무르는 길이고 방일하지 않음은 나아가는 길입니다.\n늘 깨어 있는 지혜로운 이는 머무르는 이들을 뒤에 두고 나아갑니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
