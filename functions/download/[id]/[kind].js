@@ -7,12 +7,14 @@ export async function onRequestGet({ params, env, request }) {
   if (!d || !env.FILES) return new Response('파일을 찾을 수 없습니다.', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
   const obj = await env.FILES.get(d.key);
   if (!obj) return new Response('파일을 찾을 수 없습니다.', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } });
-  const ascii = d.name.replace(/[^\x20-\x7e]/g, '_').replace(/"/g, '');
+  // 미얀마어 화면(/my/)에서 누른 단추는 주소 끝 ?l=my — 미얀마어 파일 이름(d.my)으로 (운영자 요청 2026-12-20)
+  const name = new URL(request.url).searchParams.get('l') === 'my' && d.my || d.name;
+  const ascii = (/[^\x20-\x7e]/.test(name) && name === d.my ? `${id}${(/\.\w+$/.exec(name) || [''])[0]}` : name).replace(/[^\x20-\x7e]/g, '_').replace(/"/g, '');
   return new Response(obj.body, {
     headers: {
       'content-type': obj.httpMetadata && obj.httpMetadata.contentType || (/^braille_/.test(kind) ? 'application/octet-stream' : kind === 'epub' ? 'application/epub+zip' : kind === 'hwp' ? (/\.hwpx$/i.test(d.key) ? 'application/hwp+zip' : 'application/x-hwp') : 'application/pdf'),
       'content-length': String(obj.size),
-      'content-disposition': `attachment; filename="${ascii}"; filename*=UTF-8''${encodeURIComponent(d.name)}`,
+      'content-disposition': `attachment; filename="${ascii}"; filename*=UTF-8''${encodeURIComponent(name)}`,
       'cache-control': 'public, max-age=3600'
     }
   });
