@@ -469,11 +469,12 @@ ${nav}
   Object.assign(pages, templePages({ layout, T, UI, esc, MYD }));
   // 검색 — tools/my_search.mjs 가 위에서 만든 페이지 글로 찾기 파일을 만듦 (운영자 요청 2026-12-20)
   {
-    const ix = searchIndex(pages);
+    let en = {}; try { en = JSON.parse(fs.readFileSync(path.join(root, 'content/my-search-en.json'), 'utf8')); } catch (e) {}
+    const ix = searchIndex(pages, en);
     pages['my/search.json'] = ix.json;
     console.log(`미얀마어 검색: ${ix.pages}쪽 · ${ix.lines}줄 · ${(ix.json.length / 1048576).toFixed(1)}MB`);
     const cats = SEARCH_CATS.map(([k, l]) => [k, UI[l].my]);
-    const say = ['search_n', 'search_none', 'search_more', 'search_loading', 'search_fail', 'search_all', 'search_pages'].reduce((o, k) => (o[k] = UI[k].my, o), {});
+    const say = ['search_n', 'search_none', 'search_more', 'search_loading', 'search_fail', 'search_all', 'search_pages', 'search_also', 'search_en'].reduce((o, k) => (o[k] = UI[k].my, o), {});
     pages['my/search/index.html'] = layout({ title: UI.search.my, cls: 'srch', body: `<section class="hero"><div class="wrap"><h1>${T('search')}</h1><p>${T('search_desc')}<br><span lang="ko" class="muted small">${esc(UI.search_desc.ko)}</span></p></div></section>
 <div class="wrap srch-wrap" id="mySearch" data-src="/my/search.json?v=${ix.v}" data-cats="${esc(JSON.stringify(cats))}" data-say="${esc(JSON.stringify(say))}">
 ${srchForm('srch-main')}

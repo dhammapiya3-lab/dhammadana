@@ -24,7 +24,7 @@ function dropTag(h, tag, attrRe) {
   return out + h.slice(i);
 }
 
-export function searchIndex(pages) {
+export function searchIndex(pages, en = {}) {
   const P = [];
   // 「법문집으로 배우는 한국어」는 같은 낱말·문법 풀이를 문장마다 다시 적으므로(지침), 갈래 안에서 앞 쪽에 이미 나온 같은 줄은 뺌 — 찾기 파일을 작게
   const catSeen = { talk: new Set() };
@@ -56,6 +56,8 @@ export function searchIndex(pages) {
   // 갈래 차례 → 주소 차례(숫자는 숫자로)
   const ci = Object.fromEntries(SEARCH_CATS.map(([k], i) => [k, i]));
   P.sort((a, b) => ci[a[2]] - ci[b[2]] || a[0].localeCompare(b[0], 'en', { numeric: true }));
-  const json = JSON.stringify({ p: P });
+  // 영어 불교 용어 → 빠알리어 (content/my-search-en.json — 운영자 요청 2026-12-20 '영어나 빠알리어로도 검색')
+  const E = {}; for (const [k, v] of Object.entries(en || {})) if (!k.startsWith('_') && Array.isArray(v)) E[k.toLowerCase().trim()] = v;
+  const json = JSON.stringify({ p: P, en: E });
   return { json, v: crypto.createHash('md5').update(json).digest('hex').slice(0, 10), pages: P.length, lines: P.reduce((n, x) => n + x[3].length, 0) };
 }

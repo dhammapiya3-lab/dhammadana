@@ -727,48 +727,149 @@
   const MYLA = x => /[\u1000-\u109f]/.test(x) ? '(?!' + MYM.source + ')' : '';
   const tokRe = toks => toks.length ? new RegExp(toks.map(x => reEsc(x) + MYLA(x)).join('|'), 'gi') : null;
   const markIn = (t, toks) => { const h = escH(t); if (!toks.length) return h; return h.replace(new RegExp(toks.map(x => reEsc(escH(x)) + MYLA(x)).join('|'), 'gi'), m => `<mark>${m}</mark>`); };
+  // 로마자 빠알리 → 미얀마 문자로 적힌 빠알리도 찾기 (운영자 요청 2026-12-20 '영어나 빠알리어로도 검색')
+  // 미얀마 문자 줄을 '접은 로마자'(부호 없는 a~z)로 바꿔 견줌 — 음절 첫 글자는 대문자(음절 가운데에서 시작·끝나는 곳은 찾은 것으로 치지 않음),
+  // 미얀마 고유어 음절(ို·ဲ·ော် 등)과 다른 글자는 빈칸. 끝 a 가 없는 미얀마 꼴(နိဗ္ဗာန် = nibbān)은 찾을 말 끝 a 를 뗀 꼴로, 그 음절이 ် 로 끝날 때만.
+  // 긴 모음은 á í ú 로 적어 둠 — 찾을 말에 ā ī ū 가 있으면 길이까지 맞춤(dāna 로 ဝေဒနာ vedanā 가 잡히지 않게), 부호 없이 쓰면(dana) 길이는 보지 않음.
+  const RC = { 'က': 'k', 'ခ': 'kh', 'ဂ': 'g', 'ဃ': 'gh', 'င': 'n', 'စ': 'c', 'ဆ': 'ch', 'ဇ': 'j', 'ဈ': 'jh', 'ဉ': 'n', 'ည': 'nn', 'ဋ': 't', 'ဌ': 'th', 'ဍ': 'd', 'ဎ': 'dh', 'ဏ': 'n', 'တ': 't', 'ထ': 'th', 'ဒ': 'd', 'ဓ': 'dh', 'န': 'n', 'ပ': 'p', 'ဖ': 'ph', 'ဗ': 'b', 'ဘ': 'bh', 'မ': 'm', 'ယ': 'y', 'ရ': 'r', 'လ': 'l', 'ဝ': 'v', 'သ': 's', 'ဟ': 'h', 'ဠ': 'l', 'အ': '', 'ဿ': 'ss' };
+  const RIV = { 'ဣ': 'i', 'ဤ': 'í', 'ဥ': 'u', 'ဦ': 'ú', 'ဧ': 'e', 'ဩ': 'o' }, RMED = { 'ျ': 'y', 'ြ': 'r', 'ွ': 'v', 'ှ': 'h' };
+  // s(NFC) → 접은 로마자, map 이면 글자마다 [원글 시작, 끝]
+  function myRom(s, map) {
+    let out = '';
+    const pos = []; { let o = 0; for (const c of s) { pos.push(o); o += c.length; } pos.push(o); }
+    const ch = [...s]; let i = 0, prev = false;
+    const sep = () => { if (out && out[out.length - 1] !== ' ') { out += ' '; if (map) map.push([pos[i], pos[i]]); } prev = false; };
+    while (i < ch.length) {
+      const c = ch[i];
+      if (RC[c] === undefined && !RIV[c]) { sep(); i++; continue; }
+      const st = i; let cons = RIV[c] ? '' : RC[c], vow = RIV[c] || 'a', bad = 0, nas = 0;
+      i++;
+      if (ch[i] === '\u1039' || (c === 'င' && ch[i] === '\u103a' && ch[i + 1] === '\u1039')) {   // 겹자음 앞 자음·kinzi — 앞 음절 받침
+        const n = c === 'င' && ch[i] === '\u103a' ? 2 : 1, add = c === 'င' ? 'n' : cons;
+        if (prev && add) { out += add; if (map) for (let k = 0; k < add.length; k++) map.push([pos[st], pos[st + n + 1]]); } else sep();
+        i += n; continue;
+      }
+      let med = ''; while (RMED[ch[i]]) { med += RMED[ch[i]]; i++; }
+      let e = 0;
+      for (; i < ch.length; i++) {
+        const m = ch[i];
+        if (m === 'ေ') { e = 1; vow = 'e'; } else if (m === 'ာ' || m === 'ါ') vow = e ? 'o' : 'á';
+        else if (m === 'ိ') vow = 'i'; else if (m === 'ီ') vow = 'í'; else if (m === 'ု') { if (vow === 'i') bad = 1; vow = 'u'; } else if (m === 'ူ') vow = 'ú';
+        else if (m === 'ံ') nas = 1; else if (m === '\u103a') { if (e) bad = 1; else vow = ''; }
+        else if (m === 'း' || m === '့') {} else if (m === 'ဲ' || m === 'ၚ') bad = 1; else break;
+      }
+      let r = cons + med + vow + (nas ? 'm' : '');
+      if (bad || !r) { sep(); continue; }
+      if (prev && out.endsWith('m') && /^[kgcjtd]/.test(r)) out = out.slice(0, -1) + 'n';   // ံ + 자음 → n (သံဃာ = sangha)
+      r = r[0].toUpperCase() + r.slice(1);
+      out += r; if (map) for (let k = 0; k < r.length; k++) map.push([pos[st], pos[i]]);
+      prev = true;
+    }
+    return out;
+  }
+  const FOLD = s => s.replace(/á/g, 'a').replace(/í/g, 'i').replace(/ú/g, 'u');
+  // 찾을 말 → [꼴, 끝 a 뗌, 길이까지 맞춤]
+  const QF = q => String(q).normalize('NFC').toLowerCase().replace(/ā/g, '1').replace(/ī/g, '2').replace(/ū/g, '3').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/1/g, 'á').replace(/2/g, 'í').replace(/3/g, 'ú').replace(/[^a-záíú]/g, '').replace(/m(?=[kgcjtd])/g, 'n').replace(/w/g, 'v');
+  const qVars = q => {
+    const ex = /[āīūĀĪŪ]/.test(String(q).normalize('NFC')), f0 = QF(q), f = ex ? f0 : FOLD(f0); if (f.length < 3) return [];
+    const v = [[f, 0, ex]]; if (f.length >= 4 && f.endsWith('a')) v.push([f.slice(0, -1), 1, ex]); return v;
+  };
+  const isU = x => !!x && x !== ' ' && x !== x.toLowerCase();
+  const isB = (C, k) => k >= C.length || C[k] === ' ' || isU(C[k]);
+  const VW = /[AEIOUÁÍÚ]/;
+  // 한 줄에서 찾기 — 음절 첫머리에서 시작해 음절 끝에서 끝나고, 가운데에 모음만인 음절(အ…)이 끼지 않게. 낱말 첫머리면 2, 낱말 가운데면 1
+  function romAt(C, L, F, v, cut, ex, cb) {
+    const H = ex ? L : F;
+    for (let i = H.indexOf(v); i >= 0; i = H.indexOf(v, i + 1)) {
+      const e = i + v.length;
+      if (!isU(C[i]) || !isB(C, e) || (cut && !isU(C[e - 1]))) continue;
+      let ok = true; for (let k = i + 1; k < e; k++) if (VW.test(C[k])) { ok = false; break; }
+      if (ok && cb(i, e) === false) return;
+    }
+  }
+  function romHit(C, L, F, vars) {
+    let best = 0;
+    for (const [v, cut, ex] of vars) romAt(C, L, F, v, cut, ex, i => { best = Math.max(best, !i || C[i - 1] === ' ' ? 2 : 1); if (best === 2) return false; });
+    return best;
+  }
+  // 줄에서 로마자로 찾은 곳의 미얀마 글자들
+  function romForms(raw, vars) {
+    const s = raw.normalize('NFC'), map = [], C = myRom(s, map), L = C.toLowerCase(), out = [];
+    for (const [v, cut, ex] of vars) romAt(C, L, FOLD(L), v, cut, ex, (i, e) => { const f = s.slice(map[i][0], map[e - 1][1]); if (f && !out.includes(f)) out.push(f); });
+    return out;
+  }
   const SR = document.getElementById('mySearch');
   if (SR) {
     const cats = JSON.parse(SR.dataset.cats || '[]'), say = JSON.parse(SR.dataset.say || '{}');
     const sayN = (k, n) => (say[k] || '').replace('{n}', MYDJ(n));
     const inp = SR.querySelector('input[name=q]'), sum = SR.querySelector('.srch-sum'), res = SR.querySelector('.srch-res'), chips = SR.querySelector('.srch-cats');
-    let IX = null, ixP = null, cat = '', last = null, timer = null;
+    let IX = null, ixP = null, cat = '', last = null, timer = null, EN = {}, ROM = false;
     const load = () => ixP || (ixP = fetch(SR.dataset.src).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+      EN = d.en || {};
       IX = d.p.map(([u, t, c, ls]) => ({ u, t, c, ls, n: ls.map(l => { const n = NZ(l); return [n, CP(n)]; }), tn: NZ(t) }));
       return IX;
     }).catch(e => { ixP = null; throw e; }));
     const pq = new URLSearchParams(location.search);
     if (pq.get('q')) inp.value = pq.get('q');
     if (pq.get('c')) cat = pq.get('c');
+    // 로마자 찾기 묶음 — 찾을 말 낱말마다 [접은 로마자 꼴…] (영어 불교 용어면 그 빠알리어 꼴도), 미얀마·한글이 들면 쓰지 않음
+    function romGroups(q) {
+      if (!/[a-z\u00c0-\u024f\u1e00-\u1eff]/i.test(q) || /[\u1000-\u109f\uac00-\ud7a3]/.test(q)) return null;
+      const lo = q.toLowerCase().replace(/\s+/g, ' ').trim(), enOf = w => EN[w] || (w.length > 3 && /s$/.test(w) && EN[w.slice(0, -1)]) || null, used = [];
+      const grp = (w, pali) => { const v = qVars(w); (pali || []).forEach(p => qVars(p).forEach(x => { x[2] = true; if (!v.some(y => y[0] === x[0])) v.push(x); })); /* 목록의 빠알리어는 길이까지 맞춤 */ if (pali) used.push([w, pali]); return v; };
+      let G;
+      if (enOf(lo) || lo.indexOf(' ') < 0) G = [grp(lo, enOf(lo))];
+      else G = lo.split(' ').map(w => grp(w, enOf(w)));
+      G = G.filter(g => g.length);
+      return G.length ? { G, used } : null;
+    }
     function search(q) {
       const qn = NZ(q), qc = CP(qn), toks = qn.split(' ').filter(Boolean);
       if (!qc) return null;
+      const rg = romGroups(q);
+      if (rg && !ROM) { IX.forEach(pg => { pg.r = pg.ls.map(l => { if (!/[\u1000-\u109f]/.test(l)) return null; const C = myRom(l.normalize('NFC')), L = C.toLowerCase(); return [C, L, FOLD(L)]; }); }); ROM = true; }
       const out = [];
       IX.forEach((pg, pi) => {
-        const hits = []; let sc = 0;
+        const hits = [], rh = {}; let sc = 0;
         pg.n.forEach(([ln, lc], li) => {
-          const s = hasQ(ln, qn) ? 3 : hasQ(lc, qc) ? 2 : (toks.length > 1 && toks.every(t => hasQ(ln, t))) ? 1 : 0;
+          let s = hasQ(ln, qn) ? 3 : hasQ(lc, qc) ? 2 : (toks.length > 1 && toks.every(t => hasQ(ln, t))) ? 1 : 0;
+          if (rg && pg.r[li]) {
+            const [C, L, F] = pg.r[li]; let w = 2;
+            if (rg.G.every(g => { const h = romHit(C, L, F, g); if (h) { w = Math.min(w, h); return true; } return hasQ(ln, FOLD(g[0][0])); })) { if (!s) s = w; rh[li] = 1; }
+          }
           if (s) { hits.push(li); sc += s; }
         });
         if (hasQ(pg.tn, qn) || hasQ(CP(pg.tn), qc)) sc += 5;
-        if (hits.length || sc) out.push({ pg, pi, hits, sc });
+        if (hits.length || sc) out.push({ pg, pi, hits, sc, rh });
       });
-      return { q, toks, out };
+      return { q, toks, out, rg };
     }
     function draw() {
       if (!last) { res.innerHTML = ''; sum.textContent = ''; chips.hidden = true; return; }
-      const { q, toks, out } = last, mt = [...new Set([q.trim(), ...toks])].filter(Boolean).sort((a, b) => b.length - a.length), re = tokRe(mt);
+      const { q, toks, out, rg } = last, mt0 = [...new Set([q.trim(), ...toks])].filter(Boolean);
+      // 로마자로 찾은 미얀마 글자 꼴 — 보이는 줄마다 (찾은 말 표시·결과 위 안내)
+      const allV = rg ? rg.G.flat() : [], FM = new Map(), fOf = (x, li) => { if (!rg || !x.rh[li]) return []; const k = x.pg.u + '#' + li; if (!FM.has(k)) FM.set(k, romForms(x.pg.ls[li], allV)); return FM.get(k); };
+      const seenF = [];
+      if (rg) out.forEach(x => x.hits.slice(0, 3).forEach(li => fOf(x, li).forEach(f => { if (!seenF.includes(f)) seenF.push(f); })));
+      const mt = [...new Set([...mt0, ...seenF])].sort((a, b) => b.length - a.length), re = tokRe(mt);
       const by = {}; out.forEach(x => (by[x.pg.c] = by[x.pg.c] || []).push(x));
       const places = out.reduce((n, x) => n + Math.max(1, x.hits.length), 0);
       sum.textContent = out.length ? `${sayN('search_n', places)} · ${sayN('search_pages', out.length)}` : say.search_none;
+      if (rg && (rg.used.length || seenF.length)) {
+        const ex = [];
+        if (rg.used.length) ex.push((say.search_en || '{w}').replace('{w}', rg.used.map(([w, p]) => w + ' → ' + p.join(', ')).join(' · ')));
+        if (seenF.length) ex.push((say.search_also || '{w}').replace('{w}', seenF.slice(0, 12).join('၊ ') + (seenF.length > 12 ? ' …' : '')));
+        ex.forEach(t => { const d = document.createElement('span'); d.className = 'srch-also'; d.textContent = t; sum.append(document.createElement('br'), d); });
+      }
       if (cat && !by[cat]) cat = '';
       chips.hidden = !out.length;
       chips.innerHTML = [['', say.search_all, out.length], ...cats.filter(([k]) => by[k]).map(([k, l]) => [k, l, by[k].length])]
         .map(([k, l, n]) => `<button type="button" data-c="${k}" aria-pressed="${k === cat}">${escH(l)} <span class="n">${MYDJ(n)}</span></button>`).join('');
-      const hl = encodeURIComponent(q.trim());
+      const hlOf = (x, li) => { const f = fOf(x, li); return encodeURIComponent((f.length && !hasQ(x.pg.n[li][0], NZ(q)) ? f[0] : q).trim()); };
       const pageH = x => {
-        const pg = x.pg, sn = x.hits.slice(0, 3).map(li => {
-          const raw = pg.ls[li]; let t = raw;
+        const pg = x.pg, hl = x.hits.length ? hlOf(x, x.hits[0]) : encodeURIComponent(q.trim()), sn = x.hits.slice(0, 3).map(li => {
+          const raw = pg.ls[li]; let t = raw; const hl = hlOf(x, li);
           const m = re && re.exec(raw); if (re) re.lastIndex = 0;
           if (t.length > 160) { const at = m ? Math.max(0, m.index - 50) : 0; t = (at ? '…' : '') + t.slice(at, at + 150) + (at + 150 < raw.length ? '…' : ''); }
           return `<li><a href="${pg.u}?hl=${hl}&amp;at=${encodeURIComponent(raw.slice(0, 40))}">${markIn(t, mt)}</a></li>`;
@@ -797,6 +898,7 @@
       if (!CP(NZ(q))) { last = null; draw(); url(); return; }
       if (!IX) { sum.textContent = say.search_loading; try { await load(); } catch (e) { sum.textContent = say.search_fail; return; } }
       if (q !== inp.value) return;
+      if (!ROM && romGroups(q)) { sum.textContent = say.search_loading; await new Promise(r => setTimeout(r, 30)); if (q !== inp.value) return; }   // 처음 로마자로 찾을 때 미얀마 글을 로마자로 바꾸는 동안
       last = search(q); draw(); url();
     }
     inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 250); });

@@ -702,6 +702,7 @@ html.mode-night .km-qres.bad,html.mode-night .km-mres.bad{color:#ff8a80}
 .srch-cats button[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
 .srch-cats .n{opacity:.75;font-size:.9em}
 .srch-sum{margin:8px 0 4px}
+.srch-also{font-size:14px;line-height:1.8}
 .sr-cat{margin:22px 0 0}
 .sr-cat h2{font-size:19px;margin:0 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--robe)}
 .sr-cat h2 .n{font-size:14px;font-weight:400}
