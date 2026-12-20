@@ -10,7 +10,7 @@
   const V = (document.currentScript && (document.currentScript.src.match(/[?&]v=([^&]+)/) || [])[1]) || '';
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[\s\-·‐ṁ]+/g, m => /ṁ/.test(m) ? 'm' : '');
-  const lang = e => e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
+  const lang = e => e.olang ? e.olang : e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
   const num = n => Number(n).toLocaleString('ko-KR');
   // 출처 쪽 표시를 낭독기용 글로 (운영자 요청 2026-12-15): 'M1.0016 · V1.0015 §14' → '미얀마 판 1권 16쪽, VRI 판 1권 15쪽, 14번 문단'
   //   M = 미얀마 6차 결집본 인쇄 판 쪽, V = VRI 판 쪽(6차 결집본 CST 의 쪽 표시 ⟦M⟧·⟦V⟧ 와 같음), 앞 숫자 = 권(0 은 한 권짜리라 권을 읽지 않음), § = 문단 번호.
@@ -101,11 +101,11 @@
     const see = e.see && e.see.length && lv < 3 ? `<div class="t-sec"><h4>함께 보기 <span class="muted small">— 누르면 바로 아래에 펼쳐집니다</span></h4><div class="t-see">${e.see.map(s => `<button type="button" aria-expanded="false" data-tsee="${esc(s.id || '')}">${esc(s.label)}</button>`).join('')}</div><div class="t-subs"></div></div>` : '';
     const H4 = lv ? 'h4' : 'h3';
     return `<article class="t-card" data-tid="${esc(e.id)}"><div class="t-head"><${H4} class="t-hd" tabindex="-1">${esc(e.hd || e.ko)}${e.gl ? `<span class="t-gl">(${esc(e.gl)})</span>` : ''}${e.kind ? `<span class="t-kind">${esc(e.kind)}</span>` : ''}</${H4}><button type="button" class="t-tbm" data-tbm="${esc(e.id)}" aria-pressed="${tbHas(e.id)}" aria-label="${esc(e.hd || e.ko)} 용어 책갈피">${tbHas(e.id) ? '★ 책갈피됨' : '☆ 책갈피'}</button></div>
-<div class="t-pl">${e.orig ? `<span lang="${L}">${esc(e.orig)}</span> · 빠알리 어원 ` : ''}<span class="pi" lang="pi" aria-hidden="true">${esc(e.pali)}</span> <span class="sr">빠알리어 </span><span class="muted">(${esc(e.say)})</span></div>
+<div class="t-pl">${e.orig ? `<span lang="${L}">${esc(e.orig)}</span>${e.pali ? ' · 빠알리 어원 ' : ''}` : ''}${e.pali ? `<span class="pi" lang="pi" aria-hidden="true">${esc(e.pali)}</span> <span class="sr">빠알리어 </span><span class="muted">(${esc(e.say)})</span>` : ''}</div>
 <div class="t-forms muted">책 속 표기: ${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ')}${e.n ? ` — 도서관 책 ${num(e.n)}회${e.nb ? ` · ${e.nb}권` : ''}` : ''}</div>${e.alt && e.alt.length ? `<div class="t-alt muted">참고 번역어: ${e.alt.map(esc).join(' · ')}</div>` : ''}${e.tlf && e.tlf.length ? `<div class="t-tlf muted">책 속 음역: ${e.tlf.map(esc).join(' · ')}</div>` : ''}${e.pv && e.pv.length ? `<div class="t-pv muted">다른 빠알리 표기: <span class="pi">${e.pv.map(x => P(x)).join(' · ')}</span></div>` : ''}${hom}
 <p class="t-easy">${P(e.easy)}</p>
 ${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${P(e.word)}</div></div>` : ''}
-<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>${pvn ? `<div class="t-sec"><h4>비슷한 빠알리 말과 다른 점</h4><div class="t-basis">${pvn}</div></div>` : ''}
+${e.modern ? `<div class="t-sec"><h4>원전 근거 없음 <span class="muted small">— 현대 이름 · 도서관 책 속 설명</span></h4><div class="t-basis">${(e.bk || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(b.t)}</q></p><p class="t-src"><cite>${esc(b.src)}</cite></p></div>`).join('')}</div></div>` : `<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>`}${pvn ? `<div class="t-sec"><h4>비슷한 빠알리 말과 다른 점</h4><div class="t-basis">${pvn}</div></div>` : ''}
 ${more}${mpl}${oeq}${ref}${see}</article>`;
   }
   const cardFor = (i, lv) => Promise.all([getE(i), H.lex().catch(() => {})]).then(([e]) => card(e, lv));
@@ -255,9 +255,9 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
         const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), e.say || '', ...(e.sk || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0]), ...(e.mp || [])];
         if (f && !keys.some(hit)) continue;
         // 자주 나오는 순(운영자 요청 2026-12-15): 용어 하나에 한 줄 — 도서관 책에 나온 횟수·책 수
-        if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; rows.push(mode === 'k' ? [e.hd, e.pali + c, e.i, '', e.n || 0] : [e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
-        if (mode === 'k') { for (const k of e.forms || []) rows.push([(e.fl || {})[k] || k, (k === (e.forms || [])[0] ? '' : '→ ' + e.hd + ' · ') + e.pali + (e.orig ? ' · ' + e.orig : ''), e.i, '']); }
-        else rows.push([e.pali, (e.forms || []).join(' · '), e.i, 'pi']);
+        if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; if (mode === 'k') rows.push([e.hd, (e.pali || e.orig || '') + c, e.i, '', e.n || 0]); else if (e.pali) rows.push([e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
+        if (mode === 'k') { const fs = e.forms || [], inF = fs.includes(e.ko), pl = [e.pali, e.orig].filter(Boolean).join(' · '); /* 표제어가 책 속 표기에 없으면(땀바빤니 디빠·외도의 교단처럼 자체 표제어, 운영자 요청 2026-12-20) 표제어 줄을 따로 */ if (!inF && (!f || hit(e.ko) || hit(e.hd))) rows.push([e.hd, pl, e.i, '']); for (const k of fs) rows.push([(e.fl || {})[k] || k, (inF && k === fs[0] ? '' : '→ ' + e.hd + ' · ') + pl, e.i, '']); }
+        else if (e.pali) rows.push([e.pali, (e.forms || []).join(' · '), e.i, 'pi']);
       }
       const all = letter ? rows.filter(r => first(r[0]) === letter) : rows;
       const LOC = { k: 'ko', p: 'en', e: 'en', m: 'my' }[mode];
