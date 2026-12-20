@@ -127,10 +127,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0084/DL-0084_3판3쇄.pdf"
       },
       "pdf_more": [],
       "pdf_print": {
