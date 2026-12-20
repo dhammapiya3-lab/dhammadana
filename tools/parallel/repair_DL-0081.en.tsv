@@ -1,0 +1,42 @@
+# DL-0081 『염신경』 ↔ 영어 원서 (2026-12-20)
+# 비구들의 이야기 첫 문장(“참으로 놀랍습니다. 벗들이여!”)은 원서 Meanwhile it was being said 문장과
+cut	“참으로 놀랍습니다. 벗들이여!	Meanwhile it was being said among them
+cut	‘참으로 놀랍습니다. 벗들이여!	Meanwhile it was being said amongst us
+# 쪽이 넘어가며 떨어진 '공부 짓는다.'는 앞 문장에. 한국어판에는 원서의 도공(turner) 비유(원서 82쪽)가 없음 — 원서만
+join	공부 짓는다.~2
+cut	4. 그가 이와 같이	4. ‘As he abides thus
+cut	-	‘Just as a skilled turner
+# 쪽이 넘어가며 앞 항목 끝 글과 다음 번호 문장이 한 문장으로 묶인 곳 — 번호에서 나눔
+cut	10. 그가 이와 같이	10. ‘As he abides
+cut	24. 그가 이와 같이	24. ‘As he abides
+# 번호 앞에서 떨어진 앞 항목 끝 글(쪽이 넘어간 것)은 앞 짝에
+join	위· 똥· 쓸개즙~2
+join	같고, 그와 같이 될 것이며, 그에서~6
+# 35장 끝 문장이 쪽을 넘어 따로 떨어진 것
+join	희열과 행복감이 배어들지 않은 데가 없다.~4
+# 원서 61~65 는 Sutta 77 을 가리키며 줄여 적음 — 번호 항목마다 한 짝
+regroup	60. 그는 보다 높은	66. 그는 또한 모든
+item	60. 그는 보다 높은	60. ‘He becomes one who obtains
+item	61. 그는 여러	61. ‘He wields
+item	62. 그는 또 인간의	62. ‘With the heavenly ear
+item	63. 그는 또 마음으로	63. ‘He encompasses
+item	64. 그는 (한량없는)	64. ‘He recollects
+item	65. 그는 또 인간의	65. ‘With the heavenly eyesight
+item	66. 그는 또한 모든	66. ‘By realization
+end
+# 원서 61 은 '. . .' 로 줄인 한 문단 — 한국어 61 전체와 한 짝 (점 줄임표에서 문장이 나뉘지 않게)
+join	하나가 되었다가 여럿이
+join	한다. 그는 나타났다
+join	그는 나타났다 사라졌다
+join	벽이나 담이나 산을
+join	땅에서도 잠겼다
+join	물 위에서 빠지지
+join	저 강렬하고 장대한
+# '전면에 염을 확립하여 … 마음을 집주하여 숨을 들이쉬고 … 내쉰다' 는 원서 'Here, bhikkhus, … mindful he breathes out.' 한 문장과
+cut	길게 들이쉬면서는	‘Breathing in long
+join	그는 마음을 집주
+# 35·38 의 비유(못·연꽃)는 원서 'Just as …' 문장과 한 짝 — 쪽이 넘어가며 갈린 뒷부분도 그 짝에
+cut	비구들이여, 마치 밑바닥에 있는 샘	Just as though there were a lake
+join	전체 호수의 그 어느
+cut	비구들이여, 만약 청련 못이나	Just as, in a water-lily pond
+join	흠뻑 적시고 두루 채우고 충만하게 하고 고루 배어든다면

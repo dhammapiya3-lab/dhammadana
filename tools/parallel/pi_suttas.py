@@ -34,6 +34,11 @@ BOOKS = {
    ]},
  # 『구도의 마음, 자유』 — 「관련 있는 경전 말씀」 인용 둘(SN 12.68 일부·SN 35.153 일부)과 본문 까알라아마 경(AN 3.65, VRI 3.66).
  # 영어 원서(이 책 부록 Ⅰ) 짝을 다리로 씀(bridge). 인용은 장 제목을 경 제목과 짝짓지 않음(nohead). (운영자 요청, 2026-12-20)
+ # 『염신경』(고요한소리) — MN 119 Kāyagatāsatisuttaṃ (VRI s0203m). 영어 원서(Ñāṇamoli 역) 짝을 다리로 씀. (운영자 요청, 2026-12-20)
+ 'DL-0081': {'title': 'Majjhimanikāya · Uparipaṇṇāsapāḷi — Kāyagatāsatisuttaṃ (MN 119)', 'bridge': 'en',
+   'suttas': [
+    ('염신경', '가부좌하고', 's0203m', 'Kāyagatāsatisuttaṃ', 'mn119'),
+   ]},
  'DL-0080': {'title': 'Aṅguttaranikāya · Saṃyuttanikāya (경마다)', 'bridge': 'en',
    'suttas': [
     ('관련 있는 경전 말씀', '구도의 마음, 자유', 's0302m', 'Kosambisuttaṃ', 'sn12.68',
