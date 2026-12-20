@@ -1,0 +1,503 @@
+[
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     160,
+     412,
+     272
+    ],
+    "ko": "비구와\n시든 나무",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 48,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     278,
+     412,
+     340
+    ],
+    "ko": "법구경 주석서에 나오는\n만족 이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     303,
+     640,
+     343
+    ],
+    "ko": "한 비구의 소박한 수행",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     347,
+     772,
+     442
+    ],
+    "ko": "사왓티 가까운 장터 마을에 검소하고 만족할 줄 아는 니가마와시 띳사 장로가 살았습니다.\n그는 가까운 친척들이 사는 마을에서만 탁발했습니다.\n다른 비구들은 이를 보고 “저분은 친척들과 너무 가까이 지낸다.”라고 말했습니다.\n아나타삔디까 같은 큰 시주들이 도시에서 넉넉히 공양을 올리는데도 그가 집착한다고 여긴 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     102,
+     340,
+     174
+    ],
+    "ko": "스승께 전해진\n이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     20,
+     178,
+     340,
+     416
+    ],
+    "ko": "스승께서 띳사 장로를 부르시어\n바로 물으셨습니다.\n“비구여, 그대가 이러저러하게\n지낸다는 말이 사실인가?”\n“세존이시여, 사실이 아닙니다…\n저는 그 사람들에게서 먹을 만큼만\n받습니다. 거칠든 좋든 저를\n지탱하기에 넉넉합니다. 저는 친척들과\n가까이 어울려 지내지 않습니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     464,
+     123,
+     792,
+     199
+    ],
+    "ko": "“장하다, 장하다,\n비구여!”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     421,
+     128,
+     464,
+     173
+    ],
+    "ko": " ",
+    "cover": [
+     251,
+     249,
+     236
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     448,
+     205,
+     796,
+     427
+    ],
+    "ko": "스승께서는 장로의 참된 성품을 아시고\n그를 칭찬하셨습니다. 그리고 비구들에게\n말씀하셨습니다. “나 같은 스승을 얻고서\n검소하게 사는 것은 조금도 이상한 일이\n아니다. 검소함은 나의 성품이요\n나의 습관이기 때문이다.” 이를 밝히시려고\n전생 이야기를 들려주셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     347,
+     608,
+     390
+    ],
+    "ko": "앵무새 왕 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     102,
+     391,
+     698,
+     448
+    ],
+    "ko": "옛날 히말라야 무화과나무 숲에 앵무새 수천 마리가 살았고,\n그 가운데 하나가 왕이었습니다. 그가 살던 나무의 열매가\n다 시들어 없어졌어도 왕은 그 나무에 남았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     122,
+     368,
+     203
+    ],
+    "ko": "시든 세상에서도\n흔들림 없이",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     208,
+     372,
+     423
+    ],
+    "ko": "다른 앵무새들이 열매 많은 나무로\n떠나갔어도 왕은 눈에 띄는 대로\n새순이나 잎이나 나무껍질을 먹었습니다.\n강가 강의 물을 마시며 더없이 행복하고\n만족하게 지냈으니, 그 덕행 때문에\n신들의 왕 삭까의 옥좌까지 흔들렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     346,
+     560,
+     379
+    ],
+    "ko": "하늘에서 내린 시험",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     20,
+     381,
+     780,
+     446
+    ],
+    "ko": "삭까는 앵무새를 보고 그 만족을 시험해 보기로 했습니다. 신통력으로 나무를 시들게 하니\n나무는 구멍투성이 그루터기만 남아 바람이 불면 먼지를 날렸습니다. 그래도 앵무새는\n그 먼지를 먹고 강가 강의 물을 마시며, 어디에도 가지 않고 무화과나무 꼭대기에 앉아 있었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     26,
+     512,
+     63
+    ],
+    "ko": "거위 왕과 앵무새",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     66,
+     528,
+     111
+    ],
+    "ko": "앵무새가 여전히 행복한 것을 보고, 삭까는\n거위 왕의 모습으로 나타나 말을 건넸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     290,
+     157,
+     576,
+     258
+    ],
+    "ko": "“푸른 나무가 많고\n열매 많은 나무도 많은데\n어찌하여 이 마른 고목에서\n그대 마음은 즐거움을 찾는가?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     29,
+     624,
+     72
+    ],
+    "ko": "우정에 뿌리내린 대답",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     156,
+     308,
+     242
+    ],
+    "ko": "“여러 해 동안 새들이\n많은 열매를 먹었지요.\n열매 없는 줄 알지만\n그래도 나는 이 나무를 사랑하오.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     250,
+     308,
+     349
+    ],
+    "ko": "“열매 때문에 사랑하던 이들은\n열매가 없으니 떠나갔소.\n제 잇속에만 밝은 그들은\n친구를 버렸지요.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     24,
+     26,
+     376,
+     64
+    ],
+    "ko": "의리에 내린 보답",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     66,
+     436,
+     111
+    ],
+    "ko": "감동한 삭까는 앵무새의 소원을 들어주겠다고 했습니다.\n앵무새는 오직 그 나무가 다시 살아나기만을 바랐습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     371,
+     376,
+     439
+    ],
+    "ko": "“그러자 그는 감로를 떠서 나무에\n뿌렸으니, 가지가 돋아나 시원한\n그늘을 드리우며 아름답게 자랐다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     29,
+     624,
+     72
+    ],
+    "ko": "현재에 드러난 과거",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     83,
+     394,
+     152
+    ],
+    "ko": "“그때의 삭까는 아난다였고,\n앵무새 왕은 바로 나였다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     387,
+     93,
+     416,
+     133
+    ],
+    "ko": " ",
+    "cover": [
+     249,
+     247,
+     233
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     154,
+     394,
+     242
+    ],
+    "ko": "“비구들이여, 만족은 나의 성품이요\n나의 습관이다. 그러니 내 아들\n니가마와시 띳사가 … 나를 스승으로\n얻은 것은 조금도 이상하지 않다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-09-Nigamavasi-Tissa-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     96,
+     373,
+     704,
+     442
+    ],
+    "ko": "방일하지 않음을 기뻐하고 방일에서 두려움을 보는 비구는\n물러날 수 없으니, 열반에 아주 가까이 있다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
