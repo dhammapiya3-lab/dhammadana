@@ -651,6 +651,8 @@ async function searchPass(tok, quick) {
     if (scope === 'all' && b.lang && has(b.lang) && !why.length) why.push('원서 언어');
     if ((scope === 'all' || scope === 'author') && [b.byline, b.teacher, b.teacherRoman, b.tradition, ...(b.teacherAliases || [])].some(has)) why.push('스승·저자');
     if ((scope === 'all' || scope === 'tr') && has(b.tr)) why.push('옮긴이');
+    // 출판사 (운영자 요청, 2026-12-20 — 검색 범위 '출판사', 전체 검색에도): 지금 판의 종이책·전자책 출판사 + 'OO 출간' 단체 + 그 단체의 다른 이름
+    if ((scope === 'all' || scope === 'pub') && (b.pub || []).some(has)) why.push('출판사');
     const qd = q.replace(/[^0-9xX]/g, ''); if (scope === 'all' && qd.length >= 10 && (b.isbn || []).some(x => x.replace(/[^0-9xX]/g, '') === qd)) why.push('ISBN');
     if ((scope === 'all' || scope === 'topic') && [...b.topics, ...b.main].some(has)) why.push('주제');
     let body = [];
@@ -704,6 +706,7 @@ async function searchPass(tok, quick) {
   const infoHtml = info.map(({ b, why }) => `<div class="sr-book">${thumb(b)}<div class="sr-bi">
       <a class="sr-t" href="/book/${b.id}/">${hl(b.title, terms)}</a>
       <div class="sr-m">${hl(b.byline, terms)}${b.tr ? ' | ' + hl(b.tr, terms) : ''}</div>
+      ${(b.pub || []).some(t => terms.some(x => norm(t).includes(x))) ? `<div class="sr-m">출판사: ${(b.pubShow || b.pub).map(t => hl(t, terms)).join(', ')}</div>` : ''}
       ${[...b.topics].some(t => terms.some(x => norm(t).includes(x))) ? `<div class="sr-m">주제: ${b.topics.map(t => hl(t, terms)).join(', ')}</div>` : ''}
       <div class="sr-why">${why.map(w => `<span>${w}에서 찾음</span>`).join('')}</div></div></div>`).join('');
   // 결과 줄은 처음 4곳만 그리고, 나머지는 '더 보기'를 누를 때 그림 (2026-12-13 '검색이 느림' — 책마다 60곳까지 한꺼번에 그리면 휴대폰에서 몇 초)
@@ -727,7 +730,7 @@ async function searchPass(tok, quick) {
   box.innerHTML = (group ? `<div class="variant-note"><span>‘${esc(q)}’와 같은 말인 ${group.filter(x => norm(x) !== norm(q)).map(x => `‘${esc(x)}’`).join(', ')}도 함께 찾았습니다.</span><button id="exactBtn">입력한 표기만 찾기</button></div>`
       : exact ? `<div class="variant-note"><span>입력한 표기 ‘${esc(q)}’만 찾았습니다.</span><button id="exactBtn">비슷한 표기도 찾기</button></div>` : '')
     + (res.length || orRes.length || orWait || quick ? `<div class="sr-sum">${info.length ? `<a href="#srInfo">책 <b>${info.length}</b>권</a>` : ''}${inBody.length ? `<a href="#srBody">본문 <b>${nBody}</b>곳${inBody.some(r => r.body.length >= 60) ? ' 이상' : ''}</a>` : ''}${orSum(orRes)}</div>`
-      + (info.length ? `<section id="srInfo" class="sr-sec"><h2 class="sr-h">📚 책 정보에서 찾음 <small>제목·저자·옮긴이·주제</small></h2>${infoHtml}</section>` : '')
+      + (info.length ? `<section id="srInfo" class="sr-sec"><h2 class="sr-h">📚 책 정보에서 찾음 <small>제목·저자·옮긴이·출판사·주제</small></h2>${infoHtml}</section>` : '')
       + (inBody.length ? `<section id="srBody" class="sr-sec"><h2 class="sr-h">📖 책 본문에서 찾음 <small>누르면 그 쪽을 바로 엽니다</small></h2>${bodyHtml}</section>` : '')
       + (quick ? QW : orWait ? WAIT : orSec(orRes))
       : NONE);

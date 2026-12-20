@@ -976,8 +976,8 @@ for (const t of TEACHERS) {
 // 검색
 put('search/index.html', layout({
   title: '검색', page: 'search', body: `<div class="wrap"><h1 class="sr">검색</h1><form class="search-top" id="sForm" role="search" action="/search/">
-  <label for="sq" class="sr">검색어</label><input id="sq" name="q" placeholder="제목, 스승, 옮긴이, 주제어, 본문" autocomplete="off">
-  <label for="scope" class="sr">검색 범위</label><select id="scope" name="scope"><option value="all">전체</option><option value="title">제목</option><option value="author">스승·저자</option><option value="tr">옮긴이·편자</option><option value="body">본문</option><option value="terms">용어 사전</option></select>
+  <label for="sq" class="sr">검색어</label><input id="sq" name="q" placeholder="제목, 스승, 옮긴이, 출판사, 주제어, 본문" autocomplete="off">
+  <label for="scope" class="sr">검색 범위</label><select id="scope" name="scope"><option value="all">전체</option><option value="title">제목</option><option value="author">스승·저자</option><option value="tr">옮긴이·편자</option><option value="pub">출판사</option><option value="body">본문</option><option value="terms">용어 사전</option></select>
   <button class="btn" type="submit">찾기</button></form>
   <div id="sResult"><p class="muted">찾을 말을 넣어 보세요. 예: <a href="/search/?q=위빳사나">위빳사나</a>, <a href="/search/?q=마음챙김">마음챙김</a>, <a href="/search/?q=난다말라비왐사">난다말라비왐사</a>, <a href="/search/?q=쉐우민">쉐우민</a></p></div></div>`
 }));
@@ -1485,7 +1485,7 @@ const site = {
   variants: VARIANTS,
   books: LIB().map(b => {
     const t = teacherById(b.teacher), tr = bookTrad(b);
-    return { id: b.id, title: b.title, subtitle: b.subtitle || '', orig: b.original_title || '', lang: langsOf(b).join(', '), cover: b.cover || '', byline: b.byline, tr: b.translator || '', teacher: t ? t.name : '', teacherRoman: t ? t.roman : '', teacherAliases: t ? t.aliases : [], tradition: tr ? tr.name : '', topics: b.topics || [], main: b.main || [], isbn: (b.editions || []).flatMap(x => [x.isbn, x.isbn_ebook]).filter(Boolean), manifest: readerManifest(b), desc: (b.description || '').slice(0, 300) };
+    return { id: b.id, title: b.title, subtitle: b.subtitle || '', orig: b.original_title || '', lang: langsOf(b).join(', '), cover: b.cover || '', byline: b.byline, tr: b.translator || '', pub: [...new Set(pubsAll(b).flatMap(x => { const p = provOfPub(x.key); return [x.name, x.show, ...(p ? [p.name, p.filter_name, ...(p.aliases || [])] : [])]; }).filter(Boolean).map(String).flatMap(n => /我無/.test(n) ? [n, n.replace(/我無/g, '아무')] : [n]))], pubShow: pubsAll(b).map(x => x.name), teacher: t ? t.name : '', teacherRoman: t ? t.roman : '', teacherAliases: t ? t.aliases : [], tradition: tr ? tr.name : '', topics: b.topics || [], main: b.main || [], isbn: (b.editions || []).flatMap(x => [x.isbn, x.isbn_ebook]).filter(Boolean), manifest: readerManifest(b), desc: (b.description || '').slice(0, 300) };
   }),
   aliases: [...TEACHERS.map(t => [t.name, ...(t.aliases || []), t.roman].filter(Boolean)), ...TRADS.map(t => [t.name])]
 };
