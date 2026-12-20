@@ -36,7 +36,13 @@
   "content_languages": [],
   "original_source": "The Wheel Publication No. 8 BUDDHIST PUBLICATION SOCIETY, Kandy․Sri Lanka",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0080/DL-0080_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "",
   "main": [
