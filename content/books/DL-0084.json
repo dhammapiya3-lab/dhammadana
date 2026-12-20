@@ -35,7 +35,16 @@
   ],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "Anāgārika Dharmapāla — A Biographical Sketch",
+      "by": "Bhikkhu Sangharakshita",
+      "edition": "Buddhist Publication Society, Kandy • Ceylon · The Wheel Publication No. 70/71/72 · First Edition 1952 (Mahā Bodhi Society, Diamond Jubilee Souvenir) · Second Edition 1956 (Mahā Bodhi Society, Calcutta) · Third Edition 1964 · Fourth Printing 1983 · BPS Online Edition © 2008 (PDF 123쪽)",
+      "url": "",
+      "note": "한국어판 ‘원서 속표지’에는 The Wheel Publication No. 70-72, 1964 로 적혀 있음. 한국어판은 원서를 줄이고 다듬어 옮긴 편역이라 원서에만 있는 문장이 많고, 순서를 바꾸어 옮긴 곳이 있음."
+    }
+  ],
   "originals": [
     {
       "lang": "영어",

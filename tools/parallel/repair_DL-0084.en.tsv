@@ -1,0 +1,40 @@
+# DL-0084 『다르마빨라』 ↔ Anāgārika Dharmapāla: A Biographical Sketch (2026-12-20) — 한국어판이 원서 한 문장을 둘로 나눈 곳 등은 앞 짝에 합침
+join	동시에 ‘모든 생명을
+cut	이 말은 그의 일생을	How deep was the impression
+join	궁극적인 완전함을
+join	이후 이 이름은 전 세계
+join	그 후 그가 일본에 대해
+join	애석하도다!
+join	《세인트 루이스 옵저버》
+join	그들은 듣고 싶었던
+join	그리고 한국의 승단 대표에게
+join	당시 런던에는 영국
+join	하여튼 그런 노력 끝에
+join	영국을 떠날 즈음
+join	일기장에 그는 자신이
+cut	-	First Visit to Buddha Gaya
+join	다르마빨라는 인도의 불교성지를
+cut	백인 불교도의 말을	The peasants that assembled
+join	그는 스리랑카인의 민족주의를
+# 원서에만 있는 문단(한국어판이 옮기지 않은 문단)도 '문장마다' 보기에서 보이게 — 앞뒤 짝의 원서 칸에 더함
+# 먼저 그 자리 뒤에 남은 '원서만 있는 줄'을 앞 짝에 합쳐 원서 차례가 어긋나지 않게
+absorb	백인 불교도의 말을 듣기 위해	5
+absorb	이 역사적 서찰은 아시아	10
+absorb	그러나 대다수 일본 승려들이	10
+absorb	비록 그의 소망이던 영국	5
+absorb	나는 죽어 바아라아나시의	10
+# 117쪽 'It was the last flaring up…'(마지막 병의 시작)은 '생명의 기름이…' 짝으로
+cut	생명의 기름이 다해 감을	It was the last flaring up
+addor	백인 불교도의 말을 듣기 위해	90	end
+addor	이 역사적 서찰은 아시아	100	end
+addor	이 역사적 서찰은 아시아	101	end
+addor	그러나 대다수 일본 승려들이	106	end
+addor	그러나 대다수 일본 승려들이	107	end
+addor	그러나 대다수 일본 승려들이	108	end
+addor	1925년 가을 다르마빨라는 런던에	219	end
+addor	1925년 가을 다르마빨라는 런던에	220	end
+addor	1925년 가을 다르마빨라는 런던에	221	end
+addor	비록 그의 소망이던 영국	228	end
+addor	비록 그의 소망이던 영국	230	end
+addor	나는 죽어 바아라아나시의	243	end
+# 원서에만 있는 소제목(Adyar and Return to Ceylon·Back in Ceylon·First Visit to England·Chicago·Visit to Mrs. Foster (1913)…·Illness·Back in Ceylon 1927·Sarnath – Lower Ordination·Last Illness and Death)은 본문 짝에 넣지 않음(제목·본문 섞지 않음)

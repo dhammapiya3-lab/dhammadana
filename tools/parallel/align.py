@@ -30,6 +30,7 @@ ap.add_argument('--fnpin', action='append', default=[], help='각주 짝을 손�
 ap.add_argument('--move', action='append', default=[], help='한국어판이 원서와 순서를 바꿔 옮긴 곳: "원서 A-B>C" — 원서 문단 A~B 를 C(번호 또는 @글 첫머리, end 면 맨 뒤) 앞으로 옮겨 짝짓고, 그 묶음에 순서가 다르다는 메모(note)를 붙임 (DL-0001 Ⅳ장)')
 ap.add_argument('--base', type=float, default=0.0, help='짝짓기 점수에서 뺄 바탕 뜻 비슷함 — 미얀마어처럼 관계없는 문장도 뜻 비슷함이 높게 나오는 말에서, 줄여 옮긴 곳을 억지로 짝짓지 않고 건너뛰게 (DL-0001: 0.25)')
 ap.add_argument('--my-comma', action='store_true', help="미얀마어 원서의 말끝(…တယ်၊ …ဘူး၊ 등) 뒤 '၊' 에서도 문장을 나눔 — 법문을 받아 적은 책은 '။' 대신 '၊' 로 말을 이어 적어 한 문단이 한 문장이 됨 (DL-0001)")
+ap.add_argument('--en-abbr', default='', help="원서 문장을 이 줄임말 뒤에서는 나누지 않음(정규식 '|' 로) — 예 DL-0084 'Col|Mme|St|Prof|Rev' (Col. Olcott·Mme. Blavatsky·St. Thomas)")
 ap.add_argument('--en-semi', action='store_true', help="원서 문장을 쌍반점(;) 뒤에서도 나눔 — 보디 스님 니까야 번역처럼 되풀이 구절을 ; 로 길게 이은 원서를 한국어판이 여러 문장으로 옮긴 곳 (DL-0022)")
 ap.add_argument('--en-drop', action='append', default=[], help='한국어판에 없는 원서 문장(정규식, 문장 첫머리부터)은 짝짓기에서 빼고 원서만 있는 줄로 둠 — 예 MN10 의 선반공 비유 (DL-0022)')
 ap.add_argument('--ko-join', action='store_true', help='쪽이 넘어가며 한국어 문장이 두 문단으로 갈라진 곳(앞 문단이 문장 끝 부호 없이 끝남)은 한 문장으로 짝지음 (DL-0022)')
@@ -172,6 +173,7 @@ def __sents(t, lang):
             # 경전·책 약어('B. Dict.' 'Vis. M.' 'S. XXII.' 'Dhp.' 'Comm.') 뒤, 생략 점('. . .')에서는 나누지 않음 (DL-0015)
             if re.search(r'(?:^|[\s(])(?:[A-Z]|B|Vis|Dict|Comm|Dhp|Snp|Ud|Fund|Vol|ff|lit|Cf|[IVX]+|Vin|Mv|Cv|Iti|Dh|Sn|Thag|Thig|Khp|Comy|Ch|Sv|Pārā|Pāc|Sangh)\.$', t[a:m.start() + 1].strip()) and not re.search(r'[a-z]{3}\.$', t[a:m.start() + 1].strip()[-5:]) or nx == '.': continue
             if re.search(r'(?:^|[\s(])(?:[A-Z]\.){2,3}$', t[a:m.start() + 1].strip()): continue
+            if A.en_abbr and re.search(r'\b(?:' + A.en_abbr + r')\.$', t[a:m.start() + 1].strip()): continue   # 책마다 줄임말 (DL-0084)
             if re.search(r'\.\s?\.$', t[a:m.start()]) and nx == '(': continue   # 점선 목록 '1) Earth element . . . (pathavī∙dhātu)' 의 점선 끝 (DL-0034)   # 이름 머리글자 'T.W. Rhys Davids'·'C.A.F.' (DL-0029)
         # 따옴표 뒤 이음말('…존재한다.’ 거나', '…’ 라고')은 앞 문장에 (DL-0022, --ko-join)
         if lang == 'ko' and A.ko_join and m.group(0) != '\n' and re.match(r'(거나|라고|하고|라는|이라고|라며|하면서)[\s,]', t[m.end():m.end() + 6]): continue
@@ -509,7 +511,7 @@ if A.none_show and _onopin:   # 짝짓지 않은 원서 문단을 앞 묶음(없
 for g in out:   # --move 로 옮긴 원서 문단과 짝지은 묶음: 순서가 다르다는 메모
     if g['or'] and not g.get('pin') and all(o in MOVED for o in g['or']):
         o = ORIG[g['or'][0]]
-        g['note'] = f"원서와 순서가 다릅니다 — 원서 {o['pg']}쪽" + (f"(PDF {o['pdf']}쪽)" if o.get('pdf') and o['pdf'] != o['pg'] else '') + "에 있는 글입니다."
+        g['note'] = f"원서와 순서가 다릅니다 — 원서 {o['pg']}쪽" + (f"(PDF {o['pdf']}쪽)" if o.get('pdf') and str(o['pdf']) != str(o['pg']) else '') + "에 있는 글입니다."
 # 차례(--toc): 쪽 번호를 뺀 제목 줄끼리 순서를 지키며 짝지음 → 묶음 하나(toc: 1) — tools/parallel/toc.py
 if A.toc:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

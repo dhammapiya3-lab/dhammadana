@@ -1,0 +1,27 @@
+# 한국어 소제목 열쇠=원서 제목 문단 번호 (--pin 과 --seg). 원서에만 있는 제목(Adyar and Return to Ceylon·Back in Ceylon·
+#   First Visit to Buddha Gaya·First Visit to England·Chicago·Illness·Back in Ceylon 1927·Sarnath – Lower Ordination·Last Illness and Death)은 원서만.
+13:0=23
+28:0=51
+29:1=54
+37:0=65
+41:0=76
+44:2=84
+46:0=91
+47:0=96
+50:0=114
+56:1=125
+60:0=132
+65:0=144
+71:0=160
+72:0=163
+80:1=173
+84:0=179
+87:0=184
+89:0=190
+90:0=192
+91:0=196
+93:0=199
+94:0=203
+99:0=216
+101:1=210
+105:0=237
