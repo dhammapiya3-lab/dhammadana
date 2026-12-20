@@ -1,0 +1,473 @@
+[
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     44,
+     496,
+     90
+    ],
+    "ko": "산꼭대기에서 바라본 풍경",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     92,
+     480,
+     123
+    ],
+    "ko": "법구경에 담긴 지혜 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     364,
+     50,
+     760,
+     102
+    ],
+    "ko": "지혜의 누각",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     336,
+     123,
+     768,
+     402
+    ],
+    "ko": "슬기로운 이가\n방일하지 않음으로 방일을 몰아내고\n지혜의 누각에 올라\n근심 없이 근심하는 사람들을 바라본다.\n산 위에 선 이가 평지의 사람들을 보듯\n현명한 이는 어리석은 이들을\n내려다본다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     528,
+     308,
+     768,
+     340
+    ],
+    "ko": "삡팔리 동굴의 구도자",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     438,
+     342,
+     771,
+     444
+    ],
+    "ko": "이 가르침은 마하깟사빠 장로를\n위해 설하셨습니다. 어느 날 라자가하 근처\n삡팔리 동굴에 머물던 장로는\n탁발을 마치고 앉아 위빳사나를 닦았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     240,
+     352,
+     317
+    ],
+    "ko": "끝없는 존재를\n살펴보다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     325,
+     352,
+     429
+    ],
+    "ko": "장로는 천안으로 물속과 땅 위와\n산에 사는 모든 중생을 살펴보았습니다.\n그들이 끝없이 생겨나고 사라지는\n모습을 지켜보았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     244,
+     376,
+     316
+    ],
+    "ko": "헤아릴 수 없는\n지평선",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     317,
+     432,
+     426
+    ],
+    "ko": "그러나 이 앎은 장로의 힘이 미치지 못하는 것이었습니다.\n스승께서 보셨습니다. “중생이 나고 사라지는 것을\n한없이 아는 일은 오직 부처님의 앎에 속한다…\n그 전체를 알고 보는 것은 부처님들만의 영역이다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     376,
+     320,
+     798,
+     438
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     611,
+     59,
+     794,
+     171
+    ],
+    "ko": "빛나는\n모습을\n보내시다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "thr": 4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     611,
+     179,
+     795,
+     435
+    ],
+    "ko": "제따와나에 계신\n스승께서 멀리서\n제자의 거룩한\n명상을 아시고\n빛나는 모습을\n보내시어\n깟사빠와 마주\n앉으신 듯\n나타나셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     472,
+     156,
+     766,
+     238
+    ],
+    "ko": "평지에서\n오르는 길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     496,
+     266,
+     766,
+     314
+    ],
+    "ko": "“슬기로운 이가 방일하지 않음으로\n방일을 몰아내고…”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     53,
+     272,
+     141
+    ],
+    "ko": "지혜의\n누각",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     147,
+     288,
+     202
+    ],
+    "ko": "“…지혜의 누각에\n올라…”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     53,
+     448,
+     101
+    ],
+    "ko": "근심 없는 눈길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     104,
+     464,
+     139
+    ],
+    "ko": "“…근심 없이 근심하는 사람들을 바라본다…”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     43,
+     448,
+     86
+    ],
+    "ko": "산과 평지",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     89,
+     448,
+     139
+    ],
+    "ko": "“…현명한 이는 산 위에 선 이처럼\n평지에 선 어리석은 이들을 내려다본다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     420,
+     42,
+     760,
+     138
+    ],
+    "ko": "지혜는 밝음이지\n우월함이 아니다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     420,
+     142,
+     760,
+     299
+    ],
+    "ko": "산은 남을 판단하는 자리가 아니라\n이해하며 바라보는 자리입니다.\n지혜란 자기 혼란의 안개에서 벗어나\n괴로움과 그 원인의\n온 풍경을 보는 힘입니다.\n이 밝음이 바로 연민의 근원입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     309,
+     352,
+     350
+    ],
+    "ko": "분명해진 길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     352,
+     552,
+     429
+    ],
+    "ko": "이야기는 이렇게 끝납니다. “게송이 끝나자\n많은 이가 수다원 등의 과를 얻었습니다.”\n가르침은 볼 준비가 된 모든 이에게 길을 밝혀 주었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-02-05-Maha-Kassapa-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     170,
+     680,
+     235
+    ],
+    "ko": "오르는 길과 바라보는 풍경",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     240,
+     242,
+     560,
+     334
+    ],
+    "ko": "길은 방일하지 않음입니다.\n꼭대기는 지혜입니다.\n바라보는 풍경은 연민입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
