@@ -127,10 +127,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0080/DL-0080_3판3쇄.pdf"
       },
       "pdf_print": {
         "mode": "none",
