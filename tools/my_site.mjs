@@ -61,9 +61,13 @@ function myClean(t) {
   return { fn, t: String(t || '').replace(/^\[\^([^\]]*)\]:\s?/, '').replace(/\[\^[^\]]*\]/g, '').trim() };
 }
 const br = s => esc(s).replace(/\n/g, '<br>');
+// 영어 원서 글 — 각주 표시만 빼고 그대로 (a·e 가 있으면 그 자리만)
+const enClean = (t, a, e) => String(a == null ? t : String(t).slice(a, e)).replace(/\[\^[^\]]*\]/g, '').replace(/\*\*/g, '').trim();
 
 // 책 하나의 읽기 자료: 장마다 묶음(미얀마어 문단들 + 한국어 문단들)
-export function myBook(id, par, text, extra = null) {
+// en: 한국어판이 영어 번역본을 옮긴 책의 영어 짝 자료(content/parallel/<ID>.en.json) — 있으면 묶음·문장 줄마다 영어도 붙임 (운영자 요청 2026-12-20, DL-0048·0055).
+// 영어 짝은 한국어 문단 열쇠로 이음: 한국어 열쇠가 겹치는 영어 묶음을 처음 나온 미얀마어 묶음에, 문장은 한국어 글자 자리가 겹치는 첫 줄에.
+export function myBook(id, par, text, extra = null, en = null) {
   const pages = text.pages;
   const ko = key => { const [p, j] = String(key).split(':').map(Number); const pg = pages[p - 1]; if (!pg) return ''; return paras(pg.text)[j] ?? ''; };
   const top = (text.toc || []).filter(x => !/^\s/.test(x.title)).sort((a, b) => a.page - b.page);
@@ -147,9 +151,9 @@ export function myBook(id, par, text, extra = null) {
       const h = (x.or || []).length && (x.or || []).every(([o]) => (par.orig[o] || {}).k === 'h');
       // 원서 자리(문단 번호·글자 위치) — 미얀마어 화면은 원서가 기준이라 원서에 인쇄된 순서대로 늘어놓음 (2026-12-19)
       const at = (x.or || []).length ? Math.min(...x.or.map(([o, a]) => o * 1e6 + a)) : null;
-      if (my || kt) rows.push([my, kt, h, at]);
+      if (my || kt) rows.push([my, kt, h, at, 0, x.ko || []]);
     }
-    if (b.sub) { let prev = -1; rows.forEach((r, i) => { if (r[3] == null) r[3] = prev; else prev = r[3]; r[4] = i; }); rows.sort((x, y) => x[3] - y[3] || x[4] - y[4]); return rows.length ? rows.map(([m, k, h]) => [m, k, h]) : null; }
+    if (b.sub) { let prev = -1; rows.forEach((r, i) => { if (r[3] == null) r[3] = prev; else prev = r[3]; r[4] = i; }); rows.sort((x, y) => x[3] - y[3] || x[4] - y[4]); return rows.length ? enRows(b, rows) : null; }
     const left = (key, t) => { const r = cov[key] || []; let l = ''; for (let i = 0; i < t.length; i++) if (!r.some(([a, e]) => i >= a && i < e)) l += t[i]; return l; };
     // 원서: 구분 줄(sep)·각주는 문장 짝 밖이라 덮지 않아도 됨(문장 보기에서 그 묶음 끝에 그대로 보임) — 그 밖의 문단(제목 포함)은 모두 덮여야 함
     for (const o of b.my) { const t = (par.orig[o] || {}).t || ''; if (par.orig[o].k === 'sep' || /^\[\^/.test(t)) continue; if (nsp(myClean(left('o' + o, t)).t)) return null; }
@@ -157,14 +161,55 @@ export function myBook(id, par, text, extra = null) {
     // 짝 자료의 문장 짝은 한국어 번역 순서로 적혀 있음 → 원서 순서로 다시 줄 세움 (원서 조각이 없는 줄은 바로 앞 줄 뒤에 그대로)
     let prev = -1; rows.forEach((r, i) => { if (r[3] == null) r[3] = prev; else prev = r[3]; r[4] = i; });
     rows.sort((x, y) => x[3] - y[3] || x[4] - y[4]);
-    return rows.length ? rows.map(([m, k, h]) => [m, k, h]) : null;
+    return rows.length ? enRows(b, rows) : null;
+  }
+  // 영어 문장 짝을 줄에 — 한국어 글자 자리(같은 문단·겹치는 범위)가 겹치는 첫 줄, 없으면 바로 앞에 붙인 줄(처음이면 첫 줄)
+  const enSeen = new Set(), enSOf = {};
+  function enRows(b, rows) {
+    const out = rows.map(([m, k, h]) => [m, k, h, []]);
+    if (en && b.eg) {
+      // 영어 조각을 영어 원서 차례대로: 문장 짝(한국어 자리로 줄을 찾음) + 문장 짝이 덮지 않은 영어 글(바로 앞 조각의 줄에)
+      const items = [];
+      for (const o of b.eos) for (const [a, e, ko] of enSOf[o] || []) items.push({ at: o * 1e6 + a, o, a, e, ko });
+      for (const [o, a, e] of b.egap || []) items.push({ at: o * 1e6 + a, o, a, e, ko: null });
+      items.sort((x, y) => x.at - y.at);
+      let last = 0;
+      for (const it of items) {
+        const key = it.o + ':' + it.a + ':' + it.e; if (enSeen.has(key)) continue; enSeen.add(key);   // 두 영어 묶음이 같은 조각을 가진 곳 — 처음 한 번만
+        const t = enClean((en.orig[it.o] || {}).t || '', it.a, it.e);
+        if (!t) continue;
+        let ri = it.ko ? rows.findIndex(r => (r[5] || []).some(([k, a, e]) => it.ko.some(([k2, a2, e2]) => k === k2 && a < e2 && a2 < e))) : -1;
+        if (ri < 0) ri = last; else last = ri;
+        out[ri][3].push(t);
+      }
+    }
+    return out.map(([m, k, h, e]) => [m, k, h, e.join(' ')]);
+  }
+  // 영어 짝 묶음을 미얀마어 묶음에 (한국어 열쇠가 겹치는 첫 묶음)
+  if (en) {
+    const gk = {}; en.groups.forEach((g, gi) => (g.ko || []).forEach(k => { (gk[k] = gk[k] || []).push(gi); }));
+    const used = new Set(), usedO = new Set();
+    // 문장 짝이 덮은 영어 글자 자리 (모든 묶음) — 덮지 않은 곳은 문장 보기에서 앞 조각 줄에 붙임
+    const cov = {}; en.groups.forEach(g => (g.s || []).forEach(x => (x.or || []).forEach(([o, a, e]) => { (cov[o] = cov[o] || []).push([a, e]); (enSOf[o] = enSOf[o] || []).push([a, e, x.ko || []]); })));
+    const gaps = o => { const t = (en.orig[o] || {}).t || '', r = cov[o] || [], out = []; let st = -1; for (let i = 0; i <= t.length; i++) { const c = i < t.length && !r.some(([a, e]) => i >= a && i < e); if (c && st < 0) st = i; if (!c && st >= 0) { if (t.slice(st, i).trim()) out.push([o, st, i]); st = -1; } } return out; };
+    for (const b of blocks) {
+      if (b.extra) continue;
+      const gis = [...new Set((b.ko || []).flatMap(k => gk[k] || []))].filter(gi => !used.has(gi)).sort((x, y) => x - y);
+      gis.forEach(gi => used.add(gi));
+      b.eg = gis.map(gi => en.groups[gi]);
+      const os = gis.flatMap(gi => en.groups[gi].or || []).filter((o, i, a) => a.indexOf(o) === i && !usedO.has(o) && en.orig[o] && en.orig[o].k !== 'toc' && !/^\[\^/.test(en.orig[o].t || '')).sort((x, y) => x - y);
+      os.forEach(o => usedO.add(o));
+      b.egap = os.flatMap(gaps); b.eos = new Set(os);   // 영어 문단은 한 묶음에만 — 문단 보기·문장 보기 모두 그 묶음에서
+      b.en = os
+        .map(o => en.orig[o]).map(o => ({ h: o.k === 'h', t: enClean(o.t || '') })).filter(o => o.t);
+    }
   }
   const chapters = [];
   for (const b of blocks) {
     let c = chapters[chapters.length - 1];
     const fr = typeof b.ch === 'string' ? (extra.front || [])[+b.ch.slice(1)] || {} : null;
     if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, ko_t: fr ? fr.ko_t || '' : (top[b.ch] || {}).title || '', my_t0: fr ? fr.my_t || '' : '', blocks: [] });
-    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn }; }), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents: b.extra ? null : sentRows(b), x: !!b.extra });
+    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn }; }), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents: b.extra ? null : sentRows(b), en: b.en || [], x: !!b.extra });
   }
   for (const c of chapters) {
     // 장 이름 = 그 장 첫 원서 제목 (짝 자료의 제목 먼저 — 넣은 문단(책 제목 줄 등)은 짝 자료 제목이 없을 때만)
@@ -187,11 +232,15 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
     if (!fs.existsSync(f) || !TEXTS[b.id] || b.hidden) continue;
     const par = JSON.parse(fs.readFileSync(f, 'utf8'));
     const xf = path.join(root, 'content/my-extra', b.id + '.json');
-    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null);
+    // 한국어판이 영어 번역본을 옮긴 책(원서의 언어에 미얀마어가 없고 영어 짝 자료가 있음) — 영어도 함께 대조 (운영자 요청 2026-12-20)
+    const langs = [].concat(b.original_language || []);
+    const ef = path.join(root, 'content/parallel', b.id + '.en.json');
+    const en = !langs.includes('미얀마어') && langs.includes('영어') && fs.existsSync(ef) ? JSON.parse(fs.readFileSync(ef, 'utf8')) : null;
+    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null, en);
     if (!chapters.length) continue;
     const cover = b.cover && fs.existsSync(path.join(root, 'public', decodeURI(b.cover))) ? encodeURI(decodeURI(b.cover)) : fs.existsSync(path.join(root, 'public/covers', b.id + '.jpg')) ? `/covers/${b.id}.jpg` : '';
     const orig = (b.originals || []).find(o => o.lang === '미얀마어' && o.mode === 'file' && o.url);
-    list.push({ b, par, chapters, cover, orig });
+    list.push({ b, par, chapters, cover, orig, en });
   }
 
   const WHEEL = '<svg class="brand-mark" width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
@@ -214,7 +263,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/my.css?v=${AV('my.css')}">
-<script>try{var r=document.documentElement,m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m==='bday')m='day';if(m==='bnight')m='night';if(m!=='auto')r.classList.add('mode-'+m);var z=+JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(z>0)r.classList.add('sfs-'+z)}catch(e){}try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko');if(localStorage.getItem('dd-my-lec')==='stack')document.documentElement.classList.add('lec-stack')}catch(e){}</script>
+<script>try{var r=document.documentElement,m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m==='bday')m='day';if(m==='bnight')m='night';if(m!=='auto')r.classList.add('mode-'+m);var z=+JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(z>0)r.classList.add('sfs-'+z)}catch(e){}try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko');if(localStorage.getItem('dd-my-en')==='0')document.documentElement.classList.add('no-en');if(localStorage.getItem('dd-my-lec')==='stack')document.documentElement.classList.add('lec-stack')}catch(e){}</script>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">${T('skip_main')}</a>
@@ -310,9 +359,27 @@ ${nav}
     }
   }
 
+  // 책 소개의 한국어 번역본 이용 조건 · 영어에서 옮긴 책 안내 (운영자 요청 2026-12-20)
+  const LICK = { 'CC BY-NC-ND': ['bk_lic_nd', 'by-nc-nd'], 'CC BY-NC-SA': ['bk_lic_sa', 'by-nc-sa'] };
+  const bkNotes = (b, en) => {
+    let h = '';
+    if (en) {
+      const pe = (b.parallel_editions || []).find(e => e.lang === 'en') || {};
+      const et = pe.title || b.original_title || en.title || '';
+      const tx = k => esc(UI[k].my).replace('{en}', `<span lang="en">${esc(et)}</span>`), tk = k => esc(UI[k].ko).replace('{en}', esc(et));
+      h += `<section class="km-lic bk-note" aria-labelledby="bkVia"><h2 id="bkVia">${T('bk_via_h')} <span lang="ko" class="muted small">· ${esc(UI.bk_via_h.ko)}</span></h2><p>${tx('bk_via_en')}</p><p lang="ko" class="small">${tk('bk_via_en')}</p></section>`;
+    }
+    const L = LICK[String(b.license || '').trim()];
+    if (L) {
+      const u = `https://creativecommons.org/licenses/${L[1]}/4.0/`;
+      h += `<section class="km-lic bk-lic" aria-labelledby="bkLic"><h2 id="bkLic">${T('bk_lic_h')} <span lang="ko" class="muted small">· ${esc(UI.bk_lic_h.ko)}</span></h2><p><a href="${u}" rel="noopener license">${esc(b.license)} 4.0</a> · ${T(L[0])} ${T('bk_lic_orig')}</p><p lang="ko" class="small">${esc(UI[L[0]].ko)} ${esc(UI.bk_lic_orig.ko)} (<a href="${u}deed.ko" rel="noopener">${esc(UI.bk_lic_full.ko)}</a>)</p></section>`;
+    }
+    return h;
+  };
+
   // 책 소개 + 장 읽기
   for (const x of list) {
-    const { b, par, chapters } = x, id = b.id, n = chapters.length;
+    const { b, par, chapters, en } = x, id = b.id, n = chapters.length;
     const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(c.my_t || c.ko_t)}</span>${c.ko_t ? `<span class="tk" lang="ko">${esc(c.ko_t.trim())}</span>` : ''}</a></li>`).join('')}</ol>`;
     pages[`my/book/${id}/index.html`] = layout({ title: par.title, desc: `${par.title} — ${par.by || ''}`, body: `<div class="wrap book">
 <div class="bk-head">${x.cover ? `<img src="${x.cover}" alt="" width="200" height="283">` : ''}<div>
@@ -323,6 +390,7 @@ ${b.translator ? `<dt>${T('translator')}</dt><dd>${b.translator_my ? `${esc(b.tr
 <dt>${T('contents')}</dt><dd>${T('chapter_count', n)}</dd></dl>
 <p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/orig_my">${T('download_orig')}</a>` : ''}${(() => { const f = (formats ? formats(b) : []).find(f => f.k === 'PDF'); return f ? `<a class="btn" href="${esc(f.url)}"${f.ext ? ' target="_blank" rel="noopener"' : ''}>${T('download_ko_pdf')}${f.ext ? ' ↗' : ''}</a>` : ''; })()}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
 </div></div>
+${bkNotes(b, en)}
 <h2>${T('contents')}</h2>${toc}</div>` });
 
     chapters.forEach((c, i) => {
@@ -343,20 +411,21 @@ ${b.translator ? `<dt>${T('translator')}</dt><dd>${b.translator_my ? `${esc(b.tr
           return `<p${cl ? ` class="${cl}"` : ''}>${o.fn ? `<span class="fnl">${T('footnote')}</span> ` : ''}${br(o.t)}</p>`;
         }).join('');
         const koH = bl.ko.length ? `<div class="ko" lang="ko">${bl.ko.map(t => `<p>${br(t)}</p>`).join('')}</div>` : '';
+        const enH = en ? (bl.en.length ? `<div class="en" lang="en">${bl.en.map(o => o.h ? `<p class="eh">${br(o.t)}</p>` : `<p>${br(o.t)}</p>`).join('')}</div>` : (bl.ko.length ? '<div class="en"></div>' : '')) : '';
         const extra = bl.my.filter(o => o.k === 'sep' || o.fn).map(o => o.k === 'sep' ? `<p class="sep" aria-hidden="true">${esc(o.t)}</p>` : `<p class="fn"><span class="fnl">${T('footnote')}</span> ${br(o.t)}</p>`).join('');
-        const sH = bl.sents ? `<div class="sents">${mark}${bl.sents.map(([m, k, h]) => h ? `<div class="srow sh"><h3 class="mh">${br(m)}</h3>${k ? `<p class="sk" lang="ko">${br(k)}</p>` : ''}</div>` : `<div class="srow"><p class="sm">${br(m)}</p>${k ? `<p class="sk" lang="ko">${br(k)}</p>` : ''}</div>`).join('')}${extra}</div>` : '';
-        return `<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${sH}</div>`;
+        const sH = bl.sents ? `<div class="sents">${mark}${bl.sents.map(([m, k, h, e]) => { const eh = e ? `<p class="se" lang="en">${br(e)}</p>` : ''; return h ? `<div class="srow sh"><h3 class="mh">${br(m)}</h3>${k ? `<p class="sk" lang="ko">${br(k)}</p>` : ''}${eh}</div>` : `<div class="srow"><p class="sm">${br(m)}</p>${k ? `<p class="sk" lang="ko">${br(k)}</p>` : ''}${eh}</div>`; }).join('')}${extra}</div>` : '';
+        return `<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${enH}${sH}</div>`;
       }).join('\n');
       const nav = `<nav class="chnav" aria-label="${T('contents')}">${i > 0 ? `<a href="/my/read/${id}/${i}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/book/${id}/">${T('contents')}</a>${i < n - 1 ? `<a href="/my/read/${id}/${i + 2}/" rel="next">${T('next')} ›</a>` : `<span class="muted">${T('end_of_book')}</span>`}</nav>`;
       pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${c.my_t || c.ko_t} · ${par.title}`, cls: 'reader', body: `<div class="rbar"><div class="wrap">
 <a class="rb-book" href="/my/book/${id}/">${esc(par.title)}</a>
 <span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button>
 <span class="vmode" role="group" aria-label="${T('view_mode')}"><button type="button" data-vm="para" aria-pressed="true">${T('by_para')}</button><button type="button" data-vm="sent" aria-pressed="false">${T('by_sent')}</button></span>
-<label class="kot"><input type="checkbox" id="showKo" checked> ${T('show_ko')}</label></span>
+<label class="kot"><input type="checkbox" id="showKo" checked> ${T('show_ko')}</label>${en ? `<label class="kot"><input type="checkbox" id="showEn" checked> ${T('show_en')}</label>` : ''}</span>
 </div></div>
-<article class="wrap chap">
+<article class="wrap chap${en ? ' has-en' : ''}">
 <h1 class="ch-t"><span class="chn">${MYD(i + 1)}</span> ${esc(c.my_t || c.ko_t)}${c.ko_t ? `<small lang="ko">${esc(c.ko_t.trim())}</small>` : ''}</h1>
-<div class="cols-head" aria-hidden="true"><span>${T('myanmar_original')}</span><span class="kh">${T('korean_translation')}</span></div>
+<div class="cols-head" aria-hidden="true"><span>${T('myanmar_original')}</span><span class="kh">${T('korean_translation')}</span>${en ? `<span class="eh2">${T('english_version')}</span>` : ''}</div>
 ${blocks}
 ${nav}
 </article>` });

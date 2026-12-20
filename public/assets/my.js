@@ -13,6 +13,12 @@
     ko.checked = !root.classList.contains('no-ko');
     ko.addEventListener('change', () => { root.classList.toggle('no-ko', !ko.checked); set('dd-my-ko', ko.checked ? '1' : '0'); });
   }
+  // 영어 번역 보기 — 한국어판이 영어를 옮긴 책만 (dd-my-en, html.no-en — 운영자 요청 2026-12-20)
+  const en = document.getElementById('showEn');
+  if (en) {
+    en.checked = !root.classList.contains('no-en');
+    en.addEventListener('change', () => { root.classList.toggle('no-en', !en.checked); set('dd-my-en', en.checked ? '1' : '0'); });
+  }
   // 대조 방식: 문단마다 / 문장마다 — 이 기기에 기억(dd-my-vm), html.m-sent (운영자 요청 2026-12-17)
   const vms = document.querySelectorAll('[data-vm]');
   if (vms.length) {

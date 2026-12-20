@@ -188,7 +188,7 @@ main:focus{outline:none}
 .vmode button[aria-pressed="true"]{background:var(--robe);color:#fff}
 .sents{display:none}
 .m-sent .blk.has-s{display:block}
-.m-sent .blk.has-s > .my,.m-sent .blk.has-s > .ko{display:none}
+.m-sent .blk.has-s > .my,.m-sent .blk.has-s > .ko,.m-sent .blk.has-s > .en{display:none}
 .m-sent .blk.has-s > .sents{display:block}
 .srow{padding:6px 0;border-bottom:1px dotted var(--line)}
 .srow:last-child{border-bottom:0}
@@ -719,3 +719,26 @@ html.mode-night .km-qres.bad,html.mode-night .km-mres.bad{color:#ff8a80}
 html.mode-night .srch-res mark,html.mode-night mark.q-hl{background:#6b4f12;color:#fff}
 html.mode-contrast .srch-res mark,html.mode-contrast mark.q-hl{background:#ff0;color:#000}
 @media (max-width:600px){.srch-form input{font-size:16px;padding:8px 12px}.head-r{gap:3px}.srch-link,.acct-link,.hbtn,.ko-link{padding:2px 7px}.srch-link .hl{display:none}}
+
+/* 영어 번역본도 함께 대조 — 한국어판이 영어를 옮긴 책 (운영자 요청 2026-12-20) */
+.en{border-left:3px solid var(--line);padding:2px 12px;margin-top:6px;font-size:.86em;color:var(--ink-soft);line-height:1.75;font-family:"Noto Sans",system-ui,sans-serif}
+.en .eh{font-weight:700}
+.en:empty{display:none}
+.srow .se{margin:2px 0 0;font-size:.84em;color:var(--ink-soft);border-left:3px solid var(--line);padding:1px 10px;line-height:1.7;font-family:"Noto Sans",system-ui,sans-serif}
+.no-en .en,.no-en .srow .se,.no-en .cols-head .eh2{display:none}
+@media (min-width:1100px){
+  .has-en .cols-head,.has-en .blk{grid-template-columns:1.1fr 1fr 1fr}
+  .has-en .blk .en{border:0;padding:0;margin:0}
+  .has-en .blk .en:empty{display:block}
+  .m-sent .has-en .blk.has-s > .en{display:none}
+  .no-ko .has-en .blk,.no-ko .has-en .cols-head{display:grid;grid-template-columns:1fr 1fr}
+  .no-en .has-en .blk,.no-en .has-en .cols-head{grid-template-columns:1fr 1fr}
+  .no-ko.no-en .has-en .blk,.no-ko.no-en .has-en .cols-head{display:block}
+  .m-sent .has-en .blk.has-s{display:block}
+}
+@media (min-width:900px) and (max-width:1099px){
+  .has-en .blk .en{grid-column:2}
+}
+.bk-note{border-color:var(--robe-soft)}
+.km-lic h2{font-size:1.05em;margin:0 0 6px}
+@media (max-width:1099px){.cols-head .eh2{display:none}}
