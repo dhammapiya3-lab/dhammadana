@@ -684,3 +684,5 @@ html.mode-night .km-qres.bad,html.mode-night .km-mres.bad{color:#ff8a80}
 .km-trd>summary{cursor:pointer;color:var(--ink-soft);font-size:.82em;padding:.2em 0;list-style-position:inside}
 .km-trd>summary:hover{color:var(--robe)}
 .km-trd[open]>summary{margin-bottom:.3em}
+/* 「경전으로 배우는 한국어」 /my/learn/ 일러두기 — 교재 글 크기(18px)보다 조금 작게 16px (운영자 요청 2026-12-20, 제목·표·알림 줄도 함께 줄어듦) */
+.km-page .km-wrap #kmFront{font-size:16px}
