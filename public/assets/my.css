@@ -742,3 +742,4 @@ html.mode-contrast .srch-res mark,html.mode-contrast mark.q-hl{background:#ff0;c
 .bk-note{border-color:var(--robe-soft)}
 .km-lic h2{font-size:1.05em;margin:0 0 6px}
 @media (max-width:1099px){.cols-head .eh2{display:none}}
+.bk-srcl{margin:0}.bk-srcl dt{font-weight:600;margin-top:8px}.bk-srcl dd{margin:2px 0 0}.bk-srcl dd p{margin:.2em 0}

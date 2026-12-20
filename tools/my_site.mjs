@@ -361,8 +361,21 @@ ${nav}
 
   // 책 소개의 한국어 번역본 이용 조건 · 영어에서 옮긴 책 안내 (운영자 요청 2026-12-20)
   const LICK = { 'CC BY-NC-ND': ['bk_lic_nd', 'by-nc-nd'], 'CC BY-NC-SA': ['bk_lic_sa', 'by-nc-sa'] };
+  // 원서 정보·출처 (운영자 요청 2026-12-20) — 책 JSON parallel_editions(원서 대조 판본)·originals[].sources 에 적힌 것만, 지어 넣지 않음
+  const OLANG = { my: ['미얀마어', 'src_my'], en: ['영어', 'src_en'] };
+  const bkSrc = (b, en) => {
+    const rows = ['my', ...(en ? ['en'] : [])].flatMap(lg => {
+      const eds = (b.parallel_editions || []).filter(e => e.lang === lg);
+      const osrc = (b.originals || []).filter(o => o.lang === OLANG[lg][0]).flatMap(o => [].concat(o.sources || [], o.source || [])).filter(Boolean);
+      if (!eds.length && !osrc.length) return [];
+      const urls = [...new Set([...eds.map(e => e.url).filter(Boolean), ...osrc])];
+      const site = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } };
+      return [`<dt>${T(OLANG[lg][1])} <span lang="ko" class="muted small">· ${esc(UI[OLANG[lg][1]].ko)}</span></dt><dd>${eds.map(e => `<p><b${lg === 'en' ? ' lang="en"' : ''}>${esc(e.title || '')}</b>${e.by ? ` — <span${lg === 'en' ? ' lang="en"' : ''}>${esc(e.by)}</span>` : ''}${e.edition ? `<br><span class="small">${esc(e.edition)}</span>` : ''}</p>`).join('')}${urls.length ? `<p class="small">${T('src_link')} <span lang="ko" class="muted">(${esc(UI.src_link.ko)})</span>: ${urls.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(site(u))} ↗</a>`).join(' · ')}</p>` : ''}</dd>`];
+    });
+    return rows.length ? `<section class="km-lic bk-src" aria-labelledby="bkSrc"><h2 id="bkSrc">${T('src_h')} <span lang="ko" class="muted small">· ${esc(UI.src_h.ko)}</span></h2><dl class="bk-srcl">${rows.join('')}</dl></section>` : '';
+  };
   const bkNotes = (b, en) => {
-    let h = '';
+    let h = bkSrc(b, en);
     if (en) {
       const pe = (b.parallel_editions || []).find(e => e.lang === 'en') || {};
       const et = pe.title || b.original_title || en.title || '';
@@ -388,10 +401,10 @@ ${nav}
 <dt>${T('korean_translation')}</dt><dd lang="ko">『${esc(b.title)}』</dd>
 ${b.translator ? `<dt>${T('translator')}</dt><dd>${b.translator_my ? `${esc(b.translator_my)} <span class="tk" lang="ko">(${esc(b.translator)})</span>` : `<span lang="ko">${esc(b.translator)}</span>`}</dd>` : ''}
 <dt>${T('contents')}</dt><dd>${T('chapter_count', n)}</dd></dl>
-<p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/orig_my">${T('download_orig')}</a>` : ''}${(() => { const f = (formats ? formats(b) : []).find(f => f.k === 'PDF'); return f ? `<a class="btn" href="${esc(f.url)}"${f.ext ? ' target="_blank" rel="noopener"' : ''}>${T('download_ko_pdf')}${f.ext ? ' ↗' : ''}</a>` : ''; })()}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
+<p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/orig_my">${T('download_orig')}</a>` : ''}${en && (b.originals || []).some(o => o.lang === '영어' && o.mode === 'file' && /\.pdf$/i.test(o.url || '')) ? `<a class="btn" href="/download/${id}/orig_en">${T('download_en')}</a>` : ''}${(() => { const f = (formats ? formats(b) : []).find(f => f.k === 'PDF'); return f ? `<a class="btn" href="${esc(f.url)}"${f.ext ? ' target="_blank" rel="noopener"' : ''}>${T('download_ko_pdf')}${f.ext ? ' ↗' : ''}</a>` : ''; })()}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
 </div></div>
-${bkNotes(b, en)}
-<h2>${T('contents')}</h2>${toc}</div>` });
+<h2>${T('contents')}</h2>${toc}
+${bkNotes(b, en)}</div>` });
 
     chapters.forEach((c, i) => {
       let lastPg = null;
