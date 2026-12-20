@@ -1406,7 +1406,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     const TU = '/simple/terms/', TP = [['불교 용어 사전', TU]], PER = 100, nf = n => Number(n).toLocaleString('ko-KR');
     const tPali = e => ({ h: `<span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? `<span aria-hidden="true"> (${esc(e.say)})</span>` : ''}<span class="sr">빠알리어 ${esc(e.say || e.pali)}</span>` });
     const tCnt = e => e.n ? `책 ${nf(e.nb || 0)}권 · ${nf(e.n)}번` : '';
-    const tRow = e => ({ href: `${TU}one/?i=${e.i}`, ic: '📗', kind: 'term', cols: [e.hd, tPali(e), tCnt(e)] });
+    const tRow = e => ({ href: `${TU}one/?i=${e.i}&id=${encodeURIComponent(e.id)}`, ic: '📗', kind: 'term', cols: [e.hd, tPali(e), tCnt(e)] });
     const T_HEAD = ['용어', '빠알리어', '도서관 책에 나온 곳'];
     // 쪽 나눈 목록: 끝 줄 '▶ 다음 쪽', 둘째 쪽부터는 첫 줄 '◀ 앞 쪽'
     const tPages = (base, title, path, up, normal, list, what) => {

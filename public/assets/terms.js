@@ -49,7 +49,21 @@
     }
     return hits.sort((x, y) => (y[0].n || 0) - (x[0].n || 0));
   };
-  const getE = i => full.get(i) || (full.set(i, fetch('/terms/e/' + i + '.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { full.delete(i); throw e; })), full.get(i));
+  /* 항목 파일은 목록 차례(i)로 받음. 화면을 열어 둔 채 사전이 새로 올라가면 이 화면이 가진 옛 목록(IDX)의 i 와 서버의 새 파일 차례가
+     어긋나 다른 항목이 열렸음(2026-12-20 '스물네 분 부처님 → 길상초', '소금덩이 경 → 마하수닷사나 경' — 사이트 서버는 ?v= 를 보지 않고 늘 새 파일을 줌).
+     그래서 받은 항목의 id 가 목록의 id 와 다르면 새 목록을 받아 id 로 바른 파일을 다시 받음 */
+  let FRESH = null;   // 새 목록: id → 새 차례
+  const getJ = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const freshMap = () => FRESH || (FRESH = getJ('/terms/idx.json?f=' + Date.now()).then(L => new Map(L.map(x => [x.id, x.i]))).catch(e => { FRESH = null; throw e; }));
+  const getE = i => full.get(i) || (full.set(i, (async () => {
+    const want = IDX && IDX[i] && IDX[i].id;
+    if (want && FRESH) { const j = (await freshMap()).get(want); if (j == null) throw new Error('gone'); return getJ('/terms/e/' + j + '.json?f=' + Date.now()); }
+    const e = await getJ('/terms/e/' + i + '.json' + (V ? '?v=' + V : ''));
+    if (!want || e.id === want) return e;
+    const j = (await freshMap()).get(want); if (j == null) throw new Error('gone');
+    const e2 = await getJ('/terms/e/' + j + '.json?f=' + Date.now());
+    if (e2.id !== want) throw new Error('stale'); return e2;
+  })().catch(e => { full.delete(i); throw e; })), full.get(i));
 
   // 뒤에 붙은 말로 용어가 아닌 곳 빼기 — 불치병·불치의 병(amoha 아님), 부진한(adosa 아님) (2026-12-19)
   const NOTNEXT = { '불치': /^\s?(의\s?)?병/, '부진': /^(한|하|해|했)/ };
@@ -348,5 +362,5 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
   }
   const listFor = ids => load().then(() => ids.map(id => BYID.get(id)).filter(Boolean));
 
-  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, searchDesc, listFor, card, fold, srcSay };
+  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, searchDesc, listFor, card, fold, srcSay, getE };
 })();
