@@ -239,9 +239,20 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
   const kmLic = () => `<p class="small km-lic"><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="noopener license">CC BY-NC-SA 4.0</a> · ${T('km_license')}<br><span lang="ko">${esc(UI.km_license.ko)} (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko" rel="noopener">라이선스 전문</a>)</span></p>`;
   // 한글을 아직 못 읽는 분께 — 『Beginning Korean 1』 0과(한글)·「한국어 강의」 1~5과로 (운영자 요청 2026-12-20, 사이트에만)
   const kmHangul = (short) => `<div class="km-hangul${short ? ' short' : ''}"><p>ⓘ ${T('km_hangul')}${short ? '' : `<br><span lang="ko" class="muted small">${esc(UI.km_hangul.ko)}</span>`}</p><p class="btns"><a class="btn" href="/my/textbook/beginning-korean-1/1/">${T('km_hangul_bk')}</a><a class="btn" href="/my/lecture/1/">${T('km_hangul_lec')}</a></p></div>`;
+  // 판 목록 — 포함 관계를 나무 모양으로 (운영자 요청 2026-12-20): 전체 ⊃ 독송문·경전 읽기, 경전 읽기 ⊃ 대념처경 제외(4과).
+  // [파일 이름, 이름 키, 들여쓰기, 가지 선, 들어 있는 과 번호] — 파일은 palistudy scripts/kmbook/make_kmbook.py EDITIONS 와 같게
+  const KM_EDS = [
+    ['korean-myanmar-full', 'ed_full', 0, '', [1, 13]],
+    ['korean-myanmar-chant', 'ed_chant', 1, '├─', [1, 8]],
+    ['korean-myanmar-read', 'ed_read', 1, '└─', [9, 13]],
+    ['korean-myanmar-read-no-mn10', 'ed_read_no_mn10', 2, '└─', [9, 10, 11, 13]],
+  ];
+  // 과 번호 보기: [처음, 끝] 두 개면 '1~8', 그 밖엔 '9·10·11·13' — 미얀마 숫자 + 한국어
+  const kmRange = nos => { const my = nos.length === 2 ? `${MYD(nos[0])}–${MYD(nos[1])}` : nos.map(MYD).join('·'), ko = nos.length === 2 ? `${nos[0]}~${nos[1]}과` : nos.join('·') + '과';
+    return `(${T('km_lessons_word')} ${my} · <span lang="ko" class="nw">${ko}</span>)`; };
   const kmbook = () => `<div class="learn km" id="dl" data-km="${KMU}" data-pg="${esc(UI.pages_n.my)}" data-ed="${esc(UI.edition_date.my)}">
 <h2>${T('downloads')}</h2>
-<ul class="km-eds">${[['korean-myanmar-full', 'ed_full'], ['korean-myanmar-chant', 'ed_chant'], ['korean-myanmar-read', 'ed_read']].map(([f, k]) => `<li data-key="${f}"><span class="km-t">${T(k)}</span><span class="km-pg muted"></span>
+<ul class="km-eds km-tree">${KM_EDS.map(([f, k, d, br, nos]) => `<li data-key="${f}" class="km-d${d}"><span class="km-t">${br ? `<span class="km-br" aria-hidden="true">${br}</span> ` : ''}${T(k)} <span class="km-rg muted">${kmRange(nos)}</span></span><span class="km-pg muted"></span>
 <a class="btn pri" href="${KMU}${f}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}${f}.docx" rel="noopener">${T('dl_docx')}</a><a class="btn" href="${KMU}${f}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul>
 <details class="km-ldl-all" id="kmLdlAll" hidden><summary>${T('km_lessons_dl')} <span lang="ko">· ${esc(UI.km_lessons_dl.ko)}</span></summary><ul class="km-eds">${(KM && KM.data ? KM.data.lessons : Array.from({ length: 13 }, (_, i) => ({ no: i + 1, title_my: '', title_ko: '' }))).map(L => `<li data-no="${L.no}"><span class="km-t">${MYD(L.no)}. ${esc(L.title_my)} <span lang="ko" class="muted">${esc(L.title_ko)}</span></span><span class="km-pg muted"></span>
 <a class="btn pri" href="${KMU}korean-myanmar-lesson-${String(L.no).padStart(2, '0')}.pdf" rel="noopener">${T('dl_pdf')}</a><a class="btn" href="${KMU}korean-myanmar-lesson-${String(L.no).padStart(2, '0')}.docx" rel="noopener">${T('dl_docx')}</a><a class="btn" href="${KMU}korean-myanmar-lesson-${String(L.no).padStart(2, '0')}.txt" rel="noopener">${T('dl_txt')}</a></li>`).join('')}</ul></details>

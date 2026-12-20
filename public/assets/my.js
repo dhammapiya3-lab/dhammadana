@@ -192,6 +192,8 @@
     fetch(base + 'index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(ix => {
       if (!ix || !ix.books) { if (waiting()) fail(); return; }
       if (km) {
+        // index.json 에 아직 없는 판(새로 더한 판이 만들어지기 전)은 숨김 — 누르면 없는 파일이 되지 않게 (2026-12-20)
+        km.querySelectorAll('li[data-key]').forEach(li => { li.hidden = !ix.books.some(b => b.key === li.dataset.key); });
         ix.books.forEach(b => {
           const li = km.querySelector('[data-key="' + b.key + '"] .km-pg');
           if (li) li.textContent = km.dataset.pg.replace('{n}', md(b.pages)) + ' · ' + md((b.bytes / 1048576).toFixed(1)) + ' MB';
