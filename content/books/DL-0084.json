@@ -48,13 +48,18 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
-      "url": "orig/DL-0084/DL-0084_원서_영어.pdf"
+      "url": "orig/DL-0084/DL-0084_원서_영어.pdf",
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
   "series": "법륜 3",
-  "main": [],
+  "main": [
+    "테라와다 불교사"
+  ],
   "topics": [
     "재가자의 삶",
     "바라밀",
@@ -142,10 +147,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0084/DL-0084_3판3쇄.pdf"
+        "url": "pdf/DL-0084/DL-0084_3판3쇄.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_more": [],
       "pdf_print": {
