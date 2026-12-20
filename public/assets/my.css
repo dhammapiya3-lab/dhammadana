@@ -672,3 +672,15 @@ html.can-say .km-say{display:inline-block}
 html.mode-night .km-opt.ok,html.mode-contrast .km-opt.ok{background:rgba(80,180,90,.18)}
 html.mode-night .km-qres.ok,html.mode-night .km-mres.ok{color:#7fd185}
 html.mode-night .km-qres.bad,html.mode-night .km-mres.bad{color:#ff8a80}
+
+/* 「경전으로 배우는 한국어」 받기 단추 — 가안: 이름·쪽 수는 왼쪽, PDF·Word·TXT 단추는 오른쪽 한 줄로 맞춤 (운영자 요청 2026-12-20) */
+.km-eds li,.learn .km-eds li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px}
+.km-info{min-width:0}.km-info .km-t{min-width:0}.km-info .km-pg{display:block;margin-top:2px}
+.km-bs{display:flex;gap:6px;flex-wrap:nowrap}.km-bs .btn,.km-eds .km-bs .btn{width:4.3em;text-align:center;padding:3px 0}
+.km-one{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+@media (max-width:520px){.km-eds li,.learn .km-eds li{grid-template-columns:1fr}}
+/* 「경전으로 배우는 한국어」 구절 상자의 종교부 번역 — 처음엔 접힘, 눌러 펼침 (운영자 요청 2026-12-20) */
+.km-v dd.km-trw{grid-column:1/-1;margin-top:2px}
+.km-trd>summary{cursor:pointer;color:var(--ink-soft);font-size:.82em;padding:.2em 0;list-style-position:inside}
+.km-trd>summary:hover{color:var(--robe)}
+.km-trd[open]>summary{margin-bottom:.3em}
