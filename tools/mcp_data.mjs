@@ -88,6 +88,7 @@ export function writeMcpData({ OUT, S, BOOKS, TEXTS, PARALLEL, AUDIO, curEd, has
   // 용어 사전 — 다른 작업에서 만드는 중(2026-12-07). content/terms.json(항목 배열, 모양은 docs/guides/mcp.md)이 생기면 저절로 들어감.
   let nTerms = 0;
   const tf = C('terms.json');
-  if (fs.existsSync(tf)) { const t = JSON.parse(fs.readFileSync(tf, 'utf8')); const list = Array.isArray(t) ? t : t.entries || []; nTerms = list.length; fs.writeFileSync(path.join(dir, 'terms.json'), JSON.stringify(list.map(e => { const sk = skOf(e); return sk.length ? { ...e, sk } : e; }))); }
+  const SO = fs.existsSync(C('terms-searchonly.json')) ? JSON.parse(fs.readFileSync(C('terms-searchonly.json'), 'utf8')) : {};   // 찾기에만 쓰는 표기 (2026-12-21)
+  if (fs.existsSync(tf)) { const t = JSON.parse(fs.readFileSync(tf, 'utf8')); const list = Array.isArray(t) ? t : t.entries || []; nTerms = list.length; fs.writeFileSync(path.join(dir, 'terms.json'), JSON.stringify(list.map(e => { const sk = skOf(e), sx = SO[e.id]; return { ...e, ...(sk.length ? { sk } : {}), ...(Array.isArray(sx) && sx.length ? { sx } : {}) }; }))); }
   console.log(`도서관 MCP 자료: 책 ${books.length}권, 장 글 ${nCh}개 (${(nBytes / 1048576).toFixed(1)}MB), 용어 ${nTerms ? nTerms + '개' : '아직 없음'} → /mcp/`);
 }

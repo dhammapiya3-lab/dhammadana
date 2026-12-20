@@ -274,7 +274,7 @@ async function call(name, a, env, request) {
     // 찾기는 사이트 용어 사전과 같게: 발음 기호·대소문자·띄어쓰기·줄표·가운뎃점 무시, 옛 표제어(prev)·번호 붙은 표제어(마음1)·원어 글자(ဆရာတော်)로도 (2026-12-15)
     const tf = x => fold(x).replace(/[\s\-·‐–]+/g, '');
     const q = tf(a.term); if (!q) return '찾을 용어를 넣어 주세요.';
-    const keys = e => [e.id, e.ko, e.hd, e.pali, e.say, e.orig, ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), ...(e.sk || []), ...Object.values(e.fl || {})].filter(Boolean).map(tf);
+    const keys = e => [e.id, e.ko, e.hd, e.pali, e.say, e.orig, ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), ...(e.sx || []), ...(e.sk || []), ...Object.values(e.fl || {})].filter(Boolean).map(tf);
     const exact = T.filter(e => keys(e).includes(q)), part = T.filter(e => !exact.includes(e) && keys(e).some(k => k.includes(q) || (q.length >= 2 && q.includes(k) && k.length >= 2)));
     const byN = (x, y) => (y.n || 0) - (x.n || 0);
     const list = [...exact.sort(byN), ...part.sort(byN)].slice(0, lim(a.limit, 3, 10));

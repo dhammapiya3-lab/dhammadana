@@ -309,7 +309,7 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
           }
           continue;
         }
-        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), e.say || '', ...(e.sk || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0]), ...(e.mp || [])];
+        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), ...(e.sx || []), e.say || '', ...(e.sk || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0]), ...(e.mp || [])];
         if (f && !keys.some(hit)) continue;
         // 자주 나오는 순(운영자 요청 2026-12-15): 용어 하나에 한 줄 — 도서관 책에 나온 횟수·책 수
         if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; if (mode === 'k') rows.push([e.hd, (e.pali || e.orig || '') + c, e.i, '', e.n || 0]); else if (e.pali) rows.push([e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
@@ -391,7 +391,7 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
     await load(); const f = fold(qs); if (!f) return [];
     const out = [];
     for (const e of IDX) {
-      const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), e.say || '', ...(e.sk || [])];
+      const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), ...(e.sx || []), e.say || '', ...(e.sk || [])];
       let sc = 9; for (const k of keys) { const fk = fold(k); if (fk === f) { sc = 0; break; } if (fk.startsWith(f)) sc = Math.min(sc, 1); else if (fk.includes(f)) sc = Math.min(sc, 2); }
       if (sc < 9) out.push([sc, e]);
     }
