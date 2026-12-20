@@ -31,7 +31,7 @@
   ],
   "videos": [],
   "book_type": "법문집",
-  "original_title": "A Discourse on the Wheel of Dhamma",
+  "original_title": "The Great Discourse on the Wheel of Dhamma",
   "original_language": [
     "영어"
   ],
@@ -40,11 +40,11 @@
   "parallel_editions": [
     {
       "lang": "en",
-      "title": "A Discourse on the Wheel of Dhamma",
-      "by": "The Venerable Mahāsi Sayādaw (translated by U Ko Lay)",
-      "edition": "New Edition, edited by Bhikkhu Pesala, September 2021 · First printed and published in the Socialist Republic of the Union of Burma, December 1981 · Buddha Sāsanānuggaha Organization, Mahāsi Translation Committee, Rangoon · All rights reserved",
-      "url": "",
-      "note": "'영어 원서 N쪽'은 이 판에 인쇄된 쪽 번호(PDF 쪽 − 10). 이 판은 편집자 머리말대로 빠알리 낱말을 줄이거나 괄호로 옮기고 글을 다듬은 판이라, 속표지에 'The Great Discourse on the wheel of Dhamma'라고 적힌 한국어판의 저본과 글이 다른 곳이 있음"
+      "title": "Dhammacakkappavattana Sutta — The Great Discourse on the Wheel of Dhamma",
+      "by": "The Venerable Mahasi Sayadaw (translated by U Ko Lay)",
+      "edition": "This revised edition (1st printing) – 3000 copies (1998) · Published for free distribution by Sukhi Hotu Sdn Bhd (Sukhi Hotu Dhamma Publication), Malaysia · First printed and published in the Socialist Republic of the Union of Burma, December 1981 · Reprinted in Kuala Lumpur – 1000 copies (1987) · ISBN 983-9382-12-8 · BuddhaNet (Buddha Dharma Education Association) PDF 380쪽",
+      "url": "https://www.buddhanet.net/pdf_file/damachak.pdf",
+      "note": "'영어 원서 N쪽'은 이 판에 인쇄된 쪽 번호(= PDF 쪽). 한국어판 속표지의 영어 제목 'The Great Discourse on the wheel of Dhamma'와 제목이 같고, 장·소제목 191개가 한국어판과 차례대로 하나씩 맞음. 원서에는 한국어판의 '초전법륜경 원문'(경 전문 번역)이 따로 없음"
     },
     {
       "lang": "my",
@@ -61,7 +61,9 @@
       "mode": "file",
       "url": "orig/DL-0048/DL-0048_원서_영어.pdf",
       "site": "",
-      "sources": []
+      "sources": [
+        "https://www.buddhanet.net/pdf_file/damachak.pdf"
+      ]
     },
     {
       "lang": "미얀마어",

@@ -161,7 +161,7 @@ def __sents(t, lang):
         seg = t[a:b].strip()
         if lang == 'ko' and A.ko_nl and m.group(0) == '\n' and not re.search(r'[.?!。…][”’"\')\]]*(?:\[\^[^\]]+\])*(?:\*\*|°°)?\s*$', t[a:m.start()]): continue
         if A.my_comma and t[m.start() - 1:m.start()] == '၊' and (lang == 'ko' or not MYEND.search(t[a:m.start()])): continue
-        if m.group(0) != '\n' and re.fullmatch(r'(## |%% )?(\*\*|°°)?[0-9IVXⅠ-Ⅻ]+\.', seg): continue
+        if m.group(0) != '\n' and re.fullmatch(r'(## |%% )?(\*\*|°°)?([0-9IVXⅠ-Ⅻ]+|[a-h]|[ivx]{1,4})\.', seg): continue   # 'a. Sagāthāvagga'·'ii. the Majjhima' 항목 기호 뒤에서도 나누지 않음 (DL-0048 BuddhaNet 판, 2026-12-20)
         if lang == 'ko' and A.ko_dots and m.group(0) != '\n':
             pre = t[a:m.start()].rstrip('”’"\')]')
             if re.search(r'(\.\.\.|…)$', pre) and not re.search(r'[다요까죠네오라][”’"\']*\s*(\.\.\.|…)$', pre): continue   # '1. 제목'·'I. 제목' 의 번호 뒤에서는 나누지 않음

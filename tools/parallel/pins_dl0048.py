@@ -1,7 +1,7 @@
 """DL-0048『초전법륜경』 원서 대조 손 짝 — run_dl0048.sh 가 부름 (한 줄에 인자 하나).
 
 tools/parallel/dl0048_heads.txt ('한국어 소제목<TAB>원서 제목', 차례대로)로 본문의 한국어 소제목 문단('## 제목') ↔ 원서 제목 문단
-(k 'h')을 --pin·--seg 로 정함. 한국어 '제N장' ↔ 원서 'Part N' 은 장 제목 문단과 그 아래 날짜 줄('＿미얀마력 …' ↔
+(k 'h')을 --pin·--seg 로 정함. 한국어 '제N장' ↔ 원서 'Chapter N The Great Discourse on the Wheel of Dhamma' 는 장 제목 문단과 그 아래 날짜 줄('＿미얀마력 …' ↔
 'Delivered on …')까지. 원서 쪽을 비운 줄('한국어 소제목<TAB>')은 그 한국어 소제목을 짝 없음으로.
 한국어 소제목은 차례 글과 본문 글이 조금 다른 곳이 있어(차례 '극단적인 고행' ↔ 본문 '극심한 고행') 같은 글이 없으면
 가장 비슷한 다음 소제목(앞 3개 안)으로 찾음."""
@@ -32,8 +32,7 @@ for ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dl0048_
     hi = ki + 1
     kk = HEADS[ki][1]
     if not et: out += ['--pin', kk + '=']; continue
-    if re.fullmatch(r'Part \w+', et): et_rx = r'(A Discourse on the Wheel of Dhamma )?' + et + '$'
-    else: et_rx = re.escape(et) + '$'
+    et_rx = re.escape(et) + '$'
     ei = next((x for x in range(ej, len(EH)) if re.match(et_rx, EH[x][1])), None)
     if ei is None: bad.append('원서 제목을 찾지 못함: ' + et); continue
     ej = ei + 1
@@ -42,12 +41,6 @@ for ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'dl0048_
     if re.match(r'제\d장', kt):
         kd = KO[HEADS[ki][0] + 1][0]
         out += ['--pin', f'{kd}={e + 1}']
-# 한국어판이 소제목 앞에 실은 원서 문단(원서는 소제목 바로 뒤) — 원서 문단을 그 소제목 앞으로 옮겨 짝지음(--move, '원서와 순서가 다릅니다' 메모)
-for first, head in (('“Being oneself subject to aging, disease, and death, to go in search', 'The Noble Search'),
-                    ('When the Venerable Koṇḍañña made his request in the above way', 'Ordination by the “Come Bhikkhu” Formula')):
-    a = next((i for i, p in enumerate(O) if p['k'] == 'p' and p['t'].startswith(first)), None)
-    h = next((i for i, p in enumerate(O) if p['k'] == 'h' and p['t'] == head), None)
-    if a is None or h is None: bad.append('옮길 원서 문단을 찾지 못함: ' + first); continue
-    out += ['--move', f'{a}-{a}>{h}']
+# (예전 원서 Pesala 판에서는 한국어판과 순서가 다른 원서 문단 2곳을 --move 로 옮겼으나, BuddhaNet 판(1998)은 한국어판과 순서가 같음 — 2026-12-20)
 if bad: sys.exit('\n'.join(bad))
 print('\n'.join(out))
