@@ -1,0 +1,719 @@
+[
+ {
+  "img": "images/Dhp-a-01-13-Sumana-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     72,
+     156,
+     560,
+     236
+    ],
+    "ko": "아버지의 슬픔,\n딸의 마지막 말",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "dark": true,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     72,
+     244,
+     440,
+     314
+    ],
+    "ko": "큰 후원자의 가장 깊은 슬픔이\n삶과 죽음, 참된 손위에 관한\n깊은 가르침으로 이어진 이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "dark": true,
+    "nobig": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     456,
+     42,
+     720,
+     108
+    ],
+    "ko": "“무슨 말이니,\n막내 아우야?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     456,
+     138,
+     782,
+     306
+    ],
+    "ko": "아나타삔디까: “왜 그러느냐, 내 딸 수마나야?”\n수마나: “무슨 말이니, 막내 아우야?”\n아나타삔디까: “얘야, 헛소리를 하는구나.”\n수마나: “헛소리가 아니란다, 막내 아우야.”\n아나타삔디까: “무서우냐, 얘야?”\n수마나: “무섭지 않단다, 막내 아우야.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     456,
+     396,
+     760,
+     422
+    ],
+    "ko": "수마나는 더 말하지 않고 곧 숨을 거두었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     320,
+     564,
+     370
+    ],
+    "ko": "승가의 기둥",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     382,
+     760,
+     446
+    ],
+    "ko": "슬픔에 잠긴 아버지는 부처님의 으뜸가는 재가 후원자 아나타삔디까였습니다.\n그는 너그럽기로 이름났습니다. 날마다 비구 이천 명이 그의 집에서 공양했고,\n승가에 필요한 것을 깊이 알아, 보시하려는 이는 누구나 먼저 그에게 물었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     270,
+     316,
+     530,
+     358
+    ],
+    "ko": "이어진 봉사",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     368,
+     730,
+     436
+    ],
+    "ko": "아나타삔디까는 승가를 시봉하는 일을 딸들에게 차례로 맡겼습니다.\n맏딸 마하수밧다는 법을 듣고 시집가기 전에 수다원과를 얻었습니다.\n둘째 쭐라수밧다도 언니를 따라 수다원과를 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     424,
+     114,
+     772,
+     154
+    ],
+    "ko": "막내딸의 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     424,
+     172,
+     776,
+     380
+    ],
+    "ko": "마지막으로 그는 막내딸 수마나에게\n그 일을 맡겼습니다. 수마나는 신심과\n수행으로 사다함과를 얻었으니,\n아버지나 언니들보다 더 높은\n깨달음의 단계였습니다. 그녀는\n혼인하지 않고 자기 길에\n전념했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     432,
+     102,
+     762,
+     142
+    ],
+    "ko": "슬픔에 빠진 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     432,
+     164,
+     776,
+     340
+    ],
+    "ko": "아나타삔디까는 수다원이었지만\n딸을 잃은 슬픔을 견디지 못했습니다.\n그는 한 가지 생각에 괴로워하며\n울면서 스승께 갔습니다.\n“제가 너무나 슬픈 것은, 딸이 죽을 때\n바른 정신을 되찾지 못하고\n헛소리를 하며 죽었다는 것입니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     432,
+     112,
+     772,
+     154
+    ],
+    "ko": "스승의 물음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     432,
+     170,
+     776,
+     352
+    ],
+    "ko": "부처님께서 물으셨습니다. “장자여,\n어찌하여 슬프고 괴로워하며\n울면서 내게 왔는가?”\n아나타삔디까는 수마나의 마지막 말을\n전하고, 딸이 혼란 속에 죽었을까\n두렵다고 말씀드렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     38,
+     660,
+     96
+    ],
+    "ko": "또 다른 손위",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     540,
+     264,
+     612,
+     292
+    ],
+    "ko": "수마나",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     224,
+     322,
+     350,
+     352
+    ],
+    "ko": "아나타삔디까",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     376,
+     740,
+     442
+    ],
+    "ko": "‘큰 부자여, 그대의 딸은 헛소리를 한 것이 아니다. 왜 그렇게 말했겠는가?\n오직 그대가 딸의 아우였기 때문이다. 장자여, 그대의 딸은 도와 과에서\n그대보다 손위였다… 도와 과에서 손위였기에 그렇게 말한 것이다.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     40,
+     650,
+     94
+    ],
+    "ko": "깨달음의 네 단계",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     452,
+     116,
+     790,
+     148
+    ],
+    "ko": "아라한 (완전히 깨달은 이)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     456,
+     174,
+     790,
+     206
+    ],
+    "ko": "아나함 (돌아오지 않는 이)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     460,
+     234,
+     790,
+     262
+    ],
+    "ko": "사다함 (한 번 돌아오는 이)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     496,
+     264,
+     600,
+     290
+    ],
+    "ko": "수마나",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     470,
+     302,
+     790,
+     330
+    ],
+    "ko": "수다원 (흐름에 든 이)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     496,
+     330,
+     640,
+     358
+    ],
+    "ko": "아나타삔디까",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     376,
+     730,
+     442
+    ],
+    "ko": "법에서는 세상의 나이나 가족 관계가 아니라 깨달음으로 윗사람을 가립니다.\n둘째 단계인 사다함과에 이른 수마나는, 첫째 단계인 수다원과에 머문\n아버지보다 법에서 손위였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     454,
+     46,
+     772,
+     136
+    ],
+    "ko": "슬픔에서\n기쁜 이해로",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     462,
+     152,
+     780,
+     200
+    ],
+    "ko": "아나타삔디까:\n“세존이시여, 그 까닭이었습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     462,
+     212,
+     780,
+     260
+    ],
+    "ko": "부처님:\n“그 까닭이었다, 장자여.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     462,
+     272,
+     780,
+     340
+    ],
+    "ko": "아나타삔디까:\n“세존이시여, 딸은 지금\n어디에 태어났습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     462,
+     354,
+     780,
+     420
+    ],
+    "ko": "부처님:\n“도솔천 신들의 세계에\n태어났다, 장자여.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     236,
+     730,
+     316
+    ],
+    "ko": "좋은 곳, 기쁨의 자리",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 46,
+    "smooth": 25,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     318,
+     772,
+     432
+    ],
+    "ko": "‘세존이시여, 제 딸은 여기 친척들 사이에 있을 때도\n기뻐하며 지냈고, 이곳을 떠나서는\n기쁨의 자리에 다시 태어났습니다.’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     218,
+     174,
+     338,
+     228
+    ],
+    "ko": "이 세상의\n행복",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     466,
+     174,
+     592,
+     228
+    ],
+    "ko": "다음 세상의\n행복",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     150,
+     360,
+     650,
+     444
+    ],
+    "ko": "“그렇다, 장자여. 방일하지 않는 이는\n재가자든 출가자든\n이 세상과 저 세상에서 모두 기뻐한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     230,
+     80,
+     570,
+     126
+    ],
+    "ko": "법구경 게송 18",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-01-13-Sumana-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     210,
+     46,
+     590,
+     98
+    ],
+    "ko": "공덕을 지은 이의 기쁨",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "thr": 60,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     176,
+     158,
+     616,
+     312
+    ],
+    "ko": "“여기서 기뻐하고 죽어서 기뻐하니,\n공덕을 지은 이는 두 곳에서 기뻐한다.\n‘나는 공덕을 지었다’ 하며 기뻐하고,\n좋은 곳에 가서는 더욱 기뻐한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     405,
+     740,
+     450
+    ],
+    "ko": "수마나의 삶과 죽음은 참된 행복이 공덕에서 나옴을 보여 줍니다.\n그 깊은 기쁨은 이 생에 스며들고 다음 생을 밝힙니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
