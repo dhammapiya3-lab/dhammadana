@@ -4614,7 +4614,7 @@ function initSimpleFind() {
 // 찾기(simple-tfind) · 용어 설명 새 화면(simple-term, ?i=번호 또는 ?id=원어 열쇠) · 내 용어 책갈피(simple-tbm). 목록·첫 글자·자주 나오는 순은 빌드가 만듦.
 // 빠알리어 칸은 화면에 로마자, 낭독기에는 한글 소리(say). 자료는 terms.js(termsPre)와 같은 /terms/idx.json·/terms/e/<i>.json
 const sTermPli = e => `<span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? `<span aria-hidden="true"> (${esc(e.say)})</span>` : ''}<span class="sr">빠알리어 ${esc(e.say || e.pali)}</span>`;
-const sTermRow = e => `<li class="s-row k-term"><a href="/simple/terms/one/?i=${e.i}"><span class="s-ic" aria-hidden="true">📗</span><span class="s-c s-c1">${esc(e.hd || e.ko)}</span><span class="sr">, </span><span class="s-c s-c2">${sTermPli(e)}</span>${e.n ? `<span class="sr">, </span><span class="s-c s-c3">책 ${(e.nb || 0).toLocaleString('ko-KR')}권<span aria-hidden="true"> · </span><span class="sr">, </span>${e.n.toLocaleString('ko-KR')}번</span>` : ''}</a></li>`;
+const sTermRow = e => `<li class="s-row k-term"><a href="/simple/terms/one/?i=${e.i}&amp;id=${encodeURIComponent(e.id)}"><span class="s-ic" aria-hidden="true">📗</span><span class="s-c s-c1">${esc(e.hd || e.ko)}</span><span class="sr">, </span><span class="s-c s-c2">${sTermPli(e)}</span>${e.n ? `<span class="sr">, </span><span class="s-c s-c3">책 ${(e.nb || 0).toLocaleString('ko-KR')}권<span aria-hidden="true"> · </span><span class="sr">, </span>${e.n.toLocaleString('ko-KR')}번</span>` : ''}</a></li>`;
 const sTermTbl = (label, L) => `<div class="s-tbl" style="--cols:minmax(0,3fr) 190px minmax(0,2fr)">${sHead(['용어', '빠알리어', '도서관 책에 나온 곳'])}<ul class="s-list" data-label="${esc(label)}">${L.map(sTermRow).join('')}</ul></div>`;
 const sH1Focus = () => { const go = () => { const h = $('.s-h1'); if (h) h.focus({ preventScroll: true }); }; if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true }); };
 // 찾기 결과도 100개씩 쪽으로 나눔 — 끝 줄 '▶ 다음 쪽', 둘째 쪽부터 첫 줄 '◀ 앞 쪽' (운영자 요청, 2026-12-16 — 이용자 의견 ''경''·''s'' 로 찾으면 100개에서 끊기던 것)
@@ -4670,9 +4670,10 @@ async function initSimpleTerm() {
   let T, e;
   try { T = await termsPre(); await T.load(); } catch (x) { fail('용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); return; }
   let i = sp.get('i');
-  if (i == null && sp.get('id')) { const L = await T.listFor([sp.get('id')]); i = L[0] ? L[0].i : null; }
+  /* id 가 있으면 id 로 찾음 — 옛 목록 화면의 번호(i)는 사전이 새로 올라가면 다른 항목을 가리킬 수 있음 (2026-12-20 '스물네 분 부처님 → 길상초') */
+  if (sp.get('id')) { const L = await T.listFor([sp.get('id')]); if (L[0]) i = L[0].i; }
   if (i == null || !/^\d+$/.test(String(i))) { fail('이 용어를 사전에서 찾지 못했습니다.'); return; }
-  try { e = await fetch('/terms/e/' + i + '.json?v=' + TV).then(r => { if (!r.ok) throw 0; return r.json(); }); } catch (x) { fail('이 용어 설명을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); return; }
+  try { e = await T.getE(+i); if (sp.get('id') && e.id !== sp.get('id')) throw 0; } catch (x) { fail('이 용어 설명을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); return; }
   await loadLex().catch(() => {});
   if (!document.contains(box) || location.search !== here) return;   // 그사이 다른 화면으로 옮겼으면 그만
   const hd = e.hd || e.ko, P = s => latMark(esc(String(s || ''))), S = s => `<span aria-hidden="true">${esc(s)}</span><span class="sr">${P(T.srcSay(s))}</span>`,   /* 출처 쪽 표시는 낭독기에 '미얀마 판 1권 16쪽…'으로 (2026-12-15) */ fl = e.fl || {}, num = n => Number(n).toLocaleString('ko-KR');
