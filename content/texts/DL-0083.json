@@ -2,6 +2,7 @@
   "book": "DL-0083",
   "edition": "개정판 4쇄",
   "word_list": true,
+  "spread": true,
   "toc": [
     {
       "title": "속표지",
