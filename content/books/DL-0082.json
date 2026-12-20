@@ -172,7 +172,16 @@
       "permission_note": "",
       "permission_image": "",
       "permissions": [],
-      "note": ""
+      "note": "",
+      "pdf_more": [
+        {
+          "site": "",
+          "created": "",
+          "name": "확대본",
+          "mode": "file",
+          "url": "pdf/DL-0082/DL-0082_초판2쇄_확대본.pdf"
+        }
+      ]
     }
   ],
   "audiobook": null,
