@@ -197,20 +197,40 @@
     const fail = () => kmR.querySelectorAll('.km-wait').forEach(w => { w.textContent = kmR.dataset.fail; });
     fetch(base + 'index.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(ix => {
       if (!ix || !ix.books) { if (waiting()) fail(); return; }
+      // 고른 미얀마어 번역 — /my/learn/ 의 고르기 줄에서 고르고 이 기기에 기억, 과 화면 '이 과 내려받기'도 따름
+      let kvSel = ''; try { kvSel = localStorage.getItem('dd-my-kmvar') || ''; } catch (e) {}
+      const vOf = x => (kvSel && x.variants && x.variants[kvSel]) || x;
+      // 과마다 내려받기 — palistudy index.json 에 lessons 가 있을 때만 보임 (운영자 요청 2026-12-20). 과마다 PDF 도 고른 번역을 따름(같은 날)
+      const lessonDraw = () => {
+        if (!ix.lessons || !ix.lessons.length) return;
+        const pgT = (km && km.dataset.pg) || ((document.getElementById('kmLdl') || {}).dataset || {}).pg, pgOf = x => pgT ? pgT.replace('{n}', md(x.pages)) + ' · ' + md((x.bytes / 1048576).toFixed(1)) + ' MB' : '';
+        const fill = (el, x) => {
+          const v = vOf(x), pg = el.querySelector('.km-pg'); if (pg) pg.textContent = pgOf(v);
+          const a = el.querySelector('a.pri'); if (a) a.href = base + (v.pdf || x.pdf);
+          if (!x.docx) el.querySelectorAll('a[href$=".docx"]').forEach(a => a.remove());
+        };
+        const one = document.getElementById('kmLdl');
+        if (one) {
+          const x = ix.lessons.find(y => y.no === +one.dataset.no);
+          if (x) { one.hidden = false; fill(one, x); const vn = one.querySelector('.km-vn'); if (vn) { const t = x.variants && x.variants[kvSel] && one.dataset['v' + kvSel]; vn.hidden = !t; vn.textContent = t || ''; } }
+        }
+        const all = document.getElementById('kmLdlAll');
+        if (all) { all.hidden = false; all.querySelectorAll('li[data-no]').forEach(li => { const x = ix.lessons.find(y => y.no === +li.dataset.no); if (!x) { li.remove(); return; } fill(li, x); }); }
+      };
       if (km) {
         // index.json 에 아직 없는 판(새로 더한 판이 만들어지기 전)은 숨김 — 누르면 없는 파일이 되지 않게 (2026-12-20)
         km.querySelectorAll('li[data-key]').forEach(li => { li.hidden = !ix.books.some(b => b.key === li.dataset.key); });
         // 미얀마어 번역 고르기 (운영자 요청 2026-12-20) — 판에 variants(easy·pitaka)가 있으면 고르기 줄을 보이고, 고른 번역에 맞춰 PDF 주소·쪽 수를 바꿈
         const kv = document.getElementById('kmVar'), pgTx = x => km.dataset.pg.replace('{n}', md(x.pages)) + ' · ' + md((x.bytes / 1048576).toFixed(1)) + ' MB';
-        let kvSel = ''; try { kvSel = localStorage.getItem('dd-my-kmvar') || ''; } catch (e) {}
         const kmDraw = () => {
           ix.books.forEach(b => {
             const li = km.querySelector('[data-key="' + b.key + '"]'); if (!li) return;
-            const x = (kvSel && b.variants && b.variants[kvSel]) || b;
+            const x = vOf(b);
             const pg = li.querySelector('.km-pg'); if (pg) pg.textContent = pgTx(x);
             const a = li.querySelector('a.pri'); if (a) a.href = base + (x.pdf || b.key + '.pdf');
           });
           if (kv) kv.querySelectorAll('.km-vb').forEach(bt => bt.setAttribute('aria-checked', bt.dataset.v === kvSel ? 'true' : 'false'));
+          lessonDraw();
         };
         if (kv && ix.books.some(b => b.variants)) {
           kv.hidden = false;
@@ -222,15 +242,7 @@
           });
         } else kvSel = '';
         kmDraw();
-      }
-      // 과마다 내려받기 — palistudy index.json 에 lessons 가 있을 때만 보임 (운영자 요청 2026-12-20)
-      if (ix.lessons && ix.lessons.length) {
-        const pgT = (km && km.dataset.pg) || ((document.getElementById('kmLdl') || {}).dataset || {}).pg, pgOf = x => pgT ? pgT.replace('{n}', md(x.pages)) + ' · ' + md((x.bytes / 1048576).toFixed(1)) + ' MB' : '';
-        const one = document.getElementById('kmLdl');
-        if (one) { const x = ix.lessons.find(y => y.no === +one.dataset.no); if (x) { one.hidden = false; const pg = one.querySelector('.km-pg'); if (pg) pg.textContent = pgOf(x); if (!x.docx) one.querySelectorAll('a[href$=".docx"]').forEach(a => a.remove()); } }
-        const all = document.getElementById('kmLdlAll');
-        if (all) { all.hidden = false; all.querySelectorAll('li[data-no]').forEach(li => { const x = ix.lessons.find(y => y.no === +li.dataset.no); if (!x) { li.remove(); return; } const pg = li.querySelector('.km-pg'); if (pg) pg.textContent = pgOf(x); if (!x.docx) li.querySelectorAll('a[href$=".docx"]').forEach(a => a.remove()); }); }
-      }
+      } else lessonDraw();
       const key = [ix.edition].concat(ix.books.map(b => b.bytes)).join('|');
       if (key === kmR.dataset.kmKey && !waiting()) return;
       return fetch(base + 'korean-myanmar-full.txt', { cache: 'no-cache' }).then(r => r.ok ? r.text() : null).then(txt => {
