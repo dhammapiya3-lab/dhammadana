@@ -221,6 +221,19 @@ collections:
               - { name: url, label: 주소, required: false, hint: "R2면 pdf/DL-0007/DL-0007_초판.pdf 처럼, 다른 사이트면 https:// 로 시작하는 주소" }
               - { name: site, label: 연결할 사이트 이름, required: false }
               - { name: created, label: 이 파일 만든 날, required: false, hint: "예: 2024년 5월 1일 — 잘 모르면 비워 두세요" }
+          - name: pdf_more
+            label: "PDF (화면용) 더 — 독송본·확대본 등"
+            label_singular: 화면용 PDF
+            hint: "화면용 PDF가 여러 개일 때(독송본·확대본 등). 이름마다 책 소개에 '확대본 PDF 내려받기'처럼 단추가 따로 생깁니다. 올리기 화면에서 'PDF 이름 붙여 더하기'로 올리면 저절로 채워집니다."
+            widget: list
+            required: false
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: 이름, required: false, hint: "예: 확대본, 독송본 — 단추는 '확대본 PDF 내려받기'로 보입니다" }
+              - { name: mode, label: 방식, widget: select, options: [{ label: "없음", value: none }, { label: "우리 저장소(R2)", value: file }, { label: "다른 사이트로 연결", value: link }], default: file }
+              - { name: url, label: 주소, required: false, hint: "R2면 pdf/DL-0082/DL-0082_초판2쇄_확대본.pdf 처럼" }
+              - { name: site, label: 연결할 사이트 이름, required: false }
+              - { name: created, label: 이 파일 만든 날, required: false, hint: "예: 2024년 5월 1일 — 잘 모르면 비워 두세요" }
           - name: pdf_print
             label: PDF (인쇄용 / 인쇄용 본문)
             hint: 인쇄용 PDF가 따로 있을 때. 표지가 따로 있으면 여기는 본문을, 아래 '인쇄용 표지'에 표지를 넣습니다.

@@ -184,6 +184,8 @@ const brlOf = b => { const L = (b.braille || []).filter(o => o && o.mode !== 'no
   return { F, label, info, url: `/download/${b.id}/${kind}`, ext: false, site: '' };
 }); };
 const brlInfoHtml = x => x.info.filter(([k]) => k !== '알림').map(([k, v]) => `${k} ${esc(v)}`).join(' · ') + (x.info.find(([k]) => k === '알림') ? `<br>${esc(x.info.find(([k]) => k === '알림')[1]).replace(/\n/g, '<br>')}` : '');
+// 화면용 PDF 더(pdf_more)의 단추 이름: 이름에 'PDF'가 없으면 뒤에 붙임 — '확대본' → '확대본 PDF'
+const pdfMoreLab = (x, i) => { const n = String((x || {}).name || '').trim(); return !n ? `PDF ${i + 2}` : /pdf/i.test(n) ? n : n + ' PDF'; };
 function formats(b) {
   const e = curEd(b), f = [];
   const ok = x => x && x.mode && x.mode !== 'none' && x.url;
@@ -198,6 +200,15 @@ function formats(b) {
     f.push({ k, name, ext: false, url: `/download/${b.id}/${kind}` });
   };
   add('pdf', 'PDF', both ? 'PDF (화면용)' : 'PDF');
+  // 화면용 PDF 여러 개 — 판의 pdf_more [{name, mode, url, site, created}] 마다 '확대본 PDF 내려받기'처럼 단추 하나 (운영자 요청, 2026-12-20 — 고요한소리 『초전법륜경』 독송본·확대본)
+  { const mo = (e.pdf_more || []).some(ok) ? e : (b.editions || []).filter(x => x.current && (x.pdf_more || []).some(ok)).pop() || e;
+    (mo.pdf_more || []).forEach((x, i) => {
+      if (!ok(x)) return; const kind = 'pdf_more_' + (i + 1), name = pdfMoreLab(x, i);
+      if (x.mode === 'link') { f.push({ k: 'PDF', name, ext: true, url: fileUrl(x.url), site: x.site || '제공처 사이트' }); return; }
+      if (/^https?:/.test(x.url)) { f.push({ k: 'PDF', name, ext: false, url: x.url }); return; }
+      (DOWNLOADS[b.id] = DOWNLOADS[b.id] || {})[kind] = { key: x.url.replace(/^\//, ''), name: dlName(b, mo, kind) };
+      f.push({ k: 'PDF', name, ext: false, url: `/download/${b.id}/${kind}` });
+    }); }
   add('pdf_print', 'PDF', ok(e.pdf_cover) ? 'PDF (인쇄용 본문)' : 'PDF (인쇄용)');
   add('pdf_cover', 'PDF', 'PDF (인쇄용 표지)');
   add('epub', 'EPUB', 'EPUB');
@@ -259,7 +270,7 @@ function bookSections(b, e, t) {
 }
 // 발행일 칸: 앞의 '초판 발행' 같은 판 이름은 빼고 날짜만
 const pubDate = x => { let p = (x.published || '').trim(); const l = (x.label || '').trim(); if (l && p.startsWith(l)) p = p.slice(l.length).trim(); return p.replace(/^발행\s*/, '').trim(); };
-const edHasFile = x => ['pdf', 'pdf_print', 'pdf_cover', 'epub', 'hwp'].some(k => x[k] && x[k].mode && x[k].mode !== 'none' && x[k].url) || !!x.reader;
+const edHasFile = x => ['pdf', 'pdf_print', 'pdf_cover', 'epub', 'hwp'].some(k => x[k] && x[k].mode && x[k].mode !== 'none' && x[k].url) || (x.pdf_more || []).some(y => y && y.mode && y.mode !== 'none' && y.url) || !!x.reader;
 const uniqK = f => [...new Map(f.map(x => [x.k, x])).values()];
 // 오디오북 정보 (관리자 화면 '오디오북 정보': 낭독자·제작기관·제작년도·원본 출처) (운영자 요청, 2026-11-11)
 const abInfo = b => { const a = b.audiobook || {}; const t = x => String(x || '').trim(); return { narrator: t(a.narrator), producer: t(a.producer), made: t(a.made), source: t(a.source), note: t(a.source_note) }; };
@@ -306,6 +317,12 @@ const safeName = s => String(s).replace(/[\\/:*?"<>|\u0000-\u001f]+/g, ' ').repl
 const DOWNLOADS = {};
 function dlName(b, e, kind) {
   const print = kind === 'pdf_print' || kind === 'pdf_cover';
+  const more = /^pdf_more_(\d+)$/.exec(kind);
+  if (more) {  // 화면용 PDF 더: '책제목_확대본_날짜.pdf'
+    const x = (e.pdf_more || [])[+more[1] - 1] || {}, nm = String(x.name || '').trim().replace(/\s*pdf$/i, '').trim();
+    const d = ymd(x.created) || ymd(e.file_created);
+    return safeName(`${b.title}${nm ? '_' + nm : '_' + more[1]}${d ? '_' + d : ''}`) + '.pdf';
+  }
   const ext = kind === 'epub' ? 'epub' : kind === 'hwp' ? ((/\.(hwpx?)$/i.exec((e.hwp || {}).url || '') || [, 'hwp'])[1].toLowerCase()) : 'pdf';
   const tag = { pdf_print: e.pdf_cover && e.pdf_cover.url ? '_인쇄용_본문' : '_인쇄용', pdf_cover: '_인쇄용_표지' }[kind] || '';
   // '파일 만든 날'을 넣은 파일만 이름 끝에 날짜를 붙이고, 비워 둔 파일은 날짜 없이 (운영자 요청, 2026-11-09)
@@ -431,6 +448,7 @@ async function exists(url) {
       const x = e[k];
       if (x && x.mode === 'file' && x.url && !/^https?:/.test(x.url)) jobs.push(exists(fileUrl(x.url)).then(ok => { if (!ok) { console.warn(`[파일 없음] ${b.id} ${k}: ${x.url} → 단추 숨김`); x.mode = 'none'; } }));
     }
+    for (const x of e.pdf_more || []) if (x && x.mode === 'file' && x.url && !/^https?:/.test(x.url)) jobs.push(exists(fileUrl(x.url)).then(ok => { if (!ok) { console.warn(`[파일 없음] ${b.id} PDF ${x.name || ''}: ${x.url} → 단추 숨김`); x.mode = 'none'; } }));
     if (TEXTS[b.id] && (!TEXTS[b.id].edition || TEXTS[b.id].edition === e.label)) { e.reader = true; continue; }
     if (e.reader) jobs.push(exists(fileUrl(`reader/${b.id}/${encodeURIComponent(e.label || 'ed')}/manifest.json`)).then(ok => { if (!ok) { console.warn(`[파일 없음] ${b.id} 온라인 읽기 → 숨김`); e.reader = false; } }));
   }

@@ -111,6 +111,14 @@ export function writeCatalog({ OUT, C, S, BOOKS, TEXTS, PARALLEL, AUDIO, HEADS, 
         url, external: x.mode === 'link', external_site: x.mode === 'link' ? nn(x.site) : undefined,
         size: h.size ?? null, sha256: null, etag: h.etag ?? null, modified: h.modified ?? null, required: false, order: order++, uses: ['read'] });
     }
+    // 화면용 PDF 더 (독송본·확대본 등, 2026-12-20): file_id pdf_more_N, role pdf_screen, label 'PDF (확대본)'
+    { const okf = y => y && y.mode && y.mode !== 'none' && y.url;
+      const me = (e.pdf_more || []).some(okf) ? e : (b.editions || []).filter(y => y.current && (y.pdf_more || []).some(okf)).pop() || e;
+      (me.pdf_more || []).forEach((x, i) => { if (!okf(x)) return;
+        const url = x.mode === 'link' || /^https?:/.test(x.url) ? x.url : fileUrl(x.url), h = HEADS[url] || {}, nm = String(x.name || '').trim().replace(/\s*pdf$/i, '').trim();
+        files.push({ file_id: 'pdf_more_' + (i + 1), role: 'pdf_screen', format: 'pdf', label: nm ? `PDF (${nm})` : 'PDF', mime: MIME.pdf || null,
+          url, external: x.mode === 'link', external_site: x.mode === 'link' ? nn(x.site) : undefined,
+          size: h.size ?? null, sha256: null, etag: h.etag ?? null, modified: h.modified ?? null, required: false, order: order++, uses: ['read'] }); }); }
     // 앱이 가장 먼저 받을 파일: 본문 글 → EPUB → 화면용 PDF
     const primary = ['text', 'epub', 'pdf'].map(id => files.find(f => f.file_id === id && !f.external)).find(Boolean);
     if (primary) primary.required = true;

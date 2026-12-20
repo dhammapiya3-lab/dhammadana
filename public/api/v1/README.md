@@ -143,7 +143,7 @@
 
 | 필드 | 자료형 | 뜻 |
 |---|---|---|
-| `file_id` | string | 책 안에서 고유: `text` `epub` `pdf` `pdf_print` `pdf_cover` `hwp` |
+| `file_id` | string | 책 안에서 고유: `text` `epub` `pdf` `pdf_more_1`… (화면용 PDF 더 — 독송본·확대본 등, role `pdf_screen`) `pdf_print` `pdf_cover` `hwp` |
 | `role` | string | `text` 도서관 본문 글, `epub`, `pdf_screen` 화면용 PDF, `pdf_print` 인쇄용 본문, `pdf_print_cover` 인쇄용 표지, `hwp` 한글 파일 |
 | `format` | string | `dhammadana-text`·`epub`·`pdf`·`hwp`·`hwpx` |
 | `format_version` | integer | `dhammadana-text` 일 때만 (`1`) |

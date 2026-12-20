@@ -53,8 +53,12 @@
     </div>
     <div class="card">
       <h2>2. 파일 종류</h2>
-      <div class="seg2"><label><input type="radio" name="kind" value="pdf" checked>PDF<br><small>화면(온라인)용</small></label><label><input type="radio" name="kind" value="pdf_print">PDF<br><small>인쇄용 (본문)</small></label><label><input type="radio" name="kind" value="pdf_cover">PDF<br><small>인쇄용 표지</small></label><label><input type="radio" name="kind" value="epub">EPUB</label><label><input type="radio" name="kind" value="hwp">HWP<br><small>한글 파일</small></label><label><input type="radio" name="kind" value="orig">원서<br><small>원본 언어 파일</small></label><label><input type="radio" name="kind" value="braille">점자<br><small>점자 파일</small></label></div>
+      <div class="seg2"><label><input type="radio" name="kind" value="pdf" checked>PDF<br><small>화면(온라인)용</small></label><label><input type="radio" name="kind" value="pdf_more">PDF<br><small>화면용 · 이름 붙여 더하기</small></label><label><input type="radio" name="kind" value="pdf_print">PDF<br><small>인쇄용 (본문)</small></label><label><input type="radio" name="kind" value="pdf_cover">PDF<br><small>인쇄용 표지</small></label><label><input type="radio" name="kind" value="epub">EPUB</label><label><input type="radio" name="kind" value="hwp">HWP<br><small>한글 파일</small></label><label><input type="radio" name="kind" value="orig">원서<br><small>원본 언어 파일</small></label><label><input type="radio" name="kind" value="braille">점자<br><small>점자 파일</small></label></div>
       <div class="row" id="olangRow" hidden style="margin-top:10px"><label for="olang">원서 언어</label><select id="olang"><option>빠알리어</option><option>영어</option><option>미얀마어</option><option>태국어</option><option>싱할라어</option><option>기타</option></select></div>
+      <div id="pmBox" hidden style="margin-top:10px">
+        <div class="row"><label for="pmName">PDF 이름</label><input id="pmName" list="pmList" placeholder="예: 확대본, 독송본"><datalist id="pmList"></datalist></div>
+        <p class="note">화면용 PDF가 여러 개일 때(독송본·확대본 등) 씁니다. 책 소개에 '확대본 PDF 내려받기'처럼 이름마다 단추가 따로 생깁니다. 같은 판·같은 이름으로 다시 올리면 바뀌고, 다른 이름이면 더해집니다. 기본 PDF는 왼쪽 'PDF 화면(온라인)용'으로 올리세요.<span id="pmHave"></span></p>
+      </div>
       <div id="onameBox" hidden style="margin-top:8px">
         <div class="row"><label for="oname">원서 이름</label><input id="oname" placeholder="예: 『မဟာဒါန』 · 1995 초판 (같은 언어 원서가 하나뿐이면 비워 두세요)"></div>
         <p class="note">같은 언어의 원서가 여러 개면 이름을 붙여 주세요 — 책 소개에 '원서(미얀마어) 『မဟာဒါန』 내려받기'처럼 원서마다 단추가 따로 생깁니다. 같은 언어·같은 이름으로 다시 올리면 바뀌고, 다른 이름이면 더해집니다.</p>
@@ -178,13 +182,18 @@ async function pickBook(){
   ['bOrg','bSp','bYear','bCol','bMade','bUpd'].forEach(id=>{ delete $('#'+id).dataset.touched; }); brlFill();
   { const ol=[].concat(BOOK.original_language||[]).filter(x=>x&&x!=='한국어'); if(ol.length&&[...$('#olang').options].some(o=>o.value===ol[0])) $('#olang').value=ol[0]; }
   const eds=BOOK.editions||[];
-  $('#ed').innerHTML=eds.map((e,i)=>`<option value="${i}" ${e.current?'selected':''}>${esc(e.label||('판 '+(i+1)))}${e.current?' (최신판)':''}${e.pdf&&e.pdf.url?' · 화면용 PDF 있음':''}${e.pdf_print&&e.pdf_print.url?' · 인쇄용 PDF 있음':''}${e.pdf_cover&&e.pdf_cover.url?' · 인쇄용 표지 있음':''}${e.epub&&e.epub.url?' · EPUB 있음':''}${e.hwp&&e.hwp.url?' · HWP 있음':''}</option>`).join('');
+  $('#ed').innerHTML=eds.map((e,i)=>`<option value="${i}" ${e.current?'selected':''}>${esc(e.label||('판 '+(i+1)))}${e.current?' (최신판)':''}${e.pdf&&e.pdf.url?' · 화면용 PDF 있음':''}${(e.pdf_more||[]).filter(x=>x&&x.url).length?' · 화면용 PDF 더 '+(e.pdf_more||[]).filter(x=>x&&x.url).length+'개':''}${e.pdf_print&&e.pdf_print.url?' · 인쇄용 PDF 있음':''}${e.pdf_cover&&e.pdf_cover.url?' · 인쇄용 표지 있음':''}${e.epub&&e.epub.url?' · EPUB 있음':''}${e.hwp&&e.hwp.url?' · HWP 있음':''}</option>`).join('');
+  pmFill();
   $('#ed').disabled=!eds.length; if(!eds.length) show('err','이 책에 판 정보가 없습니다. 관리자 화면에서 판을 먼저 더해 주세요.'); else $('#out').innerHTML='';
   upd();
 }
 const kind=()=>document.querySelector('input[name=kind]:checked').value;
 // 원서 파일 (운영자 요청, 2026-11-18): 책 JSON originals [{lang, mode:'file', url}] → 책 소개 '원서(미얀마어) 내려받기'
-function kindUpd(){ const o=kind()==='orig'; $('#olangRow').hidden=!o; $('#onameBox').hidden=!o; $('#olangNote').hidden=!o; $('#brlBox').hidden=kind()!=='braille'; brlFill(); }
+// 화면용 PDF 더 (운영자 요청, 2026-12-20): 판의 pdf_more [{name, mode:'file', url}] — 이름마다 '확대본 PDF 내려받기'
+function pmFill(){ const on=kind()==='pdf_more'; $('#pmBox').hidden=!on; if(!on||!BOOK) return;
+  const ed=(BOOK.editions||[])[+$('#ed').value]||{}, ns=(ed.pdf_more||[]).filter(x=>x&&x.url&&x.mode!=='none').map(x=>String(x.name||'').trim()).filter(Boolean);
+  $('#pmList').innerHTML=ns.map(n=>`<option value="${esc(n)}">`).join(''); $('#pmHave').textContent=ns.length?` 이 판에 이미 있는 것: ${ns.join(', ')}`:''; }
+function kindUpd(){ pmFill(); const o=kind()==='orig'; $('#olangRow').hidden=!o; $('#onameBox').hidden=!o; $('#olangNote').hidden=!o; $('#brlBox').hidden=kind()!=='braille'; brlFill(); }
 // 점자 파일 (운영자 요청, 2026-11-19): 책 JSON braille [{format, mode, url, org, sponsor, year, collection, made, updated, note}] — 형식마다 하나
 const BRL_EXT=['brf','brl','bbf','dxb','pdf','hwp','hwpx','docx','doc','zip','txt'];
 const dstr=t=>{ const d=new Date(t); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
@@ -197,6 +206,7 @@ function brlFill(){
 }
 ['bOrg','bSp','bYear','bCol','bMade','bUpd'].forEach(id=>$('#'+id).addEventListener('input',()=>{$('#'+id).dataset.touched='1';}));
 document.querySelectorAll('input[name=kind]').forEach(r=>r.addEventListener('change',kindUpd));
+$('#ed').addEventListener('change',pmFill);
 function setFile(f){
   if(!f) return; const ext=(f.name.split('.').pop()||'').toLowerCase();
   const isO=kind()==='orig', isB=kind()==='braille';
@@ -253,13 +263,15 @@ function show(cls,html){ $('#out').innerHTML=`<div class="msg ${cls}">${html}</d
 
 $('#go').onclick=async()=>{
   const k=kind(), ei=+$('#ed').value, ed=BOOK.editions[ei], OL=$('#olang').value, ext=(k==='orig'||k==='braille')?(FILE.name.split('.').pop()||'').toLowerCase():k==='epub'?'epub':k==='hwp'?(/\.hwpx$/i.test(FILE.name)?'hwpx':'hwp'):'pdf';
-  const KN=k==='braille'?`점자 파일(${ext.toUpperCase()})`:k==='orig'?`원서(${OL})`:{pdf:'화면용 PDF',pdf_print:'인쇄용 PDF (본문)',pdf_cover:'인쇄용 표지 PDF',epub:'EPUB',hwp:'HWP (한글 파일)'}[k];
+  const KN=k==='braille'?`점자 파일(${ext.toUpperCase()})`:k==='orig'?`원서(${OL})`:{pdf:'화면용 PDF',pdf_more:`화면용 PDF (${$('#pmName').value.trim()})`,pdf_print:'인쇄용 PDF (본문)',pdf_cover:'인쇄용 표지 PDF',epub:'EPUB',hwp:'HWP (한글 파일)'}[k];
+  const PMN=k==='pdf_more'?$('#pmName').value.trim().replace(/\s*pdf$/i,'').trim():'';
+  if(k==='pdf_more'&&!PMN){ show('err','PDF 이름을 적어 주세요. (예: 확대본, 독송본)'); return; }
   if(!MULTI&&!FILE.name.toLowerCase().endsWith('.'+ext)){ show('err',`고른 종류(${KN})와 파일이 다릅니다.`); return; }
   const label=(ed.label||('판'+(ei+1))).replace(/[\/\\\s]+/g,'');
   // 원서: 이름을 붙이면 같은 언어의 다른 원서와 따로 (운영자 요청, 2026-11-30)
   const okey=(f,nm)=>{ const x=(f.name.split('.').pop()||'').toLowerCase(), sn=oSafe(nm); return `orig/${BOOK.id}/${BOOK.id}_원서_${OL}${sn?'_'+sn:''}.${x}`; };
   const ONE=k==='orig'?$('#oname').value.trim():'';
-  const JOBS=MULTI?MULTI.map(f=>({f,nm:oName(f),key:okey(f,oName(f))})):[{f:FILE,nm:ONE,key:k==='braille'?`braille/${BOOK.id}/${BOOK.id}_점자.${ext}`:k==='orig'?okey(FILE,ONE):`${k==='hwp'?'hwp':ext}/${BOOK.id}/${BOOK.id}_${label}${{pdf_print:'_인쇄용',pdf_cover:'_인쇄용표지'}[k]||''}.${ext}`}];
+  const JOBS=MULTI?MULTI.map(f=>({f,nm:oName(f),key:okey(f,oName(f))})):[{f:FILE,nm:ONE,key:k==='braille'?`braille/${BOOK.id}/${BOOK.id}_점자.${ext}`:k==='orig'?okey(FILE,ONE):`${k==='hwp'?'hwp':ext}/${BOOK.id}/${BOOK.id}_${label}${k==='pdf_more'?'_'+oSafe(PMN):{pdf_print:'_인쇄용',pdf_cover:'_인쇄용표지'}[k]||''}.${ext}`}];
   const key=JOBS[0].key;
   $('#go').disabled=true; $('#prog').hidden=false; $('#prog').value=0; show('', '올리는 중…');
   try{
@@ -307,6 +319,8 @@ $('#go').onclick=async()=>{
           const row={...(j>=0?b.originals[j]:{}),lang:OL,mode:'file',url:J.key}; if(J.nm) row.name=J.nm; else delete row.name;
           if(j>=0) b.originals[j]=row; else b.originals.push(row); }
         e2={label:''}; }
+      else if(k==='pdf_more'){ const L=(e2.pdf_more||[]).filter(Boolean), i=L.findIndex(x=>String(x.name||'').trim().replace(/\s*pdf$/i,'').trim()===PMN);
+        const row={site:'',created:'',...(i>=0?L[i]:{}),name:PMN,mode:'file',url:key}; if(i>=0) L[i]=row; else L.push(row); e2.pdf_more=L; }
       else { e2[k]={site:'',created:'',...(e2[k]||{}),mode:'file',url:key};
       delete e2.file_created; delete e2.file_created_print; }
       const put=await gh(`/contents/content/books/${bf(BOOK.id)}.json`,{method:'PUT',headers:{'content-type':'application/json'},
@@ -314,7 +328,7 @@ $('#go').onclick=async()=>{
       done=put.ok;
     }
     if(!done) throw new Error('파일은 올렸지만 책 정보 연결에 실패했습니다. 관리자 화면에서 '+KN+' 주소에 '+key+' 를 적어 주세요.');
-    BOOK=b; FILE=null; MULTI=null; $('#oname').value=''; $('#picked').textContent=''; $('#file').value='';
+    BOOK=b; FILE=null; MULTI=null; $('#oname').value=''; $('#pmName').value=''; $('#picked').textContent=''; $('#file').value='';
     show('ok',`다 됐습니다! 『${esc(b.title)}』 ${esc(e2.label||'')} ${KN}${JOBS.length>1?` ${JOBS.length}개`:JOBS[0].nm?' '+esc(JOBS[0].nm):''}을(를) 올리고 연결했습니다.<br>1~2분 뒤 <a href="/book/${b.id}/" target="_blank" rel="noopener">책 페이지 ↗</a>에 내려받기 단추가 나타납니다.<br><b>관리자 화면이 다른 창에 열려 있다면, 그 책을 고치기 전에 꼭 새로고침(F5)해 주세요.</b> 새로고침 없이 저장하면 방금 연결한 파일이 지워질 수 있습니다.`);
     pickBook();
   }catch(err){ show('err',esc(err.message)); }
@@ -615,6 +629,7 @@ async function renameFile(from){
       const g=await gh(`/contents/content/books/${bf(id)}.json?ref=main&t=${Date.now()}`,{cache:'no-store'}); if(!g.ok) break;
       const gj=await g.json(); const b=JSON.parse(dec(gj.content)); fixed=0;
       for(const e of (b.editions||[])) for(const k of ['pdf','pdf_print','pdf_cover','epub','hwp']) if(e[k]&&e[k].url===from){ e[k].url=to; fixed++; }
+      for(const e of (b.editions||[])) for(const x of (e.pdf_more||[])) if(x&&x.url===from){ x.url=to; fixed++; }
       for(const o of [...(b.originals||[]),...(b.braille||[])]) if(o&&o.url===from){ o.url=to; fixed++; }
       if(!fixed) break;
       const put=await gh(`/contents/content/books/${bf(id)}.json`,{method:'PUT',headers:{'content-type':'application/json'},body:JSON.stringify({message:`파일 이름 바꿈: ${from} → ${to}`,content:enc(JSON.stringify(b,null,2)+'\n'),sha:gj.sha,branch:'main'})});
@@ -643,6 +658,7 @@ $('#cdel').onclick=async()=>{
       if(b.braille){ const n0=b.braille.length; b.braille=b.braille.filter(o=>!(o&&o.url&&ps.includes(o.url.replace(/^\//,'')))); unlinked+=n0-b.braille.length; }
       for(const e of (b.editions||[])){
         for(const k of ['pdf','pdf_print','pdf_cover','epub','hwp']){ const x=e[k]; if(x&&x.url&&ps.includes(x.url.replace(/^\//,''))){ e[k]={mode:'none',url:'',site:''}; unlinked++; } }
+        if(e.pdf_more){ const n0=e.pdf_more.length; e.pdf_more=e.pdf_more.filter(x=>!(x&&x.url&&ps.includes(x.url.replace(/^\//,'')))); unlinked+=n0-e.pdf_more.length; }
         if(e.reader&&ps.some(p=>p===`reader/${id}/${e.label}/`)){ e.reader=false; unlinked++; }
       }
       if(!unlinked) break;
