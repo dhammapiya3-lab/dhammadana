@@ -5008,7 +5008,7 @@ let aiLoad = null;
 /* ---------- 불교 용어 사전 (운영자 요청 2026-12-07, 공개 2026-12-14) — 화면은 public/assets/terms.js(처음 쓸 때만 받음) ---------- */
 function termsPre() { if (!TV) return Promise.reject(); return termsLoad || (termsLoad = new Promise((res, rej) => { if (window.ddTerms) return res(window.ddTerms); const sc = document.createElement('script'); sc.src = '/assets/terms.js?v=' + TV; sc.onload = () => { window.ddTerms.init({ store, toast, lat: latMark, lex: loadLex }); res(window.ddTerms); }; sc.onerror = () => { termsLoad = null; rej(); }; document.head.appendChild(sc); })); }
 // 읽기 화면에서 용어집을 켰을 때 용어를 누르면 설명 — 위 메뉴를 숨기거나 보이게 하지 않음(tapOk 에서 .tg 를 뺌)
-document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('#rBody span.tg'); if (!t || String(window.getSelection() || '').trim()) return; e.stopPropagation(); termsPre().then(T => T.openId(+t.dataset.ti, t, t.textContent)); }, true);
+document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('#rBody span.tg'); if (!t || String(window.getSelection() || '').trim()) return; e.stopPropagation(); termsPre().then(T => T.openId(+t.dataset.ti, t, t.dataset.tw || t.textContent)); }, true);
 function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261208d'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }
 function aiOpen(mode) {
   const pop = $('#selPop'), q = pop && pop._ai; if (!q || !q.text) return;

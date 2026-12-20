@@ -66,7 +66,7 @@
   })().catch(e => { full.delete(i); throw e; })), full.get(i));
 
   // 뒤에 붙은 말로 용어가 아닌 곳 빼기 — 불치병·불치의 병(amoha 아님), 부진한(adosa 아님) (2026-12-19)
-  const NOTNEXT = { '불치': /^\s?(의\s?)?병/, '부진': /^(한|하|해|했)/ };
+  const NOTNEXT = { '불치': /^\s?(의\s?)?병/, '부진': /^(한|하|해|했)/, '바구': /^니/ };   // 바구니(삼장의 '세 바구니' — bhagu 아님, 2026-12-20)
   const notNext = (f, t, k) => { const r = NOTNEXT[f]; return !!(r && r.test(t.slice(k + f.length, k + f.length + 4))); };
   // 글 속 용어 찾기: 긴 표기부터, 앞 글자가 한글이 아닌 곳만(낱말 가운데는 빼고), 한 곳은 한 번만
   function find(t) {
@@ -184,22 +184,63 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
 
   /* ── 읽기 화면 '불교 용어 사전' 켜기: 글 속 용어를 <span class="tg"> 로 감쌈 (표시는 마우스·손가락이 갈 때만, CSS) ── */
   const SKIP = 'a,button,input,textarea,select,sup,.tg,.fnref,.ph-say,[aria-hidden="true"],.pmark,.ch-head,.r-toc,script,style';
+  /* 글 조각을 이어서 찾기 (2026-12-20 운영자 알림 — 『마하사띠빳타나 숫따』 '빅쿠니'에 마우스를 대면 '빅쿠'만, '바구니'는 '바구'만 잡힘):
+     밑줄(u.ul)·찾은 말 표시(mark)·굵게처럼 글 속 꾸밈이 한 낱말을 둘로 가르면, 예전에는 조각마다 따로 찾아 앞 조각('빅쿠')만 용어로 잡았음.
+     이제 한 문단 안에서 이웃한 글 조각을 이어 한 줄로 찾고(뒤 글자·앞 글자 검사도 이은 글로), 낱말이 조각에 걸치면 조각마다 span.tg 를 만들어
+     같은 묶음(data-tgk)으로 함께 표시·누름. 문단·줄 바꿈·숨은 글(낭독기용 소리 등, SKIP)에서는 잇지 않음. */
+  const BLOCK = /^(P|DIV|LI|UL|OL|TD|TH|TR|TABLE|THEAD|TBODY|H[1-6]|BLOCKQUOTE|DD|DT|DL|SECTION|ARTICLE|ASIDE|FIGURE|FIGCAPTION|BR|HR|IMG|DETAILS|SUMMARY)$/;
+  let GID = 0;
+  function runsOf(root) {
+    const runs = []; let cur = [];
+    const brk = () => { if (cur.length) runs.push(cur); cur = []; };
+    const walk = n => {
+      for (let c = n.firstChild; c; c = c.nextSibling) {
+        if (c.nodeType === 3) { cur.push(c); continue; }
+        if (c.nodeType !== 1) continue;
+        if (c.matches(SKIP)) { brk(); continue; }
+        if (BLOCK.test(c.tagName)) { brk(); walk(c); brk(); } else walk(c);
+      }
+    };
+    walk(root); brk();
+    return runs;
+  }
   async function mark(root) {
     await load(); if (!root) return 0;
-    const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeValue.trim().length > 1 && !(n.parentElement && n.parentElement.closest(SKIP)) ? 1 : 3 });
     let cnt = ixMark(root);
-    const nodes = []; let n; while ((n = tw.nextNode())) nodes.push(n);
-    for (const node of nodes) {
-      const t = node.nodeValue, used = new Uint8Array(t.length), hit = [];
+    for (const nodes of runsOf(root)) {
+      const t = nodes.map(x => x.nodeValue).join('');
+      if (t.trim().length < 2) continue;
+      const used = new Uint8Array(t.length), hit = [];
       for (const [f, i] of FORMS) { if (f.length > t.length) continue; let k = 0; while ((k = t.indexOf(f, k)) >= 0) { if (!/[가-힣]/.test(t[k - 1] || '') && !notNext(f, t, k) && !used.subarray(k, k + f.length).some(Boolean)) { used.fill(1, k, k + f.length); hit.push([k, f, i]); } k += f.length; } }
-      if (!hit.length) continue; hit.sort((a, b) => a[0] - b[0]);
-      const frag = document.createDocumentFragment(); let j = 0;
-      for (const [k, f, i] of hit) { if (k > j) frag.appendChild(document.createTextNode(t.slice(j, k))); const s = document.createElement('span'); s.className = 'tg'; s.dataset.ti = i; s.textContent = f; frag.appendChild(s); j = k + f.length; cnt++; }
-      if (j < t.length) frag.appendChild(document.createTextNode(t.slice(j)));
-      node.parentNode.replaceChild(frag, node);
+      if (!hit.length) continue; hit.sort((a, b) => a[0] - b[0]); cnt += hit.length;
+      // 찾은 곳을 글 조각마다 나눔
+      const st = []; let o = 0; for (const x of nodes) { st.push(o); o += x.nodeValue.length; }
+      const per = nodes.map(() => []);
+      for (const [k, f, i] of hit) {
+        const e = k + f.length, parts = [];
+        for (let j = 0; j < nodes.length; j++) { const a = Math.max(k, st[j]), b = Math.min(e, st[j] + nodes[j].nodeValue.length); if (a < b) parts.push([j, a - st[j], b - st[j]]); }
+        const g = parts.length > 1 ? ++GID : 0;
+        for (const [j, a, b] of parts) per[j].push([a, b, i, g, f]);
+      }
+      nodes.forEach((node, j) => {
+        const L = per[j]; if (!L.length || !node.parentNode) return;
+        const s0 = node.nodeValue, frag = document.createDocumentFragment(); let p = 0;
+        for (const [a, b, i, g, f] of L) {
+          if (a > p) frag.appendChild(document.createTextNode(s0.slice(p, a)));
+          const s = document.createElement('span'); s.className = 'tg'; s.dataset.ti = i; s.textContent = s0.slice(a, b);
+          if (g) { s.dataset.tgk = g; s.dataset.tw = f; }
+          frag.appendChild(s); p = b;
+        }
+        if (p < s0.length) frag.appendChild(document.createTextNode(s0.slice(p)));
+        node.parentNode.replaceChild(frag, node);
+      });
     }
     return cnt;
   }
+  // 여러 조각에 걸친 용어는 마우스·커서가 한 조각에 가도 모두 함께 표시
+  const tgGroup = (s, on) => { const k = s && s.dataset && s.dataset.tgk; if (!k) return; document.querySelectorAll(`span.tg[data-tgk="${k}"]`).forEach(x => x.classList.toggle('tg-on', on)); };
+  ['mouseover', 'focusin'].forEach(ev => document.addEventListener(ev, e => tgGroup(e.target.closest && e.target.closest('span.tg[data-tgk]'), true)));
+  ['mouseout', 'focusout'].forEach(ev => document.addEventListener(ev, e => tgGroup(e.target.closest && e.target.closest('span.tg[data-tgk]'), false)));
   // 색인 표(『빠알리어-한국어-영어 색인』 등)는 줄의 빠알리어로 항목을 찾아 그 줄의 번역어를 그 항목에 이음 — '양심없음'(ahirika)이 '양심'(hiri)으로,
   // '두려움없음'(anottappa)이 '두려움'(ottappa)으로 잡히던 것 (운영자 요청 2026-12-19). 줄의 빠알리어 항목을 못 찾을 때만 번역어가 꼭 같은(빈칸 무시) 다른 항목으로.
   function ixMark(root) {
