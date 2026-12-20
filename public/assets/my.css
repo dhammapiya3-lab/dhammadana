@@ -689,3 +689,33 @@ html.mode-night .km-qres.bad,html.mode-night .km-mres.bad{color:#ff8a80}
 /* 「경전으로 배우는 한국어」 /my/learn/ 일러두기 — 교재 글 크기(18px)보다 본문 18px·제목 21.2px (운영자 요청 2026-12-20 — 16px·17px 를 거쳐 정함) */
 .km-page .km-wrap #kmFront{font-size:18px}
 .km-page .km-wrap #kmFront .km-h{font-size:21.2px}
+
+/* 검색 (운영자 요청 2026-12-20) — /my/search/, 첫 화면 찾기 칸, 결과에서 온 쪽의 표시 */
+.srch-form{display:flex;gap:8px;margin:14px 0 6px;max-width:640px}
+.srch-form input{flex:1;min-width:0;font:inherit;font-size:17px;padding:9px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+.srch-form input:focus{outline:none;border-color:var(--robe);box-shadow:0 0 0 3px rgba(180,83,9,.18)}
+.srch-form .btn{border-radius:999px;white-space:nowrap}
+.hero-srch{margin-top:16px}
+.srch-wrap{padding:6px 0 40px}
+.srch-cats{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.srch-cats button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:4px 12px;cursor:pointer;touch-action:manipulation}
+.srch-cats button[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
+.srch-cats .n{opacity:.75;font-size:.9em}
+.srch-sum{margin:8px 0 4px}
+.sr-cat{margin:22px 0 0}
+.sr-cat h2{font-size:19px;margin:0 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--robe)}
+.sr-cat h2 .n{font-size:14px;font-weight:400}
+.sr-list{list-style:none;margin:0;padding:0}
+.sr-pg{padding:10px 0;border-bottom:1px dashed var(--line)}
+.sr-t{font-weight:600;font-size:16.5px}
+.sr-sn{list-style:none;margin:6px 0 0;padding:0 0 0 12px;border-left:3px solid var(--line)}
+.sr-sn li{margin:4px 0;font-size:15px;line-height:1.75}
+.sr-sn a{color:var(--ink-soft)}
+.sr-sn a:hover{color:var(--ink)}
+.srch-res mark,mark.q-hl{background:#fde68a;color:#1d1915;border-radius:2px;padding:0 1px}
+.q-at{outline:3px solid #f59e0b;outline-offset:4px;border-radius:4px;transition:outline-color 1s}
+.sr-more{margin-top:10px}
+@media (prefers-color-scheme: dark){html:not(.mode-day):not(.mode-mono):not(.mode-contrast) .srch-res mark,html:not(.mode-day):not(.mode-mono):not(.mode-contrast) mark.q-hl{background:#6b4f12;color:#fff}}
+html.mode-night .srch-res mark,html.mode-night mark.q-hl{background:#6b4f12;color:#fff}
+html.mode-contrast .srch-res mark,html.mode-contrast mark.q-hl{background:#ff0;color:#000}
+@media (max-width:600px){.srch-form input{font-size:16px;padding:8px 12px}.head-r{gap:3px}.srch-link,.acct-link,.hbtn,.ko-link{padding:2px 7px}.srch-link .hl{display:none}}

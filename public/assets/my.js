@@ -683,4 +683,136 @@
       navigator.sendBeacon('/api/hit', JSON.stringify({ p: location.pathname, t: document.title, r: document.referrer, v }));
     }
   } catch (e) {}
+  // ── 검색 (운영자 요청 2026-12-20) ── 찾기 파일 /my/search.json (tools/my_search.mjs) 을 받아 이 기기에서 찾음.
+  // 미얀마어는 빈칸·문장부호를 빼고도 견주고(띄어쓰기 차이), 겹글자 순서 차이(့်/့)·ဦ 를 맞춤. 로마자는 ā=a 처럼 부호를 무시.
+  const NZ = s => String(s).normalize('NFC').replace(/[\u200b-\u200d\ufeff\u00ad]/g, '')
+    .replace(/\u103a\u1037/g, '\u1037\u103a').replace(/\u1025\u102e/g, '\u1026').toLowerCase()
+    .replace(/[a-z\u00c0-\u024f\u1e00-\u1eff]+/g, w => w.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ṁ|ṃ/g, 'm'))
+    .replace(/\s+/g, ' ').trim();
+  const CP = s => s.replace(/[\s\u104a\u104b.,;:!?'"“”‘’()\[\]{}·…\-–—_/|*#~<>«»「」『』〈〉《》]/g, '');
+  // 미얀마어는 글자 묶음(음절) 가운데에서 끊긴 자리는 찾은 것으로 치지 않음 — 'ဒါန' 로 'ဒါန်'·'ဒါန္တ'·'ကာ' 앞 'က' 가 잡히지 않게 (ံ ့ း 는 붙어도 됨: ဒါနံ)
+  const MYM = /[\u102b-\u1035\u1039-\u103e\u1056-\u1059\u105e-\u1060\u1062-\u1064\u1067-\u106d\u1071-\u1074\u1082-\u108d\u108f\u109a-\u109d]/;
+  const hasQ = (h, q) => {
+    if (!/[\u1000-\u109f]/.test(q)) return h.includes(q);
+    for (let i = h.indexOf(q); i >= 0; i = h.indexOf(q, i + 1)) if (!MYM.test(h.charAt(i + q.length)) && h.charAt(i - 1) !== '\u1039') return true;
+    return false;
+  };
+  const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const escH = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const MYDJ = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
+  const MYLA = x => /[\u1000-\u109f]/.test(x) ? '(?!' + MYM.source + ')' : '';
+  const tokRe = toks => toks.length ? new RegExp(toks.map(x => reEsc(x) + MYLA(x)).join('|'), 'gi') : null;
+  const markIn = (t, toks) => { const h = escH(t); if (!toks.length) return h; return h.replace(new RegExp(toks.map(x => reEsc(escH(x)) + MYLA(x)).join('|'), 'gi'), m => `<mark>${m}</mark>`); };
+  const SR = document.getElementById('mySearch');
+  if (SR) {
+    const cats = JSON.parse(SR.dataset.cats || '[]'), say = JSON.parse(SR.dataset.say || '{}');
+    const sayN = (k, n) => (say[k] || '').replace('{n}', MYDJ(n));
+    const inp = SR.querySelector('input[name=q]'), sum = SR.querySelector('.srch-sum'), res = SR.querySelector('.srch-res'), chips = SR.querySelector('.srch-cats');
+    let IX = null, ixP = null, cat = '', last = null, timer = null;
+    const load = () => ixP || (ixP = fetch(SR.dataset.src).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+      IX = d.p.map(([u, t, c, ls]) => ({ u, t, c, ls, n: ls.map(l => { const n = NZ(l); return [n, CP(n)]; }), tn: NZ(t) }));
+      return IX;
+    }).catch(e => { ixP = null; throw e; }));
+    const pq = new URLSearchParams(location.search);
+    if (pq.get('q')) inp.value = pq.get('q');
+    if (pq.get('c')) cat = pq.get('c');
+    function search(q) {
+      const qn = NZ(q), qc = CP(qn), toks = qn.split(' ').filter(Boolean);
+      if (!qc) return null;
+      const out = [];
+      IX.forEach((pg, pi) => {
+        const hits = []; let sc = 0;
+        pg.n.forEach(([ln, lc], li) => {
+          const s = hasQ(ln, qn) ? 3 : hasQ(lc, qc) ? 2 : (toks.length > 1 && toks.every(t => hasQ(ln, t))) ? 1 : 0;
+          if (s) { hits.push(li); sc += s; }
+        });
+        if (hasQ(pg.tn, qn) || hasQ(CP(pg.tn), qc)) sc += 5;
+        if (hits.length || sc) out.push({ pg, pi, hits, sc });
+      });
+      return { q, toks, out };
+    }
+    function draw() {
+      if (!last) { res.innerHTML = ''; sum.textContent = ''; chips.hidden = true; return; }
+      const { q, toks, out } = last, mt = [...new Set([q.trim(), ...toks])].filter(Boolean).sort((a, b) => b.length - a.length), re = tokRe(mt);
+      const by = {}; out.forEach(x => (by[x.pg.c] = by[x.pg.c] || []).push(x));
+      const places = out.reduce((n, x) => n + Math.max(1, x.hits.length), 0);
+      sum.textContent = out.length ? `${sayN('search_n', places)} · ${sayN('search_pages', out.length)}` : say.search_none;
+      if (cat && !by[cat]) cat = '';
+      chips.hidden = !out.length;
+      chips.innerHTML = [['', say.search_all, out.length], ...cats.filter(([k]) => by[k]).map(([k, l]) => [k, l, by[k].length])]
+        .map(([k, l, n]) => `<button type="button" data-c="${k}" aria-pressed="${k === cat}">${escH(l)} <span class="n">${MYDJ(n)}</span></button>`).join('');
+      const hl = encodeURIComponent(q.trim());
+      const pageH = x => {
+        const pg = x.pg, sn = x.hits.slice(0, 3).map(li => {
+          const raw = pg.ls[li]; let t = raw;
+          const m = re && re.exec(raw); if (re) re.lastIndex = 0;
+          if (t.length > 160) { const at = m ? Math.max(0, m.index - 50) : 0; t = (at ? '…' : '') + t.slice(at, at + 150) + (at + 150 < raw.length ? '…' : ''); }
+          return `<li><a href="${pg.u}?hl=${hl}&amp;at=${encodeURIComponent(raw.slice(0, 40))}">${markIn(t, mt)}</a></li>`;
+        }).join('');
+        const more = x.hits.length > 3 ? `<li class="muted small">+ ${MYDJ(x.hits.length - 3)}</li>` : '';
+        return `<li class="sr-pg"><a class="sr-t" href="${pg.u}?hl=${hl}">${markIn(pg.t || pg.u, mt)}</a>${sn || more ? `<ul class="sr-sn">${sn}${more}</ul>` : ''}</li>`;
+      };
+      const LIM = cat ? 50 : 8;
+      res.innerHTML = cats.filter(([k]) => by[k] && (!cat || cat === k)).map(([k, l]) => {
+        const xs = by[k].slice().sort((a, b) => b.sc - a.sc || a.pi - b.pi);
+        return `<section class="sr-cat" data-c="${k}"><h2>${escH(l)} <span class="n muted">${MYDJ(xs.length)}</span></h2><ol class="sr-list">${xs.slice(0, LIM).map(pageH).join('')}</ol>${xs.length > LIM ? `<button type="button" class="btn sr-more" data-c="${k}" data-lim="${LIM}">${escH(sayN('search_more', xs.length - LIM))}</button>` : ''}</section>`;
+      }).join('');
+      res._by = by; res._pageH = pageH;
+    }
+    res.addEventListener('click', e => {
+      const b = e.target.closest('.sr-more'); if (!b) return;
+      const xs = res._by[b.dataset.c].slice().sort((a, c) => c.sc - a.sc || a.pi - c.pi), lim = +b.dataset.lim;
+      const ol = b.previousElementSibling, first = xs.length > lim ? lim : 0;
+      ol.insertAdjacentHTML('beforeend', xs.slice(lim).map(res._pageH).join(''));
+      const f = ol.children[first]; b.remove(); if (f) { const a = f.querySelector('a'); if (a) a.focus(); }
+    });
+    chips.addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; cat = b.dataset.c; draw(); url(); });
+    const url = () => { try { const u = new URL(location.href); const v = inp.value.trim(); v ? u.searchParams.set('q', v) : u.searchParams.delete('q'); cat ? u.searchParams.set('c', cat) : u.searchParams.delete('c'); history.replaceState(null, '', u); } catch (e) {} };
+    async function run() {
+      const q = inp.value;
+      if (!CP(NZ(q))) { last = null; draw(); url(); return; }
+      if (!IX) { sum.textContent = say.search_loading; try { await load(); } catch (e) { sum.textContent = say.search_fail; return; } }
+      if (q !== inp.value) return;
+      last = search(q); draw(); url();
+    }
+    inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 250); });
+    inp.addEventListener('focus', () => { load().catch(() => {}); }, { once: true });
+    SR.querySelector('form').addEventListener('submit', e => { e.preventDefault(); clearTimeout(timer); run(); });
+    if (inp.value) run(); else inp.focus();
+  }
+  // 첫 화면 찾기 칸을 누르면 찾기 파일을 미리 받아 둠
+  const hq = document.getElementById('hero-srch-q');
+  if (hq) hq.addEventListener('focus', () => { try { const l = document.createElement('link'); l.rel = 'prefetch'; l.href = '/my/search/'; document.head.appendChild(l); } catch (e) {} }, { once: true });
+
+  // 검색 결과에서 온 쪽 — ?hl=찾은 말 &at=그 줄 첫머리 : 찾은 말을 노랗게, 그 줄로 가서 가운데에 (닫힌 접기 칸은 펼침)
+  (function () {
+    const pq = new URLSearchParams(location.search), q = (pq.get('hl') || '').trim(), at = pq.get('at') || '';
+    const main = document.getElementById('main');
+    if (!q || !main || document.getElementById('mySearch')) return;
+    const toks = [...new Set([q, ...q.split(/\s+/)])].filter(t => t.length > 0).sort((a, b) => b.length - a.length);
+    const re = new RegExp(toks.map(x => reEsc(x) + MYLA(x)).join('|'), 'gi');
+    const go = () => {
+      const tw = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('script,style,mark,textarea,select,button') ? 2 : 1 });
+      const reT = new RegExp(re.source, 'i'), ns = []; while (tw.nextNode()) if (reT.test(tw.currentNode.nodeValue)) ns.push(tw.currentNode);
+      ns.forEach(n => { re.lastIndex = 0; const f = document.createDocumentFragment(), t = n.nodeValue; let i = 0, m;
+        while ((m = re.exec(t))) { if (!m[0]) { re.lastIndex++; continue; } f.append(t.slice(i, m.index)); const mk = document.createElement('mark'); mk.className = 'q-hl'; mk.textContent = m[0]; f.append(mk); i = m.index + m[0].length; }
+        f.append(t.slice(i)); n.parentNode.replaceChild(f, n); });
+      const vis = el => !!(el.offsetParent || el.getClientRects().length) && !el.closest('details:not([open]) > :not(summary)');
+      const C = s => s.replace(/\s+/g, '');
+      let tgt = null;
+      if (at) {
+        const a = C(at), cand = [...main.querySelectorAll('p,h1,h2,h3,h4,li,td,th,dd,dt,summary,figcaption,.srow')].filter(el => C(el.textContent).includes(a));
+        tgt = cand.find(vis) || cand[0] || null;
+      }
+      if (!tgt || !vis(tgt)) tgt = [...main.querySelectorAll('mark.q-hl')].find(vis) || tgt || main.querySelector('mark.q-hl');
+      if (!tgt) return;
+      for (let d = tgt.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
+      const blk = tgt.closest('p,h1,h2,h3,h4,li,td,dd,.srow,.blk') || tgt;
+      blk.classList.add('q-at'); if (!blk.hasAttribute('tabindex')) blk.setAttribute('tabindex', '-1');
+      blk.scrollIntoView({ block: 'center' }); try { blk.focus({ preventScroll: true }); } catch (e) {}
+      setTimeout(() => blk.classList.remove('q-at'), 6000);
+    };
+    // 교재처럼 화면이 그린 뒤에 내용이 바뀌는 쪽도 있으니 조금 뒤에
+    if (document.readyState === 'complete') setTimeout(go, 60); else addEventListener('load', () => setTimeout(go, 60));
+  })();
 })();

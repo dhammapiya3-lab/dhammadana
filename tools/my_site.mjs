@@ -11,6 +11,7 @@ import { talkPages } from './my_talklearn.mjs';
 import { lecturePages } from './my_lecture.mjs';
 import { templePages } from './my_temples.mjs';
 import { textbookPages } from './my_textbook.mjs';
+import { searchIndex, SEARCH_CATS } from './my_search.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const app = fs.readFileSync(path.join(root, 'public/assets/app.js'), 'utf8');
@@ -177,6 +178,8 @@ export function myBook(id, par, text, extra = null) {
 export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
   const UI = JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8'));
   const T = (k, n) => esc((UI[k] || {}).my || k).replace('{n}', n == null ? '' : MYD(n));
+  // 찾기 칸 (운영자 요청 2026-12-20) — 첫 화면·검색 화면
+  const srchForm = (cls, q = '') => `<form class="srch-form ${cls}" action="/my/search/" method="get" role="search"><label class="sr" for="${cls}-q">${T('search_ph')}</label><input type="search" id="${cls}-q" name="q" value="${esc(q)}" placeholder="${T('search_ph')}" autocomplete="off" enterkeyhint="search"><button type="submit" class="btn pri">${T('search_btn')}</button></form>`;
   const pages = {};
   const list = [];
   for (const b of BOOKS) {
@@ -218,7 +221,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM }) {
 <header class="top"><div class="wrap">
 <div class="head-row">
 <a class="brand" href="/my/">${WHEEL}<span><span class="brand-name">${T('site_name')}</span><span class="brand-sub">Buddha Dhamma · Dhammadāna Library</span></span></a>
-<span class="head-r"><span class="hmenu"><button type="button" class="hbtn" id="myModeBtn" aria-haspopup="true" aria-expanded="false" aria-label="${T('screen_mode')}"><svg class="hico" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg><span class="hl"> ${T('screen_mode')}</span></button><span class="hpop" id="myModePop" role="menu" hidden>${['auto', 'day', 'mono', 'night', 'contrast'].map(m => `<button type="button" role="menuitemradio" aria-checked="false" data-mode="${m}">${T('mode_' + m)}</button>`).join('')}</span></span><span class="hmenu"><button type="button" class="hbtn" id="myFsBtn" aria-haspopup="true" aria-expanded="false" aria-label="${T('site_fs')}"><span aria-hidden="true">က<span style="font-size:1.25em">က</span></span></button><span class="hpop" id="myFsPop" role="menu" hidden>${[0, 1, 2].map(n => `<button type="button" role="menuitemradio" aria-checked="false" data-sfs="${n}" style="font-size:${15 + n * 2}px">${T('fs_' + n)}</button>`).join('')}</span></span><a class="mine-link acct-link" id="myAcctLink" href="/my/account/" aria-label="${T('login')}"><span aria-hidden="true">👤</span><span class="hl"> ${T('login')}</span></a><a class="mine-link" href="/my/mynotes/">${T('my_notes')}</a><a class="ko-link" href="/" lang="ko" aria-label="한국어 도서관">한국어</a></span>
+<span class="head-r"><span class="hmenu"><button type="button" class="hbtn" id="myModeBtn" aria-haspopup="true" aria-expanded="false" aria-label="${T('screen_mode')}"><svg class="hico" viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg><span class="hl"> ${T('screen_mode')}</span></button><span class="hpop" id="myModePop" role="menu" hidden>${['auto', 'day', 'mono', 'night', 'contrast'].map(m => `<button type="button" role="menuitemradio" aria-checked="false" data-mode="${m}">${T('mode_' + m)}</button>`).join('')}</span></span><span class="hmenu"><button type="button" class="hbtn" id="myFsBtn" aria-haspopup="true" aria-expanded="false" aria-label="${T('site_fs')}"><span aria-hidden="true">က<span style="font-size:1.25em">က</span></span></button><span class="hpop" id="myFsPop" role="menu" hidden>${[0, 1, 2].map(n => `<button type="button" role="menuitemradio" aria-checked="false" data-sfs="${n}" style="font-size:${15 + n * 2}px">${T('fs_' + n)}</button>`).join('')}</span></span><a class="mine-link srch-link" href="/my/search/" aria-label="${T('search')}"><span aria-hidden="true">🔍</span><span class="hl"> ${T('search')}</span></a><a class="mine-link acct-link" id="myAcctLink" href="/my/account/" aria-label="${T('login')}"><span aria-hidden="true">👤</span><span class="hl"> ${T('login')}</span></a><a class="mine-link" href="/my/mynotes/">${T('my_notes')}</a><a class="ko-link" href="/" lang="ko" aria-label="한국어 도서관">한국어</a></span>
 </div>
 <nav class="main" aria-label="${T('home')}">${NAVS.map(([k, h, l]) => `<a href="${h}"${k === navOf(cls) ? ' class="on" aria-current="page"' : ''}>${T(l)}</a>`).join('')}</nav>
 </div></header>
@@ -267,7 +270,7 @@ ${kmLic()}
 
   // 첫 화면
   const card = x => `<li class="bk"><a href="/my/book/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`;
-  pages['my/index.html'] = layout({ title: '', cls: 'home', body: `<section class="hero"><div class="wrap"><h1>${T('site_name')}</h1><p>${T('tagline')}</p></div></section>
+  pages['my/index.html'] = layout({ title: '', cls: 'home', body: `<section class="hero"><div class="wrap"><h1>${T('site_name')}</h1><p>${T('tagline')}</p>${srchForm('hero-srch')}</div></section>
 <section class="wrap sec" id="books"><h2>${T('books_head')}</h2><p class="muted">${T('books_note')} · ${T('book_count', list.length)}</p>
 <ul class="bk-grid">${list.map(card).join('')}</ul></section>
 <section class="wrap sec" id="learn"><h2>${T('learn_head')}</h2>
@@ -367,5 +370,20 @@ ${nav}
   Object.assign(pages, textbookPages({ layout, T, UI, esc, MYD }));
   // 「한국의 미얀마 사원」 — tools/my_temples.mjs (운영자 요청 2026-12-17)
   Object.assign(pages, templePages({ layout, T, UI, esc, MYD }));
+  // 검색 — tools/my_search.mjs 가 위에서 만든 페이지 글로 찾기 파일을 만듦 (운영자 요청 2026-12-20)
+  {
+    const ix = searchIndex(pages);
+    pages['my/search.json'] = ix.json;
+    console.log(`미얀마어 검색: ${ix.pages}쪽 · ${ix.lines}줄 · ${(ix.json.length / 1048576).toFixed(1)}MB`);
+    const cats = SEARCH_CATS.map(([k, l]) => [k, UI[l].my]);
+    const say = ['search_n', 'search_none', 'search_more', 'search_loading', 'search_fail', 'search_all', 'search_pages'].reduce((o, k) => (o[k] = UI[k].my, o), {});
+    pages['my/search/index.html'] = layout({ title: UI.search.my, cls: 'srch', body: `<section class="hero"><div class="wrap"><h1>${T('search')}</h1><p>${T('search_desc')}<br><span lang="ko" class="muted small">${esc(UI.search_desc.ko)}</span></p></div></section>
+<div class="wrap srch-wrap" id="mySearch" data-src="/my/search.json?v=${ix.v}" data-cats="${esc(JSON.stringify(cats))}" data-say="${esc(JSON.stringify(say))}">
+${srchForm('srch-main')}
+<div class="srch-cats" role="group" aria-label="${T('search_cat')}" hidden></div>
+<p class="srch-sum muted" aria-live="polite"></p>
+<div class="srch-res"></div>
+</div>` });
+  }
   return pages;
 }
