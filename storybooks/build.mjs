@@ -38,9 +38,10 @@ function bookInfo(slug) {
   const unit = /Chapters/.test((h.lines || []).join(' ')) ? U.chapters : U.stories;
   const nImg = stories.reduce((n, s) => n + s.items.filter(i => i.img).length, 0);
   const ready = stories.filter(s => READY[`${slug}/${sid(s.file)}`]).length;
+  const enReady = stories.filter(s => READY[`${slug}/${sid(s.file)}-en`]).length; // 영어판 편 수 (운영자 요청, 2026-12-20)
   return {
     slug, en: b.title, title: k.title || b.title, sub: k.sub ?? '', style: KO.styles[b.style] || b.style,
-    intro: d.intro || '', introEn: b.intro, unit, nStory: stories.length, nImg, ready,
+    intro: d.intro || '', introEn: b.intro, unit, nStory: stories.length, nImg, ready, enReady,
     tags: (h.tags || []).map(t => KO.tags[t] || t), cover: `${S.img_base}/covers/${slug}.jpg`, d,
   };
 }
@@ -114,7 +115,7 @@ const card = b => `<a class="bcard" href="/${b.slug}/" data-q="${esc([b.title, b
   <div class="bcover"><img src="${esc(b.cover)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('nocover')"><span class="ph">${esc(b.title)}</span></div>
   <div class="bmeta"><h3>${esc(b.title)}</h3>${b.sub ? `<p class="sub">${esc(b.sub)}</p>` : ''}
   <p class="cnt">${esc(b.style)} · ${b.unit} ${b.nStory}편 · ${U.posters} ${b.nImg.toLocaleString()}장</p>
-  ${b.ready ? `<span class="badge ko">${U.ko_ready} ${b.ready}편</span>` : `<span class="badge">${U.en_only}</span>`}</div></a>`;
+  <div class="badges">${b.ready ? `<span class="badge ko">${U.ko_ready} ${b.ready}편</span>` : `<span class="badge">${U.en_only}</span>`}${b.enReady ? `<span class="badge en" lang="en">English ${b.enReady} ${b.enReady === 1 ? 'story' : 'stories'}</span>` : ''}</div></div></a>`;
 
 // 첫 화면
 put('index.html', layout({ page: 'home', body: `<section class="hero"><div class="wrap">
