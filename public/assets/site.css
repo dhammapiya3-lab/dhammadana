@@ -2117,3 +2117,11 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 /* 원서 대조를 켰을 때만 보이는 사이트 안내 (텍스트 JSON p_site 의 par: true — 원서 번역 이야기, 2026-12-20) */
 .p-site-par{display:none}
 .reflow.par-on .p-site-par{display:block}
+
+/* 빠알리 낱말 풀이(단어장) — 텍스트 JSON word_list (운영자 요청, 2026-12-20, 고요한소리 『초전법륜경』 DL-0082): 인쇄본처럼 작은 글씨·좁은 줄 사이·매달린 들여쓰기, 첫 항목 위에 짧은 가로줄로 위 본문과 구분 */
+.reflow p.r-wl{font-size:.86em;line-height:1.65;margin:0 0 .25em;padding-left:2.4em;text-indent:-1.1em;text-align:left}
+.reflow p.r-wl-c{text-indent:0}
+.reflow p.r-wl-top{margin-top:2.8em;position:relative}
+.reflow p.r-wl-top::before{content:"";position:absolute;left:1.3em;top:-1em;width:5em;border-top:1px solid currentColor;opacity:.55}
+.reflow p.r-wl + p:not(.r-wl){margin-top:1.8em}
+@media (max-width:600px){.reflow p.r-wl{padding-left:1.6em}.reflow p.r-wl-top::before{left:.5em}}

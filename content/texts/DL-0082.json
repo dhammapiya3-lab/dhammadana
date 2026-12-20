@@ -1,6 +1,7 @@
 {
   "book": "DL-0082",
   "edition": "초판 2쇄",
+  "word_list": true,
   "toc": [
     {
       "title": "속표지",
