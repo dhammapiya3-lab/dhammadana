@@ -26,7 +26,7 @@
   "stores": [
     {
       "name": "",
-      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=12728717"
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=325033254"
     }
   ],
   "videos": [],
@@ -105,10 +105,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0048/DL-0048_1판.pdf"
+        "url": "pdf/DL-0048/DL-0048_1판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_print": {
         "mode": "none",
