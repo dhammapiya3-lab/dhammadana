@@ -82,10 +82,15 @@
       if (st === 'intro' && l.trim()) front.intro.push(l);
     }
     const em = front.head.join('\n').match(/(\d{4}년 \d{1,2}월 \d{1,2}일) 판/); if (em) front.edition = em[1];
-    const lessons = [], sentsOf = {}, exOf = {};
+    const lessons = [], sentsOf = {}, exOf = {}, exParts = {};
     for (const c of chunks.slice(1)) {
       const sm = (c[0] || '').match(/^문장마다 풀이 — 제(\d+)과 /); if (sm) { sentsOf[sm[1]] = parseSents(c); continue; }
-      const xm = (c[0] || '').match(/^연습 문제 — 제(\d+)과 /); if (xm) { exOf[xm[1]] = parseEx(c); continue; }
+      const xm = (c[0] || '').match(/^연습 문제 — 제(\d+)과 /);
+      if (xm) {   // 마디 문제는 머리줄에 '· 마디 N/M' (대념처경 — 운영자 결정 2026-12-20): 그 마디 구절 바로 아래에 보임
+        const pm = c[0].match(/ · 마디 (\d+)\/\d+ /);
+        if (pm) (exParts[xm[1]] = exParts[xm[1]] || {})[pm[1]] = parseEx(c); else exOf[xm[1]] = parseEx(c);
+        continue;
+      }
       const m = (c[0] || '').match(/^제(\d+)과 (.*)$/); if (!m) continue;
       const [tko, tmy] = splitKoMy(m[2]);
       const L = { no: +m[1], title_ko: tko, title_my: tmy, source: c[1] || '', secs: [] };
@@ -102,6 +107,8 @@
         if (!sec) continue;
         if (sec.kind === 'verse') {
           if (!l.trim() && part == null) { field = null; continue; }
+          const pt = l.match(/^【마디 (\d+)\/(\d+) · (.*)】$/);   // 마디 제목 '【마디 N/M · 한국어 · အပိုင်း …】'
+          if (pt) { const [ko, ...my] = pt[3].split(' · အပိုင်း '); sec.items.push({ part: { n: +pt[1], of: +pt[2], ko, my: my.length ? 'အပိုင်း ' + my.join(' · အပိုင်း ') : '' } }); v = null; continue; }
           const lab = l.match(/^\[(.*)\]$/); if (lab) { sec.items.push({ label: lab[1] }); v = null; continue; }
           if (/^ပါဠိ\t/.test(l)) { if (v) { v.words = []; field = 'words'; } continue; }
           if (field === 'words' && (l.includes('\t') || part != null)) {
@@ -135,7 +142,7 @@
       if (sec && sec.kind === 'gram') closeG();
       lessons.push(L);
     }
-    for (const L of lessons) { const x = sentsOf[L.no]; L.sents = x ? x.sents : []; L.stars = x ? x.stars : []; L.ex = exOf[L.no] || []; }
+    for (const L of lessons) { const x = sentsOf[L.no]; L.sents = x ? x.sents : []; L.stars = x ? x.stars : []; L.ex = exOf[L.no] || []; L.exParts = exParts[L.no] || {}; }
     return { front, lessons };
   }
 
@@ -208,7 +215,14 @@
     for (const s of L.secs) {
       h += `<section class="km-sec km-${s.kind}">${head2(s)}`;
       if (s.kind === 'verse') {
+        let cur = null;
         for (const it of s.items) {
+          if (it.part) {   // 마디: 앞 마디 연습 문제 → 마디 제목 띠
+            if (cur && L.exParts[cur.n]) h += exHtml(L, L.exParts[cur.n], cur);
+            cur = it.part;
+            h += `<h2 class="km-part" id="km-p${cur.n}"><span class="km-pof">${cur.n} / ${cur.of}</span><span lang="ko">마디 ${cur.n} · ${esc(cur.ko)}</span>${cur.my ? `<span class="km-pmy">${ml(cur.my)}</span>` : ''}</h2>`;
+            continue;
+          }
           if (it.label != null) { h += `<p class="km-label">${ml(it.label)}</p>`; continue; }
           h += `<div class="km-v"><dl>`
             + `<dt>ပါဠိ</dt><dd class="km-pali">${mlb(it.pali)}</dd>`
@@ -218,6 +232,7 @@
           if (it.words && it.words.length) h += table('km-words', ['ပါဠိ', '한국어', 'မြန်မာ'], it.words.map(w => [w.p, w.k, w.my]), 1);
           h += verseSents(L, it.ko, R) + `</div>`;
         }
+        if (cur && L.exParts[cur.n]) h += exHtml(L, L.exParts[cur.n], cur);
       } else if (s.kind === 'vocab') {
         const [hd, ...rows] = s.rows; h += table('km-vocab', hd || ['한국어', 'မြန်မာ', 'ပါဠိ'], rows, 0);
       } else if (s.kind === 'order') {
@@ -239,9 +254,10 @@
 
   // 연습 문제 — 보기를 누르면 맞고 틀림을 바로 보임, 대역 맞추기는 고른 뒤 '정답 확인' (my.js 가 동작)
   const NUMS = '①②③④⑤⑥⑦⑧⑨', LETS = 'ⓐⓑⓒⓓⓔⓕⓖⓗⓘ';
-  function exHtml(L) {
-    let h = `<section class="km-sec km-ex" id="km-ex"><h2 class="km-h">✎ <span lang="ko">연습 문제</span> <span class="km-hm">လေ့ကျင့်ခန်း</span></h2>`;
-    for (const s of L.ex) {
+  function exHtml(L, list, part) {
+    const pn = part ? `<span lang="ko"> — 마디 ${part.n}</span>` : '';
+    let h = `<section class="km-sec km-ex${part ? ' km-expart' : ''}" id="km-ex${part ? '-' + part.n : ''}"><h2 class="km-h">✎ <span lang="ko">연습 문제</span>${pn} <span class="km-hm">လေ့ကျင့်ခန်း</span></h2>`;
+    for (const s of (list || L.ex)) {
       h += `<h3 class="km-exh">[${s.n}] <span lang="ko">${esc(s.ko)}</span>${s.my ? ` · ${ml(s.my)}` : ''}</h3>`;
       s.qs.forEach((q, i) => {
         const hint = /\(　\)/.test(q.hint) ? `<p class="km-qh">↳ ${ml(q.hint)}</p>` : `<span class="km-qr">${romH(q.hint)}</span>`;

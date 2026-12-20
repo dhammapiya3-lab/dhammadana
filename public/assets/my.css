@@ -648,6 +648,12 @@ html.can-say .km-say{display:inline-block}
 .km-wl{font-size:.85em;white-space:nowrap}
 .km-ex{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
 .km-exh{font-size:1.02em;margin:18px 0 6px}
+/* 마디 (대념처경 — 운영자 결정 2026-12-20) */
+.km-part{margin:34px 0 12px;padding:10px 14px;background:var(--robe);color:#fff;border-radius:10px;font-size:1.15em;line-height:1.6}
+.km-part .km-pmy{display:block;font-size:.8em;font-weight:400;opacity:.9}
+.km-part .km-pof{float:right;font-size:.75em;font-weight:400;opacity:.85;margin-left:8px}
+@media (prefers-color-scheme: dark){.km-part{color:#1E1A17}}
+.km-expart{margin:18px 0 8px;border-style:dashed}
 .km-q{margin:10px 0 14px}
 .km-qq{margin:0 0 4px}
 .km-qh{margin:0 0 4px;font-size:.9em;color:var(--muted,#6b6158)}
