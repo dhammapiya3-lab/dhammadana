@@ -124,6 +124,10 @@
    {
     "story": "029-Kanha.htm",
     "label": "29 Kaṇha Jātaka"
+   },
+   {
+    "story": "030-Munika.htm",
+    "label": "30 Munika Jātaka"
    }
   ],
   "stories": {
@@ -2780,6 +2784,86 @@
      },
      {
       "img": "images/029-Kanha-29.jpg"
+     }
+    ]
+   },
+   "030-Munika.htm": {
+    "file": "030-Munika.htm",
+    "title": "30 Munika Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/030-Munika-01.jpg"
+     },
+     {
+      "img": "images/030-Munika-02.jpg"
+     },
+     {
+      "img": "images/030-Munika-03.jpg"
+     },
+     {
+      "img": "images/030-Munika-04.jpg"
+     },
+     {
+      "img": "images/030-Munika-05.jpg"
+     },
+     {
+      "img": "images/030-Munika-06.jpg"
+     },
+     {
+      "img": "images/030-Munika-07.jpg"
+     },
+     {
+      "img": "images/030-Munika-08.jpg"
+     },
+     {
+      "img": "images/030-Munika-09.jpg"
+     },
+     {
+      "img": "images/030-Munika-10.jpg"
+     },
+     {
+      "img": "images/030-Munika-11.jpg"
+     },
+     {
+      "img": "images/030-Munika-12.jpg"
+     },
+     {
+      "img": "images/030-Munika-13.jpg"
+     },
+     {
+      "img": "images/030-Munika-14.jpg"
+     },
+     {
+      "img": "images/030-Munika-15.jpg"
+     },
+     {
+      "img": "images/030-Munika-16.jpg"
+     },
+     {
+      "img": "images/030-Munika-17.jpg"
+     },
+     {
+      "img": "images/030-Munika-18.jpg"
+     },
+     {
+      "img": "images/030-Munika-19.jpg"
+     },
+     {
+      "img": "images/030-Munika-20.jpg"
+     },
+     {
+      "img": "images/030-Munika-21.jpg"
+     },
+     {
+      "img": "images/030-Munika-22.jpg"
+     },
+     {
+      "img": "images/030-Munika-23.jpg"
+     },
+     {
+      "img": "images/030-Munika-24.jpg"
      }
     ]
    }
