@@ -123,10 +123,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0085/DL-0085_초판2쇄.pdf"
+        "url": "pdf/DL-0085/DL-0085_초판2쇄.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_more": [],
       "pdf_print": {
@@ -154,7 +154,14 @@
         "created": ""
       },
       "reader": false,
-      "sources": [],
+      "sources": [
+        {
+          "file": "pdf_print",
+          "url": "https://cafe.naver.com/panditarama/1420",
+          "checked": "2026년 12월 22일",
+          "archive": ""
+        }
+      ],
       "collection": "",
       "collected": "",
       "permission_status": "confirmed",
