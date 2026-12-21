@@ -61,6 +61,7 @@ SAMEPARA = {(38, '붐마-니 ')}
 LEFTDIV = {9}   # 구분 쪽 가운데 왼쪽 정렬로 볼 쪽 (운영자 요청, 2026-12-22)
 FIXES = [(172, 'Pubaṇhasuttaṃ', 'Pubbaṇhasuttaṃ'),
          (9, 'Mettasutta _자애경', 'Mettasutta _ 자애경'),
+         (9, '보배경 _ 라따나숟따 Ratanasutta', '라따나숟따 Ratanasutta _ 보배경'),
          (90, 'anāthapiṇḍkassa', 'anāthapiṇḍikassa')]
 JOINS = []
 
@@ -434,6 +435,47 @@ def build():
     return pages, acc_tot
 
 
+def _norm(s):
+    s = re.sub(r'\[\^[\w-]+\]', '', s)
+    s = re.sub(r'^(## |\^\^ |:: |>> |\+\+ |\|\| |%% |-+ )', '', s)
+    s = s.replace('**', '').replace('°°', '')
+    return re.sub(r'[\s　.,;:!?“”‘’"\'()\[\]「」『』·․ㆍ\-–—~_|]', '', s)
+
+
+LY_N = ['']
+
+
+def lineys(text, idx):
+    """양쪽으로 보기 줄 맞춤 자료 (운영자 요청, 2026-12-22 — 『테라와다 불교의범』과 같은 방식):
+    {쪽 순번: [[문단마다 줄의 인쇄본 높이(pt)…]…]} — app.js sprAlign 이 왼쪽·오른쪽 줄 높이를 맞춤."""
+    import difflib
+    parts = re.split(r'^=== *(.*?) *===$', text, flags=re.M)
+    pn_of = {k: pn for pn, k in idx.items()}
+    ly = {}; found = total = 0
+    for n in range(1, len(parts) // 2 + 1):
+        pn = pn_of.get(n)
+        if pn is None: continue
+        lines, _ = page_lines(pn)
+        P = [(round(L['y'], 1), _norm(render(L))) for L in lines if not is_foot(L)]
+        P = [x for x in P if x[1]]
+        ptr = 0; res = []
+        for para in [q for q in (x.strip() for x in re.split(r'\n\s*\n', parts[2 * n])) if q]:
+            ys = []
+            for line in para.split('\n'):
+                a = _norm(line)
+                if not a or line.startswith('![') or line.startswith('[^'): ys.append(None); continue
+                total += 1; hit = None
+                for j in range(ptr, min(len(P), ptr + 40)):
+                    b = P[j][1]; k = min(6, len(a), len(b))
+                    if a[:k] == b[:k] or difflib.SequenceMatcher(None, a[:20], b[:20]).ratio() > 0.72: hit = j; break
+                if hit is None: ys.append(None); continue
+                ys.append(P[hit][0]); ptr = hit + 1; found += 1
+            res.append(ys)
+        if any(y is not None for r in res for y in r): ly[str(n)] = res
+    LY_N[0] = f'{found}/{total}'
+    return ly
+
+
 def main():
     pages, acc_tot = build()
     body = []; toc = []; idx = {}
@@ -450,6 +492,7 @@ def main():
     text = '\n'.join(body).rstrip() + '\n'
     out = {'book': ID, 'edition': ED, 'spread': True, 'toc': toc,
            'images': [{'image': BUDDHA, 'caption': ''}], 'body': text}
+    keep = dict(LOG); out['ly'] = lineys(text, idx); LOG.clear(); LOG.update(keep); LOG['줄 높이'] = LY_N[0]
     p = os.path.join(REPO, 'content/texts', ID + '.json')
     old = json.load(open(p)) if os.path.exists(p) else {}
     for k in ('say', 'audio_fix', 'p_site', 'fn_site'):
