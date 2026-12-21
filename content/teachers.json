@@ -271,6 +271,29 @@
       "rank": 352
     },
     {
+      "id": "manapika",
+      "name": "아야 마나삐까",
+      "roman": "",
+      "aliases": [
+        "식카와띠 마나삐까",
+        "마나삐까",
+        "마나삐까 세얄레이",
+        "아야 마나삐까 세얄레이"
+      ],
+      "country": [
+        "한국"
+      ],
+      "tradition": "mahasi",
+      "nun": true,
+      "bio": "",
+      "urls": [
+        "https://panditarama.com/",
+        "https://cafe.naver.com/panditarama"
+      ],
+      "photo": "",
+      "rank": 353
+    },
+    {
       "id": "dogyeong",
       "name": "도경 스님",
       "roman": "",
