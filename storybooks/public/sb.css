@@ -275,3 +275,76 @@ html.nav-busy #navBusy{opacity:1;animation:navBusy 8s cubic-bezier(.08,.6,.2,1) 
 @keyframes navBusy{0%{width:0}8%{width:35%}40%{width:70%}100%{width:92%}}
 html.nav-busy, html.nav-busy a{cursor:progress}
 @media (prefers-reduced-motion: reduce){html.nav-busy #navBusy{animation:none;width:100%}}
+
+/* ── 불교 용어 사전 (운영자 요청, 2026-12-22) — '글과 함께 보기'의 📚 용어 사전. 설명 창·카드 모양은 법보시 도서관 site.css 의 것을 옮김(모듈은 dhammadana.kr/assets/terms.js) ── */
+.st-bar .st-terms.on{background:var(--robe);border-color:var(--robe);color:#fff}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.t-pop .t-tbm{display:none}  /* 용어 책갈피는 도서관 내 서재 기능이라 그림책에서는 숨김 */
+.t-pop{position:fixed;left:0;right:0;bottom:0;z-index:120;max-height:min(78vh,720px);display:none;flex-direction:column;background:var(--paper);color:var(--ink);border-top:3px solid var(--robe);border-radius:14px 14px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.25);max-width:860px;margin:0 auto}
+.t-pop.on{display:flex}
+.t-pop-bar{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.t-pop-bar h5{margin:0;font-size:16px;flex:1;min-width:0}
+.t-pop-bar .t-all{font-size:13px;white-space:nowrap}
+.t-pop-bar .t-x{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:5px 12px;cursor:pointer;font-size:14px}
+.t-pop-b{overflow:auto;overscroll-behavior:contain;padding:6px 18px 24px}
+.t-card{font-family:var(--sans);line-height:1.7;padding:8px 0}
+.t-head{display:flex;align-items:flex-start;gap:10px}
+.t-hd{flex:1;margin:4px 0 2px;font-size:21px;color:var(--robe);font-family:var(--serif);word-break:keep-all}
+h4.t-hd{font-size:18px}
+.t-kind{font-size:12px;font-weight:500;color:var(--ink-soft);border:1px solid var(--line);border-radius:10px;padding:1px 7px;margin-left:8px;vertical-align:middle;font-family:var(--sans)}
+.t-tbm{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:3px 11px;font-size:13px;cursor:pointer;margin-top:6px}
+.t-tbm[aria-pressed="true"]{border-color:var(--robe);color:var(--robe)}
+.t-card .pi,.t-list b.pi,.sr-terms [lang=pi],.tm-list [lang=pi]{font-family:'Noto Serif',var(--serif);font-style:italic}
+.t-pl{font-size:15px}
+.t-forms{font-size:13.5px;margin:2px 0 6px}
+.t-hom{font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:8px 0;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.t-hom>b{width:100%}
+.t-hom button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;padding:2px 8px;cursor:pointer;font-size:13px}
+.t-hom .cur{font-weight:600}
+.t-easy{font-size:16.5px;margin:10px 0}
+.t-sec{margin:14px 0 0}
+.t-sec h4{margin:0 0 6px;font-size:14px;color:var(--ink-soft);border-bottom:1px dashed var(--line);padding-bottom:3px}
+.t-basis q{display:block;quotes:none;margin-top:8px}
+.t-basis p.pi{margin:2px 0;font-size:14px;color:var(--ink-soft)}
+.t-basis cite{display:block;font-style:normal;font-size:12.5px;color:var(--ink-soft)}
+.t-more{margin-top:14px}
+.t-more summary{cursor:pointer;color:var(--robe);font-weight:500}
+.t-more li{margin:6px 0}
+.t-msrc{display:block;font-size:12.5px;color:var(--ink-soft)}
+.t-ref{margin:0;padding-left:20px;font-size:13.5px}
+.t-oeq li{line-height:1.75}.t-ol{font-size:12px;color:var(--ink-soft);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin:0 2px 0 6px}.t-opi{font-style:italic}.t-on{font-size:12px;color:var(--ink-soft);margin-left:3px}
+.t-see{display:flex;flex-wrap:wrap;gap:6px}
+.t-see button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:3px 11px;cursor:pointer;font-size:14px}
+.t-see button[aria-expanded="true"]{border-color:var(--robe);color:var(--robe)}
+.t-sub{margin:10px 0 0 4px;padding:2px 0 6px 12px;border-left:3px solid var(--robe-soft)}
+.t-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+span.tg{cursor:pointer;border-radius:3px}
+span.tg:hover,span.tg:focus,span.tg.tg-on{background:rgba(180,120,40,.16);text-decoration:underline dotted;text-underline-offset:4px}
+@media (hover:none){span.tg:active{background:rgba(180,120,40,.22)}}
+.t-pop{max-width:1000px}
+.t-hd{font-size:24px}
+h4.t-hd{font-size:21px}
+.t-pl{color:var(--robe)}
+.t-basis{background:var(--basis-bg,#f6ece0);border-radius:10px;padding:4px 14px 10px}
+.t-basis q{quotes:"“" "”";font-family:var(--serif);font-size:16px}
+.t-basis q::before{content:open-quote}.t-basis q::after{content:close-quote}
+.t-one{scroll-margin-top:8px}.t-one:focus{outline:none}
+.t-basis .t-b1{margin-top:8px}
+.t-basis .t-b1 p{margin:0}
+.t-basis .t-b1 p.pi{margin:2px 0}
+
+/* 용어 사전: 표제어 옆 짧은 풀이 · 참고 번역어 (운영자 요청 2026-12-17) */
+.t-hd .t-gl{font-size:.62em;font-weight:400;margin-left:.35em;color:var(--muted,#666)}
+.t-alt{font-size:13.5px;margin:-4px 0 6px}
+.t-tlf{font-size:13.5px;margin:-4px 0 6px}
+.t-pvn1{margin:0 0 14px}.t-pvn1>p{margin:0 0 6px}
+.t-mp{margin:10px 0;line-height:1.8}.t-mp .t-ol{margin-left:0}
+.t-fig{margin:6px 0 14px;max-width:360px}
+.t-fig img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line,#ddd)}
+.t-fig figcaption{font-size:13.5px;line-height:1.55;margin-top:5px}
+.t-fig .t-fcap,.t-fig .t-fcr{display:block}
+.t-fig .t-fcr{color:var(--muted,#666);font-size:12.5px}
+@media (prefers-color-scheme: dark){.t-basis{--basis-bg:#33291f}}
+.t-pop .btn{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+.st-selb{position:fixed;z-index:110;border:1px solid var(--robe);background:var(--card);color:var(--robe);border-radius:18px;padding:7px 14px;font:inherit;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;touch-action:manipulation}
+.st-selb[hidden]{display:none}

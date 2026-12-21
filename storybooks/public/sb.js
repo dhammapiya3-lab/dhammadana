@@ -583,7 +583,7 @@
   let tbox = null, tobs = null;
   const tsize = () => { const v = +ls('sb-tsize'); return SIZES.includes(v) ? v : 21; };
   const textOff = () => {
-    sayStop(); tmsg('');
+    sayStop(); tmsg(''); window.ddTerms?.close();
     document.body.classList.remove('sb-text'); ls('sb-textmode', null);
     if (tobs) tobs.disconnect(); if (tbox) tbox.remove(); tbox = null;
     const i = cur; requestAnimationFrame(() => { go(i, false); sv.scrollIntoView({ block: 'start' }); });
@@ -712,6 +712,43 @@ const PALI = (() => {
     setTimeout(() => { if (T.on && !speechSynthesis.speaking && !speechSynthesis.pending && !koVoice()) tmsg('이 기기에 한국어 음성이 없어 소리가 나지 않을 수 있습니다. 기기 설정의 ‘텍스트 음성 변환(TTS)’에서 한국어 음성을 받아 주세요.'); }, 2500);
   };
   addEventListener('pagehide', sayStop);
+  // 불교 용어 사전 모듈은 법보시 도서관(dhammadana.kr)의 것을 그대로 받아 씀 — 자료도 그 사이트에서 받으므로 사전이 늘면 여기도 저절로 늚
+  let termsP = null;
+  const termsLoad = () => termsP || (termsP = new Promise((res, rej) => {
+    if (window.ddTerms) return res(window.ddTerms);
+    const sc = document.createElement('script'); sc.src = 'https://dhammadana.kr/assets/terms.js';
+    sc.onload = () => window.ddTerms ? res(window.ddTerms) : rej(); sc.onerror = () => { termsP = null; sc.remove(); rej(); };
+    document.head.appendChild(sc);
+  }));
+  document.addEventListener('click', e => {
+    const t = e.target.closest && e.target.closest('.sv-text span.tg'); if (!t || String(getSelection() || '').trim()) return;
+    e.preventDefault(); termsLoad().then(T => T.openId(+t.dataset.ti, t, t.dataset.tw || t.textContent));
+  });
+  // 글을 고르면(마우스로 끌기·손가락으로 길게 누르기) '📚 용어 설명 보기' — 도서관 '온라인으로 읽기'와 같게, 용어 사전 켜기와 상관없이 늘 (운영자 요청, 2026-12-22)
+  //   문장을 고르면 그 안의 용어 모두, 낱말 하나면 그 낱말
+  let selB = null;
+  const selHide = () => { if (selB) selB.hidden = true; };
+  const selCheck = () => {
+    const sel = getSelection(), t = String(sel || '').trim();
+    if (!t || !sel.rangeCount || !document.body.classList.contains('sb-text')) return selHide();
+    const r = sel.getRangeAt(0), n = r.commonAncestorContainer, el = n.nodeType === 1 ? n : n.parentElement;
+    if (!el || !el.closest('.sv-text figcaption')) return selHide();
+    if (!selB) {
+      selB = document.createElement('button'); selB.type = 'button'; selB.className = 'st-selb'; selB.textContent = '📚 용어 설명 보기'; selB.hidden = true;
+      selB.addEventListener('mousedown', e => e.preventDefault());   // 누를 때 고른 글이 풀리지 않게
+      selB.onclick = () => { const q = selB._t; selHide(); termsLoad().then(T => T.openText(q, selB), () => tmsg('용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.')); };
+      document.body.appendChild(selB);
+    }
+    selB._t = t.slice(0, 2000);
+    const b = [...r.getClientRects()].pop() || r.getBoundingClientRect();
+    selB.hidden = false;
+    const w = selB.offsetWidth, x = Math.max(8, Math.min(innerWidth - w - 8, b.left + b.width / 2 - w / 2));
+    const below = b.bottom + 10 + selB.offsetHeight < innerHeight - 8;   // 휴대폰은 위에 기기 메뉴가 뜨므로 아래에 둠
+    selB.style.left = x + 'px'; selB.style.top = (below ? b.bottom + 10 : Math.max(8, b.top - selB.offsetHeight - 10)) + 'px';
+  };
+  let selT = 0;
+  document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(selCheck, 250); });
+  addEventListener('scroll', () => { selHide(); clearTimeout(selT); selT = setTimeout(selCheck, 250); }, { passive: true });
   const textOn = async () => {
     let data;
     try { data = await (await fetch('/t/' + sv.dataset.key + '.json')).json(); } catch (e) { return; }
@@ -723,7 +760,7 @@ const PALI = (() => {
     tbox?.remove();
     tbox = document.createElement('section'); tbox.className = 'sv-text'; tbox.style.setProperty('--tsz', tsize() + 'px');
     const imgs = pages.map(p => p.querySelector('img'));
-    tbox.innerHTML = `<div class="st-bar"><button type="button" class="st-pic">🖼 그림으로<span class="lg"> 보기</span></button><span class="st-say-w"><button type="button" class="st-say" aria-pressed="false" title="글을 소리 내어 읽어 줍니다">🔊 듣기</button><button type="button" class="st-set" aria-expanded="false" title="목소리·빠르기·높낮이 등">⚙<span class="lg"> 듣기</span> 설정</button></span><span class="st-sz"><button type="button" class="st-m" aria-label="글자 작게">가−</button><button type="button" class="st-p" aria-label="글자 크게">가+</button></span><div class="st-panel" hidden></div></div><p class="st-msg" hidden></p>` +
+    tbox.innerHTML = `<div class="st-bar"><button type="button" class="st-pic">🖼 그림으로<span class="lg"> 보기</span></button><span class="st-say-w"><button type="button" class="st-say" aria-pressed="false" title="글을 소리 내어 읽어 줍니다">🔊 듣기</button><button type="button" class="st-set" aria-expanded="false" title="목소리·빠르기·높낮이 등">⚙<span class="lg"> 듣기</span> 설정</button></span><button type="button" class="st-terms" aria-pressed="false" title="글 속 불교 용어에 마우스·손가락을 대면 표시되고, 누르면 법보시 도서관 불교 용어 사전의 설명이 열립니다">📚<span class="lg"> 용어</span> 사전</button><span class="st-sz"><button type="button" class="st-m" aria-label="글자 작게">가−</button><button type="button" class="st-p" aria-label="글자 크게">가+</button></span><div class="st-panel" hidden></div></div><p class="st-msg" hidden></p>` +
       pages.map((p, i) => `<figure class="st-page" data-i="${i}"><img src="${h(imgs[i]?.dataset.s || imgs[i]?.src)}" data-big="${h(imgs[i]?.dataset.big || '')}" alt="${i + 1}쪽" loading="lazy"><figcaption><span class="st-n">${i + 1} / ${pages.length}<button type="button" class="st-here" data-i="${i}" title="이 쪽부터 듣기">🔊 여기부터 듣기</button></span>${(data[i] || []).map(t => `<p>${tjoin(t)}</p>`).join('')}</figcaption></figure>`).join('') +
       (sv.dataset.next ? `<p class="st-next"><a class="btn" href="${h(sv.dataset.next)}">다음 이야기 ▶ ${h(sv.dataset.nextTitle || '')}</a></p>` : '');
     sv.after(tbox);
@@ -766,6 +803,20 @@ const PALI = (() => {
     tbox.querySelectorAll('.st-here').forEach(b => b.onclick = () => sayStart(+b.dataset.i));
     const setSz = d => { const i = Math.max(0, Math.min(SIZES.length - 1, SIZES.indexOf(tsize()) + d)); ls('sb-tsize', String(SIZES[i])); tbox.style.setProperty('--tsz', SIZES[i] + 'px'); };
     tbox.querySelector('.st-m').onclick = () => setSz(-1); tbox.querySelector('.st-p').onclick = () => setSz(1);
+    // 불교 용어 사전 켜기 (운영자 요청, 2026-12-22): 법보시 도서관 읽기 화면의 '불교 용어 사전'과 같은 것 — 처음엔 꺼짐, 켜고 끈 것은 이 기기에 기억
+    const tmBtn = tbox.querySelector('.st-terms');
+    const tmSet = on => { tmBtn.setAttribute('aria-pressed', on ? 'true' : 'false'); tmBtn.classList.toggle('on', on); };
+    const tmOn = async (say) => {
+      tmSet(true); ls('sb-terms', '1');
+      try {
+        const T = await termsLoad(); if (!tbox || ls('sb-terms') !== '1') return;
+        let n = 0; for (const c of tbox.querySelectorAll('.st-page figcaption')) n += await T.mark(c);
+        if (say) tmsg(n ? '용어 사전을 켰습니다. 글 속 불교 용어에 마우스·손가락을 대면 표시되고, 누르면 설명이 열립니다.' : '이 이야기의 글에서 용어 사전에 있는 말을 찾지 못했습니다.');
+      } catch (e) { tmSet(false); ls('sb-terms', null); tmsg('용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); }
+    };
+    const tmOff = () => { tmSet(false); ls('sb-terms', null); tmsg(''); window.ddTerms?.close(); window.ddTerms?.unmark(tbox); };
+    tmBtn.onclick = () => (tmBtn.getAttribute('aria-pressed') === 'true' ? tmOff() : tmOn(true));
+    if (ls('sb-terms') === '1') tmOn(false);
     tbox.querySelectorAll('.st-page img').forEach(im => im.onclick = () => { if (im.dataset.big && im.src !== im.dataset.big) im.src = im.dataset.big; im.classList.toggle('big'); });
     // 읽는 자리 기억 (내 서재·이어 읽기)
     tobs = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) show(+e.target.dataset.i); }, { rootMargin: '-40% 0px -55% 0px' });
