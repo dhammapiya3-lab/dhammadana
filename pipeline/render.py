@@ -504,6 +504,13 @@ def main():
     pages = json.load(open(f"ko/{slug}/{story}.json", encoding="utf-8"))
     # 원본을 먼저 모두 확인: 보관함에 없거나 그림이 아니면(원 사이트의 '잠시 기다려 주세요' 쪽이 저장된 경우, 2026-12-19) 다시 받음.
     # 끝내 못 받으면 이 이야기만 건너뜀 — 다른 이야기 그리기까지 멈추지 않게 (다음 작업 때 다시 시도됨)
+    # 원작 그림이 원전과 어긋나 우리가 다시 그린 쪽(2026-12-21~): 저장소 fix/<책>/<그림 파일> 이 있으면 원본 대신 그것을 씀
+    for p in pages:
+        fx = os.path.join("fix", slug, p["img"])
+        if os.path.exists(fx):
+            sp = os.path.join(src, slug, p["img"])
+            os.makedirs(os.path.dirname(sp), exist_ok=True)
+            import shutil; shutil.copyfile(fx, sp)
     for p in pages:
         sp = os.path.join(src, slug, p["img"])
         if not _orig_ok(sp):
