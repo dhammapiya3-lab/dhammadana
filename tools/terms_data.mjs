@@ -54,6 +54,8 @@ export function writeTermsData({ OUT, C }) {
       if (en.size) o.en = [...en].sort((a, b) => b[1] - a[1]);
       if (my.size) o.my = [...my.values()].sort((a, b) => b[1] - a[1]).map(v => v[2] ? v : v.slice(0, 2));
     }
+    // 원작 영어 그림책(Dharma Storybooks)의 번역어(sbe) — 영어로 찾기에도 넣음 (운영자 요청 2026-12-21)
+    if (e.sbe && e.sbe.length) { const en = new Map(o.en || []); for (const w of e.sbe) if (!en.has(w)) en.set(w, 0); o.en = [...en]; }
     // 미얀마 글자로 적은 빠알리 표기(mp) — 미얀마어로 찾기에 넣음, 횟수 없음 (운영자 요청 2026-12-19)
     if (e.mp && e.mp.length) o.mp = e.mp.map(x => Array.isArray(x) ? x[0] : x);
     fs.writeFileSync(path.join(ed, i + '.json'), JSON.stringify({ ...e, i, ...(SB[e.id] ? { sb: 1 } : {}) }));
