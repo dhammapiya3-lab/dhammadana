@@ -123,10 +123,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0085/DL-0085_초판2쇄.pdf"
       },
       "pdf_more": [],
       "pdf_print": {
