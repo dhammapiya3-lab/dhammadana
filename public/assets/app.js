@@ -1116,7 +1116,29 @@ async function spreadRotate() {
   if (!ok) setTimeout(() => R && !spreadWide() && toast('이 브라우저는 화면을 저절로 돌릴 수 없습니다 — 휴대폰을 가로로 돌려 주세요 (화면 자동 회전을 켜 두세요)' + (why ? ` · ${why}` : '')), 300);
 }
 // 양쪽으로 보기가 켜진 책을 휴대폰 세로로 열면 아래쪽에 '가로로 돌려 양쪽으로 보기' 띠 (운영자 요청, 2026-11-14 — 『테라와다 불교의범』)
+// 컴퓨터(마우스)에서도 양쪽 보기를 권하는 책(텍스트 JSON spread:true)을 이 기기에서 처음 열면 한 번 안내 (운영자 요청, 2026-12-22)
+function sprHintPc() {
+  let b = $('#sprBar');
+  if (b && !b.classList.contains('pc')) return false;
+  const want = R && R.spreadPali && R.spreadOk && $('#reader') && R.view !== 'page' && !R.sprBarOff && !matchMedia('(pointer:coarse)').matches && !(R.parMode && R.parMode !== 'off') && (b || !store.get('sprhint-' + R.id));
+  if (!want) { if (b) b.remove(); return false; }
+  const st = !R.spread ? 'off' : spreadWide() ? 'on' : 'narrow';
+  if (b && b.dataset.st === st) return true;
+  if (!b) { b = document.createElement('div'); b.id = 'sprBar'; b.className = 'spr-bar pc'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', '양쪽으로 보기 안내'); $('#reader').appendChild(b); store.set('sprhint-' + R.id, 1); }
+  b.dataset.st = st;
+  const al = R.ly ? ' (같은 내용의 줄은 같은 높이에 맞춰 두었습니다)' : '';
+  const msg = st === 'on' ? `이 책은 <b>양쪽으로 보기</b>로 열었습니다 — 왼쪽 쪽에 빠알리, 오른쪽 쪽에 번역이 책처럼 나란히 보입니다${al}. 위 메뉴 '📄 한쪽씩 보기'로 언제든 바꿀 수 있습니다.`
+    : st === 'narrow' ? '이 책은 <b>양쪽으로 보기</b>를 권합니다 — 창을 넓히거나(가로 1000px 넘게) 전체 화면으로 보시면 왼쪽 빠알리 · 오른쪽 번역이 책처럼 나란히 보입니다.'
+    : `이 책은 <b>양쪽으로 보기</b>를 권합니다 — 왼쪽 쪽에 빠알리, 오른쪽 쪽에 번역이 책처럼 나란히 보입니다${al}.`;
+  const go = st === 'on' ? '' : st === 'narrow' ? (document.fullscreenEnabled ? '<button type="button" class="spr-go">⛶ 전체 화면으로 보기</button>' : '') : '<button type="button" class="spr-go">📖 양쪽으로 보기</button>';
+  b.innerHTML = `<p class="spr-msg">${msg}</p><div class="spr-btns">${go}<button type="button" class="spr-x${go ? '' : ' spr-ok'}">${go ? '닫기' : '알겠습니다'}</button></div>`;
+  const g = b.querySelector('.spr-go');
+  if (g) g.onclick = () => { if (st === 'off') { const sb = $('#rSpread'); if (sb) sb.click(); } else { R.sprBarOff = true; b.remove(); try { document.documentElement.requestFullscreen(); } catch (e) {} } };
+  b.querySelector('.spr-x').onclick = () => { R.sprBarOff = true; b.remove(); };
+  return true;
+}
 function sprBar() {
+  if (sprHintPc()) return;
   let b = $('#sprBar'); const want = R && R.spreadOk && R.spread && !spreadWide() && !R.sprBarOff && $('#reader') && R.view !== 'page' && matchMedia('(pointer:coarse)').matches;
   if (!want) { if (b) b.remove(); return; }
   if (b) return;
@@ -1875,7 +1897,7 @@ function bindReader() {
     try { toast('원서를 불러오는 중입니다…'); await parLoad(); } catch (e) { toast('원서를 불러오지 못했습니다'); return; }
     renderReader(); reopen('p-par'); toast('대조본: ' + nx.map(x => PAR_LN[x] || x).join(' · '));
   });
-  const spB = $('#rSpread', el); if (spB) spB.onclick = async () => { if (R.spread && !spreadWide()) { spreadRotate(); return; }  // 세로 화면에서 이미 켜져 있으면 가로로만 돌림
+  const spB = $('#rSpread', el); if (spB) spB.onclick = async () => { const hb = $('#sprBar.pc'); if (hb) { R.sprBarOff = true; hb.remove(); } if (R.spread && !spreadWide()) { spreadRotate(); return; }  // 세로 화면에서 이미 켜져 있으면 가로로만 돌림
     R.spread = !R.spread; store.set('rspread2-' + R.id, R.spread);
     // 휴대폰 세로 화면에서 켜면 저절로 가로로 (전체 화면 + 화면 방향 고정 — 안드로이드 크롬 등에서만 됨, 아이폰은 직접 돌려야 함) (운영자 요청, 2026-11-14)
     if (R.spread && !spreadWide() && screen.orientation && screen.orientation.lock) { try { if (!document.fullscreenElement) { await document.documentElement.requestFullscreen(); R.spreadFs = true; } await screen.orientation.lock('landscape'); R.spreadLock = true; } catch (e) {} }
