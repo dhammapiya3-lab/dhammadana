@@ -32,7 +32,7 @@ PDF: InDesign 205쪽(371×516pt). **PDF 쪽 = 인쇄 쪽** (쪽 아래 꼬리글
 해설(180~203): 첫 줄 들여쓰기나 줄 사이 18pt 넘게 → 새 문단, 오른쪽 끝까지 찬 줄은 이음(줄 끝 빈칸 글자가 있으면 띄움,
   없으면 붙임 — 낱말 가운데에서 줄이 바뀜). 절 제목(13pt, 두 줄은 이음) → '## ', '1. 진리의 힘'(11pt 굵게) → '## ',
   제목 아래 '_ 경을 듣고자 …'(10pt 굵게) → '**…**'.
-구분 쪽(9·175·179)의 오른쪽 맞춤 목록 → '>> ', 차례(6~7) → '%% '(쪽 번호 ' | ').
+구분 쪽(175·179)의 오른쪽 맞춤 목록 → '>> ', 9쪽 경 목록은 왼쪽 정렬(운영자 요청 2026-12-22), 차례(6~7) → '%% '(쪽 번호 ' | ').
 넣지 않은 그림: 새·나뭇잎·꽃 꾸밈, 구분 쪽 무늬 띠, 제목 앞 꽃 표시. 1쪽 부처님 그림은 넣음(DL-0085-buddha.png).
 """
 import sys, os, re, json, collections, unicodedata
@@ -58,7 +58,10 @@ LOG = collections.Counter()
 # 인쇄본 줄 사이가 넓지만 같은 게송인 곳 (38쪽 28번 게송 둘째 줄 — 쪽 그림으로 확인)
 SAMEPARA = {(38, '붐마-니 ')}
 # 교정 (운영자 결정, 2026-12-22) — 인쇄본 오자: (PDF 쪽, 인쇄본, 고친 글)
-FIXES = [(172, 'Pubaṇhasuttaṃ', 'Pubbaṇhasuttaṃ')]
+LEFTDIV = {9}   # 구분 쪽 가운데 왼쪽 정렬로 볼 쪽 (운영자 요청, 2026-12-22)
+FIXES = [(172, 'Pubaṇhasuttaṃ', 'Pubbaṇhasuttaṃ'),
+         (9, 'Mettasutta _자애경', 'Mettasutta _ 자애경'),
+         (90, 'anāthapiṇḍkassa', 'anāthapiṇḍikassa')]
 JOINS = []
 
 
@@ -330,7 +333,8 @@ def divider_page(pn, lines):
         if cur is not None and gap < 15: cur.append(txt)
         else: cur = [txt]; paras.append(cur)
         prev = L
-    return ['>> ' + '\n'.join(p) if isinstance(p, list) else p for p in paras], title
+    pre = '' if pn in LEFTDIV else '>> '
+    return [pre + '\n'.join(p) if isinstance(p, list) else p for p in paras], title
 
 
 def toc_page(pn, lines):
