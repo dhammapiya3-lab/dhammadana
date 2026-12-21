@@ -515,13 +515,13 @@
     autoBtn.setAttribute('aria-pressed', 'true'); autoBtn.textContent = '❚❚ 멈춤';
     timer = setInterval(() => { if (cur >= pages.length && endCard) loadNext(); else if (cur >= last()) autoBtn.onclick(); else go(cur + 1); }, 6000);
   };
-  // ── 그림 보기의 '읽어 주기': 쪽마다 글을 소리 내어 읽고 다 읽으면 다음 그림으로 넘어감.
+  // ── 그림 보기의 '듣기': 쪽마다 글을 소리 내어 읽고 다 읽으면 다음 그림으로 넘어감.
   //    전체 화면에서도 그대로, 이야기 끝에서는 다음 이야기로 이어서 읽음 (운영자 요청, 2026-11-22)
   //    목소리·빠르기 등은 '글과 함께 보기'의 듣기 설정(sb-tts)을 그대로 씀
   const sayBtn = sv.querySelector('.sv-say');
   const V = { on: false, i: -1, q: [], data: null, key: '', self: false, lock: null, title: false };
   const vToast = m => { const t = document.createElement('div'); t.className = 'sv-toast'; t.textContent = m; sv.append(t); setTimeout(() => t.remove(), 4000); };
-  const vBtn = () => { if (!sayBtn) return; sayBtn.setAttribute('aria-pressed', V.on ? 'true' : 'false'); sayBtn.innerHTML = V.on ? '❚❚ 멈춤' : '🔊 읽어<span class="lg"> 주기</span>'; };
+  const vBtn = () => { if (!sayBtn) return; sayBtn.setAttribute('aria-pressed', V.on ? 'true' : 'false'); sayBtn.innerHTML = V.on ? '❚❚ 멈춤' : '🔊 듣기'; };
   const vStop = m => {
     V.on = false; V.q = []; V.i = -1; clearTimeout(V.t); try { speechSynthesis.cancel(); } catch (e) {}
     try { V.lock?.release(); } catch (e) {} V.lock = null; vBtn(); if (m) vToast(m);
@@ -567,7 +567,7 @@
   };
   if (sayBtn) sayBtn.onclick = async () => {
     if (V.on) { vStop(); return; }
-    if (!('speechSynthesis' in window)) { vToast('이 브라우저에서는 읽어 주기를 쓸 수 없습니다. 크롬·삼성 인터넷·사파리로 열어 주세요.'); return; }
+    if (!('speechSynthesis' in window)) { vToast('이 브라우저에서는 듣기를 쓸 수 없습니다. 크롬·삼성 인터넷·사파리로 열어 주세요.'); return; }
     if (timer) autoBtn.onclick();
     if (!await vLoad()) { vToast('이 이야기에는 읽어 줄 글이 없습니다.'); return; }
     V.on = true; vBtn();
