@@ -4714,7 +4714,7 @@ async function initSimpleTerm() {
 <p><button type="button" class="s-btn" id="sTbmBtn" aria-pressed="${tb()}">${tbBtn(tb())}</button></p>
 <h2>쉬운 설명</h2><p>${P(e.easy)}</p>
 ${e.word ? `<h2>낱말 뜻</h2><p>${P(e.word)}</p>` : ''}
-<h2>책 속 표기</h2><p>${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ') || '—'}</p>${e.n ? `<p>도서관 책 ${num(e.nb || 0)}권에 ${num(e.n)}번 나옵니다.</p>` : ''}${e.sb ? `<p>그림책 사이트에도 나옵니다 — <a href="https://storybooks.dhammadana.kr/" target="_blank" rel="noopener">붓다담마 그림책 (새 창)</a></p>` : ''}
+<h2>책 속 표기</h2><p>${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ') || '—'}</p>${e.n ? `<p>도서관 책 ${num(e.nb || 0)}권에 ${num(e.n)}번 나옵니다.</p>` : ''}
 ${(e.homl || []).map(h => `<h2>같은 표기 ‘${esc(h.w)}’, 다른 원어</h2><ul>${h.all.map(x => `<li>${x.id === e.id ? `${esc(h.w)}${x.no} — 빠알리어 ${P(x.pali)} (지금 보는 용어)` : lk(x.id, `${esc(h.w)}${x.no}${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''} — 빠알리어 ${P(x.pali)}`)}${x.n != null ? ` · 책에 ${num(x.n)}번` : ''}</li>`).join('')}</ul>`).join('')}
 ${(e.basis || []).length ? `<h2>기준 문헌 (빠알리 원전 — 6차 결집본)</h2>${e.basis.map(b => `<div class="s-tbasis"><p>${P(String(b.t).replace(/^"|"$/g, ''))}</p>${b.pi ? `<p class="s-sub">${P(b.pi)}</p>` : ''}<p class="s-sub">출처: ${S(b.src)}</p></div>`).join('')}` : ''}
 ${e.more && e.more.length ? `<h2>더 자세히 — 뜻이 ${e.more.length}가지</h2><ol>${e.more.map((m, k) => `<li>${P(m)}${e.more_src && e.more_src[k] && e.more_src[k].length ? `<br><span class="s-sub">근거: ${e.more_src[k].map(S).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[k] ? `<br><span class="s-sub">참고: ${P(e.more_ref[k])}</span>` : ''}</li>`).join('')}</ol>` : ''}
