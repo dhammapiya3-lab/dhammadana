@@ -16,7 +16,7 @@
 ]
 },
 "Sāvatthī": {
-"n": 111,
+"n": 112,
 "b": [
 "Dhammapada",
 "Foremost-Laymen",
@@ -319,11 +319,12 @@
 ]
 },
 "asura": {
-"n": 12,
+"n": 28,
 "b": [
 "Asoka",
 "Dhammapada",
-"Jatakamala"
+"Jatakamala",
+"New-Jataka"
 ]
 },
 "atula": {
@@ -537,7 +538,7 @@
 ]
 },
 "bārāṇasī": {
-"n": 173,
+"n": 174,
 "b": [
 "After-Awakening",
 "Dhammapada",
@@ -621,6 +622,12 @@
 "n": 2,
 "b": [
 "Dhammapada"
+]
+},
+"cittapāṭalī": {
+"n": 1,
+"b": [
+"New-Jataka"
 ]
 },
 "cālikā": {
@@ -1044,7 +1051,7 @@
 ]
 },
 "jetavana": {
-"n": 112,
+"n": 114,
 "b": [
 "Dhammapada",
 "Dipavamsa",
@@ -1353,6 +1360,12 @@
 "Asoka"
 ]
 },
+"kumbhaṇḍa": {
+"n": 1,
+"b": [
+"New-Jataka"
+]
+},
 "kumārakassapa": {
 "n": 7,
 "b": [
@@ -1469,7 +1482,7 @@
 ]
 },
 "magadha": {
-"n": 25,
+"n": 26,
 "b": [
 "After-Awakening",
 "Asoka",
@@ -1683,6 +1696,12 @@
 "Vinaya-Stories"
 ]
 },
+"manusīha": {
+"n": 1,
+"b": [
+"Sasanavamsa"
+]
+},
 "maṅgala": {
 "n": 3,
 "b": [
@@ -1821,9 +1840,10 @@
 ]
 },
 "mātali": {
-"n": 5,
+"n": 10,
 "b": [
 "Jatakamala",
+"New-Jataka",
 "Pannasa"
 ]
 },
@@ -2268,7 +2288,7 @@
 ]
 },
 "rājagaha": {
-"n": 98,
+"n": 99,
 "b": [
 "After-Awakening",
 "Dhammapada",
@@ -2509,8 +2529,9 @@
 ]
 },
 "sineru": {
-"n": 6,
+"n": 9,
 "b": [
+"New-Jataka",
 "Pannasa",
 "Thupavamsa"
 ]
@@ -2615,13 +2636,14 @@
 ]
 },
 "sudhammā": {
-"n": 42,
+"n": 47,
 "b": [
 "Dhammapada",
 "Dipavamsa",
 "Foremost-Monks",
 "Foremost-Nuns",
 "Jatakamala",
+"New-Jataka",
 "Pannasa",
 "Sasanavamsa",
 "Vinaya-Stories"
@@ -3073,9 +3095,16 @@
 ]
 },
 "vejayanta": {
+"n": 3,
+"b": [
+"Jatakamala",
+"New-Jataka"
+]
+},
+"vepacitti": {
 "n": 1,
 "b": [
-"Jatakamala"
+"New-Jataka"
 ]
 },
 "verañjā": {
@@ -3283,7 +3312,7 @@
 ]
 },
 "yojana": {
-"n": 107,
+"n": 110,
 "b": [
 "Asoka",
 "Dhammapada",
@@ -3338,7 +3367,7 @@
 ]
 },
 "ānanda": {
-"n": 237,
+"n": 238,
 "b": [
 "Dhammapada",
 "Dipavamsa",

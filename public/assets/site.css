@@ -2136,3 +2136,10 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 }
 :root[data-theme="dark"]:not(.mode-mono):not(.mode-day):not(.mode-bday) .calli .cb,:root:is(.mode-night,.mode-bnight,.mode-contrast) .calli .cb{display:none}
 :root[data-theme="dark"]:not(.mode-mono):not(.mode-day):not(.mode-bday) .calli .cw,:root:is(.mode-night,.mode-bnight,.mode-contrast) .calli .cw{display:block}
+
+/* 용어 사전 그림 (운영자 요청 2026-12-21 — 마누시하): 항목의 img [{src, alt, cap, credit, w, h}] — 쉬운 설명 바로 아래, 누르면 새 창에 크게 */
+.t-fig{margin:6px 0 14px;max-width:360px}
+.t-fig img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line,#ddd)}
+.t-fig figcaption{font-size:13.5px;line-height:1.55;margin-top:5px}
+.t-fig .t-fcap,.t-fig .t-fcr{display:block}
+.t-fig .t-fcr{color:var(--muted,#666);font-size:12.5px}
