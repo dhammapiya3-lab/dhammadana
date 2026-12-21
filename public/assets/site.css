@@ -2125,3 +2125,14 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 .reflow p.r-wl-top::before{content:"";position:absolute;left:1.3em;top:-1em;width:5em;border-top:1px solid currentColor;opacity:.55}
 .reflow p.r-wl + p:not(.r-wl){margin-top:1.8em}
 @media (max-width:600px){.reflow p.r-wl{padding-left:1.6em}.reflow p.r-wl-top::before{left:.5em}}
+/* 출판사 소개 캘리그라피 (운영자 요청 2026-12-21) — 밝은 화면은 검은 글씨, 어두운 화면은 흰 글씨 */
+.calli{margin:28px 0 8px}
+.calli img{display:block;width:100%;max-width:640px;height:auto}
+.calli .cw{display:none}
+.calli figcaption{margin-top:12px;font-size:14.5px;line-height:1.7;color:var(--ink-soft);max-width:640px}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]):not(.mode-mono):not(.mode-day):not(.mode-contrast):not(.mode-bday) .calli .cb{display:none}
+  :root:not([data-theme="light"]):not(.mode-mono):not(.mode-day):not(.mode-contrast):not(.mode-bday) .calli .cw{display:block}
+}
+:root[data-theme="dark"]:not(.mode-mono):not(.mode-day):not(.mode-bday) .calli .cb,:root:is(.mode-night,.mode-bnight,.mode-contrast) .calli .cb{display:none}
+:root[data-theme="dark"]:not(.mode-mono):not(.mode-day):not(.mode-bday) .calli .cw,:root:is(.mode-night,.mode-bnight,.mode-contrast) .calli .cw{display:block}
