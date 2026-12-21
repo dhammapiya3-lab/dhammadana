@@ -1091,7 +1091,7 @@ p.r-center + .r-fig:has(img[src*="DL-0011-bridge."]){margin-bottom:2.6em}
 .spr-btns{display:flex;gap:8px}
 .spr-btns button{border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:var(--bg);color:inherit;font:inherit;cursor:pointer}
 /* 컴퓨터 첫 안내 (2026-12-22): 단추가 하나뿐이면 오른쪽에 */
-.spr-bar.pc,#reader:not(.chrome-off) .spr-bar.pc{top:72px;bottom:auto}
+.spr-bar.pc,#reader:not(.chrome-off) .spr-bar.pc{top:50%;bottom:auto;transform:translate(-50%,-50%)}
 .spr-bar.pc .spr-btns{justify-content:flex-end}
 .spr-bar.pc .spr-ok{background:var(--accent,#8a5a2b);color:#fff;border-color:transparent;font-weight:600;padding:9px 18px}
 .spr-btns .spr-go{flex:1;background:var(--accent,#8a5a2b);color:#fff;border-color:transparent;font-weight:600}
