@@ -57,6 +57,8 @@ TIL = {'n': 'ñ', 'N': 'Ñ'}
 LOG = collections.Counter()
 # 인쇄본 줄 사이가 넓지만 같은 게송인 곳 (38쪽 28번 게송 둘째 줄 — 쪽 그림으로 확인)
 SAMEPARA = {(38, '붐마-니 ')}
+# 교정 (운영자 결정, 2026-12-22) — 인쇄본 오자: (PDF 쪽, 인쇄본, 고친 글)
+FIXES = [(172, 'Pubaṇhasuttaṃ', 'Pubbaṇhasuttaṃ')]
 JOINS = []
 
 
@@ -419,6 +421,11 @@ def build():
                     CH.append((pn, f'{heads[0]} : {heads[1]}'))
                 elif pn == 176: CH.append((pn, heads[0]))
                 else: CH.append((pn, heads[0]))
+        for fp, a, b in FIXES:
+            if fp == pn:
+                n = sum(p.count(a) for p in ps)
+                if n != 1: sys.exit(f'교정 자리를 못 찾음: {pn}쪽 {a} ({n})')
+                ps = [p.replace(a, b) for p in ps]; LOG['교정'] += 1
         pages.append((pn, ps))
     return pages, acc_tot
 
@@ -479,6 +486,8 @@ def verify(text, pages):
             for ch in skel(g['c'].replace('ı', 'i')): want[ch] += 1
         want['.'] += want.pop('·', 0)
         if pn == 176: want.subtract({'1': 2, ')': 1, '.': 1})
+        for fp, a, b in FIXES:
+            if fp == pn: want.update(skel(b)); want.subtract(skel(a))
         want = +want
         if got != want:
             bad += 1
