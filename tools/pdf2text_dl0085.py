@@ -61,6 +61,7 @@ SAMEPARA = {(38, '붐마-니 ')}
 LEFTDIV = {9}   # 구분 쪽 가운데 왼쪽 정렬로 볼 쪽 (운영자 요청, 2026-12-22)
 FIXES = [(172, 'Pubaṇhasuttaṃ', 'Pubbaṇhasuttaṃ'),
          (9, 'Mettasutta _자애경', 'Mettasutta _ 자애경'),
+         (9, '보배경 _ 라따나숟따 Ratanasutta', '라따나숟따 Ratanasutta _ 보배경'),
          (90, 'anāthapiṇḍkassa', 'anāthapiṇḍikassa')]
 JOINS = []
 
