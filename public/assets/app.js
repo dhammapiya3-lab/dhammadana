@@ -957,6 +957,10 @@ async function initReaderPage() {
       (async () => { try { await parLoad(); } catch (e) { return; } renderReader(); R.findTerms = R.hl; setTimeout(() => { if (R.findAt) R.findAt(R.i + 1, k, oi, null, ol); }, 300); })(); }
     else if (q.has('ul')) { const k = q.get('ul'); history.replaceState(history.state, '', location.pathname); ulHide(); setTimeout(() => ulOpen(k), 400); }   // 내 서재 밑줄 '…에서 보기' → 그 밑줄 문단으로 (2026-12-17)
     else if (q.has('s')) { const k = +q.get('s') || 0; history.replaceState(history.state, '', location.pathname); setTimeout(() => linkAt(`#rBody p[data-pg="${R.i + 1}"][data-s="${k}"]`), 400); }
+    // 사이트 전체 검색의 본문 결과(?hl=…) → 그 쪽 첫머리가 아니라 찾은 말이 처음 나오는 문단을 화면 가운데에 (운영자 요청, 2026-12-21 '검색 결과를 누르면 그 검색어가 있는 화면이 안 나옴')
+    else if (q.has('hl') && want && R.hl.length) setTimeout(() => {
+      const n = R.i + 1, p = $$(`#rBody p[data-pg="${n}"][data-s]`).find(e => R.hl.some(x => norm(e.textContent).includes(x)));
+      if (p && R.findAt) { R.findTerms = R.hl; R.findAt(n, +p.dataset.s); } }, 400);
     else if (!q.has('hl') && !q.has('audio')) posOpen(want); }   // 읽던 자리(장 안의 문단까지)로 (2026-12-07)
   saveBookOffline(id, man);
   if ('serviceWorker' in navigator && navigator.serviceWorker.controller && !store.get('off-' + id)) { store.set('off-' + id, 1); setTimeout(() => toast('이 책을 이 기기에 저장했습니다. 이제 인터넷 없이도 읽을 수 있습니다'), 1500); }
