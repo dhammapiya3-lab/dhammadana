@@ -213,3 +213,8 @@ tools/out/terms_notnext.tsv 를 모두 읽어, 용어 뜻과 상관없는 보통
 - 음역 검사(terms_translit_check)가 paliKo 소리 '왐사'와 달라 이 표제어들을 확인할 곳으로 보이는 것은 일부러 둔 것.
 ## 후대 문헌 항목 (2026-12-21)
 6차 결집본에 없는 후대 책(예: 『사사나랑까라 사단』, 1831년 미얀마어)은 운영자가 요청할 때만 `modern: true`, `kind: '후대 문헌'` 으로 넣는다. 카드에는 '원전 근거 없음 — 후대 문헌'이 붙고, 모든 문장은 참고 자료(ref)의 출처로 뒷받침한다. 도서관 책에 나오지 않으면 책 속 표기(forms)는 비우고, 다른 표기는 content/terms-searchonly.json 에 둔다.
+
+## 2026-12-22 운영자 요청 — 그림책 사이트 '글과 함께 보기'에서도 용어 사전
+- 그림책 사이트(storybooks.dhammadana.kr, storybooks 가지 public/sb.js)가 이 사이트의 `https://dhammadana.kr/assets/terms.js` 를 그대로 받아 씀. terms.js 는 자기가 다른 사이트에서 불렸으면(B = 이 파일의 사이트 주소) 자료(/terms/idx.json·e/·txt.json)·'용어 사전 전체' 링크(새 창)·카드 그림 주소를 dhammadana.kr 로 붙임. 같은 사이트에서는 B = '' 라 예전과 같음.
+- 그래서 `public/_headers` 의 `/terms/*` Access-Control-Allow-Origin: * 를 지우지 않는다. idx.json·e/<i>.json 모양을 바꾸면 그림책 사이트도 함께 확인한다.
+- 그림책 쪽: '글과 함께 보기' 막대의 '📚 용어 사전'(처음엔 꺼짐, 기기에 기억 sb-terms) — 켜면 글 속 용어에 마우스·손가락이 갈 때 표시, 누르면 설명 창. 글을 고르면 켜기와 상관없이 늘 '📚 용어 설명 보기'. 용어 책갈피(☆)는 도서관 내 서재 기능이라 그림책에서는 숨김.

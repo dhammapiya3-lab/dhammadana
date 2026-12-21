@@ -8,6 +8,10 @@
    · 빠알리 찾기는 발음 기호·대소문자·띄어쓰기·줄표 무시 */
 (function () {
   const V = (document.currentScript && (document.currentScript.src.match(/[?&]v=([^&]+)/) || [])[1]) || '';
+  /* 다른 사이트에서 이 모듈을 받아 쓸 때(그림책 사이트 '글과 함께 보기', 운영자 요청 2026-12-22): 자료·링크·그림 주소를 이 파일이 있는 사이트(dhammadana.kr)로.
+     같은 사이트에서는 B = '' 라 예전과 똑같음. 자료 받기는 _headers 의 /terms/* Access-Control-Allow-Origin 이 있어야 됨 */
+  const B = (() => { try { const o = new URL(document.currentScript.src).origin; return o === location.origin ? '' : o; } catch (e) { return ''; } })();
+  const U = u => (B && /^\/(?!\/)/.test(u) ? B + u : u);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[\s\-·‐ṁ]+/g, m => /ṁ/.test(m) ? 'm' : '');
   const lang = e => e.olang ? e.olang : e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
@@ -26,7 +30,7 @@
   let H = { store: null, toast: m => {}, sync: () => {}, lat: h => h, lex: () => Promise.resolve() };   // lat·lex: app.js 의 latMark·loadLex — 글 속 로마자 빠알리어를 낭독기에 한글 소리로 (2026-12-15)
 
   function load() {
-    return idxP || (idxP = fetch('/terms/idx.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => {
+    return idxP || (idxP = fetch(B + '/terms/idx.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => {
       IDX = L; BYID = new Map(L.map(e => [e.id, e]));
       for (const e of L) if (e.nn) for (const [f, a] of Object.entries(e.nn)) NOTNEXT[f] = (NOTNEXT[f] || []).concat(a);
       const F = [];
@@ -37,7 +41,7 @@
   }
   // 설명 글 찾기 (운영자 요청 2026-12-17): 찾기 칸에 글을 넣으면 txt.json 을 한 번 받아, 표제어·표기 결과 아래에 '용어 설명에서 찾은 곳'을 따로 보임
   let TXT = null, txtP = null;
-  const loadTxt = () => txtP || (txtP = fetch('/terms/txt.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => { TXT = L.map(t => [t, fold(t)]); return TXT; }).catch(e => { txtP = null; throw e; }));
+  const loadTxt = () => txtP || (txtP = fetch(B + '/terms/txt.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => { TXT = L.map(t => [t, fold(t)]); return TXT; }).catch(e => { txtP = null; throw e; }));
   // 설명 글에서 찾은 용어 [[항목, 앞뒤 글], …] — 책에 많이 나온 용어 먼저 (/terms/ 와 사이트 검색이 함께 씀)
   const descHits = (raw, f, seen) => {
     const hits = [];
@@ -55,14 +59,14 @@
      그래서 받은 항목의 id 가 목록의 id 와 다르면 새 목록을 받아 id 로 바른 파일을 다시 받음 */
   let FRESH = null;   // 새 목록: id → 새 차례
   const getJ = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-  const freshMap = () => FRESH || (FRESH = getJ('/terms/idx.json?f=' + Date.now()).then(L => new Map(L.map(x => [x.id, x.i]))).catch(e => { FRESH = null; throw e; }));
+  const freshMap = () => FRESH || (FRESH = getJ(B + '/terms/idx.json?f=' + Date.now()).then(L => new Map(L.map(x => [x.id, x.i]))).catch(e => { FRESH = null; throw e; }));
   const getE = i => full.get(i) || (full.set(i, (async () => {
     const want = IDX && IDX[i] && IDX[i].id;
-    if (want && FRESH) { const j = (await freshMap()).get(want); if (j == null) throw new Error('gone'); return getJ('/terms/e/' + j + '.json?f=' + Date.now()); }
-    const e = await getJ('/terms/e/' + i + '.json' + (V ? '?v=' + V : ''));
+    if (want && FRESH) { const j = (await freshMap()).get(want); if (j == null) throw new Error('gone'); return getJ(B + '/terms/e/' + j + '.json?f=' + Date.now()); }
+    const e = await getJ(B + '/terms/e/' + i + '.json' + (V ? '?v=' + V : ''));
     if (!want || e.id === want) return e;
     const j = (await freshMap()).get(want); if (j == null) throw new Error('gone');
-    const e2 = await getJ('/terms/e/' + j + '.json?f=' + Date.now());
+    const e2 = await getJ(B + '/terms/e/' + j + '.json?f=' + Date.now());
     if (e2.id !== want) throw new Error('stale'); return e2;
   })().catch(e => { full.delete(i); throw e; })), full.get(i));
 
@@ -120,9 +124,9 @@
 <div class="t-pl">${e.orig ? `<span lang="${L}">${esc(e.orig)}</span>${e.pali ? ' · 빠알리 어원 ' : ''}` : ''}${e.pali ? `<span class="pi" lang="pi" aria-hidden="true">${esc(e.pali)}</span> <span class="sr">빠알리어 </span><span class="muted">(${esc(e.say)})</span>` : ''}</div>
 <div class="t-forms muted">책 속 표기: ${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ')}${e.n ? ` — 도서관 책 ${num(e.n)}회${e.nb ? ` · ${e.nb}권` : ''}` : ''}</div>${e.alt && e.alt.length ? `<div class="t-alt muted">참고 번역어: ${e.alt.map(esc).join(' · ')}</div>` : ''}${e.tlf && e.tlf.length ? `<div class="t-tlf muted">책 속 음역: ${e.tlf.map(esc).join(' · ')}</div>` : ''}${e.pv && e.pv.length ? `<div class="t-pv muted">다른 빠알리 표기: <span class="pi">${e.pv.map(x => P(x)).join(' · ')}</span></div>` : ''}${hom}
 <p class="t-easy">${P(e.easy)}</p>
-${(e.img || []).map(m => `<figure class="t-fig"><a href="${esc(m.src)}" target="_blank" rel="noopener"><img src="${esc(m.src)}" alt="${esc(m.alt || '')}" loading="lazy"${m.w ? ` width="${m.w}" height="${m.h}"` : ''}></a><figcaption>${m.cap ? `<span class="t-fcap">${P(m.cap)}</span>` : ''}${m.credit ? `<span class="t-fcr">${P(m.credit)}</span>` : ''}</figcaption></figure>`).join('')}
+${(e.img || []).map(m => `<figure class="t-fig"><a href="${esc(U(m.src))}" target="_blank" rel="noopener"><img src="${esc(U(m.src))}" alt="${esc(m.alt || '')}" loading="lazy"${m.w ? ` width="${m.w}" height="${m.h}"` : ''}></a><figcaption>${m.cap ? `<span class="t-fcap">${P(m.cap)}</span>` : ''}${m.credit ? `<span class="t-fcr">${P(m.credit)}</span>` : ''}</figcaption></figure>`).join('')}
 ${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${P(e.word)}</div></div>` : ''}
-${e.modern ? `<div class="t-sec"><h4>원전 근거 없음 <span class="muted small">— ${esc(/^후대 (인물|문헌)$/.test(e.kind || '') ? e.kind : '현대 이름')}${(e.bk || []).length ? ' · 도서관 책 속 설명' : ''}</span></h4><div class="t-basis">${(e.bk || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(b.t)}</q></p><p class="t-src"><cite>${esc(b.src)}</cite></p></div>`).join('')}</div></div>` : `<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>`}${pvn ? `<div class="t-sec"><h4>비슷한 빠알리 말과 다른 점</h4><div class="t-basis">${pvn}</div></div>` : ''}
+${e.modern ? `<div class="t-sec"><h4>원전 근거 없음 <span class="muted small">— ${esc(/^후대 (인물|문헌)$/.test(e.kind || '') ? e.kind : '현대 이름')}${(e.bk || []).length ? ' · 도서관 책 속 설명' : ''}</span></h4><div class="t-basis">${(e.bk || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(b.t)}</q></p><p class="t-src"><cite>${esc(b.src)}</cite></p></div>`).join('')}</div></div>${(e.basis || []).length ? `<div class="t-sec"><h4>관련 빠알리 원전 <span class="muted small">(6차 결집본 — 이 이름 자체는 없음)</span></h4><div class="t-basis">${basis}</div></div>` : ''}` : `<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>`}${pvn ? `<div class="t-sec"><h4>비슷한 빠알리 말과 다른 점</h4><div class="t-basis">${pvn}</div></div>` : ''}
 ${more}${mpl}${oeq}${ref}${see}</article>`;
   }
   const cardFor = (i, lv) => Promise.all([getE(i), H.lex().catch(() => {})]).then(([e]) => card(e, lv));
@@ -132,7 +136,7 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
   function ensurePop() {
     if (pop) return;
     pop = document.createElement('div'); pop.id = 'termPop'; pop.className = 't-pop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-modal', 'false'); pop.setAttribute('aria-labelledby', 'tpT');
-    pop.innerHTML = `<div class="t-pop-bar"><h5 id="tpT" tabindex="-1">용어 설명</h5><a class="t-all" href="/terms/">용어 사전 전체 ↗</a><button type="button" class="t-x" aria-label="용어 설명 닫기">닫기</button></div><div class="t-pop-b"></div>`;
+    pop.innerHTML = `<div class="t-pop-bar"><h5 id="tpT" tabindex="-1">용어 설명</h5><a class="t-all" href="${B}/terms/"${B ? ' target="_blank" rel="noopener"' : ''}>용어 사전 전체 ↗</a><button type="button" class="t-x" aria-label="용어 설명 닫기">닫기</button></div><div class="t-pop-b"></div>`;
     document.body.appendChild(pop); popB = pop.querySelector('.t-pop-b');
     pop.querySelector('.t-x').onclick = close;
     pop.addEventListener('keydown', ev => { if (ev.key === 'Escape') { ev.stopPropagation(); close(); } });
@@ -151,7 +155,7 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
     back = from || document.activeElement; busy();
     try {
       await load(); const t = String(text || '').replace(/\s+/g, ' ').trim(); const hs = find(t);
-      if (!hs.length) { show('용어 설명', `<p>고른 글 ‘${esc(t.length > 40 ? t.slice(0, 40) + '…' : t)}’에서 용어 사전에 있는 불교 용어를 찾지 못했습니다.</p><p><a class="btn ghost" href="/terms/?q=${encodeURIComponent(t.slice(0, 30))}">용어 사전에서 찾아보기</a></p>`); return; }
+      if (!hs.length) { show('용어 설명', `<p>고른 글 ‘${esc(t.length > 40 ? t.slice(0, 40) + '…' : t)}’에서 용어 사전에 있는 불교 용어를 찾지 못했습니다.</p><p><a class="btn ghost" href="${B}/terms/?q=${encodeURIComponent(t.slice(0, 30))}">용어 사전에서 찾아보기</a></p>`); return; }
       const top = hs.slice(0, 12), cards = await Promise.all(top.map(h => cardFor(h[1], 1)));
       if (hs.length === 1) show(`‘${hs[0][2]}’ 용어 설명`, cards[0]);
       else show(`고른 글의 불교 용어 ${hs.length}개`, `<p class="t-chips">${hs.map((h, k) => k < top.length ? `<button type="button" data-tgo="${k}">${esc(h[2])}</button>` : '').join('')}</p>` + cards.map((c, k) => `<div id="tc-${k}" class="t-one" tabindex="-1">${c}</div>`).join('') + (hs.length > top.length ? `<p class="muted">처음 ${top.length}개만 보였습니다.</p>` : ''));
