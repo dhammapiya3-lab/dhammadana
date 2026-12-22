@@ -14,7 +14,7 @@ J = lambda *p: json.load(open(os.path.join(R, *p), encoding='utf-8'))
 L = lambda s: re.sub(r'[\W_]+', '', re.sub(r'!\[[^\]]*\]\([^)]*\)', '', s or ''), flags=re.U)
 def drop(e, css):
     for x in e.xpath(css): x.drop_tree()
-def txt(es, cut='.//sup|.//span[contains(@class,"fnl")]|.//span[contains(@class,"opg")]|.//p[contains(@class,"tr-l")]'):
+def txt(es, cut='.//sup|.//span[contains(@class,"fnl")]|.//span[contains(@class,"opg")]|.//p[contains(@class,"tr-l")]|.//figure'):
     o = []
     for e in es:
         e = html.fromstring(html.tostring(e, encoding='unicode')); drop(e, cut)

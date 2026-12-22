@@ -797,3 +797,18 @@ sup.kn{font-size:.65em;color:var(--ink-soft);line-height:0;margin:0 1px}
 .only .blk{display:block!important}
 .only .blk .ko,.only .blk .en{display:block!important;background:none;border:0;padding:0;font-size:.95em;line-height:1.9;max-width:46em}
 .only .my{display:none}
+
+/* 원서 그림과 그림 속 글 표 (운영자 요청 2026-12-23 — DL-0055 연기 바퀴 그림) */
+.mfig{margin:.8em 0;max-width:620px}
+.mfig a{display:block;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px}
+.mfig img{display:block;width:100%;height:auto}
+.mfig figcaption{font-size:.72em;color:var(--ink-soft);margin-top:.4em}
+.mfig-t{margin:14px 0 20px}
+.mfig-h{font-weight:700;font-size:.9em;margin:0 0 .5em}
+.mfig-s{overflow-x:auto;max-width:100%}
+.mfig-s table{border-collapse:collapse;font-size:.78em;line-height:1.7;min-width:760px;width:100%}
+.mfig-s th,.mfig-s td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:middle}
+.mfig-s th small{font-weight:400}
+.mfig-s .cn{text-align:center}
+.mfig-s .est{text-decoration:underline dotted;text-underline-offset:.35em}
+.mfig-n{font-size:.78em;color:var(--ink-soft);margin:.7em 0 0}

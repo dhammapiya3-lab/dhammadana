@@ -565,6 +565,7 @@ ${nav}
 
   // 책 소개 + 장 읽기
   for (const x of list) {
+    const figF = path.join(root, 'content/my-fig', x.b.id + '.json'), FIGS = fs.existsSync(figF) ? JSON.parse(fs.readFileSync(figF, 'utf8')).figs : [];
     const { b, par, chapters, en } = x, id = b.id, n = chapters.length;
     const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(chT(c))}</span>${c.ko_t ? `<span class="tk" lang="ko">${esc(c.ko_t.trim())}</span>` : ''}</a></li>`).join('')}</ol>`;
     // 미얀마어 화면에서 받는 파일은 미얀마어 이름으로 (운영자 요청 2026-12-20) — downloads.json 의 my 이름, 주소 끝 ?l=my 일 때만 씀
@@ -597,6 +598,12 @@ ${bkNotes(b, en)}</div>` });
       const enPg = x => [x.pg, x.pdf ? `(PDF ${x.pdf})` : ''].filter(Boolean).join(' '), rng = (a, z) => z && z !== a ? `${a} – ${z}` : a;
       const nt = bl => (bl.nk != null ? `<p class="ord ko-n">※ ${T('ord_ko').replace('{p}', esc(MYD(rng(bl.nk, bl.nk2))))}</p>` : '') + (bl.ne ? `<p class="ord en-n">※ ${T('ord_en').replace('{p}', esc(rng(enPg(bl.ne), bl.ne2 && enPg(bl.ne2))))}</p>` : '');
       const fnl = (n, l) => `<span class="fnl">${l} ${esc(String(n).replace(/^p\d+-(?=\d+$)/, ''))}</span> `;
+      // 원서 그림 (content/my-fig/<ID>.json — 운영자 요청 2026-12-23): 그림은 그 제목 바로 아래, 그림 속 글 표는 그 묶음 바로 뒤에 넓게. est = 추정한 글자
+      const figOf = o => FIGS.find(f => f.at === o.oi);
+      const figH = (f, t) => `<figure class="mfig"><a href="${f.img}" target="_blank" rel="noopener"><img src="${f.img}" width="${f.w}" height="${f.h}" loading="lazy" alt="${esc(t)}"></a><figcaption>${T('fig_zoom')}</figcaption></figure>`;
+      const figC = x => { const o = typeof x === 'string' ? { t: x } : x; return `${o.l ? `${T(o.l)} — ` : ''}${o.est ? `<span class="est">${esc(o.t)}*</span>` : esc(o.t)}`; };
+      const figA = x => `${x.cs ? ` colspan="${x.cs}" class="cn"` : ''}${x.rs ? ` rowspan="${x.rs}"` : ''}`;
+      const figT = (f, t) => `<section class="mfig-t" aria-label="${T('fig_text')}"><p class="mfig-h">${esc(t)} — ${T('fig_text')}</p><div class="mfig-s" tabindex="0" role="group" aria-label="${T('fig_text')}"><table><thead><tr>${f.head.map(x => `<th scope="col">${figC(x)}${x.est ? `<br><small>(${T('fig_est')})</small>` : ''}</th>`).join('')}</tr></thead><tbody>${f.rows.map(r => `<tr>${r.map(x => `<td${figA(x)}>${figC(x)}</td>`).join('')}</tr>`).join('')}${(f.foot || []).map(r => `<tr>${r.map(x => `<td colspan="${f.head.length}" class="cn">${figC(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${f.est ? `<p class="mfig-n">${T('fig_est_note')}<br><span lang="ko">${esc(UI.fig_est_note.ko)}</span></p>` : ''}</section>`;
       const blocks = c.blocks.map(bl => {
         if (bl.tr) {   // 미얀마어와 짝이 없는 한국어·영어 (운영자 지침 2026-12-23)
           const onlyFn = (bl.items || []).every(x => x.fn) && bl.en.every(x => x.fn);
@@ -608,8 +615,9 @@ ${bkNotes(b, en)}</div>` });
         let mark = '';
         if (pgs.length && pgs[0] !== lastPg) { mark = `<span class="opg">${T('orig_page', '§').replace('§', esc(MYD(pgs[0])))}</span>`; }
         if (pgs.length) lastPg = pgs[pgs.length - 1];
+        const figs = [];
         const myH = bl.my.map(o => {
-          if (o.k === 'h') return `<h3 class="mh">${br(o.t)}</h3>`;
+          if (o.k === 'h') { const f = figOf(o); if (f) figs.push([f, o.t]); return `<h3 class="mh">${br(o.t)}</h3>${f ? figH(f, o.t) : ''}`; }
           if (o.k === 'sep') return `<p class="sep" aria-hidden="true">${esc(o.t)}</p>`;
           const cl = o.fn ? 'fn' : (o.k === 'pv' || o.k === 'v') ? 'pv' : o.k === 'toc' ? 'tl' : o.k === 'pq' ? 'pq' : '';
           return `<p${cl ? ` class="${cl}"` : ''}>${o.fn ? `<span class="fnl">${T('footnote')}</span> ` : ''}${br(o.t)}</p>`;
@@ -617,8 +625,8 @@ ${bkNotes(b, en)}</div>` });
         const koH = bl.ko.length ? `<div class="ko" lang="ko">${bl.ko.map(brP).join('')}</div>` : '';
         const enH = en ? (bl.en.length ? `<div class="en" lang="en">${bl.en.map(o => o.h ? `<p class="eh">${brT(o.t)}</p>` : `<p>${brT(o.t)}</p>`).join('')}</div>` : (bl.ko.length ? '<div class="en"></div>' : '')) : '';
         const extra = bl.my.filter(o => o.k === 'sep' || (o.fn && !(bl.fnc && bl.fnc.has(o.oi)))).map(o => o.k === 'sep' ? `<p class="sep" aria-hidden="true">${esc(o.t)}</p>` : `<p class="fn"><span class="fnl">${T('footnote')}</span> ${br(o.t)}</p>`).join('');
-        const sH = bl.sents ? `<div class="sents">${mark}${bl.sents.map(([m, k, h, e]) => { const eh = e ? `<p class="se" lang="en">${brT(e)}</p>` : ''; return h ? `<div class="srow sh"><h3 class="mh">${br(m)}</h3>${k ? `<p class="sk" lang="ko">${brT(k)}</p>` : ''}${eh}</div>` : `<div class="srow${m ? '' : ' nomy'}">${m ? `<p class="sm">${br(m)}</p>` : ''}${k ? `<p class="sk" lang="ko">${brT(k)}</p>` : ''}${eh}</div>`; }).join('')}${extra}</div>` : '';
-        return `${nt(bl)}<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${enH}${sH}</div>`;
+        const sH = bl.sents ? `<div class="sents">${mark}${bl.sents.map(([m, k, h, e]) => { const eh = e ? `<p class="se" lang="en">${brT(e)}</p>` : ''; return h ? `<div class="srow sh"><h3 class="mh">${br(m)}</h3>${figs.filter(x => same(x[1], m)).map(x => figH(...x)).join('')}${k ? `<p class="sk" lang="ko">${brT(k)}</p>` : ''}${eh}</div>` : `<div class="srow${m ? '' : ' nomy'}">${m ? `<p class="sm">${br(m)}</p>` : ''}${k ? `<p class="sk" lang="ko">${brT(k)}</p>` : ''}${eh}</div>`; }).join('')}${extra}</div>` : '';
+        return `${nt(bl)}<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${enH}${sH}</div>${figs.map(x => figT(...x)).join('')}`;
       }).join('\n');
       const nav = `<nav class="chnav" aria-label="${T('contents')}">${i > 0 ? `<a href="/my/read/${id}/${i}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/book/${id}/">${T('contents')}</a>${i < n - 1 ? `<a href="/my/read/${id}/${i + 2}/" rel="next">${T('next')} ›</a>` : `<span class="muted">${T('end_of_book')}</span>`}</nav>`;
       pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${chT(c)} · ${par.title}`, cls: 'reader', body: `<div class="rbar"><div class="wrap">
