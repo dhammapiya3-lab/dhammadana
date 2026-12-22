@@ -1,0 +1,632 @@
+[
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     112,
+     339,
+     688,
+     384
+    ],
+    "ko": "이야기는 소레이야 도시에서 시작됩니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     387,
+     696,
+     440
+    ],
+    "ko": "부자의 아들 소레이야가 벗과 함께 목욕하러 수레를 타고 도시를 나섰습니다.\n그때 그는 두 아들의 아버지였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     124,
+     309,
+     676,
+     350
+    ],
+    "ko": "언뜻 본 황금빛, 지혜롭지 못한 생각",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     357,
+     764,
+     384
+    ],
+    "ko": "그는 마하깟짜야나 장로를 보았습니다. 장로의 황금빛 몸을 바라보며 이렇게 생각했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     100,
+     387,
+     700,
+     446
+    ],
+    "ko": "“아, 저 장로가 내 아내가 되었으면!\n아니면 내 아내의 살빛이 저 장로의 몸빛 같았으면!”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     483,
+     325,
+     788,
+     369
+    ],
+    "ko": "한순간에 바뀐 몸",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 27,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     483,
+     363,
+     788,
+     450
+    ],
+    "ko": "이 생각이 스치는 순간 소레이야는\n남자에서 여자로 바뀌었습니다. 부끄러워\n아무 말도 못 하고 달아났습니다. 가족은\n그가 죽은 줄 알고 장례를 치렀습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     334,
+     564,
+     373
+    ],
+    "ko": "“딱까실라에서의 새 삶”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     374,
+     756,
+     448
+    ],
+    "ko": "그녀는 딱까실라로 갔습니다. 대상의 사람들은 그녀를 ‘보석 같은 여인’이라며\n그곳 부자의 아들에게 소개했습니다. 그는 그녀의 빼어난 아름다움을 보고\n사랑에 빠졌고, 두 사람은 부부가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     5,
+     608,
+     43
+    ],
+    "ko": "두 아들의 어머니, 두 아들의 아버지",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     339,
+     736,
+     387
+    ],
+    "ko": "함께 살면서 그녀는 아이를 가져 아들을 낳았습니다.\n그 아이가 걸을 무렵 둘째 아들을 낳았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     397,
+     736,
+     445
+    ],
+    "ko": "이렇게 소레이야 도시에서 두 아들의 아버지였던 소레이야는\n딱까실라 도시에서 또 다른 두 아들의 어머니가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     208,
+     354,
+     592,
+     390
+    ],
+    "ko": "“잊힌 삶에서 온 얼굴”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     394,
+     740,
+     440
+    ],
+    "ko": "바로 이 무렵, 지난 삶에서 소레이야와 함께 수레를 탔던 벗이 딱까실라에 왔습니다.\n그녀는 그를 한눈에 알아보고 저택으로 불러들였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     78,
+     320,
+     120
+    ],
+    "ko": "“나리, 제가 그 사람입니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     128,
+     330,
+     342
+    ],
+    "ko": "가족의 안부를 물은 뒤, 이야기는\n마침내 사라진 아들에게 이르렀습니다.\n그녀는 “제가 그 사람입니다.” 하고\n장로를 본 일과 그때 한 생각,\n곧바로 몸이 바뀐 일을 설명했습니다.\n벗이 말했습니다.\n“아, 참으로 큰 잘못을 했군.\n그래, 장로께 용서는 빌었는가?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     323,
+     536,
+     358
+    ],
+    "ko": "“용서를 청하다”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     144,
+     360,
+     656,
+     408
+    ],
+    "ko": "벗은 만남을 마련했습니다. 그녀를 마하깟짜야나 장로\n앞으로 데려가 모든 일을 말씀드렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     264,
+     411,
+     536,
+     442
+    ],
+    "ko": "“존자시여, 제 벗을 용서해 주십시오.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     78,
+     320,
+     120
+    ],
+    "ko": "본래 모습으로",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     125,
+     332,
+     182
+    ],
+    "ko": "장로가 말했습니다. “좋습니다,\n일어나십시오. 용서합니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     192,
+     332,
+     277
+    ],
+    "ko": "장로가 이 말을 하자마자\n소레이야는 여자에서\n다시 남자로 바뀌었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     116,
+     288,
+     684,
+     334
+    ],
+    "ko": "집을 떠나 출가하다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     339,
+     760,
+     446
+    ],
+    "ko": "딱까실라의 남편이 함께 살자고 붙들었지만 소레이야는 대답했습니다.\n“벗이여, 나는 한 생에서 두 번이나 몸이 바뀌었네…\n내가 다시 집에서 살리라고는 생각지 말게.”\n그는 장로에게 출가하여 소레이야 장로로 알려졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     78,
+     376,
+     120
+    ],
+    "ko": "남아 있는 애정",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     154,
+     349,
+     269
+    ],
+    "ko": "비구가 된 그에게, 이야기를\n들은 사람마다 물었습니다.\n“어느 쪽 두 아들에게\n애정이 더 깊습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     299,
+     330,
+     387
+    ],
+    "ko": "“내가 어머니로서 낳은\n두 아들에게\n애정이 더 깊습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     445,
+     78,
+     764,
+     122
+    ],
+    "ko": "아라한과에 이르는 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     155,
+     768,
+     357
+    ],
+    "ko": "그 뒤 장로는 사람들에게서\n물러났습니다.\n홀로 머물며 이 몸이\n다하고 사라짐을 관찰하여\n무애해와 함께\n아라한과를 얻었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 27,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     78,
+     320,
+     120
+    ],
+    "ko": "마지막 대답",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     154,
+     344,
+     269
+    ],
+    "ko": "그를 보러 온 사람들은\n모두 또다시 물었습니다.\n“어느 쪽 두 아들에게\n애정이 더 깊습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     299,
+     330,
+     387
+    ],
+    "ko": "그의 대답은 달라졌습니다.\n“나는 그 누구에게도\n애정을 두지 않습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-09-Soreyya-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     78,
+     388,
+     122
+    ],
+    "ko": "바르게 향한 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     155,
+     330,
+     382
+    ],
+    "ko": "다른 비구들이 소레이야가\n거짓을 말한다고 하자\n스승께서 말씀하셨습니다.\n“비구들이여, 내 아들은\n거짓을 말하지 않는다.\n내 아들의 마음은\n도를 본 날부터\n바르게 향해 있다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     347,
+     147,
+     591,
+     240
+    ],
+    "ko": "어머니도 아버지도,\n다른 친척들도 해 주지 못할 일을\n바르게 향한 마음은\n그보다 더 훌륭하게 그에게 해 준다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "grow": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
