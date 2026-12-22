@@ -539,7 +539,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
 <a class="skip" href="#app">본문으로 건너뛰기</a>
 <header class="site"><a class="skip" href="${esc(simple || '/simple/')}?ui=simple" data-ui="simple" id="uiSimple">시각장애인용 단순 모드로 보기</a><div class="wrap">
   <div class="head-row">
-    <a class="brand" href="/" aria-label="${esc(S.site_name)} 첫 화면">${wheel('brand-mark')}<span><span class="brand-name">${esc(S.site_name)}</span><span class="brand-sub">${esc(S.site_sub)}</span></span></a>
+    <a class="brand" href="/" aria-label="${esc(S.site_name)} 첫 화면">${wheel('brand-mark')}<span><span class="brand-name">${esc(S.site_name)}</span><span class="brand-sub">${esc(S.site_sub).replace(/( · .*)$/, '<span class="sub-url">$1</span>')}</span></span></a>
     <div class="head-tools">
       <span class="ui-tog" role="group" aria-label="화면 방식"><a href="${esc(simple || '/simple/')}?ui=simple" data-ui="simple" aria-label="단순 모드 (시각장애인용)">단순</a><span class="on" aria-current="true">일반</span></span>
       <a class="icon-btn" href="/mynotes/">내 서재</a>
@@ -550,6 +550,8 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
       <div class="mode-menu"><button class="icon-btn" id="fsBtn" aria-haspopup="true" aria-expanded="false" aria-label="글자 크기">가<span style="font-size:1.25em">가</span></button>
         <div class="mode-pop" id="fsPop" role="menu"><button data-sfs="0">글자 보통</button><button data-sfs="1" style="font-size:16px">글자 크게</button><button data-sfs="2" style="font-size:18px">글자 아주 크게</button></div></div>
     </div>
+    <div class="mode-menu lang-menu"><button class="icon-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop" aria-label="Language 언어 선택"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span class="lang-l">Language</span><span aria-hidden="true">▾</span></button>
+      <div class="mode-pop" id="langPop"><span class="on" aria-current="true">한국어 <span aria-hidden="true">✓</span></span><a href="/my/" lang="my" hreflang="my">မြန်မာ<span class="sr" lang="ko"> (미얀마어 도서관)</span></a></div></div>
   </div>
   <nav class="main" aria-label="주 메뉴">${NAV.map(([h, l, k]) => `<a href="${h}" data-nav="${k}"${k === nav ? ' class="on" aria-current="page"' : ''}>${l}${/^https?:/.test(h) ? '<span class="ext" aria-hidden="true"> ↗</span><span class="sr"> (다른 사이트)</span>' : ''}</a>`).join('')}</nav>
 </div></header>

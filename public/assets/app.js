@@ -65,12 +65,22 @@ function initHeader() {
     document.addEventListener('click', () => fp.classList.remove('open'));
     setFs(+store.get('sitefs', 0) || 0);
   }
+  // 언어 고르기 (운영자 요청 2026-12-22): 머리 맨 오른쪽 'Language ▾' — 한국어·미얀마어(/my/)
+  const lb = $('#langBtn'), lp = $('#langPop');
+  if (lb) {
+    const lset = o => { lp.classList.toggle('open', o); lb.setAttribute('aria-expanded', o); };
+    lb.onclick = e => { e.stopPropagation(); const o = !lp.classList.contains('open'); pop.classList.remove('open'); btn.setAttribute('aria-expanded', false); if (fp) { fp.classList.remove('open'); fb.setAttribute('aria-expanded', false); } lset(o); };
+    [btn, fb].forEach(b => b && b.addEventListener('click', () => lset(false)));
+    document.addEventListener('click', () => lset(false));
+    lp.parentNode.addEventListener('keydown', e => { if (e.key === 'Escape' && lp.classList.contains('open')) { e.stopPropagation(); lset(false); lb.focus(); } });
+    lp.parentNode.addEventListener('focusout', e => { if (e.relatedTarget && !lp.parentNode.contains(e.relatedTarget)) lset(false); });
+  }
 }
 
 /* ---------- 부드러운 이동 (재생기 유지) ---------- */
 function sameSite(a) {
   if (!a || a.target || a.hasAttribute('download') || a.origin !== location.origin) return false;
-  if (/^\/(admin|uploads|data)\b/.test(a.pathname) || /\.[a-z0-9]{2,5}$/i.test(a.pathname)) return false;
+  if (/^\/(admin|uploads|data|my)\b/.test(a.pathname) || /\.[a-z0-9]{2,5}$/i.test(a.pathname)) return false;
   return true;
 }
 async function softGo(url, push = true) {

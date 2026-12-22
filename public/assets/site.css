@@ -2147,3 +2147,35 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 .t-fig figcaption{font-size:13.5px;line-height:1.55;margin-top:5px}
 .t-fig .t-fcap,.t-fig .t-fcr{display:block}
 .t-fig .t-fcr{color:var(--muted,#666);font-size:12.5px}
+
+/* 언어 고르기 (운영자 요청 2026-12-22 — 시안 3안): 머리 맨 오른쪽 갈색 단추, 누르면 한국어·မြန်မာ. 좁은 화면은 지구본만, 도서관 이름 오른쪽(다른 단추는 아랫줄). 언어가 늘면 build.mjs #langPop 에 줄만 더함 */
+@font-face{font-family:'DD Noto Myanmar';font-weight:400;font-display:swap;src:url(/fonts/noto-myanmar/NotoSansMyanmar-400.woff2) format('woff2');unicode-range:U+1000-109F,U+A9E0-A9FF,U+AA60-AA7F,U+200C-200D,U+25CC}
+.head-row .head-tools{margin-left:auto}
+.lang-menu{flex:none;margin-left:-8px}
+#langBtn{background:var(--robe);border-color:var(--robe);color:var(--paper);font-weight:600}
+#langBtn:hover{filter:brightness(1.07)}
+.head-row .lang-menu .mode-pop{left:auto;right:0}
+#langPop>*{display:block;padding:8px 12px;border-radius:6px;font-size:15px;line-height:1.7;color:var(--ink)}
+#langPop>.on{color:var(--robe);font-weight:600}
+#langPop a:hover{background:var(--paper-2);text-decoration:none}
+#langPop a:lang(my){font-family:'DD Noto Myanmar','Noto Sans Myanmar','Myanmar Text','Padauk',sans-serif}
+@media (max-width:1010px){
+  .head-row{flex-wrap:wrap;gap:10px}
+  .head-row .brand{flex:1 1 0;min-width:0}
+  .head-row .lang-menu{margin-left:0}
+  .head-row .head-tools{order:3;width:100%;margin-left:0;justify-content:flex-start}
+}
+@media (max-width:1210px){
+  :root.sfs-1 .head-row{flex-wrap:wrap;gap:10px}
+  :root.sfs-1 .head-row .brand{flex:1 1 0;min-width:0}
+  :root.sfs-1 .head-row .lang-menu{margin-left:0}
+  :root.sfs-1 .head-row .head-tools{order:3;width:100%;margin-left:0;justify-content:flex-start}
+}
+@media (max-width:1460px){
+  :root.sfs-2 .head-row{flex-wrap:wrap;gap:10px}
+  :root.sfs-2 .head-row .brand{flex:1 1 0;min-width:0}
+  :root.sfs-2 .head-row .lang-menu{margin-left:0}
+  :root.sfs-2 .head-row .head-tools{order:3;width:100%;margin-left:0;justify-content:flex-start}
+}
+@media (max-width:640px){.lang-l{display:none}#langBtn{padding:0 11px}}
+@media (max-width:385px){.brand .sub-url{display:none}}
