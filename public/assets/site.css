@@ -2181,3 +2181,6 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 @media (max-width:385px){.brand .sub-url{display:none}}
 /* 미얀마어로 쓴 소식 글 (2026-12-22) — 글꼴이 없는 기기에서도 보이게 사이트 글꼴로 */
 .news-my:lang(my),.news-my :is(h2,h3,p,li,a,strong){font-family:'DD Noto Myanmar','Noto Sans Myanmar','Myanmar Text','Padauk',var(--sans);line-height:2}
+/* 미얀마어 소식 제목 (운영자 요청, 2026-12-22) — 목록·글 제목, 단순 화면은 칸·제목 글꼴 앞에 미얀마 글꼴만 더함(unicode-range 라 한글은 그대로) */
+.my-t:lang(my){font-family:'DD Noto Myanmar','Noto Sans Myanmar','Myanmar Text','Padauk',var(--sans);line-height:1.7}
+.k-news .s-c1,.s-main h1,.s-path{font-family:'DD Noto Myanmar',var(--sans)}
