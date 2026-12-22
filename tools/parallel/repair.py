@@ -20,6 +20,9 @@
       — '문장마다' 보기에서도 원서 글이 보이게 (DL-0065 원서 2쪽 빠알리 게송, 2026-12-13)
       셋째 칸에 end 를 적으면 맨 앞이 아니라 맨 끝에 더함 — 한국어판이 한 문단으로 옮긴 목록을 원서는
       항목마다 문단으로 둔 곳(DL-0079 『위나야 II』 '동물적 기술' 목록, 2026-12-20)
+  moveor  <한국어 첫머리>  <원서 첫머리>
+      그 원서 첫머리로 시작하는 원서 조각만 지금 짝에서 떼어 <한국어 첫머리> 문장 짝의 원서 칸 끝으로 옮김 (한국어 짝은 그대로)
+      — 멀리 떨어진 다른 글에 잘못 붙은 원서 문장 (DL-0001 자애경 끝 발원 ↔ 빠알리 게송, 2026-12-23)
   ok      <한국어 첫머리>  <원서 첫머리>
       check_pairs ① 이 번호가 달라 보인다고 고른 짝이지만 읽어 보니 맞는 짝 (판 차이로 번호가 다르거나 '첫째'가 번호가 아님 등)
   regroup <한국어 첫머리>  <한국어 끝 첫머리>
@@ -243,6 +246,21 @@ while i < len(ops):
         else: G[gi]['s'][si]['or'].insert(0, rr)
         if oi not in G[gi]['or']: G[gi]['or'] = sorted(G[gi]['or'] + [oi])
         n += 1; print(f'원서 {oi} 를 짝에 더함: {o[1][:20]!r}')
+        i += 1; continue
+    if o[0] == 'moveor':
+        kp, op = kfind(o[1]), findpos(allo(), o[2])
+        if not kp or not op: sys.exit(f'멈춤: moveor "{o[1]}"·"{o[2]}" 를 찾지 못함')
+        A, B = owner(True, kp), owner(False, op)
+        if not B: sys.exit(f'멈춤: 원서 "{o[2]}" 가 문장 짝에 없음')
+        if A == B: i += 1; continue
+        sb = G[B[0]]['s'][B[1]]
+        r = next(r for r in sb['or'] if r[0] == op[0] and r[1] <= op[1] < r[2])
+        if r[1] != op[1]: sys.exit(f'멈춤: 원서 "{o[2]}" 가 조각의 첫머리가 아님')
+        sb['or'].remove(r); sb.pop('sc', None)
+        if not any(x[0] == r[0] for s in G[B[0]]['s'] for x in s['or']): G[B[0]]['or'] = [x for x in G[B[0]]['or'] if x != r[0]]
+        ga = G[A[0]]; ga['s'][A[1]]['or'].append(r); ga['s'][A[1]].pop('sc', None)
+        if r[0] not in ga['or']: ga['or'] = sorted(ga['or'] + [r[0]])
+        n += 1; print(f'원서 조각 옮김: {o[2][:30]!r} → {o[1][:20]!r}')
         i += 1; continue
     if o[0] == 'absorb':
         # 한국어 첫머리로 시작하는 문장 짝에, 바로 뒤에 이어지는 '한국어 없는 짝'(원서만)을 모두 합침 (묶음을 넘으면 묶음도 합침)
