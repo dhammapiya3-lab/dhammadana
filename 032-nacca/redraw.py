@@ -11,4 +11,4 @@ R={
 23:"REDRAW, COMPLETELY DIFFERENT COMPOSITION — NOT the side view with the snowy mountain: OVER-THE-SHOULDER from behind the PEACOCK, whose blue neck bends low and whose half-fallen, drooping fan fills the left foreground; facing him and us, high on a stone step, the KINGGOOSE stands tall and stern with ONE golden wing raised, speaking his verse, the sun behind him. BIRDS look down from the branches of the pine trees at both sides. Dark forest and pale sky behind, NO snowy mountains."+RL,
 24:"REDRAW, COMPLETELY DIFFERENT COMPOSITION — NOT the frontal view with the king standing behind them with both wings spread: seen from the side under a tree covered with RED RHODODENDRON flowers; at the left the pale-cream DAUGHTER and at the right the white NEPHEW stand facing each other and bow their long necks low, beaks almost touching; the large KINGGOOSE stands a little behind at the right and lays one wing gently on his nephew's back. Red petals fall. BIRDS sit in the branches above. NO snowy mountains. The peacock is NOT in this picture."+RL,
 }
-PENDING=[5,19,21,22,23,24]
+PENDING=[]
