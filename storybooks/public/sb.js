@@ -583,7 +583,7 @@
   let tbox = null, tobs = null;
   const tsize = () => { const v = +ls('sb-tsize'); return SIZES.includes(v) ? v : 21; };
   const textOff = () => {
-    sayStop(); tmsg(''); window.ddTerms?.close();
+    sayStop(); tmsg(''); window.ddTerms?.close(); { const t1 = document.querySelector('.story > h1'); if (t1 && window.ddTerms) window.ddTerms.unmark(t1); }
     document.body.classList.remove('sb-text'); ls('sb-textmode', null);
     if (tobs) tobs.disconnect(); if (tbox) tbox.remove(); tbox = null;
     const i = cur; requestAnimationFrame(() => { go(i, false); sv.scrollIntoView({ block: 'start' }); });
@@ -721,7 +721,7 @@ const PALI = (() => {
     document.head.appendChild(sc);
   }));
   document.addEventListener('click', e => {
-    const t = e.target.closest && e.target.closest('.sv-text span.tg'); if (!t || String(getSelection() || '').trim()) return;
+    const t = e.target.closest && e.target.closest('.sv-text span.tg, body.sb-text .story > h1 span.tg'); if (!t || String(getSelection() || '').trim()) return;
     e.preventDefault(); termsLoad().then(T => T.openId(+t.dataset.ti, t, t.dataset.tw || t.textContent));
   });
   // 글을 고르면(마우스로 끌기·손가락으로 길게 누르기) '📚 용어 설명 보기' — 도서관 '온라인으로 읽기'와 같게, 용어 사전 켜기와 상관없이 늘 (운영자 요청, 2026-12-22)
@@ -732,7 +732,7 @@ const PALI = (() => {
     const sel = getSelection(), t = String(sel || '').trim();
     if (!t || !sel.rangeCount || !document.body.classList.contains('sb-text')) return selHide();
     const r = sel.getRangeAt(0), n = r.commonAncestorContainer, el = n.nodeType === 1 ? n : n.parentElement;
-    if (!el || !el.closest('.sv-text figcaption')) return selHide();
+    if (!el || !el.closest('.sv-text figcaption, .story > h1')) return selHide();   // 이야기 제목도 (운영자 요청, 2026-12-22)
     if (!selB) {
       selB = document.createElement('button'); selB.type = 'button'; selB.className = 'st-selb'; selB.textContent = '📚 용어 설명 보기'; selB.hidden = true;
       selB.addEventListener('mousedown', e => e.preventDefault());   // 누를 때 고른 글이 풀리지 않게
@@ -744,7 +744,7 @@ const PALI = (() => {
     selB.hidden = false;
     const w = selB.offsetWidth, x = Math.max(8, Math.min(innerWidth - w - 8, b.left + b.width / 2 - w / 2));
     const below = b.bottom + 10 + selB.offsetHeight < innerHeight - 8;   // 휴대폰은 위에 기기 메뉴가 뜨므로 아래에 둠
-    selB.style.left = x + 'px'; selB.style.top = (below ? b.bottom + 10 : Math.max(8, b.top - selB.offsetHeight - 10)) + 'px';
+    selB.style.left = x + 'px'; selB.style.top = Math.max(8, below ? b.bottom + 10 : b.top - selB.offsetHeight - 10) + 'px';
   };
   let selT = 0;
   document.addEventListener('selectionchange', () => { clearTimeout(selT); selT = setTimeout(selCheck, 250); });
@@ -810,11 +810,11 @@ const PALI = (() => {
       tmSet(true); ls('sb-terms', '1');
       try {
         const T = await termsLoad(); if (!tbox || ls('sb-terms') !== '1') return;
-        let n = 0; for (const c of tbox.querySelectorAll('.st-page figcaption')) n += await T.mark(c);
+        let n = 0; for (const c of [document.querySelector('.story > h1'), ...tbox.querySelectorAll('.st-page figcaption')]) if (c && !c.querySelector('span.tg')) n += await T.mark(c);   // 이야기 제목도 (운영자 요청, 2026-12-22)
         if (say) tmsg(n ? '용어 사전을 켰습니다. 글 속 불교 용어에 마우스·손가락을 대면 표시되고, 누르면 설명이 열립니다.' : '이 이야기의 글에서 용어 사전에 있는 말을 찾지 못했습니다.');
       } catch (e) { tmSet(false); ls('sb-terms', null); tmsg('용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); }
     };
-    const tmOff = () => { tmSet(false); ls('sb-terms', null); tmsg(''); window.ddTerms?.close(); window.ddTerms?.unmark(tbox); };
+    const tmOff = () => { tmSet(false); ls('sb-terms', null); tmsg(''); window.ddTerms?.close(); window.ddTerms?.unmark(tbox); const t1 = document.querySelector('.story > h1'); if (t1) window.ddTerms?.unmark(t1); };
     tmBtn.onclick = () => (tmBtn.getAttribute('aria-pressed') === 'true' ? tmOff() : tmOn(true));
     if (ls('sb-terms') === '1') tmOn(false);
     tbox.querySelectorAll('.st-page img').forEach(im => im.onclick = () => { if (im.dataset.big && im.src !== im.dataset.big) im.src = im.dataset.big; im.classList.toggle('big'); });
