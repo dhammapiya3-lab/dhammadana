@@ -176,6 +176,16 @@ def render(src_path, boxes):
     for b in boxes:
         if not b.get("ko") and not b.get("parts"):
             continue
+        if b.get("patch") and b.get("rect"):  # 미리 깨끗이 지워 둔 그림 조각(저장소 자리, 예: fix/책/patch/…png)을 patch_rect 에 덧대고 글을 rect 에 씀 — 그림(꽃 등) 위에 밝은·어두운 글자가 섞여 자동으로 못 지울 때 (2026-12-23, 법구경 4.1 6쪽)
+            kk = W / 800; px0, py0, px1, py1 = [round(v * kk) for v in b.get("patch_rect", b["rect"])]
+            pt_ = cv2.imread(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), b["patch"]))
+            assert pt_ is not None, f"덧댈 그림 없음: {b['patch']}"
+            pt_ = cv2.resize(pt_, (px1 - px0, py1 - py0), interpolation=cv2.INTER_AREA if pt_.shape[1] > px1 - px0 else cv2.INTER_CUBIC)
+            f_ = max(3, int(5 * kk)); m_ = np.zeros((py1 - py0, px1 - px0), np.float32); m_[f_:-f_, f_:-f_] = 1  # 가장자리는 부드럽게 섞음
+            m_ = cv2.GaussianBlur(m_, (f_ | 1, f_ | 1), 0)[..., None]
+            out[py0:py1, px0:px1] = np.clip(out[py0:py1, px0:px1] * (1 - m_) + pt_ * m_, 0, 255).astype(np.uint8)
+            layout.append((tuple(round(v * kk) for v in b["rect"]), b["ko"], b.get("align", "center"), b.get("em", TARGET) * kk, b.get("dark", False)))
+            continue
         if b.get("rect"):  # 직접 정한 네모(ellipse 면 타원) — 800px 기준. 상자가 그림으로 새는 곳에 씀
             kk = W / 800
             x0_, y0_, x1_, y1_ = [round(v * kk) for v in b["rect"]]

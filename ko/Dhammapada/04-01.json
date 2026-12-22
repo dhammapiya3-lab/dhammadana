@@ -1,0 +1,466 @@
+[
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     24,
+     600,
+     74
+    ],
+    "ko": "마음의 땅",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     418,
+     600,
+     448
+    ],
+    "ko": "마음을 닦는 일을 다룬 불교 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     32,
+     600,
+     84
+    ],
+    "ko": "바깥으로 향한 여행",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     110,
+     90,
+     695,
+     192
+    ],
+    "ko": "이야기는 부처님을 따르는 비구 오백 명이\n제따와나 승원으로 돌아오는 데서 시작됩니다.\n그들은 스승과 함께 여러 지방을 걸어 다닌 긴 유행을 막 마쳤고,\n마음은 보고 온 풍경들로 가득했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     42,
+     610,
+     92
+    ],
+    "ko": "땅에 관한 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     414,
+     126,
+     770,
+     290
+    ],
+    "ko": "비구들은 집회당에 모여 이야기를\n나누기 시작했습니다.\n가르침이나 통찰이 아니라 방금 지나온\n바깥세상 이야기였습니다. 그들은 길에서\n만난 갖가지 땅을 두고 말했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     291,
+     770,
+     398
+    ],
+    "ko": "• 고른 땅과 고르지 않은 땅\n• 진흙이 많은 땅\n• 자갈로 덮인 길\n• 검은 진흙땅과 붉은 진흙땅",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     165,
+     30,
+     635,
+     80
+    ],
+    "ko": "안의 땅으로 돌아서다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     78,
+     338,
+     722,
+     392
+    ],
+    "ko": "스승께서 다가와 무슨 이야기를 하고 있느냐고 물으셨습니다.\n대답을 들으신 스승께서는 뜻깊은 말씀으로 그들의 주의를 부드럽게 돌리셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     150,
+     394,
+     650,
+     446
+    ],
+    "ko": "“비구들이여, 그것은 바깥의 땅이다.\n그대들은 오히려 안에 있는 마음의 땅을 깨끗이 해야 한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     180,
+     42,
+     620,
+     96
+    ],
+    "ko": "누가 알 것인가",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "dark": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     284,
+     742,
+     428
+    ],
+    "ko": "누가 이 땅을 꿰뚫어 알며,\n야마의 세계와, 신들을 포함한 이 세상을 꿰뚫어 알겠는가?\n누가 잘 설해진 법의 구절을,\n솜씨 좋은 이가 꽃을 고르듯 가려내겠는가?",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "grow": 5,
+    "dark": true,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     180,
+     42,
+     620,
+     90
+    ],
+    "ko": "그 답은 배우는 이, 유학(有學)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     286,
+     742,
+     430
+    ],
+    "patch": "fix/Dhammapada/patch/04-01-06.png",
+    "patch_rect": [
+     44,
+     276,
+     756,
+     436
+    ],
+    "whole": true,
+    "align": "center",
+    "em": 23,
+    "ko": "유학이 이 땅을 꿰뚫어 알며,\n야마의 세계와, 신들을 포함한 이 세상을 꿰뚫어 안다.\n유학이 잘 설해진 법의 구절을,\n솜씨 좋은 이가 꽃을 고르듯 가려낸다.",
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     400,
+     130,
+     765,
+     170
+    ],
+    "ko": "안의 땅을 가꾸다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     400,
+     180,
+     770,
+     336
+    ],
+    "ko": "‘세코(Sekho)’는 수행의 길에서 배우는 이,\n곧 유학입니다. 바깥세상의 지도 그리기를\n멈추고 안의 세계를 가꾸기 시작한 이입니다.\n이것이 부처님께서 말씀하신\n‘안에 있는 마음의 땅을 깨끗이 하는 일’입니다.\n주의를 안으로 돌려\n자기 마음의 본성을 아는 여정입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     90,
+     32,
+     710,
+     78
+    ],
+    "ko": "꽃다발 만드는 이의 지혜",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     400,
+     180,
+     772,
+     360
+    ],
+    "ko": "게송은 법을 살피는 일을,\n솜씨 좋은 이(‘kusalo’)가 꽃을 고르는 일에\n견줍니다. 뛰어난 꽃다발 장인은 꽃송이마다\n정성껏 살펴 저마다의 빼어남을 알아보고,\n가장 좋은 것만 골라 꽃다발을 만듭니다.\n이와 같이 유학은 가르침을 참으로 알기 위해\n꼼꼼하고 소중히 여기는 마음으로 살핍니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     170,
+     28,
+     630,
+     76
+    ],
+    "ko": "앎의 결실",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     268,
+     246,
+     538,
+     293
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "thr": 60,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     255,
+     293,
+     547,
+     356
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "thr": 60,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     244,
+     540,
+     358
+    ],
+    "ko": "이 가르침이 끝날 무렵 비구 오백 명은\n주의를 안으로 돌렸습니다.\n흙으로 된 땅이 아니라\n‘마음의 땅’을 살핌으로써\n가장 높은 목표를 이루었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 2,
+    "thr": 150,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     211,
+     361,
+     599,
+     413
+    ],
+    "ko": "“가르침이 끝나자 비구 오백 명은\n무애해와 함께 아라한과를 얻었다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 3,
+    "thr": 60,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-01-500-Bhikkhus-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     42,
+     650,
+     98
+    ],
+    "ko": "존재의 참된 터전",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     54,
+     106,
+     745,
+     194
+    ],
+    "ko": "세상에는 지도로 그리고 분석할 풍경이 끝없이 펼쳐집니다.\n그러나 가장 중요한 탐험의 땅은 우리 안에 있습니다. 바깥 땅을 걷는 여정은\n끝나지만, 안의 땅을 가꾸는 일은 오래가는 평화라는 결실을 거둡니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
