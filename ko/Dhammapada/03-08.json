@@ -1,0 +1,373 @@
+[
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     136,
+     36,
+     664,
+     86
+    ],
+    "ko": "목동의 마지막 가르침",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 48,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     91,
+     600,
+     130
+    ],
+    "ko": "자기 자신을 거스르는 마음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     516,
+     72,
+     784,
+     158
+    ],
+    "ko": "우리는 바깥세상으로부터\n보호받으려 합니다.\n적, 공격하는 자, 뜻밖의 불운.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     512,
+     169,
+     780,
+     245
+    ],
+    "ko": "우리는 바깥세상으로부터\n보호받으려 합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     516,
+     274,
+     780,
+     383
+    ],
+    "ko": "그러나 가장 큰 해로움은\n참으로 어디에서\n오는 것일까요?",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     504,
+     80,
+     788,
+     212
+    ],
+    "ko": "사왓티에 난다라는\n목동이 살았습니다.\n재산이 많았고,\n믿음은 그보다 더 컸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     350,
+     640,
+     382
+    ],
+    "ko": "난다는 부처님을 자기 집으로 초대했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     386,
+     752,
+     437
+    ],
+    "ko": "스승께서는 난다의 지혜가 아직 무르익지 않았음을 아시고 참을성 있게 기다리셨습니다.\n가르침이 참으로 뿌리내릴 알맞은 때가 아직 오지 않았음을 아셨던 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     355,
+     748,
+     440
+    ],
+    "ko": "때가 무르익자 부처님께서 비구들과 함께 오셨습니다.\n난다는 이레 동안 소에게서 얻은 가장 좋은 음식을 스승과 승가에\n올렸으니, 그것은 순수한 보시였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     474,
+     63,
+     780,
+     367
+    ],
+    "ko": "이레째 되는 날,\n부처님께서는 차례에 따라\n법을 설하셨습니다.\n들으면서 난다의\n마음이 열렸습니다.\n그는 수다원과에 확고히\n머물게 되었습니다.\n해탈로 나아가는, 되돌아가지\n않는 첫걸음이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     474,
+     62,
+     772,
+     334
+    ],
+    "ko": "그는 스승의 발우를\n받아 들고 얼마쯤\n함께 걸었습니다.\n부처님께서 이르시자 그는\n공손히 발길을 돌렸습니다.\n바로 그때 한 사냥꾼의\n화살이 그를 맞혀\n목숨을 앗아 갔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     52,
+     335,
+     760,
+     439
+    ],
+    "ko": "비구들은 몹시 괴로워하며 말했습니다. “세존이시여, 세존께서 오셨기에\n난다는 큰 공양을 올리고 죽음을 맞았습니다.\n오시지 않았다면 그의 죽음은 없었을 것입니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     474,
+     62,
+     776,
+     402
+    ],
+    "ko": "부처님께서 대답하셨습니다.\n“비구들이여, 내가 왔든\n오지 않았든 난다는\n죽음을 벗어날 수 없었다.\n사방으로 가든\n네 간방으로 가든\n그가 벗어날 길은 없었다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     366,
+     756,
+     437
+    ],
+    "ko": "“도둑도 원수도 하지 못하는 일을,\n그릇되게 향한 타락한 마음이 이 세상 중생들에게 한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     72,
+     19,
+     752,
+     128
+    ],
+    "ko": "“적이 적에게, 원수가 원수에게 무슨 짓을 하든,\n그릇되게 향한 마음은\n그보다 더 큰 해를 그에게 입힌다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 31,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     116,
+     229,
+     324,
+     293
+    ],
+    "ko": "밖에서 일어난 일",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     229,
+     706,
+     293
+    ],
+    "ko": "안에서 생기는 해로움",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     68,
+     314,
+     732,
+     422
+    ],
+    "ko": "사냥꾼의 화살은 난다의 육신의 목숨을 끝냈습니다. 피할 수 없는 과거 업의 결과였습니다.\n그러나 수다원과를 얻었기에 난다의 마음은 훨씬 더 큰 해로움,\n곧 새로운 괴로움을 짓고 나쁜 곳에 태어나는 일로부터 보호받았습니다.\n그가 마지막에 이를 곳은 확고했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     350,
+     756,
+     437
+    ],
+    "ko": "이 가르침이 끝나자 많은 이가 깊은 통찰을 얻고 수다원과를 얻었습니다.\n난다의 이야기는 비극이었지만, 모두에게\n해탈로 이끄는 힘 있는 가르침이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-03-08-Nanda-the-Herdsman-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     173,
+     680,
+     262
+    ],
+    "ko": "가장 큰 싸움은 바깥세상과의 싸움이 아니라\n안에 있는 마음과의 싸움입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
