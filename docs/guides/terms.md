@@ -218,3 +218,7 @@ tools/out/terms_notnext.tsv 를 모두 읽어, 용어 뜻과 상관없는 보통
 - 그림책 사이트(storybooks.dhammadana.kr, storybooks 가지 public/sb.js)가 이 사이트의 `https://dhammadana.kr/assets/terms.js` 를 그대로 받아 씀. terms.js 는 자기가 다른 사이트에서 불렸으면(B = 이 파일의 사이트 주소) 자료(/terms/idx.json·e/·txt.json)·'용어 사전 전체' 링크(새 창)·카드 그림 주소를 dhammadana.kr 로 붙임. 같은 사이트에서는 B = '' 라 예전과 같음.
 - 그래서 `public/_headers` 의 `/terms/*` Access-Control-Allow-Origin: * 를 지우지 않는다. idx.json·e/<i>.json 모양을 바꾸면 그림책 사이트도 함께 확인한다.
 - 그림책 쪽: '글과 함께 보기' 막대의 '📚 용어 사전'(처음엔 꺼짐, 기기에 기억 sb-terms) — 켜면 글 속 용어에 마우스·손가락이 갈 때 표시, 누르면 설명 창. 글을 고르면 켜기와 상관없이 늘 '📚 용어 설명 보기'. 용어 책갈피(☆)는 도서관 내 서재 기능이라 그림책에서는 숨김.
+
+## 원작 영어 그림책의 번역어 (sbe — 2026-12-21)
+- 그림책 사이트에 나오는 용어는 원작 영어 그림책(Dharma Storybooks)이 그 용어를 어떻게 옮겼는지를 `sbe` [영어…] 에 적고, 카드의 '책 속 표기' 아래 '원작 영어 그림책의 번역어' 줄로 보인다(영어로 찾기에도 들어감 — 목록에는 '원작 영어 그림책').
+- 찾는 법: storybooks-src 가지 data/ocr(원작 그림 글자 인식)과 한국어 쪽을 그림 이름으로 짝지어, 용어가 나온 쪽에 함께 나오는 영어 낱말·구를 모은 뒤 앞뒤 글(KWIC)을 읽어 손으로 고른다. 영어가 빠알리어를 부호 없이 그대로 쓴 것(Nibbana, Arahat, 사람·땅 이름)은 넣지 않는다.
