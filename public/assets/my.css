@@ -780,3 +780,20 @@ html.mode-night .zg-bar,html.mode-contrast .zg-bar{background:#3a3218;border-col
 .font-wrap .zg-in{font-family:sans-serif}   /* 저지 글은 기기 글꼴로 — 저지 휴대폰에서 친 그대로 보이게 */
 .font-wrap .zg-out{font-family:var(--my)}
 @media (prefers-color-scheme: dark){html:not(.mode-day):not(.mode-mono) .zg-bar{background:#3a3218;border-color:#6b5a26;color:#f3e6b8}}
+
+/* 미얀마어와 짝이 없는 한국어·영어, 순서 메모, 번역본 각주 (운영자 지침 2026-12-23) */
+.tr .tr-l{font-size:.72em;color:var(--ink-soft);margin:.35em 0;font-family:inherit}
+.tr .ko .fn,.tr .en .fn{font-size:.9em;color:var(--ink-soft)}
+.tr .fnl{font-size:.85em;background:var(--paper-2);border-radius:4px;padding:0 6px}
+.ko .kh3{font-weight:700}
+.tr-sec{font-size:1.1em;margin:1.4em 0 .3em;color:var(--robe)}
+sup.kn{font-size:.65em;color:var(--ink-soft);line-height:0;margin:0 1px}
+.tr-tb{border-collapse:collapse;font-size:.85em;display:block;overflow-x:auto;max-width:100%}
+.tr-tb td{border:1px solid var(--line);padding:2px 6px;vertical-align:top}
+.ord{font-size:.75em;color:var(--ink-soft);margin:.2em 0 .6em}
+.no-ko .tr-ko:not(.tr-both),.no-ko .ord.ko-n,.no-en .tr-en,.no-en .ord.en-n,.no-ko.no-en .tr{display:none!important}
+.srow.nomy .sk{margin-top:0}
+@media (min-width:1100px){.has-en .tr-en .en{grid-column:3}.no-ko .has-en .tr-en .en{grid-column:2}}
+.only .blk{display:block!important}
+.only .blk .ko,.only .blk .en{display:block!important;background:none;border:0;padding:0;font-size:.95em;line-height:1.9;max-width:46em}
+.only .my{display:none}

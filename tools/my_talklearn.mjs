@@ -22,8 +22,8 @@ export function talkUnits(x) {
   x.chapters.forEach((c, ci) => {
     if ((cfg.skip || []).includes((c.ko_t || '').trim())) return;
     for (const bl of c.blocks) {
-      if (!bl.sents) continue;
-      const rows = bl.sents.filter(r => !r[2] && r[0] && r[1]).map(r => [r[0], r[1]]);
+      if (!bl.talk) continue;
+      const rows = bl.talk.filter(r => !r[2] && r[0] && r[1]).map(r => [r[0], r[1].replace(/\u0002[^\u0003]*\u0003?/g, '').replace(/ {2,}/g, ' ').trim()]);
       if (!rows.length) continue;
       const pg = (bl.my.find(o => o.pg) || {}).pg || '';
       units.push({ key: 'o' + bl.o, ch: ci + 1, pg, rows });

@@ -35,7 +35,7 @@ export function searchIndex(pages, en = {}) {
     const mm = html.match(/<main id="main"[^>]*>([\s\S]*)<\/main>/); if (!mm) continue;
     let h = mm[1];
     h = h.replace(/<(script|style|svg|select|button|textarea|iframe|canvas)\b[\s\S]*?<\/\1>/g, '')
-      .replace(/<input\b[^>]*>/g, '');
+      .replace(/<input\b[^>]*>/g, '').replace(/<sup class="kn">[^<]*<\/sup>/g, '');
     h = dropTag(h, 'nav');
     h = dropTag(h, 'div', /class="(?:rbar|cols-head)/);        // 읽기 막대·칸 이름
     h = dropTag(h, 'span', /class="(?:opg|fnl|sr|tn|chn)"|aria-hidden="true"/);   // 원서 쪽 표시·'각주'·숨은 글·번호

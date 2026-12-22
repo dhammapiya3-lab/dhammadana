@@ -47,7 +47,7 @@ const MYD = s => String(s).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈�
 function koClean(t) {
   let s = String(t || '');
   const toc = /^%% /.test(s);
-  s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[\^[^\]]*\]:\s?/g, '').replace(/\[\^[^\]]*\]/g, '');
+  s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[\^[^\]]*\]:\s?/g, '').replace(/\[\^([^\]]*)\]/g, '\u0002$1\u0003');
   s = s.split('\n').map(l => {
     l = l.replace(/^(?:\^\^|::|>>|\+\+|\|\||%%|#{1,6}) /, '');
     if (toc) l = l.replace(/^-+\s*/, '').replace(/\s+\|\s+[^|]*$/, '');
@@ -60,14 +60,24 @@ function myClean(t) {
   const fn = /^\[\^[^\]]*\]:\s?/.test(t);
   return { fn, t: String(t || '').replace(/^\[\^([^\]]*)\]:\s?/, '').replace(/\[\^[^\]]*\]/g, '').trim() };
 }
+// 한국어·영어 각주 번호: koClean·enClean 이 \u0002번호\u0003 로 남기고 화면에서 작은 위첨자로, 글만 쓸 때는 noMark 로 뺌 (각주 풀이도 보이게 되어 — 2026-12-23)
+export const noMark = s => String(s || '').replace(/\u0002[^\u0003]*\u0003?/g, '');
+const brT = s => br(s).replace(/\u0002(?:p\d+-(?=\d+\u0003))?([^\u0003]*)\u0003/g, '<sup class="kn">$1</sup>').replace(/[\u0002\u0003]/g, '');
+const brP = t => /^\s*\|/.test(t) && t.split('\n').every(l => /^\s*\|/.test(l)) ? `<table class="tr-tb">${t.split('\n').filter(l => !/^\s*\|[\s:|-]+$/.test(l)).map(l => `<tr>${l.trim().replace(/^\||\|$/g, '').split('|').map(x => `<td>${brT(x.trim())}</td>`).join('')}</tr>`).join('')}</table>` : `<p>${brT(t)}</p>`;
 const br = s => esc(s).replace(/\n/g, '<br>');
 // 영어 원서 글 — 각주 표시만 빼고 그대로 (a·e 가 있으면 그 자리만)
-const enClean = (t, a, e) => String(a == null ? t : String(t).slice(a, e)).replace(/\[\^[^\]]*\]/g, '').replace(/\*\*/g, '').trim();
+const enClean = (t, a, e) => String(a == null ? t : String(t).slice(a, e)).replace(/^\[\^[^\]]*\]:\s?/, '').replace(/\[\^([^\]]*)\]/g, '\u0002$1\u0003').replace(/\*\*/g, '').trim();
 
 // 책 하나의 읽기 자료: 장마다 묶음(미얀마어 문단들 + 한국어 문단들)
 // en: 한국어판이 영어 번역본을 옮긴 책의 영어 짝 자료(content/parallel/<ID>.en.json) — 있으면 묶음·문장 줄마다 영어도 붙임 (운영자 요청 2026-12-20, DL-0048·0055).
 // 영어 짝은 한국어 문단 열쇠로 이음: 한국어 열쇠가 겹치는 영어 묶음을 처음 나온 미얀마어 묶음에, 문장은 한국어 글자 자리가 겹치는 첫 줄에.
-export function myBook(id, par, text, extra = null, en = null) {
+// 인쇄 차례표 — 미얀마어 책마다 꼭 있어야 함(없으면 빌드가 멈춤). tools/parallel/my_order.py 가 만듦 (운영자 지침 2026-12-23)
+export function orderOf(id) {
+  const f = path.join(root, 'content/my-order', id + '.json');
+  if (!fs.existsSync(f)) throw new Error(`${id}: content/my-order/${id}.json 이 없음 — python3 tools/parallel/my_order.py ${id}`);
+  return JSON.parse(fs.readFileSync(f, 'utf8'));
+}
+export function myBook(id, par, text, extra = null, en = null, printed = null) {
   const pages = text.pages;
   const ko = key => { const [p, j] = String(key).split(':').map(Number); const pg = pages[p - 1]; if (!pg) return ''; return paras(pg.text)[j] ?? ''; };
   const top = (text.toc || []).filter(x => !/^\s/.test(x.title)).sort((a, b) => a.page - b.page);
@@ -93,7 +103,7 @@ export function myBook(id, par, text, extra = null, en = null) {
   // 짝 자료는 그대로 두고, 화면에서만 ① 짝 자료에 없는 원서 문단(앞쪽·각주·부록 참고 줄 등)을 인쇄 자리에 끼우고
   // ② 짝 자료 끝에 놓여 책 끝에 보이던 차례·각주·제목 묶음을 인쇄 자리로 옮김. f = 앞쪽 장 번호.
   const O = par.orig.slice();
-  const fixes = {};
+  const fixes = {}, xAt = {};
   if (extra) {
     for (const x of extra.fix || []) (fixes[x.o] = fixes[x.o] || []).push(x);
     const sp = new Set(extra.split || []);
@@ -111,16 +121,16 @@ export function myBook(id, par, text, extra = null, en = null) {
     const byFirst = new Map(blocks.map(b => [b.my[0], b]));
     const used = new Set(), out = [];
     let run = null;
-    for (const it of extra.seq || []) {
+    (extra.seq || []).forEach((it, n) => {
       if (it.b != null) {
         const b = byFirst.get(it.b); run = null;
         if (!b || used.has(b)) throw new Error(`${id} my-extra: 묶음 ${it.b} 을 찾지 못했거나 두 번 나옴`);
-        used.add(b); b.f = it.f; out.push(b); continue;
+        used.add(b); b.f = it.f; out.push(b); return;
       }
-      const o = O.length; O.push({ ...it, fn: it.k === 'fn' });
+      const o = O.length; O.push({ ...it, fn: it.k === 'fn' }); xAt['x' + n] = o;
       if (!run || run.f !== it.f) { run = { ch: 0, my: [], ko: [], gs: [], f: it.f, extra: true }; out.push(run); }
       run.my.push(o);
-    }
+    });
     const left = blocks.filter(b => !used.has(b));
     if (left.length) throw new Error(`${id} my-extra: 차례에 없는 묶음 ${left.length}개 (첫 원서 문단 ${left[0].my[0]}) — python3 tools/parallel/my_extra.py ${id} 를 다시 돌릴 것`);
     // 장 다시 정함 — 앞쪽 장은 f, 본문은 한국어 짝의 쪽으로(앞 장보다 뒤로만)
@@ -135,33 +145,146 @@ export function myBook(id, par, text, extra = null, en = null) {
     }
     blocks.length = 0; blocks.push(...out);
   }
+  // 미얀마어 본문은 인쇄된 순서대로 모두 — 지침 (운영자 결정 2026-12-23): content/my-order/<ID>.json(tools/parallel/my_order.py)의 인쇄 차례로
+  // 묶음 안 문단을 늘어놓고, 다른 묶음의 원서 문단이 사이에 인쇄된 묶음은 그 자리에서 나눔. 한국어 문단은 문장 짝이 가장 많은 조각에.
+  const rk = {};
+  if (printed) {
+    printed.order.forEach((k, i) => { rk[typeof k === 'number' ? k : xAt[k]] = i; });
+    for (let o = 0; o < O.length; o++) if (rk[o] == null) throw new Error(`${id} my-order: 원서 문단 ${o} 의 인쇄 자리가 없음 — python3 tools/parallel/my_order.py ${id} 를 다시 돌릴 것`);
+    const isFn = o => O[o].k === 'fn' || !!O[o].fn || /^\[\^/.test(O[o].t || '');
+    const src = blocks.slice(), of = {}; src.forEach(b => b.my.forEach(o => { of[o] = b; }));
+    const nb = [], parts = new Map(); let cur = null, wait = [];
+    const flush = () => { nb.push(...wait); wait = []; };
+    const all = [...new Set(src.flatMap(b => b.my))].sort((a, b) => rk[a] - rk[b]);
+    for (const o of all) {
+      const b = of[o];
+      if (isFn(o)) {   // 각주는 본문 묶음을 끊지 않음 — 본문과 한 묶음이면 그 묶음 끝에, 각주만인 묶음은 지금 묶음 바로 뒤에
+        if (b.my.some(x => !isFn(x))) { (b._fn = b._fn || []).push(o); continue; }
+        if (!b._done) { b._done = true; b.my.sort((x, y) => rk[x] - rk[y]); if (b.f != null || !cur) { flush(); cur = null; nb.push(b); } else wait.push(b); }
+        continue;
+      }
+      if (!cur || cur.src !== b) { flush(); cur = { ...b, src: b, my: [], ko: [] }; nb.push(cur); if (!parts.has(b)) parts.set(b, []); parts.get(b).push(cur); }
+      cur.my.push(o);
+    }
+    flush();
+    for (const [b, ps] of parts) {
+      if (b._fn) ps[ps.length - 1].my.push(...b._fn);
+      if (ps.length === 1) { ps[0].ko = b.ko; if (b.sub) ps[0].sub = new Set(ps[0].my); continue; }
+      const big = ps.reduce((a, x) => x.my.length > a.my.length ? x : a);
+      ps.forEach(p => { p.sub = new Set(p.my); p.first = b.first !== false && p === big; p.sib = ps; });
+      const owner = k => { const n = new Map(); b.gs.forEach(g => (g.s || []).forEach(x => { if (!(x.ko || []).some(([k2]) => k2 === k)) return; (x.or || []).forEach(([o, a, e]) => { const p = ps.find(q => q.sub.has(o)); if (p) n.set(p, (n.get(p) || 0) + e - a); }); })); let m = null; n.forEach((v, p) => { if (!m || v > n.get(m)) m = p; }); return m || big; };
+      (b.ko || []).forEach(k => { const p = owner(k); if (!p.ko.includes(k)) p.ko.push(k); });   // 한국어가 순서를 바꿔 옮긴 곳도 미얀마어 자리에 (운영자 지침 2026-12-23)
+    }
+    blocks.length = 0; blocks.push(...nb);
+    // 한 짝의 원서 문단이 다른 묶음에도 있는 곳: 문장 보기에서 미얀마어가 두 번 나오지 않게 서로 형제로 — 문장 줄은 그 원서 문단이 있는 묶음에만
+    // (「법문집으로 배우는 한국어」 해설은 예전 줄 그대로 쓰도록 tb 에 형제로 묶기 전 모습을 둠)
+    const home = {}; blocks.forEach(b => b.my.forEach(o => { home[o] = b; }));
+    for (const b of blocks.slice()) {
+      const far = new Set(); b.gs.forEach(g => (g.s || []).forEach(x => (x.or || []).forEach(([o]) => { const h = home[o]; if (h && h !== b && !(b.sib || []).includes(h)) far.add(h); })));
+      if (!far.size) continue;
+      const cl = [...new Set([b, ...(b.sib || []), ...[...far].flatMap(h => [h, ...(h.sib || [])])])].sort((x, y) => blocks.indexOf(x) - blocks.indexOf(y));
+      const gs = [...new Set(cl.flatMap(x => x.gs))];
+      cl.forEach((x, i) => { if (!x.tb && !x.sib) x.tb = { ...x }; x.sib = cl; x.gs = gs; x.sub = new Set(x.my); x.first = i === 0; });
+    }
+  }
+  // 미얀마어와 짝이 없는 한국어·영어도 빼지 않음 — 지침 (운영자 결정 2026-12-23): 앞뒤 짝 있는 문단 사이 자리에 '짝 없음'(tr) 묶음으로,
+  // 각주는 그 번호가 있는 문단의 묶음 뒤에, 한국어·영어에만 있는 장(역자 글·판권·부록 등)은 책 끝 장 하나로. 장식(❦·그림)만 있는 줄·'역주' 칸 이름은 뺌.
+  const kidx = k => { const [p, j] = String(k).split(':').map(Number); return p * 1000 + j; };
+  const isKfn = t => /^\s*\[\^[^\]]*\]:/.test(t), hasText = t => /[\p{L}\p{N}]/u.test(noMark(koClean(t)));
+  const tail = [];
+  {
+    const all = []; pages.forEach((pg, i) => paras(pg.text).forEach((t, j) => all.push({ k: `${i + 1}:${j}`, t, c: chOf(i + 1) })));
+    const bk = {}; blocks.forEach(b => (b.ko || []).forEach(k => { if (!(k in bk)) bk[k] = b; }));
+    const okCh = new Set(all.filter(x => bk[x.k]).map(x => x.c));
+    const un = all.filter(x => !bk[x.k] && okCh.has(x.c)), body = all.filter(x => okCh.has(x.c) && !isKfn(x.t));
+    const before = new Map(), afterB = new Map(), put = (m, b, xs) => { if (!m.has(b)) m.set(b, []); m.get(b).push(...xs); };
+    const place = {};   // 짝 없는 문단이 놓인 자리 [표, 묶음] — 그 문단의 각주도 같은 자리에
+    let i = 0;
+    while (i < body.length) {
+      if (bk[body[i].k]) { i++; continue; }
+      let j = i; while (j < body.length && !bk[body[j].k] && body[j].c === body[i].c) j++;
+      const run = body.slice(i, j).filter(x => hasText(x.t) && !/^## 역주\s*$/.test(x.t.trim()));
+      const pv = i > 0 && body[i - 1].c === body[i].c ? bk[body[i - 1].k] : null, nx = j < body.length && body[j].c === body[i].c ? bk[body[j].k] : null;
+      if (run.length) {
+        if (pv && pv === nx) {   // 한 묶음 가운데 — 그 묶음 한국어 칸 그 자리에
+          pv.ko.splice(pv.ko.indexOf(body[i - 1].k) + 1, 0, ...run.map(x => x.k)); (pv.kx = pv.kx || []).push(...run.map(x => x.k)); run.forEach(x => { bk[x.k] = pv; });
+        } else {
+          const h = run.findIndex(x => /^\s*#{1,6} /.test(x.t)), cut = !pv ? 0 : !nx || h < 0 ? run.length : h;
+          if (cut) { put(afterB, pv, run.slice(0, cut)); run.slice(0, cut).forEach(x => { place[x.k] = [afterB, pv]; }); }
+          if (cut < run.length) { put(before, nx, run.slice(cut)); run.slice(cut).forEach(x => { place[x.k] = [before, nx]; }); }
+        }
+      }
+      i = j;
+    }
+    // 각주 풀이: 번호가 있는 문단 가운데 풀이에 가장 가까운 앞 문단 자리로
+    const refs = {}; body.forEach(x => { for (const m of x.t.matchAll(/\[\^([^\]]+)\]/g)) (refs[m[1]] = refs[m[1]] || []).push(x.k); });
+    let lastSpot = null;
+    for (const x of un) {
+      if (!isKfn(x.t)) continue;
+      const n = x.t.match(/\[\^([^\]]*)\]/)[1], r = refs[n] || [], prev = r.filter(k => kidx(k) < kidx(x.k));
+      let k = prev[prev.length - 1] || r[0];
+      if (!k) { const p = body.filter(y => kidx(y.k) < kidx(x.k) && (bk[y.k] || place[y.k])).pop(); k = p && p.k; }
+      const sp = k && (place[k] || (bk[k] && [afterB, bk[k]])); if (sp) put(sp[0], sp[1], [x]); else tail.push(x);
+    }
+    const mk = (xs, b, side) => ({ ch: b.ch, f: b.f, my: [], ko: xs.map(x => x.k), gs: [], tr: 'ko' });
+    const nb = [];
+    for (const b of blocks) { if (before.has(b)) nb.push(mk(before.get(b), b)); nb.push(b); if (afterB.has(b)) nb.push(mk(afterB.get(b), b)); }
+    blocks.length = 0; blocks.push(...nb);
+    const only = all.filter(x => !okCh.has(x.c) && hasText(x.t)), byC = new Map(); only.forEach(x => { if (!byC.has(x.c)) byC.set(x.c, []); byC.get(x.c).push(x); });
+    for (const [c, xs] of byC) blocks.push({ ch: 'tko', my: [], ko: xs.map(x => x.k), gs: [], tr: 'ko', sec: ((top[c] || {}).title || '').trim() });
+    if (tail.length) blocks.push({ ch: 'tko', my: [], ko: tail.map(x => x.k), gs: [], tr: 'ko' });
+  }
+  const at0 = (o, a) => (printed ? rk[o] : o) * 1e6 + a;
   const fixT = (o, s) => { for (const x of fixes[o] || []) s = s.split(x.from).join(x.to); return s; };
   // 문장마다 대조 (운영자 요청 2026-12-17): 짝 자료의 문장 짝(s)을 줄마다 [미얀마어 조각, 한국어 조각]으로 — 글자는 원서·번역 그대로 자르기만.
   // 묶음 안의 원서·한국어 문단 글자(빈칸 빼고)를 문장 짝이 빠짐없이 덮을 때만 만들고, 아니면 null(그 묶음은 문단 보기 그대로).
   const nsp = t => String(t).replace(/\s+/g, '');
-  function sentRows(b) {
+  function sentRows(b, legacy) {
     if (!b.gs.length || b.gs.some(g => !(g.s || []).length)) return null;
-    const rows = [], cov = {};
-    const mark = (k, t, a, e) => { (cov[k] = cov[k] || []).push([a, e]); };
-    for (const g of b.gs) for (const x of g.s) {
-      // 나눈 조각(sub — 두 권에 걸친 묶음): 그 조각의 원서 문단 짝만, 원서 없는 한국어 줄은 한국어 짝을 가진 조각에
-      if (b.sub && ((x.or || []).length ? !(x.or || []).every(([o]) => b.sub.has(o)) : !b.first)) continue;
-      const my = (x.or || []).map(([o, a, e]) => { const t = (par.orig[o] || {}).t || ''; mark('o' + o, t, a, e); return fixT(o, myClean(t.slice(a, e)).t); }).filter(Boolean).join(' ');
-      const kt = (x.ko || []).map(([k, a, e]) => { const t = ko(k); mark('k' + k, t, a, e); return koClean(t.slice(a, e)); }).filter(Boolean).join(' ');
-      const h = (x.or || []).length && (x.or || []).every(([o]) => (par.orig[o] || {}).k === 'h');
-      // 원서 자리(문단 번호·글자 위치) — 미얀마어 화면은 원서가 기준이라 원서에 인쇄된 순서대로 늘어놓음 (2026-12-19)
-      const at = (x.or || []).length ? Math.min(...x.or.map(([o, a]) => o * 1e6 + a)) : null;
-      if (my || kt) rows.push([my, kt, h, at, 0, x.ko || []]);
-    }
-    if (b.sub) { let prev = -1; rows.forEach((r, i) => { if (r[3] == null) r[3] = prev; else prev = r[3]; r[4] = i; }); rows.sort((x, y) => x[3] - y[3] || x[4] - y[4]); return rows.length ? enRows(b, rows) : null; }
+    // 원서 문단(sep·각주 빼고)을 인쇄 차례대로 — 문장 짝 조각을 원서 글자 자리로 늘어놓고, 이어지는 같은 짝끼리 한 줄로.
+    // 한 문장 짝의 원서 조각 사이에 다른 글이 인쇄된 곳은 줄을 나누고 한국어는 그 짝의 가장 긴 조각 줄에 (운영자 지침 2026-12-23)
+    const cov = {}, mark = (k, a, e) => { (cov[k] = cov[k] || []).push([a, e]); };
+    const xs = b.gs.flatMap(g => g.s), all = new Set(b.sib ? b.sib.flatMap(p => p.my) : b.my), pcs = [];
+    xs.forEach((x, i) => (x.or || []).forEach(([o, a, e]) => { if (!b.sub || b.sub.has(o)) { mark('o' + o, a, e); } pcs.push({ i, o, a, e, at: at0(o, a) }); }));
     const left = (key, t) => { const r = cov[key] || []; let l = ''; for (let i = 0; i < t.length; i++) if (!r.some(([a, e]) => i >= a && i < e)) l += t[i]; return l; };
     // 원서: 구분 줄(sep)·각주는 문장 짝 밖이라 덮지 않아도 됨(문장 보기에서 그 묶음 끝에 그대로 보임) — 그 밖의 문단(제목 포함)은 모두 덮여야 함
-    for (const o of b.my) { const t = (par.orig[o] || {}).t || ''; if (par.orig[o].k === 'sep' || /^\[\^/.test(t)) continue; if (nsp(myClean(left('o' + o, t)).t)) return null; }
-    for (const k of b.ko) { if (nsp(koClean(left('k' + k, ko(k))))) return null; }
-    // 짝 자료의 문장 짝은 한국어 번역 순서로 적혀 있음 → 원서 순서로 다시 줄 세움 (원서 조각이 없는 줄은 바로 앞 줄 뒤에 그대로)
-    let prev = -1; rows.forEach((r, i) => { if (r[3] == null) r[3] = prev; else prev = r[3]; r[4] = i; });
-    rows.sort((x, y) => x[3] - y[3] || x[4] - y[4]);
-    return rows.length ? enRows(b, rows) : null;
+    const covered = () => {
+      for (const o of b.my) { if (o >= par.orig.length) return false; const t = (par.orig[o] || {}).t || ''; if (par.orig[o].k === 'sep' || /^\[\^/.test(t)) continue; if (nsp(myClean(left('o' + o, t)).t)) return false; }
+      return true;
+    };
+    if (!covered()) return null;
+    b.fnc = new Set(pcs.map(p => p.o));   // 문장 짝에 든 각주 — 문장 보기 끝에 또 보이지 않게
+    pcs.sort((p, q) => p.at - q.at || p.i - q.i);
+    const runs = [];
+    for (const p of pcs) { const r = runs[runs.length - 1], sb = b.sib ? b.sib.findIndex(q => q.sub.has(p.o)) : b.sub ? (b.sub.has(p.o) ? 0 : 1) : 0; if (r && r.i === p.i && r.sb === sb) r.ps.push(p); else runs.push({ i: p.i, sb, ps: [p] }); }
+    const len = r => r.ps.reduce((n, p) => n + p.e - p.a, 0), best = {};
+    runs.forEach(r => { if (!best[r.i] || len(r) > len(best[r.i])) best[r.i] = r; });
+    const me = b.sib ? b.sib.indexOf(b) : 0, rows = [], after = {};
+    // 원서 조각이 없는 한국어 줄은 바로 앞 짝의 한국어 줄 뒤에
+    let prevI = -1; const head = [];
+    xs.forEach((x, i) => { if ((x.or || []).length) { prevI = i; return; } if (prevI < 0) head.push(i); else (after[prevI] = after[prevI] || []).push(i); });
+    const koT = i => (xs[i].ko || []).map(([k, a, e]) => koClean(ko(k).slice(a, e))).filter(Boolean).join(' ');
+    const koRow = i => { const t = koT(i); if (t) rows.push(['', t, false, null, 0, xs[i].ko || []]); };
+    if (b.sib ? b.first : b.sub ? b.first : true) head.forEach(koRow);
+    const shown = {};
+    for (const r of runs) {
+      if (r.sb !== me) continue;
+      if (!legacy) r.ps = r.ps.filter(({ o, a, e }) => { const q = shown[o] = shown[o] || []; const d = q.some(([a2, e2]) => a2 <= a && e <= e2); q.push([a, e]); return !d; });
+      const my = r.ps.map(({ o, a, e }) => fixT(o, myClean(((par.orig[o] || {}).t || '').slice(a, e)).t)).filter(Boolean).join(' ');
+      const own = best[r.i] === r, kt = own ? koT(r.i) : '';
+      if (my || kt) rows.push([my, kt, r.ps.length > 0 && r.ps.every(p => (par.orig[p.o] || {}).k === 'h'), 0, 0, own ? xs[r.i].ko || [] : []]);
+      if (own) (after[r.i] || []).forEach(koRow);
+    }
+    if (!b.sub) {
+      xs.forEach(x => (x.ko || []).forEach(([k, a, e]) => mark('k' + k, a, e)));
+      for (const k of b.ko) if (!(b.kx || []).includes(k) && nsp(koClean(left('k' + k, ko(k))))) return null;
+    }
+    if (!rows.length) return null;
+    for (const k of b.kx || []) {   // 짝 없는 한국어 문단(묶음 가운데) — 앞 한국어 문단의 마지막 줄 뒤에
+      const i = b.ko.indexOf(k), pk = b.ko[i - 1]; let at = -1; rows.forEach((r, ri) => { if ((r[5] || []).some(([q]) => q === pk)) at = ri; });
+      const row = ['', koClean(ko(k)), false, null, 0, [[k, 0, ko(k).length]]]; if (at < 0) rows.push(row); else rows.splice(at + 1, 0, row);
+    }
+    return enRows(b, rows);
   }
   // 영어 문장 짝을 줄에 — 한국어 글자 자리(같은 문단·겹치는 범위)가 겹치는 첫 줄, 없으면 바로 앞에 붙인 줄(처음이면 첫 줄)
   const enSeen = new Set(), enSOf = {};
@@ -192,29 +315,66 @@ export function myBook(id, par, text, extra = null, en = null) {
     // 문장 짝이 덮은 영어 글자 자리 (모든 묶음) — 덮지 않은 곳은 문장 보기에서 앞 조각 줄에 붙임
     const cov = {}; en.groups.forEach(g => (g.s || []).forEach(x => (x.or || []).forEach(([o, a, e]) => { (cov[o] = cov[o] || []).push([a, e]); (enSOf[o] = enSOf[o] || []).push([a, e, x.ko || []]); })));
     const gaps = o => { const t = (en.orig[o] || {}).t || '', r = cov[o] || [], out = []; let st = -1; for (let i = 0; i <= t.length; i++) { const c = i < t.length && !r.some(([a, e]) => i >= a && i < e); if (c && st < 0) st = i; if (!c && st >= 0) { if (t.slice(st, i).trim()) out.push([o, st, i]); st = -1; } } return out; };
-    for (const b of blocks) {
+    for (const b of [...blocks.filter(b => !b.tr), ...blocks.filter(b => b.tr)]) {
       if (b.extra) continue;
       const gis = [...new Set((b.ko || []).flatMap(k => gk[k] || []))].filter(gi => !used.has(gi)).sort((x, y) => x - y);
       gis.forEach(gi => used.add(gi));
       b.eg = gis.map(gi => en.groups[gi]);
-      const os = gis.flatMap(gi => en.groups[gi].or || []).filter((o, i, a) => a.indexOf(o) === i && !usedO.has(o) && en.orig[o] && en.orig[o].k !== 'toc' && !/^\[\^/.test(en.orig[o].t || '')).sort((x, y) => x - y);
+      const os = gis.flatMap(gi => en.groups[gi].or || []).filter((o, i, a) => a.indexOf(o) === i && !usedO.has(o) && en.orig[o] && !/^\[\^/.test(en.orig[o].t || '')).sort((x, y) => x - y);
       os.forEach(o => usedO.add(o));
       b.egap = os.flatMap(gaps); b.eos = new Set(os);   // 영어 문단은 한 묶음에만 — 문단 보기·문장 보기 모두 그 묶음에서
       b.en = os
         .map(o => en.orig[o]).map(o => ({ h: o.k === 'h', t: enClean(o.t || '') })).filter(o => o.t);
     }
+    // 한국어와도 짝이 없는 영어 문단 — 영어 원서 차례로 바로 앞(제목·첫머리는 바로 뒤) 문단이 있는 묶음 곁에, 책 앞 표지·판권·머리말은 책 끝 장으로
+    const eb = {}; blocks.forEach(b => (b.eos ? [...b.eos] : []).forEach(o => { eb[o] = b; }));
+    const isEf = o => /^\[\^[^\]]*\]:/.test(en.orig[o].t || ''), N = en.orig.length, eBef = new Map(), eAft = new Map(), eTail = [];
+    const firstM = en.orig.findIndex((x, o) => eb[o]), firstP = en.orig.findIndex((x, o) => eb[o] && x.k !== 'toc');
+    const eref = {}; en.orig.forEach((x, o) => { if (!isEf(o)) for (const m of (x.t || '').matchAll(/\[\^([^\]]+)\]/g)) (eref[m[1]] = eref[m[1]] || []).push(o); });
+    const add = (m, b, o) => { if (!m.has(b)) m.set(b, []); m.get(b).push(o); };
+    for (let o = 0; o < N; o++) {
+      const x = en.orig[o]; if (eb[o] || x.k === 'sep' || !enClean(x.t || '')) continue;
+      if (isEf(o)) { const r = (eref[x.t.match(/\[\^([^\]]*)\]/)[1]] || []).filter(q => eb[q]); const p = r.filter(q => q < o).pop() ?? r[0]; if (p != null) { add(eAft, eb[p], o); continue; } }
+      if (o < firstP && (o < firstM || x.k === 'pq')) { eTail.push(o); continue; }
+      let p = o - 1; while (p >= 0 && !eb[p]) p--; let q = o + 1; while (q < N && !eb[q]) q++;
+      if (q < N && (x.k === 'h' || o < firstP || p < 0 || en.orig[p].k === 'h')) add(eBef, eb[q], o); else if (p >= 0) add(eAft, eb[p], o); else eTail.push(o);
+    }
+    const mkE = (os, b) => ({ ch: b.ch, f: b.f, my: [], ko: [], gs: [], tr: 'en', eos: new Set(os), en: os.map(o => ({ h: en.orig[o].k === 'h', fn: isEf(o) ? (en.orig[o].t.match(/\[\^([^\]]*)\]/) || [])[1] : '', t: enClean(en.orig[o].t || '') })) });
+    const nb = [];
+    for (const b of blocks) { if (eBef.has(b)) nb.push(mkE(eBef.get(b), b)); nb.push(b); if (eAft.has(b)) nb.push(mkE(eAft.get(b), b)); }
+    if (eTail.length) nb.push(mkE(eTail, { ch: 'ten' }));
+    blocks.length = 0; blocks.push(...nb);
+  }
+  // 번역본이 순서를 바꿔 옮긴 곳 — 미얀마어 자리에 두고 '번역본과 순서가 다릅니다 — N쪽' 메모 (한국어 화면 원서 대조의 순서 메모와 같은 방식, 운영자 지침 2026-12-23)
+  // 묶음 차례에서 가장 긴 오름차순 사슬(문단 수로 무게) 밖의 묶음이 순서가 다른 곳
+  const offOrder = (bs, val, w) => { const n = bs.length, best = [], from = []; let m = -1; for (let i = 0; i < n; i++) { best[i] = w(bs[i]); from[i] = -1; for (let j = 0; j < i; j++) if (val(bs[j]) < val(bs[i]) && best[j] + w(bs[i]) > best[i]) { best[i] = best[j] + w(bs[i]); from[i] = j; } if (m < 0 || best[i] > best[m]) m = i; } const keep = new Set(); for (let i = m; i >= 0; i = from[i]) keep.add(bs[i]); return bs.filter(b => !keep.has(b)); };
+  const isToc = b => b.my.some(o => O[o].k === 'toc') || (b.ko || []).some(k => /^%% /.test(ko(k)));
+  const kBody = b => (b.ko || []).filter(k => !isKfn(ko(k)));
+  offOrder(blocks.filter(b => !b.tr && !isToc(b) && kBody(b).length), b => Math.min(...kBody(b).map(kidx)), b => kBody(b).length).forEach(b => { b.nk = (pages[Math.floor(Math.min(...kBody(b).map(kidx)) / 1000) - 1] || {}).label || ''; });
+  if (en) offOrder(blocks.filter(b => !b.tr && !isToc(b) && b.eos && b.eos.size), b => Math.min(...b.eos), b => b.eos.size).forEach(b => { const o = en.orig[Math.min(...b.eos)]; b.ne = { pg: o.pg, pdf: o.pdf }; });
+  // 잇달아 순서가 다른 묶음(부록 경문처럼 통째로 옮겨진 곳, 번역본 차례로는 이어짐)은 첫 묶음에 한 번만 — 'N–M쪽'
+  for (const [f, v] of [['nk', b => Math.min(...kBody(b).map(kidx))], ['ne', b => Math.min(...b.eos)]]) {
+    let head = null, last = null;
+    for (const b of blocks) {
+      if (b.tr || (f === 'nk' ? !kBody(b).length : !(b.eos && b.eos.size))) continue;
+      if (b[f] == null) { head = null; continue; }
+      if (head && v(b) > v(last)) { head[f + '2'] = b[f]; last = b; delete b[f]; } else head = last = b;
+    }
   }
   const chapters = [];
   for (const b of blocks) {
     let c = chapters[chapters.length - 1];
-    const fr = typeof b.ch === 'string' ? (extra.front || [])[+b.ch.slice(1)] || {} : null;
-    if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, ko_t: fr ? fr.ko_t || '' : (top[b.ch] || {}).title || '', my_t0: fr ? fr.my_t || '' : '', blocks: [] });
-    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn }; }), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents: b.extra ? null : sentRows(b), en: b.en || [], x: !!b.extra });
+    const tch = b.ch === 'tko' || b.ch === 'ten';
+    const fr = typeof b.ch === 'string' && !tch ? (extra.front || [])[+b.ch.slice(1)] || {} : null;
+    if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, only: tch ? b.ch.slice(1) : '', ko_t: tch ? (b.ch === 'tko' ? '한국어 번역본에만 있는 글' : '영어 번역본에만 있는 글') : fr ? fr.ko_t || '' : (top[b.ch] || {}).title || '', my_t0: fr ? fr.my_t || '' : '', blocks: [] });
+    const talk = en || b.extra || b.tr ? null : sentRows(b.tb || b, true), sents = b.extra || b.tr ? null : sentRows(b);
+    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn, oi: o }; }), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents, talk, fnc: b.fnc, en: b.en || [], x: !!b.extra, nk: b.nk, ne: b.ne, nk2: b.nk2, ne2: b.ne2,
+      ...(b.tr ? { tr: b.tr, sec: b.sec || '', items: b.ko.map(k => { const r = ko(k), m = r.match(/^\s*\[\^([^\]]*)\]:/); return { h: /^\s*#{1,6} /.test(r), fn: m ? m[1] : '', t: koClean(r) }; }).filter(x => x.t) } : {}) });
   }
   for (const c of chapters) {
     // 장 이름 = 그 장 첫 원서 제목 (짝 자료의 제목 먼저 — 넣은 문단(책 제목 줄 등)은 짝 자료 제목이 없을 때만)
     const h = c.blocks.filter(b => !b.x).flatMap(b => b.my).find(o => o.k === 'h' && o.t) || c.blocks.flatMap(b => b.my).find(o => o.k === 'h' && o.t);
-    c.my_t = c.my_t0 || (h ? h.t.replace(/\s*\n\s*/g, ' ') : '');
+    c.my_t = c.only ? '' : c.my_t0 || (h ? h.t.replace(/\s*\n\s*/g, ' ') : '');
     delete c.my_t0;
   }
   return chapters;
@@ -222,6 +382,7 @@ export function myBook(id, par, text, extra = null, en = null) {
 
 export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYDL = {}, safeName = x => String(x) }) {
   const UI = JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8'));
+  const chT = c => c.only ? UI['tr_only_' + c.only].my : (c.my_t || c.ko_t);
   const T = (k, n) => esc((UI[k] || {}).my || k).replace('{n}', n == null ? '' : MYD(n));
   // 찾기 칸 (운영자 요청 2026-12-20) — 첫 화면·검색 화면
   const srchForm = (cls, q = '') => `<form class="srch-form ${cls}" action="/my/search/" method="get" role="search"><label class="sr" for="${cls}-q">${T('search_ph')}</label><input type="search" id="${cls}-q" name="q" value="${esc(q)}" placeholder="${T('search_ph')}" autocomplete="off" enterkeyhint="search"><button type="submit" class="btn pri">${T('search_btn')}</button></form>`;
@@ -236,7 +397,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
     const langs = [].concat(b.original_language || []);
     const ef = path.join(root, 'content/parallel', b.id + '.en.json');
     const en = !langs.includes('미얀마어') && langs.includes('영어') && fs.existsSync(ef) ? JSON.parse(fs.readFileSync(ef, 'utf8')) : null;
-    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null, en);
+    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null, en, orderOf(b.id));
     if (!chapters.length) continue;
     const cover = b.cover && fs.existsSync(path.join(root, 'public', decodeURI(b.cover))) ? encodeURI(decodeURI(b.cover)) : fs.existsSync(path.join(root, 'public/covers', b.id + '.jpg')) ? `/covers/${b.id}.jpg` : '';
     const orig = (b.originals || []).find(o => o.lang === '미얀마어' && o.mode === 'file' && o.url);
@@ -405,7 +566,7 @@ ${nav}
   // 책 소개 + 장 읽기
   for (const x of list) {
     const { b, par, chapters, en } = x, id = b.id, n = chapters.length;
-    const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(c.my_t || c.ko_t)}</span>${c.ko_t ? `<span class="tk" lang="ko">${esc(c.ko_t.trim())}</span>` : ''}</a></li>`).join('')}</ol>`;
+    const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(chT(c))}</span>${c.ko_t ? `<span class="tk" lang="ko">${esc(c.ko_t.trim())}</span>` : ''}</a></li>`).join('')}</ol>`;
     // 미얀마어 화면에서 받는 파일은 미얀마어 이름으로 (운영자 요청 2026-12-20) — downloads.json 의 my 이름, 주소 끝 ?l=my 일 때만 씀
     //   원서: '<원서 제목>.pdf', 한국어 번역본: '<원서 제목>_ကိုရီးယားဘာသာပြန်[_날짜].pdf', 영어 번역본: '<원서 제목>_အင်္ဂလိပ်ဘာသာပြန်.pdf'
     if (formats) formats(b);  // 한국어 번역본 PDF 의 downloads 항목을 먼저 만들어 둠 (이름은 MYDL 에 따로 — build.mjs 가 downloads.json 을 쓸 때 my 로 합침)
@@ -431,9 +592,18 @@ ${bkNotes(b, en)}</div>` });
       let lastPg = null;
       const same = (a, b) => String(a || '').replace(/\s+/g, '') === String(b || '').replace(/\s+/g, '');
       const first = c.blocks[0];
-      if (first && first.my.length === 1 && first.my[0].k === 'h' && same(first.my[0].t, c.my_t) && (!first.ko.length || (first.ko.length === 1 && same(first.ko[0], c.ko_t)))) c.blocks = c.blocks.slice(1);
+      if (first && first.my.length === 1 && first.my[0].k === 'h' && same(first.my[0].t, c.my_t) && (!first.ko.length || (first.ko.length === 1 && same(noMark(first.ko[0]), c.ko_t)))) c.blocks = first.en.length ? [{ tr: 'en', lab: '', items: [], my: [], ko: [], en: first.en, nk: first.nk, ne: first.ne, nk2: first.nk2, ne2: first.ne2 }, ...c.blocks.slice(1)] : c.blocks.slice(1);
       else if (first && first.my.length > 1 && !first.ko.length && !first.sents && first.my[0].k === 'h' && same(first.my[0].t, c.my_t)) c.blocks[0] = { ...first, my: first.my.slice(1) };   // 넣은 앞쪽 장(머리말·차례) 첫 제목 = 장 제목
+      const enPg = x => [x.pg, x.pdf ? `(PDF ${x.pdf})` : ''].filter(Boolean).join(' '), rng = (a, z) => z && z !== a ? `${a} – ${z}` : a;
+      const nt = bl => (bl.nk != null ? `<p class="ord ko-n">※ ${T('ord_ko').replace('{p}', esc(MYD(rng(bl.nk, bl.nk2))))}</p>` : '') + (bl.ne ? `<p class="ord en-n">※ ${T('ord_en').replace('{p}', esc(rng(enPg(bl.ne), bl.ne2 && enPg(bl.ne2))))}</p>` : '');
+      const fnl = (n, l) => `<span class="fnl">${l} ${esc(String(n).replace(/^p\d+-(?=\d+$)/, ''))}</span> `;
       const blocks = c.blocks.map(bl => {
+        if (bl.tr) {   // 미얀마어와 짝이 없는 한국어·영어 (운영자 지침 2026-12-23)
+          const onlyFn = (bl.items || []).every(x => x.fn) && bl.en.every(x => x.fn);
+          const k = (bl.items || []).length ? `<div class="ko" lang="ko">${bl.items.map(x => x.h ? `<p class="kh3">${brT(x.t)}</p>` : x.fn ? `<p class="fn">${fnl(x.fn, '각주')}${brT(x.t)}</p>` : brP(x.t)).join('')}</div>` : '';
+          const e = bl.en.length ? `<div class="en" lang="en">${bl.en.map(x => `<p${x.h ? ' class="eh"' : x.fn ? ' class="fn"' : ''}>${x.fn ? fnl(x.fn, 'Note') : ''}${brT(x.t)}</p>`).join('')}</div>` : (en && k ? '<div class="en"></div>' : '');
+          return `${nt(bl)}${bl.sec && !(bl.items[0] && bl.items[0].h && same(noMark(bl.items[0].t), bl.sec)) ? `<h2 class="tr-sec" lang="ko">${esc(bl.sec)}</h2>` : ''}<div class="blk tr tr-${k ? 'ko' : 'en'}${k && bl.en.length ? ' tr-both' : ''}"><div class="my">${c.only || bl.lab === '' ? '' : `<p class="tr-l">${T(onlyFn ? 'tr_note' : 'tr_none')}</p>`}</div>${k}${e}</div>`;
+        }
         const pgs = bl.my.map(o => o.pg).filter(Boolean);
         let mark = '';
         if (pgs.length && pgs[0] !== lastPg) { mark = `<span class="opg">${T('orig_page', '§').replace('§', esc(MYD(pgs[0])))}</span>`; }
@@ -444,22 +614,22 @@ ${bkNotes(b, en)}</div>` });
           const cl = o.fn ? 'fn' : (o.k === 'pv' || o.k === 'v') ? 'pv' : o.k === 'toc' ? 'tl' : o.k === 'pq' ? 'pq' : '';
           return `<p${cl ? ` class="${cl}"` : ''}>${o.fn ? `<span class="fnl">${T('footnote')}</span> ` : ''}${br(o.t)}</p>`;
         }).join('');
-        const koH = bl.ko.length ? `<div class="ko" lang="ko">${bl.ko.map(t => `<p>${br(t)}</p>`).join('')}</div>` : '';
-        const enH = en ? (bl.en.length ? `<div class="en" lang="en">${bl.en.map(o => o.h ? `<p class="eh">${br(o.t)}</p>` : `<p>${br(o.t)}</p>`).join('')}</div>` : (bl.ko.length ? '<div class="en"></div>' : '')) : '';
-        const extra = bl.my.filter(o => o.k === 'sep' || o.fn).map(o => o.k === 'sep' ? `<p class="sep" aria-hidden="true">${esc(o.t)}</p>` : `<p class="fn"><span class="fnl">${T('footnote')}</span> ${br(o.t)}</p>`).join('');
-        const sH = bl.sents ? `<div class="sents">${mark}${bl.sents.map(([m, k, h, e]) => { const eh = e ? `<p class="se" lang="en">${br(e)}</p>` : ''; return h ? `<div class="srow sh"><h3 class="mh">${br(m)}</h3>${k ? `<p class="sk" lang="ko">${br(k)}</p>` : ''}${eh}</div>` : `<div class="srow"><p class="sm">${br(m)}</p>${k ? `<p class="sk" lang="ko">${br(k)}</p>` : ''}${eh}</div>`; }).join('')}${extra}</div>` : '';
-        return `<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${enH}${sH}</div>`;
+        const koH = bl.ko.length ? `<div class="ko" lang="ko">${bl.ko.map(brP).join('')}</div>` : '';
+        const enH = en ? (bl.en.length ? `<div class="en" lang="en">${bl.en.map(o => o.h ? `<p class="eh">${brT(o.t)}</p>` : `<p>${brT(o.t)}</p>`).join('')}</div>` : (bl.ko.length ? '<div class="en"></div>' : '')) : '';
+        const extra = bl.my.filter(o => o.k === 'sep' || (o.fn && !(bl.fnc && bl.fnc.has(o.oi)))).map(o => o.k === 'sep' ? `<p class="sep" aria-hidden="true">${esc(o.t)}</p>` : `<p class="fn"><span class="fnl">${T('footnote')}</span> ${br(o.t)}</p>`).join('');
+        const sH = bl.sents ? `<div class="sents">${mark}${bl.sents.map(([m, k, h, e]) => { const eh = e ? `<p class="se" lang="en">${brT(e)}</p>` : ''; return h ? `<div class="srow sh"><h3 class="mh">${br(m)}</h3>${k ? `<p class="sk" lang="ko">${brT(k)}</p>` : ''}${eh}</div>` : `<div class="srow${m ? '' : ' nomy'}">${m ? `<p class="sm">${br(m)}</p>` : ''}${k ? `<p class="sk" lang="ko">${brT(k)}</p>` : ''}${eh}</div>`; }).join('')}${extra}</div>` : '';
+        return `${nt(bl)}<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${enH}${sH}</div>`;
       }).join('\n');
       const nav = `<nav class="chnav" aria-label="${T('contents')}">${i > 0 ? `<a href="/my/read/${id}/${i}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/book/${id}/">${T('contents')}</a>${i < n - 1 ? `<a href="/my/read/${id}/${i + 2}/" rel="next">${T('next')} ›</a>` : `<span class="muted">${T('end_of_book')}</span>`}</nav>`;
-      pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${c.my_t || c.ko_t} · ${par.title}`, cls: 'reader', body: `<div class="rbar"><div class="wrap">
+      pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${chT(c)} · ${par.title}`, cls: 'reader', body: `<div class="rbar"><div class="wrap">
 <a class="rb-book" href="/my/book/${id}/">${esc(par.title)}</a>
 <span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button>
 <span class="vmode" role="group" aria-label="${T('view_mode')}"><button type="button" data-vm="para" aria-pressed="true">${T('by_para')}</button><button type="button" data-vm="sent" aria-pressed="false">${T('by_sent')}</button></span>
 <label class="kot"><input type="checkbox" id="showKo" checked> ${T('show_ko')}</label>${en ? `<label class="kot"><input type="checkbox" id="showEn" checked> ${T('show_en')}</label>` : ''}</span>
 </div></div>
-<article class="wrap chap${en ? ' has-en' : ''}">
-<h1 class="ch-t"><span class="chn">${MYD(i + 1)}</span> ${esc(c.my_t || c.ko_t)}${c.ko_t ? `<small lang="ko">${esc(c.ko_t.trim())}</small>` : ''}</h1>
-<div class="cols-head" aria-hidden="true"><span>${T('myanmar_original')}</span><span class="kh">${T('korean_translation')}</span>${en ? `<span class="eh2">${T('english_version')}</span>` : ''}</div>
+<article class="wrap chap${en && !c.only ? ' has-en' : ''}${c.only ? ' only' : ''}">
+<h1 class="ch-t"><span class="chn">${MYD(i + 1)}</span> ${esc(chT(c))}${c.ko_t ? `<small lang="ko">${esc(c.ko_t.trim())}</small>` : ''}</h1>
+${c.only ? '' : `<div class="cols-head" aria-hidden="true"><span>${T('myanmar_original')}</span><span class="kh">${T('korean_translation')}</span>${en ? `<span class="eh2">${T('english_version')}</span>` : ''}</div>`}
 ${blocks}
 ${nav}
 </article>` });
