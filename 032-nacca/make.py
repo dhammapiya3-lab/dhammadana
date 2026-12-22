@@ -57,6 +57,8 @@ S=[
 (["BUDDHA","MONKS"],"Back in the Dhamma hall: view from BEHIND and slightly above the seated BUDDHA's shoulder, looking down on the rows of MONKS who listen attentively as he says that this monk lost a treasure in former times too, by throwing away shame and fear of wrong. Some monks bow their heads in reflection."+HALL+NOBOWL+CROWN),
 (["BUDDHA","MONKS"],"COMPLETELY DIFFERENT COMPOSITION — NOT from behind: the BUDDHA seated on the Dhamma seat, seen from the FRONT over the heads of two listening MONKS, one hand raised gently in teaching, a calm smile, as he explains who was who in the story."+HALL+NOBOWL+CROWN),
 ]
+from redraw import R
+S=[(cs,R.get(i,sc)) for i,(cs,sc) in enumerate(S,1)]
 n=len(S); P=[]
 for i,(cs,sc) in enumerate(S,1):
     P.append(STY+header+"\n\nCharacters in this picture: "+"; ".join(f"{c} = {cast[c]}" for c in cs)+f"\n\nSCENE {i}/{n} — "+sc)
