@@ -1306,6 +1306,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     F('주제별로 보기', '/simple/topics/', `${topList.length}가지`),
     ...(audio.length ? [F('오디오북이 있는 책', '/simple/audio/', `${audio.length}권`)] : []),
     ...(brl.length ? [F('점자 파일이 있는 책', '/simple/braille/', `${brl.length}권`)] : []),
+    F('그림책 이야기', '/simple/storybooks/', '그림책을 글로 읽기·듣기', '🖼'),  // 운영자 요청, 2026-12-24 (시험: 새로 그린 자따까)
     F('법문 바로 듣기', '/simple/talks/', `선원 ${PLAYLISTS.length}곳`, '🎙'),
     ...(STERMS.length ? [F('불교 용어 사전', '/simple/terms/', `용어 ${STERMS.length.toLocaleString('ko-KR')}개`, '📖')] : []),  // '빠알리어 공부' 바로 위 (운영자 요청, 2026-12-15)
     F('빠알리어 공부 (다른 사이트로 이동)', 'https://palistudy.dhammadana.kr/simple/?ui=simple', '빠알리 프라이머, 경전으로 배우기, 빠알리어 점자 배우기', '🌐', 'site', '사이트'),  // palistudy 단순 화면으로 (운영자 요청, 2026-12-13)
@@ -1415,6 +1416,11 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
   { const ab = PAGES.about; put('simple/about/index.html', simpleLayout({ title: ab.meta.title || '도서관 소개', path: [['도서관 소개', '']], up: '/simple/', normal: '/about/', page: 'simple-text',
     body: `<div class="s-prose prose">${ab.meta.homage ? `<p class="homage">${esc(ab.meta.homage)}</p>` : ''}${ab.html}</div><p><a class="s-link" href="/simple/">◀ 첫 화면으로 돌아가기</a></p>` })); }
   // 로그인·회원 가입 (운영자 요청, 2026-11-18): 일반 화면 /account/ 와 같은 서버·같은 화면(app.js initAccount)을 단순 화면 틀에
+  // 그림책 이야기 (운영자 요청, 2026-12-24): 분류 → 책 → 이야기 → 읽기 방식(글만 / 그림 해설과 함께 / 그림으로 보기) → 글 화면.
+  // 껍데기만 만들고 목록·글은 app.js initSimpleSb 가 그림책 사이트의 simple.json·t/·scene/ 에서 받아 그림 — 새 이야기가 올라가면 도서관을 다시 빌드하지 않아도 나옴
+  for (const [f, v, t] of [['', 'cats', '그림책 이야기'], ['cat/', 'cat', '그림책 분류'], ['book/', 'book', '그림책'], ['story/', 'story', '그림책 이야기'], ['read/', 'read', '그림책 이야기 읽기']])
+    put(`simple/storybooks/${f}index.html`, simpleLayout({ title: t, path: f ? [['그림책 이야기', '/simple/storybooks/'], [t, '']] : [['그림책 이야기', '']], up: f ? '/simple/storybooks/' : '/simple/', normal: SB_URL + '/', page: 'simple-sb', status: ' ',
+      body: `<div id="sSb" data-v="${v}" data-src="${esc(SB_JSON.replace(/\/new\.json$/, ''))}" data-site="${SB_URL}"><p>불러오는 중입니다…</p></div>` }));
   put('simple/account/index.html', simpleLayout({ title: '로그인 · 회원가입', path: [['로그인 · 회원가입', '']], up: '/simple/', normal: '/account/', page: 'simple-acct', body: '<p>아이디로 로그인하면 이 기기의 이어 읽기·TTS 이어 듣기·음성 녹음 이어 듣기·책갈피가 저장되고, 다른 기기에서 같은 아이디로 로그인하면 이어집니다. 가입에는 아이디와 비밀번호만 있으면 됩니다.</p><div id="acctRoot" class="s-acct" data-base="/simple/account/"></div>' }));
   put('simple/mine/index.html', simpleLayout({ title: '내 서재', path: [['내 서재', '']], up: '/simple/', normal: '/mynotes/', page: 'simple-mine', body: '<div id="sMine"><p>이 기기에 저장된 기록을 불러오는 중입니다…</p></div>' }));
   // 내 서재 폴더 셋 (운영자 요청, 2026-11-18): 이어 읽기·이어 듣기·책갈피 — 목록은 app.js 가 기기 기록으로 그림

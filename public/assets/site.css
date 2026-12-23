@@ -2200,3 +2200,13 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 .par-figs th,.par-figs td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:middle}
 .par-figs .cn{text-align:center}
 .par-figs .est{text-decoration:underline dotted;text-underline-offset:.35em}
+
+/* 단순 화면 '그림책 이야기' — 그림 해설 문단은 옅은 바탕·왼쪽 줄로 이야기 글과 구분 (2026-12-24) */
+.simple-ui .s-sbt .s-sbd{margin-top:1.4em;padding:.35em .7em;border-left:5px solid #1f3b8a;background:#f1f4fb;color:#222}
+.simple-ui .s-sbt .s-sbd.speaking{background:#ffe9a8;color:#17120c}
+.simple-ui .s-sbt [data-i]:focus{outline:none}
+.simple-ui .s-sbt p{text-indent:0}
+:root:is(.mode-night,.mode-contrast) .simple-ui .s-sbt .s-sbd{background:#000;color:#ffe36b;border-color:#ffe36b}
+:root:is(.mode-night,.mode-contrast) .simple-ui .s-sbt .s-sbd.speaking{background:#ffe9a8;color:#17120c}
+/* 밤·고대비 모드 목록의 둘째·셋째 칸 글이 검은 바탕에 짙은 회색으로 보이던 것 — 줄이 .s-a 로 한 번 더 감싸여 위 규칙(.s-row>*)이 닿지 않았음 (2026-12-24) */
+:root:is(.mode-night,.mode-contrast) .simple-ui .s-row .s-c:not(.s-c1){color:#fff}

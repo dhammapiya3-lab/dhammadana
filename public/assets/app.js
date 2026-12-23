@@ -2995,7 +2995,7 @@ function renderNotes() {
 
 /* ---------- 회원 (독서 기록 이어 보기) ---------- */
 // 이어 보는 것: 책갈피(bm)·밑줄(ul)·내 서재 기록(hist)·읽던 쪽(pos-)·법문 재생 위치(ppos-·plast·pl·sub-)
-const SYNC_RE = /^(bm|ul|hist|tbm|plast|pl|pos-.+|ppos-.+|sub-.+|ttspos-.+|abpos-.+|stalk-hist)$/;  // ttspos-·abpos-·stalk-hist: TTS·오디오북·법문 이어 듣기도 (운영자 요청, 2026-11-18)
+const SYNC_RE = /^(bm|ul|hist|tbm|plast|pl|pos-.+|ppos-.+|sub-.+|ttspos-.+|abpos-.+|sbs-.+|stalk-hist)$/;  // ttspos-·abpos-·stalk-hist: TTS·오디오북·법문 이어 듣기도 (운영자 요청, 2026-11-18)
 const ACC = { get token() { try { return localStorage.getItem('dd-acct') || ''; } catch (e) { return ''; } }, get id() { try { return localStorage.getItem('dd-acct-id') || ''; } catch (e) { return ''; } } };
 const syncT = () => { try { return JSON.parse(localStorage.getItem('dd-synct') || '{}'); } catch (e) { return {}; } };
 let syncTimer = null;
@@ -3004,7 +3004,7 @@ function syncMark(k) {
   try { const m = syncT(); m[k] = Date.now(); localStorage.setItem('dd-synct', JSON.stringify(m)); } catch (e) {}
   if (!ACC.token) return;
   // 듣는 자리(문단·초마다 바뀜)는 30초에 한 번만 보냄 — 떠날 때·화면을 끌 때는 바로 보냄(visibilitychange)
-  const due = Date.now() + (/^(ttspos-|abpos-|stalk-hist)/.test(k) ? 30000 : 2500);
+  const due = Date.now() + (/^(ttspos-|abpos-|sbs-|stalk-hist)/.test(k) ? 30000 : 2500);
   if (syncTimer && syncNow._due && syncNow._due <= due) return;
   clearTimeout(syncTimer); syncNow._due = due; syncTimer = setTimeout(() => { syncTimer = null; syncNow._due = 0; syncNow(); }, due - Date.now());
 }
@@ -4586,7 +4586,7 @@ function srTtsPanel(force) {
   }));
   const tr = $('#ttsTry', s); if (tr) tr.onclick = () => { if (!('speechSynthesis' in window)) return noVoice(); const o = ttsOpt(); try { speechSynthesis.cancel(); } catch (e) {} speakSegs(sayable('이 빠르기와 목소리로 읽습니다.', o, true), o, pickVoice(o), () => {}, () => {}); };
   const rs = $('#ttsReset', s); if (rs) rs.onclick = () => { store.set('tts', {}); srTtsPanel(true); toast('처음 설정으로 돌렸습니다'); };
-  const ap = $('#ttsApply', s); if (ap) ap.onclick = () => { srTtsPanel(false); if (SR.speaking) { srStop(true); srSpeak(); } };
+  const ap = $('#ttsApply', s); if (ap) ap.onclick = () => { srTtsPanel(false); if (SR.speaking) { srStop(true); if (sbOn()) sbSpeak(); else srSpeak(); } };
   setTimeout(() => $('#sTtsH').focus(), 30); return true;
 }
 // 단순 화면 첫 화면의 '로그인 · 회원가입' 줄: 로그인했으면 '내 계정: 아이디' 로 (운영자 요청, 2026-11-18)
@@ -4873,12 +4873,14 @@ async function initSimpleTbm() {
 const S_KEYGROUPS = [
   { id: 'base', t: '기본 단축키 (모든 화면)', keys: [['V', '토글: 화면 바꾸기 (누를 때마다 기본 → 흑백 → 밤 → 고대비)'], ['L', '내 서재 (이어 읽기·이어 듣기·책갈피)'], ['M', '첫 화면 (폴더 목록)'], ['K', '지금 위치 알리기'], ['H', '토글: 단축키 안내 열기·닫기'], ['-', '<kbd>↑</kbd> <kbd>↓</kbd> 목록에서 줄 고르기, <kbd>Enter</kbd> 열기, <kbd>Backspace</kbd> 위 목록으로, <kbd>Home</kbd> <kbd>End</kbd> 목록의 처음·끝']] },
   { id: 'read', t: '책 읽기 화면 단축키', keys: [['→', '다음 쪽 (장 끝이면 다음 장)'], ['←', '앞 쪽'], ['↓', '다음 장 (목차의 다음 항목)'], ['↑', '앞 장'], ['P', '토글: 듣기(TTS) 시작·멈춤 — 듣는 동안 커서가 읽는 문단을 따라감, 법문이 나오고 있으면 먼저 법문을 멈춤'], ['-', '듣는 중에 <kbd>→</kbd> <kbd>←</kbd> (Alt·Shift 없이): 다음 문장·앞 문장'], ['S', '토글: 듣기 설정 열기·닫기'], ['N', '장 목록으로'], ['B', '토글: 지금 읽는 쪽에 책갈피 넣기·빼기'], ['C', '지금 읽는 문단을 클립보드에 복사']] },
+  { id: 'sb', t: '그림책 이야기 읽기 화면 단축키', keys: [['→', '다음 장면'], ['←', '앞 장면'], ['↓', '다음 이야기'], ['↑', '앞 이야기'], ['P', '토글: 듣기(TTS) 시작·멈춤'], ['-', '듣는 중에 <kbd>→</kbd> <kbd>←</kbd> (Alt·Shift 없이): 다음 문장·앞 문장'], ['S', '토글: 듣기 설정 열기·닫기'], ['N', '이야기 목록으로']] },
   { id: 'media', t: '음성 법문·오디오북 단축키', keys: [['A', '토글: 맨 위 재생기로 가기·원래 자리로 돌아오기 — 오디오북이 있는 책의 장 글 화면에서는 오디오북 단추로'], ['P', '법문 재생·멈춤 (책의 장 글 화면이 아닐 때)'], ['.', '다음 법문·다음 장 (점)'], [',', '앞 법문·앞 장 (쉼표)'], [']', '15초 앞으로'], ['[', '15초 뒤로']] },
   { id: 'mine', t: '내 서재 기록 고르기·지우기 단축키', keys: [['-', '<kbd>Shift+↑</kbd> <kbd>Shift+↓</kbd> 이어서 여러 줄 고르기 (<kbd>Shift+Home</kbd> <kbd>Shift+End</kbd> 처음·끝까지)'], ['-', '<kbd>Ctrl+↑</kbd> <kbd>Ctrl+↓</kbd> 고른 것은 그대로 두고 커서만 옮기기'], ['-', '<kbd>Ctrl+Space</kbd> 지금 줄 고르기·풀기'], ['-', '<kbd>Ctrl+A</kbd> 모두 고르기, <kbd>Esc</kbd> 고른 것 모두 풀기'], ['-', '<kbd>Delete</kbd> 고른 기록 지우기 (고른 것이 없으면 지금 줄 — 지울지 한 번 더 묻습니다)'], ['-', 'Shift·Ctrl 없이 <kbd>↑</kbd> <kbd>↓</kbd> 를 누르면 고른 것이 풀립니다 (\'🗑 지울 기록 고르기\'를 켰을 때는 풀리지 않음)']] }
 ];
 const S_KEYS = S_KEYGROUPS.flatMap(g => g.keys);
 function sKeyCtx() {
   const pg = document.body.dataset.page, f = ($('#sMine') || {}).dataset || {};
+  if (sbOn()) return ['sb', 'base'];
   if (pg === 'simple-read') return ($('#sRead') || {dataset: {}}).dataset.audio || STALK.playing() ? ['read', 'media'] : ['read'];  // 오디오북이 있는 책·법문을 듣는 중일 때만 법문·오디오북 묶음도 펼침
   if (pg === 'simple-mine' && f.f) return ['mine', 'base'];
   if (pg === 'simple-talk') return ['media', 'base'];
@@ -4886,7 +4888,7 @@ function sKeyCtx() {
 }
 function simpleHelp() {
   const old = $('#sKeys'); if (old) { old.remove(); const b = $('.s-list [aria-selected="true"]') || $('.s-h1'); if (b) b.focus(); return; }
-  const open = sKeyCtx(), order = [...open, ...S_KEYGROUPS.map(g => g.id).filter(id => !open.includes(id) && (id !== 'mine' || open.includes('mine')))];
+  const open = sKeyCtx(), order = [...open, ...S_KEYGROUPS.map(g => g.id).filter(id => !open.includes(id) && id !== 'mine' && id !== 'sb')];
   const li = ([k, d]) => `<li tabindex="0">${k === '-' ? d : `<kbd>Alt+Shift+${k}</kbd> ${d}`}</li>`;
   const grp = id => { const g = S_KEYGROUPS.find(x => x.id === id), on = open.includes(id);
     return `<div class="s-kgrp"><h3 id="sKg-${id}">${g.t}</h3>${on ? '' : `<button type="button" class="s-btn s-kmore" aria-expanded="false" aria-controls="sKl-${id}" data-kg="${id}">▸ ${g.t} 보기 (${g.keys.length}개)</button>`}<ul id="sKl-${id}" aria-labelledby="sKg-${id}"${on ? '' : ' hidden'}>${g.keys.map(li).join('')}</ul></div>`; };
@@ -4974,6 +4976,7 @@ function sChap(d, toEnd) {
 }
 function simpleKey(e) {
   KEYNOW = Date.now();
+  if (sbOn()) { const h = sbKey((e.code || '').replace(/^Key/, '')); if (h) return true; }
   const k = (e.code || '').replace(/^Key/, ''), reading = !!(SR.r && $('#sSpeak'));
   if (/^Arrow/.test(k)) { if (!reading) { sayKey('쪽·장 넘기기는 책의 장 글 화면에서 쓸 수 있습니다'); return true; } ({ ArrowRight: () => sPage(1), ArrowLeft: () => sPage(-1), ArrowDown: () => sChap(1), ArrowUp: () => sChap(-1) })[k](); return true; }
   switch (k) {
@@ -5037,6 +5040,171 @@ function sGoPage(v) {
   $('#sPgForm').hidden = true; const gb = $('#sGoPg'); if (gb) gb.setAttribute('aria-expanded', 'false');
   if (ci !== SR.ci) { srChapter(ci, n, true, go); } else go();
 }
+// ── 단순 화면 '그림책 이야기' (운영자 요청, 2026-12-24) ──
+//   분류 → 책 → 이야기 → 읽기 방식 → 글 화면. 자료는 그림책 사이트(storybooks 가지 build.mjs)의 simple.json(목록)·t/<책>/<이야기>.json(장마다 글)·scene/…(그림 해설).
+//   고른 방식은 이 기기에 기억(dd-sbmode 'text'|'scene') — 다음 이야기에서는 그 줄에 커서가 먼저 감. 해설이 없는 이야기에는 해설 줄이 없음.
+//   읽던 자리는 이야기마다 sbs-<책>.<이야기> {i 장면, b 책, t 제목, n 장면 수, d 날짜, ts} — 회원 동기화(SYNC_RE·account.js DATA_KEY). 끝까지 읽으면 다음엔 처음부터.
+//   듣기는 책 글 화면과 같은 목소리·설정(SR.speaking·srStop·srTtsPanel 을 함께 씀).
+const SB = { J: null, src: '', b: null, x: null, mode: 'text', cur: 0, until: 0, base: 0, user: false, t: 0 };
+const sbOn = () => !!$('#sSb .s-text');
+const SBU = '/simple/storybooks/';
+const sbU = (v, q) => `${SBU}${v}/?${new URLSearchParams(q)}`;
+const sbKeyOf = (b, x) => `sbs-${b.slug}.${x.id}`;
+function sbHead(title, path, up, normal) {
+  $('.s-h1').textContent = title; document.title = `${title} · 단순 화면 · 붓다담마 법보시 도서관`;
+  const nav = $('.s-path'); if (nav) nav.innerHTML = [['홈', '/simple/'], ['그림책 이야기', SBU], ...path].map(([n, h], i, a) => i === a.length - 1 ? `<span aria-current="page">${esc(n)}</span>` : `<a href="${esc(h)}">${esc(n)}</a>`).join('<span aria-hidden="true"> › </span>');
+  const u = $('#sUp'); if (u) u.setAttribute('href', up);
+  const tg = $('.s-tog a[data-ui]'); if (tg && normal) tg.setAttribute('href', normal);
+  const st = $('.s-stat span'); if (st) st.textContent = '/' + ['그림책 이야기', ...path.slice(1, 2).map(p => p[0])].join('/');  // 휴대폰에서 아래 줄이 길어지지 않게 책 이름까지만
+}
+const sbTbl = (label, head, rows, cols) => `<div class="s-tbl" style="--cols:${cols}">${sHead(head)}<ul class="s-list" data-label="${esc(label)}">${rows.join('')}</ul></div>`;
+// 읽다 만 이야기 가운데 가장 최근 것 (slug 를 주면 그 책에서만)
+function sbLast(slug) {
+  let best = null;
+  for (const c of SB.J.cats) for (const b of c.books) { if (slug && b.slug !== slug) continue; for (const x of b.stories) { const v = store.get(sbKeyOf(b, x), null); if (v && v.i > 0 && v.i < x.n - 1 && (!best || v.ts > best.v.ts)) best = { v, b, x }; } }
+  return best;
+}
+const sbResumeRow = L => sRow(sbU('read', { b: L.b.slug, s: L.x.id }), [`이어 읽기: ${L.x.t}`, `${L.x.n}장면 가운데 ${L.v.i + 1}번째부터`, L.v.d || ''], '🔖', 'resume');
+async function initSimpleSb() {
+  const root = $('#sSb'); if (!root) return; const v = root.dataset.v, q = new URLSearchParams(location.search), here = location.href;
+  const fail = m => { root.innerHTML = `<p role="alert">${m}</p><p><a class="s-link" href="${v === 'cats' ? '/simple/' : SBU}">◀ ${v === 'cats' ? '첫 화면' : '그림책 이야기 목록'}으로 돌아가기</a></p>`; sH1Focus(); };
+  SB.src = root.dataset.src; SB.site = root.dataset.site;
+  try { if (!SB.J) { const r = await fetch(SB.src + '/simple.json'); if (!r.ok) throw 0; SB.J = await r.json(); } } catch (e) { fail('그림책 이야기 목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 잠시 뒤 다시 열어 주세요.'); return; }
+  if (!document.contains(root) || location.href !== here) return;
+  const cats = SB.J.cats, W3 = 'minmax(0,3fr) minmax(0,2fr) minmax(0,1fr)';
+  if (v === 'cats') {
+    const L = sbLast();
+    root.innerHTML = sbTbl(`그림책 이야기, 분류 ${cats.length}개`, ['이름', '유형', '내용'], (L ? [sbResumeRow(L)] : []).concat(cats.map((c, i) => sRow(sbU('cat', { c: c.name }), [c.name, '분류', `책 ${c.books.length}권`]))), W3);
+    sStat(`분류 ${cats.length}`); sFocusFirst(); return;
+  }
+  if (v === 'cat') {
+    const c = cats.find(c => c.name === q.get('c')); if (!c) { fail('이 분류를 찾지 못했습니다.'); return; }
+    sbHead(c.name, [[c.name, '']], SBU, SB.site + '/');
+    root.innerHTML = sbTbl(`${c.name}, 책 ${c.books.length}권`, ['이름', '소개', '내용'], c.books.map(b => sRow(sbU('book', { b: b.slug }), [b.title, b.sub || '', `이야기 ${b.stories.length}편`], '📕', 'book')), W3);
+    sStat(`책 ${c.books.length}`); sFocusFirst(); return;
+  }
+  const c = cats.find(c => c.books.some(b => b.slug === q.get('b'))), b = c && c.books.find(b => b.slug === q.get('b'));
+  if (!b) { fail('이 책을 찾지 못했습니다.'); return; }
+  const P = [[c.name, sbU('cat', { c: c.name })], [b.title, sbU('book', { b: b.slug })]];
+  if (v === 'book') {
+    const L = sbLast(b.slug);
+    sbHead(b.title, P, P[0][1], `${SB.site}/${b.slug}/`);
+    root.innerHTML = sbTbl(`${b.title}, 이야기 ${b.stories.length}편`, ['이야기', '읽기 방식', '길이'], (L ? [sbResumeRow(L)] : []).concat(b.stories.map(x => sRow(sbU('story', { b: b.slug, s: x.id }), [x.t, x.d ? '글, 그림 해설' : '글', `${x.n}장면`], '📄', 'ch'))), W3);
+    sStat(`이야기 ${b.stories.length}`); sFocusFirst(); return;
+  }
+  const k = b.stories.findIndex(x => x.id === q.get('s')), x = b.stories[k];
+  if (!x) { fail('이 이야기를 찾지 못했습니다.'); return; }
+  const pic = `${SB.site}/${b.slug}/${x.id}/`, sU = sbU('story', { b: b.slug, s: x.id });
+  if (v === 'story') {
+    sbHead(x.t, [...P, [x.t, '']], P[1][1], pic);
+    const old = store.get('sbmode', ''), go = m => sbU('read', { b: b.slug, s: x.id, m }), mk = m => old === m ? '지난번에 고른 방식' : '';
+    const rows = [sRow(go('text'), ['글만 읽기·듣기', '이야기 글만', mk('text')], '📖', 'read')];
+    if (x.d) rows.push(sRow(go('scene'), ['그림 해설과 함께 읽기·듣기', '장면마다 그림 해설을 먼저, 이어서 이야기 글', mk('scene')], '🖼', 'read'));
+    rows.push(sRow(pic, ['그림으로 보기', '그림책 사이트로 이동', ''], '🌐', 'site'));
+    root.innerHTML = sbTbl(`${x.t}, 읽기 방식 ${rows.length}가지`, ['방식', '내용', ''], rows, W3);
+    const ul = $('.s-list', root); ul._lb = sListbox(ul); ul._lb.pick(1 + (x.d && old === 'scene' ? 1 : 0), false);  // 0 은 '▲ 위로' 줄 — 고른 방식 줄에 커서
+    sStat(`${x.n}장면`); sFocusFirst(); return;
+  }
+  // 글 화면
+  const mode = x.d && (q.get('m') || store.get('sbmode', '')) === 'scene' ? 'scene' : 'text';
+  if (x.d && q.get('m') === mode) store.set('sbmode', mode);  // 두 방식 가운데 고른 때만 기억 (해설이 없는 이야기를 글로 읽었다고 바뀌지 않게)
+  let T, D = null;
+  try {
+    const J = async p => { const r = await fetch(`${SB.src}/${p}/${b.slug}/${x.id}.json`); if (!r.ok) throw 0; return r.json(); };
+    [T, D] = await Promise.all([J('t'), mode === 'scene' ? J('scene') : null]);
+  } catch (e) { fail('이야기를 불러오지 못했습니다. 인터넷 연결을 확인하고 잠시 뒤 다시 열어 주세요.'); return; }
+  if (!document.contains(root) || location.href !== here) return;
+  await loadLex().catch(() => {}); if (!document.contains(root) || location.href !== here) return;
+  Object.assign(SB, { b, x, k, mode, cur: 0, user: false, prev: b.stories[k - 1], next: b.stories[k + 1] });
+  const flat = pg => (Array.isArray(pg) ? pg : [pg]).map(t => String(t).replace(/\s+/g, ' ').trim()).filter(Boolean);
+  const H = t => latMark(esc(t));
+  sbHead(x.t, [...P, [x.t, '']], sU, pic);
+  const rd = y => sbU('read', { b: b.slug, s: y.id }), nav = where => `<nav class="s-chnav" aria-label="이야기 이동 (${where})"><a class="s-btn" href="${esc(P[1][1])}"><span aria-hidden="true">▤</span> 이야기 목록</a>${SB.prev ? `<a class="s-btn" href="${esc(rd(SB.prev))}"><span aria-hidden="true">◀</span> 앞 이야기: ${esc(SB.prev.t)}</a>` : ''}${SB.next ? `<a class="s-btn" href="${esc(rd(SB.next))}">다음 이야기: ${esc(SB.next.t)} <span aria-hidden="true">▶</span></a>` : ''}`;
+  root.innerHTML = `<div class="s-chnav" role="group" aria-label="듣기"><button type="button" class="s-btn" id="sSpeak" aria-keyshortcuts="Alt+Shift+P"><span aria-hidden="true">▶</span> TTS 듣기</button><button type="button" class="s-btn" id="sTtsBtn" aria-keyshortcuts="Alt+Shift+S" aria-expanded="false" aria-controls="sTts">듣기 설정</button><button type="button" class="s-btn s-sent" id="sPrevS" aria-label="앞 문장 듣기" hidden>◀ 앞 문장</button><button type="button" class="s-btn s-sent" id="sNextS" aria-label="다음 문장 듣기" hidden>다음 문장 ▶</button><button type="button" class="s-btn" id="sbTop" hidden>처음부터 읽기</button>${x.d ? `<a class="s-btn" href="${esc(sbU('read', { b: b.slug, s: x.id, m: mode === 'scene' ? 'text' : 'scene' }))}">${mode === 'scene' ? '글만 읽기로 바꾸기' : '그림 해설과 함께 읽기로 바꾸기'}</a>` : ''}</div>
+<section id="sTts" class="s-tts" hidden aria-labelledby="sTtsH"></section>
+<div class="s-text s-sbt"><div class="reflow">${T.map((pg, i) => (D ? `<p class="s-sbd" data-i="${i}" data-say="${esc('그림. ' + D[i])}"><b>그림:</b> ${H(D[i])}</p>` : '') + flat(pg).map((t, j) => `<p data-i="${i}" data-say="${esc((D && !j ? '글. ' : '') + t)}">${D && !j ? '<b>글:</b> ' : ''}${H(t)}</p>`).join('')).join('')}</div></div>
+${nav('아래')}<a class="s-btn" href="${esc(pic)}"><span aria-hidden="true">🌐</span> 그림으로 보기 (그림책 사이트로 이동)</a></nav>`;
+  $('#sSpeak').onclick = () => SR.speaking ? srStop() : sbSpeak();
+  $('#sTtsBtn').onclick = () => srTtsPanel();
+  $('#sPrevS').onclick = () => { if (SR.speaking && TT.jump) TT.jump(-1); };
+  $('#sNextS').onclick = () => { if (SR.speaking && TT.jump) TT.jump(1); };
+  $('#sbTop').onclick = () => { const was = SR.speaking; if (was) srStop(true); sbSave(0, true); $('#sbTop').hidden = true; sbGo(0); if (was) sbSpeak(); else toast('이야기 처음입니다'); };
+  sStat(`${x.n}장면`);
+  const o = store.get(sbKeyOf(b, x), null), at = o && o.i > 0 && o.i < x.n - 1 ? o.i : 0;
+  const start = () => { SB.base = scrollY; if (!sbOn()) return; if (at) { $('#sbTop').hidden = false; sbGo(at); toast(`읽던 곳부터 이어집니다. ${x.n}장면 가운데 ${at + 1}번째`); } else sH1Focus(); };
+  if (document.readyState === 'complete') setTimeout(start, 30); else addEventListener('load', () => setTimeout(start, 30), { once: true });
+}
+const sbPs = () => $$('#sSb .s-text [data-i]');
+function sbSave(i, force) {
+  const { b, x } = SB; if (!b) return; SB.cur = i; const k = sbKeyOf(b, x), o = store.get(k, null);
+  if (!force && o && o.i === i) return; if (!o && !i) return;
+  store.set(k, { i, b: b.title, t: x.t, n: x.n, d: today(), ts: Date.now() });
+}
+// 그 장면으로 — 커서도 그 문단에(낭독기가 거기부터 읽음)
+function sbGo(i, say) {
+  const e = sbPs().find(p => +p.dataset.i === i); if (!e) return; SB.until = Date.now() + 1500; SB.cur = i;
+  scrollTo(0, Math.max(0, scrollY + e.getBoundingClientRect().top - srHead() - 8)); SB.base = scrollY;
+  e.setAttribute('tabindex', '-1'); e.focus({ preventScroll: true }); if (say) toast(`${i + 1}번째 장면`);
+}
+// 화면 맨 위(파란 줄 아래) 장면. 끝까지 내려왔으면 마지막 장면
+function sbNow() {
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4 && scrollY > 40) return SB.x.n - 1;
+  const y = srHead() + 12, e = sbPs().find(p => p.getBoundingClientRect().bottom > y); return e ? +e.dataset.i : SB.x.n - 1;
+}
+addEventListener('scroll', () => {
+  if (!sbOn() || !SB.x) return;
+  if (SR.speaking) { SB.base = scrollY; SB.user = false; clearTimeout(SB.t); return; }  // 듣는 중에 저절로 넘어간 것은 듣는 자리로 적음(sbSpeak)
+  if (Date.now() > SB.until && Math.abs(scrollY - SB.base) > 60) SB.user = true;
+  clearTimeout(SB.t); SB.t = setTimeout(() => { if (Math.abs(scrollY - SB.base) > 60) SB.user = true; sbFlush(); }, 1200);
+}, { passive: true });
+// 화면 맨 위(단추·듣기 설정·단축키 안내로 올라간 것)는 적지 않음 — 읽던 자리가 처음으로 덮이지 않게
+const sbFlush = () => { if (!sbOn() || !SB.x || !SB.user || SR.speaking) return; clearTimeout(SB.t); const f = $('#sSb .reflow'); if (scrollY <= 40 || f.getBoundingClientRect().top > srHead() + 40 || $('#sKeys')) return; sbSave(sbNow()); };
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') sbFlush(); });
+addEventListener('pagehide', sbFlush);
+document.addEventListener('focusin', e => { if (!sbOn() || Date.now() < SB.until || SR.speaking) return; const p = e.target.closest('#sSb .s-text [data-i]'); if (p) sbSave(+p.dataset.i); });
+function sbSpeak() {
+  if (!('speechSynthesis' in window)) { noVoice(); return; }
+  if (!LEX.pali) { toast('읽기를 준비하는 중입니다…'); loadLex().then(() => { if (sbOn()) sbSpeak(); }); return; }
+  const o = ttsOpt(), pv = pickVoice(o), ps = sbPs(), h1 = $('.s-h1');
+  const items = [{ el: h1, i: 0, text: sayable(SB.x.t, o, true), whole: true }].concat(ps.map(el => ({ el, i: +el.dataset.i, text: sayable(el.dataset.say, o, true) })));
+  // 화면을 넘겨 보던 중이면 화면 맨 위 장면부터. 단추로 가느라 화면이 처음으로 올라갔으면 읽던 장면부터
+  const from = scrollY > 40 && $('#sSb .reflow').getBoundingClientRect().top <= srHead() + 40 && sbNow() < SB.x.n - 1 ? sbNow() : SB.cur >= SB.x.n - 1 ? 0 : SB.cur;
+  let k = from ? items.findIndex(t => t.i >= from && t.el !== h1) : 0, si = 0;
+  try { speechSynthesis.cancel(); } catch (e) {}
+  if (STALK.playing()) STALK.au.pause();
+  SR.speaking = true; wake(true, 'tts'); $('#sSpeak').innerHTML = '<span aria-hidden="true">■</span> 듣기 멈춤'; $$('.s-sent').forEach(e => e.hidden = false);
+  const t0 = Date.now(), alive = () => SR.speaking && sbOn() && ps[0].isConnected;
+  const next = () => {
+    if (!alive()) return; $$('.speaking').forEach(e => e.classList.remove('speaking'));
+    if (o.sleep && Date.now() - t0 > o.sleep * 60000) { srStop(true); toast('정한 시간이 되어 듣기를 멈췄습니다'); return; }
+    if (k >= items.length) { srStop(true); sbSave(SB.x.n - 1); toast('이야기가 끝났습니다'); return; }  // 다음 이야기로 저절로 넘어가지 않음 — 아래 '다음 이야기'나 Alt+Shift+↓
+    const it = items[k++]; if (!it.text) { next(); return; }
+    it.el.classList.add('speaking'); if (o.follow) it.el.scrollIntoView({ block: 'nearest' }); ttsFocus(it.el); sbSave(it.i);
+    const s = si; si = 0;
+    speakSents(it.text, o, pv, s, () => { if (alive()) ttsLater(next, Math.max(0, +o.pause * 1000)); }, e => { if (e.error !== 'interrupted' && e.error !== 'canceled') srStop(true); },
+      d => { if (!alive()) return; if (d > 0) { next(); return; } if (k >= 2) { k -= 2; si = 'last'; } else k = 0; next(); }, it.el, it.whole);
+  };
+  next();
+}
+// 글 화면 단축키 — 나머지(V·H·L·M·A 등)는 simpleKey 로
+function sbKey(k) {
+  const was = SR.speaking, i = was ? SB.cur : (() => { const a = document.activeElement, p = a && a.closest && a.closest('#sSb .s-text [data-i]'); return p ? +p.dataset.i : scrollY > 40 && !$('#sKeys') && $('#sTts').hidden ? sbNow() : SB.cur > 0 && SB.cur < SB.x.n - 1 ? SB.cur : -1; })();
+  const move = j => { if (j < 0) { sayKey('이야기의 처음입니다'); return; } if (j >= SB.x.n) { sayKey('이야기의 끝입니다'); return; } if (was) srStop(true); sbGo(j); sbSave(j); if (was) sbSpeak(); else sayKey(`${j + 1}번째 장면`); };
+  const story = y => { if (!y) { sayKey('이 책의 이야기가 더 없습니다'); return; } if (was) srStop(true); sayKey(y.t, () => sGo(sbU('read', { b: SB.b.slug, s: y.id }))); };
+  switch (k) {
+    case 'ArrowRight': move(i + 1); return true;
+    case 'ArrowLeft': move(i - 1); return true;
+    case 'ArrowDown': story(SB.next); return true;
+    case 'ArrowUp': story(SB.prev); return true;
+    case 'P': if (STALK.playing()) return false; if (was) { srStop(true); sayKey('듣기 멈춤'); } else sbSpeak(); return true;
+    case 'S': srTtsPanel(); sayKey(!$('#sTts').hidden ? '듣기 설정' : '듣기 설정 닫힘'); return true;
+    case 'N': sayKey('이야기 목록', () => sGo(sbU('book', { b: SB.b.slug }))); return true;
+    case 'K': sayKey(`지금 위치: ${SB.b.title}, ${SB.x.t}, ${SB.x.n}장면 가운데 ${Math.max(0, i) + 1}번째${was ? ', 듣는 중' : ''}`); return true;
+    case 'B': sayKey('그림책 이야기는 읽던 자리를 저절로 기억합니다. 책갈피는 책에서만 쓸 수 있습니다'); return true;
+    case 'C': sayKey('책의 장 글 화면에서 쓸 수 있습니다'); return true;
+  }
+  return false;
+}
 // 단순 화면 한 장을 열 때마다 (처음 열 때·sGo 로 본문만 바꿀 때)
 function sPageInit() {
   szApply(szNow());
@@ -5048,7 +5216,7 @@ function sPageInit() {
   STALK.pageList = null;
   sResumeCount();
   if (pg === 'simple-talk') initSimpleTalk(); else sPlayerPlace();
-  if (pg === 'simple-read') initSimpleRead(); else if (pg === 'simple-mine') initSimpleMine(); else if (pg === 'simple-find') initSimpleFind();
+  if (pg === 'simple-sb') initSimpleSb(); else if (pg === 'simple-read') initSimpleRead(); else if (pg === 'simple-mine') initSimpleMine(); else if (pg === 'simple-find') initSimpleFind();
   else if (pg === 'simple-tfind') initSimpleTFind(); else if (pg === 'simple-term') initSimpleTerm(); else if (pg === 'simple-tbm') initSimpleTbm();
   else if (pg === 'simple-text' || pg === 'simple-acct') { if (pg === 'simple-acct') initAccount();  // 로그인 화면도 열면 커서를 제목에 (2026-11-19 검수: 커서가 문서 맨 위에 남아 위쪽 메뉴부터 읽던 것)
     const go = () => $('.s-h1').focus({ preventScroll: true }); if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true }); }
