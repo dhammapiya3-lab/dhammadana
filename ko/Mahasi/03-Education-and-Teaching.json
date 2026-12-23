@@ -3,31 +3,38 @@
   "img": "images/03-Education-and-Teaching-01-Original.jpg",
   "boxes": [
    {
+    "wipe": [
+     [
+      210,
+      404,
+      552,
+      450
+     ]
+    ],
     "rect": [
-     214,
-     408,
-     548,
-     456
+     210,
+     404,
+     552,
+     450
     ],
-    "ko": "마하시 사야도의 빛나는 길: 보존과 통찰의 여정",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 19.5,
-    "grow": 3,
+    "ko": " ",
     "dark": true,
-    "parts": [
-     {
-      "rect": [
-       208,
-       400,
-       556,
-       461
-      ],
-      "ko": "마하시 사야도의 빛나는 길:\n보존과 통찰의 여정",
-      "align": "center"
-     }
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     208,
+     399.1,
+     556,
+     460.1
     ],
+    "ko": "마하시 사야도의 빛나는 길:\n보존과 통찰의 여정",
+    "align": "center",
+    "em": 19.5,
+    "dark": true,
     "shape": "box",
     "manual": true
    }
@@ -37,58 +44,59 @@
   "img": "images/03-Education-and-Teaching-02-Original.jpg",
   "boxes": [
    {
+    "wipe": [
+     [
+      60,
+      367,
+      327,
+      433
+     ],
+     [
+      473,
+      367,
+      742,
+      433
+     ]
+    ],
+    "rect": [
+     60,
+     367,
+     742,
+     433
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
     "rect": [
      64,
-     371,
+     362.0,
      323,
-     429
+     431.0
     ],
-    "ko": "소바나 존자는 일찍이 근본 경전에 통달하여, 1941년 엄격한 담마짜리야 시험을 우수하게 통과했습니다.",
-    "cover": null,
+    "ko": "소바나 존자는 일찍이 근본 경전에\n통달하여, 1941년 엄격한 담마짜리야\n시험을 우수하게 통과했습니다.",
     "align": "center",
-    "whole": true,
     "em": 16,
-    "grow": 4,
-    "parts": [
-     {
-      "rect": [
-       64,
-       366,
-       323,
-       435
-      ],
-      "ko": "소바나 존자는 일찍이 근본 경전에\n통달하여, 1941년 엄격한 담마짜리야\n시험을 우수하게 통과했습니다.",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
     "manual": true
    },
    {
+    "wipe": [],
     "rect": [
      477,
-     371,
+     362.0,
      738,
-     429
+     431.0
     ],
-    "ko": "따익 짜웅 사원에서 새 세대 스님들을 꼼꼼히 길러 내어, 테라와다의 큰 부흥을 위한 터를 닦았습니다.",
-    "cover": null,
+    "ko": "따익 짜웅 사원에서 새 세대 스님들을\n꼼꼼히 길러 내어, 테라와다의\n큰 부흥을 위한 터를 닦았습니다.",
     "align": "center",
-    "whole": true,
     "em": 16,
-    "grow": 4,
-    "parts": [
-     {
-      "rect": [
-       477,
-       366,
-       738,
-       435
-      ],
-      "ko": "따익 짜웅 사원에서 새 세대 스님들을\n꼼꼼히 길러 내어, 테라와다의\n큰 부흥을 위한 터를 닦았습니다.",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
     "manual": true
    }
@@ -98,77 +106,65 @@
   "img": "images/03-Education-and-Teaching-03-Original.jpg",
   "boxes": [
    {
-    "rect": [
-     158,
-     249,
-     262,
-     277
+    "wipe": [
+     [
+      154,
+      245,
+      266,
+      281
+     ],
+     [
+      118,
+      272,
+      300,
+      388
+     ],
+     [
+      503,
+      273,
+      687,
+      391
+     ]
     ],
-    "ko": "앗타까타(주석서)와 띠까(복주석서)에 통달하여, 부처님의 근본 설법을 환히 밝혔습니다.",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 18.5,
-    "grow": 4,
-    "dark": true,
-    "parts": [
-     {
-      "rect": [
-       116,
-       252,
-       300,
-       386
-      ],
-      "ko": "앗타까타(주석서)와\n띠까(복주석서)에\n통달하여, 부처님의\n근본 설법을 환히\n밝혔습니다.",
-      "align": "center"
-     }
-    ],
-    "shape": "box",
-    "manual": true
-   },
-   {
     "rect": [
-     122,
-     276,
-     296,
-     384
+     118,
+     245,
+     687,
+     391
     ],
     "ko": " ",
-    "cover": null,
+    "dark": true,
+    "shape": "box",
     "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 4,
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     116,
+     252,
+     300,
+     386
+    ],
+    "ko": "앗타까타(주석서)와\n띠까(복주석서)에\n통달하여, 부처님의\n근본 설법을 환히\n밝혔습니다.",
+    "align": "center",
+    "em": 18.5,
     "dark": true,
     "shape": "box",
     "manual": true
    },
    {
+    "wipe": [],
     "rect": [
      507,
-     277,
+     272.0,
      683,
-     387
+     382.0
     ],
-    "ko": "이 깊은 문헌의 짜임새로 담마 본래의 맑은 뜻을 지킬 수 있었습니다.",
-    "cover": null,
+    "ko": "이 깊은 문헌의\n짜임새로 담마 본래의\n맑은 뜻을 지킬 수\n있었습니다.",
     "align": "center",
-    "whole": true,
     "em": 19,
-    "grow": 4,
     "dark": true,
-    "parts": [
-     {
-      "rect": [
-       507,
-       277,
-       683,
-       387
-      ],
-      "ko": "이 깊은 문헌의\n짜임새로 담마 본래의\n맑은 뜻을 지킬 수\n있었습니다.",
-      "align": "center"
-     }
-    ],
     "shape": "box",
     "manual": true
    }
@@ -178,30 +174,38 @@
   "img": "images/03-Education-and-Teaching-05-Original.jpg",
   "boxes": [
    {
+    "wipe": [
+     [
+      282,
+      73,
+      522,
+      175
+     ]
+    ],
     "rect": [
-     286,
-     77,
-     518,
-     171
+     282,
+     73,
+     522,
+     175
     ],
-    "ko": "가르침을 보존하려고 수천 명의 스님이 역사적인 제6차 결집을 위해 양곤에 모였습니다. 성전을 꼼꼼히 합송하고 검증하고 바로잡아 후대에 전하는 크나큰 공동의 일이었습니다.",
-    "cover": null,
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
     "align": "center",
-    "whole": true,
-    "em": 15.5,
-    "grow": 3,
-    "parts": [
-     {
-      "rect": [
-       282,
-       69,
-       520,
-       179
-      ],
-      "ko": "가르침을 보존하려고 수천 명의\n스님이 역사적인 제6차 결집을 위해\n양곤에 모였습니다. 성전을 꼼꼼히\n합송하고 검증하고 바로잡아 후대에\n전하는 크나큰 공동의 일이었습니다.",
-      "align": "center"
-     }
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     282,
+     66.0,
+     520,
+     176.0
     ],
+    "ko": "가르침을 보존하려고 수천 명의\n스님이 역사적인 제6차 결집을 위해\n양곤에 모였습니다. 성전을 꼼꼼히\n합송하고 검증하고 바로잡아 후대에\n전하는 크나큰 공동의 일이었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
     "shape": "box",
     "manual": true
    }
@@ -211,310 +215,164 @@
   "img": "images/03-Education-and-Teaching-06-Original.jpg",
   "boxes": [
    {
+    "wipe": [
+     [
+      268,
+      25,
+      295,
+      55
+     ],
+     [
+      284,
+      22,
+      322,
+      53
+     ],
+     [
+      310,
+      19,
+      362,
+      50
+     ],
+     [
+      350,
+      16,
+      406,
+      46
+     ],
+     [
+      396,
+      15,
+      434,
+      45
+     ],
+     [
+      423,
+      15,
+      453,
+      46
+     ],
+     [
+      442,
+      17,
+      474,
+      48
+     ],
+     [
+      463,
+      19,
+      494,
+      50
+     ],
+     [
+      483,
+      21,
+      513,
+      53
+     ],
+     [
+      501,
+      24,
+      532,
+      56
+     ],
+     [
+      129,
+      363,
+      273,
+      387
+     ],
+     [
+      116,
+      379,
+      286,
+      405
+     ],
+     [
+      78,
+      396,
+      322,
+      438
+     ],
+     [
+      534,
+      359,
+      670,
+      382
+     ],
+     [
+      508,
+      374,
+      694,
+      398
+     ],
+     [
+      476,
+      390,
+      727,
+      432
+     ],
+     [
+      548,
+      422,
+      655,
+      444
+     ]
+    ],
     "rect": [
-     272,
-     29,
-     291,
-     51
+     78,
+     15,
+     727,
+     444
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     290,
+     14,
+     510,
+     46
     ],
     "ko": "검증의 방식",
-    "cover": null,
     "align": "center",
-    "whole": true,
     "em": 19,
-    "grow": 2,
-    "parts": [
-     {
-      "rect": [
-       290,
-       14,
-       510,
-       46
-      ],
-      "ko": "검증의 방식",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
     "manual": true
    },
    {
+    "wipe": [],
     "rect": [
-     288,
-     26,
-     318,
-     49
+     77,
+     362.0,
+     323,
+     434.0
     ],
-    "ko": " ",
-    "cover": null,
+    "ko": "뿟차까(질문자):\n마하시 사야도는 정확한 경전 근거를\n요구하며 엄격하게 물었습니다.",
     "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     314,
-     23,
-     358,
-     46
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     354,
-     20,
-     402,
-     42
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     400,
-     19,
-     430,
-     41
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     427,
-     19,
-     449,
-     42
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     446,
-     21,
-     470,
-     44
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     467,
-     23,
-     490,
-     46
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     487,
-     25,
-     509,
-     49
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     505,
-     28,
-     528,
-     52
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     133,
-     367,
-     269,
-     383
-    ],
-    "ko": "뿟차까(질문자): 마하시 사야도는 정확한 경전 근거를 요구하며 엄격하게 물었습니다.",
-    "cover": null,
-    "align": "center",
-    "whole": true,
     "em": 16,
-    "grow": 3,
-    "parts": [
-     {
-      "rect": [
-       77,
-       363,
-       323,
-       435
-      ],
-      "ko": "뿟차까(질문자):\n마하시 사야도는 정확한 경전 근거를\n요구하며 엄격하게 물었습니다.",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
     "manual": true
    },
    {
+    "wipe": [],
     "rect": [
-     120,
-     383,
-     282,
-     401
+     477,
+     354.0,
+     726,
+     441.0
     ],
-    "ko": " ",
-    "cover": null,
+    "ko": "위삿자까(답변자):\n위찟따사라비왕사 존자는\n확정된, 흠 없는 답으로\n담마가 티 없이 전해지게 했습니다.",
     "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     82,
-     400,
-     318,
-     434
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     538,
-     363,
-     666,
-     378
-    ],
-    "ko": "위삿자까(답변자): 위찟따사라비왕사 존자는 확정된, 흠 없는 답으로 담마가 티 없이 전해지게 했습니다.",
-    "cover": null,
-    "align": "center",
-    "whole": true,
     "em": 15.5,
-    "grow": 3,
-    "parts": [
-     {
-      "rect": [
-       477,
-       359,
-       726,
-       446
-      ],
-      "ko": "위삿자까(답변자):\n위찟따사라비왕사 존자는\n확정된, 흠 없는 답으로\n담마가 티 없이 전해지게 했습니다.",
-      "align": "center"
-     }
-    ],
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     512,
-     378,
-     690,
-     394
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     480,
-     394,
-     723,
-     428
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     552,
-     426,
-     651,
-     440
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
+    "dark": false,
     "shape": "box",
     "manual": true
    }
@@ -524,62 +382,50 @@
   "img": "images/03-Education-and-Teaching-07-Original.jpg",
   "boxes": [
    {
-    "rect": [
-     293,
-     376,
-     509,
-     394
+    "wipe": [
+     [
+      289,
+      372,
+      513,
+      398
+     ],
+     [
+      258,
+      389,
+      543,
+      414
+     ],
+     [
+      238,
+      405,
+      564,
+      446
+     ]
     ],
-    "ko": "구두 합송을 넘어, 마하사띠빳타나 숫따의 권위 있는 번역과 해설을 썼습니다. 이 역작은 마음챙김의 핵심 경전을 열어, 옛 빠알리의 지혜를 누구나 닦는 위빳사나 수행으로 이었습니다.",
-    "cover": null,
+    "rect": [
+     238,
+     372,
+     564,
+     446
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
     "align": "center",
-    "whole": true,
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     367,
+     563,
+     448
+    ],
+    "ko": "구두 합송을 넘어, 마하사띠빳타나\n숫따의 권위 있는 번역과 해설을 썼습니다.\n이 역작은 마음챙김의 핵심 경전을 열어, 옛 빠알리의\n지혜를 누구나 닦는 위빳사나 수행으로 이었습니다.",
+    "align": "center",
     "em": 14.5,
-    "grow": 3,
-    "parts": [
-     {
-      "rect": [
-       240,
-       367,
-       563,
-       448
-      ],
-      "ko": "구두 합송을 넘어, 마하사띠빳타나\n숫따의 권위 있는 번역과 해설을 썼습니다.\n이 역작은 마음챙김의 핵심 경전을 열어, 옛 빠알리의\n지혜를 누구나 닦는 위빳사나 수행으로 이었습니다.",
-      "align": "center"
-     }
-    ],
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     262,
-     393,
-     539,
-     410
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     242,
-     409,
-     560,
-     442
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
+    "dark": false,
     "shape": "box",
     "manual": true
    }
@@ -589,30 +435,38 @@
   "img": "images/03-Education-and-Teaching-08-Original.jpg",
   "boxes": [
    {
+    "wipe": [
+     [
+      556,
+      72,
+      746,
+      145
+     ]
+    ],
     "rect": [
-     560,
-     76,
-     742,
-     141
+     556,
+     72,
+     746,
+     145
     ],
-    "ko": "1959년 학승이 스리랑카로 건너간 이 역사적 순례는 테라와다의 큰 두 전통을 다시 이어, 온 섬에 위빳사나 부흥을 일으켰습니다.",
-    "cover": null,
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
     "align": "center",
-    "whole": true,
-    "em": 13.5,
-    "grow": 4,
-    "parts": [
-     {
-      "rect": [
-       549,
-       70,
-       752,
-       146
-      ],
-      "ko": "1959년 학승이 스리랑카로 건너간\n이 역사적 순례는 테라와다의\n큰 두 전통을 다시 이어, 온 섬에\n위빳사나 부흥을 일으켰습니다.",
-      "align": "center"
-     }
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     549,
+     67.0,
+     752,
+     143.0
     ],
+    "ko": "1959년 학승이 스리랑카로 건너간\n이 역사적 순례는 테라와다의\n큰 두 전통을 다시 이어, 온 섬에\n위빳사나 부흥을 일으켰습니다.",
+    "align": "center",
+    "em": 13.5,
+    "dark": false,
     "shape": "box",
     "manual": true
    }
@@ -622,30 +476,38 @@
   "img": "images/03-Education-and-Teaching-09-Original.jpg",
   "boxes": [
    {
+    "wipe": [
+     [
+      86,
+      366,
+      716,
+      436
+     ]
+    ],
+    "rect": [
+     86,
+     366,
+     716,
+     436
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
     "rect": [
      90,
-     370,
+     358.0,
      712,
-     432
+     438.0
     ],
-    "ko": "옛 발자취를 따라 거룩한 사리에 예경하고 섬 곳곳에 명상 센터를 세웠습니다. 그의 여정은 거룩한 투빠라마 쩨띠야, 꾸루네갈라의 바위산, 뽈론나루와의 옛 돌 사원을 하나로 이었습니다.",
-    "cover": null,
+    "ko": "옛 발자취를 따라 거룩한 사리에 예경하고 섬 곳곳에 명상 센터를\n세웠습니다. 그의 여정은 거룩한 투빠라마 쩨띠야, 꾸루네갈라의\n바위산, 뽈론나루와의 옛 돌 사원을 하나로 이었습니다.",
     "align": "center",
-    "whole": true,
     "em": 19,
-    "grow": 4,
-    "parts": [
-     {
-      "rect": [
-       90,
-       361,
-       712,
-       441
-      ],
-      "ko": "옛 발자취를 따라 거룩한 사리에 예경하고 섬 곳곳에 명상 센터를\n세웠습니다. 그의 여정은 거룩한 투빠라마 쩨띠야, 꾸루네갈라의\n바위산, 뽈론나루와의 옛 돌 사원을 하나로 이었습니다.",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
     "manual": true
    }
@@ -655,30 +517,38 @@
   "img": "images/03-Education-and-Teaching-10-Original.jpg",
   "boxes": [
    {
+    "wipe": [
+     [
+      145,
+      366,
+      657,
+      439
+     ]
+    ],
+    "rect": [
+     145,
+     366,
+     657,
+     439
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
     "rect": [
      149,
-     370,
+     359.5,
      653,
-     435
+     436.5
     ],
-    "ko": "옛 스님들이 입으로 전하던 경전을 처음 글로 옮긴 알로까 동굴에서 마하시 사야도는 깊은 예경을 올렸습니다. 담마가 글로 보존되기 시작한 바로 그 자리에 섰던 것입니다.",
-    "cover": null,
+    "ko": "옛 스님들이 입으로 전하던 경전을 처음 글로 옮긴 알로까 동굴에서\n마하시 사야도는 깊은 예경을 올렸습니다. 담마가 글로\n보존되기 시작한 바로 그 자리에 섰던 것입니다.",
     "align": "center",
-    "whole": true,
     "em": 18,
-    "grow": 4,
-    "parts": [
-     {
-      "rect": [
-       149,
-       364,
-       653,
-       441
-      ],
-      "ko": "옛 스님들이 입으로 전하던 경전을 처음 글로 옮긴 알로까 동굴에서\n마하시 사야도는 깊은 예경을 올렸습니다. 담마가 글로\n보존되기 시작한 바로 그 자리에 섰던 것입니다.",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
     "manual": true
    }
@@ -688,64 +558,53 @@
   "img": "images/03-Education-and-Teaching-11-Original.jpg",
   "boxes": [
    {
-    "rect": [
-     45,
-     352,
-     373,
-     372
+    "wipe": [
+     [
+      41,
+      348,
+      377,
+      376
+     ],
+     [
+      20,
+      367,
+      394,
+      418
+     ],
+     [
+      38,
+      409,
+      377,
+      437
+     ]
     ],
-    "ko": "담불라의 웅장한 바위 사원 아래에서 스님들과 여성 출가자, 재가 수행자를 함께 지도했습니다. 명료하고 체계적인 위빳사나 가르침은 수백 년 잊힌 수행을 일깨워, 직접 깨닫는 길을 열었습니다.",
-    "cover": null,
+    "rect": [
+     20,
+     348,
+     394,
+     437
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
     "align": "center",
-    "whole": true,
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     26,
+     343.5,
+     387,
+     433.5
+    ],
+    "ko": "담불라의 웅장한 바위 사원 아래에서 스님들과\n여성 출가자, 재가 수행자를 함께 지도했습니다.\n명료하고 체계적인 위빳사나 가르침은 수백 년\n잊힌 수행을 일깨워, 직접 깨닫는 길을 열었습니다.",
+    "align": "center",
     "em": 15.5,
-    "grow": 3,
-    "parts": [
-     {
-      "rect": [
-       26,
-       347,
-       387,
-       437
-      ],
-      "ko": "담불라의 웅장한 바위 사원 아래에서 스님들과\n여성 출가자, 재가 수행자를 함께 지도했습니다.\n명료하고 체계적인 위빳사나 가르침은 수백 년\n잊힌 수행을 일깨워, 직접 깨닫는 길을 열었습니다.",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     24,
-     371,
-     390,
-     414
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     42,
-     413,
-     373,
-     433
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 3,
-    "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.7
    }
   ]
  },
@@ -753,92 +612,74 @@
   "img": "images/03-Education-and-Teaching-12-Original.jpg",
   "boxes": [
    {
+    "wipe": [
+     [
+      34,
+      346,
+      170,
+      423
+     ],
+     [
+      652,
+      336,
+      756,
+      359
+     ],
+     [
+      635,
+      351,
+      767,
+      374
+     ],
+     [
+      631,
+      366,
+      771,
+      429
+     ]
+    ],
+    "rect": [
+     34,
+     336,
+     771,
+     429
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
     "rect": [
      38,
-     350,
+     339.9,
      166,
-     419
+     410.9
     ],
-    "ko": "학자이자 전법자",
-    "cover": null,
+    "ko": "학자이자\n전법자",
     "align": "center",
-    "whole": true,
     "em": 25,
-    "grow": 4,
-    "parts": [
-     {
-      "rect": [
-       38,
-       349,
-       166,
-       420
-      ],
-      "ko": "학자이자\n전법자",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
     "manual": true
    },
    {
+    "wipe": [],
     "rect": [
-     656,
-     340,
-     752,
-     355
+     628,
+     318,
+     774,
+     438
     ],
-    "ko": "소바나 존자의 유산은 완벽한 균형입니다. 학자로 경전을 순수하게 지켰고, 스승으로 살아 있는 깨달음을 세상에 되살렸습니다.",
-    "cover": null,
+    "ko": "소바나 존자의\n유산은 완벽한\n균형입니다. 학자로\n경전을 순수하게\n지켰고, 스승으로\n살아 있는 깨달음을\n세상에 되살렸습니다.",
     "align": "center",
-    "whole": true,
     "em": 13.5,
-    "grow": 2,
-    "parts": [
-     {
-      "rect": [
-       632,
-       328,
-       770,
-       438
-      ],
-      "ko": "소바나 존자의 유산은\n완벽한 균형입니다.\n학자로 경전을 순수하게\n지켰고, 스승으로\n살아 있는 깨달음을\n세상에 되살렸습니다.",
-      "align": "center"
-     }
-    ],
+    "dark": false,
     "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     639,
-     355,
-     763,
-     370
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
-   },
-   {
-    "rect": [
-     635,
-     370,
-     767,
-     425
-    ],
-    "ko": " ",
-    "cover": null,
-    "align": "center",
-    "whole": true,
-    "em": 22,
-    "grow": 2,
-    "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 13
    }
   ]
  }
