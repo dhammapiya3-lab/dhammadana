@@ -65,10 +65,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0086/DL-0086_초판.pdf"
+        "url": "pdf/DL-0086/DL-0086_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_more": [],
       "pdf_print": {
@@ -107,7 +107,7 @@
       "collection": "빤디따라마 카페",
       "collected": "",
       "permission_status": "confirmed",
-      "notice": "* 법보시 게시를 허락해주신 빤디따라마(아야 마나삐까님)에 감사드립니다.\n\n* 온라인으로 읽기: 최근 빤디따라마에서 정하신 빠알리어 표기로 교정하였습니다.",
+      "notice": "* 법보시 게시를 허락해주신 빤디따라마(아야 마나삐까님)에 감사드립니다.\n\n* 온라인으로 읽기: 오타 및 빠알리어 표기(빤디따라마에서 정한 표기)를 교정하였습니다.",
       "permission_note": "",
       "permission_image": "",
       "permissions": [],
