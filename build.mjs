@@ -163,16 +163,26 @@ const origSrcs = b => { const os = (b.originals || []).filter(o => o && o.lang);
 const OLC = { 빠알리어: 'pi', 영어: 'en', 미얀마어: 'my', 태국어: 'th', 싱할라어: 'si', 기타: 'etc' };
 // 여러 원서 (운영자 요청, 2026-11-30): 같은 언어의 원서 파일이 여럿이면 originals 에 줄마다 하나씩, name(원서 이름 — 예: 『မဟာဒါန』·1995 초판)을 붙여 단추마다 따로 내려받음
 //   주소는 언어마다 첫 파일 orig_my, 둘째부터 orig_my_2·orig_my_3 … (예전 주소 그대로 살아 있게)
-const origsOf = b => { const L = (b.originals || []).filter(o => o && o.lang && o.mode !== 'none' && String(o.url || '').trim()), seen = {};
-  const many = l => L.filter(o => o.lang === l).length > 1;
+// 같은 언어의 원서 파일이 둘 넘으면 단추 하나 — zip 하나로 묶어 내려받음 orig_my_zip (운영자 요청, 2026-12-24). 다른 언어끼리는 단추를 따로.
+//   zip 은 미리 만들어 두지 않고 functions/download 가 내려받을 때 창고의 파일들을 이어 붙임(ORIG_META: 빌드 때 잰 크기·CRC). 낱개 주소 orig_my·orig_my_2 도 그대로 살아 있음
+const origsOf = b => { const L = (b.originals || []).filter(o => o && o.lang && o.mode !== 'none' && String(o.url || '').trim()), seen = {}, zips = {};
+  const many = l => L.filter(o => o.lang === l).length > 1, D = L.length ? DOWNLOADS[b.id] = DOWNLOADS[b.id] || {} : {};
+  const isFile = o => o.mode !== 'link' && !/^https?:\/\//.test(String(o.url).trim());
   return L.map(o => {
   const u = String(o.url).trim(), nm = String(o.name || '').trim(), lab = `원서(${o.lang})${nm ? ' ' + nm : many(o.lang) ? ' ' + ((seen[o.lang] || 0) + 1) : ''}`;
   const n = seen[o.lang] = (seen[o.lang] || 0) + 1;
-  if (o.mode === 'link' || /^https?:\/\//.test(u)) return { lang: o.lang, name: nm, label: lab, url: fileUrl(u), ext: o.mode === 'link', site: o.site || '' };
-  const kind = 'orig_' + (OLC[o.lang] || 'etc') + (n > 1 ? '_' + n : ''), x = (/\.(\w+)$/.exec(u) || [, 'pdf'])[1].toLowerCase();
-  (DOWNLOADS[b.id] = DOWNLOADS[b.id] || {})[kind] = { key: u.replace(/^\//, ''), name: safeName(`${b.title}_원서_${o.lang}${nm ? '_' + nm : n > 1 ? '_' + n : ''}`) + '.' + x };
-  return { lang: o.lang, name: nm, label: lab, url: `/download/${b.id}/${kind}`, ext: false, site: '' };
-}); };
+  if (!isFile(o)) return { lang: o.lang, name: nm, label: lab, more: '', url: fileUrl(u), ext: o.mode === 'link', site: o.site || '' };
+  const kind = 'orig_' + (OLC[o.lang] || 'etc') + (n > 1 ? '_' + n : ''), x = (/\.(\w+)$/.exec(u) || [, 'pdf'])[1].toLowerCase(), key = u.replace(/^\//, '');
+  D[kind] = { key, name: safeName(`${b.title}_원서_${o.lang}${nm ? '_' + nm : n > 1 ? '_' + n : ''}`) + '.' + x };
+  const G = L.filter(q => q.lang === o.lang && isFile(q));
+  if (G.length < 2) return { lang: o.lang, name: nm, label: lab, more: '', url: `/download/${b.id}/${kind}`, ext: false, site: '' };
+  // 묶음: 파일마다 zip 안 이름 = 원서 이름(없으면 '원서_미얀마어_2'), 같은 이름이면 번호
+  const zk = 'orig_' + (OLC[o.lang] || 'etc') + '_zip', first = !zips[zk], Z = zips[zk] = zips[zk] || [];
+  let zn = safeName(nm || `원서_${o.lang}_${n}`), k = 1; while (Z.some(q => q.name === zn + (k > 1 ? `_${k}` : '') + '.' + x)) k++;
+  Z.push({ key, name: zn + (k > 1 ? `_${k}` : '') + '.' + x, ...(ORIG_META[key] || {}) });
+  D[zk] = { zip: Z, name: safeName(`${b.title}_원서_${o.lang}`) + '.zip' };
+  return first ? { lang: o.lang, name: '', label: `원서(${o.lang})`, more: ` (ZIP · ${G.length}개)`, names: G.map(q => String(q.name || '').trim()).filter(Boolean).join(', '), url: `/download/${b.id}/${zk}`, ext: false, site: '' } : null;
+}).filter(Boolean); };
 // 점자 파일 (운영자 요청, 2026-11-19): 책 JSON braille [{format, mode: file|link, url, site, org, sponsor, year, collection, made, updated, note}] → 일반·단순 화면 '점자 파일 내려받기'
 const brlOf = b => { const L = (b.braille || []).filter(o => o && o.mode !== 'none' && String(o.url || '').trim()); return L.map(o => {
   const u = String(o.url).trim(), x = (/\.(\w+)$/.exec(u) || [, 'brf'])[1].toLowerCase(), F = String(o.format || x).toUpperCase();
@@ -455,6 +465,27 @@ async function exists(url) {
     if (e.reader) jobs.push(exists(fileUrl(`reader/${b.id}/${encodeURIComponent(e.label || 'ed')}/manifest.json`)).then(ok => { if (!ok) { console.warn(`[파일 없음] ${b.id} 온라인 읽기 → 숨김`); e.reader = false; } }));
   }
   await Promise.all(jobs);
+}
+// 같은 언어의 원서가 여럿인 책만 (운영자 요청, 2026-12-24 — zip 하나로 내려받기): 파일을 한 번 읽어 크기·ETag·CRC32 를 재 둠
+//   → 내려받을 때 서버가 셈하지 않고 바로 이어 보냄. 못 읽으면 비워 두고 서버가 보내면서 잼. 창고에 없는 파일은 뺌
+const ORIG_META = {};
+{
+  const table = () => { const T = new Int32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; T[n] = c; } return T; };
+  const zlib = await import('node:zlib'); let T;
+  const crc = zlib.crc32 || ((d, v = 0) => { T = T || table(); let c = ~v; for (let i = 0; i < d.length; i++) c = T[(c ^ d[i]) & 255] ^ (c >>> 8); return ~c >>> 0; });
+  for (const b of BOOKS) {
+    const L = (b.originals || []).filter(o => o && o.lang && o.mode !== 'none' && o.mode !== 'link' && String(o.url || '').trim() && !/^https?:/.test(String(o.url).trim()));
+    for (const o of L.filter(o => L.filter(q => q.lang === o.lang).length > 1)) {
+      const key = String(o.url).trim().replace(/^\//, '');
+      try {
+        const res = await fetch(encodeURI(fileUrl(key)), { signal: AbortSignal.timeout(180000) });
+        if (res.status === 404) { console.warn(`[파일 없음] ${b.id} 원서: ${key} → 단추 숨김`); o.mode = 'none'; continue; }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        let v = 0, size = 0; for await (const c of res.body) { v = crc(c, v); size += c.length; }
+        ORIG_META[key] = { size, crc: v >>> 0, etag: (res.headers.get('etag') || '').replace(/^W\//, '').replace(/"/g, '') };
+      } catch (e) { console.warn(`[원서 묶음] ${b.id} ${key} 를 읽지 못함(${e.message}) → 내려받을 때 서버가 셈`); }
+    }
+  }
 }
 // 오디오북 (운영자 요청, 2026-11-10): content/audiobooks/<ID>.json — 소리 파일이 파일 저장소에 모두 있을 때만 읽기 화면에 🎧 단추
 const AUDIO = {};
@@ -918,7 +949,7 @@ for (const b of BOOKS) {
     ${pl ? `<div style="margin:2px 0 8px"><a class="small" href="/dhammatalk/?pl=${pl.id}">▶ ${esc(t.name)}의 법문 바로 듣기</a></div>` : ''}
     </div><aside class="d-side"><div class="get-box"><div class="gb-title">이 책 읽어보기</div><div class="actions">${e.reader ? `<a class="btn" href="/read/${b.id}/">온라인으로 읽기</a>` : ''}${e.reader && AUDIO[b.id] ? (AUDIO[b.id].human ? `<a class="btn" href="/read/${b.id}/?audio=1" title="화면을 끄거나 다른 앱을 써도 계속 들립니다">🎧 오디오북으로 듣기</a>` : `<a class="btn" href="/read/${b.id}/?audio=1" title="기계 음성(TTS)으로 만든 오디오북입니다. 화면을 끄거나 다른 앱을 써도 계속 들립니다" aria-label="TTS 오디오북으로 듣기 (기계 음성)">🎧 TTS 오디오북으로 듣기</a>`) : ''}
       ${f.filter(x => x.k !== '온라인 읽기').map(x => x.ext ? `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">${x.name} 내려받기 ↗</a>` : `<a class="btn ghost" href="${esc(x.url)}" download>${x.name} 내려받기</a>`).join('')}
-      ${origsOf(b).map(x => x.ext ? `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} 내려받기 ↗</a>` : `<a class="btn ghost" href="${esc(x.url)}" download>${esc(x.label)} 내려받기</a>`).join('')}
+      ${origsOf(b).map(x => x.ext ? `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} 내려받기 ↗</a>` : `<a class="btn ghost" href="${esc(x.url)}"${x.names ? ` title="${esc(x.names)}"` : ''} download>${esc(x.label)} 내려받기${esc(x.more)}</a>`).join('')}
       ${brlOf(b).map(x => `<a class="btn ghost" href="${esc(x.url)}"${x.ext ? ' target="_blank" rel="noopener"' : ' download'}>${esc(x.label)}${x.ext ? ' ↗' : ''}</a>`).join('')}
       ${(b.stores || []).filter(x => x && /^https?:\/\//.test(String(x.url || '').trim())).map(x => `<a class="btn ghost" href="${esc(String(x.url).trim())}" target="_blank" rel="noopener">${esc((x.name || '').trim() ? x.name.trim() + ' 바로가기' : '인터넷 서점 바로가기')} ↗</a>`).join('')}
       ${vidsOf(b).map(x => `<a class="btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)} ↗</a>`).join('')}
@@ -1380,7 +1411,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
     if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b, true))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기 — 쪽수 없음, 듣기용', '쪽 표시를 뺀 본문 글 — 화면 낭독기로 들을 때 쪽 번호가 끼어들지 않음'] });  // 운영자 요청, 2026-12-07
     if (txtOk(b)) rows.push({ href: `/txt/${b.id}/${encodeURIComponent(txtName(b))}`, ic: '📃', kind: 'file', dl: true, cols: ['글 파일(TXT) 내려받기 — 쪽수 있음', '본문 글만 담은 파일, 쪽마다 [N쪽] 표시가 있음 — 점자정보단말기·데이지 플레이어·메모장에서 읽기, 쪽 번호를 찾을 때'] });
     for (const x of f) rows.push({ href: x.url, ic: x.k === 'PDF' ? '📄' : x.k === 'EPUB' ? '📘' : '📝', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.name} ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? x.site : '파일'] });
-    for (const x of origsOf(b)) rows.push({ href: x.url, ic: '🌐', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.label} ${x.ext ? '(다른 사이트에서)' : '내려받기'}`, x.ext ? (x.site || '다른 사이트') : '번역의 바탕이 된 원서 파일'] });  // 원서 파일 — 일반 화면처럼 PDF·EPUB·HWP 다음 (2026-11-19 검수: 단순 화면에 빠져 있던 것)
+    for (const x of origsOf(b)) rows.push({ href: x.url, ic: '🌐', kind: 'file', dl: !x.ext, ext: x.ext, cols: [`${x.label} ${x.ext ? '(다른 사이트에서)' : '내려받기' + x.more}`, x.ext ? (x.site || '다른 사이트') : '번역의 바탕이 된 원서 파일' + (x.names ? ' — ' + x.names : '')] });  // 원서 파일 — 일반 화면처럼 PDF·EPUB·HWP 다음 (2026-11-19 검수: 단순 화면에 빠져 있던 것)
     for (const x of vidsOf(b)) rows.push({ href: x.url, ic: '🎬', kind: 'file', ext: true, cols: [x.label + ' (다른 사이트에서)', (() => { try { return new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) { return ''; } })()] });  // 법문 영상 (2026-11-23)
     rows.push({ href: `/simple/book/${b.id}/about/`, ic: 'ℹ️', kind: 'about', cols: ['책 소개', '지은이·옮긴이·펴낸 곳·소개 글·차례'] });
     rows.push({ href: `/simple/book/${b.id}/license/`, ic: '⚖️', kind: 'license', cols: ['라이선스', b.license ? `이용 조건: ${b.license}` : '이용 조건'] });

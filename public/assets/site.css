@@ -494,7 +494,7 @@ footer.site .logo-img{width:96px;height:auto;mix-blend-mode:multiply;opacity:.85
 .lc-ico{grid-row:1/3;width:28px;height:28px;border-radius:6px;background:var(--paper-2)}
 /* 13 소식 아래 */
 .more-box{margin-top:44px}
-.get-box .actions .btn{font-size:13.5px;padding-left:10px;padding-right:10px;white-space:nowrap}
+.get-box .actions .btn{font-size:13.5px;padding-left:10px;padding-right:10px;white-space:normal;height:auto;min-height:48px;padding-top:8px;padding-bottom:8px;line-height:1.45;word-break:keep-all;overflow-wrap:anywhere;min-width:0}  /* 긴 원서 이름이 상자 밖으로 밀리지 않게 줄 바꿈 (2026-12-24) */
 @media (min-width:1101px){.d-body{grid-template-columns:minmax(0,1fr) 270px}}
 .verse-bg{opacity:.045}
 /* 고른 조건 단추와 책 사이 여백, 찾아보기 칸 스크롤바 여백 */
