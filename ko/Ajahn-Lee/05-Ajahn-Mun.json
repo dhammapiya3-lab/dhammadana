@@ -1,0 +1,574 @@
+[
+ {
+  "img": "images/05-Ajahn-Mun-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      204,
+      122,
+      373,
+      328
+     ]
+    ],
+    "rect": [
+     204,
+     122,
+     373,
+     328
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     198,
+     109,
+     384,
+     333
+    ],
+    "ko": "1930년, 아잔 리는\n붐비는 도시를 떠나\n고요한 숲으로\n가기로 마음먹었습니다.\n은사가 허락하지 않자,\n그는 떠날 길이 열리기를\n간절히 빌었습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      110,
+      389,
+      325
+     ]
+    ],
+    "rect": [
+     78,
+     110,
+     389,
+     325
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     96,
+     392,
+     332
+    ],
+    "ko": "어느 날 밤 꿈에\n위대한 스승 아잔 만이 나타나,\n왜 도시에 남아 있느냐고\n엄하게 물었습니다.\n“가시오!” 하고 스승은 명했습니다.\n아잔 리는 스승이 나서 줄 때까지\n기다리기로 했습니다.",
+    "align": "left",
+    "em": 20.25,
+    "dark": false,
+    "fs": 21.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      80,
+      368,
+      354
+     ]
+    ],
+    "rect": [
+     78,
+     80,
+     368,
+     354
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     71,
+     376,
+     357
+    ],
+    "ko": "한 귀부인의 장례식에서\n두 스님이 만났습니다.\n아잔 만은 해탈에 대해\n짧고 깊은 법문을 했습니다.\n“Khīṇa jāti, vusitaṃ\nbrahmacariyanti.”\n이 말씀은 아잔 리의 가슴에\n크나큰 평화를 가져왔습니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      205,
+      320,
+      354
+     ],
+     [
+      78,
+      82,
+      370,
+      205
+     ]
+    ],
+    "rect": [
+     78,
+     82,
+     370,
+     354
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     79,
+     352,
+     346
+    ],
+    "ko": "아잔 만은 어렵지 않게\n은사의 허락을 얻어 냈습니다.\n아잔 리에게는 여비가\n거의 없었지만,\n뜻밖의 보시가 꼭 맞게\n들어와, 두 스님이 북쪽으로\n갈 만큼의 돈이\n마련되었습니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "fs": 21.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      164,
+      146,
+      416,
+      202
+     ],
+     [
+      78,
+      82,
+      416,
+      146
+     ],
+     [
+      178,
+      229,
+      420,
+      352
+     ]
+    ],
+    "rect": [
+     78,
+     82,
+     420,
+     352
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     84,
+     74,
+     392,
+     149
+    ],
+    "ko": "외딴 숲에서 두 사람은 뜻이 어긋났고,\n노스님은 그를 내쫓았습니다.",
+    "align": "left",
+    "em": 18.0,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     221,
+     424,
+     341
+    ],
+    "ko": "아잔 리는 자존심을 삼키고\n곁에 남아, 말없이\n스승의 시중을 들었습니다.",
+    "align": "left",
+    "em": 20.0,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      69,
+      382,
+      197
+     ]
+    ],
+    "rect": [
+     67,
+     69,
+     382,
+     197
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     70,
+     59,
+     392,
+     200
+    ],
+    "ko": "치앙마이의 큰 탑에 이르러 그들은\n정신이 몹시 온전치 못한\n재가자를 만났습니다.\n아잔 만은 깊은 명상의 고요한 힘으로\n그의 마음을 말끔히 낫게 했습니다.",
+    "align": "left",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      170,
+      328,
+      218
+     ],
+     [
+      67,
+      74,
+      370,
+      170
+     ]
+    ],
+    "rect": [
+     67,
+     74,
+     370,
+     218
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     69,
+     57,
+     376,
+     220
+    ],
+    "ko": "우기가 다가오자\n다른 스님들은 산으로 떠났습니다.\n아잔 리는 가지 않겠다고 하고,\n스승을 모시려고\n소박한 바나나 숲에\n남는 길을 택했습니다.",
+    "align": "left",
+    "em": 19.5,
+    "dark": false,
+    "fs": 20.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      149,
+      357,
+      219
+     ],
+     [
+      67,
+      75,
+      398,
+      149
+     ]
+    ],
+    "rect": [
+     67,
+     75,
+     398,
+     219
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     70,
+     64,
+     400,
+     231
+    ],
+    "ko": "탁발은 치열한 명상 수업이 되었습니다.\n아름다운 여인이 지나가자,\n아잔 만은 제자에게\n겉모습 너머를 보고\n몸속에 감춰진 본래 모습을\n떠올리라고 일렀습니다.",
+    "align": "left",
+    "em": 19.0,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      110,
+      58,
+      690,
+      142
+     ]
+    ],
+    "rect": [
+     110,
+     58,
+     690,
+     142
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     49,
+     704,
+     142
+    ],
+    "ko": "뒤따라 걷던 아잔 리는, 누가 길에 버린 해진 경찰관 바지를\n스승이 몇 번이고 발로 차 밀어내다가\n끝내 주워서 가사 밑에 넣는 것을 보았습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      85,
+      390,
+      218
+     ],
+     [
+      62,
+      226,
+      381,
+      365
+     ]
+    ],
+    "rect": [
+     62,
+     85,
+     390,
+     365
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     85,
+     400,
+     210
+    ],
+    "ko": "며칠 뒤, 버려졌던 그 누더기는\n꼼꼼히 꿰맨 어깨 가방과\n허리띠로 바뀌어 있었습니다.",
+    "align": "left",
+    "em": 21.5,
+    "dark": false,
+    "fs": 22.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     221,
+     400,
+     365
+    ],
+    "ko": "좋은 보시물이 들어왔는데도\n스승은 아잔 리에게\n이 기운 천 조각들을\n쓰고 두르라고 주었습니다.",
+    "align": "left",
+    "em": 21.5,
+    "dark": false,
+    "fs": 22.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      43,
+      738,
+      88
+     ]
+    ],
+    "rect": [
+     61,
+     43,
+     738,
+     88
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     34,
+     755,
+     90
+    ],
+    "ko": "단련에는 더없는 관찰력과 완전한 침묵이 필요했습니다. 아잔 리는 바나나 잎 벽의\n작은 구멍으로 엿보며, 스승의 발우와 가사와 자리가 놓인 자리를 빈틈없이 외웠습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Ajahn-Mun-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      254,
+      61,
+      736,
+      179
+     ]
+    ],
+    "rect": [
+     254,
+     61,
+     736,
+     179
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     259,
+     53,
+     756,
+     181
+    ],
+    "ko": "어느 날 아침 방을 정돈한 뒤, 아잔 리는\n스승이 들어가는 모습을 지켜보았습니다.\n스승은 둘러보더니 아무것도 건드리지 않고\n편안히 쉬었습니다. 제자는 마침내 해냈습니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

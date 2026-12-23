@@ -1,0 +1,464 @@
+[
+ {
+  "img": "images/06-The-Bone-Yard-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      200,
+      50,
+      602,
+      126
+     ]
+    ],
+    "rect": [
+     200,
+     50,
+     602,
+     126
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     37,
+     602,
+     128
+    ],
+    "ko": "숲속의 유행:\n아잔 리의 명상",
+    "align": "center",
+    "em": 31,
+    "dark": false,
+    "fs": 32.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      355,
+      54,
+      755,
+      155
+     ]
+    ],
+    "rect": [
+     355,
+     54,
+     755,
+     155
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     360,
+     46,
+     760,
+     177
+    ],
+    "ko": "아잔 만은 도시의 왓 쩨디루앙을\n이끌어 달라는 청을 받자,\n제자를 거친 자연으로 보냈습니다. 아잔 리에게\n북쪽의 깊은 숲과 성스러운 동굴에서\n수행하라고 일렀습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      48,
+      54,
+      416,
+      181
+     ]
+    ],
+    "rect": [
+     48,
+     54,
+     416,
+     181
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     45,
+     418,
+     176
+    ],
+    "ko": "엄지산에서 호랑이 한 마리가 밤새\n아잔 리의 천막 둘레를 맴돌았습니다.\n겁에 질려 얼어붙은 그는 독송을 시작했습니다.\n말이 물처럼 흘러나와 마음을 다스릴 힘을\n주었고, 새벽이 되자 호랑이는 떠났습니다.",
+    "align": "left",
+    "em": 17.75,
+    "dark": true,
+    "fs": 18.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      338,
+      54,
+      756,
+      157
+     ]
+    ],
+    "rect": [
+     338,
+     54,
+     756,
+     157
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     344,
+     37,
+     760,
+     185
+    ],
+    "ko": "성스러운 산꼭대기에서 굶으며 지내던\n아잔 리는 어지러움을 느꼈습니다.\n새벽에 한 할머니가 신비롭게 나타나, 붉은 쌀밥과\n아픔을 다스릴 약을 올리고는\n지나갈 수 없는 가파른\n서쪽 비탈로 사라졌습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      100,
+      66,
+      394,
+      142
+     ]
+    ],
+    "rect": [
+     100,
+     66,
+     394,
+     142
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     54,
+     400,
+     153
+    ],
+    "ko": "어둠 동굴 깊은 곳에서 아잔 리는\n깊은 틈을 건너 눈부신 흰 석순을 찾아냈습니다.\n이 자연의 탑은 나가들이 와서\n담마에 예경하는 곳이라고 했습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      74,
+      382,
+      163
+     ]
+    ],
+    "rect": [
+     70,
+     74,
+     382,
+     163
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     52,
+     400,
+     176
+    ],
+    "ko": "마을 사람들은 황금 조롱박 동굴에\n사나운 신령이 살아, 들어온 사람을 밤새\n잠 못 들게 한다고 했습니다. 스승의 말씀으로\n소문을 확인하러 간 아잔 리는 별일 없이\n깊은 평화 속에 밤을 보냈습니다.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      224,
+      72,
+      578,
+      128
+     ]
+    ],
+    "rect": [
+     224,
+     72,
+     578,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     168,
+     58,
+     632,
+     138
+    ],
+    "ko": "아잔 리는 뼈가 흩어진 묘지로 옮겨 갔습니다.\n곧 마을 사람들이 천으로만 감싼 갓 숨진 시신을 메고 와,\n그의 작은 오두막에서 겨우 몇 미터 앞에 화장 불을 피웠습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      70,
+      534,
+      128
+     ]
+    ],
+    "rect": [
+     70,
+     70,
+     534,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     59,
+     552,
+     137
+    ],
+    "ko": "밤이 내려 홀로 남았는데, 불타는 시신이 불길 속에서 움직였습니다.\n아잔 리는 마음에게 온전히 안으로 향하라고 명했습니다.\n감각이 텅 빌 때까지 명상하며, 동틀 때까지 흔들리지 않았습니다.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      194,
+      70,
+      606,
+      128
+     ]
+    ],
+    "rect": [
+     194,
+     70,
+     606,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     168,
+     56,
+     632,
+     138
+    ],
+    "ko": "함께 지내던 프라 츠이는 자기가 용감하다고 크게 뽐냈습니다.\n“무서울 게 뭐가 있소?” 하고 말하며,\n죽은 사람은 우리가 먹는 음식과 다를 바 없다고 했습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      232,
+      72,
+      568,
+      152
+     ]
+    ],
+    "rect": [
+     232,
+     72,
+     568,
+     152
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     57,
+     584,
+     161
+    ],
+    "ko": "진짜 시험은 바로 다음 날 밤에 닥쳤습니다.\n마을 사람들이 묻으려고 어린 소녀의 시신을 가져오자,\n뽐내던 스님은 당장 발우와 가사를 챙겨\n겁에 질린 채 밤 속으로 달아났습니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": true,
+    "fs": 16.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      180,
+      70,
+      621,
+      128
+     ]
+    ],
+    "rect": [
+     180,
+     70,
+     621,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     172,
+     58,
+     628,
+     135
+    ],
+    "ko": "거친 자연은 환상을 벗겨 냅니다. 호랑이와 신령과 죽음을 겪으며\n아잔 리는 참된 의지처가 뽐내는 말이 아니라,\n고요히 갈고닦아 마음을 다스림에 있음을 배웠습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
