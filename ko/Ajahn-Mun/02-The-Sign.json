@@ -1,0 +1,568 @@
+[
+ {
+  "img": "images/02-The-Sign-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     140,
+     44,
+     672,
+     90
+    ],
+    "ko": "왓 리압에서 아잔 만의 마음이 하나로 모이자, 끔찍한 모습이 저절로 떠올랐습니다. 개와 독수리들이 찢어 먹는, 썩어 가는 시신이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       60,
+       38,
+       740,
+       96
+      ],
+      "ko": "왓 리압에서 아잔 만의 마음이 하나로 모이자, 끔찍한 모습이 저절로\n떠올랐습니다. 개와 독수리들이 찢어 먹는, 썩어 가는 시신이었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     390,
+     744,
+     418
+    ],
+    "ko": "그는 이 마음의 대상에 온전히 주의를 고정하고, 하루의 모든 일 속에서 놓지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       46,
+       387,
+       754,
+       421
+      ],
+      "ko": "그는 이 마음의 대상에 온전히 주의를 고정하고, 하루의 모든 일 속에서 놓지 않았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     36,
+     36,
+     326,
+     84
+    ],
+    "ko": "쉼 없이 집중하자, 시신은 맑게 비치는 원반으로 바뀌었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       38,
+       32,
+       336,
+       90
+      ],
+      "ko": "쉼 없이 집중하자, 시신은\n맑게 비치는 원반으로 바뀌었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     528,
+     342,
+     768,
+     366
+    ],
+    "ko": "집중이 깊어질수록 원반은 쉴 새 없이 모습을 바꾸었습니다. 살피면 살필수록 영상도 더욱 달라졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.75,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       470,
+       336,
+       776,
+       418
+      ],
+      "ko": "집중이 깊어질수록 원반은 쉴 새 없이\n모습을 바꾸었습니다. 살피면 살필수록\n영상도 더욱 달라졌습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     364,
+     768,
+     416
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     356,
+     192,
+     446,
+     256
+    ],
+    "ko": "영상이 끝없이 쏟아져 나왔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       345,
+       187,
+       457,
+       261
+      ],
+      "ko": "영상이\n끝없이 쏟아져\n나왔습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     364,
+     634,
+     392
+    ],
+    "ko": "원반은 산이 되었다가, 칼을 든 사람, 문이 있는 사원, 은둔자의 절벽, 밧줄 요람, 마침내 빛나는 중국 돛배가 되었습니다. 끝이 보이지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       30,
+       363,
+       612,
+       419
+      ],
+      "ko": "원반은 산이 되었다가, 칼을 든 사람, 문이 있는 사원, 은둔자의 절벽,\n밧줄 요람, 마침내 빛나는 중국 돛배가 되었습니다. 끝이 보이지 않았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     36,
+     389,
+     578,
+     418
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     222,
+     34,
+     582,
+     64
+    ],
+    "ko": "석 달 동안 그는 끝없는 신기루를 좇았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       210,
+       32,
+       596,
+       66
+      ],
+      "ko": "석 달 동안 그는 끝없는 신기루를 좇았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     370,
+     746,
+     397
+    ],
+    "ko": "그 결과 마음은 몹시 불안정해졌습니다. 보이고 들리는 것에 너무 예민해져 크게 흔들렸고, 배운 적 없는 초보자처럼 산만했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       70,
+       366,
+       732,
+       424
+      ],
+      "ko": "그 결과 마음은 몹시 불안정해졌습니다. 보이고 들리는 것에 너무 예민해져\n크게 흔들렸고, 배운 적 없는 초보자처럼 산만했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     146,
+     396,
+     656,
+     421
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     156,
+     32,
+     646,
+     62
+    ],
+    "ko": "아잔 만은 근본이 되는 잘못을 깨달았습니다. 마음을 밖으로 내보낸 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       136,
+       30,
+       776,
+       64
+      ],
+      "ko": "아잔 만은 근본이 되는 잘못을 깨달았습니다. 마음을 밖으로 내보낸 것입니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     370,
+     346,
+     422
+    ],
+    "ko": "바깥 현상으로 주의를 돌린 것이 마음을 불안정하게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       60,
+       365,
+       360,
+       425
+      ],
+      "ko": "바깥 현상으로 주의를 돌린 것이\n마음을 불안정하게 했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     370,
+     776,
+     422
+    ],
+    "ko": "그는 근본부터 바로잡아 보기로 했습니다. 마음을 자기 몸 안에만 두는 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       408,
+       366,
+       776,
+       424
+      ],
+      "ko": "그는 근본부터 바로잡아 보기로 했습니다.\n마음을 자기 몸 안에만 두는 것입니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     36,
+     642,
+     66
+    ],
+    "ko": "그는 자기 몸을 위에서 아래까지, 안팎으로 가차 없이 살폈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.75,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       130,
+       34,
+       670,
+       68
+      ],
+      "ko": "그는 자기 몸을 위에서 아래까지, 안팎으로 가차 없이 살폈습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     374,
+     714,
+     426
+    ],
+    "ko": "늘 하던 대로 고요에 머물지 않고, 마음이 몸의 영역 안에서만 거닐게 했습니다. 어떤 자세에서든 잠들 때까지 이 테두리를 지켰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       66,
+       370,
+       734,
+       428
+      ],
+      "ko": "늘 하던 대로 고요에 머물지 않고, 마음이 몸의 영역 안에서만 거닐게 했습니다.\n어떤 자세에서든 잠들 때까지 이 테두리를 지켰습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     54,
+     52,
+     268,
+     126
+    ],
+    "ko": "마침내 마음이 자리 잡게 두자, 전에 없이 쉽게 하나로 모였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       56,
+       48,
+       280,
+       132
+      ],
+      "ko": "마침내 마음이 자리 잡게\n두자, 전에 없이 쉽게\n하나로 모였습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     524,
+     250,
+     750,
+     398
+    ],
+    "ko": "몸이 둘로 갈라져 앎에서 떨어져 나간 듯 보였습니다. 마음챙김은 굳건히 자리 잡아, 바깥의 영향에 전혀 흔들리지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.75,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       556,
+       244,
+       756,
+       404
+      ],
+      "ko": "몸이 둘로 갈라져\n앎에서 떨어져 나간 듯\n보였습니다. 마음챙김은\n굳건히 자리 잡아,\n바깥의 영향에 전혀\n흔들리지 않았습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     48,
+     538,
+     104
+    ],
+    "ko": "아잔 만은 마음의 환영에 석 달을 잃었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       262,
+       44,
+       540,
+       110
+      ],
+      "ko": "아잔 만은 마음의 환영에\n석 달을 잃었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     100,
+     393,
+     696,
+     430
+    ],
+    "ko": "그의 여정은 큰 교훈을 줍니다. 지혜로운 스승의 지도가 없으면 수행자는 값비싼 잘못을 하기 쉽습니다. 혼자 배우는 길은 진전이 더디니, 이끌어 줄 스승이 꼭 필요합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.25,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       32,
+       382,
+       768,
+       436
+      ],
+      "ko": "그의 여정은 큰 교훈을 줍니다. 지혜로운 스승의 지도가 없으면 수행자는 값비싼 잘못을 하기 쉽습니다.\n혼자 배우는 길은 진전이 더디니, 이끌어 줄 스승이 꼭 필요합니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,652 @@
+[
+ {
+  "img": "images/04-Defilements-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     510,
+     102,
+     733,
+     347
+    ],
+    "ko": "아잔 만은 노력을 늦추는 일이 없었습니다. 마당을 쓸 때도, 타구를 씻을 때도, 가사를 기울 때도, 모든 일상의 움직임을 마음을 완성하려는 쉼 없는 정진으로 바꾸었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       496,
+       88,
+       755,
+       360
+      ],
+      "ko": "아잔 만은 노력을\n늦추는 일이 없었습니다.\n마당을 쓸 때도,\n타구를 씻을 때도,\n가사를 기울 때도,\n모든 일상의 움직임을\n마음을 완성하려는\n쉼 없는 정진으로\n바꾸었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     86,
+     30,
+     714,
+     90
+    ],
+    "ko": "그는 잠을 이기려고 깨자마자 엄격한 방어 수칙을 따랐습니다. 졸음이 발붙일 자리를 주지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       80,
+       27,
+       720,
+       94
+      ],
+      "ko": "그는 잠을 이기려고 깨자마자 엄격한 방어 수칙을 따랐습니다.\n졸음이 발붙일 자리를 주지 않았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     208,
+     237,
+     246
+    ],
+    "ko": "깨는 즉시 일어나기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       154,
+       200,
+       243,
+       254
+      ],
+      "ko": "깨는 즉시\n일어나기",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     344,
+     162,
+     402,
+     200
+    ],
+    "ko": "앉지 않기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       339,
+       154,
+       406,
+       207
+      ],
+      "ko": "앉지\n않기",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     104,
+     558,
+     125
+    ],
+    "ko": "천천히 걷기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       445,
+       98,
+       571,
+       129
+      ],
+      "ko": "천천히 걷기",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     642,
+     128,
+     760,
+     166
+    ],
+    "ko": "빠르게 걸어 기운 돋우기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       632,
+       120,
+       770,
+       174
+      ],
+      "ko": "빠르게 걸어\n기운 돋우기",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     86,
+     266,
+     138
+    ],
+    "ko": "내리뜬 눈: 주의를 안으로만",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       138,
+       82,
+       272,
+       142
+      ],
+      "ko": "내리뜬 눈:\n주의를 안으로만",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     128,
+     179,
+     268,
+     232
+    ],
+    "ko": "감싼 가사: 아래·안·위 가사를 단단히 여밈",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       122,
+       173,
+       274,
+       238
+      ],
+      "ko": "감싼 가사:\n아래·안·위 가사를\n단단히 여밈",
+      "align": "center"
+     }
+    ],
+    "max": 14.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     536,
+     216,
+     676,
+     269
+    ],
+    "ko": "어깨에 멘 발우: 흐트러짐 없이 받을 준비",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14.5,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       531,
+       209,
+       682,
+       277
+      ],
+      "ko": "어깨에 멘 발우:\n흐트러짐 없이\n받을 준비",
+      "align": "center"
+     }
+    ],
+    "max": 15.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     270,
+     331,
+     392
+    ],
+    "ko": "탁발은 걸으면서 하는 명상이었습니다. 그는 감각의 문을 지켜, 감정을 일으키는 바깥 대상으로 마음이 나가지 않게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       56,
+       266,
+       342,
+       398
+      ],
+      "ko": "탁발은 걸으면서 하는\n명상이었습니다. 그는 감각의 문을\n지켜, 감정을 일으키는 바깥\n대상으로 마음이 나가지 않게\n했습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     78,
+     34,
+     722,
+     120
+    ],
+    "ko": "초기에 그는 엄격한 두타행을 지켰습니다. 마을 길에서 받은 음식만 먹고, 그 뒤에 가져온 음식은 결코 받지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       72,
+       29,
+       728,
+       124
+      ],
+      "ko": "초기에 그는 엄격한 두타행을 지켰습니다.\n마을 길에서 받은 음식만 먹고, 그 뒤에 가져온 음식은\n결코 받지 않았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     306,
+     35,
+     494,
+     62
+    ],
+    "ko": "보통 사람의 마음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21.5,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       288,
+       30,
+       512,
+       68
+      ],
+      "ko": "보통 사람의 마음",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     58,
+     213,
+     280,
+     243
+    ],
+    "ko": "아잔 만이 본 실상",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       53,
+       208,
+       285,
+       247
+      ],
+      "ko": "아잔 만이 본 실상",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     37,
+     370,
+     763,
+     416
+    ],
+    "ko": "그는 갈망을 물리치려고 마음챙겨 씹었습니다. 음식은 즐길 거리가 아니라 본래 혐오스러운 거친 요소들의 모임이며, 안에서 타오르는 배고픔의 불을 끄려고 쓰는 약이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       32,
+       365,
+       768,
+       420
+      ],
+      "ko": "그는 갈망을 물리치려고 마음챙겨 씹었습니다. 음식은 즐길 거리가 아니라 본래 혐오스러운\n거친 요소들의 모임이며, 안에서 타오르는 배고픔의 불을 끄려고 쓰는 약이었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     37,
+     370,
+     765,
+     418
+    ],
+    "ko": "식사는 늘 꼼꼼한 마무리로 끝났습니다. 발우를 씻어 햇볕에 말리고 정성껏 간수했습니다. 이 일을 마치면 곧바로 번뇌와 벌이는 내면의 싸움으로 돌아갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       32,
+       366,
+       768,
+       421
+      ],
+      "ko": "식사는 늘 꼼꼼한 마무리로 끝났습니다. 발우를 씻어 햇볕에 말리고 정성껏 간수했습니다.\n이 일을 마치면 곧바로 번뇌와 벌이는 내면의 싸움으로 돌아갔습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     370,
+     768,
+     416
+    ],
+    "ko": "번뇌를 없애는 일은 몹시 괴롭습니다. 수행자가 번뇌를 태워 재로 만들려 하면, 번뇌는 사납게 돌아서서 수행자를 태웁니다. 그 큰 고난이 선한 노력을 꺾어 버리곤 합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       32,
+       365,
+       768,
+       420
+      ],
+      "ko": "번뇌를 없애는 일은 몹시 괴롭습니다. 수행자가 번뇌를 태워 재로 만들려 하면, 번뇌는\n사납게 돌아서서 수행자를 태웁니다. 그 큰 고난이 선한 노력을 꺾어 버리곤 합니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     35,
+     370,
+     765,
+     418
+    ],
+    "ko": "삼계의 중생은 끊임없이 번뇌의 지배에 무릎을 꿇습니다. 오직 부처님만이 마음을 완전히 깨끗하게 하는 길을 찾아 온전한 승리를 이루셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       32,
+       366,
+       768,
+       421
+      ],
+      "ko": "삼계의 중생은 끊임없이 번뇌의 지배에 무릎을 꿇습니다.\n오직 부처님만이 마음을 완전히 깨끗하게 하는 길을 찾아 온전한 승리를 이루셨습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     130,
+     40,
+     670,
+     109
+    ],
+    "ko": "흔들림 없는 믿음을 지닌 아잔 만은 부처님의 발자취를 그대로 따랐습니다. 깊은 숲으로 들어가, 번뇌가 모두 사라진 가장 높은 경지, 열반을 쉼 없이 추구했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       128,
+       34,
+       672,
+       117
+      ],
+      "ko": "흔들림 없는 믿음을 지닌 아잔 만은 부처님의 발자취를\n그대로 따랐습니다. 깊은 숲으로 들어가, 번뇌가 모두 사라진\n가장 높은 경지, 열반을 쉼 없이 추구했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     109,
+     346,
+     693,
+     419
+    ],
+    "ko": "고요한 숲에서 그는 ‘존재를 만들어 내는 것들’에 맞서 싸웠습니다. 깊은 삼매와 꿰뚫는 위빳사나(통찰)를 나란히 닦아, 어느 하나도 뒤처지지 않게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       104,
+       338,
+       696,
+       426
+      ],
+      "ko": "고요한 숲에서 그는 ‘존재를 만들어 내는 것들’에 맞서 싸웠습니다.\n깊은 삼매와 꿰뚫는 위빳사나(통찰)를 나란히 닦아,\n어느 하나도 뒤처지지 않게 했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     498,
+     120,
+     747,
+     315
+    ],
+    "ko": "그러나 홀로 하는 수행에는 큰 어려움이 따랐습니다. 일러 줄 이가 없어 막히곤 했습니다. 까다로운 걸림돌을 며칠씩 힘겹게 살피며, 혼자서 애써 풀어야 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       483,
+       112,
+       762,
+       323
+      ],
+      "ko": "그러나 홀로 하는 수행에는\n큰 어려움이 따랐습니다.\n일러 줄 이가 없어 막히곤\n했습니다. 까다로운 걸림돌을\n며칠씩 힘겹게 살피며,\n혼자서 애써 풀어야\n했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Defilements-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     189,
+     360,
+     611,
+     413
+    ],
+    "ko": "고된 체험으로 그는 깔랴나밋따의 소중함을 깨달았습니다. 시간을 헛되이 쓰지 않고 마음의 위험한 덫을 지나도록 안전하게 이끌어 주는, 지혜로운 벗이자 스승입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       181,
+       350,
+       619,
+       423
+      ],
+      "ko": "고된 체험으로 그는 깔랴나밋따의 소중함을 깨달았습니다.\n시간을 헛되이 쓰지 않고 마음의 위험한 덫을 지나도록\n안전하게 이끌어 주는, 지혜로운 벗이자 스승입니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

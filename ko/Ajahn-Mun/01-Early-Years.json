@@ -1,0 +1,893 @@
+[
+ {
+  "img": "images/01-Early-Years-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     112,
+     322,
+     690,
+     361
+    ],
+    "ko": "아잔 만 부리닷따 장로의 어린 시절과 출가",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       100,
+       316,
+       700,
+       364
+      ],
+      "ko": "아잔 만 부리닷따 장로의 어린 시절과 출가",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     210,
+     361,
+     590,
+     390
+    ],
+    "ko": "테라와다의 큰 스승이 되기까지",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       200,
+       357,
+       600,
+       395
+      ],
+      "ko": "테라와다의 큰 스승이 되기까지",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     412,
+     56,
+     743,
+     149
+    ],
+    "ko": "1870년 우본랏차타니에서 태어난 그는 전통 있는 불교 집안의 무척 총명한 소년이었습니다. 몸집은 작았지만 기운이 넘쳤고, 무슨 일이든 헤쳐 나가는 남다른 지혜가 있었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       414,
+       45,
+       748,
+       177
+      ],
+      "ko": "1870년 우본랏차타니에서 태어난 그는\n전통 있는 불교 집안의 무척 총명한\n소년이었습니다. 몸집은 작았지만\n기운이 넘쳤고, 무슨 일이든 헤쳐 나가는\n남다른 지혜가 있었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     147,
+     546,
+     168
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     362,
+     744,
+     410
+    ],
+    "ko": "열다섯 살에 사미가 되어 경전을 빠르게 외웠습니다. 집안을 도우려 재가의 삶으로 돌아가야 했지만, 꺾이지 않는 믿음(삿다)으로 마음은 늘 가사를 떠나지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       42,
+       357,
+       758,
+       415
+      ],
+      "ko": "열다섯 살에 사미가 되어 경전을 빠르게 외웠습니다. 집안을 도우려 재가의 삶으로\n돌아가야 했지만, 꺾이지 않는 믿음(삿다)으로 마음은 늘 가사를 떠나지 않았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     114,
+     252,
+     318
+    ],
+    "ko": "스물두 살에 비구가 되어 ‘부리닷따’라는 법명을 받았습니다. 계사 스님들의 지도에 따라 아잔 사오의 수행처에 들어가, 엄격한 위빳사나 수행을 시작했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.75,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       56,
+       112,
+       270,
+       320
+      ],
+      "ko": "스물두 살에 비구가 되어\n‘부리닷따’라는 법명을\n받았습니다. 계사 스님들의\n지도에 따라 아잔 사오의\n수행처에 들어가, 엄격한\n위빳사나 수행을\n시작했습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     362,
+     756,
+     408
+    ],
+    "ko": "처음 수행할 때는 고요 대신 의심이 일었습니다. 그러나 마음속으로 쉼 없이 ‘붓도’를 되뇌며 거친 마음의 물결을 견뎌 내자, 마침내 깊은 고요가 뿌리내렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       42,
+       358,
+       758,
+       416
+      ],
+      "ko": "처음 수행할 때는 고요 대신 의심이 일었습니다. 그러나 마음속으로 쉼 없이 ‘붓도’를\n되뇌며 거친 마음의 물결을 견뎌 내자, 마침내 깊은 고요가 뿌리내렸습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     114,
+     254,
+     296
+    ],
+    "ko": "앞일을 알리는 꿈을 꾸고, 숨 막히게 뒤엉킨 밀림을 힘겹게 헤쳐 나갔습니다. 이 거대한 덤불은 고통과 불행과 번뇌가 빽빽이 쌓인 사람의 마음을 뜻했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       56,
+       112,
+       270,
+       300
+      ],
+      "ko": "앞일을 알리는 꿈을 꾸고,\n숨 막히게 뒤엉킨 밀림을\n힘겹게 헤쳐 나갔습니다.\n이 거대한 덤불은\n고통과 불행과 번뇌가\n빽빽이 쌓인 사람의\n마음을 뜻했습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     66,
+     54,
+     738,
+     104
+    ],
+    "ko": "끝없는 들판으로 나온 그는 썩어 가는 자띠 나무 위에 섰습니다. 죽은 통나무에서 다시는 싹이 트지 않음을 알고, 이것이 윤회 속의 마지막 삶을 뜻한다고 보았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       50,
+       49,
+       750,
+       109
+      ],
+      "ko": "끝없는 들판으로 나온 그는 썩어 가는 자띠 나무 위에 섰습니다. 죽은 통나무에서\n다시는 싹이 트지 않음을 알고, 이것이 윤회 속의 마지막 삶을 뜻한다고 보았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     54,
+     740,
+     104
+    ],
+    "ko": "위풍당당한 흰 말이 나타났습니다. 그는 말에 올라 헤아릴 수 없이 빠르게 드넓은 들판을 달렸습니다. 그 말은 담마를 닦는 고귀하고 빠른 길을 뜻했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       50,
+       49,
+       750,
+       109
+      ],
+      "ko": "위풍당당한 흰 말이 나타났습니다. 그는 말에 올라 헤아릴 수 없이 빠르게 드넓은\n들판을 달렸습니다. 그 말은 담마를 닦는 고귀하고 빠른 길을 뜻했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     300,
+     394,
+     392
+    ],
+    "ko": "말은 아름다운 삼장 책장 앞에 멈췄습니다. 책장을 열기 전에 꿈에서 깼습니다. 이 꿈은 그의 길이 옳음을 확인해 주면서도, 장차 이룰 경지의 한계까지 분명히 알려 주었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.0,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       50,
+       294,
+       400,
+       398
+      ],
+      "ko": "말은 아름다운 삼장 책장 앞에 멈췄습니다.\n책장을 열기 전에 꿈에서 깼습니다. 이 꿈은\n그의 길이 옳음을 확인해 주면서도, 장차\n이룰 경지의 한계까지 분명히 알려 주었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     382,
+     84,
+     756,
+     114
+    ],
+    "ko": "꿈의 풀이",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       382,
+       80,
+       756,
+       118
+      ],
+      "ko": "꿈의 풀이",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     382,
+     116,
+     756,
+     142
+    ],
+    "ko": "• 밀림: 마음의 번뇌",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       382,
+       110,
+       756,
+       148
+      ],
+      "ko": "• 밀림: 마음의 번뇌",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     382,
+     174,
+     756,
+     202
+    ],
+    "ko": "• 자띠 나무: 다시 태어남의 끝",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       382,
+       169,
+       756,
+       207
+      ],
+      "ko": "• 자띠 나무: 다시 태어남의 끝",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     382,
+     232,
+     756,
+     260
+    ],
+    "ko": "• 흰 말: 담마라는 탈것",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       382,
+       227,
+       756,
+       265
+      ],
+      "ko": "• 흰 말: 담마라는 탈것",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     382,
+     290,
+     756,
+     380
+    ],
+    "ko": "• 책장: 빠띠삼비다누사사나",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       382,
+       285,
+       756,
+       323
+      ],
+      "ko": "• 책장: 빠띠삼비다누사사나",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     392,
+     318,
+     756,
+     380
+    ],
+    "ko": "(기본이 되는 길을 밝히는 지혜. 끝까지 열 만큼 깊지는 못함)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       394,
+       318,
+       756,
+       380
+      ],
+      "ko": "(기본이 되는 길을 밝히는 지혜.\n끝까지 열 만큼 깊지는 못함)",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     70,
+     320,
+     730,
+     407
+    ],
+    "ko": "이 꿈으로 달라진 그는 교만이 숨을 자리를 조금도 남기지 않았습니다. 엄격한 두타행에 온전히 몸을 바쳐, 남은 번뇌를 없애는 일에 온 힘을 쏟았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       50,
+       316,
+       750,
+       412
+      ],
+      "ko": "이 꿈으로 달라진 그는 교만이 숨을 자리를 조금도 남기지 않았습니다.\n엄격한 두타행에 온전히 몸을 바쳐, 남은 번뇌를 없애는 일에\n온 힘을 쏟았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     410,
+     84,
+     745,
+     144
+    ],
+    "ko": "그는 엄격한 두타행을 평생 지켰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       410,
+       80,
+       745,
+       148
+      ],
+      "ko": "그는 엄격한 두타행을\n평생 지켰습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     172,
+     745,
+     232
+    ],
+    "ko": "1. 버려진 천으로 지은 가사만 입는다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20.25,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       410,
+       172,
+       745,
+       232
+      ],
+      "ko": "1. 버려진 천으로 지은 가사만 입는다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     232,
+     745,
+     288
+    ],
+    "ko": "2. 날마다 빠짐없이 탁발한다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       410,
+       232,
+       745,
+       288
+      ],
+      "ko": "2. 날마다 빠짐없이 탁발한다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     290,
+     745,
+     348
+    ],
+    "ko": "3. 세 벌 가사만 지닌다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       410,
+       290,
+       745,
+       348
+      ],
+      "ko": "3. 세 벌 가사만 지닌다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     410,
+     84,
+     745,
+     144
+    ],
+    "ko": "먹는 일도 엄격히 다스렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       414,
+       95,
+       756,
+       133
+      ],
+      "ko": "먹는 일도 엄격히 다스렸습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     172,
+     745,
+     230
+    ],
+    "ko": "4. 발우에 받은 음식만 먹는다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       414,
+       178,
+       756,
+       214
+      ],
+      "ko": "4. 발우에 받은 음식만 먹는다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     231,
+     745,
+     260
+    ],
+    "ko": "5. 하루 한 끼만 먹는다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       414,
+       227,
+       756,
+       263
+      ],
+      "ko": "5. 하루 한 끼만 먹는다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     261,
+     745,
+     318
+    ],
+    "ko": "6. 음식은 발우에 담아서만 먹는다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       414,
+       274,
+       756,
+       310
+      ],
+      "ko": "6. 음식은 발우에 담아서만 먹는다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     126,
+     86,
+     360,
+     114
+    ],
+    "ko": "7. 숲에서 지낸다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       126,
+       81,
+       360,
+       119
+      ],
+      "ko": "7. 숲에서 지낸다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     126,
+     136,
+     360,
+     348
+    ],
+    "ko": "산과 골짜기를 다니며 나무 그늘이나 동굴, 소박한 기둥 오두막에서 잤습니다. 그렇게 거친 자연은 고스란히 그의 성품이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19.75,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       130,
+       140,
+       374,
+       340
+      ],
+      "ko": "산과 골짜기를 다니며 나무\n그늘이나 동굴, 소박한 기둥\n오두막에서 잤습니다.\n그렇게 거친 자연은\n고스란히 그의 성품이\n되었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     136,
+     50,
+     664,
+     124
+    ],
+    "ko": "그는 할 일을 결코 건성으로 하지 않았습니다. 마음을 제멋대로 두지 않고, 고비마다 번뇌와 싸웠습니다. 그의 흠 없는 훌륭함은 오늘날에도 보기 드문 귀한 보석으로 남아 있습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       130,
+       42,
+       670,
+       150
+      ],
+      "ko": "그는 할 일을 결코 건성으로 하지 않았습니다. 마음을\n제멋대로 두지 않고, 고비마다 번뇌와 싸웠습니다.\n그의 흠 없는 훌륭함은 오늘날에도\n보기 드문 귀한 보석으로 남아 있습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     266,
+     120,
+     532,
+     141
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
