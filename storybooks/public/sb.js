@@ -98,6 +98,15 @@
     document.getElementById('qReset').onclick = () => { q.value = ''; run(); q.focus(); };
   }
 
+  // 첫 화면 '그림으로 보기 / 제목만 보기' — 휴대폰에서 전체 제목을 한눈에 (운영자 요청, 2026-12-24). 고른 것은 기기에 기억(sb-list)
+  const vsw = document.getElementById('vsw');
+  if (vsw) {
+    const root = document.documentElement, bs = [...vsw.querySelectorAll('button')];
+    const mark = () => bs.forEach(b => b.setAttribute('aria-pressed', String((b.dataset.v === 'title') === root.classList.contains('titles'))));
+    mark();
+    bs.forEach(b => b.onclick = () => { root.classList.toggle('titles', b.dataset.v === 'title'); try { localStorage.setItem('sb-list', b.dataset.v); } catch (e) {} mark(); });
+  }
+
   // 내 서재 화면 · 책 화면의 '이어 읽기'
   const shelfAll = () => { try { return JSON.parse(localStorage.getItem('sb-shelf') || '{}'); } catch (e) { return {}; } };
   // 예전에 한 칸에 저장된 영어판 기록은 '<책>.en' 칸으로 옮김 (2026-11-22)

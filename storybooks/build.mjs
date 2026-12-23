@@ -113,7 +113,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 
 const card = b => `<a class="bcard" href="/${b.slug}/" data-q="${esc([b.title, b.sub, b.en, b.style, ...b.tags, KO.search_alias?.[b.slug] || '', KO.book_detail[b.slug]?.sections ? Object.values(KO.book_detail[b.slug].sections).join(' ') : ''].join(' '))}">
   <div class="bcover"><img src="${esc(b.cover)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('nocover')"><span class="ph">${esc(b.title)}</span></div>
-  <div class="bmeta"><h3>${esc(b.title)}</h3>${b.sub ? `<p class="sub">${esc(b.sub)}</p>` : ''}
+  <div class="bmeta"><h3>${esc(b.title)}</h3><span class="tn">${b.ready || b.nStory}편</span>${b.sub ? `<p class="sub">${esc(b.sub)}</p>` : ''}
   <p class="cnt">${esc(b.style)} · ${b.unit} ${b.nStory}편 · ${U.posters} ${b.nImg.toLocaleString()}장</p>
   <div class="badges">${b.ready ? `<span class="badge ko">${U.ko_ready} ${b.ready}편</span>` : `<span class="badge">${U.en_only}</span>`}${b.enReady ? `<span class="badge en" lang="en">English ${b.enReady} ${b.enReady === 1 ? 'story' : 'stories'}</span>` : ''}</div></div></a>`;
 
@@ -124,7 +124,9 @@ put('index.html', layout({ page: 'home', body: `<section class="hero"><div class
   ${EXAMPLES.length ? `<div class="qex">${EXAMPLES.map(({ g, ws, show }) => `<p class="qrow"><span class="qg">${esc(g)}</span>${ws.map(({ w, q }, i) => `<button type="button" data-q="${esc(q)}" data-i="${i}"${i >= show ? ' class="qmore" hidden' : ''}>${esc(w)}</button>`).join('')}${ws.length > show ? `<button type="button" class="qtog">＋ 더 보기</button>` : ''}</p>`).join('')}</div>` : ''}
 </div></section>
 <div class="wrap"><section id="sres" hidden><h2 class="tier-h">이야기 <span id="sresN"></span></h2><div id="sbk" class="sbk" role="group" aria-label="그림책별로 보기" hidden></div><div id="sgrps"></div></section></div>
-<div class="wrap">${(() => { const listed = new Set(KO.tiers.flatMap(t => t.sections.flatMap(x => x[1]))); const fresh = Object.keys(CAT.books).filter(b => !listed.has(b) && PUB.has(b));
+<div class="wrap"><div class="vsw" id="vsw" role="group" aria-label="목록 보는 방법"><span class="vsw-n">그림책 ${PUB.size}권</span><button type="button" data-v="pic" aria-pressed="true">그림으로 보기</button><button type="button" data-v="title" aria-pressed="false">제목만 보기</button></div>
+<script>/* 고른 보기를 목록이 그려지기 전에 적용(깜빡임 없게) */try{if(localStorage.getItem('sb-list')==='title')document.documentElement.classList.add('titles')}catch(e){}</script>
+${(() => { const listed = new Set(KO.tiers.flatMap(t => t.sections.flatMap(x => x[1]))); const fresh = Object.keys(CAT.books).filter(b => !listed.has(b) && PUB.has(b));
   return fresh.length ? `<div class="tier"><h2 class="tier-h">새로 들어온 그림책</h2><p class="muted tier-note">원 사이트에 새로 올라온 책입니다. 곧 알맞은 자리로 옮깁니다.</p><section class="cat"><div class="grid">${fresh.map(b => card(bookInfo(b))).join('')}</div></section></div>` : ''; })()}
 ${KO.tiers.map(t => ({ ...t, sections: t.sections.map(([n, bs]) => [n, bs.filter(b => CAT.books[b] && PUB.has(b))]).filter(x => x[1].length) })).filter(t => t.sections.length).map((t, ti) => `<div class="tier t${ti}"><h2 class="tier-h">${esc(t.name)}</h2><p class="muted tier-note">${esc(t.note)}</p>
 ${t.sections.map(([name, books]) => `<section class="cat">${name ? `<h3>${esc(name)}</h3>` : ''}
