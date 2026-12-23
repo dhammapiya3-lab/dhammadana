@@ -5,7 +5,7 @@ def go(a):
     sid,n,p=a; k=f'{sid[:2]}-{n:02d}'; im=render(F+os.path.basename(p['img']),[dict(b,ko=' ') for b in copy.deepcopy(p['boxes'])]).convert('L')
     z=im.width/800; f=f'/tmp/w/left_{k}.png'; res=[]
     for b in p['boxes']:
-        E=b.get('erase') or [b['rect']]; x0,y0,x1,y1=max(0,min(e[0] for e in E)-45),max(0,min(e[1] for e in E)-14),min(800,max(e[2] for e in E)+45),min(450,max(e[3] for e in E)+14)
+        E=b.get('erase') or b.get('rowfill') or [b['rect']]; x0,y0,x1,y1=max(0,min(e[0] for e in E)-45),max(0,min(e[1] for e in E)-14),min(800,max(e[2] for e in E)+45),min(450,max(e[3] for e in E)+14)
         im.crop([int(v*z) for v in (x0,y0,x1,y1)]).resize((int((x1-x0)*2.5),int((y1-y0)*2.5))).save(f)
         for psm in ('11','6'):
             t=subprocess.run(['tesseract',f,'-','--psm',psm,'tsv'],capture_output=True,text=True).stdout

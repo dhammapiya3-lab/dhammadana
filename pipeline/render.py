@@ -167,6 +167,36 @@ def keep_lines(img, out, rect, W, depth=18):
     return res
 
 
+def row_fill(out, rects, rect, angle, W, thr=12, vert=False, wide=False):
+    """rects 안의 어두운 글자 획만 찾아(가로로 좁은 어두운 것 — 가로 테두리·그늘은 안 잡힘), 판 안(rects 를 모두 감싼 네모)의 가까운 바탕색으로 메움 — 처음엔 가로로 길게(위쪽 그늘 살림), 모자라면 넓게. wide: 옆으로 긴 낮은 판(위쪽 그늘이 첫 줄에 걸린 곳)에서 가로로만 넓힘. vert: 줄표(—)처럼 가로로 긴 획도 찾음"""
+    kk = W / 800; H = out.shape[0]; w = out
+    if angle:
+        c_ = ((rect[0] + rect[2]) / 2 * kk, (rect[1] + rect[3]) / 2 * kk); M_ = cv2.getRotationMatrix2D(c_, -angle, 1.0)
+        w = cv2.warpAffine(out, M_, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    mk = np.zeros((H, W), np.uint8); kc = int(13 * kk) | 1
+    for r in rects:
+        x0, y0, x1, y1 = [int(round(v * kk)) for v in r]; x0, y0, x1, y1 = max(0, x0), max(0, y0), min(W, x1), min(H, y1)
+        g = cv2.GaussianBlur(cv2.cvtColor(w[y0:y1, x0:x1], cv2.COLOR_BGR2GRAY), (3, 3), 0)
+        d = cv2.morphologyEx(g, cv2.MORPH_CLOSE, np.ones((1, kc), np.uint8), borderType=cv2.BORDER_REPLICATE).astype(np.int16) - g
+        if vert: d = np.maximum(d, cv2.morphologyEx(g, cv2.MORPH_CLOSE, np.ones((int(7 * kk) | 1, 1), np.uint8), borderType=cv2.BORDER_REPLICATE).astype(np.int16) - g)
+        m = (d > thr).astype(np.uint8)  # 진한 획에 이어진 것만 (바탕 결은 남김)
+        n, l = cv2.connectedComponents(m, connectivity=8); ok = np.zeros(n, bool); ok[np.unique(l[d > 45])] = True; ok[0] = False
+        mk[y0:y1, x0:x1] |= cv2.dilate(ok[l].astype(np.uint8), np.ones((int(2.4 * kk) | 1, int(3.6 * kk) | 1), np.uint8))
+    ys, xs = np.where(mk > 0)
+    if len(xs) == 0: return out
+    pd = int(40 * kk); a0, b0, a1, b1 = max(0, xs.min() - pd), max(0, ys.min() - pd), min(W, xs.max() + pd), min(H, ys.max() + pd)
+    c = w[b0:b1, a0:a1].astype(np.float32); m = mk[b0:b1, a0:a1] > 0; g = (~m).astype(np.float32); bx = [int(round(v * kk)) for v in (min(r[0] for r in rects) - 3, min(r[1] for r in rects) - 3, max(r[2] for r in rects) + 3, max(r[3] for r in rects) + 3)]; ins = np.zeros_like(g); ins[max(0, bx[1] - b0):max(0, bx[3] - b0), max(0, bx[0] - a0):max(0, bx[2] - a0)] = 1; g *= ins; f = np.zeros_like(c); need = np.ones(m.shape, np.float32)
+    for sx, sy in (((3, 1.0), (7, 1.6), (16, 2.5), (40, 5)) if wide else ((3, 1.2), (5, 3), (10, 7), (28, 18))):  # 가까운 바탕부터, 모자라면 더 넓게
+        wt = cv2.GaussianBlur(g, (0, 0), sigmaX=sx * kk, sigmaY=sy * kk); v = cv2.GaussianBlur(c * g[..., None], (0, 0), sigmaX=sx * kk, sigmaY=sy * kk) / (wt[..., None] + 1e-6)
+        al = need * np.clip(wt / 0.25, 0, 1) if sx < (40 if wide else 28) else need; f += v * al[..., None]; need = need - al
+    rng = np.random.default_rng(1); nz = cv2.GaussianBlur(rng.normal(0, 1, m.shape).astype(np.float32), (0, 0), 0.5 * kk); f += (nz / (nz.std() + 1e-6) * 2.2)[..., None]  # 돌결처럼 아주 옅은 결
+    a = cv2.GaussianBlur(m.astype(np.float32), (5, 5), 0)[..., None]; w2 = w.copy(); w2[b0:b1, a0:a1] = np.clip(c * (1 - a) + f * a, 0, 255).astype(np.uint8)
+    if not angle: return w2
+    Mi = cv2.getRotationMatrix2D(c_, angle, 1.0); bk = cv2.warpAffine(w2, Mi, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    am = cv2.GaussianBlur(cv2.warpAffine(cv2.dilate(mk, np.ones((3, 3), np.uint8)).astype(np.float32), Mi, (W, H)), (5, 5), 0)[..., None]
+    return np.clip(out * (1 - am) + bk * am, 0, 255).astype(np.uint8)
+
+
 def render(src_path, boxes):
     img = cv2.imread(src_path)
     H, W = img.shape[:2]
@@ -184,7 +214,11 @@ def render(src_path, boxes):
             f_ = max(3, int(5 * kk)); m_ = np.zeros((py1 - py0, px1 - px0), np.float32); m_[f_:-f_, f_:-f_] = 1  # 가장자리는 부드럽게 섞음
             m_ = cv2.GaussianBlur(m_, (f_ | 1, f_ | 1), 0)[..., None]
             out[py0:py1, px0:px1] = np.clip(out[py0:py1, px0:px1] * (1 - m_) + pt_ * m_, 0, 255).astype(np.uint8)
-            layout.append((tuple(round(v * kk) for v in b["rect"]), b["ko"], b.get("align", "center"), b.get("em", TARGET) * kk, b.get("dark", False)))
+            layout.append((tuple(round(v * kk) for v in b["rect"]), b["ko"], b.get("align", "center"), b.get("em", TARGET) * kk, b.get("dark", False), None, b.get("fs")))
+            continue
+        if b.get("rowfill") and b.get("rect"):  # 밝은 판의 어두운 영어를 같은 가로줄의 바탕색으로 메움 — 판 위쪽 그늘처럼 세로로 변하는 바탕이 번지지 않음. rowfill: 글 자리 네모들(800px 기준), angle 이 있으면 rect 가운데를 축으로 기울인 좌표 (2026-12-23, 깨달음 이후)
+            out = row_fill(out, b["rowfill"], b["rect"], b.get("angle"), W, b.get("rthr", 12), b.get("rvert", False), b.get("rwide", False))
+            layout.append((tuple(round(v * W / 800) for v in b["rect"]), b["ko"], b.get("align", "center"), (b.get("em") or TARGET) * W / 800, b.get("dark", False), None, b.get("fs"), b.get("angle")))
             continue
         if b.get("rect"):  # 직접 정한 네모(ellipse 면 타원) — 800px 기준. 상자가 그림으로 새는 곳에 씀
             kk = W / 800
@@ -393,7 +427,7 @@ def render(src_path, boxes):
                 kl_ = {s_: 18 for s_ in "tblr"} if kl_ is True else kl_; kk_ = W / 800
                 ins_ = {s_: max(0, kl_.get(s_, 0) - 5) * kk_ for s_ in "tblr"}  # 얕은 선은 글 여백(pad) 안이라 그대로
                 tb = (tb[0] + int(ins_["l"]), tb[1] + int(ins_["t"]), tb[2] - int(ins_["r"]), tb[3] - int(ins_["b"]))
-            layout.append((tb, b["ko"], b.get("align", "center"), em, dark)); continue
+            layout.append((tb, b["ko"], b.get("align", "center"), em, dark, None, b.get("fs"), b.get("angle"))); continue  # fs: 글자 크기 상한(800px 기준, 16 아래로도 됨 — 글이 판 가장자리에 닿을 때). angle: 글을 rect 가운데를 축으로 기울임(도, 왼쪽 아래→오른쪽 위가 +) (2026-12-23, 깨달음 이후 36-38편 14쪽 비탈 판)
         layout.append((inner_rect(full, tb), b["ko"], b.get("align", "left" if b.get("shape") == "box" else "center"), em, dark,
                        solid(full) if not b.get("cover") else None, b.get("max")))  # max: 이 상자 글자 상한(800px 기준)  # 말풍선 모양(구멍 메움): 글줄이 안에 드는지 그릴 때 확인
     scale = 2 if W < 1600 else 1
@@ -436,6 +470,8 @@ def render(src_path, boxes):
         y = Y0 + ((Y1 - Y0) - lh * len(lines)) / 2
         drawn.append(dict(size=f.size / scale, box=[(x0 + pad), y0 + pad, x1 - pad, y1 - pad], ty=(y / scale, (y + lh * len(lines)) / scale),
                           texts=list(lines), tw=max((f.width(d, l) for l in lines), default=0) / scale, overflow=lh * len(lines) > (Y1 - Y0) + 1))
+        ang_ = it[7] if len(it) > 7 else None; dt_ = d
+        if ang_: lay_ = Image.new("RGBA", pil.size, INK + (0,)); dt_ = ImageDraw.Draw(lay_)
         for l in lines:
             lw = f.width(d, l)
             x = X0 if align == "left" else X0 + ((X1 - X0) - lw) / 2
@@ -443,10 +479,12 @@ def render(src_path, boxes):
             for a, g in f.runs(l):
                 dy = (f.ko.getmetrics()[0] - g.getmetrics()[0]) if g is not f.ko else 0
                 sw_ = int(round(dark * scale * W / 800)) if (type(dark) in (int, float) and dark > 1) else 0  # dark 에 숫자(2·3)를 주면 밝은 글자 둘레에 그만큼 어두운 테두리 (2026-12-19, 사사나왕사 05 13쪽: 밝은 달 위 글)
-                d.text((xx, y + dy), a, font=g, fill=(245, 240, 230) if dark else INK, **({"stroke_width": sw_, "stroke_fill": (60, 30, 15)} if sw_ else {}))
+                dt_.text((xx, y + dy), a, font=g, fill=(245, 240, 230) if dark else INK, **({"stroke_width": sw_, "stroke_fill": (60, 30, 15)} if sw_ else {}))
                 xx += d.textlength(a, font=g)
             drawn[-1].setdefault("lines", []).append((x / scale, (y + lh * .15) / scale, (x + lw) / scale, (y + lh * .85) / scale))
             y += lh
+        if ang_:
+            lay_ = lay_.rotate(ang_, resample=Image.BICUBIC, center=((X0 + X1) / 2, (Y0 + Y1) / 2)); pil.paste(lay_, (0, 0), lay_)
     render.drawn = drawn  # 글자 크기 확인용
     render.drawn = drawn  # 글자 크기 확인용
     render.QA = QA
