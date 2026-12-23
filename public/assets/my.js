@@ -96,6 +96,18 @@
   const posAll = pre => posKeys().map(k => posGet(k.slice(7))).filter(x => x && x.k && x.u && x.k.startsWith(pre || '')).sort((a, b) => (b.ts || 0) - (a.ts || 0));
   const posSet = (k, v) => { set(PK + k, JSON.stringify(v)); syncMark('my-pos-' + k, v ? 15000 : 2000); };
   let lrFlush = () => {};
+  // 책 읽기 밑줄(dd-my-ul)·책갈피(dd-my-bm) (운영자 요청 2026-12-24) — 한국어 도서관의 밑줄·책갈피(ul·bm)와 따로.
+  // 하나하나 열쇠 k 와 고친 때 ts 가 있고 지운 것은 {k, d:1, ts} 로 남겨, 두 기기에서 따로 그은 것이 서로 지워지지 않게 하나씩 합침(markMerge)
+  const MK = ['my-ul', 'my-bm'];
+  const markRaw = k => { try { const a = JSON.parse(get('dd-' + k) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
+  const markGet = k => markRaw(k).filter(x => x && !x.d);
+  const markPut = (k, x) => { set('dd-' + k, JSON.stringify([x, ...markRaw(k).filter(y => y.k !== x.k)])); syncMark(k); };
+  const markDel = (k, id) => markPut(k, { k: id, d: 1, ts: Date.now() });
+  const markMerge = (a, b) => {
+    const m = new Map(), old = Date.now() - 180 * 864e5;
+    a.concat(b).forEach(x => { if (!x || !x.k) return; const y = m.get(x.k); if (!y || (x.ts || 0) > (y.ts || 0)) m.set(x.k, x); });
+    return [...m.values()].filter(x => !(x.d && x.ts < old)).sort((p, q) => (q.ts || 0) - (p.ts || 0) || (p.k < q.k ? 1 : -1));
+  };
   function syncMark(k, ms) {
     const m = syncT(); m[k] = Date.now(); set('dd-my-synct', JSON.stringify(m));
     if (!acc().token) return;
@@ -140,6 +152,15 @@
         const x = j.data[k]; if (!k.startsWith('my-pos-') || !x || !(x.t > (mm[k] || 0))) return;
         const nv = JSON.stringify(x.v); if (get('dd-' + k) !== nv) { set('dd-' + k, nv); changed = true; } mm[k] = x.t;
       });
+      {   // 밑줄·책갈피: 받은 것과 하나씩 합친 뒤, 서버에 없는 것이 있으면 올림
+        const up = {};
+        MK.forEach(k => {
+          const sv = j.data[k] && Array.isArray(j.data[k].v) ? j.data[k].v : [], mine = markRaw(k), v = markMerge(sv, mine), s = JSON.stringify(v);
+          if (s !== JSON.stringify(mine)) { set('dd-' + k, s); changed = true; }
+          if (v.length && s !== JSON.stringify(sv)) up[k] = { v, t: Math.max(Date.now(), (j.data[k] ? j.data[k].t : 0) + 1) };
+        });
+        if (Object.keys(up).length) { const bd = JSON.stringify({ op: 'sync', token: A.token, data: up }); await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body: bd, keepalive: new Blob([bd]).size < 60000 }); }
+      }
       set('dd-my-synct', JSON.stringify(mm));
       if (changed) redraws.forEach(f => { try { f(); } catch (e) {} });
     } catch (e) {} finally { syncing = false; if (again) { again = false; syncNow(); } }
@@ -345,6 +366,163 @@
       }
     }
   }
+  // ── 책 읽기: 밑줄 · 메모 · 책갈피 (운영자 요청 2026-12-24) ──
+  // 밑줄 기록 {k, id 책, u 쪽 주소, l 말(my·ko·en), g [{i 문단 묶음 순번, x 묶음 첫머리 40자, t 글, n 묶음 안 몇 번째}], t 보일 글, m 메모, b 책 이름, s 장 이름, ts}
+  // 글자(빈칸 빼고)로 찾아 '문단마다'·'문장마다' 두 보기에 모두 그음. 문단이 밀리면 첫머리(x)가 같은 묶음, 없으면 그 글이 든 가장 가까운 묶음
+  if (LM && LM.dataset.lr && /"k":"book-/.test(LM.dataset.lr)) {
+    const LR = JSON.parse(LM.dataset.lr), chap = LM.querySelector('.chap'), path = location.pathname.replace(/\/?$/, '/'), book = LR.k.slice(5);
+    const blks = [...chap.querySelectorAll('.blk')], WS = /[\s\u200b\u2060\u00ad]/, flat = t => String(t || '').replace(/[\s\u200b\u2060\u00ad]+/g, '');
+    const SKIP = '.opg,.fnl,.tr-l,.sr,button';
+    const headOf = b => { const c = b.querySelector('.my'), k = c && [...c.querySelectorAll('p:not(.tr-l),h3')].map(e => e.textContent).join(''); return flat(k || (b.querySelector('.ko,.en') || b).textContent).slice(0, 40); };
+    const heads = blks.map(headOf);
+    const langOf = e => e.closest('.ko,.sk') ? 'ko' : e.closest('.en,.se') ? 'en' : 'my';
+    // 한 묶음·한 보기·한 말의 글자 줄 [{n 글자 마디, i 자리}] (빈칸 빼고)
+    const stream = (b, sent, l) => {
+      const w = document.createTreeWalker(b, NodeFilter.SHOW_TEXT), at = []; let s = '', n;
+      while ((n = w.nextNode())) {
+        const p = n.parentElement; if (!!p.closest('.sents') !== sent || langOf(p) !== l || p.closest(SKIP)) continue;
+        for (let i = 0; i < n.length; i++) if (!WS.test(n.data[i])) { s += n.data[i]; at.push([n, i]); }
+      }
+      return { s, at };
+    };
+    const nth = (s, t, n) => { let j = s.indexOf(t), a = j; while (j >= 0 && n-- > 0) { j = s.indexOf(t, j + 1); if (j >= 0) a = j; } return a; };
+    const blkOf = (i, x, t, l) => {
+      const has = b => !t || stream(b, false, l).s.includes(t);
+      if (blks[i] && heads[i] === x && has(blks[i])) return blks[i];
+      const near = f => blks.map((b, j) => [Math.abs(j - i), b, j]).filter(z => f(z[1], z[2])).sort((p, q) => p[0] - q[0]).map(z => z[1])[0];
+      return near((b, j) => heads[j] === x && has(b)) || (t ? near(has) : null);
+    };
+    const wrap = (st, a, z, r) => {   // 글자 줄 a~z 를 <u> 로 — 마디마다
+      const by = new Map(); for (let j = a; j < z; j++) { const [n, i] = st.at[j], q = by.get(n); if (q) q[1] = i + 1; else by.set(n, [i, i + 1]); }
+      const L = [...by]; L.forEach(([n, [p, q]], j) => {
+        const g = document.createRange(); g.setStart(n, p); g.setEnd(n, q);
+        const u = document.createElement('u'); u.className = 'my-ul' + (r.m && j === L.length - 1 ? ' has-m' : ''); u.dataset.ul = r.k; u.title = LRT.ul_open; if (!j) { u.tabIndex = 0; u.setAttribute('role', 'button'); } g.surroundContents(u);
+      });
+    };
+    const mark = r => (r.g || []).forEach(g => {
+      const b = blkOf(g.i, g.x, g.t, r.l); if (!b) return;
+      [false, true].forEach(sent => {
+        if (sent && !b.querySelector('.sents')) return;
+        let st = stream(b, sent, r.l), p = nth(st.s, g.t, g.n || 0);
+        if (p >= 0) { wrap(st, p, p + g.t.length, r); return; }
+        // '문장마다'에서 문장 차례가 달라 이어지지 않으면 문장 조각마다 (다른 보기에서 문장 중간까지 고른 것도)
+        g.t.split(/(?<=[.?!။”"])/).filter(t => t.length > 3).forEach(t => { st = stream(b, sent, r.l); const q = st.s.indexOf(t); if (q >= 0) wrap(st, q, q + t.length, r); });
+      });
+    });
+    const drawU = () => {
+      chap.querySelectorAll('u.my-ul').forEach(u => { const p = u.parentNode; u.replaceWith(...u.childNodes); p.normalize(); });
+      markGet('my-ul').filter(r => r.id === book && r.u === path).forEach(mark);
+    };
+    // 알림 한 줄 (내 서재로 가는 링크)
+    const H = document.documentElement, toastE = document.createElement('div'); toastE.className = 'my-toast'; toastE.setAttribute('role', 'status'); H.append(toastE);
+    let tT = null; const toast = (t, link) => { toastE.innerHTML = lrE(t) + (link ? ' <a href="/my/mynotes/#' + link + '">' + lrE(LRT.my_notes) + ' ›</a>' : ''); toastE.classList.add('on'); clearTimeout(tT); tT = setTimeout(() => toastE.classList.remove('on'), 4000); };
+    const copyT = t => { const src = '“' + t + '” — ' + LR.t + ' · ' + LR.s + ' (https://dhammadana.kr' + path + ')'; const ok = () => toast(LRT.ul_copied);
+      const old = () => { const a = document.createElement('textarea'); a.value = src; a.style.cssText = 'position:fixed;opacity:0'; document.body.append(a); a.select(); try { document.execCommand('copy'); ok(); } catch (e) {} a.remove(); };
+      if (navigator.clipboard) navigator.clipboard.writeText(src).then(ok, old); else old(); };
+    // 글을 고르면 뜨는 작은 창
+    const pop = document.createElement('div'); pop.className = 'my-pop'; pop.setAttribute('role', 'toolbar'); pop.setAttribute('aria-label', LRT.ul_h); pop.hidden = true;
+    pop.innerHTML = '<button type="button" data-p="u">' + lrE(LRT.ul_do) + '</button><button type="button" data-p="m">' + lrE(LRT.ul_note) + '</button><button type="button" data-p="c">' + lrE(LRT.ul_copy) + '</button>'; H.append(pop);
+    let sel = null, hold = 0, sT = null;
+    const COMB = /[\u102b-\u103e\u1056-\u1059\u105e-\u1060\u1062-\u1064\u1067-\u106d\u1071-\u1074\u1082-\u108d\u109a-\u109d\u0300-\u036f]/;
+    const pick = () => {   // 고른 곳 → 처음 고른 말의 글만, 문단 묶음마다
+      const S = getSelection(); if (!S || S.isCollapsed || !S.rangeCount) return null;
+      const R = S.getRangeAt(0); if (!chap.contains(R.commonAncestorContainer) && !R.intersectsNode(chap)) return null;
+      const seen = new Map(); let l = null, sent = null;
+      const w = document.createTreeWalker(chap, NodeFilter.SHOW_TEXT); let n;
+      while ((n = w.nextNode())) {
+        if (!R.intersectsNode(n)) continue;
+        const p = n.parentElement, b = p.closest('.blk'); if (!b || p.closest(SKIP) || !p.getClientRects().length) continue;
+        let a = n === R.startContainer ? R.startOffset : 0, z = n === R.endContainer ? R.endOffset : n.length; while (a < z && WS.test(n.data[a])) a++; while (z > a && WS.test(n.data[z - 1])) z--; if (z <= a) continue;
+        const L = langOf(p); if (l == null) { l = L; sent = !!p.closest('.sents'); } if (L !== l) continue;
+        const q = seen.get(b); if (q) q.end = [n, z]; else seen.set(b, { start: [n, a], end: [n, z], sent: !!p.closest('.sents') });
+      }
+      if (!seen.size) return null;
+      const g = [], text = [];
+      seen.forEach((q, b) => {
+        const st = stream(b, q.sent, l);
+        let a = st.at.findIndex(([n, i]) => n === q.start[0] && i >= q.start[1]), z = st.at.length;
+        while (z > 0 && !(st.at[z - 1][0] === q.end[0] && st.at[z - 1][1] < q.end[1])) z--;
+        if (a < 0 || z <= a) return;
+        // 미얀마 글자 한 덩어리 가운데에서 끊기지 않게
+        while (a > 0 && (COMB.test(st.s[a]) || st.s[a - 1] === '\u1039')) a--;
+        while (z < st.s.length && (COMB.test(st.s[z]) || st.s[z - 1] === '\u1039')) z++;
+        const t = st.s.slice(a, z); let c = 0, j = st.s.indexOf(t); while (j >= 0 && j < a) { c++; j = st.s.indexOf(t, j + 1); }
+        const i = blks.indexOf(b); g.push({ i, x: heads[i], t, ...(c ? { n: c } : {}) });
+        // 보일 글: 빈칸을 살려서 (문단·문장이 바뀌면 한 칸)
+        let o = ''; for (let k = a; k < z; k++) { const [n, i2] = st.at[k], pv = k > a && st.at[k - 1]; if (pv && (pv[0] === n ? WS.test(n.data[i2 - 1]) && i2 - pv[1] > 1 && /\s/.test(n.data.slice(pv[1] + 1, i2)) : /\s$/.test(pv[0].data) && pv[1] < pv[0].length - 1 || /^\s/.test(n.data) || pv[0].parentElement.closest('p,h3') !== n.parentElement.closest('p,h3') || (n.previousSibling && n.previousSibling.nodeName === 'BR'))) o += ' '; o += n.data[i2]; }
+        text.push(o);
+      });
+      return g.length ? { l, g, t: text.join(' '), r: R.getBoundingClientRect() } : null;
+    };
+    const touch = matchMedia('(pointer: coarse)').matches;
+    const onSel = () => {
+      const p = pick(); if (!p) { if (Date.now() > hold) { pop.hidden = true; sel = null; } return; }
+      sel = p; pop.hidden = false;
+      const pw = pop.offsetWidth, ph = pop.offsetHeight, r = p.r; let y = touch ? r.bottom + 14 : r.top - ph - 8;   // 휴대폰은 위에 기기 복사 메뉴가 뜨므로 아래에
+      if (y < 60) y = r.bottom + 14; if (y > innerHeight - ph - 12) y = Math.max(60, Math.min(r.top - ph - 50, innerHeight - ph - 12));
+      pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + 'px'; pop.style.top = y + 'px';
+    };
+    document.addEventListener('selectionchange', () => { clearTimeout(sT); sT = setTimeout(onSel, touch ? 350 : 120); });
+    pop.addEventListener('pointerdown', e => { hold = Date.now() + 900; e.preventDefault(); }); pop.addEventListener('mousedown', e => e.preventDefault());
+    addEventListener('scroll', () => { if (!pop.hidden && sel) { clearTimeout(sT); sT = setTimeout(onSel, 150); } }, { passive: true });
+    pop.addEventListener('click', e => {
+      const b = e.target.closest('[data-p]'), p = sel; if (!b || !p) return; hold = 0; pop.hidden = true; sel = null;
+      try { getSelection().removeAllRanges(); } catch (x) {}
+      if (b.dataset.p === 'c') { copyT(p.t); return; }
+      const r = { k: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), id: book, u: path, l: p.l, g: p.g, t: p.t, m: '', b: LR.t, s: LR.s, ts: Date.now() };
+      markPut('my-ul', r); drawU(); if (b.dataset.p === 'm') openU(r.k); else toast(LRT.ul_done, 'u');
+    });
+    // 밑줄을 누르면: 메모 적기 · 복사 · 지우기
+    const dlg = document.createElement('dialog'); dlg.className = 'my-dlg'; dlg.setAttribute('aria-labelledby', 'myDlgH');
+    dlg.innerHTML = '<form method="dialog"><h2 id="myDlgH">' + lrE(LRT.ul_h) + '</h2><blockquote></blockquote><label>' + lrE(LRT.ul_memo) + '<textarea rows="4"></textarea></label><p class="btns"><button type="button" class="btn pri" data-d="s">' + lrE(LRT.ul_save) + '</button><button type="button" class="btn" data-d="c">' + lrE(LRT.ul_copy) + '</button><button type="button" class="btn" data-d="x">' + lrE(LRT.ul_del) + '</button><button type="submit" class="btn">' + lrE(LRT.ul_close) + '</button></p></form>'; H.append(dlg);
+    let cur = null; const TA = dlg.querySelector('textarea');
+    const openU = k => { cur = markGet('my-ul').find(x => x.k === k); if (!cur) return; const q = dlg.querySelector('blockquote'); q.textContent = cur.t; q.lang = cur.l; TA.value = cur.m || ''; if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); TA.focus(); };
+    const closeU = () => { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); };
+    dlg.addEventListener('click', e => {
+      if (e.target === dlg) { if (TA.value.trim() === (cur.m || '')) closeU(); return; }
+      const b = e.target.closest('[data-d]'); if (!b || !cur) return;
+      if (b.dataset.d === 'c') { closeU(); copyT(cur.t); return; }
+      if (b.dataset.d === 's') { markPut('my-ul', { ...cur, m: TA.value.trim(), ts: Date.now() }); toast(LRT.ul_saved, 'u'); } else { markDel('my-ul', cur.k); toast(LRT.ul_deld); }
+      closeU(); drawU();
+    });
+    chap.addEventListener('click', e => { const u = e.target.closest('u.my-ul'); if (u && getSelection().isCollapsed) { e.preventDefault(); openU(u.dataset.ul); } });
+    chap.addEventListener('keydown', e => { const u = e.target.closest('u.my-ul'); if (u && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openU(u.dataset.ul); } });
+    // 책갈피 — 위쪽 막대 단추: 화면 맨 위에 보이는 문단 묶음에 꽂고, 그 자리에서 다시 누르면 뺌
+    const bb = document.getElementById('bmBtn');
+    const topB = () => { const y = (LM.querySelector('.rbar').getBoundingClientRect().bottom || 0) + 24; let i = 0; blks.forEach((b, j) => { const r = b.getBoundingClientRect(); if ((r.width || r.height) && r.top <= y) i = j; }); return i; };
+    const bms = () => markGet('my-bm').filter(x => x.id === book && x.u === path);
+    let bmE = new Map();
+    const bmBtnDraw = () => { const v = bmE.has(blks[topB()]); if (bb.getAttribute('aria-pressed') !== String(v)) bb.setAttribute('aria-pressed', String(v)); };
+    const drawB = () => { blks.forEach(b => b.classList.remove('has-bm')); bmE = new Map(); bms().forEach(x => { const b = blkOf(x.i, x.x); if (b) { b.classList.add('has-bm'); bmE.set(b, x.k); } }); bmBtnDraw(); };
+    bb.addEventListener('click', () => {
+      const i = topB(), b = blks[i], k = bmE.get(b); if (!b) return;
+      if (k) { markDel('my-bm', k); toast(LRT.bm_deld); }
+      else { const e = [...b.querySelectorAll('.my p:not(.tr-l),.my h3')].find(p => flat(p.textContent)) || b.querySelector('.ko,.en') || b, t = [...e.childNodes].map(n => n.nodeType === 1 && n.matches(SKIP) ? '' : n.nodeName === 'BR' ? ' ' : n.textContent).join('').trim();
+        markPut('my-bm', { k: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), id: book, u: path, i, x: heads[i], t: t.length > 110 ? t.slice(0, 110).replace(/[\u1000-\u109f]*$/, m => m.length > 60 ? m : '') + '…' : t, l: langOf(e), b: LR.t, s: LR.s, ts: Date.now() }); toast(LRT.bm_done, 'b'); }
+      drawB();
+    });
+    let bT = null; addEventListener('scroll', () => { if (!bT) bT = setTimeout(() => { bT = null; bmBtnDraw(); }, 200); }, { passive: true });
+    drawU(); drawB(); redraws.push(() => { if (!dlg.open && pop.hidden) { drawU(); drawB(); } });
+    document.querySelectorAll('[data-vm]').forEach(b => b.addEventListener('click', bmBtnDraw));
+    // 내 서재에서 온 주소 #ul=<열쇠> · #bm=<열쇠> → 그 자리로 (글꼴이 늦게 와도 4초 동안 자리를 맞춤, 직접 넘기면 그만)
+    const goM = () => {
+      const m = location.hash.match(/^#(ul|bm)=(\w+)$/); if (!m) return;
+      const r = markGet('my-' + m[1]).find(x => x.k === m[2]); if (!r) return;
+      ['ko', 'en'].forEach(l => { const c = document.getElementById(l === 'ko' ? 'showKo' : 'showEn'); if (r.l === l && m[1] === 'ul' && c && !c.checked) c.click(); });
+      const vis = e => e && e.getClientRects().length, t0 = Date.now(); let stop = false, el = null;
+      const find = () => m[1] === 'bm' ? blkOf(r.i, r.x) : [...chap.querySelectorAll('u.my-ul[data-ul="' + r.k + '"]')].find(vis) || blkOf(r.g[0].i, r.g[0].x);
+      ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(n => addEventListener(n, () => { stop = true; }, { passive: true, once: true }));
+      const step = () => {
+        if (stop || Date.now() - t0 > 4000) return; const e = find();
+        if (!e) { toast(LRT.ul_lost); return; }
+        if (e !== el) { el = e; const o = m[1] === 'bm' ? e : e.closest('.srow,p,h3') || e; o.classList.add('q-at'); setTimeout(() => o.classList.remove('q-at'), 6000); if (m[1] === 'bm') e.setAttribute('tabindex', '-1'); try { e.focus({ preventScroll: true }); } catch (x) {} }
+        const y = m[1] === 'bm' ? LM.querySelector('.rbar').getBoundingClientRect().bottom + 14 : innerHeight / 3, d = e.getBoundingClientRect().top - y; if (Math.abs(d) > 3) scrollBy({ top: d, behavior: 'instant' });
+        setTimeout(step, 120);
+      };
+      step();
+    };
+    goM(); addEventListener('hashchange', goM);
+  }
   const mn = document.getElementById('myNotes');
   if (mn) {
     const list = document.getElementById('mnList'), esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -353,6 +531,11 @@
       mn.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
       ['s', 'w', 'm'].forEach(t => { const n = mn.querySelector('[data-n="' + t + '"]'); if (n) n.textContent = '(' + colGet(t).length + ')'; });
       { const P = posAll(), n = mn.querySelector('[data-n="r"]'); if (n) n.textContent = '(' + P.length + ')';
+        ['u', 'b'].forEach(t => { const n = mn.querySelector('[data-n="' + t + '"]'); if (n) n.textContent = '(' + markGet(t === 'u' ? 'my-ul' : 'my-bm').length + ')'; });
+        if (tab === 'u' || tab === 'b') {
+          const M = markGet(tab === 'u' ? 'my-ul' : 'my-bm').sort((a, b) => parseInt(b.k.slice(0, 8), 36) - parseInt(a.k.slice(0, 8), 36));
+          list.innerHTML = M.length ? M.map(x => '<div class="mn-item"><div class="mn-t"><p class="mn-q" lang="' + esc(x.l) + '">' + (tab === 'b' ? '🔖 ' : '') + esc(x.t) + '</p>' + (x.m ? '<p class="mn-memo mn-um">✎ ' + esc(x.m) + '</p>' : '') + '<a class="mn-src" href="' + esc(/^\/my\/read\/[\w./-]+$/.test(x.u) ? x.u + (tab === 'u' ? '#ul=' : '#bm=') + x.k : '/my/') + '">' + esc([x.b, x.s].filter(Boolean).join(' · ')) + '</a> <span class="mn-src">' + esc(new Date(parseInt(x.k.slice(0, 8), 36)).toLocaleDateString()) + '</span></div><button type="button" data-mdel="' + esc(x.k) + '">' + esc(LRT.mn_del) + '</button></div>').join('') : '<p class="muted">' + esc(tab === 'u' ? LRT.mn_ul_empty : LRT.mn_bm_empty) + '</p>'; return;
+        }
         if (tab === 'r') { list.innerHTML = P.length ? P.map(x => '<div class="mn-item">' + lrHtml(x) + '<button type="button" data-pdel="' + esc(x.k) + '" aria-label="' + esc(LRT.mn_del + ': ' + x.t) + '">' + esc(LRT.mn_del) + '</button></div>').join('') : '<p class="muted">' + esc(LRT.lr_empty) + '</p>'; return; } }
       const a = colGet(tab), md = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
       if (tab === 'm') { list.innerHTML = a.length ? a.map((x, i) => '<div class="mn-item"><div class="mn-t"><p class="mn-memo">' + esc(x.text) + '</p><a class="mn-src" href="' + esc(x.url) + '">' + esc(x.src) + (x.pg ? ' · ' + esc(mn.dataset.pg.replace('{n}', md(x.pg))) : '') + '</a> <span class="mn-src">' + esc(new Date(x.ts).toLocaleDateString()) + '</span></div><button type="button" data-del="' + i + '">' + esc(mn.dataset.del) + '</button></div>').join('') : '<p class="muted">' + esc(mn.dataset.mempty) + '</p>'; return; }
@@ -360,10 +543,11 @@
     };
     mn.addEventListener('click', e => {
       const tb = e.target.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; draw(); return; }
+      const md = e.target.closest('[data-mdel]'); if (md) { markDel(tab === 'u' ? 'my-ul' : 'my-bm', md.dataset.mdel); draw(); return; }
       const pd = e.target.closest('[data-pdel]'); if (pd) { posSet(pd.dataset.pdel, null); draw(); return; }
       const d = e.target.closest('[data-del]'); if (d) { const a = colGet(tab); a.splice(+d.dataset.del, 1); colSet(tab, a); draw(); }
     });
-    if (location.hash === '#m') tab = 'm';
+    if (/^#[mub]$/.test(location.hash)) tab = location.hash[1];
     draw(); redraws.push(draw);
   }
   // 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트의 index.json 을 받아 ① 내려받기 칸에 쪽 수·크기·만든 날 ② 판이 빌드 때와 다르면

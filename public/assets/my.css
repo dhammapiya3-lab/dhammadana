@@ -835,3 +835,35 @@ sup.kn{font-size:.65em;color:var(--ink-soft);line-height:0;margin:0 1px}
 .km-mrows li{overflow-wrap:anywhere}
 .km-s,.km-st,.km-q{overflow-wrap:anywhere}
 @media (max-width:600px){.km-sec.km-order .km-tw{overflow-x:auto}}
+
+/* 책 읽기: 밑줄 · 메모 · 책갈피 (운영자 요청 2026-12-24 — my.js) */
+u.my-ul{text-decoration:none;background:linear-gradient(transparent 62%,rgba(245,190,60,.55) 62%);cursor:pointer;border-radius:2px}
+u.my-ul:hover,u.my-ul:focus-visible{background:rgba(245,190,60,.45)}
+u.my-ul.has-m::after{content:"✎";font-size:.75em;margin-left:2px;color:var(--robe);font-weight:700}
+html.mode-mono u.my-ul{background:none;border-bottom:2px solid currentColor}
+html.mode-night u.my-ul{background:rgba(214,160,50,.32)}
+html.mode-contrast u.my-ul{background:none;border-bottom:3px solid #ff0}
+@media (prefers-color-scheme: dark){html:not(.mode-day):not(.mode-mono):not(.mode-contrast) u.my-ul{background:rgba(214,160,50,.32)}}
+.my-pop{position:fixed;z-index:60;display:flex;flex-wrap:wrap;gap:2px;max-width:calc(100vw - 16px);background:#2b2420;border-radius:12px;padding:4px;box-shadow:0 6px 18px rgba(0,0,0,.3);font-family:var(--my)}
+.my-pop[hidden]{display:none}
+.my-pop button{border:0;background:none;color:#fff;font:inherit;font-size:14px;line-height:1.6;min-height:40px;padding:6px 12px;border-radius:8px;cursor:pointer;touch-action:manipulation}
+.my-pop button:hover,.my-pop button:focus-visible{background:rgba(255,255,255,.18)}
+.my-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:70;max-width:calc(100vw - 24px);width:max-content;background:#2b2420;color:#fff;border-radius:10px;padding:10px 16px;font:14px/1.7 var(--my);opacity:0;visibility:hidden;transition:opacity .2s}
+.my-toast.on{opacity:1;visibility:visible}
+.my-toast a{color:#FFD98A;margin-left:6px;white-space:nowrap}
+.my-dlg{width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 40px);overflow:auto;overscroll-behavior:contain;box-sizing:border-box;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);padding:18px;font:16px/1.8 var(--my)}
+.my-dlg::backdrop{background:rgba(0,0,0,.4)}
+.my-dlg h2{margin:0 0 8px;font-size:18px}
+.my-dlg blockquote{margin:0 0 12px;padding:6px 12px;border-left:3px solid var(--robe);max-height:30vh;overflow:auto}
+.my-dlg textarea{display:block;width:100%;box-sizing:border-box;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.my-dlg .btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.my-dlg .btns .btn:not(.pri){background:var(--paper);color:var(--ink)}
+.my-dlg .btns .btn{font:inherit;font-size:14px;cursor:pointer;margin:0}
+.rb-bm{white-space:nowrap}
+.rb-tools .rb-bm[aria-pressed="true"]{background:var(--robe);border-color:var(--robe);color:#fff}
+.blk.has-bm{position:relative}
+.blk.has-bm::before{content:"🔖";position:absolute;left:-15px;top:14px;font-size:14px;line-height:1}
+@media (max-width:600px){.rb-tools .rb-bm{padding:0 8px;font-size:13px}}
+.mn-q{margin:0;overflow-wrap:anywhere}
+.mn-um{margin:4px 0;padding-left:10px;border-left:3px solid var(--line)}
+@media print{.my-pop,.my-toast{display:none!important}}

@@ -26,6 +26,8 @@ const KM_BASE = 'https://palistudy.dhammadana.kr/suttalog/kmbook/';
 const KMNOTES = () => Object.fromEntries(((JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8')).km_notes || {}).items || []).map(x => [x.ko, x.my]));
 const KMN = KMNOTES();
 const AV = f => crypto.createHash('md5').update(fs.readFileSync(path.join(root, 'public/assets', f))).digest('hex').slice(0, 8);
+// 책 읽기 화면 밑줄·책갈피 글자 (my.js 가 씀 — 운영자 요청 2026-12-24)
+const RDK = ['ul_do', 'ul_note', 'ul_copy', 'ul_copied', 'ul_done', 'ul_h', 'ul_memo', 'ul_save', 'ul_saved', 'ul_del', 'ul_deld', 'ul_close', 'ul_open', 'ul_lost', 'bm_done', 'bm_deld', 'my_notes'];
 const KMLIB = (() => { const sb = { self: {} }; new Function('self', fs.readFileSync(path.join(root, 'public/assets/kmbook.js'), 'utf8'))(sb.self); return sb.self.KMBOOK; })();
 export async function kmFetch() {
   const get = async (env, name, json) => {
@@ -445,7 +447,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
 <nav class="main" aria-label="${T('home')}">${NAVS.map(([k, h, l]) => `<a href="${h}"${k === navOf(cls) ? ' class="on" aria-current="page"' : ''}>${T(l)}</a>`).join('')}</nav>
 </div></header>
 <div class="zg-bar" id="zgBar" role="note" hidden><div class="wrap"><p>ⓘ ${T('zg_bar')} <a href="/my/font/">${T('zg_bar_more')} →</a></p><button type="button" class="zg-x" aria-label="${T('zg_close')}">✕</button></div></div>
-<main id="main" tabindex="-1"${lr ? ` data-lr="${esc(JSON.stringify(lr))}"` : ''}${lrb ? ` data-lrb="${esc(lrb)}"` : ''}${lr || lrb || cls === 'mine' ? ` data-lrt="${esc(JSON.stringify(Object.fromEntries(['lr_go', 'lr_read', 'lr_last', 'lr_sent', 'lr_empty', 'lec_memo_pg', 'mn_del'].map(k => [k, UI[k].my]))))}"` : ''}>
+<main id="main" tabindex="-1"${lr ? ` data-lr="${esc(JSON.stringify(lr))}"` : ''}${lrb ? ` data-lrb="${esc(lrb)}"` : ''}${lr || lrb || cls === 'mine' ? ` data-lrt="${esc(JSON.stringify(Object.fromEntries(['lr_go', 'lr_read', 'lr_last', 'lr_sent', 'lr_empty', 'lec_memo_pg', 'mn_del', ...(cls === 'mine' ? ['mn_ul_empty', 'mn_bm_empty'] : lr && /^book-/.test(lr.k) ? RDK : [])].map(k => [k, UI[k].my]))))}"` : ''}>
 ${body}
 </main>
 <footer class="foot"><div class="wrap"><p>${T('footer')}</p><p class="contact"><b>${T('contact_label')}</b> · <span class="nw">${T('contact_admin')}</span> · <span class="nw">${T('contact_email')} <a href="mailto:dhammapiya3@gmail.com">dhammapiya3@gmail.com</a></span> · <span class="nw">${T('contact_phone')} <a href="tel:+821032395401">010-3239-5401</a></span></p><p class="font-help"><a href="/my/font/">ⓘ ${T('font_link')}</a></p><p><a href="/my/">${T('site_name')}</a> · <a href="/" lang="ko">붓다담마 법보시 도서관 (한국어)</a></p></div></footer>
@@ -637,6 +639,7 @@ ${bkNotes(b, en)}</div>` });
 <a class="rb-book" href="/my/book/${id}/">${esc(par.title)}</a>
 <span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button>
 <span class="vmode" role="group" aria-label="${T('view_mode')}"><button type="button" data-vm="para" aria-pressed="true">${T('by_para')}</button><button type="button" data-vm="sent" aria-pressed="false">${T('by_sent')}</button></span>
+<button type="button" id="bmBtn" class="rb-bm" aria-pressed="false" aria-label="${T('bm_lab')}">🔖 <span>${T('bm_do')}</span></button>
 <label class="kot"><input type="checkbox" id="showKo" checked> ${T('show_ko')}</label>${en ? `<label class="kot"><input type="checkbox" id="showEn" checked> ${T('show_en')}</label>` : ''}</span>
 </div></div>
 <article class="wrap chap${en && !c.only ? ' has-en' : ''}${c.only ? ' only' : ''}">
