@@ -1,0 +1,508 @@
+[
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     518,
+     272,
+     790,
+     310
+    ],
+    "ko": "흔들리지 않는 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      514,
+      304,
+      772,
+      342
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     518,
+     308,
+     796,
+     445
+    ],
+    "ko": "세상을 스쳐 가는 폭풍이 닿지 못할 만큼\n깊은 굳건함이 있습니다.\n이것은 그 굳건함에 관한 이야기입니다.\n그 고요한 힘은 바람에 맞서는 데서가\n아니라, 바람이 아무 영향도 주지 못할\n만큼 단단한 데서 나옵니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      514,
+      346,
+      784,
+      430
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     554,
+     84,
+     790,
+     166
+    ],
+    "ko": "고요한 위엄을\n지닌 분",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      548,
+      86,
+      764,
+      166
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     554,
+     176,
+     794,
+     372
+    ],
+    "ko": "제따와나 승원에\n라꾼다까 밧디야라는 장로가\n살았습니다. 몸집은 작았지만\n그는 마지막 목표에 이른 이,\n곧 아라한이었습니다.\n\n그에게는 깊고 한결같은\n평화가 배어 있었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      548,
+      172,
+      782,
+      370
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     38,
+     564,
+     80
+    ],
+    "ko": "말의 바람",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      236,
+      38,
+      564,
+      80
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     84,
+     750,
+     172
+    ],
+    "ko": "그의 작은 몸집을 보고, 아직 깨닫지 못한 어린 사미들이 자주 그를 괴롭혔습니다.\n그들은 그의 몸만 보았을 뿐, 드넓은 마음은 보지 못했습니다.\n그들의 말과 행동은 쉼 없이 몰아치는 어지러운 바람이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      50,
+      88,
+      750,
+      170
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     322,
+     434,
+     356
+    ],
+    "ko": "“작은아버지, 이 생활이 즐거우세요?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      40,
+      330,
+      434,
+      361
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     356,
+     400,
+     442
+    ],
+    "ko": "그들은 장로의 귀와 코를 잡아당기며 물었습니다.\n“작은아버지, 교단에서 지내기가 싫증 나지 않으세요?\n즐거우세요?” 날마다 이렇게 시달리면서도 장로는\n원망하지도 언짢아하지도 않고 흔들림이 없었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      40,
+      361,
+      396,
+      438
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     46,
+     396,
+     88
+    ],
+    "ko": "비구들이 본 한결같음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      40,
+      48,
+      390,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     116,
+     396,
+     392
+    ],
+    "ko": "다른 비구들이 설법당에서\n이 일을 두고 이야기했습니다.\n그들은 라꾼다까 밧디야 장로가\n날마다 시달리면서도 화내거나\n언짢아하는 기색을 조금도\n보이지 않는 것을 보았습니다.\n그 한결같음이 그대로\n가르침이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      40,
+      136,
+      380,
+      376
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     446,
+     84,
+     770,
+     126
+    ],
+    "ko": "스승께서 오시다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      440,
+      86,
+      734,
+      124
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     446,
+     132,
+     776,
+     384
+    ],
+    "ko": "그들이 이야기하고 있을 때\n스승께서 들어오시어 무슨 이야기를\n하고 있는지 물으셨습니다.\n비구들은 끊임없이 놀림을 받아도\n흔들리지 않는 장로의 평온함을\n말씀드렸습니다. 귀 기울여 들으신\n부처님께서는 지혜로 이 일을\n환히 밝혀 주려 하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      440,
+      136,
+      758,
+      376
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     46,
+     390,
+     88
+    ],
+    "ko": "번뇌에서 벗어남",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      40,
+      48,
+      284,
+      122
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     104,
+     398,
+     396
+    ],
+    "ko": "부처님께서는 그들이 본 것이\n옳다고 확인해 주셨습니다.\n“그렇다, 비구들이여.\n번뇌가 다한 이들은 화내지도\n원망하지도 않는다. 단단한 바위처럼\n움직이지 않고 흔들리지 않는다.”\n부처님께서는 장로의 이런 경지를\n도의 열매와 바로 이어\n말씀하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      40,
+      136,
+      398,
+      376
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     174,
+     20,
+     626,
+     66
+    ],
+    "ko": "지혜로운 이에 관한 가르침",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      174,
+      20,
+      626,
+      66
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     150,
+     66,
+     650,
+     98
+    ],
+    "ko": "스승께서는 이렇게 말씀하시고 다음 게송을 읊으셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      154,
+      68,
+      646,
+      97
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     371,
+     760,
+     446
+    ],
+    "ko": "한 덩어리로 된 단단한 바위가 바람에 흔들리지 않듯이\n지혜로운 이는 비난과 칭찬에 흔들리지 않는다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      52,
+      370,
+      752,
+      446
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     34,
+     760,
+     116
+    ],
+    "ko": "한 덩어리로 된 단단한 바위가 바람에 흔들리지 않듯이\n지혜로운 이는 비난과 칭찬에 흔들리지 않는다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      52,
+      36,
+      752,
+      114
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-06-Bhaddiya-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     38,
+     700,
+     120
+    ],
+    "ko": "비난과 칭찬이라는 삶의 바람 앞에서\n우리는 어디에서 우리의 바위를 찾을까요?",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      132,
+      40,
+      668,
+      118
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

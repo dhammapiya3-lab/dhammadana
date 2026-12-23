@@ -1,0 +1,865 @@
+[
+ {
+  "img": "images/Dhp-a-06-07-Kana-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     11,
+     720,
+     94
+    ],
+    "ko": "깊고 맑은 호수",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 46,
+    "wipe": [
+     [
+      210,
+      34,
+      590,
+      90
+     ]
+    ],
+    "wgrow": 3,
+    "fs": 46,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     94,
+     680,
+     134
+    ],
+    "ko": "법구경에 담긴 분노와 지혜 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      132,
+      98,
+      668,
+      131
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     11,
+     384,
+     51
+    ],
+    "ko": "비구들이 피해 간 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      37,
+      34,
+      264,
+      67
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     51,
+     387,
+     190
+    ],
+    "ko": "작은 마을에 까나라는 젊은 여인이 깊은\n원망을 품고 살았습니다. 탁발하는 비구를\n볼 때마다 욕하고 헐뜯었습니다. 그 원망이\n어찌나 심했던지 비구들은 마침내 그 길에\n들어서지도 않게 되었고, 그 분노 때문에\n날마다 하는 수행에 지장을 받았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      68,
+      344,
+      178
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     10,
+     384,
+     50
+    ],
+    "ko": "혼수 과자 네 번",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      37,
+      34,
+      368,
+      67
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     50,
+     387,
+     189
+    ],
+    "ko": "까나의 분노는 신세를 망쳤다는 생각에서\n나왔습니다. 어머니가 혼수로 마련한 과자를\n네 번이나 비구들에게 보시한 것입니다.\n빈손으로 남편 집에 보내진 까나의 결혼은\n깨졌습니다. 까나는 비구들이 삶을 망쳤다고\n믿고 자기 불행을 그들 탓으로 돌렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      68,
+      370,
+      178
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     37,
+     317,
+     117
+    ],
+    "ko": "부처님의\n온화한 물음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      37,
+      42,
+      264,
+      117
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     130,
+     318,
+     379
+    ],
+    "ko": "이 다툼을 들으신 부처님께서는\n까나의 집으로 가셨습니다.\n어머니가 음식을 올린 뒤,\n부처님께서는 까나를 꾸짖지 않고\n까나를 보자고 하셨습니다.\n그러고는 어머니에게 간단하고\n곧은 질문을 하나 하셨습니다.\n\n“내 제자들은 그대가 준 것을\n받았는가, 주지 않은 것을\n받았는가?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      131,
+      314,
+      306
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     498,
+     37,
+     776,
+     117
+    ],
+    "ko": "남 탓을\n내려놓다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      490,
+      40,
+      760,
+      117
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     498,
+     117,
+     784,
+     406
+    ],
+    "ko": "이 분명한 이치 앞에서 먼저\n어머니가, 이어서 까나 자신이\n사실을 인정했습니다. 비구들은\n기꺼이 준 것을 받았을 뿐이니\n잘못이 없다는 것입니다.\n\n이렇게 분명히 알게 되자\n까나의 원망은 사라졌습니다.\n까나는 스승께 절을 올리고\n용서를 빌었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      490,
+      131,
+      778,
+      413
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     37,
+     317,
+     117
+    ],
+    "ko": "두 가지 재산",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      37,
+      42,
+      264,
+      117
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     99,
+     317,
+     379
+    ],
+    "ko": "부처님께서 까나에게 담마를\n가르치시자 까나는 ‘출세간의\n재산’인 수다원과를 얻었습니다.\n까나가 달라졌다는 소식을 들은\n그 지역의 왕은 크게 감동하여\n까나를 자기 딸로 삼았습니다.\n왕은 넉넉한 집안과의 혼인을\n마련해 주어 까나에게\n‘세간의 재산’을 주었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      131,
+      312,
+      379
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     18,
+     756,
+     62
+    ],
+    "ko": "전생 이야기",
+    "cover": null,
+    "align": "right",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      448,
+      24,
+      764,
+      62
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     72,
+     784,
+     160
+    ],
+    "ko": "설법당에서 비구들은 그토록 괴로워하던 마음을 가라앉히신 부처님의 능력에 감탄했습니다.\n부처님께서는 “내가 까나를 내 말에 따르게 한 것은 이번이 처음이 아니다.”라고 설명하셨습니다.\n비구들이 청하자 부처님께서는 이 다툼의 오랜 원인이 된 전생의 일을 들려주기 시작하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      75,
+      784,
+      163
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     18,
+     720,
+     62
+    ],
+    "ko": "쥐와 고양이들과 석공",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      109,
+      24,
+      693,
+      64
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     67,
+     755,
+     173
+    ],
+    "ko": "부처님께서는 전생에 까나가 큰 보물을 지키는 쥐로 태어났다고 설명하셨습니다.\n네 비구는 욕심 많은 고양이 네 마리였습니다. 그리고 부처님 자신은 자비로운\n석공인 보살이셨는데, 쥐는 그와 벗이 되어 날마다 동전 한 닢을 주었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      69,
+      744,
+      168
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     18,
+     756,
+     62
+    ],
+    "ko": "수정 굴",
+    "cover": null,
+    "align": "right",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      520,
+      24,
+      764,
+      62
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     404,
+     70,
+     756,
+     197
+    ],
+    "ko": "고양이 네 마리는 차례로 쥐를 붙잡아\n먹이를 빼앗았고, 쥐는 몹시 여위었습니다.\n쥐를 구하려고 석공(보살)은\n맑은 수정 덩어리를 가져다가\n속을 파서 쥐에게 굴을 만들어 주었습니다.",
+    "cover": null,
+    "align": "right",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      398,
+      75,
+      764,
+      186
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     595,
+     198,
+     756,
+     293
+    ],
+    "ko": "이 안전한 곳에서\n쥐는 이제 괴롭히던\n고양이들에게\n마음 놓고 맞섰습니다.",
+    "cover": null,
+    "align": "right",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      595,
+      186,
+      764,
+      277
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     18,
+     720,
+     62
+    ],
+    "ko": "스스로를 무너뜨린 분노",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      222,
+      24,
+      578,
+      64
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     67,
+     755,
+     173
+    ],
+    "ko": "쥐가 맞서는 데 격분했지만 쥐에게 닿을 수 없었던 첫 번째 고양이는 분노에 눈이 멀어\n수정에 세차게 달려들다 ‘가슴뼈가 부서졌습니다’. 제 분노가 죽음을 불렀습니다.\n고양이 네 마리 모두 하나씩 같은 운명을 맞아 자신의 사나움 때문에 쓰러졌습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      72,
+      760,
+      168
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     18,
+     720,
+     62
+    ],
+    "ko": "변함없이 되풀이되는 일",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      227,
+      24,
+      573,
+      62
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     67,
+     755,
+     173
+    ],
+    "ko": "부처님께서는 이렇게 맺으셨습니다. “전에 내가 고양이들에게서 쥐를 지켜 주고\n두려움을 가라앉혔듯이, 오늘은 까나를 자신의 분노에서 지켜 주고 그 마음을 가라앉혀\n고요한 호수처럼 맑게 하였다.” 행위와 결과의 실은 여러 생에 걸쳐 이어집니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      74,
+      752,
+      168
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     18,
+     720,
+     62
+    ],
+    "ko": "지혜로운 이의 지혜",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      227,
+      24,
+      573,
+      64
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     131,
+     736,
+     194
+    ],
+    "ko": "깊고 맑으며 흐리지 않은 호수처럼\n지혜로운 이는 담마를 듣고 이와 같이 맑아진다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      96,
+      134,
+      668,
+      189
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     37,
+     309,
+     122
+    ],
+    "ko": "혼란에서\n고요함으로",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      37,
+      38,
+      293,
+      122
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     114,
+     310,
+     382
+    ],
+    "ko": "담마, 곧 있는 그대로의 진리는\n맑은 물과 같습니다. 까나가\n마침내 그랬듯이 열린 마음으로\n들으면 담마는 우리의 생각을\n깨끗하게 해 줍니다.\n분노와 원망과 혼란의 진흙이\n가라앉으면, 거친 물결 아래\n늘 있던 본래의 흔들림 없는\n맑음이 드러납니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      131,
+      304,
+      389
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-07-Kana-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     24,
+     720,
+     74
+    ],
+    "ko": "호수가 주는 교훈",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      230,
+      29,
+      570,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     286,
+     91,
+     736,
+     130
+    ],
+    "ko": "이해하면 맑아진다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      280,
+      106,
+      696,
+      181
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     286,
+     130,
+     752,
+     184
+    ],
+    "ko": "남을 탓하면 마음이 흐려집니다. 원망으로 비뚤어지지 않고\n있는 그대로 보면 마음이 맑아집니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     286,
+     208,
+     736,
+     246
+    ],
+    "ko": "분노의 진짜 피해자",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      280,
+      222,
+      724,
+      299
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     286,
+     246,
+     752,
+     301
+    ],
+    "ko": "다스리지 않은 분노는 누구보다 분노를 품은 이를 해칩니다.\n제 분노 때문에 죽은 고양이들처럼 말입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     286,
+     323,
+     736,
+     362
+    ],
+    "ko": "지혜의 힘",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      280,
+      338,
+      708,
+      413
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     286,
+     362,
+     752,
+     416
+    ],
+    "ko": "담마를 들으면 깊은 내면의 평화와 확신이 생겨,\n괴로운 마음이 깊고 맑은 호수로 바뀝니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
