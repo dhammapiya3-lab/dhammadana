@@ -72,11 +72,11 @@
 "zip": 12610026
 },
 "Ajahn-Mun": {
-"n": 154,
-"pdf": 163177933,
-"pdfs": 16700301,
-"stories": 12,
-"zip": 162872908
+"n": 302,
+"pdf": 312926014,
+"pdfs": 31762783,
+"stories": 22,
+"zip": 312566578
 },
 "Ajahn-Mun/01-Early-Years": {
 "n": 15,
@@ -138,6 +138,56 @@
 "pdf": 9584829,
 "zip": 9327495
 },
+"Ajahn-Mun/13-Asceticism": {
+"n": 11,
+"pdf": 11571604,
+"zip": 11314342
+},
+"Ajahn-Mun/14-Ghosts": {
+"n": 15,
+"pdf": 16422515,
+"zip": 16165097
+},
+"Ajahn-Mun/15-Teaching": {
+"n": 12,
+"pdf": 15018517,
+"zip": 14757164
+},
+"Ajahn-Mun/16-Devas": {
+"n": 10,
+"pdf": 10156457,
+"zip": 9898533
+},
+"Ajahn-Mun/17-Chao-Khun-Upali": {
+"n": 11,
+"pdf": 10224375,
+"zip": 9962905
+},
+"Ajahn-Mun/18-Final-Battle": {
+"n": 38,
+"pdf": 37562943,
+"zip": 37280624
+},
+"Ajahn-Mun/19-Spiritual-Partner": {
+"n": 13,
+"pdf": 11776502,
+"zip": 11512483
+},
+"Ajahn-Mun/20-Buddhas-Visits": {
+"n": 15,
+"pdf": 15659278,
+"zip": 15393149
+},
+"Ajahn-Mun/21-The-Boxer": {
+"n": 15,
+"pdf": 15320024,
+"zip": 15053099
+},
+"Ajahn-Mun/22-Powerful-Magic": {
+"n": 8,
+"pdf": 8617349,
+"zip": 8356883
+},
 "Asoka": {
 "n": 103,
 "pdf": 144685182,
@@ -187,10 +237,10 @@
 },
 "Dhammapada": {
 "n": 722,
-"pdf": 392169475,
-"pdfs": 52181785,
+"pdf": 393439172,
+"pdfs": 52199047,
 "stories": 51,
-"zip": 391684954
+"zip": 392954649
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -439,13 +489,85 @@
 },
 "Dhammapada/05-06": {
 "n": 14,
-"pdf": 8941529,
-"zip": 8658658
+"pdf": 10211228,
+"zip": 9928353
 },
 "Dhammapada/05-07": {
 "n": 14,
 "pdf": 11236572,
 "zip": 10955736
+},
+"Dipa-Ma": {
+"n": 152,
+"pdf": 204551312,
+"pdfs": 18339994,
+"stories": 13,
+"zip": 204246349
+},
+"Dipa-Ma/01-Born-into-Buddhism": {
+"n": 12,
+"pdf": 16906561,
+"zip": 16635457
+},
+"Dipa-Ma/02-Awakening": {
+"n": 15,
+"pdf": 15841447,
+"zip": 15576542
+},
+"Dipa-Ma/03-Unshakeable-Peace": {
+"n": 13,
+"pdf": 18665227,
+"zip": 18392436
+},
+"Dipa-Ma/04-To-the-Edge-and-Beyond": {
+"n": 12,
+"pdf": 17302559,
+"zip": 17032911
+},
+"Dipa-Ma/05-Seeing-Through-Our-Stories": {
+"n": 12,
+"pdf": 16685641,
+"zip": 16405366
+},
+"Dipa-Ma/06-The-Deepest-Freedom": {
+"n": 10,
+"pdf": 13374155,
+"zip": 13106532
+},
+"Dipa-Ma/07-How-are-You-Living-Your-Life": {
+"n": 10,
+"pdf": 14150942,
+"zip": 13875474
+},
+"Dipa-Ma/08-Love-Bowing-to-Love": {
+"n": 11,
+"pdf": 15184404,
+"zip": 14910506
+},
+"Dipa-Ma/09-At-Home-in-Strange-Realms": {
+"n": 13,
+"pdf": 18998115,
+"zip": 18724398
+},
+"Dipa-Ma/10-Fearless-Daughter-of-the-Buddha": {
+"n": 9,
+"pdf": 13516118,
+"zip": 13244634
+},
+"Dipa-Ma/11-Ten-Lessons-To-Live-by": {
+"n": 12,
+"pdf": 15767530,
+"zip": 15489944
+},
+"Dipa-Ma/12-In-the-Presence-of-a-Master": {
+"n": 12,
+"pdf": 16343559,
+"zip": 16077267
+},
+"Dipa-Ma/13-The-Legacy-Continues": {
+"n": 11,
+"pdf": 15043110,
+"zip": 14775075
 },
 "Dipavamsa": {
 "n": 283,
@@ -566,60 +688,60 @@
 },
 "Foremost-Laymen": {
 "n": 157,
-"pdf": 229249980,
-"pdfs": 24266537,
+"pdf": 236775773,
+"pdfs": 24569338,
 "stories": 10,
-"zip": 228935346
+"zip": 236461136
 },
 "Foremost-Laymen/01-Tapussa-and-Bhallika": {
 "n": 14,
-"pdf": 20439104,
-"zip": 20164779
+"pdf": 21311458,
+"zip": 21037133
 },
 "Foremost-Laymen/02-Anathapindika": {
 "n": 24,
-"pdf": 36387262,
-"zip": 36111872
+"pdf": 37432415,
+"zip": 37157024
 },
 "Foremost-Laymen/03-Citta": {
 "n": 31,
-"pdf": 47786369,
-"zip": 47508084
+"pdf": 49016306,
+"zip": 48738021
 },
 "Foremost-Laymen/04-Hatthaka-Alavaka": {
 "n": 10,
-"pdf": 15194745,
-"zip": 14922215
+"pdf": 15646950,
+"zip": 15374419
 },
 "Foremost-Laymen/05-Mahanama": {
 "n": 14,
-"pdf": 19340743,
-"zip": 19063410
+"pdf": 19934179,
+"zip": 19656846
 },
 "Foremost-Laymen/06-Ugga": {
 "n": 15,
-"pdf": 21624407,
-"zip": 21354247
+"pdf": 22246527,
+"zip": 21976368
 },
 "Foremost-Laymen/07-Uggata": {
 "n": 13,
-"pdf": 19291639,
-"zip": 19020739
+"pdf": 19906805,
+"zip": 19635904
 },
 "Foremost-Laymen/08-Surambattha": {
 "n": 15,
-"pdf": 18528594,
-"zip": 18254982
+"pdf": 19198715,
+"zip": 18925100
 },
 "Foremost-Laymen/09-Jivaka": {
 "n": 11,
-"pdf": 21187427,
-"zip": 20369584
+"pdf": 22105014,
+"zip": 21287171
 },
 "Foremost-Laymen/10-Nakulapitu": {
 "n": 10,
-"pdf": 12438260,
-"zip": 12166113
+"pdf": 12945976,
+"zip": 12673829
 },
 "Foremost-Laywomen": {
 "n": 175,
@@ -2179,6 +2301,63 @@
 "n": 15,
 "pdf": 19142261,
 "zip": 18875807
+},
+"Perfections": {
+"n": 133,
+"pdf": 176798724,
+"pdfs": 18118943,
+"stories": 10,
+"zip": 176496720
+},
+"Perfections/01-Generosity": {
+"n": 15,
+"pdf": 20454263,
+"zip": 20187105
+},
+"Perfections/02-Morality": {
+"n": 15,
+"pdf": 20554299,
+"zip": 20286682
+},
+"Perfections/03-Renunication": {
+"n": 10,
+"pdf": 13515238,
+"zip": 13243648
+},
+"Perfections/04-Wisdom": {
+"n": 15,
+"pdf": 19547861,
+"zip": 19278001
+},
+"Perfections/05-Energy": {
+"n": 11,
+"pdf": 14370837,
+"zip": 14103469
+},
+"Perfections/06-Forbearance": {
+"n": 13,
+"pdf": 17447120,
+"zip": 17178563
+},
+"Perfections/07-Truthfulness": {
+"n": 13,
+"pdf": 16883274,
+"zip": 16615292
+},
+"Perfections/08-Resolution": {
+"n": 15,
+"pdf": 20093680,
+"zip": 19820806
+},
+"Perfections/09-Loving-Kindness": {
+"n": 14,
+"pdf": 20135437,
+"zip": 19866994
+},
+"Perfections/10-Equanimity": {
+"n": 12,
+"pdf": 16187613,
+"zip": 15918534
 },
 "Rasavahini": {
 "n": 259,
