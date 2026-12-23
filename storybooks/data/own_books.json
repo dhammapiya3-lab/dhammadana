@@ -140,6 +140,10 @@
    {
     "story": "033-Sammodamana.htm",
     "label": "33 Sammodamāna Jātaka"
+   },
+   {
+    "story": "034-Maccha.htm",
+    "label": "34 Maccha Jātaka"
    }
   ],
   "stories": {
@@ -3287,6 +3291,101 @@
      },
      {
       "img": "images/033-Sammodamana-38.jpg"
+     }
+    ]
+   },
+   "034-Maccha.htm": {
+    "file": "034-Maccha.htm",
+    "title": "34 Maccha Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/034-Maccha-01.jpg"
+     },
+     {
+      "img": "images/034-Maccha-02.jpg"
+     },
+     {
+      "img": "images/034-Maccha-03.jpg"
+     },
+     {
+      "img": "images/034-Maccha-04.jpg"
+     },
+     {
+      "img": "images/034-Maccha-05.jpg"
+     },
+     {
+      "img": "images/034-Maccha-06.jpg"
+     },
+     {
+      "img": "images/034-Maccha-07.jpg"
+     },
+     {
+      "img": "images/034-Maccha-08.jpg"
+     },
+     {
+      "img": "images/034-Maccha-09.jpg"
+     },
+     {
+      "img": "images/034-Maccha-10.jpg"
+     },
+     {
+      "img": "images/034-Maccha-11.jpg"
+     },
+     {
+      "img": "images/034-Maccha-12.jpg"
+     },
+     {
+      "img": "images/034-Maccha-13.jpg"
+     },
+     {
+      "img": "images/034-Maccha-14.jpg"
+     },
+     {
+      "img": "images/034-Maccha-15.jpg"
+     },
+     {
+      "img": "images/034-Maccha-16.jpg"
+     },
+     {
+      "img": "images/034-Maccha-17.jpg"
+     },
+     {
+      "img": "images/034-Maccha-18.jpg"
+     },
+     {
+      "img": "images/034-Maccha-19.jpg"
+     },
+     {
+      "img": "images/034-Maccha-20.jpg"
+     },
+     {
+      "img": "images/034-Maccha-21.jpg"
+     },
+     {
+      "img": "images/034-Maccha-22.jpg"
+     },
+     {
+      "img": "images/034-Maccha-23.jpg"
+     },
+     {
+      "img": "images/034-Maccha-24.jpg"
+     },
+     {
+      "img": "images/034-Maccha-25.jpg"
+     },
+     {
+      "img": "images/034-Maccha-26.jpg"
+     },
+     {
+      "img": "images/034-Maccha-27.jpg"
+     },
+     {
+      "img": "images/034-Maccha-28.jpg"
+     },
+     {
+      "img": "images/034-Maccha-29.jpg"
      }
     ]
    }
