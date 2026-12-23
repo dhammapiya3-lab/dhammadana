@@ -104,7 +104,10 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
   // ② 짝 자료 끝에 놓여 책 끝에 보이던 차례·각주·제목 묶음을 인쇄 자리로 옮김. f = 앞쪽 장 번호.
   const O = par.orig.slice();
   const fixes = {}, xAt = {};
-  if (extra) {
+  // 차례(seq) 없이 앞쪽 원서 문단만 따로 앞쪽 장으로 — front_or [[첫 원서 문단, 끝], …] = front 의 장 차례대로 (DL-0086 머리말, 2026-12-24)
+  if (extra && !extra.seq && extra.front_or) {
+    for (const b of blocks) { const f = extra.front_or.findIndex(([x, y]) => b.my.length && b.my.every(o => o >= x && o <= y)); if (f >= 0) { b.f = f; b.ch = 'f' + f; } }
+  } else if (extra) {
     for (const x of extra.fix || []) (fixes[x.o] = fixes[x.o] || []).push(x);
     const sp = new Set(extra.split || []);
     if (sp.size) {   // 여러 권 책의 차례 묶음을 권마다 나눔 — 문장 짝은 그 조각의 원서 문단 것만

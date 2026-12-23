@@ -37,6 +37,7 @@ def main(bid):
     O = json.load(open(os.path.join(REPO, f'content/parallel/{bid}.my.json'), encoding='utf-8'))['orig']
     xf = os.path.join(REPO, f'content/my-extra/{bid}.json')
     X = json.load(open(xf, encoding='utf-8')) if os.path.exists(xf) else {'seq': [], 'fix': []}
+    X.setdefault('seq', [])   # 앞쪽 장만 정한 책(front_or — DL-0086)은 seq 가 없음
     fix = {}
     for x in X.get('fix', []): fix.setdefault(x['o'], []).append(x)
     # 옮겨 적은 글을 한 줄로 (각주는 본문과 따로 — 쪽 아래 각주가 본문 문단 사이에 끼므로)

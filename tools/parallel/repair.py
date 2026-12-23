@@ -41,7 +41,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 b, lang = sys.argv[1], sys.argv[2]
 W = '--write' in sys.argv
 path = f'{ROOT}/content/parallel/{b}.{lang}.json'
-spec = f'{ROOT}/tools/parallel/repair_{b}.{lang}.tsv'
+spec = sys.argv[sys.argv.index('--spec') + 1] if '--spec' in sys.argv else f'{ROOT}/tools/parallel/repair_{b}.{lang}.tsv'   # --spec: 여러 원서를 따로 짝지어 합치는 책(DL-0086)의 권마다 목록
 d = json.load(open(path)); O = d['orig']; G = d['groups']
 T = json.load(open(f'{ROOT}/content/texts/{b}.json'))['body'].replace('\r\n', '\n')
 ms = list(re.finditer(r'^===\s*(.*?)\s*===\s*$', T, flags=re.M)); P = {}

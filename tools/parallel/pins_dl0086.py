@@ -3,7 +3,7 @@
 import os, re, json
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 body = json.load(open(os.path.join(REPO, 'content/texts/DL-0086.json')))['body'].replace('\r\n', '\n')
-O = json.load(open(os.path.join(REPO, 'tools/out/parallel/DL-0086.my.paras.json')))
+O = json.load(open(os.path.join(REPO, 'tools/out/parallel/DL-0086.v2.paras.json')))
 ms = list(re.finditer(r'^===\s*(.*?)\s*===\s*$', body, flags=re.M)); K = []
 for n, m in enumerate(ms, 1):
     end = ms[n].start() if n < len(ms) else len(body)
