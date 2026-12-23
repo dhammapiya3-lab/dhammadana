@@ -1,58 +1,20 @@
-After-Awakening 01-03-After-Awakening 14 장
-After-Awakening 04-Tapussa-Bhallika 11 장
-After-Awakening 05-Brahmas-Request 12 장
-After-Awakening 06-08-First-Teachings 15 장
-After-Awakening 10-11-Further-Attainments 12 장
-After-Awakening 12-Yasas-Going-Forth 11 장
-After-Awakening 13-14-Yasas-Parents 15 장
-After-Awakening 15-16-Yasas-Friends 11 장
-After-Awakening 20-Good-Group-of-Friends 10 장
-After-Awakening 21-35-Miracles 13 장
-After-Awakening 36-38-Kassapa-Brothers 15 장
-After-Awakening 39-40-King-Bimbisara 12 장
-After-Awakening 41-42-Sariputta-and-Others 13 장
 Dhammapada 04-11 14 장
-Dhammapada 05-02 15 장
-Dhammapada 05-03 15 장
-Dhammapada 05-04 13 장
-Mahasi 16-Indonesia 14 장
-Mahasi 17-Europe 12 장
-Mahasi 18-Foreigners 14 장
-Mahasi 19-Nepal 12 장
-Mahasi 20-Rangoon 10 장
-Mahasi 21-Passing 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 643 개 / 한글판 이야기 532 편
+R2 에 올림: 75 개 / 한글판 이야기 532 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 1408435바이트
-이야기 After-Awakening/01-03-After-Awakening {'pdf': 17293203, 'zip': 17024178, 'n': 14}
-이야기 After-Awakening/04-Tapussa-Bhallika {'pdf': 12608046, 'zip': 12335064, 'n': 11}
-이야기 After-Awakening/05-Brahmas-Request {'pdf': 13028810, 'zip': 12757042, 'n': 12}
-이야기 After-Awakening/06-08-First-Teachings {'pdf': 16953035, 'zip': 16680285, 'n': 15}
-이야기 After-Awakening/10-11-Further-Attainments {'pdf': 12890487, 'zip': 12618350, 'n': 12}
-이야기 After-Awakening/12-Yasas-Going-Forth {'pdf': 13427080, 'zip': 13158384, 'n': 11}
-이야기 After-Awakening/13-14-Yasas-Parents {'pdf': 16410403, 'zip': 16139195, 'n': 15}
-이야기 After-Awakening/15-16-Yasas-Friends {'pdf': 11886329, 'zip': 11615279, 'n': 11}
-이야기 After-Awakening/20-Good-Group-of-Friends {'pdf': 13111088, 'zip': 12836396, 'n': 10}
-이야기 After-Awakening/21-35-Miracles {'pdf': 14545557, 'zip': 14270427, 'n': 13}
-이야기 After-Awakening/36-38-Kassapa-Brothers {'pdf': 18698759, 'zip': 18417159, 'n': 15}
-이야기 After-Awakening/39-40-King-Bimbisara {'pdf': 15442781, 'zip': 15163598, 'n': 12}
-이야기 After-Awakening/41-42-Sariputta-and-Others {'pdf': 12895425, 'zip': 12609226, 'n': 13}
-책 After-Awakening {'pdf': 185938375, 'pdfs': 18475644, 'zip': 185623676, 'stories': 13, 'n': 164}
-이야기 Dhammapada/04-11 {'pdf': 6954190, 'zip': 6672873, 'n': 14}
-이야기 Dhammapada/05-02 {'pdf': 9349606, 'zip': 9065356, 'n': 15}
-이야기 Dhammapada/05-03 {'pdf': 9182050, 'zip': 8906595, 'n': 15}
-이야기 Dhammapada/05-04 {'pdf': 7360077, 'zip': 7082715, 'n': 13}
-책 Dhammapada {'pdf': 366180208, 'pdfs': 49154634, 'zip': 365708508, 'stories': 48, 'n': 682}
-이야기 Mahasi/16-Indonesia {'pdf': 17470481, 'zip': 17193779, 'n': 14}
-이야기 Mahasi/17-Europe {'pdf': 16325155, 'zip': 16057457, 'n': 12}
-이야기 Mahasi/18-Foreigners {'pdf': 15619783, 'zip': 15346726, 'n': 14}
-이야기 Mahasi/19-Nepal {'pdf': 15016425, 'zip': 14749590, 'n': 12}
-이야기 Mahasi/20-Rangoon {'pdf': 13330823, 'zip': 13067910, 'n': 10}
-이야기 Mahasi/21-Passing {'pdf': 18546479, 'zip': 18285669, 'n': 15}
-책 Mahasi {'pdf': 294103674, 'pdfs': 30177398, 'zip': 293764923, 'stories': 21, 'n': 243}
-내려받기 파일: 26 묶음 새로 만듦
+공개 주소 확인: 200 404186바이트
+이야기 Dhammapada/04-11 {'pdf': 6986443, 'zip': 6705126, 'n': 14}
+책 Dhammapada {'pdf': 366212461, 'pdfs': 49160788, 'zip': 365740761, 'stories': 48, 'n': 682}
+내려받기 파일: 2 묶음 새로 만듦
 글로 보기: 532 이야기
+To https://github.com/dhammapiya3-lab/dhammadana
+ ! [rejected]        storybooks -> storybooks (fetch first)
+error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
