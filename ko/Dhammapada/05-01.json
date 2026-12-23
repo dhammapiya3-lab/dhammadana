@@ -666,85 +666,30 @@
     "cover": null,
     "align": "left",
     "whole": true,
-    "em": 15,
+    "em": 17,
     "grow": 5,
     "parts": [
      {
       "rect": [
        40,
-       84,
+       92,
        406,
-       196
+       226
       ],
       "ko": "이어서 부처님께서는 ‘사’, ‘나’, ‘소’의 게송도\n채워 주시어 죄인들의 처지를 남김없이\n보여 주셨습니다. 고통이 이어지는 정확한 기간,\n그 괴로움을 스스로 지었다는 깨달음,\n그저 베풀고 계를 지킬 기회를 얻고자\n인간으로 태어나기를 바라는 간절한 마음입니다.",
       "align": "left",
-      "em": 15
+      "em": 17
      },
      {
       "rect": [
        40,
-       198,
+       232,
        406,
-       236
+       440
       ],
-      "ko": "Saṭṭhi vassasahassāni – paripuṇṇāni sabbaso –\nNiraye paccamānānaṁ, kadā anto bhavissati?",
+      "ko": "사: 꼬박 육만 년을 다 채우며 지옥에서 삶기는\n우리에게 언제나 끝이 오려나.\n\n나: 끝은 없다. 어디에 끝이 있으랴.\n끝은 보이지 않는다. 벗이여, 그때 나와 그대가\n악을 지었기 때문이다.\n\n소: 나 이제 이곳을 떠나 인간의 태를 얻으면,\n너그럽고 계를 갖추어 많은 선을 지으리라.",
       "align": "left",
-      "em": 13
-     },
-     {
-      "rect": [
-       40,
-       235,
-       406,
-       276
-      ],
-      "ko": "꼬박 육만 년을 다 채우며 지옥에서 삶기는 우리에게\n언제나 끝이 오려나.",
-      "align": "left",
-      "em": 14
-     },
-     {
-      "rect": [
-       40,
-       279,
-       406,
-       317
-      ],
-      "ko": "Natthi anto, kuto anto? Na anto paṭidissati.\nTadā hi pakataṁ pāpaṁ, mama tuyhañ-ca mārisa.",
-      "align": "left",
-      "em": 13
-     },
-     {
-      "rect": [
-       40,
-       316,
-       406,
-       357
-      ],
-      "ko": "끝은 없다. 어디에 끝이 있으랴. 끝은 보이지 않는다.\n벗이여, 그때 나와 그대가 악을 지었기 때문이다.",
-      "align": "left",
-      "em": 14
-     },
-     {
-      "rect": [
-       40,
-       360,
-       406,
-       398
-      ],
-      "ko": "So-haṁ nūna ito gantvā, yoniṁ laddhāna mānusiṁ,\nVadaññū sīlasampanno, kāhāmi kusalaṁ bahun-ti.",
-      "align": "left",
-      "em": 13
-     },
-     {
-      "rect": [
-       40,
-       397,
-       406,
-       438
-      ],
-      "ko": "나 이제 이곳을 떠나 인간의 태를 얻으면,\n너그럽고 계를 갖추어 많은 선을 지으리라.",
-      "align": "left",
-      "em": 14
+      "em": 17.5
      }
     ],
     "shape": "box",
