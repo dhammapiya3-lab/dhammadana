@@ -1,0 +1,672 @@
+[
+ {
+  "img": "images/09-Loving-Kindness-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      293,
+      374,
+      512,
+      429
+     ]
+    ],
+    "rect": [
+     293,
+     374,
+     512,
+     429
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     290,
+     368,
+     514,
+     400
+    ],
+    "ko": "자애 바라밀(mettā-pāramī)",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     290,
+     395,
+     514,
+     425
+    ],
+    "ko": "끝없는 선의로 가는 길",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      114,
+      70,
+      202,
+      86
+     ],
+     [
+      326,
+      70,
+      475,
+      86
+     ],
+     [
+      584,
+      70,
+      706,
+      86
+     ],
+     [
+      90,
+      362,
+      712,
+      400
+     ]
+    ],
+    "rect": [
+     90,
+     70,
+     712,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     99,
+     61,
+     218,
+     91
+    ],
+    "ko": "애욕의 갈망",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     325,
+     61,
+     478,
+     91
+    ],
+    "ko": "가까운 사이의 애정",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     582,
+     61,
+     707,
+     91
+    ],
+    "ko": "순수한 자애",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     351,
+     717,
+     405
+    ],
+    "ko": "갈애의 사랑(taṇhā-pema)은 애욕이고, 가정의 애정(geha-sita-pema)은 가까움에서 오는 탐욕으로,\n둘 다 해롭습니다. 자애의 사랑(mettā-pema)은 멀리서도 행복을 바라는 순수하고 끝없는 선의입니다.",
+    "align": "center",
+    "em": 14.0,
+    "dark": false,
+    "fs": 14.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      90,
+      362,
+      712,
+      402
+     ]
+    ],
+    "rect": [
+     90,
+     362,
+     712,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     351,
+     717,
+     406
+    ],
+    "ko": "성냄 없음(adosa-cetasika)은 여러 선행 속에서 일어납니다. 자애(mettā)는 그 가운데\n살아 있는 존재를 두고 ‘잘 지내고 행복하기를’이라는 한 가지 생각만 하는 특별한 것입니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      86,
+      362,
+      714,
+      400
+     ]
+    ],
+    "rect": [
+     86,
+     362,
+     714,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     349,
+     717,
+     405
+    ],
+    "ko": "자애를 닦기에 앞서 열다섯 가지 덕(mettā-pubba-bhāga)을 기릅니다. 곧음, 온화함,\n만족, 그리고 날개만 지닌 새처럼 필요 없는 일을 짊어지지 않는 홀가분함 등입니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      107,
+      384,
+      696,
+      422
+     ]
+    ],
+    "rect": [
+     107,
+     384,
+     696,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     372,
+     699,
+     427
+    ],
+    "ko": "자애는 숨 쉬는 모든 존재를 아우르는 한정 없는(anodhisa) 다섯 무리와,\n여자·남자·천신·사람·성자·아귀 등 한정된(odhisa) 일곱 무리로 향합니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      362,
+      664,
+      426
+     ]
+    ],
+    "rect": [
+     139,
+     362,
+     664,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     351,
+     664,
+     432
+    ],
+    "ko": "네 가지 바람, 곧 원한 없기를, 악의 없기를, 괴로움 없기를,\n스스로 행복하게 지내기를. 이것을 열두 부류의 존재에게\n열 방향으로, 또 방향 없이 보내면 자애를 펴는 528가지 방식이 됩니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      362,
+      664,
+      426
+     ]
+    ],
+    "rect": [
+     139,
+     362,
+     664,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     351,
+     664,
+     432
+    ],
+    "ko": "떠도는 마음을 가라앉히려면, 존재들을 둘씩(두려워하는 이와\n두려움 없는 이, 보이는 이와 보이지 않는 이), 또는 셋씩\n(키 큰 이, 작은 이, 중간인 이) 나누어 자애를 닦을 수 있습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      184,
+      360,
+      618,
+      427
+     ]
+    ],
+    "rect": [
+     184,
+     360,
+     618,
+     427
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     171,
+     354,
+     632,
+     434
+    ],
+    "ko": "경고: 애욕(rāga)은 자애인 척 꾸며 속입니다.\n성냄을 끄면 자애가 생기지만,\n집착이 일어나게 두면 자애는 무너집니다.",
+    "align": "center",
+    "em": 18,
+    "dark": true,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      362,
+      664,
+      426
+     ]
+    ],
+    "rect": [
+     139,
+     362,
+     664,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     349,
+     664,
+     434
+    ],
+    "ko": "보살 수완나사마는 자애에 힘입어 숲에서 살았습니다.\n그를 두려워하는 짐승도, 그가 두려워하는 짐승도 없었습니다.\n겁 많은 낀나라들까지 기뻐하며 그에게 다가왔습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      362,
+      664,
+      426
+     ]
+    ],
+    "rect": [
+     139,
+     362,
+     664,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     348,
+     664,
+     435
+    ],
+    "ko": "위사카 존자의 자애는 몹시 강하여, 그곳의 천신과\n약카들이 서로 사랑하게 되었습니다.\n존자가 떠나려 하자 나무신은 울었습니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "fs": 20.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      362,
+      664,
+      426
+     ]
+    ],
+    "rect": [
+     139,
+     362,
+     664,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     349,
+     664,
+     434
+    ],
+    "ko": "동물도 자애의 힘을 느낍니다. 뉘우친 사냥꾼이 덫에 걸린\n황금 거위를 자애로 정성껏 돌보자,\n덫에 깊이 팬 상처가 곧바로 아물었습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      362,
+      664,
+      426
+     ]
+    ],
+    "rect": [
+     139,
+     362,
+     664,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     351,
+     664,
+     432
+    ],
+    "ko": "억울하게 갇힌 보살들은 자신을 가둔 이들에게 자애를 보내\n몰입(jhāna)을 얻었습니다. 그 순수한 자애 때문에 잔인한 왕들은\n항복할 때까지 열로 타올랐습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      362,
+      664,
+      426
+     ]
+    ],
+    "rect": [
+     139,
+     362,
+     664,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     349,
+     664,
+     434
+    ],
+    "ko": "조련사들은 채찍과 갈고리를 씁니다. 부처님께서는 미쳐서\n달려드는 코끼리 날라기리를 아무 무기도 없이, 오직 자애의\n순수하고 압도하는 힘만으로 길들이셨습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      362,
+      664,
+      426
+     ]
+    ],
+    "rect": [
+     139,
+     362,
+     664,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     348,
+     664,
+     435
+    ],
+    "ko": "자애는 궁극적 실재이고 거룩한 머묾(brahma-vihāra)이며\n몰입(jhāna)에 이르는 길이자, 온 우주의 살아 있는\n모든 존재를 위한 궁극의 보호입니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "fs": 20.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

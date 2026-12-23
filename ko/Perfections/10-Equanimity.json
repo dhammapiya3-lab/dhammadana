@@ -1,0 +1,940 @@
+[
+ {
+  "img": "images/10-Equanimity-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      280,
+      347,
+      520,
+      421
+     ]
+    ],
+    "rect": [
+     280,
+     347,
+     520,
+     421
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     334,
+     536,
+     394
+    ],
+    "ko": "평온 바라밀\n(upekkhā-pāramī)",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     391,
+     544,
+     420
+    ],
+    "ko": "균형 잡힌 마음에 통달하기",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      80,
+      115,
+      216,
+      166
+     ],
+     [
+      77,
+      182,
+      221,
+      334
+     ]
+    ],
+    "rect": [
+     77,
+     115,
+     221,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     106,
+     219,
+     168
+    ],
+    "ko": "무관심이라는\n오해",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     159,
+     227,
+     358
+    ],
+    "ko": "우뻭카(upekkhā)는\n‘균형 잡힌 시각을\n가진다’는 뜻입니다.\n흔히 무관심이나\n태만으로 오해받습니다.\n참된 평온은 슬픔과\n행복의 대상에 주의를\n기울이면서도 흔들림\n없는 중립을 지킵니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      227,
+      88,
+      584,
+      114
+     ],
+     [
+      227,
+      117,
+      584,
+      179
+     ]
+    ],
+    "rect": [
+     227,
+     88,
+     584,
+     179
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     219,
+     75,
+     595,
+     109
+    ],
+    "ko": "균형의 뿌리: 깜맛사까(kammassakā)",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     222,
+     103,
+     590,
+     189
+    ],
+    "ko": "평온은 한 가지 진리에 기댑니다. 모든 존재는\n자기 업의 주인이며, 행복과 괴로움은 스스로 한 행위의\n유산입니다. 이것을 알면, 어쩔 수 없는 결과에\n괴로워하지 않으면서도 마음을 쓸 수 있습니다.",
+    "align": "center",
+    "em": 14.3,
+    "dark": false,
+    "fs": 15.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      147,
+      262,
+      200
+     ],
+     [
+      80,
+      218,
+      261,
+      349
+     ],
+     [
+      485,
+      379,
+      579,
+      402
+     ]
+    ],
+    "rect": [
+     78,
+     147,
+     579,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     133,
+     266,
+     206
+    ],
+    "ko": "평온의\n132가지 방법",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     202,
+     269,
+     354
+    ],
+    "ko": "‘자기 업의 주인’이라는\n원리는 열 방향의 열두 부류\n존재로 가지를 뻗고,\n방향 없는 열두 가지가\n더해집니다. 이렇게\n완전한 균형의 서로 다른\n방법 132가지가 됩니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     480,
+     371,
+     584,
+     404
+    ],
+    "ko": "한 가지 원리",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      272,
+      357,
+      530,
+      381
+     ],
+     [
+      184,
+      384,
+      614,
+      432
+     ]
+    ],
+    "rect": [
+     184,
+     357,
+     614,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     343,
+     560,
+     382
+    ],
+    "ko": "어려운 것의 가치",
+    "align": "center",
+    "em": 21.5,
+    "dark": false,
+    "fs": 22.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     371,
+     619,
+     444
+    ],
+    "ko": "탐욕과 성냄 같은 해로운 상태는 잡초처럼 절로 자랍니다.\n바라밀은 금을 캐듯 엄청난 노력이 듭니다. 참된 평온이 높이\n기려지는 것은 자애보다 훨씬 드물고 닦기 어렵기 때문입니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      131,
+      256,
+      221,
+      278
+     ],
+     [
+      546,
+      256,
+      701,
+      277
+     ],
+     [
+      264,
+      357,
+      538,
+      381
+     ],
+     [
+      211,
+      384,
+      589,
+      432
+     ]
+    ],
+    "rect": [
+     131,
+     256,
+     701,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     130,
+     249,
+     222,
+     280
+    ],
+    "ko": "미움·시기",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     554,
+     249,
+     694,
+     280
+    ],
+    "ko": "집착·괴로움",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     341,
+     560,
+     381
+    ],
+    "ko": "어려움의 폭",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     189,
+     372,
+     611,
+     445
+    ],
+    "ko": "원수는 우리를 미움과 시기로 끌어당기고, 벗은 집착과\n괴로움으로 끌어당깁니다. 참된 평온은 원수와 벗과\n무관한 이, 셋 모두를 똑같이 치우침 없이 대합니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      264,
+      72,
+      542,
+      106
+     ],
+     [
+      66,
+      211,
+      216,
+      306
+     ],
+     [
+      590,
+      198,
+      739,
+      298
+     ]
+    ],
+    "rect": [
+     66,
+     72,
+     739,
+     306
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     58,
+     549,
+     110
+    ],
+    "ko": "자애와 평온",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     202,
+     221,
+     314
+    ],
+    "ko": "자애(mettā)\n• 존재의 행복을 바람\n• 닦기가 더 쉬움\n• 낮은 몰입(jhāna)에\n이름",
+    "align": "left",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     590,
+     183,
+     742,
+     308
+    ],
+    "ko": "평온(upekkhā)\n• 존재의 업을 치우침\n없이 지켜봄\n• 몹시 어려움\n• 가장 높은 몰입\n(jhāna)에 이름",
+    "align": "left",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      490,
+      64,
+      747,
+      94
+     ],
+     [
+      477,
+      98,
+      760,
+      158
+     ]
+    ],
+    "rect": [
+     477,
+     64,
+     760,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     483,
+     51,
+     755,
+     93
+    ],
+    "ko": "털이 곤두서는 이야기",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     472,
+     83,
+     765,
+     174
+    ],
+    "ko": "삶의 온갖 변화 앞에서 평온을\n시험하려고 보살은 엄청난 재산을 버렸습니다.\n해진 누더기로 떠돌며, 마음을\n완성하려고 남들의 무례를 견뎠습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      240,
+      64,
+      571,
+      94
+     ],
+     [
+      250,
+      98,
+      555,
+      158
+     ]
+    ],
+    "rect": [
+     240,
+     64,
+     571,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     234,
+     50,
+     573,
+     95
+    ],
+    "ko": "묘지에서의 마지막 시험",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     80,
+     565,
+     177
+    ],
+    "ko": "보살은 해골을 베고 누워 끊임없는 괴롭힘을\n견뎠습니다. 변덕스러운 아이들이 날마다 침을 뱉고\n재를 던지며 놀렸습니다. 그는 이것을 고통이 아니라\n더없는 기회로 보았습니다.",
+    "align": "center",
+    "em": 14.25,
+    "dark": false,
+    "fs": 15.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      237,
+      362,
+      563,
+      390
+     ],
+     [
+      205,
+      392,
+      600,
+      426
+     ]
+    ],
+    "rect": [
+     205,
+     362,
+     600,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     342,
+     576,
+     383
+    ],
+    "ko": "사랑과 미움이 꺼지다",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     190,
+     375,
+     611,
+     442
+    ],
+    "ko": "보살은 잔인한 이들을 싫어하지도, 자신을 공경하는 지혜로운\n이들을 좋아하지도 않았습니다. 미움과 사랑을 모두 가라앉히고\n거룩한 평온을 이루었습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      323,
+      86,
+      478,
+      138
+     ],
+     [
+      315,
+      163,
+      486,
+      330
+     ],
+     [
+      70,
+      230,
+      138,
+      264
+     ],
+     [
+      666,
+      230,
+      730,
+      264
+     ]
+    ],
+    "rect": [
+     70,
+     86,
+     730,
+     330
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     312,
+     74,
+     490,
+     145
+    ],
+    "ko": "평온의\n가짜들",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     312,
+     148,
+     491,
+     342
+    ],
+    "ko": "가짜를 조심하십시오.\n미혹(moha)과 게으름\n(kosajja)은 평온인 척\n꾸밉니다. 선행을 꺼리거나\n넋을 놓고 있는 것은\n속임수입니다.\n참된 평온은 생생히\n알아차리고 깊이 주의하며,\n흠 없이 고요합니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     219,
+     141,
+     271
+    ],
+    "ko": "게으름\n(kosajja)",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     661,
+     219,
+     734,
+     271
+    ],
+    "ko": "미혹\n(moha)",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      293,
+      325,
+      506,
+      349
+     ],
+     [
+      240,
+      352,
+      560,
+      370
+     ],
+     [
+      280,
+      369,
+      528,
+      386
+     ],
+     [
+      232,
+      389,
+      566,
+      437
+     ]
+    ],
+    "rect": [
+     232,
+     325,
+     566,
+     437
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     306,
+     520,
+     344
+    ],
+    "ko": "궁극의 균형",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     337,
+     560,
+     367
+    ],
+    "ko": "Sukha-dukkhe tulā-bhūto",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     356,
+     560,
+     386
+    ],
+    "ko": "“즐거움과 괴로움 속에 저울처럼 되어”",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     229,
+     375,
+     570,
+     441
+    ],
+    "ko": "고유한 중립(tatra-majjhattatā)이 완성되면 마음은\n흔들리지 않습니다. 이것이 평온의\n고귀한 깨달음입니다.",
+    "align": "center",
+    "em": 14.3,
+    "dark": false,
+    "fs": 15.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

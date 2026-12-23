@@ -1,0 +1,1276 @@
+[
+ {
+  "img": "images/01-Generosity-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      204,
+      294,
+      600,
+      330
+     ],
+     [
+      276,
+      334,
+      524,
+      365
+     ],
+     [
+      160,
+      368,
+      650,
+      394
+     ]
+    ],
+    "rect": [
+     160,
+     294,
+     650,
+     394
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     275,
+     645,
+     334
+    ],
+    "ko": "보시 바라밀",
+    "align": "center",
+    "em": 38,
+    "dark": false,
+    "fs": 39.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     324,
+     645,
+     366
+    ],
+    "ko": "그림으로 보는 다나(dāna)",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     157,
+     360,
+     651,
+     395
+    ],
+    "ko": "공덕의 원리와, 온전히 내려놓음에 이르는 길을 알아봅니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      51,
+      725,
+      78
+     ],
+     [
+      77,
+      240,
+      182,
+      282
+     ],
+     [
+      77,
+      318,
+      182,
+      359
+     ],
+     [
+      624,
+      240,
+      733,
+      282
+     ],
+     [
+      624,
+      318,
+      733,
+      359
+     ]
+    ],
+    "rect": [
+     77,
+     51,
+     733,
+     359
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     46,
+     739,
+     79
+    ],
+    "ko": "다나(dāna)는 베풀려는 순수한 의도입니다. 참된 보시에는 네 가지 조건이 갖추어져야 합니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     228,
+     192,
+     288
+    ],
+    "ko": "1. 기꺼이\n베푸는 이",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     306,
+     192,
+     366
+    ],
+    "ko": "2. 알맞은\n물건",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     619,
+     228,
+     739,
+     288
+    ],
+    "ko": "2. 앞에 있는\n받는 이",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     619,
+     306,
+     739,
+     366
+    ],
+    "ko": "3. 청정한\n의도",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      96,
+      307,
+      349,
+      371
+     ],
+     [
+      96,
+      307,
+      349,
+      371
+     ],
+     [
+      96,
+      332,
+      349,
+      371
+     ],
+     [
+      448,
+      307,
+      709,
+      387
+     ],
+     [
+      448,
+      332,
+      709,
+      387
+     ]
+    ],
+    "rect": [
+     96,
+     307,
+     709,
+     387
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     294,
+     357,
+     332
+    ],
+    "ko": "다나(보시)",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     321,
+     360,
+     378
+    ],
+    "ko": "가진 것을 건네주는 일로, 흔히\n앞날에 천상의 과보를 바랍니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     442,
+     292,
+     714,
+     331
+    ],
+    "ko": "빠릿짜가(버리고 베풂)",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     437,
+     321,
+     718,
+     397
+    ],
+    "ko": "온전한 내려놓음입니다. 내 것이라는\n생각을 아주 버리고, 받는 이가 없어도\n재산을 놓아 버립니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "fs": 17.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      131,
+      234,
+      174
+     ],
+     [
+      78,
+      208,
+      213,
+      302
+     ],
+     [
+      612,
+      131,
+      696,
+      152
+     ],
+     [
+      612,
+      177,
+      704,
+      198
+     ],
+     [
+      612,
+      222,
+      704,
+      262
+     ],
+     [
+      620,
+      288,
+      696,
+      310
+     ],
+     [
+      604,
+      339,
+      714,
+      362
+     ]
+    ],
+    "rect": [
+     61,
+     131,
+     714,
+     362
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     119,
+     237,
+     182
+    ],
+    "ko": "마하빠릿짜가:\n궁극의 버림",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     202,
+     230,
+     304
+    ],
+    "ko": "완전한 깨달음을\n이루려면 비상한\n버림이 필요합니다.",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "fs": 20.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     602,
+     122,
+     707,
+     156
+    ],
+    "ko": "1. 재산",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     602,
+     167,
+     707,
+     201
+    ],
+    "ko": "2. 왕국",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     602,
+     209,
+     707,
+     269
+    ],
+    "ko": "3. 아내와\n자녀",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     602,
+     278,
+     707,
+     313
+    ],
+    "ko": "4. 팔다리",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     589,
+     330,
+     720,
+     364
+    ],
+    "ko": "5. 눈 또는 목숨",
+    "align": "center",
+    "em": 18.0,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      429,
+      80,
+      666,
+      162
+     ],
+     [
+      250,
+      246,
+      533,
+      277
+     ],
+     [
+      240,
+      298,
+      536,
+      379
+     ]
+    ],
+    "rect": [
+     240,
+     80,
+     666,
+     379
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     413,
+     73,
+     677,
+     161
+    ],
+    "ko": "종이 되게 하는 보시,\n자유롭게 하는 보시",
+    "align": "center",
+    "em": 28.5,
+    "dark": false,
+    "fs": 29.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     245,
+     242,
+     544,
+     277
+    ],
+    "ko": "종이 되게 하는 보시와 자유롭게 하는 보시",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     290,
+     541,
+     389
+    ],
+    "ko": "앞날의 세속적 즐거움을 바란 보시는\n우리를 갈애의 종으로 만듭니다(dāsa-dāna).\n갈애를 뿌리 뽑고 열반을 이루려는 보시는\n참된 자유를 가져다줍니다(bhujissa-dāna).",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      251,
+      10,
+      549,
+      46
+     ],
+     [
+      458,
+      82,
+      691,
+      114
+     ],
+     [
+      77,
+      312,
+      293,
+      363
+     ]
+    ],
+    "rect": [
+     77,
+     10,
+     691,
+     363
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     -3,
+     568,
+     49
+    ],
+    "ko": "보시의 두 가지 길",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     70,
+     707,
+     123
+    ],
+    "ko": "아미사다나: 음식·처소 등 물질의 보시.\n꼭 필요하지만 세속의 것입니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     303,
+     310,
+     368
+    ],
+    "ko": "담마다나: 가르침의 보시.\n부처님께서는 이것을 가장\n고귀한 보시라고 하셨습니다.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "fs": 14.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      221,
+      310,
+      581,
+      339
+     ],
+     [
+      124,
+      342,
+      674,
+      382
+     ]
+    ],
+    "rect": [
+     124,
+     310,
+     674,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     293,
+     640,
+     337
+    ],
+    "ko": "둑까라다나: 어려운 보시",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     330,
+     704,
+     392
+    ],
+    "ko": "보시의 값어치는 희생에 있습니다. 힘겹게 모은 평생의 재산을\n지극한 신심으로 내놓으면 헤아릴 수 없는 공덕을 얻습니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "fs": 20.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      96,
+      336,
+      712,
+      384
+     ]
+    ],
+    "rect": [
+     96,
+     336,
+     712,
+     384
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     319,
+     720,
+     396
+    ],
+    "ko": "아사디사다나: 견줄 데 없는 보시. 부처님 한 분의 생애에 단 한 번 올려집니다.\n빠세나디 왕은 코끼리 오백 마리가 그늘을 드리운 가운데 아라한 오백 분께\n공양을 올렸습니다. 어디에도 견줄 수 없는 신심의 표현입니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      504,
+      114,
+      696,
+      176
+     ],
+     [
+      470,
+      186,
+      731,
+      326
+     ]
+    ],
+    "rect": [
+     470,
+     114,
+     731,
+     326
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     472,
+     107,
+     726,
+     171
+    ],
+    "ko": "개인과 승가",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     464,
+     172,
+     738,
+     340
+    ],
+    "ko": "개인에게 베푸는 공덕은\n그 사람의 덕에 따라 다릅니다.\n거룩한 승가 전체에 베푸는\n보시(saṅghika-dāna)는\n개인에 대한 집착을 뛰어넘어\n가늠할 수 없는 이익을 줍니다.",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "fs": 20.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      232,
+      61,
+      568,
+      93
+     ],
+     [
+      136,
+      95,
+      674,
+      134
+     ],
+     [
+      82,
+      187,
+      99,
+      306
+     ],
+     [
+      342,
+      371,
+      459,
+      394
+     ]
+    ],
+    "rect": [
+     82,
+     61,
+     674,
+     394
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     43,
+     584,
+     93
+    ],
+    "ko": "보시의 네 가지 청정",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     84,
+     674,
+     141
+    ],
+    "ko": "보시의 힘은 베푸는 이와 받는 이의 계행에 달려 있습니다.\n둘 다 계행이 청정하면 업의 열매는 끝이 없습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     179,
+     104,
+     312
+    ],
+    "ko": "받\n는\n이\n의\n청\n정",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     333,
+     363,
+     467,
+     396
+    ],
+    "ko": "베푸는 이의 청정",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      116,
+      323,
+      684,
+      350
+     ],
+     [
+      84,
+      352,
+      716,
+      395
+     ]
+    ],
+    "rect": [
+     84,
+     323,
+     716,
+     395
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     311,
+     720,
+     353
+    ],
+    "ko": "참된 보시에는 유익한 마음이 있어야 합니다",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     344,
+     723,
+     401
+    ],
+    "ko": "취하게 하는 것이나 부정한 쾌락을 베풂은 법답지 않은 보시(adhammika-dāna)입니다.\n큰 보시라도 두려움이나 분노, 세속의 욕망으로 하면 더럽혀집니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      229,
+      61,
+      571,
+      93
+     ],
+     [
+      136,
+      95,
+      664,
+      157
+     ]
+    ],
+    "rect": [
+     136,
+     61,
+     664,
+     157
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     43,
+     584,
+     93
+    ],
+    "ko": "의도의 세 순간",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     82,
+     674,
+     163
+    ],
+    "ko": "보시의 힘은 중요한 세 순간에 마음이 얼마나 청정한지에 달려 있습니다.\n1. 베풀기 전에는 깊은 행복, 2. 베푸는 동안에는 맑은 마음,\n3. 베푼 뒤에는 후회 없는 기쁨입니다.",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "fs": 18.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      213,
+      61,
+      587,
+      94
+     ],
+     [
+      78,
+      352,
+      722,
+      397
+     ]
+    ],
+    "rect": [
+     78,
+     61,
+     722,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     48,
+     590,
+     98
+    ],
+    "ko": "믿음(saddhā)의 힘",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     340,
+     722,
+     401
+    ],
+    "ko": "믿음은 전륜성왕의 루비를 흙탕물에 떨어뜨린 것과 같습니다. 더러움이 곧바로\n가라앉고 슬픔과 근심이 맑게 걷혀, 덕이 마음에 온전히 비칩니다.",
+    "align": "center",
+    "em": 18.75,
+    "dark": false,
+    "fs": 19.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      448,
+      88,
+      701,
+      149
+     ],
+     [
+      445,
+      157,
+      701,
+      365
+     ]
+    ],
+    "rect": [
+     445,
+     88,
+     701,
+     365
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     72,
+     702,
+     155
+    ],
+    "ko": "보시에 힘을\n더하는 요소",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "fs": 29.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     442,
+     154,
+     704,
+     363
+    ],
+    "ko": "1. 계를 지키는 베푸는 이\n2. 계를 지키는 받는 이\n3. 바르게 얻은 보시물\n4. 베풀기 전, 베푸는 동안,\n베푼 뒤 모두 기쁜 마음\n5. 원인과 결과에 대한\n흔들림 없는 믿음",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Generosity-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      149,
+      78,
+      398,
+      134
+     ],
+     [
+      101,
+      138,
+      445,
+      226
+     ]
+    ],
+    "rect": [
+     101,
+     78,
+     445,
+     226
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     120,
+     64,
+     424,
+     139
+    ],
+    "ko": "아빠라맛타다나:\n때 묻지 않은 보시",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "fs": 26.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     129,
+     442,
+     233
+    ],
+    "ko": "참된 보시는 갈애나 그릇된 견해로\n더럽혀지지 않습니다. 천상의 보상을\n돌아보지 않고, 오직 온전한 내려놓음과\n열반의 깊은 평화만을 구합니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

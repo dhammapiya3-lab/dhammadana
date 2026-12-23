@@ -1,0 +1,728 @@
+[
+ {
+  "img": "images/06-Forbearance-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      349,
+      640,
+      419
+     ]
+    ],
+    "rect": [
+     160,
+     349,
+     640,
+     419
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     152,
+     332,
+     650,
+     426
+    ],
+    "ko": "인욕 바라밀\n(khanti-pāramī)",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      368,
+      747,
+      413
+     ]
+    ],
+    "rect": [
+     56,
+     368,
+     747,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     355,
+     755,
+     418
+    ],
+    "ko": "참된 인욕은 칭찬도 업신여김도 모두 견디는 것입니다. 마음이 굳은 보살은 좋은 상황을\n들뜸이나 탐욕 없이 맞고, 좋지 않은 처지를 미움 없이 맞습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      69,
+      368,
+      733,
+      413
+     ]
+    ],
+    "rect": [
+     69,
+     368,
+     733,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     357,
+     755,
+     416
+    ],
+    "ko": "인욕은 적극적인 방패입니다. 성냄 없음(adosa-cetasika)이라는 마음부수가 앞장서는 마음이며,\n연민의 이끎을 받아 남의 잘못을 견뎌 냅니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "fs": 17.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      226,
+      58,
+      578,
+      86
+     ],
+     [
+      475,
+      141,
+      723,
+      210
+     ],
+     [
+      470,
+      293,
+      734,
+      384
+     ]
+    ],
+    "rect": [
+     226,
+     58,
+     734,
+     384
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     221,
+     51,
+     582,
+     87
+    ],
+    "ko": "성내지 않는다고 다 인욕 바라밀은 아닙니다.",
+    "align": "center",
+    "em": 18.25,
+    "dark": false,
+    "fs": 19.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     469,
+     130,
+     728,
+     215
+    ],
+    "ko": "인욕(khanti):\n몸이나 말로 거칠게 모욕해도\n원망 없이 견디는 것입니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     467,
+     286,
+     731,
+     387
+    ],
+    "ko": "성내지 않음(akkodha):\n일꾼이 일을 잘 못하는 것처럼,\n공격이 아닌 실망스러운 일에\n날마다 이는 성냄을 다스리는 것입니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      518,
+      134,
+      717,
+      334
+     ],
+     [
+      254,
+      157,
+      293,
+      178
+     ],
+     [
+      309,
+      176,
+      347,
+      227
+     ],
+     [
+      314,
+      245,
+      346,
+      290
+     ],
+     [
+      246,
+      288,
+      302,
+      310
+     ],
+     [
+      203,
+      250,
+      229,
+      282
+     ],
+     [
+      200,
+      174,
+      238,
+      227
+     ]
+    ],
+    "rect": [
+     200,
+     134,
+     717,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     514,
+     122,
+     722,
+     344
+    ],
+    "ko": "성냄은 아홉 가지\n까닭으로 차례차례\n일어납니다.\n자신이나 벗이 입은\n해를 원망하고,\n원수의 성공을\n원망합니다.\n과거와 현재와 미래에\n걸쳐 그러합니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     251,
+     153,
+     295,
+     178
+    ],
+    "ko": "과거",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     310,
+     185,
+     354,
+     210
+    ],
+    "ko": "현재",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "angle": -62,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     307,
+     253,
+     351,
+     278
+    ],
+    "ko": "미래",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "angle": 62,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     251,
+     287,
+     295,
+     312
+    ],
+    "ko": "현재",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     194,
+     253,
+     238,
+     278
+    ],
+    "ko": "자신",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "angle": -62,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     193,
+     185,
+     237,
+     210
+    ],
+    "ko": "원수",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "angle": 62,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      117,
+      331,
+      685,
+      408
+     ]
+    ],
+    "rect": [
+     117,
+     331,
+     685,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     320,
+     696,
+     413
+    ],
+    "ko": "아홉 가지 까닭 말고도 터무니없는 성냄(aṭṭhāna-kopa)이 있습니다.\n폭우나 센 바람, 심한 더위 같은 자연을 두고 화를 내는 것은\n바르게 헤아리는 힘이 전혀 없기 때문입니다.",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "fs": 20.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      520,
+      134,
+      715,
+      334
+     ]
+    ],
+    "rect": [
+     520,
+     134,
+     715,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     514,
+     122,
+     722,
+     344
+    ],
+    "ko": "뿐나 존자는 사나운\n수나빠란따 지방으로\n떠났습니다. 모진 욕설을\n들었을 때, 존자는 이렇게\n바꾸어 생각했습니다.\n“이들은 참으로 착한\n사람들이다. 나를 욕할\n뿐, 주먹을 쓰지는\n않는구나.”",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      86,
+      94,
+      336,
+      213
+     ]
+    ],
+    "rect": [
+     86,
+     94,
+     336,
+     213
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     75,
+     344,
+     226
+    ],
+    "ko": "폭력이 돌과 무기로 거세질수록\n존자의 생각은 더 높아집니다.\n죽음 앞에서도 존자는 기뻐합니다.\n“고달픈 삶을 끝내려고 무기를\n찾는 이들도 있는데, 찾지 않아도\n되니 나는 얼마나 다행인가.”",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "fs": 18.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      518,
+      134,
+      717,
+      334
+     ]
+    ],
+    "rect": [
+     518,
+     134,
+     717,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     514,
+     123,
+     722,
+     345
+    ],
+    "ko": "삭까는 사로잡힌 아수라\n왕의 모진 욕설을 온전한\n침묵으로 견뎠습니다.\n강한 이가 약한 이를\n참을성 있게 견딜 때,\n덕 있는 이들은 그것을\n으뜸가는 인욕이라\n부릅니다. 참는 것이\n자신에게 가장 이롭습니다.",
+    "align": "center",
+    "em": 16.3,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      522,
+      134,
+      715,
+      334
+     ]
+    ],
+    "rect": [
+     522,
+     134,
+     715,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     514,
+     123,
+     722,
+     345
+    ],
+    "ko": "윗사람에게는\n두려워서 참고,\n대등한 이에게는\n다툼을 막으려고 참습니다.\n딱히 그럴 까닭이 없는데도\n아랫사람의 무례한 말을\n견디는 것이\n으뜸가는 인욕이라고\n지혜로운 이들은 말합니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      518,
+      134,
+      717,
+      334
+     ]
+    ],
+    "rect": [
+     518,
+     134,
+     717,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     514,
+     122,
+     722,
+     344
+    ],
+    "ko": "세상은 눈에 보이는\n힘에 기댑니다.\n아이에게는 울음이,\n강도에게는 무기가,\n왕에게는 통치권이\n힘입니다. 그러나 잘못을\n견디는 힘이야말로\n수행자와 바라문의\n으뜸가는 힘입니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      518,
+      134,
+      717,
+      334
+     ]
+    ],
+    "rect": [
+     518,
+     134,
+     717,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     514,
+     123,
+     722,
+     345
+    ],
+    "ko": "바라문(brāhmaṇa)이라는\n이름은 긴 세월 속에\n갈라졌습니다. 태생의 바라문\n(jāti-brāhmaṇa)은 혈통과\n거짓된 강물 목욕에 기댑니다.\n참된 덕의 바라문\n(guṇa-brāhmaṇa)은\n청정하고 거룩한 수행으로\n번뇌를 씻어 그 이름을\n얻습니다.",
+    "align": "center",
+    "em": 14.6,
+    "dark": false,
+    "fs": 15.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Forbearance-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      214,
+      373,
+      587,
+      419
+     ]
+    ],
+    "rect": [
+     214,
+     373,
+     587,
+     419
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     205,
+     358,
+     597,
+     431
+    ],
+    "ko": "참된 힘은 결코 맞받아치지 않는 것입니다. 인욕 바라밀은\n마음을 보이지 않는 갑옷으로 바꾸어, 적대하는 세상의 화살을\n으뜸가는 인욕의 힘으로 무력하게 합니다.",
+    "align": "center",
+    "em": 14.25,
+    "dark": false,
+    "fs": 15.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

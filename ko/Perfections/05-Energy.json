@@ -1,0 +1,1697 @@
+[
+ {
+  "img": "images/05-Energy-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      218,
+      170,
+      584,
+      242
+     ],
+     [
+      235,
+      253,
+      565,
+      302
+     ]
+    ],
+    "rect": [
+     218,
+     170,
+     584,
+     302
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     208,
+     152,
+     592,
+     249
+    ],
+    "ko": "정진 바라밀\n(viriya-pāramī)",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     243,
+     576,
+     306
+    ],
+    "ko": "테라와다 불교에서 말하는\n으뜸가는 노력의 원리.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      317,
+      291,
+      485,
+      320
+     ],
+     [
+      154,
+      350,
+      648,
+      386
+     ]
+    ],
+    "rect": [
+     154,
+     291,
+     648,
+     386
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     280,
+     517,
+     322
+    ],
+    "ko": "사자의 노력",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     154,
+     336,
+     651,
+     392
+    ],
+    "ko": "보살은 쉬운 일에나 힘든 일에나 한결같이 정진합니다.\n토끼를 잡든 코끼리를 잡든, 온 힘을 다하기는 언제나 똑같습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      253,
+      74,
+      547,
+      101
+     ],
+     [
+      133,
+      350,
+      670,
+      386
+     ]
+    ],
+    "rect": [
+     133,
+     74,
+     670,
+     386
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     250,
+     61,
+     555,
+     104
+    ],
+    "ko": "깨달음의 소리 물결",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "fs": 26.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     130,
+     340,
+     677,
+     392
+    ],
+    "ko": "사리뿟따 존자는 신통이 있어야 목소리를 멀리 보냈습니다. 그러나 부처님의 본래 목소리는\n지난날의 한결같은 노력 덕분에 저절로 모든 청중에게 똑같이 또렷이 들립니다.",
+    "align": "center",
+    "em": 13.75,
+    "dark": false,
+    "fs": 14.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      294,
+      74,
+      504,
+      99
+     ],
+     [
+      235,
+      187,
+      563,
+      224
+     ],
+     [
+      243,
+      234,
+      557,
+      272
+     ]
+    ],
+    "rect": [
+     235,
+     74,
+     563,
+     272
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     290,
+     62,
+     515,
+     105
+    ],
+    "ko": "궁극의 결의",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "fs": 26.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     171,
+     568,
+     231
+    ],
+    "ko": "내 피부와 힘줄과 뼈만 남아라.\n피와 살은 말라 버려라.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     227,
+     222,
+     571,
+     278
+    ],
+    "ko": "이 으뜸가는 노력이 금강 같은 통찰을 벼려 내어\n일체지(sabbaññutā-ñāṇa)를 얻게 했습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      264,
+      61,
+      534,
+      86
+     ],
+     [
+      221,
+      87,
+      579,
+      128
+     ],
+     [
+      357,
+      200,
+      443,
+      216
+     ]
+    ],
+    "rect": [
+     221,
+     61,
+     579,
+     216
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      184,
+      246,
+      256,
+      262
+     ]
+    ],
+    "rect": [
+     184,
+     246,
+     256,
+     262
+    ],
+    "ko": " ",
+    "dark": false,
+    "wthr": 21,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      358,
+      362,
+      442,
+      387
+     ]
+    ],
+    "rect": [
+     358,
+     362,
+     442,
+     387
+    ],
+    "ko": " ",
+    "dark": false,
+    "wthr": 30,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     44,
+     560,
+     85
+    ],
+    "ko": "정진의 원리",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     214,
+     75,
+     586,
+     137
+    ],
+    "ko": "정진은 그때그때 일어나는 마음부수(pakiṇṇaka-cetasika)입니다.\n엔진처럼 움직일 뿐, 본래 도덕적이지도 부도덕하지도 않습니다.\n바른 노력(sammā-vāyāma)만이 바라밀을 쌓습니다.",
+    "align": "center",
+    "em": 12.95,
+    "dark": false,
+    "fs": 13.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     357,
+     191,
+     443,
+     221
+    ],
+    "ko": "무기(無記)",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     237,
+     261,
+     268
+    ],
+    "ko": "유익함",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     540,
+     244,
+     628,
+     263
+    ],
+    "ko": " ",
+    "cover": [
+     55,
+     50,
+     83
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     542,
+     238,
+     626,
+     266
+    ],
+    "ko": "해로움",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     357,
+     365,
+     443,
+     387
+    ],
+    "ko": "정진(viriya)",
+    "align": "center",
+    "em": 12.5,
+    "fs": 13.1,
+    "dark": false,
+    "angle": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      269,
+      66,
+      360,
+      93
+     ],
+     [
+      416,
+      66,
+      472,
+      93
+     ],
+     [
+      538,
+      66,
+      608,
+      93
+     ]
+    ],
+    "rect": [
+     269,
+     66,
+     608,
+     93
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      282,
+      333,
+      518,
+      352
+     ],
+     [
+      229,
+      353,
+      571,
+      386
+     ]
+    ],
+    "rect": [
+     229,
+     333,
+     571,
+     386
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     57,
+     373,
+     94
+    ],
+    "ko": "절박감",
+    "align": "center",
+    "em": 21,
+    "fs": 22.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     384,
+     57,
+     504,
+     94
+    ],
+    "ko": "뿌리",
+    "align": "center",
+    "em": 21,
+    "fs": 22.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     517,
+     57,
+     630,
+     94
+    ],
+    "ko": "쓰임",
+    "align": "center",
+    "em": 21,
+    "fs": 22.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     266,
+     113,
+     365,
+     159
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     266,
+     105,
+     365,
+     160
+    ],
+    "ko": "마음의\n동요",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     385,
+     113,
+     504,
+     159
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     385,
+     110,
+     504,
+     156
+    ],
+    "ko": "싫어함",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     113,
+     625,
+     159
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     520,
+     106,
+     625,
+     159
+    ],
+    "ko": "세속의\n공포를 부름",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     266,
+     184,
+     365,
+     230
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     266,
+     177,
+     365,
+     230
+    ],
+    "ko": "잘못을\n두려워함",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     385,
+     184,
+     504,
+     230
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     385,
+     181,
+     504,
+     227
+    ],
+    "ko": "유익함",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     184,
+     625,
+     230
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     520,
+     177,
+     625,
+     230
+    ],
+    "ko": "악을\n두려워함",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     266,
+     254,
+     365,
+     299
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     266,
+     251,
+     365,
+     296
+    ],
+    "ko": "앎",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     385,
+     254,
+     504,
+     299
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     385,
+     251,
+     504,
+     296
+    ],
+    "ko": "지혜",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     254,
+     625,
+     299
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     240,
+     226
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     520,
+     246,
+     625,
+     300
+    ],
+    "ko": "정신의\n양식",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     322,
+     560,
+     353
+    ],
+    "ko": "절박감(saṁvega)의 표",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     341,
+     584,
+     393
+    ],
+    "ko": "앎에 뿌리를 둔 절박감(ñāṇa-saṁvega)만이\n정진 바라밀을 지탱합니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      291,
+      62,
+      509,
+      98
+     ],
+     [
+      245,
+      232,
+      352,
+      248
+     ],
+     [
+      454,
+      232,
+      565,
+      248
+     ],
+     [
+      234,
+      368,
+      368,
+      384
+     ],
+     [
+      442,
+      368,
+      579,
+      384
+     ]
+    ],
+    "rect": [
+     234,
+     62,
+     579,
+     384
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      283,
+      112,
+      317,
+      128
+     ]
+    ],
+    "rect": [
+     283,
+     112,
+     317,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "wthr": 23,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      175,
+      293,
+      190,
+      342
+     ]
+    ],
+    "rect": [
+     175,
+     293,
+     190,
+     342
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "wthr": 26,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     269,
+     53,
+     531,
+     103
+    ],
+    "ko": "네 가지 바른 노력\n(sammappadhāna)",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     274,
+     103,
+     328,
+     134
+    ],
+    "ko": "악",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Perfections/patch/05-07-good.png",
+    "patch_rect": [
+     470,
+     106,
+     546,
+     133
+    ],
+    "rect": [
+     477,
+     104,
+     541,
+     133
+    ],
+    "ko": "선",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "cover": [
+     0,
+     0,
+     0
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     177,
+     162,
+     190,
+     220
+    ],
+    "ko": " ",
+    "cover": [
+     222,
+     122,
+     34
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     180,
+     218,
+     203
+    ],
+    "ko": "안 일어난",
+    "align": "center",
+    "em": 13.5,
+    "fs": 14.2,
+    "dark": false,
+    "angle": 90,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     147,
+     304,
+     215,
+     329
+    ],
+    "ko": "일어난",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "angle": 90,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     234,
+     223,
+     366,
+     253
+    ],
+    "ko": "새로운 악을 막음.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     442,
+     223,
+     576,
+     253
+    ],
+    "ko": "새로운 선을 일으킴.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     227,
+     359,
+     373,
+     389
+    ],
+    "ko": "이미 있는 악을 버림.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     435,
+     359,
+     584,
+     389
+    ],
+    "ko": "이미 있는 선을 지킴.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      112,
+      37,
+      688,
+      74
+     ],
+     [
+      86,
+      323,
+      219,
+      400
+     ],
+     [
+      326,
+      325,
+      466,
+      392
+     ],
+     [
+      570,
+      326,
+      730,
+      392
+     ]
+    ],
+    "rect": [
+     86,
+     37,
+     730,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     26,
+     704,
+     75
+    ],
+    "ko": "정진 기르기: 11가지 요인의 종합",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     312,
+     227,
+     404
+    ],
+    "ko": "안으로 되새김:\n길과 계보, 그리고\n세상의 깊은 위험을\n살펴봅니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     323,
+     310,
+     474,
+     409
+    ],
+    "ko": "밖으로 행함:\n게으른 이를 멀리하고,\n오직 힘쓰는 이들과\n사귑니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     570,
+     310,
+     726,
+     409
+    ],
+    "ko": "출가자의 의무:\n신도의 공양을 귀히\n여기고, 스승의 참된\n유산을 물려받습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      149,
+      251,
+      306,
+      274
+     ],
+     [
+      83,
+      280,
+      368,
+      315
+     ],
+     [
+      83,
+      323,
+      368,
+      376
+     ]
+    ],
+    "rect": [
+     83,
+     251,
+     368,
+     376
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     120,
+     238,
+     336,
+     276
+    ],
+    "ko": "허물없는 노력",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     269,
+     381,
+     322
+    ],
+    "ko": "자나까 왕자는 배가 부서진 뒤, 딱히 종교적인\n뜻은 없이 이레 동안 헤엄쳤습니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     311,
+     381,
+     385
+    ],
+    "ko": "그러나 탐욕과 성냄과 미혹이 전혀 없었기에,\n살아남으려는 순수한 결의가 정진 바라밀을\n흠 없이 채웠습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      258,
+      40,
+      541,
+      72
+     ],
+     [
+      238,
+      165,
+      298,
+      197
+     ],
+     [
+      490,
+      160,
+      587,
+      206
+     ],
+     [
+      298,
+      304,
+      501,
+      392
+     ]
+    ],
+    "rect": [
+     238,
+     40,
+     587,
+     392
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     250,
+     27,
+     552,
+     76
+    ],
+    "ko": "행위의 의도",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "fs": 30.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     162,
+     302,
+     195
+    ],
+    "ko": "의도",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "angle": 13,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     495,
+     166,
+     585,
+     197
+    ],
+    "ko": "딸린 결과",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "angle": -17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     291,
+     292,
+     509,
+     400
+    ],
+    "ko": "개구리를 살리려고 뱀을\n쫓으면 뱀은 굶게 됩니다.\n오직 개구리를 살리려는\n의도라면, 그 행위에는\n허물이 없습니다.",
+    "align": "center",
+    "em": 14.8,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Energy-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      80,
+      114,
+      259,
+      165
+     ],
+     [
+      80,
+      170,
+      259,
+      227
+     ],
+     [
+      77,
+      237,
+      264,
+      330
+     ],
+     [
+      565,
+      62,
+      674,
+      83
+     ],
+     [
+      469,
+      208,
+      573,
+      243
+     ],
+     [
+      307,
+      264,
+      373,
+      299
+     ],
+     [
+      670,
+      264,
+      728,
+      299
+     ],
+     [
+      458,
+      365,
+      584,
+      400
+     ]
+    ],
+    "rect": [
+     77,
+     62,
+     728,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     113,
+     264,
+     156
+    ],
+    "ko": "깨달음의 구조",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     150,
+     264,
+     242
+    ],
+    "ko": "정진은 깨달음을 돕는\n서른일곱 가지 법\n(bodhipakkhiya-dhamma)에\n두루 걸쳐 커집니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     234,
+     267,
+     330
+    ],
+    "ko": "지배에서 기능으로,\n기능에서 힘으로, 마침내\n길의 요소로 바뀌어 가니,\n일체지의 강철입니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     560,
+     52,
+     677,
+     88
+    ],
+    "ko": "일체지",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     195,
+     586,
+     250
+    ],
+    "ko": "길의 요소\n(maggaṅga)",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     299,
+     251,
+     379,
+     306
+    ],
+    "ko": "기능\n(indriya)",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     662,
+     251,
+     736,
+     306
+    ],
+    "ko": "힘\n(bala)",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     451,
+     362,
+     592,
+     397
+    ],
+    "ko": "지배(adhipati)",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

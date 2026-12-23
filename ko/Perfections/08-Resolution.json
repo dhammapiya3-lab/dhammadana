@@ -1,0 +1,790 @@
+[
+ {
+  "img": "images/08-Resolution-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      224,
+      379,
+      579,
+      405
+     ],
+     [
+      264,
+      405,
+      539,
+      426
+     ]
+    ],
+    "rect": [
+     224,
+     379,
+     579,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     363,
+     579,
+     405
+    ],
+    "ko": "결의 바라밀(adhiṭṭhāna-pāramī)",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     395,
+     579,
+     429
+    ],
+    "ko": "바위산처럼 굳건하고 흔들림 없습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      448,
+      173,
+      677,
+      237
+     ],
+     [
+      448,
+      245,
+      677,
+      294
+     ]
+    ],
+    "rect": [
+     448,
+     173,
+     677,
+     294
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     442,
+     158,
+     685,
+     241
+    ],
+    "ko": "아딧타나(adhiṭṭhāna)는\n자신의 목표를 흔들림 없이\n마음에 새기는 것입니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     442,
+     234,
+     685,
+     309
+    ],
+    "ko": "일체지를 얻으려면 보살의 결의는\n굳게 뿌리내려, 세상의 바람에\n흔들리지 않아야 합니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      214,
+      330,
+      598,
+      405
+     ]
+    ],
+    "rect": [
+     214,
+     330,
+     598,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     312,
+     640,
+     348
+    ],
+    "ko": "출가자의 율(vinaya)",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     342,
+     640,
+     419
+    ],
+    "ko": "1. 포살일: 포살을 지키기로 결의합니다.\n2. 가사: 열흘 안에 자기 것으로 정합니다.\n3. 발우: ‘이것은 나의 발우다’라고 정합니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      504,
+      170,
+      702,
+      206
+     ],
+     [
+      504,
+      214,
+      702,
+      298
+     ]
+    ],
+    "rect": [
+     504,
+     170,
+     702,
+     298
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     493,
+     158,
+     710,
+     212
+    ],
+    "ko": "높은 단계의 명상가가\n선정에 통달할 다섯 가지:",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     498,
+     200,
+     706,
+     311
+    ],
+    "ko": "1. 주의를 돌림(āvajjana)\n2. 듦(samāpajjana)\n3. 결의(adhiṭṭhāna)\n4. 나옴(vuṭṭhāna)\n5. 되돌아봄(paccavekkhaṇā)",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      144,
+      330,
+      656,
+      405
+     ]
+    ],
+    "rect": [
+     144,
+     330,
+     656,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     312,
+     672,
+     348
+    ],
+    "ko": "결의의 자유자재(adhiṭṭhāna-vasī-bhāva)",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     342,
+     720,
+     419
+    ],
+    "ko": "능숙한 명상가는 얼마 동안 선정에 머물지 정확히 결의합니다.\n그 마음은 정한 시간만큼 꼭 몰입해 있으며,\n일찍 깨지도 늦게까지 머물지도 않습니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      506,
+      170,
+      701,
+      208
+     ],
+     [
+      504,
+      211,
+      702,
+      302
+     ]
+    ],
+    "rect": [
+     504,
+     170,
+     702,
+     302
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     494,
+     153,
+     710,
+     209
+    ],
+    "ko": "결의의 신통\n(adhiṭṭhāna-iddhi)",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     499,
+     202,
+     706,
+     317
+    ],
+    "ko": "자신과 똑같은 모습을\n수백 수천으로 나투는\n드문 신통입니다.\n깊은 삼매(samādhi)가\n있어야 합니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      192,
+      347,
+      611,
+      421
+     ]
+    ],
+    "rect": [
+     192,
+     347,
+     611,
+     421
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     178,
+     332,
+     627,
+     433
+    ],
+    "ko": "궁극의 증득인 멸진정(nirodha-samāpatti)에 들기 전에,\n아나함이나 아라한은 지닌 물건을 지키기로 결의합니다.\n그러면 가사와 필수품은 불과 물, 왕과 도둑에게\n해를 입지 않습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      264,
+      262,
+      538,
+      286
+     ],
+     [
+      226,
+      291,
+      578,
+      349
+     ]
+    ],
+    "rect": [
+     226,
+     262,
+     578,
+     349
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     250,
+     563,
+     289
+    ],
+    "ko": "세 가지 결의",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     219,
+     282,
+     584,
+     356
+    ],
+    "ko": "1. 뿝바니밋따(pubba-nimitta): 조짐을 보려는 것.\n2. 아시사(āsīsa): 소원을 이루려는 것.\n3. 와따(vata): 고귀한 실천과 의무를 다하려는 것.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      190,
+      347,
+      613,
+      421
+     ]
+    ],
+    "rect": [
+     190,
+     347,
+     613,
+     421
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     178,
+     332,
+     627,
+     433
+    ],
+    "ko": "조짐의 결의(pubba-nimitta-adhiṭṭhāna)\n여섯 해의 고행 뒤, 보살은 발우를 물에 띄우고 결의했습니다.\n‘내가 부처가 될 것이라면,\n이 발우가 물살을 거슬러 올라가기를.’",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "fs": 17.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      187,
+      347,
+      616,
+      422
+     ]
+    ],
+    "rect": [
+     187,
+     347,
+     616,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     178,
+     332,
+     627,
+     433
+    ],
+    "ko": "소원의 결의(āsīsa-adhiṭṭhāna)\n물의 락카사에게서 팔만의 무리를 구하려고, 보살인\n원숭이 왕은 못가의 갈대가 모두 속이 비기를 결의하여\n안전하게 물을 마시게 했습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      203,
+      347,
+      600,
+      424
+     ]
+    ],
+    "rect": [
+     203,
+     347,
+     600,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     178,
+     329,
+     627,
+     362
+    ],
+    "ko": "진실(sacca)과 결의(adhiṭṭhāna)",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     178,
+     352,
+     627,
+     435
+    ],
+    "ko": "진실: 이미 있는 사실에 바탕을 둔 소원입니다.\n(예: ‘사마는 바르게 살아왔다.’)\n결의: 이미 있는 진실의 바탕 없이\n오로지 스스로 정하는 것입니다.",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      189,
+      347,
+      614,
+      422
+     ]
+    ],
+    "rect": [
+     189,
+     347,
+     614,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     178,
+     334,
+     627,
+     433
+    ],
+    "ko": "실천의 결의(vata-adhiṭṭhāna)\n바라밀을 채우려고 닦는 가장 높은 결의입니다. 시위 왕은 미리\n결의했습니다. ‘누가 내 눈을 달라면 흔들림 없이 주리라.’\n시험을 만나자 곧바로 그대로 했습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      200,
+      347,
+      603,
+      421
+     ]
+    ],
+    "rect": [
+     200,
+     347,
+     603,
+     421
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     178,
+     332,
+     627,
+     433
+    ],
+    "ko": "왕 노릇에 따르는 악을 피하려고, 떼미야 왕자는\n말하지도 듣지도 못하는 척하기로 결의했습니다.\n열여섯 해 동안 모진 시험과 고문에도\n이 서원에서 한 번도 흔들리지 않았습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      192,
+      347,
+      610,
+      422
+     ]
+    ],
+    "rect": [
+     192,
+     347,
+     610,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     178,
+     332,
+     627,
+     433
+    ],
+    "ko": "보살은 그때그때 필요에 따라 조짐과 소원의 결의를 쓰지만,\n아라한과와 일체지로 곧바로 이끄는 것은 실천의 결의\n(vata-adhiṭṭhāna)입니다. 고귀한 의무를 다하려는\n굽힘 없는 결의입니다.",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "fs": 18.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Resolution-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      248,
+      347,
+      554,
+      421
+     ]
+    ],
+    "rect": [
+     248,
+     347,
+     554,
+     421
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     332,
+     603,
+     433
+    ],
+    "ko": "“거센 바람에도 흔들리지 않고\n제자리에 굳게 뿌리내린\n바위산처럼…”\n결의 바라밀",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

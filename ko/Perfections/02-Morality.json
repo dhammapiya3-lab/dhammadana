@@ -1,0 +1,1292 @@
+[
+ {
+  "img": "images/02-Morality-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      216,
+      64,
+      584,
+      98
+     ],
+     [
+      240,
+      101,
+      560,
+      125
+     ]
+    ],
+    "rect": [
+     216,
+     64,
+     584,
+     125
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     211,
+     46,
+     589,
+     99
+    ],
+    "ko": "지계 바라밀",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     211,
+     90,
+     589,
+     127
+    ],
+    "ko": "『대불전경』으로 배우는 계(sīla)",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      116,
+      146,
+      352,
+      178
+     ],
+     [
+      120,
+      186,
+      346,
+      298
+     ]
+    ],
+    "rect": [
+     116,
+     146,
+     352,
+     298
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     112,
+     133,
+     355,
+     179
+    ],
+    "ko": "계의 핵심",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "fs": 29.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     170,
+     363,
+     312
+    ],
+    "ko": "꼬리를 지키려고 목숨까지\n바치는 야크처럼, 무슨 일이\n있어도 계를 지켜야 합니다.\n계는 그릇된 행위를 삼가려는\n순수한 의도이며, 바른 견해를\n굳게 지켜 가는 일입니다.",
+    "align": "center",
+    "em": 16.8,
+    "dark": false,
+    "fs": 17.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      280,
+      43,
+      520,
+      77
+     ],
+     [
+      114,
+      213,
+      339,
+      233
+     ],
+     [
+      486,
+      213,
+      666,
+      233
+     ],
+     [
+      96,
+      374,
+      354,
+      394
+     ],
+     [
+      477,
+      368,
+      674,
+      399
+     ]
+    ],
+    "rect": [
+     96,
+     43,
+     674,
+     399
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     31,
+     520,
+     80
+    ],
+    "ko": "네 가지 기초",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "fs": 30.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     109,
+     205,
+     344,
+     236
+    ],
+    "ko": "특징: 행위를 바르게 이끎.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     469,
+     205,
+     682,
+     236
+    ],
+    "ko": "역할: 부도덕을 막음.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     93,
+     366,
+     357,
+     398
+    ],
+    "ko": "나타남: 생각과 말과 행위의 청정.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     467,
+     360,
+     688,
+     402
+    ],
+    "ko": "가까운 원인: 깊은 양심과\n잘못을 두려워하는 마음.",
+    "align": "center",
+    "em": 12.5,
+    "dark": false,
+    "fs": 13.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      280,
+      43,
+      520,
+      78
+     ],
+     [
+      94,
+      100,
+      218,
+      131
+     ],
+     [
+      101,
+      209,
+      170,
+      240
+     ],
+     [
+      586,
+      100,
+      709,
+      131
+     ],
+     [
+      610,
+      209,
+      717,
+      240
+     ],
+     [
+      334,
+      390,
+      467,
+      422
+     ]
+    ],
+    "rect": [
+     94,
+     43,
+     717,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     31,
+     520,
+     80
+    ],
+    "ko": "계행의 열매",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "fs": 30.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     91,
+     89,
+     218,
+     136
+    ],
+    "ko": "1. 마음챙김으로\n얻는 큰 재산.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "fs": 14.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     198,
+     184,
+     245
+    ],
+    "ko": "2. 티 없는\n명성.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "fs": 14.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     578,
+     89,
+     715,
+     135
+    ],
+    "ko": "3. 어떤 모임에서도\n두려움 없는 자신감.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "fs": 14.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     605,
+     197,
+     723,
+     244
+    ],
+    "ko": "4. 평화롭고\n혼란 없는 죽음.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "fs": 14.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     323,
+     382,
+     478,
+     428
+    ],
+    "ko": "5. 행복한 다시 태어남과\n궁극의 해탈.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "fs": 14.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      304,
+      43,
+      496,
+      77
+     ],
+     [
+      98,
+      355,
+      352,
+      410
+     ],
+     [
+      448,
+      355,
+      706,
+      410
+     ]
+    ],
+    "rect": [
+     98,
+     43,
+     706,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     31,
+     520,
+     80
+    ],
+    "ko": "두 가지 길",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "fs": 30.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     94,
+     344,
+     357,
+     417
+    ],
+    "ko": "짜릿따(행함):\n의무를 다하는 등 청정으로 이끄는 행위.\n끊임없는 정진이 필요합니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     446,
+     344,
+     709,
+     417
+    ],
+    "ko": "와릿따(삼감):\n살생·도둑질 같은 해로운 행위를 삼감.\n깊은 믿음이 필요합니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": false,
+    "fs": 16.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      278,
+      45,
+      522,
+      75
+     ],
+     [
+      469,
+      141,
+      709,
+      171
+     ],
+     [
+      480,
+      176,
+      707,
+      322
+     ]
+    ],
+    "rect": [
+     278,
+     45,
+     709,
+     322
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     32,
+     520,
+     79
+    ],
+    "ko": "계의 여러 단계",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "fs": 29.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     467,
+     129,
+     714,
+     172
+    ],
+    "ko": "계의 여러 단계",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "fs": 26.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     467,
+     172,
+     715,
+     321
+    ],
+    "ko": "재가자: 늘 지키는 오계,\n포살일에는 여덟 가지 계까지.\n사미: 열 가지 계.\n출가자: 빠띠목카 계목 227개 또는\n311개로 이루는 끝없는 청정.\n한 단계씩 청정해지는 길입니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      280,
+      43,
+      520,
+      77
+     ],
+     [
+      101,
+      365,
+      240,
+      402
+     ],
+     [
+      317,
+      365,
+      483,
+      402
+     ],
+     [
+      522,
+      360,
+      728,
+      406
+     ]
+    ],
+    "rect": [
+     101,
+     43,
+     728,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     31,
+     520,
+     80
+    ],
+    "ko": "계행의 등급",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "fs": 30.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     98,
+     353,
+     243,
+     408
+    ],
+    "ko": "낮음: 명성이나\n자만 때문에 지킴.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     315,
+     357,
+     486,
+     406
+    ],
+    "ko": "중간: 다음 생에 행복하게\n태어나려고 지킴.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     517,
+     349,
+     731,
+     414
+    ],
+    "ko": "최상: 오직 모든 존재의 해탈을 위해\n지킴. 참된 바라밀에는 탐욕에 흐려지지\n않은 최상의 의도가 필요합니다.",
+    "align": "center",
+    "em": 12.25,
+    "dark": false,
+    "fs": 12.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      272,
+      190,
+      530,
+      224
+     ],
+     [
+      282,
+      227,
+      520,
+      262
+     ],
+     [
+      304,
+      269,
+      501,
+      339
+     ]
+    ],
+    "rect": [
+     272,
+     190,
+     530,
+     339
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     267,
+     178,
+     534,
+     222
+    ],
+    "ko": "출가 생활의 네 기둥",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     267,
+     212,
+     534,
+     266
+    ],
+    "ko": "으뜸가는 출세간의 계는\n꼭 필요한 네 기둥 위에 서 있습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     314,
+     254,
+     520,
+     350
+    ],
+    "ko": "1. 빠띠목카(출가자의 계율)\n2. 감각 기능의 단속\n3. 청정한 생계\n4. 마음챙겨 쓰는 필수품",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      245,
+      339,
+      555,
+      363
+     ],
+     [
+      165,
+      366,
+      638,
+      419
+     ]
+    ],
+    "rect": [
+     165,
+     339,
+     638,
+     419
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     322,
+     608,
+     363
+    ],
+    "ko": "첫째 기둥: 빠띠목카의 단속",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     355,
+     642,
+     428
+    ],
+    "ko": "출가자는 흠 없는 행실을 지키고, 술집처럼 알맞지 않은 곳을 멀리하며,\n아주 작은 허물에서도 큰 위험을 봅니다. 담마를 말하는\n지혜로운 벗들과만 사귑니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": false,
+    "fs": 16.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      418,
+      312,
+      714,
+      341
+     ],
+     [
+      419,
+      347,
+      712,
+      419
+     ]
+    ],
+    "rect": [
+     418,
+     312,
+     714,
+     419
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     416,
+     302,
+     715,
+     343
+    ],
+    "ko": "둘째 기둥: 감각을 지킴",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     414,
+     331,
+     717,
+     430
+    ],
+    "ko": "인식의 문을 지킵니다. 다른 이들이\n아름다운 여인을 본 곳에서 오직 해골만을 본\n마하띳사 존자처럼, 애욕의 불길을\n그 뿌리에서 끕니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      277,
+      325,
+      525,
+      349
+     ],
+     [
+      125,
+      352,
+      682,
+      422
+     ]
+    ],
+    "rect": [
+     125,
+     325,
+     682,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     312,
+     560,
+     353
+    ],
+    "ko": "셋째 기둥: 청정한 생계",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     126,
+     343,
+     677,
+     429
+    ],
+    "ko": "출가자는 자랑하거나 넌지시 바라거나 아첨하거나 중매를 서서는 안 됩니다.\n겸손하고 말없는 탁발로, 세속의 꾀를 쓰지 않고\n필요한 양식을 얻어야 합니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      234,
+      336,
+      568,
+      365
+     ],
+     [
+      194,
+      366,
+      606,
+      422
+     ]
+    ],
+    "rect": [
+     194,
+     336,
+     606,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     184,
+     322,
+     616,
+     363
+    ],
+    "ko": "넷째 기둥: 마음챙겨 쓰는 필수품",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     355,
+     637,
+     428
+    ],
+    "ko": "가사와 음식, 처소, 약은 그저 요소일 뿐입니다.\n치장이나 세속의 즐거움이 아니라, 오직 고귀한 수행을 위해\n몸을 지탱하려고 씁니다.",
+    "align": "center",
+    "em": 16.2,
+    "dark": false,
+    "fs": 17.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      254,
+      24,
+      546,
+      53
+     ],
+     [
+      152,
+      202,
+      307,
+      238
+     ],
+     [
+      478,
+      202,
+      670,
+      238
+     ],
+     [
+      131,
+      376,
+      330,
+      413
+     ],
+     [
+      475,
+      376,
+      677,
+      413
+     ]
+    ],
+    "rect": [
+     131,
+     24,
+     677,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     248,
+     10,
+     554,
+     57
+    ],
+    "ko": "네 가지 사용",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "fs": 29.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     193,
+     331,
+     245
+    ],
+    "ko": "도둑: 계를 깨뜨린 이의\n부도덕한 사용.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     474,
+     193,
+     677,
+     245
+    ],
+    "ko": "빚: 법답게 쓰지만\n마음챙겨 숙고하지 않음.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     368,
+     331,
+     420
+    ],
+    "ko": "상속: 길을 가는\n거룩한 유학들의 사용.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     474,
+     368,
+     678,
+     420
+    ],
+    "ko": "주인: 갈애에서 온전히\n벗어난 아라한의 사용.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      278,
+      336,
+      520,
+      365
+     ],
+     [
+      157,
+      366,
+      645,
+      422
+     ]
+    ],
+    "rect": [
+     157,
+     336,
+     645,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     325,
+     560,
+     365
+    ],
+    "ko": "찢어진 곳을 깁다",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     355,
+     642,
+     428
+    ],
+    "ko": "갈애와 작은 욕망이 계의 천을 찢습니다. 허물을 고백하고,\n단속을 새롭게 하고, 그릇된 생계를 버리면 청정이 되살아납니다.\n계행의 천에 흠이 없게 하십시오.",
+    "align": "center",
+    "em": 16.2,
+    "dark": false,
+    "fs": 17.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Morality-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      195,
+      336,
+      605,
+      365
+     ],
+     [
+      157,
+      366,
+      645,
+      424
+     ]
+    ],
+    "rect": [
+     157,
+     336,
+     645,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     184,
+     325,
+     616,
+     366
+    ],
+    "ko": "궁극의 목표: 고요해진 청정",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     355,
+     642,
+     428
+    ],
+    "ko": "궁극의 계는 세속의 견해나 욕망에 물들지 않습니다.\n그것은 깨달은 분들의 계이니, 그 자리에서 번뇌의 불길은\n영원히 꺼지고 완전한 평화가 있습니다.",
+    "align": "center",
+    "em": 16.2,
+    "dark": false,
+    "fs": 17.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

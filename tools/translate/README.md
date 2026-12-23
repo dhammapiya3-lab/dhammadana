@@ -52,3 +52,5 @@ render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 
 - `review/orig_all.py 책 [이야기 번호..]` — 큰 원본(cache/orig/<책>)에 ko 파일을 그려 여섯 장씩 모아 보기(/tmp/ob/<책>/s_NN_K.jpg)와 남은 영어 낱말. **800px 미리보기에서 멀쩡해도 큰 그림에서 영어가 통째로 남는 쪽이 있음**(디빠 마 09편 5쪽, 굵은 삼베 결). 글자 인식도 놓칠 수 있으니 눈으로 볼 것.
 - 새 책 원본은 원작 사이트의 책 PDF 하나(그림이 원본 크기 그대로 들어 있음)를 받아 `pdfimages -f 2 -j` 로 뽑아 cache/orig/<책>/images/ 에 원래 이름으로 넣으면, 받기 작업을 기다리지 않고 `NOPROBE=1 python3 pipeline/fetch_ocr.py 책`·`preview.py 책` 을 바로 돌릴 수 있음(PDF 첫 쪽은 표지, 장 수가 목록과 같은지 확인).
 - 휜 띠·천 결·나무 간판 위 영어 지운 조각: `examples/patch_Dipa-Ma-*.py`. `review/zm.py`·`strip.py` 는 `BOOK=책` 으로 책을 고름.
+- **열 가지 바라밀(Perfections, 2026-12-24)**: `examples/common_pf.py`(common_mun + 글 0.15배 올림 + 정한 크기 그대로 fs) — FR(지우지 않고 글만, 기울기)·RC(기운 글)·CELL(표 칸)·go(). 보기 `examples/Perfections-01~10.py`.
+- `review/left_pf.py` = 원본 큰 그림에서 지우는 네모 안에 남은 영어 획 찾기(끝이 False 인 것이 진짜 의심, 800px 에서는 안 보이고 큰 그림에서만 남는 것을 잡음), `review/touch_pf.py` = 글이 테두리에 닿은 곳(값 700 위는 꼭 볼 것), `review/full_pf.py` = 원본 크기로 모두 그려 글자 인식. 원본 그림은 /home/claude/orig/<파일> 에 둠. 원작 책 PDF 하나에서 `pdfimages -j` 로 꺼내면 사이트 원본과 같음(39장 대조해 모두 같음 확인).
