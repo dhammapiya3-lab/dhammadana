@@ -1,0 +1,742 @@
+[
+ {
+  "img": "images/20-Rangoon-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      261,
+      339,
+      541,
+      371
+     ],
+     [
+      253,
+      373,
+      549,
+      394
+     ]
+    ],
+    "rect": [
+     253,
+     339,
+     549,
+     394
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     330,
+     546,
+     372
+    ],
+    "ko": "넓어지는 만달라",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     250,
+     366,
+     552,
+     397
+    ],
+    "ko": "마하시 사야도와 양곤의 사사나",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      392,
+      72,
+      701,
+      138
+     ]
+    ],
+    "rect": [
+     392,
+     72,
+     701,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      395,
+      66,
+      416,
+      93
+     ]
+    ],
+    "rect": [
+     395,
+     66,
+     416,
+     93
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     381,
+     62,
+     701,
+     146
+    ],
+    "ko": "제6차 결집의 엄청난 실무에 맞추어\n바뀌어야 했습니다. 담마를 지키려면\n조직을 갖춰 일을 나누어, 한 사람의 정신적\n지도력을 오래갈 기관으로 바꿔야 했습니다.",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      314,
+      53,
+      486,
+      80
+     ],
+     [
+      522,
+      315,
+      726,
+      384
+     ]
+    ],
+    "rect": [
+     314,
+     53,
+     726,
+     384
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      517,
+      310,
+      536,
+      332
+     ]
+    ],
+    "rect": [
+     517,
+     310,
+     536,
+     332
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     314,
+     49,
+     486,
+     84
+    ],
+    "ko": "나누어 맡기는 나무",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     515,
+     310,
+     733,
+     389
+    ],
+    "ko": "핵심 스승들의 모임이 만들어졌습니다.\n이 뿌리는 믿음직한 제자들이 행정과\n지도의 무거운 짐을 맡게 하여, 청정한\n마음챙김이 이어지게 했습니다.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      285,
+      192,
+      520,
+      264
+     ]
+    ],
+    "rect": [
+     285,
+     192,
+     520,
+     264
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      293,
+      184,
+      314,
+      208
+     ]
+    ],
+    "rect": [
+     293,
+     184,
+     314,
+     208
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     277,
+     189,
+     525,
+     267
+    ],
+    "ko": "행정의 정밀함은 정신의 깊이와 나란했습니다.\n위에서 스님들이 효율적인 현대 조직을\n짜는 동안, 아래에서는 끊임없이 밀려드는\n신심이 센터의 나날을 받쳐 주었습니다.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      494,
+      69,
+      717,
+      142
+     ]
+    ],
+    "rect": [
+     494,
+     69,
+     717,
+     142
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      494,
+      61,
+      512,
+      85
+     ]
+    ],
+    "rect": [
+     494,
+     61,
+     512,
+     85
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     486,
+     63,
+     723,
+     149
+    ],
+    "ko": "폭발적으로 늘어나자 공간이 필요했습니다.\n땅을 빠르게 넓혀, 빈터는 꽃피는 사사나를\n담을 법당과 숙소와 도서관이\n넓게 이어진 곳으로 바뀌었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      93,
+      72,
+      309,
+      144
+     ],
+     [
+      590,
+      178,
+      680,
+      193
+     ],
+     [
+      374,
+      274,
+      446,
+      289
+     ],
+     [
+      147,
+      365,
+      227,
+      380
+     ]
+    ],
+    "rect": [
+     93,
+     72,
+     680,
+     380
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      86,
+      64,
+      114,
+      88
+     ]
+    ],
+    "rect": [
+     86,
+     64,
+     114,
+     88
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     58,
+     312,
+     158
+    ],
+    "ko": "센터는 스스로 꾸려 가는\n정신의 도시로 자라났습니다.\n모든 길과 건물은 고요하고 품위 있는\n출가 생활을 지키면서도 많은 이가\n함께 명상할 수 있도록 지었습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     582,
+     171,
+     690,
+     198
+    ],
+    "ko": "스님들 처소",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     366,
+     267,
+     454,
+     294
+    ],
+    "ko": "큰 법당",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     139,
+     358,
+     235,
+     386
+    ],
+    "ko": "신도 회관",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      86,
+      72,
+      306,
+      146
+     ]
+    ],
+    "rect": [
+     86,
+     72,
+     306,
+     146
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      89,
+      65,
+      108,
+      88
+     ]
+    ],
+    "rect": [
+     89,
+     65,
+     108,
+     88
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     83,
+     59,
+     310,
+     159
+    ],
+    "ko": "이 도시를 기른 것은 쉼 없이 흐르는\n사람들의 신심이었습니다.\n날마다 올리는 기도와 공양, 재가자들의\n한결같은 뒷받침이 넓어지는\n조직의 생명줄이 되었습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      512,
+      310,
+      718,
+      381
+     ]
+    ],
+    "rect": [
+     512,
+     310,
+     718,
+     381
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      508,
+      304,
+      529,
+      327
+     ]
+    ],
+    "rect": [
+     508,
+     304,
+     529,
+     327
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     507,
+     303,
+     723,
+     387
+    ],
+    "ko": "신도들이 날마다 모여 올린 기도는\n오직 하나, 사야도의 장수였습니다.\n사야도의 마음챙김이 그들을 지탱했듯,\n그들의 신심이 스승을 지탱했습니다.",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      254,
+      328,
+      546,
+      387
+     ]
+    ],
+    "rect": [
+     254,
+     328,
+     546,
+     387
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      256,
+      322,
+      277,
+      343
+     ]
+    ],
+    "rect": [
+     256,
+     322,
+     277,
+     343
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     248,
+     312,
+     552,
+     398
+    ],
+    "ko": "양곤 센터는 살아 있는 역사로 가득했습니다.\n옛 테라와다 전통은 글 속에만 머물지 않고,\n날마다 수행하는 수천 명을 통해\n숨 쉬고 걷고 고동쳤습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Rangoon-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      254,
+      328,
+      546,
+      387
+     ]
+    ],
+    "rect": [
+     254,
+     328,
+     546,
+     387
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      260,
+      322,
+      280,
+      343
+     ]
+    ],
+    "rect": [
+     260,
+     322,
+     280,
+     343
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 14,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     311,
+     560,
+     398
+    ],
+    "ko": "참으로 세운 기념비는 드넓은 땅이 아니라\n끊어지지 않는 마음챙김의 이음이었습니다.\n사사나의 연대기는 아름답게도 끝나지 않은 채,\n명상하는 모든 마음속에 살아 있습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

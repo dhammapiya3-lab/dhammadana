@@ -1,0 +1,1044 @@
+[
+ {
+  "img": "images/19-Nepal-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      221,
+      341,
+      579,
+      368
+     ],
+     [
+      224,
+      369,
+      579,
+      413
+     ]
+    ],
+    "rect": [
+     221,
+     341,
+     579,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     329,
+     590,
+     370
+    ],
+    "ko": "담마, 근원으로 돌아가다",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     208,
+     360,
+     592,
+     416
+    ],
+    "ko": "마하시 사야도의 역사적인 네팔 전법은 위빳사나 전통을\n부처님이 태어나신 땅으로 되돌려 주었습니다. 이 여정은 미얀마와\n히말라야를 잇는 오래갈 정신의 다리를 놓았습니다.",
+    "align": "center",
+    "em": 12.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      132,
+      55,
+      172,
+      102
+     ],
+     [
+      172,
+      40,
+      220,
+      86
+     ],
+     [
+      220,
+      26,
+      268,
+      73
+     ],
+     [
+      268,
+      16,
+      320,
+      62
+     ],
+     [
+      320,
+      9,
+      376,
+      55
+     ],
+     [
+      376,
+      7,
+      428,
+      54
+     ],
+     [
+      428,
+      10,
+      480,
+      57
+     ],
+     [
+      480,
+      18,
+      532,
+      65
+     ],
+     [
+      532,
+      28,
+      584,
+      74
+     ],
+     [
+      584,
+      41,
+      628,
+      87
+     ],
+     [
+      628,
+      55,
+      668,
+      102
+     ],
+     [
+      376,
+      15,
+      424,
+      47
+     ]
+    ],
+    "rect": [
+     132,
+     7,
+     668,
+     102
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      307,
+      280,
+      493,
+      299
+     ]
+    ],
+    "rect": [
+     307,
+     280,
+     493,
+     299
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      307,
+      297,
+      493,
+      387
+     ]
+    ],
+    "rect": [
+     307,
+     297,
+     493,
+     387
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     16,
+     536,
+     55
+    ],
+    "ko": "네팔 전법의 토대를 놓다",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     299,
+     270,
+     501,
+     391
+    ],
+    "ko": "이 일은 하나로 모인 힘에서\n싹텄습니다. 스님들과 신심 깊은\n재가자, 여러 나라 외교관들이\n힘을 합쳐, 사야도께 카트만두\n분지에서 가르쳐 주시기를\n정식으로 청했습니다.",
+    "align": "center",
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      149,
+      13,
+      651,
+      40
+     ],
+     [
+      149,
+      350,
+      653,
+      422
+     ]
+    ],
+    "rect": [
+     149,
+     13,
+     653,
+     422
+    ],
+    "ko": " ",
+    "dark": true,
+    "wgrow": 2.5,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      147,
+      352,
+      654,
+      422
+     ]
+    ],
+    "rect": [
+     147,
+     352,
+     654,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "wgrow": 2.5,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     9,
+     656,
+     44
+    ],
+    "ko": "카트만두와 룸비니가 정식으로 가르침을 청하다",
+    "align": "center",
+    "em": 21,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     147,
+     344,
+     654,
+     426
+    ],
+    "ko": "이 전법에는 전에 없던 지원이 따랐습니다. 카트만두 지도자들의\n정식 초청을 룸비니 프로젝트가 공식으로 지지하여,\n안전한 여정과 폭넓은 외교적 뒷받침이 보장되었습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      222,
+      21,
+      578,
+      46
+     ],
+     [
+      83,
+      387,
+      723,
+      424
+     ]
+    ],
+    "rect": [
+     83,
+     21,
+     723,
+     424
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     222,
+     15,
+     578,
+     52
+    ],
+    "ko": "나라를 넘어 모인 수행단",
+    "align": "center",
+    "em": 22,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     380,
+     726,
+     429
+    ],
+    "ko": "정성껏 가려 뽑은 수행단이 사야도와 함께했습니다. 법랍 높은 스님들은 정신적으로 뒷받침하고,\n여러 나라 외교관과 재가 운영자들은 나라를 넘는 복잡한 여정의 실무를 맡았습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      61,
+      294,
+      133
+     ],
+     [
+      69,
+      326,
+      158,
+      355
+     ],
+     [
+      610,
+      280,
+      744,
+      309
+     ],
+     [
+      350,
+      304,
+      566,
+      382
+     ]
+    ],
+    "rect": [
+     59,
+     61,
+     744,
+     382
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     56,
+     301,
+     138
+    ],
+    "ko": "양곤과\n카트만두를 잇다",
+    "align": "left",
+    "em": 28,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     69,
+     322,
+     158,
+     359
+    ],
+    "ko": "양곤",
+    "align": "center",
+    "em": 22,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     610,
+     276,
+     744,
+     313
+    ],
+    "ko": "카트만두",
+    "align": "center",
+    "em": 22,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     347,
+     291,
+     570,
+     391
+    ],
+    "ko": "양곤을 떠나며 깊은 몸과 마음의\n여정이 시작되었습니다.\n수행단은 여러 국경을 넘어\n위빳사나 전통을 네팔의 수도에\n직접 전하러 갔습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      190,
+      7,
+      614,
+      29
+     ]
+    ],
+    "rect": [
+     190,
+     7,
+     614,
+     29
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      186,
+      6,
+      613,
+      30
+     ],
+     [
+      256,
+      318,
+      544,
+      387
+     ]
+    ],
+    "rect": [
+     186,
+     6,
+     613,
+     387
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     -1,
+     618,
+     34
+    ],
+    "ko": "수도가 존경하는 스승을 맞이하다",
+    "align": "center",
+    "em": 22,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     254,
+     311,
+     546,
+     395
+    ],
+    "ko": "카트만두에 닿은 수행단은 벅찬 존경 속에\n영접받았습니다. 마음챙김이 깃든 사야도의 우뚝한\n모습은 단번에 사람들의 마음을 사로잡아,\n가르침이 펼쳐질 깊은 분위기를 만들었습니다.",
+    "align": "center",
+    "em": 15,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      347,
+      54,
+      747,
+      80
+     ],
+     [
+      413,
+      123,
+      725,
+      192
+     ]
+    ],
+    "rect": [
+     347,
+     54,
+     747,
+     192
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     347,
+     49,
+     747,
+     85
+    ],
+    "ko": "카트만두 분지에 위빳사나를 펴다",
+    "align": "center",
+    "em": 21,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     403,
+     112,
+     734,
+     204
+    ],
+    "ko": "대중을 위한 법문이 곧바로 시작되었습니다.\n사야도는 위빳사나를 엄격하게 지도하며,\n참된 담마를 간절히 바라는 갖가지 청중에게\n체계 있는 마음챙김 수행을 소개했습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      245,
+      54,
+      555,
+      80
+     ],
+     [
+      129,
+      317,
+      174,
+      334
+     ],
+     [
+      378,
+      317,
+      422,
+      334
+     ],
+     [
+      626,
+      317,
+      671,
+      334
+     ],
+     [
+      64,
+      366,
+      736,
+      405
+     ]
+    ],
+    "rect": [
+     64,
+     54,
+     736,
+     405
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     245,
+     49,
+     555,
+     85
+    ],
+    "ko": "언어의 장벽을 넘어",
+    "align": "center",
+    "em": 22,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     119,
+     311,
+     183,
+     340
+    ],
+    "ko": "1단계",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     368,
+     311,
+     432,
+     340
+    ],
+    "ko": "2단계",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     617,
+     311,
+     681,
+     340
+    ],
+    "ko": "3단계",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     362,
+     747,
+     410
+    ],
+    "ko": "정확히 이해하려면 가르침에 여러 언어의 다리가 필요했습니다. 사야도의 빠알리어와 미얀마어 법문은\n꼼꼼하게 영어와 힌디어로 옮겨져, 마침내 네팔 청중에게 전해졌습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      54,
+      360,
+      80
+     ],
+     [
+      534,
+      294,
+      739,
+      376
+     ]
+    ],
+    "rect": [
+     53,
+     54,
+     739,
+     376
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     50,
+     360,
+     84
+    ],
+    "ko": "거룩한 탄생지에서 명상하다",
+    "align": "center",
+    "em": 20.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     531,
+     286,
+     742,
+     387
+    ],
+    "ko": "순례의 절정은 룸비니였습니다.\n부처님이 태어나신 바로 그 자리에\n앉아 사야도는 깊은 명상에 들었고,\n살아 있는 위빳사나 전통은 역사적으로\n그 근원에 돌아왔습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      56,
+      357,
+      78
+     ],
+     [
+      166,
+      349,
+      637,
+      386
+     ]
+    ],
+    "rect": [
+     53,
+     56,
+     637,
+     386
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     50,
+     357,
+     84
+    ],
+    "ko": "미얀마로 돌아온 수행단",
+    "align": "center",
+    "em": 20.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     163,
+     343,
+     640,
+     391
+    ],
+    "ko": "전법을 훌륭히 마치고 수행단은 양곤으로 돌아왔습니다. 사야도는\n테라와다의 중심지와 히말라야를 잇는 깊은 정신적 유대를 안고 왔습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      54,
+      386,
+      80
+     ],
+     [
+      523,
+      131,
+      614,
+      170
+     ],
+     [
+      166,
+      347,
+      637,
+      386
+     ]
+    ],
+    "rect": [
+     53,
+     54,
+     637,
+     386
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     50,
+     386,
+     84
+    ],
+    "ko": "네팔, 마지막 해외 전법지",
+    "align": "center",
+    "em": 20.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     523,
+     127,
+     614,
+     174
+    ],
+    "ko": "네팔",
+    "align": "center",
+    "em": 30,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     163,
+     342,
+     640,
+     392
+    ],
+    "ko": "이 뜻깊은 여정은 사야도의 마지막 큰 세계 전법이었습니다.\n국경을 넘어 담마를 펴는 데 바친 평생의 정점이었습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Nepal-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      498,
+      99,
+      723,
+      162
+     ]
+    ],
+    "rect": [
+     498,
+     99,
+     723,
+     162
+    ],
+    "ko": " ",
+    "dark": true,
+    "wgrow": 9,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      498,
+      99,
+      723,
+      162
+     ],
+     [
+      499,
+      198,
+      742,
+      317
+     ]
+    ],
+    "rect": [
+     498,
+     99,
+     742,
+     317
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     488,
+     94,
+     733,
+     168
+    ],
+    "ko": "담마의 씨앗,\n온 세계에 꽃피다",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     496,
+     189,
+     747,
+     326
+    ],
+    "ko": "카트만두의 가르침이 심은 씨앗은\n지금도 꽃피고 있습니다.\n네팔 전법은 세계 위빳사나\n운동을 영원히 드높였고,\n흔들림 없는 마음챙김의\n유산을 남겼습니다.",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

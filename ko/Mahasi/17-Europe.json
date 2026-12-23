@@ -1,0 +1,746 @@
+[
+ {
+  "img": "images/17-Europe-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      227,
+      358,
+      576,
+      402
+     ],
+     [
+      280,
+      402,
+      523,
+      421
+     ]
+    ],
+    "rect": [
+     227,
+     358,
+     576,
+     421
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     347,
+     578,
+     403
+    ],
+    "ko": "서양에 담마를 심다\n마하시 사야도의 1980년 유럽 전법",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     393,
+     563,
+     421
+    ],
+    "ko": "역사적인 여정을 그림으로 담은 기록",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      93,
+      69,
+      306,
+      170
+     ],
+     [
+      93,
+      69,
+      306,
+      170
+     ]
+    ],
+    "rect": [
+     93,
+     69,
+     306,
+     170
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     59,
+     312,
+     94
+    ],
+    "ko": "런던에 내디딘 첫걸음",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     86,
+     84,
+     314,
+     175
+    ],
+    "ko": "사절단은 런던에 이르러\n왓 붓다빠디빠에 첫 수행 터전을\n마련했습니다. 담마의 씨앗이\n서양 땅과 만났습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      275,
+      357,
+      534,
+      382
+     ],
+     [
+      210,
+      382,
+      600,
+      419
+     ]
+    ],
+    "rect": [
+     210,
+     357,
+     600,
+     419
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     202,
+     343,
+     598,
+     382
+    ],
+    "ko": "스코틀랜드 고원으로",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     372,
+     600,
+     426
+    ],
+    "ko": "도시를 떠난 사야도는 더 깊은 수행을 위해 북쪽으로,\n고요하고 외딴 스코틀랜드의 자연 속으로 들어갔습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      106,
+      292,
+      264,
+      364
+     ],
+     [
+      106,
+      292,
+      264,
+      364
+     ]
+    ],
+    "rect": [
+     106,
+     292,
+     264,
+     364
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     90,
+     284,
+     280,
+     316
+    ],
+    "ko": "삼예 링 집중 수행",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     306,
+     282,
+     366
+    ],
+    "ko": "엿새 동안의 위빳사나 집중 수행.\n깊은 고요 속에 흔들림 없는\n마음챙김이 뿌리내렸습니다.",
+    "align": "center",
+    "em": 13,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      290,
+      58,
+      510,
+      82
+     ],
+     [
+      213,
+      82,
+      587,
+      117
+     ]
+    ],
+    "rect": [
+     213,
+     58,
+     587,
+     117
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     44,
+     590,
+     81
+    ],
+    "ko": "계보를 넓히다",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     208,
+     71,
+     592,
+     122
+    ],
+    "ko": "스코틀랜드 수행은 역사적인 출가로 마무리되었습니다.\n서양 땅의 새 수행자들에게 정식으로 가사를 전했습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      296,
+      339,
+      504,
+      362
+     ],
+     [
+      250,
+      363,
+      555,
+      413
+     ]
+    ],
+    "rect": [
+     250,
+     339,
+     555,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     325,
+     560,
+     360
+    ],
+    "ko": "버밍엄의 거점",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     238,
+     350,
+     562,
+     419
+    ],
+    "ko": "남쪽으로 온 사절단은 레와따 담마 박사와 함께,\n고요한 집중 수행에서\n대중 속의 활동으로 나아갔습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      504,
+      77,
+      709,
+      99
+     ],
+     [
+      507,
+      100,
+      706,
+      147
+     ]
+    ],
+    "rect": [
+     504,
+     77,
+     709,
+     147
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     496,
+     63,
+     714,
+     98
+    ],
+    "ko": "시청에서 편 법문",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     494,
+     88,
+     716,
+     153
+    ],
+    "ko": "서양의 시민 공간이 전통\n담마사바(법회장)로 바뀌어,\n누구나 와서 묻고 대화했습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      261,
+      35,
+      541,
+      58
+     ],
+     [
+      254,
+      59,
+      549,
+      93
+     ]
+    ],
+    "rect": [
+     254,
+     35,
+     549,
+     93
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     238,
+     20,
+     566,
+     57
+    ],
+    "ko": "오큰홀트 센터를 세우다",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     236,
+     47,
+     568,
+     101
+    ],
+    "ko": "위빳사나 수행이 끊이지 않도록,\n큰 저택을 마련해 상설 분원으로 삼았습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      125,
+      160,
+      277,
+      200
+     ],
+     [
+      107,
+      202,
+      294,
+      264
+     ]
+    ],
+    "rect": [
+     107,
+     160,
+     294,
+     264
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     101,
+     148,
+     299,
+     187
+    ],
+    "ko": "새 통찰 수행 협회",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     99,
+     177,
+     301,
+     273
+    ],
+    "ko": "오큰홀트에 정식 기관을\n세워, 계보가 오래도록\n힘을 잃지 않고 이어질\n틀을 갖추었습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      229,
+      346,
+      571,
+      370
+     ],
+     [
+      131,
+      371,
+      670,
+      416
+     ]
+    ],
+    "rect": [
+     131,
+     346,
+     670,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     109,
+     334,
+     691,
+     379
+    ],
+    "ko": "사절단의 네 기둥",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     107,
+     369,
+     693,
+     421
+    ],
+    "ko": "런던: 첫 수행 지도 · 스코틀랜드: 집중 수행\n버밍엄: 시민에게 편 법문 · 오큰홀트: 상설 센터 설립",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      270,
+      78,
+      531,
+      132
+     ],
+     [
+      270,
+      78,
+      531,
+      132
+     ]
+    ],
+    "rect": [
+     270,
+     78,
+     531,
+     132
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     277,
+     68,
+     525,
+     100
+    ],
+    "ko": "대륙을 누비다",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     275,
+     90,
+     527,
+     137
+    ],
+    "ko": "영국의 이 기둥들에서 네덜란드와\n독일, 프랑스로 전법이 뻗어 나갔습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Europe-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      235,
+      397,
+      565,
+      442
+     ],
+     [
+      235,
+      397,
+      565,
+      442
+     ]
+    ],
+    "rect": [
+     235,
+     397,
+     565,
+     442
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     384,
+     568,
+     414
+    ],
+    "ko": "세계를 돈 여정을 마치다",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     230,
+     404,
+     570,
+     448
+    ],
+    "ko": "1980년의 역사적인 여정을 마친 사야도는\n서양에 담마를 훌륭히 심고 고국으로 돌아왔습니다.",
+    "align": "center",
+    "em": 13,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

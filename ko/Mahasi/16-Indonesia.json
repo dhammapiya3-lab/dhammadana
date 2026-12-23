@@ -1,0 +1,1269 @@
+[
+ {
+  "img": "images/16-Indonesia-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      227,
+      40,
+      581,
+      86
+     ],
+     [
+      266,
+      354,
+      562,
+      416
+     ]
+    ],
+    "rect": [
+     227,
+     40,
+     581,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     37,
+     592,
+     90
+    ],
+    "ko": "사사나를 다시 세우다",
+    "align": "center",
+    "em": 36,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     352,
+     566,
+     418
+    ],
+    "ko": "자와 땅 곳곳에 옛 계보를\n되살리려는 스승의 설계도",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      166,
+      338,
+      275,
+      362
+     ],
+     [
+      152,
+      368,
+      291,
+      402
+     ],
+     [
+      528,
+      338,
+      632,
+      362
+     ],
+     [
+      493,
+      368,
+      661,
+      402
+     ]
+    ],
+    "rect": [
+     152,
+     338,
+     661,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     331,
+     298,
+     365
+    ],
+    "ko": "재가자",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     141,
+     360,
+     302,
+     409
+    ],
+    "ko": "분 안이 부름에\n응답합니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     504,
+     331,
+     656,
+     365
+    ],
+    "ko": "스승",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     488,
+     360,
+     667,
+     409
+    ],
+    "ko": "마하시 사야도가 굳건한\n마음챙김으로 기다립니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      190,
+      234,
+      216
+     ],
+     [
+      67,
+      222,
+      221,
+      259
+     ],
+     [
+      579,
+      197,
+      734,
+      253
+     ]
+    ],
+    "rect": [
+     58,
+     190,
+     734,
+     259
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     185,
+     235,
+     219
+    ],
+    "ko": "기품 있는 몸가짐",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     216,
+     232,
+     267
+    ],
+    "ko": "궁중의 우아함에 싸인\n개척자의 정신",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     570,
+     189,
+     744,
+     261
+    ],
+    "ko": "엄격한 출가 생활의\n계율이 자라날\n기름진 땅",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      483,
+      88,
+      717,
+      122
+     ],
+     [
+      467,
+      190,
+      733,
+      216
+     ],
+     [
+      467,
+      216,
+      731,
+      261
+     ],
+     [
+      486,
+      312,
+      714,
+      338
+     ],
+     [
+      478,
+      338,
+      722,
+      382
+     ]
+    ],
+    "rect": [
+     467,
+     88,
+     733,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     483,
+     82,
+     717,
+     128
+    ],
+    "ko": "집중 수행",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     180,
+     744,
+     215
+    ],
+    "ko": "1. 스승의 가르침",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     211,
+     744,
+     265
+    ],
+    "ko": "담마를 정확하고\n빈틈없이 전함",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     301,
+     744,
+     337
+    ],
+    "ko": "2. 제자의 노력",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     332,
+     744,
+     386
+    ],
+    "ko": "흔들림 없이 온 힘을\n명상 수행법에 쏟음",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      304,
+      114,
+      498,
+      146
+     ],
+     [
+      267,
+      318,
+      533,
+      339
+     ],
+     [
+      277,
+      355,
+      523,
+      376
+     ]
+    ],
+    "rect": [
+     267,
+     114,
+     533,
+     376
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     290,
+     110,
+     510,
+     147
+    ],
+    "ko": "해탈로 이끄는 통찰",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     313,
+     544,
+     343
+    ],
+    "ko": "마음이 세속의 울타리를 넘어 넓어집니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     349,
+     544,
+     380
+    ],
+    "ko": "맑고 흔들림 없는 알아차림에 이릅니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      315,
+      331,
+      485,
+      358
+     ],
+     [
+      267,
+      358,
+      534,
+      422
+     ]
+    ],
+    "rect": [
+     267,
+     331,
+     534,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     324,
+     544,
+     361
+    ],
+    "ko": "출가",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     353,
+     544,
+     426
+    ],
+    "ko": "분 안은 떠나고,\n지나락키따 존자가 태어납니다.\n계보가 정식으로 전해집니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      243,
+      50,
+      557,
+      82
+     ],
+     [
+      224,
+      267,
+      269,
+      293
+     ],
+     [
+      531,
+      267,
+      576,
+      293
+     ],
+     [
+      349,
+      345,
+      453,
+      359
+     ],
+     [
+      146,
+      389,
+      656,
+      440
+     ]
+    ],
+    "rect": [
+     146,
+     50,
+     656,
+     440
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     243,
+     45,
+     557,
+     87
+    ],
+    "ko": "되살림의 발판",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     214,
+     266,
+     277,
+     293
+    ],
+    "ko": "옛 유산",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     523,
+     260,
+     584,
+     299
+    ],
+    "ko": "오늘의\n상황",
+    "align": "center",
+    "em": 12,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     344,
+     340,
+     458,
+     364
+    ],
+    "ko": "인도네시아 선례",
+    "align": "center",
+    "em": 12,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     383,
+     674,
+     445
+    ],
+    "ko": "오늘날의 어려움에 맞서려면\n옛 진리와 역사의 선례 위에 세운 토대가 필요합니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      264,
+      19,
+      536,
+      78
+     ],
+     [
+      230,
+      117,
+      314,
+      143
+     ],
+     [
+      474,
+      117,
+      586,
+      143
+     ],
+     [
+      224,
+      315,
+      318,
+      334
+     ],
+     [
+      203,
+      346,
+      339,
+      366
+     ],
+     [
+      462,
+      315,
+      602,
+      334
+     ],
+     [
+      427,
+      346,
+      637,
+      366
+     ]
+    ],
+    "rect": [
+     203,
+     19,
+     637,
+     366
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     13,
+     536,
+     84
+    ],
+    "ko": "진단:\n자와의 유산",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     113,
+     344,
+     146
+    ],
+    "ko": "지난 시대",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     113,
+     605,
+     146
+    ],
+    "ko": "되살아난 시대",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     211,
+     309,
+     330,
+     338
+    ],
+    "ko": "무너진 탑",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     195,
+     341,
+     347,
+     370
+    ],
+    "ko": "끊어진 승가의 계보",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     453,
+     309,
+     610,
+     338
+    ],
+    "ko": "살아 있는 시마(결계)",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     416,
+     341,
+     648,
+     370
+    ],
+    "ko": "인정받아 활동하는 승가",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      317,
+      53,
+      482,
+      78
+     ],
+     [
+      274,
+      82,
+      526,
+      139
+     ]
+    ],
+    "rect": [
+     274,
+     53,
+     526,
+     139
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     41,
+     541,
+     82
+    ],
+    "ko": "선례",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     259,
+     72,
+     543,
+     149
+    ],
+    "ko": "옛 역사의 인연은\n오늘날 인도네시아에 승가를\n다시 세울 율장의 법적 틀이 됩니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      291,
+      21,
+      506,
+      78
+     ],
+     [
+      611,
+      194,
+      760,
+      213
+     ],
+     [
+      621,
+      213,
+      750,
+      266
+     ],
+     [
+      315,
+      410,
+      485,
+      430
+     ]
+    ],
+    "rect": [
+     291,
+     21,
+     760,
+     430
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     291,
+     14,
+     506,
+     85
+    ],
+    "ko": "시마(결계):\n뿌리를 지키다",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     606,
+     187,
+     765,
+     216
+    ],
+    "ko": "거룩한 경계 표시",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     606,
+     206,
+     765,
+     275
+    ],
+    "ko": "경계석이 출가의\n영역을 세속과\n나눕니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     307,
+     404,
+     493,
+     434
+    ],
+    "ko": "사사나의 닻",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      315,
+      354,
+      486,
+      376
+     ],
+     [
+      270,
+      379,
+      530,
+      430
+     ]
+    ],
+    "rect": [
+     270,
+     354,
+     530,
+     430
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     342,
+     538,
+     377
+    ],
+    "ko": "시마(결계)를 정하는 의식",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     262,
+     367,
+     540,
+     432
+    ],
+    "ko": "살아 있는 스님들이 시마(결계)에\n생명을 불어넣습니다. 옛 독송으로\n승가가 자와 땅에 정식으로 자리 잡습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      304,
+      290,
+      328
+     ],
+     [
+      53,
+      329,
+      288,
+      400
+     ]
+    ],
+    "rect": [
+     53,
+     304,
+     290,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     292,
+     293,
+     329
+    ],
+    "ko": "현지 승가가 홀로 서도록",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     46,
+     319,
+     295,
+     408
+    ],
+    "ko": "확정된 시마(결계)로 독립된\n승가가 이루어집니다.\n이제 인도네시아 승가는 온전히\n인정받아 스스로 이어 갑니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      245,
+      35,
+      555,
+      67
+     ],
+     [
+      504,
+      120,
+      661,
+      154
+     ],
+     [
+      448,
+      262,
+      642,
+      285
+     ],
+     [
+      502,
+      347,
+      624,
+      384
+     ]
+    ],
+    "rect": [
+     245,
+     35,
+     661,
+     384
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     245,
+     29,
+     555,
+     73
+    ],
+    "ko": "되살림의 구조",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     499,
+     117,
+     667,
+     154
+    ],
+    "ko": "가지: 힘찬 전법",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     442,
+     257,
+     646,
+     287
+    ],
+    "ko": "줄기: 해탈로 이끄는 통찰",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     493,
+     340,
+     634,
+     386
+    ],
+    "ko": "뿌리: 시마(결계)와\n승가 의식",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      523,
+      323,
+      752,
+      346
+     ],
+     [
+      533,
+      346,
+      744,
+      400
+     ]
+    ],
+    "rect": [
+     523,
+     323,
+     752,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     312,
+     754,
+     347
+    ],
+    "ko": "하늘을 나는 스님의 유산",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     520,
+     337,
+     756,
+     404
+    ],
+    "ko": "지나락키따 존자가 섬나라\n곳곳에 담마를 전합니다.\n스승의 뜻이 온전히 이루어졌습니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
