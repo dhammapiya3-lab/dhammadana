@@ -216,7 +216,7 @@ export function textbookPages({ layout, T, UI, esc, MYD }) {
       const pv = ci > 0 ? `<a class="tb-step" href="/my/textbook/${bk.slug}/${ci - 1}/" rel="prev" aria-label="${T('prev_lesson')}">‹</a>` : '<span class="tb-step off" aria-hidden="true">‹</span>';
       const nx = ci < chs.length - 1 ? `<a class="tb-step" href="/my/textbook/${bk.slug}/${ci + 1}/" rel="next" aria-label="${T('next_lesson')}">›</a>` : '<span class="tb-step off" aria-hidden="true">›</span>';
       const sel = `<div class="tb-jump"><label for="tbSel${ci}" class="tb-jump-h"><span aria-hidden="true">📖</span> ${T('tb_toc')} <span class="tb-jump-n">${MYD(ci + 1)} / ${MYD(chs.length)}</span></label><div class="tb-jump-row">${pv}<select id="tbSel${ci}" onchange="location.href=this.value">${opts}</select>${nx}</div></div>`;
-      pages[`my/textbook/${bk.slug}/${ci}/index.html`] = layout({ title: `${c.title.replace(/\*\*/g, '')} · ${bk.title}`, cls: 'tb-page', desc: bk.desc_my, body: `<div class="wrap tb-wrap">
+      pages[`my/textbook/${bk.slug}/${ci}/index.html`] = layout({ title: `${c.title.replace(/\*\*/g, '')} · ${bk.title}`, cls: 'tb-page', desc: bk.desc_my, lr: { k: `tb-${bk.slug}`, c: UI.ko_textbook.my, t: bk.title, ko: '', s: c.title.replace(/\*\*/g, ''), p: `${MYD(ci + 1)} / ${MYD(chs.length)}` }, body: `<div class="wrap tb-wrap">
 <p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
 ${sel}
 <h1 class="tb-h">${inl(c.title)}</h1>
@@ -241,7 +241,7 @@ ${bk.title_ko ? `<p class="tb-ko" lang="ko">${esc(bk.title_ko)}</p>` : ''}
 <details class="tb-chs"><summary>${T('tb_toc')} (${MYD(bk._chs.length)})</summary><ol class="toc">${bk._chs.map((c, i) => `<li><a href="/my/textbook/${bk.slug}/${i}/"><span class="tn">${MYD(i)}</span><span class="tt">${inl(c.title)}</span></a></li>`).join('')}</ol></details>
 <p class="muted small">${T('tb_license')}: <a href="${esc(bk.license_url)}" rel="noopener">${esc(bk.license)}</a> · ${T('tb_src')}: <a href="${esc(bk.source)}" rel="noopener">${T('tb_orig_link')} ↗</a></p>
 </section>`).join('\n');
-  pages['my/textbook/index.html'] = layout({ title: UI.ko_textbook.my, cls: 'tb-page', desc: UI.tb_desc.my, body: `<section class="hero"><div class="wrap"><h1>${T('ko_textbook')}</h1><p>${T('tb_desc')}</p></div></section>
+  pages['my/textbook/index.html'] = layout({ title: UI.ko_textbook.my, cls: 'tb-page', desc: UI.tb_desc.my, lrb: 'tb-', body: `<section class="hero"><div class="wrap"><h1>${T('ko_textbook')}</h1><p>${T('tb_desc')}</p></div></section>
 <div class="wrap tb-wrap">
 <p class="tb-ai">${T('tb_ai')}</p>
 ${cards}

@@ -411,7 +411,8 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
   // 위 메뉴 — 한국어 도서관(build.mjs layout)처럼 이름 줄 + 메뉴 줄, 지금 보는 곳에 밑줄 (운영자 요청 2026-12-17)
   const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['talk', '/my/talk/', 'learn_talk'], ['learn', '/my/learn/', 'learn_sutta'], ['lecture', '/my/lecture/', 'ko_lecture'], ['textbook', '/my/textbook/', 'ko_textbook'], ['temples', '/my/temples/', 'temples']];
   const navOf = cls => /tp-page/.test(cls) ? 'temples' : /tb-page/.test(cls) ? 'textbook' : /lec-page/.test(cls) ? 'lecture' : /km/.test(cls) ? 'learn' : /talk/.test(cls) ? 'talk' : /mine/.test(cls) ? '' : cls === 'home' ? 'home' : 'books';
-  const layout = ({ title, body, desc = '', cls = '' }) => `<!DOCTYPE html>
+  // lr: '이어서 배우기'(운영자 요청 2026-12-24)에 적을 이 화면의 교재 {k 열쇠, c 갈래, t 교재 이름, ko 한국어 이름, s 이 화면 이름, p 'N / 전체'} · lrb: 목록 화면 — 맨 위에 이어서 배우기 칸을 보일 열쇠(앞부분)
+  const layout = ({ title, body, desc = '', cls = '', lr = null, lrb = '' }) => `<!DOCTYPE html>
 <html lang="my">
 <head>
 <meta charset="utf-8">
@@ -444,7 +445,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
 <nav class="main" aria-label="${T('home')}">${NAVS.map(([k, h, l]) => `<a href="${h}"${k === navOf(cls) ? ' class="on" aria-current="page"' : ''}>${T(l)}</a>`).join('')}</nav>
 </div></header>
 <div class="zg-bar" id="zgBar" role="note" hidden><div class="wrap"><p>ⓘ ${T('zg_bar')} <a href="/my/font/">${T('zg_bar_more')} →</a></p><button type="button" class="zg-x" aria-label="${T('zg_close')}">✕</button></div></div>
-<main id="main" tabindex="-1">
+<main id="main" tabindex="-1"${lr ? ` data-lr="${esc(JSON.stringify(lr))}"` : ''}${lrb ? ` data-lrb="${esc(lrb)}"` : ''}${lr || lrb || cls === 'mine' ? ` data-lrt="${esc(JSON.stringify(Object.fromEntries(['lr_go', 'lr_read', 'lr_last', 'lr_sent', 'lr_empty', 'lec_memo_pg', 'mn_del'].map(k => [k, UI[k].my]))))}"` : ''}>
 ${body}
 </main>
 <footer class="foot"><div class="wrap"><p>${T('footer')}</p><p class="contact"><b>${T('contact_label')}</b> · <span class="nw">${T('contact_admin')}</span> · <span class="nw">${T('contact_email')} <a href="mailto:dhammapiya3@gmail.com">dhammapiya3@gmail.com</a></span> · <span class="nw">${T('contact_phone')} <a href="tel:+821032395401">010-3239-5401</a></span></p><p class="font-help"><a href="/my/font/">ⓘ ${T('font_link')}</a></p><p><a href="/my/">${T('site_name')}</a> · <a href="/" lang="ko">붓다담마 법보시 도서관 (한국어)</a></p></div></footer>
@@ -510,7 +511,7 @@ ${kmLic()}
     const listH = D ? D.lessons.map(item).join('') : '';
     const wait = `<p class="km-wait muted">${T('km_loading')}</p>`;
     const attrs = `data-km-base="${KM_BASE}" data-km-key="${esc(key)}" data-fail="${esc(UI.km_fail.my)}"`;
-    pages['my/learn/index.html'] = layout({ title: UI.learn_sutta.my, cls: 'km-page', body: `<section class="hero"><div class="wrap"><h1>${T('learn_sutta')}</h1><p><span lang="ko">경전으로 배우는 한국어</span></p><p>${T('learn_sutta_desc')}</p></div></section>
+    pages['my/learn/index.html'] = layout({ title: UI.learn_sutta.my, cls: 'km-page', lrb: 'learn', body: `<section class="hero"><div class="wrap"><h1>${T('learn_sutta')}</h1><p><span lang="ko">경전으로 배우는 한국어</span></p><p>${T('learn_sutta_desc')}</p></div></section>
 <div class="wrap km-wrap" id="kmRoot" data-km-page="list" ${attrs}>
 <p class="muted small">${T('km_auto')} <span class="km-ed">${D && D.front.edition ? `(<span lang="ko">${esc(D.front.edition)} 판</span>)` : ''}</span></p>
 ${kmHangul()}
@@ -521,7 +522,7 @@ ${kmbook()}
     for (const no of nos) {
       const L = D && D.lessons.find(x => x.no === no), i = nos.indexOf(no);
       const nav = `<nav class="chnav" aria-label="${T('lesson_list')}">${i > 0 ? `<a href="/my/learn/${nos[i - 1]}/" rel="prev">‹ ${T('prev_lesson')}</a>` : '<span></span>'}<a href="/my/learn/">${T('lesson_list')}</a>${i < nos.length - 1 ? `<a href="/my/learn/${nos[i + 1]}/" rel="next">${T('next_lesson')} ›</a>` : '<span></span>'}</nav>`;
-      pages[`my/learn/${no}/index.html`] = layout({ title: L ? `${L.title_my} · ${UI.learn_sutta.my}` : UI.learn_sutta.my, cls: 'km-page reader', body: `<div class="rbar"><div class="wrap">
+      pages[`my/learn/${no}/index.html`] = layout({ title: L ? `${L.title_my} · ${UI.learn_sutta.my}` : UI.learn_sutta.my, cls: 'km-page reader', lr: { k: 'learn', c: '', t: UI.learn_sutta.my, ko: '경전으로 배우는 한국어', s: L ? L.title_my : '', p: `${MYD(no)} / ${MYD(nos.length)}` }, body: `<div class="rbar"><div class="wrap">
 <a class="rb-book" href="/my/learn/">${T('learn_sutta')}</a>
 <span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button></span>
 </div></div>
@@ -580,7 +581,7 @@ ${nav}
         const rest = k === 'pdf' && d.name.startsWith(kt) ? d.name.slice(kt.length) : '.' + ((/\.(\w+)$/.exec(d.name) || [, 'pdf'])[1]);
         (MYDL[id] = MYDL[id] || {})[k] = mt + s + rest; } }
     const lmy = u => /^\/download\/DL-\d{4}\/(pdf|orig_my|orig_en)$/.test(u) ? u + '?l=my' : u;
-    pages[`my/book/${id}/index.html`] = layout({ title: par.title, desc: `${par.title} — ${par.by || ''}`, body: `<div class="wrap book">
+    pages[`my/book/${id}/index.html`] = layout({ title: par.title, desc: `${par.title} — ${par.by || ''}`, lrb: `book-${id}`, body: `<div class="wrap book">
 <div class="bk-head">${x.cover ? `<img src="${x.cover}" alt="" width="200" height="283">` : ''}<div>
 <h1>${esc(par.title)}</h1>
 <dl class="meta"><dt>${T('author')}</dt><dd>${esc(par.by || '')}</dd>
@@ -632,7 +633,7 @@ ${bkNotes(b, en)}</div>` });
         return `${nt(bl)}<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${enH}${sH}</div>${figs.map(x => figT(...x)).join('')}`;
       }).join('\n');
       const nav = `<nav class="chnav" aria-label="${T('contents')}">${i > 0 ? `<a href="/my/read/${id}/${i}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/book/${id}/">${T('contents')}</a>${i < n - 1 ? `<a href="/my/read/${id}/${i + 2}/" rel="next">${T('next')} ›</a>` : `<span class="muted">${T('end_of_book')}</span>`}</nav>`;
-      pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${chT(c)} · ${par.title}`, cls: 'reader', body: `<div class="rbar"><div class="wrap">
+      pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${chT(c)} · ${par.title}`, cls: 'reader', lr: { k: `book-${id}`, c: UI.books.my, t: par.title, ko: b.title, s: chT(c), p: `${MYD(i + 1)} / ${MYD(chapters.length)}` }, body: `<div class="rbar"><div class="wrap">
 <a class="rb-book" href="/my/book/${id}/">${esc(par.title)}</a>
 <span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button>
 <span class="vmode" role="group" aria-label="${T('view_mode')}"><button type="button" data-vm="para" aria-pressed="true">${T('by_para')}</button><button type="button" data-vm="sent" aria-pressed="false">${T('by_sent')}</button></span>

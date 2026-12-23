@@ -86,7 +86,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
 </div>`;
   }
 
-  pages['my/talk/index.html'] = layout({ title: UI.learn_talk.my, cls: 'talk', body: `${hero(`<p>${T('tl_desc')}</p>`)}
+  pages['my/talk/index.html'] = layout({ title: UI.learn_talk.my, cls: 'talk', lrb: 'talk-', body: `${hero(`<p>${T('tl_desc')}</p>`)}
 <div class="wrap sec"><ul class="bk-grid">${books.map(x => `<li class="bk"><a href="/my/talk/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`).join('')}</ul></div>` });
 
   for (const x of books) {
@@ -108,7 +108,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
     const tu = titleUnit(x);
     const ok = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
     const done = units.filter(ok).length;
-    pages[`my/talk/${id}/index.html`] = layout({ title: `${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk', body: `${hero(`<p>${esc(x.par.title)} · <span lang="ko">『${esc(x.b.title)}』</span></p>`)}
+    pages[`my/talk/${id}/index.html`] = layout({ title: `${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk', lrb: `talk-${id}`, body: `${hero(`<p>${esc(x.par.title)} · <span lang="ko">『${esc(x.b.title)}』</span></p>`)}
 <div class="wrap sec">
 <p class="muted">${TB('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}${dlBox(x)}${licNote}
 <p class="tl-title-l"><a href="/my/talk/${id}/title/"><span class="tn">${T('tl_title')}</span> <span class="tt">${esc(x.par.title)} <span class="tk" lang="ko">『${esc(x.b.title)}』</span></span>${ok(tu) ? ' <span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></p>
@@ -141,7 +141,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
       const vocab = d && d.vocab && d.vocab.length ? vocTable(d.vocab) : `<p class="muted">${T('tl_soon')}</p>`;
       const gram = d && d.grammar && d.grammar.length ? gramList(d.grammar) : `<p class="muted">${T('tl_soon')}</p>`;
       const nav = `<nav class="chnav" aria-label="${TB('tl_list')}">${i > 0 ? `<a href="/my/talk/${id}/${slug(i - 1)}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/talk/${id}/">${TB('tl_list')}</a>${i < all.length - 1 ? `<a href="/my/talk/${id}/${slug(i + 1)}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
-      pages[`my/talk/${id}/${slug(i)}/index.html`] = layout({ title: `${u.title ? UI.tl_title.my : MYD(n)} · ${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk tl-page', body: `<article class="wrap tl">
+      pages[`my/talk/${id}/${slug(i)}/index.html`] = layout({ title: `${u.title ? UI.tl_title.my : MYD(n)} · ${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk tl-page', lr: { k: `talk-${id}`, c: UI.learn_talk.my, t: x.par.title, ko: x.b.title, s: u.title ? UI.tl_title.my : `${MYD(n)} ${(UI[un && UI['tl_unit_' + un] ? 'tl_unit_' + un : 'tl_unit']).my}`, p: u.title ? '' : `${MYD(n)} / ${MYD(units.length)}` }, body: `<article class="wrap tl">
 <p class="tl-crumb"><a href="/my/talk/">${T('learn_talk')}</a> › <a href="/my/talk/${id}/">${esc(x.par.title)}</a></p>
 <h1 class="ch-t">${u.title ? T('tl_title') : `<span class="chn">${MYD(n)}</span> ${TB('tl_unit')}`}</h1>
 <section class="tl-whole"><div class="tl-wmy">${u.rows.map(r => `<p>${br(r[0])}</p>`).join('')}</div><div class="tl-wko" lang="ko">${u.rows.map(r => `<p>${br(r[1])}</p>`).join('')}</div>
@@ -159,7 +159,7 @@ ${nav}
   // 내 서재 — 문장 수집 · 단어장 (이 기기에 저장: localStorage dd-my-col-s · dd-my-col-w, my.js 가 그림)
   pages['my/mynotes/index.html'] = layout({ title: UI.my_notes.my, cls: 'mine', body: `<section class="hero"><div class="wrap"><h1>${T('my_notes')}</h1><p>${T('mn_desc')}</p></div></section>
 <div class="wrap sec" id="myNotes" data-empty="${esc(UI.mn_empty.my)}" data-del="${esc(UI.mn_del.my)}" data-mempty="${esc(UI.mn_memo_empty.my)}" data-pg="${esc(UI.lec_memo_pg.my)}">
-<div class="mn-tabs" role="tablist"><button type="button" role="tab" data-tab="s" aria-selected="true">${T('mn_sents')} <span class="mn-n" data-n="s"></span></button><button type="button" role="tab" data-tab="w" aria-selected="false">${T('mn_words')} <span class="mn-n" data-n="w"></span></button><button type="button" role="tab" data-tab="m" aria-selected="false">${T('mn_memos')} <span class="mn-n" data-n="m"></span></button></div>
+<div class="mn-tabs" role="tablist"><button type="button" role="tab" data-tab="r" aria-selected="true">${T('lr_tab')} <span class="mn-n" data-n="r"></span></button><button type="button" role="tab" data-tab="s" aria-selected="false">${T('mn_sents')} <span class="mn-n" data-n="s"></span></button><button type="button" role="tab" data-tab="w" aria-selected="false">${T('mn_words')} <span class="mn-n" data-n="w"></span></button><button type="button" role="tab" data-tab="m" aria-selected="false">${T('mn_memos')} <span class="mn-n" data-n="m"></span></button></div>
 <div id="mnList" role="tabpanel"></div>
 <p class="muted small my-sync" data-on="${esc(UI.mn_sync_on.my)}"><span class="my-sync-t">${T('mn_local')} ${T('mn_sync_login')} <a href="/my/account/">${T('mn_login')} →</a></span></p>
 </div>` });
