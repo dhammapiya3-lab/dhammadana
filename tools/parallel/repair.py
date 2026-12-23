@@ -23,6 +23,9 @@
   moveor  <한국어 첫머리>  <원서 첫머리>
       그 원서 첫머리로 시작하는 원서 조각만 지금 짝에서 떼어 <한국어 첫머리> 문장 짝의 원서 칸 끝으로 옮김 (한국어 짝은 그대로)
       — 멀리 떨어진 다른 글에 잘못 붙은 원서 문장 (DL-0001 자애경 끝 발원 ↔ 빠알리 게송, 2026-12-23)
+  moveko  <한국어 첫머리>  <붙일 짝의 한국어 첫머리>
+      그 한국어 첫머리로 시작하는 짝의 한국어를 떼어 <붙일 짝> 의 한국어 끝에 이음 (그 짝에 있던 원서는 '원서만 있는 짝'으로 남음)
+      — 쪽 넘김으로 갈린 문장의 뒷부분이 멀리 떨어진 원서에 잘못 붙은 곳 (DL-0001 187/188쪽, 2026-12-23)
   ok      <한국어 첫머리>  <원서 첫머리>
       check_pairs ① 이 번호가 달라 보인다고 고른 짝이지만 읽어 보니 맞는 짝 (판 차이로 번호가 다르거나 '첫째'가 번호가 아님 등)
   regroup <한국어 첫머리>  <한국어 끝 첫머리>
@@ -246,6 +249,19 @@ while i < len(ops):
         else: G[gi]['s'][si]['or'].insert(0, rr)
         if oi not in G[gi]['or']: G[gi]['or'] = sorted(G[gi]['or'] + [oi])
         n += 1; print(f'원서 {oi} 를 짝에 더함: {o[1][:20]!r}')
+        i += 1; continue
+    if o[0] == 'moveko':
+        kp, tp = kfind(o[1]), kfind(o[2])
+        if not kp or not tp: sys.exit(f'멈춤: moveko "{o[1]}"·"{o[2]}" 를 찾지 못함')
+        A, B = owner(True, tp), owner(True, kp)
+        if A == B: i += 1; continue
+        if abs(A[0] - B[0]) > 3: sys.exit(f'멈춤: moveko "{o[1]}" 가 너무 멂')
+        merge_groups(min(A[0], B[0]), max(A[0], B[0])); A, B = owner(True, tp), owner(True, kp)
+        g = G[A[0]]; sa, sb = g['s'][A[1]], g['s'][B[1]]
+        if sb['ko'][0][:2] != list(kp): sys.exit(f'멈춤: moveko "{o[1]}" 가 짝의 첫머리가 아님')
+        sa['ko'] += sb['ko']; sb['ko'] = []; sa.pop('sc', None); sb.pop('sc', None)
+        if not sb['or']: g['s'].pop(B[1])
+        n += 1; print(f'한국어 옮김: {o[1][:20]!r} → {o[2][:20]!r}')
         i += 1; continue
     if o[0] == 'moveor':
         kp, op = kfind(o[1]), findpos(allo(), o[2])
