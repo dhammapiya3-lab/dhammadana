@@ -195,6 +195,8 @@ def render(src_path, boxes):
             else:
                 full[y0_:y1_, x0_:x1_] = 255
             inner = full.copy()
+            for kp_ in b.get("keep", []):  # 네모 안에서 지우지 않고 남길 자리(잎·얼굴 등, 800px 기준 네모 목록) (2026-12-23, 법구경 4.4)
+                inner[round(kp_[1] * kk):round(kp_[3] * kk), round(kp_[0] * kk):round(kp_[2] * kk)] = 0
         else:
             full, inner = region_masks(img, b["seed"])
         g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
