@@ -1,11 +1,12 @@
-Dhammapada 04-02 13 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 73 개 / 한글판 이야기 485 편
+On branch storybooks-qa
+Your branch is up to date with 'origin/storybooks-qa'.
+
+nothing to commit, working tree clean
+R2 에 올림: 47 개 / 한글판 이야기 485 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 686254바이트
-이야기 Dhammapada/04-02 {'pdf': 7624305, 'zip': 7341810, 'n': 13}
-책 Dhammapada {'pdf': 254935415, 'pdfs': 34216269, 'zip': 254528997, 'stories': 34, 'n': 482}
-내려받기 파일: 2 묶음 새로 만듦
+공개 주소 확인: 404 27150바이트
+내려받기 파일: 0 묶음 새로 만듦
 글로 보기: 485 이야기
 18-Verses-2
 08-Light-of-Asia
@@ -20,5 +21,5 @@ R2 에 올림: 73 개 / 한글판 이야기 485 편
 SL-11-The-Great-Shrine
 08-10-Three-Countries
 050-The-Kings-Stratagem
-21-Passing.htm: 그림 15 상자 3 상자밖글 312
 21-Passing
+44-The-Distribution-of-the-Relics
