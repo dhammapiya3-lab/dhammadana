@@ -11,23 +11,33 @@ jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    # 한 번에 다 못 하면 다음 차례가 이어서 한다. 남은 일이 없으면 2·3번째는 바로 끝남 (운영자 요청, 2026-12-24)
+    strategy: { max-parallel: 1, fail-fast: false, matrix: { turn: [1, 2, 3] } }
     steps:
       - uses: actions/checkout@v4
         with: { ref: storybooks-src }  # 기다리던 작업도 시작할 때의 최신 판을 받음 — 앞 작업이 이미 만든 그림을 또 만들지 않게 (운영자 요청, 2026-12-24)
+      - name: 남은 일이 있는지
+        id: left
+        run: |
+          if [ "${{ matrix.turn }}" = 1 ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "go=$(python3 pipeline/todo.py --left)" >> "$GITHUB_OUTPUT"; fi
       - name: 원본 그림 보관함
+        if: steps.left.outputs.go == 'yes'
         uses: actions/cache@v4
         with:
           path: cache/orig
-          key: storybooks-orig-${{ github.run_id }}
+          key: storybooks-orig-${{ github.run_id }}-${{ matrix.turn }}
           restore-keys: storybooks-orig-
       - name: 도구 설치
+        if: steps.left.outputs.go == 'yes'
         run: |
           timeout 300 sudo apt-get update -q -o Acquire::Retries=2 || echo '목록 받기 실패'
           timeout 400 sudo apt-get install -y -q -o Acquire::Retries=2 --fix-missing tesseract-ocr > /dev/null || echo '도구 받기 실패 — 계속'
           which tesseract || echo '글자 읽기 도구 없음 — 그림 만들기는 계속 (남은 영어 자동 검사만 빠짐)'
           pip install -q opencv-python-headless pillow numpy fonttools boto3 img2pdf
       - name: 작업 실행
+        if: steps.left.outputs.go == 'yes'
         env:
+          TURN: ${{ matrix.turn }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
@@ -38,7 +48,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           bash jobs/run.sh 2>&1 | tee jobs/last-log.txt
       - name: 결과 저장
-        if: always()
+        if: always() && steps.left.outputs.go == 'yes'
         run: |
           git add -A
           git commit -q -m "작업 결과 [skip ci]" || echo "바뀐 것 없음"

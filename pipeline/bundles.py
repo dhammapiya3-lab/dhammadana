@@ -5,7 +5,7 @@
 R2 키: storybooks/dl/<책>/<이야기>.pdf|.zip, storybooks/dl/<책>/_book.pdf|_book_s.pdf|_book.zip
 결과 크기: <사이트>/storybooks/data/dl.json, 만든 판: data/bundles.json
 python3 pipeline/bundles.py <사이트 폴더(/tmp/site)>"""
-import os, sys, io, json, zipfile, hashlib, tempfile, boto3, img2pdf
+import os, sys, io, json, time, zipfile, hashlib, tempfile, boto3, img2pdf
 from botocore.config import Config
 from PIL import Image, ImageDraw, ImageFont
 
@@ -93,12 +93,19 @@ def pdf(imgs, path):
 def size_of(jpg):
     return Image.open(io.BytesIO(jpg)).size
 
+END = float(os.environ.get("BUNDLES_END") or "inf")  # 이 시각(초)이 지나면 새 책을 시작하지 않음 (jobs/run.sh)
+def save():
+    json.dump(DONE, open("data/bundles.json", "w"), indent=1, sort_keys=True)
+    json.dump(DL, open(DLF, "w"), ensure_ascii=False, indent=0, sort_keys=True)
+
 tmp = tempfile.mkdtemp()
 books = sorted({k.split("/")[0] for k in READY})
 n = 0
 eds = [(b, "") for b in books] + [(b, "-en") for b in books if b in CAT["books"] and CAT["books"][b].get("own")]
 for book, sfx in eds:
     if book not in CAT["books"]: continue  # 목록에 없는 책(예전 키)은 건너뜀
+    if time.time() > END:
+        print("시간이 다 되어 내려받기 파일은 여기까지 — 나머지는 다음 차례에"); break
     CUR["book"] = book; CUR["en"] = bool(sfx)
     sts = stories(book, sfx)
     if not sts: continue
@@ -136,6 +143,6 @@ for book, sfx in eds:
                     "zip": put(z, f"{book}/_book{sfx}.zip", "application/zip"), "stories": len(sts), "n": len(big)}
         print("책", BK, DL[BK]); n += 1
     cache.clear()
-json.dump(DONE, open("data/bundles.json", "w"), indent=1, sort_keys=True)
-json.dump(DL, open(DLF, "w"), ensure_ascii=False, indent=0, sort_keys=True)
+    save()  # 책마다 적어 둠 — 도중에 끊겨도 만든 것은 남게 (2026-12-24)
+save()
 print("내려받기 파일:", n, "묶음 새로 만듦")
