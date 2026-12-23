@@ -1,13 +1,30 @@
-자동 검수: 문제 의심 0 곳
-On branch storybooks-qa
-Your branch is up to date with 'origin/storybooks-qa'.
-
-nothing to commit, working tree clean
-R2 에 올림: 47 개 / 한글판 이야기 485 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 404 27150바이트
-내려받기 파일: 0 묶음 새로 만듦
-글로 보기: 485 이야기
+Dhammapada 04-03 14 장
+Mahasi 01-Early-Life 9 장
+Mahasi 02-Early-Monastic-Life 10 장
+검수 Mahasi/03-Education-and-Teaching 05번 그림 상자10 [작음] 글자 크기 32 (원래 73)
+검수 Mahasi/03-Education-and-Teaching 05번 그림 상자12 [작음] 글자 크기 26 (원래 73)
+검수 Mahasi/03-Education-and-Teaching 05번 그림 상자14 [작음] 글자 크기 21 (원래 73)
+검수 Mahasi/03-Education-and-Teaching 06번 그림 상자1 [작음] 글자 크기 29 (원래 73)
+검수 Mahasi/03-Education-and-Teaching 11번 그림 상자1 [작음] 글자 크기 23 (원래 73)
+Mahasi 03-Education-and-Teaching 11 장
+자동 검수: 문제 의심 5 곳
+R2 에 올림: 135 개 / 한글판 이야기 489 편
+새 그림책 올림: New-Jataka/033-Sammodamana-en 38 장
+새 그림책 올림: New-Jataka/033-Sammodamana 38 장
+새 그림책: 올린 그림 76 장
+공개 주소 확인: 200 661078바이트
+이야기 Dhammapada/04-03 {'pdf': 8287245, 'zip': 8013826, 'n': 14}
+책 Dhammapada {'pdf': 262954348, 'pdfs': 35326696, 'zip': 262543064, 'stories': 35, 'n': 496}
+이야기 Mahasi/01-Early-Life {'pdf': 11650097, 'zip': 11383699, 'n': 9}
+이야기 Mahasi/02-Early-Monastic-Life {'pdf': 11626453, 'zip': 11360105, 'n': 10}
+이야기 Mahasi/03-Education-and-Teaching {'pdf': 13847609, 'zip': 13576253, 'n': 11}
+책 Mahasi {'pdf': 36580719, 'pdfs': 3813017, 'zip': 36319827, 'stories': 3, 'n': 30}
+이야기 New-Jataka/033-Sammodamana {'pdf': 31534895, 'zip': 31345477, 'n': 38}
+책 New-Jataka {'pdf': 785636327, 'pdfs': 138463636, 'zip': 785209801, 'stories': 33, 'n': 968}
+이야기 New-Jataka/033-Sammodamana-en {'pdf': 31623463, 'zip': 31419282, 'n': 38}
+책 New-Jataka-en {'pdf': 785322262, 'pdfs': 139478734, 'zip': 784855898, 'stories': 33, 'n': 968}
+내려받기 파일: 10 묶음 새로 만듦
+글로 보기: 491 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
