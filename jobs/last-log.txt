@@ -1,10 +1,17 @@
+Ajahn-Mun 01-Early-Years 15 장
+Ajahn-Mun 02-The-Sign 8 장
+검수 Ajahn-Mun/03-Ascetic-Monks 07번 그림 상자1 [작음] 글자 크기 32 (원래 73)
+Ajahn-Mun 03-Ascetic-Monks 11 장
+Ajahn-Mun 04-Defilements 12 장
 Dhammapada 04-04 14 장
 Dhammapada 04-05 15 장
 Dhammapada 04-06 15 장
 Dhammapada 04-07 13 장
-Mahasi 04-Jetavan-Sayadaw 11 장
-Mahasi 05-Teaching-Vipassana 10 장
-Mahasi 06-Seikkhun 9 장
+Dhammapada 04-08 15 장
+Dhammapada 04-09 13 장
+Dhammapada 04-10 14 장
+Dhammapada 04-12 15 장
+Dhammapada 05-01 15 장
 검수 Mahasi/07-Name-Mahasi 03번 그림 상자1 [작음] 글자 크기 26 (원래 73)
 검수 Mahasi/07-Name-Mahasi 04번 그림 상자1 [작음] 글자 크기 26 (원래 73)
 검수 Mahasi/07-Name-Mahasi 07번 그림 상자1 [작음] 글자 크기 32 (원래 73)
@@ -23,6 +30,10 @@ Mahasi 10-Indochina 15 장
 검수 Mahasi/11-Sixth-Council 10번 그림 상자1 [작음] 글자 크기 23 (원래 73)
 Mahasi 11-Sixth-Council 10 장
 Mahasi 12-Japan 12 장
+Mahasi 13-Sasana-in-Sri-Lanka 12 장
+Mahasi 14-India 14 장
+검수 Mahasi/15-Sri-Lanka 09번 그림 상자1 [넘침] 한글이 상자에 다 들어가지 않음
+Mahasi 15-Sri-Lanka 14 장
 The-Great-Emancipation 15-The-Courtesan-Ambapali 12 장
 The-Great-Emancipation 16-The-Fortunate-Ones-Sickness 12 장
 The-Great-Emancipation 17-Anandas-Failure 11 장
@@ -43,54 +54,58 @@ The-Great-Emancipation 41-The-Final-Emancipation 13 장
 The-Great-Emancipation 42-The-Preparation-of-the-Body 15 장
 The-Great-Emancipation 43-The-Story-Concerning-Mahakassapa 12 장
 The-Great-Emancipation 44-The-Distribution-of-the-Relics 10 장
-자동 검수: 문제 의심 12 곳
-R2 에 올림: 821 개 / 한글판 이야기 504 편
-새 그림책 올림: New-Jataka/034-Maccha-en 29 장
-새 그림책 올림: New-Jataka/034-Maccha 29 장
-새 그림책: 올린 그림 58 장
-공개 주소 확인: 200 419589바이트
+자동 검수: 문제 의심 14 곳
+R2 에 올림: 1077 개 / 한글판 이야기 518 편
+새 그림책: 올린 그림 0 장
+공개 주소 확인: 200 1048125바이트
+이야기 Ajahn-Mun/01-Early-Years {'pdf': 17527741, 'zip': 17262638, 'n': 15}
+이야기 Ajahn-Mun/02-The-Sign {'pdf': 8562962, 'zip': 8302575, 'n': 8}
+이야기 Ajahn-Mun/03-Ascetic-Monks {'pdf': 12806522, 'zip': 12544081, 'n': 11}
+이야기 Ajahn-Mun/04-Defilements {'pdf': 12337069, 'zip': 12074664, 'n': 12}
+책 Ajahn-Mun {'pdf': 50447401, 'pdfs': 5207837, 'zip': 50183732, 'stories': 4, 'n': 46}
 이야기 Dhammapada/04-04 {'pdf': 8385562, 'zip': 8103771, 'n': 14}
 이야기 Dhammapada/04-05 {'pdf': 8126343, 'zip': 7848711, 'n': 15}
 이야기 Dhammapada/04-06 {'pdf': 7970801, 'zip': 7691512, 'n': 15}
 이야기 Dhammapada/04-07 {'pdf': 6647303, 'zip': 6366007, 'n': 13}
-책 Dhammapada {'pdf': 292985147, 'pdfs': 39341382, 'zip': 292555393, 'stories': 39, 'n': 553}
-이야기 Mahasi/04-Jetavan-Sayadaw {'pdf': 12637557, 'zip': 12372212, 'n': 11}
-이야기 Mahasi/05-Teaching-Vipassana {'pdf': 12149813, 'zip': 11880479, 'n': 10}
-이야기 Mahasi/06-Seikkhun {'pdf': 10081904, 'zip': 9817666, 'n': 9}
+이야기 Dhammapada/04-08 {'pdf': 9287709, 'zip': 9013789, 'n': 15}
+이야기 Dhammapada/04-09 {'pdf': 5841274, 'zip': 5559558, 'n': 13}
+이야기 Dhammapada/04-10 {'pdf': 8984128, 'zip': 8695625, 'n': 14}
+이야기 Dhammapada/04-12 {'pdf': 9422535, 'zip': 9144047, 'n': 15}
+이야기 Dhammapada/05-01 {'pdf': 9282100, 'zip': 9007371, 'n': 15}
+책 Dhammapada {'pdf': 334431874, 'pdfs': 44955503, 'zip': 333978470, 'stories': 44, 'n': 625}
 이야기 Mahasi/07-Name-Mahasi {'pdf': 9638886, 'zip': 9373972, 'n': 8}
 이야기 Mahasi/08-U-Thwin {'pdf': 10602703, 'zip': 10334495, 'n': 10}
 이야기 Mahasi/09-Rangoon {'pdf': 13494810, 'zip': 13227230, 'n': 11}
 이야기 Mahasi/10-Indochina {'pdf': 19211829, 'zip': 18941876, 'n': 15}
 이야기 Mahasi/11-Sixth-Council {'pdf': 13604668, 'zip': 13341870, 'n': 10}
 이야기 Mahasi/12-Japan {'pdf': 13897335, 'zip': 13634538, 'n': 12}
-책 Mahasi {'pdf': 149537836, 'pdfs': 15563282, 'zip': 149241612, 'stories': 12, 'n': 126}
-이야기 New-Jataka/034-Maccha {'pdf': 21972028, 'zip': 21791443, 'n': 29}
-책 New-Jataka {'pdf': 807438928, 'pdfs': 142261406, 'zip': 807003922, 'stories': 34, 'n': 997}
+이야기 Mahasi/13-Sasana-in-Sri-Lanka {'pdf': 14838775, 'zip': 14568492, 'n': 12}
+이야기 Mahasi/14-India {'pdf': 18514228, 'zip': 18251375, 'n': 14}
+이야기 Mahasi/15-Sri-Lanka {'pdf': 17275119, 'zip': 17003285, 'n': 14}
+책 Mahasi {'pdf': 199375256, 'pdfs': 20602022, 'zip': 199064518, 'stories': 15, 'n': 166}
 이야기 The-Great-Emancipation/15-The-Courtesan-Ambapali {'pdf': 14090967, 'zip': 13830597, 'n': 12}
 이야기 The-Great-Emancipation/16-The-Fortunate-Ones-Sickness {'pdf': 12461068, 'zip': 12199864, 'n': 12}
-이야기 The-Great-Emancipation/17-Anandas-Failure {'pdf': 12497059, 'zip': 12236661, 'n': 11}
-이야기 The-Great-Emancipation/18-The-Relinquishment-of-the-Life-Process {'pdf': 12984946, 'zip': 12714417, 'n': 11}
-이야기 The-Great-Emancipation/29-The-Last-Meal {'pdf': 10366871, 'zip': 10106267, 'n': 10}
+이야기 The-Great-Emancipation/17-Anandas-Failure {'pdf': 12499527, 'zip': 12239129, 'n': 11}
+이야기 The-Great-Emancipation/18-The-Relinquishment-of-the-Life-Process {'pdf': 12989859, 'zip': 12719330, 'n': 11}
+이야기 The-Great-Emancipation/29-The-Last-Meal {'pdf': 10367933, 'zip': 10107329, 'n': 10}
 이야기 The-Great-Emancipation/30-Bringing-Drinking-Water {'pdf': 13506160, 'zip': 13241701, 'n': 12}
 이야기 The-Great-Emancipation/31-The-Story-Concerning-Pukkusa-Mallaputta {'pdf': 14176818, 'zip': 13912183, 'n': 13}
 이야기 The-Great-Emancipation/32-Cundas-Great-Gain {'pdf': 11528761, 'zip': 11267594, 'n': 10}
-이야기 The-Great-Emancipation/33-Worshipping-the-Realised-One {'pdf': 11370374, 'zip': 11104575, 'n': 11}
-이야기 The-Great-Emancipation/34-The-Visit-of-the-Divinities {'pdf': 14229922, 'zip': 13967255, 'n': 14}
-이야기 The-Great-Emancipation/35-The-Four-Places-that-Produce-Enthusiasm {'pdf': 16781091, 'zip': 16513127, 'n': 14}
-이야기 The-Great-Emancipation/36-Anandas-Marvellous-Qualities {'pdf': 13049853, 'zip': 12784912, 'n': 12}
-이야기 The-Great-Emancipation/37-Kusinaras-History {'pdf': 12279348, 'zip': 12017669, 'n': 11}
+이야기 The-Great-Emancipation/33-Worshipping-the-Realised-One {'pdf': 11373052, 'zip': 11107253, 'n': 11}
+이야기 The-Great-Emancipation/34-The-Visit-of-the-Divinities {'pdf': 14230304, 'zip': 13967638, 'n': 14}
+이야기 The-Great-Emancipation/35-The-Four-Places-that-Produce-Enthusiasm {'pdf': 16780933, 'zip': 16512969, 'n': 14}
+이야기 The-Great-Emancipation/36-Anandas-Marvellous-Qualities {'pdf': 13054336, 'zip': 12789395, 'n': 12}
+이야기 The-Great-Emancipation/37-Kusinaras-History {'pdf': 12282441, 'zip': 12020762, 'n': 11}
 이야기 The-Great-Emancipation/38-The-Mallas-Worship-the-Fortunate-One {'pdf': 11715911, 'zip': 11446977, 'n': 9}
 이야기 The-Great-Emancipation/39-Subhadda-the-Last-Direct-Disciple {'pdf': 15607751, 'zip': 15340412, 'n': 14}
 이야기 The-Great-Emancipation/40-The-Last-Instructions-of-the-Realised-One {'pdf': 8109880, 'zip': 7846011, 'n': 8}
-이야기 The-Great-Emancipation/41-The-Final-Emancipation {'pdf': 14610250, 'zip': 14346380, 'n': 13}
-이야기 The-Great-Emancipation/42-The-Preparation-of-the-Body {'pdf': 17883566, 'zip': 17613748, 'n': 15}
-이야기 The-Great-Emancipation/43-The-Story-Concerning-Mahakassapa {'pdf': 13739868, 'zip': 13475200, 'n': 12}
-이야기 The-Great-Emancipation/44-The-Distribution-of-the-Relics {'pdf': 13100366, 'zip': 12841626, 'n': 10}
-책 The-Great-Emancipation {'pdf': 259135943, 'pdfs': 25607763, 'zip': 258804707, 'stories': 20, 'n': 234}
-이야기 New-Jataka/034-Maccha-en {'pdf': 22023919, 'zip': 21824722, 'n': 29}
-책 New-Jataka-en {'pdf': 807158234, 'pdfs': 143303534, 'zip': 806682866, 'stories': 34, 'n': 997}
-내려받기 파일: 40 묶음 새로 만듦
-글로 보기: 506 이야기
+이야기 The-Great-Emancipation/41-The-Final-Emancipation {'pdf': 14610731, 'zip': 14346861, 'n': 13}
+이야기 The-Great-Emancipation/42-The-Preparation-of-the-Body {'pdf': 17882655, 'zip': 17612837, 'n': 15}
+이야기 The-Great-Emancipation/43-The-Story-Concerning-Mahakassapa {'pdf': 13744437, 'zip': 13479769, 'n': 12}
+이야기 The-Great-Emancipation/44-The-Distribution-of-the-Relics {'pdf': 13100723, 'zip': 12841981, 'n': 10}
+책 The-Great-Emancipation {'pdf': 259159360, 'pdfs': 25608904, 'zip': 258828123, 'stories': 20, 'n': 234}
+내려받기 파일: 46 묶음 새로 만듦
+글로 보기: 518 이야기
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
@@ -106,5 +121,4 @@ SL-11-The-Great-Shrine
 050-The-Kings-Stratagem
 21-Passing
 44-The-Distribution-of-the-Relics
-39-Relics-Transformed.htm: 그림 14 상자 9 상자밖글 200
 39-Relics-Transformed
