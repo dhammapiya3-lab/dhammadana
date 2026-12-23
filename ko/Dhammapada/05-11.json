@@ -1,0 +1,904 @@
+[
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     312,
+     680,
+     388
+    ],
+    "ko": "바람을 먹는 이의 비밀",
+    "cover": null,
+    "whole": true,
+    "em": 44,
+    "align": "center",
+    "wipe": [
+     [
+      128,
+      328,
+      674,
+      382
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     384,
+     680,
+     418
+    ],
+    "ko": "잠부까의 이야기와 수행의 참뜻",
+    "cover": null,
+    "whole": true,
+    "em": 23,
+    "align": "center",
+    "wipe": [
+     [
+      120,
+      384,
+      680,
+      418
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     40,
+     480,
+     86
+    ],
+    "ko": "고행의 서원",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      44,
+      364,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     98,
+     374,
+     394
+    ],
+    "ko": "고행자 잠부까는 55년 동안 앙가와\n마가다 사람들의 마음을 사로잡았습니다.\n그는 바람만 먹고 살며, 앉지도 눕지도\n않고, 땅이 흔들릴까 봐 한 발로\n서 있다고 말했습니다. 신자들은\n그를 위대한 성인으로 믿고\n공양물을 가져왔습니다.\n그들은 꾸사 풀잎 끝으로 그의 혀에\n꿀 한 방울을 올려 주며, 이 작은 행위가\n자신들의 구원을 보장해 준다고\n믿었습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      98,
+      386,
+      312
+     ],
+     [
+      40,
+      312,
+      342,
+      346
+     ],
+     [
+      40,
+      346,
+      308,
+      396
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     352,
+     283,
+     402,
+     324
+    ],
+    "patch_rect": [
+     352,
+     283,
+     402,
+     324
+    ],
+    "patch": "fix/Dhammapada/patch/05-11-02.png",
+    "ko": " ",
+    "em": 16,
+    "align": "left",
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     36,
+     400,
+     82
+    ],
+    "ko": "보이지 않는 삶",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      40,
+      290,
+      80
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     84,
+     372,
+     372
+    ],
+    "ko": "그러나 잠부까의 실제 모습은 달랐습니다.\n그는 부끄러운 버릇 때문에 동료\n고행자들에게 쫓겨나, 깊은 자기기만\n속에 살았습니다. 밤이면 공중 변소에서\n오물을 먹었습니다. 그의 극단적인\n수행은 지혜에서 나온 것이 아니라,\n오래전에 저지른 행위가 맺은\n기이한 열매였습니다.\n그는 세상을 속이는 데는 성공했지만\n업의 법칙은 속일 수 없었습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      98,
+      368,
+      396
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     430,
+     38,
+     770,
+     86
+    ],
+    "ko": "지혜의 그물",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "center",
+    "wipe": [
+     [
+      440,
+      42,
+      764,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     300,
+     480,
+     444
+    ],
+    "ko": "어느 새벽 부처님께서 천안으로 세상을 살피실 때, 잠부까가\n그 지혜의 그물에 들어왔습니다. 부처님께서는 그가 미혹한\n고행자일 뿐 아니라 최상의 깨달음을 얻을 바탕을 지닌 이임을\n보셨습니다. 게송 하나로 8만 4천 중생이 해탈할 수 있음도\n아셨습니다. 그날 저녁, 천신들이 내린 비가 땅을 씻어 낼 때\n부처님께서는 잠부까의 바위를 향해 걸어가셨습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 17,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      302,
+      466,
+      450
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     36,
+     400,
+     82
+    ],
+    "ko": "밤에 찾아온 이들",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      40,
+      360,
+      82
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     84,
+     404,
+     398
+    ],
+    "ko": "부처님께서는 가까운 동굴에 머무셨습니다.\n밤새 잠부까는 영광스러운 존재들이\n잇달아 부처님을 찾아오는 것을 보았습니다.\n먼저 사대왕이 하늘을 환히 밝혔습니다.\n이어서 신들의 왕 삭까가 왔습니다.\n마지막으로 눈부신 대범천이 나타나\n온 숲을 빛으로 물들였습니다.\n55년 동안 그런 방문을 한 번도\n받지 못한 잠부까는 놀라움과\n혼란에 휩싸였습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      98,
+      396,
+      422
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     46,
+     400,
+     92
+    ],
+    "ko": "괴로움의 뿌리",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      46,
+      352,
+      94
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     114,
+     362,
+     418
+    ],
+    "ko": "새벽에 잠부까가 여쭙자, 부처님께서는\n밤에 찾아온 신들이 누구인지\n밝혀 주셨습니다.\n\n부처님께서 온화하게 말씀하셨습니다.\n“그대는 55년 동안 세상을 속여 왔다.\n그대의 지금 처지는 그대 자신이\n과거에 한 행위의 결과이다.”\n\n그러고는 깟사빠 부처님 시대에\n잠부까가 질투심 많은 비구였던\n전생 이야기를 들려주셨습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      114,
+      326,
+      418
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     44,
+     360,
+     88
+    ],
+    "ko": "질투의 씨앗",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      46,
+      310,
+      88
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     102,
+     364,
+     420
+    ],
+    "ko": "깟사빠 부처님 시대의 전생에,\n잠부까는 신심 깊은 장자의\n후원을 받던 비구였습니다.\n\n어느 날 장자는 찾아온 아라한,\n곧 깨달은 비구에게\n아낌없이 베풀었습니다.\n\n좋은 가사와 머리 깎아 줄 이발사,\n편안한 침상까지 베푸는 것을 보고\n시샘에 찬 그 상주 비구의 마음은\n질투로 타올랐습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      102,
+      334,
+      422
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     46,
+     290,
+     92
+    ],
+    "ko": "네 가지 모욕",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      46,
+      280,
+      94
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     350,
+     776,
+     444
+    ],
+    "ko": "그날 저녁, 질투에 찬 비구가 찾아온 아라한에게 맞서 분노하며 말했습니다.\n“이 집 음식을 먹느니 오물을 먹는 게 낫소. 그 가사를 입느니 벌거벗고 다니는 게 낫고,\n머리를 깎느니 쥐어뜯는 게 낫고, 그 침상을 쓰느니 땅바닥에서 자는 게 낫소.”\n찾아온 아라한은 자비심으로 침묵을 지키고, 이튿날 아침 떠났습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 17,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      350,
+      772,
+      446
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     42,
+     600,
+     90
+    ],
+    "ko": "오랜 세월 거둔 열매",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "center",
+    "wipe": [
+     [
+      264,
+      44,
+      536,
+      90
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     46,
+     298,
+     750,
+     424
+    ],
+    "ko": "깨달은 이에게 악의로 한 이 행위는 무거운 열매를 맺었습니다. 질투에 찬 비구는\n아위찌 지옥에 태어나, 한 부처님과 다음 부처님 사이의 긴 세월 내내 고통받았습니다.\n그 뒤에도 남은 업은 깊었습니다. 네 가지 모욕은 그 자신의 현실이 되었습니다.\n55년 동안 그는 오물을 먹고, 벌거벗고 다니고, 자기 머리털을 뽑고,\n땅바닥에서 잤습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      38,
+      298,
+      740,
+      426
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     46,
+     380,
+     92
+    ],
+    "ko": "속임의 끝",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      46,
+      326,
+      92
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     122,
+     390,
+     402
+    ],
+    "ko": "이 말씀을 들은 잠부까는 깊이 뉘우치며\n땅에 웅크려 앉았습니다. 부처님께서\n옷을 던져 주시자, 그는 그것으로\n부끄러운 몸을 가렸습니다.\n\n부처님께서 담마를 설해 주시는 동안\n옛 업의 마지막 자취가 다했습니다.\n그는 완전한 깨달음인 아라한과를 얻고,\n비구의 가사를 입은 덕 높은 장로의\n모습이 되었습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      122,
+      370,
+      400
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     34,
+     38,
+     412,
+     102
+    ],
+    "patch_rect": [
+     34,
+     38,
+     412,
+     102
+    ],
+    "patch": "fix/Dhammapada/patch/05-11-11a.png",
+    "ko": " ",
+    "em": 16,
+    "align": "left",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     34,
+     301,
+     768,
+     430
+    ],
+    "patch_rect": [
+     34,
+     301,
+     768,
+     430
+    ],
+    "patch": "fix/Dhammapada/patch/05-11-11b.png",
+    "ko": " ",
+    "em": 16,
+    "align": "left",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     46,
+     44,
+     420,
+     90
+    ],
+    "ko": "의심하는 이들에게 보인 증거",
+    "cover": null,
+    "whole": true,
+    "em": 29,
+    "align": "left",
+    "wipe": [],
+    "wgrow": 3,
+    "dark": true,
+    "color": "#ffffff",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     46,
+     300,
+     764,
+     424
+    ],
+    "ko": "바로 그때 잠부까의 신자들이 도착했습니다. 부처님과 함께 있는 그를 보고 누가 더\n위대한지 궁금해했습니다. 그들의 의심을 풀어 주시려고 부처님께서는 잠부까에게\n그가 이룬 것을 보이라고 하셨습니다. 이제 막 깨달은 아라한은 야자나무 일곱 그루\n높이의 공중으로 솟아올라 선언했습니다. “세존께서는 저의 스승이시고,\n저는 그분의 제자입니다!” 군중은 경외심에 휩싸였습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [],
+    "wgrow": 3,
+    "dark": true,
+    "color": "#ffffff",
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     38,
+     600,
+     86
+    ],
+    "ko": "가치를 재는 기준",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "center",
+    "wipe": [
+     [
+      224,
+      40,
+      576,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     94,
+     740,
+     150
+    ],
+    "ko": "이어서 부처님께서는 군중에게, 잠부까가 거짓 고행을 한 모든 세월이 참된 이해의\n한순간에 견주면 그 한 조각의 값어치도 없다고 설명하시고 이 게송을 읊으셨습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "center",
+    "wipe": [
+     [
+      66,
+      96,
+      732,
+      172
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     204,
+     680,
+     376
+    ],
+    "ko": "“어리석은 이가 다달이\n꾸사 풀잎 끝으로 음식을 먹는다 해도,\n그는 담마를 헤아려 아는 이들의\n십육분의 일만큼의 값어치도 없다.”",
+    "cover": null,
+    "whole": true,
+    "em": 27,
+    "align": "center",
+    "wipe": [
+     [
+      126,
+      206,
+      676,
+      382
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     34,
+     500,
+     80
+    ],
+    "ko": "많은 이들의 해탈",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      36,
+      404,
+      82
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     86,
+     750,
+     172
+    ],
+    "ko": "부처님의 가르침이 끝나자, 그 말씀의 진리가 모인 모든 이의 마음에 스며들어\n큰 이해가 일어났습니다. 그날 자신들이 알던 고행자의 변화에 감화된\n8만 4천 중생이 담마를 꿰뚫어 알고 깨달음의 첫 단계를 얻었습니다.",
+    "cover": null,
+    "whole": true,
+    "em": 18.5,
+    "align": "left",
+    "wipe": [
+     [
+      40,
+      86,
+      740,
+      174
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-05-11-Jambuka-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     38,
+     600,
+     86
+    ],
+    "ko": "가르침의 핵심",
+    "cover": null,
+    "whole": true,
+    "em": 34,
+    "align": "center",
+    "wipe": [
+     [
+      202,
+      40,
+      600,
+      88
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     202,
+     112,
+     400,
+     240
+    ],
+    "ko": "업은 피할 수 없다:\n질투 같은 강한 감정에\n이끌린 행위의 결과는\n여러 생에 걸쳐 이어진다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      198,
+      112,
+      384,
+      240
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     568,
+     112,
+     784,
+     224
+    ],
+    "ko": "고행은 지혜가 아니다:\n내면의 청정과 바른 이해가\n없는 겉모습의 수행은\n열매가 없다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      562,
+      112,
+      764,
+      224
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     202,
+     286,
+     406,
+     414
+    ],
+    "ko": "참된 가치는 이해에 있다:\n겉으로 보이는 모습이\n아니라 담마에 통달함이\n수행의 진전을 재는\n참된 척도이다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      198,
+      286,
+      392,
+      414
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     568,
+     286,
+     784,
+     414
+    ],
+    "ko": "변화는 가능하다:\n아무리 미혹이 깊어도,\n참된 이해를 통해\n깨달음에 이르는 길은\n언제나 열려 있다.",
+    "cover": null,
+    "whole": true,
+    "em": 18,
+    "align": "left",
+    "wipe": [
+     [
+      564,
+      286,
+      776,
+      414
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
