@@ -69,3 +69,17 @@ def PB(pn,title,te,tr,body,br,emax=17,gap=2,align='center',log=True,tk=None,one=
     if isinstance(br[0],list): br,more=br[0],br[1:]   # 줄마다 너비가 다르면 지우는 네모를 여럿
     out+=[EK(a,**k) for a in more]
     out.append(E(br,t,em=z,t=[x0-2,int(c-need/2),x1+2,int(c+need/2+2)],align=align,**k)); return out
+# --- 16편부터: run 앞에 AUTO(T,SID) — render.py 의 wipe 로 쪽의 영어를 한꺼번에 지우고(테두리·무늬·이웃 줄이 안 번짐) 글만 얹음.
+#     E·PB 의 지우는 네모는 영어를 넉넉히 감싸면 됨(테두리가 걸려도 됨). 쪽마다 정도를 바꾸려면 AUTO(…, opt={쪽:dict(wcore=,wthr=,wgrow=)}), 상자 하나만은 E(…, w=dict(…)). 글자 둘레 그림자·테두리까지 지우려면 wgrow=4, 바탕과 비슷한 금빛 첫 글자는 wcore=14
+def AUTO(T,SID,book=BK,skip=(),opt=None,**kw):
+    for n,bs in T.items():
+        if n in skip: continue
+        pre={}; txt=[]
+        for b in bs:
+            if b.get('cover') is not None or not b.get('whole') or b.pop('noauto',0): txt.append(b); continue
+            d=b.get('dark',False); w=b.pop('w',None); pre.setdefault((d,tuple(sorted(w.items())) if w else None),[]).append([int(v) for v in b['rect']])
+            for pt in (b.get('parts') or [{'rect':b['rect'],'ko':b['ko'],'align':b.get('align','center')}]):
+                if pt['ko'].strip(): txt.append(dict(wipe=[],rect=[int(v) for v in pt['rect']],ko=pt['ko'],align=pt['align'],em=b.get('em'),dark=d))
+        o={**kw,**((opt or {}).get(n,{}))}
+        T[n]=[dict(wipe=rs,rect=[min(r[0] for r in rs),min(r[1] for r in rs),max(r[2] for r in rs),max(r[3] for r in rs)],ko=' ',dark=d,**{**o,**dict(w or ())}) for (d,w),rs in pre.items()]+txt
+    return T

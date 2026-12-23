@@ -197,6 +197,37 @@ def row_fill(out, rects, rect, angle, W, thr=12, vert=False, wide=False):
     return np.clip(out * (1 - am) + bk * am, 0, 255).astype(np.uint8)
 
 
+def wipe(out, rects, W, dark=False, thr=22, grow=2.0, core=45, cut=False):
+    """rects(800px 기준, 영어를 넉넉히 감싼 네모들) 안의 글자 획을 한꺼번에 지움 (2026-12-23, 마하시 16편부터).
+    네모 밖으로 이어진 덩이(테두리·모서리 무늬·그림)는 지우지도, 메우는 색으로 쓰지도 않음 — 테두리 색이 번진 얼룩이 안 생김. 메움은 가까운 바탕색.
+    cut: 네모 안의 획은 밖(테두리)에 붙어 있어도 네모에서 잘라 지움 — 네모를 테두리 안쪽에 바짝 잡을 때."""
+    H = out.shape[0]; kk = W / 800; g0 = cv2.cvtColor(out, cv2.COLOR_BGR2GRAY)
+    if dark: g0 = 255 - g0
+    kc = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(17 * kk) | 1,) * 2); IN = np.zeros((H, W), np.uint8); ins = np.zeros((H, W), bool); q = int(3 * kk)
+    d = cv2.morphologyEx(g0, cv2.MORPH_CLOSE, kc, borderType=cv2.BORDER_REPLICATE).astype(np.int16) - g0  # 둘레보다 얼마나 어두운가
+    for r in rects:
+        x0, y0, x1, y1 = [int(round(v * kk)) for v in r[:4]]; ins[y0:y1, x0:x1] = True; IN[max(0, y0 - q):y1 + q, max(0, x0 - q):x1 + q] = 1
+        a0, b0, a1, b1 = max(0, x0 - 4 * q), max(0, y0 - 4 * q), x1 + 4 * q, y1 + 4 * q
+        d[b0:b1, a0:a1] = np.maximum(d[b0:b1, a0:a1], np.percentile(g0[y0:y1, x0:x1], 60).astype(np.int16) - 15 - g0[b0:b1, a0:a1])  # 획이 굵거나 빽빽한 곳
+    cm_ = (d > core).astype(np.uint8); n, l = cv2.connectedComponents(cm_ & ins.astype(np.uint8) if cut else cm_, connectivity=8)  # 진한 획만으로 덩이를 나눔 — 흐린 가장자리로 이웃 글자·테두리가 붙지 않게
+    al_ = np.bincount(l.ravel(), minlength=n); ok = np.bincount(l[ins], minlength=n) >= 0.7 * al_; ok[0] = False
+    M = ok[l].astype(np.uint8); BAD = ((cm_ > 0) & (M == 0)).astype(np.uint8)
+    e_ = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * max(1, int(round(1.5 * kk))) + 1,) * 2); M |= (cv2.dilate(M, e_) & (d > thr).astype(np.uint8) & (cv2.dilate(BAD, np.ones((3, 3), np.uint8)) == 0).astype(np.uint8))
+    if not M.any(): return out
+    BAD &= 1 - M; e = lambda v: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * max(1, int(round(v * kk))) + 1,) * 2)
+    mk = cv2.dilate(M, e(grow)) & (1 - BAD); src = ((IN > 0) & (cv2.dilate(M, e(grow)) == 0) & (cv2.dilate(BAD, e(2.5)) == 0)).astype(np.float32)
+    ys, xs = np.where(mk > 0); pd = int(40 * kk); a0, b0, a1, b1 = max(0, xs.min() - pd), max(0, ys.min() - pd), min(W, xs.max() + pd), min(H, ys.max() + pd)
+    c = out[b0:b1, a0:a1].astype(np.float32); s_ = src[b0:b1, a0:a1]; f = np.zeros_like(c); need = np.ones(s_.shape, np.float32)
+    for sg in (2.5, 5, 10, 22, 60, 160):  # 가까운 바탕부터, 모자라면 더 넓게 (글이 빽빽한 판은 가까이에 깨끗한 바탕이 없음). 넓은 것은 줄여서 셈
+        z = max(1, int(sg * kk / 6)); h_, w_ = s_.shape; sz = (max(1, w_ // z), max(1, h_ // z)); sd = (sg * kk * sz[0] / w_, sg * kk * sz[1] / h_)
+        wt = cv2.GaussianBlur(cv2.resize(s_, sz, interpolation=cv2.INTER_AREA), (0, 0), sigmaX=sd[0], sigmaY=sd[1]); v = cv2.GaussianBlur(cv2.resize(c * s_[..., None], sz, interpolation=cv2.INTER_AREA), (0, 0), sigmaX=sd[0], sigmaY=sd[1]) / (wt[..., None] + 1e-6)
+        if z > 1: wt = cv2.resize(wt, (w_, h_), interpolation=cv2.INTER_LINEAR); v = cv2.resize(v, (w_, h_), interpolation=cv2.INTER_LINEAR)
+        al = need * np.clip(wt / 0.3, 0, 1) if sg < 160 else need; al = np.where(wt > 1e-3, al, 0); f += v * al[..., None]; need = need - al
+    f += c * need[..., None]; rng = np.random.default_rng(1); nz = cv2.GaussianBlur(rng.normal(0, 1, s_.shape).astype(np.float32), (0, 0), 0.6 * kk); f += (nz / (nz.std() + 1e-6) * 1.8)[..., None]
+    a = np.minimum(cv2.GaussianBlur(mk[b0:b1, a0:a1].astype(np.float32), (3, 3), 0), 1); a = np.where(BAD[b0:b1, a0:a1] > 0, 0, a)[..., None]
+    res = out.copy(); res[b0:b1, a0:a1] = np.clip(c * (1 - a) + f * a, 0, 255).astype(np.uint8); return res
+
+
 def render(src_path, boxes):
     img = cv2.imread(src_path)
     H, W = img.shape[:2]
@@ -215,6 +246,10 @@ def render(src_path, boxes):
             m_ = cv2.GaussianBlur(m_, (f_ | 1, f_ | 1), 0)[..., None]
             out[py0:py1, px0:px1] = np.clip(out[py0:py1, px0:px1] * (1 - m_) + pt_ * m_, 0, 255).astype(np.uint8)
             layout.append((tuple(round(v * kk) for v in b["rect"]), b["ko"], b.get("align", "center"), b.get("em", TARGET) * kk, b.get("dark", False), None, b.get("fs")))
+            continue
+        if "wipe" in b and b.get("rect"):  # wipe: 영어를 감싼 네모들(800px 기준)을 한꺼번에 지움. [] = 지우지 않고 글만 rect 에 씀 (2026-12-23, 마하시 16편부터)
+            if b["wipe"]: out = wipe(out, b["wipe"], W, b.get("dark", False), b.get("wthr", 22), b.get("wgrow", 2.0), b.get("wcore", 45), b.get("wcut", False))
+            if b["ko"].strip(): layout.append((tuple(round(v * W / 800) for v in b["rect"]), b["ko"], b.get("align", "center"), (b.get("em") or TARGET) * W / 800, b.get("dark", False), None, b.get("fs"), b.get("angle")))
             continue
         if b.get("rowfill") and b.get("rect"):  # 밝은 판의 어두운 영어를 같은 가로줄의 바탕색으로 메움 — 판 위쪽 그늘처럼 세로로 변하는 바탕이 번지지 않음. rowfill: 글 자리 네모들(800px 기준), angle 이 있으면 rect 가운데를 축으로 기울인 좌표 (2026-12-23, 깨달음 이후)
             out = row_fill(out, b["rowfill"], b["rect"], b.get("angle"), W, b.get("rthr", 12), b.get("rvert", False), b.get("rwide", False))
