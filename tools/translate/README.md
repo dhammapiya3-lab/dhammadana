@@ -54,3 +54,4 @@ render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 
 - 휜 띠·천 결·나무 간판 위 영어 지운 조각: `examples/patch_Dipa-Ma-*.py`. `review/zm.py`·`strip.py` 는 `BOOK=책` 으로 책을 고름.
 - **열 가지 바라밀(Perfections, 2026-12-24)**: `examples/common_pf.py`(common_mun + 글 0.15배 올림 + 정한 크기 그대로 fs) — FR(지우지 않고 글만, 기울기)·RC(기운 글)·CELL(표 칸)·go(). 보기 `examples/Perfections-01~10.py`.
 - `review/left_pf.py` = 원본 큰 그림에서 지우는 네모 안에 남은 영어 획 찾기(끝이 False 인 것이 진짜 의심, 800px 에서는 안 보이고 큰 그림에서만 남는 것을 잡음), `review/touch_pf.py` = 글이 테두리에 닿은 곳(값 700 위는 꼭 볼 것), `review/full_pf.py` = 원본 크기로 모두 그려 글자 인식. 원본 그림은 /home/claude/orig/<파일> 에 둠. 원작 책 PDF 하나에서 `pdfimages -j` 로 꺼내면 사이트 원본과 같음(39장 대조해 모두 같음 확인).
+- 아잔 만 19~22편 (2026-12-24): `review/hz.py` — 큰 원본으로 그려 원본·한글판을 나란히. 둥근 띠 위 휜 글자는 극좌표로 펴서 지운 조각(`examples/patch_Ajahn-Mun-19.py`). 좁은 판에서 16 아래로 쓸 때는 AUTO 뒤에 그 상자의 `fs` 를 정함(안 하면 줄이 꺾임, `examples/Ajahn-Mun-22.py`). `angle` 은 + 가 왼쪽 아래→오른쪽 위.

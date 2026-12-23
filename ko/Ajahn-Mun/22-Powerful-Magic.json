@@ -1,0 +1,541 @@
+[
+ {
+  "img": "images/22-Powerful-Magic-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      66,
+      318,
+      162
+     ]
+    ],
+    "rect": [
+     64,
+     66,
+     318,
+     162
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     48,
+     326,
+     176
+    ],
+    "ko": "숲의 보이지 않는 귀신이 두려워,\n산지 부족 사람들은 막아 줄 주술을\n구했습니다. 존경받는 스님에게 귀신 쫓는\n강력한 주문이 있기를 바라며,\n아잔 만의 오두막을 찾아갔습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 14.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      85,
+      93,
+      349,
+      210
+     ]
+    ],
+    "rect": [
+     85,
+     93,
+     349,
+     210
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     82,
+     79,
+     354,
+     218
+    ],
+    "ko": "부탁을 미리 헤아린 아잔 만은\n으뜸가는 주문을 주었습니다.\n마음속으로 ‘붓도, 담모, 상고’\n(buddho, dhammo, sangho)를\n되뇌라고 하며, 세상의 어떤 귀신도\n감히 맞서지 못한다고 장담했습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      357,
+      85,
+      450,
+      130
+     ],
+     [
+      456,
+      115,
+      522,
+      203
+     ],
+     [
+      354,
+      282,
+      446,
+      328
+     ],
+     [
+      280,
+      208,
+      344,
+      294
+     ],
+     [
+      288,
+      112,
+      347,
+      194
+     ],
+     [
+      170,
+      344,
+      632,
+      398
+     ]
+    ],
+    "rect": [
+     170,
+     85,
+     632,
+     398
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Mun/patch/22-03.png",
+    "patch_rect": [
+     462,
+     206,
+     526,
+     304
+    ],
+    "rect": [
+     462,
+     206,
+     526,
+     304
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     356,
+     85,
+     446,
+     125
+    ],
+    "ko": "붓도",
+    "align": "center",
+    "em": 23,
+    "angle": 0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     443,
+     138,
+     533,
+     178
+    ],
+    "ko": "담모",
+    "align": "center",
+    "em": 23,
+    "angle": -58,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     444,
+     236,
+     534,
+     276
+    ],
+    "ko": "상고",
+    "align": "center",
+    "em": 23,
+    "angle": 60,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     354,
+     285,
+     444,
+     325
+    ],
+    "ko": "상고",
+    "align": "center",
+    "em": 23,
+    "angle": 0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     267,
+     232,
+     357,
+     272
+    ],
+    "ko": "담모",
+    "align": "center",
+    "em": 23,
+    "angle": -58,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     273,
+     133,
+     363,
+     173
+    ],
+    "ko": "상고",
+    "align": "center",
+    "em": 23,
+    "angle": 58,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     330,
+     638,
+     411
+    ],
+    "ko": "마을 사람들은 귀신을 쫓는 의식을 한다고 믿었습니다.\n사실 스승은 강력한 명상 주제를 준 것이었으니, 삼보를\n뿌리 깊은 두려움을 막아 내는 뚫을 수 없는 방패로 삼은 것입니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      288,
+      237,
+      315
+     ],
+     [
+      323,
+      288,
+      477,
+      315
+     ],
+     [
+      613,
+      288,
+      691,
+      315
+     ],
+     [
+      107,
+      342,
+      696,
+      400
+     ]
+    ],
+    "rect": [
+     67,
+     288,
+     696,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     281,
+     240,
+     319
+    ],
+    "ko": "미신 의식",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     318,
+     281,
+     483,
+     319
+    ],
+    "ko": "마음속 되뇌기",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     606,
+     281,
+     698,
+     319
+    ],
+    "ko": "삼매",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     94,
+     332,
+     707,
+     407
+    ],
+    "ko": "본디 정직한 마을 사람들은 더없이 정성껏 수행했습니다.\n미신 의식은 금세 달라졌습니다. 거듭 되뇌자 알아차림이 닻을 내려,\n닦은 적 없는 그들의 마음이 저절로 깊고 빛나는 삼매로 이끌렸습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      218,
+      62,
+      586,
+      154
+     ]
+    ],
+    "rect": [
+     218,
+     62,
+     586,
+     154
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     214,
+     55,
+     590,
+     163
+    ],
+    "ko": "담마의 보호로 두려움이 사라졌습니다.\n환히 밝아진 마음에 남다른 지각 능력이 열려,\n이제 남의 마음을 읽을 수 있었습니다. 그들의 빛은\n승원 스님들의 가장 깊은 생각까지 꿰뚫었습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      74,
+      69,
+      254,
+      366
+     ]
+    ],
+    "rect": [
+     74,
+     69,
+     254,
+     366
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     27,
+     264,
+     412
+    ],
+    "ko": "세상의 격식에 매이지 않는\n마을 사람들은 본 대로\n솔직히 말했습니다.\n\n불안한 스님들:\n소심하고, 생각이\n겹겹이 쌓여 여림.\n\n마음이 밝아진 사람들:\n정직하고, 통찰력 있으며,\n집중되어 있음.\n\n아잔 만:\n관습의 실재에서 벗어나\n두려움이 전혀 없음.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      118,
+      347,
+      686,
+      405
+     ]
+    ],
+    "rect": [
+     118,
+     347,
+     686,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     337,
+     699,
+     410
+    ],
+    "ko": "그의 마음도 귀신을 두려워하느냐고 묻자, 마을 사람들은 아잔 만의 경지를\n꼭 맞게 말했습니다. “스님의 마음에는 관습의 실재가 자취조차 없습니다.\n남은 것은 사람 몸속의 열반뿐입니다. 스님의 마음은 더없이 높습니다.”",
+    "align": "center",
+    "em": 16.2,
+    "dark": false,
+    "fs": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      162,
+      253,
+      278
+     ]
+    ],
+    "rect": [
+     70,
+     162,
+     253,
+     278
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     136,
+     261,
+     302
+    ],
+    "ko": "미신 대신 믿음이\n자리 잡았습니다. 아침 탁발 때\n아잔 만은 ‘사두(sādhu)’라고\n외치도록 가르쳤습니다.\n소리는 위로 퍼져 천신들도\n듣고 기뻐하며, 새로 깨어난\n이 세계의 공덕을 나누었습니다.",
+    "align": "center",
+    "em": 13.75,
+    "dark": false,
+    "fs": 14.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
