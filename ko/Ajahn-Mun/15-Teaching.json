@@ -1,0 +1,734 @@
+[
+ {
+  "img": "images/15-Teaching-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      229,
+      320,
+      573,
+      384
+     ]
+    ],
+    "rect": [
+     229,
+     320,
+     573,
+     384
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     227,
+     301,
+     574,
+     401
+    ],
+    "ko": "제자들이 동북부 곳곳에 늘어나자, 아잔 만은\n숲속 대중이 엄격히 홀로 지내게 했습니다. 스님들을\n많게는 36미터씩 떨어뜨려, 서로 가까워서\n깊은 명상이 끊기는 일이 없게 했습니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      184,
+      51,
+      614,
+      128
+     ]
+    ],
+    "rect": [
+     184,
+     51,
+     614,
+     128
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     184,
+     40,
+     614,
+     140
+    ],
+    "ko": "그의 지도 아래, 수행처는 텅 빈 듯 보일 때가 많았습니다.\n공양 때 말고는 스님들은 울창한 밀림으로 들어가\n걷고 앉는 명상에 쉼 없이 힘썼습니다. 마을 사람들은 거친\n대나무 평상 옆에 18미터쯤 되는 흙길을 닦아 주었습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      186,
+      51,
+      611,
+      126
+     ]
+    ],
+    "rect": [
+     186,
+     51,
+     611,
+     126
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     37,
+     616,
+     142
+    ],
+    "ko": "해 질 녘이면 대중이 모였고, 들리는 것은 아잔 만의\n목소리뿐이었습니다. 노래하듯 마음을 사로잡는 담마 말씀에\n피로가 씻겨 나갔습니다. 스님들은 가슴 깊이 와닿는\n울림에 온전히 빠져 몇 시간이고 귀를 기울였습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      322,
+      293,
+      581,
+      382
+     ]
+    ],
+    "rect": [
+     322,
+     293,
+     581,
+     382
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     307,
+     276,
+     589,
+     398
+    ],
+    "ko": "마음을 이기려면 두려움을 마주해야 합니다.\n아잔 만은 귀신이나 호랑이를 무서워하는\n스님들을 일부러 외딴 동굴에 홀로 지내게\n했습니다. 뿌리 깊은 두려움이 말끔히\n뽑힐 때까지 거친 자연과 맞서게 했습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      326,
+      51,
+      384,
+      78
+     ],
+     [
+      413,
+      51,
+      482,
+      78
+     ],
+     [
+      189,
+      347,
+      240,
+      367
+     ],
+     [
+      554,
+      347,
+      614,
+      367
+     ],
+     [
+      69,
+      367,
+      376,
+      398
+     ],
+     [
+      411,
+      367,
+      754,
+      398
+     ]
+    ],
+    "rect": [
+     69,
+     51,
+     754,
+     398
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     320,
+     45,
+     392,
+     83
+    ],
+    "ko": "겨울",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     408,
+     45,
+     485,
+     83
+    ],
+    "ko": "여름",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     333,
+     253,
+     365
+    ],
+    "ko": "겨울",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     544,
+     333,
+     624,
+     365
+    ],
+    "ko": "여름",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     51,
+     357,
+     395,
+     407
+    ],
+    "ko": "두타행에는 혹독한 인내가 필요했습니다.\n겨울에는 허술한 우산 천막 밑에서 흠뻑 젖었습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     405,
+     357,
+     757,
+     407
+    ],
+    "ko": "여름에는 해를 피해 산속 동굴로 들어갔지만,\n약도 없이 모진 말라리아 고열에 오래 시달렸습니다.",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      427,
+      82,
+      734,
+      203
+     ]
+    ],
+    "rect": [
+     427,
+     82,
+     734,
+     203
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     429,
+     60,
+     752,
+     220
+    ],
+    "ko": "그는 제자들의 고통을 깊이 가엾게 여겼습니다.\n아잔 만 자신도 담마를 깨치기 전에\n말라리아로 죽을 뻔했습니다.\n약이 없으니, 혹독한 열병이\n다 지나갈 때까지\n견디는 수밖에 없었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      502,
+      330,
+      742,
+      347
+     ],
+     [
+      533,
+      347,
+      742,
+      365
+     ],
+     [
+      565,
+      365,
+      742,
+      381
+     ],
+     [
+      624,
+      379,
+      742,
+      397
+     ],
+     [
+      474,
+      272,
+      742,
+      330
+     ]
+    ],
+    "rect": [
+     474,
+     272,
+     742,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     498,
+     261,
+     755,
+     405
+    ],
+    "ko": "명상이 깊어지면 강렬한 광경이\n떠올랐습니다. 스님들은 마음으로 천상의\n궁전에 가거나 지옥에 내려갔고, 시신을\n보거나 제 몸을 원소의 먼지로\n해체하기도 했습니다. 노련한 스승의\n이끎이 없으면, 이 생생한 체험이\n마음을 해칠 수도 있었습니다.",
+    "align": "center",
+    "em": 13.85,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      590,
+      104,
+      754,
+      176
+     ],
+     [
+      589,
+      189,
+      755,
+      243
+     ],
+     [
+      586,
+      267,
+      757,
+      342
+     ]
+    ],
+    "rect": [
+     586,
+     104,
+     757,
+     342
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     587,
+     85,
+     770,
+     187
+    ],
+    "ko": "아잔 만은 이런 광경을\n능숙하게 가려내어,\n스님마다 기질에 맞게\n일러 주었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     587,
+     178,
+     770,
+     257
+    ],
+    "ko": "그 체험을 풀어 주는\n말씀은 깊은 감명을\n주었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     587,
+     250,
+     770,
+     352
+    ],
+    "ko": "그는 수행을 굳게 다져,\n관습의 실재와 궁극의\n진리를 구별하게\n했습니다.",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      283,
+      58,
+      534,
+      120
+     ],
+     [
+      301,
+      112,
+      501,
+      152
+     ],
+     [
+      514,
+      186,
+      670,
+      264
+     ]
+    ],
+    "rect": [
+     283,
+     58,
+     670,
+     264
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     317,
+     40,
+     515,
+     150
+    ],
+    "ko": "그는 오래 머물지 않았습니다.\n날개만 지고 나는 새처럼\n산에서 산으로 유행하며,\n연못에도 나무에도 거처에도\n집착하지 않았습니다.",
+    "align": "center",
+    "em": 14.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     480,
+     183,
+     736,
+     272
+    ],
+    "ko": "세상의 걱정에 얽매이지 않아,\n그의 가슴은 자연스러운\n안의 평화에 잠겨 있었습니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      190,
+      310,
+      270
+     ],
+     [
+      490,
+      202,
+      731,
+      286
+     ]
+    ],
+    "rect": [
+     62,
+     190,
+     731,
+     286
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     165,
+     325,
+     294
+    ],
+    "ko": "이것이 시간을 넘어선\n담마를 깨달은 것입니다.\n담마는 공간과 시간 너머에 있으며,\n세상의 관습이 빚는 모든 거짓에서\n벗어난 가슴에 일어납니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     472,
+     194,
+     752,
+     290
+    ],
+    "ko": "앉으나 서나 걸으나 쉬나,\n그는 모든 자세에서\n더없이 온전히 만족했습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      296,
+      51,
+      738,
+      134
+     ]
+    ],
+    "rect": [
+     296,
+     51,
+     738,
+     134
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     302,
+     37,
+     731,
+     141
+    ],
+    "ko": "아침 탁발 길에서 아잔 만은 떠도는 짐승들을 들어 업의\n깊은 법칙을 가르쳤습니다. 낮은 태어남이라고 짐승을\n업신여기지 말라고 힘주어 일렀습니다. 그들도 우리처럼\n지난 행위의 피할 수 없는 과보를 겪을 뿐입니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Teaching-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      61,
+      230,
+      349
+     ],
+     [
+      507,
+      334,
+      754,
+      394
+     ]
+    ],
+    "rect": [
+     56,
+     61,
+     754,
+     394
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     67,
+     240,
+     344
+    ],
+    "ko": "사람의 삶도\n짐승의 삶도\n즐거움과\n괴로움이\n뒤섞여\n있습니다.",
+    "align": "left",
+    "em": 34,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     531,
+     321,
+     760,
+     412
+    ],
+    "ko": "끝없는 연민으로 그는 태어남의\n신비로운 본성을 밝혀 주었습니다.\n업의 문제를 지혜롭게 풀지 못하면\n괴로움은 끝없이 돌고 돕니다.",
+    "align": "right",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

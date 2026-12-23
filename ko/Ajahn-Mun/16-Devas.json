@@ -1,0 +1,941 @@
+[
+ {
+  "img": "images/16-Devas-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      93,
+      30,
+      723,
+      102
+     ]
+    ],
+    "rect": [
+     93,
+     30,
+     723,
+     102
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     120,
+     20,
+     680,
+     113
+    ],
+    "ko": "동북부의 깊은 밤, 아잔 만의 법문에는 보이지 않는 청중이 모여들었습니다.\n땅에 사는 천신들은 공손히 거리를 두고 모였고, 다른 스님들의\n처소 앞을 지나지 않으려고 조심하며 법문을 들었습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      277,
+      182,
+      523,
+      283
+     ],
+     [
+      312,
+      114,
+      354,
+      162
+     ],
+     [
+      349,
+      153,
+      450,
+      174
+     ],
+     [
+      446,
+      112,
+      486,
+      162
+     ],
+     [
+      384,
+      157,
+      416,
+      174
+     ],
+     [
+      587,
+      141,
+      621,
+      165
+     ],
+     [
+      610,
+      126,
+      686,
+      149
+     ],
+     [
+      680,
+      138,
+      717,
+      165
+     ],
+     [
+      632,
+      128,
+      664,
+      144
+     ],
+     [
+      323,
+      384,
+      365,
+      424
+     ],
+     [
+      357,
+      408,
+      445,
+      429
+     ],
+     [
+      438,
+      384,
+      478,
+      424
+     ],
+     [
+      384,
+      410,
+      416,
+      427
+     ],
+     [
+      88,
+      290,
+      134,
+      325
+     ],
+     [
+      120,
+      306,
+      192,
+      333
+     ],
+     [
+      179,
+      288,
+      227,
+      323
+     ],
+     [
+      144,
+      315,
+      168,
+      331
+     ]
+    ],
+    "rect": [
+     88,
+     112,
+     717,
+     429
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     259,
+     177,
+     541,
+     295
+    ],
+    "ko": "천신들은 약속과 시간을\n매우 소중히 여깁니다.\n아잔 만은 한밤의 방문을 몇 시간 앞서 알고,\n깊은 삼매와 근접삼매를 끊임없이 오가며\n그들이 오는 바로 그 순간에 맞이했습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     304,
+     149,
+     496,
+     180
+    ],
+    "ko": "초저녁에 천신들을 알아차림",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     584,
+     118,
+     717,
+     150
+    ],
+    "ko": "깊은 삼매에 듦",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     315,
+     403,
+     485,
+     434
+    ],
+    "ko": "근접삼매 상태를 확인함",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     306,
+     227,
+     336
+    ],
+    "ko": "가슴에서 담마가 일어남",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      40,
+      26,
+      763,
+      67
+     ]
+    ],
+    "rect": [
+     40,
+     26,
+     763,
+     67
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     19,
+     19,
+     781,
+     73
+    ],
+    "ko": "도착한 천신들은 그의 둘레를 세 번 돌았고, 법문이 끝나면 ‘사두(sādhu)’ 소리가 정신세계에 울려 퍼졌습니다.\n천상의 존재들은 또렷이 들었지만, 국 냄비 손잡이 같은 귀를 가진 사람들은 결코 듣지 못했습니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      259,
+      27,
+      541,
+      62
+     ],
+     [
+      194,
+      80,
+      269,
+      107
+     ],
+     [
+      515,
+      80,
+      618,
+      107
+     ],
+     [
+      48,
+      158,
+      109,
+      179
+     ],
+     [
+      53,
+      253,
+      99,
+      288
+     ],
+     [
+      51,
+      362,
+      158,
+      381
+     ],
+     [
+      243,
+      144,
+      379,
+      184
+     ],
+     [
+      597,
+      144,
+      731,
+      184
+     ],
+     [
+      243,
+      250,
+      390,
+      290
+     ],
+     [
+      597,
+      250,
+      741,
+      290
+     ],
+     [
+      243,
+      352,
+      352,
+      392
+     ],
+     [
+      597,
+      352,
+      728,
+      392
+     ]
+    ],
+    "rect": [
+     48,
+     27,
+     741,
+     392
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     259,
+     19,
+     541,
+     71
+    ],
+    "ko": "정신의 간극",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     184,
+     68,
+     277,
+     106
+    ],
+    "ko": "천신",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     515,
+     68,
+     618,
+     106
+    ],
+    "ko": "사람",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     152,
+     112,
+     185
+    ],
+    "ko": "도착",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     253,
+     112,
+     286
+    ],
+    "ko": "소리",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     354,
+     112,
+     388
+    ],
+    "ko": "집중",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     243,
+     126,
+     395,
+     202
+    ],
+    "ko": "도착: 천신은 바람에\n날리는 솜털처럼\n떠서 옵니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     597,
+     137,
+     749,
+     191
+    ],
+    "ko": "사람은 무겁고\n거칠게 움직입니다.",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     243,
+     242,
+     397,
+     297
+    ],
+    "ko": "소리: 천신은 완전한\n침묵을 지킵니다.",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     597,
+     231,
+     760,
+     308
+    ],
+    "ko": "사람은 공경을\n나타내려고 큰 소리로\n말합니다.",
+    "align": "left",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     243,
+     345,
+     395,
+     399
+    ],
+    "ko": "집중: 천신은\n차분히 앉습니다.",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     597,
+     345,
+     762,
+     399
+    ],
+    "ko": "사람은 들뜬 자만으로\n안절부절못합니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      358,
+      734,
+      424
+     ]
+    ],
+    "rect": [
+     64,
+     358,
+     734,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     345,
+     736,
+     437
+    ],
+    "ko": "말은 진실을 비트는 대용품일 뿐이며, 참뜻을 드러내지 못할 때가 많습니다.\n아잔 만과 천신들은 말을 거치지 않고, 온 세상에 통하는 마음의 언어로\n이야기했습니다. 물음과 답이 더없이 또렷하게 곧바로 일어났습니다.",
+    "align": "center",
+    "em": 20.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      194,
+      43,
+      608,
+      77
+     ],
+     [
+      192,
+      83,
+      611,
+      187
+     ]
+    ],
+    "rect": [
+     192,
+     43,
+     611,
+     187
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     189,
+     38,
+     613,
+     80
+    ],
+    "ko": "아잔 만은 자기 마음을 완전히 다스렸습니다.",
+    "align": "center",
+    "em": 21.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     79,
+     605,
+     179
+    ],
+    "ko": "그러나 보통 사람들은 이 스승 저 스승을\n끝없이 찾아다닙니다. 지혜를 빌려 오고도\n지키지 못해, 마음챙김과 숙고하는 힘을\n놓쳐 버리고, 끝내 거의 빈손이 되고 맙니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      51,
+      358,
+      749,
+      426
+     ]
+    ],
+    "rect": [
+     51,
+     358,
+     749,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     346,
+     752,
+     438
+    ],
+    "ko": "아잔 만이 타캑의 반툼 마을에 이르렀을 때, 심한 천연두가 마을을 휩쓸고 있었습니다.\n그의 권유로, 겁에 질린 마을 사람들은 귀신 섬기기를 그만두고\n부처님과 담마와 승가에 귀의했습니다.",
+    "align": "center",
+    "em": 18.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      34,
+      286,
+      85
+     ],
+     [
+      59,
+      128,
+      307,
+      157
+     ],
+     [
+      480,
+      74,
+      634,
+      128
+     ],
+     [
+      528,
+      182,
+      760,
+      232
+     ],
+     [
+      566,
+      309,
+      760,
+      405
+     ]
+    ],
+    "rect": [
+     59,
+     34,
+     760,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     25,
+     296,
+     93
+    ],
+    "ko": "아잔 만은 마음속으로\n축복을 내렸습니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     123,
+     310,
+     161
+    ],
+    "ko": "결과는 기적 같았습니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     630,
+     76,
+     646,
+     101
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     480,
+     69,
+     646,
+     134
+    ],
+    "ko": "죽음이 곧바로\n멎었고,",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     523,
+     176,
+     768,
+     239
+    ],
+    "ko": "병든 이들은 나았으며\n새로 앓는 이는 없었습니다.",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     552,
+     300,
+     774,
+     415
+    ],
+    "ko": "지금도 그 마을의\n주지 스님은 그의 이름을\n말하기 전에 두 손을 모아\n공경을 표합니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      461,
+      102,
+      766,
+      155
+     ],
+     [
+      477,
+      179,
+      750,
+      358
+     ]
+    ],
+    "rect": [
+     461,
+     102,
+     766,
+     358
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     461,
+     94,
+     766,
+     164
+    ],
+    "ko": "이런 일들은\n담마의 힘으로 이어졌습니다.",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     461,
+     173,
+     766,
+     365
+    ],
+    "ko": "하루 세 번, 한낮과 쉬기 전과\n잠에서 깬 뒤에, 아잔 만은\n마음을 안으로 모아\n천 개의 해보다 밝은\n한없는 자애의 빛을\n펼쳤습니다.",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/16-Devas-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      90,
+      381,
+      710,
+      432
+     ]
+    ],
+    "rect": [
+     90,
+     381,
+     710,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     369,
+     752,
+     442
+    ],
+    "ko": "청정한 마음은 여러 세계에 두루 미칩니다. 그의 한없는 연민은 언덕과 골짜기에\n고루 내리는 비처럼 치우침 없이 흘러, 스님과 마을 사람과 숲의 짐승과 천신을 모두\n온전히 지켜 주고 서늘하고 평화로운 담마를 베풀었습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

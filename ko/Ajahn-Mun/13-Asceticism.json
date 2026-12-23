@@ -1,0 +1,597 @@
+[
+ {
+  "img": "images/13-Asceticism-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      107,
+      93,
+      445,
+      357
+     ]
+    ],
+    "rect": [
+     107,
+     93,
+     445,
+     357
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     99,
+     90,
+     451,
+     358
+    ],
+    "ko": "아잔 만에게 두타행은\n거룩한 의무였습니다.\n날마다 탁발을 나갈 때, 마음이\n유혹하는 감각 대상의 먹이가\n되어서는 결코 안 됩니다.\n몸과 말과 마음을 단속하는 스님에게\n마음챙김은 으뜸가는 방패입니다.",
+    "align": "center",
+    "em": 21.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      645,
+      94,
+      774,
+      171
+     ],
+     [
+      645,
+      213,
+      774,
+      344
+     ]
+    ],
+    "rect": [
+     645,
+     94,
+     774,
+     344
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     635,
+     83,
+     782,
+     182
+    ],
+    "ko": "발우 하나로만\n먹으면 마음이\n아귀처럼 굴지\n못합니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     635,
+     195,
+     782,
+     362
+    ],
+    "ko": "음식 걱정은\n괴로움입니다.\n주는 것만 받아\n한데 섞어 먹어,\n스님은 채울 길\n없는 탐욕을\n끊어 냅니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      80,
+      365,
+      725,
+      426
+     ]
+    ],
+    "rect": [
+     80,
+     365,
+     725,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     351,
+     746,
+     440
+    ],
+    "ko": "하루 한 끼는 거친 마음을 가라앉힙니다. 사나운 짐승을 막아 마을을 지키듯,\n두타행자는 다루기 힘든 욕망을 다스립니다. 하루 한 번만 먹으면\n탐닉과 게으름이 낫고, 음식을 그저 필요한 양식으로만 보게 됩니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      80,
+      69,
+      342,
+      163
+     ]
+    ],
+    "rect": [
+     80,
+     69,
+     342,
+     163
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     65,
+     347,
+     166
+    ],
+    "ko": "참으로 편안히 살려면 스님은 스스로를\n쓸모없는 헌 걸레처럼 여겨야 합니다.\n아잔 만은 묘지에 버려진 수의로 지은\n가사를 입었으니, 자만의 명약입니다.\n숨은 자만 없이 온전히 평화로웠습니다.",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      98,
+      72,
+      350,
+      355
+     ]
+    ],
+    "rect": [
+     98,
+     72,
+     350,
+     355
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     90,
+     80,
+     357,
+     349
+    ],
+    "ko": "세 벌 가사만 지니면\n기품 있는 가난이 지켜집니다.\n거추장스러운 물건 없이 떠도니\n마음의 짐도 가벼워집니다.\n짓누르는 소유물이 하나도 없어,\n두타행자는 세상의 집착을\n조금도 남기지 않고\n자유로이 길을 갑니다.",
+    "align": "center",
+    "em": 18.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      547,
+      45,
+      760,
+      144
+     ]
+    ],
+    "rect": [
+     547,
+     45,
+     760,
+     144
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     549,
+     36,
+     760,
+     151
+    ],
+    "ko": "깊은 숲은 감각을 깨우고 마음을\n날아오르게 합니다. 야생 동물과\n고독 속에 세상 책무는 사라지고\n가슴은 가볍고 홀가분합니다.\n늘 깨어 있어 절박감이 깊습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      94,
+      365,
+      378
+     ]
+    ],
+    "rect": [
+     53,
+     94,
+     365,
+     378
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     35,
+     86,
+     387,
+     386
+    ],
+    "ko": "동물들은 본능적으로 사람을\n무자비한 ‘식인귀’로 여겨 두려워합니다.\n그런데 아잔 만이 명상할 때면\n멧돼지들이 곁에서 평화롭게\n먹이를 찾았습니다. 그의 담마가\n해롭지 않음을 느꼈던 것입니다.\n그의 연민은 사람과 짐승 사이를 이어,\n참된 덕은 어떤 생명도\n해치지 않음을 보여 주었습니다.",
+    "align": "center",
+    "em": 20.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      133,
+      165,
+      315,
+      274
+     ],
+     [
+      490,
+      158,
+      702,
+      277
+     ]
+    ],
+    "rect": [
+     133,
+     158,
+     702,
+     277
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     157,
+     318,
+     282
+    ],
+    "ko": "가릴 것 없는\n나무 밑에서 지내면\n끊임없이 자기 안을\n살피게 됩니다.",
+    "align": "center",
+    "em": 21.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     485,
+     140,
+     707,
+     295
+    ],
+    "ko": "여기서 마음은 번뇌를 향한\n총공격을 준비합니다.\n으스스한 고독 속에서 주의는\n네 가지 마음챙김의 확립과\n네 가지 성스러운 진리에\n굳게 고정됩니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      83,
+      128,
+      688,
+      152
+     ],
+     [
+      83,
+      152,
+      528,
+      177
+     ],
+     [
+      83,
+      176,
+      424,
+      202
+     ],
+     [
+      83,
+      101,
+      731,
+      128
+     ]
+    ],
+    "rect": [
+     83,
+     101,
+     731,
+     202
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     83,
+     89,
+     736,
+     215
+    ],
+    "ko": "묘지는 태어남·늙음·병듦·죽음을 가르치는 세상의 ‘큰 학교’입니다.\n시신들 사이에서 지내며 스님은 젊음의 우쭐한 교만을 고칩니다.\n자기 몸속에 있는 안의 묘지를 마주하여,\n죽음의 두려움을 완전히 이겨 냅니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      136,
+      22,
+      664,
+      69
+     ],
+     [
+      83,
+      339,
+      243,
+      400
+     ],
+     [
+      314,
+      339,
+      485,
+      400
+     ],
+     [
+      544,
+      339,
+      731,
+      400
+     ],
+     [
+      256,
+      403,
+      544,
+      430
+     ]
+    ],
+    "rect": [
+     83,
+     22,
+     731,
+     430
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     15,
+     664,
+     73
+    ],
+    "ko": "해탈을 떠받치는 짜임새",
+    "align": "center",
+    "em": 36,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     329,
+     253,
+     408
+    ],
+    "ko": "• 발우\n맛에 대한 탐욕을\n뿌리 뽑습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     309,
+     329,
+     490,
+     408
+    ],
+    "ko": "• 버려진 천의 가사\n스스로를 내세우는\n자만을 부숩니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     544,
+     329,
+     731,
+     408
+    ],
+    "ko": "• 거친 자연\n안일함과 죽음의\n두려움을 물리칩니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     402,
+     576,
+     440
+    ],
+    "ko": "모든 고행은 저마다 꼭 맞는 약입니다.",
+    "align": "center",
+    "em": 20.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      96,
+      339,
+      693,
+      408
+     ]
+    ],
+    "rect": [
+     96,
+     339,
+     693,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     327,
+     720,
+     420
+    ],
+    "ko": "기품 있는 가난 속에 살다가, 아무런 집착 없이 잘 가신 분.\n아잔 만은 이 궁극의 싸움터를 정복했습니다. 두려운 거친 자연을 해탈의\n바탕으로 바꾸어, 위없는 평화에 이르는 설계도를 남겼습니다.",
+    "align": "center",
+    "em": 20.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
