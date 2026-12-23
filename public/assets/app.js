@@ -1482,7 +1482,7 @@ function renderReader() {
     ${R.par.length ? `<div class="panel" id="p-par"><h5>⇄ 원서 대조</h5><div class="seg">${[['off', '끄기'], ['para', '문단 나란히'], ['sent', '문장마다']].map(([k, v]) => `<button data-parm="${k}" class="${R.parMode === k ? 'on' : ''}">${v}</button>`).join('')}</div>${R.par.length > 1 ? `
       <h5 class="parl-h">대조본</h5><div class="seg" role="group" aria-label="대조할 원서 (여러 개 고를 수 있음)">${R.par.map(l => `<button data-parl="${l}" class="${parSel().includes(l) ? 'on' : ''}">${esc(PAR_LN[l] || l)} 원서</button>`).join('')}</div>
       <p class="note">여러 원서를 함께 고르면 넓은 화면의 '문단 나란히'는 원서마다 한 칸씩, 휴대폰·'문장마다'는 원서 줄이 차례로 나옵니다. 고른 원서는 이 기기에 기억됩니다.</p>` : ''}
-      <p class="note">문단 나란히: 한국어 문단 옆(휴대폰은 아래)에 원서 문단. 문장마다: 한국어 문장과 원서 문장을 번갈아. 짝은 자동으로 맞춘 것이라 조금 어긋난 곳이 있을 수 있습니다.</p></div>` : ''}
+      <p class="note">문단 나란히: 한국어 문단 옆(휴대폰은 아래)에 원서 문단. 문장마다: 한국어 문장과 원서 문장을 번갈아. 짝은 자동으로 맞춘 것이라 조금 어긋난 곳이 있을 수 있습니다.${PAR_ALL.includes(R.id) ? ' 한국어 짝이 없는 원서 글도 원서 차례의 자리에 함께 넣었고, 긴 것은 접어 두었으니 눌러서 펼쳐 보세요.' : ''}</p></div>` : ''}
     <div class="panel" id="p-mode"><h5>화면 모드</h5><div class="seg seg-modes">${MODES.map(([k, v]) => `<button data-rmode="${k}" class="${store.get('mode', 'auto') === k ? 'on' : ''}">${v}</button>`).join('')}</div><p class="note">고른 모드는 사이트 전체에 적용되고 다음에 와도 유지됩니다. 큰글씨 낮·밤은 노안·저시력 분을 위한 모드로, 읽기 화면에서는 글자를 크고 넓게 보여 줍니다.</p>${R.view === 'page' && hasImg ? '' : `<div class="row mw-row">글 너비 <span class="seg">${[[28, '좁게'], [36, '보통'], [46, '넓게'], [70, '화면 가득']].map(([v, l]) => `<button data-mw="${v}" class="${R.mw === v ? 'on' : ''}">${l}</button>`).join('')}</span></div>
        ${TV ? `<div class="row">불교 용어 사전 <span class="seg" role="group" aria-label="불교 용어 사전 표시"><button data-tgl="0" class="${store.get('tgl', 0) ? '' : 'on'}">끄기</button><button data-tgl="1" class="${store.get('tgl', 0) ? 'on' : ''}">켜기</button></span></div>` : ''}
        <div class="row">문단 정렬 <span class="seg" role="group" aria-label="문단 정렬"><button data-ral="left" class="${alignNow() === 'left' ? 'on' : ''}">왼쪽 정렬</button><button data-ral="just" class="${alignNow() === 'just' ? 'on' : ''}">양쪽 정렬</button></span></div>
@@ -1706,6 +1706,8 @@ function bindReader() {
         D.groups.forEach(g => { if (g.toc || !g.ko.length) return; const [n, k] = g.ko[0].split(':').map(Number);
           (g.or || []).forEach(i => { const o = O[i]; if (!o || seen.has(i)) return; seen.add(i); const tx = plainT(o.t);
             if (terms.some(x => norm(tx).includes(x))) oHits.push({ n, k, o: i, pg: o.pg, pdf: o.pdf, s: snippet(tx, terms) || tx.slice(0, 80) }); }); });
+        const xat = parX(D).at;   // 한국어 짝이 없는 원서 글도 찾음 (2026-12-23)
+        for (const i in xat) { const o = O[i], tx = plainT(o.t); if (!terms.some(x => norm(tx).includes(x))) continue; const [n, k] = D.groups[xat[i]].ko[0].split(':').map(Number); oHits.push({ n, k, o: +i, pg: o.pg, pdf: o.pdf, s: snippet(tx, terms) || tx.slice(0, 80) }); }
         oHits.sort((a, b) => a.n - b.n || a.k - b.k);
         // '※ 원서와 순서가 다릅니다 — 원서 201쪽…' 메모도 찾음 (운영자 요청, 2026-11-25)
         const nHits = [];
@@ -1717,6 +1719,7 @@ function bindReader() {
           if (om) { const N = om[1], isNum = /^\d+$/.test(N), own = {};
             D.groups.forEach(g => { if (!g.toc && g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = g; }); });
             D.groups.forEach(g => { if (g.toc && g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = g; }); });   // 원서 차례 쪽은 한국어 차례로
+            for (const i in xat) if (!(i in own)) own[i] = D.groups[xat[i]];
             const pgKey = v => { const t = String(v == null ? '' : v); const m = t.match(/(\d+)$/); return isNum ? (m ? String(+m[1]) : '') : t.replace(/^p/, '').toUpperCase(); };
             const want = isNum ? String(+N) : N.toUpperCase(), seenPg = new Set();
             const pick = (test, via) => {
@@ -1775,6 +1778,7 @@ function bindReader() {
   const findAt = (n, k, oi, sel, ol) => {
     ol = ol || (R.parD && R.parD.lang);
     const body = $('#rBody'); if (!body) return;
+    if (oi != null && R.parDs && R.parDs[ol]) { const D = R.parDs[ol], ri = parX(D).runs.findIndex(r => r.is.includes(oi)), bx = ri >= 0 && $(`#rBody .par-only[lang="${ol}"][data-run="${ri}"]`); if (bx && bx._open) bx._open(); }   // 접어 둔 원서 글이면 펼침
     const key = `${n}:${k}`, terms = R.findTerms || [];
     const hasT = e => terms.some(x => norm(e.textContent).includes(x));
     const target = () => {
@@ -3525,6 +3529,84 @@ function parBal(t, a, b) {
   }
   return x;
 }
+// 한국어와 짝지은 글이 없는 원서 글도 빠짐없이 (운영자 요청, 2026-12-23 — 운영자가 정한 책만(PAR_ALL): 『업과 윤회의 법칙』 DL-0034·『아짠 문』 DL-0040·『초전법륜경』 DL-0048·『마하시 사야도의 12연기』 DL-0055. DL-0031·0032·0078·0079 는 그대로 두기로 함, 다른 책은 여쭌 뒤 더함): 짝 자료(content/parallel)는 그대로 두고 화면에서만 자리를 정함.
+//   runs: 짝 없는 원서 문단 묶음 {is:[문단 번호…], g:묶음 번호, before} — 원서 차례로 바로 앞 짝 있는 문단의 묶음 뒤(끝에 붙은 원서 제목은 다음 묶음 앞).
+//   s: '문장마다' 보기에서 문장 짝 밖에 남은 원서 글을 제자리에 더한 문장 줄 {묶음 번호: [줄…]}. 각주(fn)는 번호를 누르면 보이고 구분 줄(sep)은 글이 아니라 뺌.
+//   build.mjs 가 전체 검색 자료를 만들 때 이 함수를 그대로 불러 씀(이름·모양을 바꾸면 빌드가 멈춤). 검사 tools/check_par_all.py
+const PAR_ALL = ['DL-0034', 'DL-0040', 'DL-0048', 'DL-0055'];
+function parX(D) {
+  if (D._x) return D._x;
+  if (!PAR_ALL.includes(D.book)) return { runs: [], at: {}, s: {}, big: false };
+  const O = D.orig || [], used = new Set(), own = {}, runs = [], at = {}, S = {}, word = t => /[\p{L}\p{N}]/u.test(t);
+  D.groups.forEach((g, gi) => {
+    (g.or || []).forEach(i => used.add(i)); (g.s || []).forEach(p => (p.or || []).forEach(([i]) => used.add(i)));
+    if (!g.toc && !g.note && g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = gi; });
+  });
+  if (!Object.keys(own).length) D.groups.forEach((g, gi) => { if (g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = gi; }); });
+  const skip = o => !o || !o.t || o.k === 'fn' || o.k === 'sep';
+  const push = (is, g, before) => { if (is.length && g != null) { runs.push({ is, g, before }); is.forEach(i => { at[i] = g; }); } };
+  let last = null;
+  for (let i = 0; i < O.length; i++) {
+    if (used.has(i) || skip(O[i])) { if (i in own) last = own[i]; continue; }
+    const is = []; let j = i;
+    for (; j < O.length && !used.has(j); j++) if (!skip(O[j])) is.push(j);
+    let nx = null; for (let k = j; k < O.length; k++) if (k in own) { nx = own[k]; break; }
+    const tail = []; if (j in own && last != null) while (is.length && O[is[is.length - 1]].k === 'h') tail.unshift(is.pop());
+    if (last != null) push(is, last, false); else push(is, nx, true);
+    push(tail, nx, true);
+    i = j - 1;
+  }
+  // 문장마다 보기: 문장 짝이 덮지 않은 원서 글
+  const cov = {};
+  D.groups.forEach((g, gi) => { if (!g.toc && g.ko.length) (g.s || []).forEach((p, si) => p.or.forEach(([i, a, b]) => (cov[i] = cov[i] || []).push({ a, b, gi, si }))); });
+  const add = {}, seen = new Set(), ins = (gi, si, x) => { ((add[gi] = add[gi] || {})[si] = add[gi][si] || []).push(x); };   // si 번째 줄 뒤(-1 은 맨 앞)
+  D.groups.forEach((g, gi) => {
+    if (g.toc || !g.ko.length) return;
+    (g.or || []).forEach(i => {
+      const o = O[i]; if (seen.has(i) || skip(o)) return; seen.add(i);
+      if (!cov[i]) { if (!word(o.t)) return; let si = -1; (g.s || []).forEach((p, k) => { if (p.or.some(([x]) => x < i)) si = k; }); ins(gi, si, { ko: [], or: [[i, 0, o.t.length]] }); return; }
+      const c = cov[i].slice().sort((x, y) => x.a - y.a || x.b - y.b); let end = 0, pv = null;
+      const gap = (a, b, before, nx) => { while (a < b && /\s/.test(o.t[a])) a++; while (b > a && /\s/.test(o.t[b - 1])) b--; if (a >= b || !word(o.t.slice(a, b))) return; const w = before || nx; ins(w.gi, before ? w.si : w.si - 1, { ko: [], or: [[i, a, b]] }); };
+      c.forEach(x => { if (x.a > end) gap(end, x.a, pv, x); if (x.b >= end) { end = x.b; pv = x; } });
+      gap(end, o.t.length, pv, null);
+    });
+  });
+  for (const gi in add) { const g = D.groups[gi], l = (add[gi][-1] || []).slice(); (g.s || []).forEach((p, k) => { l.push(p); (add[gi][k] || []).forEach(x => l.push(x)); }); S[gi] = l; }
+  const big = runs.reduce((n, r) => n + r.is.reduce((m, i) => m + O[i].t.length, 0), 0) > 80000;   // 짝 없는 원서 글이 아주 많은 책은 모두 접어 둠
+  return Object.defineProperty(D, '_x', { value: { runs, at, s: S, big }, configurable: true })._x;
+}
+// 짝 없는 원서 글 상자를 그림 — 긴 것은 접어 두고 펼칠 때 채움
+function parOnly(D, li, elOf, two, oHtml, pgOf) {
+  const X = parX(D), O = D.orig, ln = PAR_LN[D.lang] || D.lang;
+  X.runs.forEach((r, ri) => {
+    const els = D.groups[r.g].ko.map(elOf).filter(Boolean); if (!els.length) return;
+    const body = () => r.is.map(i => { const o = O[i]; return `<p class="${o.k === 'h' ? 'par-h' : o.k === 'gl' ? 'par-gl' : o.k === 'cite' ? 'par-cite' : o.k === 'pv' || o.v ? 'par-pv' : ''}" ${li ? 'data-o2' : 'data-o'}="${i}" data-ox="${D.lang}:${i}">${oHtml(o.k === 'toc' ? o.t.replace(/\s*(?:\.\s?){5,}\s*/g, ' … ') : o.t)}</p>`; }).join('');
+    const pg = pgOf(O[r.is[0]]), fold = X.big || r.is.reduce((n, i) => n + O[i].t.length, 0) > 1500;
+    const box = document.createElement('div'); box.className = 'par-or par-only'; box.lang = D.lang; box.dataset.li = li; box.dataset.ln = ln; box.dataset.run = ri;
+    const cap = `한국어 짝이 없는 ${esc(ln)} 원서 글`;
+    if (fold) {
+      box.innerHTML = `<details><summary lang="ko">${cap} ${r.is.length}문단 보기${pg ? ` · ${pg}` : ''}</summary><div class="par-ob"></div></details>`;
+      const d = box.firstChild, fill = () => { const b = d.lastChild; if (!b.firstChild) { b.innerHTML = body(); ulDom(b); if (R.hl.length) hlDom(b, R.hl); } };
+      box._open = () => { fill(); d.open = true; };
+      d.addEventListener('toggle', () => { if (d.open) fill(); });
+    } else box.innerHTML = `<p class="par-oh" lang="ko">※ ${cap}${pg ? ` · ${pg}` : ''}</p>${body()}`;
+    if (two) box.style.gridColumn = String(2 + li);
+    if (r.before) els[0].before(box);
+    else { let at = els[els.length - 1]; while (at.nextElementSibling && at.nextElementSibling.matches('.par-or:not(.par-fnor), .par-sent, .par-note')) at = at.nextElementSibling; at.after(box); }
+  });
+}
+// 원서의 그림·도표 (운영자 요청, 2026-12-23 — 『12연기』 미얀마어 원서의 연기 바퀴): 짝 자료 figs(빌드가 content/my-fig/<ID>.json 을 넣음)를 그 제목 원서 문단 바로 뒤에. est = 추정한 글자
+function parFig(D, rf) {
+  (D.figs || []).forEach(f => {
+    const e = $$('[data-ox]', rf).find(x => x.dataset.ox.split(' ').includes(D.lang + ':' + f.at) && x.getClientRects().length); if (!e) return;
+    const c = x => { const o = typeof x === 'string' ? { t: x } : x; return (o.l === 'fig_center' ? '<span lang="ko">한가운데</span> — ' : '') + (o.est ? `<span class="est">${esc(o.t)}*</span>` : esc(o.t)); };
+    const at = x => `${x.cs ? ` colspan="${x.cs}" class="cn"` : ''}${x.rs ? ` rowspan="${x.rs}"` : ''}`, t = (D.orig[f.at] || {}).t || '';
+    const b = document.createElement('div'); b.className = 'par-fig'; b.lang = D.lang;
+    b.innerHTML = `<a href="${f.img}" target="_blank" rel="noopener"><img src="${f.img}" width="${f.w}" height="${f.h}" alt="${esc(t)}"></a><p class="par-oh" lang="ko">그림을 누르면 크게 볼 수 있습니다</p>
+      <p class="par-oh" lang="ko"><b>그림 속 글</b></p><div class="par-figs" tabindex="0" role="group" aria-label="그림 속 글 표"><table><thead><tr>${f.head.map(x => `<th scope="col">${c(x)}${x.est ? '<br><small lang="ko">(추정)</small>' : ''}</th>`).join('')}</tr></thead><tbody>${f.rows.map(r => `<tr>${r.map(x => `<td${at(x)}>${c(x)}</td>`).join('')}</tr>`).join('')}${(f.foot || []).map(r => `<tr>${r.map(x => `<td colspan="${f.head.length}" class="cn">${c(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${f.est ? '<p class="par-oh" lang="ko">* 표시한 글자는 추정한 내용입니다. 원서의 인쇄가 뭉개져 분명히 읽을 수 없어, 그림 아래의 설명과 글자 모양을 보고 추정해 적었습니다.</p>' : ''}`;
+    e.after(b);
+  });
+}
 function parApply() {
   const body = $('#rBody'), rf = body && $('.reflow', body);
   if (!rf || !R || !R.par.length || R.parMode === 'off' || R.view === 'page') return;
@@ -3547,7 +3629,7 @@ function parApply() {
   const prow = [];   // 문장마다: 첫째 원서 줄의 한국어 글자 자리 — 다른 원서 문장을 같은 줄에 붙일 때
   Ds.forEach((D, li) => {
     const O = D.orig, ln = PAR_LN[D.lang] || D.lang, oA = li ? 'data-o2' : 'data-o';   // 둘째 원서부터는 data-o2 (찾기 결과가 첫째 원서 문단으로 가게)
-    const oHtml = t => boldMark(esc(t)).replace(/\[\^([^\]\s]+)\]/g, (m, n) => `<sup class="par-fn" role="button" tabindex="0" data-ofn="${n}" data-ol="${D.lang}" aria-label="${esc(ln)} 원서 ${ofnLab(n)}">${ofnSup(n)}</sup>`).replace(/\n/g, '<br>');  // 원서 각주 번호 [^n] → 작은 위첨자, 누르면 원서 각주
+    const oHtml = t => boldMark(esc(t)).replace(/\[\^([^\]\s]+)\]/g, (m, n) => ofnSupHtml(D, ln, n)).replace(/\n/g, '<br>');  // 원서 각주 번호 [^n] → 작은 위첨자, 누르면 원서 각주
     const pgLab = o => esc(orPgLab(ln, o, D));   // '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14)
     // '원서와 순서가 다릅니다 — 원서 201쪽…' 메모의 '원서 201쪽'을 누르면 원서 차례로 그 앞뒤 글이 있는 곳으로 (운영자 요청, 2026-11-25)
     const oX = l => l.map(([i]) => D.lang + ':' + i).join(' ');   // 찾기 결과가 원서마다 그 문단·문장 줄로 가게 (2026-12-05)
@@ -3559,7 +3641,7 @@ function parApply() {
     });
     const noteHtml = (g, gi) => `<p class="par-note" lang="ko" data-ng="${D.lang}:${gi}">※ ${multi ? esc(ln) + ' ' : ''}${noteFmt(esc(g.note)).replace(/\u0001([^\u0002]*)\u0002/, (m, t) => `<button type="button" class="par-ngo link" data-ngo="${gi}" data-li="${li}" title="원서 차례에서 이 글 앞뒤가 있는 곳으로 가기">${t}</button>`).replace(/[\u0001\u0002]/g, '')}</p>`;
     // 원서 조각의 종류가 게송·인용 줄(pv)·제목(h)이면 문장마다 보기에서도 따로 구분되어 보이게 (운영자 요청, 2026-12-05 — 『초전법륜경』 미얀마어 기억용 게송 ဆောင်ပုဒ်)
-    const orHtml = p => p.or.map(([i, a, b]) => { const k = O[i].v ? 'pv' : O[i].k, h = oHtml(parBal(O[i].t, a, b)); return k === 'pv' ? `<span class="ps-ov">${h}</span>` : k === 'h' ? `<span class="ps-oh">${h}</span>` : h; }).join(' ');
+    const orHtml = p => p.or.map(([i, a, b]) => { const k = O[i].v ? 'pv' : O[i].k, h = oHtml(parBal(O[i].t, a, b)); return k === 'pv' ? `<span class="ps-ov">${h}</span>` : k === 'cite' ? `<span class="par-cite">${h}</span>` : k === 'h' ? `<span class="ps-oh">${h}</span>` : h; }).join(' ');
     const psHtml = (p, pi, heads) => {   // 문장 한 줄 (한국어 + 원서)
       const ko = koOf(p), or = p.or.map(([i, a, b]) => parBal(O[i].t, a, b)).join(' ');
       const onlyHead = p.ko.length && p.ko.every(([k]) => heads.some(e => `${e.dataset.pg}:${e.dataset.s}` === k));
@@ -3588,7 +3670,7 @@ function parApply() {
       } else if (!li) {   // 문장마다: 한국어 문장 · 원서 문장을 번갈아 (한국어 문단은 숨기고, 소제목은 그대로)
         const heads = els.filter(e => e.classList.contains('sub-h') || e.classList.contains('ch-dup'));
         const box = document.createElement('div'); box.className = 'par-sent'; box.dataset.g = gi;
-        box.innerHTML = g.s.map(p => {
+        box.innerHTML = (parX(D).s[gi] || g.s).map(p => {
           const o0 = p.or.length ? O[p.or[0][0]] : null; let pl = '';
           if (o0 && pgLab(o0) && orPgK(o0) !== lastPg && !g.note) pl = `<span class="par-pg ps-pg" aria-hidden="true">${pgLab(o0)}</span>`;   // 문장마다 보기에도 원서 쪽 (운영자 요청, 2026-11-25)
           if (o0 && !g.note) lastPg = orPgK(o0);
@@ -3599,7 +3681,7 @@ function parApply() {
       } else {   // 둘째 원서부터: 한국어 글자 자리가 겹치는 첫째 원서 줄 아래에 붙임 — 붙일 줄이 없으면 따로 줄을 만듦
         const heads = els.filter(e => e.classList.contains('sub-h') || e.classList.contains('ch-dup'));
         let prev = null, extra = null;
-        g.s.forEach(p => {
+        (parX(D).s[gi] || g.s).forEach(p => {
           const or = p.or.map(([i, a, b]) => parBal(O[i].t, a, b)).join(' '); if (!or) return;
           let row = null;
           if (p.ko.length) { const pi = prow.findIndex(r => r.some(([k, a, b]) => p.ko.some(([k2, a2, b2]) => k === k2 && a < b2 && a2 < b))); if (pi >= 0) row = $(`#rBody .ps[data-pi="${pi}"]`); }
@@ -3661,12 +3743,15 @@ function parApply() {
       })();
     }
   }
+  Ds.forEach((D, li) => { const ln = PAR_LN[D.lang] || D.lang; parOnly(D, li, elOf, two, t => boldMark(esc(t)).replace(/\[\^([^\]\s]+)\]/g, (m, n) => ofnSupHtml(D, ln, n)).replace(/\n/g, '<br>'), o => esc(orPgLab(ln, o, D))); });   // 짝 없는 원서 글도 빠짐없이 (2026-12-23)
+  Ds.forEach(D => parFig(D, rf));
   ulDom(rf);   // 원서 글에 그은 밑줄 (2026-12-05)
   if (R.parMode === 'sent') ulKo(rf, true);   // 문장마다 보기의 한국어 문장 줄에도 밑줄 (2026-12-17)
   if (R.hl.length) hlDom(rf, R.hl);   // 원서 대조에서도 찾은 말 표시 (2026-12-05)
 }
 
 /* ---------- 원서 대조 중 각주: 한국어 각주 창에 원서 각주도, 원서 위첨자 번호를 누르면 원서 각주 (운영자 요청, 2026-11-17) ---------- */
+function ofnSupHtml(D, ln, n) { return `<sup class="par-fn" role="button" tabindex="0" data-ofn="${n}" data-ol="${D.lang}" aria-label="${esc(ln)} 원서 ${ofnLab(n)}">${ofnSup(n)}</sup>`; }
 function parFnAdd(pop, koN, origN, koPg, only) {
   if (!R || !R.parD || !R.parMode || R.parMode === 'off') return;
   parSel().map(l => R.parDs[l]).filter(D => D && (!only || D.lang === only)).forEach(D => {   // 고른 원서마다 (여러 원서 대조, 2026-11-28)

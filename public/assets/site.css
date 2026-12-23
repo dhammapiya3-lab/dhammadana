@@ -2184,3 +2184,19 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 /* 미얀마어 소식 제목 (운영자 요청, 2026-12-22) — 목록·글 제목, 단순 화면은 칸·제목 글꼴 앞에 미얀마 글꼴만 더함(unicode-range 라 한글은 그대로) */
 .my-t:lang(my){font-family:'DD Noto Myanmar','Noto Sans Myanmar','Myanmar Text','Padauk',var(--sans);line-height:1.7}
 .k-news .s-c1,.s-main h1,.s-path{font-family:'DD Noto Myanmar',var(--sans)}
+/* 한국어 짝이 없는 원서 글 (2026-12-23) */
+:is(.par-or,.par-fig) .par-oh{font-family:var(--sans);font-size:.78em;color:var(--ink-soft);margin:0 0 .4em;line-height:1.5;text-align:start}
+.reflow.par2 > .par-only{margin-bottom:1em}
+.par-only summary{font-family:var(--sans);font-size:.84em;color:var(--robe);cursor:pointer;padding:.45em 0;line-height:1.5}
+.par-only summary:hover{text-decoration:underline}
+.par-only .par-ob{margin-top:.5em}
+:root .par-fig .par-oh{font-size:13px;margin:.35em 0 .5em}
+.par-only p{overflow-wrap:anywhere}
+.par-fig{margin:.6em 0 1.2em;min-width:0}
+.par-fig>a{display:block;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px;max-width:620px}
+.par-fig img{display:block;width:100%;height:auto}
+.par-figs{overflow-x:auto;max-width:100%;margin:0 0 .6em}
+.par-figs table{border-collapse:collapse;font-family:'Noto Sans Myanmar','Myanmar Text','Padauk',var(--sans);font-size:.78em;line-height:1.8;min-width:760px}
+.par-figs th,.par-figs td{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:middle}
+.par-figs .cn{text-align:center}
+.par-figs .est{text-decoration:underline dotted;text-underline-offset:.35em}

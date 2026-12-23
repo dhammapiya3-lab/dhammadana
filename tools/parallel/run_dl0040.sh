@@ -28,3 +28,4 @@ python3 tools/parallel/align.py DL-0040 en "$P" "$@" \
 # 태국어 원서 짝(영어 짝을 다리로) — 영어 짝을 다시 만들면 태국어도 다시 (2026-11-28)
 python3 tools/parallel/pivot_th.py
 python3 tools/parallel/pdf_pages.py DL-0040 en --write   # 원서 PDF 쪽 — '영어 원서 17쪽 (PDF 18쪽)' (2026-12-14, 규칙 pdf_pages.json)
+python3 tools/parallel/addpairs.py DL-0040 en --write   # 빠진 소제목 짝 (2026-12-23, 목록 addpair_DL-0040.en.tsv)

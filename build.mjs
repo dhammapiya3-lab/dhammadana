@@ -1523,6 +1523,8 @@ for (const [id, m] of Object.entries(MYDL)) for (const [k, n] of Object.entries(
 fs.writeFileSync(path.join(OUT, 'data/downloads.json'), JSON.stringify(DOWNLOADS));
 fs.mkdirSync(path.join(OUT, 'texts'), { recursive: true });
 if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { recursive: true }); for (const f of fs.readdirSync(C('parallel')).filter(f => /\.json$/.test(f))) fs.copyFileSync(C('parallel/' + f), path.join(OUT, 'parallel', f)); }
+// 원서의 그림·도표 (2026-12-23): content/my-fig/<ID>.json → dist/parallel/<ID>.my.json 의 figs
+if (fs.existsSync(C('my-fig'))) for (const f of fs.readdirSync(C('my-fig')).filter(f => /\.json$/.test(f))) { const q = path.join(OUT, 'parallel', f.replace('.json', '.my.json')); if (!fs.existsSync(q)) continue; const P = JSON.parse(fs.readFileSync(q, 'utf8')); P.figs = readJSON('my-fig/' + f).figs; fs.writeFileSync(q, JSON.stringify(P)); }
 // 운영자 화면 /admin/ai/ 책 고르기 목록 — 책마다 원서 말별 '번역할 문단 수'(밤 미리 번역 tools/ai_pretranslate.mjs 와 같은 기준) (운영자 요청, 2026-12-08)
 { const AB = {}, cl = t => String(t || '').replace(/\[\^[^\]]*\]/g, '').replace(/\*\*|__/g, '').trim();
   for (const id of Object.keys(PARALLEL)) for (const l of PARALLEL[id]) {
@@ -1540,10 +1542,14 @@ if (fs.existsSync(C('parallel'))) { fs.mkdirSync(path.join(OUT, 'parallel'), { r
 const ORIG_V = {};   // 원서 찾기 파일의 판 표시(?v=) — 아래에서 site.json 에 넣음
 // 사이트 전체 검색용 원서 글 — 글자 종류마다 한 파일(로마자 = 영어·빠알리어, 미얀마 글자, 태국 글자), 짝 정보는 빼고 원서 글·쪽·번역 자리만 (운영자 요청, 2026-12-05)
 { const SG = { lat: [], my: [], th: [] };
+  const appSrc = fs.readFileSync(path.join('public', 'assets', 'app.js'), 'utf8'), px = /\nconst PAR_ALL = [^\n]*\nfunction parX\(D\) \{[\s\S]*?\n\}\n/.exec(appSrc);
+  if (!px) throw new Error('app.js 의 parX 를 찾지 못했습니다 (짝 없는 원서 글 자리)');
+  const parX = new Function(px[0] + 'return parX;')();   // 한국어 짝이 없는 원서 글도 전체 검색에 (2026-12-23)
   for (const id of Object.keys(PARALLEL)) for (const l of PARALLEL[id]) {
     const g = l === 'my' ? 'my' : l === 'th' ? 'th' : 'lat';
     let P; try { P = JSON.parse(fs.readFileSync(C(`parallel/${id}.${l}.json`), 'utf8')); } catch (e) { continue; }
     const own = {}; for (const gr of P.groups || []) { if (gr.toc || !(gr.ko || []).length) continue; for (const i of gr.or || []) if (!(i in own)) own[i] = gr.ko[0]; }
+    const xat = parX(P).at; for (const i in xat) if (!(i in own)) own[i] = P.groups[xat[i]].ko[0];
     const o = []; (P.orig || []).forEach((x, i) => { if (!(i in own) || !x.t || x.k === 'fn') return; const [n, k] = own[i].split(':').map(Number); o.push([i, x.pg == null || P.pg_none ? '' : x.pg, x.pdf == null ? (P.pg_none && x.pg != null ? x.pg : '') : x.pdf, x.t, n, k]); });   // 쪽 번호가 인쇄되지 않은 원서(pg_none)는 쪽 이름을 비우고 PDF 쪽만 (2026-12-14)
     if (o.length) SG[g].push({ id, l, o });
   }
