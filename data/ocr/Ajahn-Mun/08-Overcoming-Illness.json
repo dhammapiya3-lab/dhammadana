@@ -1,0 +1,335 @@
+[
+ {
+  "img": "images/08-Overcoming-Illness-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     47,
+     50
+    ],
+    "bbox": [
+     76,
+     89,
+     1157,
+     992
+    ],
+    "shape": "bubble",
+    "en": "My meditation progressed with indescribable peace. Physical discomforts faded entirely. Late at night, terrestrial devas would gather around my cave, drawn from the surrounding forests by mysterious presence to visit and listen.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Overcoming-Illness-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     299,
+     169
+    ],
+    "bbox": [
+     813,
+     436,
+     1845,
+     1065
+    ],
+    "shape": "bubble",
+    "en": "Sitting in the open air, reflecting on the Lord Buddha’s profound Dhamma, deep satisfaction filled me. Though the ultimate realization—the complete cessation of suffering—still lay ahead, knew my path was true.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Overcoming-Illness-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     304,
+     169
+    ],
+    "bbox": [
+     836,
+     436,
+     1845,
+     1065
+    ],
+    "shape": "bubble",
+    "en": "My solitude broke when large monkey troop arrived to forage. The leader spotted me instantly. Suspicious and incredibly tense, it paced the branches, instinctively anticipating the danger of human presence.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Overcoming-Illness-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sensing",
+   "its",
+   "anxiety,",
+   "offered",
+   "silent",
+   "thoughts",
+   "loving-kindness",
+   "There",
+   "need",
+   "fear",
+   "me.",
+   "here",
+   "practice",
+   "the",
+   "Dhamma,",
+   "not",
+   "harm",
+   "Keep",
+   "searching",
+   "for",
+   "food",
+   "you",
+   "please",
+   "Sensing"
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     179,
+     177
+    ],
+    "bbox": [
+     512,
+     387,
+     747,
+     625
+    ],
+    "shape": "bubble",
+    "en": "Goke",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "flash,",
+   "bolted",
+   "back",
+   "the",
+   "troop,",
+   "calling",
+   "out:",
+   "Goke,",
+   "not",
+   "fast!",
+   "Danger!",
+   "The",
+   "others",
+   "echoed",
+   "immediate",
+   "panic:",
+   "Goke,",
+   "goke?",
+   "Where,",
+   "where?",
+   "The",
+   "frantic",
+   "sounds",
+   "reverberated",
+   "through",
+   "the",
+   "whole",
+   "forest.",
+   "fae"
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "leader",
+   "crept",
+   "back,",
+   "leaping",
+   "cautiously",
+   "from",
+   "branch",
+   "branch",
+   "investigate.",
+   "sat",
+   "perfectly",
+   "still,",
+   "silently",
+   "reading",
+   "the",
+   "inner",
+   "feelings",
+   "continuously",
+   "gauged",
+   "intentions.",
+   "creature’s",
+   "lent"
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Satisfied",
+   "posed",
+   "threat,",
+   "the",
+   "leader",
+   "returned",
+   "its",
+   "friends",
+   "Goke,",
+   "can",
+   "go.",
+   "There’s",
+   "danger.",
+   "Slowly,",
+   "the",
+   "entire",
+   "troop",
+   "descended,",
+   "foraging",
+   "comfortably",
+   "around",
+   "the",
+   "cave",
+   "without",
+   "further",
+   "mistrust."
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Animal",
+   "Consciousness",
+   "Human",
+   "Perception",
+   "Mere",
+   "Forest",
+   "Noise",
+   "Exact",
+   "Meaning",
+   "humans,",
+   "their",
+   "calls",
+   "are",
+   "mere",
+   "forest",
+   "noise.",
+   "But",
+   "the",
+   "flow",
+   "animal",
+   "consciousness",
+   "infuses",
+   "sound",
+   "with",
+   "exact",
+   "meaning.",
+   "Each",
+   "cry",
+   "communicates",
+   "clear",
+   "message,",
+   "just",
+   "human",
+   "consciousness",
+   "forms",
+   "our",
+   "speech.",
+   "understood",
+   "every",
+   "word."
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Monkeys",
+   "instinctively",
+   "panic",
+   "because",
+   "humanity",
+   "has",
+   "long",
+   "hunted",
+   "them.",
+   "Yet,",
+   "wild",
+   "animals",
+   "find",
+   "true",
+   "sanctuary",
+   "near",
+   "monks.",
+   "They",
+   "share",
+   "our",
+   "emotions,",
+   "seeking",
+   "only",
+   "place",
+   "survive",
+   "from",
+   "day",
+   "day,",
+   "free",
+   "from",
+   "fear."
+  ]
+ }
+]

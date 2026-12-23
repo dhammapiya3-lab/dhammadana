@@ -1,0 +1,1380 @@
+[
+ {
+  "img": "images/18-Final-Battle-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     82,
+     47
+    ],
+    "bbox": [
+     129,
+     112,
+     1656,
+     559
+    ],
+    "shape": "bubble",
+    "en": "His efforts had reached the crucial, final stage. Social obligations and the perpetual struggle of teaching disciples left inadequate time for solitude. To lift himself beyond obscuring inner factors, he needed to completely disengage.",
+    "conf": 60
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Final-Battle-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     620,
+     227
+    ],
+    "bbox": [
+     1673,
+     665,
+     2516,
+     1336
+    ],
+    "shape": "bubble",
+    "en": "Averting sinking barge. Involvement in others’ affairs while still far from Nibbana is like overloading sinking boat. Compassionate concern dropped away, replaced by singular focus on personal purity. He had to perfect himself first",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Final-Battle-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     133,
+     55
+    ],
+    "bbox": [
+     278,
+     132,
+     2364,
+     565
+    ],
+    "shape": "bubble",
+    "en": "This solitary excursion into the untamed Chiang Mai wilderness was the ideal opportunity. Aloof from entanglements, diligent person can zero in on the great internal masters of deception and excise them quickly from the heart.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Final-Battle-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Only",
+   "this",
+   "conducive",
+   "environment",
+   "was",
+   "able",
+   "maximize",
+   "his",
+   "practice.",
+   "Physically",
+   "fit",
+   "and",
+   "mentally",
+   "prepared,",
+   "retreated",
+   "his",
+   "stilt",
+   "hut.",
+   "His",
+   "mind,",
+   "already",
+   "the",
+   "advanced",
+   "Anagami",
+   "stage,",
+   "was",
+   "primed",
+   "for",
+   "the",
+   "final",
+   "objective."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     157,
+     333
+    ],
+    "bbox": [
+     337,
+     1081,
+     2308,
+     1352
+    ],
+    "shape": "box",
+    "en": "The time has come to put my life on the line. must engage the defilements in fierce all-out assault. If lose, let me die battling. must fight to the death with all my might.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Final-Battle-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "uncompromising",
+   "obligation",
+   "striving",
+   "for",
+   "Nibbana",
+   "continued",
+   "steadfastly",
+   "day",
+   "and",
+   "night.",
+   "Whether",
+   "standing,",
+   "walking,",
+   "sitting,",
+   "lying",
+   "down,",
+   "his",
+   "mindfulness",
+   "and",
+   "and",
+   "wisdom",
+   "acted",
+   "unison",
+   "like",
+   "Wheel",
+   "Dhamma,",
+   "turning",
+   "continuously."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     136,
+     125
+    ],
+    "bbox": [
+     185,
+     264,
+     1270,
+     1217
+    ],
+    "shape": "bubble",
+    "en": "He compared his inner struggle to hunting dog at full run, cornering its prey. Armed with mahdasati and mahapanrid—supreme-mindfulness and supreme-wisdom—it was only matter of time before the defilements were torn to shreds.",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Final-Battle-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     503,
+     124
+    ],
+    "bbox": [
+     1369,
+     271,
+     2470,
+     1217
+    ],
+    "shape": "bubble",
+    "en": "At this supreme level, vigilance becomes automatic. Like spring water flowing steadily year-round, mahdasati and mahapaniia work ceaselessly. Reason and result integrate naturally. The mind simply lets go, requiring no conscious commands to investigate.",
+    "conf": 57
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Final-Battle-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     511,
+     124
+    ],
+    "bbox": [
+     1385,
+     288,
+     2450,
+     1203
+    ],
+    "shape": "bubble",
+    "en": "Having attained the Anagami stage, the rupa khandha—the physical body—ceased to be problem. He had investigated it scrupulously until all misunderstandings and concerns about the physical form were forever banished.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Final-Battle-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     161,
+     220
+    ],
+    "bbox": [
+     298,
+     592,
+     694,
+     975
+    ],
+    "shape": "bubble",
+    "en": "Feeling eeling",
+    "conf": 72
+   },
+   {
+    "seed": [
+     458,
+     217
+    ],
+    "bbox": [
+     1415,
+     582,
+     1805,
+     972
+    ],
+    "shape": "bubble",
+    "en": "Volitions",
+    "conf": 91
+   },
+   {
+    "seed": [
+     591,
+     284
+    ],
+    "bbox": [
+     1944,
+     797,
+     2344,
+     1194
+    ],
+    "shape": "bubble",
+    "en": "Consciousness",
+    "conf": 97
+   },
+   {
+    "seed": [
+     292,
+     292
+    ],
+    "bbox": [
+     833,
+     810,
+     1256,
+     1230
+    ],
+    "shape": "bubble",
+    "en": "Perception SN",
+    "conf": 62
+   }
+  ],
+  "loose": [
+   "The",
+   "thinking",
+   "process",
+   "itself",
+   "became",
+   "the",
+   "focal",
+   "point.",
+   "The",
+   "four",
+   "mind",
+   "components—feeling,",
+   "perception,",
+   "volitions,",
+   "and",
+   "consciousness—formed",
+   "the",
+   "final",
+   "battleground.",
+   "Here,",
+   "superior",
+   "mindfulness",
+   "and",
+   "wisdom",
+   "sought",
+   "the",
+   "true",
+   "source",
+   "all",
+   "thoughts",
+   "sever",
+   "the",
+   "cycle",
+   "samsara."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     328,
+     302
+    ],
+    "bbox": [
+     641,
+     866,
+     2000,
+     1332
+    ],
+    "shape": "bubble",
+    "en": "Accelerating toward the realization of Nibbana, his exploits left listeners awe-struck. It was as though Ajahn Mun had briefly opened the door to ultimate freedom, allowing glimpse into the realm of perfect, eternal purity. toe",
+    "conf": 44
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Final-Battle-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "reach",
+   "one",
+   "must",
+   "investigate",
+   "the",
+   "mind",
+   "deeply.",
+   "All",
+   "phenomena",
+   "arise,",
+   "briefly",
+   "exist,",
+   "and",
+   "vanish.",
+   "are",
+   "anatta—empty",
+   "permanent",
+   "Arahantship,",
+   "They",
+   "self."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Theoretical",
+   "knowledge",
+   "breeds",
+   "conceit,",
+   "causing",
+   "scholars",
+   "champion",
+   "intellectual",
+   "Genuine",
+   "wisdom,",
+   "however,",
+   "ready",
+   "uproot",
+   "the",
+   "speculative",
+   "views",
+   "that",
+   "sustain",
+   "our",
+   "deepest",
+   "defilements",
+   "theories.",
+   "dge",
+   "holars"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "arsenal,",
+   "mindfulness",
+   "and",
+   "wisdom",
+   "are",
+   "the",
+   "foremost",
+   "weapons.",
+   "The",
+   "Lord",
+   "Buddha",
+   "and",
+   "his",
+   "Arahant",
+   "disciples",
+   "achieved",
+   "deliverance",
+   "through",
+   "them,",
+   "not",
+   "through",
+   "guesswork."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Buddha",
+   "advised",
+   "against",
+   "relying",
+   "mere",
+   "tradition",
+   "speculation.",
+   "The",
+   "principles",
+   "truth",
+   "must",
+   "discovered",
+   "within",
+   "oneself—sanditthiko.",
+   "This",
+   "requires",
+   "external",
+   "validation."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-16-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "His",
+   "mind",
+   "unleashed",
+   "its",
+   "dynamic",
+   "power.",
+   "Like",
+   "daring",
+   "stallion",
+   "soaring",
+   "through",
+   "the",
+   "air,",
+   "giant",
+   "fish",
+   "swimming",
+   "freely,",
+   "his",
+   "mindfulness",
+   "explored",
+   "the",
+   "three",
+   "worlds."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-17-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Moving",
+   "and",
+   "out,",
+   "and",
+   "down,",
+   "his",
+   "everything.",
+   "resolved",
+   "issues",
+   "and",
+   "let",
+   "go,",
+   "slashing",
+   "and",
+   "every",
+   "falsehood",
+   "with",
+   "immense,",
+   "gathering",
+   "strength.",
+   "pulverizing",
+   "penetrat"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-18-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "final",
+   "battleground:",
+   "broad,",
+   "open",
+   "area",
+   "covered",
+   "with",
+   "enormous",
+   "flat",
+   "rocks",
+   "the",
+   "base",
+   "mountain.",
+   "sat",
+   "beneath",
+   "solitary,",
+   "deeply",
+   "shaded",
+   "tree."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-19-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "dusk,",
+   "began",
+   "walking",
+   "meditation,",
+   "focusing",
+   "entirely",
+   "dependent",
+   "origination.",
+   "nine",
+   "seated,",
+   "scrutinized",
+   "the",
+   "cycle",
+   "back",
+   "and",
+   "forth,",
+   "zeroing",
+   "its",
+   "principal",
+   "cause:",
+   "ignorance."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-20-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "battle",
+   "lines",
+   "were",
+   "drawn.",
+   "Supreme-mindfulness",
+   "and",
+   "supreme-wisdom",
+   "faced",
+   "ignorance—the",
+   "undisputed",
+   "ruler",
+   "over",
+   "the",
+   "‘kingdom",
+   "birth",
+   "and",
+   "death’",
+   "within",
+   "the",
+   "hearts",
+   "living",
+   "beings."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-21-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "three",
+   "Ajahn",
+   "Mun",
+   "launched",
+   "his",
+   "final",
+   "assault.",
+   "lightning",
+   "strike",
+   "magnificent",
+   "brilliance",
+   "shattered",
+   "the",
+   "mighty",
+   "throne.",
+   "Ignorance",
+   "perished,",
+   "its",
+   "reign",
+   "completely",
+   "overthrown."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-22-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "tremor",
+   "shoo",
+   "univers",
+   "Celestial",
+   "ings",
+   "celebrating",
+   "new",
+   "disciple",
+   "the",
+   "Tathagata.",
+   "Yet",
+   "below,",
+   "human",
+   "beings",
+   "remained",
+   "entirely",
+   "oblivious.",
+   "the",
+   "Celestial",
+   "roared",
+   "approval",
+   "the",
+   "heavens,"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-23-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "What",
+   "remained",
+   "was",
+   "the",
+   "pure,",
+   "natural",
+   "state",
+   "the",
+   "mind.",
+   "This",
+   "suffused",
+   "his",
+   "body",
+   "and",
+   "mind,",
+   "indescribable",
+   "feeling",
+   "awe.",
+   "brilliant"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-24-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "His",
+   "customary",
+   "urge",
+   "teach",
+   "vanished.",
+   "The",
+   "Supreme",
+   "Dhamma",
+   "felt",
+   "far",
+   "too",
+   "profound",
+   "for",
+   "ordinary",
+   "minds",
+   "steeped",
+   "defilements.",
+   "feared",
+   "they",
+   "would",
+   "dismiss",
+   "him",
+   "insane",
+   "speaking.",
+   "for"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-25-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "After",
+   "attaining",
+   "the",
+   "Supreme",
+   "Dhamma,",
+   "Ajahn",
+   "Mun",
+   "realized",
+   "his",
+   "achievement",
+   "was",
+   "not",
+   "unique.",
+   "The",
+   "Buddha’s",
+   "path",
+   "was",
+   "gift",
+   "for",
+   "the",
+   "whole",
+   "world.",
+   "Seeing",
+   "its",
+   "accessibility",
+   "anyone",
+   "willing",
+   "practice,",
+   "renewed",
+   "desire",
+   "help",
+   "others",
+   "awoke",
+   "within",
+   "him."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-26-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "viewed",
+   "teaching",
+   "like",
+   "doctor",
+   "prescribing",
+   "medicine.",
+   "would",
+   "only",
+   "guide",
+   "those",
+   "receptive",
+   "and",
+   "respectful",
+   "the",
+   "Dhamma.",
+   "teach",
+   "the",
+   "indifferent",
+   "would",
+   "unconscionable,",
+   "risking",
+   "harm",
+   "and",
+   "the",
+   "profound",
+   "commonplace.",
+   "medicine."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-27-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Naturally",
+   "preferring",
+   "mountains,",
+   "his",
+   "was",
+   "supremely",
+   "tranquil.",
+   "Living",
+   "Dhamma",
+   "was",
+   "essential",
+   "his",
+   "existence;",
+   "teaching",
+   "was",
+   "merely",
+   "special",
+   "obligation.",
+   "Where",
+   "Dhamma",
+   "abides,",
+   "happiness",
+   "and",
+   "tranquility",
+   "naturally",
+   "follow.",
+   "forested"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-28-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Reflecting",
+   "his",
+   "inner",
+   "realization,",
+   "felt",
+   "had",
+   "died",
+   "and",
+   "been",
+   "reborn.",
+   "The",
+   "moment",
+   "awakening",
+   "revealed",
+   "itself",
+   "totally",
+   "unexpected,",
+   "inconceivable",
+   "manner—a",
+   "spectacular",
+   "state",
+   "knowing",
+   "that",
+   "had",
+   "always",
+   "been",
+   "there,",
+   "unchanging"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-29-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Following",
+   "these",
+   "and",
+   "Dhamma",
+   "became",
+   "one:",
+   "ekacitta",
+   "ekadhamma.",
+   "Devoid",
+   "duality",
+   "and",
+   "conventional",
+   "reality,",
+   "the",
+   "true",
+   "nature",
+   "the",
+   "mind",
+   "synonymous",
+   "with",
+   "the",
+   "true",
+   "nature",
+   "pure",
+   "Dhamma.",
+   "never",
+   "requires",
+   "perfection.",
+   "revolutions,",
+   "further"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-30-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "khandhas—the",
+   "physical",
+   "and",
+   "mental",
+   "aggregates—continue",
+   "their",
+   "functions,",
+   "but",
+   "contain",
+   "defiling",
+   "elements.",
+   "The",
+   "purified",
+   "mind",
+   "and",
+   "the",
+   "khandhas",
+   "exist",
+   "distinct,",
+   "separate",
+   "states.",
+   "They",
+   "longer",
+   "seek",
+   "deceive",
+   "one",
+   "another."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-31-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "physical",
+   "death,",
+   "the",
+   "purified",
+   "mind",
+   "attains",
+   "nibbuto.",
+   "Just",
+   "lamp’s",
+   "flame",
+   "extinguishes",
+   "when",
+   "fuel",
+   "exhausted,",
+   "the",
+   "mind",
+   "goes",
+   "according",
+   "its",
+   "true",
+   "nature.",
+   "Nothing",
+   "remains",
+   "cause",
+   "future",
+   "birth."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-32-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Overwhelmed",
+   "encountering",
+   "the",
+   "crystal-clear",
+   "water",
+   "pure",
+   "Dhamma,",
+   "wept.",
+   "prostrated",
+   "tirelessly",
+   "the",
+   "Triple",
+   "Gem,",
+   "embodying",
+   "the",
+   "profound",
+   "truth:",
+   "“He",
+   "who",
+   "sees",
+   "the",
+   "Dhamma,",
+   "sees",
+   "the",
+   "Tathagata.”"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-33-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "That",
+   "night,",
+   "devas",
+   "from",
+   "all",
+   "realms",
+   "gathered",
+   "listen",
+   "him.",
+   "Fully",
+   "engaged",
+   "the",
+   "Supreme",
+   "Dhamma,",
+   "signaled",
+   "was",
+   "not",
+   "yet",
+   "ready.",
+   "They",
+   "departed",
+   "gracefully,",
+   "delighted",
+   "have",
+   "seen",
+   "visuddhi-deva",
+   "the",
+   "night",
+   "Nibbana."
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-34-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "dawn,",
+   "compassion",
+   "his",
+   "local",
+   "supporter:",
+   "moved",
+   "him",
+   "walk",
+   "his",
+   "almsround.",
+   "Gazing",
+   "the",
+   "villagers,",
+   "felt",
+   "extraordinary",
+   "love",
+   "The",
+   "village",
+   "appeared",
+   "exceptionally",
+   "bright,",
+   "with",
+   "smiling",
+   "faces",
+   "beaming",
+   "approached",
+   "for"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-35-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "his",
+   "mountain",
+   "retreat,",
+   "neither",
+   "body",
+   "nor",
+   "mind",
+   "felt",
+   "hunger.",
+   "ate",
+   "only",
+   "sustain",
+   "the",
+   "body.",
+   "The",
+   "physical",
+   "food",
+   "had",
+   "flavor;",
+   "the",
+   "taste",
+   "Dhamma",
+   "alone",
+   "permeated",
+   "his",
+   "body",
+   "and",
+   "heart,",
+   "surpassing",
+   "all",
+   "other",
+   "tastes.",
+   "Returning"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-36-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "devas",
+   "returned",
+   "the",
+   "following",
+   "night,",
+   "describing",
+   "incredible",
+   "radiance",
+   "pouring",
+   "from",
+   "him.",
+   "Its",
+   "brilliance",
+   "thousand",
+   "suns,",
+   "accompanied",
+   "magnificent",
+   "tremor",
+   "rendering",
+   "all",
+   "upper",
+   "and",
+   "lower",
+   "realms",
+   "ineffably",
+   "translucent.",
+   "The"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-37-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "devas",
+   "rejoiced:",
+   "“You",
+   "are",
+   "person",
+   "saintly",
+   "virtue",
+   "and",
+   "majestic",
+   "power,",
+   "refuge",
+   "beings",
+   "numerous",
+   "realms.",
+   "are",
+   "utterly",
+   "amazed",
+   "this",
+   "splendor",
+   "and",
+   "grateful",
+   "receive",
+   "your",
+   "beneficent",
+   "teaching.”",
+   "intly",
+   "ings",
+   "Ims.",
+   "oiced"
+  ]
+ },
+ {
+  "img": "images/18-Final-Battle-38-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Alone",
+   "again,",
+   "Ajahn",
+   "Mun",
+   "reflected",
+   "his",
+   "tremendous",
+   "difficulties.",
+   "had",
+   "struggled",
+   "relentlessly",
+   "for",
+   "freedom.",
+   "Because",
+   "his",
+   "effort",
+   "entailed",
+   "such",
+   "exceptional",
+   "hardship,",
+   "regarded",
+   "this",
+   "ultimate",
+   "attainment",
+   "Dhamma",
+   "realized",
+   "the",
+   "very",
+   "threshold",
+   "death"
+  ]
+ }
+]

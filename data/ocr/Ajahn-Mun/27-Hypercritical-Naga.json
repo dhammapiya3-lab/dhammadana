@@ -1,0 +1,509 @@
+[
+ {
+  "img": "images/27-Hypercritical-Naga-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Cave,",
+   "his",
+   "with",
+   "ancient,",
+   "conceited",
+   "naga.",
+   "Blinded",
+   "long-standing",
+   "enmity,",
+   "the",
+   "serpent",
+   "watched",
+   "the",
+   "every",
+   "move,",
+   "its",
+   "heart",
+   "burning",
+   "with",
+   "Chiang",
+   "Dao",
+   "shared",
+   "dwelling",
+   "monk’s",
+   "hypercritical"
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "peaceful",
+   "slight",
+   "stone.",
+   "the",
+   "defiled",
+   "“What",
+   "kind",
+   "monk",
+   "are",
+   "you?",
+   "stomp",
+   "like",
+   "racehorse,",
+   "shaking",
+   "the",
+   "entire",
+   "mountain!”",
+   "monk,",
+   "stumble",
+   "perception:",
+   "You",
+   "the"
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     348,
+     186
+    ],
+    "bbox": [
+     932,
+     605,
+     1713,
+     879
+    ],
+    "shape": "box",
+    "en": "Whether meticulously leveling his path or slightly shifting in sleep, Ajahn Mun could not escape censure. The opinionated naga interpreted every natural breath and movement as offensive, agonizing noise.",
+    "conf": 93
+   },
+   {
+    "seed": [
+     437,
+     296
+    ],
+    "bbox": [
+     1313,
+     760,
+     2516,
+     1359
+    ],
+    "shape": "bubble",
+    "en": "SED Pan cy Diy LE mS",
+    "conf": 33
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Awakening,",
+   "all",
+   "serpent",
+   "peering",
+   "intently",
+   "him.",
+   "Refusing",
+   "all",
+   "merit,",
+   "the",
+   "naga",
+   "compounded",
+   "its",
+   "evil",
+   "kamma,",
+   "carry",
+   "hell",
+   "sensed",
+   "the",
+   "the",
+   "fires",
+   "its",
+   "heart"
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ahn",
+   "Mun",
+   "spoke",
+   "directly",
+   "the",
+   "naga’s",
+   "mind:",
+   "here",
+   "work",
+   "for",
+   "the",
+   "benefit",
+   "all",
+   "beings.",
+   "self-composed,",
+   "but",
+   "not",
+   "corpse",
+   "repose.",
+   "Cease",
+   "this",
+   "unjusti",
+   "ied",
+   "criticism.”",
+   "for",
+   "composed,"
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     111,
+     108
+    ],
+    "bbox": [
+     278,
+     231,
+     1313,
+     413
+    ],
+    "shape": "box",
+    "en": "_Path of the Defiled",
+    "conf": 73
+   },
+   {
+    "seed": [
+     462,
+     76
+    ],
+    "bbox": [
+     1329,
+     231,
+     2367,
+     413
+    ],
+    "shape": "box",
+    "en": "Path of the Wise",
+    "conf": 96
+   },
+   {
+    "seed": [
+     125,
+     291
+    ],
+    "bbox": [
+     261,
+     427,
+     1313,
+     1157
+    ],
+    "shape": "bubble",
+    "en": "Fault-finding, burning anger Sees the world as garbage dump",
+    "conf": 92
+   },
+   {
+    "seed": [
+     526,
+     143
+    ],
+    "bbox": [
+     1329,
+     430,
+     2380,
+     1154
+    ],
+    "shape": "box",
+    "en": "es Gxe WY) Self-composition, pure intent Respects the law of kamma",
+    "conf": 46
+   }
+  ],
+  "loose": [
+   "Criticizing",
+   "others",
+   "merely",
+   "increases",
+   "your",
+   "own",
+   "irritation.",
+   "aliena",
+   "tion",
+   "stems",
+   "from",
+   "own",
+   "emotional",
+   "entirely",
+   "turmoil.",
+   "Your"
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     172,
+     335
+    ],
+    "bbox": [
+     357,
+     1078,
+     2281,
+     1319
+    ],
+    "shape": "bubble",
+    "en": "ining to practice the Dhamma requires agonizing character transformation. If we desire to transcend kamma, we must endure the severe hardship of steadfastly opposing our defilements.” fi",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "naga",
+   "was",
+   "stunned.",
+   "“He",
+   "perceives",
+   "the",
+   "unknowable.",
+   "hidden",
+   "world,",
+   "yet",
+   "knows",
+   "private",
+   "thoughts.",
+   "Why",
+   "cannot",
+   "put",
+   "his",
+   "teaching",
+   "into",
+   "practice?”"
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     220,
+     33
+    ],
+    "bbox": [
+     102,
+     106,
+     1256,
+     1379
+    ],
+    "shape": "bubble",
+    "en": "Acknowledges Truth 7 Rejects Change AG Gravitates to egradation",
+    "conf": 77
+   },
+   {
+    "seed": [
+     642,
+     195
+    ],
+    "bbox": [
+     1160,
+     109,
+     2543,
+     1379
+    ],
+    "shape": "bubble",
+    "en": "Weight of Habit",
+    "conf": 96
+   },
+   {
+    "seed": [
+     321,
+     152
+    ],
+    "bbox": [
+     889,
+     331,
+     1756,
+     1187
+    ],
+    "shape": "bubble",
+    "en": "‘My heart gravitates toward degradation. enjoy finding fault, even when you do no wrong. am burdened by grave kamma.”",
+    "conf": 87
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     319,
+     324
+    ],
+    "bbox": [
+     737,
+     1025,
+     1921,
+     1332
+    ],
+    "shape": "box",
+    "en": "cannot do ne job for you. By placing faith fai th in the Dhamma, evil will naturally fade. But the onus is entirely on you to adjust your character.”",
+    "conf": 45
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     399,
+     57
+    ],
+    "bbox": [
+     1101,
+     109,
+     2539,
+     562
+    ],
+    "shape": "bubble",
+    "en": "the naga struggling painfully to control its hypercritical tendencies, Ajahn Mun found an excuse to leave. He moved on bringing their association to compassionate end",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "kill",
+   "Virtue",
+   "(The",
+   "Natural",
+   "Blackboard)",
+   "Ajahn",
+   "Mun",
+   "used",
+   "the",
+   "story",
+   "teach",
+   "character",
+   "development.",
+   "The",
+   "senses",
+   "are",
+   "blackboard.",
+   "ressions",
+   "impressions",
+   "solidify",
+   "habits,",
+   "defining",
+   "destination.",
+   "State",
+   "Senses",
+   "ural"
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Basic",
+   "character",
+   "development",
+   "essential.",
+   "The",
+   "inner",
+   "resistance",
+   "met",
+   "the",
+   "early",
+   "stages",
+   "training",
+   "naturally",
+   "gives",
+   "way",
+   "smooth",
+   "transformation.",
+   "Virtue",
+   "simply",
+   "skill",
+   "developed",
+   "through",
+   "perseverance."
+  ]
+ }
+]

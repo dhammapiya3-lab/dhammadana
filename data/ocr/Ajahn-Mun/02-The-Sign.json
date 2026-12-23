@@ -1,0 +1,339 @@
+[
+ {
+  "img": "images/02-The-Sign-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Wat",
+   "Liap,",
+   "Ajahn",
+   "Mun’s",
+   "mind",
+   "converged.",
+   "spontaneous,",
+   "grisly",
+   "vision",
+   "arose:",
+   "rotting",
+   "corpse",
+   "torn",
+   "scavenging",
+   "dogs",
+   "and",
+   "vultures.",
+   "anchored",
+   "his",
+   "entirely",
+   "this",
+   "mental",
+   "object,",
+   "carrying",
+   "activities",
+   "attention",
+   "through",
+   "all"
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Through",
+   "relentless",
+   "focus,",
+   "the",
+   "transformed",
+   "into",
+   "translucent",
+   "disk.",
+   "his",
+   "concentration",
+   "intensified,",
+   "the",
+   "disk",
+   "shifted",
+   "shapes",
+   "without",
+   "pause.",
+   "The",
+   "more",
+   "the",
+   "more",
+   "mutated.",
+   "corpse",
+   "the",
+   "visions",
+   "Through",
+   "the"
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     351,
+     154
+    ],
+    "bbox": [
+     1002,
+     446,
+     1537,
+     1015
+    ],
+    "shape": "bubble",
+    "en": "wa Cue visions cascaded ad infinitum.",
+    "conf": 50
+   }
+  ],
+  "loose": [
+   "The",
+   "disk",
+   "became",
+   "mountain,",
+   "then",
+   "swordsman,",
+   "gated",
+   "cliff",
+   "cradle,",
+   "and",
+   "finally",
+   "glowing",
+   "Chinese",
+   "There",
+   "end",
+   "sight.",
+   "hermit’s",
+   "arope"
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     225,
+     33
+    ],
+    "bbox": [
+     668,
+     63,
+     2218,
+     446
+    ],
+    "shape": "bubble",
+    "en": "For three months, he chased endless mirages.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "0009,",
+   "LY,",
+   "result",
+   "was",
+   "profound",
+   "instability.",
+   "sights",
+   "and",
+   "sounds,",
+   "his",
+   "mind",
+   "swung",
+   "wildly.",
+   "was",
+   "distracted",
+   "and",
+   "unsettled,",
+   "exactly",
+   "like",
+   "untrained",
+   "beginner."
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "his",
+   "error:",
+   "ection.",
+   "Directing",
+   "attention",
+   "towards",
+   "external",
+   "hypothesized",
+   "radical",
+   "correction:",
+   "pulling",
+   "the",
+   "mind",
+   "caused",
+   "the",
+   "back",
+   "the",
+   "confines",
+   "his",
+   "own",
+   "body",
+   "phenomena",
+   "within",
+   "physical"
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ruthlessly",
+   "examined",
+   "his",
+   "body—top",
+   "bottom,",
+   "inside",
+   "out.",
+   "Refusing",
+   "his",
+   "habitual",
+   "calm,",
+   "forced",
+   "his",
+   "mind",
+   "pace",
+   "strictly",
+   "within",
+   "the",
+   "body’s",
+   "physical",
+   "this",
+   "all",
+   "postures",
+   "sleep.",
+   "domain,",
+   "across",
+   "until"
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Finally",
+   "allowing",
+   "his",
+   "mind",
+   "settle,",
+   "converged",
+   "with",
+   "unprecedented",
+   "ease.",
+   "His",
+   "physical",
+   "form",
+   "appeared",
+   "split",
+   "two,",
+   "separating",
+   "rom",
+   "his",
+   "awareness.",
+   "His",
+   "mindfulness",
+   "remained",
+   "rmly",
+   "anchored,",
+   "completely",
+   "unmoved",
+   "external",
+   "influences.",
+   "from",
+   "firmly"
+  ]
+ },
+ {
+  "img": "images/02-The-Sign-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     264,
+     46
+    ],
+    "bbox": [
+     443,
+     60,
+     2189,
+     569
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Mun lost three months to mental illusions.",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "His",
+   "journey",
+   "powerful",
+   "tale:",
+   "without",
+   "the",
+   "guidance",
+   "ofa",
+   "risk",
+   "costly",
+   "misjudgments.",
+   "The",
+   "self-taught",
+   "path",
+   "delays",
+   "progress,",
+   "proving",
+   "external",
+   "direction",
+   "vital.",
+   "cautionary",
+   "teacher,",
+   "practitioners",
+   "tale:"
+  ]
+ }
+]

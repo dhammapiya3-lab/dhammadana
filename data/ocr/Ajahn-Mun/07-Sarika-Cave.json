@@ -1,0 +1,1043 @@
+[
+ {
+  "img": "images/07-Sarika-Cave-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     226,
+     50
+    ],
+    "bbox": [
+     374,
+     116,
+     2268,
+     496
+    ],
+    "shape": "bubble",
+    "en": "Arriving at Ban Gluay, Ajahn Mun sought directions to Sarika Cave. Unfamiliar with the mountainous terrain, he kindly asked the locals to guide him to his new dwe mis",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Sarika-Cave-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ZA;",
+   "The",
+   "villagers",
+   "pleaded",
+   "with",
+   "him",
+   "stay",
+   "away.",
+   "They",
+   "warned",
+   "towering,",
+   "malev-",
+   "novolent",
+   "spirit",
+   "guarding",
+   "the",
+   "cave—a",
+   "giant",
+   "immense",
+   "power",
+   "with",
+   "foul",
+   "temper",
+   "and",
+   "mercy",
+   "for",
+   "trespassers."
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "This",
+   "guardian",
+   "exercised",
+   "absolute",
+   "authority",
+   "over",
+   "the",
+   "mountain.",
+   "Intruders",
+   "suffered",
+   "fitful",
+   "sleep,",
+   "plagued",
+   "ominous",
+   "dreams",
+   "colossal",
+   "black",
+   "figure",
+   "threatening",
+   "drag",
+   "them",
+   "their",
+   "deaths",
+   "VAN"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Guardian’s",
+   "Law",
+   "Rejected:",
+   "chased",
+   "away",
+   "narrow-minded,",
+   "selfish,",
+   "and",
+   "arrogant",
+   "intruders",
+   "Revered:",
+   "offered",
+   "protection",
+   "and",
+   "homage",
+   "only",
+   "those",
+   "possessing",
+   "impeccable",
+   "virtue",
+   "and",
+   "deeply",
+   "compassionate",
+   "heart"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     105,
+     309
+    ],
+    "bbox": [
+     175,
+     965,
+     2225,
+     1313
+    ],
+    "shape": "box",
+    "en": "Most monks lasted only day. Trembling and almost out of their minds with fear, they fled the cave, blurting out tales of demonic force. Worse still, some never came down at all",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Sarika-Cave-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "villagers",
+   "recounted",
+   "the",
+   "tragic",
+   "fate",
+   "four",
+   "recent",
+   "One",
+   "had",
+   "bragged",
+   "knowing",
+   "potent",
+   "magic",
+   "spells",
+   "ward",
+   "off",
+   "ghosts,",
+   "absolutely",
+   "certain",
+   "that",
+   "spirit",
+   "could",
+   "touch",
+   "him.",
+   "monks."
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     480,
+     70
+    ],
+    "bbox": [
+     1243,
+     159,
+     2490,
+     674
+    ],
+    "shape": "bubble",
+    "en": "Magic offered no protection. Once inside, he was struck by raging fevers, pounding headaches, and terrible pains Dreaming he was being taken to his death, he perished prematurely.",
+    "conf": 94
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Sarika-Cave-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     461,
+     70
+    ],
+    "bbox": [
+     1246,
+     159,
+     2493,
+     674
+    ],
+    "shape": "bubble",
+    "en": "Those who sought out the cave to hunt for magical amulets met similar fate. Finding only death or narrow escapes, the villagers begged Ajahn Mun not to become the next victim",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Sarika-Cave-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     449,
+     70
+    ],
+    "bbox": [
+     1243,
+     159,
+     2490,
+     674
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Mun listened with deep sympathy, yet remained unfazed. He did not rely on magic. He saw this terrifying environment as the perfect crucible—an opportunity to (arouse and forge unshakeable mindfulness",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Sarika-Cave-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Live",
+   "die,",
+   "would",
+   "put",
+   "himself",
+   "the",
+   "test.",
+   "Assuring",
+   "the",
+   "villagers",
+   "would",
+   "return",
+   "the",
+   "first",
+   "sign",
+   "trouble,",
+   "gently",
+   "asked",
+   "them",
+   "guide",
+   "him",
+   "into",
+   "the",
+   "unknown."
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     278,
+     358
+    ],
+    "bbox": [
+     631,
+     1137,
+     2014,
+     1458
+    ],
+    "shape": "box",
+    "en": "Inasecluded asecluded forest cave, Ajahn Mun faced dire crisis. Severe stomach pain plagued him, soon accompanied by passing blood. With his body failing and his stomach refusing to digest food, he remembered the village warnings: four monks had recently died here.",
+    "conf": 77
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Sarika-Cave-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "sought",
+   "the",
+   "earth’s",
+   "help.",
+   "Laypeople",
+   "gathered",
+   "roots",
+   "and",
+   "wood",
+   "essences,",
+   "which",
+   "boiled",
+   "into",
+   "potions",
+   "and",
+   "ground",
+   "into",
+   "powders.",
+   "Yet,",
+   "the",
+   "medicines",
+   "failed.",
+   "Day",
+   "day,",
+   "his",
+   "physical",
+   "weakness",
+   "grew,",
+   "and",
+   "the",
+   "symptoms",
+   "only",
+   "worsened."
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     470,
+     129
+    ],
+    "bbox": [
+     1445,
+     380,
+     2457,
+     866
+    ],
+    "shape": "box",
+    "en": "realization sparked an emphatic decision. “Why am so weak and cowardly when faced with pain?” he reflected. He discarded all earthly medicine. From that moment, he would rely solely on the therapeutic properties of Dhamma. If he died, so be it.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Sarika-Cave-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "turned",
+   "mindfulness",
+   "inward,",
+   "dissecting",
+   "the",
+   "suffering.",
+   "separated",
+   "the",
+   "physical",
+   "elements",
+   "from",
+   "the",
+   "sensation",
+   "pain.",
+   "analyzed",
+   "the",
+   "memory",
+   "assuming",
+   "ownership",
+   "the",
+   "body,",
+   "and",
+   "the",
+   "thoughts",
+   "conceiving",
+   "the",
+   "pain.",
+   "Body,",
+   "feeling,",
+   "and",
+   "mind",
+   "were",
+   "meticulously",
+   "untangled."
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Understanding",
+   "their",
+   "true",
+   "nature,",
+   "his",
+   "mind",
+   "converged",
+   "into",
+   "complete",
+   "stillness.",
+   "instant,",
+   "the",
+   "bodily",
+   "illness",
+   "vanished",
+   "entirely.",
+   "Pain",
+   "and",
+   "preoccupation",
+   "disappeared.",
+   "His",
+   "mind",
+   "reached",
+   "luminous",
+   "state",
+   "access",
+   "concentration,",
+   "completely",
+   "unbound",
+   "from",
+   "physical",
+   "suffering."
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-16-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     80,
+     293
+    ],
+    "bbox": [
+     89,
+     96,
+     1065,
+     1389
+    ],
+    "shape": "bubble",
+    "en": "From this luminous state, new threat emerged. An enormous, pitch-black spirit, thirty feet tall, towered over him. Wielding massive metal club thick as man’s leg, the giant threatened to pound the monk into the earth for intruding on his mountain.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Sarika-Cave-17-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "countered:",
+   "did",
+   "not",
+   "come",
+   "usurp",
+   "The",
+   "giant",
+   "claimed",
+   "absolute",
+   "authority",
+   "over",
+   "the",
+   "anyone’s",
+   "authority.",
+   "came",
+   "usurp",
+   "the",
+   "mountain.",
+   "defilements",
+   "own",
+   "heart.",
+   "Does",
+   "your",
+   "boastful",
+   "power",
+   "override",
+   "the",
+   "immutable",
+   "laws",
+   "Dhamma",
+   "and",
+   "kamma?”"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-18-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "challenged",
+   "the",
+   "spirit’s",
+   "ego.",
+   "“You",
+   "use",
+   "the",
+   "fires",
+   "magic",
+   "against",
+   "others,",
+   "unaware",
+   "you",
+   "are",
+   "burning",
+   "yourself.",
+   "The",
+   "Buddha",
+   "possessed",
+   "the",
+   "coura",
+   "destroy",
+   "his",
+   "own",
+   "mental",
+   "defilements.",
+   "Have",
+   "you",
+   "ever",
+   "ought",
+   "take",
+   "decisive",
+   "action",
+   "against",
+   "the",
+   "evil",
+   "your",
+   "heart?”",
+   "thought"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-19-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Defeated",
+   "the",
+   "truth,",
+   "the",
+   "mysterious",
+   "being",
+   "stood",
+   "rigid",
+   "statue.",
+   "Ashamed",
+   "and",
+   "terrified",
+   "the",
+   "undeniable",
+   "power",
+   "virtue",
+   "and",
+   "kamma,",
+   "the",
+   "giant",
+   "could",
+   "barely",
+   "restrain",
+   "his",
+   "emotions.",
+   "The",
+   "inner",
+   "conquest",
+   "the",
+   "mind",
+   "had",
+   "conquered",
+   "the",
+   "external",
+   "world."
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-20-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sudden",
+   "Transformation",
+   "The",
+   "massive,",
+   "black",
+   "creature",
+   "hurled",
+   "its",
+   "metal",
+   "club",
+   "aside,",
+   "instantly",
+   "shifting",
+   "form.",
+   "Before",
+   "Ajahn",
+   "Mun",
+   "stood",
+   "devout",
+   "Buddhist",
+   "gentleman,",
+   "bowing",
+   "deeply.",
+   "The",
+   "contrite",
+   "spirit",
+   "offered",
+   "heartfelt",
+   "apology",
+   "for",
+   "his",
+   "hostility."
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-21-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Radius",
+   "Radiance",
+   "noticed",
+   "strange",
+   "and",
+   "amazing",
+   "radiance,”",
+   "the",
+   "spirit",
+   "confessed.",
+   "its",
+   "presence,",
+   "his",
+   "immense",
+   "power",
+   "evaporated,",
+   "leaving",
+   "him",
+   "paralyzed,",
+   "weak,",
+   "and",
+   "utterly",
+   "captivated",
+   "the",
+   "monk’s",
+   "radiant",
+   "glow.",
+   "Ww.",
+   "Radiant",
+   "Glow"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-22-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Anatomy",
+   "Arrogance",
+   "Outer",
+   "Shell:",
+   "Unrivaled",
+   "Authority",
+   "Arrogance",
+   "Core:",
+   "Vulnerability",
+   "Fear",
+   "Losing",
+   "Face",
+   "The",
+   "spirit",
+   "admitted",
+   "his",
+   "threats",
+   "were",
+   "facade.",
+   "Accustomed",
+   "unrivaled",
+   "authority,",
+   "his",
+   "hostility",
+   "masked",
+   "profound",
+   "vulnerability.",
+   "Terrified",
+   "losing",
+   "face",
+   "before",
+   "the",
+   "monk’s",
+   "power,",
+   "his",
+   "arrogance",
+   "was",
+   "merely",
+   "instinctive",
+   "defense"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-23-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     313,
+     320
+    ],
+    "bbox": [
+     89,
+     836,
+     1303,
+     1389
+    ],
+    "shape": "bubble",
+    "en": "ay el ess one Gross suffering. ee fatigue, and inescapable physical labor.",
+    "conf": 34
+   }
+  ],
+  "loose": [
+   "Dukkha",
+   "Realm",
+   "Celestial",
+   "Realm",
+   "Refined",
+   "suffering.",
+   "Ethereal",
+   "bodies",
+   "endure",
+   "subtle",
+   "discomfort",
+   "strictly",
+   "proportionate",
+   "their",
+   "elevated",
+   "Spe",
+   "kkha",
+   "asubtle"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-24-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Chief",
+   "the",
+   "Terrestrial",
+   "Devas",
+   "Awed",
+   "the",
+   "Dhamma,",
+   "the",
+   "being",
+   "took",
+   "refuge",
+   "the",
+   "Buddha,",
+   "Dhamma,",
+   "and",
+   "Sangha.",
+   "Revealing",
+   "his",
+   "true",
+   "guise",
+   "the",
+   "chief",
+   "leader",
+   "devas",
+   "across",
+   "the",
+   "Nakhon",
+   "Nayok",
+   "mountains,",
+   "offered",
+   "Ajahn",
+   "Mun",
+   "indefinite,",
+   "undisturbed",
+   "protection.",
+   "the"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-25-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Alchemy",
+   "the",
+   "Night",
+   "Through",
+   "concentration",
+   "meditation,",
+   "Ajahn",
+   "Mun",
+   "navigated",
+   "the",
+   "realms",
+   "spirit",
+   "and",
+   "body,",
+   "his",
+   "mind",
+   "withdrawing",
+   "normal",
+   "consciousness",
+   "four",
+   "utterly",
+   "transformed",
+   "Dusk:",
+   "Severe",
+   "Midnight:",
+   "Mind",
+   "12am-4am:",
+   "Telepathic",
+   "Dawn:",
+   "Total",
+   "Stomach",
+   "Disorder",
+   "Deva",
+   "Appears",
+   "Dhamma",
+   "Dialogue"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-26-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     314,
+     49
+    ],
+    "bbox": [
+     807,
+     139,
+     1828,
+     291
+    ],
+    "shape": "box",
+    "en": "mie Dual Cure of Dhamma",
+    "conf": 35
+   }
+  ],
+  "loose": [
+   "External",
+   "Cure",
+   "The",
+   "therapeutic",
+   "power",
+   "Dhamma,",
+   "administered",
+   "via",
+   "intense",
+   "meditation",
+   "Internal",
+   "Cure:",
+   "Taming",
+   "the",
+   "Spirit",
+   "worked",
+   "dual",
+   "miracle—simultaneously",
+   "neutralizing",
+   "external",
+   "arrogance",
+   "the",
+   "Body",
+   "and",
+   "decisively",
+   "curing",
+   "the",
+   "severe",
+   "internal",
+   "affliction.",
+   "Healing",
+   "Dhamma,"
+  ]
+ },
+ {
+  "img": "images/07-Sarika-Cave-27-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Dawn",
+   "Insight",
+   "Forgoing",
+   "sleep,",
+   "Ajahn",
+   "Mun",
+   "strove",
+   "until",
+   "daylight.",
+   "His",
+   "body",
+   "pulsed",
+   "with",
+   "unprecedented",
+   "energy,",
+   "his",
+   "defilements",
+   "were",
+   "weakened,",
+   "his",
+   "doubts",
+   "dispelled,",
+   "and",
+   "acquired",
+   "profound",
+   "spiritual",
+   "insights",
+   "that",
+   "solidified",
+   "his",
+   "mind's",
+   "foundation."
+  ]
+ }
+]

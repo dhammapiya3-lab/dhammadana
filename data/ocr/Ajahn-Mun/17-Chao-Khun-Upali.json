@@ -1,0 +1,440 @@
+[
+ {
+  "img": "images/17-Chao-Khun-Upali-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Foregoing",
+   "his",
+   "usual",
+   "barefoot",
+   "journey,",
+   "Ajahn",
+   "Mun",
+   "boarded",
+   "the",
+   "northern",
+   "railway.",
+   "Travel-",
+   "ing",
+   "with",
+   "the",
+   "senior",
+   "monk",
+   "Chao",
+   "Khun",
+   "Upili,",
+   "they",
+   "left",
+   "Bangkok",
+   "for",
+   "Chiang",
+   "Mai.",
+   "the",
+   "train",
+   "departed",
+   "Lopburi,",
+   "Ajahn",
+   "Mun",
+   "folded",
+   "his",
+   "legs",
+   "and",
+   "turned",
+   "his",
+   "gaze",
+   "inward."
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "silent",
+   "vow",
+   "remain",
+   "concentration",
+   "until",
+   "Chiang",
+   "Mai.",
+   "Within",
+   "twenty",
+   "minutes,",
+   "his",
+   "mind",
+   "converged",
+   "the",
+   "absolute",
+   "base",
+   "samadhi.",
+   "The",
+   "noise",
+   "the",
+   "iron",
+   "wheels,",
+   "the",
+   "chatter",
+   "passengers,",
+   "and",
+   "his",
+   "own",
+   "body",
+   "faded",
+   "into",
+   "complete",
+   "nothingness."
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "For",
+   "hundreds",
+   "miles,",
+   "knew",
+   "only",
+   "absolute",
+   "stillness.",
+   "External",
+   "phenomena",
+   "vanished.",
+   "his",
+   "heart,",
+   "the",
+   "world",
+   "longer",
+   "existed.",
+   "rested",
+   "profound",
+   "internal",
+   "silence,",
+   "untouched",
+   "the",
+   "motion",
+   "the",
+   "carriage",
+   "racing",
+   "through",
+   "the",
+   "northern",
+   "mountains."
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "aia",
+   "Upon",
+   "arriving",
+   "Chiang",
+   "Mai,",
+   "his",
+   "determination",
+   "seamlessly",
+   "restored",
+   "his",
+   "normal",
+   "consciousness.",
+   "Opening",
+   "his",
+   "eyes,",
+   "saw",
+   "carriage",
+   "astonishing",
+   "passengers",
+   "and",
+   "railway",
+   "officials.",
+   "They",
+   "stared",
+   "awe",
+   "the",
+   "monk",
+   "who",
+   "had",
+   "sat",
+   "like",
+   "stone",
+   "statue",
+   "for",
+   "hours."
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     56,
+     48
+    ],
+    "bbox": [
+     63,
+     66,
+     1964,
+     671
+    ],
+    "shape": "bubble",
+    "en": "Smiling railway officials eagerly helped him disembark. When asked about his destination, he replied simply: he was forest-dwelling monk without fixed residence, intent on wandering the remote mountains alone in search of seclusion.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Wil"
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     61,
+     41
+    ],
+    "bbox": [
+     66,
+     66,
+     1567,
+     503
+    ],
+    "shape": "bubble",
+    "en": "grand reception awaited Chao Khun Upali at Wat Chedi Luang. Once settled, the senior monk invited Ajahn Mun to address the massive crowd. Ajahn Mun spoke with breathtaking eloquence, lifting the audience step-by-step to the highest levels of Dhamma",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "After",
+   "Ajahn",
+   "Mun",
+   "retired",
+   "his",
+   "hut,",
+   "Chao",
+   "Khun",
+   "addressed",
+   "the",
+   "assembly.",
+   "openly",
+   "praised",
+   "the",
+   "ascetic’s",
+   "unmatched",
+   "rhetorical",
+   "fluency.",
+   "“His",
+   "discourses",
+   "never",
+   "become",
+   "stale,”",
+   "Upali",
+   "declared.",
+   "“He",
+   "takes",
+   "common,",
+   "everyday",
+   "things",
+   "ignore",
+   "and",
+   "reveals",
+   "profound",
+   "their",
+   "spiritual",
+   "significance.”"
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Though",
+   "senior",
+   "Upali",
+   "humbled",
+   "himself",
+   "before",
+   "Ajahn",
+   "Mun’s",
+   "wisdom.",
+   "“It",
+   "hard",
+   "keep",
+   "with",
+   "his",
+   "brilliant",
+   "commentary,”",
+   "admitted.",
+   "frequently",
+   "ask",
+   "him",
+   "solve",
+   "meditation",
+   "problems",
+   "cannot",
+   "resolve",
+   "myself.",
+   "revere",
+   "the",
+   "Dhamma",
+   "him.”",
+   "rank,",
+   "within"
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Upali",
+   "issued",
+   "stern",
+   "warning",
+   "the",
+   "eager",
+   "crowd:",
+   "seek",
+   "Ajahn",
+   "Mun",
+   "for",
+   "genuine",
+   "guidance,",
+   "not",
+   "for",
+   "worldly",
+   "superstitions.",
+   "Seek:",
+   "Virtue,",
+   "mindfulness,",
+   "and",
+   "the",
+   "ultimate",
+   "truth.",
+   "Not",
+   "Seek:",
+   "Magic",
+   "spells,",
+   "lucky",
+   "charms,",
+   "powerful",
+   "amulets."
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "rare",
+   "public",
+   "declaration,",
+   "Chao",
+   "Khun",
+   "affirmed",
+   "Ajahn",
+   "Mun’s",
+   "supreme",
+   "spiritual",
+   "attainment.",
+   "Based",
+   "their",
+   "private",
+   "discussions,",
+   "expressed",
+   "absolute",
+   "certainty",
+   "that",
+   "the",
+   "ascetic",
+   "monk",
+   "was",
+   "firmly",
+   "established",
+   "the",
+   "third",
+   "level",
+   "the",
+   "Noble",
+   "Dhamma."
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     555,
+     319
+    ],
+    "bbox": [
+     1769,
+     1035,
+     2562,
+     1399
+    ],
+    "shape": "box",
+    "en": "Ajahn Mun spent over decade in the north Yearning for total isolation after his public duties, he paid respects to Chao Khun Upali and departed Wat Chedi Luang. The remote wilderness of the Mae Rim district finally called him home.",
+    "conf": 45
+   }
+  ],
+  "loose": []
+ }
+]

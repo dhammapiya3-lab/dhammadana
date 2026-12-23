@@ -1,0 +1,389 @@
+[
+ {
+  "img": "images/32-Past-Lives-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     265,
+     89
+    ],
+    "bbox": [
+     747,
+     169,
+     1928,
+     1104
+    ],
+    "shape": "bubble",
+    "en": "(In Udon Thani, aboldlayman bold layman brought complex question to Ajahn Mun: How do past-life affinities shape relationships? Dy He sought to distinguish genuin past-life connections from fleeting worldly ses",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/32-Past-Lives-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     64,
+     59
+    ],
+    "bbox": [
+     96,
+     99,
+     1779,
+     1309
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Mun explained that genuine past-life associations are rare. More often, people fall in love blindly. Immediate worldly desires and mental defilements overpower any subtle past-life affinities that might exist. Eid pony",
+    "conf": 43
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/32-Past-Lives-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Like",
+   "hungry",
+   "man",
+   "grabbing",
+   "whatever",
+   "food",
+   "near,",
+   "defilements",
+   "not",
+   "wait",
+   "patiently",
+   "for",
+   "soulmates.",
+   "They",
+   "impulsively",
+   "latch",
+   "onto",
+   "anyone",
+   "who",
+   "suits",
+   "their",
+   "fancy,",
+   "sparking",
+   "blinding",
+   "passion."
+  ]
+ },
+ {
+  "img": "images/32-Past-Lives-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Unchecked",
+   "passion",
+   "turns",
+   "people",
+   "into",
+   "reckless",
+   "fighters.",
+   "Mindfulness",
+   "must",
+   "act",
+   "protective",
+   "levee.",
+   "Without",
+   "self-control,",
+   "defilements",
+   "burst",
+   "their",
+   "banks,",
+   "dragging",
+   "the",
+   "heart",
+   "into",
+   "dark",
+   "quagmire",
+   "unbridled",
+   "attachment."
+  ]
+ },
+ {
+  "img": "images/32-Past-Lives-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Mere",
+   "desire",
+   "cannot",
+   "secure",
+   "rebirth",
+   "together.",
+   "Couples",
+   "must",
+   "maintain",
+   "analogous",
+   "viewpoints,",
+   "cherish",
+   "virtue,",
+   "and",
+   "remain",
+   "faithful.",
+   "one",
+   "acts",
+   "selfishly",
+   "while",
+   "the",
+   "other",
+   "virtuous,",
+   "shared",
+   "resolutions",
+   "will",
+   "fail."
+  ]
+ },
+ {
+  "img": "images/32-Past-Lives-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "layman",
+   "his",
+   "greatest",
+   "leaving",
+   "his",
+   "wife.",
+   "Wealth,",
+   "rank,",
+   "and",
+   "heavenly",
+   "bliss",
+   "mean",
+   "nothing",
+   "without",
+   "her,",
+   "admitted,",
+   "echoing",
+   "the",
+   "powerful,",
+   "quiet",
+   "attachments",
+   "confessed",
+   "ordaining",
+   "meant",
+   "human",
+   "world.",
+   "attachments"
+  ]
+ },
+ {
+  "img": "images/32-Past-Lives-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "even",
+   "doubted",
+   "Nibbana,",
+   "imagining",
+   "void.",
+   "“There",
+   "praise,",
+   "companionship.",
+   "How",
+   "can",
+   "total",
+   "silence",
+   "truly",
+   "state",
+   "happiness?”",
+   "asked,",
+   "fearful",
+   "spiritual",
+   "independence.",
+   "lonely",
+   "WSS"
+  ]
+ },
+ {
+  "img": "images/32-Past-Lives-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "laughed",
+   "heartily",
+   "“The",
+   "brahma",
+   "realms",
+   "and",
+   "are",
+   "not",
+   "reserved",
+   "for",
+   "skeptics!",
+   "They",
+   "are",
+   "for",
+   "those",
+   "who",
+   "realize",
+   "their",
+   "own",
+   "inner",
+   "worth.",
+   "Yearning",
+   "for",
+   "your",
+   "wife",
+   "prevents",
+   "you",
+   "from",
+   "reaching",
+   "them.”"
+  ]
+ },
+ {
+  "img": "images/32-Past-Lives-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Happiness",
+   "varies",
+   "faculty.",
+   "“The",
+   "world",
+   "never",
+   "short",
+   "Eyes",
+   "seek",
+   "forms,",
+   "tongues",
+   "pleasant",
+   "experiences,”",
+   "seek",
+   "taste,",
+   "and",
+   "worldly",
+   "Ajahn",
+   "Mun",
+   "explained,",
+   "hearts",
+   "seek",
+   "validating",
+   "the",
+   "layman’s",
+   "companionship.",
+   "human",
+   "experience.",
+   "INN"
+  ]
+ },
+ {
+  "img": "images/32-Past-Lives-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Yet,",
+   "the",
+   "happiness",
+   "Nibbana",
+   "different.",
+   "the",
+   "joy",
+   "heart",
+   "completely",
+   "eradicated",
+   "vexatious",
+   "defilements.",
+   "requires",
+   "worldly",
+   "companionship—only",
+   "spiritual",
+   "self-reliance.",
+   "entirely",
+   "absolute,",
+   "unshakeable"
+  ]
+ },
+ {
+  "img": "images/32-Past-Lives-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "possessed",
+   "masterful",
+   "understanding",
+   "his",
+   "disciples.",
+   "Recognizing",
+   "this",
+   "layman’s",
+   "forthright",
+   "character,",
+   "tailored",
+   "the",
+   "Dhamma",
+   "perfectly—using",
+   "directness,",
+   "umor,",
+   "and",
+   "profound",
+   "compassion",
+   "guide",
+   "the",
+   "man",
+   "exactly",
+   "from",
+   "where",
+   "stood."
+  ]
+ }
+]

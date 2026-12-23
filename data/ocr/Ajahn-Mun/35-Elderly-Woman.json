@@ -1,0 +1,344 @@
+[
+ {
+  "img": "images/35-Elderly-Woman-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ban",
+   "Nong",
+   "Pheu",
+   "was",
+   "secluded",
+   "valley",
+   "sanctuary.",
+   "Completely",
+   "surrounded",
+   "mountains,",
+   "provided",
+   "ideal,",
+   "quiet",
+   "environment",
+   "for",
+   "the",
+   "ascetic",
+   "dhutanga",
+   "life."
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Approaching",
+   "eighty,",
+   "accomplished",
+   "white-robed",
+   "laywoman",
+   "journeyed",
+   "regularly",
+   "consult",
+   "Ajahn",
+   "Mun.",
+   "Supported",
+   "cane,",
+   "she",
+   "paused",
+   "rest",
+   "multiple",
+   "times,",
+   "arrivin",
+   "utterly",
+   "exhausted."
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "often",
+   "feigned",
+   "disapproval",
+   "her",
+   "painful",
+   "struggle",
+   "visit.",
+   "Yet,",
+   "she",
+   "met",
+   "his",
+   "rebukes",
+   "with",
+   "characteristic,",
+   "fearless",
+   "self-assurance",
+   "that",
+   "always",
+   "amused",
+   "him",
+   "often"
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Possessing",
+   "paracittavijja,",
+   "she",
+   "perceived",
+   "his",
+   "unparalleled",
+   "liberation.",
+   "“Your",
+   "mind",
+   "has",
+   "long",
+   "since",
+   "gone",
+   "beyond,”",
+   "she",
+   "declared,",
+   "seeing",
+   "its",
+   "radiance",
+   "encompassing",
+   "the",
+   "whole",
+   "world"
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "She",
+   "asked",
+   "master",
+   "with",
+   "supreme",
+   "mind",
+   "continues",
+   "meditating",
+   "laughed",
+   "will",
+   "resolutely",
+   "continue",
+   "meditating",
+   "until",
+   "the",
+   "day",
+   "die.",
+   "disciple",
+   "the",
+   "Buddha",
+   "never",
+   "allows",
+   "his",
+   "resolve",
+   "weaken",
+   "why"
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Her",
+   "meditation",
+   "experiences.",
+   "Junior",
+   "monks",
+   "eagerly",
+   "sneaked",
+   "eavesdrop,",
+   "hs.",
+   "fascinated",
+   "deep",
+   "into",
+   "intrinsic",
+   "Noble",
+   "Trut",
+   "questions",
+   "arose",
+   "exceptional",
+   "inquiries"
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "She",
+   "vividly",
+   "perceived",
+   "the",
+   "community’s",
+   "spiritual",
+   "refinement",
+   "She",
+   "described",
+   "radiant",
+   "auras",
+   "increasing",
+   "brilliance—from",
+   "novices",
+   "Ajahn",
+   "majestic",
+   "stars",
+   "ahn",
+   "vividly"
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     536,
+     347
+    ],
+    "bbox": [
+     1144,
+     833,
+     2533,
+     1372
+    ],
+    "shape": "bubble",
+    "en": "Earthly Realm",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "She",
+   "visited",
+   "the",
+   "and",
+   "wondered",
+   "why",
+   "she",
+   "only",
+   "saw",
+   "monks",
+   "Ajahn",
+   "Mun",
+   "explained:",
+   "only",
+   "those",
+   "who",
+   "attain",
+   "the",
+   "advanced",
+   "Anagami",
+   "level",
+   "are",
+   "reborn",
+   "there.",
+   "brahmaloka"
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "External",
+   "Phenomena",
+   "Internal",
+   "Phenomena",
+   "Ajahn",
+   "Mun",
+   "actively",
+   "course-corrected",
+   "her",
+   "practice.",
+   "discouraged",
+   "perceiving",
+   "external",
+   "phenomena,",
+   "instructing",
+   "her",
+   "instead",
+   "fiercely",
+   "investigate",
+   "internal",
+   "phenomena",
+   "realize",
+   "Path",
+   "and",
+   "Fruit."
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     73,
+     48
+    ],
+    "bbox": [
+     109,
+     116,
+     1676,
+     1147
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Mun highly praised her achievements in Dhamma Due to failing health, he ceased wandering, spending his final five years at Ban Nong Pheu as Stationary sanctuary for all seekers",
+    "conf": 77
+   }
+  ],
+  "loose": [
+   "FIN"
+  ]
+ }
+]

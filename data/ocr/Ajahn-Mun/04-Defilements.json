@@ -1,0 +1,422 @@
+[
+ {
+  "img": "images/04-Defilements-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "allowed",
+   "lapse",
+   "effort.",
+   "Whether",
+   "sweeping",
+   "the",
+   "grounds,",
+   "washing",
+   "spittoon,",
+   "sewing",
+   "robes,",
+   "transformed",
+   "every",
+   "mundane",
+   "action",
+   "into",
+   "relentless",
+   "pursuit",
+   "mental",
+   "perfection.",
+   "ental",
+   "Mun"
+  ]
+ },
+ {
+  "img": "images/04-Defilements-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "conquer",
+   "sleep,",
+   "executed",
+   "strict",
+   "defensive",
+   "protocol",
+   "upon",
+   "Drowsiness",
+   "was",
+   "denied",
+   "any",
+   "Stride",
+   "Quickly",
+   "Invigorate",
+   "Refuse",
+   "Sit",
+   "Wake",
+   "Instantly"
+  ]
+ },
+ {
+  "img": "images/04-Defilements-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     146,
+     83
+    ],
+    "bbox": [
+     466,
+     271,
+     889,
+     466
+    ],
+    "shape": "box",
+    "en": "Downcast Eyes: Focus turned strictly inward.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     134,
+     175
+    ],
+    "bbox": [
+     417,
+     579,
+     889,
+     777
+    ],
+    "shape": "box",
+    "en": "Wrapped Robes: Lower, under, and upper robes tightly secured.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     546,
+     213
+    ],
+    "bbox": [
+     1766,
+     698,
+     2238,
+     909
+    ],
+    "shape": "box",
+    "en": "Strapped Bowl: Ready to receive without breaking composure.",
+    "conf": 94
+   }
+  ],
+  "loose": [
+   "The",
+   "was",
+   "moving",
+   "meditation.",
+   "Guarding",
+   "bis",
+   "senses,",
+   "ensured",
+   "bis",
+   "never",
+   "ventured",
+   "emotionally-charged",
+   "objects."
+  ]
+ },
+ {
+  "img": "images/04-Defilements-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "During",
+   "bis",
+   "early",
+   "years,",
+   "severe",
+   "ascetic",
+   "discipline:",
+   "eating",
+   "exclusively",
+   "what",
+   "was",
+   "offered",
+   "along",
+   "the",
+   "village",
+   "route,",
+   "absolutely",
+   "refusing",
+   "any",
+   "food",
+   "brought",
+   "afterward."
+  ]
+ },
+ {
+  "img": "images/04-Defilements-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "inary",
+   "Mind",
+   "The",
+   "Ord",
+   "chewed",
+   "deny",
+   "craving.",
+   "Food",
+   "was",
+   "not",
+   "for",
+   "composition",
+   "disgusting",
+   "gross",
+   "elements—medicine",
+   "deliberately",
+   "used",
+   "douse",
+   "the",
+   "inner",
+   "fires",
+   "indulgence,"
+  ]
+ },
+ {
+  "img": "images/04-Defilements-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "meal",
+   "concluded",
+   "with",
+   "deliberate",
+   "precision:",
+   "the",
+   "it,",
+   "and",
+   "meticulously",
+   "storing",
+   "it.",
+   "With",
+   "the",
+   "ritual",
+   "complete,",
+   "bis",
+   "internal",
+   "battle",
+   "against",
+   "defilements",
+   "immediately",
+   "resumed."
+  ]
+ },
+ {
+  "img": "images/04-Defilements-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "defilements",
+   "agonizing.",
+   "When",
+   "practitioner",
+   "attempts",
+   "them",
+   "ashes,",
+   "the",
+   "defilements",
+   "turn",
+   "around",
+   "and",
+   "burn",
+   "the",
+   "practitioner,",
+   "causing",
+   "immense",
+   "hardship",
+   "that",
+   "discourages",
+   "virtuous",
+   "effort.",
+   "burn"
+  ]
+ },
+ {
+  "img": "images/04-Defilements-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "beings",
+   "throughout",
+   "the",
+   "three",
+   "worlds",
+   "continuously",
+   "surrender",
+   "the",
+   "dominance",
+   "defilements.",
+   "Only",
+   "the",
+   "Lord",
+   "Buddha",
+   "discovered",
+   "the",
+   "path",
+   "entirely",
+   "cleanse",
+   "his",
+   "heart,",
+   "achieving",
+   "victory."
+  ]
+ },
+ {
+  "img": "images/04-Defilements-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     182,
+     37
+    ],
+    "bbox": [
+     222,
+     79,
+     2457,
+     516
+    ],
+    "shape": "bubble",
+    "en": "Possessing unshakable faith, Ajahn Mun followed directly in the Lord Buddba’s footsteps. Entering the deep forest, he relentlessly pursued the highest attainment: the total eradication of defilements in Nibbana.",
+    "conf": 77
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Defilements-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "forest’s",
+   "the",
+   "creators",
+   "profound",
+   "concentration",
+   "and",
+   "penetrating",
+   "(insight)",
+   "perfect",
+   "tandem,",
+   "ensuring",
+   "neither",
+   "lagged",
+   "behind",
+   "the",
+   "other.",
+   "peace,",
+   "attacked",
+   "existence."
+  ]
+ },
+ {
+  "img": "images/04-Defilements-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Yet,",
+   "solitary",
+   "practice",
+   "had",
+   "severe",
+   "drawbacks.",
+   "Without",
+   "advisor,",
+   "inevitably",
+   "got",
+   "stuck—spending",
+   "days",
+   "exhaustively",
+   "investigating",
+   "complex",
+   "stumbling",
+   "blocks",
+   "and",
+   "painstakingly",
+   "figuring",
+   "out",
+   "solutions",
+   "alone."
+  ]
+ },
+ {
+  "img": "images/04-Defilements-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     192,
+     359
+    ],
+    "bbox": [
+     552,
+     1184,
+     2093,
+     1379
+    ],
+    "shape": "box",
+    "en": "Through grueling personal experience, he realized the invaluable necessity of kalyanamitta—a wise friend and teacher to safely guide the meditator through the mind’s dangerous traps without wasting time.",
+    "conf": 83
+   }
+  ],
+  "loose": [
+   "SSS"
+  ]
+ }
+]

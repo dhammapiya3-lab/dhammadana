@@ -1,0 +1,278 @@
+[
+ {
+  "img": "images/22-Powerful-Magic-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Fearing",
+   "the",
+   "unseen",
+   "spirits",
+   "the",
+   "forest,",
+   "local",
+   "hill",
+   "tribesmen",
+   "sought",
+   "magical",
+   "ward.",
+   "They",
+   "approached",
+   "Ajahn",
+   "Mun’s",
+   "stilt",
+   "hut,",
+   "hoping",
+   "the",
+   "revered",
+   "monk",
+   "possessed",
+   "powerful",
+   "spell",
+   "chase",
+   "the",
+   "ghosts",
+   "away."
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     97,
+     91
+    ],
+    "bbox": [
+     241,
+     258,
+     1187,
+     737
+    ],
+    "shape": "box",
+    "en": "Anticipating their request, Ajahn Mun offered them supreme incantation He instructed them to mentally recite buddho, dhammo, sangho. He assured them no spirit in this world would dare stand against it",
+    "conf": 84
+   }
+  ],
+  "loose": [
+   "ANS"
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     186,
+     340
+    ],
+    "bbox": [
+     526,
+     1108,
+     2119,
+     1349
+    ],
+    "shape": "box",
+    "en": "The villagers believed they were performing ritual to banish ghosts. In truth, the master had given them powerful meditation subject, using the Triple Gem as an impenetrable shield against their own primal fears.",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "LZ,",
+   "eee"
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     177,
+     300
+    ],
+    "bbox": [
+     192,
+     936,
+     803,
+     1051
+    ],
+    "shape": "box",
+    "en": "Superstitious Ritual",
+    "conf": 92
+   },
+   {
+    "seed": [
+     390,
+     286
+    ],
+    "bbox": [
+     1045,
+     936,
+     1597,
+     1055
+    ],
+    "shape": "box",
+    "en": "Recitation",
+    "conf": 97
+   },
+   {
+    "seed": [
+     131,
+     340
+    ],
+    "bbox": [
+     304,
+     1108,
+     2344,
+     1349
+    ],
+    "shape": "box",
+    "en": "Being inherently honest, the villagers practiced with absolute sincerity. Their superstitious ritual swiftly transformed. Repeated recitation anchored their awareness, spontaneously guiding their untrained minds into deep, luminous states of samadhi concentration.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/22-Powerful-Magic-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     247,
+     58
+    ],
+    "bbox": [
+     704,
+     175,
+     1954,
+     539
+    ],
+    "shape": "box",
+    "en": "Protected by the Dhamma, their fear vanished. Their brightly illuminated hearts unlocked extraordinary perceptual abilities. They could now read the minds of others, projecting light that pierced through the innermost thoughts of the monastery’s resident monks",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "one",
+   "eos"
+  ]
+ },
+ {
+  "img": "images/22-Powerful-Magic-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     84,
+     66
+    ],
+    "bbox": [
+     192,
+     179,
+     879,
+     1286
+    ],
+    "shape": "box",
+    "en": "Uninhibited by social formalities, the villagers frankly revealed what they saw Anxious Monks: Timid, thoughts layered and vulnerable. Illuminated Villagers: Honest, perceptive, and ‘focused. ocuse Ajahn Mun: Devoid of conventional reality, absolutely fearless",
+    "conf": 64
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/22-Powerful-Magic-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     121,
+     350
+    ],
+    "bbox": [
+     334,
+     1141,
+     2304,
+     1352
+    ],
+    "shape": "box",
+    "en": "When nea asked if his mind feared ghosts, the villagers described Ajahn Mun’s state perfectly: Your mind is devoid of all traces of conventional reality. All that’s left is Nibbana in human body. Your mind is absolutely supreme.",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/22-Powerful-Magic-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "uperstition",
+   "was",
+   "replaced",
+   "faith.",
+   "During",
+   "morning",
+   "alms,",
+   "Ajahn",
+   "Mun",
+   "taught",
+   "them",
+   "exclaim",
+   "sadhu.",
+   "This",
+   "sound",
+   "radiated",
+   "upward,",
+   "allowing",
+   "the",
+   "celestial",
+   "devas",
+   "hear,",
+   "rejoice,",
+   "and",
+   "share",
+   "the",
+   "merit",
+   "this",
+   "newly",
+   "enlightened",
+   "ecosystem."
+  ]
+ }
+]

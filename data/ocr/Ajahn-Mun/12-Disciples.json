@@ -1,0 +1,382 @@
+[
+ {
+  "img": "images/12-Disciples-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     286,
+     332
+    ],
+    "bbox": [
+     688,
+     701,
+     2291,
+     1405
+    ],
+    "shape": "bubble",
+    "en": "In his early years, Ajahn Mun wandered alone. From Nakhon Phanom to Burma, through Chiang Mai and Laos, his single-minded resolve kept him aloof. Practicing the ascetic dhutanga life in deep forests, he built the spiritual strength required for what was to come.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "Phanom"
+  ]
+ },
+ {
+  "img": "images/12-Disciples-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     478,
+     287
+    ],
+    "bbox": [
+     754,
+     460,
+     2543,
+     1389
+    ],
+    "shape": "bubble",
+    "en": "He retreated to Sarika Cave, remaining for several years. Only after his heart was fortified by higher spiritual attainment did deep compassion arise. This profound shift changed his priority: he must aaa return to the Northeast to teach his fellow monks.",
+    "conf": 30
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-Disciples-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Returning",
+   "the",
+   "Northeast,",
+   "his",
+   "impact",
+   "was",
+   "immediate.",
+   "Monks",
+   "and",
+   "laity",
+   "placed",
+   "faith",
+   "his",
+   "Even",
+   "senior",
+   "Ajahns",
+   "discarded",
+   "their",
+   "pride,",
+   "renouncing",
+   "former",
+   "obligations",
+   "practice",
+   "strictly",
+   "under",
+   "his",
+   "rigorous",
+   "tutelage.",
+   "absolute",
+   "guidance."
+  ]
+ },
+ {
+  "img": "images/12-Disciples-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Generation.",
+   "Ajahn",
+   "Suwan,",
+   "alongside",
+   "brothers",
+   "Ajahn",
+   "Singh",
+   "Khantayakhamo",
+   "and",
+   "Ajahn",
+   "Maha",
+   "Pin",
+   "The",
+   "brothers",
+   "abandoned",
+   "extensive",
+   "canonical",
+   "studies",
+   "adopt",
+   "Ajahn",
+   "Mun’s",
+   "austere",
+   "practice,",
+   "eventually",
+   "guiding",
+   "thousands",
+   "across",
+   "all",
+   "walks",
+   "life.",
+   "First"
+  ]
+ },
+ {
+  "img": "images/12-Disciples-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Thet",
+   "Thesarangsi:",
+   "The",
+   "Universal",
+   "Example.",
+   "Unlike",
+   "teachers",
+   "with",
+   "idiosyncratic",
+   "styles,",
+   "his",
+   "gentle,",
+   "down-to-earth",
+   "demeanor",
+   "provided",
+   "flawless",
+   "model.",
+   "His",
+   "unimpeachable",
+   "conduct",
+   "could",
+   "safely",
+   "emulated",
+   "anyone",
+   "without",
+   "appearing",
+   "false",
+   "offensive.",
+   "jahn"
+  ]
+ },
+ {
+  "img": "images/12-Disciples-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     490,
+     36
+    ],
+    "bbox": [
+     1273,
+     73,
+     2576,
+     770
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Fan Ajaro: aro: Boundless Benevolence. Revered nationwide, his mind excelled in noble qualities—most prominently, an immense loving-kindness for people of every social class. He gave his heart to helping others, both materially and spiritually.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-Disciples-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Khao",
+   "Analayo:",
+   "Unrivaled",
+   "Diligence.",
+   "Preferring",
+   "remote",
+   "seclusion,",
+   "remained",
+   "zealously",
+   "active",
+   "even",
+   "age",
+   "82.",
+   "cleansed",
+   "his",
+   "heart",
+   "the",
+   "defilements",
+   "that",
+   "breed",
+   "debilitating",
+   "laziness,",
+   "persevered",
+   "without",
+   "fear",
+   "exhaustion."
+  ]
+ },
+ {
+  "img": "images/12-Disciples-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     87,
+     296
+    ],
+    "bbox": [
+     149,
+     896,
+     631,
+     989
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Singh, Singh, Maha Pin",
+    "conf": 81
+   },
+   {
+    "seed": [
+     440,
+     278
+    ],
+    "bbox": [
+     1389,
+     896,
+     1868,
+     989
+    ],
+    "shape": "bubble",
+    "en": "Ajahn ahn Fan Ajaro jar",
+    "conf": 68
+   },
+   {
+    "seed": [
+     686,
+     298
+    ],
+    "bbox": [
+     2004,
+     896,
+     2493,
+     985
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Analayo",
+    "conf": 76
+   }
+  ],
+  "loose": [
+   "The",
+   "the",
+   "Lineage.",
+   "Each",
+   "senior",
+   "disciple",
+   "possessed",
+   "brilliant",
+   "qualities,",
+   "shining",
+   "like",
+   "precious",
+   "gems",
+   "within",
+   "their",
+   "hearts.",
+   "Through",
+   "their",
+   "unique",
+   "temperaments,",
+   "they",
+   "perpetuated",
+   "Ajahn",
+   "Mun’s",
+   "legacy",
+   "diverse",
+   "audiences",
+   "across",
+   "Thailand.",
+   "Ajahn",
+   "Thet",
+   "Canonical",
+   "Ascetic",
+   "Gentle",
+   "Demeanor",
+   "Loving-kindness",
+   "Unrivaled",
+   "Diligence",
+   "Branches",
+   "Branches"
+  ]
+ },
+ {
+  "img": "images/12-Disciples-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "miniature",
+   "Tipitaka",
+   "into",
+   "his",
+   "heart.",
+   "Ajahn",
+   "Mun",
+   "taught",
+   "the",
+   "absolute",
+   "Truth",
+   "had",
+   "directly",
+   "realized",
+   "within",
+   "himself.",
+   "Never",
+   "relying",
+   "guesswork,",
+   "elucidated",
+   "the",
+   "path",
+   "with",
+   "perfect",
+   "clarity",
+   "for",
+   "generations",
+   "come",
+   "etched"
+  ]
+ }
+]

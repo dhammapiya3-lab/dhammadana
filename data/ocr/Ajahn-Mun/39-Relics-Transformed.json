@@ -1,0 +1,494 @@
+[
+ {
+  "img": "images/39-Relics-Transformed-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Four",
+   "years",
+   "after",
+   "Mun’s",
+   "cremation,",
+   "devotee",
+   "Khun",
+   "Wan",
+   "opened",
+   "his",
+   "reliquary.",
+   "was",
+   "astonished.",
+   "The",
+   "fragmented",
+   "bones",
+   "from",
+   "the",
+   "funeral",
+   "pyre",
+   "had",
+   "completely",
+   "transformed",
+   "into",
+   "344",
+   "radiant,",
+   "crystal-like",
+   "relics.",
+   "The",
+   "first",
+   "proof",
+   "extraordinary",
+   "miracle",
+   "had",
+   "emerged."
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     109,
+     64
+    ],
+    "bbox": [
+     126,
+     132,
+     1210,
+     1356
+    ],
+    "shape": "bubble",
+    "en": "News of the miracle spread. Faithful devotees begged for share of the precious gems. Those lucky enough to receive them guarded them quietly, knowing that without inherent spiritual merit, merit, the relics were impossible to keep. Keats",
+    "conf": 39
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/39-Relics-Transformed-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     99,
+     345
+    ],
+    "bbox": [
+     198,
+     1041,
+     2447,
+     1319
+    ],
+    "shape": "box",
+    "en": "The relics defied natural laws. devotee’s two relics multiplied to represent the Buddha, Dhamma, and Sangha. Another's fused into one. Even Ajahn Mun’s shaved hair transformed into crystal.",
+    "conf": 70
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/39-Relics-Transformed-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "One",
+   "morning,",
+   "devoted",
+   "two",
+   "relics",
+   "from",
+   "senior",
+   "monk.",
+   "government",
+   "official",
+   "received",
+   "Overjoyed,",
+   "carefully",
+   "secured",
+   "them",
+   "inside",
+   "empty",
+   "snuff",
+   "bottle",
+   "his",
+   "shirt",
+   "pocket,",
+   "fixing",
+   "his",
+   "mind",
+   "the",
+   "sacred",
+   "gift",
+   "throughout",
+   "the",
+   "workday."
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     111,
+     350
+    ],
+    "bbox": [
+     198,
+     1041,
+     2447,
+     1319
+    ],
+    "shape": "box",
+    "en": "Returning home, the official opened the bottle before his skeptical family. To his absolute amazement, the two relics had become three. Trembling with joy, he proclaimed it irrefutable proof that Ajahn Mun was true Arahant. pe",
+    "conf": 57
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/39-Relics-Transformed-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Returning",
+   "the",
+   "monastery,",
+   "lit",
+   "lil",
+   "the",
+   "senior",
+   "monk",
+   "warned",
+   "him:",
+   "“Relics",
+   "that",
+   "multiply",
+   "can",
+   "just",
+   "easily",
+   "vanish",
+   "disrespected.",
+   "Keep",
+   "them",
+   "high",
+   "and",
+   "pay",
+   "homage",
+   "daily.",
+   "True",
+   "purity",
+   "profound,",
+   "yet",
+   "hard",
+   "for",
+   "the",
+   "defiled",
+   "fathom.”"
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     250,
+     326
+    ],
+    "bbox": [
+     198,
+     1045,
+     2447,
+     1319
+    ],
+    "shape": "box",
+    "en": "How do mortal bones become crystal? The fundamental mechanism is the mind (citta). Though all beings possess mind, its purity dictates the physical reality of the body it inhabits.",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "Zar"
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     81,
+     290
+    ],
+    "bbox": [
+     222,
+     870,
+     1438,
+     1283
+    ],
+    "shape": "box",
+    "en": "The Ariyacitta: The completely pure mind of an Arahant. Steadily cleanses the body’s physical elements through deep concentration. Bones become relics.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "The",
+   "Ordinary",
+   "Mind:",
+   "Polluted",
+   "defilements.",
+   "Lacks",
+   "the",
+   "power",
+   "purify",
+   "the",
+   "elements.",
+   "Bones",
+   "remain",
+   "ash.",
+   "SOY",
+   "FLY"
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Transformation",
+   "Process:",
+   "The",
+   "pure",
+   "mind",
+   "uses",
+   "life-sustaining",
+   "systems,",
+   "like",
+   "the",
+   "breath,",
+   "physically",
+   "wash",
+   "the",
+   "elements.",
+   "This",
+   "intrinsic,",
+   "daily",
+   "concentration",
+   "transmutes",
+   "ordinary",
+   "matter",
+   "into",
+   "sacred",
+   "crystal",
+   "over",
+   "time."
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Factor",
+   "Time:",
+   "attainment",
+   "gives",
+   "the",
+   "pure",
+   "mind",
+   "years",
+   "cleanse",
+   "the",
+   "body,",
+   "guaranteeing",
+   "relics.",
+   "rapid",
+   "enlightenment",
+   "shortly",
+   "before",
+   "leaves",
+   "little",
+   "time",
+   "for",
+   "leaving",
+   "ash.",
+   "slow",
+   "death",
+   "physical",
+   "purification,",
+   "Arapid",
+   "Dandhabhifina"
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     514,
+     329
+    ],
+    "bbox": [
+     1541,
+     992,
+     2496,
+     1339
+    ],
+    "shape": "box",
+    "en": "Ajahn Mun‘s pure mind transformed the living, too. Devotees consumed by rage or vengeful thoughts found their minds instantly cooled simply by recollecting him. His unseen influence doused the flaming hearts of his followers.",
+    "conf": 59
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/39-Relics-Transformed-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     85,
+     65
+    ],
+    "bbox": [
+     159,
+     159,
+     1032,
+     506
+    ],
+    "shape": "box",
+    "en": "For over forty years, ars, Ajahn Mun taught from humble stilt huts in the forest. He trained countless monks who became revered Ajahns themselves, laying firm spiritual foundation for the entire nation.",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/39-Relics-Transformed-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     138,
+     42
+    ],
+    "bbox": [
+     86,
+     93,
+     959,
+     767
+    ],
+    "shape": "bubble",
+    "en": "Material Progress",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "Spiritual",
+   "Progress",
+   "warned",
+   "that",
+   "material",
+   "progress",
+   "without",
+   "spiritual",
+   "development",
+   "the",
+   "advance",
+   "hellfire.",
+   "True",
+   "intelligence",
+   "uses",
+   "reason",
+   "and",
+   "Dhamma",
+   "bring",
+   "peace,",
+   "requiring",
+   "worldly",
+   "diploma",
+   "certify",
+   "it."
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     223,
+     352
+    ],
+    "bbox": [
+     635,
+     1141,
+     2007,
+     1415
+    ],
+    "shape": "bubble",
+    "en": "The They crystal are relics physical serve proof as the that ultimate heart synthesis perfectly of developed his ane teachi in ngs. Dhamma amma not only purifies the world it touches, but forever tra the very vessel it leaves behind.",
+    "conf": 66
+   }
+  ],
+  "loose": []
+ }
+]

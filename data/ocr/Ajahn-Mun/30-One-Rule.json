@@ -1,0 +1,364 @@
+[
+ {
+  "img": "images/30-One-Rule-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     272,
+     59
+    ],
+    "bbox": [
+     341,
+     83,
+     2529,
+     787
+    ],
+    "shape": "bubble",
+    "en": "Ro Upon arriving in Bangkok, Ajahn Mun stayed at Wat Boromaniwat. Before departing for Udon Thani, crowds Mo. gathered with unusual questions for the ascetic forest monk.",
+    "conf": 51
+   }
+  ],
+  "loose": [
+   "the"
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "EDD",
+   "understand",
+   "you",
+   "maintain",
+   "onl",
+   "one",
+   "rule",
+   "instead",
+   "the",
+   "full",
+   "227",
+   "monastic",
+   "rules.",
+   "that",
+   "true?",
+   "Yes.",
+   "maintain",
+   "only",
+   "mind."
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Speech",
+   "maintaining",
+   "the",
+   "mind,",
+   "wrong",
+   "thoughts,",
+   "speech,",
+   "The",
+   "mind",
+   "the",
+   "master",
+   "body",
+   "and",
+   "speech",
+   "can",
+   "violate",
+   "the",
+   "Controlling",
+   "master",
+   "controls",
+   "the",
+   "whole",
+   "The",
+   "actions",
+   "Buddha’s",
+   "The",
+   "Mind",
+   "Action"
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Only",
+   "the",
+   "need",
+   "not",
+   "guard",
+   "their",
+   "minds.",
+   "wilful",
+   "intent,",
+   "any",
+   "morality",
+   "living",
+   "practitioner,",
+   "endowed",
+   "with",
+   "both",
+   "and",
+   "must",
+   "actively",
+   "guard",
+   "the",
+   "evil",
+   "Corpses",
+   "rendering",
+   "mind."
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Treating",
+   "illness",
+   "requires",
+   "diagnosing",
+   "its",
+   "root",
+   "cause.",
+   "Attempting",
+   "enforce",
+   "morality",
+   "without",
+   "first",
+   "controlling",
+   "the",
+   "mind",
+   "results",
+   "virtue",
+   "that",
+   "tarnished,",
+   "patchy,",
+   "and",
+   "full",
+   "holes.",
+   "CHD"
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     62,
+     46
+    ],
+    "bbox": [
+     116,
+     116,
+     1861,
+     1022
+    ],
+    "shape": "bubble",
+    "en": "have never done much studying. After ordained, my teacher took me as wandering monk into the mountains and forests. es",
+    "conf": 52
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/30-One-Rule-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Lacking",
+   "formal",
+   "scriptural",
+   "study,",
+   "learned",
+   "Dhamma",
+   "directly",
+   "from",
+   "the",
+   "natural",
+   "environment",
+   "Trees",
+   "and",
+   "grasses",
+   "Rivers",
+   "and",
+   "streams",
+   "Cliffs",
+   "and",
+   "caves",
+   "The",
+   "sounds",
+   "wild",
+   "animals"
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "What",
+   "constitutes",
+   "genuine",
+   "moral",
+   "virtue?",
+   "Being",
+   "mindfully",
+   "aware",
+   "Knowing",
+   "what",
+   "is:",
+   "our",
+   "thoughts.",
+   "appropriate,",
+   "and",
+   "controlling",
+   "body,",
+   "speech,",
+   "and",
+   "mind",
+   "they",
+   "remain",
+   "safely",
+   "within",
+   "exemplary",
+   "confines."
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     221,
+     46
+    ],
+    "bbox": [
+     350,
+     116,
+     2149,
+     764
+    ],
+    "shape": "bubble",
+    "en": "Genuine moral virtue cannot be separated from the person who maintains it. They are not distinct entities, like house and its owner. aX",
+    "conf": 72
+   }
+  ],
+  "loose": [
+   "ANY"
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "morality",
+   "were",
+   "separate",
+   "object,",
+   "could",
+   "stolen",
+   "thieves.",
+   "would",
+   "become",
+   "mere",
+   "possession,",
+   "causing",
+   "anxiety.",
+   "People",
+   "might",
+   "even",
+   "return",
+   "ghosts",
+   "anxiously",
+   "watch",
+   "over",
+   "their",
+   "accumulated",
+   "virtue."
+  ]
+ },
+ {
+  "img": "images/30-One-Rule-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "refusing",
+   "separate",
+   "himself",
+   "from",
+   "his",
+   "moral",
+   "virtue,",
+   "Ajahn",
+   "Mun",
+   "found",
+   "lasting",
+   "peace.",
+   "Wherever",
+   "went,",
+   "remained",
+   "content,",
+   "never",
+   "fearing",
+   "the",
+   "loss",
+   "his",
+   "virtue."
+  ]
+ }
+]

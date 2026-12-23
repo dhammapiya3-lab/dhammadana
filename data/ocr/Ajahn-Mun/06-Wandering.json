@@ -1,0 +1,431 @@
+[
+ {
+  "img": "images/06-Wandering-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Following",
+   "ordination,",
+   "Ajahn",
+   "Mun",
+   "began",
+   "his",
+   "ascetic",
+   "wandering",
+   "Nakhon",
+   "Phanom,",
+   "eventually",
+   "crossing",
+   "the",
+   "Mekong",
+   "River",
+   "into",
+   "Laos.",
+   "contentedly",
+   "embraced",
+   "the",
+   "the",
+   "rigorous",
+   "forest",
+   "life",
+   "the",
+   "mountainous",
+   "Tha",
+   "Khek",
+   "wild,",
+   "untamed",
+   "frontier.",
+   "district—a"
+  ]
+ },
+ {
+  "img": "images/06-Wandering-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     132,
+     143
+    ],
+    "bbox": [
+     291,
+     304,
+     1481,
+     1418
+    ],
+    "shape": "bubble",
+    "en": "The Lao jungles baie with huge man-eating tigers, vastly more ferocious than those in Thailand. These beasts repeatedly attacked “inhabitants, inhabitants, tearing flesh from bodies To enter this forest was to walk directly into the jaws of death. Sy) AX",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Wandering-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     332,
+     40
+    ],
+    "bbox": [
+     889,
+     43,
+     1660,
+     1438
+    ],
+    "shape": "bubble",
+    "en": "ip Reactions to this carnage varied drastically. Thai and Lao villagers traveled in groups, groups, hiding at night in pigsty enclosures. Conversely, Vietnamese settlers showed bizarre indifference— abandoning attacked friends to flee, only to sleep casually in the open forest nearby.",
+    "conf": 49
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Wandering-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Surrounded",
+   "tiger",
+   "tracks",
+   "and",
+   "echoing",
+   "roars,",
+   "Ajahn",
+   "Mun",
+   "remained",
+   "entirely",
+   "unbothered.",
+   "harbored",
+   "fear",
+   "beasts.",
+   "His",
+   "singular,",
+   "supreme",
+   "fear",
+   "was",
+   "failing",
+   "transcend",
+   "suffering",
+   "and",
+   "realize",
+   "the",
+   "Supreme",
+   "Happiness",
+   "Nibbana.",
+   "696."
+  ]
+ },
+ {
+  "img": "images/06-Wandering-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     92,
+     71
+    ],
+    "bbox": [
+     116,
+     145,
+     1293,
+     770
+    ],
+    "shape": "box",
+    "en": "The author, contrasting his own practice, admits paralyzing terror. Conditioned by childhood warnings, single tiger roar during night walking meditation would leave him paralyzed, stripping him of his wits—proving the extraordinary nature of Ajahn Mun's fearless resolve.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Wandering-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Having",
+   "developed",
+   "inner",
+   "stability",
+   "jungle",
+   "distractions",
+   "and",
+   "his",
+   "own",
+   "mercurial",
+   "mind,",
+   "Ajahn",
+   "Mun",
+   "walked",
+   "south.",
+   "wandered",
+   "across",
+   "the",
+   "Central",
+   "Plains,",
+   "shifting",
+   "his",
+   "focus",
+   "from",
+   "wilderness",
+   "survival",
+   "structured",
+   "refinement",
+   "the",
+   "capital."
+  ]
+ },
+ {
+  "img": "images/06-Wandering-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     651,
+     226
+    ],
+    "bbox": [
+     1048,
+     734,
+     2582,
+     1187
+    ],
+    "shape": "box",
+    "en": "eee Arriving in Bangkok shortly before the rainy season, Ajahn Mun entered the rains retreat at Wat Pathumwan. The jungle canopy was exchanged for temple walls, initiating crucial phase of disciplined, urban monastic practice.",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Wandering-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "During",
+   "the",
+   "retreat,",
+   "sought",
+   "out",
+   "Chao",
+   "Khun",
+   "Upali",
+   "Guntpamacariya",
+   "Wat",
+   "Ajahn",
+   "Mun",
+   "regularly",
+   "consulted",
+   "this",
+   "senior",
+   "mentor",
+   "acquire",
+   "extensive,",
+   "refined",
+   "techniques",
+   "for",
+   "developing",
+   "advanced",
+   "wisdom"
+  ]
+ },
+ {
+  "img": "images/06-Wandering-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Following",
+   "the",
+   "retreat,",
+   "Ajahn",
+   "Mun",
+   "hiked",
+   "the",
+   "Phra",
+   "Ngam",
+   "mountains",
+   "Lopburi.",
+   "Taking",
+   "shelter",
+   "Phai",
+   "Khwang",
+   "and",
+   "Singto",
+   "Caves,",
+   "returned",
+   "deep",
+   "isolation.",
+   "This",
+   "favorable",
+   "environment",
+   "provided",
+   "uninterrupted",
+   "opportunity",
+   "intensify",
+   "his",
+   "spiritual",
+   "pra"
+  ]
+ },
+ {
+  "img": "images/06-Wandering-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "caves,",
+   "his",
+   "concentration",
+   "became",
+   "rock-solid.",
+   "Using",
+   "this",
+   "foundation,",
+   "developed",
+   "fearless",
+   "attitude",
+   "toward",
+   "his",
+   "mind.",
+   "examined",
+   "all",
+   "phenomena",
+   "the",
+   "lens",
+   "continually",
+   "uncovering",
+   "new",
+   "for",
+   "developing",
+   "(Samadhi)",
+   "unshakeable",
+   "through",
+   "Dhamma,",
+   "techniques",
+   "wisdom."
+  ]
+ },
+ {
+  "img": "images/06-Wandering-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Armed",
+   "with",
+   "new",
+   "insights,",
+   "Ajahn",
+   "Mun",
+   "returned",
+   "detailed",
+   "his",
+   "meditation",
+   "developments",
+   "Chao",
+   "Khun",
+   "Upali,",
+   "questioning",
+   "him",
+   "resolve",
+   "final",
+   "doubts.",
+   "His",
+   "mentor",
+   "confirmed",
+   "the",
+   "newly",
+   "discovered",
+   "investigative",
+   "techniques",
+   "were",
+   "sufficient",
+   "for",
+   "ultimate",
+   "progress.",
+   "Bangkok."
+  ]
+ },
+ {
+  "img": "images/06-Wandering-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Satisfied,",
+   "Ajahn",
+   "Mun",
+   "took",
+   "his",
+   "leave.",
+   "departed",
+   "the",
+   "city,",
+   "setting",
+   "his",
+   "sights",
+   "ultimate",
+   "seclusion",
+   "Sarika",
+   "Cave",
+   "the",
+   "Khaw",
+   "Yai",
+   "mountains",
+   "Nakhon",
+   "Nayok—relentlessly",
+   "continuing",
+   "his",
+   "pursuit",
+   "Nibbana."
+  ]
+ }
+]

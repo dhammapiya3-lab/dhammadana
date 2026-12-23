@@ -1,0 +1,588 @@
+[
+ {
+  "img": "images/31-Self-Assurance-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     228,
+     38
+    ],
+    "bbox": [
+     665,
+     33,
+     1977,
+     304
+    ],
+    "shape": "box",
+    "en": "The Abbot of Wat Boromaniwat sought private audience with Ajahn Mun in Bangkok.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     92,
+     75
+    ],
+    "bbox": [
+     172,
+     215,
+     615,
+     734
+    ],
+    "shape": "box",
+    "en": "When you live alone in the remote forests, how do you resolve doubts? Even amidst capital scholars, find myself baffled.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     156,
+     71
+    ],
+    "bbox": [
+     205,
+     149,
+     1293,
+     370
+    ],
+    "shape": "box",
+    "en": "Dhamma, listening day My heart is the battleground. aah",
+    "conf": 41
+   },
+   {
+    "seed": [
+     199,
+     387
+    ],
+    "bbox": [
+     575,
+     1227,
+     2070,
+     1385
+    ],
+    "shape": "box",
+    "en": "As problems arise, mindfulness and wisdom engage them. Resolving pone problem destroys defilement, setting the stage for the next bate",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     131,
+     69
+    ],
+    "bbox": [
+     205,
+     152,
+     1114,
+     370
+    ],
+    "shape": "box",
+    "en": "Attahi at tano natho oneself is one’s own refuge.",
+    "conf": 73
+   },
+   {
+    "seed": [
+     191,
+     383
+    ],
+    "bbox": [
+     377,
+     1230,
+     2301,
+     1385
+    ],
+    "shape": "box",
+    "en": "Instead stead of gleaning answers from scriptures, Ajahn Mun relied on the immediate, immediate, continuous” continuous arising ig of mindfulness ang wisdom within his is own heart to dissolve complexities. ail",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     108,
+     70
+    ],
+    "bbox": [
+     205,
+     149,
+     1296,
+     370
+    ],
+    "shape": "box",
+    "en": "The ene Vv Abbot noted the vital Lin Dhamma:",
+    "conf": 33
+   },
+   {
+    "seed": [
+     70,
+     391
+    ],
+    "bbox": [
+     152,
+     1230,
+     1296,
+     1385
+    ],
+    "shape": "box",
+    "en": "Textual Dhamma: Recorded by pure disciples, bu 4 potentially moderated by later transcribers",
+    "conf": 68
+   },
+   {
+    "seed": [
+     431,
+     392
+    ],
+    "bbox": [
+     1346,
+     1230,
+     2493,
+     1385
+    ],
+    "shape": "box",
+    "en": "Fresh Dhamma: Natural principles arising purely and unadulterated directly from the heart.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     116,
+     62
+    ],
+    "bbox": [
+     208,
+     152,
+     975,
+     370
+    ],
+    "shape": "box",
+    "en": "why did early disciples consult the Buddha?",
+    "conf": 80
+   },
+   {
+    "seed": [
+     115,
+     397
+    ],
+    "bbox": [
+     298,
+     1227,
+     2347,
+     1385
+    ],
+    "shape": "box",
+    "en": "mniscience provides shortcut. Without teacher, practice is laborious trial-and-error process, process, demanding unyielding, single-minded resolve to smooth out AS rough patches alone. 4",
+    "conf": 61
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     387,
+     177
+    ],
+    "bbox": [
+     1180,
+     555,
+     1766,
+     787
+    ],
+    "shape": "box",
+    "en": "An ardent student tested him: “Did you come here simply to help, or are you still striving for the attainment of Nibbana?”",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "Leaving",
+   "Bangkok,",
+   "Ajahn",
+   "Mun",
+   "arrived",
+   "Wat",
+   "Salawan",
+   "Korat.",
+   "all"
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     151,
+     64
+    ],
+    "bbox": [
+     215,
+     182,
+     2420,
+     364
+    ],
+    "shape": "box",
+    "en": "Being neither hungry nor deluded, am not searching.",
+    "conf": 95
+   },
+   {
+    "seed": [
+     188,
+     382
+    ],
+    "bbox": [
+     397,
+     1227,
+     2245,
+     1382
+    ],
+    "shape": "box",
+    "en": "people grasp 2 at Ge nuine truths—the Four Noble Truths— Truths—are —are already perfect within. Having fully understood them, he simply assisted others.",
+    "conf": 57
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     535,
+     33
+    ],
+    "bbox": [
+     1749,
+     69,
+     2390,
+     334
+    ],
+    "shape": "box",
+    "en": "One virtuous person brings more genuine peace than all the world’s money.",
+    "conf": 95
+   },
+   {
+    "seed": [
+     103,
+     286
+    ],
+    "bbox": [
+     251,
+     926,
+     876,
+     1365
+    ],
+    "shape": "box",
+    "en": "Fools will do anything for wealth. Their actions are so depraved that even the devil is reluctant to accept them into hell.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     281,
+     24
+    ],
+    "bbox": [
+     840,
+     33,
+     1782,
+     212
+    ],
+    "shape": "bubble",
+    "en": "We must each bear our own burden.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     278,
+     398
+    ],
+    "bbox": [
+     843,
+     1270,
+     1802,
+     1461
+    ],
+    "shape": "box",
+    "en": "The karmic law of cause and effect is not judicial law; it is the law of our very existence, created independently by our own actions.",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "Gis"
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     225,
+     23
+    ],
+    "bbox": [
+     698,
+     50,
+     1947,
+     195
+    ],
+    "shape": "box",
+    "en": "The questioner apologized, his doubts allayed.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     89,
+     92
+    ],
+    "bbox": [
+     198,
+     284,
+     820,
+     585
+    ],
+    "shape": "box",
+    "en": "Ihave have longed to hear your Dhamma. My heart has become peaceful. The clear, precise answer you gave exceeded my expectations. must now practice.",
+    "conf": 56
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     337,
+     56
+    ],
+    "bbox": [
+     899,
+     149,
+     1746,
+     440
+    ],
+    "shape": "box",
+    "en": "Wealth is claimed in name only.",
+    "conf": 95
+   },
+   {
+    "seed": [
+     184,
+     334
+    ],
+    "bbox": [
+     215,
+     1078,
+     2427,
+     1346
+    ],
+    "shape": "bubble",
+    "en": "If rege we’re stupid, wealth th becomes blazing fire. fire. You rus rush around scooping up useless stuff. Even animals don’t indulge to that extent Blind ignorance only makes matters worse.",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     192,
+     60
+    ],
+    "bbox": [
+     433,
+     165,
+     2225,
+     546
+    ],
+    "shape": "box",
+    "en": "It’s It’s se waiting until: until you dead no use waiting you are to invite monks to chant. That’s not scratching the place that itches.",
+    "conf": 69
+   },
+   {
+    "seed": [
+     483,
+     337
+    ],
+    "bbox": [
+     1527,
+     1094,
+     2509,
+     1349
+    ],
+    "shape": "box",
+    "en": "He urged immediate, intense effort to abandon evil and rid oneself of material attachment.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     58,
+     97
+    ],
+    "bbox": [
+     175,
+     179,
+     1012,
+     423
+    ],
+    "shape": "box",
+    "en": "Ajahn Mun toUdon Udon Thani.",
+    "conf": 60
+   },
+   {
+    "seed": [
+     73,
+     356
+    ],
+    "bbox": [
+     198,
+     1177,
+     2443,
+     1346
+    ],
+    "shape": "box",
+    "en": "Chao ‘Chao Khun Dhammachedi, who deeply respected meditation practice, tirelessly ensured his well- well- EN being and encouraged the public to hear his profound Dhamma talks during to the rains retreat.",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/31-Self-Assurance-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     103,
+     79
+    ],
+    "bbox": [
+     198,
+     159,
+     1200,
+     403
+    ],
+    "shape": "box",
+    "en": "At 70, Ajahn Mun remained quick and agile.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     423,
+     337
+    ],
+    "bbox": [
+     1332,
+     1094,
+     2509,
+     1349
+    ],
+    "shape": "box",
+    "en": "During the dry season, he refered the pathless SS hike through mountains and forests, where life was peaceful, undisturbed, and deeply solitary.",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ }
+]

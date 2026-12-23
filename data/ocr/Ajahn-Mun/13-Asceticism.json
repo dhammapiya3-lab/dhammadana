@@ -1,0 +1,433 @@
+[
+ {
+  "img": "images/13-Asceticism-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun,",
+   "the",
+   "ascetic",
+   "lifestyle",
+   "was",
+   "sacred",
+   "duty.",
+   "the",
+   "daily",
+   "almsround,",
+   "the",
+   "mind",
+   "must",
+   "never",
+   "become",
+   "prey",
+   "tempting",
+   "sense",
+   "objects.",
+   "Restrained",
+   "body,",
+   "speech,",
+   "and",
+   "mind,",
+   "the",
+   "monk",
+   "maintains",
+   "mindfulness",
+   "his",
+   "ultimate",
+   "shield."
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Eating",
+   "from",
+   "single",
+   "alms",
+   "bowl",
+   "prevents",
+   "the",
+   "mind",
+   "from",
+   "acting",
+   "like",
+   "hungry",
+   "ghost.",
+   "Anxiety",
+   "over",
+   "food",
+   "torment.",
+   "accepting",
+   "only",
+   "what",
+   "offered",
+   "and",
+   "mixing",
+   "all",
+   "food",
+   "together,",
+   "monk",
+   "cuts",
+   "off",
+   "INS",
+   "greed.",
+   "_insatiable"
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "single",
+   "daily",
+   "meal",
+   "subdues",
+   "pugnacious",
+   "mental",
+   "states.",
+   "Like",
+   "society",
+   "protecting",
+   "itself",
+   "from",
+   "fierce",
+   "animals,",
+   "the",
+   "ascetic",
+   "restrains",
+   "unwieldy",
+   "desires.",
+   "Eating",
+   "once",
+   "day",
+   "cures",
+   "infatuation",
+   "and",
+   "sluggishness,",
+   "allowing",
+   "the",
+   "mind",
+   "view",
+   "food",
+   "solely",
+   "necessary",
+   "nourishment."
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     79,
+     70
+    ],
+    "bbox": [
+     261,
+     222,
+     1137,
+     552
+    ],
+    "shape": "box",
+    "en": "To live in true comfort, monk must comport himself like worthless old rag. Ajahn Mun wore robes stitched from discarded cemetery shrouds. This practice acts as powerful antidote to pride. Without hidden conceit, he remained entirely at peace.",
+    "conf": 94
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Asceticism-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Carrying",
+   "only",
+   "three",
+   "principal",
+   "robes",
+   "ensures",
+   "majestic",
+   "poverty.",
+   "Wandering",
+   "without",
+   "cumbersome",
+   "accessories",
+   "unburdens",
+   "the",
+   "mind.",
+   "With",
+   "unnecessary",
+   "possessions",
+   "weigh",
+   "him",
+   "down,",
+   "the",
+   "ascetic",
+   "travels",
+   "freely,",
+   "leaving",
+   "worldly",
+   "attachments",
+   "behind."
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     575,
+     48
+    ],
+    "bbox": [
+     1805,
+     129,
+     2506,
+     489
+    ],
+    "shape": "box",
+    "en": "The deep forest awakens the senses and \"forces the mind to take flight. Surrounded by wild animals and extreme isolation, worldly responsibilities vanish. The heart feels buoyant and carefree. This constant state of readiness inspires profound spiritual urgency.",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Asceticism-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Animals",
+   "instinctively",
+   "fear",
+   "humans",
+   "merciless",
+   "“ogres.”",
+   "Yet,",
+   "wild",
+   "boars",
+   "foraged",
+   "peacefully",
+   "near",
+   "Ajahn",
+   "Mun",
+   "meditated.",
+   "They",
+   "sensed",
+   "the",
+   "harmlessness",
+   "his",
+   "Dhamma.",
+   "His",
+   "compassion",
+   "bridged",
+   "the",
+   "gap,",
+   "proving",
+   "that",
+   "true",
+   "virtue",
+   "offends",
+   "living",
+   "creature."
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     158,
+     165
+    ],
+    "bbox": [
+     344,
+     251,
+     1286,
+     1309
+    ],
+    "shape": "bubble",
+    "en": "Living ele exposed at the foot of tree forces constant introspection.",
+    "conf": 51
+   },
+   {
+    "seed": [
+     500,
+     160
+    ],
+    "bbox": [
+     1498,
+     334,
+     2423,
+     1180
+    ],
+    "shape": "bubble",
+    "en": "Here, the mind prepares for an all-out assault on the defilements The eerie solitude locks attention squarely onto the Four Foundations of Mindfulness and the Four Noble Truths.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Asceticism-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "cemetery",
+   "the",
+   "world’s",
+   "“great",
+   "academy”",
+   "birth,",
+   "aging,",
+   "sickness,",
+   "and",
+   "death",
+   "dwelling",
+   "among",
+   "corpses,",
+   "the",
+   "monk",
+   "cures",
+   "the",
+   "smug",
+   "arrogance",
+   "youth",
+   "confronts",
+   "the",
+   "inner",
+   "cemetery",
+   "within",
+   "his",
+   "own",
+   "body,",
+   "completely",
+   "the",
+   "fear",
+   "dying."
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Arc",
+   "hitecture",
+   "Liberation:",
+   "The",
+   "Eradicates",
+   "the",
+   "greed",
+   "Crushes",
+   "the",
+   "conceit",
+   "Defeats",
+   "complacency",
+   "and",
+   "flavor.",
+   "self-importance.",
+   "the",
+   "fear",
+   "death.",
+   "Every",
+   "hardship",
+   "targeted",
+   "cure",
+   "The",
+   "Discarded",
+   "Robes:",
+   "Wilderness:",
+   "Architecture"
+  ]
+ },
+ {
+  "img": "images/13-Asceticism-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "lived",
+   "majestically",
+   "poverty,",
+   "and",
+   "was",
+   "well-gone",
+   "with",
+   "attachments.",
+   "Ajahn",
+   "Mun",
+   "mastered",
+   "this",
+   "ultimate",
+   "battlefield.",
+   "transformed",
+   "the",
+   "frightening",
+   "wilderness",
+   "into",
+   "the",
+   "very",
+   "foundation",
+   "his",
+   "liberation,",
+   "leaving",
+   "behind",
+   "blueprint",
+   "for",
+   "supreme",
+   "peace."
+  ]
+ }
+]

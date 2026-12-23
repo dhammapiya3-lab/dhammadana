@@ -1,0 +1,374 @@
+[
+ {
+  "img": "images/28-Death-of-the-Arahant-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "While",
+   "Ajahn",
+   "lived",
+   "extraordinary",
+   "nimittas",
+   "appeared",
+   "nightly.",
+   "Devas",
+   "and",
+   "radiant",
+   "Arahants",
+   "descended",
+   "converse",
+   "the",
+   "Dhamma,",
+   "each",
+   "intimately",
+   "demonstrating",
+   "exactly",
+   "how",
+   "they",
+   "had",
+   "away",
+   "into",
+   "total",
+   "Nibbana.",
+   "Chiang"
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     484,
+     50
+    ],
+    "bbox": [
+     820,
+     76,
+     2602,
+     774
+    ],
+    "shape": "bubble",
+    "en": "Witnessing these celestial visits, fellow monk felt profound dismay. Bound by ordinary faculties, he laughed and cried silently—yearning for such purity, yet feeling entirely inadequate before the master’s unimaginable achievements. aa See",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Arahants",
+   "revealed",
+   "that",
+   "enlightened",
+   "being",
+   "miraculous",
+   "rarity—like",
+   "gold",
+   "mine",
+   "spontaneously",
+   "emerging",
+   "imperial",
+   "city.",
+   "Having",
+   "filtered",
+   "out",
+   "all",
+   "causes",
+   "existence,",
+   "Ajahn",
+   "Mun",
+   "became",
+   "incomparable",
+   "source",
+   "merit",
+   "for",
+   "the",
+   "world.",
+   "jahn"
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": []
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Each",
+   "Arahant",
+   "demonstrated",
+   "their",
+   "final",
+   "posture",
+   "total",
+   "Nibbana:",
+   "slumping",
+   "gently",
+   "while",
+   "sitting",
+   "cross-legged,",
+   "resting",
+   "the",
+   "reclining",
+   "lion’s",
+   "posture,",
+   "bowing",
+   "the",
+   "head",
+   "while",
+   "pacing",
+   "and",
+   "meditation.",
+   "standing,",
+   "peacefully",
+   "after",
+   "forth"
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "These",
+   "demonstrations",
+   "occurred",
+   "intimately",
+   "close",
+   "—within",
+   "six",
+   "feet",
+   "Ajahn",
+   "Mun.",
+   "The",
+   "serene",
+   "gracefulness",
+   "their",
+   "final",
+   "departure",
+   "contrasted",
+   "sharply",
+   "with",
+   "the",
+   "distress",
+   "ordinary",
+   "death,",
+   "etching",
+   "lasting,",
+   "tear-inducing",
+   "impression",
+   "upon",
+   "those",
+   "who",
+   "listened."
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     498,
+     70
+    ],
+    "bbox": [
+     1435,
+     102,
+     2513,
+     1435
+    ],
+    "shape": "bubble",
+    "en": "ie Chiang Dao Wat Dhatuluan (Campang) Tago Cave ia (Lopburi As Wong Phra Chan Ma. Khow Yai (Nakhon 1",
+    "conf": 50
+   }
+  ],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "realized",
+   "the",
+   "Thai",
+   "landscape",
+   "was",
+   "quietly",
+   "blessed",
+   "the",
+   "passing",
+   "many",
+   "Arahants",
+   "over",
+   "the",
+   "centuries—spanning",
+   "from",
+   "the",
+   "caves",
+   "Chiang",
+   "Dao",
+   "the",
+   "mountains",
+   "Lopburi,",
+   "Nakhon",
+   "Nayok,",
+   "and",
+   "Lampang."
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Living",
+   "beings—animals,",
+   "humans,",
+   "and",
+   "devas—share",
+   "one",
+   "tragic",
+   "commonality:",
+   "the",
+   "burden",
+   "emotional",
+   "attachments.",
+   "Constantly",
+   "accumulating",
+   "seeds",
+   "for",
+   "future",
+   "births,",
+   "they",
+   "are",
+   "bound",
+   "indefinitely",
+   "the",
+   "endless,",
+   "chaotic",
+   "cycle",
+   "samsara."
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Nibbana",
+   "exclusive",
+   "reality",
+   "for",
+   "those",
+   "who",
+   "have",
+   "completely",
+   "eradicated",
+   "defilements.",
+   "With",
+   "lingering",
+   "attachments—not",
+   "even",
+   "decomposing",
+   "body—the",
+   "totally",
+   "free",
+   "heart",
+   "remains",
+   "constant,",
+   "unchanging,",
+   "and",
+   "wholly",
+   "unagitated",
+   "conventional",
+   "reality."
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "true",
+   "Ajahn",
+   "Mun",
+   "was",
+   "not",
+   "his",
+   "temporary",
+   "organic",
+   "life,",
+   "but",
+   "the",
+   "enduring",
+   "Truth",
+   "the",
+   "Dhamma",
+   "realized.",
+   "Letting",
+   "the",
+   "false",
+   "world,",
+   "his",
+   "purified",
+   "heart",
+   "became",
+   "the",
+   "unchanging",
+   "Truth—a",
+   "reality",
+   "that",
+   "remains",
+   "true",
+   "forever."
+  ]
+ }
+]

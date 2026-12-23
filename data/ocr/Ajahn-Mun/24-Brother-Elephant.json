@@ -1,0 +1,342 @@
+[
+ {
+  "img": "images/24-Brother-Elephant-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     78,
+     72
+    ],
+    "bbox": [
+     76,
+     79,
+     1167,
+     909
+    ],
+    "shape": "bubble",
+    "en": "Wandering dhutanga through the Chiang Mai mountains, Ajahn Mun and two companions reached narrow gap. Blocking their only path was gigantic, solitary elephant with huge tusks. There was no room to go around.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/24-Brother-Elephant-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     47,
+     33
+    ],
+    "bbox": [
+     43,
+     40,
+     1908,
+     936
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Mun instructed Ajahn Khao to negotiate. Standing twenty yards away, Ajahn Khao called out politely to the beast. “Big brother elephant, we wish to speak with you. We are weak and frightened. Could you please make room?”",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/24-Brother-Elephant-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     528,
+     330
+    ],
+    "bbox": [
+     1564,
+     1065,
+     2556,
+     1442
+    ],
+    "shape": "box",
+    "en": "Haine Hearing the monk’s plea, the elephant stood stock-still. Suddenly, it swung to the side and thrust its massive tusks deep into clump of bamboo. It had disarmed itself, signaling clear intention to let them pass unharmed.",
+    "conf": 39
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/24-Brother-Elephant-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "walked",
+   "safely",
+   "between",
+   "his",
+   "disciples.",
+   "single",
+   "file,",
+   "they",
+   "passed",
+   "just",
+   "six",
+   "feet",
+   "from",
+   "the",
+   "giant.",
+   "Ajahn",
+   "Khao",
+   "and",
+   "Ajahn",
+   "Mun",
+   "passed",
+   "without",
+   "incident,",
+   "but",
+   "the",
+   "jungle",
+   "had",
+   "other",
+   "plans",
+   "for",
+   "the",
+   "last",
+   "monk",
+   "line."
+  ]
+ },
+ {
+  "img": "images/24-Brother-Elephant-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "bamboo",
+   "branch",
+   "snagged",
+   "the",
+   "hook",
+   "Ajahn",
+   "Maha",
+   "Thong",
+   "Sak’s",
+   "umbrella.",
+   "Terrified",
+   "and",
+   "drenched",
+   "sweat,",
+   "struggled.",
+   "Glancing",
+   "up,",
+   "expecting",
+   "violence,",
+   "saw",
+   "only",
+   "bright,",
+   "clear",
+   "eyes.",
+   "The",
+   "beast",
+   "inspired",
+   "affection,",
+   "not",
+   "fear."
+  ]
+ },
+ {
+  "img": "images/24-Brother-Elephant-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Breaking",
+   "free,",
+   "his",
+   "panic",
+   "subsided.",
+   "Ajahn",
+   "Khao",
+   "called",
+   "back",
+   "the",
+   "endearing",
+   "animal,",
+   "all",
+   "passed",
+   "now,",
+   "big",
+   "brother.",
+   "Please",
+   "eat",
+   "peace.”",
+   "Immediately,",
+   "the",
+   "loud",
+   "crunch",
+   "breaking",
+   "bamboo",
+   "filled",
+   "the",
+   "mountain",
+   "air."
+  ]
+ },
+ {
+  "img": "images/24-Brother-Elephant-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     215,
+     381
+    ],
+    "bbox": [
+     628,
+     1243,
+     2014,
+     1448
+    ],
+    "shape": "box",
+    "en": "Later, Ajahn Maha Thong Sak asked if the master had read the elephant's mind. Ajahn Mun laughed. “This was matter of life and death. I've read the minds of birds and monkeys with far less reason.”",
+    "conf": 83
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/24-Brother-Elephant-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     172,
+     28
+    ],
+    "bbox": [
+     460,
+     83,
+     2182,
+     301
+    ],
+    "shape": "box",
+    "en": "Ajahn Mun revealed the animal’s thoughts: Startled at first, it prepared to fight. But seeing the yellow robes, its instincts recognized trusted ascetics. Addressed politely as “big brother, the elephant was vastly cient and yielded the path.",
+    "conf": 38
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/24-Brother-Elephant-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "“This",
+   "elephant",
+   "over",
+   "hundred",
+   "years",
+   "old,”",
+   "Ajahn",
+   "Mun",
+   "explained.",
+   "“It",
+   "has",
+   "been",
+   "trained",
+   "haul",
+   "logs",
+   "from",
+   "the",
+   "mountains.",
+   "understands",
+   "human",
+   "speech",
+   "perfectly;",
+   "otherwise,",
+   "would",
+   "have",
+   "been",
+   "discarded",
+   "useless",
+   "long",
+   "ago.”"
+  ]
+ },
+ {
+  "img": "images/24-Brother-Elephant-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Maha",
+   "Thong",
+   "Sak",
+   "pressed",
+   "on:",
+   "“What",
+   "wanted",
+   "just",
+   "for",
+   "Ajahn",
+   "Mun",
+   "delivered",
+   "sharp",
+   "rebuke.",
+   "“You",
+   "insist",
+   "wasting",
+   "time",
+   "with",
+   "inane",
+   "instead",
+   "matters",
+   "substance.",
+   "Focus",
+   "Dhamma.”",
+   "attack",
+   "sport?”",
+   "imaginations",
+   "just"
+  ]
+ }
+]

@@ -1,0 +1,390 @@
+[
+ {
+  "img": "images/25-Unfinished-Stupa-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     244,
+     359
+    ],
+    "bbox": [
+     595,
+     1167,
+     2047,
+     1395
+    ],
+    "shape": "box",
+    "en": "Deep in the Chiang Mai mountains, Ajahn Mun Bhiidatto Bhiridatto observed two restless spiritt—a woman and small novice—pacing outside his forest dwelling night after night.",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     401,
+     63
+    ],
+    "bbox": [
+     1084,
+     165,
+     1802,
+     460
+    ],
+    "shape": "bubble",
+    "en": "by Ajahn Wun, the spirits revealed theie torment. Saving died before completing stupa togethev, they were tied by cegret to this unfinished monument. empped by this worldly obligation, they temnined in an anxious limbo.",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     291,
+     351
+    ],
+    "bbox": [
+     903,
+     1071,
+     1739,
+     1349
+    ],
+    "shape": "bubble",
+    "en": "unripe “Do mripe not future,” cling to Ajalin the irredeemable Mun counseled. iets “Denying nor the death to fulfill an impossible wish compounds your error. error. Only in the sent moment can you accomplish something meaningful.” meaningful.”",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "their",
+   "worldly",
+   "view:",
+   "building",
+   "stupa",
+   "meant",
+   "acquire",
+   "merit,",
+   "not",
+   "bricks.",
+   "Material",
+   "offerings",
+   "inevitably",
+   "disintegrate.",
+   "rewa",
+   "the",
+   "internal",
+   "virtue",
+   "gained",
+   "through",
+   "gen",
+   "erous",
+   "effort,",
+   "which",
+   "rightly",
+   "belongs",
+   "you.",
+   "shattered",
+   "The",
+   "true"
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     474,
+     336
+    ],
+    "bbox": [
+     1468,
+     1084,
+     2387,
+     1283
+    ],
+    "shape": "box",
+    "en": "The heart itself is the sanctuary. Had you been satisfied with the merit you already made, you would have safely moved on Merit never turns bad; it remains virtuous forever—akdliko.",
+    "conf": 74
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     206,
+     268
+    ],
+    "bbox": [
+     522,
+     873,
+     774,
+     972
+    ],
+    "shape": "bubble",
+    "en": "ph Peak",
+    "conf": 49
+   },
+   {
+    "seed": [
+     200,
+     382
+    ],
+    "bbox": [
+     628,
+     1187,
+     2014,
+     1372
+    ],
+    "shape": "box",
+    "en": "To guide their rebirth, Ajahn Mun taught the moral precepts and their fruits: 1. Refrain from killing Rewards good health and longevity. 2. Refrain from stealing Protects wealth from criminal attack.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     469,
+     369
+    ],
+    "bbox": [
+     628,
+     1187,
+     2014,
+     1372
+    ],
+    "shape": "box",
+    "en": "interference. 4. Refrain from deceitful speech Cultivates trust, integrity, and the deep of humans and devas alike.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     116,
+     351
+    ],
+    "bbox": [
+     251,
+     1127,
+     2390,
+     1392
+    ],
+    "shape": "box",
+    "en": "5 Refrain from intoxicating drink Preserves sanity, cleverness, css and intelligence. By upholding these standards, living beings promote mutual trust. This protective (eee power guarantees an elevated, heavenly een in the next life.",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     327,
+     170
+    ],
+    "bbox": [
+     790,
+     489,
+     1855,
+     932
+    ],
+    "shape": "box",
+    "en": "Delighted by the Dhamma, the sister and brother requested the five precepts. Upon receiving them, the power of their accumulated merit instantly propelled them out of limbo and into the Tavatimsa heavenly realm.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     172,
+     366
+    ],
+    "bbox": [
+     479,
+     1187,
+     2162,
+     1438
+    ],
+    "shape": "box",
+    "en": "The newly radiant devas frequently returned to hear Ajahn Mun’s teachings. They thanked him for illuminating the danger of worldly attachments, which had needlessly delayed their long-anticipated heavenly existence.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     63,
+     42
+    ],
+    "bbox": [
+     112,
+     109,
+     889,
+     469
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Mun delivered final warning: the moment of death is crucial. If the mind latches onto an infatuation or an angry, vengeful thought as it leaves the body, it will plunge headlong into miserable realms.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "KONG"
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Material",
+   "and",
+   "spiritual",
+   "welfare",
+   "depend",
+   "entirely",
+   "the",
+   "heart.",
+   "must",
+   "take",
+   "decisive",
+   "advantage",
+   "our",
+   "human",
+   "birth",
+   "sever",
+   "emotional",
+   "attachments",
+   "now,",
+   "ensuring",
+   "are",
+   "fully",
+   "prepared",
+   "fend",
+   "for",
+   "ourselves",
+   "when",
+   "our",
+   "backs",
+   "are",
+   "against",
+   "the",
+   "wall."
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     124,
+     318
+    ],
+    "bbox": [
+     192,
+     972,
+     876,
+     1319
+    ],
+    "shape": "box",
+    "en": "Overjoyed by this profound truth, the devas circumambulated Ajahn Mun three times. With deep reverence, they withdrew to the edge of the clearing and floated into the night sky like wisps of cotton borne by the wind.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ }
+]

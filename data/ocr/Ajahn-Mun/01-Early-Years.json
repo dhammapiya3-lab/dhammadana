@@ -1,0 +1,502 @@
+[
+ {
+  "img": "images/01-Early-Years-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Early",
+   "Thera",
+   "making",
+   "Years",
+   "Ajahn"
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Born",
+   "1870",
+   "Ubon",
+   "Ratchathani,",
+   "was",
+   "remarkably",
+   "intelligent",
+   "boy",
+   "from",
+   "traditional",
+   "Buddhist",
+   "family.",
+   "Though",
+   "small",
+   "stature,",
+   "possessed",
+   "boundless",
+   "energy",
+   "and",
+   "uniquely",
+   "resourceful",
+   "mind."
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     659,
+     292
+    ],
+    "bbox": [
+     2169,
+     936,
+     2404,
+     1134
+    ],
+    "shape": "bubble",
+    "en": "bay Yap:",
+    "conf": 37
+   }
+  ],
+  "loose": [
+   "Ordaining",
+   "memorized",
+   "texts",
+   "rapidly.",
+   "Forced",
+   "return",
+   "lay",
+   "help",
+   "his",
+   "family,",
+   "his",
+   "never",
+   "left",
+   "fifteen,",
+   "life",
+   "indomitable",
+   "faith",
+   "(saddha)",
+   "ensured",
+   "his",
+   "heart",
+   "return",
+   "addh"
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "twenty-two,",
+   "received",
+   "Bhikkhu",
+   "ordination,",
+   "taking",
+   "the",
+   "monastic",
+   "name",
+   "Under",
+   "his",
+   "preceptors’",
+   "guidance,",
+   "entered",
+   "Ajahn",
+   "Sao’s",
+   "center",
+   "begin",
+   "rigorous",
+   "training."
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Initial",
+   "practice",
+   "brought",
+   "doubt,",
+   "not",
+   "calm.",
+   "Relying",
+   "the",
+   "internal",
+   "repetition",
+   "ulence",
+   "unti",
+   "ted",
+   "through",
+   "the",
+   "finally",
+   "took",
+   "relentlessly",
+   "turbulence",
+   "profound",
+   "stillness"
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     75,
+     112
+    ],
+    "bbox": [
+     119,
+     126,
+     926,
+     1369
+    ],
+    "shape": "box",
+    "en": "prophetic dream emerged. He struggled through suffocating, entangled jungle. This vast thicket represented the human mind—a dense repository of pain misery, and defilements",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/01-Early-Years-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Emerging",
+   "into",
+   "endless",
+   "field,",
+   "stood",
+   "upon",
+   "rotting",
+   "jati",
+   "tree.",
+   "Realizing",
+   "the",
+   "dead",
+   "log",
+   "would",
+   "never",
+   "sprout",
+   "again,",
+   "saw",
+   "symbol",
+   "his",
+   "final",
+   "existence",
+   "samsara.",
+   "(0)"
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "majestic",
+   "white",
+   "stallion",
+   "appeared.",
+   "mounted",
+   "it,",
+   "carried",
+   "immeasurable",
+   "speed",
+   "across",
+   "the",
+   "vast",
+   "expanse.",
+   "The",
+   "stallion",
+   "symbolized",
+   "the",
+   "noble",
+   "and",
+   "rapid",
+   "path",
+   "Dhamma.",
+   "practicing"
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "TAMA",
+   "The",
+   "stallion",
+   "stopped",
+   "exquisite",
+   "Tipitaka",
+   "cabinet.",
+   "Waking",
+   "before",
+   "opening",
+   "it,",
+   "the",
+   "omen",
+   "confirmed",
+   "his",
+   "path",
+   "but",
+   "marked",
+   "the",
+   "exact",
+   "boundaries",
+   "his",
+   "future",
+   "spiritual"
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Decoding",
+   "the",
+   "Vision:",
+   "Jungle:",
+   "The",
+   "mind’s",
+   "defilements.",
+   "Jati",
+   "Tree:",
+   "The",
+   "end",
+   "rebirth.",
+   "Stallion:",
+   "The",
+   "vehicle",
+   "Dhamma.",
+   "Cabinet:",
+   "(Wisdom",
+   "elucidate",
+   "the",
+   "basic",
+   "path,",
+   "lacking",
+   "ultimate",
+   "depth",
+   "fully",
+   "open)."
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "this",
+   "vision,",
+   "hiding",
+   "room",
+   "arrogance.",
+   "committed",
+   "entirely",
+   "the",
+   "austere",
+   "dhutanga",
+   "practices,",
+   "directing",
+   "all",
+   "effort",
+   "toward",
+   "destroying",
+   "his",
+   "remaining",
+   "defilements."
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "permanently",
+   "adopted",
+   "strict",
+   "ascetic",
+   "rules:",
+   "Wearing",
+   "only",
+   "robes",
+   "made",
+   "from",
+   "discarded",
+   "cloth.",
+   "Going",
+   "almsround",
+   "every",
+   "day",
+   "without",
+   "fail.",
+   "Owning",
+   "only",
+   "three",
+   "principal",
+   "robes."
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "His",
+   "nourishment",
+   "was",
+   "strictly",
+   "regulated",
+   "€ey",
+   "Accepting",
+   "only",
+   "food",
+   "received",
+   "the",
+   "alms",
+   "bowl",
+   "Eating",
+   "just",
+   "one",
+   "meal",
+   "Eating",
+   "exclusively",
+   "out",
+   "the",
+   "alms",
+   "bowl",
+   "ively",
+   "hment",
+   "ing"
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Living",
+   "the",
+   "forest",
+   "wandered",
+   "through",
+   "mountains",
+   "and",
+   "valleys",
+   "sleeping",
+   "under",
+   "tree",
+   "Caves,",
+   "simple",
+   "stilt",
+   "huts",
+   "completely",
+   "integrating",
+   "the",
+   "wilderness",
+   "into",
+   "his",
+   "character",
+   "RES",
+   "ASS",
+   "canopies,"
+  ]
+ },
+ {
+  "img": "images/01-Early-Years-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "never",
+   "duties",
+   "allowing",
+   "his",
+   "mind",
+   "free",
+   "rein,",
+   "fought",
+   "defilements",
+   "every",
+   "turn.",
+   "His",
+   "unblemished",
+   "excellence",
+   "remains",
+   "rare,",
+   "precious",
+   "gemstone",
+   "the",
+   "modern",
+   "world.",
+   "approached"
+  ]
+ }
+]

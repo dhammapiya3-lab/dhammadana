@@ -1,0 +1,312 @@
+[
+ {
+  "img": "images/34-Training-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Shortly",
+   "after",
+   "arriving,",
+   "extremely",
+   "wary",
+   "Ajahn",
+   "Mun",
+   "(Maha",
+   "Boowa,",
+   "the",
+   "biographer)",
+   "laid",
+   "down",
+   "the",
+   "middle",
+   "the",
+   "day",
+   "and",
+   "dozed",
+   "off."
+  ]
+ },
+ {
+  "img": "images/34-Training-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "slept,",
+   "Ajahn",
+   "dre",
+   "am,",
+   "“Why",
+   "are",
+   "you",
+   "sleeping",
+   "like",
+   "pig?",
+   "won’t",
+   "tolerate",
+   "monks",
+   "coming",
+   "learn",
+   "the",
+   "art",
+   "being",
+   "pig!”",
+   "bellowing:"
+  ]
+ },
+ {
+  "img": "images/34-Training-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     558,
+     145
+    ],
+    "bbox": [
+     1739,
+     433,
+     1928,
+     668
+    ],
+    "shape": "bubble",
+    "en": "ici Aa",
+    "conf": 63
+   }
+  ],
+  "loose": [
+   "Dazed",
+   "and",
+   "trembling,",
+   "woke",
+   "with",
+   "start",
+   "stuck",
+   "head",
+   "out",
+   "the",
+   "door",
+   "panic,",
+   "expecting",
+   "him",
+   "standing",
+   "right",
+   "there",
+   "The",
+   "grounds",
+   "were",
+   "empty",
+   "Only",
+   "then",
+   "did",
+   "breathe.”"
+  ]
+ },
+ {
+  "img": "images/34-Training-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Later,",
+   "confessed",
+   "dream",
+   "him.",
+   "Instead",
+   "anger,",
+   "offered",
+   "clever",
+   "explanation",
+   "relieve",
+   "discomfort—and",
+   "deliver",
+   "profound",
+   "lesson",
+   "the",
+   "Dhamma."
+  ]
+ },
+ {
+  "img": "images/34-Training-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "scolding",
+   "was",
+   "the",
+   "Dhamma",
+   "warning",
+   "against",
+   "indolence.",
+   "Whenever",
+   "laziness",
+   "arises,",
+   "use",
+   "this",
+   "exceptionally",
+   "potent",
+   "dream",
+   "stir",
+   "the",
+   "mindfulness",
+   "needed",
+   "awaken",
+   "your",
+   "human",
+   "potential."
+  ]
+ },
+ {
+  "img": "images/34-Training-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Don’t",
+   "excessively",
+   "frightened",
+   "your",
+   "teacher.",
+   "not",
+   "your",
+   "teacher",
+   "you",
+   "should",
+   "fear,",
+   "but",
+   "evil",
+   "teacher’s",
+   "stringent",
+   "guidance",
+   "follows",
+   "the",
+   "Buddha’s",
+   "strict",
+   "principles",
+   "defeat",
+   "suffering,",
+   "not",
+   "instill",
+   "useless",
+   "fear."
+  ]
+ },
+ {
+  "img": "images/34-Training-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     606,
+     108
+    ],
+    "bbox": [
+     1580,
+     139,
+     2513,
+     784
+    ],
+    "shape": "bubble",
+    "en": "fl wild ly Whe Boe deteri nd ni eemed all 3 0 of happin nished.",
+    "conf": 54
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/34-Training-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "mind",
+   "like",
+   "loyal",
+   "dog;",
+   "won’t",
+   "run",
+   "away",
+   "forever.",
+   "Buddho",
+   "the",
+   "mind’s",
+   "food.",
+   "long",
+   "always",
+   "come",
+   "back.",
+   "the",
+   "food",
+   "there,",
+   "will"
+  ]
+ },
+ {
+  "img": "images/34-Training-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Repeat",
+   "buddho",
+   "continuously",
+   "until",
+   "the",
+   "ravenous",
+   "mind",
+   "eats",
+   "its",
+   "fill.",
+   "Satisfied,",
+   "rests",
+   "calmly",
+   "and",
+   "ceases",
+   "run",
+   "and",
+   "your",
+   "mind",
+   "will",
+   "never",
+   "again",
+   "deteriorate.",
+   "madly",
+   "about.",
+   "Follow",
+   "this,"
+  ]
+ }
+]

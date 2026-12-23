@@ -1,0 +1,449 @@
+[
+ {
+  "img": "images/36-Dhamma-Therapy-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ban",
+   "Nong",
+   "Pheu",
+   "monastery",
+   "lay",
+   "deep",
+   "within",
+   "dense,",
+   "malaria-ridden",
+   "forest.",
+   "Without",
+   "modern",
+   "medicine,",
+   "monks",
+   "faced",
+   "stark",
+   "choice:",
+   "leave",
+   "before",
+   "the",
+   "wet",
+   "season,",
+   "stay",
+   "and",
+   "rely",
+   "entirely",
+   "the",
+   "therapeutic",
+   "qualities",
+   "Dhamma",
+   "survive",
+   "the",
+   "fever."
+  ]
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     543,
+     93
+    ],
+    "bbox": [
+     1590,
+     225,
+     2407,
+     1250
+    ],
+    "shape": "bubble",
+    "en": "“Dhamma “Dhamma Therapy” required immense courage. Monks investigated painful feelings directly as they arose with intense, incisive mindfulness and wisdom. By successfully understanding the true nature of suffering, they could reduce the fever and effect cure through the mind alone.",
+    "conf": 87
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     537,
+     97
+    ],
+    "bbox": [
+     1590,
+     225,
+     2407,
+     1250
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Mun demanded awarrior warrior spirit. Internally, mindfulness and wisdom must manifest like soldiers preparing for battle Unshaken by physical exhaustion, the monk’ only duty was to boldly search for the causal basis of the body, the pain and the mind",
+    "conf": 70
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     160,
+     320
+    ],
+    "bbox": [
+     370,
+     1005,
+     2271,
+     1322
+    ],
+    "shape": "box",
+    "en": "The decisive breakthrough aman occurs then monk realizes that pain, body, and mind exist entirely separately. They do not conflict. Through this realization, samudaya—the cause of suffering—is conquered, and all fear of illness and death is permanently vanquished.",
+    "conf": 37
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     398,
+     80
+    ],
+    "bbox": [
+     1207,
+     215,
+     2414,
+     714
+    ],
+    "shape": "box",
+    "en": "Weakness was strictly forbidden. Ajahn Mun severely rebuked monks who moaned in pain, calling it “animal-like behavior.” He forbade others from caring for complaining monks, warning that defeatist, whining attitude spreads through monastery like contagious disease.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     151,
+     307
+    ],
+    "bbox": [
+     278,
+     1015,
+     1127,
+     1303
+    ],
+    "shape": "bubble",
+    "en": "The Animal Mind Whines and groans. Succumbs to mental anguish. Avoids the truth of suffering.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     515,
+     316
+    ],
+    "bbox": [
+     1508,
+     1015,
+     2380,
+     1303
+    ],
+    "shape": "bubble",
+    "en": "The Warrior Monk Maintains mindful self-control. Investigates pain relentlessly. Stands their ground in crisis.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     152,
+     81
+    ],
+    "bbox": [
+     354,
+     215,
+     2288,
+     582
+    ],
+    "shape": "box",
+    "en": "(Ga “Where did the Buddha state that understanding requires moaning and groaning?” Ajahn Mun mocked attaining Path and Fruit through complaining. He insisted on the rigorous investigation of Dukkha, refusin to validate shortcuts that contradict the Truth.",
+    "conf": 56
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     459,
+     129
+    ],
+    "bbox": [
+     1356,
+     235,
+     2410,
+     982
+    ],
+    "shape": "bubble",
+    "en": "Failure is never an option, even in death. If the body cannot withstand the pressure, the true practicing monk lets it die—but never relinquishes the mind. Two monks at Ban Nong Pheu soon faced this ultimate test.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     117,
+     89
+    ],
+    "bbox": [
+     222,
+     208,
+     1022,
+     717
+    ],
+    "shape": "bubble",
+    "en": "The first was an illiterate but deeply devout monk suffering from chronic tuberculosis. Prompted by Ajahn Mun, his practice developed great urgency. Despite his illness, he gave lyrically clever Dhamma talks before passing away in total, peaceful mastery.",
+    "conf": 77
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Mun",
+   "foresaw",
+   "his",
+   "rebirth",
+   "the",
+   "sixth",
+   "brahma",
+   "realm,",
+   "noting",
+   "narrowly",
+   "missed",
+   "the",
+   "suddhavasa",
+   "realms.",
+   "warned",
+   "the",
+   "others:",
+   "“Look",
+   "closely",
+   "the",
+   "compass",
+   "bearing",
+   "your",
+   "heart.",
+   "Which",
+   "rebirth",
+   "are",
+   "you",
+   "preparing",
+   "for?",
+   "dead,",
+   "too",
+   "late.”",
+   "Once"
+  ]
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     387,
+     302
+    ],
+    "bbox": [
+     1035,
+     989,
+     2460,
+     1313
+    ],
+    "shape": "box",
+    "en": "second monk contracted severe malaria. While meditating, another disciple experienced an odd vision: Ajahn Mun standing by funeral pyre, saying, “Cremate that monk right here.” Through his own investigations, Ajahn Mun already knew the illness would be fatal.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     416,
+     302
+    ],
+    "bbox": [
+     1127,
+     989,
+     2460,
+     1313
+    ],
+    "shape": "box",
+    "en": "Ajahn ahn Mun forbade anyone from telling the sick monk of his impending death. Seeing the monk’s exceptional mental state, he knew disappointment would ruin it, jeopardizing an excellent rebirth. Protected by this silence, the monk died calmly days later.",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "(OF"
+  ]
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     176,
+     350
+    ],
+    "bbox": [
+     390,
+     1118,
+     2252,
+     1455
+    ],
+    "shape": "box",
+    "en": "Another sick disciple tried to suppress intense malarial pain by forcing his mind onto single point of concentration, ignoring wisdom. Midday, Ajahn Mun momentarily sent out the flow of his mind, observing this flawed “yogi-like” approach.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "OFR"
+  ]
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     143,
+     376
+    ],
+    "bbox": [
+     380,
+     1220,
+     2261,
+     1468
+    ],
+    "shape": "box",
+    "en": "“Why investigate like that?” Ajahn Mun corrected him. Single-minded suppression cannot discover truth. To truly quell pain, monk must use intuitive wisdom to analyze the body, body, the pain, and the mind together, discovering the true nature of each.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/36-Dhamma-Therapy-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     233,
+     171
+    ],
+    "bbox": [
+     628,
+     499,
+     2014,
+     985
+    ],
+    "shape": "bubble",
+    "en": "Ajahn Mun’s monks learned that true sanctuary lies within. By confronting suffering directly with unflagging diligence, they personified the ancient maxim: Dhammo have rakkhati Dhammacarim—Dhamma protects those who practice it faithfully.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ }
+]
