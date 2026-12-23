@@ -216,13 +216,52 @@
     if (document.visibilityState === 'visible') syncNow();
     else if (sTimer) { clearTimeout(sTimer); sTimer = null; syncNow(); }   // 떠날 때 남은 것을 바로 보냄
   });
-  document.querySelectorAll('.tl-add').forEach(b => {
-    const t = b.dataset.col, x = { my: b.dataset.my, ko: b.dataset.ko, src: b.dataset.src, url: b.dataset.url };
-    const on = () => colGet(t).some(y => colKey(y) === colKey(x));
-    const show = () => { const v = on(); b.setAttribute('aria-pressed', String(v)); if (t === 's') b.firstChild.textContent = v ? '★ ' : '☆ '; else b.textContent = v ? '✓' : '＋'; };
-    show(); redraws.push(show);
-    b.addEventListener('click', () => { let a = colGet(t); if (on()) a = a.filter(y => colKey(y) !== colKey(x)); else a.unshift({ ...x, ts: Date.now() }); colSet(t, a); show(); });
+  // 모으기 단추(☆ 문장 · ＋ 낱말) — 「경전으로 배우는 한국어」는 교재를 화면에서 다시 그리므로 누름은 문서 전체에서 받고, 다시 그린 뒤 colShow() (운영자 요청 2026-12-24)
+  // 경전 과 화면 단추(.km-add)에는 출처가 없음 → 이 과 이름과 주소(#c=문장·낱말 — 내 서재에서 누르면 그 자리로)를 여기서 붙임
+  const flatK = t => String(t || '').replace(/\s+/g, '');
+  const colX = b => {
+    const x = { my: b.dataset.my, ko: b.dataset.ko, src: b.dataset.src, url: b.dataset.url };
+    if (!x.url) {
+      let L = {}; try { L = JSON.parse(document.getElementById('main').dataset.lr || '{}'); } catch (e) {}
+      const h = document.querySelector('.km-tmy');
+      x.src = [L.t, String(L.p || '').split(' / ')[0] + '။ ' + (h ? h.textContent.trim() : L.s || '')].filter(Boolean).join(' · ');
+      x.url = location.pathname.replace(/\/?$/, '/') + '#c=' + b.dataset.col + encodeURIComponent(flatK(x.ko).slice(0, 60));
+    }
+    return x;
+  };
+  const colShow = () => {
+    const has = { s: new Set(colGet('s').map(colKey)), w: new Set(colGet('w').map(colKey)) };
+    document.querySelectorAll('.tl-add').forEach(b => {
+      const t = b.dataset.col, v = has[t].has(colKey(b.dataset)); b.setAttribute('aria-pressed', String(v));
+      const g = t === 's' ? (v ? '★ ' : '☆ ') : v ? '✓' : '＋'; if (b.firstChild.nodeValue !== g) b.firstChild.nodeValue = g;
+    });
+  };
+  colShow(); redraws.push(colShow);
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.tl-add'); if (!b) return;
+    const t = b.dataset.col, k = colKey(b.dataset); let a = colGet(t);
+    if (a.some(y => colKey(y) === k)) a = a.filter(y => colKey(y) !== k); else a.unshift({ ...colX(b), ts: Date.now() });
+    colSet(t, a); colShow();
   });
+  // 내 서재에서 경전 문장·낱말의 출처를 눌러 왔을 때: 그 문장·낱말 자리로 (교재·글꼴이 늦게 와도 4초 동안 자리를 맞춤, 직접 넘기면 그만)
+  const colGo = () => {
+    const m = location.hash.match(/^#c=([sw])(.+)$/); if (!m) return;
+    let q = ''; try { q = decodeURIComponent(m[2]); } catch (e) { return; }
+    let stop = false, at = 0, el = null; const t0 = Date.now();
+    ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(n => addEventListener(n, () => { stop = true; }, { passive: true, once: true }));
+    const step = () => {
+      if (stop || Date.now() - t0 > 15000 || (at && Date.now() - at > 4000)) return;
+      const b = [...document.querySelectorAll('.km-add[data-col="' + m[1] + '"]')].filter(x => flatK(x.dataset.ko).slice(0, 60) === q), e = b.find(x => x.closest('.km-s')) || b[0];
+      if (e) {
+        const p = m[1] === 's' ? e.closest('.km-s, .km-st') : e.closest('.km-w, tr');
+        if (p !== el) { el = p; at = Date.now(); p.classList.add('q-at'); setTimeout(() => p.classList.remove('q-at'), 6000); p.setAttribute('tabindex', '-1'); try { p.focus({ preventScroll: true }); } catch (x) {} }
+        const r = p.getBoundingClientRect(), y = m[1] === 's' ? 90 : innerHeight / 3; if (Math.abs(r.top - y) > 3) scrollBy({ top: r.top - y, behavior: 'instant' });
+      }
+      setTimeout(step, 150);
+    };
+    step();
+  };
+  colGo(); addEventListener('hashchange', colGo);
   // 🔊 한국어 소리 — 기기에 든 한국어 음성으로 (운영자 요청 2026-12-19, 「법문집으로 배우는 한국어」). 음성 읽기를 못 하는 기기면 단추를 숨긴 채 둠
   const says = document.querySelectorAll('.tl-say');
   if (says.length && 'speechSynthesis' in window) {
@@ -259,7 +298,7 @@
     const SEL = { talk: '.tl-sents > .tl-s', learn: '#kmLesson h2, #kmLesson .km-v, #kmLesson .km-s, #kmLesson .km-g, #kmLesson .km-st', tb: '.tb-body > *', book: '.chap .blk' }[kind];
     const els = () => SEL ? [...LM.querySelectorAll(SEL)] : [];
     const line = () => { const b = LM.querySelector('.rbar'); return (b ? Math.max(0, b.getBoundingClientRect().bottom) : 0) + 16; };
-    const snip = el => el.textContent.replace(/\s+/g, '').slice(0, 40);
+    const snip = el => (kind === 'learn' || kind === 'talk' ? (c => { c.querySelectorAll('button').forEach(b => b.remove()); return c; })(el.cloneNode(true)) : el).textContent.replace(/\s+/g, '').slice(0, 40);
     let touched = false, tm = null;
     const now = () => {   // 화면 맨 위(위 막대 아래) 줄을 지난 마지막 문장·문단
       if (kind === 'lecture') { const c = document.getElementById('lbCur'); return { i: c ? +c.textContent || 0 : 0 }; }
@@ -400,7 +439,7 @@
           const ed = kmR.querySelector('.km-ed'); if (ed && D.front.edition) ed.innerHTML = '(<span lang="ko">' + esc(D.front.edition) + ' 판</span>)';
         } else {
           const L = D.lessons.find(x => x.no === +kmR.dataset.no), box = document.getElementById('kmLesson');
-          if (box && L) { box.innerHTML = K.renderLesson(L); if (L.title_my) document.title = L.title_my + ' · ' + document.title.split(' · ').slice(-2).join(' · '); }
+          if (box && L) { box.innerHTML = K.renderLesson(L); colShow(); if (L.title_my) document.title = L.title_my + ' · ' + document.title.split(' · ').slice(-2).join(' · '); }
           else if (waiting()) fail();
         }
         kmR.dataset.kmKey = key;
