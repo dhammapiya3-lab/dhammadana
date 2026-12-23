@@ -1,0 +1,534 @@
+[
+ {
+  "img": "images/28-Death-of-the-Arahant-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      302,
+      296,
+      411
+     ]
+    ],
+    "rect": [
+     50,
+     302,
+     296,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     281,
+     299,
+     424
+    ],
+    "ko": "치앙다오 동굴에 머무는 동안, 아잔 만에게\n밤마다 놀라운 표상(nimitta)이\n나타났습니다. 천신들과 빛나는 아라한들이\n내려와 담마를 이야기했고, 아라한마다\n어떻게 완전한 열반에 들었는지\n가까이에서 그대로 보여 주었습니다.",
+    "align": "center",
+    "em": 13.0,
+    "dark": false,
+    "fs": 15.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      422,
+      51,
+      757,
+      163
+     ]
+    ],
+    "rect": [
+     422,
+     51,
+     757,
+     163
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     422,
+     36,
+     757,
+     178
+    ],
+    "ko": "천상의 이런 방문을 지켜본 한 도반은\n깊은 낙담에 빠졌습니다. 평범한 능력에 묶인\n그는 소리 없이 웃고 울었습니다. 그런 청정을\n간절히 바라면서도, 스승의 헤아릴 수 없는\n성취 앞에서 턱없이 모자람을 느꼈기 때문입니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 18,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      34,
+      290,
+      354,
+      430
+     ]
+    ],
+    "rect": [
+     34,
+     290,
+     354,
+     430
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     35,
+     276,
+     352,
+     444
+    ],
+    "ko": "아라한들은 깨달은 이가 기적처럼\n드문 존재라고 밝혔습니다. 임금의 도성에\n금광이 저절로 솟아난 것과 같다는 것입니다.\n존재의 원인을 모두 걸러 낸 아잔 만은\n세상에 견줄 데 없는 공덕의\n원천이 되었습니다.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      24,
+      392,
+      776,
+      432
+     ]
+    ],
+    "rect": [
+     24,
+     392,
+     776,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     19,
+     379,
+     781,
+     434
+    ],
+    "ko": "그들은 온 세상에 통하는 마음의 언어로 이야기했습니다. 소리 내는 말보다 훨씬 곧바로 통하는\n이 고요한 교감은 부처님들과 아라한들만이 모든 세계의 중생을 가르치고 돕는 데 씁니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      34,
+      16,
+      766,
+      83
+     ]
+    ],
+    "rect": [
+     34,
+     16,
+     766,
+     83
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     3,
+     766,
+     96
+    ],
+    "ko": "아라한들은 저마다 완전한 열반에 든 마지막 자세를 보여 주었습니다.\n가부좌로 앉은 채 고요히 스러지거나, 사자처럼 옆으로 눕거나,\n선 채로 고개를 숙이거나, 오가며 명상하다가 평화롭게 쓰러졌습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      37,
+      42,
+      323,
+      246
+     ]
+    ],
+    "rect": [
+     37,
+     42,
+     323,
+     246
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     42,
+     323,
+     246
+    ],
+    "ko": "이런 모습은 아잔 만에게서 2미터도\n안 되는 바로 가까이에서 펼쳐졌습니다.\n고요하고 기품 있는 그 마지막 떠남은\n괴로움에 찬 보통의 죽음과\n뚜렷이 달라서, 이야기를 들은 이들의\n가슴에 눈물 어린 깊은 감동을\n오래도록 새겼습니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      37,
+      43,
+      283,
+      248
+     ]
+    ],
+    "rect": [
+     37,
+     43,
+     283,
+     248
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      483,
+      75,
+      550,
+      96
+     ],
+     [
+      438,
+      138,
+      538,
+      176
+     ],
+     [
+      539,
+      205,
+      602,
+      242
+     ],
+     [
+      606,
+      256,
+      709,
+      278
+     ],
+     [
+      541,
+      312,
+      627,
+      349
+     ]
+    ],
+    "rect": [
+     438,
+     75,
+     709,
+     349
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     43,
+     288,
+     248
+    ],
+    "ko": "아잔 만은 오랜 세월에 걸쳐\n많은 아라한이 열반에 들며\n태국 땅을 조용히 축복했음을\n알게 되었습니다.\n그 자리는 치앙다오의 동굴에서\n롭부리와 나콘나욕, 람빵의\n산들까지 이어집니다.",
+    "align": "left",
+    "em": 18.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     483,
+     69,
+     550,
+     102
+    ],
+    "ko": "치앙다오",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     438,
+     130,
+     538,
+     184
+    ],
+    "ko": "왓 탓루앙\n(람빵)",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     526,
+     196,
+     617,
+     251
+    ],
+    "ko": "따꼬 동굴\n(롭부리)",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     606,
+     251,
+     709,
+     283
+    ],
+    "ko": "웡프라짠 산",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     526,
+     303,
+     634,
+     357
+    ],
+    "ko": "카오야이\n(나콘나욕)",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      422,
+      40,
+      758,
+      138
+     ]
+    ],
+    "rect": [
+     422,
+     40,
+     758,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     21,
+     768,
+     159
+    ],
+    "ko": "동물과 인간과 천신 같은 중생에게는\n한 가지 슬픈 공통점이 있습니다.\n바로 감정의 집착이라는 짐입니다.\n그들은 미래의 태어남을 부를 씨앗을 끊임없이\n쌓으며, 끝없이 어지러운 윤회에 묶여 있습니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      422,
+      42,
+      750,
+      154
+     ]
+    ],
+    "rect": [
+     422,
+     42,
+     750,
+     154
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     29,
+     760,
+     167
+    ],
+    "ko": "열반은 번뇌를 완전히 뿌리 뽑은 이에게만\n해당하는 실재입니다. 썩어 가는 몸에 대한\n집착조차 남지 않았기에, 완전히 자유로운\n마음은 늘 한결같고 변하지 않으며,\n관습의 실재에 조금도 흔들리지 않습니다.",
+    "align": "left",
+    "em": 17.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Death-of-the-Arahant-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      51,
+      395,
+      749,
+      434
+     ]
+    ],
+    "rect": [
+     51,
+     395,
+     749,
+     434
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     32,
+     385,
+     768,
+     442
+    ],
+    "ko": "참된 아잔 만은 잠시 살다 가는 육신의 생명이 아니라, 그가 깨달은 담마의 영원한 진리였습니다.\n거짓된 세계를 내려놓은 그의 청정한 마음은 변치 않는 진리, 영원히 참된 실재가 되었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

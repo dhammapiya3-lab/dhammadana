@@ -1,0 +1,601 @@
+[
+ {
+  "img": "images/29-Spiritual-Warrior-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      360,
+      738,
+      416
+     ]
+    ],
+    "rect": [
+     61,
+     360,
+     738,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     347,
+     749,
+     427
+    ],
+    "ko": "치앙마이 깊은 숲속에서 아잔 만은 약도 없이 목숨을 앗아 가는 말라리아와 맞닥뜨렸습니다.\n그는 굴복하지 않고 담마의 치유력을 불러일으켰습니다. 병이 닥칠 때마다 잘 닦인 마음챙김이\n곧바로 일어나 통증을 살폈으니, 담마가 그의 가장 뛰어난 의사였습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      381,
+      746,
+      437
+     ]
+    ],
+    "rect": [
+     56,
+     381,
+     746,
+     437
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     368,
+     757,
+     446
+    ],
+    "ko": "한 도반이 열병으로 앓아누워 울자, 아잔 만은 매섭게 꾸짖으며 그의 학문적 칭호를 들어 따졌습니다.\n“둑카 아리야삿짜(dukkhaṃ ariyasaccaṃ, 괴로움의 성스러운 진리)가 그대에게는 무슨 뜻이오?\n지금 패배를 인정한다면, 어떻게 세속의 세계를 넘어서겠소?”",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      379,
+      747,
+      438
+     ]
+    ],
+    "rect": [
+     53,
+     379,
+     747,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     368,
+     757,
+     444
+    ],
+    "ko": "앓는 스님에게 독한 약을 견딜 힘이 없음을 안 아잔 만은 방법을 완전히 바꾸었습니다.\n태도를 부드럽게 하자, 그의 말은 달콤한 당밀처럼 흘러나왔습니다.\n스님의 나약함에 꼭 맞춘 이 솜씨 좋은 방편 덕분에, 스님은 말끔히 나았습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      178,
+      22,
+      622,
+      74
+     ]
+    ],
+    "rect": [
+     178,
+     22,
+     622,
+     74
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     12,
+     635,
+     81
+    ],
+    "ko": "아잔 만은 가르쳤습니다. 통증은 괴로움의 성스러운 진리가\n그대로 드러난 것이니, 수행의 전사는 굴복하지 않고 통증을 곧바로 살펴\n흔들림 없는 진리를 깨달아, 편안히 살고 당당히 죽어야 합니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      379,
+      747,
+      438
+     ]
+    ],
+    "rect": [
+     53,
+     379,
+     747,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     368,
+     757,
+     444
+    ],
+    "ko": "남의 마음을 아는 지혜(paracittavijjā)를 갖춘 아잔 만은 중생의 가장 깊은 생각까지 읽었습니다.\n마음을 함부로 떠돌게 둔 스님들은 금세 들켰습니다.\n그의 앎은 번개처럼 빨라서, 해로운 생각을 하면 곧 무서운 꾸지람을 들었습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      310,
+      350,
+      397
+     ]
+    ],
+    "rect": [
+     59,
+     310,
+     350,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      342,
+      338,
+      348,
+      346
+     ]
+    ],
+    "rect": [
+     342,
+     338,
+     348,
+     346
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     297,
+     352,
+     422
+    ],
+    "ko": "겁먹은 제자에게 그는 이렇게 경고했습니다.\n“그대의 생각은 나무 위 원숭이처럼\n뛰어다니오. 계속 뛰다가는 썩은 가지에\n내려앉아 땅바닥에 나동그라질 것이오.\n원숭이가 되고 싶소, 스님이 되고 싶소?”",
+    "align": "left",
+    "em": 15.25,
+    "dark": false,
+    "fs": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      40,
+      752,
+      94
+     ]
+    ],
+    "rect": [
+     59,
+     40,
+     752,
+     94
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     37,
+     752,
+     98
+    ],
+    "ko": "아잔 만은 지독한 끈기의 산 증거로 자신을 내보였습니다. “나는 세 번이나 의식을 잃었지만 죽지 않았소.\n죽음이 두려워 부지런한 수행을 멈춘다면, 그대들은 거듭거듭 죽어야만 할 것이오.”",
+    "align": "left",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      310,
+      347,
+      397
+     ]
+    ],
+    "rect": [
+     59,
+     310,
+     347,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     297,
+     352,
+     422
+    ],
+    "ko": "열반을 향한 정진을 두려워하는 스님의\n마음을 읽고, 아잔 만은 호통쳤습니다.\n“부처님의 길을 믿지 않으려는 스님은 아무\n값어치도 없소. 그런 생각을 하는 그대는\n살아서 악취 나는 송장과 다를 바 없소!”",
+    "align": "left",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      125,
+      46,
+      293,
+      70
+     ],
+     [
+      59,
+      357,
+      738,
+      408
+     ]
+    ],
+    "rect": [
+     59,
+     46,
+     738,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      549,
+      46,
+      627,
+      70
+     ]
+    ],
+    "rect": [
+     549,
+     46,
+     627,
+     70
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     125,
+     39,
+     293,
+     77
+    ],
+    "ko": "세속의 행복",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     549,
+     39,
+     627,
+     77
+    ],
+    "ko": "열반",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     340,
+     749,
+     416
+    ],
+    "ko": "세속의 마음은 세속의 행복에 매달리지만, 그 행복은 출렁이고 믿을 수 없으며 흐린 물과 같습니다.\n참된 열반은 더없이 빼어나고 흔들리지 않는 고요이며,\n세속의 욕망을 버리고 중도에 온전히 머물 때에만 이룰 수 있습니다.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      310,
+      350,
+      408
+     ]
+    ],
+    "rect": [
+     59,
+     310,
+     350,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      333,
+      328,
+      348,
+      346
+     ]
+    ],
+    "rect": [
+     333,
+     328,
+     348,
+     346
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     294,
+     352,
+     423
+    ],
+    "ko": "짜오쿤 담마쩨디가 외딴 수행처까지 찾아와\n우돈타니로 와 달라고 마지막으로 청하자,\n아잔 만은 받아들였습니다. 땅에 사는 천신들이\n깊이 슬퍼하며 머물러 달라 빌었지만,\n그는 스님의 약속을 엄숙한 서약으로 여기고\n길을 떠났습니다.",
+    "align": "left",
+    "em": 14.25,
+    "dark": false,
+    "fs": 14.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      357,
+      738,
+      408
+     ]
+    ],
+    "rect": [
+     59,
+     357,
+     738,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     340,
+     749,
+     416
+    ],
+    "ko": "치앙마이에서의 마지막 법문에서 아잔 만은 업에 대한 오해를 깨뜨렸습니다.\n“업은 개처럼 우리를 따라다니는 것이 아니오. 오히려 우리의 생각과 말과 행동이 바로 업이오.\n우리는 자기 처지를 이룰 조건을 스스로 짜 나가는 것이오.”",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/29-Spiritual-Warrior-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      355,
+      741,
+      408
+     ]
+    ],
+    "rect": [
+     59,
+     355,
+     741,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     340,
+     749,
+     417
+    ],
+    "ko": "기차역에서 여러 세계가 함께하는 작별이 이루어졌습니다. 아래에는 재가자들이 모였고,\n위에는 그를 보내기 아쉬워하는 천신들이 하늘을 메웠습니다. 기차가 떠날 때 아잔 만은\n마음으로 모든 세계에 마지막 축복을 내렸고, 다시는 치앙마이로 돌아오지 않았습니다.",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

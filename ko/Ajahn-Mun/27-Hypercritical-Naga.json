@@ -1,0 +1,827 @@
+[
+ {
+  "img": "images/27-Hypercritical-Naga-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      276,
+      344,
+      525,
+      413
+     ]
+    ],
+    "rect": [
+     276,
+     344,
+     525,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     334,
+     539,
+     422
+    ],
+    "ko": "치앙다오 동굴에서 아잔 만은 늙고 거만한\n나가와 함께 지냈습니다. 해묵은 적개심에\n눈먼 수호 뱀은 스님의 움직임을 낱낱이\n지켜보며 트집 잡는 분노로 타올랐습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 14.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      50,
+      747,
+      96
+     ]
+    ],
+    "rect": [
+     53,
+     50,
+     747,
+     96
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     41,
+     752,
+     104
+    ],
+    "ko": "고요한 스님은 돌에 살짝 발이 걸렸을 뿐이지만, 나가의 번뇌에 물든 인식은 달랐습니다.\n“무슨 스님이 이러오? 경주마처럼 쿵쿵거리며 온 산을 뒤흔들다니!”",
+    "align": "center",
+    "em": 18.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      284,
+      187,
+      518,
+      262
+     ]
+    ],
+    "rect": [
+     284,
+     187,
+     518,
+     262
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     276,
+     181,
+     524,
+     264
+    ],
+    "ko": "길을 꼼꼼히 고르든 자다가 뒤척이든,\n아잔 만은 비난을 피할 수 없었습니다.\n고집 센 나가는 자연스러운 숨결과 움직임을\n모두 거슬리고 괴로운 소음으로 여겼습니다.",
+    "align": "center",
+    "em": 12.5,
+    "dark": false,
+    "fs": 13,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      66,
+      309,
+      389,
+      382
+     ]
+    ],
+    "rect": [
+     66,
+     309,
+     389,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     293,
+     395,
+     394
+    ],
+    "ko": "잠에서 깬 아잔 만은 나가가 뚫어지게 엿보고\n있음을 마음으로 알아차렸습니다. 나누어 준 공덕을\n모두 거절한 나가는 악한 업을 더하며,\n지옥의 불길을 가슴에 품으려 했습니다.",
+    "align": "center",
+    "em": 14.7,
+    "dark": false,
+    "fs": 17,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      219,
+      59,
+      587,
+      181
+     ]
+    ],
+    "rect": [
+     219,
+     59,
+     587,
+     181
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     57,
+     584,
+     175
+    ],
+    "ko": "아잔 만은 나가의 마음에 곧바로 말했습니다.\n“나는 모든 존재의 이로움을 위해 여기 있소.\n몸가짐을 삼가고 있으나, 누워 있는 송장은 아니오.\n이 부당한 비난을 그치시오.”",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      130,
+      80,
+      349,
+      114
+     ],
+     [
+      464,
+      80,
+      654,
+      114
+     ],
+     [
+      120,
+      294,
+      366,
+      338
+     ],
+     [
+      456,
+      294,
+      672,
+      338
+     ],
+     [
+      179,
+      365,
+      621,
+      403
+     ]
+    ],
+    "rect": [
+     120,
+     80,
+     672,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      291,
+      75,
+      318,
+      122
+     ]
+    ],
+    "rect": [
+     291,
+     75,
+     318,
+     122
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     130,
+     76,
+     349,
+     118
+    ],
+    "ko": "번뇌에 물든 이의 길",
+    "align": "center",
+    "em": 24.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     464,
+     76,
+     654,
+     118
+    ],
+    "ko": "지혜로운 이의 길",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     286,
+     376,
+     346
+    ],
+    "ko": "• 흠 찾기, 타오르는 분노\n• 세상을 쓰레기장으로 봄",
+    "align": "left",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     286,
+     680,
+     346
+    ],
+    "ko": "• 차분한 몸가짐, 깨끗한 뜻\n• 업의 법칙을 존중함",
+    "align": "left",
+    "em": 18.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     355,
+     640,
+     412
+    ],
+    "ko": "남을 헐뜯으면 자신의 짜증만 커질 뿐입니다.\n남들과 멀어지는 것은 오로지 자기 감정이 어지러운 탓입니다.",
+    "align": "center",
+    "em": 17.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      131,
+      338,
+      670,
+      395
+     ]
+    ],
+    "rect": [
+     131,
+     338,
+     670,
+     395
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     120,
+     325,
+     680,
+     404
+    ],
+    "ko": "“담마를 닦으려고 출가하면 뼈를 깎듯 품성을 바꾸어야 하오.\n업을 넘어서기를 바란다면, 꿋꿋이 번뇌에 맞서는\n혹독한 고난을 견뎌야 하오.”",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      397,
+      94,
+      731,
+      325
+     ]
+    ],
+    "rect": [
+     397,
+     94,
+     731,
+     325
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     392,
+     94,
+     736,
+     325
+    ],
+    "ko": "나가는 깜짝 놀랐습니다.\n“이분은 알 수 없는 것을 아는구나.\n나는 숨은 세계에 사는데도\n내 속마음까지 안다.\n나는 어찌 이리 고집이 세어\n그의 가르침을\n실천하지 못하는가?”",
+    "align": "center",
+    "em": 22.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      85,
+      56,
+      278,
+      83
+     ],
+     [
+      107,
+      198,
+      186,
+      254
+     ],
+     [
+      123,
+      347,
+      269,
+      402
+     ],
+     [
+      619,
+      198,
+      702,
+      253
+     ],
+     [
+      277,
+      160,
+      526,
+      288
+     ]
+    ],
+    "rect": [
+     85,
+     56,
+     702,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     50,
+     278,
+     89
+    ],
+    "ko": "진실을 인정함",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     107,
+     192,
+     186,
+     260
+    ],
+    "ko": "변화를\n거부함",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     342,
+     253,
+     407
+    ],
+    "ko": "낮은 쪽으로\n기울어짐",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     619,
+     192,
+     702,
+     259
+    ],
+    "ko": "습관의\n무게",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     277,
+     136,
+     525,
+     312
+    ],
+    "ko": "“제 마음은\n낮은 쪽으로 기웁니다.\n잘못이 없으실 때에도\n흠잡기를 즐깁니다.\n저는 무거운 업을\n지고 있습니다.”",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      238,
+      325,
+      568,
+      389
+     ]
+    ],
+    "rect": [
+     238,
+     325,
+     568,
+     389
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     229,
+     314,
+     574,
+     396
+    ],
+    "ko": "“이 일은 내가 대신해 줄 수 없소. 담마를 믿으면\n악은 저절로 사라질 것이오. 그러나 품성을\n바로잡을 책임은 오로지 그대에게 있소.”",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      349,
+      50,
+      739,
+      117
+     ]
+    ],
+    "rect": [
+     349,
+     50,
+     739,
+     117
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     352,
+     41,
+     752,
+     126
+    ],
+    "ko": "흠잡는 버릇을 다스리느라 괴롭게 애쓰는\n나가를 보고, 아잔 만은 핑계를 찾아 떠났습니다.\n그는 길을 나서며 둘의 인연을 자비롭게 매듭지었습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      157,
+      213,
+      293,
+      235
+     ],
+     [
+      531,
+      213,
+      624,
+      235
+     ],
+     [
+      315,
+      310,
+      483,
+      349
+     ],
+     [
+      114,
+      365,
+      715,
+      406
+     ]
+    ],
+    "rect": [
+     114,
+     213,
+     715,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     157,
+     206,
+     293,
+     242
+    ],
+    "ko": "타락한 상태",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Mun/patch/27-12.png",
+    "patch_rect": [
+     354,
+     200,
+     446,
+     262
+    ],
+    "rect": [
+     354,
+     200,
+     446,
+     262
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     360,
+     208,
+     440,
+     253
+    ],
+    "ko": "습관의\n되풀이",
+    "align": "center",
+    "em": 19,
+    "angle": 0,
+    "dark": false,
+    "fs": 17,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     512,
+     206,
+     645,
+     242
+    ],
+    "ko": "덕이라는 솜씨",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     315,
+     301,
+     483,
+     358
+    ],
+    "ko": "감각\n(자연의 칠판)",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     356,
+     712,
+     414
+    ],
+    "ko": "아잔 만은 나가의 이야기로 품성을 기르는 법을 가르쳤습니다. 감각은 칠판입니다.\n날마다 받는 인상이 습관으로 굳어, 마침내 우리가 갈 곳을 정합니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Hypercritical-Naga-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      50,
+      653,
+      117
+     ]
+    ],
+    "rect": [
+     160,
+     50,
+     653,
+     117
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     39,
+     653,
+     128
+    ],
+    "ko": "기본 품성을 기르는 일은 꼭 필요합니다. 수련 초기에 만나는\n마음속 저항은 저절로 사라지고 매끄러운 변화로 이어집니다.\n덕은 꾸준히 애써서 익히는 솜씨일 뿐입니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
