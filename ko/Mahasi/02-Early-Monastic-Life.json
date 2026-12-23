@@ -1,0 +1,796 @@
+[
+ {
+  "img": "images/02-Early-Monastic-Life-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     483,
+     262,
+     771,
+     312
+    ],
+    "ko": "사미가 되다: 살아 있는 전설의 밑그림",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       483,
+       258,
+       771,
+       317
+      ],
+      "ko": "사미가 되다:\n살아 있는 전설의 밑그림",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     483,
+     317,
+     771,
+     413
+    ],
+    "ko": "그의 출가 생활은 깊은 문화 전통 속에서 시작되었습니다. 큰 변화의 시대에 이 이른 헌신은 훗날 세계로 뻗어 갈 정신적 전망의 터전이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       483,
+       317,
+       771,
+       413
+      ],
+      "ko": "그의 출가 생활은 깊은 문화 전통\n속에서 시작되었습니다. 큰 변화의\n시대에 이 이른 헌신은 훗날 세계로\n뻗어 갈 정신적 전망의 터전이 되었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     74,
+     275,
+     395,
+     302
+    ],
+    "ko": "출가 생활로 들어서다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       74,
+       270,
+       395,
+       307
+      ],
+      "ko": "출가 생활로 들어서다",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     74,
+     303,
+     398,
+     379
+    ],
+    "ko": "세속을 뒤로하고 승가의 규율을 온전히 따랐습니다. 훤칠한 체구는 그의 정신을 그대로 비추었습니다. 타고난 기품이 우뚝했고, 첫걸음부터 흔들림 없는 마음챙김에 뿌리내리고 있었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       74,
+       299,
+       403,
+       385
+      ],
+      "ko": "세속을 뒤로하고 승가의 규율을 온전히 따랐습니다.\n훤칠한 체구는 그의 정신을 그대로 비추었습니다.\n타고난 기품이 우뚝했고, 첫걸음부터 흔들림 없는\n마음챙김에 뿌리내리고 있었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     419,
+     74,
+     728,
+     102
+    ],
+    "ko": "교학(빠리얏띠) 통달의 바탕",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       419,
+       70,
+       728,
+       106
+      ],
+      "ko": "교학(빠리얏띠) 통달의 바탕",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     419,
+     104,
+     731,
+     190
+    ],
+    "ko": "마음을 다스리기에 앞서 계율에 통달했습니다. 벽돌을 쌓듯 경전을 하나하나 익혀, 훗날 온 세계에 펼칠 가르침을 떠받칠 깊은 학문의 토대를 굳건히 세웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       419,
+       100,
+       731,
+       194
+      ],
+      "ko": "마음을 다스리기에 앞서 계율에 통달했습니다.\n벽돌을 쌓듯 경전을 하나하나 익혀,\n훗날 온 세계에 펼칠 가르침을 떠받칠\n깊은 학문의 토대를 굳건히 세웠습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     545,
+     229,
+     634,
+     245
+    ],
+    "ko": "계율",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       545,
+       223,
+       634,
+       251
+      ],
+      "ko": "계율",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     136,
+     312,
+     667,
+     339
+    ],
+    "ko": "빠알리어 공부에서 동료들을 앞지르다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       134,
+       305,
+       669,
+       340
+      ],
+      "ko": "빠알리어 공부에서 동료들을 앞지르다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     134,
+     340,
+     669,
+     408
+    ],
+    "ko": "그의 지성은 동시대 사람들보다 앞서 나아갔습니다. 어려운 빠알리 문헌을 견줄 데 없는 속도와 정확함으로, 놀랍도록 깊이 이해하며 읽어 냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       134,
+       338,
+       669,
+       412
+      ],
+      "ko": "그의 지성은 동시대 사람들보다 앞서 나아갔습니다.\n어려운 빠알리 문헌을 견줄 데 없는 속도와 정확함으로,\n놀랍도록 깊이 이해하며 읽어 냈습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     78,
+     75,
+     400,
+     102
+    ],
+    "ko": "스무 살, 새로운 이정표",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       78,
+       70,
+       400,
+       107
+      ],
+      "ko": "스무 살, 새로운 이정표",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     78,
+     104,
+     389,
+     142
+    ],
+    "ko": "거룩한 계단에서 그는 구족계를 받았습니다. 그의 삶과 뜻을 부처님의 담마에 영원히 잇는 깊은 의식이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       78,
+       106,
+       400,
+       182
+      ],
+      "ko": "거룩한 계단에서 그는 구족계를 받았습니다.\n그의 삶과 뜻을 부처님의 담마에\n영원히 잇는 깊은 의식이었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     78,
+     140,
+     360,
+     179
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     373,
+     75,
+     726,
+     101
+    ],
+    "ko": "재가 후원자들의 보시",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       373,
+       70,
+       726,
+       106
+      ],
+      "ko": "재가 후원자들의 보시",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     373,
+     106,
+     726,
+     194
+    ],
+    "ko": "참된 출가 수행은 서로 베푸는 은혜에 기댑니다. 재가자들의 흔들림 없는 믿음과 공양에 힘입어, 그의 치열한 젊은 날 공부는 세속의 걸림 없이 힘차게 꽃피었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       373,
+       103,
+       726,
+       197
+      ],
+      "ko": "참된 출가 수행은 서로 베푸는 은혜에 기댑니다.\n재가자들의 흔들림 없는 믿음과 공양에 힘입어,\n그의 치열한 젊은 날 공부는 세속의 걸림 없이\n힘차게 꽃피었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     181,
+     22,
+     621,
+     59
+    ],
+    "ko": "젊음의 제약과 숨은 열망",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       181,
+       20,
+       621,
+       61
+      ],
+      "ko": "젊음의 제약과 숨은 열망",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     78,
+     379,
+     347,
+     435
+    ],
+    "ko": "빠리얏띠: 기대받은 학자의 길 나이가 어려 먼저 경전과 계율을 통달해야 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       78,
+       373,
+       347,
+       441
+      ],
+      "ko": "빠리얏띠: 기대받은 학자의 길\n나이가 어려 먼저\n경전과 계율을 통달해야 했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     456,
+     379,
+     725,
+     435
+    ],
+    "ko": "빠띠빳띠: 참된 바람 명상을 직접 체험하고 해탈하려는 숨은 열망이 타올랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       456,
+       373,
+       725,
+       441
+      ],
+      "ko": "빠띠빳띠: 참된 바람\n명상을 직접 체험하고 해탈하려는\n숨은 열망이 타올랐습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     181,
+     26,
+     621,
+     54
+    ],
+    "ko": "쉼 없이 두 길을 함께",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       181,
+       20,
+       621,
+       54
+      ],
+      "ko": "쉼 없이 두 길을 함께",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     181,
+     56,
+     621,
+     138
+    ],
+    "ko": "경전 공부라는 제약은 오히려 가장 큰 힘이 되었습니다. 견줄 데 없는 경전 통달은 무너지지 않는 뿌리가 되어, 몸소 하는 고된 명상 수행의 높이를 떠받칠 꼭 맞는 밑그림이 되어 주었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       181,
+       52,
+       621,
+       141
+      ],
+      "ko": "경전 공부라는 제약은 오히려 가장 큰 힘이 되었습니다.\n견줄 데 없는 경전 통달은 무너지지 않는 뿌리가 되어,\n몸소 하는 고된 명상 수행의 높이를\n떠받칠 꼭 맞는 밑그림이 되어 주었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     482,
+     280,
+     752,
+     307
+    ],
+    "ko": "고된 두타행으로 나아가다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       482,
+       276,
+       752,
+       311
+      ],
+      "ko": "고된 두타행으로 나아가다",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     482,
+     309,
+     754,
+     397
+    ],
+    "ko": "안전한 사원 울타리를 떠나 깊은 광야로 걸어 들어갔습니다. 학자의 안락함과 대중의 칭송을, 타협 없고 고요한 두타행의 엄격함과 맞바꾸었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       482,
+       304,
+       754,
+       403
+      ],
+      "ko": "안전한 사원 울타리를 떠나 깊은 광야로\n걸어 들어갔습니다. 학자의 안락함과\n대중의 칭송을, 타협 없고 고요한\n두타행의 엄격함과 맞바꾸었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Early-Monastic-Life-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     181,
+     26,
+     621,
+     56
+    ],
+    "ko": "네 가지 두타행을 익히다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       181,
+       23,
+       621,
+       59
+      ],
+      "ko": "네 가지 두타행을 익히다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     181,
+     56,
+     621,
+     83
+    ],
+    "ko": "마음을 빨리 맑히려고 혹독한 두타행을 받아들였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       181,
+       54,
+       621,
+       85
+      ],
+      "ko": "마음을 빨리 맑히려고 혹독한 두타행을 받아들였습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     186,
+     131,
+     301,
+     171
+    ],
+    "ko": "버려진 천으로 만든 옷만 입기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       181,
+       125,
+       306,
+       176
+      ],
+      "ko": "버려진 천으로 만든\n옷만 입기",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     491,
+     131,
+     627,
+     171
+    ],
+    "ko": "집집마다 다니는 탁발에만 의지하기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       491,
+       125,
+       627,
+       177
+      ],
+      "ko": "집집마다 다니는\n탁발에만 의지하기",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     186,
+     283,
+     304,
+     338
+    ],
+    "ko": "한자리에 앉아 한 발우로만 먹기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       186,
+       276,
+       304,
+       345
+      ],
+      "ko": "한자리에 앉아\n한 발우로만\n먹기",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     485,
+     291,
+     608,
+     347
+    ],
+    "ko": "외딴 숲에서만 깊이 머물기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       485,
+       291,
+       608,
+       347
+      ],
+      "ko": "외딴 숲에서만\n깊이 머물기",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
