@@ -1,0 +1,870 @@
+[
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     38,
+     416,
+     91
+    ],
+    "ko": "흔들리지 않는 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      40,
+      45,
+      397,
+      90
+     ]
+    ],
+    "wgrow": 3,
+    "fs": 40,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     91,
+     400,
+     126
+    ],
+    "ko": "아문 상처, 드러난 진리",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      40,
+      93,
+      394,
+      125
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     117,
+     357,
+     163
+    ],
+    "ko": "위에서 가해진 공격",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      40,
+      123,
+      330,
+      162
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     174,
+     357,
+     355
+    ],
+    "ko": "독수리봉에서\n부처님의 사촌 데와닷따는\n아자따삿뚜 왕자와 손을 잡고\n“스승을 죽이겠다.”라는\n악한 생각을 행동에 옮겼습니다.\n그는 아래에 계신 부처님을 겨누어\n산에서 큰 바위를 굴려 내렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      40,
+      174,
+      328,
+      346
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     80,
+     357,
+     163
+    ],
+    "ko": "바위 조각에 맞아\n흐른 피",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      40,
+      85,
+      285,
+      160
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     173,
+     357,
+     424
+    ],
+    "ko": "바위는 부처님께 닿기 전에\n두 산봉우리에 부딪혀 부서졌습니다.\n그러나 튀어 나온 조각 하나가\n부처님의 발에 맞아 피가 흘렀습니다.\n스승께서는 심한 몸의 통증을\n느끼셨습니다. 놀란 비구들은\n부처님을 조심스럽게 모시고 길에서\n가까운 맛다꿋치로 갔다가,\n다시 지와까의 망고 숲으로 갔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      40,
+      174,
+      336,
+      419
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     117,
+     357,
+     163
+    ],
+    "ko": "의사의 보살핌",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      40,
+      123,
+      301,
+      162
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     174,
+     357,
+     379
+    ],
+    "ko": "소식을 들은 이름난 의사 지와까는\n서둘러 망고 숲으로 갔습니다.\n그는 상처를 낫게 하려고\n강한 수렴제를 바르고\n발을 붕대로 정성껏 감았습니다.\n그리고 성안의 다른 환자를 보고\n곧 돌아오겠다고 약속했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      40,
+      174,
+      336,
+      371
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     117,
+     357,
+     165
+    ],
+    "ko": "닫힌 성문",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      40,
+      123,
+      331,
+      163
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     173,
+     357,
+     424
+    ],
+    "ko": "지와까는 환자를 다 돌보았지만,\n도시로 돌아왔을 때는\n밤이 되어 성문이 닫혀 있었습니다.\n그는 다시 들어갈 수 없었습니다.\n강한 약을 너무 오래 붙여 두었다는\n괴로운 생각이 들었습니다.\n자신의 실수 때문에 세존께서\n밤새 심한 고통을 겪으실까 봐\n두려웠습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      40,
+      174,
+      336,
+      419
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     166,
+     357,
+     203
+    ],
+    "ko": "아시는 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      40,
+      170,
+      282,
+      200
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     206,
+     357,
+     421
+    ],
+    "ko": "바로 그 순간 망고 숲에서\n부처님께서는 지와까의 생각을\n아시고, 시자인 아난다 장로를\n돌아보며 말씀하셨습니다.\n“아난다여, 지와까가 성문으로\n들어오지 못했다. 그의 마음에\n이런 생각이 들었다.\n그러니 가서 붕대를 풀어라.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      40,
+      200,
+      334,
+      418
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     355,
+     560,
+     390
+    ],
+    "ko": "“나무껍질이 떨어지듯 나은 상처”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 27,
+    "wipe": [
+     [
+      37,
+      360,
+      334,
+      389
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     392,
+     768,
+     442
+    ],
+    "ko": "“아난다 장로는 말씀대로 스승의 발에서 붕대를 풀었습니다. 그러자 상처 자국이\n나무에서 나무껍질이 떨어지듯 말끔히 사라졌습니다. 살은 완전히 아물었습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      37,
+      394,
+      731,
+      437
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     42,
+     400,
+     94
+    ],
+    "ko": "의사의 물음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      40,
+      48,
+      422,
+      93
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     174,
+     357,
+     371
+    ],
+    "ko": "이른 새벽, 지와까는 서둘러\n스승 곁으로 갔습니다.\n걱정에 가득 찬 그는\n밤새 마음을 괴롭힌 것을\n여쭈었습니다.\n\n“세존이시여,\n심한 고통을 겪으셨습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      176,
+      333,
+      365
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     45,
+     384,
+     134
+    ],
+    "ko": "오래전에\n꺼진 괴로움",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      40,
+      48,
+      405,
+      131
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     174,
+     370,
+     424
+    ],
+    "ko": "스승께서 대답하셨습니다.\n“지와까여, 여래에게는\n모든 괴로움이 꺼졌다.”\n이 자유는 지난밤 상처가 나아서\n얻은 것이 아니라, 오래전\n깨달음의 자리에 앉아\n완전한 깨달음을 얻으신\n바로 그 순간에 이루어진 것이라고\n설명하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      176,
+      357,
+      419
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     104,
+     720,
+     210
+    ],
+    "ko": "여정을 마치고 슬픔이 없는 이,\n모든 것에서 벗어나 모든 매듭을 버린 이에게\n타는 괴로움은 없다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      109,
+      114,
+      691,
+      205
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     42,
+     376,
+     91
+    ],
+    "ko": "여정의 끝",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      40,
+      48,
+      317,
+      90
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     147,
+     376,
+     400
+    ],
+    "ko": "“여정을 마치고…”\n(Gataddhino)\n이것은 수행의 여정을 다 마친 이를\n말합니다. 더 갈 곳도 없고\n더 애쓸 필요도 없습니다.\n모든 다시 태어남과 괴로움이\n끝나는 목적지에 마침내\n온전히 이른 것입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      37,
+      149,
+      354,
+      394
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     42,
+     376,
+     93
+    ],
+    "ko": "매듭을 버림",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      40,
+      48,
+      362,
+      91
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     147,
+     376,
+     398
+    ],
+    "ko": "“…모든 매듭을 버린 이에게…”\n(sabbaganthappahīnassa)\n‘매듭’은 탐욕, 성냄, 어리석음,\n집착이라는 마음의 번뇌입니다.\n이것들은 우리를 괴로움의 순환에\n묶어 둡니다. 깨달은 이는\n매듭을 하나도 남김없이 풀어\n완전히 자유롭고 매임이 없습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      149,
+      368,
+      394
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     42,
+     560,
+     91
+    ],
+    "ko": "타오르지 않는 열기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      40,
+      48,
+      499,
+      90
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     120,
+     366,
+     424
+    ],
+    "ko": "“…타는 괴로움은 없다.”\n(pariḷāho na vijjati)\n이것은 몸의 열이 아니라\n욕망, 슬픔, 걱정, 불안이라는\n마음속 불을 말합니다.\n여래에게는 이런 생각과 감정의\n불이 완전히 꺼졌습니다.\n바깥 형편이 어떠하든 마음은\n서늘하고 평화로우며\n흔들리지 않습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      122,
+      350,
+      419
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     30,
+     720,
+     77
+    ],
+    "ko": "아픔과 괴로움의 차이",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      117,
+      37,
+      685,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     85,
+     744,
+     190
+    ],
+    "ko": "깨달은 이도 상처가 쓰라린 것 같은 몸의 아픔은 느낄 수 있습니다.\n이것은 단순한 느낌입니다. 그러나 그 아픔을 두고 불안, 두려움, 원망, 슬픔이라는\n마음의 괴로움, 곧 ‘두 번째 화살’을 만들어 내지는 않습니다.\n깨달은 이의 평화는 몸의 편안함에 달려 있지 않습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      74,
+      86,
+      730,
+      189
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     302,
+     98,
+     336
+    ],
+    "ko": "아픔",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      48,
+      309,
+      86,
+      331
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     254,
+     330,
+     392,
+     381
+    ],
+    "ko": "괴로움\n(걱정, 분노)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      266,
+      334,
+      379,
+      376
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     411,
+     346,
+     549,
+     397
+    ],
+    "ko": "괴로움\n(걱정, 분노)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      422,
+      350,
+      536,
+      392
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     584,
+     248,
+     635,
+     277
+    ],
+    "ko": "아픔",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      594,
+      253,
+      632,
+      274
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-01-Jivaka-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     30,
+     680,
+     75
+    ],
+    "ko": "흔들림 없는 경지",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      245,
+      35,
+      555,
+      74
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     85,
+     720,
+     190
+    ],
+    "ko": "부처님의 다치신 발은 변함없는 진리를 보여 준 현실의 시험이었습니다.\n참된 자유는 삶에 괴로운 일이 없는 것이 아니라,\n모든 매듭을 풀고 마음속 모든 열기를 꺼 버린\n마음의 흔들림 없는 평화입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      80,
+      86,
+      720,
+      189
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
