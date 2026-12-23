@@ -1,0 +1,538 @@
+[
+ {
+  "img": "images/11-Ice-in-the-Sun-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      237,
+      290,
+      566,
+      403
+     ]
+    ],
+    "rect": [
+     237,
+     290,
+     566,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     277,
+     571,
+     327
+    ],
+    "ko": "햇볕 속의 얼음",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     322,
+     582,
+     356
+    ],
+    "ko": "아잔 차의 저물어 가는 세월",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     354,
+     582,
+     402
+    ],
+    "ko": "고요와 병, 그리고 무상에 대한\n궁극의 가르침을 담은 전기",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      171,
+      46,
+      632,
+      136
+     ]
+    ],
+    "rect": [
+     171,
+     46,
+     632,
+     136
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     161,
+     44,
+     642,
+     134
+    ],
+    "ko": "“이 몸은 얼음덩이와 같소. 햇볕에 내놓으면\n녹아내리는 것이 보이지 않소….\n우리는 병과 늙음과 죽음을 안고 태어나오.”",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "fs": 21.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      171,
+      46,
+      632,
+      155
+     ]
+    ],
+    "rect": [
+     171,
+     46,
+     632,
+     155
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     161,
+     44,
+     642,
+     153
+    ],
+    "ko": "중년에 그의 참을성은 전설과도 같았습니다.\n숲에는 약이 없어, 그는 극심한 통증을 온전히 집착\n없이 견뎠습니다. 한번은 썩은 이를 바위에 묶고는\n바위를 밀림으로 던져 이를 뽑았습니다.",
+    "align": "center",
+    "em": 18.75,
+    "dark": false,
+    "fs": 19.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      171,
+      46,
+      632,
+      136
+     ]
+    ],
+    "rect": [
+     171,
+     46,
+     632,
+     136
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     161,
+     47,
+     642,
+     131
+    ],
+    "ko": "“우리 몸은 말과 같소. 병이 나면 돌보고,\n제 길로 내달려 붙잡을 수 없으면 놓아 보내시오.\n괴롭게 만들지 마시오. 그저 ‘아는 이’로 있으시오.”",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      171,
+      306,
+      632,
+      416
+     ]
+    ],
+    "rect": [
+     171,
+     306,
+     632,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     161,
+     303,
+     642,
+     413
+    ],
+    "ko": "예순 살 무렵, 타협 없는 수행은 그의 마음에\n보답했지만 몸은 그 값을 치렀습니다. 당뇨병과 뇌 혈류\n부족이 자리 잡았습니다. 그는 모진 시련을 겪은\n몸이 이만큼 버틴 것이 놀랍다고 말했습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      195,
+      58,
+      600,
+      179
+     ]
+    ],
+    "rect": [
+     195,
+     58,
+     600,
+     179
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     51,
+     608,
+     199
+    ],
+    "ko": "1981년 안거 때 건강은 기울었지만\n그의 가르침은 여전히 빛났습니다.\n끊임없는 마음챙김을 설명하려고 주전자로 물을\n처음엔 방울방울, 다음엔 한 줄기로 따랐습니다.\n그는 마음이 ‘고요히 흐르는 물’과\n같다고 가르쳤습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      206,
+      54,
+      595,
+      160
+     ]
+    ],
+    "rect": [
+     206,
+     54,
+     595,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     196,
+     59,
+     606,
+     152
+    ],
+    "ko": "1982년 6월, 아잔 차는 왓 빠퐁으로 돌아왔습니다.\n지치고 쇠약해 힘찬 법문은 하지 못했습니다. 약한\n목소리로 맡은 일을 나누어 주며 화합을 당부했습니다.\n그의 생애에서 대중 앞에 한 마지막 말씀이었습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      206,
+      54,
+      595,
+      160
+     ]
+    ],
+    "rect": [
+     206,
+     54,
+     595,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     196,
+     53,
+     606,
+     157
+    ],
+    "ko": "뇌졸중으로 말과 움직임을 잃어 가는 스승을\n보는 일은 비구들에게 몹시 괴로웠습니다.\n마침내 무너져 가는 그의 몸은 무아(아낫따)를\n보여 주는 깊고 살아 있는 가르침이 되었습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      133,
+      54,
+      672,
+      144
+     ]
+    ],
+    "rect": [
+     133,
+     54,
+     672,
+     144
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     148,
+     53,
+     657,
+     142
+    ],
+    "ko": "십 년 동안 아잔 차는 말없이 누워 지냈습니다. 그의 방은 절이 되었습니다.\n비구들은 밤낮없이 빈틈없는 간병 차례를 짜서,\n현대 노인 간호의 위생에 출가자의 꼼꼼한 규율을 더했습니다.\n그를 모시는 공경은 온전하고 흔들림이 없었습니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      136,
+      56,
+      669,
+      162
+     ]
+    ],
+    "rect": [
+     136,
+     56,
+     669,
+     162
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     148,
+     53,
+     657,
+     159
+    ],
+    "ko": "몸은 무너졌어도, 찾아온 큰스님들은 변함없는 그의 해탈을\n알아보았습니다. 아잔 풋은 그의 곁에서 명상을 마치고\n일어나 말했습니다. “아잔 차의 마음은 보름달 같소.\n더없이 환히 빛나오. 그 마음은 늘 평화롭고 고요하오.”",
+    "align": "center",
+    "em": 18.25,
+    "dark": false,
+    "fs": 19.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      133,
+      54,
+      672,
+      144
+     ]
+    ],
+    "rect": [
+     133,
+     54,
+     672,
+     144
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     148,
+     55,
+     657,
+     139
+    ],
+    "ko": "마침내 때가 다했습니다. 1992년 1월 16일 이른 새벽,\n아잔 차가 입적했습니다. 얼음덩이는 다 녹았습니다.\n그는 할 일을 마치고 자연의 법칙에 따라 몸을 떠났습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      136,
+      187,
+      669,
+      288
+     ]
+    ],
+    "rect": [
+     136,
+     187,
+     669,
+     288
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     148,
+     184,
+     657,
+     286
+    ],
+    "ko": "비극 같던 십 년의 병이 기적을 일구었습니다.\n이끄는 스승이 없어 갈라지기는커녕 승가는 하나가 되었습니다.\n그를 함께 간병한 헌신으로 맺어진 대중은 크게 불어나,\n고요에 대한 그의 가르침을 온 세계에 펼쳤습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

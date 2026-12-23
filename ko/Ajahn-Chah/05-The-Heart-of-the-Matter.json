@@ -1,0 +1,606 @@
+[
+ {
+  "img": "images/05-The-Heart-of-the-Matter-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      285,
+      293,
+      520,
+      378
+     ]
+    ],
+    "rect": [
+     285,
+     293,
+     520,
+     378
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     277,
+     282,
+     523,
+     330
+    ],
+    "ko": "수행의 핵심",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "fs": 28.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     277,
+     330,
+     523,
+     376
+    ],
+    "ko": "아잔 차의 명상 가르침",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      480,
+      146,
+      704,
+      267
+     ]
+    ],
+    "rect": [
+     480,
+     146,
+     704,
+     267
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     462,
+     137,
+     724,
+     269
+    ],
+    "ko": "팔정도는 계(실라)와\n삼매(사마디)와 지혜(빤냐)의\n온전한 수련입니다.\n야자나무가 거친 흙물을 빨아\n달고 맑은 코코넛 물을 만들듯,\n마음도 거친 처음을 세련된\n지혜로 바꿉니다.",
+    "align": "center",
+    "em": 13.25,
+    "dark": false,
+    "fs": 13.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      270,
+      334,
+      531,
+      422
+     ]
+    ],
+    "rect": [
+     270,
+     334,
+     531,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     263,
+     327,
+     540,
+     426
+    ],
+    "ko": "모든 것은 베풂에서 시작합니다.\n물건을 베풀면 놓아 버리기에 익숙해집니다.\n계를 지키면 수행이 나아가는 데 필요한\n평안과 자존감이 생깁니다.\n참된 행복은 청정한 계행에서 태어납니다.",
+    "align": "center",
+    "em": 13.5,
+    "dark": false,
+    "fs": 14.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      264,
+      334,
+      539,
+      424
+     ]
+    ],
+    "rect": [
+     264,
+     334,
+     539,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     255,
+     326,
+     550,
+     426
+    ],
+    "ko": "호흡에 대한 마음챙김은 왕관의 보석입니다.\n들숨에 ‘붓’, 날숨에 ‘도’ 하고\n마음속으로 외웁니다. ‘붓도(Buddho)’는\n미혹 없는 앎, 곧 마음을 깨우고\n어두운 방을 밝히는 알아차림입니다.",
+    "align": "center",
+    "em": 13.75,
+    "dark": false,
+    "fs": 14.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      546,
+      125,
+      734,
+      312
+     ]
+    ],
+    "rect": [
+     546,
+     125,
+     734,
+     312
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     534,
+     128,
+     746,
+     310
+    ],
+    "ko": "마음은 의자가 하나뿐인\n방과 같습니다. 마음챙김이\n문을 마주한 그 자리에\n굳건히 앉아 있으면,\n들어오는 손님은 누구든\n바로 알아차립니다. 빈\n의자가 없으니 어떤 손님도\n오래 머물지 못합니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      200,
+      370,
+      605,
+      446
+     ]
+    ],
+    "rect": [
+     200,
+     370,
+     605,
+     446
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     174,
+     362,
+     630,
+     447
+    ],
+    "ko": "명상은 앉는 것만이 아닙니다. 서든 걷든 앉든\n눕든 늘 알아차리십시오. 일상에 쉽게 스며드는\n한결같은 마음챙김의 리듬을 세우십시오.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      475,
+      62,
+      720,
+      136
+     ]
+    ],
+    "rect": [
+     475,
+     62,
+     720,
+     136
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     463,
+     57,
+     732,
+     135
+    ],
+    "ko": "마음은 거친 물소와 같고, 마음 상태는\n벼와 같습니다. 물소를 풀어 먹이되\n늘 지켜보십시오. 벼로 가면 마음챙김의\n대나무 막대로 단호히 돌려세우십시오.",
+    "align": "center",
+    "em": 13.0,
+    "dark": false,
+    "fs": 13.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      194,
+      397,
+      608,
+      446
+     ]
+    ],
+    "rect": [
+     194,
+     397,
+     608,
+     446
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     177,
+     386,
+     628,
+     452
+    ],
+    "ko": "지혜를 바로 가로막는 것은 다섯 가지 장애, 통찰을 무디게 하는\n마음의 덤불입니다. 금의 순도를 떨어뜨리는 잡금속과 같습니다.\n이 뒤엉킨 덩굴을 적이 아니라 스승으로 대하십시오.",
+    "align": "center",
+    "em": 14.25,
+    "dark": false,
+    "fs": 15.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      195,
+      395,
+      611,
+      446
+     ]
+    ],
+    "rect": [
+     195,
+     395,
+     611,
+     446
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     177,
+     384,
+     630,
+     452
+    ],
+    "ko": "좋든 나쁘든 어떤 마음 상태가 일어나면 도끼 하나로 끊으십시오.\n‘마이 내’(변하기 마련이다). 모든 것은 변합니다. 이 불안정함을 보면\n마음을 흩뜨리던 것들은 저절로 값어치를 잃습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      194,
+      397,
+      608,
+      446
+     ]
+    ],
+    "rect": [
+     194,
+     397,
+     608,
+     446
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     177,
+     386,
+     628,
+     452
+    ],
+    "ko": "평소의 생각은 가만있지 못하는 원숭이처럼 들떠 있습니다.\n지혜로운 살핌은 거미줄의 거미와 같습니다. 고요히 깨어 있다가\n무언가 걸릴 때만 달려 나가고, 다시 고요로 돌아옵니다.",
+    "align": "center",
+    "em": 14.25,
+    "dark": false,
+    "fs": 15.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      190,
+      395,
+      613,
+      446
+     ]
+    ],
+    "rect": [
+     190,
+     395,
+     613,
+     446
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     174,
+     384,
+     630,
+     452
+    ],
+    "ko": "마음이 고요해지면 생생한 표상(니밋따)이 나타날 수 있습니다.\n속이는 것이니 좇지도 두려워하지도 마십시오.\n맑은 고요의 겉껍질일 뿐입니다. 곧바로 마음 자체를 보십시오.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      485,
+      130,
+      712,
+      314
+     ]
+    ],
+    "rect": [
+     485,
+     130,
+     712,
+     314
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     476,
+     112,
+     724,
+     319
+    ],
+    "ko": "해탈한 마음은 세상\n안에 있지만 세상에\n속하지 않습니다.\n한 병에 든 기름과 물처럼,\n같은 자리를 나누면서도\n결코 섞이지 않습니다.\n번뇌가 마음에 달라붙지\n않은 채 세상을 겪습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      344,
+      747,
+      437
+     ]
+    ],
+    "rect": [
+     56,
+     344,
+     747,
+     437
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     47,
+     339,
+     756,
+     435
+    ],
+    "ko": "깊은 염오가 일어납니다. 세상을 미워하는 것이 아니라,\n몸과 마음의 홀림에서 깨어나는 것입니다. 원숭이가 염오를 느끼는\n것이 아니라, 원숭이로 사는 일 자체를 염오하는 것입니다.",
+    "align": "center",
+    "em": 22,
+    "dark": true,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-The-Heart-of-the-Matter-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      158,
+      307,
+      648,
+      376
+     ]
+    ],
+    "rect": [
+     158,
+     307,
+     648,
+     376
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     132,
+     300,
+     671,
+     378
+    ],
+    "ko": "사마타(고요)와 위빳사나(통찰)가 하나의 흐름으로 만납니다.\n삼매의 평화가 깊은 지혜를 품습니다. 어디에 앉든 더없이\n고요하면서도 흘러갑니다. ‘흐르는 고요’입니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,901 @@
+[
+ {
+  "img": "images/02-Off-the-Beaten-Track-01-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-01z.png",
+    "patch_rect": [
+     194,
+     0,
+     607,
+     198
+    ],
+    "rect": [
+     194,
+     0,
+     607,
+     198
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     218.73000000000002,
+     45,
+     583.53,
+     77
+    ],
+    "ko": "귀신 나오는 숲에 들다",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     220,
+     68,
+     581,
+     149
+    ],
+    "ko": "1954년 3월 8일, 아잔 차와 제자들은 덩굴을\n치는 마을 사람들을 따라 퐁 숲에 들었습니다.\n세속의 안락에서 먼 안식처를 찾아, 주민들이\n두려워하는 울창한 밀림에 발을 디뎠습니다.",
+    "align": "center",
+    "em": 13.5,
+    "fs": 14.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-02-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-02z.png",
+    "patch_rect": [
+     8,
+     217,
+     339,
+     417
+    ],
+    "rect": [
+     8,
+     217,
+     339,
+     417
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     37.28,
+     251,
+     307.2,
+     285
+    ],
+    "ko": "수호신의 눈 아래 자리 잡다",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     39,
+     277,
+     305,
+     379
+    ],
+    "ko": "마을 사람들이 큰 망고나무 아래 소박한\n대나무 오두막을 서둘러 지었습니다.\n사나운 수호신 포 댕이 나무를 지키며\n침입자를 파멸시킨다는 전설이 있었지만,\n스님들은 태연히 명상할 뿐이었습니다.",
+    "align": "center",
+    "em": 14.0,
+    "fs": 14.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-03-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-03z.png",
+    "patch_rect": [
+     429,
+     27,
+     793,
+     220
+    ],
+    "rect": [
+     429,
+     27,
+     793,
+     220
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     461.75,
+     52,
+     762.5,
+     89
+    ],
+    "ko": "상서로운 경계",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     463,
+     81,
+     760,
+     188
+    ],
+    "ko": "첫 포살일 달빛 아래, 아잔 차가 법문할\n때 눈부신 혜성이 하늘을 갈랐습니다.\n그는 말을 끊지 않은 채,\n혜성이 떨어진 길로 150라이에 이르는\n사원 땅의 경계를 정했습니다.",
+    "align": "center",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-04-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-04z.png",
+    "patch_rect": [
+     193,
+     34,
+     584,
+     190
+    ],
+    "rect": [
+     193,
+     34,
+     584,
+     190
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     214.02500000000003,
+     47,
+     562.975,
+     80
+    ],
+    "ko": "검박함이라는 도가니",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     72,
+     560,
+     174
+    ],
+    "ko": "왓 빠퐁은 자본 없이 지어졌습니다. 율(위나야)을\n엄격히 지킨 아잔 차는 모금을 거절했습니다.\n스님들은 신심 있는 마을 사람들의 보시에만\n의지했고, 지을 돈이 생기지 않으면\n없는 대로 지냈습니다.",
+    "align": "center",
+    "em": 14.0,
+    "fs": 14.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-05-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-05z.png",
+    "patch_rect": [
+     378,
+     16,
+     800,
+     149
+    ],
+    "rect": [
+     378,
+     16,
+     800,
+     149
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     395.42,
+     26,
+     782.6600000000001,
+     59
+    ],
+    "ko": "나무를 달여 가사를 물들이다",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     397,
+     51,
+     780,
+     134
+    ],
+    "ko": "스님들은 두꺼운 무명 가사 세 벌만 지녔고,\n해지면 손으로 조각을 덧대 기웠습니다.\n다 함께 하는 염색은 고된 일이어서, 바라밀나무 조각을\n장작불에 몇 시간씩 달여 물을 우려냈습니다.",
+    "align": "center",
+    "em": 14.0,
+    "fs": 14.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-06-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-06z.png",
+    "patch_rect": [
+     205,
+     34,
+     596,
+     190
+    ],
+    "rect": [
+     205,
+     34,
+     596,
+     190
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     226.02500000000003,
+     44,
+     574.975,
+     78
+    ],
+    "ko": "찰밥으로 버티다",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     228,
+     70,
+     572,
+     173
+    ],
+    "ko": "탁발 음식이 몹시 모자라 맨 찰밥만\n들고 돌아오는 날이 많았습니다.\n매치(여성 출가자)들은 스님들이 남긴 음식으로\n버텼고, 한번은 바나나 세 개를 얇게 저며\n온 대중이 나누어 먹었습니다.",
+    "align": "center",
+    "em": 14.25,
+    "fs": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-07-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-07z.png",
+    "patch_rect": [
+     13,
+     35,
+     394,
+     196
+    ],
+    "rect": [
+     13,
+     35,
+     394,
+     196
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34.2,
+     48,
+     373.8,
+     83
+    ],
+    "ko": "열병을 견디다",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     36,
+     75,
+     371,
+     179
+    ],
+    "ko": "말라리아가 초기 대중을 휩쓸었습니다. 스님들은\n지극한 인내를 닦으려 병원을 마다하고,\n몹시 쓴 보라펫 덩굴로 열을 다스렸습니다.\n온몸이 펄펄 끓어도 아잔 차는 현대 약을\n사양하고 깊은 명상에 들었습니다.",
+    "align": "center",
+    "em": 14.25,
+    "fs": 15.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      138,
+      38,
+      261,
+      69
+     ],
+     [
+      544,
+      38,
+      659,
+      69
+     ]
+    ],
+    "rect": [
+     138,
+     38,
+     659,
+     69
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     133,
+     32,
+     264,
+     68
+    ],
+    "ko": "전사 왕",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     539,
+     32,
+     664,
+     68
+    ],
+    "ko": "할아버지",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-08z.png",
+    "patch_rect": [
+     113,
+     327,
+     687,
+     446
+    ],
+    "rect": [
+     113,
+     327,
+     687,
+     446
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128.8,
+     341,
+     671.2,
+     373
+    ],
+    "ko": "스승의 두 시절",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     130,
+     365,
+     669,
+     430
+    ],
+    "ko": "1950년대의 아잔 차는 극도의 규율로 제자들을 벼린 매서운 전사 왕이었고,\n수십 년 뒤에는 서양인들이 사랑한 껄껄 웃는 할아버지였습니다.\n초기의 도가니는 굽힘 없는 모습을 요구했습니다.",
+    "align": "center",
+    "em": 14.25,
+    "fs": 15.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-09-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-09z.png",
+    "patch_rect": [
+     273,
+     118,
+     529,
+     376
+    ],
+    "rect": [
+     273,
+     118,
+     529,
+     376
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     286.64,
+     160,
+     514.1,
+     213
+    ],
+    "ko": "고요한 일과의\n수레바퀴",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     204,
+     512,
+     332
+    ],
+    "ko": "삶은 가차 없는 쳇바퀴였습니다.\n새벽 3시 종이 울리면 곧바로\n모였습니다. 다 함께 숲길을 쓸고,\n무거운 석유통을 대나무 장대에\n메어 우물물을 날랐습니다.\n모두 온전한 침묵 속에\n마음을 챙겨 했습니다.",
+    "align": "center",
+    "em": 12.75,
+    "fs": 13.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-10-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-10z.png",
+    "patch_rect": [
+     168,
+     0,
+     632,
+     168
+    ],
+    "rect": [
+     168,
+     0,
+     632,
+     168
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     238.0,
+     43,
+     562.0,
+     76
+    ],
+    "ko": "앉아서 밤을 새우다",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     68,
+     560,
+     149
+    ],
+    "ko": "포살일이면 대중은 아예 잠을 자지 않았습니다.\n스님들은 밤새 어두운 숲에 꼿꼿이 앉아 고통과\n피로와 싸웠습니다. 스승의 매서운 눈이 무서워\n아무도 먼저 자세를 풀지 못했습니다.",
+    "align": "center",
+    "em": 13.5,
+    "fs": 14.2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-11-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-11z.png",
+    "patch_rect": [
+     145,
+     341,
+     655,
+     450
+    ],
+    "rect": [
+     145,
+     341,
+     655,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     161.22000000000003,
+     357,
+     638.78,
+     389
+    ],
+    "ko": "담마라는 코코넛",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     163,
+     380,
+     636,
+     441
+    ],
+    "ko": "아잔 차는 담마가 코코넛 같아서 위도 아래도 없다고 가르쳤습니다.\n수행은 앉는 데 있지 않고, 하루의 모든 자세에서 마음챙김을 둥근\n공처럼 끊임없이 이어 가는 데 있었습니다.",
+    "align": "center",
+    "em": 13.0,
+    "fs": 13.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-12-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-12z.png",
+    "patch_rect": [
+     190,
+     0,
+     613,
+     186
+    ],
+    "rect": [
+     190,
+     0,
+     613,
+     186
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     207.7,
+     42,
+     594.1,
+     76
+    ],
+    "ko": "세속의 분노를 가라앉히다",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     209,
+     68,
+     592,
+     151
+    ],
+    "ko": "엄격한 수행을 보고 스님들이 우물물을 차지했다고\n오해한 마을 사람들이 분노했습니다. 아잔 차는 재가자용\n깨끗한 물독을 따로 둔 것뿐이라고 차분히 설명해,\n성난 촌장을 평생의 제자로 만들었습니다.",
+    "align": "center",
+    "em": 14.0,
+    "fs": 14.7,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-13-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-13z.png",
+    "patch_rect": [
+     50,
+     11,
+     457,
+     198
+    ],
+    "rect": [
+     50,
+     11,
+     457,
+     198
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67.5,
+     54,
+     440.75,
+     88
+    ],
+    "ko": "파파야 도둑 잡기",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     69,
+     80,
+     438,
+     163
+    ],
+    "ko": "주민들이 사원 과일을 훔치자, 아잔 차는 폭력\n없는 덫을 놓았습니다. 스님들이 어둠 속 도망길에\n큰 가시덤불을 끌어다 두자, 놀란 도둑들은 큰 해\n없이 따끔한 업의 교훈을 얻었습니다.",
+    "align": "center",
+    "em": 14.0,
+    "fs": 14.7,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-14-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-14z.png",
+    "patch_rect": [
+     416,
+     11,
+     769,
+     180
+    ],
+    "rect": [
+     416,
+     11,
+     769,
+     180
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     430.32,
+     49,
+     753.6800000000001,
+     81
+    ],
+    "ko": "모든 존재의 안식처",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     432,
+     72,
+     751,
+     148
+    ],
+    "ko": "사원은 사람만의 안식처가 아니었습니다.\n아잔 차는 원치 않는 개를 숲에 버리지 못하게\n엄격히 막아, 토종 다람쥐와 멧닭을 다음\n세대까지 지켰습니다.",
+    "align": "center",
+    "em": 12.75,
+    "fs": 13.4,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-15-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/02-15z.png",
+    "patch_rect": [
+     176,
+     288,
+     627,
+     450
+    ],
+    "rect": [
+     176,
+     288,
+     627,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     194.5,
+     324,
+     609.7,
+     356
+    ],
+    "ko": "청정한 계행으로 이기다",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     196,
+     347,
+     607,
+     422
+    ],
+    "ko": "도시의 학승들은 처음에 숲속 스님들을 거친 이단아로 얕보았습니다.\n아잔 차는 조용한 외교와 흠 없는 규율,\n깊은 겸손으로 비판을 잠재워 깊은 존경을 얻고,\n검박한 전통의 부인할 수 없는 힘을 증명했습니다.",
+    "align": "center",
+    "em": 12.5,
+    "fs": 13.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

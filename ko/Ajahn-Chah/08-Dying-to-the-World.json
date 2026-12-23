@@ -1,0 +1,912 @@
+[
+ {
+  "img": "images/08-Dying-to-the-World-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      234,
+      171,
+      570,
+      291
+     ]
+    ],
+    "rect": [
+     234,
+     171,
+     570,
+     291
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     150,
+     570,
+     207
+    ],
+    "ko": "세상을 버리고",
+    "align": "center",
+    "em": 36,
+    "dark": false,
+    "fs": 37.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     206,
+     578,
+     242
+    ],
+    "ko": "왓 빠퐁의 숲속 여성 출가자들",
+    "align": "center",
+    "em": 21,
+    "fs": 22.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     242,
+     578,
+     289
+    ],
+    "ko": "계(실라)·정진(위리야)·지혜(빤냐)의 기록\n아잔 차의 생애에서",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      150,
+      336,
+      651,
+      418
+     ]
+    ],
+    "rect": [
+     150,
+     336,
+     651,
+     418
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     140,
+     327,
+     662,
+     426
+    ],
+    "ko": "역사 속 비구니 승가는 천여 년 전에 사라졌습니다.\n동남아시아에서 출가를 바라는 여성들은 매치의 흰옷을 입었습니다.\n여덟 계를 지키며 살았지만, 사회는 오랫동안 이들을 공덕을 지으려\n절에서 봉사하는 신심 깊은 여인으로만 보았습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      120,
+      35,
+      256,
+      66
+     ],
+     [
+      563,
+      35,
+      667,
+      66
+     ],
+     [
+      67,
+      352,
+      741,
+      448
+     ]
+    ],
+    "rect": [
+     67,
+     35,
+     741,
+     448
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     112,
+     31,
+     264,
+     64
+    ],
+    "ko": "공덕을 구하는 이",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     552,
+     31,
+     677,
+     64
+    ],
+    "ko": "사마나",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     342,
+     576,
+     379
+    ],
+    "ko": "두 길의 견줌",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     371,
+     752,
+     400
+    ],
+    "ko": "전통: 사원의 일꾼. 공덕을 구함. 사회의 혜택에 기댐.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     393,
+     752,
+     422
+    ],
+    "ko": "아잔 차의 길: 숲속 고행자. 열반을 구함. 번뇌와 정면으로 싸움.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     419,
+     752,
+     446
+    ],
+    "ko": "“여기 있는 비구, 사미, 매치 모두가 사마나요. 사마나의 의무를 아시오.”",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      192,
+      352,
+      611,
+      427
+     ]
+    ],
+    "rect": [
+     192,
+     352,
+     611,
+     427
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     172,
+     340,
+     633,
+     432
+    ],
+    "ko": "핌 우타이꼰은 출가하여 대중을 일으키기에 앞서 무서운\n시험을 거쳐야 했습니다. 귀신이 나온다는 외딴 숲속 빈터에서\n홀로 견디는 것이었습니다. 그는 어둠과 귀신의 두려움을 견뎠고,\n1956년 아잔 차가 출가시켜 매치 구역이 세워졌습니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      229,
+      173,
+      576,
+      296
+     ]
+    ],
+    "rect": [
+     229,
+     173,
+     576,
+     296
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     191,
+     154,
+     612,
+     314
+    ],
+    "ko": "수련은 번뇌를 상대로 한 가차 없는\n전쟁이었습니다. 매치들은 새벽 3시에\n일어나 발우 하나로 하루 한 끼를 먹었고,\n음식이 모자랄 때는 밥과 소금만 먹었습니다.\n아잔 차는 가르쳤습니다. “음식을 약으로\n보시오. 몸을 지탱할 만큼만 드시오.”",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      206,
+      342,
+      597,
+      442
+     ]
+    ],
+    "rect": [
+     206,
+     342,
+     597,
+     442
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     329,
+     563,
+     366
+    ],
+    "ko": "화합의 기둥",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     361,
+     608,
+     396
+    ],
+    "ko": "아잔 차가 매치들의 수행을 지키려 지은 엄격한 고유 규율(위나야)",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     383,
+     627,
+     447
+    ],
+    "ko": "몸: 검소함, 엄격한 분리, 마음 챙긴 노동\n말: 고귀한 침묵, 잡담을 삼감\n마음: 그릇된 견해를 뿌리 뽑음, 자애로 병자를 돌봄",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      534,
+      109,
+      760,
+      322
+     ]
+    ],
+    "rect": [
+     534,
+     109,
+     760,
+     322
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     525,
+     77,
+     769,
+     115
+    ],
+    "ko": "덫에서 벗어나다",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     527,
+     104,
+     767,
+     363
+    ],
+    "ko": "아잔 차가 들려준\n재가 생활 이야기에\n젊은 분유(Boonyu)는\n자신의 자유를\n깨달았습니다.\n자식은 목에 걸린 올가미,\n배우자는 팔을 묶은 밧줄,\n재산은 다리에 찬 족쇄.\n그는 출가했고, 마침내\n사랑받는 으뜸 매치가\n되었습니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      211,
+      362,
+      592,
+      437
+     ]
+    ],
+    "rect": [
+     211,
+     362,
+     592,
+     437
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     350,
+     615,
+     442
+    ],
+    "ko": "명상과 쉼 없는 마음 챙긴 노동이 번갈아 이어졌습니다.\n매치들은 고귀한 침묵 속에 밭을 가꾸고,\n백 명이 넘는 출가 대중의 음식을 마련하고, 사원 담장을\n쌓을 벽돌 수천 장을 자랑스레 구워 냈습니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-09-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/08-09z.png",
+    "patch_rect": [
+     6,
+     27,
+     410,
+     216
+    ],
+    "rect": [
+     6,
+     27,
+     410,
+     216
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     47.7,
+     57,
+     366.40000000000003,
+     186
+    ],
+    "ko": "법랍 높은 매치들은 멀고\n거친 숲에서 두타행(뚜동)을 하도록\n허락받았습니다. 소박한 우산 천막(끌롯)\n아래 홀로 지내며, 들짐승과 사나운 귀신에\n대한 두려움을 정면으로 마주했고, 깊은\n깨어 있음과 정신의 힘을 열었습니다.",
+    "align": "center",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      192,
+      144,
+      614,
+      325
+     ]
+    ],
+    "rect": [
+     192,
+     144,
+     614,
+     325
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     136,
+     638,
+     181
+    ],
+    "ko": "담마의 사랑",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     176,
+     636,
+     328
+    ],
+    "ko": "아잔 차는 추문을 막으려고 엄격히 거리를 두었습니다.\n매치들과 따로 말하는 일이 드물었고\n눈도 마주치지 않았습니다.\n“듣기 좋은 말을 해 주는 세속의 사랑이 아니오.\n떨어져 있어도 나는 여러분 모두와\n마음이 통함을 느끼오.”",
+    "align": "center",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      133,
+      362,
+      669,
+      438
+     ]
+    ],
+    "rect": [
+     133,
+     362,
+     669,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     98,
+     343,
+     704,
+     378
+    ],
+    "ko": "파인애플 나누기",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     100,
+     370,
+     702,
+     446
+    ],
+    "ko": "귀하고 이국적인 파인애플이 밭에서 자라자, 아잔 차는 꼭 열다섯 조각으로\n똑같이 나누게 했습니다. 비구 여덟과 매치 일곱의 몫이었습니다. 그의 엄격한\n공평함으로 모두가 출가 생활의 소박한 즐거움을 똑같이 나누었습니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      214,
+      141,
+      590,
+      328
+     ]
+    ],
+    "rect": [
+     214,
+     141,
+     590,
+     328
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     147,
+     638,
+     217
+    ],
+    "ko": "지혜의 토대는\n훈계를 받아들이는 것",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     208,
+     636,
+     318
+    ],
+    "ko": "아잔 차는 이를 조는 제자를 막대기로 치는\n선사에 견주었습니다. 그는 매치들에게 옳든\n그르든 모든 비판을 그저 “고맙습니다” 하고\n받아들이며 자만을 놓아 버리라고 했습니다.",
+    "align": "center",
+    "em": 19.0,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      107,
+      78,
+      307,
+      141
+     ],
+     [
+      78,
+      149,
+      333,
+      224
+     ],
+     [
+      78,
+      232,
+      333,
+      378
+     ],
+     [
+      483,
+      211,
+      698,
+      254
+     ],
+     [
+      538,
+      421,
+      643,
+      446
+     ]
+    ],
+    "rect": [
+     78,
+     78,
+     698,
+     446
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     73,
+     328,
+     124
+    ],
+    "ko": "오온이라는 짐",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     128,
+     336,
+     209
+    ],
+    "ko": "아름다운 찻잔은\n깨질 때까지 근심을 일으킨다고\n아잔 차는 가르쳤습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     219,
+     336,
+     373
+    ],
+    "ko": "“괴로움은 집착과 함께 오오.\n오온의 짐을 내려놓으면\n가벼움을 느낄 것이오.\n그 참된 본성을 보는 것이\n해탈이오.”",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     477,
+     201,
+     704,
+     257
+    ],
+    "ko": "물질, 느낌, 인식,\n형성, 의식",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     512,
+     413,
+     669,
+     448
+    ],
+    "ko": "해탈",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      253,
+      141,
+      550,
+      328
+     ]
+    ],
+    "rect": [
+     253,
+     141,
+     550,
+     328
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     140,
+     638,
+     212
+    ],
+    "ko": "낮과 밤이 쉼 없이\n지나갑니다",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     204,
+     636,
+     325
+    ],
+    "ko": "아잔 차는 매치들에게 부처님의\n궁극의 물음을 마주하라고 했습니다.\n“지금 무엇을 하고 있는가?\n이제 사마나답게 처신하고 있는가?”",
+    "align": "center",
+    "em": 21,
+    "fs": 22.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

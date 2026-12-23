@@ -1,0 +1,731 @@
+[
+ {
+  "img": "images/09-From-Distant-Lands-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      242,
+      69,
+      562,
+      123
+     ],
+     [
+      272,
+      136,
+      531,
+      170
+     ]
+    ],
+    "rect": [
+     242,
+     69,
+     562,
+     170
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     55,
+     563,
+     100
+    ],
+    "ko": "깨달음의 벽화",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "fs": 28.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     89,
+     563,
+     122
+    ],
+    "ko": "아잔 차와 서양 승가",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     126,
+     563,
+     176
+    ],
+    "ko": "깊은 문화의 부딪침이 온 세계의\n수행 계보로 바뀌었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      237,
+      325,
+      581,
+      426
+     ]
+    ],
+    "rect": [
+     237,
+     325,
+     581,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     214,
+     319,
+     604,
+     429
+    ],
+    "ko": "1967년, 키가 우뚝한 미국인 아잔 수메도가\n왓 빠퐁에 왔습니다. 아잔 차는 그에게서\n어린 시절 영화에서 본 카우보이를 보았습니다.\n이 뜻밖의 업의 인연에서\n드넓은 서양 승가가 시작되었습니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": false,
+    "fs": 16.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      219,
+      208,
+      590,
+      286
+     ]
+    ],
+    "rect": [
+     219,
+     208,
+     590,
+     286
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     206,
+     198,
+     604,
+     291
+    ],
+    "ko": "아잔 차는 말이 아니라 직접 겪는 일로 가르쳤습니다.\n“뜨거운 물은 이름일 뿐이오. 손가락을 담가 보고\n아시오.” 물소를 이끌듯, 그는 부드럽고 끈기 있게\n율(위나야)의 밧줄을 당겨 서양인들을 길렀습니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      211,
+      72,
+      589,
+      146
+     ]
+    ],
+    "rect": [
+     211,
+     72,
+     589,
+     146
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     206,
+     67,
+     594,
+     146
+    ],
+    "ko": "서양인들은 개인의 자유를 귀히 여기며 왔습니다. 아잔 차의\n처방은 율(위나야)이었습니다. 스승의 발을 씻기는 것 같은 대중의\n의례가 강한 ‘나’와 맞부딪쳤고, 함께 지키는 규율에 자신을 맡기자\n고집스러운 개인주의 대신 깊은 내면의 자유가 자리했습니다.",
+    "align": "center",
+    "em": 13.25,
+    "dark": false,
+    "fs": 13.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      176,
+      365,
+      627,
+      438
+     ],
+     [
+      575,
+      217,
+      606,
+      232
+     ],
+     [
+      570,
+      290,
+      600,
+      309
+     ]
+    ],
+    "rect": [
+     176,
+     217,
+     627,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     355,
+     636,
+     390
+    ],
+    "ko": "마음의 건축",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     382,
+     634,
+     443
+    ],
+    "ko": "태국인의 마음은 ‘소박한 오두막’ 같아 어수선하지 않지만 넓히기\n어려웠습니다. 서양인의 마음은 지적인 의심과 죄책감으로 어수선한\n‘큰 집’이었습니다. 치우기는 몹시 힘들어도, 치우고 나면 놀랍도록 넓었습니다.",
+    "align": "center",
+    "em": 13.25,
+    "fs": 13.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     570,
+     209,
+     613,
+     235
+    ],
+    "ko": "의심",
+    "align": "center",
+    "em": 11.5,
+    "dark": false,
+    "fs": 12.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     562,
+     290,
+     608,
+     309
+    ],
+    "ko": "죄책감",
+    "align": "center",
+    "em": 10.5,
+    "fs": 11.0,
+    "dark": false,
+    "angle": 8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      176,
+      365,
+      627,
+      438
+     ]
+    ],
+    "rect": [
+     176,
+     365,
+     627,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     352,
+     636,
+     387
+    ],
+    "ko": "고난의 용광로",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     379,
+     634,
+     446
+    ],
+    "ko": "기운 빠지는 더위와 열대 열병, 무거운 찰밥이 극한을 시험했습니다.\n아잔 차의 처방은 ‘옷톤(Ot Ton)’, 곧 참고 견디기였습니다.\n고난은 벌이 아니라 그릇된 견해를 태우는 꼭 필요한 용광로였습니다.",
+    "align": "center",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     336,
+     57,
+     467,
+     81
+    ],
+    "ko": "옷톤 · 참고 견딤",
+    "align": "center",
+    "em": 14,
+    "fs": 14.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      176,
+      365,
+      627,
+      438
+     ]
+    ],
+    "rect": [
+     176,
+     365,
+     627,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     351,
+     636,
+     386
+    ],
+    "ko": "흐름을 거슬러",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     378,
+     634,
+     447
+    ],
+    "ko": "수행은 마음의 ‘급류’를 헤쳐 가는 일이었습니다.\n아잔 차는 발우 속에 단 음식과 짠 음식을 섞게 하여 일부러 욕망을\n꺾고 숨은 갈애를 드러내며, 집착을 정면으로 마주하게 했습니다.",
+    "align": "center",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      176,
+      365,
+      627,
+      438
+     ]
+    ],
+    "rect": [
+     176,
+     365,
+     627,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     352,
+     636,
+     387
+    ],
+    "ko": "능숙한 방편인 유머",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     379,
+     634,
+     446
+    ],
+    "ko": "서양인들이 권위를 불신함을 느낀 아잔 차는 딱딱한 위계를\n버렸습니다. 날카로운 유머와 어설픈 도마뱀 사냥 같은 순간으로 잘난\n마음을 녹이고, 따뜻함과 꾸밈없는 기쁨으로 깊은 믿음을 쌓았습니다.",
+    "align": "center",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      176,
+      365,
+      627,
+      438
+     ]
+    ],
+    "rect": [
+     176,
+     365,
+     627,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     353,
+     636,
+     388
+    ],
+    "ko": "흙을 나르다",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     380,
+     634,
+     445
+    ],
+    "ko": "포살당을 지을 흙을 끝없이 나르며 비구들은 한계에 이르렀습니다.\n자리가 바뀌었다가 도로 바뀌자 짜증은 극에 달했습니다. 참된 일은 흙을\n나르는 것이 아니라, 짜증을 알아차리고 놓아 버리는 것이었습니다.",
+    "align": "center",
+    "em": 14.25,
+    "fs": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      176,
+      365,
+      627,
+      438
+     ]
+    ],
+    "rect": [
+     176,
+     365,
+     627,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     351,
+     636,
+     386
+    ],
+    "ko": "왓 빠 나나찻",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     378,
+     634,
+     447
+    ],
+    "ko": "사람이 늘자 아잔 차는 화장터 숲에 분원을 세웠습니다.\n이 국제 사원에서 서양 비구들은 스스로 살림을 꾸리며,\n이끄는 일과 통역과 대중의 화합이라는 무거운 책임을 배웠습니다.",
+    "align": "center",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      400,
+      299,
+      693,
+      397
+     ]
+    ],
+    "rect": [
+     400,
+     299,
+     693,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     392,
+     289,
+     701,
+     326
+    ],
+    "ko": "세 단계의 길",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     392,
+     316,
+     701,
+     398
+    ],
+    "ko": "1. 흰옷의 예비 수행자는 봉사하며 기초를 익혔고,\n2. 주황 가사의 사미는 열 가지 계를 지켰으며,\n3. 비구로 구족계를 받아\n온전히 새사람이 되었습니다.",
+    "align": "center",
+    "em": 14,
+    "fs": 14.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-12-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/09-12z.png",
+    "patch_rect": [
+     125,
+     313,
+     676,
+     449
+    ],
+    "rect": [
+     125,
+     313,
+     676,
+     449
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     161.51999999999998,
+     321,
+     640.8,
+     355
+    ],
+    "ko": "흔들리지 않는 산",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     163,
+     345,
+     638,
+     436
+    ],
+    "ko": "아잔 차는 순수한 담마로 두 세계를 이었습니다.\n제자들에게 그는 흔들리지 않는 산이었습니다.\n문화의 집착을 걷어 내고, 놓아 버림의 깊은 고요에\n뿌리내린 하나 된 세계 승가를 일구었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

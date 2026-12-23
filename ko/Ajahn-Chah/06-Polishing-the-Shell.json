@@ -1,0 +1,740 @@
+[
+ {
+  "img": "images/06-Polishing-the-Shell-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      240,
+      82,
+      562,
+      192
+     ]
+    ],
+    "rect": [
+     240,
+     82,
+     562,
+     192
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     72,
+     570,
+     136
+    ],
+    "ko": "소라고둥을 닦듯이",
+    "align": "center",
+    "em": 31,
+    "dark": false,
+    "fs": 32.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     138,
+     570,
+     183
+    ],
+    "ko": "아잔 차의 출가 수행 지도",
+    "align": "center",
+    "em": 21,
+    "fs": 22.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      211,
+      61,
+      592,
+      152
+     ]
+    ],
+    "rect": [
+     211,
+     61,
+     592,
+     152
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     183,
+     56,
+     622,
+     91
+    ],
+    "ko": "터를 닦다",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     185,
+     84,
+     620,
+     152
+    ],
+    "ko": "1954년 왓 빠퐁. 아잔 차는 엄격한 숲속 사원을\n일구었습니다. 그의 사명은 참된 비구를 길러\n세속의 먼지를 쓸고 청정한 평화를 드러내는 것이었습니다.",
+    "align": "center",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      210,
+      61,
+      597,
+      152
+     ]
+    ],
+    "rect": [
+     210,
+     61,
+     597,
+     152
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     183,
+     51,
+     622,
+     86
+    ],
+    "ko": "시험의 때",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     185,
+     78,
+     620,
+     154
+    ],
+    "ko": "“쉽게 출가하면 쉽게 환속한다.” 새로 온 이들은 홀로\n남겨져 침묵과 무관심으로 시험받았습니다.\n이 방치를 견딘 이만이 준비되었음을 증명했습니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      269,
+      61,
+      602,
+      152
+     ]
+    ],
+    "rect": [
+     269,
+     61,
+     602,
+     152
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     57,
+     622,
+     91
+    ],
+    "ko": "출가",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     263,
+     84,
+     620,
+     151
+    ],
+    "ko": "해탈의 토대입니다. 아잔 차는 사미들에게 몸을\n허영심으로 보지 말고, 그저 머리카락과 손발톱과\n이와 살갗으로 보라고 가르쳤습니다.",
+    "align": "center",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      171,
+      69,
+      624,
+      173
+     ]
+    ],
+    "rect": [
+     171,
+     69,
+     624,
+     173
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     149,
+     64,
+     649,
+     101
+    ],
+    "ko": "마찰과 좌절",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     151,
+     92,
+     647,
+     169
+    ],
+    "ko": "‘토라만’은 결을 거슬러 가는 것입니다. 비구들은\n지독한 더위나 추위 속에 앉아 일부러 욕망을 꺾었고, 그렇게\n자신의 괴로움을 지켜보며 놓아 버릴 수밖에 없었습니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      325,
+      645,
+      432
+     ]
+    ],
+    "rect": [
+     160,
+     325,
+     645,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     323,
+     675,
+     359
+    ],
+    "ko": "일이 곧 담마",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     130,
+     351,
+     673,
+     427
+    ],
+    "ko": "몸으로 하는 일이 명상이었습니다.\n밤에 산길을 내는 것은 단순한 공사가 아니라,\n자신을 바치고 견디며 ‘나’를 부수는 도가니였습니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      355,
+      277,
+      707,
+      410
+     ]
+    ],
+    "rect": [
+     355,
+     277,
+     707,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     343,
+     266,
+     726,
+     303
+    ],
+    "ko": "감각적 욕망을 이기다",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     345,
+     294,
+     724,
+     416
+    ],
+    "ko": "감각적 욕망은 덫입니다. 비구들은 애욕을\n이기려고 겉모습이 아름답다는 착각을\n낱낱이 해부하는 법을 배웠고,\n아름답지 않은 몸의 실상을 관찰하며\n깊은 자유를 찾았습니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      352,
+      278,
+      712,
+      410
+     ]
+    ],
+    "rect": [
+     352,
+     278,
+     712,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     343,
+     266,
+     726,
+     303
+    ],
+    "ko": "숲길을 걷다",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     345,
+     294,
+     724,
+     416
+    ],
+    "ko": "두타행(뚜동)은 고행의 유랑입니다.\n비구들은 거친 숲과 화장터에서\n홀로 머물 곳을 찾았습니다. 흠 없는 계행\n하나만 갖추고 호랑이와 귀신에 대한 깊은\n두려움을 마주했습니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      355,
+      277,
+      707,
+      410
+     ]
+    ],
+    "rect": [
+     355,
+     277,
+     707,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     343,
+     268,
+     726,
+     309
+    ],
+    "ko": "자연 속의 스승",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     345,
+     300,
+     724,
+     415
+    ],
+    "ko": "집닭은 귀염을 받고 자라 방일합니다.\n숲닭은 늘 깨어 있고\n스스로 살아갑니다.\n참된 비구는 숲닭처럼 살아야 합니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      115,
+      50,
+      485,
+      184
+     ]
+    ],
+    "rect": [
+     115,
+     50,
+     485,
+     184
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     42,
+     508,
+     83
+    ],
+    "ko": "한결같음",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     90,
+     74,
+     506,
+     189
+    ],
+    "ko": "빠띠빠다는 바른 수행입니다. 막대를 비벼\n불을 피우듯 노력은 한결같아야 합니다.\n게으른 마음이 들 때 멈추어 쉬면\n열기는 사라집니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      154,
+      347,
+      650,
+      430
+     ]
+    ],
+    "rect": [
+     154,
+     347,
+     650,
+     430
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     129,
+     345,
+     673,
+     425
+    ],
+    "ko": "궁극의 진리. ‘마이 내’는 ‘확실하지 않다’는 뜻입니다.\n기쁨이든 아픔이든 의심이든, 무엇이 일어나도 스스로 일깨우십시오.\n‘아닐지도 모른다.’ 이 단순한 진리가 모든 집착을 뿌리 뽑습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      403,
+      42,
+      730,
+      178
+     ]
+    ],
+    "rect": [
+     403,
+     42,
+     730,
+     178
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     391,
+     45,
+     744,
+     81
+    ],
+    "ko": "중도",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     393,
+     73,
+     742,
+     172
+    ],
+    "ko": "‘포디’는 ‘딱 알맞다’는 뜻입니다.\n중도는 가만히 있는 것이 아닙니다.\n인간의 번뇌라는 거센 물살에 맞서려고\n노력을 조금 더 높이 힘껏 겨누는 것입니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      206,
+      318,
+      598,
+      414
+     ]
+    ],
+    "rect": [
+     206,
+     318,
+     598,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     194,
+     314,
+     611,
+     352
+    ],
+    "ko": "닦인 소라고둥",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     196,
+     344,
+     609,
+     414
+    ],
+    "ko": "끊임없는 마찰로 세속의 마음이 닳아 없어집니다.\n남는 것은 참된 사마나(사문)입니다.\n닦인 소라고둥처럼 청정하고, 더없이 평화로운 마음입니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

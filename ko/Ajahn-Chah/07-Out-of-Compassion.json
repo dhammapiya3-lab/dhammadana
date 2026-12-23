@@ -1,0 +1,578 @@
+[
+ {
+  "img": "images/07-Out-of-Compassion-01-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/07-01z.png",
+    "patch_rect": [
+     439,
+     17,
+     789,
+     235
+    ],
+    "rect": [
+     439,
+     17,
+     789,
+     235
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     478.15999999999997,
+     68,
+     749.76,
+     99
+    ],
+    "ko": "흐르는 고요: 연민의 마음으로",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     480,
+     91,
+     747,
+     184
+    ],
+    "ko": "아잔 차가 이산의 숲으로 돌아온 것은\n세상을 피해서가 아니라, 사람들을\n혼란에서 평화로 이끌기 위해서였습니다.\n그는 미신과 괴로움에 짓눌린 이들에게\n참된 의지처가 되었습니다.",
+    "align": "center",
+    "em": 12.75,
+    "fs": 13.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      176,
+      384,
+      626,
+      443
+     ]
+    ],
+    "rect": [
+     176,
+     384,
+     626,
+     443
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     376,
+     630,
+     444
+    ],
+    "ko": "두려움과 세속의 욕망에 떠밀려, 사람들은 거짓 의지처를 찾았습니다.\n흰개미집에 복권 번호를 빌고, 불운을 피하려 점성술에 기댔습니다.\n그런 미신이 자신들을 괴로움에 더 깊이 얽어맬 뿐임을 몰랐습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-03-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/07-03z.png",
+    "patch_rect": [
+     408,
+     294,
+     748,
+     450
+    ],
+    "rect": [
+     408,
+     294,
+     748,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     418.68,
+     334,
+     736.08,
+     434
+    ],
+    "ko": "아잔 차는 바른 견해를 알려 주었습니다.\n상서로움은 별이 아니라 덕스러운 행위에서\n온다고 가르치고, 귀신 섬기기를 버리도록\n가족들을 이끌어, 참된 보호는 오직 청정한\n마음을 닦는 데서 생김을 보여 주었습니다.",
+    "align": "center",
+    "em": 13.75,
+    "fs": 14.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      323,
+      112,
+      478,
+      349
+     ]
+    ],
+    "rect": [
+     323,
+     112,
+     478,
+     349
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     313,
+     102,
+     489,
+     363
+    ],
+    "ko": "공덕이란 세속의\n보답을 바라고\n물건을 바치는 것만이\n아닙니다. 참된 공덕은\n마음속을 맑히는\n일입니다. 아잔 차는\n해로운 버릇을\n버리지 않고 공덕을\n짓는 것은 소금 없이\n생고기를 두는 것과\n같아 반드시 썩는다고\n가르쳤습니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      51,
+      98,
+      214,
+      371
+     ]
+    ],
+    "rect": [
+     51,
+     98,
+     214,
+     371
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     42,
+     82,
+     220,
+     382
+    ],
+    "ko": "계행은 평화의\n토대입니다. 살생,\n도둑질, 학대,\n거짓말, 취하는 것을\n삼가는 계를 지키면\n참된 인간다움으로\n올라섭니다.\n이 울타리가 없으면\n가정은 끝없는\n다툼에 시달리고,\n이것이 있으면 두려움\n없는 깊은 서늘함이\n마음에 일어납니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "fs": 17.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      211,
+      355,
+      594,
+      432
+     ]
+    ],
+    "rect": [
+     211,
+     355,
+     594,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     201,
+     348,
+     602,
+     435
+    ],
+    "ko": "아잔 차는 가정생활(크롭크루아)이 어려움을 함께 겪는\n좁은 공간이라고 일깨웠습니다. 부딪침은 피할 수 없습니다.\n그러나 서로 존중하고 참고 견디기를 닦으면, 부부는 날마다\n이는 이 불길이 집을 태우지 않게 막을 수 있습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      501,
+      72,
+      746,
+      208
+     ]
+    ],
+    "rect": [
+     501,
+     72,
+     746,
+     208
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     486,
+     64,
+     759,
+     212
+    ],
+    "ko": "아이를 기르려면 흙을 빚는 도공처럼\n마음을 모아야 합니다. 아이가 말을\n듣지 않아도, 부모는 분노로 제\n마음을 더럽히지 말아야 합니다.\n참된 담마 수행은 어수선한 일상\n한가운데서 이루어짐을 알고,\n단단한 연민으로 흙을 빚으십시오.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      571,
+      72,
+      744,
+      285
+     ]
+    ],
+    "rect": [
+     571,
+     72,
+     744,
+     285
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     558,
+     68,
+     759,
+     334
+    ],
+    "ko": "세속에 안주하는 것은\n농부가 시장에 내다\n팔려고 살찌우는 줄도\n모르고 즐겁게 모이를\n먹는 닭과 같습니다.\n덧없는 즐거움에 홀려,\n우리는 기다리고 있는\n죽음의 칼을 보지\n못합니다. 담마 수행은\n이 방일한 잠에서\n우리를 깨웁니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      258,
+      282,
+      360
+     ]
+    ],
+    "rect": [
+     62,
+     258,
+     282,
+     360
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     52,
+     247,
+     290,
+     370
+    ],
+    "ko": "삶의 타격을 견디려면 모래주머니를\n치는 권투 선수처럼 마음을\n단련해야 합니다. 늘 무상을 돌이켜\n보면, 건강과 재산과 사랑하는 이를\n잃는 피할 수 없는 일에 대비되어\n슬픔에 쓰러지지 않습니다.",
+    "align": "center",
+    "em": 14.25,
+    "dark": false,
+    "fs": 15.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      568,
+      72,
+      749,
+      302
+     ]
+    ],
+    "rect": [
+     568,
+     72,
+     749,
+     302
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     558,
+     67,
+     759,
+     336
+    ],
+    "ko": "벅찬 기쁨이나 짓누르는\n슬픔을 마주할 때,\n아잔 차는 짧은\n말 하나를 일러\n주었습니다.\n“그저 그럴 뿐이다.”\n모든 것은\n우리를 떠납니다.\n결과에 매달리지 않고\n세상의 의무를 다하면,\n괴로움은 저절로\n물러갑니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      91,
+      112,
+      298,
+      226
+     ],
+     [
+      91,
+      240,
+      298,
+      334
+     ]
+    ],
+    "rect": [
+     91,
+     112,
+     298,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     94,
+     301,
+     232
+    ],
+    "ko": "몸은 그저 자연에서\n빌려 온 것입니다.\n몸이 늙고 허물어져도\n마음까지 함께\n무너지게 두지 마십시오.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "fs": 20.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     234,
+     301,
+     347
+    ],
+    "ko": "잔을 이미 깨진 것으로\n볼 수 있다면, 마침내\n산산이 부서질 때도\n괴롭지 않을 것입니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "fs": 20.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-12-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/07-12z.png",
+    "patch_rect": [
+     101,
+     37,
+     403,
+     220
+    ],
+    "rect": [
+     101,
+     37,
+     403,
+     220
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     133.949,
+     61,
+     367.759,
+     193
+    ],
+    "ko": "마지막 순간에는 마음만이\n의지처입니다. 죽어 가는 제자를\n이끌며 아잔 차는 속삭였습니다.\n“그대는 이 몸을 빌려 썼소.\n이제 돌려줄 때요. 놓아 버리시오.”\n이 말에 신음이 그쳤고,\n그는 평화롭게 숨을 거두었습니다.",
+    "align": "center",
+    "em": 13.25,
+    "fs": 13.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-13-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/07-13z.png",
+    "patch_rect": [
+     433,
+     37,
+     734,
+     211
+    ],
+    "rect": [
+     433,
+     37,
+     734,
+     211
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456.196,
+     58,
+     712.236,
+     187
+    ],
+    "ko": "마음은 본래 청정하고\n평화롭습니다. 갈애의 바람이\n불어 펄럭일 뿐입니다.\n그 요동 너머를 보십시오.\n본래의 마음, 곧 고요한 잎을 찾아\n참된 자유의 길을 발견하십시오.",
+    "align": "center",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

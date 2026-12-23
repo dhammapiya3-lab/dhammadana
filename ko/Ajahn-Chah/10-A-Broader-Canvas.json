@@ -1,0 +1,502 @@
+[
+ {
+  "img": "images/10-A-Broader-Canvas-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      181,
+      379,
+      621,
+      448
+     ]
+    ],
+    "rect": [
+     181,
+     379,
+     621,
+     448
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     369,
+     624,
+     407
+    ],
+    "ko": "흐르는 고요: 더 넓은 화폭",
+    "align": "center",
+    "em": 22,
+    "dark": true,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     399,
+     624,
+     427
+    ],
+    "ko": "아잔 차의 생애",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     419,
+     624,
+     447
+    ],
+    "ko": "태국 숲속 전통을 서양에 전하다 (1977~1979)",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      21,
+      355,
+      779,
+      435
+     ]
+    ],
+    "rect": [
+     21,
+     355,
+     779,
+     435
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     9,
+     351,
+     791,
+     434
+    ],
+    "ko": "하늘에서 비행기 바퀴가 터졌습니다. 승객들이 공포에 질렸을 때, 아잔 차는 목숨을 삼보에\n바치고 맑은 고요를 찾았습니다. “내 공덕은 이것뿐이었나?” 비행기는 무사히 내렸습니다.\n그는 낯설고 새로운 서양을 흔들림 없는 평온한 마음으로 바라보았습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": true,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      21,
+      355,
+      779,
+      435
+     ]
+    ],
+    "rect": [
+     21,
+     355,
+     779,
+     435
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     9,
+     351,
+     791,
+     434
+    ],
+    "ko": "역사적인 광경, 테라와다 비구들이 런던에서 탁발을 했습니다. 사람들은 빤히 쳐다보고\n십 대들은 놀리며 발길질했습니다. 아잔 차는 평화로이 눈을 내리깔고 태연히 걸었습니다.\n도시의 소란에 조금도 흔들리지 않고 그는 웃었습니다. “영국은 좋은 가르침을 주는군.”",
+    "align": "center",
+    "em": 18.5,
+    "dark": true,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      21,
+      355,
+      779,
+      435
+     ]
+    ],
+    "rect": [
+     21,
+     355,
+     779,
+     435
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     9,
+     351,
+     791,
+     434
+    ],
+    "ko": "서양인들은 똑똑하지만 들떠 있었고, 지적인 공부에 갇혀 있었습니다.\n아잔 차는 간단히 가르쳤습니다. “그저 과일을 주시오. 맛을 말해 줄 필요는 없소.\n스스로 알게 될 것이오.” 그는 끝없는 철학의 말보다 직접 깨닫는 일을 앞세웠습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": true,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      445,
+      86,
+      770,
+      390
+     ]
+    ],
+    "rect": [
+     445,
+     86,
+     770,
+     390
+    ],
+    "ko": " ",
+    "dark": true,
+    "wgrow": 6,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     433,
+     94,
+     783,
+     379
+    ],
+    "ko": "고요(사마타)와\n통찰(위빳사나)을\n나누어 달라는 말에\n그는 응하지 않았습니다.\n“덜 익은 과일도 과일이고,\n익어도 여전히 같은 과일이오.”\n이것 아니면 저것을 닦는 것이\n아닙니다. 담마를 닦으면\n진리는 저절로 드러납니다.",
+    "align": "center",
+    "em": 23,
+    "dark": true,
+    "fs": 24.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      21,
+      35,
+      779,
+      130
+     ]
+    ],
+    "rect": [
+     21,
+     35,
+     779,
+     130
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     9,
+     36,
+     791,
+     124
+    ],
+    "ko": "프랑스에서 전쟁의 상처를 입은 난민들을 찾아가, 그는 변화를 받아들이는 깊은\n평화를 가르쳤습니다. “지나간 일은 지나갔소…. 이 세상에 우리의 참된 집은 없소.\n여기 있는 것과 화해하시오.” 참된 의지처는 집착하지 않음에 있습니다.",
+    "align": "center",
+    "em": 20,
+    "dark": true,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      133,
+      16,
+      669,
+      106
+     ]
+    ],
+    "rect": [
+     133,
+     16,
+     669,
+     106
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     124,
+     11,
+     678,
+     107
+    ],
+    "ko": "미국에서 아잔 차는 복잡한 구도자들을 만났습니다.\n그는 새 스승을 끝없이 ‘쇼핑’하는 일을 경계했습니다.\n“이 방법 저 방법으로 옮겨 다녀서는 지혜가 결코 생기지 않소.”\n그는 무엇보다 진실하고 타협 없이 계행에 마음을 다하라고 했습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": true,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      370,
+      744,
+      445
+     ]
+    ],
+    "rect": [
+     56,
+     370,
+     744,
+     445
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     26,
+     363,
+     775,
+     447
+    ],
+    "ko": "계행 없는 명상은 실패합니다. “그루터기에 걸려 넘어지고는 땅 높이에서\n잘라 내는 것과 같소. 다시 자라난다오. 트랙터를 가져와 갈아엎어야 하오.”\n증상만 다스릴 것이 아니라 번뇌를 송두리째 뽑아야 합니다.",
+    "align": "center",
+    "em": 18.75,
+    "dark": true,
+    "fs": 19.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      43,
+      80,
+      304,
+      387
+     ]
+    ],
+    "rect": [
+     43,
+     80,
+     304,
+     387
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     33,
+     83,
+     313,
+     382
+    ],
+    "ko": "무너져 가던 영국의 저택이\n치서스트(Chithurst)\n숲속 사원이 되었습니다.\n비구들과 흰옷 입은\n여성 출가자들은 쉼 없이\n일했습니다. 아잔 차는\n세상에 적응한다는 것이\n완벽한 바깥 조건을 기다리는\n일이 아니라, 먼지와 혼란\n속에서 깊은 평화를 찾는\n일임을 보여 주었습니다.",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "fs": 20.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      474,
+      85,
+      765,
+      371
+     ]
+    ],
+    "rect": [
+     474,
+     85,
+     765,
+     371
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     462,
+     101,
+     770,
+     363
+    ],
+    "ko": "떠나기 전에 그는 ‘나’라는\n괴로움을 조심하라고\n제자들에게 일렀습니다.\n“누군가가 되지 마시오.\n그대가 누군가라면, 전화가\n울릴 때 받아 들고 괴로워할\n것이오. 이름은 관습으로만\n쓰시오. 전화를 받을 사람이\n아무도 없게 하시오.”",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-A-Broader-Canvas-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      325,
+      760,
+      414
+     ]
+    ],
+    "rect": [
+     45,
+     325,
+     760,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     33,
+     315,
+     770,
+     421
+    ],
+    "ko": "세상의 재난을 두려워하는 이들에게 아잔 차는 안을 가리켰습니다.\n“지금 이 순간에도 지진이 일어나고 있소. 태어날 때 우리는 울부짖소.\n그것이 지진이오.” 참된 의지처는 참으로 ‘나’도 ‘나의 것’도 없음을 보고,\n흔들림 없는 불사(죽음 없는 경지)를 깨닫는 것입니다.",
+    "align": "center",
+    "em": 18.25,
+    "dark": false,
+    "fs": 19.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

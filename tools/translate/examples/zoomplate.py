@@ -4,12 +4,12 @@ ax,ay = 0~1 붙박이 자리(0 = 왼쪽/위가 그대로, 1 = 오른쪽/아래�
 import sys,cv2,numpy as np,glob,os,json,hashlib
 sys.path.insert(0,'/home/claude/sb/pipeline'); import render as R
 SB='/home/claude/sb'; K=2645/800; BOOK='Ajahn-Chah'
-def zoom(s,n,pn,bx,er,sc,ax=.5,ay=.5,dark=False,sym=True,dx=0,dy=0,oval=False,ev=1,wk={},orn=(26,20),win=None,poly=None):
+def zoom(s,n,pn,bx,er,sc,ax=.5,ay=.5,dark=False,sym=True,dx=0,dy=0,oval=False,ev=1,wk={},orn=(26,20),win=None,poly=None,clr=()):
     out=f'fix/{BOOK}/patch/{s}-{n}z.png'; W0=(bx[2]-bx[0])*sc; H0=(bx[3]-bx[1])*sc
     X0=bx[0]-(W0-(bx[2]-bx[0]))*ax+dx; Y0=bx[1]-(H0-(bx[3]-bx[1]))*ay+dy
     f=lambda x,y:(X0+(x-bx[0])*sc,Y0+(y-bx[1])*sc); a,b=f(pn[0],pn[1]); c,d=f(pn[2],pn[3]); np_=[a,b,c,d]
     P=8; pr=[max(0,int(X0-P)),max(0,int(Y0-P)),min(800,int(X0+W0+P)+1),min(450,int(Y0+H0+P)+1)]
-    key=hashlib.md5(json.dumps([s,n,pn,bx,er,sc,ax,ay,dark,sym,dx,dy,oval,wk,orn,win,poly,6]).encode()).hexdigest(); kf='/tmp/x/zk_'+s+n
+    key=hashlib.md5(json.dumps([s,n,pn,bx,er,sc,ax,ay,dark,sym,dx,dy,oval,wk,orn,win,poly,6]+([clr] if clr else [])).encode()).hexdigest(); kf='/tmp/x/zk_'+s+n
     if os.path.exists(SB+'/'+out) and os.path.exists(kf) and open(kf).read()==key: return out,pr,np_
     fn=glob.glob(f'{SB}/cache/orig/{BOOK}/images/{s}-*-{n}-Original.jpg')[0]; im=cv2.imread(fn); H,W=im.shape[:2]
     cl=R.wipe(im.copy(),er,W,dark,**wk); q=lambda r:[int(round(v*K)) for v in r]
@@ -42,6 +42,8 @@ def zoom(s,n,pn,bx,er,sc,ax=.5,ay=.5,dark=False,sym=True,dx=0,dy=0,oval=False,ev
     ss=0.4; small=cv2.resize(im[wb:wd,wa:wc],None,fx=ss,fy=ss,interpolation=cv2.INTER_AREA); ms=(cv2.resize(full[wb:wd,wa:wc],(small.shape[1],small.shape[0]))>0).astype(np.uint8)
     lab=cv2.cvtColor(small,cv2.COLOR_BGR2LAB); o_=np.zeros_like(lab); cv2.setRNGSeed(5); cv2.xphoto.inpaint(lab,(1-ms)*255,o_,cv2.xphoto.INPAINT_SHIFTMAP); o_=cv2.resize(cv2.cvtColor(o_,cv2.COLOR_LAB2BGR),(wc-wa,wd-wb),interpolation=cv2.INTER_CUBIC)
     w_=cv2.GaussianBlur(full[wb:wd,wa:wc].astype(np.float32),(0,0),1.5)[...,None]; im=im.copy(); im[wb:wd,wa:wc]=np.clip(im[wb:wd,wa:wc]*(1-w_)+o_*w_,0,255).astype(np.uint8)
+    if clr:   # clr = 옛 판에서 남는 조각을 둘레 색으로 더 지우는 네모들(800px)
+        for r_ in clr: u=q(r_); j=20; m_=np.zeros((u[3]-u[1]+2*j,u[2]-u[0]+2*j),np.uint8); m_[j:-j,j:-j]=255; im[u[1]-j:u[3]+j,u[0]-j:u[2]+j]=cv2.inpaint(im[u[1]-j:u[3]+j,u[0]-j:u[2]+j],m_,7,cv2.INPAINT_TELEA)
     # 얹기
     T=np.float32([[sc,0,X0*K+(a0-x0)*sc],[0,sc,Y0*K+(b0-y0)*sc]]); big=cv2.warpAffine(reg,T,(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); al=cv2.warpAffine(A,T,(W,H),flags=cv2.INTER_LINEAR)
     sh=cv2.GaussianBlur(al,(0,0),9)*0.35; base=im.astype(np.float32)*(1-sh[...,None]*(1-al[...,None])); al=al[...,None]

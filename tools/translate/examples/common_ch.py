@@ -7,10 +7,10 @@ def go(SID,T,**k): _p.BK=BK; _p.go(SID,T,**k)
 from common_mh import _w
 def _brk(text,z,W):
     """W = 줄마다 쓸 수 있는 너비(줄 수 = len(W)). 고르게, 되도록 쉼표·마침표·이음말(고·며·서·자·면) 뒤에서 끊고 꾸미는 말 뒤는 피함. '/' = 꼭 끊는 자리"""
-    ws=[]
+    ws=[]; text=text.replace('아잔 ','아잔\u00a0').replace('왓 빠','왓\u00a0빠')   # '아잔 ○'·'왓 빠○'는 줄 끝에서 가르지 않음
     for i,s in enumerate(text.split('/')):
         if i: ws[-1]+='/'
-        ws+=s.split()
+        ws+=[x for x in s.split(' ') if x]
     n=len(ws); N=len(W); best={(0,0):(0,None,'')}
     def pen(q):
         q=q.rstrip('/”’'); c=q[-1]
@@ -29,7 +29,7 @@ def _brk(text,z,W):
     if (n,N) not in best: return None
     c0=best[(n,N)][0]; out=[]; j=n; k=N
     while j: c,i,l=best[(j,k)]; out.append(l); j=i; k-=1
-    return c0,'\n'.join(out[::-1])
+    return c0,'\n'.join(out[::-1]).replace('\u00a0',' ')
 def A(r,pn,text,emax=17.5,ch=32,mg=6,mx=8,up=0,**k):
     """r = 영어 지우는 네모, pn = 판 테두리 네모(800px), ch = 판 모서리가 깎인 길이(그 높이에서는 줄을 짧게), mg = 테두리와의 틈.
     줄바꿈 없는 글을 가장 큰 크기로, 모서리에 닿지 않게 앉힘"""
@@ -78,9 +78,10 @@ def TB(r,pn,title,body,te=19,emax=17,ch=24,mg=10,o=False,gap=2,up=0,dark=False,z
             FR([pn[0]-4,int(c2-bh/2),pn[2]+4,int(c2+bh/2)],t,z,dark=dark)]
 def DTB(*a,**k): return TB(*a,dark=True,**k)
 import zoomplate as _z
-def ZT(s,n,r,pn,bx,title,body,sc=1.25,ax=.5,ay=.5,te=19,dark=False,zk={},**k):
+def ZT(s,n,r,pn,bx,title,body,sc=1.25,ax=.5,ay=.5,te=19,dark=False,zk={},top=0,side=0,**k):
     """판을 sc 배로 키워 얹고 제목·본문을 앉힘 (zoomplate.py). r = 영어 지우는 네모, pn = 판 테두리, bx = 무늬까지 감싼 네모"""
     f,pr,p=_z.zoom(s,n,pn,bx,[r],sc,ax,ay,dark=dark,**zk)
+    p=[p[0]+side,p[1]+top,p[2]-side,p[3]]   # top = 판 위쪽에 남겨 두는 높이(그대로 두는 글자 줄 등), side = 양옆에 비우는 너비(무늬)
     b=TB(p,p,title,body,te=te,dark=dark,**k) if title else [A(p,p,body,dark=dark,**k)]
     x=b[0]; t0=dict(wipe=[],rect=x['parts'][0]['rect'],ko=x['parts'][0]['ko'],align='center',em=x['em'],fs=round(x['em']*1.05,1),dark=dark)
     return [dict(patch=f,patch_rect=pr,rect=pr,ko=' ',align='center'),t0]+b[1:]
