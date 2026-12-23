@@ -254,7 +254,8 @@ def render(src_path, boxes):
             if b.get("poly"): cv2.fillPoly(m_, [np.array([[(x * kk - ox0) * sx_, (y * kk - oy0) * sy_] for x, y in b["poly"]], np.float32).round().astype(np.int32)], 255, cv2.LINE_AA)
             else: m_[q_:-q_, q_:-q_] = 255
             m_ = (cv2.GaussianBlur(m_, (2 * q_ + 1,) * 2, 0).astype(np.float32) / 255)[..., None]
-            out[ny0:ny1, nx0:nx1] = np.clip(out[ny0:ny1, nx0:nx1] * (1 - m_) + c_ * m_, 0, 255).astype(np.uint8)
+            u0, v0, u1, v1 = max(0, nx0), max(0, ny0), min(W, nx1), min(H, ny1); c_, m_ = [q[v0 - ny0:v1 - ny0, u0 - nx0:u1 - nx0] for q in (c_, m_)]  # 그림 밖으로 나간 곳은 자름
+            out[v0:v1, u0:u1] = np.clip(out[v0:v1, u0:u1] * (1 - m_) + c_ * m_, 0, 255).astype(np.uint8)
             continue
         if "wipe" in b and b.get("rect"):  # wipe: 영어를 감싼 네모들(800px 기준)을 한꺼번에 지움. [] = 지우지 않고 글만 rect 에 씀 (2026-12-23, 마하시 16편부터)
             if b["wipe"]: out = wipe(out, b["wipe"], W, b.get("dark", False), b.get("wthr", 22), b.get("wgrow", 2.0), b.get("wcore", 45), b.get("wcut", False))
