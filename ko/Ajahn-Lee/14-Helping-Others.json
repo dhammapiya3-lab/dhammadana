@@ -1,0 +1,720 @@
+[
+ {
+  "img": "images/14-Helping-Others-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      86,
+      77,
+      715,
+      152
+     ]
+    ],
+    "rect": [
+     86,
+     77,
+     715,
+     152
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     57,
+     720,
+     162
+    ],
+    "ko": "아잔 리의 마음의 방랑길.\n믿음과 치유와 놓아 버림의 여정.",
+    "align": "center",
+    "em": 36,
+    "dark": false,
+    "fs": 37.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      264,
+      120,
+      546,
+      160
+     ],
+     [
+      280,
+      170,
+      530,
+      227
+     ],
+     [
+      304,
+      254,
+      496,
+      293
+     ]
+    ],
+    "rect": [
+     264,
+     120,
+     546,
+     293
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     110,
+     560,
+     162
+    ],
+    "ko": "쓸 수 없는 돈을 지닌 채 콜카타에\n발이 묶인 아잔 리는 엄숙히 서원했습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     159,
+     552,
+     232
+    ],
+    "ko": "그날 저녁 한 외교관이 찾아와\n넉넉한 돈을 건넸고, 그곳 협회\n사람들도 문을 열어 주었습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     242,
+     520,
+     294
+    ],
+    "ko": "세상의 수단이 막힌 곳에서\n그의 믿음이 길을 열었습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      261,
+      120,
+      546,
+      179
+     ],
+     [
+      261,
+      189,
+      546,
+      248
+     ]
+    ],
+    "rect": [
+     261,
+     120,
+     546,
+     248
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     254,
+     109,
+     555,
+     183
+    ],
+    "ko": "사르나트에서 안거를 나던 그는,\n밝은 달 아래 아소까 왕의 허물어진 탑을\n마주하고 홀로 명상했습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     254,
+     181,
+     555,
+     255
+    ],
+    "ko": "오래된 돌 둘레에 눈부신 빛이\n번쩍이며 나타나, 부처님의 성스러운\n사리가 계심을 확인해 주었습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      386,
+      46,
+      749,
+      72
+     ],
+     [
+      405,
+      73,
+      749,
+      98
+     ],
+     [
+      422,
+      99,
+      749,
+      125
+     ],
+     [
+      456,
+      125,
+      749,
+      150
+     ],
+     [
+      538,
+      151,
+      749,
+      177
+     ],
+     [
+      552,
+      178,
+      749,
+      203
+     ],
+     [
+      530,
+      204,
+      749,
+      230
+     ],
+     [
+      613,
+      230,
+      749,
+      256
+     ],
+     [
+      693,
+      257,
+      749,
+      282
+     ]
+    ],
+    "rect": [
+     386,
+     46,
+     749,
+     282
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     376,
+     34,
+     750,
+     150
+    ],
+    "ko": "급한 편지들이 그를 양곤으로 불렀습니다.\n한 공주와 명망 있는 위원회가\n높은 언덕에 전통 사원을 세우도록\n이끌어 달라고 청한 것입니다.",
+    "align": "right",
+    "em": 20.5,
+    "fs": 21.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     528,
+     147,
+     750,
+     236
+    ],
+    "ko": "이 일은 그곳 사람들과\n외교관 모두에게\n큰 호응을 얻었습니다.",
+    "align": "right",
+    "em": 20.5,
+    "fs": 21.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      221,
+      254,
+      499,
+      357
+     ]
+    ],
+    "rect": [
+     221,
+     254,
+     499,
+     357
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     231,
+     512,
+     374
+    ],
+    "ko": "공식 지원을 구하러 간 방콕에서, 그는\n양곤 일의 주도권을 요구하는 높은\n승직자들의 거센 시샘에 부딪혔습니다.\n지위나 정치에 매이지 않는 아잔 리는\n마음의 평화를 지키려고 곧바로 물러나\n그 일에서 완전히 손을 뗐습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      430,
+      46,
+      749,
+      72
+     ],
+     [
+      427,
+      73,
+      749,
+      98
+     ],
+     [
+      427,
+      99,
+      749,
+      125
+     ],
+     [
+      432,
+      125,
+      749,
+      150
+     ],
+     [
+      531,
+      151,
+      749,
+      177
+     ],
+     [
+      541,
+      178,
+      749,
+      203
+     ],
+     [
+      579,
+      204,
+      749,
+      230
+     ]
+    ],
+    "rect": [
+     427,
+     46,
+     749,
+     230
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     400,
+     34,
+     750,
+     151
+    ],
+    "ko": "랏차부리의 한 사원에서, 젊은 여인이\n사나운 귀신에 씌어 심한 경련을\n일으켰습니다. 약이 없던 아잔 리는\n씹던 빈랑을 여인에게 주었습니다.",
+    "align": "right",
+    "em": 20.5,
+    "fs": 21.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     528,
+     146,
+     750,
+     209
+    ],
+    "ko": "그것을 먹자 괴로움이\n곧바로 사라졌습니다.",
+    "align": "right",
+    "em": 20.5,
+    "fs": 21.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      446,
+      262,
+      736,
+      280
+     ],
+     [
+      461,
+      291,
+      738,
+      347
+     ],
+     [
+      446,
+      350,
+      736,
+      370
+     ]
+    ],
+    "rect": [
+     446,
+     262,
+     738,
+     370
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     229,
+     755,
+     283
+    ],
+    "ko": "나이 든 여성 신도가 사람들 앞에서\n아이를 갖게 해 달라고 애원했습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     279,
+     755,
+     354
+    ],
+    "ko": "옛 경전을 떠올린 그는 깊이 명상하라 이르며,\n천신들에게 소원을 들어주도록 부탁해 보겠다고\n장난스럽게 약속했습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     349,
+     755,
+     381
+    ],
+    "ko": "그날 밤 신도는 깊은 명상의 평화를 얻었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      494,
+      174,
+      741,
+      235
+     ],
+     [
+      520,
+      240,
+      741,
+      282
+     ],
+     [
+      552,
+      288,
+      741,
+      371
+     ]
+    ],
+    "rect": [
+     494,
+     174,
+     741,
+     371
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     490,
+     165,
+     744,
+     248
+    ],
+    "ko": "남쪽으로 가던 그들은 사나운\n귀신으로 이름난 숲속 묘지에서\n잤지만 아무 일도 없었습니다.",
+    "align": "right",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     528,
+     251,
+     744,
+     377
+    ],
+    "ko": "따르던 이가 실수로 표 파는\n이에게 가장 큰 지폐를 내주고\n말았을 때, 아잔 리는 차분히\n되돌아가지 못하게 하며\n온전한 평정을 가르쳤습니다.",
+    "align": "right",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      62,
+      662,
+      104
+     ],
+     [
+      67,
+      104,
+      458,
+      126
+     ],
+     [
+      509,
+      104,
+      662,
+      126
+     ]
+    ],
+    "rect": [
+     67,
+     62,
+     662,
+     126
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     50,
+     680,
+     106
+    ],
+    "ko": "수랏타니에서 전에 살인을 했던 이가 총알을 막아 줄 주술을 구했습니다. 아잔 리는\n그가 범죄를 영영 버리겠다고 맹세한 뒤에야 성스러운 게송(gāthā)을 주었습니다.",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     99,
+     458,
+     130
+    ],
+    "ko": "도둑의 형제도 설득해 자수하게 하고, 평화롭게",
+    "align": "right",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     509,
+     99,
+     680,
+     130
+    ],
+    "ko": "대치를 풀었습니다.",
+    "align": "left",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-Helping-Others-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      61,
+      698,
+      126
+     ]
+    ],
+    "rect": [
+     78,
+     61,
+     698,
+     126
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     46,
+     712,
+     138
+    ],
+    "ko": "그의 기적에 이끌려 모여드는 사람들을 피해, 아잔 리는 먼 남쪽\n우거진 묘지의 깊은 고요를 찾았습니다. 벗인 스님과 함께, 오직\n완전한 해탈만을 구하며 고을에서 고을로 떠돌았습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

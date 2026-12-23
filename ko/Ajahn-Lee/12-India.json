@@ -1,0 +1,664 @@
+[
+ {
+  "img": "images/12-India-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      267,
+      69,
+      534,
+      106
+     ],
+     [
+      189,
+      114,
+      618,
+      170
+     ]
+    ],
+    "rect": [
+     189,
+     69,
+     618,
+     170
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     54,
+     560,
+     107
+    ],
+    "ko": "인도 순례",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     105,
+     664,
+     179
+    ],
+    "ko": "“1940년, 아잔 리는 양곤에서 배를 타고 콜카타로 갔습니다.\n배에서 벵골 스님과 벗이 되어 빠알리어와 벵골어, 영어를 섞어\n이야기했고, 같은 신심으로 벵골만 위 모든 말의 벽을 넘었습니다.”",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      54,
+      293,
+      277,
+      323
+     ],
+     [
+      54,
+      326,
+      365,
+      397
+     ]
+    ],
+    "rect": [
+     54,
+     293,
+     365,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     260,
+     320,
+     302
+    ],
+    "ko": "마하보디 협회",
+    "align": "left",
+    "em": 25,
+    "dark": false,
+    "fs": 26.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     293,
+     381,
+     405
+    ],
+    "ko": "콜카타에 이른 그는 날란다 광장의\n불교 사원에 머물렀습니다. 공동체 생활에\n철저한 채식이었습니다. 세계 곳곳의 스님들이\n둥글게 둘러앉아, 저마다의 접시로\n소박한 음식을 들었습니다.",
+    "align": "left",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      310,
+      53,
+      490,
+      80
+     ],
+     [
+      232,
+      85,
+      568,
+      154
+     ]
+    ],
+    "rect": [
+     232,
+     53,
+     568,
+     154
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     272,
+     39,
+     528,
+     85
+    ],
+    "ko": "스러져 가는 전통",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "fs": 28.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     74,
+     618,
+     168
+    ],
+    "ko": "아잔 리는 마음이 아팠습니다. 인도에는 스님 여든 명과\n불자 30만 명뿐이었고, 승가의 계율은 버젓이 깨졌습니다.\n전통 수행이 버려진 것을 보고, 그는 도시를 떠나\n옛 성지로 가고 싶은 마음이 간절해졌습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      98,
+      66,
+      362,
+      93
+     ],
+     [
+      98,
+      98,
+      400,
+      165
+     ]
+    ],
+    "rect": [
+     98,
+     66,
+     400,
+     165
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     99,
+     44,
+     400,
+     90
+    ],
+    "ko": "사르나트: 첫 설법",
+    "align": "left",
+    "em": 27,
+    "dark": false,
+    "fs": 28.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     99,
+     84,
+     456,
+     185
+    ],
+    "ko": "기차로 바라나시에 간 그들은 사르나트의\n녹야원에 이르렀습니다. 부처님께서 처음\n담마의 바퀴를 굴리신 드넓은 성지를 보자,\n아잔 리는 깊은 기쁨과 평화에 잠겼습니다.",
+    "align": "left",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      72,
+      296,
+      138
+     ],
+     [
+      61,
+      150,
+      342,
+      245
+     ]
+    ],
+    "rect": [
+     61,
+     72,
+     342,
+     245
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     55,
+     320,
+     144
+    ],
+    "ko": "꾸시나라:\n빠리닙바나",
+    "align": "left",
+    "em": 30,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     136,
+     360,
+     275
+    ],
+    "ko": "환하게 푸른 밀밭을 지나, 그들은\n부처님께서 빠리닙바나에 드신 곳에\n이르렀습니다. 가까이 허물어진 다비 탑의\n벽돌에서는 늙은 반얀나무가 자라,\n깊은 명상에 든 한 중국 스님을\n품고 있었습니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      224,
+      58,
+      581,
+      94
+     ],
+     [
+      176,
+      104,
+      635,
+      160
+     ]
+    ],
+    "rect": [
+     176,
+     58,
+     635,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     208,
+     41,
+     592,
+     96
+    ],
+    "ko": "갠지스강의 의식",
+    "align": "center",
+    "em": 34,
+    "dark": false,
+    "fs": 35.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     152,
+     96,
+     656,
+     172
+    ],
+    "ko": "바라나시로 돌아온 아잔 리는 갠지스강의 오랜 힌두교 축제를 지켜보았습니다.\n사람들은 죄를 씻으려 목욕하고, 시바를 섬기고, 빽빽이 탄 배를 뒤집었습니다.\n불교의 고요와는 딴판인, 기이하고 떠들썩한 광경이었습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      205,
+      58,
+      595,
+      94
+     ],
+     [
+      158,
+      104,
+      643,
+      160
+     ]
+    ],
+    "rect": [
+     158,
+     58,
+     643,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     40,
+     608,
+     94
+    ],
+    "ko": "아소까 대왕의 유적",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     89,
+     656,
+     170
+    ],
+    "ko": "사르나트의 너른 터를 둘러보던 아잔 리는 유적과 여러 나라의 사원,\n아소까 왕의 웅장한 돌기둥 조각을 보았습니다. 그곳을 걸으며 그는\n이곳이 참으로 첫 설법의 자리임을 굳게 확신했습니다.",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "fs": 18.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      560,
+      70,
+      742,
+      126
+     ],
+     [
+      560,
+      139,
+      742,
+      166
+     ],
+     [
+      560,
+      173,
+      739,
+      224
+     ]
+    ],
+    "rect": [
+     560,
+     70,
+     742,
+     224
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     562,
+     33,
+     760,
+     111
+    ],
+    "ko": "보드가야와\n깨달음",
+    "align": "left",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     562,
+     107,
+     765,
+     158
+    ],
+    "ko": "보드가야에서 그들은 얕은\n네란자라강을 건넜습니다.",
+    "align": "left",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     562,
+     150,
+     766,
+     262
+    ],
+    "ko": "언덕을 둘러보고, 용왕이\n부처님을 감싸 지켜 드린\n무짤린다의 자리와 깨달음의\n성스러운 보리수에\n들렀습니다.",
+    "align": "left",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      243,
+      64,
+      560,
+      99
+     ],
+     [
+      147,
+      112,
+      661,
+      173
+     ]
+    ],
+    "rect": [
+     147,
+     64,
+     661,
+     173
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     48,
+     568,
+     102
+    ],
+    "ko": "전쟁의 그림자",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     141,
+     98,
+     667,
+     179
+    ],
+    "ko": "1940년 3월, 다가오는 세계 대전의 연기가 짙어졌습니다.\n배로 콜카타를 떠난 아잔 리는 인도양을 지나는 전함들을 보았습니다.\n세상의 무상함과 어지러움을 뚜렷이 일깨우는 광경이었습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-India-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      254,
+      296,
+      547,
+      331
+     ],
+     [
+      110,
+      334,
+      691,
+      403
+     ]
+    ],
+    "rect": [
+     110,
+     296,
+     691,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     283,
+     560,
+     333
+    ],
+    "ko": "숲으로 돌아오다",
+    "align": "center",
+    "em": 31,
+    "dark": false,
+    "fs": 32.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     324,
+     698,
+     413
+    ],
+    "ko": "다가오는 폭풍을 피해 아잔 리는 무사히 태국으로 돌아왔습니다.\n산을 넘어 신심 깊은 제자들을 찾아본 뒤, 안거를 나러 짠타부리로\n물러났습니다. 깊은 마음의 순례가 이렇게 끝났습니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

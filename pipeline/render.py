@@ -247,6 +247,15 @@ def render(src_path, boxes):
             out[py0:py1, px0:px1] = np.clip(out[py0:py1, px0:px1] * (1 - m_) + pt_ * m_, 0, 255).astype(np.uint8)
             layout.append((tuple(round(v * kk) for v in b["rect"]), b["ko"], b.get("align", "center"), b.get("em", TARGET) * kk, b.get("dark", False), None, b.get("fs")))
             continue
+        if b.get("stretch") and b.get("rect"):  # 작은 글 카드를 그림 원본 크기에서 바로 키움 — stretch: [원래 카드 네모, 새 네모](800px 기준), poly: 카드 모양(원래 자리 좌표, 800px) 안만 옮김, f: 가장자리 흐림. 영어를 wipe 로 지운 뒤에 두고, 새 카드가 옛 카드를 다 덮게 (2026-12-24, 아잔 리 11편부터)
+            kk = W / 800; (ox0, oy0, ox1, oy1), (nx0, ny0, nx1, ny1) = [[round(v * kk) for v in q] for q in b["stretch"]]
+            c_ = cv2.resize(out[oy0:oy1, ox0:ox1], (nx1 - nx0, ny1 - ny0), interpolation=cv2.INTER_CUBIC); m_ = np.zeros(c_.shape[:2], np.uint8)
+            sx_, sy_ = (nx1 - nx0) / (ox1 - ox0), (ny1 - ny0) / (oy1 - oy0); q_ = max(1, int(b.get("f", 1.0) * kk))
+            if b.get("poly"): cv2.fillPoly(m_, [np.array([[(x * kk - ox0) * sx_, (y * kk - oy0) * sy_] for x, y in b["poly"]], np.float32).round().astype(np.int32)], 255, cv2.LINE_AA)
+            else: m_[q_:-q_, q_:-q_] = 255
+            m_ = (cv2.GaussianBlur(m_, (2 * q_ + 1,) * 2, 0).astype(np.float32) / 255)[..., None]
+            out[ny0:ny1, nx0:nx1] = np.clip(out[ny0:ny1, nx0:nx1] * (1 - m_) + c_ * m_, 0, 255).astype(np.uint8)
+            continue
         if "wipe" in b and b.get("rect"):  # wipe: 영어를 감싼 네모들(800px 기준)을 한꺼번에 지움. [] = 지우지 않고 글만 rect 에 씀 (2026-12-23, 마하시 16편부터)
             if b["wipe"]: out = wipe(out, b["wipe"], W, b.get("dark", False), b.get("wthr", 22), b.get("wgrow", 2.0), b.get("wcore", 45), b.get("wcut", False))
             if b["ko"].strip(): layout.append((tuple(round(v * W / 800) for v in b["rect"]), b["ko"], b.get("align", "center"), (b.get("em") or TARGET) * W / 800, b.get("dark", False), None, b.get("fs"), b.get("angle")))

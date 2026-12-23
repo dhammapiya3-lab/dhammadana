@@ -1,0 +1,738 @@
+[
+ {
+  "img": "images/13-Return-to-India-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      197,
+      330,
+      603,
+      408
+     ]
+    ],
+    "rect": [
+     197,
+     330,
+     603,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     187,
+     316,
+     614,
+     417
+    ],
+    "ko": "짠타부리에서 열네 번 안거를 나고 사원 열한 곳을\n세운 아잔 리는, 1949년 인도로 다시 갈 채비를\n했습니다. 2차 대전은 끝났지만, 이 순례를 떠나려면\n그에게 없는 많은 돈이 필요했습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      40,
+      259,
+      118
+     ]
+    ],
+    "rect": [
+     50,
+     40,
+     259,
+     118
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      28,
+      28,
+      281,
+      132
+     ],
+     [
+      25,
+      26,
+      304,
+      168
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     25,
+     26,
+     304,
+     168
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     30,
+     291,
+     159
+    ],
+    "ko": "여정은 곧 난관에 부딪혔습니다.\n여권 신청에 120바트가 드는데\n가진 돈은 70바트뿐이었습니다.\n신도들이 말리자 아잔 리는 차분히\n답했습니다. “돈이 떠나는 것이\n아닙니다. 내가 떠나는 것입니다.”",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      240,
+      349,
+      562,
+      413
+     ]
+    ],
+    "rect": [
+     240,
+     349,
+     562,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      228,
+      338,
+      572,
+      423
+     ],
+     [
+      188,
+      328,
+      612,
+      433
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     188,
+     328,
+     612,
+     433
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     196,
+     336,
+     604,
+     422
+    ],
+    "ko": "한 관리가 그의 결심을 시험하며, 말도 모르고 돈도 없이\n어떻게 하겠느냐고 물었습니다. 아잔 리는 사람의 말은\n알아들으며, 필요한 것은 마련되리라 믿는다고 답했습니다.\n감복한 신도들은 곧 1만 바트가 넘는 돈을 모았습니다.",
+    "align": "center",
+    "em": 15,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      77,
+      360,
+      723,
+      427
+     ]
+    ],
+    "rect": [
+     77,
+     360,
+     723,
+     427
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     350,
+     736,
+     432
+    ],
+    "ko": "공식 환율로 돈을 바꾸는 일은 불가능해 보였습니다. 아잔 리가 서원을 세우자,\n놀랍게도 관리들은 담마를 펴려는 그의 여정이 나라와 종교에 모두\n이롭다고 여겨 환전을 허락했습니다. 그는 980파운드를 마련했습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      507,
+      58,
+      742,
+      163
+     ]
+    ],
+    "rect": [
+     507,
+     58,
+     742,
+     163
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     506,
+     41,
+     754,
+     177
+    ],
+    "ko": "1950년 2월, 아잔 리는 스님 한 분,\n재가자 한 사람과 양곤행 비행기에\n올랐습니다. 도착한 도시는 폭격으로\n폐허가 되어 있었고, 격해지는 카렌족\n전쟁과 멀리서 끊임없이 울리는\n대포 소리가 드리워 있었습니다.",
+    "align": "left",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      43,
+      342,
+      262,
+      406
+     ]
+    ],
+    "rect": [
+     43,
+     342,
+     262,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      26,
+      330,
+      280,
+      421
+     ],
+     [
+      25,
+      316,
+      350,
+      434
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     25,
+     316,
+     350,
+     434
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     42,
+     320,
+     334,
+     425
+    ],
+    "ko": "바고의 와불을 찾아갈 때 미얀마 군인\n열두 명이 호위했습니다. 군인들은 부서진\n무따오 쩨디의 첨탑 곁에서 자며, 전쟁에\n찢긴 땅에서 공산군으로부터\n스님들을 지키는 경호원이 되었습니다.",
+    "align": "center",
+    "em": 15,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      520,
+      320,
+      754,
+      405
+     ]
+    ],
+    "rect": [
+     520,
+     320,
+     754,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      494,
+      301,
+      770,
+      419
+     ],
+     [
+      490,
+      286,
+      781,
+      430
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     490,
+     286,
+     781,
+     430
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     498,
+     293,
+     773,
+     418
+    ],
+    "ko": "양곤에서 아잔 리는 일흔일곱 살의\n띠보 왕의 딸 수단따 공주를 만났습니다.\n한 뿌리임을 알아본 공주는, 새 정부가\n연금을 끊었다며 도움을 청했습니다.\n아잔 리는 대사관에 공주를 도와 달라고\n청해 뜻을 이루었습니다.",
+    "align": "center",
+    "em": 15,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      98,
+      342,
+      712,
+      411
+     ]
+    ],
+    "rect": [
+     98,
+     342,
+     712,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     332,
+     726,
+     416
+    ],
+    "ko": "콜카타로 날아가던 길에, 벗인 조종사가 장난스럽게 히말라야\n가까운 거칠고 얼어붙을 듯한 높은 하늘로 비행기를 몰았습니다.\n지독한 추위에 아잔 리는 조종석을 나와 두꺼운 담요를 둘렀습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      37,
+      34,
+      264,
+      114
+     ]
+    ],
+    "rect": [
+     37,
+     34,
+     264,
+     114
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      21,
+      23,
+      281,
+      121
+     ],
+     [
+      19,
+      21,
+      322,
+      152
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     19,
+     21,
+     322,
+     152
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     30,
+     30,
+     312,
+     146
+    ],
+    "ko": "인도에 닿은 승객들은 앞이 캄캄한\n‘암실’에서 거북한 건강 검사를 받았습니다.\n그러나 한 시크교도 관리는 아잔 리와 따뜻한\n미소를 나누고, 특별히 그 고역을 면하게 해\n인도 순례를 시작하도록 했습니다.",
+    "align": "center",
+    "em": 15,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      32,
+      726,
+      88
+     ],
+     [
+      208,
+      168,
+      299,
+      182
+     ],
+     [
+      245,
+      249,
+      277,
+      263
+     ],
+     [
+      146,
+      321,
+      262,
+      336
+     ],
+     [
+      154,
+      415,
+      240,
+      430
+     ],
+     [
+      448,
+      192,
+      560,
+      208
+     ],
+     [
+      600,
+      272,
+      638,
+      286
+     ],
+     [
+      491,
+      323,
+      598,
+      339
+     ],
+     [
+      573,
+      406,
+      672,
+      434
+     ]
+    ],
+    "rect": [
+     78,
+     32,
+     726,
+     434
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     18,
+     738,
+     96
+    ],
+    "ko": "아잔 리의 여정은 돈 부족과 전쟁, 극한의 몸 고생, 관청 일 같은 세상의 장애가\n굳센 마음으로 극복됨을 보여 줍니다. 담마를 향한 흔들림 없는 믿음은\n모든 걸림돌을 성스러운 순례로 가는 디딤돌로 바꾸었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     157,
+     315,
+     189
+    ],
+    "ko": "돈 부족",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     238,
+     306,
+     270
+    ],
+    "ko": "전쟁",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     311,
+     280,
+     342
+    ],
+    "ko": "극한의 몸 고생",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     405,
+     258,
+     436
+    ],
+    "ko": "관청 일",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     182,
+     568,
+     214
+    ],
+    "ko": "굳센 마음",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     576,
+     261,
+     662,
+     293
+    ],
+    "ko": "믿음",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     488,
+     313,
+     600,
+     345
+    ],
+    "ko": "변화",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     552,
+     405,
+     693,
+     436
+    ],
+    "ko": "디딤돌이 된 걸림돌",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

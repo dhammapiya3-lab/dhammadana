@@ -4,3 +4,20 @@ import common_pf as _p
 from common_pf import *
 BK=_p.BK='Ajahn-Lee'
 def PT(n,r): return dict(patch=f'fix/Ajahn-Lee/patch/{n}.png',patch_rect=r,rect=r,ko=' ',align='center')
+# --- 11편부터: 작은 글 카드 키우기(render.py stretch). CARD(원래 카드 네모, 새 네모, 모양) — 800px 좌표. 글은 FR 이나 E(…, t=새 자리)
+import numpy as _np, cv2 as _cv
+def oval(o,p=2.6,k=60):
+    """둥근 모양(잎 테두리 카드): p 가 클수록 네모에 가까움"""
+    cx,cy,a,b=(o[0]+o[2])/2,(o[1]+o[3])/2,(o[2]-o[0])/2-1,(o[3]-o[1])/2-1; t=_np.linspace(0,2*_np.pi,k,endpoint=False); f=lambda v:_np.sign(v)*abs(v)**(2/p)
+    return [[round(float(cx+a*f(_np.cos(u))),1),round(float(cy+b*f(_np.sin(u))),1)] for u in t]
+def shape(sid,n,o,seed=None,tol=9,grow=3,warm=None):
+    """카드 바탕색에서 번져 나가 테두리까지의 모양을 저절로 찾음(글자 구멍은 메움). warm=수: 푸른 바탕 위 누런 카드는 (빨강-파랑)>수 로 찾음"""
+    from paths import REV
+    A=_cv.imread(f'{REV}/{BK}/{sid}/{n:02d}.jpg'); A=_cv.bilateralFilter(A,5,20,3); z=_np.zeros((A.shape[0]+2,A.shape[1]+2),_np.uint8)
+    if warm is None: _cv.floodFill(A,z,tuple(seed),0,(tol,)*3,(tol,)*3,4|_cv.FLOODFILL_MASK_ONLY|(255<<8)); m=z[1:-1,1:-1]
+    else: m=((A[...,2].astype(int)-A[...,0])>warm).astype(_np.uint8)*255
+    K=_np.zeros_like(m); K[o[1]:o[3],o[0]:o[2]]=1; m*=K
+    m=_cv.morphologyEx(m,_cv.MORPH_CLOSE,_np.ones((5,5),_np.uint8)); c=max(_cv.findContours(m,_cv.RETR_EXTERNAL,_cv.CHAIN_APPROX_NONE)[0],key=_cv.contourArea); m[:]=0; _cv.drawContours(m,[c],-1,255,-1)
+    m=_cv.dilate(m,_cv.getStructuringElement(_cv.MORPH_ELLIPSE,(2*grow+1,)*2)); c=max(_cv.findContours(m,_cv.RETR_EXTERNAL,_cv.CHAIN_APPROX_NONE)[0],key=_cv.contourArea); c=_cv.approxPolyDP(c,0.6,True)[:,0]
+    return [[int(x),int(y)] for x,y in c]
+def CARD(o,r,poly=None,f=1.0): return dict(stretch=[list(o),list(r)],poly=poly,f=f,rect=list(r),ko=' ',align='center')
