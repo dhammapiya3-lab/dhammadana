@@ -1,11 +1,13 @@
 Dhammapada 04-11 14 장
+Dhammapada 05-01 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 75 개 / 한글판 이야기 532 편
+R2 에 올림: 105 개 / 한글판 이야기 532 편
 새 그림책: 올린 그림 0 장
 공개 주소 확인: 200 404186바이트
 이야기 Dhammapada/04-11 {'pdf': 6986443, 'zip': 6705126, 'n': 14}
-책 Dhammapada {'pdf': 366212461, 'pdfs': 49160788, 'zip': 365740761, 'stories': 48, 'n': 682}
-내려받기 파일: 2 묶음 새로 만듦
+이야기 Dhammapada/05-01 {'pdf': 9292337, 'zip': 9017608, 'n': 15}
+책 Dhammapada {'pdf': 366222698, 'pdfs': 49161628, 'zip': 365750998, 'stories': 48, 'n': 682}
+내려받기 파일: 3 묶음 새로 만듦
 글로 보기: 532 이야기
 To https://github.com/dhammapiya3-lab/dhammadana
  ! [rejected]        storybooks -> storybooks (fetch first)
