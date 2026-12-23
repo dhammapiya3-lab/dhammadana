@@ -1,0 +1,368 @@
+[
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     400,
+     302,
+     760,
+     386
+    ],
+    "ko": "바람을 거슬러\n퍼지는 향기",
+    "cover": null,
+    "align": "right",
+    "whole": true,
+    "em": 34,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     400,
+     388,
+     760,
+     422
+    ],
+    "ko": "계의 향기에 대한 가르침",
+    "cover": null,
+    "align": "right",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     372,
+     720,
+     428
+    ],
+    "ko": "“세존께서는 가장 빼어난 세 가지 향을 지니고 계신다…\n그러나 이 향들은 모두 바람을 따라서만 퍼진다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     408,
+     190,
+     797,
+     262
+    ],
+    "ko": "바람을 거슬러\n향기가 퍼지는 것이 있을까?\n아니면 바람을 따라서도,\n바람을 거슬러서도\n향기가 퍼지는 것이 있을까?",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       424,
+       156,
+       790,
+       300
+      ],
+      "ko": "바람을 거슬러\n향기가 퍼지는 것이 있을까?\n아니면 바람을 따라서도,\n바람을 거슬러서도\n향기가 퍼지는 것이 있을까?",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     398,
+     680,
+     434
+    ],
+    "ko": "그래서 장로는 스승께 다가가 이 물음을 여쭈었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     376,
+     740,
+     436
+    ],
+    "ko": "아난다여, 바람을 따라 향기가 퍼지는 것이 있다.\n바람을 따라서도, 바람을 거슬러서도 향기가 퍼지는 것이 있다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     478,
+     154,
+     780,
+     310
+    ],
+    "ko": "이 세상 어느 마을이나\n장터 마을에서\n여자든 남자든 어떤 사람이\n부처님께 귀의하고\n담마에 귀의하고\n승가에 귀의하고…",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     478,
+     128,
+     780,
+     334
+    ],
+    "ko": "…생명을 죽이는 것을 멀리하고,\n주지 않은 것을\n가지는 것을 멀리하고,\n삿된 음행을 멀리하고,\n거짓말을 멀리하고,\n방일의 바탕이 되는\n술과 취하게 하는 것을 멀리하고…",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       478,
+       124,
+       784,
+       338
+      ],
+      "ko": "…생명을 죽이는 것을 멀리하고,\n주지 않은 것을\n가지는 것을 멀리하고,\n삿된 음행을 멀리하고,\n거짓말을 멀리하고,\n방일의 바탕이 되는\n술과 취하게 하는 것을 멀리하고…",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     478,
+     154,
+     780,
+     334
+    ],
+    "ko": "…인색함의 때가 없는 마음으로\n바르게 재가의 삶을 살고,\n아낌없이 너그럽게 베풀며,\n손이 활짝 열려 있고,\n보시를 나누는 것을 기뻐한다면…",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     116,
+     474,
+     220
+    ],
+    "ko": "꽃의 향기는 바람을 거슬러 가지 못하고\n전단향도 따가라도 재스민도 마찬가지다.\n그러나 참사람들의 향기는 바람을 거슬러 가니\n참사람은 모든 방향으로 향기를 풍긴다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     4,
+     28,
+     428,
+     132
+    ],
+    "ko": "꽃의 향기는 바람을 거슬러 가지 못하고\n전단향도 따가라도 재스민도 마찬가지다.\n그러나 참사람들의 향기는 바람을 거슬러 가니\n참사람은 모든 방향으로 향기를 풍긴다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       14,
+       28,
+       428,
+       132
+      ],
+      "ko": "꽃의 향기는 바람을 거슬러 가지 못하고\n전단향도 따가라도 재스민도 마찬가지다.\n그러나 참사람들의 향기는 바람을 거슬러 가니\n참사람은 모든 방향으로 향기를 풍긴다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     8,
+     152,
+     332,
+     258
+    ],
+    "ko": "전단향과 따가라,\n푸른 연꽃과 왓시끼 재스민,\n이런 향기들 가운데\n계의 향기가 으뜸이다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       14,
+       152,
+       332,
+       258
+      ],
+      "ko": "전단향과 따가라,\n푸른 연꽃과 왓시끼 재스민,\n이런 향기들 가운데\n계의 향기가 으뜸이다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     384,
+     700,
+     438
+    ],
+    "ko": "온 세상의 사문과 바라문들이 그를 칭송하고,\n천신들도 그를 칭송한다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     206,
+     610,
+     264
+    ],
+    "ko": "이것이 바람을 따라서도, 바람을 거슬러서도\n향기가 퍼지는 것이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-09-Anandas-Questions-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     186,
+     357,
+     612,
+     389
+    ],
+    "ko": "모든 향기 가운데 계의 향기가 으뜸이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "thr": 60,
+    "parts": [
+     {
+      "rect": [
+       170,
+       354,
+       630,
+       390
+      ],
+      "ko": "모든 향기 가운데 계의 향기가 으뜸이다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
