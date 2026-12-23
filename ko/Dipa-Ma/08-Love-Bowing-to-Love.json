@@ -1,0 +1,537 @@
+[
+ {
+  "img": "images/08-Love-Bowing-to-Love-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      270,
+      70,
+      536,
+      107
+     ],
+     [
+      186,
+      109,
+      616,
+      139
+     ]
+    ],
+    "rect": [
+     186,
+     70,
+     616,
+     139
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     61,
+     541,
+     115
+    ],
+    "ko": "사랑에게 절하다",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     103,
+     616,
+     144
+    ],
+    "ko": "디빠 마의 한없는 자애",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      470,
+      51,
+      747,
+      133
+     ]
+    ],
+    "rect": [
+     470,
+     51,
+     747,
+     133
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     41,
+     760,
+     140
+    ],
+    "ko": "디빠 마에게 사랑과 알아차림은 하나였습니다.\n그녀가 부처님께 절하는 모습에서 제자들은\n깊은 무언가를 보았습니다. 거기에는 아무도 없고,\n‘사랑이 사랑에게 절할’ 뿐이었습니다.",
+    "align": "center",
+    "em": 14.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      134,
+      341,
+      666,
+      405
+     ]
+    ],
+    "rect": [
+     134,
+     341,
+     666,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     331,
+     696,
+     413
+    ],
+    "ko": "그녀의 마음은 활짝 열린 드넓은 문이었습니다. 누가 들어오든,\n어떤 슬픔을 지고 오든 상관없었습니다. 누구나 그저 사랑할 사람이었고,\n온 세상을 품을 만큼 큰 품에 안겼습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      138,
+      51,
+      659,
+      114
+     ]
+    ],
+    "rect": [
+     138,
+     51,
+     659,
+     114
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     41,
+     712,
+     122
+    ],
+    "ko": "한 제자가 차 안의 물건을 거듭 도둑맞았을 때, 디빠 마는 동정하지 않고 물었습니다.\n“라디오를 가져간 사람의 삶이 얼마나 슬플지는 생각조차 안 해 봤나요?”\n그러고는 도둑을 위해 축복의 독송을 했습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      384,
+      283,
+      755,
+      366
+     ]
+    ],
+    "rect": [
+     384,
+     283,
+     755,
+     366
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     384,
+     278,
+     754,
+     375
+    ],
+    "ko": "한 제자의 어머니는 아들의 명상을 몹시 반대했습니다.\n디빠 마는 귀한 100루피 지폐를 쥐여 주며\n일렀습니다. “선물을 사서 어머니께 보내세요.\n앉을 때마다 어머니를 마음에 모셔야 합니다.”",
+    "align": "center",
+    "em": 15.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      250,
+      134,
+      552,
+      234
+     ]
+    ],
+    "rect": [
+     250,
+     134,
+     552,
+     234
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     124,
+     560,
+     246
+    ],
+    "ko": "그녀는 기쁨을 북돋아 주었습니다.\n한 제자가 바라나시의 어떤 과자를 좋아한다고\n말하자, 디빠 마는 몰래 사람을 보내 콜카타를\n다 뒤져 그 과자를 찾아냈고, 그저 그가\n기뻐하라고 내주었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      174,
+      59,
+      632,
+      146
+     ]
+    ],
+    "rect": [
+     174,
+     59,
+     632,
+     146
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     50,
+     664,
+     157
+    ],
+    "ko": "그녀의 사랑은 문화의 틀을 넘어섰습니다.\n뉴잉글랜드의 집 안에서 키우는 개를 처음에는 무서워했지만,\n‘개’라는 영어 낱말을 익히고, 무릎을 꿇고 자애롭게 쓰다듬었으며,\n떠나기 전에는 특별한 축복을 해 주었습니다.",
+    "align": "center",
+    "em": 18.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      181,
+      59,
+      622,
+      144
+     ]
+    ],
+    "rect": [
+     181,
+     59,
+     622,
+     144
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     48,
+     664,
+     155
+    ],
+    "ko": "마음이 맑아서 그녀는 아무것도 잊지 않았습니다.\n한 제자가 버려진 곰 인형을 주워 온 지 여러 해가 지난 뒤에도,\n디빠 마는 만나자마자 ‘아나가리까 테디’의 안부를 물었습니다.\n세상의 작은 조각 하나까지 깊이 보살핀 것입니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      168,
+      59,
+      632,
+      146
+     ]
+    ],
+    "rect": [
+     168,
+     59,
+     632,
+     146
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     50,
+     672,
+     157
+    ],
+    "ko": "제자의 숨은 절망을 느낀 그녀는 격식을 제쳐 두었습니다.\n“당신의 삶은 힘겨운 상태예요.” 이렇게 짚어 주고는\n자애(mettā) 수행만 하라고 일러 주었습니다. 몇 달이 지나자\n얽혀 있던 자기 비난은 부드러움과 참된 애정으로 녹아들었습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      358,
+      744,
+      402
+     ]
+    ],
+    "rect": [
+     56,
+     358,
+     744,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     354,
+     755,
+     406
+    ],
+    "ko": "집중 수행을 떠나며 그녀는 한 제자의 손을 잡고, 온전한 사랑과 비어 있음으로 바라보았습니다. 영적인 힘을\n깊이 전해 준 순간이었습니다. 디빠 마는 마음이 두려워하지 않으면 사랑이 그저 흘러넘친다는 것을 보여 주었습니다.",
+    "align": "center",
+    "em": 14.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Love-Bowing-to-Love-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      83,
+      91,
+      234,
+      227
+     ],
+     [
+      120,
+      160,
+      136,
+      168
+     ],
+     [
+      83,
+      243,
+      213,
+      339
+     ],
+     [
+      614,
+      195,
+      704,
+      254
+     ]
+    ],
+    "rect": [
+     83,
+     91,
+     704,
+     339
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     94,
+     93,
+     224,
+     160
+    ],
+    "ko": "디빠 마의 가장 큰\n선물은 조건 없고\n가리지 않는",
+    "align": "center",
+    "em": 14.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     82,
+     153,
+     206,
+     220
+    ],
+    "ko": "사랑이었고, 모든\n존재에게 영원한\n자취를 남겼습니다.",
+    "align": "center",
+    "em": 13.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     86,
+     245,
+     210,
+     334
+    ],
+    "ko": "한없는 자애의\n길에서 그녀는\n제자들에게 이렇게\n일깨웠습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     606,
+     186,
+     714,
+     264
+    ],
+    "ko": "‘당신의 마음은\n모든 것을\n알고 있습니다.’",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,1039 @@
+[
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      136,
+      40,
+      664,
+      94
+     ],
+     [
+      192,
+      91,
+      608,
+      123
+     ],
+     [
+      115,
+      365,
+      688,
+      410
+     ]
+    ],
+    "rect": [
+     115,
+     40,
+     688,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     38,
+     696,
+     92
+    ],
+    "ko": "삶의 길잡이가 되는 열 가지 가르침",
+    "align": "center",
+    "em": 34,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     86,
+     608,
+     127
+    ],
+    "ko": "디빠 마의 정신을 수놓은 이야기",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     356,
+     704,
+     417
+    ],
+    "ko": "어머니이자 재가자였던 디빠 마는 부처님의 길을 누구나 갈 수 있게 해 주었고,\n바로 이번 생에 자유를 얻을 수 있음을 증명했습니다.",
+    "align": "center",
+    "em": 17.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      35,
+      40,
+      258,
+      70
+     ],
+     [
+      56,
+      74,
+      333,
+      118
+     ],
+     [
+      307,
+      349,
+      720,
+      416
+     ]
+    ],
+    "rect": [
+     35,
+     40,
+     720,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     33,
+     272,
+     75
+    ],
+    "ko": "1. 한 길을 꾸준히",
+    "align": "left",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     63,
+     336,
+     118
+    ],
+    "ko": "명상에서 나아가고 싶다면,\n한 가지 수행법을 지키세요.",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     310,
+     342,
+     768,
+     423
+    ],
+    "ko": "어려움이 생겼다고 이 수행 저 수행 쇼핑하듯 옮겨 다니지 마세요.\n불편한 한계에 부딪혔다는 것은 수행이 되고 있다는 뜻입니다.\n가장 어두운 때에도 흔들리지 말고 이어 가세요.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      22,
+      640,
+      59
+     ],
+     [
+      86,
+      371,
+      302,
+      418
+     ],
+     [
+      435,
+      362,
+      771,
+      429
+     ]
+    ],
+    "rect": [
+     86,
+     22,
+     771,
+     429
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     15,
+     640,
+     64
+    ],
+    "ko": "2. 바쁜 일상을 수행으로",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     365,
+     352,
+     424
+    ],
+    "ko": "지금 수행하세요. 나중에\n더 하겠다고 생각하지 마세요.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     435,
+     353,
+     771,
+     434
+    ],
+    "ko": "명상은 삶과 따로가 아닙니다. 서둘러\n출근한다면 서두르는 것을 알아차리세요.\n마음챙김은 언제나 당신 자신입니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      27,
+      27,
+      312,
+      59
+     ],
+     [
+      184,
+      381,
+      624,
+      402
+     ],
+     [
+      42,
+      402,
+      771,
+      424
+     ]
+    ],
+    "rect": [
+     27,
+     27,
+     771,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     32,
+     22,
+     320,
+     64
+    ],
+    "ko": "3. 부엌이 곧 수행처",
+    "align": "left",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     374,
+     720,
+     407
+    ],
+    "ko": "삶은 물리칠 것이 아닙니다. 삶 속의 모든 것을 가장 잘 쓸 수 있습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     32,
+     397,
+     771,
+     428
+    ],
+    "ko": "깨어나려고 가족을 떠날 필요는 없습니다. 모두 끌어안는다는 것은 평범한 모든 상황을 스승으로 삼는 것입니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      240,
+      30,
+      560,
+      66
+     ],
+     [
+      515,
+      91,
+      771,
+      170
+     ],
+     [
+      560,
+      195,
+      771,
+      371
+     ]
+    ],
+    "rect": [
+     240,
+     30,
+     771,
+     371
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     23,
+     560,
+     72
+    ],
+    "ko": "4. 인내의 불",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     528,
+     86,
+     771,
+     174
+    ],
+    "ko": "인내는 마음챙김을 기르는 데\n가장 중요한 덕목 가운데\n하나입니다.",
+    "align": "center",
+    "em": 18.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     570,
+     197,
+     771,
+     370
+    ],
+    "ko": "인내는 끊임없이\n한계를 마주하며\n단련됩니다. 가장 힘든\n상황에 피하지 않고 나가\n깨어 있는 것, 어쩌면\n그것으로 충분합니다.",
+    "align": "center",
+    "em": 18.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      413,
+      66,
+      746,
+      106
+     ],
+     [
+      523,
+      131,
+      747,
+      160
+     ],
+     [
+      523,
+      182,
+      744,
+      363
+     ]
+    ],
+    "rect": [
+     413,
+     66,
+     747,
+     363
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     413,
+     60,
+     746,
+     108
+    ],
+    "ko": "5. 이야기를 넘어서",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     530,
+     114,
+     752,
+     176
+    ],
+    "ko": "당신의 마음은 온통\n이야기입니다.",
+    "align": "left",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     530,
+     184,
+     768,
+     360
+    ],
+    "ko": "당신을 가두는 개인적인\n사건들을 내려놓으세요.\n생각에서 벗어난 마음에는\n오직 세 가지, 집중과\n자애와 평화만 남습니다.",
+    "align": "left",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      240,
+      32,
+      563,
+      78
+     ],
+     [
+      587,
+      96,
+      781,
+      198
+     ],
+     [
+      587,
+      222,
+      787,
+      349
+     ]
+    ],
+    "rect": [
+     240,
+     32,
+     787,
+     349
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     26,
+     563,
+     81
+    ],
+    "ko": "6. 불을 식히기",
+    "align": "center",
+    "em": 35,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     590,
+     93,
+     781,
+     200
+    ],
+    "ko": "화는 불입니다. 하지만\n나는 열기를 느끼지\n않아요. 일어났다가\n곧바로 사라집니다.",
+    "align": "left",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     590,
+     220,
+     784,
+     351
+    ],
+    "ko": "감정을 지나가는\n손님처럼 대하세요.\n해로운 일은 화내지 않고\n온전히 평온한 마음으로\n멈추게 하세요.",
+    "align": "left",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      408,
+      72,
+      760,
+      117
+     ],
+     [
+      435,
+      149,
+      755,
+      205
+     ],
+     [
+      435,
+      238,
+      752,
+      346
+     ]
+    ],
+    "rect": [
+     408,
+     72,
+     760,
+     346
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     408,
+     66,
+     760,
+     119
+    ],
+    "ko": "7. 수행 길의 기쁨",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     441,
+     144,
+     768,
+     208
+    ],
+    "ko": "나는 아주 행복합니다. 와서 명상하면\n당신도 행복해질 거예요.",
+    "align": "left",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     441,
+     242,
+     768,
+     342
+    ],
+    "ko": "깨어남은 잿빛 삶이 아닙니다.\n탐욕과 어리석음이 없으면 모든 순간이\n신선하고 새롭고 활기로 가득합니다.",
+    "align": "left",
+    "em": 19.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      221,
+      30,
+      579,
+      75
+     ],
+     [
+      203,
+      88,
+      597,
+      117
+     ],
+     [
+      176,
+      136,
+      627,
+      208
+     ]
+    ],
+    "rect": [
+     176,
+     30,
+     627,
+     208
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     25,
+     590,
+     78
+    ],
+    "ko": "8. 드넓은 마음의 공간",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     83,
+     608,
+     120
+    ],
+    "ko": "“지나친 사치는 수행에 장애가 됩니다.”",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     171,
+     127,
+     629,
+     215
+    ],
+    "ko": "“소박하고 정직하게 사세요. 다음 일을 걱정하지 말고\n한 가지 일을 온전히 하세요. 쓸데없는 말과\n물건 쌓아 두기를 그만두세요.”",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      400,
+      398,
+      403,
+      402
+     ]
+    ],
+    "rect": [
+     400,
+     398,
+     403,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "patch": "fix/Dipa-Ma/patch/11-10.png",
+    "patch_rect": [
+     258,
+     176,
+     722,
+     334
+    ],
+    "rect": [
+     258,
+     176,
+     722,
+     334
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     380,
+     235,
+     430,
+     275
+    ],
+    "ko": "9.",
+    "align": "center",
+    "em": 27,
+    "angle": -10,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     402,
+     246,
+     492,
+     286
+    ],
+    "ko": "이어",
+    "align": "center",
+    "em": 27,
+    "angle": -17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     451,
+     259,
+     541,
+     299
+    ],
+    "ko": "지는",
+    "align": "center",
+    "em": 27,
+    "angle": -12,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     517,
+     267,
+     607,
+     307
+    ],
+    "ko": "축복",
+    "align": "center",
+    "em": 27,
+    "angle": 3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     358,
+     768,
+     434
+    ],
+    "ko": "주위 사람들을 축복하면, 모든 순간 깨어 있도록 북돋아 줄 것입니다.\n참된 수행은 세상을 보살피는 데 있습니다. 지나가는 자동차에서\n비행기까지, 모든 것에 축복을 보내세요.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      293,
+      149,
+      507,
+      174
+     ],
+     [
+      275,
+      189,
+      525,
+      210
+     ],
+     [
+      274,
+      226,
+      526,
+      301
+     ]
+    ],
+    "rect": [
+     274,
+     149,
+     526,
+     301
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     272,
+     139,
+     528,
+     178
+    ],
+    "ko": "10. 처음으로 돌아오기",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     269,
+     183,
+     531,
+     215
+    ],
+    "ko": "명상은 온전한 한 사람을 이룹니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     274,
+     218,
+     534,
+     315
+    ],
+    "ko": "우리는 세상을 떠나지 않습니다.\n아이 없는 슬픔에서 시작된 여정은\n모두에게 열린 마음, 곧 세상의\n참된 어머니로 끝났습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ten-Lessons-To-Live-by-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      234,
+      30,
+      565,
+      66
+     ],
+     [
+      78,
+      66,
+      722,
+      93
+     ],
+     [
+      123,
+      376,
+      674,
+      426
+     ]
+    ],
+    "rect": [
+     78,
+     30,
+     722,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     234,
+     23,
+     565,
+     70
+    ],
+    "ko": "하나로 엮인 수행",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     60,
+     722,
+     97
+    ],
+    "ko": "디빠 마의 가르침 열 가닥이 온전한 해탈의 길을 엮어 냅니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     368,
+     696,
+     432
+    ],
+    "ko": "깨어남은 외딴 동굴에 있지 않습니다. 생생하고 어지럽고 아름다운\n일상의 삶이라는 천에 깊이 수놓아져 있습니다.",
+    "align": "center",
+    "em": 20.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,664 @@
+[
+ {
+  "img": "images/03-Unshakeable-Peace-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      246,
+      53,
+      555,
+      96
+     ],
+     [
+      246,
+      357,
+      555,
+      395
+     ]
+    ],
+    "rect": [
+     246,
+     53,
+     555,
+     395
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     50,
+     560,
+     98
+    ],
+    "ko": "흔들리지 않는 평화",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     246,
+     353,
+     555,
+     398
+    ],
+    "ko": "디빠 마의 여정",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      278,
+      166,
+      485,
+      190
+     ],
+     [
+      477,
+      170,
+      507,
+      190
+     ],
+     [
+      278,
+      187,
+      522,
+      360
+     ]
+    ],
+    "rect": [
+     278,
+     166,
+     522,
+     360
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     165,
+     520,
+     357
+    ],
+    "ko": "1967년, 외국인들이 미얀마에서\n추방되었습니다. 머물러도 좋다는\n스님들의 전례 없는\n제안이 있었지만, 디빠 마는\n딸의 뿌리와 교육을\n먼저 생각하여\n콜카타로 떠났습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      410,
+      120,
+      733,
+      210
+     ],
+     [
+      509,
+      243,
+      598,
+      266
+     ]
+    ],
+    "rect": [
+     410,
+     120,
+     733,
+     266
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     406,
+     114,
+     733,
+     214
+    ],
+    "ko": "어머니와 딸은 금속을 갈아 내는 가게 위층에서\n검소하게 살았습니다. 수도도 없이\n작은 숯 화로 하나와, 잠잘 때 까는\n얇은 짚자리가 전부였습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     509,
+     237,
+     598,
+     272
+    ],
+    "ko": "부엌",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      216,
+      342,
+      589,
+      373
+     ],
+     [
+      205,
+      392,
+      598,
+      442
+     ]
+    ],
+    "rect": [
+     205,
+     342,
+     598,
+     442
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     338,
+     589,
+     375
+    ],
+    "ko": "재가자들의 수호성인",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     205,
+     388,
+     598,
+     444
+    ],
+    "ko": "그녀는 명상과 일상이 하나라고 가르쳤습니다.\n“무엇을 하든, 그것을 알아차리세요.”",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      109,
+      355,
+      691,
+      405
+     ]
+    ],
+    "rect": [
+     109,
+     355,
+     691,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     350,
+     696,
+     408
+    ],
+    "ko": "그녀는 남에게 권한 것을 자신에게도 엄격히 지켰습니다.\n오계를 철저히 지키고, 날마다 끊임없이 명상하며, 네 시간만 잤습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      107,
+      355,
+      693,
+      405
+     ]
+    ],
+    "rect": [
+     107,
+     355,
+     693,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     350,
+     696,
+     408
+    ],
+    "ko": "다툼이 잦고 시끄럽던 아파트 안뜰은 여섯 달 만에 아주 평온해졌습니다.\n그녀가 곁에 있다는 소박하고 고요한 힘이 분노를 있을 수 없게 했습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      69,
+      472,
+      130
+     ],
+     [
+      72,
+      352,
+      730,
+      386
+     ]
+    ],
+    "rect": [
+     67,
+     69,
+     730,
+     386
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     68,
+     474,
+     133
+    ],
+    "ko": "여성이고 재가자였지만, 존경받는\n스님들도 그녀에게 가르침을 청했습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     350,
+     730,
+     386
+    ],
+    "ko": "훗날 그녀의 제자는 1970년에 인도 최초의 위빳사나 명상 센터를 세웠습니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      67,
+      710,
+      160
+     ]
+    ],
+    "rect": [
+     67,
+     67,
+     710,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     67,
+     720,
+     160
+    ],
+    "ko": "조셉 골드스타인, 샤론 샐즈버그, 잭 콘필드 같은 초기 서양인\n구도자들에게 그녀는 어머니의 사랑으로 다가가 힘껏 안아 주었고,\n격식을 차린 위아래 구분은 모두 내려놓았습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      46,
+      218,
+      98
+     ],
+     [
+      576,
+      349,
+      755,
+      400
+     ]
+    ],
+    "rect": [
+     45,
+     46,
+     755,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     46,
+     38,
+     210,
+     102
+    ],
+    "ko": "몸은 ‘솜에 싸인 벌레’처럼\n가냘팠지만, 정신은\n거인이었습니다.",
+    "align": "left",
+    "em": 13.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     573,
+     341,
+     755,
+     404
+    ],
+    "ko": "그녀 앞에 서면\n깊은 집중이 저절로 일어나는\n힘의 장에 들어선 듯했습니다.",
+    "align": "center",
+    "em": 13.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      155,
+      77,
+      640,
+      152
+     ]
+    ],
+    "rect": [
+     155,
+     77,
+     640,
+     152
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     71,
+     672,
+     157
+    ],
+    "ko": "예순아홉에 그녀는 건강이 좋지 않고 서양의 삶이 몹시 낯설었지만,\n미국의 추위를 무릅쓰고 가르치러 갔습니다.\n“여러분은 모두 나의 담마 자녀들입니다.”",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      352,
+      749,
+      400
+     ]
+    ],
+    "rect": [
+     53,
+     352,
+     749,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     350,
+     752,
+     404
+    ],
+    "ko": "현금 지급기(ATM) 안에 ‘사람’이 갇혀 있다고 여겨 가엾어하던 그녀는, 기계가 하는 일일 뿐이라는\n말을 들었습니다. 그러자 그 자리에서 무아(anatta), 곧 ‘나’가 없다는 깊은 실상을 가르쳤습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      149,
+      294,
+      659,
+      323
+     ],
+     [
+      104,
+      323,
+      704,
+      354
+     ],
+     [
+      240,
+      354,
+      566,
+      384
+     ]
+    ],
+    "rect": [
+     104,
+     294,
+     704,
+     384
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     141,
+     292,
+     659,
+     388
+    ],
+    "ko": "1989년 9월 1일, 일흔여덟의 나이에 그녀는\n경전 독송을 들으며 부처님께 절하던 중\n평화롭게 세상을 떠났습니다.",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      269,
+      58,
+      533,
+      107
+     ]
+    ],
+    "rect": [
+     269,
+     58,
+     533,
+     107
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     46,
+     544,
+     118
+    ],
+    "ko": "장례에는 사백 명 가까이 모였습니다. 제자들은\n한 사람씩 앞을 지나며, 사랑하는 스승을\n꽃의 유산으로 온통 덮어 드렸습니다.",
+    "align": "center",
+    "em": 13.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

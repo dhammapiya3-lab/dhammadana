@@ -1,0 +1,988 @@
+[
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      157,
+      19,
+      642,
+      59
+     ],
+     [
+      150,
+      61,
+      650,
+      106
+     ]
+    ],
+    "rect": [
+     150,
+     19,
+     650,
+     106
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     157,
+     10,
+     642,
+     64
+    ],
+    "ko": "스승 앞에서",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     152,
+     53,
+     650,
+     110
+    ],
+    "ko": "디빠 마의 가르침.\n위빳사나와 자애(mettā), 일상에 대한 깊은 지혜",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      171,
+      14,
+      634,
+      50
+     ],
+     [
+      101,
+      125,
+      421,
+      357
+     ],
+     [
+      619,
+      106,
+      699,
+      131
+     ],
+     [
+      648,
+      171,
+      698,
+      195
+     ]
+    ],
+    "rect": [
+     101,
+     14,
+     699,
+     357
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      477,
+      19,
+      512,
+      51
+     ]
+    ],
+    "rect": [
+     477,
+     19,
+     512,
+     51
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     171,
+     6,
+     634,
+     52
+    ],
+    "ko": "위빳사나 수행법",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     123,
+     424,
+     360
+    ],
+    "ko": "호흡의 일어남과 꺼짐을 지켜보세요.\n마음이 떠돌면 ‘생각’이라고\n알아차리고, 통증이 일어나면\n‘통증’이라고 알아차리세요.\n그저 호흡의 닿음을 느끼세요.\n이것은 순수하게 지켜보는 방법입니다.",
+    "align": "left",
+    "em": 18.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     616,
+     101,
+     704,
+     135
+    ],
+    "ko": "생각",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     643,
+     166,
+     704,
+     200
+    ],
+    "ko": "통증",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      13,
+      389,
+      90
+     ],
+     [
+      101,
+      118,
+      421,
+      357
+     ]
+    ],
+    "rect": [
+     101,
+     13,
+     421,
+     357
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     10,
+     389,
+     90
+    ],
+    "ko": "마음의 매듭을\n풀다",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     117,
+     432,
+     360
+    ],
+    "ko": "통찰 명상은 의심과 갈망 같은 장애,\n곧 열 가지 족쇄를 없앱니다. 기름이\n등불을 타오르게 하듯, 이 족쇄가\n다시 태어남을 이어 가게 합니다.\n기름이 다하면\n불빛은 꺼집니다.",
+    "align": "left",
+    "em": 20.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      171,
+      14,
+      387,
+      50
+     ],
+     [
+      101,
+      120,
+      421,
+      186
+     ],
+     [
+      101,
+      224,
+      405,
+      357
+     ]
+    ],
+    "rect": [
+     101,
+     14,
+     421,
+     357
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      232,
+      19,
+      262,
+      51
+     ]
+    ],
+    "rect": [
+     232,
+     19,
+     262,
+     51
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     171,
+     6,
+     389,
+     52
+    ],
+    "ko": "소박한 믿음",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     118,
+     424,
+     189
+    ],
+    "ko": "나아가려면 머리가\n좋아야 합니까?",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     222,
+     408,
+     360
+    ],
+    "ko": "아니요. 나는 머리가 전혀\n좋지 않았습니다… 담마에 대한\n소박한 믿음이 있었지요.\n이 소박한 믿음으로 시작했습니다.",
+    "align": "left",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      13,
+      389,
+      90
+     ],
+     [
+      101,
+      118,
+      427,
+      357
+     ]
+    ],
+    "rect": [
+     101,
+     13,
+     427,
+     357
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     10,
+     389,
+     90
+    ],
+    "ko": "방해를\n헤쳐 나가기",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     117,
+     422,
+     360
+    ],
+    "ko": "숨겨 둔 보석을 가지러 걸어간다고\n생각해 보세요. 마음챙김이 없으면\n지나가는 북 행렬이나 집회에\n마음을 빼앗깁니다. 마음챙김이 있으면\n장애가 있어도 계속 나아가\n목적지에 이릅니다.",
+    "align": "left",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      13,
+      389,
+      91
+     ],
+     [
+      101,
+      125,
+      421,
+      357
+     ]
+    ],
+    "rect": [
+     101,
+     13,
+     421,
+     357
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     10,
+     389,
+     91
+    ],
+    "ko": "기운과 졸음의\n균형 잡기",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     123,
+     424,
+     360
+    ],
+    "ko": "기운은 자연히 오르내립니다.\n노력이 저절로 알맞은 상태로\n맞춰질 때까지 ‘기운이 낮음’,\n‘기운이 높음’을 알아차리세요.\n이런 상태에 휘둘리지 말고,\n조용히 천천히 알아차리세요.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      13,
+      389,
+      90
+     ],
+     [
+      101,
+      118,
+      670,
+      187
+     ],
+     [
+      101,
+      190,
+      467,
+      253
+     ]
+    ],
+    "rect": [
+     101,
+     13,
+     670,
+     253
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     10,
+     389,
+     90
+    ],
+    "ko": "세상 위에\n떠 있기",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     113,
+     670,
+     178
+    ],
+    "ko": "집착하지 않음의 쉬운 보기는 물입니다. 물 위로 흘러간다는\n뜻입니다. 물속으로 뛰어들지 않습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     189,
+     467,
+     256
+    ],
+    "ko": "가라앉지 않고 떠 있습니다.\n세상에 머무르되, 집착하지 마세요.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      13,
+      389,
+      91
+     ],
+     [
+      101,
+      122,
+      608,
+      149
+     ],
+     [
+      101,
+      157,
+      464,
+      253
+     ],
+     [
+      101,
+      259,
+      315,
+      323
+     ]
+    ],
+    "rect": [
+     101,
+     13,
+     608,
+     323
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     10,
+     389,
+     91
+    ],
+    "ko": "업의\n수레바퀴",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     117,
+     592,
+     153
+    ],
+    "ko": "영혼이 없다면 누가 보고 압니까? 지혜입니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     155,
+     448,
+     256
+    ],
+    "ko": "누구나 업의 수레바퀴를\n자기 손에 쥐고 있습니다.\n그것은 의식과 함께 흐릅니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     258,
+     360,
+     326
+    ],
+    "ko": "아무도 당신의 업을\n마음대로 바꿀 수 없습니다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      13,
+      389,
+      90
+     ],
+     [
+      101,
+      101,
+      645,
+      216
+     ]
+    ],
+    "rect": [
+     101,
+     13,
+     645,
+     216
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     10,
+     389,
+     90
+    ],
+    "ko": "자애:\n1·2단계",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     98,
+     645,
+     215
+    ],
+    "ko": "1단계: 자신에게 가장 좋은 친구가 되세요.\n‘내가 적과 위험과 불안에서 벗어나기를.’\n2단계: 똑같은 사랑을 좋은 친구에게 보내세요.\n자신을 사랑하는 마음이 남을 사랑하는 힘이 됩니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      13,
+      389,
+      91
+     ],
+     [
+      101,
+      101,
+      429,
+      186
+     ],
+     [
+      101,
+      245,
+      339,
+      275
+     ],
+     [
+      101,
+      187,
+      438,
+      243
+     ]
+    ],
+    "rect": [
+     101,
+     13,
+     438,
+     275
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      419,
+      219,
+      442,
+      242
+     ]
+    ],
+    "rect": [
+     419,
+     219,
+     442,
+     242
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "wgrow": 1,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      336,
+      246,
+      355,
+      271
+     ]
+    ],
+    "rect": [
+     336,
+     246,
+     355,
+     271
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     10,
+     389,
+     91
+    ],
+    "ko": "자애:\n3·4단계",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     99,
+     432,
+     179
+    ],
+    "ko": "3단계: 병원이나 전쟁터에서 괴로워하는\n이들에게 사랑을 넓히세요.\n4단계: 친구와 힘든 사람과 낯선 이까지,",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     106,
+     177,
+     424,
+     257
+    ],
+    "ko": "모든 존재에게 똑같이 자애(mettā)를\n보내세요. 마음이 자애 그 자체가\n되게 하세요.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      13,
+      389,
+      90
+     ],
+     [
+      214,
+      336,
+      587,
+      406
+     ]
+    ],
+    "rect": [
+     170,
+     13,
+     587,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     10,
+     389,
+     90
+    ],
+    "ko": "사랑의 교향곡",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     328,
+     587,
+     407
+    ],
+    "ko": "5단계는 앞의 모든 단계를 한 번의 좌선에 모읍니다.\n자신에게서 시작해, 마침내 평온에 머물 때까지\n열고, 열고, 또 여세요.\n수행하면 모든 무리가 하나로 합쳐집니다.",
+    "align": "center",
+    "em": 13.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      261,
+      61,
+      541,
+      94
+     ],
+     [
+      184,
+      96,
+      621,
+      149
+     ]
+    ],
+    "rect": [
+     184,
+     61,
+     621,
+     149
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     48,
+     541,
+     97
+    ],
+    "ko": "떠 있는 듯한 삶",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     173,
+     86,
+     627,
+     156
+    ],
+    "ko": "보는 눈이 크게 바뀌었습니다… 이제는 집착 없이 떠 있는 듯합니다.\n갖고 싶은 것도, 소유하고 싶은 마음도 없습니다.\n그저 살아 있습니다. 그것으로 충분합니다.",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

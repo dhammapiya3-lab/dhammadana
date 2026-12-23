@@ -1,0 +1,769 @@
+[
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      270,
+      358,
+      531,
+      389
+     ],
+     [
+      243,
+      389,
+      557,
+      413
+     ],
+     [
+      229,
+      414,
+      570,
+      438
+     ]
+    ],
+    "rect": [
+     229,
+     358,
+     570,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     352,
+     544,
+     394
+    ],
+    "ko": "일상 속의 성스러움",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     383,
+     560,
+     418
+    ],
+    "ko": "디빠 마의 생애와 가르침",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     229,
+     407,
+     570,
+     439
+    ],
+    "ko": "무엇을 하든, 그것을 알아차리세요.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      98,
+      107,
+      368,
+      187
+     ],
+     [
+      98,
+      200,
+      382,
+      333
+     ]
+    ],
+    "rect": [
+     98,
+     107,
+     382,
+     333
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     100,
+     392,
+     196
+    ],
+    "ko": "영적인 수행은 세상에서\n달아나는 것이 아닙니다.\n삶 그 자체입니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     205,
+     400,
+     330
+    ],
+    "ko": "디빠 마는 제자들을 외딴 사원이\n아니라 부엌으로, 빨래 너는 마당으로,\n그리고 쉼 없이 이어지는\n지금 이 순간으로 불러들였습니다.",
+    "align": "left",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      424,
+      112,
+      707,
+      139
+     ],
+     [
+      424,
+      155,
+      715,
+      355
+     ]
+    ],
+    "rect": [
+     424,
+     112,
+     715,
+     355
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     430,
+     105,
+     712,
+     146
+    ],
+    "ko": "평범함 속의 성스러움",
+    "align": "left",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     151,
+     720,
+     361
+    ],
+    "ko": "“그녀는 플라스틱 장난감 오리를\n씻길 때도 온 마음을 다했습니다.\n평범한 물건을 지극히 정성스럽게\n대하는 모습은 모두의 마음을\n차분히 모아 주었습니다.\n영적이지 않은 물건은 없습니다.\n마음챙김이 없는 순간이\n있을 뿐입니다.”",
+    "align": "left",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      304,
+      302,
+      496,
+      330
+     ],
+     [
+      78,
+      331,
+      722,
+      371
+     ]
+    ],
+    "rect": [
+     78,
+     302,
+     722,
+     371
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     293,
+     512,
+     331
+    ],
+    "ko": "깨어 있는 집안일",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     323,
+     722,
+     377
+    ],
+    "ko": "그녀는 다림질하면서도 깨달을 수 있다고 믿었습니다. 모든 집안일은 돌봄입니다.\n이사도, 장보기도, 빨래 개기도, 끊임없이 기쁘게 알아차리며 하면 문제가 되지 않습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      317,
+      85,
+      483,
+      110
+     ],
+     [
+      107,
+      114,
+      717,
+      186
+     ]
+    ],
+    "rect": [
+     107,
+     85,
+     717,
+     186
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     78,
+     512,
+     116
+    ],
+    "ko": "흠 없는 계행(sīla)",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     106,
+     712,
+     195
+    ],
+    "ko": "“격식 없이 받은 따뜻한 양말을 그녀는 떠날 때 일부러 두고 갔습니다.\n정식으로 보시받은 것이 아니어서 자기 것이라 여기지 않은 것입니다.\n참된 계행은 보이지 않는 작은 일에서 닦습니다.”",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      507,
+      114,
+      650,
+      146
+     ],
+     [
+      461,
+      155,
+      694,
+      200
+     ],
+     [
+      442,
+      222,
+      714,
+      333
+     ]
+    ],
+    "rect": [
+     442,
+     114,
+     714,
+     333
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     464,
+     107,
+     696,
+     152
+    ],
+    "ko": "그저 앉아 있기",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     445,
+     147,
+     717,
+     209
+    ],
+    "ko": "“나는 지금 앉아 있습니다. 왜 다른\n방에 가서 앉아야 하나요?”",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     438,
+     222,
+     720,
+     333
+    ],
+    "ko": "그녀에게는 들뜬 순간이 없었습니다.\n한 사람을 맞든 쉰 사람을 맞든\n한결같이 그 자리에 깨어 있었고,\n저마다를 거룩한 이처럼 대했습니다.",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      72,
+      298,
+      237,
+      323
+     ],
+     [
+      72,
+      325,
+      498,
+      382
+     ]
+    ],
+    "rect": [
+     72,
+     298,
+     498,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     285,
+     288,
+     324
+    ],
+    "ko": "흔들리지 않는 집중",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     314,
+     509,
+     392
+    ],
+    "ko": "시끄러운 집 안 잔치에서 그녀는 소란에 아랑곳하지 않고,\n곧장 부처님께 다가가 바닥에 엎드려 절했습니다.\n어떤 환경에서도 그녀의 목표는 오직 진리였습니다.",
+    "align": "left",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      323,
+      366,
+      478,
+      386
+     ],
+     [
+      165,
+      386,
+      635,
+      426
+     ]
+    ],
+    "rect": [
+     165,
+     366,
+     635,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     304,
+     358,
+     496,
+     392
+    ],
+    "ko": "“마음 다스리기”",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     165,
+     378,
+     635,
+     433
+    ],
+    "ko": "제자: “생각이 수백만 가지예요. 멈추려면 오래 애써야 해요.”\n디빠 마: “아니요. 앉아서 그냥 하면 됩니다.”",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      96,
+      101,
+      346,
+      131
+     ],
+     [
+      91,
+      141,
+      350,
+      237
+     ],
+     [
+      91,
+      258,
+      350,
+      352
+     ]
+    ],
+    "rect": [
+     91,
+     101,
+     350,
+     352
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     93,
+     94,
+     347,
+     138
+    ],
+    "ko": "한없는 연민",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     134,
+     352,
+     242
+    ],
+    "ko": "침묵 집중 수행 중, 뒤에 있는\n여행자의 괴로움을 느낀 그녀는\n돌아보며 부드럽게 속삭였습니다.\n“괜찮아요.”",
+    "align": "center",
+    "em": 17.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     250,
+     352,
+     358
+    ],
+    "ko": "몹시 힘든 순간에도, 평화로운\n그녀의 모습은 모든 것이\n길의 일부임을\n보여 주었습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-How-are-You-Living-Your-Life-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      288,
+      91,
+      512,
+      123
+     ],
+     [
+      293,
+      125,
+      507,
+      146
+     ],
+     [
+      256,
+      168,
+      555,
+      190
+     ],
+     [
+      274,
+      234,
+      539,
+      258
+     ],
+     [
+      264,
+      310,
+      549,
+      334
+     ],
+     [
+      234,
+      403,
+      566,
+      429
+     ]
+    ],
+    "rect": [
+     234,
+     91,
+     566,
+     429
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     82,
+     512,
+     128
+    ],
+    "ko": "마음의 길",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     118,
+     512,
+     152
+    ],
+    "ko": "행위 → 영적 실상",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     259,
+     162,
+     552,
+     196
+    ],
+    "ko": "장난감 씻기기 → 온 마음의 집중",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     274,
+     228,
+     539,
+     263
+    ],
+    "ko": "빨래하기 → 기쁘게 깨어 있음",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     267,
+     305,
+     549,
+     340
+    ],
+    "ko": "시끄러운 무리 → 흔들림 없는 신심",
+    "align": "center",
+    "em": 18.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     230,
+     399,
+     570,
+     432
+    ],
+    "ko": "“삶을 사세요. 그 모두를 당신의 길로 삼으세요.”",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

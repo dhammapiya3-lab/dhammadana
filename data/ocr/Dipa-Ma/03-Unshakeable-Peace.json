@@ -1,0 +1,427 @@
+[
+ {
+  "img": "images/03-Unshakeable-Peace-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Unshakeable",
+   "Peace",
+   "The",
+   "Journey"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "1967:",
+   "Foreigners",
+   "were",
+   "expelled",
+   "from",
+   "Burma.",
+   "Despite",
+   "unprecedented",
+   "offers",
+   "from",
+   "monks",
+   "stay,",
+   "Dipa",
+   "prioritized",
+   "her",
+   "daughter’s",
+   "roots",
+   "and",
+   "education,",
+   "journeying",
+   "Calcutta."
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     509,
+     241
+    ],
+    "bbox": [
+     1422,
+     747,
+     2238,
+     979
+    ],
+    "shape": "bubble",
+    "en": "KITCHEN",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "Mother",
+   "and",
+   "daughter",
+   "lived",
+   "austerely",
+   "above",
+   "metal-grinding",
+   "shop.",
+   "They",
+   "had",
+   "running",
+   "water,",
+   "tiny",
+   "charcoal",
+   "burner",
+   "and",
+   "only",
+   "thin",
+   "straw",
+   "mat",
+   "for",
+   "sleeping"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Saint",
+   "Householders.",
+   "She",
+   "taught",
+   "that",
+   "meditation",
+   "and",
+   "daily",
+   "life",
+   "are",
+   "one:",
+   "“Whatever",
+   "you",
+   "are",
+   "doing,",
+   "aware",
+   "it.”",
+   "Patron",
+   "are",
+   "one:"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "She",
+   "demanded",
+   "herself",
+   "others:",
+   "strict",
+   "adherence",
+   "the",
+   "five",
+   "precepts,",
+   "endless",
+   "daily",
+   "meditation,",
+   "and",
+   "only",
+   "four",
+   "hours",
+   "sleep.",
+   "she"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Her",
+   "contentious,",
+   "noisy",
+   "apartment",
+   "courtyard",
+   "was",
+   "completely",
+   "pacified",
+   "within",
+   "six",
+   "months.",
+   "The",
+   "simple,",
+   "calm",
+   "force",
+   "her",
+   "presence",
+   "made",
+   "anger",
+   "impossible.",
+   "contentious,",
+   "noisy"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Despite",
+   "her",
+   "gender",
+   "and",
+   "householder",
+   "status,",
+   "esteemed",
+   "monks",
+   "sought",
+   "her",
+   "guidance.",
+   "Her",
+   "student",
+   "later",
+   "established",
+   "India’s",
+   "first",
+   "insight",
+   "meditation",
+   "center",
+   "1970"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "early",
+   "Western",
+   "seekers",
+   "like",
+   "Joseph",
+   "Goldstein,",
+   "Sharon",
+   "and",
+   "Jack",
+   "Kornfield,",
+   "she",
+   "offered",
+   "loving",
+   "maternal",
+   "bonds",
+   "and",
+   "giant",
+   "bear",
+   "hugs,",
+   "completely",
+   "discarding",
+   "formal",
+   "hierarc",
+   "Salzberg,"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Physically",
+   "frail",
+   "cotton,”",
+   "she",
+   "was",
+   "spiritually",
+   "giant.",
+   "Entering",
+   "her",
+   "presence",
+   "felt",
+   "like",
+   "walking",
+   "into",
+   "force",
+   "field",
+   "deep,",
+   "spontaneous",
+   "concentration.",
+   "“bug",
+   "wrapped"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "sixty-nine,",
+   "despite",
+   "poor",
+   "health",
+   "and",
+   "total",
+   "unfamiliarity",
+   "with",
+   "Western",
+   "life,",
+   "she",
+   "braved",
+   "America’s",
+   "cold",
+   "teach.",
+   "“You",
+   "are",
+   "all",
+   "dharma",
+   "children.”"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     213,
+     180
+    ],
+    "bbox": [
+     615,
+     575,
+     800,
+     721
+    ],
+    "shape": "bubble",
+    "en": "NMA",
+    "conf": 68
+   }
+  ],
+  "loose": [
+   "Pitying",
+   "the",
+   "“person”",
+   "she",
+   "believed",
+   "was",
+   "trapped",
+   "inside",
+   "ATM,",
+   "she",
+   "was",
+   "told",
+   "was",
+   "just",
+   "mechanical",
+   "process.",
+   "spontaneously",
+   "anatta—the",
+   "reality",
+   "selflessness.",
+   "SAAS"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "September",
+   "1989,",
+   "age",
+   "seventy-eight,",
+   "she",
+   "passed",
+   "away",
+   "while",
+   "listening",
+   "sutras,",
+   "dying",
+   "mid-bow",
+   "the",
+   "Buddha.",
+   "chanted"
+  ]
+ },
+ {
+  "img": "images/03-Unshakeable-Peace-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Nearly",
+   "four",
+   "hundred",
+   "people",
+   "attended",
+   "her",
+   "funeral.",
+   "One",
+   "one,",
+   "students",
+   "filed",
+   "past,",
+   "completely",
+   "covering",
+   "their",
+   "beloved",
+   "teacher",
+   "legacy",
+   "flowers.",
+   "fy?"
+  ]
+ }
+]

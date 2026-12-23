@@ -1,0 +1,938 @@
+[
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      227,
+      339,
+      576,
+      366
+     ],
+     [
+      267,
+      368,
+      536,
+      392
+     ],
+     [
+      221,
+      392,
+      582,
+      422
+     ]
+    ],
+    "rect": [
+     221,
+     339,
+     582,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     222,
+     325,
+     581,
+     366
+    ],
+    "ko": "두려움 없는 부처님의 딸",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     354,
+     544,
+     385
+    ],
+    "ko": "디빠 마의 생애와 해탈",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     221,
+     381,
+     582,
+     426
+    ],
+    "ko": "전통의 가부장적 한계를 흔들림 없는 평화로 바꾼,\n앞서간 여성 스승의 지혜를 엮은 그림",
+    "align": "center",
+    "em": 13.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      280,
+      323,
+      517,
+      352
+     ],
+     [
+      45,
+      352,
+      755,
+      371
+     ],
+     [
+      104,
+      371,
+      672,
+      408
+     ]
+    ],
+    "rect": [
+     45,
+     323,
+     755,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     272,
+     315,
+     525,
+     355
+    ],
+    "ko": "스스로를 해방하다",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     42,
+     345,
+     758,
+     375
+    ],
+    "ko": "가부장적 문화에서 태어나 열두 살에 결혼한 뒤 순종과 불안 속에 살다, 남편을 여의고 홀로 된 어머니로 깊은 슬픔을 겪었습니다.",
+    "align": "center",
+    "em": 12.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     107,
+     363,
+     669,
+     415
+    ],
+    "ko": "‘여성 해방’이라는 말이 있기도 전에 디빠 마는 순수한 담마로 스스로를 해방했고,\n승가의 위계라는 한계 속에서도 가장 높은 정신적 목표를 이루었습니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      350,
+      755,
+      370
+     ],
+     [
+      104,
+      370,
+      694,
+      408
+     ]
+    ],
+    "rect": [
+     45,
+     350,
+     755,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "patch": "fix/Dipa-Ma/patch/10-03.png",
+    "patch_rect": [
+     336,
+     72,
+     716,
+     158
+    ],
+    "rect": [
+     336,
+     72,
+     716,
+     158
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     330,
+     104,
+     410,
+     134
+    ],
+    "ko": "“남자가",
+    "align": "center",
+    "em": 16,
+    "angle": -15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     387,
+     117,
+     447,
+     147
+    ],
+    "ko": "할 수",
+    "align": "center",
+    "em": 16,
+    "angle": 0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     425,
+     105,
+     485,
+     135
+    ],
+    "ko": "있는",
+    "align": "center",
+    "em": 16,
+    "angle": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     459,
+     87,
+     519,
+     117
+    ],
+    "ko": "일은",
+    "align": "center",
+    "em": 16,
+    "angle": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     496,
+     77,
+     556,
+     107
+    ],
+    "ko": "나도",
+    "align": "center",
+    "em": 16,
+    "angle": 8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     533,
+     75,
+     573,
+     105
+    ],
+    "ko": "다",
+    "align": "center",
+    "em": 16,
+    "angle": -3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     556,
+     82,
+     616,
+     112
+    ],
+    "ko": "할 수",
+    "align": "center",
+    "em": 16,
+    "angle": -14,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     591,
+     93,
+     691,
+     123
+    ],
+    "ko": "있어요.”",
+    "align": "center",
+    "em": 16,
+    "angle": -5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     343,
+     755,
+     375
+    ],
+    "ko": "남자만 부처가 될 수 있다는 전통 교리를 듣자, 잠든 듯하던 디빠 마가 벌떡 일어나 앉았습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     107,
+     363,
+     693,
+     415
+    ],
+    "ko": "저절로 솟은 완전한 확신으로 그녀는 방 안의 고정관념을 깨뜨렸습니다. 모두가 웃었습니다.\n그녀의 깊은 깨침이 그 말을 참으로 진실하게 한다는 것을 알았기 때문입니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      506,
+      51,
+      750,
+      82
+     ],
+     [
+      507,
+      101,
+      736,
+      158
+     ],
+     [
+      507,
+      170,
+      656,
+      190
+     ],
+     [
+      531,
+      200,
+      736,
+      238
+     ],
+     [
+      531,
+      248,
+      736,
+      304
+     ],
+     [
+      531,
+      314,
+      744,
+      390
+     ]
+    ],
+    "rect": [
+     506,
+     51,
+     750,
+     390
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     506,
+     45,
+     750,
+     87
+    ],
+    "ko": "세상을 위한 지혜",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     514,
+     92,
+     752,
+     166
+    ],
+    "ko": "디빠 마는 여성들에게, 짊어진 짐에서\n무력함이 아니라 힘을\n찾으라고 격려했습니다.",
+    "align": "left",
+    "em": 14.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     514,
+     164,
+     720,
+     196
+    ],
+    "ko": "그녀가 일러 준 현실적인 길",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     534,
+     191,
+     747,
+     244
+    ],
+    "ko": "• 배우세요. 앎은 스스로\n선택할 힘을 줍니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     534,
+     244,
+     752,
+     297
+    ],
+    "ko": "• 경제적으로 자립하세요.\n자신의 살림을 든든히 하세요.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     534,
+     304,
+     752,
+     400
+    ],
+    "ko": "• 담마를 믿으세요.\n재가자의 의무는 해탈을 막지\n않습니다. 수행이 모든 것을\n풀어 줍니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      246,
+      323,
+      554,
+      350
+     ],
+     [
+      50,
+      352,
+      752,
+      408
+     ]
+    ],
+    "rect": [
+     50,
+     323,
+     752,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     246,
+     314,
+     554,
+     356
+    ],
+    "ko": "감정은 장애가 아니다",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     340,
+     755,
+     413
+    ],
+    "ko": "디빠 마는 여성의 ‘부드러움’과 깊은 감정이 큰 장점이라고 가르쳤습니다. 감정을 억누르지 말고\n연료로 쓰라고 했습니다. “감정을 지켜보세요. 자신과 동일시하지 마세요.”\n마음챙김과 집중을 키우세요. 마음의 움직임은 그 여정을 더 빠르게 합니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      496,
+      53,
+      752,
+      83
+     ],
+     [
+      506,
+      101,
+      744,
+      158
+     ],
+     [
+      506,
+      168,
+      749,
+      224
+     ],
+     [
+      506,
+      230,
+      755,
+      306
+     ]
+    ],
+    "rect": [
+     496,
+     53,
+     755,
+     306
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     501,
+     46,
+     747,
+     88
+    ],
+    "ko": "구도자들의 등대",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     510,
+     92,
+     755,
+     166
+    ],
+    "ko": "남성 스승들과 남성 부처님들이\n주를 이루는 세상에서,\n그녀는 놀라운 발견이었습니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     510,
+     156,
+     755,
+     231
+    ],
+    "ko": "딸과 외손자와 함께\n재가자로 살아가는\n작고 여윈 여성이었습니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     510,
+     224,
+     755,
+     320
+    ],
+    "ko": "꾸밈이라고는 없이, 깊은 사랑과\n깊은 권위, 그리고 완전한 자유에\n이를 수 있다는 살아 있는\n증거만이 있었습니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      94,
+      194,
+      179
+     ],
+     [
+      75,
+      262,
+      198,
+      373
+     ]
+    ],
+    "rect": [
+     75,
+     94,
+     198,
+     373
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     79,
+     198,
+     191
+    ],
+    "ko": "콜카타 연구 (1977)\n하버드 연구진이\n타는 더위와 정전과\n우기의 홍수 속에서\n숙련된 수행자들을\n검사했습니다.",
+    "align": "center",
+    "em": 13,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     252,
+     202,
+     375
+    ],
+    "ko": "로르샤흐 심리 검사에서\n디빠 마는 전례 없는\n인지·정서 재구성을 보였고,\n모든 잉크 얼룩을 담마의\n흠 없는 이야기로 쉽게 엮은\n본 적 없는 정신의\n통합이었습니다.",
+    "align": "center",
+    "em": 10.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      93,
+      246,
+      117
+     ],
+     [
+      80,
+      134,
+      240,
+      234
+     ],
+     [
+      80,
+      242,
+      248,
+      357
+     ]
+    ],
+    "rect": [
+     78,
+     93,
+     248,
+     357
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     82,
+     248,
+     123
+    ],
+    "ko": "고요한 산",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     83,
+     126,
+     254,
+     237
+    ],
+    "ko": "숨 막히게 비좁은 방에서\n다섯 시간 이어진 강연에\n제자들은 몸의 고통과\n들뜬 마음으로\n몸부림쳤습니다.",
+    "align": "left",
+    "em": 15.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     83,
+     234,
+     254,
+     366
+    ],
+    "ko": "그 혼란 속에서 디빠 마는\n움직임 없이 앉아, 아무\n판단 없이 한결같은\n편안함만 내비쳤습니다.\n깊은 고요가 닻이 되어\n주변을 가라앉혔습니다.",
+    "align": "left",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Fearless-Daughter-of-the-Buddha-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      72,
+      237,
+      320,
+      298
+     ],
+     [
+      78,
+      301,
+      459,
+      341
+     ],
+     [
+      78,
+      342,
+      688,
+      366
+     ],
+     [
+      146,
+      371,
+      651,
+      403
+     ]
+    ],
+    "rect": [
+     72,
+     237,
+     688,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     234,
+     336,
+     300
+    ],
+    "ko": "두려움 없음",
+    "align": "center",
+    "em": 42,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     82,
+     293,
+     432,
+     348
+    ],
+    "ko": "비행기가 난기류에 심하게 흔들려 물건들이 천장에\n부딪히자, 겁에 질린 제자가 비명을 질렀습니다.",
+    "align": "left",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     82,
+     337,
+     704,
+     372
+    ],
+    "ko": "디빠 마는 그저 통로 너머로 손을 뻗어 그녀의 손을 잡고 속삭였습니다.",
+    "align": "left",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     152,
+     362,
+     645,
+     409
+    ],
+    "ko": "“부처님의 딸들은 두려움이 없습니다.”",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

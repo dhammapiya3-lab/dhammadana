@@ -1,0 +1,542 @@
+[
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     212,
+     12
+    ],
+    "bbox": [
+     486,
+     36,
+     2152,
+     364
+    ],
+    "shape": "box",
+    "en": "the Presence of Master The Teachings of Dipa Ma. Her profound wisdom on Vipassana, Metta, and daily life.",
+    "conf": 65
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     177,
+     10
+    ],
+    "bbox": [
+     552,
+     23,
+     2109,
+     165
+    ],
+    "shape": "box",
+    "en": "How to Practice Vig passana",
+    "conf": 45
+   }
+  ],
+  "loose": [
+   "Observe",
+   "the",
+   "rising",
+   "and",
+   "falling",
+   "the",
+   "breath.",
+   "the",
+   "mind",
+   "wanders,",
+   "note",
+   "‘thinking.’",
+   "pain",
+   "arises,",
+   "note",
+   "pain",
+   "Just",
+   "feel",
+   "the",
+   "touch",
+   "the",
+   "breath.",
+   "method",
+   "pure",
+   "observation."
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     303,
+     9
+    ],
+    "bbox": [
+     552,
+     23,
+     1289,
+     304
+    ],
+    "shape": "box",
+    "en": "the Mind’s Knots",
+    "conf": 41
+   }
+  ],
+  "loose": [
+   "Insight",
+   "meditation",
+   "eliminates",
+   "the",
+   "Ten",
+   "Fetters—obstructions",
+   "like",
+   "doubt",
+   "and",
+   "craving",
+   "craving.",
+   "These",
+   "fetters",
+   "feed",
+   "rebirth",
+   "like",
+   "oil",
+   "feeds",
+   "lamp.",
+   "When",
+   "the",
+   "oil",
+   "gone,",
+   "the",
+   "goes",
+   "out.",
+   "light"
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     292,
+     9
+    ],
+    "bbox": [
+     552,
+     26,
+     1286,
+     165
+    ],
+    "shape": "box",
+    "en": "Faith",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "(ig",
+   "intelligence",
+   "required",
+   "progress?",
+   "No.",
+   "had",
+   "intellect",
+   "all...",
+   "had",
+   "simple",
+   "faith",
+   "the",
+   "dharma.",
+   "With",
+   "this",
+   "simple",
+   "faith,",
+   "began."
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     172,
+     41
+    ],
+    "bbox": [
+     552,
+     26,
+     1286,
+     304
+    ],
+    "shape": "box",
+    "en": "Distractions,",
+    "conf": 81
+   }
+  ],
+  "loose": [
+   "‘al",
+   "Imagine",
+   "walking",
+   "collect",
+   "hidden",
+   "jewelry.",
+   "Without",
+   "mindfulness,",
+   "passing",
+   "drum",
+   "parties",
+   "rallies",
+   "will",
+   "distract",
+   "you.",
+   "With",
+   "mindfulness,",
+   "despite",
+   "obstacles,",
+   "you",
+   "proceed",
+   "and",
+   "reach",
+   "your",
+   "destination."
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     193,
+     9
+    ],
+    "bbox": [
+     552,
+     26,
+     1286,
+     304
+    ],
+    "shape": "box",
+    "en": "Balancing Energy Sleep,",
+    "conf": 77
+   }
+  ],
+  "loose": [
+   "Energy",
+   "naturally",
+   "fluctuates.",
+   "Note",
+   "‘low",
+   "energy’",
+   "‘high",
+   "energy",
+   "until",
+   "effort",
+   "organically",
+   "regulates",
+   "medium",
+   "state.",
+   "Notice",
+   "these",
+   "states",
+   "quietly",
+   "and",
+   "slowly,",
+   "without",
+   "becoming",
+   "victim",
+   "them."
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     207,
+     9
+    ],
+    "bbox": [
+     552,
+     26,
+     1289,
+     304
+    ],
+    "shape": "box",
+    "en": "Floating on the World",
+    "conf": 80
+   }
+  ],
+  "loose": [
+   "simple",
+   "example",
+   "non-attachment",
+   "water.",
+   "means",
+   "you",
+   "flow",
+   "top",
+   "the",
+   "water.",
+   "You",
+   "don’t",
+   "plunge",
+   "into",
+   "You",
+   "stay",
+   "afloat",
+   "without",
+   "going",
+   "under.",
+   "Stay",
+   "the",
+   "world,",
+   "unattached."
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     188,
+     9
+    ],
+    "bbox": [
+     552,
+     26,
+     1289,
+     304
+    ],
+    "shape": "box",
+    "en": "The he Wheel of Karma",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "there",
+   "soul,",
+   "who",
+   "sees",
+   "and",
+   "knows?",
+   "Wisdo",
+   "Everyone",
+   "holds",
+   "the",
+   "wheel",
+   "karma",
+   "their",
+   "own",
+   "hands.",
+   "flows",
+   "with",
+   "consciousness.",
+   "one",
+   "can",
+   "willfully",
+   "change",
+   "your",
+   "karma"
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Lovingkindness:",
+   "Stage",
+   "best",
+   "friend",
+   "yourself.",
+   "free",
+   "enemies,",
+   "dangers,",
+   "and",
+   "anxieties.’",
+   "Stage",
+   "Direct",
+   "this",
+   "same",
+   "love",
+   "toward",
+   "good",
+   "friend.",
+   "Self-lo",
+   "loving",
+   "others.",
+   "els"
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     226,
+     13
+    ],
+    "bbox": [
+     552,
+     26,
+     1289,
+     304
+    ],
+    "shape": "box",
+    "en": "Lovingkindness stages 3&4",
+    "conf": 79
+   }
+  ],
+  "loose": [
+   "Stage",
+   "Extend",
+   "love",
+   "those",
+   "suffering",
+   "hospitals",
+   "wars.",
+   "Stage",
+   "Send",
+   "metta",
+   "all",
+   "equally—friends,",
+   "difficult",
+   "people",
+   "and",
+   "strangers.",
+   "Allow",
+   "your",
+   "mind",
+   "loving-kindness",
+   "itself."
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     226,
+     13
+    ],
+    "bbox": [
+     552,
+     26,
+     1289,
+     304
+    ],
+    "shape": "box",
+    "en": "Symphony of Love",
+    "conf": 96
+   },
+   {
+    "seed": [
+     232,
+     342
+    ],
+    "bbox": [
+     701,
+     1104,
+     1944,
+     1349
+    ],
+    "shape": "box",
+    "en": "Stage 5 all previous stages into one session. Start with yourself, and open, open, open until you finally come to rest in equanimity With practice, all groups merge into one",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "INA"
+  ]
+ },
+ {
+  "img": "images/12-In-the-Presence-of-a-Master-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Floating",
+   "Existence",
+   "outlook",
+   "has",
+   "changed",
+   "greatly...",
+   "now",
+   "feels",
+   "like",
+   "floating,",
+   "detached.",
+   "don’t",
+   "want",
+   "things,",
+   "don’t",
+   "want",
+   "possess",
+   "anything.",
+   "living,",
+   "that’s",
+   "all.",
+   "That’s",
+   "enough."
+  ]
+ }
+]

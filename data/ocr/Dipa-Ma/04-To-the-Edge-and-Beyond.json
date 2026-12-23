@@ -1,0 +1,422 @@
+[
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "and",
+   "Beyond",
+   "Life",
+   "and",
+   "Dipa",
+   "the",
+   "The",
+   "Teachings"
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     461,
+     57
+    ],
+    "bbox": [
+     307,
+     73,
+     1746,
+     486
+    ],
+    "shape": "bubble",
+    "en": "“You can do anything els you want to 0.” Dipa Ma challenged self-imposed limitations. She walked students to the edge of what they believed poss urged them em to step beyond. nd. eae SY",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Effort",
+   "Pandita:",
+   "Practice",
+   "without",
+   "Dipa",
+   "Ma:",
+   "Practice",
+   "without",
+   "regard",
+   "regard",
+   "for",
+   "body",
+   "life",
+   "for",
+   "body",
+   "life—and",
+   "with",
+   "all",
+   "the",
+   "heart.",
+   "your",
+   "Evolution",
+   "Evolution"
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ay”",
+   "Mind",
+   "fulness",
+   "not",
+   "desperate",
+   "striving.",
+   "For",
+   "Dipa",
+   "Ma,",
+   "every",
+   "moment",
+   "effort",
+   "was",
+   "adventure—even",
+   "practicing",
+   "through",
+   "the",
+   "middle",
+   "the",
+   "night.",
+   "Her",
+   "motivation",
+   "was",
+   "born",
+   "childlike",
+   "wonder"
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "sit",
+   "for",
+   "two",
+   "Uo,",
+   "she",
+   "ffered",
+   "disbelief,",
+   "she",
+   "wie",
+   "mpassion:"
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     654,
+     51
+    ],
+    "bbox": [
+     1673,
+     162,
+     2483,
+     625
+    ],
+    "shape": "bubble",
+    "en": "th eee it iit pit ry ijt ita ity yy to thy Ha",
+    "conf": 34
+   }
+  ],
+  "loose": [
+   "the",
+   "freezing",
+   "winter",
+   "1984,",
+   "younger",
+   "teachers",
+   "rested,",
+   "unwell",
+   "Dipa",
+   "walked",
+   "back",
+   "and",
+   "forth",
+   "the",
+   "snow.",
+   "power",
+   "was",
+   "sweet,",
+   "untainted",
+   "aversion,",
+   "and",
+   "unfailingly",
+   "dedicated",
+   "Her",
+   "while",
+   "dedicated.",
+   "teachers"
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "It’s",
+   "only",
+   "your",
+   "thought",
+   "that",
+   "you",
+   "that’s",
+   "holding",
+   "you",
+   "back.",
+   "When",
+   "students",
+   "claimed",
+   "they",
+   "ready,",
+   "she",
+   "saw",
+   "through",
+   "the",
+   "illusion.",
+   "The",
+   "only",
+   "barrier",
+   "the",
+   "mind."
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     413,
+     184
+    ],
+    "bbox": [
+     1177,
+     598,
+     1465,
+     886
+    ],
+    "shape": "bubble",
+    "en": "2 Sane am qe AVG",
+    "conf": 41
+   }
+  ],
+  "loose": [
+   "CARS",
+   "Dipa",
+   "instructed",
+   "students",
+   "sleep",
+   "only",
+   "four",
+   "hours,",
+   "carving",
+   "Householders",
+   "out",
+   "two",
+   "hours",
+   "the",
+   "morning",
+   "and",
+   "two",
+   "you",
+   "are",
+   "night",
+   "for",
+   "meditation.",
+   "householder,",
+   "you",
+   "have",
+   "enough",
+   "time.",
+   "for"
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     444,
+     244
+    ],
+    "bbox": [
+     1012,
+     344,
+     2483,
+     1326
+    ],
+    "shape": "bubble",
+    "en": "busy baker claimed meditation was impossible. Dipa Ma made her sit for five minutes immediately. Those five minutes blossomed. Soon, the baker found hidden energy, effortlessly meditating into the hight.",
+    "conf": 57
+   }
+  ],
+  "loose": [
+   "BAKE"
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Continuous",
+   "Ease",
+   "Like",
+   "steady",
+   "desert",
+   "tortoise",
+   "beginning",
+   "its",
+   "next",
+   "journey",
+   "the",
+   "moment",
+   "its",
+   "feet",
+   "hit",
+   "the",
+   "ground,",
+   "Ma’s",
+   "practice",
+   "was",
+   "Grace",
+   "economy:",
+   "not",
+   "too",
+   "much,",
+   "not",
+   "too",
+   "little."
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Students",
+   "worried",
+   "about",
+   "losing",
+   "their",
+   "practice",
+   "without",
+   "formal",
+   "community.",
+   "Her",
+   "response",
+   "was",
+   "absolute:",
+   "The",
+   "dharma",
+   "everywhere.",
+   "doesn’t",
+   "matter",
+   "where",
+   "you",
+   "are.",
+   "Are",
+   "you",
+   "actually",
+   "living",
+   "it?"
+  ]
+ },
+ {
+  "img": "images/04-To-the-Edge-and-Beyond-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "With",
+   "right",
+   "effort,",
+   "the",
+   "cou",
+   "the",
+   "heart",
+   "time.",
+   "Dipa",
+   "proved",
+   "mindfulness",
+   "invincible,",
+   "loving",
+   "presence.",
+   "anything",
+   "you",
+   "want",
+   "do.",
+   "overcomes",
+   "can",
+   "ORS",
+   "courage"
+  ]
+ }
+]

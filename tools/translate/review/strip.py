@@ -1,12 +1,13 @@
 """원본(위)·글 뺀 그림(아래) 띠 비교: strip.py out 'sid:쪽' ..  상자 둘레만"""
-import sys,json,numpy as np
+import sys,json,os,numpy as np
+BKN=os.environ.get('BOOK','Ajahn-Mun')
 sys.path.insert(0,'/home/claude/sb/tools/translate')
 from paths import SB,REV
 from render import render
 from PIL import Image
 L=[]
 for a in sys.argv[2:]:
-    sid,n=a.split(':')[:2]; n=int(n); bs=json.load(open(f'{SB}/ko/Ajahn-Mun/{sid}.json'))[n-1]['boxes']
+    sid,n=a.split(':')[:2]; n=int(n); bs=json.load(open(f'{SB}/ko/{BKN}/{sid}.json'))[n-1]['boxes']
     if a.count(':')==2: x0,y0,x1,y1=map(int,a.split(':')[2].split(','))
     else:
         R=[b['rect'] for b in bs]; y0=max(0,min(r[1] for r in R)-12); y1=min(450,max(r[3] for r in R)+14); x0,x1=0,800
@@ -17,7 +18,7 @@ for a in sys.argv[2:]:
         b=dict(b,ko=' '); 
         if b.get('parts'): b['parts']=[dict(p,ko=' ') for p in b['parts']]
         bx.append(b)
-    p=f'{REV}/Ajahn-Mun/{sid}/{n:02d}.jpg'
+    p=f'{REV}/{BKN}/{sid}/{n:02d}.jpg'
     for im in (Image.open(p).convert('RGB'),render(p,bx).convert('RGB').resize((800,Image.open(p).height))): L.append(im.crop((x0,y0,x1,y1)).resize((800,int(800*(y1-y0)/(x1-x0)))))
 cols=[[],[]]
 for i in range(0,len(L),2): cols[(i//2)%2]+=L[i:i+2]

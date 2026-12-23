@@ -1,0 +1,894 @@
+[
+ {
+  "img": "images/13-The-Legacy-Continues-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      304,
+      291,
+      504,
+      314
+     ],
+     [
+      210,
+      314,
+      598,
+      344
+     ],
+     [
+      155,
+      344,
+      651,
+      387
+     ]
+    ],
+    "rect": [
+     155,
+     291,
+     651,
+     387
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     284,
+     512,
+     318
+    ],
+    "ko": "이어지는 발자취",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     306,
+     598,
+     350
+    ],
+    "ko": "지금도 곁에 있는 디빠 마",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     337,
+     664,
+     396
+    ],
+    "ko": "위대한 스승의 가르침은 순수하게 깨어 있는 모습에서 나옵니다.\n떠난 뒤에도 오래도록 길을 비추는 빛입니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      248,
+      283,
+      555,
+      325
+     ],
+     [
+      192,
+      325,
+      610,
+      410
+     ],
+     [
+      256,
+      416,
+      546,
+      438
+     ]
+    ],
+    "rect": [
+     192,
+     283,
+     610,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     280,
+     568,
+     326
+    ],
+    "ko": "그녀는 지금도 가르친다",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     320,
+     614,
+     414
+    ],
+    "ko": "디빠 마의 사진 한 장이, 버려진 지 여러 달 뒤에\n사막 숲쥐의 둥지 깊은 곳에서 다시 발견되었습니다.\n선인장과 알록달록한 조각들에 싸여 하나도 상하지 않은 채,\n그녀는 여전히 환하게 웃고 있었습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     408,
+     546,
+     440
+    ],
+    "ko": "시작이자 끝, 모두가 하나입니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      248,
+      22,
+      552,
+      58
+     ],
+     [
+      154,
+      106,
+      426,
+      270
+     ]
+    ],
+    "rect": [
+     154,
+     22,
+     552,
+     270
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     248,
+     15,
+     552,
+     64
+    ],
+    "ko": "부정할 수 없는 힘",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     173,
+     104,
+     416,
+     269
+    ],
+    "ko": "한 제자는 몸이\n나침반이 된 듯, 바깥의\n강렬한 힘에 이끌려 위층으로\n올라갔습니다. 보이지 않는 흐름을\n따라 M101호에 이르러 그 근원을\n찾았습니다. 깊은 집중과 평화를\n뿜어내는 디빠 마의 사진이었습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      166,
+      328,
+      443,
+      363
+     ],
+     [
+      192,
+      365,
+      611,
+      442
+     ]
+    ],
+    "rect": [
+     166,
+     328,
+     611,
+     442
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     166,
+     321,
+     443,
+     368
+    ],
+    "ko": "어둠 속의 빛",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     205,
+     359,
+     595,
+     446
+    ],
+    "ko": "견디기 힘든 몸의 고통이나 깊은 두려움 속에서, 그녀의 현존은\n온몸을 빛으로 채웁니다. 명상 방석에서든, 라코타 의식 중에\n땅에 엎드려 있든, 그녀가 오면 공포는 녹아 사라지고\n깊고 변함없는 평화가 남습니다.",
+    "align": "center",
+    "em": 14.05,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      382,
+      136,
+      662,
+      176
+     ],
+     [
+      368,
+      186,
+      674,
+      389
+     ]
+    ],
+    "rect": [
+     368,
+     136,
+     674,
+     389
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     382,
+     129,
+     662,
+     179
+    ],
+    "ko": "살아 있는 추모비",
+    "align": "center",
+    "em": 31,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     374,
+     187,
+     688,
+     386
+    ],
+    "ko": "출가자들은 부처님 숲에 그녀를 위해\n참나무 한 그루를 심었습니다.\n속상하거나 힘들 때 그 가지 아래\n앉아 독송하면, 디빠 마의 사랑과\n이해가 주던 평화로운 느낌이\n온몸으로 되살아납니다.",
+    "align": "left",
+    "em": 19.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      147,
+      134,
+      379,
+      170
+     ],
+     [
+      147,
+      173,
+      406,
+      389
+     ],
+     [
+      160,
+      267,
+      163,
+      270
+     ]
+    ],
+    "rect": [
+     147,
+     134,
+     406,
+     389
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     152,
+     129,
+     384,
+     174
+    ],
+    "ko": "이야기가 없다면",
+    "align": "left",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     152,
+     168,
+     410,
+     264
+    ],
+    "ko": "재산을 잃고 상자에 둘러싸인\n한 제자가 절망해 앉아 있었습니다.\n안에서 부드러운 웃음이 솟아오르고,\n디빠 마의 얼굴이 나타나 나무랐습니다.",
+    "align": "left",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     182,
+     257,
+     400,
+     354
+    ],
+    "ko": "“이건 당신이 지어낸\n이야기예요! 이 이야기가\n없다면 어떨까요?”\n절망은 사라졌습니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      317,
+      13,
+      485,
+      40
+     ],
+     [
+      53,
+      48,
+      739,
+      120
+     ],
+     [
+      192,
+      126,
+      613,
+      150
+     ],
+     [
+      307,
+      158,
+      496,
+      182
+     ]
+    ],
+    "rect": [
+     53,
+     13,
+     739,
+     182
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     304,
+     4,
+     496,
+     46
+    ],
+    "ko": "치열한 겸손",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     49,
+     739,
+     114
+    ],
+    "ko": "그녀의 가르침에는 타협이 없습니다. 꿈속에서 그녀는 제자들에게,\n원수의 발에 엎드려 이마를 대고 자애를 보내라고 명합니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     118,
+     613,
+     155
+    ],
+    "ko": "그녀의 현존에서 한마디가 울려 퍼집니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     248,
+     151,
+     552,
+     188
+    ],
+    "ko": "‘사랑할 수 없는 이를 사랑하세요.’",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      259,
+      314,
+      546,
+      346
+     ],
+     [
+      187,
+      347,
+      616,
+      432
+     ]
+    ],
+    "rect": [
+     187,
+     314,
+     616,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     259,
+     307,
+     546,
+     351
+    ],
+    "ko": "연민의 무릎 위에서",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     341,
+     622,
+     440
+    ],
+    "ko": "슬픔에 잠긴 이들에게 그녀는 궁극의 귀의처가 되어 줍니다.\n“와서 내 무릎에 앉으렴, 얘야.” 꿈속에서도 수행 속에서도\n제자들은 우는 머리를 그녀의 무릎에 누이고,\n머리카락을 다정히 쓰다듬는 손길을 느낍니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      250,
+      24,
+      552,
+      58
+     ],
+     [
+      102,
+      58,
+      699,
+      83
+     ],
+     [
+      229,
+      139,
+      350,
+      203
+     ],
+     [
+      555,
+      139,
+      704,
+      203
+     ],
+     [
+      224,
+      307,
+      381,
+      371
+     ],
+     [
+      550,
+      307,
+      733,
+      371
+     ]
+    ],
+    "rect": [
+     102,
+     24,
+     733,
+     371
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     250,
+     14,
+     552,
+     64
+    ],
+    "ko": "스승이 남긴 실",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     51,
+     699,
+     88
+    ],
+    "ko": "디빠 마의 변치 않는 현존은 네 가지 은혜의 실로 나타납니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     229,
+     133,
+     376,
+     209
+    ],
+    "ko": "1. 저절로 나타난\n표시: 눈에 보이는\n모습으로 드러남",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     558,
+     133,
+     712,
+     209
+    ],
+    "ko": "2. 지탱해 주는 빛:\n극심한 두려움과\n아픔을 녹임",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     230,
+     301,
+     382,
+     377
+    ],
+    "ko": "3. 직접적인 가르침:\n나무라는 웃음과\n매서운 조언",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     558,
+     301,
+     720,
+     377
+    ],
+    "ko": "4. 신심으로 떠올림:\n뜻을 세운 귀의와\n이어짐",
+    "align": "left",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      424,
+      274,
+      694,
+      304
+     ],
+     [
+      338,
+      309,
+      790,
+      429
+     ]
+    ],
+    "rect": [
+     338,
+     274,
+     790,
+     429
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     265,
+     694,
+     309
+    ],
+    "ko": "그녀의 힘을 청하다",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     328,
+     312,
+     789,
+     422
+    ],
+    "ko": "쇠처럼 굳은 그녀의 결의는 지금도 우리에게 열려 있는 힘입니다.\n마음속에 그린, 깨달은 이들의 ‘귀의의 나무’에 그녀를 모심으로써\n수행자들은 온전한 비어 있음과 깊은 자애가\n어우러진 그녀만의 힘을 적극적으로 청합니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-The-Legacy-Continues-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      72,
+      66,
+      416,
+      101
+     ],
+     [
+      72,
+      123,
+      419,
+      336
+     ],
+     [
+      72,
+      360,
+      336,
+      389
+     ]
+    ],
+    "rect": [
+     72,
+     66,
+     419,
+     389
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     60,
+     448,
+     105
+    ],
+    "ko": "나는 언제나 당신과 함께합니다",
+    "align": "left",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     121,
+     432,
+     337
+    ],
+    "ko": "내가 얻은 힘과 자애를\n모두 당신에게 보냅니다…\n모든 일이 당신에게 좋기를.\n당신이 행복하기를.\n해로움에서 보호받기를.\n그리고 당신의 명상이\n나아가기를.",
+    "align": "left",
+    "em": 22.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     354,
+     432,
+     393
+    ],
+    "ko": "나는 언제나 당신과 함께하겠습니다.",
+    "align": "left",
+    "em": 21.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,538 @@
+[
+ {
+  "img": "images/06-The-Deepest-Freedom-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      200,
+      32,
+      600,
+      78
+     ],
+     [
+      181,
+      379,
+      619,
+      416
+     ]
+    ],
+    "rect": [
+     181,
+     32,
+     619,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     26,
+     600,
+     81
+    ],
+    "ko": "가장 깊은 자유",
+    "align": "center",
+    "em": 35,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     375,
+     619,
+     417
+    ],
+    "ko": "디빠 마와 깨달음의 길",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      93,
+      386,
+      166
+     ]
+    ],
+    "rect": [
+     61,
+     93,
+     386,
+     166
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     68,
+     387,
+     193
+    ],
+    "ko": "디빠 마는 온전한 해탈이야말로 사람으로 사는\n가장 큰 이유라고 믿었습니다. 적어도 깨달음의\n한 단계는 체험하라고 제자들을 격려하며,\n그것은 초자연적인 비밀이 아니라 ‘나’를\n자연스럽게 내려놓는 일이라고 가르쳤습니다.",
+    "align": "left",
+    "em": 15.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      221,
+      74,
+      578,
+      189
+     ]
+    ],
+    "rect": [
+     221,
+     74,
+     578,
+     189
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     222,
+     58,
+     570,
+     194
+    ],
+    "ko": "몸속 깊은 극심한 통증에 시달리던\n조셉 골드스타인은 그만두려고 했습니다.\n디빠 마는 곁에 앉아 다정히 손을 쓰다듬었습니다.\n“이 고비를 넘기면 큰 공덕을 쌓게 될 거예요.”\n흔들림 없는 사랑에 의심이 걷히고,\n깊은 깨침의 문이 열렸습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      245,
+      389,
+      386
+     ]
+    ],
+    "rect": [
+     61,
+     245,
+     389,
+     386
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     232,
+     394,
+     399
+    ],
+    "ko": "또 다른 제자는 알아차림이 크게 바뀌었습니다.\n생각은 물 위에서 터지는 거품 같았고,\n몸은 사라져 현상이 일어나고\n사라지는 것만 남았습니다.\n처음에는 무서웠지만, 디빠 마는 웃으며 던진\n소박한 물음으로 체험을 가라앉혔습니다.\n“그래, 깨달았나요?”",
+    "align": "left",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      72,
+      326,
+      730,
+      424
+     ]
+    ],
+    "rect": [
+     72,
+     326,
+     730,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     69,
+     318,
+     731,
+     433
+    ],
+    "ko": "깨달음을 얻으려고 일상을 버릴 필요는 없습니다. 도 탄 민은 전임 교사로 일하고\n대학원 공부를 하고 어머니를 돌보면서, 버스 안에서도 수업 중에도 마음챙김을\n끊임없이 닦았습니다. 그리고 단 사흘의 주말 집중 수행에서\n밤을 꼬박 새워 명상한 끝에 깨달았습니다.",
+    "align": "center",
+    "em": 19.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      77,
+      392,
+      725,
+      446
+     ]
+    ],
+    "rect": [
+     77,
+     392,
+     725,
+     446
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     382,
+     736,
+     454
+    ],
+    "ko": "타는 듯한 열과 무서운 뱀, 시체들의 생생한 광경이 조띠슈모이를 덮쳤습니다. 디빠 마는 그저 두려움을\n알아차리라고 했습니다. “그래, 호랑이가 오는구나.” 공포를 집착 없이 지켜보자, 그 광경들은\n맑고 평화롭고 고통 없는 깨달음 속으로 녹아 사라졌습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      286,
+      104,
+      726,
+      190
+     ]
+    ],
+    "rect": [
+     286,
+     104,
+     726,
+     190
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     85,
+     731,
+     200
+    ],
+    "ko": "관절염으로 몸이 불편한 예순다섯 살 이웃 마두리는\n계단에서 명상법을 네 번이나 잊어버렸고, 디빠 마는 참을성 있게\n거듭 일러 주었습니다. 뜻을 알아듣자 마두리는 치열하게 수행하여\n깨달음을 얻었습니다. 몸도 완전히 나았고,\n삶에서 ‘가장 귀한 것’을 찾았습니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      195,
+      75,
+      613,
+      120
+     ],
+     [
+      227,
+      120,
+      589,
+      189
+     ]
+    ],
+    "rect": [
+     195,
+     75,
+     613,
+     189
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     62,
+     598,
+     116
+    ],
+    "ko": "킵빠빤뇨 존자는 마음의 병이 심해\n걷잡을 수 없이 웃고 울었습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     108,
+     602,
+     194
+    ],
+    "ko": "다른 스승들은 그가 미쳤다고 여겼지만, 디빠 마는 그를\n맞아들였습니다. “모두 알아차리세요. 감정은 다\n생각에서 나옵니다.” 자기 생각을 지켜보자 감정의 폭풍은\n영영 사라지고, 맑고 끊임없는 마음챙김이 되었습니다.",
+    "align": "center",
+    "em": 14.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      451,
+      83,
+      712,
+      144
+     ],
+     [
+      453,
+      150,
+      733,
+      200
+     ],
+     [
+      453,
+      206,
+      733,
+      256
+     ],
+     [
+      453,
+      262,
+      733,
+      312
+     ],
+     [
+      453,
+      318,
+      733,
+      368
+     ]
+    ],
+    "rect": [
+     451,
+     83,
+     733,
+     368
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     78,
+     736,
+     151
+    ],
+    "ko": "길은 저마다 달랐지만\n방법은 같았습니다.",
+    "align": "left",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     147,
+     741,
+     205
+    ],
+    "ko": "• 학생: 쉼 없는 알아차림으로\n바쁜 삶을 이겨 냈습니다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     203,
+     741,
+     261
+    ],
+    "ko": "• 수행자: 사랑이 전해져\n몸의 고통을 이겨 냈습니다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     259,
+     741,
+     317
+    ],
+    "ko": "• 이웃: 참을성 있게 거듭하여\n나이와 병을 이겨 냈습니다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     315,
+     741,
+     373
+    ],
+    "ko": "• 스님: 집착하지 않음으로\n치우친 감정을 이겨 냈습니다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-The-Deepest-Freedom-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      378,
+      152,
+      678,
+      299
+     ]
+    ],
+    "rect": [
+     378,
+     152,
+     678,
+     299
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     384,
+     132,
+     696,
+     317
+    ],
+    "ko": "디빠 마의 발자취는 누구나 자유에\n이를 수 있음을 보여 줍니다. 빠듯한 일과든,\n무서운 광경이든, 몸의 병이든, 감정의\n폭풍이든, 그녀의 조건 없는 사랑과\n현실적인 가르침은 온전한 해탈이\n지금 여기, 우리 모두에게 열려 있음을\n보여 주었습니다.",
+    "align": "left",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

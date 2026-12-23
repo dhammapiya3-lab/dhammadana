@@ -1,0 +1,767 @@
+[
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      274,
+      14,
+      526,
+      64
+     ],
+     [
+      301,
+      394,
+      514,
+      438
+     ]
+    ],
+    "rect": [
+     274,
+     14,
+     526,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     246,
+     11,
+     554,
+     66
+    ],
+    "ko": "우리가 지어낸 이야기를 꿰뚫어 보다\n디빠 마의 지혜",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     387,
+     536,
+     442
+    ],
+    "ko": "“생각을 내려놓으세요.\n그러면 믿음이 안에서 나올 것입니다.”",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      72,
+      29,
+      739,
+      67
+     ],
+     [
+      192,
+      70,
+      624,
+      112
+     ],
+     [
+      43,
+      349,
+      758,
+      427
+     ]
+    ],
+    "rect": [
+     43,
+     29,
+     758,
+     427
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     26,
+     739,
+     70
+    ],
+    "ko": "마음은 겹겹이 든 인형처럼 이어지는 이야기입니다.",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     184,
+     67,
+     624,
+     112
+    ],
+    "ko": "하나를 열면 또 하나가 나옵니다.",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     347,
+     760,
+     427
+    ],
+    "ko": "가장 작은 마지막 인형을 열면, 그 안에는 아무것도 없습니다.\n남는 것은 삶의 이야기가 남긴 빈 껍데기뿐입니다.",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      34,
+      32,
+      768,
+      69
+     ],
+     [
+      43,
+      355,
+      757,
+      421
+     ]
+    ],
+    "rect": [
+     34,
+     32,
+     768,
+     421
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     30,
+     30,
+     770,
+     69
+    ],
+    "ko": "제자들은 자주 삶의 사건들을 들고 찾아왔습니다. 디빠 마는 그저 웃었습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     37,
+     354,
+     763,
+     421
+    ],
+    "ko": "“이 문제는 전혀 문제가 아닙니다. ‘이것은 내 것’이라고 생각하기 때문이지요.\n그렇게 생각하지 않으면 괴로울 일도 없습니다.”",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      40,
+      342,
+      389,
+      416
+     ],
+     [
+      430,
+      342,
+      746,
+      416
+     ]
+    ],
+    "rect": [
+     40,
+     342,
+     746,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     337,
+     390,
+     418
+    ],
+    "ko": "‘나’는 끊임없이 특별해지고 싶어 합니다.\n가사를 입은 어린 외손자에게 말했습니다.\n“사람들은 네 옷에 절하는 것뿐이란다.”",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     414,
+     337,
+     760,
+     418
+    ],
+    "ko": "손을 잡고 특별해진 듯 느끼던 제자에게는\n가만히 손을 놓고,\n다시는 잡지 않았습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      43,
+      42,
+      392,
+      91
+     ],
+     [
+      341,
+      341,
+      762,
+      414
+     ]
+    ],
+    "rect": [
+     43,
+     42,
+     762,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     43,
+     36,
+     397,
+     95
+    ],
+    "ko": "따지기 좋아하는 한 제자가\n그녀를 이론 논쟁에 끌어들이려 했습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     347,
+     340,
+     760,
+     414
+    ],
+    "ko": "그녀는 차분하고 날카로운 물음으로 그를 멈추게 했습니다.\n“왜 여기에 왔습니까? 당신의 의도는 무엇입니까?”\n그녀의 진실함 앞에서 그의 우쭐함은 곧바로 잠잠해졌습니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      43,
+      42,
+      418,
+      93
+     ],
+     [
+      58,
+      365,
+      752,
+      414
+     ]
+    ],
+    "rect": [
+     43,
+     42,
+     752,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     37,
+     448,
+     96
+    ],
+    "ko": "한 제자가 우쭐한 마음에 가득 차서,\n강렬한 명상 체험을 들려주고 싶어 찾아왔습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     359,
+     755,
+     418
+    ],
+    "ko": "그녀가 참을성 있게 들어 주는 동안, 그의 안에서는 공포가 밀물처럼 차올랐습니다.\n잘난 마음은 그녀의 온화하고 말 없는 귀 기울임에 완전히 풀려 무너져 내렸습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      466,
+      42,
+      760,
+      91
+     ],
+     [
+      42,
+      365,
+      626,
+      414
+     ]
+    ],
+    "rect": [
+     42,
+     42,
+     760,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     539,
+     38,
+     760,
+     121
+    ],
+    "ko": "한 제자의 아들이 죽었을 때,\n그녀는 냉정한 진실을\n말해 주었습니다.",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     46,
+     360,
+     576,
+     417
+    ],
+    "ko": "“모든 것은 무상합니다. 당신의 삶도, 가족도, 재산도. 살아 있을 때는\n‘이것은 내 것’이라 생각하지만, 죽으면 당신 것은 아무것도 없습니다.”",
+    "align": "left",
+    "em": 17.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      38,
+      370,
+      762,
+      414
+     ]
+    ],
+    "rect": [
+     38,
+     370,
+     762,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     363,
+     762,
+     419
+    ],
+    "ko": "그녀 자신도 오랜 병과 짓누르는 절망, 부모와 남편과 아이들의 죽음을 겪었습니다. 그러나 고요하고\n평온했습니다. 걱정할 만한 일 속에 살면서도, 걱정은 전혀 없었습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      258,
+      42,
+      581,
+      91
+     ],
+     [
+      379,
+      366,
+      760,
+      414
+     ]
+    ],
+    "rect": [
+     258,
+     42,
+     760,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     254,
+     37,
+     584,
+     94
+    ],
+    "ko": "한 제자가 그녀에게 집을 지어 드리려고\n보시받은 큰돈을 불안해하며 날랐습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     379,
+     361,
+     760,
+     418
+    ],
+    "ko": "디빠 마는 조금도 들뜨지 않았습니다. 아무렇지 않게\n그 큰돈을 침대 밑으로 밀어 넣었을 뿐입니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      451,
+      315,
+      760,
+      363
+     ],
+     [
+      411,
+      368,
+      760,
+      414
+     ]
+    ],
+    "rect": [
+     411,
+     315,
+     760,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     305,
+     760,
+     362
+    ],
+    "ko": "제자는 그 베풂을 ‘내 것’이라 여긴 데서\n불안이 생겼음을 깨달았습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     361,
+     760,
+     418
+    ],
+    "ko": "결과를 진정으로 내려놓자 짐은 사라졌고,\n그는 완전히 자유롭게 걸어 나갔습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      43,
+      43,
+      288,
+      91
+     ],
+     [
+      459,
+      318,
+      760,
+      362
+     ],
+     [
+      432,
+      370,
+      760,
+      414
+     ]
+    ],
+    "rect": [
+     43,
+     43,
+     760,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     38,
+     352,
+     97
+    ],
+    "ko": "그녀는 혹독한 비판도 견뎌 냈습니다.\n부처님께서도 비방을 받으셨다면서요.",
+    "align": "left",
+    "em": 18.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     314,
+     760,
+     369
+    ],
+    "ko": "그러나 제16대 까르마빠 같은 큰 스승들은\n그녀의 깊이를 알아보았습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     400,
+     367,
+     755,
+     417
+    ],
+    "ko": "성대한 의식은 자신을 위해서가 아니라\n“사람들이 담마를 특별하게 보도록” 한 것이었습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Seeing-Through-Our-Stories-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      286,
+      45,
+      512,
+      128
+     ],
+     [
+      315,
+      357,
+      485,
+      400
+     ]
+    ],
+    "rect": [
+     286,
+     45,
+     512,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     290,
+     36,
+     510,
+     137
+    ],
+    "ko": "삶의 사건들을 ‘나’로 여기는\n마음을 넘어섰을 때, 비로소\n그녀는 참으로 자유로운\n사람으로 살았습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     296,
+     347,
+     504,
+     410
+    ],
+    "ko": "이야기는 비어 있고,\n자유는 진실합니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

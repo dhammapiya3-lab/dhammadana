@@ -1,0 +1,578 @@
+[
+ {
+  "img": "images/01-Born-into-Buddhism-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      64,
+      282,
+      112
+     ],
+     [
+      56,
+      128,
+      227,
+      365
+     ]
+    ],
+    "rect": [
+     56,
+     64,
+     282,
+     365
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     53,
+     282,
+     123
+    ],
+    "ko": "불교 집안에 태어나다\n디빠 마의 어린 시절",
+    "align": "left",
+    "em": 22.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     111,
+     242,
+     381
+    ],
+    "ko": "나니 발라 바루아는\n1911년 동벵골에서\n불교 수행의 전통이\n끊이지 않은 집안에\n태어났습니다.\n힌두교인, 이슬람교인,\n불교인이 사이좋게\n살던 마을에서\n그녀의 남다른 여정이\n시작되었고, 깊이 있는\n삶의 바탕이 놓였습니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      58,
+      544,
+      192
+     ]
+    ],
+    "rect": [
+     62,
+     58,
+     544,
+     192
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     69,
+     50,
+     549,
+     198
+    ],
+    "ko": "어린 나니는 다른 아이들과 달리, 타고난 조용한 신심을\n지니고 있었습니다. 뛰어놀 시간에 불상을 빚고 꽃 공양을\n준비했습니다. 스님들에게 마음이 끌린 그녀는, 드물게도\n허락을 받아 테라와다 스님들의 발을 씻겨 드리고\n음식을 공양했습니다.",
+    "align": "left",
+    "em": 19.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      59,
+      506,
+      190
+     ]
+    ],
+    "rect": [
+     62,
+     59,
+     506,
+     190
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     69,
+     55,
+     488,
+     206
+    ],
+    "ko": "나니는 먹는 일에 관심이 없어, 부모님께\n“배고픔이 뭐예요?” 하고 묻기까지 했습니다.\n정작 그녀가 목말라한 것은 배움이었습니다.\n마을 관습을 거슬러 열심히 학교에 다녔고,\n저녁이면 올곧은 아버지와 책을 놓고\n깊은 이야기를 나누었습니다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      80,
+      312,
+      194
+     ],
+     [
+      70,
+      213,
+      256,
+      370
+     ]
+    ],
+    "rect": [
+     70,
+     80,
+     312,
+     370
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     67,
+     317,
+     208
+    ],
+    "ko": "어린 시절은 갑자기 끝났습니다.\n열두 살에 기술자 라자니\n란잔 바루아와 결혼한 나니는\n열네 살에 양곤으로\n보내졌습니다.",
+    "align": "left",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     208,
+     258,
+     376
+    ],
+    "ko": "배에서 내린 수줍은\n시골 소녀 앞에는\n낯선 얼굴들이 바다처럼\n밀려들었고,\n알아들을 수 없는 말에\n두려움이 덮쳤습니다.",
+    "align": "left",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      120,
+      317,
+      683,
+      416
+     ]
+    ],
+    "rect": [
+     120,
+     317,
+     683,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     112,
+     308,
+     690,
+     417
+    ],
+    "ko": "나니는 처음에 결혼이 몹시 두려웠지만, 라자니는 보기 드물게\n한결같이 다정한 남편이었고, 결코 억지로 다가오지 않았습니다.\n미얀마에서 첫 몇 해를 보내며 믿음은 깊은 사랑으로 피어났고,\n훗날 그녀는 남편을 자신의 첫 스승이라 불렀습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      152,
+      53,
+      640,
+      160
+     ]
+    ],
+    "rect": [
+     152,
+     53,
+     640,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     134,
+     38,
+     638,
+     157
+    ],
+    "ko": "여러 해가 지나도 아이가 생기지 않아 나니는 몹시 부끄러웠습니다.\n친척들은 라자니에게 인도로 돌아와 새 아내를 맞아\n대를 이으라고 했지만, 그는 단호히 거절했습니다.\n“아내에게 꼭 아이를 낳으라고 한 적은 없습니다.”\n그는 이렇게 밝히며, 관습보다 나니를 택했습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      152,
+      27,
+      621,
+      134
+     ]
+    ],
+    "rect": [
+     152,
+     27,
+     621,
+     134
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     158,
+     20,
+     616,
+     144
+    ],
+    "ko": "라자니는 아이가 없는 운명을 받아들이고, 나니에게\n모든 사람을 자기 자식처럼 대하라고 일러 주었습니다.\n부부는 부모를 잃은 나니의 어린 남동생 비조이를 입양했고,\n잔치를 열고 집 없는 이를 재우고 어려운 아이의 학비를 대는\n한없는 베풂으로 양곤에 널리 알려졌습니다.",
+    "align": "left",
+    "em": 17.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      421,
+      66,
+      734,
+      166
+     ],
+     [
+      592,
+      141,
+      734,
+      163
+     ]
+    ],
+    "rect": [
+     421,
+     66,
+     734,
+     166
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     414,
+     55,
+     738,
+     149
+    ],
+    "ko": "나니는 미얀마 말을 몰랐지만 번역된 불교 책을\n치열하게 공부했고, 명상하려는 열망에 불탔습니다.\n그러나 라자니는 인도의 관습에 따라, 나이가 더\n들고 집안일을 다 마칠 때까지 기다리라고",
+    "align": "center",
+    "em": 14.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     592,
+     136,
+     738,
+     165
+    ],
+    "ko": "거듭 말했습니다.",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      258,
+      293,
+      406
+     ]
+    ],
+    "rect": [
+     64,
+     258,
+     293,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     258,
+     307,
+     406
+    ],
+    "ko": "이십 년의 불임과 2차 세계 대전,\n갓난아기를 잃은 아픔 끝에,\n서른아홉에 기적이 일어났습니다.\n건강한 딸을 낳아 ‘빛’이라는 뜻의\n디빠라고 이름 지었습니다.\n나니는 기쁘게도 ‘디빠 마’,\n‘빛의 어머니’로 불리게 됩니다.",
+    "align": "left",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      187,
+      64,
+      613,
+      134
+     ]
+    ],
+    "rect": [
+     187,
+     64,
+     613,
+     134
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     157,
+     53,
+     643,
+     147
+    ],
+    "ko": "다음 아이인 아들이 태어나면서 죽자, 기쁨은 산산조각 났습니다.\n달랠 길 없는 슬픔에 빠진 디빠 마는 명상을 배우겠다고 나섰지만,\n그러기도 전에 심한 고혈압이 덮쳐, 곧 죽을지 모른다는 생각 속에\n여러 해를 병상에서 지내야 했습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      66,
+      78,
+      344,
+      240
+     ],
+     [
+      66,
+      246,
+      301,
+      352
+     ]
+    ],
+    "rect": [
+     66,
+     78,
+     344,
+     352
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     78,
+     347,
+     238
+    ],
+    "ko": "라자니는 온종일 일하면서\n자리에 누운 아내를 간호하고\n어린 디빠를 혼자 키웠습니다.\n견디기 힘든 부담에\n그는 끝내 무너졌습니다.",
+    "align": "left",
+    "em": 20.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     230,
+     312,
+     378
+    ],
+    "ko": "1957년 어느 밤, 일을 마치고\n돌아온 그는 아내에게\n몸이 좋지 않다고 말하고는,\n몇 시간 만에\n세상을 떠났습니다.",
+    "align": "left",
+    "em": 18.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Born-into-Buddhism-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      150,
+      318,
+      651,
+      392
+     ]
+    ],
+    "rect": [
+     150,
+     318,
+     651,
+     392
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     298,
+     656,
+     411
+    ],
+    "ko": "“이 세상에는 붙들 것이 아무것도 없습니다.”\n부모와 아이들, 건강, 사랑하는 남편까지 모두 빼앗긴 디빠 마는\n더는 견딜 수 없는 막다른 곳에 이르렀습니다. 바로 그 완전한 공허가\n마침내 그녀를 명상 홀로 이끌게 됩니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

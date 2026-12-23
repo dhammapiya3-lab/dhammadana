@@ -1,0 +1,951 @@
+[
+ {
+  "img": "images/02-Awakening-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      75,
+      480,
+      112
+     ],
+     [
+      70,
+      130,
+      448,
+      330
+     ]
+    ],
+    "rect": [
+     70,
+     75,
+     480,
+     330
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "patch": "fix/Dipa-Ma/patch/02-01.png",
+    "patch_rect": [
+     72,
+     72,
+     492,
+     332
+    ],
+    "rect": [
+     72,
+     72,
+     492,
+     332
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     76,
+     71,
+     480,
+     116
+    ],
+    "ko": "상실과 깊은 슬픔의 세월",
+    "align": "left",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     76,
+     128,
+     472,
+     320
+    ],
+    "ko": "십 년 남짓한 세월 동안 디빠 마는\n두 아이와 남편과 건강을 잃었습니다.\n마흔 중반에 홀로 되어, 인도에서 멀리 떨어진\n곳에서 일곱 살 난 딸을 키우던 그녀는\n슬픔과 피로에\n짓눌렸습니다.",
+    "align": "left",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      69,
+      357,
+      163
+     ],
+     [
+      62,
+      171,
+      438,
+      365
+     ]
+    ],
+    "rect": [
+     62,
+     69,
+     438,
+     365
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     69,
+     69,
+     376,
+     166
+    ],
+    "ko": "끝까지 남는 것은\n무엇인가",
+    "align": "left",
+    "em": 33,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     69,
+     174,
+     416,
+     365
+    ],
+    "ko": "가진 물건들과 딸을 향한 깊은\n사랑을 바라보며, 디빠 마는\n삶이 끝날 때 정말로 무엇이\n남는지 묻습니다. 그리고\n마음이 살아남을 희망을 안고\n명상으로 향합니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      66,
+      82,
+      352,
+      160
+     ],
+     [
+      66,
+      179,
+      437,
+      365
+     ]
+    ],
+    "rect": [
+     66,
+     82,
+     437,
+     365
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     79,
+     432,
+     165
+    ],
+    "ko": "꿈, 그리고\n내려놓음의 게송",
+    "align": "left",
+    "em": 29,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     179,
+     445,
+     366
+    ],
+    "ko": "생생한 꿈속에 부처님께서 나타나시어\n부드럽게 게송을 읊어 주셨습니다.\n집착은 슬픔과 두려움을 낳고,\n집착에서 벗어나면 평화가 온다는\n게송이었습니다. 잠에서 깬 디빠 마는\n마음이 고요하고 결심이 굳었습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      75,
+      398,
+      149
+     ],
+     [
+      61,
+      162,
+      384,
+      382
+     ]
+    ],
+    "rect": [
+     61,
+     75,
+     398,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     71,
+     400,
+     154
+    ],
+    "ko": "집을 맡기고\n양곤으로 떠나다",
+    "align": "left",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     168,
+     400,
+     355
+    ],
+    "ko": "변해 가는 경험의 본성을 보는\n위빳사나 명상에 마음이 끌린\n디빠 마는, 딸을 돌봐 달라며\n재산과 살림을 이웃에게 맡기고\n양곤의 까마윳 명상 센터로\n떠났습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      75,
+      371,
+      147
+     ],
+     [
+      70,
+      155,
+      376,
+      382
+     ]
+    ],
+    "rect": [
+     70,
+     75,
+     376,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     72,
+     387,
+     151
+    ],
+    "ko": "첫 집중 수행에서 얻은\n깊은 집중",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     160,
+     390,
+     376
+    ],
+    "ko": "호흡과 몸과 마음을 마음챙김하며\n수행하자 집중은 빠르게\n깊어졌습니다. 걷다가 멈추어 섰을 때\n개가 다리를 물고 있는 줄도\n모를 정도였습니다. 스님들이\n와서야 개를 떼어 주었습니다.",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      86,
+      379,
+      157
+     ],
+     [
+      70,
+      174,
+      376,
+      371
+     ]
+    ],
+    "rect": [
+     70,
+     86,
+     379,
+     371
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     85,
+     397,
+     158
+    ],
+    "ko": "집에서 몸을 추스르며\n날마다 참을성 있게 수행하다",
+    "align": "left",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     174,
+     397,
+     368
+    ],
+    "ko": "병원에 다니느라 점심 공양을\n거르다 몸이 약해진 그녀는\n딸이 있는 집으로 돌아왔습니다.\n처음에는 낙담했지만, 틈이 날\n때마다 집에서 참을성 있게\n수행을 이어 갔습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      59,
+      373,
+      115
+     ],
+     [
+      56,
+      147,
+      360,
+      368
+     ]
+    ],
+    "rect": [
+     50,
+     59,
+     373,
+     368
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     51,
+     55,
+     371,
+     118
+    ],
+    "ko": "무닌드라와 마하시 사야도를\n만나 길이 열리다",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     152,
+     360,
+     371
+    ],
+    "ko": "집안의 벗 아나가리까 무닌드라는\n사사나 예익타에서 마하시 사야도의\n지도로 수행해 보라고\n권했습니다. 그녀가 머무는 동안\n여동생 헤마의 가족이 딸을\n함께 돌봐 주었습니다.",
+    "align": "left",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      66,
+      363,
+      171
+     ],
+     [
+      67,
+      186,
+      394,
+      381
+     ]
+    ],
+    "rect": [
+     67,
+     66,
+     394,
+     381
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     63,
+     392,
+     176
+    ],
+    "ko": "굳은 결의로\n두 번째 집중 수행에\n들어가다",
+    "align": "left",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     186,
+     395,
+     379
+    ],
+    "ko": "한층 신중하게 집중 수행을\n시작하자 주의가 깊이 몰입되어\n갔습니다. 무닌드라의 권유로,\n몸이 힘들고 깊은 고요에 잠긴\n가운데서도 마하시 사야도의\n법문을 들으러 갔습니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      66,
+      78,
+      368,
+      155
+     ],
+     [
+      66,
+      171,
+      373,
+      379
+     ]
+    ],
+    "rect": [
+     66,
+     78,
+     373,
+     379
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     77,
+     392,
+     158
+    ],
+    "ko": "강렬한 내면의 상태를\n지나다",
+    "align": "left",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     176,
+     392,
+     370
+    ],
+    "ko": "위빳사나 수행은 더욱 깊어져,\n생생한 내면의 체험과\n무너져 사라지는 느낌,\n몸과 마음의 심한 고통을\n거쳤습니다. 그러다 문득\n고요한 변화가 일어났습니다.",
+    "align": "left",
+    "em": 21.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      72,
+      78,
+      424,
+      162
+     ],
+     [
+      72,
+      179,
+      440,
+      365
+     ]
+    ],
+    "rect": [
+     72,
+     78,
+     440,
+     365
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     76,
+     440,
+     165
+    ],
+    "ko": "내면의 변화와\n흔들림 없는 평화",
+    "align": "left",
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     179,
+     440,
+     365
+    ],
+    "ko": "쉰셋에 엿새 동안 수행한 끝에\n그녀는 미묘한 내면의 변화를\n체험합니다. 그 변화는\n한결같은 고요와, 오랜 슬픔과\n두려움에서의 자유와, 새로운\n몸의 편안함을 가져다주었습니다.",
+    "align": "left",
+    "em": 21.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      98,
+      387,
+      171
+     ],
+     [
+      64,
+      181,
+      402,
+      342
+     ]
+    ],
+    "rect": [
+     64,
+     98,
+     402,
+     342
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     70,
+     93,
+     400,
+     174
+    ],
+    "ko": "더욱 맑아진 마음,\n담마를 나누다",
+    "align": "left",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     70,
+     186,
+     432,
+     342
+    ],
+    "ko": "양곤에서 집중 수행과 집을 오가며\n더욱 깊은 맑음과 힘을 체험합니다.\n가르침대로 성실히 따라 하라는\n소박한 말로 벗과 가족들을\n격려했습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      82,
+      370,
+      154
+     ],
+     [
+      59,
+      168,
+      403,
+      365
+     ]
+    ],
+    "rect": [
+     59,
+     82,
+     403,
+     365
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     78,
+     395,
+     157
+    ],
+    "ko": "가족이 함께하는 수행,\n함께 나누는 침묵",
+    "align": "left",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     171,
+     400,
+     363
+    ],
+    "ko": "여동생 헤마와 딸 디빠, 조카들도\n수행에 함께합니다. 소박한\n거처에서 지내며 말없이 조용히\n음식을 나누고, 집안의 젊은이\n여섯 명이 모두 수행의 길에\n전념했습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      72,
+      368,
+      154
+     ],
+     [
+      59,
+      168,
+      378,
+      378
+     ]
+    ],
+    "rect": [
+     59,
+     72,
+     378,
+     378
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     83,
+     384,
+     138
+    ],
+    "ko": "집안의 화목",
+    "align": "left",
+    "em": 32,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     171,
+     394,
+     366
+    ],
+    "ko": "헤마가 꾸준히 좌선하자 가족들이\n의아해했습니다. 헤마의 남편은\n마하시 사야도와 이야기를 나눈 뒤\n자신도 명상을 해 보기로 했고,\n집안에는 새로운 화목이\n찾아왔습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      75,
+      98,
+      397,
+      171
+     ],
+     [
+      75,
+      190,
+      438,
+      349
+     ]
+    ],
+    "rect": [
+     75,
+     98,
+     438,
+     349
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     82,
+     107,
+     436,
+     163
+    ],
+    "ko": "‘숙달, 평온, 따뜻함’",
+    "align": "left",
+    "em": 29,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     82,
+     192,
+     428,
+     350
+    ],
+    "ko": "디빠 마는 무닌드라 곁에서\n굳건한 계행을 바탕으로 한\n전통 명상 수련을 받으며,\n고요한 통찰과 장난기 어린\n따뜻함을 더욱 깊게 했습니다.",
+    "align": "left",
+    "em": 22.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-Awakening-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      69,
+      54,
+      389,
+      128
+     ],
+     [
+      69,
+      138,
+      298,
+      390
+     ]
+    ],
+    "rect": [
+     69,
+     54,
+     389,
+     390
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     50,
+     432,
+     131
+    ],
+    "ko": "일상 속의 재가자들을\n이끌다",
+    "align": "left",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     147,
+     432,
+     368
+    ],
+    "ko": "무닌드라가 인도로 돌아간 뒤,\n디빠 마는 양곤에서 재가자들을\n가르칩니다. 여섯 아이의 바쁜\n어머니로 집에서 갓난아기를\n돌보면서도, 일상 속에서\n마음챙김을 이어 갑니다.",
+    "align": "left",
+    "em": 22.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

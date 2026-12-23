@@ -1,0 +1,661 @@
+[
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      229,
+      341,
+      594,
+      373
+     ],
+     [
+      238,
+      374,
+      574,
+      398
+     ]
+    ],
+    "rect": [
+     229,
+     341,
+     594,
+     398
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     334,
+     590,
+     378
+    ],
+    "ko": "신비한 세계도 내 집처럼",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     368,
+     573,
+     405
+    ],
+    "ko": "디빠 마의 놀라운 힘",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      91,
+      46,
+      717,
+      104
+     ],
+     [
+      58,
+      349,
+      749,
+      406
+     ]
+    ],
+    "rect": [
+     58,
+     46,
+     749,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     40,
+     717,
+     111
+    ],
+    "ko": "깊은 집중인 선정(jhāna)을 통해,\n디빠 마는 놀라운 몰입의 경지를 숙달했습니다.",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     341,
+     749,
+     412
+    ],
+    "ko": "몸의 작용을 멈추다시피 늦출 수 있었고, 미리 정한 시각에\n일 초도 어긋남 없이 명상에 들고 나겠다고 결의했습니다.",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      48,
+      747,
+      128
+     ]
+    ],
+    "rect": [
+     46,
+     48,
+     747,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     45,
+     749,
+     131
+    ],
+    "ko": "지극히 깊은 집중에서 여섯 가지 신통이 일어납니다. 다섯은 고대의 여러 수행 전통에도\n있는 세간의 힘입니다. 가장 중요한 여섯째는 완전한 깨달음이라는 출세간의 힘으로,\n오직 참된 통찰로만 얻습니다.",
+    "align": "center",
+    "em": 18.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      224,
+      374,
+      307
+     ],
+     [
+      464,
+      341,
+      730,
+      403
+     ]
+    ],
+    "rect": [
+     170,
+     224,
+     730,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     206,
+     373,
+     314
+    ],
+    "ko": "바람의 요소를 땅의\n요소로 바꾸어, 나무 위\n하늘에 놀이 삼아\n방을 지었습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     331,
+     744,
+     413
+    ],
+    "ko": "단단한 땅의 요소를 바람으로\n바꾸어, 굳은 벽을 힘들이지 않고\n곧장 통과했습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-05-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Dipa-Ma/patch/09-05a.png",
+    "patch_rect": [
+     74,
+     325,
+     308,
+     392
+    ],
+    "rect": [
+     74,
+     325,
+     308,
+     392
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Dipa-Ma/patch/09-05b.png",
+    "patch_rect": [
+     400,
+     300,
+     742,
+     392
+    ],
+    "rect": [
+     400,
+     300,
+     742,
+     392
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     82,
+     328,
+     320,
+     389
+    ],
+    "ko": "맨손에서 불을 일으켜\n요리를 했습니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     400,
+     310,
+     741,
+     389
+    ],
+    "ko": "땅의 요소를 물로 바꾸어 단단한\n땅속으로 뛰어들었다가, 물이 뚝뚝\n떨어지는 머리와 옷으로 나왔습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      293,
+      445,
+      376
+     ]
+    ],
+    "rect": [
+     78,
+     293,
+     445,
+     376
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     282,
+     459,
+     387
+    ],
+    "ko": "늦어진 버스에 갇힌 디빠 마와 여동생 헤마는\n깊은 몰입에 들었습니다. 두 사람은 앉은 자리에서\n시간과 거리를 조절해 길을 줄여서,\n정확히 제시간에 도착했습니다.",
+    "align": "left",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      309,
+      709,
+      382
+     ]
+    ],
+    "rect": [
+     78,
+     309,
+     709,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     300,
+     720,
+     391
+    ],
+    "ko": "그녀의 천안은 물질의 한계를 뛰어넘었습니다. 몸속 장기의 숨은 작용,\n본 적 없는 현대의 발명품, 보드가야 같은 먼 성지를,\n한 번도 가 본 적이 없는데도 아주 정확하게 묘사했습니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      78,
+      309,
+      694,
+      382
+     ]
+    ],
+    "rect": [
+     78,
+     309,
+     694,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     300,
+     712,
+     391
+    ],
+    "ko": "말없이 마음으로 통하는 힘은 언어를 넘어섰습니다. 제자들은 그녀의\n통찰을 부드러운 번갯불처럼 느꼈습니다. 말 없는 순수한 소통이\n마음과 감정의 가장 깊은 막힘을 단번에 녹여 주었습니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      110,
+      200,
+      690,
+      274
+     ]
+    ],
+    "rect": [
+     110,
+     200,
+     690,
+     274
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     191,
+     704,
+     276
+    ],
+    "ko": "디빠 마의 축복은 마음을 환하게 밝혔습니다. 제자들은\n흔들림 없는 기쁨을 맛보며, 고된 여러 날의 해외여행과 혼잡한 교통과\n찌는 듯한 더위 속에서도 절로 미소 지었습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     449,
+     285,
+     494,
+     294
+    ],
+    "ko": "세관",
+    "cover": [
+     232,
+     222,
+     203
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 11,
+    "parts": [
+     {
+      "rect": [
+       443,
+       278,
+       500,
+       299
+      ],
+      "ko": "세관",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      134,
+      117,
+      682,
+      190
+     ]
+    ],
+    "rect": [
+     134,
+     117,
+     682,
+     190
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     109,
+     696,
+     198
+    ],
+    "ko": "깊은 결혼 축복을 받은 뒤, 두 제자는 맑은 겨울 숲으로 걸어 들어갔습니다.\n구름 한 점 없는 푸른 하늘에서, 보이지 않는\n신비로운 축복의 비가 쌀알처럼 내렸습니다.",
+    "align": "center",
+    "em": 18.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      134,
+      62,
+      669,
+      136
+     ]
+    ],
+    "rect": [
+     134,
+     62,
+     669,
+     136
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     120,
+     53,
+     680,
+     144
+    ],
+    "ko": "사원으로 가다가 심한 우기의 홍수를 만난 디빠 마와 친구는\n추위에 떨며 오도 가도 못했습니다. 그때 갑자기, 두 사람은\n훌륭하게 꾸며진 집으로 안내되어 비를 피했습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      269,
+      64,
+      730,
+      162
+     ]
+    ],
+    "rect": [
+     269,
+     64,
+     730,
+     162
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     277,
+     55,
+     744,
+     170
+    ],
+    "ko": "이튿날 그 집은 흔적도 없이 사라졌습니다.\n디빠 마는 알았습니다. 그녀와 친구가 불교의\n계(sīla)를 충실히 지켰기 때문에, 신들이\n잠시 머물 곳을 마련해 준 것이었습니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-At-Home-in-Strange-Realms-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      117,
+      64,
+      685,
+      138
+     ]
+    ],
+    "rect": [
+     117,
+     64,
+     685,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     56,
+     720,
+     145
+    ],
+    "ko": "기적을 일으킬 수 있었지만, 디빠 마는 나중에 이런 힘을 더는 쓰지 않았습니다.\n신통은 ‘나’를 부풀리며 자연에 속한 것일 뿐이라고 일깨웠습니다.\n오직 지혜만이 참된 해탈을 가져옵니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
