@@ -1,0 +1,639 @@
+[
+ {
+  "img": "images/11-Ajahn-Sitha-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      80,
+      114,
+      315,
+      274
+     ]
+    ],
+    "rect": [
+     80,
+     114,
+     315,
+     274
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     110,
+     344,
+     277
+    ],
+    "ko": "사리까 동굴 깊은 곳에서 아잔 만은\n굽힘 없는 정진의 결실을 거두었습니다.\n맑고 깊은 삼매로 오랜 배앓이가 낫고,\n마음은 담마에 굳게 매였습니다.\n\n그는 더없이 분명하게 깨달았습니다.\n모든 존재는 자기 업에서 태어납니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      312,
+      386,
+      405
+     ]
+    ],
+    "rect": [
+     46,
+     312,
+     386,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "wgrow": 3,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     42,
+     298,
+     394,
+     422
+    ],
+    "ko": "깊은 통찰이 밤낮으로 애쓰지 않아도 일어났습니다.\n지난날 무지의 대가가 얼마나 컸는지 깨닫고,\n그는 부처님께 더없이 감사하며 눈물을 흘렸습니다.\n간절하고 끝없는 연민에 이끌려, 동료 스님들을\n찾아가 이 놀라운 담마를 나누기로 했습니다.",
+    "align": "left",
+    "em": 15.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      120,
+      42,
+      395,
+      152
+     ]
+    ],
+    "rect": [
+     120,
+     42,
+     395,
+     152
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     123,
+     28,
+     395,
+     164
+    ],
+    "ko": "땅에 사는 천신들이 수없이 모여\n동굴에 머무시기를 간청했습니다.\n그는 손을 펴 보이며, 바람이 아니라\n도리에 따라 다닌다고 설명했습니다.\n형편이 되면 돌아오겠다 약속하고\n담담히 길을 떠났습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      267,
+      69,
+      538,
+      170
+     ]
+    ],
+    "rect": [
+     267,
+     69,
+     538,
+     170
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     47,
+     546,
+     191
+    ],
+    "ko": "떠나기 전날 밤 열 시 정각, 아잔 만은\n숲 너머 방콕까지 의식을 보냈습니다.\n짜오쿤 우빨리가 무명에서 비롯되는\n연기를 깊이 숙고하고 있었습니다.\n남의 마음을 아는 능력에는\n한 치의 어긋남도 없었습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      56,
+      454,
+      171
+     ]
+    ],
+    "rect": [
+     56,
+     56,
+     454,
+     171
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     54,
+     43,
+     458,
+     185
+    ],
+    "ko": "방콕에 이르러 그는 마음으로 본 것을 말씀드렸습니다.\n짜오쿤 우빨리는 시원하게 웃으며 날짜와 시각이\n꼭 맞다고 확인해 주고, 아잔 만의 능력이야말로\n부처님의 참된 제자임을 보여 주는\n표시라고 칭찬했습니다.",
+    "align": "left",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      110,
+      272,
+      234
+     ],
+     [
+      533,
+      110,
+      738,
+      234
+     ]
+    ],
+    "rect": [
+     67,
+     110,
+     738,
+     234
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     102,
+     277,
+     240
+    ],
+    "ko": "짜오쿤 우빨리는 이 성취가\n얼마나 무거운 것인지\n알아보았습니다.\n해탈은 어차피 안 된다며\n게으름에 빠진 요즘 시대에,",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     528,
+     102,
+     742,
+     240
+    ],
+    "ko": "아잔 만은 시간을 넘어선\n담마의 살아 있는 증거였고,\n온 인류를 위해\n위없는 스승의 길을\n지켜 가고 있었습니다.",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      294,
+      56,
+      747,
+      179
+     ]
+    ],
+    "rect": [
+     294,
+     56,
+     747,
+     179
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     352,
+     47,
+     750,
+     188
+    ],
+    "ko": "수도를 떠난 그는\n드넓고 거친 변방으로 뛰어들었습니다.\n고행의 발자취는 미얀마의 울창한 밀림과\n란나의 산들을 굽이굽이 지나, 라오스 국경을\n넘고 러이의 깊은 숲으로 이어졌습니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      133,
+      347,
+      670,
+      408
+     ]
+    ],
+    "rect": [
+     133,
+     347,
+     670,
+     408
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     120,
+     337,
+     683,
+     419
+    ],
+    "ko": "마을은 드물어서, 온종일 걸어도 인가 하나 만나지 못할 때가 있었습니다.\n길을 잃으면 험한 곳에서 한뎃잠을 자야 했고,\n호랑이와 밀림의 가장 사나운 맹수들에게 목숨을 맡겨야 했습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      230,
+      35,
+      590,
+      133
+     ]
+    ],
+    "rect": [
+     230,
+     35,
+     590,
+     133
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     229,
+     20,
+     592,
+     152
+    ],
+    "ko": "드넓은 메콩강을 건넌 그는 라오스의\n울창한 산악 지대로 들어갔습니다. 깊은 밀림의\n완전한 고독 속에서, 바깥의 거친 자연은 그의 안이\n얼마나 맑게 닦였는지를\n혹독하게 시험할 터였습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      232,
+      35,
+      586,
+      133
+     ]
+    ],
+    "rect": [
+     232,
+     35,
+     586,
+     133
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     230,
+     19,
+     587,
+     151
+    ],
+    "ko": "어둠을 틈타 커다란 벵골호랑이가 자주\n그의 자리로 들어왔습니다. 그가 명상 길을 걸으면\n가만히 지켜보다가 밤하늘에 대고 울부짖었습니다.\n야생에 익숙한 아잔 만의 마음은\n조금도 흔들리지 않았습니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      222,
+      35,
+      594,
+      133
+     ]
+    ],
+    "rect": [
+     222,
+     35,
+     594,
+     133
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     221,
+     19,
+     595,
+     151
+    ],
+    "ko": "가까운 곳에서 길동무 아잔 시타도 비슷한\n시험을 겪었습니다. 커다란 호랑이가 명상 길로\n기어들어, 양 끝에 켜 둔 촛불 사이에 소리 없이\n웅크렸습니다. 그러고는 걷는 스님을 뚫어지게\n바라보며 박제처럼 꼼짝하지 않았습니다.",
+    "align": "center",
+    "em": 18.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      27,
+      320,
+      250,
+      419
+     ]
+    ],
+    "rect": [
+     27,
+     320,
+     250,
+     419
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     26,
+     292,
+     245,
+     428
+    ],
+    "ko": "처음에 태연하던 아잔 시타는\n가엾은 마음에, 가서 먹이를\n찾으라고 속으로 일렀습니다.\n순간 호랑이는 귀청이 찢어질 듯\n울부짖어 온 숲을 흔들고\n그 생각을 사납게 뿌리쳤습니다.",
+    "align": "left",
+    "em": 15.25,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      235,
+      48,
+      570,
+      149
+     ]
+    ],
+    "rect": [
+     235,
+     48,
+     570,
+     149
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     226,
+     31,
+     579,
+     166
+    ],
+    "ko": "제 생각이 호랑이의 마음을 건드렸음을 알고,\n그는 얼른 마음을 고쳐먹었습니다.\n머물며 지켜보아도 좋다고 속으로 일렀습니다.\n호랑이는 겉으로 아무 내색도 없었지만,\n긴장은 이내 고요한 밤 속으로 녹아들었습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      37,
+      378,
+      766,
+      416
+     ]
+    ],
+    "rect": [
+     37,
+     378,
+     766,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     27,
+     371,
+     773,
+     424
+    ],
+    "ko": "두 스승, 두 마음. 완전히 깨달은 아잔 만은 거리낌 없이 걸었고, 아잔 시타는 마음의 미세한 흔들림을 다스렸습니다.\n둘 다 조화를 이루었으니, 아잔 시타는 독송하고 편히 잤고 커다란 호랑이는 그 아래 지키듯 웅크렸습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Ajahn-Sitha-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      262,
+      109,
+      586,
+      179
+     ]
+    ],
+    "rect": [
+     262,
+     109,
+     586,
+     179
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     100,
+     605,
+     196
+    ],
+    "ko": "훗날 아잔 시타는 그때 머리 가죽이 저릿했다며\n깊이 묻힌 미세한 두려움을 인정했습니다.\n그래도 수행은 끊이지 않았으니, 깊은 밀림에서\n다져진 흔들림 없는 결의를 보여 줍니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

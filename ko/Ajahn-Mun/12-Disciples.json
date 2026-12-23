@@ -1,0 +1,818 @@
+[
+ {
+  "img": "images/12-Disciples-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      302,
+      75,
+      365,
+      94
+     ],
+     [
+      517,
+      62,
+      554,
+      82
+     ],
+     [
+      115,
+      144,
+      157,
+      163
+     ],
+     [
+      642,
+      182,
+      726,
+      202
+     ]
+    ],
+    "rect": [
+     115,
+     62,
+     726,
+     202
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      238,
+      323,
+      571,
+      411
+     ]
+    ],
+    "rect": [
+     238,
+     323,
+     571,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 30,
+    "wgrow": 3,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     291,
+     69,
+     376,
+     99
+    ],
+    "ko": "치앙마이",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     501,
+     57,
+     570,
+     86
+    ],
+    "ko": "라오스",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     99,
+     138,
+     173,
+     167
+    ],
+    "ko": "미얀마",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     630,
+     177,
+     738,
+     206
+    ],
+    "ko": "나콘파놈",
+    "align": "center",
+    "em": 15,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     243,
+     307,
+     571,
+     422
+    ],
+    "ko": "젊은 시절 아잔 만은 홀로 유행했습니다.\n나콘파놈에서 미얀마, 치앙마이, 라오스까지\n한 가지 결의로 사람들과 떨어져 지냈습니다.\n깊은 숲에서 두타행을 닦으며\n앞날에 필요한 수행의 힘을 길렀습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-Disciples-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      416,
+      288,
+      757,
+      411
+     ]
+    ],
+    "rect": [
+     416,
+     288,
+     757,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     273,
+     760,
+     428
+    ],
+    "ko": "사리까 동굴로 물러난 그는\n여러 해를 머물렀습니다. 더 높은 성취로\n가슴이 굳건해진 뒤에야 깊은 연민이\n일어났습니다. 이 큰 변화로 할 일이 바뀌어,\n동북부로 돌아가 동료 스님들을\n가르쳐야 했습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-Disciples-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      30,
+      752,
+      94
+     ]
+    ],
+    "rect": [
+     56,
+     30,
+     752,
+     94
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      34,
+      358,
+      752,
+      421
+     ]
+    ],
+    "rect": [
+     34,
+     358,
+     752,
+     421
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     23,
+     755,
+     102
+    ],
+    "ko": "동북부로 돌아오자 그의 영향은 곧바로 나타났습니다.\n스님들과 재가자들은 그의 가르침을 온전히 믿고 따랐습니다.",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     32,
+     349,
+     755,
+     428
+    ],
+    "ko": "이름난 아잔들까지 자존심을 버리고, 하던 책무를 내려놓은 채\n그의 엄격한 지도 아래에서 수행했습니다.",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-Disciples-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      246,
+      275,
+      555,
+      309
+     ],
+     [
+      117,
+      315,
+      685,
+      411
+     ]
+    ],
+    "rect": [
+     117,
+     275,
+     685,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     268,
+     560,
+     314
+    ],
+    "ko": "첫 세대 제자들",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     306,
+     696,
+     421
+    ],
+    "ko": "아잔 수완, 그리고 형제인 아잔 싱 칸따야카마와 아잔 마하삔 빤냐팔라.\n두 형제는 폭넓은 경전 공부를 내려놓고\n아잔 만의 엄격한 수행을 받아들였고,\n마침내 온갖 사람들을 수천 명이나 이끌었습니다.",
+    "align": "center",
+    "em": 19.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-Disciples-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      442,
+      240,
+      733,
+      301
+     ],
+     [
+      384,
+      312,
+      747,
+      392
+     ]
+    ],
+    "rect": [
+     384,
+     240,
+     747,
+     392
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     437,
+     232,
+     738,
+     307
+    ],
+    "ko": "아잔 텟 테사랑시\n모두의 본보기",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     379,
+     304,
+     752,
+     408
+    ],
+    "ko": "개성이 유별난 스승들과 달리, 온화하고 소탈한\n몸가짐은 흠 없는 본보기였습니다.\n나무랄 데 없는 그의 행동은 누가 따라 해도\n꾸밈이나 무례로 보이지 않았습니다.",
+    "align": "center",
+    "em": 17.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-Disciples-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      448,
+      40,
+      742,
+      101
+     ],
+     [
+      429,
+      109,
+      762,
+      179
+     ]
+    ],
+    "rect": [
+     429,
+     40,
+     762,
+     179
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     445,
+     29,
+     746,
+     110
+    ],
+    "ko": "아잔 판 아자라\n끝없는 자애",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     432,
+     100,
+     760,
+     199
+    ],
+    "ko": "온 나라가 우러른 그는 고귀한 덕이 뛰어났습니다.\n무엇보다 신분을 가리지 않고 사람들에게\n한없는 자애를 베풀며, 물질로도 수행으로도\n남을 돕는 일에 온 마음을 쏟았습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-Disciples-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      464,
+      50,
+      749,
+      118
+     ],
+     [
+      461,
+      141,
+      747,
+      370
+     ]
+    ],
+    "rect": [
+     461,
+     50,
+     749,
+     370
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     461,
+     42,
+     750,
+     126
+    ],
+    "ko": "아잔 카오 아날라야\n견줄 데 없는 정진",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     467,
+     138,
+     754,
+     373
+    ],
+    "ko": "멀리 떨어진 외딴곳을 좋아한\n그는 여든두 살에도\n변함없이 힘차게 수행했습니다.\n사람을 무기력하게 하는\n게으름의 뿌리, 번뇌를\n마음에서 말끔히 씻어 냈기에,\n지칠까 두려워하지 않고\n정진을 이어 갔습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-Disciples-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      226,
+      24,
+      574,
+      54
+     ],
+     [
+      32,
+      54,
+      762,
+      93
+     ],
+     [
+      54,
+      278,
+      186,
+      299
+     ],
+     [
+      272,
+      278,
+      344,
+      299
+     ],
+     [
+      443,
+      278,
+      547,
+      299
+     ],
+     [
+      621,
+      278,
+      741,
+      299
+     ],
+     [
+      56,
+      406,
+      182,
+      427
+     ],
+     [
+      254,
+      406,
+      365,
+      427
+     ],
+     [
+      443,
+      406,
+      547,
+      427
+     ],
+     [
+      621,
+      406,
+      746,
+      427
+     ]
+    ],
+    "rect": [
+     32,
+     24,
+     762,
+     427
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     221,
+     11,
+     579,
+     56
+    ],
+    "ko": "이어진 가지들",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     32,
+     48,
+     768,
+     106
+    ],
+    "ko": "큰 제자들은 저마다 가슴속에 보석처럼 빛나는 덕을 지녔습니다. 남다른 기질을 살려,\n태국 곳곳의 온갖 사람들에게 아잔 만의 유산을 이어 전했습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     51,
+     269,
+     189,
+     302
+    ],
+    "ko": "아잔 싱, 마하삔",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     269,
+     355,
+     302
+    ],
+    "ko": "아잔 텟",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     432,
+     269,
+     558,
+     302
+    ],
+    "ko": "아잔 판 아자라",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     610,
+     269,
+     752,
+     302
+    ],
+    "ko": "아잔 카오 아날라야",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     43,
+     397,
+     195,
+     430
+    ],
+    "ko": "경전에서 두타행으로",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     243,
+     397,
+     376,
+     430
+    ],
+    "ko": "온화한 몸가짐",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     432,
+     397,
+     558,
+     430
+    ],
+    "ko": "자애",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     610,
+     397,
+     757,
+     430
+    ],
+    "ko": "견줄 데 없는 정진",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/12-Disciples-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      99,
+      370,
+      709,
+      426
+     ]
+    ],
+    "rect": [
+     99,
+     370,
+     709,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Mun/patch/12-09.png",
+    "patch_rect": [
+     210,
+     236,
+     340,
+     302
+    ],
+    "rect": [
+     210,
+     236,
+     340,
+     302
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     222,
+     254,
+     334,
+     282
+    ],
+    "ko": "가슴에 새겨진",
+    "align": "center",
+    "em": 14,
+    "dark": false,
+    "angle": -21,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     354,
+     720,
+     433
+    ],
+    "ko": "가슴에 새겨진 작은 삼장.\n아잔 만은 자기 안에서 몸소 깨달은 절대의 진리를 가르쳤습니다.\n결코 짐작에 기대지 않고, 다가올 세대를 위해 길을 더없이 또렷이 밝혀 주었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

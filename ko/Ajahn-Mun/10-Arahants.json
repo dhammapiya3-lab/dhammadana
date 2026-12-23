@@ -1,0 +1,1156 @@
+[
+ {
+  "img": "images/10-Arahants-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      64,
+      352,
+      229
+     ]
+    ],
+    "rect": [
+     62,
+     64,
+     352,
+     229
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     62,
+     357,
+     230
+    ],
+    "ko": "사리까 동굴에서는 시간이 사라졌습니다.\n날과 해가 흐르는 줄도 몰랐습니다.\n직관의 통찰이 아잔 만의 마음에\n끊임없이 흘러들었습니다.\n우기에 부드럽게 흐르는\n물줄기 같았습니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      355,
+      741,
+      402
+     ]
+    ],
+    "rect": [
+     61,
+     355,
+     741,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     350,
+     755,
+     407
+    ],
+    "ko": "그는 야생 동물에게 참된 우정을 느꼈고, 윤회를 함께하는 동등한 벗으로 보았습니다. 선업과 악업만이\n존재의 참된 유산이니, 다른 존재가 낮게 태어났다고 결코 업신여겨서는 안 됩니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      75,
+      123,
+      290,
+      314
+     ],
+     [
+      611,
+      85,
+      725,
+      109
+     ],
+     [
+      661,
+      146,
+      733,
+      171
+     ],
+     [
+      659,
+      195,
+      747,
+      219
+     ]
+    ],
+    "rect": [
+     75,
+     85,
+     747,
+     314
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     122,
+     307,
+     317
+    ],
+    "ko": "걷기와 앉기를 번갈아 하며\n그는 지혜를 더욱 굳세게 했습니다.\n마음으로 몸을 해부하고,\n세 가지 보편적 특성으로\n살폈습니다. 몸은 무상하고,\n괴로움에 매여 있으며,\n자아가 전혀 없었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     611,
+     78,
+     725,
+     116
+    ],
+    "ko": "무상",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     659,
+     139,
+     738,
+     176
+    ],
+    "ko": "괴로움",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     659,
+     188,
+     747,
+     226
+    ],
+    "ko": "무아",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      390,
+      314,
+      744,
+      402
+     ]
+    ],
+    "rect": [
+     390,
+     314,
+     744,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     384,
+     303,
+     752,
+     412
+    ],
+    "ko": "홀로 지내던 때, 아라한들이 삼매의 표상으로\n그에게 나타났습니다. 찾아와 담마를 설하고,\n성자들이 이어 온 엄격한 수행을\n자세히 밝혀 주었습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      283,
+      288,
+      515,
+      317
+     ],
+     [
+      190,
+      317,
+      614,
+      408
+     ]
+    ],
+    "rect": [
+     190,
+     288,
+     614,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     281,
+     520,
+     322
+    ],
+    "ko": "아라한들의 가르침",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     312,
+     645,
+     416
+    ],
+    "ko": "걷기 명상을 할 때는 몸가짐이 흐트러짐 없어야 한다.\n일상의 모든 행동을 마음챙김으로 붙들어야 한다.\n수행자는 잠든 듯 제 행동을 모르고 지내서는 안 된다.\n마음챙김이 안에 묻힌 독을 없앤다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      203,
+      19,
+      597,
+      59
+     ],
+     [
+      53,
+      133,
+      152,
+      179
+     ],
+     [
+      320,
+      78,
+      576,
+      126
+     ],
+     [
+      323,
+      344,
+      602,
+      413
+     ]
+    ],
+    "rect": [
+     53,
+     19,
+     602,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     11,
+     600,
+     68
+    ],
+    "ko": "아라한들의 가르침",
+    "align": "center",
+    "em": 36,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     126,
+     157,
+     186
+    ],
+    "ko": "모든 음식을\n살펴라.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     312,
+     71,
+     584,
+     133
+    ],
+    "ko": "몸을 지탱하려고만 먹으면\n몸이 튼튼해진다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     315,
+     333,
+     610,
+     422
+    ],
+    "ko": "오직 맛을 보려고 먹으면\n몸은 튼튼해지지만, 마음에는\n깊은 독이 되어 그 힘이 바닥난다.",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      222,
+      48,
+      573,
+      88
+     ],
+     [
+      91,
+      93,
+      339,
+      122
+     ],
+     [
+      486,
+      93,
+      682,
+      122
+     ],
+     [
+      70,
+      342,
+      368,
+      406
+     ],
+     [
+      411,
+      362,
+      757,
+      405
+     ]
+    ],
+    "rect": [
+     70,
+     48,
+     757,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     43,
+     584,
+     93
+    ],
+    "ko": "아라한들의 가르침",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     87,
+     342,
+     127
+    ],
+    "ko": "비참한 수행자",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     483,
+     87,
+     685,
+     127
+    ],
+    "ko": "참된 수행자",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     333,
+     376,
+     416
+    ],
+    "ko": "부끄럽게도 번뇌를 쌓는다.\n천신과 사람의 가슴을 꿰뚫는\n불길의 장막이다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     410,
+     354,
+     757,
+     413
+    ],
+    "ko": "모든 자세에서 빈틈없이 자신을 다스린다.\n깨끗하고 올곧고 흠이 없다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      138,
+      48,
+      354,
+      123
+     ],
+     [
+      443,
+      54,
+      683,
+      186
+     ],
+     [
+      235,
+      349,
+      570,
+      403
+     ]
+    ],
+    "rect": [
+     138,
+     48,
+     683,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     41,
+     355,
+     130
+    ],
+    "ko": "아라한들의\n가르침",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     462,
+     43,
+     686,
+     184
+    ],
+    "ko": "마음은 세상에서\n으뜸가는 보배다.\n마음의 참된 본성을\n깨닫는 것이 곧\n담마를 깨닫는 것이다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     342,
+     573,
+     410
+    ],
+    "ko": "제 마음의 진리에 이르는 것이\n곧 열반을 얻는 것이다.",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      138,
+      50,
+      354,
+      123
+     ],
+     [
+      78,
+      141,
+      395,
+      330
+     ]
+    ],
+    "rect": [
+     78,
+     50,
+     395,
+     330
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     42,
+     355,
+     131
+    ],
+    "ko": "아라한들의\n가르침",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     140,
+     398,
+     331
+    ],
+    "ko": "이 가르침은 싸워 이긴\n수행의 전사가 남긴 것이다.\n부처님께서는 완전한 자유를\n얻으셨다. 이 가르침에\n온 힘을 다하여\n번뇌를 없애라.",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      66,
+      86,
+      325,
+      189
+     ],
+     [
+      480,
+      270,
+      726,
+      398
+     ]
+    ],
+    "rect": [
+     66,
+     86,
+     726,
+     398
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     88,
+     331,
+     187
+    ],
+    "ko": "아라한들의 법문을 듣는 동안\n아잔 만은 부처님을 바로\n앞에서 뵙는 듯했습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     480,
+     272,
+     726,
+     397
+    ],
+    "ko": "물질의 세계는 사라졌습니다.\n마음만이 남아\n담마의 빛으로\n환히 빛났습니다.",
+    "align": "center",
+    "em": 19.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      94,
+      50,
+      707,
+      155
+     ]
+    ],
+    "rect": [
+     94,
+     50,
+     707,
+     155
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     51,
+     722,
+     152
+    ],
+    "ko": "그 상태에서 나오고서야, 그는 자신이 진 짐이\n얼마나 무거운지 깨달았습니다. 거친 요소들이 모인\n무거운 괴로움의 덩어리, 곧 육신을 다시 의식한 것입니다.",
+    "align": "center",
+    "em": 23,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      480,
+      96,
+      734,
+      205
+     ],
+     [
+      480,
+      213,
+      738,
+      374
+     ]
+    ],
+    "rect": [
+     480,
+     96,
+     738,
+     374
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     477,
+     92,
+     739,
+     209
+    ],
+    "ko": "아라한들을 맞이하고\n그 가르침을 따랐기에,\n사리까 동굴은 더없이\n특별한 곳이 되었습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     477,
+     208,
+     739,
+     380
+    ],
+    "ko": "이곳에서 의심할 여지 없이\n확실한 담마가 그의 가슴에\n일어났습니다. 아잔 만은\n다시 돌아오지 않는 이,\n곧 아나함의 과위를\n얻었습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      328,
+      38,
+      472,
+      64
+     ],
+     [
+      370,
+      102,
+      430,
+      126
+     ],
+     [
+      286,
+      155,
+      514,
+      179
+     ],
+     [
+      338,
+      208,
+      462,
+      232
+     ],
+     [
+      72,
+      330,
+      728,
+      411
+     ]
+    ],
+    "rect": [
+     72,
+     38,
+     728,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      362,
+      262,
+      438,
+      283
+     ]
+    ],
+    "rect": [
+     362,
+     262,
+     438,
+     283
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     320,
+     28,
+     480,
+     65
+    ],
+    "ko": "유신견",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     352,
+     91,
+     448,
+     128
+    ],
+    "ko": "의심",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     144,
+     520,
+     181
+    ],
+    "ko": "의례와 의식에 대한 집착",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     328,
+     197,
+     472,
+     234
+    ],
+    "ko": "감각적 욕망",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     352,
+     250,
+     448,
+     286
+    ],
+    "ko": "악의",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     322,
+     744,
+     419
+    ],
+    "ko": "아나함은 존재들을 생에 묶어 두는 다섯 가지 낮은 족쇄를 끊습니다.\n인간 세계나, 거친 네 가지 물질 요소로 이루어진\n어느 세계에도 다시는 태어나지 않습니다.",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Arahants-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      93,
+      275,
+      342
+     ]
+    ],
+    "rect": [
+     45,
+     93,
+     275,
+     342
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      459,
+      82,
+      531,
+      108
+     ],
+     [
+      459,
+      147,
+      531,
+      173
+     ],
+     [
+      459,
+      211,
+      531,
+      237
+     ],
+     [
+      459,
+      286,
+      531,
+      312
+     ],
+     [
+      459,
+      370,
+      531,
+      395
+     ]
+    ],
+    "rect": [
+     459,
+     82,
+     531,
+     395
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcore": 14,
+    "wgrow": 3,
+    "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     97,
+     278,
+     338
+    ],
+    "ko": "아나함이 죽기 전에\n아라한에 이르지 못하면,\n범천의 세계 가운데\n정거천에 태어납니다.\n수행이 깊어진 정도에\n따라 다섯 천신의\n세계를 차례로\n올라갑니다.",
+    "align": "center",
+    "em": 21.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     80,
+     530,
+     111
+    ],
+    "ko": "색구경천",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     145,
+     530,
+     176
+    ],
+    "ko": "선견천",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     209,
+     530,
+     240
+    ],
+    "ko": "선현천",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     284,
+     530,
+     315
+    ],
+    "ko": "무열천",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     367,
+     530,
+     398
+    ],
+    "ko": "무번천",
+    "align": "center",
+    "em": 16,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

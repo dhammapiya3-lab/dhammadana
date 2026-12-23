@@ -41,3 +41,5 @@ render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 
 - render.py 상자 값 `wipe: [[x0,y0,x1,y1],…]`(800px, 영어를 넉넉히 감싼 네모) — 네모 밖으로 이어진 테두리·무늬·그림은 지우지도, 메우는 색으로 쓰지도 않음. `wipe: []` = 지우지 않고 글만 씀. 함께 쓰는 값: `wgrow`(글자 둘레 그림자까지 넓혀 지움 4~9), `wcore`(진한 획 기준, 바탕과 비슷한 금빛 첫 글자는 14), `wthr`, `wcut`(테두리에 붙은 글자를 네모에서 잘라 지움 — 네모를 테두리 안쪽에 바짝).
 - 대본에서는 run 앞에 `AUTO(T,SID)` 한 줄(examples/common_mh.py, 보기 Mahasi-16~21.py). E·PB 는 그대로 쓰면 됨.
 - `erase/wipe_out.py 이야기…` — 지우는 네모 밖에서 바뀐 곳 찾기. `erase/hires.py 나올.jpg 이야기:쪽 …` — 큰 그림 크기(2645px)로 늘려 그려 보기: 800px 에서는 멀쩡해도 큰 그림에서 남는 영어를 미리 찾음(꼭 돌릴 것).
+
+- 아잔 만 9편부터 (2026-12-24): 대본 끝에 `AUTO(T,SID,book=BK)`(wipe) — 지우는 네모를 넉넉히 잡아도 됨. 금 간 벽에 글자가 붙어 남으면 그 상자에 `w=dict(wcut=True)`. 그림 위 기운 글자는 `examples/patch_Ajahn-Mun.py` 로 지운 조각(fix/Ajahn-Mun/patch)을 덧대고 `FREE(…, angle)`. `review/zm.py 나올그림.jpg 이야기:쪽:x0,y0,x1,y1 …` — 원본(왼쪽)·한글판(오른쪽)을 지금 ko 파일로 바로 그려 크게(아잔 만 책)
