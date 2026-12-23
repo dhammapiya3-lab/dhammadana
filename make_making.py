@@ -40,6 +40,7 @@ STORIES = [
     ('33 삼모다마나 자따까 — 그물을 들고 날아간 메추라기들', 'Sammodamāna Jātaka (Ja 33)', J + '033-sammodamana/scenes.json', J + 'captions_033.json', J + 'en/captions_033_en.json'),
     ('34 맛차 자따까 — 그물에 걸린 물고기의 한탄', 'Maccha Jātaka (Ja 34)', J + '034-maccha/scenes.json', J + 'captions_034.json', J + 'en/captions_034_en.json'),
     ('35 왓따까 자따까 — 불을 물리친 새끼 메추라기', 'Vaṭṭaka Jātaka (Ja 35)', J + '035-vattaka/scenes.json', J + 'captions_035.json', J + 'en/captions_035_en.json'),
+    ('36 사꾸나 자따까 — 연기를 보고 떠난 새들', 'Sakuṇa Jātaka (Ja 36)', J + '036-sakuna/scenes.json', J + 'captions_036.json', J + 'en/captions_036_en.json'),
 ]
 def pre(t): return f'<pre class="prompt">{E(t)}</pre>'
 
