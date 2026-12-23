@@ -1,0 +1,495 @@
+[
+ {
+  "img": "images/17-Chao-Khun-Upali-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      117,
+      251,
+      331
+     ]
+    ],
+    "rect": [
+     64,
+     117,
+     251,
+     331
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     101,
+     259,
+     347
+    ],
+    "ko": "아잔 만은 늘 하던\n맨발 여행 대신\n북부행 기차에 올랐습니다.\n법랍 높은 짜오쿤 우빨리와\n함께 방콕을 떠나\n치앙마이로 향했습니다.\n기차가 롭부리를 떠나자\n아잔 만은 다리를 포개고\n눈길을 안으로 돌렸습니다.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      371,
+      726,
+      426
+     ]
+    ],
+    "rect": [
+     67,
+     371,
+     726,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     361,
+     750,
+     435
+    ],
+    "ko": "그는 치앙마이에 닿을 때까지 깊은 삼매에 머물겠다고 말없이 다짐했습니다.\n이십 분이 되지 않아 마음은 삼매의 맨 밑바탕으로 모였습니다. 쇠바퀴 소리도,\n승객들의 이야기 소리도, 자기 몸도 사라져 아무것도 남지 않았습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      139,
+      384,
+      658,
+      437
+     ]
+    ],
+    "rect": [
+     139,
+     384,
+     658,
+     437
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     131,
+     372,
+     669,
+     446
+    ],
+    "ko": "수백 마일을 가는 동안 그가 안 것은 완전한 고요뿐이었습니다. 바깥 현상은\n사라졌고, 그의 마음에 세상은 더는 없었습니다. 북부의 산을 달리는\n객차의 움직임도 닿지 않는 깊은 내면의 침묵 속에 머물렀습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      86,
+      371,
+      714,
+      426
+     ]
+    ],
+    "rect": [
+     86,
+     371,
+     714,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     360,
+     747,
+     435
+    ],
+    "ko": "치앙마이에 이르자, 다짐한 그대로 평소의 의식이 자연스럽게 돌아왔습니다.\n눈을 뜨니 객차 안의 승객과 철도 직원들이 깜짝 놀라 있었습니다.\n그들은 몇 시간이나 돌부처처럼 앉아 있던 스님을 경이로운 눈으로 바라보았습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      43,
+      448,
+      133
+     ]
+    ],
+    "rect": [
+     53,
+     43,
+     448,
+     133
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     32,
+     458,
+     144
+    ],
+    "ko": "철도 직원들은 웃으며 앞다투어 그가 내리는 것을\n도왔습니다. 어디로 가시느냐고 묻자, 그는 짧게\n답했습니다. 자신은 정해진 거처가 없는 숲속 스님이며,\n한적한 곳을 찾아 외딴 산을 홀로 다니려 한다고.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      43,
+      451,
+      133
+     ]
+    ],
+    "rect": [
+     50,
+     43,
+     451,
+     133
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     43,
+     28,
+     459,
+     143
+    ],
+    "ko": "왓 쩨디루앙에서는 성대한 환영이 짜오쿤 우빨리를\n기다리고 있었습니다. 자리를 잡자 그는 아잔 만에게\n수많은 청중 앞에서 법문해 달라고 청했습니다.\n아잔 만은 숨 막히게 훌륭한 말솜씨로 청중을\n한 걸음씩 담마의 가장 높은 경지로 이끌었습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      302,
+      429,
+      408
+     ]
+    ],
+    "rect": [
+     45,
+     302,
+     429,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     42,
+     291,
+     435,
+     420
+    ],
+    "ko": "아잔 만이 오두막으로 돌아간 뒤, 짜오쿤 우빨리가\n대중에게 말했습니다. 그는 이 수행자의 견줄 데 없는\n말솜씨를 드러내어 칭찬했습니다. “그의 법문은 결코\n낡아지지 않습니다. 우리가 지나치는 흔한 일상의 것을\n가져다가 그 깊은 정신적 의미를 드러내 보입니다.”",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      325,
+      298,
+      762,
+      410
+     ]
+    ],
+    "rect": [
+     325,
+     298,
+     762,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     320,
+     283,
+     765,
+     424
+    ],
+    "ko": "짜오쿤 우빨리는 지위가 더 높았지만 아잔 만의 지혜\n앞에 자신을 낮추었습니다. “그의 눈부신 해설은\n따라가기 어렵습니다. 내가 풀지 못하는 명상의 문제를\n풀어 달라고 자주 묻습니다. 나는 그의 안에 있는\n담마를 공경합니다.”",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      266,
+      122,
+      539,
+      210
+     ],
+     [
+      270,
+      232,
+      534,
+      320
+     ]
+    ],
+    "rect": [
+     266,
+     122,
+     539,
+     320
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     108,
+     541,
+     220
+    ],
+    "ko": "짜오쿤 우빨리는 들뜬 군중에게\n엄히 일렀습니다. 세속의 미신이\n아니라 참된 가르침을 얻으려고\n아잔 만을 찾으라고.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     232,
+     541,
+     318
+    ],
+    "ko": "찾을 것: 계행, 마음챙김, 궁극의 진리\n찾지 말 것: 주문, 행운의 부적,\n힘 있다는 호신불",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      123,
+      293,
+      210
+     ],
+     [
+      53,
+      230,
+      296,
+      360
+     ]
+    ],
+    "rect": [
+     53,
+     123,
+     296,
+     360
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     115,
+     304,
+     219
+    ],
+    "ko": "좀처럼 없는 공개 선언에서\n짜오쿤 우빨리는 아잔 만의\n더없이 높은 정신적 성취를\n인정했습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     42,
+     234,
+     307,
+     363
+    ],
+    "ko": "둘이 따로 나눈 이야기를 바탕으로,\n그는 이 두타행 스님이\n성스러운 담마의 셋째 단계에\n굳게 섰음을 온전히 확신한다고\n밝혔습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/17-Chao-Khun-Upali-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      544,
+      322,
+      770,
+      414
+     ]
+    ],
+    "rect": [
+     544,
+     322,
+     770,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     547,
+     310,
+     774,
+     425
+    ],
+    "ko": "아잔 만은 십 년 넘게 북부에서\n지냈습니다. 맡은 일을 마친 뒤 온전히\n홀로 있고 싶어, 짜오쿤 우빨리에게\n인사하고 왓 쩨디루앙을 떠났습니다.\n매림의 외딴 숲이 마침내 그를\n집으로 불렀습니다.",
+    "align": "left",
+    "em": 13.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
