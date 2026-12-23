@@ -1,0 +1,562 @@
+[
+ {
+  "img": "images/11-Many-Trials-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Monk’s",
+   "Arriving",
+   "Shrimp",
+   "Canal",
+   "Cemetery,",
+   "Ajahn",
+   "Lee",
+   "establishes",
+   "forest",
+   "monastery",
+   "amidst",
+   "overgrown",
+   "bamboo.",
+   "his",
+   "teachings",
+   "take",
+   "root,",
+   "profound",
+   "devotion",
+   "and",
+   "fierce",
+   "jéalousy",
+   "simultaneously",
+   "awaken",
+   "the",
+   "local",
+   "town.",
+   "Journey"
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     239,
+     64
+    ],
+    "bbox": [
+     112,
+     116,
+     1977,
+     909
+    ],
+    "shape": "bubble",
+    "en": "Pa Unfounded nrounde: fourided Rumors umors Jealous locals and an imposter beggar spark outrage. Anoble noble publicly denounces Ajahn Lee as vagrant. Yet, faithful laywomen fiercely defend his purity, xposing the fraud and silencing the sla Sos",
+    "conf": 39
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Many-Trials-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     276,
+     63
+    ],
+    "bbox": [
+     387,
+     109,
+     1987,
+     565
+    ],
+    "shape": "bubble",
+    "en": "tia LLL meine SENN SS pape The Patriarch’s Blessing Critics petition the Supreme Patriarch in the capital. Sv Journeying to the cemetery to investigate, the Patriarch finds genuine practitioner. Delighted, he declares to the crowd, “Monks like you are hard to find.” ZOO",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Many-Trials-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "teadfast",
+   "the",
+   "Support",
+   "swells.",
+   "Transport",
+   "owners",
+   "offer",
+   "free",
+   "rides",
+   "his",
+   "sermons.",
+   "Despite",
+   "plots",
+   "jealous",
+   "rivals,",
+   "Ajahn",
+   "Lee",
+   "refuses",
+   "flee.",
+   "vows",
+   "remain,",
+   "bringing",
+   "the",
+   "Dhamma",
+   "outlaws",
+   "and",
+   "prisoners",
+   "alike."
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Facing",
+   "Violence",
+   "During",
+   "sermon",
+   "the",
+   "coast,",
+   "unseen",
+   "attackers",
+   "hurl",
+   "bricks",
+   "into",
+   "the",
+   "crowd.",
+   "Panic",
+   "erupts.",
+   "Ajahn",
+   "Lee",
+   "halts",
+   "the",
+   "angry",
+   "mob,",
+   "teaching",
+   "that",
+   "non-violence",
+   "brings",
+   "true",
+   "happiness.",
+   "The",
+   "assembly",
+   "falls",
+   "completely",
+   "silent."
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Sea",
+   "Mosquitoes",
+   "Resting",
+   "beneath",
+   "giant",
+   "banyan,",
+   "dark",
+   "cloud",
+   "mosquitoes",
+   "swarms",
+   "the",
+   "camp.",
+   "Ajahn",
+   "Lee",
+   "instructs",
+   "his",
+   "followers",
+   "extinguish",
+   "fires",
+   "and",
+   "meditate.",
+   "Radiating",
+   "profound",
+   "goodwill,",
+   "dissolves",
+   "the",
+   "swarm"
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     641,
+     333
+    ],
+    "bbox": [
+     1971,
+     896,
+     2364,
+     1240
+    ],
+    "shape": "bubble",
+    "en": "AYY ig NQ",
+    "conf": 55
+   }
+  ],
+  "loose": [
+   "The",
+   "Karma",
+   "Disease",
+   "Severe",
+   "stomach",
+   "pains",
+   "strike.",
+   "meditative",
+   "vision,",
+   "Ajahn",
+   "Lee",
+   "sees",
+   "famished,",
+   "caged",
+   "dove—a",
+   "karmic",
+   "echo",
+   "forgotten",
+   "pet.",
+   "Realizing",
+   "medicine",
+   "cannot",
+   "cure",
+   "karma,",
+   "seeks",
+   "healing",
+   "solely",
+   "through",
+   "the",
+   "mind."
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Ant",
+   "Nest",
+   "Seeking",
+   "solitude,",
+   "Ajahn",
+   "Lee",
+   "accidentally",
+   "ruptures",
+   "red",
+   "ant",
+   "nest.",
+   "Swarming",
+   "his",
+   "legs,",
+   "they",
+   "bite",
+   "vows",
+   "non-violence",
+   "and",
+   "radiates",
+   "goodwill.",
+   "His",
+   "mind",
+   "stills,",
+   "and",
+   "the",
+   "ants",
+   "peacefully",
+   "retreat.",
+   "SSS",
+   "fully",
+   "-violence",
+   "ared"
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Devoted",
+   "Mother",
+   "woman,",
+   "dressed",
+   "white,",
+   "begs",
+   "wander",
+   "with",
+   "him.",
+   "Her",
+   "sons",
+   "plead",
+   "for",
+   "her",
+   "return.",
+   "Through",
+   "pure",
+   "Dhamma,",
+   "Ajahn",
+   "Lee",
+   "guides",
+   "her",
+   "back",
+   "home,",
+   "and",
+   "his",
+   "karmic",
+   "stomach",
+   "pains",
+   "miraculously",
+   "vanish."
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Western",
+   "Journey",
+   "Ina",
+   "later",
+   "year,",
+   "Ajahn",
+   "Lee",
+   "departs",
+   "for",
+   "the",
+   "neighboring",
+   "western",
+   "country.",
+   "Crossing",
+   "rugged",
+   "mountains",
+   "foot,",
+   "and",
+   "devoted",
+   "follower",
+   "navigate",
+   "deep",
+   "forests,",
+   "relying",
+   "the",
+   "kindness",
+   "hill-tribesmen"
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Rivers",
+   "and",
+   "Rails",
+   "Navigating",
+   "winding",
+   "roads",
+   "and",
+   "steamboats,",
+   "they",
+   "reach",
+   "bustling",
+   "port.",
+   "Despite",
+   "language",
+   "barriers,",
+   "shared",
+   "reverence",
+   "connects",
+   "them",
+   "with",
+   "locals.",
+   "night",
+   "train",
+   "carries",
+   "them",
+   "forward",
+   "through",
+   "the",
+   "bitter",
+   "cold",
+   "toward",
+   "the",
+   "capital"
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Great",
+   "Pagoda",
+   "dawn,",
+   "they",
+   "arrive",
+   "the",
+   "capital",
+   "just",
+   "local",
+   "monks",
+   "seek",
+   "alms.",
+   "Welcomed",
+   "faithful",
+   "supporters",
+   "Ajahn",
+   "Lee",
+   "takes",
+   "residence",
+   "the",
+   "great",
+   "golden",
+   "pagoda",
+   "bridging",
+   "cultures",
+   "through",
+   "the",
+   "universal",
+   "Ais"
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     318,
+     200
+    ],
+    "bbox": [
+     956,
+     420,
+     1693,
+     1319
+    ],
+    "shape": "box",
+    "en": "Natural: Taming mosquitoes and ants through boundless loving-kindness fi",
+    "conf": 72
+   },
+   {
+    "seed": [
+     613,
+     141
+    ],
+    "bbox": [
+     1762,
+     420,
+     2490,
+     1319
+    ],
+    "shape": "box",
+    "en": "Be Internal: Healing karmic illness through pure mental resolve and adherence to Dhamma",
+    "conf": 55
+   }
+  ],
+  "loose": [
+   "Matrix",
+   "Trials",
+   "Social",
+   "Overcoming",
+   "slander",
+   "and",
+   "violence",
+   "through",
+   "steadfast",
+   "silence"
+  ]
+ },
+ {
+  "img": "images/11-Many-Trials-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     437,
+     78
+    ],
+    "bbox": [
+     1048,
+     152,
+     2404,
+     681
+    ],
+    "shape": "bubble",
+    "en": "PA Lifelong Pilgrimage iS Through relentless opposition, rugged terrain, and physical affliction, Ajahn Lee’s journey demonstrates that true sanctuary is never physical place, but mind firmly anchored in unshakeable goodwill",
+    "conf": 47
+   }
+  ],
+  "loose": []
+ }
+]

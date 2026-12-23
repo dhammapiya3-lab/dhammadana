@@ -1,0 +1,321 @@
+[
+ {
+  "img": "images/16-Fever-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     258,
+     62
+    ],
+    "bbox": [
+     797,
+     185,
+     1848,
+     423
+    ],
+    "shape": "box",
+    "en": "Seeking complete solitude for the rains retreat, Ajahn Lee traveled deep into remote mountain wilderness, settling near primitive hill village.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "isolated",
+   "village",
+   "offered",
+   "only",
+   "rice",
+   "and",
+   "salt.",
+   "Soon,",
+   "Ajahn",
+   "Lee",
+   "fell",
+   "severely",
+   "ill",
+   "with",
+   "violent,",
+   "freezing",
+   "fever,",
+   "surviving",
+   "mere",
+   "mouthfuls",
+   "food."
+  ]
+ },
+ {
+  "img": "images/16-Fever-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     522,
+     176
+    ],
+    "bbox": [
+     1686,
+     552,
+     2460,
+     866
+    ],
+    "shape": "box",
+    "en": "Doubting his survival, he tested his sacred relics, vowing they should disappear if he were to die. By dawn, they remained—a sign he would live.",
+    "conf": 47
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     197,
+     56
+    ],
+    "bbox": [
+     615,
+     159,
+     2027,
+     427
+    ],
+    "shape": "box",
+    "en": "Late at night, deva queen appeared, demanding he bow to her. Bound by his monastic vows, Ajahn Lee ov stood je) 4S) firm Defeated, she vanished into the Vv hills",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     66,
+     190
+    ],
+    "bbox": [
+     188,
+     602,
+     760,
+     965
+    ],
+    "shape": "box",
+    "en": "Amidst foul omens, two doves appeared. Heavy clouds parted, pouring dazzling sunlight into the damp forest. His heart felt refreshed; he knew he would not die.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     271,
+     60
+    ],
+    "bbox": [
+     833,
+     192,
+     1822,
+     450
+    ],
+    "shape": "box",
+    "en": "His illness miraculously faded. The gentle, harmonious villagers, who lived entirely off the land without quarreling, wept as they escorted him from the mountains.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     285,
+     60
+    ],
+    "bbox": [
+     833,
+     192,
+     1822,
+     450
+    ],
+    "shape": "box",
+    "en": "While hile recovering in cave, profound meditation revealed his duty: he must return to the capital it to tend id to gravely ill senior elder monk.",
+    "conf": 33
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     304,
+     59
+    ],
+    "bbox": [
+     833,
+     192,
+     1825,
+     450
+    ],
+    "shape": "box",
+    "en": "Bound 49) to remain oO at his fet oO side, Ajahn ace Lee guided 2 the elder as) daily in anapanasati—the ti—the practice of keeping the breath in mind.",
+    "conf": 30
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     231,
+     53
+    ],
+    "bbox": [
+     678,
+     165,
+     1964,
+     496
+    ],
+    "shape": "box",
+    "en": "The elder questioned if samadhi causes bhava (becoming). Ajahn Lee explained: to end birth, one must understand it—incubate eggs for lasting wealth rather than consuming them instantly.",
+    "conf": 80
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     545,
+     173
+    ],
+    "bbox": [
+     1541,
+     532,
+     2374,
+     946
+    ],
+    "shape": "box",
+    "en": "by this profound visdortl wisdom, the elder experienced deep peace. He rejoiced, finally realizing the true, transformative power of focused meditation.",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     335,
+     61
+    ],
+    "bbox": [
+     972,
+     116,
+     2040,
+     423
+    ],
+    "shape": "box",
+    "en": "The elder ordered him to teach others. Monks, novices, and nuns gathered to practice, achieving extraordinary meditative insights under Ajahn Lee's direct guidance.",
+    "conf": 94
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Fever-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     268,
+     342
+    ],
+    "bbox": [
+     777,
+     1032,
+     1878,
+     1349
+    ],
+    "shape": "box",
+    "en": "For Visakha Puja, he vowed to forego sleep and speech to develop spiritual eyes and ears In the quiet hours of dawn, radiant relics of the Buddha miraculously appeared. 4",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ }
+]

@@ -1,0 +1,439 @@
+[
+ {
+  "img": "images/01-Early-Life-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Years",
+   "Ajahn",
+   "Lee.",
+   "Born",
+   "1907",
+   "Marsh",
+   "Village",
+   "among",
+   "ancient",
+   "Khmer",
+   "ruins,",
+   "Chaalee",
+   "was",
+   "difficult",
+   "weeping",
+   "child.",
+   "After",
+   "losing",
+   "his",
+   "mother",
+   "age",
+   "eleven,",
+   "his",
+   "early",
+   "life",
+   "was",
+   "defined",
+   "struggle.",
+   "_was"
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Burden",
+   "the",
+   "Fields",
+   "Forced",
+   "work",
+   "the",
+   "fields",
+   "and",
+   "trade",
+   "livestock,",
+   "frequently",
+   "clashed",
+   "with",
+   "his",
+   "father.",
+   "Thwarted",
+   "from",
+   "making",
+   "temple",
+   "merit,",
+   "swore",
+   "oath",
+   "the",
+   "fields:",
+   "would",
+   "one",
+   "day",
+   "leave",
+   "this",
+   "village",
+   "and",
+   "its",
+   "worldly",
+   "burdens",
+   "forever."
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Aversion",
+   "the",
+   "World",
+   "Seeking",
+   "work",
+   "far",
+   "from",
+   "home,",
+   "grew",
+   "deeply",
+   "averse",
+   "marriage.",
+   "Witnessing",
+   "the",
+   "agonizing",
+   "local",
+   "customs",
+   "childbirth",
+   "filled",
+   "him",
+   "with",
+   "profound",
+   "fear",
+   "and",
+   "disgust.",
+   "resolved",
+   "remain",
+   "independent,",
+   "terrified",
+   "the",
+   "suffering",
+   "inherent",
+   "worldly",
+   "life."
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Remorse",
+   "and",
+   "Resolution",
+   "After",
+   "impulsively",
+   "killing",
+   "dog",
+   "that",
+   "stole",
+   "his",
+   "food,",
+   "immense",
+   "remorse",
+   "shattered",
+   "his",
+   "heart.",
+   "chanted",
+   "share",
+   "merit",
+   "with",
+   "the",
+   "animal,",
+   "desperately",
+   "seeking",
+   "wash",
+   "away",
+   "his",
+   "sin.",
+   "His",
+   "mind",
+   "turned",
+   "firmly",
+   "toward",
+   "ordination."
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     290,
+     64
+    ],
+    "bbox": [
+     807,
+     79,
+     2569,
+     1174
+    ],
+    "shape": "bubble",
+    "en": "pit he The First Ordination At age 20, he gave away all his worldly money to Tay demanding relatives. On Visakha Puja, he was ordained as monk, hoping to finally dedicate his life to the Dhamma and find peace. bie ses 4. HN",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/01-Early-Life-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Lax",
+   "Sangha",
+   "was",
+   "swiftly",
+   "disillusioned.",
+   "His",
+   "fellow",
+   "monks",
+   "ignored",
+   "monastic",
+   "discipline—",
+   "playing",
+   "games,",
+   "eating",
+   "night,",
+   "and",
+   "seeking",
+   "entertainment.",
+   "Disgusted,",
+   "hid",
+   "mango",
+   "trees",
+   "avoid",
+   "chanting",
+   "village",
+   "funerals,",
+   "feeling",
+   "deeply",
+   "uneasy",
+   "with",
+   "this",
+   "false",
+   "path."
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     427,
+     242
+    ],
+    "bbox": [
+     1111,
+     665,
+     1792,
+     1170
+    ],
+    "shape": "bubble",
+    "en": "Lif ee",
+    "conf": 56
+   }
+  ],
+  "loose": [
+   "The",
+   "Search",
+   "for",
+   "Vowing",
+   "find",
+   "true",
+   "practitioner,",
+   "met",
+   "serene",
+   "forest",
+   "monk",
+   "spoke",
+   "great",
+   "teacher",
+   "named",
+   "Ajahn",
+   "Mun.",
+   "Realizing",
+   "his",
+   "destiny,",
+   "Lee",
+   "left",
+   "his",
+   "village",
+   "temple",
+   "behind",
+   "and",
+   "set",
+   "out",
+   "foot.",
+   "who",
+   "Ajahn"
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Path",
+   "Buddho",
+   "Walking",
+   "for",
+   "days,",
+   "finally",
+   "found",
+   "the",
+   "great",
+   "Ajahn",
+   "Mun.",
+   "The",
+   "master",
+   "taught",
+   "him",
+   "single",
+   "word",
+   "for",
+   "meditation:",
+   "buddho.",
+   "Meditating",
+   "day",
+   "and",
+   "night,",
+   "his",
+   "past",
+   "anxieties",
+   "dissolved",
+   "into",
+   "profound,",
+   "lasting",
+   "peace."
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     88,
+     267
+    ],
+    "bbox": [
+     63,
+     288,
+     384,
+     1280
+    ],
+    "shape": "bubble",
+    "en": "ny ell ili YEE Vie Wa Wl, iy fr?) ih {4 (ap al",
+    "conf": 32
+   }
+  ],
+  "loose": [
+   "Severing",
+   "Worldly",
+   "Ties",
+   "returned",
+   "home",
+   "one",
+   "last",
+   "time",
+   "bid",
+   "farewell",
+   "his",
+   "father.",
+   "formally",
+   "renounced",
+   "all",
+   "earthly",
+   "inheritance,",
+   "declaring",
+   "would",
+   "rely",
+   "only",
+   "the",
+   "physical",
+   "body",
+   "was",
+   "born",
+   "with",
+   "and",
+   "the",
+   "Dhamma",
+   "now",
+   "sought"
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     359,
+     221
+    ],
+    "bbox": [
+     936,
+     400,
+     2394,
+     1230
+    ],
+    "shape": "bubble",
+    "en": "The Dhammayutika Ss Re-ordination -ordination In 1927, nN under Ajahn Mun’s guidance, idance, he was re-ordained orda ined into the strict Dhammayutika ika sect. Embracing ing severe ascetic ic practices tices and eating only one meal day, he made clean, eternal break toward true liberation. ion.",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ }
+]

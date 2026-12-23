@@ -1,0 +1,339 @@
+[
+ {
+  "img": "images/03-Missing-Ledger-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Dua",
+   "Ajahn",
+   "Lee",
+   "Two",
+   "battlegrounds",
+   "the",
+   "mind:",
+   "the",
+   "primal",
+   "fears",
+   "the",
+   "forest",
+   "and",
+   "the",
+   "insidious",
+   "comforts",
+   "the",
+   "Great",
+   "Metropolis.",
+   "Crucibles",
+   "“The",
+   "Dual",
+   "cibl"
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "hot",
+   "season’s",
+   "start,",
+   "Ajahn",
+   "Lee",
+   "sought",
+   "seclusion.",
+   "walked",
+   "the",
+   "forests",
+   "Nakhorn",
+   "Sawan,",
+   "trading",
+   "the",
+   "bustling",
+   "city",
+   "for",
+   "the",
+   "quiet",
+   "wilderness."
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "wild",
+   "elephant,",
+   "drive",
+   "three-day",
+   "battle,",
+   "rampaged",
+   "through",
+   "the",
+   "forest.",
+   "villagers",
+   "fled",
+   "terror,",
+   "Ajahn",
+   "Lee",
+   "resolved",
+   "rely",
+   "endurance",
+   "and",
+   "insane",
+   "after"
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Faced",
+   "with",
+   "gleaming",
+   "tusks",
+   "just",
+   "forty",
+   "meters",
+   "away,",
+   "fear",
+   "struck.",
+   "But",
+   "anchored",
+   "meditation,",
+   "radiated",
+   "goodwill.",
+   "The",
+   "beast",
+   "flapped",
+   "its",
+   "ears,",
+   "turned,",
+   "retreated."
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     76,
+     56
+    ],
+    "bbox": [
+     93,
+     139,
+     1223,
+     602
+    ],
+    "shape": "bubble",
+    "en": "ee Returning ing to the Great Metropolis, is his is burdens grew. Managing aging temple accounts, studying ng Dhamma texts, and repairing iri op clocks left his is practice oO slack and ae) his mind worldly. aes Sook Ce, SS RAS",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Missing-Ledger-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     205,
+     339
+    ],
+    "bbox": [
+     618,
+     886,
+     2549,
+     1395
+    ],
+    "shape": "bubble",
+    "en": "Ov Over er 90 Finds vanished va vanished ishe fro the accounts. After days of quiet investigation, the truth emerged: Nai Bun, student entrusted with the keys, ha stolen en the money. HRS",
+    "conf": 40
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Missing-Ledger-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Refusing",
+   "friend’s",
+   "offer",
+   "secretly",
+   "cover",
+   "the",
+   "loss,",
+   "Ajahn",
+   "Lee",
+   "chose",
+   "truth",
+   "over",
+   "convenience.",
+   "swept",
+   "the",
+   "Green",
+   "Hall",
+   "and",
+   "awaited",
+   "his",
+   "preceptor’s",
+   "judgment",
+   "alone."
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     157,
+     326
+    ],
+    "bbox": [
+     370,
+     1041,
+     2271,
+     1395
+    ],
+    "shape": "box",
+    "en": "Though scolded, Ajahn Lee revealed the theft to save the» the boy from bad habits. The preceptor ordered the funds restored, but refused to let Ajahn Lee resign",
+    "conf": 54
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Missing-Ledger-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     533,
+     136
+    ],
+    "bbox": [
+     1342,
+     93,
+     2549,
+     840
+    ],
+    "shape": "bubble",
+    "en": "The Village Aj",
+    "conf": 72
+   },
+   {
+    "seed": [
+     448,
+     366
+    ],
+    "bbox": [
+     1342,
+     794,
+     2552,
+     1392
+    ],
+    "shape": "bubble",
+    "en": "Sy eee: hy yw wat We",
+    "conf": 43
+   },
+   {
+    "seed": [
+     701,
+     216
+    ],
+    "bbox": [
+     2202,
+     631,
+     2549,
+     846
+    ],
+    "shape": "bubble",
+    "en": "SSS WSS",
+    "conf": 57
+   }
+  ],
+  "loose": [
+   "debate",
+   "raged",
+   "within.",
+   "Does",
+   "Great",
+   "Metropolis,",
+   "return",
+   "the",
+   "ascetic",
+   "The",
+   "Metropolis"
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     73,
+     69
+    ],
+    "bbox": [
+     149,
+     162,
+     1213,
+     605
+    ],
+    "shape": "box",
+    "en": "High upon the chedi, the truth dawned. Neither the fangs of the wilderness nor the gold of the city mattered. The only es true sanctuary is the enduring mind.",
+    "conf": 55
+   }
+  ],
+  "loose": []
+ }
+]

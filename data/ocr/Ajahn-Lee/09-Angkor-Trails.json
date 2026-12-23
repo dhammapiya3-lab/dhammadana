@@ -1,0 +1,478 @@
+[
+ {
+  "img": "images/09-Angkor-Trails-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Wandering",
+   "Asce",
+   "tic",
+   "Selections",
+   "from",
+   "the",
+   "Autobiography",
+   "Ajahn",
+   "Lee",
+   "ORS"
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "During",
+   "Rains",
+   "Retreat",
+   "Krathoag,",
+   "jealous",
+   "rivals",
+   "hired",
+   "man",
+   "attack",
+   "Ajahn",
+   "Lee’s",
+   "student,",
+   "Phra",
+   "Yen.",
+   "Struck",
+   "with",
+   "scythe,",
+   "Phra",
+   "Yen",
+   "was",
+   "miraculously",
+   "unharmed—the",
+   "attacker’s",
+   "handle",
+   "hit",
+   "chair,",
+   "leaving",
+   "only",
+   "scratch.",
+   "Ups",
+   "whe"
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     91,
+     318
+    ],
+    "bbox": [
+     258,
+     982,
+     582,
+     1296
+    ],
+    "shape": "bubble",
+    "en": "SES We",
+    "conf": 48
+   }
+  ],
+  "loose": [
+   "Rather",
+   "than",
+   "pressing",
+   "charges,",
+   "Ajahn",
+   "Lee",
+   "asked",
+   "the",
+   "police",
+   "release",
+   "the",
+   "attacker.",
+   "Touched",
+   "this",
+   "profound",
+   "mercy,",
+   "Nai",
+   "became",
+   "devoted",
+   "monastery",
+   "helper.",
+   "The",
+   "townspeople,",
+   "witnessing",
+   "this",
+   "grace,",
+   "grew",
+   "hold",
+   "the",
+   "monks",
+   "deep",
+   "awe."
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     166,
+     55
+    ],
+    "bbox": [
+     417,
+     155,
+     863,
+     886
+    ],
+    "shape": "bubble",
+    "en": "Ou We TA th! Sok one or Thy ons im. bis 3 ort 72, Ss et bed fey aN (fra oe",
+    "conf": 31
+   }
+  ],
+  "loose": [
+   "Returning",
+   "home",
+   "Ubon,",
+   "Ajahn",
+   "found",
+   "his",
+   "father",
+   "wasting",
+   "away",
+   "from",
+   "old",
+   "age.",
+   "paused",
+   "his",
+   "wandering",
+   "stay",
+   "his",
+   "side,",
+   "carefully",
+   "nursing",
+   "him",
+   "for",
+   "months",
+   "until",
+   "his",
+   "father",
+   "peacefully",
+   "passed",
+   "away",
+   "during",
+   "the",
+   "Rains",
+   "Retreat."
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Seeking",
+   "isolation,",
+   "Ajahn",
+   "Lee",
+   "led",
+   "small",
+   "group",
+   "deep",
+   "into",
+   "the",
+   "wilderness.",
+   "They",
+   "crossed",
+   "into",
+   "Cambodia,",
+   "climbing",
+   "the",
+   "summit",
+   "Phnom",
+   "Rung.",
+   "Among",
+   "ancient",
+   "stone",
+   "temples",
+   "and",
+   "quiet",
+   "pools,",
+   "fasted",
+   "and",
+   "found",
+   "his",
+   "meditation",
+   "flourishing."
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Svay",
+   "Chek,",
+   "devoted",
+   "layman",
+   "brought",
+   "his",
+   "unmarried",
+   "daughter",
+   "daily,",
+   "heavily",
+   "hinting",
+   "that",
+   "Ajahn",
+   "Lee",
+   "should",
+   "settle",
+   "down.",
+   "Recognizing",
+   "the",
+   "growing",
+   "pull",
+   "worldly",
+   "attachment,",
+   "Ajahn",
+   "Lee",
+   "quickly",
+   "said",
+   "his",
+   "goodbyes",
+   "and",
+   "hea"
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     201,
+     42
+    ],
+    "bbox": [
+     575,
+     102,
+     2060,
+     876
+    ],
+    "shape": "bubble",
+    "en": "The group wandered through the monumental ruins of Angkor Wat Because they were far from active villages, alms were scarce. They Bg went without Sox 5) food on fel their aS second day, yet continued to quietly ‘Tel explore the ancient sanctuaries. 5",
+    "conf": 33
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-Angkor-Trails-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Phnom",
+   "Kulen,",
+   "they",
+   "camped",
+   "near",
+   "cliffside",
+   "Buddha.",
+   "Ajahn",
+   "Lee",
+   "meditated",
+   "cave",
+   "recently",
+   "vacated",
+   "large",
+   "tiger",
+   "that",
+   "had",
+   "descended",
+   "for",
+   "the",
+   "dry",
+   "season.",
+   "spent",
+   "peaceful",
+   "week",
+   "sharing",
+   "the",
+   "mountain",
+   "with",
+   "Cambodian",
+   "monk."
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     151,
+     177
+    ],
+    "bbox": [
+     403,
+     509,
+     767,
+     708
+    ],
+    "shape": "bubble",
+    "en": "AN 2S VAX",
+    "conf": 58
+   }
+  ],
+  "loose": [
+   "old",
+   "woman",
+   "excitedly",
+   "offered",
+   "alms,",
+   "explaining",
+   "she",
+   "had",
+   "dreamed",
+   "monk",
+   "was",
+   "coming.",
+   "Word",
+   "quickly",
+   "spread.",
+   "darkness",
+   "fell,",
+   "villagers",
+   "gathered",
+   "the",
+   "forest",
+   "hear",
+   "Ajahn",
+   "Lee",
+   "preach",
+   "the",
+   "Dhamma",
+   "their",
+   "native",
+   "tongue."
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "monk,",
+   "Tipitaka,",
+   "arrived",
+   "knowledge.",
+   "Through",
+   "calm",
+   "and",
+   "open",
+   "debate,",
+   "they",
+   "bridged",
+   "their",
+   "cultural",
+   "divides,",
+   "reaching",
+   "profound",
+   "mutual",
+   "understand",
+   "etic",
+   "practices.",
+   "ing",
+   "Dhamma",
+   "and",
+   "respective",
+   "asc",
+   "the",
+   "test",
+   "the",
+   "their"
+  ]
+ },
+ {
+  "img": "images/09-Angkor-Trails-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "heavy",
+   "rains",
+   "and",
+   "treacherous,",
+   "leech-filled",
+   "‘the",
+   "crossed",
+   "back",
+   "into",
+   "Thailand.",
+   "Unable",
+   "travel",
+   "further",
+   "through",
+   "the",
+   "storms,",
+   "they",
+   "stopped",
+   "spend",
+   "the",
+   "1934",
+   "Rains",
+   "Retreat",
+   "Baan",
+   "Takhro,",
+   "profound",
+   "season",
+   "wandering.",
+   "they",
+   "Enduring",
+   "concluding",
+   "treacherous,"
+  ]
+ }
+]

@@ -1,0 +1,431 @@
+[
+ {
+  "img": "images/17-More-Relics-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     290,
+     359
+    ],
+    "bbox": [
+     628,
+     1167,
+     2017,
+     1461
+    ],
+    "shape": "box",
+    "en": "“Envy in the Rains Retreat” During the rains retreat, lay followers gathered in great numbers to meditate. Yet, envy grew among some monks. An anonymous poem circulated, mocking Ajahn Lee. The Senior Prelate ignored the rumors, and they continued discussing the Dharma in peace.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-More-Relics-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Refusing",
+   "Worldly",
+   "Titles",
+   "University",
+   "officials",
+   "sought",
+   "grant",
+   "Ajahn",
+   "Lee",
+   "prestigious",
+   "administrative",
+   "title.",
+   "Knowing",
+   "his",
+   "disciple’s",
+   "ascetic",
+   "nature,",
+   "the",
+   "Prelate",
+   "intervened.",
+   "“To",
+   "arrange",
+   "title",
+   "for",
+   "him",
+   "will",
+   "drive",
+   "him",
+   "declared,",
+   "protecting",
+   "Ajahn",
+   "Lee’s",
+   "freedom",
+   "seek",
+   "forest",
+   "seclusion.",
+   "tes"
+  ]
+ },
+ {
+  "img": "images/17-More-Relics-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Relics",
+   "Multiply",
+   "For",
+   "the",
+   "centennial",
+   "the",
+   "first",
+   "northeastern",
+   "Theravada",
+   "monastery,",
+   "the",
+   "Prelate",
+   "prepared",
+   "return",
+   "gifted",
+   "relics.",
+   "Astonishingly,",
+   "discovered",
+   "over",
+   "forty",
+   "new",
+   "relics",
+   "had",
+   "miraculously",
+   "manifested",
+   "his",
+   "glass",
+   "shrine.",
+   "tasked",
+   "Ajahn",
+   "Lee",
+   "with",
+   "escorting",
+   "them."
+  ]
+ },
+ {
+  "img": "images/17-More-Relics-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     434,
+     348
+    ],
+    "bbox": [
+     367,
+     1137,
+     2275,
+     1445
+    ],
+    "shape": "box",
+    "en": "Power powerful minister altered the travel schedule for convenience. Ajahn Lee refused to comply. He had already promised the capital’s public viewing of the relics. He stayed behind to honor his word, valuing ordinary devotees over government ministers",
+    "conf": 83
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-More-Relics-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Public",
+   "Viewing",
+   "Crowds",
+   "gathered",
+   "the",
+   "capital,",
+   "eager",
+   "witness",
+   "the",
+   "sacred",
+   "objects.",
+   "Three",
+   "pearl-colored",
+   "relics",
+   "were",
+   "displayed",
+   "glass",
+   "tray.",
+   "Unfamiliar",
+   "with",
+   "such",
+   "treasures,",
+   "curious",
+   "onlookers",
+   "poked",
+   "and",
+   "prodded",
+   "them.",
+   "morning,",
+   "two",
+   "had",
+   "mysteriously",
+   "vanished."
+  ]
+ },
+ {
+  "img": "images/17-More-Relics-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "gen",
+   "cle",
+   "the",
+   "Arriving",
+   "the",
+   "provincial",
+   "celebration,",
+   "fifty",
+   "practitioners",
+   "meditated",
+   "the",
+   "ordinat",
+   "hall.",
+   "Suddenly,",
+   "lights",
+   "flashed",
+   "like",
+   "falling",
+   "stars.",
+   "Relics",
+   "began",
+   "appearing",
+   "spontaneously",
+   "before",
+   "the",
+   "meditators.",
+   "wonder",
+   "grew,",
+   "did",
+   "rumors",
+   "deception",
+   "among",
+   "the",
+   "townspeople.",
+   "Miracles",
+   "Northeast",
+   "began",
+   "rthe",
+   "ast",
+   "efore"
+  ]
+ },
+ {
+  "img": "images/17-More-Relics-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     179,
+     62
+    ],
+    "bbox": [
+     241,
+     106,
+     780,
+     413
+    ],
+    "shape": "bubble",
+    "en": "Vif",
+    "conf": 65
+   }
+  ],
+  "loose": [
+   "The",
+   "Skeptic",
+   "and",
+   "the",
+   "Devotee",
+   "female",
+   "teacher,",
+   "overwhelmed",
+   "the",
+   "Dharma,",
+   "wished",
+   "abandon",
+   "her",
+   "worldly",
+   "life.",
+   "Her",
+   "husband,",
+   "skeptic",
+   "another",
+   "faith,",
+   "followed",
+   "her",
+   "into",
+   "the",
+   "hall,",
+   "doubting",
+   "Ajahn",
+   "Lee.",
+   "The",
+   "master",
+   "realized",
+   "must",
+   "demonstrate",
+   "the",
+   "truth",
+   "protect",
+   "the",
+   "teachings."
+  ]
+ },
+ {
+  "img": "images/17-More-Relics-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Vow",
+   "Truth",
+   "Ajahn",
+   "Lee",
+   "made",
+   "solemn",
+   "vow,",
+   "calling",
+   "upon",
+   "celestial",
+   "beings",
+   "defend",
+   "the",
+   "teachings",
+   "from",
+   "derision.",
+   "ordered",
+   "everyone",
+   "open",
+   "their",
+   "eyes",
+   "and",
+   "remain",
+   "still.",
+   "stood",
+   "up,",
+   "shaking",
+   "out",
+   "his",
+   "robes",
+   "prove",
+   "concealed",
+   "nothing.",
+   "completely",
+   "ochre"
+  ]
+ },
+ {
+  "img": "images/17-More-Relics-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Manifestation",
+   "sharp",
+   "sound",
+   "echoed",
+   "ancient",
+   "ring",
+   "setting",
+   "fell",
+   "near",
+   "the",
+   "master.",
+   "directed",
+   "the",
+   "teacher,",
+   "while",
+   "the",
+   "skeptical",
+   "husband",
+   "watched",
+   "closely.",
+   "awn,",
+   "ten",
+   "meditators",
+   "had",
+   "received",
+   "sacred",
+   "relics,",
+   "their",
+   "doubts",
+   "entirely",
+   "washed",
+   "away.",
+   "dawn,",
+   "Gar"
+  ]
+ },
+ {
+  "img": "images/17-More-Relics-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     348,
+     372
+    ],
+    "bbox": [
+     638,
+     1223,
+     2007,
+     1468
+    ],
+    "shape": "box",
+    "en": "The Final Test The celebration concluded with raffle for monastic robes. skeptical woman silently vowed that if Ajahn Lee was truly pure, he would draw her offering When the time came, he drew her exact ticket, proving his quiet sincerity.",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "Sst",
+   "VAS",
+   "IDX"
+  ]
+ }
+]

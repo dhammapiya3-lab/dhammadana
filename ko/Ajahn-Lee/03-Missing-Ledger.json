@@ -1,0 +1,488 @@
+[
+ {
+  "img": "images/03-Missing-Ledger-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      205,
+      58,
+      595,
+      88
+     ],
+     [
+      214,
+      90,
+      586,
+      130
+     ]
+    ],
+    "rect": [
+     205,
+     58,
+     595,
+     130
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     205,
+     46,
+     595,
+     90
+    ],
+    "ko": "아잔 리를 단련한 두 도가니",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     82,
+     590,
+     136
+    ],
+    "ko": "마음의 두 싸움터: 숲이 주는 원초적 두려움과\n대도시의 은근히 스며드는 안락함",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      51,
+      317,
+      278,
+      394
+     ]
+    ],
+    "rect": [
+     51,
+     317,
+     278,
+     394
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     306,
+     280,
+     400
+    ],
+    "ko": "더운 철이 되자 아잔 리는\n고독을 찾아 나콘사완의 숲으로\n걸어갔습니다. 북적이는 도시를\n고요한 자연과 맞바꾼 것입니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      469,
+      62,
+      746,
+      142
+     ]
+    ],
+    "rect": [
+     469,
+     62,
+     746,
+     142
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     462,
+     55,
+     752,
+     146
+    ],
+    "ko": "사흘 동안 싸우다 미쳐 버린 야생 코끼리가\n숲을 휩쓸었습니다. 마을 사람들이 겁에 질려\n달아날 때, 아잔 리는 인내와\n자애(mettā)에 의지하기로 마음먹었습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      198,
+      341,
+      606,
+      405
+     ]
+    ],
+    "rect": [
+     198,
+     341,
+     606,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     195,
+     331,
+     610,
+     409
+    ],
+    "ko": "번득이는 엄니가 겨우 40미터 앞, 두려움이 덮쳤습니다.\n그러나 명상에 마음을 두고 자애를 펼치자,\n코끼리는 귀를 펄럭이더니 돌아서 물러갔습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      59,
+      362,
+      139
+     ]
+    ],
+    "rect": [
+     53,
+     59,
+     362,
+     139
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     45,
+     365,
+     147
+    ],
+    "ko": "대도시로 돌아오자 짐이 늘었습니다.\n사원 회계를 맡고, 담마 책을 공부하고,\n시계까지 고치느라 수행은 느슨해지고\n마음은 세속으로 기울었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      198,
+      341,
+      606,
+      405
+     ]
+    ],
+    "rect": [
+     198,
+     341,
+     606,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     195,
+     331,
+     610,
+     409
+    ],
+    "ko": "장부에서 900바트가 넘는 돈이 사라졌습니다.\n며칠 동안 조용히 알아보니, 열쇠를 맡은 학생\n나이 분이 그 돈을 훔친 것이었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      446,
+      59,
+      749,
+      139
+     ]
+    ],
+    "rect": [
+     446,
+     59,
+     749,
+     139
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     443,
+     49,
+     750,
+     146
+    ],
+    "ko": "몰래 메꿔 주겠다는 벗의 제안을 마다하고,\n아잔 리는 편한 길보다 진실을 택했습니다.\n초록 전각을 쓸고 나서, 홀로\n은사의 판단을 기다렸습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      125,
+      328,
+      672,
+      410
+     ]
+    ],
+    "rect": [
+     125,
+     328,
+     672,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     126,
+     321,
+     672,
+     410
+    ],
+    "ko": "꾸중을 들으면서도 아잔 리는 아이를 나쁜 버릇에서 구하려고\n도둑질을 밝혔습니다. 은사는 돈을 채워 넣으라고 했지만,\n아잔 리가 소임을 내려놓는 것은 허락하지 않았습니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      67,
+      37,
+      734,
+      88
+     ],
+     [
+      138,
+      109,
+      285,
+      136
+     ],
+     [
+      533,
+      109,
+      646,
+      136
+     ]
+    ],
+    "rect": [
+     67,
+     37,
+     734,
+     136
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     30,
+     739,
+     89
+    ],
+    "ko": "마음속에서 논쟁이 거세게 일었습니다. 천상 같은 대도시의 번영을 안을 것인가,\n쌍늪 마을의 검소한 수행자 삶으로 돌아갈 것인가?",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     100,
+     285,
+     137
+    ],
+    "ko": "대도시",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     533,
+     100,
+     646,
+     137
+    ],
+    "ko": "마을",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Missing-Ledger-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      67,
+      357,
+      166
+     ]
+    ],
+    "rect": [
+     62,
+     67,
+     357,
+     166
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     60,
+     362,
+     169
+    ],
+    "ko": "쩨디 높은 곳에서 진실이 밝아 왔습니다.\n자연의 송곳니도, 도시의 황금도\n중요하지 않았습니다. 참된 안식처는\n굳건히 견디는 마음뿐입니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

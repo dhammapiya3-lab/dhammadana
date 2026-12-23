@@ -1,0 +1,630 @@
+[
+ {
+  "img": "images/04-Four-Warnings-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      172,
+      339,
+      636,
+      397
+     ]
+    ],
+    "rect": [
+     172,
+     339,
+     636,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     329,
+     658,
+     402
+    ],
+    "ko": "아잔 리는 달빛 어린 탑 안에 앉아 환속을 생각했습니다.\n짐을 싸는 대신, 먼저 마음속에서 환속해 보기로 했습니다.\n세속의 삶에 정말 오래가는 행복이 있는지 그려 보려는 것이었습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      120,
+      75,
+      680,
+      138
+     ]
+    ],
+    "rect": [
+     120,
+     75,
+     680,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     66,
+     698,
+     141
+    ],
+    "ko": "마음속에서 그는 서기가 되었습니다. 정직하게 열심히 일해 주인의 믿음을 얻고,\n이익도 나누어 받는 감독으로 올라 품삯이 껑충 뛰었습니다.\n고향 마을 관리들보다 더 벌게 되자 크나큰 자부심을 느꼈습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      651,
+      96,
+      662,
+      112
+     ]
+    ],
+    "rect": [
+     651,
+     96,
+     662,
+     112
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      120,
+      75,
+      680,
+      138
+     ]
+    ],
+    "rect": [
+     120,
+     75,
+     680,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     66,
+     698,
+     141
+    ],
+    "ko": "지체 높은 신부를 바란 그는 귀족의 딸에게 구혼했습니다. 그 부모가 처음에는 크게\n화내며 거절했지만 둘은 결혼했고, 함께 열심히 일해 재산이 늘었습니다.\n마침내 많은 유산을 바라며 처가의 큰 저택으로 들어갔습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      651,
+      96,
+      662,
+      112
+     ]
+    ],
+    "rect": [
+     651,
+     96,
+     662,
+     112
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      120,
+      75,
+      680,
+      138
+     ]
+    ],
+    "rect": [
+     120,
+     75,
+     680,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     67,
+     698,
+     140
+    ],
+    "ko": "환상은 곧 깨졌습니다. 장인 장모는 그들을 다시 내쫓았고, 아내는 아이를 가졌다가\n중병으로 안타깝게 세상을 떠났습니다. 모은 돈은 치료비와 장례 빚으로\n모두 사라졌습니다. 그는 갓난아기와 홀로 남아 걷잡을 수 없는 절망에 빠졌습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      651,
+      352,
+      661,
+      367
+     ]
+    ],
+    "rect": [
+     651,
+     352,
+     661,
+     367
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      132,
+      328,
+      672,
+      390
+     ]
+    ],
+    "rect": [
+     132,
+     328,
+     672,
+     390
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     319,
+     698,
+     394
+    ],
+    "ko": "도움이 필요했던 그는 아이의 유모와 결혼했습니다. 아이를 또 낳았지만 편애가\n쓰라린 원망을 불렀고, 집안에는 사랑과 돈을 둘러싼 다툼이\n끊이지 않았습니다. 꿈꾸던 완벽한 삶은 숨 막히는 가시덤불이 되고 말았습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      657,
+      99,
+      667,
+      113
+     ]
+    ],
+    "rect": [
+     657,
+     99,
+     667,
+     113
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      120,
+      75,
+      680,
+      138
+     ]
+    ],
+    "rect": [
+     120,
+     75,
+     680,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     67,
+     698,
+     140
+    ],
+    "ko": "마음속 여행을 마치며 그는 세속의 삶이 끝없는 괴로움을 부르리라는 것을 깨달았습니다.\n숨 막히던 무게가 사라지고, 깊은 안도의 한숨과 함께 환속하고 싶은\n마음도 녹아 버렸습니다. 탑을 떠나지 않고도 세속의 덫을 겪어 본 것입니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      658,
+      98,
+      668,
+      113
+     ],
+     [
+      136,
+      100,
+      144,
+      113
+     ]
+    ],
+    "rect": [
+     136,
+     98,
+     668,
+     113
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      120,
+      75,
+      680,
+      138
+     ]
+    ],
+    "rect": [
+     120,
+     75,
+     680,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     67,
+     698,
+     140
+    ],
+    "ko": "얼마 뒤 몸으로 겪은 일이 그의 결의를 시험했습니다. 아침 탁발 길에 갑자기 탈이 나\n덤불에 숨느라 하루 한 끼를 놓쳤습니다. 이 부끄러운 일은 그에게\n환속하면 아무도 먹을 것을 거저 주지 않으리라는 것을 일깨워 주었습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      660,
+      97,
+      670,
+      114
+     ]
+    ],
+    "rect": [
+     660,
+     97,
+     670,
+     114
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      120,
+      75,
+      680,
+      138
+     ]
+    ],
+    "rect": [
+     120,
+     75,
+     680,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     67,
+     698,
+     140
+    ],
+    "ko": "또 한 번은 탁발 길에 노부부가 길에서 심하게 싸우는 모습을 보았습니다. 가엾기보다\n크게 마음이 놓였습니다. 이 쓰라린 집안싸움은 그가 그려 본 것을\n굳혀 주었습니다. 세속의 결혼은 오래가는 평화가 아니라 다툼에 뿌리를 둔다는 것을.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      661,
+      96,
+      673,
+      114
+     ],
+     [
+      128,
+      99,
+      136,
+      113
+     ]
+    ],
+    "rect": [
+     128,
+     96,
+     673,
+     114
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      120,
+      75,
+      680,
+      138
+     ]
+    ],
+    "rect": [
+     120,
+     75,
+     680,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     66,
+     698,
+     141
+    ],
+    "ko": "빗속을 걷던 그의 마음이 다시 세속의 욕망으로 흘러갔습니다. 그 순간 미끄러져\n진흙에 깊이 빠지고, 탁발한 음식을 쏟았습니다. 이 넘어짐은\n마음을 세속의 환상에 머물게 하지 말라는 매서운 경고였습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      120,
+      75,
+      680,
+      138
+     ]
+    ],
+    "rect": [
+     120,
+     75,
+     680,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     66,
+     698,
+     141
+    ],
+    "ko": "번잡한 길을 건너는데 하얀 시내버스가 질주해, 아슬아슬하게 스쳐 지나갔습니다.\n죽을 뻔한 일에 떨면서 그는 목숨이 얼마나 덧없는지 깨달았습니다.\n죽음은 한순간에 닥쳐, 세속의 모든 야망을 아무 의미 없게 만듭니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      120,
+      322,
+      680,
+      403
+     ]
+    ],
+    "rect": [
+     120,
+     322,
+     680,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     311,
+     728,
+     408
+    ],
+    "ko": "일부러 해 본 마음속 체험과 몸으로 겪은 네 가지 또렷한 징조를 통해,\n아잔 리는 재가의 삶에 깃든 괴로움을 알아보았습니다.\n재물과 사랑의 환상은 깊은 맑음으로 바뀌었습니다.\n그는 테라와다 스님으로 남았고, 그의 결의는 영원히 굳어졌습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

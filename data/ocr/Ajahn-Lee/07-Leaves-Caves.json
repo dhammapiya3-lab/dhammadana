@@ -1,0 +1,401 @@
+[
+ {
+  "img": "images/07-Leaves-Caves-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Meditation",
+   "Journey",
+   "Through",
+   "the",
+   "Ajahn",
+   "Lee",
+   "Mountaintop"
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Seeking",
+   "utter",
+   "isolation,",
+   "Ajahn",
+   "Lee",
+   "retreated",
+   "secluded",
+   "mountaintop.",
+   "Resolving",
+   "meditate",
+   "intensely,",
+   "SAS",
+   "stopped",
+   "eating",
+   "normal",
+   "food.",
+   "survived",
+   "just",
+   "four",
+   "handfuls",
+   "leaves",
+   "day,",
+   "meditating",
+   "without",
+   "sleep",
+   "his",
+   "small",
+   "banana-leaf",
+   "hut."
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Deep",
+   "meditation,",
+   "brilliant",
+   "sphere",
+   "light",
+   "shot",
+   "from",
+   "the",
+   "mountaintop",
+   "and",
+   "settled",
+   "beside",
+   "him",
+   "His",
+   "breath",
+   "seemingly",
+   "stopped.",
+   "His",
+   "mind",
+   "grew",
+   "absolutely",
+   "still,",
+   "free,",
+   "and",
+   "completely",
+   "awake",
+   "until",
+   "dawn."
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "hausted",
+   "from",
+   "fasting,",
+   "dreamt",
+   "Sida,",
+   "mountain",
+   "village",
+   "woman",
+   "pleading",
+   "for",
+   "him",
+   "her",
+   "husband.",
+   "Ajahn",
+   "Lee",
+   "firmly",
+   "refused.",
+   "Defeated,",
+   "she",
+   "agreed",
+   "remain",
+   "respectful",
+   "friends",
+   "and",
+   "vanished.",
+   "Exhausted"
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     127,
+     81
+    ],
+    "bbox": [
+     96,
+     93,
+     2291,
+     731
+    ],
+    "shape": "bubble",
+    "en": "While bathing, Ajahn Lee dammed the stream with rocks for convenience. During evening meditation, creeping numbness paralyzed his legs, moving toward his head. Believing he was dying, he prepared his mind.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     189,
+     268
+    ],
+    "bbox": [
+     446,
+     754,
+     1432,
+     1111
+    ],
+    "shape": "bubble",
+    "en": "ras CES ESS SSS",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Leaves-Caves-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "His",
+   "mind",
+   "grew",
+   "bright,",
+   "dispelling",
+   "the",
+   "numbness",
+   "like",
+   "clouds",
+   "clearing",
+   "the",
+   "sun.",
+   "Inner",
+   "light",
+   "revealed",
+   "the",
+   "stream",
+   "was",
+   "path.",
+   "The",
+   "next",
+   "morning,",
+   "promptly",
+   "removed",
+   "the",
+   "rocks,",
+   "rocks,",
+   "restoring",
+   "the",
+   "natural",
+   "flow."
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Weak",
+   "from",
+   "fasting,",
+   "dreamt",
+   "strange",
+   "creatures",
+   "with",
+   "goat",
+   "heads",
+   "and",
+   "squirrel",
+   "tails.",
+   "spirit",
+   "named",
+   "Nang",
+   "Jan",
+   "appeared,",
+   "explaining",
+   "she",
+   "constantly",
+   "guided",
+   "these",
+   "herds",
+   "down",
+   "the",
+   "waterfall",
+   "the",
+   "sea."
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Leaving",
+   "the",
+   "mountain,",
+   "Ajahn",
+   "Lee",
+   "reunited",
+   "with",
+   "fellow",
+   "monk.",
+   "After",
+   "twelve",
+   "days",
+   "searching",
+   "for",
+   "their",
+   "teacher,",
+   "Ajahn",
+   "Mun,",
+   "they",
+   "arrived",
+   "Chieng",
+   "Dao",
+   "Cave,",
+   "dedicating",
+   "themselves",
+   "relentless",
+   "meditation."
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "night",
+   "Magha",
+   "offered",
+   "his",
+   "meditation",
+   "the",
+   "Buddha.",
+   "His",
+   "breath",
+   "became",
+   "completely",
+   "imperceptible.",
+   "His",
+   "mind",
+   "stopped",
+   "formulating",
+   "thoughts,",
+   "entering",
+   "absolute",
+   "stillness,",
+   "expansive",
+   "brightness,",
+   "and",
+   "profound",
+   "freedom."
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     259,
+     105
+    ],
+    "bbox": [
+     714,
+     248,
+     1987,
+     767
+    ],
+    "shape": "bubble",
+    "en": "In this profound stillness, vivid vision revealed birth and death as fleeting lightning flashes. He traced the causes of existence back and forth, ultimately arriving at avijja—the fundamental ignorance of reality.",
+    "conf": 76
+   }
+  ],
+  "loose": [
+   "Ajahn",
+   "Lee"
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "dawn,",
+   "the",
+   "nature",
+   "avijja",
+   "became",
+   "completely",
+   "clear.",
+   "emerged",
+   "from",
+   "concentration",
+   "with",
+   "his",
+   "heart",
+   "profoundly",
+   "light,",
+   "open,",
+   "and",
+   "free.",
+   "His",
+   "journey",
+   "transformed",
+   "from",
+   "desire",
+   "escape",
+   "humanity",
+   "into",
+   "ultimate",
+   "realization"
+  ]
+ }
+]

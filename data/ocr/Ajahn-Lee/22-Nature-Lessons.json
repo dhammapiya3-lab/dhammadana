@@ -1,0 +1,522 @@
+[
+ {
+  "img": "images/22-Nature-Lessons-01-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     284,
+     371
+    ],
+    "bbox": [
+     823,
+     1213,
+     1818,
+     1415
+    ],
+    "shape": "box",
+    "en": "The Forest Reflections of Ajahn Lee visual biography of wandering ascetic. Through the stillness of the wilderness, he discovered nature deepest truths, bringing unparalleled compassion and enduring wisdom back to the human world.",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "all"
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-02-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     92,
+     51
+    ],
+    "bbox": [
+     109,
+     106,
+     1028,
+     344
+    ],
+    "shape": "bubble",
+    "en": "GOS. Cr",
+    "conf": 67
+   }
+  ],
+  "loose": [
+   "Ajahn",
+   "Lee",
+   "embraced",
+   "the",
+   "wandering",
+   "life.",
+   "believed",
+   "remaining",
+   "one",
+   "monastery",
+   "was",
+   "like",
+   "train",
+   "sitting",
+   "idle",
+   "the",
+   "station.",
+   "Constant",
+   "travel",
+   "allowed",
+   "him",
+   "humble",
+   "student",
+   "the",
+   "wise,",
+   "and",
+   "compassionate",
+   "teacher",
+   "the",
+   "untaught."
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-03-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "strictly",
+   "observed",
+   "the",
+   "ancient",
+   "ascetic",
+   "practices:",
+   "dwelling",
+   "forests",
+   "and",
+   "wearing",
+   "discarded",
+   "rags.",
+   "Like",
+   "the",
+   "elder",
+   "Mahakassapa,",
+   "embraced",
+   "these",
+   "hardships",
+   "not",
+   "for",
+   "personal",
+   "gain,",
+   "but",
+   "serve",
+   "living",
+   "example",
+   "for",
+   "future",
+   "generations"
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-04-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     688,
+     105
+    ],
+    "bbox": [
+     2235,
+     307,
+     2533,
+     602
+    ],
+    "shape": "bubble",
+    "en": "INS SESS NAN SONY NS",
+    "conf": 32
+   }
+  ],
+  "loose": [
+   "The",
+   "wilderness",
+   "demands",
+   "vigilance.",
+   "wild",
+   "rooster",
+   "remains",
+   "alert",
+   "and",
+   "strong",
+   "survive",
+   "constant",
+   "threats.",
+   "Domesticated",
+   "fowls",
+   "grow",
+   "weak",
+   "and",
+   "complacent.",
+   "Ascetics",
+   "must",
+   "sharpen",
+   "their",
+   "minds",
+   "the",
+   "forest",
+   "prevent",
+   "the",
+   "rust",
+   "spiritual",
+   "laziness.",
+   "Uff"
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-05-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "elder",
+   "survived",
+   "bear",
+   "playing",
+   "dead.",
+   "Ajahn",
+   "Lee",
+   "applied",
+   "this",
+   "Maranassati,",
+   "mindfulness",
+   "death:",
+   "survive",
+   "worldly",
+   "praise",
+   "malice,",
+   "the",
+   "mind",
+   "must",
+   "remain",
+   "perfectly",
+   "still.",
+   "conquer",
+   "death,",
+   "one",
+   "must",
+   "first",
+   "learn",
+   "play",
+   "dead."
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-06-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "When",
+   "frightened,",
+   "wild",
+   "chicks",
+   "hide",
+   "silently",
+   "beneath",
+   "fallen",
+   "leaves,",
+   "becoming",
+   "virtually",
+   "invisible",
+   "threats.",
+   "the",
+   "deep",
+   "wilds",
+   "preserving",
+   "one’s",
+   "life",
+   "requires",
+   "keeping",
+   "the",
+   "mind",
+   "absolutely",
+   "still.",
+   "_True",
+   "found",
+   "the",
+   "profound",
+   "quietude",
+   "the",
+   "mind.",
+   "safety"
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-07-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Nature",
+   "embodies",
+   "the",
+   "Dhamma.",
+   "Vines",
+   "always",
+   "coil",
+   "right,",
+   "modeling",
+   "right",
+   "action.",
+   "Trees",
+   "fold",
+   "their",
+   "leaves",
+   "night,",
+   "teaching",
+   "the",
+   "mind",
+   "remain",
+   "bright",
+   "and",
+   "alert",
+   "the",
+   "stars,",
+   "while",
+   "firmly",
+   "closing",
+   "itsel",
+   "rom",
+   "worldly",
+   "distraction",
+   "off",
+   "ode",
+   "ing",
+   "ht,",
+   "ain",
+   "clos"
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-08-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "While",
+   "forest",
+   "trees",
+   "provide",
+   "natural",
+   "remedies",
+   "for",
+   "fevers,",
+   "the",
+   "ultimate",
+   "cure",
+   "internal.",
+   "deeply",
+   "concentrated",
+   "mind",
+   "possesses",
+   "healing",
+   "power",
+   "far",
+   "greater",
+   "than",
+   "physical",
+   "medicine.",
+   "This",
+   "Dhamma-osatha—the",
+   "supreme,",
+   "natural",
+   "medicine",
+   "the",
+   "doctrine."
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-09-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Falling",
+   "severely",
+   "ill",
+   "his",
+   "later",
+   "years,",
+   "Ajahn",
+   "Lee",
+   "desired",
+   "his",
+   "sickness",
+   "benefit",
+   "others.",
+   "redirected",
+   "his",
+   "personal",
+   "food",
+   "donations",
+   "fund",
+   "hospital",
+   "beds",
+   "and",
+   "medicine",
+   "for",
+   "the",
+   "destitute,",
+   "proving",
+   "that",
+   "immense",
+   "physical",
+   "suffering",
+   "can",
+   "transformed",
+   "into",
+   "service."
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-10-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Hearing",
+   "frequent",
+   "fatalities",
+   "dangerous",
+   "local",
+   "curve,",
+   "Ajahn",
+   "Lee",
+   "organized",
+   "ceremonies",
+   "for",
+   "the",
+   "deceased.",
+   "Through",
+   "boundless",
+   "compassion,",
+   "formally",
+   "renamed",
+   "the",
+   "treacherous",
+   "path",
+   "Safe",
+   "Curve,",
+   "transforming",
+   "communal",
+   "fear",
+   "into",
+   "landscape",
+   "lasting",
+   "peace.",
+   "Safe",
+   "Curve"
+  ]
+ },
+ {
+  "img": "images/22-Nature-Lessons-11-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     480,
+     208
+    ],
+    "bbox": [
+     1280,
+     688,
+     2562,
+     1395
+    ],
+    "shape": "bubble",
+    "en": "Zag 0 re oy fe) HA His wandering bore immense fruit. Ajahn Lee established, guided, and populated dozens of forest monasteries across the regions. He planted living seeds of the Sangha, providing permanent, tranquil sanctuaries for endless future generations of spiritual seekers. CASS (7 Ww",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/22-Nature-Lessons-12-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Lee",
+   "passed",
+   "away",
+   "before",
+   "his",
+   "grand",
+   "Cetiya",
+   "could",
+   "built.",
+   "Devoted",
+   "followers",
+   "preserved",
+   "his",
+   "body,",
+   "eventually",
+   "completing",
+   "the",
+   "monumental",
+   "structure",
+   "his",
+   "honor.",
+   "Today,",
+   "his",
+   "serene",
+   "remains",
+   "and",
+   "his",
+   "natural",
+   "wisdom",
+   "continue",
+   "the",
+   "world.",
+   "inspire"
+  ]
+ }
+]

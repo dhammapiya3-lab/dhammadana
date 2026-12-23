@@ -17,9 +17,11 @@ def one(a):
                 if ar>60 and h>10 and w<260: out.append((round((x0+x)/k),round((y0+y)/k),round(w/k),round(h/k),bool(x==0 or y==0 or x+w>=x1-x0 or y+h>=y1-y0)))
     return s,n,out
 J=[]
-for f in sorted(glob.glob('/home/claude/sb/ko/Perfections/*.json')):
+BOOK=os.environ.get('BOOK','Perfections'); ONLY=os.environ.get('ONLY','').split()   # BOOK=책 이면 원본은 cache/orig/<책>, ONLY='01 02' 로 편을 고름
+for f in sorted(glob.glob(f'/home/claude/sb/ko/{BOOK}/*.json')):
     s=os.path.basename(f)[:-5]
-    for n,p in enumerate(json.load(open(f)),1): J.append((s,n,p['boxes'],'/home/claude/orig/'+os.path.basename(p['img'])))
+    if ONLY and s[:2] not in ONLY: continue
+    for n,p in enumerate(json.load(open(f)),1): J.append((s,n,p['boxes'],('/home/claude/orig/' if BOOK=='Perfections' else f'/home/claude/sb/cache/orig/{BOOK}/images/')+os.path.basename(p['img'])))
 if __name__=='__main__':
     with ProcessPoolExecutor(2) as ex:
         for s,n,o in ex.map(one,J):

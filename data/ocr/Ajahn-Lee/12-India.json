@@ -1,0 +1,411 @@
+[
+ {
+  "img": "images/12-India-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Pilgrimage",
+   "1940,",
+   "Ajahn",
+   "Lee",
+   "sailed",
+   "from",
+   "Rangoon",
+   "Calcutta.",
+   "Aboard,",
+   "befriended",
+   "Bengali",
+   "monk.",
+   "Speaking",
+   "blend",
+   "Pali,",
+   "Bengali,",
+   "and",
+   "English,",
+   "their",
+   "shared",
+   "devotion",
+   "bridged",
+   "all",
+   "language",
+   "barriers",
+   "across",
+   "the",
+   "Bay",
+   "Bengal.”",
+   "SSs"
+  ]
+ },
+ {
+  "img": "images/12-India-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     202,
+     41
+    ],
+    "bbox": [
+     192,
+     132,
+     956,
+     856
+    ],
+    "shape": "bubble",
+    "en": "ste PA Cet Up Cc SS Gs mm 2 on OF Ye",
+    "conf": 35
+   }
+  ],
+  "loose": [
+   "The",
+   "Maha",
+   "Bodhi",
+   "Arriving",
+   "Calcutta,",
+   "stayed",
+   "the",
+   "Nalanda",
+   "Square",
+   "Buddhist",
+   "Temple.",
+   "Life",
+   "was",
+   "communal",
+   "and",
+   "strictly",
+   "vegetarian.",
+   "Monks",
+   "from",
+   "across",
+   "the",
+   "world",
+   "sat",
+   "circle,",
+   "sharing",
+   "simple",
+   "meals",
+   "from",
+   "individual",
+   "platters.",
+   "Society"
+  ]
+ },
+ {
+  "img": "images/12-India-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Fading",
+   "Tradition",
+   "Ajahn",
+   "Lee",
+   "was",
+   "heartsick.",
+   "India",
+   "had",
+   "only",
+   "eighty",
+   "monks",
+   "and",
+   "300,000",
+   "Buddhists.",
+   "Monastic",
+   "discipline",
+   "was",
+   "openly",
+   "broken",
+   "The",
+   "neglect",
+   "traditional",
+   "practice",
+   "left",
+   "him",
+   "yearning",
+   "leave",
+   "the",
+   "city",
+   "for",
+   "the",
+   "ancient",
+   "holy",
+   "sites"
+  ]
+ },
+ {
+  "img": "images/12-India-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sarnath:",
+   "The",
+   "First",
+   "Sermon",
+   "Taking",
+   "train",
+   "Benares,",
+   "they",
+   "reached",
+   "Deer",
+   "Park",
+   "Sarnath.",
+   "Seeing",
+   "the",
+   "broad,",
+   "open",
+   "sanctuary",
+   "where",
+   "the",
+   "Buddha",
+   "first",
+   "turned",
+   "the",
+   "Wheel",
+   "Dhamma",
+   "filled",
+   "Ajahn",
+   "Lee",
+   "with",
+   "profound",
+   "elation",
+   "and",
+   "peace."
+  ]
+ },
+ {
+  "img": "images/12-India-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     65,
+     70
+    ],
+    "bbox": [
+     129,
+     126,
+     1607,
+     962
+    ],
+    "shape": "bubble",
+    "en": "Kusinara: The Parinibbana Traveling past bright green wheat fields, they reached the site of the Buddha’s parinibbana Nearby, at the ruined cremation stupa, an old banyan tree grew from the bricks, sheltering Chinese monk deep in meditation",
+    "conf": 38
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-India-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Rituals",
+   "the",
+   "Ganges",
+   "Returning",
+   "Benares,",
+   "Ajahn",
+   "Lee",
+   "observed",
+   "ancient",
+   "Hindu",
+   "festivals",
+   "the",
+   "Ganges.",
+   "Throngs",
+   "bathed",
+   "wash",
+   "away",
+   "sins,",
+   "worshipped",
+   "Siva,",
+   "and",
+   "capsized",
+   "crowded",
+   "boats—a",
+   "bizarre,",
+   "bustling",
+   "contrast",
+   "Buddhist",
+   "stillness"
+  ]
+ },
+ {
+  "img": "images/12-India-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ruins",
+   "Emperor",
+   "Asoka",
+   "Surveying",
+   "Sarnath’s",
+   "wide",
+   "grounds,",
+   "Ajahn",
+   "Lee",
+   "found",
+   "ruins,",
+   "international",
+   "temples,",
+   "and",
+   "fragments",
+   "King",
+   "Asoka’s",
+   "grand",
+   "stone",
+   "columns.",
+   "Walking",
+   "the",
+   "site,",
+   "became",
+   "absolutely",
+   "certain",
+   "this",
+   "was",
+   "the",
+   "true",
+   "location",
+   "the",
+   "First",
+   "Sermon"
+  ]
+ },
+ {
+  "img": "images/12-India-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     557,
+     101
+    ],
+    "bbox": [
+     1237,
+     112,
+     2536,
+     916
+    ],
+    "shape": "bubble",
+    "en": "Bodhgaya and Awakening At Bodhgaya, they crossed the shallow waters of the Nerajijara river. Exploring the hills, they visited the spot where the serpent king sheltered the Buddha at Mucalinda, and the sacred Bodhi tree of awakening.",
+    "conf": 36
+   }
+  ],
+  "loose": [
+   "WAS"
+  ]
+ },
+ {
+  "img": "images/12-India-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Shadow",
+   "War",
+   "March",
+   "1940,",
+   "the",
+   "fumes",
+   "looming",
+   "World",
+   "War",
+   "grew",
+   "thick.",
+   "Departing",
+   "Calcutta",
+   "boat,",
+   "Ajahn",
+   "Lee",
+   "watched",
+   "battleships",
+   "passing",
+   "through",
+   "the",
+   "Indian",
+   "Ocean,",
+   "stark",
+   "reminder",
+   "the",
+   "world’s",
+   "impermanence",
+   "and",
+   "unrest."
+  ]
+ },
+ {
+  "img": "images/12-India-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Return",
+   "Escaping",
+   "the",
+   "coming",
+   "storm,",
+   "Ajahn",
+   "Lee",
+   "safely",
+   "returned",
+   "Thailand.",
+   "After",
+   "traveling",
+   "across",
+   "mountains",
+   "visit",
+   "faithful",
+   "followers,",
+   "retreated",
+   "Chanthaburi",
+   "for",
+   "the",
+   "rains,",
+   "his",
+   "profound",
+   "spiritual",
+   "pilgrimage",
+   "complete.",
+   "Forest",
+   "ANS"
+  ]
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "img": "images/19-Cremation-01-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Path",
+   "Resolve:",
+   "Biographical",
+   "Vignettes",
+   "Ajahn",
+   "Lee",
+   "journey",
+   "from",
+   "the",
+   "untamed",
+   "forests",
+   "the",
+   "Laan",
+   "Wilds",
+   "the",
+   "bureaucratic",
+   "halls",
+   "Bangkok,",
+   "illustrating",
+   "Theravada",
+   "master’s",
+   "discipline."
+  ]
+ },
+ {
+  "img": "images/19-Cremation-02-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Setting",
+   "out",
+   "toward",
+   "Ajahn",
+   "Lee",
+   "rejected",
+   "all",
+   "offers",
+   "transport.",
+   "won’t",
+   "accept",
+   "any",
+   "offers",
+   "ride",
+   "car",
+   "truck.",
+   "going",
+   "look",
+   "for",
+   "solitude",
+   "the",
+   "forest.”",
+   "Chumphae,"
+  ]
+ },
+ {
+  "img": "images/19-Cremation-03-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     391,
+     30
+    ],
+    "bbox": [
+     1270,
+     56,
+     2579,
+     384
+    ],
+    "shape": "box",
+    "en": "The physical toll was severe. Plagued by extreme heat, dysentery, and exhaustion, Phra Palat Sri and Nai Man could not continue. Ajahn Lee sent them ahead to rest, continuing into the virgin forest.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Cremation-04-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     599,
+     306
+    ],
+    "bbox": [
+     1742,
+     979,
+     2543,
+     1385
+    ],
+    "shape": "box",
+    "en": "refu in frail grass shack, asudden, sudden, violent storm tore the roof away. Soaking wet, cold, and shivering, Ajahn Lee and his companion crouched in clump of bushes until the winds fina died down.",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Cremation-05-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "After",
+   "reuniting",
+   "with",
+   "his",
+   "recovered",
+   "followers,",
+   "urgent",
+   "news",
+   "arrived.",
+   "The",
+   "date",
+   "for",
+   "the",
+   "Somdet’s",
+   "cremation",
+   "Bangkok",
+   "was",
+   "set.",
+   "June",
+   "1956,",
+   "Ajahn",
+   "Lee",
+   "took",
+   "the",
+   "express",
+   "train",
+   "southward."
+  ]
+ },
+ {
+  "img": "images/19-Cremation-06-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     230,
+     46
+    ],
+    "bbox": [
+     688,
+     126,
+     1957,
+     307
+    ],
+    "shape": "box",
+    "en": "At Wat Boromnivasa, senior monks sat in silence as bureaucrats planned to divert the Somdet’s cremation funds to build mental hospital. Not single voice was raised to defend the funeral arrangements.",
+    "conf": 81
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Cremation-07-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     48,
+     336
+    ],
+    "bbox": [
+     129,
+     1068,
+     1071,
+     1339
+    ],
+    "shape": "box",
+    "en": "Ajahn Lee intervened, confronting the opportunists. “We haven’t met here to discuss hospital. We’ve met to discuss corpse. The Somdet’s body is still lying around and should be taken care of first.”",
+    "conf": 39
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Cremation-08-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     477,
+     39
+    ],
+    "bbox": [
+     1554,
+     122,
+     2509,
+     479
+    ],
+    "shape": "box",
+    "en": "The bureaucrats retreated. The fed next morning, Chao Khun Dhammapitok revealed the Somdet’s secret final orders, placing himself in charge. Ajahn Lee’s bold intervention had successfully protected the spiritual integrity of the funeral rites.",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/19-Cremation-09-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Was",
+   "Held/at",
+   "Wat",
+   "cs.",
+   "Through",
+   "the",
+   "politi",
+   "cremation",
+   "was",
+   "Wat",
+   "Phra",
+   "Sri",
+   "Mahadhatu,",
+   "master.",
+   "unyielding",
+   "discipline,",
+   "Ajahn",
+   "Lee",
+   "ensured",
+   "traditions",
+   "lineage",
+   "remained",
+   "worldly"
+  ]
+ },
+ {
+  "img": "images/19-Cremation-10-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     139,
+     84
+    ],
+    "bbox": [
+     222,
+     271,
+     1184,
+     476
+    ],
+    "shape": "box",
+    "en": "Nature’s Test (The Forest) Enduring extreme elements, illness, and isolation to forge internal discipline",
+    "conf": 92
+   },
+   {
+    "seed": [
+     506,
+     83
+    ],
+    "bbox": [
+     1458,
+     271,
+     2423,
+     476
+    ],
+    "shape": "box",
+    "en": "Society’s Test (The City) Enduring politics and opportunism to protect spiritual integrity and loyalty.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Ajahn",
+   "Lee’s",
+   "path",
+   "required",
+   "dual",
+   "endurance:",
+   "dual",
+   "endurance:"
+  ]
+ }
+]

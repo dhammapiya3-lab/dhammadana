@@ -1,0 +1,420 @@
+[
+ {
+  "img": "images/08-Jungle-Pilgrimage-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     463,
+     61
+    ],
+    "bbox": [
+     820,
+     122,
+     1822,
+     572
+    ],
+    "shape": "box",
+    "en": "The 1} Jungle Pilgri mage age of Ajahn Lee Journey of Faith, Fearlessness, and Renunciation",
+    "conf": 59
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Lee",
+   "and",
+   "Phra",
+   "Khien",
+   "reached",
+   "Tab",
+   "Tao",
+   "Cave",
+   "Beside",
+   "clear",
+   "stream,",
+   "old",
+   "layman",
+   "vigorously",
+   "cleared",
+   "the",
+   "jungle",
+   "with",
+   "large",
+   "knife.",
+   "Upon",
+   "sitting",
+   "with",
+   "the",
+   "monks,",
+   "his",
+   "fierce",
+   "demeanor",
+   "softened",
+   "entirely.",
+   "This",
+   "was",
+   "the",
+   "ascetic,",
+   "Grandfather",
+   "Phaa"
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     525,
+     66
+    ],
+    "bbox": [
+     1716,
+     198,
+     2460,
+     479
+    ],
+    "shape": "box",
+    "en": "Grandfather Phaa lived in profound harmony with the wild. He wore dark robes, ate once daily, and built giant Buddha image. Peacocks and monkeys safely roamed his orchards, and wild doves ate rice directly from his gentle hands.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "monks",
+   "crossed",
+   "the",
+   "jungl",
+   "Kok",
+   "Village,",
+   "beautiful,",
+   "wild-recovered",
+   "Buddha",
+   "image.",
+   "freezing",
+   "night",
+   "fell,",
+   "the",
+   "relentless,",
+   "echoing",
+   "roars",
+   "prowling",
+   "tigers",
+   "surrounded",
+   "hills",
+   "above.",
+   "camp",
+   "from",
+   "The",
+   "KokR",
+   "home"
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     628,
+     54
+    ],
+    "bbox": [
+     1947,
+     145,
+     2496,
+     417
+    ],
+    "shape": "box",
+    "en": "Before entering the virgin forest, village elder delivered dire warning “Do not stop at the spirit shrines. The forest spirits are fierce. They take the forms of beasts to terrorize travelers and keep them awake all night.”",
+    "conf": 86
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Refusing",
+   "Ajahn",
+   "Lee",
+   "pitched",
+   "his",
+   "companion",
+   "tear",
+   "down",
+   "and",
+   "burn",
+   "the",
+   "spirit",
+   "shrines.",
+   "have",
+   "never",
+   "seen",
+   "spirit",
+   "who",
+   "was",
+   "match",
+   "for",
+   "monk,”",
+   "declared,",
+   "though",
+   "Phra",
+   "Khien",
+   "turned",
+   "visibly",
+   "pale.",
+   "flee,",
+   "camp.",
+   "ordered"
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     569,
+     35
+    ],
+    "bbox": [
+     1699,
+     96,
+     2549,
+     512
+    ],
+    "shape": "box",
+    "en": "whispering voice woke Ajahn Lee. Lighting candle, the monks chanted into the silent darkness. piercing, peculiar birdcall echoed—a sign of blood-sucking spirits. They sat awake until dawn, disco- vering fresh tiger tracks just steps away.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "After",
+   "days",
+   "eating",
+   "only",
+   "plain",
+   "rice,",
+   "Phra",
+   "Khien",
+   "grew",
+   "weak",
+   "Uncompromising,",
+   "Ajahn",
+   "Lee",
+   "made",
+   "strict",
+   "vow:",
+   "would",
+   "not",
+   "beg.",
+   "would",
+   "eat",
+   "only",
+   "directly",
+   "invited.",
+   "Unwilling",
+   "yield,",
+   "left",
+   "his",
+   "companion",
+   "and",
+   "walked",
+   "alone."
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Walking",
+   "alone,",
+   "Ajahn",
+   "Lee",
+   "passed",
+   "settlement.",
+   "woman",
+   "ran",
+   "out,",
+   "pleading",
+   "with",
+   "him",
+   "eat.",
+   "Her",
+   "husband",
+   "had",
+   "hunted",
+   "deer,",
+   "and",
+   "she",
+   "sought",
+   "make",
+   "merit",
+   "ease",
+   "her",
+   "fear",
+   "sin.",
+   "Ajahn",
+   "Lee",
+   "ate",
+   "and",
+   "chanted",
+   "blessings."
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     569,
+     127
+    ],
+    "bbox": [
+     1782,
+     377,
+     2486,
+     1108
+    ],
+    "shape": "box",
+    "en": "At southern junction, ion, Ajahn hn Lee vo met vo Colonel Sutjai, ai, retired ired officer hunting ing for buried 3 ied treasure. By Moved 2 3 by restless, 4 protective ive compassion 10n for the solitary itary monk, the soldier ier could not sleep. He returned repeatedly, insisting isting on buying ying ng the monk’s train ticket. ket",
+    "conf": 53
+   }
+  ],
+  "loose": [
+   "SSS",
+   "SSS"
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Boarding",
+   "the",
+   "train,",
+   "Ajahn",
+   "Lee",
+   "traveled",
+   "south.",
+   "Even",
+   "the",
+   "dead",
+   "night",
+   "empty",
+   "station,",
+   "found",
+   "unexpected",
+   "companionship",
+   "and",
+   "food",
+   "from",
+   "from",
+   "fellow",
+   "traveler,",
+   "proving",
+   "the",
+   "protective",
+   "power",
+   "his",
+   "steadfast",
+   "ascetic",
+   "virtues."
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     522,
+     58
+    ],
+    "bbox": [
+     1557,
+     109,
+     2486,
+     678
+    ],
+    "shape": "box",
+    "en": "The long pilgrimage concluded in Korat. Ajahn Lee safely reached the monastery of Ajahn Singh. Through deadly forests, spirit shrines, and severe fasting, his absolute reliance on the Buddha, Dhamma, and Sangha had carried him through.",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "LEG"
+  ]
+ }
+]

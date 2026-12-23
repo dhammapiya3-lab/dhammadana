@@ -1,0 +1,512 @@
+[
+ {
+  "img": "images/21-Buddha-Jayanti-01-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     599,
+     221
+    ],
+    "bbox": [
+     1937,
+     357,
+     2513,
+     1346
+    ],
+    "shape": "bubble",
+    "en": "BE sl Ih NY 7) Wy NY lie 1 Wr aul) it",
+    "conf": 43
+   },
+   {
+    "seed": [
+     498,
+     278
+    ],
+    "bbox": [
+     760,
+     843,
+     1881,
+     1273
+    ],
+    "shape": "box",
+    "en": "The Buddhist Jubilee of BE 2500: 500: The Autobiography of Ajahn Lee In May 1957, thousands gathered at Wat Asokaram to celebrate twenty-five centuries of Buddhism. This grand festival became lasting testament to faith, community, ee and unwavering devotion.",
+    "conf": 57
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-02-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     291,
+     187
+    ],
+    "bbox": [
+     846,
+     509,
+     1799,
+     962
+    ],
+    "shape": "bubble",
+    "en": "The gathering far exceeded expectations. Over two thousand sought ordination, including 637 monks, 144 novices, and ,240 nuns. Devoted sponsors spontaneously contributed 138,000 baht, covering all spiritual requisites so abundantly that volunteers had to be turned away. anal",
+    "conf": 39
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-03-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     213,
+     32
+    ],
+    "bbox": [
+     466,
+     79,
+     1957,
+     589
+    ],
+    "shape": "bubble",
+    "en": "The festival followed rigorous daily rhythm. Mornings and afternoons were dedicated to chanting homage to the Buddha’s relics.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "Evenings",
+   "culminated",
+   "luminous",
+   "candlelight",
+   "procession,",
+   "leading",
+   "into",
+   "deep,",
+   "silent",
+   "meditation",
+   "within",
+   "the",
+   "grand",
+   "pavilion",
+   "until",
+   "midnight."
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-04-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Lee",
+   "initiated",
+   "endowment",
+   "for",
+   "the",
+   "Temple",
+   "the",
+   "Emerald",
+   "Buddha.",
+   "joyous",
+   "procession",
+   "delivered",
+   "sacred",
+   "relics",
+   "and",
+   "fifteen",
+   "forest",
+   "robes.",
+   "Warmly",
+   "received",
+   "the",
+   "Royal",
+   "Household,",
+   "the",
+   "enduring",
+   "fund",
+   "quickly",
+   "grew",
+   "over",
+   "50,000",
+   "baht."
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-05-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     628,
+     278
+    ],
+    "bbox": [
+     1838,
+     625,
+     2556,
+     1385
+    ],
+    "shape": "bubble",
+    "en": "NOS 2)",
+    "conf": 62
+   }
+  ],
+  "loose": [
+   "Sacred",
+   "Bodhi",
+   "saplings",
+   "from",
+   "India",
+   "journeyed",
+   "river.",
+   "Transported",
+   "beautiful",
+   "boat",
+   "procession",
+   "from",
+   "GoldLotus",
+   "Town",
+   "down",
+   "the",
+   "Chao",
+   "Phraya,",
+   "they",
+   "were",
+   "welcomed",
+   "cheering",
+   "crowds,",
+   "civil",
+   "servants,",
+   "and",
+   "devoted",
+   "followers",
+   "gathered",
+   "along",
+   "the",
+   "lively",
+   "riverbanks."
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-06-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "sacred",
+   "Bodhi",
+   "trees",
+   "were",
+   "carefully",
+   "planted",
+   "the",
+   "monastery,",
+   "later",
+   "joined",
+   "two",
+   "more",
+   "brought",
+   "directly",
+   "from",
+   "India.",
+   "These",
+   "six",
+   "descendants",
+   "the",
+   "Great",
+   "Bodhi",
+   "tree",
+   "stand",
+   "today",
+   "living,",
+   "breathing",
+   "monuments",
+   "the",
+   "historic",
+   "Jubilee."
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-07-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "When",
+   "funds",
+   "momentarily",
+   "ran",
+   "low,",
+   "the",
+   "committee",
+   "drafted",
+   "letter",
+   "requesting",
+   "government",
+   "aid.",
+   "Ajahn",
+   "Lee",
+   "firmly",
+   "ordered",
+   "the",
+   "document",
+   "burned",
+   "the",
+   "hearth,",
+   "declaring:",
+   "“If",
+   "there",
+   "isn’t",
+   "enough",
+   "eat",
+   "this",
+   "festival,",
+   "willing",
+   "starve.”"
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-08-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "monastery",
+   "never",
+   "went",
+   "without.",
+   "Devotees",
+   "spontaneously",
+   "provided",
+   "abundant",
+   "food,",
+   "medicine,",
+   "and",
+   "security.",
+   "Lay",
+   "sponsors",
+   "entirely",
+   "funded",
+   "the",
+   "casting",
+   "five",
+   "magnificent",
+   "bronze",
+   "Buddha",
+   "images—costing",
+   "over",
+   "61,000",
+   "baht—without",
+   "depleting",
+   "single",
+   "coin",
+   "monastery",
+   "funds.",
+   "(CA"
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-09-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Devotees",
+   "from",
+   "forty-five",
+   "provinces",
+   "participated.",
+   "Traditional",
+   "dance",
+   "dramas,",
+   "shadow",
+   "puppets,",
+   "and",
+   "chanting",
+   "filled",
+   "the",
+   "nights.",
+   "These",
+   "cultural",
+   "offerings",
+   "were",
+   "entirely",
+   "voluntary,",
+   "organized",
+   "and",
+   "sponsored",
+   "devoted",
+   "followers",
+   "purely",
+   "out",
+   "joyous,",
+   "unwavering",
+   "faith.",
+   "were"
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-10-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Spontaneous",
+   "donations",
+   "created",
+   "vast",
+   "surplus.",
+   "Over",
+   "300,000",
+   "baht",
+   "remaining",
+   "funds,",
+   "paired",
+   "with",
+   "massive",
+   "non-liquid",
+   "assets,",
+   "built",
+   "new",
+   "pavilions,",
+   "repaired",
+   "vital",
+   "roads,",
+   "and",
+   "sustained",
+   "the",
+   "many",
+   "practitioners",
+   "who",
+   "remained",
+   "meditate",
+   "through",
+   "the",
+   "long",
+   "rains",
+   "retreat."
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-11-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Following",
+   "the",
+   "rains",
+   "retreat,",
+   "Ajahn",
+   "Lee",
+   "traveled",
+   "north",
+   "Lampang.",
+   "Phra",
+   "Sabai",
+   "Cave,",
+   "and",
+   "his",
+   "followers",
+   "completed",
+   "magnificent",
+   "stupa,",
+   "enshrined",
+   "sacred",
+   "relics,",
+   "and",
+   "planted",
+   "another",
+   "Indian",
+   "Bodhi",
+   "tree",
+   "the",
+   "cavern’s",
+   "welcoming",
+   "entrance."
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-12-Original.jpg",
+  "size": [
+   2645,
+   1476
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Jubilee",
+   "Festival",
+   "2500",
+   "stands",
+   "pinnacle",
+   "Ajahn",
+   "Lee’s",
+   "journey.",
+   "Through",
+   "pure",
+   "intention,",
+   "unwavering",
+   "faith,",
+   "and",
+   "collective",
+   "merit,",
+   "lasting",
+   "spiritual",
+   "sanctuary",
+   "was",
+   "forged",
+   "for",
+   "the",
+   "Dhamma",
+   "flourish",
+   "across",
+   "generations."
+  ]
+ }
+]

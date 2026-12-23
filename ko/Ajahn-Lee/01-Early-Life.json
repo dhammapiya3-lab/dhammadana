@@ -1,0 +1,634 @@
+[
+ {
+  "img": "images/01-Early-Life-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      192,
+      48,
+      608,
+      100
+     ],
+     [
+      61,
+      240,
+      332,
+      408
+     ]
+    ],
+    "rect": [
+     61,
+     48,
+     608,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     42,
+     608,
+     96
+    ],
+    "ko": "아잔 리의 어린 시절",
+    "align": "center",
+    "em": 34,
+    "dark": false,
+    "fs": 35.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     235,
+     360,
+     407
+    ],
+    "ko": "1907년, 옛 크메르 유적이\n남아 있는 쌍늪 마을에서 태어난\n찰리는 다루기 힘든 울보였습니다.\n열한 살에 어머니를 여읜 뒤로,\n그의 어린 시절은\n고생의 연속이었습니다.",
+    "align": "left",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      232,
+      47,
+      568,
+      85
+     ],
+     [
+      124,
+      86,
+      688,
+      152
+     ]
+    ],
+    "rect": [
+     124,
+     47,
+     688,
+     152
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     35,
+     568,
+     87
+    ],
+    "ko": "들판의 짐",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     79,
+     704,
+     159
+    ],
+    "ko": "억지로 농사짓고 가축을 사고팔아야 했던 그는 아버지와 자주 부딪쳤습니다.\n사원에서 공덕 짓는 일마저 막히자, 들판에서 맹세했습니다.\n언젠가 이 마을과 세속의 짐을 영영 떠나리라고.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      456,
+      138,
+      748,
+      178
+     ],
+     [
+      452,
+      178,
+      760,
+      304
+     ]
+    ],
+    "rect": [
+     452,
+     138,
+     760,
+     304
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     131,
+     748,
+     177
+    ],
+    "ko": "세상을 싫어하는 마음",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "fs": 28.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     445,
+     170,
+     766,
+     317
+    ],
+    "ko": "집을 떠나 먼 곳에서 일거리를 찾던 그는\n결혼을 몹시 꺼리게 되었습니다.\n그 고장의 고통스러운 출산 풍습을 보고\n깊은 두려움과 혐오를 느꼈습니다.\n세속의 삶에 깃든 괴로움이 두려워\n얽매이지 않고 살기로 마음먹었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      364,
+      53,
+      760,
+      98
+     ],
+     [
+      344,
+      102,
+      762,
+      155
+     ]
+    ],
+    "rect": [
+     344,
+     53,
+     762,
+     155
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     364,
+     43,
+     760,
+     98
+    ],
+    "ko": "후회와 다짐",
+    "align": "center",
+    "em": 34,
+    "dark": false,
+    "fs": 35.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     360,
+     97,
+     760,
+     239
+    ],
+    "ko": "음식을 훔친 개를 충동적으로 죽이고 나서,\n그는 깊은 후회로 가슴이 무너졌습니다.\n죄를 씻고 싶은 간절한 마음에\n독송하며 그 개에게 공덕을 나누었습니다.\n그의 마음은 출가로 굳게 향했습니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      376,
+      48,
+      692,
+      86
+     ],
+     [
+      392,
+      86,
+      676,
+      146
+     ]
+    ],
+    "rect": [
+     376,
+     48,
+     692,
+     146
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     376,
+     26,
+     692,
+     71
+    ],
+    "ko": "첫 번째 출가",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "fs": 28.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     376,
+     59,
+     692,
+     153
+    ],
+    "ko": "스무 살에 그는 돈을 달라는 친척들에게\n가진 돈을 모두 나누어 주었습니다.\n위사카 뿌자 날 비구가 되어, 마침내 담마에\n삶을 바치고 평화를 찾기를 바랐습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      280,
+      179,
+      508,
+      214
+     ],
+     [
+      208,
+      215,
+      584,
+      272
+     ]
+    ],
+    "rect": [
+     208,
+     179,
+     584,
+     272
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     252,
+     129,
+     480,
+     174
+    ],
+    "ko": "느슨한 승가",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "fs": 28.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     171,
+     600,
+     265
+    ],
+    "ko": "그는 곧 실망했습니다. 동료 스님들은\n계율을 무시한 채 놀이하고, 밤에 먹고, 오락을 찾았습니다.\n싫증이 난 그는 마을 장례식의 독송을 피해 망고나무에\n숨었고, 이 거짓된 길에 깊은 불편함을 느꼈습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-07-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Lee/patch/01-07.png",
+    "patch_rect": [
+     170,
+     48,
+     632,
+     156
+    ],
+    "rect": [
+     170,
+     48,
+     632,
+     156
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     268,
+     41,
+     532,
+     84
+    ],
+    "ko": "스승을 찾아서",
+    "align": "center",
+    "em": 25,
+    "fs": 26.2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     180,
+     73,
+     620,
+     147
+    ],
+    "ko": "참된 수행자를 찾겠다고 다짐한 그는 고요한 숲속 스님을 만나\n아잔 만이라는 큰 스승의 이야기를 들었습니다. 자신의 갈 길을\n깨달은 아잔 리는 마을 사원을 뒤로하고 걸어서 길을 떠났습니다.",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      256,
+      94,
+      544,
+      133
+     ],
+     [
+      236,
+      134,
+      565,
+      179
+     ]
+    ],
+    "rect": [
+     236,
+     94,
+     565,
+     179
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     75,
+     544,
+     127
+    ],
+    "ko": "붓도의 길",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     116,
+     600,
+     220
+    ],
+    "ko": "여러 날을 걸어 마침내 위대한 아잔 만을 만났습니다.\n스승은 명상할 때 되뇔 한마디, ‘붓도’를 가르쳐 주었습니다.\n밤낮으로 명상하자 지난날의 불안은\n깊고 오래가는 평화 속으로 녹아 사라졌습니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      356,
+      68,
+      748,
+      112
+     ],
+     [
+      368,
+      124,
+      736,
+      195
+     ]
+    ],
+    "rect": [
+     356,
+     68,
+     748,
+     195
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     356,
+     58,
+     748,
+     112
+    ],
+    "ko": "세속의 인연을 끊다",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     352,
+     108,
+     760,
+     216
+    ],
+    "ko": "그는 마지막으로 집에 돌아가 아버지께 작별을 고했습니다.\n세상의 모든 유산을 정식으로 포기하고,\n타고난 이 몸과 지금 찾고 있는 담마에만\n의지하겠다고 선언했습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-Early-Life-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      332,
+      222,
+      656,
+      251
+     ],
+     [
+      348,
+      254,
+      656,
+      323
+     ]
+    ],
+    "rect": [
+     332,
+     222,
+     656,
+     323
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     324,
+     201,
+     660,
+     237
+    ],
+    "ko": "담마유띠까 종단에서 다시 출가하다",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     340,
+     232,
+     656,
+     347
+    ],
+    "ko": "1927년, 아잔 만의 지도 아래\n엄격한 담마유띠까 종단에서\n다시 비구계를 받았습니다. 혹독한 두타행과\n하루 한 끼를 받아들이고, 참된 해탈을 향해\n지난 삶과 깨끗이, 영원히 갈라섰습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

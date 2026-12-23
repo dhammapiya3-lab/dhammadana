@@ -1,0 +1,434 @@
+[
+ {
+  "img": "images/06-The-Bone-Yard-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Forest",
+   "Wanderings:",
+   "The",
+   "Meditations",
+   "Ajahn",
+   "Lee"
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     133,
+     166
+    ],
+    "bbox": [
+     169,
+     503,
+     668,
+     655
+    ],
+    "shape": "bubble",
+    "en": "Vig Wt) LAS fit pil if Cis",
+    "conf": 33
+   },
+   {
+    "seed": [
+     230,
+     157
+    ],
+    "bbox": [
+     648,
+     496,
+     1237,
+     648
+    ],
+    "shape": "bubble",
+    "en": "NOMA NN AN KAN WAX",
+    "conf": 43
+   }
+  ],
+  "loose": [
+   "When",
+   "asked",
+   "lead",
+   "the",
+   "Great",
+   "Stupa",
+   "Temple",
+   "the",
+   "city,",
+   "Ajahn",
+   "Mun",
+   "sent",
+   "his",
+   "disciple",
+   "into",
+   "the",
+   "wilderness.",
+   "instructed",
+   "Ajahn",
+   "Lee",
+   "practice",
+   "the",
+   "deep",
+   "forests",
+   "and",
+   "sacred",
+   "caves",
+   "the",
+   "north.",
+   "fil"
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Thumb",
+   "Mountain,",
+   "tiger",
+   "circled",
+   "Ajahn",
+   "Lee’s",
+   "tent",
+   "all",
+   "night.",
+   "Frozen",
+   "with",
+   "terror,",
+   "began",
+   "chanting.",
+   "The",
+   "words",
+   "flowed",
+   "like",
+   "water,",
+   "empowering",
+   "him",
+   "control",
+   "his",
+   "mind",
+   "until",
+   "the",
+   "tiger",
+   "left",
+   "dawn."
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Fasting",
+   "the",
+   "sacred",
+   "summit,",
+   "Ajahn",
+   "Lee",
+   "grew",
+   "dizzy.",
+   "dawn,",
+   "old",
+   "woman",
+   "mysteriously",
+   "appeared.",
+   "She",
+   "offered",
+   "him",
+   "red",
+   "rice",
+   "and",
+   "medicine",
+   "for",
+   "his",
+   "pain,",
+   "then",
+   "vanished",
+   "down",
+   "the",
+   "steep,",
+   "impassable",
+   "western",
+   "slope"
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     110,
+     65
+    ],
+    "bbox": [
+     122,
+     122,
+     1627,
+     764
+    ],
+    "shape": "bubble",
+    "en": "Deep inside the Dark Cave, Ajahn Lee crossed chasm to discover spectacular white stalagmite. This natural stupa was said to be place where Nagas came to worship the Dhamma.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-The-Bone-Yard-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Locals",
+   "claimed",
+   "fierce",
+   "spirit",
+   "haunted",
+   "the",
+   "Golden",
+   "Gourd",
+   "Cave,",
+   "keeping",
+   "intruders",
+   "awake",
+   "all",
+   "night.",
+   "Sent",
+   "his",
+   "teacher",
+   "test",
+   "these",
+   "rumors,",
+   "Ajahn",
+   "Lee",
+   "spent",
+   "the",
+   "night",
+   "profound",
+   "peace,",
+   "encountering",
+   "nothing",
+   "out",
+   "the",
+   "ordinary."
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Lee",
+   "moved",
+   "bone-strewn",
+   "cemetery.",
+   "Villagers",
+   "soon",
+   "arrived",
+   "carrying",
+   "fresh",
+   "corpse",
+   "wrapped",
+   "only",
+   "cloth.",
+   "They",
+   "began",
+   "cremation",
+   "fire",
+   "just",
+   "meters",
+   "from",
+   "his",
+   "small",
+   "hut.",
+   "Ajahn"
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Left",
+   "entirely",
+   "alone",
+   "night",
+   "fell,",
+   "the",
+   "burning",
+   "corpse",
+   "shifted",
+   "the",
+   "flames",
+   "Ajahn",
+   "Lee",
+   "commanded",
+   "his",
+   "mind",
+   "turn",
+   "completely",
+   "inward.",
+   "meditated",
+   "until",
+   "his",
+   "senses",
+   "went",
+   "blank,",
+   "remaining",
+   "steadfast",
+   "until",
+   "daybreak.",
+   "€0>"
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Venerable",
+   "Choei,",
+   "companion",
+   "monk,",
+   "boasted",
+   "loudly",
+   "his",
+   "bravery.",
+   "“What",
+   "there",
+   "afraid",
+   "of?”",
+   "would",
+   "say,",
+   "claiming",
+   "that",
+   "the",
+   "dead",
+   "were",
+   "different",
+   "from",
+   "the",
+   "food",
+   "people",
+   "eat."
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "true",
+   "test",
+   "came",
+   "the",
+   "very",
+   "next",
+   "night.",
+   "When",
+   "villagers",
+   "brought",
+   "young",
+   "girl’s",
+   "body",
+   "for",
+   "burial,",
+   "the",
+   "boastful",
+   "monk",
+   "immediately",
+   "packed",
+   "his",
+   "bowl",
+   "and",
+   "robes,",
+   "fleeing",
+   "into",
+   "the",
+   "night",
+   "terror."
+  ]
+ },
+ {
+  "img": "images/06-The-Bone-Yard-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "wilderness",
+   "strips",
+   "away",
+   "illusions.",
+   "Through",
+   "tigers,",
+   "spirits,",
+   "and",
+   "death,",
+   "Ajahn",
+   "Lee",
+   "learned",
+   "that",
+   "true",
+   "refuge",
+   "not",
+   "found",
+   "boastful",
+   "words,",
+   "but",
+   "the",
+   "silent,",
+   "disciplined",
+   "mastery",
+   "the",
+   "mind.",
+   "Wy,"
+  ]
+ }
+]

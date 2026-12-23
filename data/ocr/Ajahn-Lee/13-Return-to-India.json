@@ -1,0 +1,364 @@
+[
+ {
+  "img": "images/13-Return-to-India-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     219,
+     327
+    ],
+    "bbox": [
+     575,
+     1061,
+     2066,
+     1382
+    ],
+    "shape": "box",
+    "en": "After 14 rainy seasons and founding 11 monasteries in Chanthaburi, Ajahn Lee prepared to return to India in 1949. Though the Second World War had ended, starting this pilgrimage required vast resources he did not possess.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Return-to-India-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "trip",
+   "immediately",
+   "faced",
+   "hurdle:",
+   "applying",
+   "for",
+   "passport",
+   "cost",
+   "120",
+   "baht,",
+   "but",
+   "his",
+   "funds",
+   "held",
+   "only",
+   "70.",
+   "When",
+   "laypeople",
+   "tried",
+   "dissuade",
+   "him,",
+   "Ajahn",
+   "Lee",
+   "calmly",
+   "replied,",
+   "‘The",
+   "money",
+   "isn’t",
+   "taking",
+   "the",
+   "trip.",
+   "am.”"
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     297,
+     22
+    ],
+    "bbox": [
+     939,
+     53,
+     2437,
+     192
+    ],
+    "shape": "bubble",
+    "en": "My dy li Hi ii TM, coe AWW WN",
+    "conf": 35
+   },
+   {
+    "seed": [
+     289,
+     347
+    ],
+    "bbox": [
+     760,
+     1127,
+     1881,
+     1392
+    ],
+    "shape": "box",
+    "en": "An official tested his resolve, asking what he would do without language skills or money. Ajahn Lee answered that he understood the language of people, and trusted his means would Convinced, followers soon raised over 10,000 baht.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Return-to-India-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "money",
+   "the",
+   "official",
+   "rate",
+   "seemed",
+   "impossible",
+   "until",
+   "Ajahn",
+   "Lee",
+   "made",
+   "vow.",
+   "Miraculously,",
+   "officials",
+   "permitted",
+   "the",
+   "exchange,",
+   "recognizing",
+   "his",
+   "journey",
+   "spread",
+   "the",
+   "Dhamma",
+   "benefited",
+   "both",
+   "the",
+   "nation",
+   "and",
+   "the",
+   "religion.",
+   "secured",
+   "980",
+   "pounds.",
+   "Exchanging"
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "February",
+   "1950,",
+   "Ajahn",
+   "Lee",
+   "boarded",
+   "flight",
+   "Rangoon",
+   "with",
+   "monk",
+   "and",
+   "layman.",
+   "They",
+   "arrived",
+   "find",
+   "city",
+   "bombed-out",
+   "ruins,",
+   "shadowed",
+   "the",
+   "flaring",
+   "Karen",
+   "war",
+   "and",
+   "the",
+   "constant",
+   "boom",
+   "distant",
+   "artillery."
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     47,
+     340
+    ],
+    "bbox": [
+     96,
+     1101,
+     913,
+     1382
+    ],
+    "shape": "box",
+    "en": "Visiting reclining Buddha in Pegu, they were escorted 3 by twelve Burmese 5 soldiers. 2 The troops acted as bodyguards, 2 sleeping Bp 2 near 3 the broken spire of the Mutao 5 Chedi to protect the monks from communist forces in the war-torn landscape.",
+    "conf": 55
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Return-to-India-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     518,
+     317
+    ],
+    "bbox": [
+     622,
+     575,
+     2576,
+     1415
+    ],
+    "shape": "bubble",
+    "en": "In Rangoon, Ajahn Lee met Princess Sudanta, the 77-year-old daughter of King Thibaw. Recognizing their shared heritage, she asked for help as the new government had cut her stipend. Ajahn Lee successfully advocated for her at the embassy.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Return-to-India-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Flying",
+   "Calcutta,",
+   "pilot",
+   "ftiend",
+   "playfully",
+   "flew",
+   "the",
+   "turbulent,",
+   "freezing",
+   "altitudes",
+   "near",
+   "the",
+   "Himalayas.",
+   "The",
+   "intense",
+   "cold",
+   "forced",
+   "Ajahn",
+   "Lee",
+   "leave",
+   "the",
+   "and",
+   "wrap",
+   "himself",
+   "thick,",
+   "warm",
+   "blanket.",
+   "cockpit"
+  ]
+ },
+ {
+  "img": "images/13-Return-to-India-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     32,
+     30
+    ],
+    "bbox": [
+     86,
+     89,
+     913,
+     390
+    ],
+    "shape": "box",
+    "en": "Arriving in India, passengers faced blinding ‘darkroom’ for invasive health inspections. However, Sikh official exchanged warm smile with Ajahn Lee, granting him special exception to bypass the ordeal and begin he Indian pilgrimage.",
+    "conf": 51
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Return-to-India-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "reveals",
+   "how",
+   "worldly",
+   "funds,",
+   "war,",
+   "physical",
+   "extremes,",
+   "bureaucracy—are",
+   "overcome",
+   "spiritual",
+   "resolve.",
+   "His",
+   "unwavering",
+   "faith",
+   "the",
+   "Dhamma",
+   "transformed",
+   "stone",
+   "toward",
+   "his",
+   "FUND",
+   "RITUAL",
+   "RESOLVE",
+   "WAR",
+   "FAITH",
+   "TRANSFORMATION",
+   "HINDRAN",
+   "STEPPING",
+   "STONE",
+   "BUREAUCRACY",
+   "Lee’s",
+   "journey",
+   "hindrance",
+   "into",
+   "stepping",
+   "sacred",
+   "pilgrimage.",
+   "PHYSICAL",
+   "EXTREMES",
+   "LACK"
+  ]
+ }
+]

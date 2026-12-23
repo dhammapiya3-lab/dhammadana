@@ -1,0 +1,354 @@
+[
+ {
+  "img": "images/04-Four-Warnings-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Ajahn",
+   "Lee",
+   "sat",
+   "the",
+   "monkhood",
+   "Instead",
+   "packing,",
+   "decided",
+   "disrobe",
+   "his",
+   "mind",
+   "first.",
+   "would",
+   "simulate",
+   "worldly",
+   "life",
+   "see",
+   "truly",
+   "held",
+   "lasting",
+   "happiness",
+   "moonlit",
+   "considering",
+   "Ajahn"
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     617,
+     69
+    ],
+    "bbox": [
+     304,
+     188,
+     2331,
+     506
+    ],
+    "shape": "bubble",
+    "en": "Cwm was In his mind, he became clerk. Through honest, hard work, he gained hig his employer’s trust. Promoted to supervisor with share of profits, his wages soared He felt immense pride, earning more than officials in his home village.",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Four-Warnings-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     131,
+     82
+    ],
+    "bbox": [
+     304,
+     198,
+     2331,
+     483
+    ],
+    "shape": "box",
+    "en": "Lact sas Desiringa high-class bride, he courted nobleman’s daughter. Decnite Despite her parents’ ine initial fury and rejection, they married. Both worked hard, their wealth grew, and the eventually moved into her family’s grand estate, hoping fora rich inheritance. Asus Pes",
+    "conf": 33
+   }
+  ],
+  "loose": [
+   "SON"
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     135,
+     86
+    ],
+    "bbox": [
+     304,
+     208,
+     2328,
+     483
+    ],
+    "shape": "box",
+    "en": "The illusion soon fractured. His parents-in-law expelled them again. His wife became pregnant, fell severely ill, and tragically passed away. His entire savings vanished into medical and funeral debts. He was left alone with an infant and overwhelming despair",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Four-Warnings-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     163,
+     239
+    ],
+    "bbox": [
+     238,
+     764,
+     2331,
+     1359
+    ],
+    "shape": "bubble",
+    "en": "Soy AL Sa Ni ry men help his child's another child but favoritism Seeking eking help, he married his wet nurse. They had another bred bitter resentment. His household erupted into endless squabbles over affectio and money. His envisioned perfect life had become suffocating patch of thorns.",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Four-Warnings-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     216,
+     77
+    ],
+    "bbox": [
+     304,
+     208,
+     2331,
+     486
+    ],
+    "shape": "box",
+    "en": "this ental journey, SEE he realized worldly life would bring endless sufferin is =The suffocating weight vanished. Breathing deep sigh of relief, his desire to leave the —monknood dissolved. Me experienced the worldly vars without leaving the stupa. ete",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Four-Warnings-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     155,
+     73
+    ],
+    "bbox": [
+     298,
+     208,
+     2328,
+     486
+    ],
+    "shape": "box",
+    "en": "ex Soon after, physical reality ae tested his resolve. During his morning alms round, udden illness forced him to hide in grove, missing his only meal. This humiliatior reminded him: if he returned to lay life, no one would freely ly offer sustenance. SS",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Four-Warnings-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "another",
+   "alms",
+   "round,",
+   "witnessed",
+   "elderly",
+   "fighting",
+   "violently",
+   "street.",
+   "Rather",
+   "than",
+   "pity,",
+   "felt",
+   "immense",
+   "This",
+   "bitter",
+   "strife",
+   "his",
+   "mental",
+   "vision:",
+   "worldly",
+   "marriage",
+   "was",
+   "rooted",
+   "not",
+   "lasting",
+   "peace.",
+   "[IS",
+   "domestic",
+   "ting",
+   "reinforced",
+   "fighting"
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "rain,",
+   "his",
+   "mind",
+   "back",
+   "worldly",
+   "desires.",
+   "Instantly,",
+   "sinking",
+   "deep",
+   "into",
+   "the",
+   "mud",
+   "and",
+   "spilling",
+   "his",
+   "collected",
+   "food.",
+   "This",
+   "physical",
+   "served",
+   "harsh",
+   "warning",
+   "letting",
+   "his",
+   "mind",
+   "dwell",
+   "illusions.",
+   "wandered",
+   "worldly"
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "street,",
+   "white",
+   "missing",
+   "inches.",
+   "Trembling",
+   "from",
+   "the",
+   "near-death",
+   "experience,",
+   "realized",
+   "the",
+   "fragility",
+   "life",
+   "Death",
+   "could",
+   "arrive",
+   "ambitions",
+   "etely",
+   "meaningless.",
+   "rendering"
+  ]
+ },
+ {
+  "img": "images/04-Four-Warnings-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Through",
+   "deliberate",
+   "mental",
+   "simulation",
+   "and",
+   "four",
+   "stark",
+   "physical",
+   "omens,",
+   "Ajahn",
+   "Lee",
+   "recognized",
+   "the",
+   "inherent",
+   "suffering",
+   "lay",
+   "life.",
+   "The",
+   "illusions",
+   "wealth",
+   "and",
+   "romance",
+   "were",
+   "replaced",
+   "profound",
+   "clarity.",
+   "remained",
+   "Theravada",
+   "monk,",
+   "his",
+   "resolve",
+   "permanently",
+   "forged.",
+   "omens,"
+  ]
+ }
+]
