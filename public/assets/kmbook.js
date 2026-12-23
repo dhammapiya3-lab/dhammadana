@@ -150,8 +150,14 @@
   // 휴대폰(600px 아래)에서는 줄마다 카드로 보임(my.css .km-card) — 칸 이름은 data-l 로, 표의 뜻은 role 로 지킴
   // 🔊 한국어 소리 단추 (my.js 가 기기의 한국어 음성으로 읽음 — 음성을 못 읽는 기기에서는 숨김, 운영자 요청 2026-12-20)
   const say = t => { t = String(t == null ? '' : t).trim(); return t ? ` <button type="button" class="km-say" data-say="${esc(t)}" aria-label="နားထောင်ရန်: ${esc(t)}">🔊</button>` : ''; };
-  const table = (cls, heads, rows, sc) => `<div class="km-tw"><table class="${cls} km-card" role="table"><thead role="rowgroup"><tr role="row">${heads.map(h => `<th role="columnheader">${ml(h)}</th>`).join('')}</tr></thead><tbody role="rowgroup">${rows.map(r => `<tr role="row">${r.map((c, i) => `<td role="cell" class="c${i}" data-l="${esc(String(heads[i] == null ? '' : heads[i]))}">${ml(c)}${i === sc ? say(c) : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  // ☆ 문장 수집 · ＋ 단어장 (운영자 요청 2026-12-24) — 「법문집으로 배우는 한국어」와 같은 목록(dd-my-col-s·w), 이 과 이름·주소는 my.js 가 붙임
+  const flat = t => String(t == null ? '' : t).replace(/\s+/g, ' ').trim();
   const NOMY = '(미얀마어 번역 없음 · 확인 필요)';
+  const add = (t, ko, my) => { ko = flat(ko); my = flat(my); return ko && my && my !== NOMY && /[가-힣]/.test(ko) ? (t === 's'
+    ? `<button type="button" class="tl-add km-add" data-col="s" data-ko="${esc(ko)}" data-my="${esc(my)}" aria-pressed="false">☆ <span>ဝါကျ သိမ်းရန်</span></button>`
+    : ` <button type="button" class="tl-add km-add" data-col="w" data-ko="${esc(ko)}" data-my="${esc(my)}" aria-pressed="false" aria-label="ဝေါဟာရစာအုပ်ထဲ ထည့်ရန်: ${esc(ko)}">＋</button>`) : ''; };
+  // sc: 한국어 칸 번호 — 단어장에 넣을 뜻은 머리글이 'မြန်မာ'인 칸(과 끝 낱말 표는 그 사이에 로마자 칸이 있음)
+  const table = (cls, heads, rows, sc, mc = heads.findIndex(h => /^\s*မြန်မာ/.test(String(h)))) => `<div class="km-tw"><table class="${cls} km-card" role="table"><thead role="rowgroup"><tr role="row">${heads.map(h => `<th role="columnheader">${ml(h)}</th>`).join('')}</tr></thead><tbody role="rowgroup">${rows.map(r => `<tr role="row">${r.map((c, i) => `<td role="cell" class="c${i}" data-l="${esc(String(heads[i] == null ? '' : heads[i]))}">${ml(c)}${i === sc ? say(c) + add('w', c, r[mc]) : ''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
   // ── 문장마다 풀이 그리기 (PDF 와 같은 차례: 구절 아래, 같은 문장은 '앞과 같음', 문법은 과에서 처음만 설명) ──
   const nsKey = t => String(t || '').replace(/\s+/g, '').replace(/^["“”]+|["“”]+$/g, '');
@@ -172,16 +178,16 @@
   const SUB = (ko, my) => `<h4 class="km-sub"><span lang="ko">${ko}</span> · ${my}</h4>`;
 
   function sentHtml(d, id, R, no) {
-    let h = `<div class="km-s" id="${id}"><p class="km-sh"><span lang="ko">문장</span>${no ? ` ${no}` : ''}${d.star ? ` <span class="km-star">☆ <span lang="ko">외울 문장</span> · အလွတ်ကျက်ရန်</span>` : ''}</p>`;
+    let h = `<div class="km-s" id="${id}"><p class="km-sh"><span lang="ko">문장</span>${no ? ` ${no}` : ''}${d.star ? ` <span class="km-star">☆ <span lang="ko">외울 문장</span> · အလွတ်ကျက်ရန်</span>` : ''}${add('s', d.ko, d.my)}</p>`;
     if (d.pali) h += `<p class="km-spali">${esc(d.pali)}</p>`;
     h += `<p class="km-sko" lang="ko">${esc(d.ko)}${say(d.ko)}</p><p class="km-srom"><span class="k">အသံထွက်</span> ${romH(d.rom)}</p><p class="km-smy">${ml(d.my)}</p>`;
     if (d.nis.length) h += SUB('① 대역', 'နိဿယ') + `<div class="km-nis">${d.nis.map(([a, b]) => `<span class="ch"><span class="a" lang="ko">${esc(a)}</span><span class="b">${ml(b)}</span></span>`).join('')}</div>`;
     if (d.vocab.length) h += SUB(`② 낱말 (${d.vocab.length})`, 'ဝေါဟာရ') + d.vocab.map(w => {
       // 다시 나온 낱말(TXT 셋째 줄 '↩ …' — palistudy kmbook_sent REP_TXT): 뜻·이 문장 꼴 + 처음 풀이로 가는 링크 (운영자 요청 2026-12-20 — 문장마다 모든 낱말)
-      if (/^↩/.test(w.expl || '') && R.word[w.word]) return `<div class="km-w km-wrep"><p class="km-wh"><b lang="ko">${esc(w.word)}</b>${say(w.word)} <span class="km-wr">${romH(w.rom)}</span> <span class="km-wp"><span lang="ko">${esc(w.pos)}</span> · ${esc(w.posMy)}</span></p>`
+      if (/^↩/.test(w.expl || '') && R.word[w.word]) return `<div class="km-w km-wrep"><p class="km-wh"><b lang="ko">${esc(w.word)}</b>${say(w.word)}${add('w', w.word, w.mean)} <span class="km-wr">${romH(w.rom)}</span> <span class="km-wp"><span lang="ko">${esc(w.pos)}</span> · ${esc(w.posMy)}</span></p>`
         + `<p class="km-wm">${ml(w.mean)}${w.form ? ` · <span class="km-wf">${ml(w.form)}</span>` : ''} <a class="km-wl" href="#${R.word[w.word]}">↩ ရှေ့မှာ လေ့လာခဲ့ပြီး</a></p></div>`;
       const wid = R.word[w.word] = `${id}-w${++R.n}`;
-      return `<div class="km-w" id="${wid}"><p class="km-wh"><b lang="ko">${esc(w.word)}</b>${say(w.word)} <span class="km-wr">${romH(w.rom)}</span> <span class="km-wp"><span lang="ko">${esc(w.pos)}</span> · ${esc(w.posMy)}</span></p>`
+      return `<div class="km-w" id="${wid}"><p class="km-wh"><b lang="ko">${esc(w.word)}</b>${say(w.word)}${add('w', w.word, w.mean)} <span class="km-wr">${romH(w.rom)}</span> <span class="km-wp"><span lang="ko">${esc(w.pos)}</span> · ${esc(w.posMy)}</span></p>`
         + `<p class="km-wm">${ml(w.mean)}</p>${w.form ? `<p class="km-wf">${ml(w.form)}</p>` : ''}${w.expl && !/^↩/.test(w.expl) ? `<p class="km-we">${ml(w.expl)}</p>` : ''}</div>`;
     }).join('');
     if (d.gram.length) h += SUB('③ 문법', 'သဒ္ဒါ') + d.gram.map(g => {
@@ -247,7 +253,7 @@
     const rest = (L.sents || []).filter(d => !R.done.has(d) && !R.shown[nsKey(d.ko)]);
     if (rest.length) h += `<section class="km-sec"><details class="km-ss" open><summary><span lang="ko">문장마다 풀이</span> (${rest.length})</summary>${rest.map(d => sentHtml(d, R.shown[nsKey(d.ko)] = `km-s${L.no}-${++R.n}`, R)).join('')}</details></section>`;
     if ((L.stars || []).length) h += `<section class="km-sec km-stars"><h2 class="km-h">☆ <span lang="ko">이 과의 외울 문장</span> <span class="km-hm">အလွတ်ကျက်ရန် ဝါကျများ</span></h2>`
-      + L.stars.map(([ko, rom, my]) => `<div class="km-st"><p class="km-sko" lang="ko">${esc(ko)}${say(ko)}</p><p class="km-srom">${romH(rom || '')}</p><p class="km-smy">${ml(my || '')}</p></div>`).join('') + `</section>`;
+      + L.stars.map(([ko, rom, my]) => `<div class="km-st"><p class="km-sko" lang="ko">${esc(ko)}${say(ko)}</p><p class="km-srom">${romH(rom || '')}</p><p class="km-smy">${ml(my || '')}</p>${add('s', ko, my)}</div>`).join('') + `</section>`;
     if ((L.ex || []).length) h += exHtml(L);
     return h;
   }
