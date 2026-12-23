@@ -194,6 +194,10 @@ def render(src_path, boxes):
                 cv2.ellipse(full, ((x0_ + x1_) // 2, (y0_ + y1_) // 2), ((x1_ - x0_) // 2, (y1_ - y0_) // 2), 0, 0, 360, 255, -1)
             else:
                 full[y0_:y1_, x0_:x1_] = 255
+            if b.get("erase"):  # 지우는 자리를 글 자리(rect)와 따로: 영어 줄마다 바짝 잡은 네모들 [[x0,y0,x1,y1],…] (800px 기준) — 테두리·그림은 안 건드리고, 글은 whole 로 rect 에 (2026-12-23, 위대한 해탈)
+                full[:] = 0
+                for er_ in b["erase"]:
+                    ex0, ey0, ex1, ey1 = [round(v * kk) for v in er_[:4]]; full[max(0, ey0):ey1, max(0, ex0):ex1] = 255
             inner = full.copy()
             for kp_ in b.get("keep", []):  # 네모 안에서 지우지 않고 남길 자리(잎·얼굴 등, 800px 기준 네모 목록) (2026-12-23, 법구경 4.4)
                 inner[round(kp_[1] * kk):round(kp_[3] * kk), round(kp_[0] * kk):round(kp_[2] * kk)] = 0
@@ -217,6 +221,21 @@ def render(src_path, boxes):
         if b.get("halo") and dark:  # 밝은 글자 둘레의 어두운 그림자도 함께 지움 — 둘레보다 halo 만큼 어두운 곳 (2026-12-13, 아시아의 빛 6편 13쪽)
             lb_ = cv2.blur(g, (max(31, (W // 13) | 1),) * 2).astype(np.int16)
             text_px |= ((g.astype(np.int16) < lb_ - b["halo"]) & (inner > 0)).astype(np.uint8) * 255
+        if b.get("erase"):  # 글자 획만: 둘레 바탕(가운데값)과 thr 넘게 다른 가는 획. 상자 밖으로 이어지는 덩어리(테두리·그림)와 긴 선은 지우지 않음. 다섯째 값: 1=네모 안의 다른 획 모두, 2=네모 전체
+            text_px[:] = 0; kk_ = W / 800
+            for er_ in b["erase"]:
+                ex0, ey0, ex1, ey1 = [int(round(v * kk_)) for v in er_[:4]]; md_ = er_[4] if len(er_) > 4 else 0; lh_ = max(8, ey1 - ey0); p_ = lh_
+                a0, b0, a1, b1 = max(0, ex0 - p_), max(0, ey0 - p_), min(W, ex1 + p_), min(H, ey1 + p_)
+                c_ = g[b0:b1, a0:a1]; q_ = 4; sm_ = cv2.resize(c_, (max(1, c_.shape[1] // q_), max(1, c_.shape[0] // q_)), interpolation=cv2.INTER_AREA)
+                bk_ = cv2.resize(cv2.medianBlur(sm_, max(5, int(lh_ * 1.0 / q_) | 1)), (c_.shape[1], c_.shape[0])).astype(np.int16)
+                df_ = c_.astype(np.int16) - bk_; t_ = b.get("ethr", 26)
+                m_ = (np.abs(df_) > t_).astype(np.uint8)
+                n_, l_, s_, _ = cv2.connectedComponentsWithStats(m_, 8)
+                in_ = np.zeros(m_.shape, bool); in_[ey0 - b0:ey1 - b0, ex0 - a0:ex1 - a0] = True
+                ins_ = np.bincount(l_[in_], minlength=n_); ok_ = np.zeros(n_, bool)
+                for z_ in range(1, n_):
+                    if ins_[z_] and (md_ == 1 or (ins_[z_] >= 0.6 * s_[z_, 4] and (s_[z_, 2] <= 2.2 * lh_ or (ins_[z_] >= 0.97 * s_[z_, 4] and s_[z_, 3] > 0.3 * lh_)))): ok_[z_] = True
+                text_px[b0:b1, a0:a1][(ok_[l_] & in_) if md_ != 2 else in_] = 255
         if b.get("nobig"):  # 글자보다 훨씬 큰 덩어리(상자에 걸친 그림: 사람·창틀·구름)는 지우지 않음 (2026-12-13, 아시아의 빛)
             n0_, l0_, s0_, _ = cv2.connectedComponentsWithStats(text_px, 8)
             h0_ = [s0_[q, 3] for q in range(1, n0_) if s0_[q, 4] > 6]
