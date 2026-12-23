@@ -23,3 +23,12 @@ for f in ['helpers.js','helpers_extra.js']:
     out+=t+"\n"
 out+=open(os.path.join(D,'zip.js'),encoding='utf-8').read()+build+open(os.path.join(D,'ui2026.js'),encoding='utf-8').read()+"\n'helpers ok';\n"
 open(os.path.join(D,'all.js'),'w',encoding='utf-8').write(out); print(len(out))
+# 짧은 판(page.js): 2026-12-16 새 화면에서 실제로 쓰는 것만. 페이지에는 이것만 붙여 넣으면 된다(all.js 는 옛 화면용까지 든 전체판).
+h=open(os.path.join(J,'helpers.js'),encoding='utf-8').read(); x=open(os.path.join(J,'helpers_extra.js'),encoding='utf-8').read()
+pick=lambda t,names:'\n'.join(l for l in t.split('\n') if any(l.startswith('window.__'+n+'=') for n in names))
+p2="window.__STY="+json.dumps(STY,ensure_ascii=False)+";\nwindow.__H="+json.dumps(H,ensure_ascii=False)+";\nwindow.__KEY=window.__KEY||'';\n"
+p2+=pick(h,['go','run'])+'\n'+'\n'.join(l for l in x.split('\n') if l.startswith(('window.__caps=','if(!window.__origFetch)')))+'\n'
+p2+='\n'.join(l for l in build.split('\n') if l.startswith(('window.__build','window.__one')))+'\n'
+p2+=open(os.path.join(D,'zip.js'),encoding='utf-8').read()+open(os.path.join(D,'ui2026.js'),encoding='utf-8').read()
+p2='\n'.join(l for l in p2.split('\n') if l.strip() and not l.startswith('//'))+"\n'helpers ok';\n"
+open(os.path.join(D,'page.js'),'w',encoding='utf-8').write(p2); print('page.js',len(p2))

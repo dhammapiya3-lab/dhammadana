@@ -5,6 +5,19 @@
 - 백업 위치 2: 운영자 컴퓨터 `C:\Users\HP\Downloads\자따까_새그림\_도구\`
 - 작업 공간 위치: `/home/claude/jataka_new/` (스크립트들이 이 경로를 기준으로 삼음)
 
+## ★ 공용 도구 (2026-12-23) — 이야기마다 새로 쓰지 말고 이것을 쓴다
+| 때 | 명령 |
+|---|---|
+| 새 대화 시작 | `git clone -q --depth 1 -b jataka-tools <주소> /tmp/jt && bash /tmp/jt/start.sh` (도구·글꼴·사이트 저장소까지 한 번에) |
+| 새 이야기 | 앞 이야기 `make.py`를 복사해 인물표·장면만 바꿈, `captions_NNN.json`·`en/captions_NNN_en.json`, `story_NNN.json`(제목·소개, `story_033.json`을 본보기로) |
+| 제미나이 페이지 | `gemini/page.js`(짧은 판)만 붙여 넣음 → `__build` → `__run(1,N)` → `__grabN('jN',[번호],N)` → `__sheet(키들,3)`로 화면에서 먼저 봄 → `__zipJ(키들,'jN_a.zip')`. 탭을 닫지 않으면 다시 넣지 않아도 됨 |
+| 다듬기·합성·미리보기 | `python3 finish.py NNN-이름 [장…]` (표식 지우기, `dots.json` 이마 점, 이야기만의 손질은 `hook.py`) |
+| 묶음 보기 | `python3 sheet.py 'NNN-이름/scene_%02d.jpg' /tmp/a.jpg 3 1 2 3 …` |
+| 올리기("올려줘" 뒤) | `bash push.sh story_NNN.json` (그림·목록·소개·'만든 방법' 새 덩어리, 충돌하면 스스로 다시) |
+| 백업 | `bash backup.sh NNN-이름` (GitHub `jataka-tools` + `/tmp/jataka_tools.zip`) |
+
+다시 그린 그림은 `raw/rNN.jpg`로 두면 `finish.py`가 먼저 쓴다.
+
 ## 새 대화에서 되살리기
 1. `add_repo`로 `dhammapiya3-lab/dhammadana`를 붙인다(push 권한).
 2. `git clone -b jataka-tools <받은 주소> /tmp/jt && mkdir -p /home/claude/jataka_new && cp -r /tmp/jt/. /home/claude/jataka_new/`
