@@ -1,0 +1,770 @@
+[
+ {
+  "img": "images/11-Sixth-Council-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     421,
+     110,
+     690,
+     150
+    ],
+    "ko": "제6차 결집",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       421,
+       104,
+       690,
+       156
+      ],
+      "ko": "제6차 결집",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     163,
+     699,
+     346
+    ],
+    "ko": "담마를 지키고자 기념비적인 제6차 결집(상가야나)이 열렸습니다. 상가야나는 ‘함께 맞추어 외움’이라는 뜻으로, 모두 함께 엄격히 검증하여 부처님 가르침을 더없이 청정하게 지키는 일입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       400,
+       163,
+       712,
+       352
+      ],
+      "ko": "담마를 지키고자 기념비적인 제6차\n결집(상가야나)이 열렸습니다.\n상가야나는 ‘함께 맞추어 외움’이라는\n뜻으로, 모두 함께 엄격히 검증하여\n부처님 가르침을 더없이 청정하게\n지키는 일입니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     307,
+     196,
+     494,
+     222
+    ],
+    "ko": "오랜 전통의 계보",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       307,
+       186,
+       494,
+       220
+      ],
+      "ko": "오랜 전통의 계보",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     141,
+     224,
+     660,
+     254
+    ],
+    "ko": "이 전통은 부처님 입멸 뒤 제1차 결집에서 비롯되었습니다. 제6차 결집도 그 엄격한 유산을 이어, 세계에서 가장 박학한 스님들과 함께 성전을 온전히 지켰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       126,
+       212,
+       674,
+       261
+      ],
+      "ko": "이 전통은 부처님 입멸 뒤 제1차 결집에서 비롯되었습니다. 제6차 결집도 그 엄격한\n유산을 이어, 세계에서 가장 박학한 스님들과 함께 성전을 온전히 지켰습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     84,
+     338,
+     110
+    ],
+    "ko": "큰 모임의 전당",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       144,
+       70,
+       338,
+       104
+      ],
+      "ko": "큰 모임의 전당",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     122,
+     112,
+     359,
+     168
+    ],
+    "ko": "온 세계 승가를 맞고자 시리망갈라 동굴을 지었습니다. 옛 바위 건축을 본뜬 이 거대한 현대식 전당은 수천 스님을 고요하고 품위 있게 맞았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       115,
+       94,
+       366,
+       178
+      ],
+      "ko": "온 세계 승가를 맞고자 시리망갈라\n동굴을 지었습니다. 옛 바위 건축을 본뜬\n이 거대한 현대식 전당은 수천 스님을\n고요하고 품위 있게 맞았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     156,
+     284,
+     326,
+     311
+    ],
+    "ko": "든든한 버팀목",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       156,
+       272,
+       326,
+       308
+      ],
+      "ko": "든든한 버팀목",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     124,
+     313,
+     358,
+     382
+    ],
+    "ko": "신심 깊은 재가 후원자들이 이 큰일을 뒷받침했습니다. 흰옷을 입은 그들은 시설 비용을 대고 날마다 공양을 올리며 전에 없던 세계 승가 모임을 도왔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       114,
+       300,
+       368,
+       389
+      ],
+      "ko": "신심 깊은 재가 후원자들이 이 큰일을\n뒷받침했습니다. 흰옷을 입은 그들은\n시설 비용을 대고 날마다 공양을 올리며\n전에 없던 세계 승가 모임을 도왔습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     461,
+     75,
+     637,
+     177
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "dark": true,
+    "halo": 8,
+    "smooth": 45,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     426,
+     102,
+     672,
+     177
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "dark": true,
+    "halo": 8,
+    "smooth": 45,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     466,
+     78,
+     632,
+     105
+    ],
+    "ko": "엄격한 편집",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 0,
+    "parts": [
+     {
+      "rect": [
+       466,
+       65,
+       632,
+       101
+      ],
+      "ko": "엄격한 편집",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     429,
+     106,
+     670,
+     176
+    ],
+    "ko": "합송에 앞서 검토자들이 대를 이어 경문을 꼼꼼히 다듬었습니다. 스리랑카·캄보디아· 태국의 옛 사본을 미얀마본과 견주어, 전해 오며 생긴 모든 차이를 풀었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.5,
+    "grow": 0,
+    "parts": [
+     {
+      "rect": [
+       424,
+       94,
+       674,
+       181
+      ],
+      "ko": "합송에 앞서 검토자들이 대를 이어 경문을\n꼼꼼히 다듬었습니다. 스리랑카·캄보디아·\n태국의 옛 사본을 미얀마본과 견주어,\n전해 오며 생긴 모든 차이를 풀었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     490,
+     132,
+     665,
+     186
+    ],
+    "ko": "질문자 마하시 사야도",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       490,
+       118,
+       665,
+       190
+      ],
+      "ko": "질문자\n마하시 사야도",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     469,
+     192,
+     686,
+     262
+    ],
+    "ko": "흔들림 없는 마음챙김으로 존경받던 마하시 사야도가 으뜸 질문자를 맡았습니다. 고요한 위엄으로 세밀한 물음을 차례차례 던져 성전의 청정함을 시험하고 확인했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       477,
+       194,
+       694,
+       319
+      ],
+      "ko": "흔들림 없는 마음챙김으로\n존경받던 마하시 사야도가\n으뜸 질문자를 맡았습니다.\n고요한 위엄으로 세밀한 물음을\n차례차례 던져 성전의 청정함을\n시험하고 확인했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     477,
+     258,
+     680,
+     310
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     157,
+     131,
+     338,
+     185
+    ],
+    "ko": "답변자 밍군 사야도",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       157,
+       122,
+       338,
+       194
+      ],
+      "ko": "답변자\n밍군 사야도",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     149,
+     190,
+     346,
+     310
+    ],
+    "ko": "마하시 사야도의 물음에 답한 이는 빼어난 밍군 사야도였습니다. 한 번 본 것은 잊지 않는 기억력으로 경문을 막힘없이 외우고, 정확한 답으로 교리를 층층이 확인했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       134,
+       192,
+       363,
+       310
+      ],
+      "ko": "마하시 사야도의 물음에 답한 이는\n빼어난 밍군 사야도였습니다.\n한 번 본 것은 잊지 않는 기억력으로\n경문을 막힘없이 외우고, 정확한\n답으로 교리를 층층이 확인했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     286,
+     324,
+     514,
+     350
+    ],
+    "ko": "진리의 화음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       286,
+       312,
+       514,
+       351
+      ],
+      "ko": "진리의 화음",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     238,
+     356,
+     619,
+     389
+    ],
+    "ko": "마하시 사야도와 밍군 사야도가 한 대목을 확인하면, 온 대중이 한목소리로 합송했습니다. 이렇게 함께 확인하여 가르침은 조금도 어그러지지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 2,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       232,
+       341,
+       592,
+       410
+      ],
+      "ko": "마하시 사야도와 밍군 사야도가 한 대목을 확인하면,\n온 대중이 한목소리로 합송했습니다. 이렇게 함께\n확인하여 가르침은 조금도 어그러지지 않았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     202,
+     358,
+     240,
+     371
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     373,
+     240,
+     385
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     256,
+     387,
+     546,
+     404
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     317,
+     305,
+     483,
+     329
+    ],
+    "ko": "온 세계가 함께한 일",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       304,
+       291,
+       496,
+       323
+      ],
+      "ko": "온 세계가 함께한 일",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     286,
+     330,
+     514,
+     371
+    ],
+    "ko": "1954년부터 1956년까지 온 세계 테라와다 스님 2,500명이 결집에 함께했습니다. 스리랑카와 미얀마 스님들은 전에 없던 화합으로 담마를 지켜 냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "grow": 3,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       270,
+       316,
+       530,
+       395
+      ],
+      "ko": "1954년부터 1956년까지 온 세계 테라와다\n스님 2,500명이 결집에 함께했습니다.\n스리랑카와 미얀마 스님들은 전에 없던\n화합으로 담마를 지켜 냈습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     284,
+     369,
+     517,
+     383
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/11-Sixth-Council-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     318,
+     305,
+     481,
+     333
+    ],
+    "ko": "마지막 결실",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       318,
+       292,
+       481,
+       324
+      ],
+      "ko": "마지막 결실",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     277,
+     326,
+     525,
+     371
+    ],
+    "ko": "그 열매는 앗타까타와 띠까 주석서까지 갖춘 청정한 삼장 정본입니다. 마흔 권으로 펴낸 이 큰 업적은 앞으로 올 모든 세대를 위해 담마를 지켜 줍니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "grow": 3,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       270,
+       317,
+       530,
+       396
+      ],
+      "ko": "그 열매는 앗타까타와 띠까 주석서까지\n갖춘 청정한 삼장 정본입니다. 마흔 권으로\n펴낸 이 큰 업적은 앞으로 올 모든\n세대를 위해 담마를 지켜 줍니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     286,
+     368,
+     516,
+     383
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
