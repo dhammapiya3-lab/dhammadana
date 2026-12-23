@@ -1,0 +1,770 @@
+[
+ {
+  "img": "images/06-Seikkhun-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     85,
+     64,
+     717,
+     120
+    ],
+    "ko": "큰북을 향한 여정",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 44,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       80,
+       53,
+       720,
+       122
+      ],
+      "ko": "큰북을 향한 여정",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     107,
+     364,
+     696,
+     387
+    ],
+    "ko": "혼돈 속의 마음챙김: 마하시 사야도가 세익쿤에서 일군 유산",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       104,
+       360,
+       698,
+       424
+      ],
+      "ko": "혼돈 속의 마음챙김: 마하시 사야도가\n세익쿤에서 일군 유산",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     227,
+     392,
+     574,
+     419
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     616,
+     61,
+     763,
+     93
+    ],
+    "ko": "1941년 12월, 전쟁이 몰라먀인을 뒤흔들다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       613,
+       50,
+       766,
+       96
+      ],
+      "ko": "1941년 12월, 전쟁이\n몰라먀인을 뒤흔들다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     618,
+     126,
+     762,
+     230
+    ],
+    "ko": "평화롭던 따웅와잉갈레 가까이에 폭탄이 쏟아져 승가는 피난을 갑니다. 세상은 혼돈에 빠지지만 출가자의 마음은 흔들림 없는 요새로 남습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       611,
+       114,
+       768,
+       238
+      ],
+      "ko": "평화롭던 따웅와잉갈레\n가까이에 폭탄이 쏟아져\n승가는 피난을 갑니다.\n세상은 혼돈에 빠지지만\n출가자의 마음은 흔들림\n없는 요새로 남습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     51,
+     67,
+     290,
+     91
+    ],
+    "ko": "북쪽으로 가는 피난길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       51,
+       61,
+       290,
+       97
+      ],
+      "ko": "북쪽으로 가는 피난길",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     51,
+     96,
+     301,
+     165
+    ],
+    "ko": "해안의 폭격을 피하는 위험한 여정은 몰라먀인에서 무돈을 지나 먼 북쪽의 안식처 세익쿤으로 향합니다. 세상의 혼돈을 몸과 마음이 떠나는 길입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       51,
+       92,
+       307,
+       176
+      ],
+      "ko": "해안의 폭격을 피하는 위험한 여정은\n몰라먀인에서 무돈을 지나 먼 북쪽의\n안식처 세익쿤으로 향합니다. 세상의\n혼돈을 몸과 마음이 떠나는 길입니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     651,
+     109,
+     765,
+     136
+    ],
+    "ko": "세익쿤",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       651,
+       105,
+       765,
+       140
+      ],
+      "ko": "세익쿤",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     491,
+     245,
+     582,
+     272
+    ],
+    "ko": "무돈",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 2,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       491,
+       241,
+       582,
+       276
+      ],
+      "ko": "무돈",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     232,
+     398,
+     358,
+     427
+    ],
+    "ko": "몰라먀인",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       232,
+       395,
+       358,
+       430
+      ],
+      "ko": "몰라먀인",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     499,
+     325,
+     765,
+     365
+    ],
+    "ko": "역마다 인파가 넘치고, 기차는 피난민으로 가득 차다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       494,
+       313,
+       770,
+       367
+      ],
+      "ko": "역마다 인파가 넘치고,\n기차는 피난민으로 가득 차다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     502,
+     374,
+     762,
+     416
+    ],
+    "ko": "공포가 짙게 깔렸습니다. 소용돌이치는 전쟁의 불안이 사람들을 사로잡아, 갑작스러운 침략에 온 사회가 뿌리째 흔들렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14.5,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       493,
+       364,
+       771,
+       428
+      ],
+      "ko": "공포가 짙게 깔렸습니다. 소용돌이치는\n전쟁의 불안이 사람들을 사로잡아, 갑작스러운\n침략에 온 사회가 뿌리째 흔들렸습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     117,
+     30,
+     685,
+     74
+    ],
+    "ko": "혼돈의 상태와 사띠의 상태",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       117,
+       26,
+       685,
+       78
+      ],
+      "ko": "혼돈의 상태와 사띠의 상태",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     402,
+     349,
+     440
+    ],
+    "ko": "왼쪽: 반사적인 두려움. 바깥의 폭풍에 사로잡힌 마음입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       16,
+       394,
+       390,
+       446
+      ],
+      "ko": "왼쪽: 반사적인 두려움.\n바깥의 폭풍에 사로잡힌 마음입니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     419,
+     402,
+     784,
+     440
+    ],
+    "ko": "오른쪽: 흔들림 없는 평정. 깊은 마음챙김이 사야도의 우뚝한 모습을 떠받칩니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       413,
+       394,
+       789,
+       446
+      ],
+      "ko": "오른쪽: 흔들림 없는 평정. 깊은 마음챙김이\n사야도의 우뚝한 모습을 떠받칩니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     37,
+     381,
+     373,
+     430
+    ],
+    "ko": "세익쿤에 이르다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       37,
+       380,
+       373,
+       431
+      ],
+      "ko": "세익쿤에 이르다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     422,
+     376,
+     768,
+     430
+    ],
+    "ko": "조상 대대로 살아온 마을은 고요한 안식처였습니다. 바깥의 소란이 잦아드는 소박한 꾸띠가 있어, 깊은 위빳사나 수행이 뿌리내릴 수 있었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       422,
+       369,
+       786,
+       438
+      ],
+      "ko": "조상 대대로 살아온 마을은 고요한 안식처였습니다.\n바깥의 소란이 잦아드는 소박한 꾸띠가 있어,\n깊은 위빳사나 수행이 뿌리내릴 수 있었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     122,
+     267,
+     194
+    ],
+    "ko": "꾸띠에 모인 사람들",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       40,
+       128,
+       277,
+       176
+      ],
+      "ko": "꾸띠에 모인 사람들",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     202,
+     272,
+     322
+    ],
+    "ko": "바깥세상이 전쟁을 벌이는 동안, 안에서는 의식의 조용한 혁명이 일어났습니다. 큰북의 부름에 이끌려 출가자들과 재가자들이 한자리에 모였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       37,
+       184,
+       280,
+       315
+      ],
+      "ko": "바깥세상이 전쟁을 벌이는 동안,\n안에서는 의식의 조용한 혁명이\n일어났습니다. 큰북의 부름에\n이끌려 출가자들과 재가자들이\n한자리에 모였습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     163,
+     40,
+     638,
+     75
+    ],
+    "ko": "집중 위빳사나 수행의 일과",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       163,
+       35,
+       638,
+       80
+      ],
+      "ko": "집중 위빳사나 수행의 일과",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     461,
+     91,
+     670,
+     162
+    ],
+    "ko": "스님들: 율을 엄격히 지키며 끊임없이 관찰합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       461,
+       96,
+       677,
+       160
+      ],
+      "ko": "스님들: 율을 엄격히 지키며\n끊임없이 관찰합니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     461,
+     235,
+     677,
+     282
+    ],
+    "ko": "여성 출가자들: 정성껏 걷고 아주 섬세하게 집중합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       461,
+       232,
+       677,
+       286
+      ],
+      "ko": "여성 출가자들: 정성껏 걷고\n아주 섬세하게 집중합니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     462,
+     347,
+     653,
+     419
+    ],
+    "ko": "재가자들: 깊은 통찰을 하루하루의 삶과 이어 갑니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       462,
+       343,
+       677,
+       423
+      ],
+      "ko": "재가자들: 깊은 통찰을\n하루하루의 삶과\n이어 갑니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     91,
+     614,
+     130
+    ],
+    "ko": "큰북이 울려 퍼지다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       190,
+       86,
+       614,
+       135
+      ],
+      "ko": "큰북이 울려 퍼지다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     211,
+     141,
+     592,
+     160
+    ],
+    "ko": "전쟁은 마침내 지나갔지만, 세익쿤에서 다듬어진 가르침은 오래도록 남았습니다. 체구가 훤칠한 그 스님이 틀을 세운 해탈의 방법은 머지않아 온 세계에 울려 퍼지게 됩니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       160,
+       135,
+       645,
+       212
+      ],
+      "ko": "전쟁은 마침내 지나갔지만, 세익쿤에서 다듬어진 가르침은\n오래도록 남았습니다. 체구가 훤칠한 그 스님이 틀을 세운 해탈의\n방법은 머지않아 온 세계에 울려 퍼지게 됩니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     171,
+     163,
+     635,
+     186
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     210,
+     186,
+     598,
+     210
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

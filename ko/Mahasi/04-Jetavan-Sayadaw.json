@@ -1,0 +1,722 @@
+[
+ {
+  "img": "images/04-Jetavan-Sayadaw-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     214,
+     342,
+     589,
+     378
+    ],
+    "ko": "몸소 닦는 담마를 찾아가는 여정",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       214,
+       339,
+       589,
+       381
+      ],
+      "ko": "몸소 닦는 담마를 찾아가는 여정",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     213,
+     379,
+     589,
+     403
+    ],
+    "ko": "1931년, 제따완 사야도를 찾아간 소바나 존자의 순례",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       206,
+       377,
+       595,
+       406
+      ],
+      "ko": "1931년, 제따완 사야도를 찾아간 소바나 존자의 순례",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     347,
+     138,
+     456,
+     155
+    ],
+    "ko": "띠론 사야도",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       347,
+       132,
+       456,
+       161
+      ],
+      "ko": "띠론 사야도",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     339,
+     282,
+     464,
+     300
+    ],
+    "ko": "알레또야 사야도",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       339,
+       277,
+       464,
+       306
+      ],
+      "ko": "알레또야 사야도",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     344,
+     428,
+     459,
+     446
+    ],
+    "ko": "제따완 사야도",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       344,
+       423,
+       459,
+       452
+      ],
+      "ko": "제따완 사야도",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     90,
+     187,
+     258,
+     278
+    ],
+    "ko": "소바나 존자는 제따완 사야도의 사띠빳타나 수행법이 순수한 계보에서 내려온 것임을 알고 기뻐했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       80,
+       179,
+       272,
+       288
+      ],
+      "ko": "소바나 존자는 제따완\n사야도의 사띠빳타나\n수행법이 순수한 계보에서\n내려온 것임을 알고\n기뻐했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     557,
+     187,
+     707,
+     278
+    ],
+    "ko": "그 끊임없는 계보는 알레또야 사야도를 거쳐 이름 높은 띠론 사야도에게 곧바로 이어졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       544,
+       182,
+       726,
+       285
+      ],
+      "ko": "그 끊임없는 계보는\n알레또야 사야도를 거쳐\n이름 높은 띠론 사야도에게\n곧바로 이어졌습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     46,
+     106,
+     248,
+     162
+    ],
+    "ko": "제따완 사야도는 가까운 타톤에서 몸소 사띠빳타나를 가르치고 있었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       45,
+       99,
+       251,
+       168
+      ],
+      "ko": "제따완 사야도는 가까운\n타톤에서 몸소 사띠빳타나를\n가르치고 있었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     187,
+     250,
+     278
+    ],
+    "ko": "떠오르는 해의 부드러운 새벽빛을 기다리는 연꽃 봉오리처럼, 소바나 존자는 수행에 몸 바칠 때가 무르익었음을 알았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       42,
+       179,
+       258,
+       288
+      ],
+      "ko": "떠오르는 해의 부드러운\n새벽빛을 기다리는 연꽃\n봉오리처럼, 소바나 존자는\n수행에 몸 바칠 때가\n무르익었음을 알았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     642,
+     184,
+     696,
+     206
+    ],
+    "ko": "타톤",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       642,
+       180,
+       696,
+       210
+      ],
+      "ko": "타톤",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     166,
+     418,
+     245,
+     440
+    ],
+    "ko": "몰라먀인",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       166,
+       414,
+       245,
+       444
+      ],
+      "ko": "몰라먀인",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     171,
+     365,
+     632,
+     438
+    ],
+    "ko": "1931년 1월, 소바나 존자는 따웅와잉갈레 사원을 떠나게 해 달라고 청했습니다. 따웅와잉갈레 사야도는 내키지 않았지만 위빳사나를 향한 그의 뜻을 막을 수 없었습니다. 마침내 허락이 내려져, 위대한 구도의 길이 시작되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       165,
+       354,
+       638,
+       443
+      ],
+      "ko": "1931년 1월, 소바나 존자는 따웅와잉갈레 사원을 떠나게 해 달라고\n청했습니다. 따웅와잉갈레 사야도는 내키지 않았지만 위빳사나를\n향한 그의 뜻을 막을 수 없었습니다. 마침내 허락이 내려져,\n위대한 구도의 길이 시작되었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     507,
+     165,
+     741,
+     219
+    ],
+    "ko": "소바나 존자는 혼자가 아니었습니다. 법랍 여섯 해인 떼자완따 존자가 함께했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 9,
+    "dark": true,
+    "smooth": 55,
+    "parts": [
+     {
+      "rect": [
+       504,
+       157,
+       744,
+       226
+      ],
+      "ko": "소바나 존자는 혼자가\n아니었습니다. 법랍 여섯 해인\n떼자완따 존자가 함께했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     507,
+     235,
+     741,
+     290
+    ],
+    "ko": "성품이 아주 잘 맞는 두 스님은 오직 수행에만 마음을 모으고 길을 나섰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 9,
+    "dark": true,
+    "smooth": 55,
+    "parts": [
+     {
+      "rect": [
+       504,
+       227,
+       744,
+       296
+      ],
+      "ko": "성품이 아주 잘 맞는 두 스님은\n오직 수행에만 마음을 모으고\n길을 나섰습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     174,
+     38,
+     627,
+     96
+    ],
+    "ko": "출가 생활에 걸림이 없도록 두 스님은 짐을 아주 가볍게 했습니다. 비구의 여덟 가지 필수품만 지녀, 세속의 어떤 집착도 담마를 찾는 길을 막지 못하게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 8,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       168,
+       31,
+       634,
+       104
+      ],
+      "ko": "출가 생활에 걸림이 없도록 두 스님은 짐을 아주 가볍게 했습니다.\n비구의 여덟 가지 필수품만 지녀, 세속의 어떤 집착도\n담마를 찾는 길을 막지 못하게 했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     170,
+     38,
+     632,
+     96
+    ],
+    "ko": "두 스님은 율장의 계율을 엄격히 지켜, 신발도 마다하고 맨발로만 다녔습니다. 돈에 직접 손대지 않고 기차 삯을 치르려고 재가 제자(깝삐야) 한 사람을 데리고 갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 8,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       168,
+       31,
+       634,
+       104
+      ],
+      "ko": "두 스님은 율장의 계율을 엄격히 지켜, 신발도 마다하고 맨발로만\n다녔습니다. 돈에 직접 손대지 않고 기차 삯을 치르려고\n재가 제자(깝삐야) 한 사람을 데리고 갔습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     170,
+     38,
+     632,
+     96
+    ],
+    "ko": "세 사람은 몰라먀인에서 강을 건너 모따마로 갔습니다. 건너편 강가에 이르자, 두 스님이 타고 갈 진짜익역행 기차표를 깝삐야에게 사 오게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 8,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       168,
+       31,
+       634,
+       104
+      ],
+      "ko": "세 사람은 몰라먀인에서 강을 건너 모따마로 갔습니다.\n건너편 강가에 이르자, 두 스님이 타고 갈 진짜익역행\n기차표를 깝삐야에게 사 오게 했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     189,
+     357,
+     611,
+     394
+    ],
+    "ko": "기차표를 무사히 구한 뒤, 깝삐야는 집으로 돌려보냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       189,
+       357,
+       611,
+       394
+      ],
+      "ko": "기차표를 무사히 구한 뒤, 깝삐야는 집으로 돌려보냈습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     187,
+     402,
+     613,
+     441
+    ],
+    "ko": "소바나 존자와 떼자완따 존자는 기차에 올라, 오로지 계율에 의지해 고행의 순례를 이어 갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       187,
+       396,
+       613,
+       447
+      ],
+      "ko": "소바나 존자와 떼자완따 존자는 기차에 올라,\n오로지 계율에 의지해 고행의 순례를 이어 갔습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     229,
+     28,
+     571,
+     59
+    ],
+    "ko": "타톤으로 가는 길이었지만, 소바나 존자는 일부러 진짜익에서 먼저 내렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14.5,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       206,
+       17,
+       595,
+       62
+      ],
+      "ko": "타톤으로 가는 길이었지만, 소바나 존자는\n일부러 진짜익에서 먼저 내렸습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     208,
+     62,
+     595,
+     94
+    ],
+    "ko": "엄격한 명상에 들기 전에, 이 고장의 이름난 성지와 오래된 산들을 찾아 예경하고 싶었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14.5,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       206,
+       54,
+       595,
+       99
+      ],
+      "ko": "엄격한 명상에 들기 전에, 이 고장의 이름난 성지와\n오래된 산들을 찾아 예경하고 싶었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Jetavan-Sayadaw-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     184,
+     357,
+     616,
+     394
+    ],
+    "ko": "산꼭대기에 올라, 부처님의 머리카락 사리를 모신 곳으로 이름난 짜익티요 탑에 예경했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       184,
+       350,
+       616,
+       401
+      ],
+      "ko": "산꼭대기에 올라, 부처님의 머리카락 사리를 모신 곳으로\n이름난 짜익티요 탑에 예경했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     179,
+     402,
+     621,
+     441
+    ],
+    "ko": "거룩한 담마를 찾던 소바나 존자는 새 스승을 만나기에 앞서 이곳에서 깊은 마음의 평화와 위안, 행복을 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       179,
+       396,
+       621,
+       447
+      ],
+      "ko": "거룩한 담마를 찾던 소바나 존자는 새 스승을 만나기에 앞서\n이곳에서 깊은 마음의 평화와 위안, 행복을 얻었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
