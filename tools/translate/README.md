@@ -43,3 +43,7 @@ render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 
 - `erase/wipe_out.py 이야기…` — 지우는 네모 밖에서 바뀐 곳 찾기. `erase/hires.py 나올.jpg 이야기:쪽 …` — 큰 그림 크기(2645px)로 늘려 그려 보기: 800px 에서는 멀쩡해도 큰 그림에서 남는 영어를 미리 찾음(꼭 돌릴 것).
 
 - 아잔 만 9편부터 (2026-12-24): 대본 끝에 `AUTO(T,SID,book=BK)`(wipe) — 지우는 네모를 넉넉히 잡아도 됨. 금 간 벽에 글자가 붙어 남으면 그 상자에 `w=dict(wcut=True)`. 그림 위 기운 글자는 `examples/patch_Ajahn-Mun.py` 로 지운 조각(fix/Ajahn-Mun/patch)을 덧대고 `FREE(…, angle)`. `review/zm.py 나올그림.jpg 이야기:쪽:x0,y0,x1,y1 …` — 원본(왼쪽)·한글판(오른쪽)을 지금 ko 파일로 바로 그려 크게(아잔 만 책)
+- **올라간 진짜 큰 그림 받기** (2026-12-24): `https://files.dhammadana.kr/storybooks/<책>/<이야기>/big/NN.jpg`, 원본은 `https://dharma-storybooks.net/<책>/<OCR json 의 img>` — 작업 공간에서 curl 로 바로 받아짐. 원본·글 뺀 것·한글판을 나란히 놓고 봄.
+- **글이 아래로 처짐**: 글꼴(고운돋움) 때문에 글이 rect 가운데보다 글씨 크기의 0.17배 아래에 앉음 → 테두리 있는 판에서는 rect 를 `0.17*em` 만큼 올려 잡을 것(마하시 16~21 은 고침, 작은 이름표는 아래 테두리에 닿기 쉬움). `review/touch.py` = 글이 테두리에 닿은 곳 찾기.
+- `em` 은 넓은 rect 에서 16 아래로 안 내려감 → 16보다 작게 쓰려면 `fs`. 단색 이름표에 `wipe` 를 쓸 때 네모가 이름표 밖 종이까지 나가면 옅은 얼룩이 생김 → 이름표 안쪽에 바짝(마하시 16편 8쪽).
+- 빛나는 금빛 제목(그림자까지 넓게 지워야 함)은 `patch` 로 둘레 색을 이어 메움: `examples/patch_Mahasi-19-12.py`
