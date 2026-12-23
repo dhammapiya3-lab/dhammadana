@@ -57,6 +57,6 @@ assert not bad, bad[:3]
 json.dump(orig, open(os.path.join(OUT, 'DL-0086.my.paras.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 open(os.path.join(OUT, TITLE + '__AI 필사.txt'), 'w', encoding='utf-8').write(
     TITLE + ' — ပဏ္ဍိတာရာမ ရွှေတောင်ကုန်းသာသနာ့ရိပ်သာဆရာတော်\n'
-    '미얀마어 원서(스캔본 PDF 58쪽, 글자층 없음) — 쪽 그림을 보며 옮겨 적은 글. 인쇄된 글자 그대로(오식도 그대로). 쪽 표시: 책 쪽 (PDF 쪽)\n\n'
+    '미얀마어 원서(스캔본 PDF 58쪽, 글자층 없음) — 쪽 그림을 보며 옮겨 적은 글. 인쇄된 글자 그대로 옮기되, 잘못 인쇄된 글자 15곳은 바르게 고침(2026-12-24 — 책 16·19·20·22·28·31·33·35·37·39·42·43·46·47쪽, 20쪽은 두 곳). 쪽 표시: 책 쪽 (PDF 쪽)\n\n'
     + '\n\n'.join(t.replace('_', '') for t in txt) + '\n')
 print('원서 문단', len(orig), dict(Counter(p['k'] for p in orig)))
