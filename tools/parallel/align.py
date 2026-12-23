@@ -511,7 +511,7 @@ if A.none_show and _onopin:   # 짝짓지 않은 원서 문단을 앞 묶음(없
 for g in out:   # --move 로 옮긴 원서 문단과 짝지은 묶음: 순서가 다르다는 메모
     if g['or'] and not g.get('pin') and all(o in MOVED for o in g['or']):
         o = ORIG[g['or'][0]]
-        g['note'] = f"원서와 순서가 다릅니다 — 원서 {o['pg']}쪽" + (f"(PDF {o['pdf']}쪽)" if o.get('pdf') and str(o['pdf']) != str(o['pg']) else '') + "에 있는 글입니다."
+        g['note'] = f"원서와 순서가 다릅니다 — 원서 PDF {o['pdf']}쪽에 있는 글입니다." if not o['pg'] and o.get('pdf') else f"원서와 순서가 다릅니다 — 원서 {o['pg']}쪽" + (f"(PDF {o['pdf']}쪽)" if o.get('pdf') and str(o['pdf']) != str(o['pg']) else '') + "에 있는 글입니다."
 # 차례(--toc): 쪽 번호를 뺀 제목 줄끼리 순서를 지키며 짝지음 → 묶음 하나(toc: 1) — tools/parallel/toc.py
 if A.toc:
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
