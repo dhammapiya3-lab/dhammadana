@@ -1,10 +1,10 @@
 {
 "After-Awakening": {
 "n": 164,
-"pdf": 185938375,
-"pdfs": 18475644,
+"pdf": 185943018,
+"pdfs": 18476689,
 "stories": 13,
-"zip": 185623676
+"zip": 185628319
 },
 "After-Awakening/01-03-After-Awakening": {
 "n": 14,
@@ -23,8 +23,8 @@
 },
 "After-Awakening/06-08-First-Teachings": {
 "n": 15,
-"pdf": 16953035,
-"zip": 16680285
+"pdf": 16954066,
+"zip": 16681316
 },
 "After-Awakening/10-11-Further-Attainments": {
 "n": 12,
@@ -33,13 +33,13 @@
 },
 "After-Awakening/12-Yasas-Going-Forth": {
 "n": 11,
-"pdf": 13427080,
-"zip": 13158384
+"pdf": 13427393,
+"zip": 13158697
 },
 "After-Awakening/13-14-Yasas-Parents": {
 "n": 15,
-"pdf": 16410403,
-"zip": 16139195
+"pdf": 16411816,
+"zip": 16140608
 },
 "After-Awakening/15-16-Yasas-Friends": {
 "n": 11,
@@ -53,30 +53,30 @@
 },
 "After-Awakening/21-35-Miracles": {
 "n": 13,
-"pdf": 14545557,
-"zip": 14270427
+"pdf": 14544802,
+"zip": 14269672
 },
 "After-Awakening/36-38-Kassapa-Brothers": {
 "n": 15,
-"pdf": 18698759,
-"zip": 18417159
+"pdf": 18698941,
+"zip": 18417341
 },
 "After-Awakening/39-40-King-Bimbisara": {
 "n": 12,
-"pdf": 15442781,
-"zip": 15163598
+"pdf": 15444441,
+"zip": 15165257
 },
 "After-Awakening/41-42-Sariputta-and-Others": {
 "n": 13,
-"pdf": 12895425,
-"zip": 12609226
+"pdf": 12896225,
+"zip": 12610026
 },
 "Ajahn-Mun": {
-"n": 106,
-"pdf": 111274594,
-"pdfs": 11429507,
-"stories": 8,
-"zip": 110988112
+"n": 154,
+"pdf": 163177933,
+"pdfs": 16700301,
+"stories": 12,
+"zip": 162872908
 },
 "Ajahn-Mun/01-Early-Years": {
 "n": 15,
@@ -117,6 +117,26 @@
 "n": 9,
 "pdf": 8980539,
 "zip": 8718605
+},
+"Ajahn-Mun/09-Mind-Reading": {
+"n": 10,
+"pdf": 9238031,
+"zip": 8977178
+},
+"Ajahn-Mun/10-Arahants": {
+"n": 14,
+"pdf": 15583365,
+"zip": 15322402
+},
+"Ajahn-Mun/11-Ajahn-Sitha": {
+"n": 15,
+"pdf": 18518619,
+"zip": 18259407
+},
+"Ajahn-Mun/12-Disciples": {
+"n": 9,
+"pdf": 9584829,
+"zip": 9327495
 },
 "Asoka": {
 "n": 103,
@@ -166,11 +186,11 @@
 "zip": 21848175
 },
 "Dhammapada": {
-"n": 682,
-"pdf": 366222698,
-"pdfs": 49161628,
-"stories": 48,
-"zip": 365750998
+"n": 722,
+"pdf": 392169475,
+"pdfs": 52181785,
+"stories": 51,
+"zip": 391684954
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -369,8 +389,8 @@
 },
 "Dhammapada/04-08": {
 "n": 15,
-"pdf": 9287709,
-"zip": 9013789
+"pdf": 9290870,
+"zip": 9016950
 },
 "Dhammapada/04-09": {
 "n": 13,
@@ -411,6 +431,21 @@
 "n": 13,
 "pdf": 7360077,
 "zip": 7082715
+},
+"Dhammapada/05-05": {
+"n": 12,
+"pdf": 6589506,
+"zip": 6314797
+},
+"Dhammapada/05-06": {
+"n": 14,
+"pdf": 8941529,
+"zip": 8658658
+},
+"Dhammapada/05-07": {
+"n": 14,
+"pdf": 11236572,
+"zip": 10955736
 },
 "Dipavamsa": {
 "n": 283,
@@ -1327,10 +1362,10 @@
 },
 "Mahasi": {
 "n": 243,
-"pdf": 294103674,
-"pdfs": 30177398,
+"pdf": 294104019,
+"pdfs": 30180408,
 "stories": 21,
-"zip": 293764923
+"zip": 293765267
 },
 "Mahasi/01-Early-Life": {
 "n": 9,
@@ -1409,33 +1444,33 @@
 },
 "Mahasi/16-Indonesia": {
 "n": 14,
-"pdf": 17470481,
-"zip": 17193779
+"pdf": 17468600,
+"zip": 17191898
 },
 "Mahasi/17-Europe": {
 "n": 12,
-"pdf": 16325155,
-"zip": 16057457
+"pdf": 16324427,
+"zip": 16056728
 },
 "Mahasi/18-Foreigners": {
 "n": 14,
-"pdf": 15619783,
-"zip": 15346726
+"pdf": 15626579,
+"zip": 15353522
 },
 "Mahasi/19-Nepal": {
 "n": 12,
-"pdf": 15016425,
-"zip": 14749590
+"pdf": 15018335,
+"zip": 14751500
 },
 "Mahasi/20-Rangoon": {
 "n": 10,
-"pdf": 13330823,
-"zip": 13067910
+"pdf": 13329922,
+"zip": 13067008
 },
 "Mahasi/21-Passing": {
 "n": 15,
-"pdf": 18546479,
-"zip": 18285669
+"pdf": 18541629,
+"zip": 18280819
 },
 "Manimekhalai": {
 "n": 204,
@@ -1525,18 +1560,18 @@
 "zip": 18479285
 },
 "New-Jataka": {
-"n": 997,
-"pdf": 807438928,
-"pdfs": 142261406,
-"stories": 34,
-"zip": 807003922
+"n": 1027,
+"pdf": 831653835,
+"pdfs": 146497577,
+"stories": 35,
+"zip": 831210238
 },
 "New-Jataka-en": {
-"n": 997,
-"pdf": 807158234,
-"pdfs": 143303534,
-"stories": 34,
-"zip": 806682866
+"n": 1027,
+"pdf": 831255242,
+"pdfs": 147555809,
+"stories": 35,
+"zip": 830771461
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
@@ -1877,6 +1912,16 @@
 "n": 29,
 "pdf": 22023919,
 "zip": 21824722
+},
+"New-Jataka/035-Vattaka": {
+"n": 30,
+"pdf": 24386727,
+"zip": 24203339
+},
+"New-Jataka/035-Vattaka-en": {
+"n": 30,
+"pdf": 24286322,
+"zip": 24085356
 },
 "Pannasa": {
 "n": 803,
