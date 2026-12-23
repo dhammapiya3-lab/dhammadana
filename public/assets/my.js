@@ -767,7 +767,9 @@
     });
   }
   // 방문 통계 — 도서관과 같은 기기 번호(dd-vid), 관리자 기기(dd-notrack)는 보내지 않음
+  // 관리자 열쇠가 저장된 기기는 아직 표시(dd-notrack)가 없어도 저절로 뺌 (운영자 요청 2026-12-24 — '다시 세기'를 고른 기기('false')는 그대로 셈)
   try {
+    if (get('dd-notrack') === null && (get('dd-gh-token') || Object.keys(localStorage).some(k => /sveltia/i.test(k) && /"token"\s*:\s*"[^"]+"/.test(get(k) || '')))) set('dd-notrack', 'true');
     if (navigator.sendBeacon && location.protocol === 'https:' && get('dd-notrack') !== 'true') {
       let v = ''; try { v = JSON.parse(get('dd-vid') || '""'); } catch (e) {}
       if (!/^[0-9a-z]{8,24}$/.test(v)) { v = Math.random().toString(36).slice(2, 12) + Date.now().toString(36).slice(-4); set('dd-vid', JSON.stringify(v)); }

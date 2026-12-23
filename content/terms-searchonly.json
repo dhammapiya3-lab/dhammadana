@@ -447,11 +447,40 @@
     "히나나마",
     "아와깐나까"
   ],
-  "mahasisayadaw": [
-    "소바나 존자"
+  "ariyasaṅgha": [
+    "ariya saṅgha",
+    "ariya-saṇgha",
+    "아리야상가"
   ],
-  "sudhammatthera": [
-    "Sudhamma",
-    "수담마 테라"
+  "sammutisaṅgha": [
+    "sammuti-saṇgha",
+    "삼무띠 상가"
+  ],
+  "nidhikaṇḍasutta": [
+    "니디깐다 숫따",
+    "재보(財寶)의 축적",
+    "Nidhikaṇḍa"
+  ],
+  "khamāpana": [
+    "Khamāpanākamma",
+    "카마빠나"
+  ],
+  "paṃsukūlagāthā": [
+    "Paṃsukula gāthā",
+    "빰수꿀라 가타",
+    "빵수꿀라 가타"
+  ],
+  "ṭhānāṭhānañāṇa": [
+    "Ṭhānaṭhānakosalla ñāṇa",
+    "타나타나 냐나",
+    "타나타나냐나"
+  ],
+  "jhānavimokkhasamādhisamāpattiñāṇa": [
+    "jhānavimokkhasamādhi ñāṇa",
+    "자나위목카사마디사마빳띠 냐나"
+  ],
+  "dibbacakkhu": [
+    "catupapata ñāṇa",
+    "짜뚜빠빠따냐나"
   ]
 }
