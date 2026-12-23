@@ -14,7 +14,7 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 // unit: 'p' 면 화면 이름을 '잠언(ဆုံးမစကား)' 대신 '단락(စာပိုဒ်)'으로 (my-ui.json 의 <열쇠>_p — 운영자 결정 2026-12-19, DL-0001)
 // dl: true 면 목록 화면에 해설 전체 PDF·DOCX·TXT 내려받기 (운영자 요청 2026-12-20 — 파일은 tools/my_talklearn_export.py 가
 //   public/my-talk/<ID>/ 에 만들고, 해설·본문이 바뀌면 .github/workflows/my-talklearn-files.yml 이 저절로 다시 만듦)
-const BOOKS = { 'DL-0001': { skip: [], unit: 'p' }, 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'], dl: true } };
+const BOOKS = { 'DL-0001': { skip: [], unit: 'p', dl: true, vol: 'ch' }, 'DL-0005': { skip: ['예경문', '저자 소개', '머리말', '알아야 할 것, 생각해야 할 것', '일러두기'], dl: true } };
 
 export function talkUnits(x) {
   const cfg = BOOKS[x.b.id] || {};
@@ -36,6 +36,8 @@ export function talkUnits(x) {
 export const titleUnit = x => ({ key: 'title', ch: 0, pg: '', title: true, rows: [[x.par.title, x.b.title]] });
 
 const loadLearn = id => { const f = path.join(root, 'content/my-talklearn', id + '.json'); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { units: {} }; };
+// 장마다 따로 내려받는 책 (BOOKS 의 vol: 'ch' — 전체 한 파일이 Cloudflare Pages 한도 25MB 를 넘는 책, 운영자 요청 2026-12-24)
+const volsOf = (x, units) => x.chapters.map((c, i) => ({ ch: i + 1, my: (c.my_t || c.ko_t || '').trim(), ko: (c.ko_t || '').trim() })).filter(c => units.some(u => u.ch === c.ch)).map((c, i) => ({ n: i + 1, ...c }));
 // 품사 이름 (한국어 · 미얀마어)
 const POS = { 명사: 'နာမ်', 동사: 'ကြိယာ', 형용사: 'နာမဝိသေသန', 부사: 'ကြိယာဝိသေသန', 대명사: 'နာမ်စား', 의존명사: 'မှီခိုနာမ်', 조사: 'ပစ္စည်း', 관형사: 'နာမ်ရှေ့ထား စကားလုံး', 수사: 'ဂဏန်း', 감탄사: 'အာမေဍိတ်' };
 const nsp = s => String(s || '').replace(/\s+/g, '');
@@ -65,6 +67,15 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
     // PDF 두 권 나눠 받기 (운영자 요청 2026-12-20 — 추가 선택): index.json 의 parts, 파일 <ID>-1.pdf·<ID>-2.pdf
     const un = BOOKS[id].unit, U = k => (UI[un && UI[k + '_' + un] ? k + '_' + un : k] || {});
     const rng = q => `${MD(Math.max(1, q.a))}–${MD(q.b)} ${esc(U('tl_unit').my || '')}`;
+    if (m.vols) return `<div class="learn km tl-dl" id="dl">
+<h2>${T('downloads')}</h2>
+<p class="muted small">${T('dl_vols')} · ${T('edition_date')} ${MD(m.date || '')}<br><span lang="ko">${esc(UI.dl_vols.ko)}</span></p>
+<ul class="km-eds">${m.vols.map(v => { const u = ext => `${base}-${v.n}.${ext}?v=${m.src}`, f = ext => esc(`${x.par.title} — ${x.b.title} (${UI.learn_talk.ko}) ${v.n}. ${v.ko}.${ext}`), lb = k => `aria-label="${esc(`${v.my} — ${UI[k].my}`)}"`;
+      return `<li><span class="km-t">${MD(v.n)}. ${esc(v.my)} <span lang="ko">${esc(v.ko)}</span></span><span class="km-pg muted">${rng(v)} · ${T('pages_n', v.pdf.pages)}</span>
+<span class="tl-dlb"><a class="btn pri" href="${u('pdf')}" download="${f('pdf')}" ${lb('dl_pdf')}>PDF <small>(${mb(v.pdf.bytes)})</small></a><a class="btn" href="${u('docx')}" download="${f('docx')}" ${lb('dl_docx')}>Word <small>(${mb(v.docx.bytes)})</small></a><a class="btn" href="${u('txt')}" download="${f('txt')}" ${lb('dl_txt')}>TXT <small>(${mb(v.txt.bytes)})</small></a></span></li>`; }).join('')}</ul>
+<p class="muted small">${T('txt_note')}<br><span lang="ko">${esc(UI.txt_note.ko)}</span></p>
+<p class="small km-docx-note">${wcLink(T('docx_note'))}<br><span lang="ko">${wcLink(esc(UI.docx_note.ko))}</span></p>
+</div>`;
     const partsHtml = (m.parts || []).length ? `<span class="tl-dlp"><span class="tl-dlp-h">${T('dl_pdf_split')}<br><span lang="ko" class="muted small">${esc(UI.dl_pdf_split.ko)}</span></span>${m.parts.map(q => `<a class="btn" href="${base}-${q.n}.pdf?v=${m.src}" download="${esc(`${x.par.title} — ${x.b.title} (${UI.learn_talk.ko}) ${q.n}.pdf`)}">${T('dl_pdf_part', q.n)} <small>(${rng(q)} · ${T('pages_n', q.pages)} · ${mb(q.bytes)})</small></a>`).join('')}</span>` : '';
     return `<div class="learn km tl-dl" id="dl">
 <h2>${T('downloads')}</h2>
@@ -92,7 +103,7 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
       const UIx = k => (UI[un && UI[k + '_' + un] ? k + '_' + un : k] || {});
       fs.writeFileSync(path.join(out, id + '.export.json'), JSON.stringify({ id, title_my: x.par.title, title_ko: x.b.title, by: x.par.by || '', by_ko: x.b.byline || '', url: `https://dhammadana.kr/my/talk/${id}/`, register: L._register || '',
         ui: Object.fromEntries(['learn_talk', 'tl_desc', 'tl_ai_note', 'tl_nissaya', 'tl_vocab', 'tl_grammar', 'tl_by_sent', 'tl_title', 'orig_page', 'tl_myanmar', 'tl_license', 'tl_learned', 'tl_see', 'tl_pgno'].map(k => [k, UI[k] || {}]).concat([['tl_unit', UIx('tl_unit')], ['tl_count', UIx('tl_count')]])),
-        pos: POS, units: [titleUnit(x), ...units].map((u, i) => ({ n: i, title: !!u.title, pg: u.pg, rows: u.rows, d: chk(u) })) }, null, 0));
+        pos: POS, units: [titleUnit(x), ...units].map((u, i) => ({ n: i, ...(BOOKS[id].vol ? { ch: u.ch } : {}), title: !!u.title, pg: u.pg, rows: u.rows, d: chk(u) })), ...(BOOKS[id].vol ? { vols: volsOf(x, units) } : {}) }, null, 0));
     }
     const tu = titleUnit(x);
     const ok = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
