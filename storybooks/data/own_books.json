@@ -148,6 +148,10 @@
    {
     "story": "035-Vattaka.htm",
     "label": "35 Vaṭṭaka Jātaka"
+   },
+   {
+    "story": "036-Sakuna.htm",
+    "label": "36 Sakuṇa Jātaka"
    }
   ],
   "stories": {
@@ -3488,6 +3492,107 @@
      },
      {
       "img": "images/035-Vattaka-30.jpg"
+     }
+    ]
+   },
+   "036-Sakuna.htm": {
+    "file": "036-Sakuna.htm",
+    "title": "36 Sakuṇa Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/036-Sakuna-01.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-02.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-03.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-04.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-05.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-06.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-07.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-08.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-09.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-10.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-11.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-12.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-13.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-14.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-15.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-16.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-17.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-18.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-19.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-20.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-21.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-22.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-23.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-24.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-25.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-26.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-27.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-28.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-29.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-30.jpg"
+     },
+     {
+      "img": "images/036-Sakuna-31.jpg"
      }
     ]
    }
