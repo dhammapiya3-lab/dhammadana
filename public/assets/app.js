@@ -4605,6 +4605,10 @@ function initSimpleMine() {
   AL.sort(byRecent);
   const TS = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!/^dd-ttspos-/.test(k)) continue; const v = JSON.parse(localStorage.getItem(k) || 'null'); if (v && v.b && v.p) TS.push({ id: k.slice(10), ...v }); } } catch (e) {}
   TS.sort(byRecent);
+  // 그림책 이야기에서 읽다 만 것 (운영자 요청, 2026-12-24) — sbs-<책>.<이야기>. 첫 장면·끝까지 읽은 이야기는 뺌(그림책 폴더의 '이어 읽기' 줄과 같은 기준 sbLast)
+  const SS = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!/^dd-sbs-/.test(k)) continue; const v = JSON.parse(localStorage.getItem(k) || 'null'), id = k.slice(7), c = id.indexOf('.'); if (v && c > 0 && v.t && v.i > 0 && v.i < v.n - 1) SS.push({ id, sl: id.slice(0, c), st: id.slice(c + 1), ...v }); } } catch (e) {}
+  SS.sort(byRecent);
+  const G_ = g => ({ w: when(g), del: 'sb:' + g.id, nm: `그림책 「${g.t}」 이어 읽기`, html: sRow(`/simple/storybooks/read/?${new URLSearchParams({ b: g.sl, s: g.st })}`, [g.t, `그림책 이어 읽기: ${g.n}장면 가운데 ${g.i + 1}번째부터${g.b ? ' · ' + g.b : ''}`, g.d || ''], '🖼', 'sbres') });
   const R_ = h => ({ w: when(h), del: 'hist:' + h.id, nm: `『${h.t}』 이어 읽기`, html: sRow(`/simple/book/${h.id}/read/?p=${h.p}&r=1`, [h.t, `이어 읽기${h.ch ? ': ' + h.ch : ''}${h.pl ? ', ' + h.pl + '쪽' : ''}`, `${h.pct || 0}% · ${h.d || ''}`], '📖', 'resume') });
   const A_ = a => ({ w: when(a), del: 'ab:' + a.id, nm: `『${a.b}』 오디오북 이어 듣기`, html: sRow(`/simple/book/${a.id}/read/?audio=1`, [a.b, `오디오북 이어 듣기${a.ch ? ': ' + a.ch : ''}, ${sFmtT(a.t)}부터`, a.d || ''], '🎧', 'abres') });
   const S_ = a => ({ w: when(a), del: 'tts:' + a.id, nm: `『${a.b}』 TTS 이어 듣기`, html: sRow(`/simple/book/${a.id}/read/?listen=1&p=${a.p}&s=${a.s || 0}`, [a.b, `TTS 이어 듣기${a.ch ? ': ' + a.ch : ''}${a.pl ? ', ' + a.pl + '쪽' : ''}`, a.d || ''], '🔊', 'ttsres') });
@@ -4614,23 +4618,25 @@ function initSimpleMine() {
   if (f === 'read') { items = H.map(R_); label = `이어 읽기, 읽던 책 ${H.length}권`; stat = `읽던 책 ${H.length}`; }
   else if (f === 'tts') { items = TS.map(S_); label = `TTS 이어 듣기, 기기 목소리로 듣던 책 ${TS.length}권`; stat = `TTS로 듣던 책 ${TS.length}`; }
   else if (f === 'listen') { items = AL.map(A_).concat(TL.map(T_)).sort((x, y) => y.w - x.w); label = `음성 녹음 이어 듣기, 오디오북 ${AL.length}개, 법문 ${TL.length}개`; stat = `오디오북 ${AL.length} · 법문 ${TL.length}`; }
+  else if (f === 'sb') { items = SS.map(G_); label = `그림책 이어 읽기, 읽던 이야기 ${SS.length}편`; stat = `읽던 그림책 이야기 ${SS.length}`; }
   else if (f === 'bm') { items = B.map(M_); label = `책갈피 ${B.length}개`; stat = `책갈피 ${B.length}`; }
   else {
-    const last = [H[0] && R_(H[0]), TS[0] && S_(TS[0]), AL[0] && A_(AL[0]), TL[0] && T_(TL[0])].filter(Boolean).sort((x, y) => y.w - x.w)[0];
+    const last = [H[0] && R_(H[0]), TS[0] && S_(TS[0]), AL[0] && A_(AL[0]), TL[0] && T_(TL[0]), SS[0] && G_(SS[0])].filter(Boolean).sort((x, y) => y.w - x.w)[0];
     items = [];
     if (last) items.push({ ...last, html: last.html.replace(/<span class="s-ic" aria-hidden="true">[^<]*<\/span>/, '<span class="s-ic" aria-hidden="true">⏯</span>').replace(/(<span class="s-c s-c1[^"]*"[^>]*>)/, '$1<span class="sr">최근에 하던 것: </span>') });
     const F = (h, t, n, ic) => ({ html: sRow(h, [t, '폴더', n], ic, 'folder') });
     if (H.length) items.push(F('/simple/mine/read/', '이어 읽기', `읽던 책 ${H.length}권`, '📖'));
+    if (SS.length) items.push(F('/simple/mine/storybooks/', '그림책 이어 읽기', `읽던 이야기 ${SS.length}편`, '🖼'));
     if (TS.length) items.push(F('/simple/mine/tts/', 'TTS 이어 듣기', `기기 목소리로 듣던 책 ${TS.length}권`, '🔊'));
     if (AL.length || TL.length) items.push(F('/simple/mine/listen/', '음성 녹음 이어 듣기', [AL.length && `오디오북 ${AL.length}개`, TL.length && `법문 ${TL.length}개`].filter(Boolean).join(', '), '🎧'));
     if (B.length) items.push(F('/simple/mine/bm/', '책갈피', `${B.length}개`, '🔖'));
     // 불교 용어 책갈피도 내 서재에 (운영자 요청, 2026-12-15 — 단순 화면 용어 사전에서 ☆ 책갈피한 용어가 내 서재에 안 보이던 것; 목록은 /simple/terms/bm/)
     const TB = Array.isArray(store.get('tbm', [])) ? store.get('tbm', []) : [];
     if (TB.length) items.push(F('/simple/terms/bm/', '용어 책갈피', `불교 용어 ${TB.length}개`, '📚'));
-    label = '내 서재'; stat = `읽던 책 ${H.length} · TTS ${TS.length} · 음성 녹음 ${AL.length + TL.length} · 책갈피 ${B.length}${TB.length ? ` · 용어 ${TB.length}` : ''}`;
+    label = '내 서재'; stat = `읽던 책 ${H.length}${SS.length ? ` · 그림책 ${SS.length}` : ''} · TTS ${TS.length} · 음성 녹음 ${AL.length + TL.length} · 책갈피 ${B.length}${TB.length ? ` · 용어 ${TB.length}` : ''}`;
   }
   const acc = f ? '' : (ACC.token ? `<p class="s-acct-note">👤 ${esc(ACC.id)} 님으로 로그인되어 있습니다 — 다른 기기에서도 같은 아이디로 로그인하면 이 기록이 이어집니다. <a href="/simple/account/">내 계정</a></p>` : `<p class="s-acct-note">로그인하면 다른 기기에서도 이어 읽기·이어 듣기·책갈피가 이어집니다. <a href="/simple/account/">로그인 · 회원가입</a></p>`);  // 운영자 요청, 2026-11-18
-  root.innerHTML = acc + (items.length ? `<div class="s-tbl" style="--cols:minmax(0,2fr) minmax(0,2.4fr) minmax(0,1fr)">` + sHead(['이름', '어디', '언제']) + `<ul class="s-list" data-label="${esc(label)}">${items.map(x => x.html).join('')}</ul></div>` : '<p>아직 이 기기에서 읽거나 들은 책·법문이 없습니다. 책을 읽거나 법문·오디오북을 들으면 여기에 이어 읽을 곳·이어 들을 곳이 남습니다.</p>');
+  root.innerHTML = acc + (items.length ? `<div class="s-tbl" style="--cols:minmax(0,2fr) minmax(0,2.4fr) minmax(0,1fr)">` + sHead(['이름', '어디', '언제']) + `<ul class="s-list" data-label="${esc(label)}">${items.map(x => x.html).join('')}</ul></div>` : '<p>아직 이 기기에서 읽거나 들은 책·법문이 없습니다. 책·그림책 이야기를 읽거나 법문·오디오북을 들으면 여기에 이어 읽을 곳·이어 들을 곳이 남습니다.</p>');
   const eps = items.filter(x => x.ep);
   $$('.s-list > li.k-ep', root).forEach((li, i) => { const h = eps[i].ep; li.dataset.t = h.t; li.dataset.pl = h.pl; li.dataset.src = h.p || '/simple/talks/'; li.dataset.pos = h.pos || 0; });
   // 기록 지우기 (운영자 요청, 2026-11-19): 줄에서 Delete 키 → 그 줄 하나. 폴더 안에서는 '🗑 지울 기록 고르기'를 켜고
@@ -4723,6 +4729,7 @@ function sDelDo(d) {
   if (t === 'hist') store.set('hist', store.get('hist', []).filter(x => x.id !== v));
   else if (t === 'tts') store.set('ttspos-' + v, null);   // null 로 두어야 로그인한 다른 기기에서도 지워짐(동기화)
   else if (t === 'ab') store.set('abpos-' + v, null);
+  else if (t === 'sb') store.set('sbs-' + v, null);
   else if (t === 'ep') sHistDel(v);
   else if (t === 'bm') { const [id, pg] = v.split('|'); store.set('bm', bms().filter(m => !(m.id === id && String(m.p) === pg))); }
 }
