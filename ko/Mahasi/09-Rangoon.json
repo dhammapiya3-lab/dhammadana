@@ -1,0 +1,1025 @@
+[
+ {
+  "img": "images/09-Rangoon-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     311,
+     107,
+     490,
+     152
+    ],
+    "ko": "숲이 된 씨앗",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 48,
+    "grow": 3,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       80,
+       96,
+       722,
+       165
+      ],
+      "ko": "숲이 된 씨앗",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     104,
+     310,
+     155
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 7,
+    "dark": true,
+    "smooth": 55,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     490,
+     104,
+     723,
+     155
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 7,
+    "dark": true,
+    "smooth": 55,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     426,
+     363,
+     470,
+     382
+    ],
+    "ko": "양곤",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       424,
+       358,
+       472,
+       388
+      ],
+      "ko": "양곤",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     139,
+     411,
+     664,
+     443
+    ],
+    "ko": "마하시 사야도와 양곤의 수행 운동",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       139,
+       404,
+       664,
+       450
+      ],
+      "ko": "마하시 사야도와 양곤의 수행 운동",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     445,
+     90,
+     694,
+     179
+    ],
+    "ko": "양곤을 위한 큰 뜻",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       448,
+       101,
+       768,
+       168
+      ],
+      "ko": "양곤을 위한 큰 뜻",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     445,
+     203,
+     744,
+     378
+    ],
+    "ko": "• 우 트윈 경은 수도에 모실 청정한 명상 스승을 찾았습니다.  • 담마를 되살리고자 수행만을 위한 센터를 세웠습니다.  • 스승을 찾는 눈길은 북쪽의 한 조용한 마을을 향했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       450,
+       191,
+       770,
+       390
+      ],
+      "ko": "• 우 트윈 경은 수도에 모실 청정한\n명상 스승을 찾았습니다.\n\n• 담마를 되살리고자 수행만을 위한\n센터를 세웠습니다.\n\n• 스승을 찾는 눈길은 북쪽의\n한 조용한 마을을 향했습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     72,
+     109,
+     382,
+     184
+    ],
+    "ko": "세익쿤의 소바나 존자",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       75,
+       99,
+       384,
+       193
+      ],
+      "ko": "세익쿤의\n소바나 존자",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     72,
+     205,
+     381,
+     374
+    ],
+    "ko": "흔들림 없는 마음챙김이 배어 나오는 당당한 모습의 스승이었습니다.  고향 마을에서 조용히 가르쳤습니다.  맑은 눈길과 차분한 몸짓에서 수행의 깊이가 드러났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       75,
+       202,
+       386,
+       379
+      ],
+      "ko": "흔들림 없는 마음챙김이 배어 나오는\n당당한 모습의 스승이었습니다.\n\n고향 마을에서 조용히 가르쳤습니다.\n\n맑은 눈길과 차분한 몸짓에서\n수행의 깊이가 드러났습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     227,
+     6,
+     576,
+     38
+    ],
+    "ko": "두 세계, 하나의 담마",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       227,
+       0,
+       576,
+       45
+      ],
+      "ko": "두 세계, 하나의 담마",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     123,
+     58,
+     286,
+     82
+    ],
+    "ko": "세익쿤 마을",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       123,
+       52,
+       286,
+       88
+      ],
+      "ko": "세익쿤 마을",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     93,
+     82,
+     317,
+     126
+    ],
+    "ko": "홀로 하는 수행, 울창한 숲, 고요한 시골 꾸띠",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       80,
+       78,
+       336,
+       133
+      ],
+      "ko": "홀로 하는 수행, 울창한 숲,\n고요한 시골 꾸띠",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     515,
+     58,
+     677,
+     82
+    ],
+    "ko": "수도 양곤",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       515,
+       52,
+       677,
+       88
+      ],
+      "ko": "수도 양곤",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     434,
+     82,
+     757,
+     126
+    ],
+    "ko": "북적이는 도시 사람들, 드넓은 터, 사사나를 향한 간절한 목마름",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       440,
+       78,
+       752,
+       133
+      ],
+      "ko": "북적이는 도시 사람들, 드넓은 터,\n사사나를 향한 간절한 목마름",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     446,
+     93,
+     709,
+     126
+    ],
+    "ko": "남쪽으로 가는 길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 31,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       446,
+       79,
+       709,
+       126
+      ],
+      "ko": "남쪽으로 가는 길",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     443,
+     134,
+     718,
+     214
+    ],
+    "ko": "1949년 소바나 존자는 마을을 떠나 양곤으로 향했습니다. 존자가 양곤에 이르자 사사나 예익타의 시대가 정식으로 열렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       432,
+       127,
+       731,
+       231
+      ],
+      "ko": "1949년 소바나 존자는 마을을 떠나\n양곤으로 향했습니다. 존자가 양곤에\n이르자 사사나 예익타의 시대가\n정식으로 열렸습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     67,
+     264,
+     138
+    ],
+    "ko": "사사나 예익타 센터의 모습",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       53,
+       280,
+       137
+      ],
+      "ko": "사사나 예익타\n센터의 모습",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     141,
+     256,
+     178
+    ],
+    "ko": "온전한 고요와 집중 수행에 맞추어 지었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       133,
+       282,
+       185
+      ],
+      "ko": "온전한 고요와 집중 수행에\n맞추어 지었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     184,
+     283,
+     242
+    ],
+    "ko": "• 연보라: 스님들의 고요한 처소 • 분홍: 여성 출가자들의 구역 • 하양: 재가 수행자들의 너른 시설",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       176,
+       286,
+       247
+      ],
+      "ko": "• 연보라: 스님들의 고요한 처소\n• 분홍: 여성 출가자들의 구역\n• 하양: 재가 수행자들의 너른 시설",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     245,
+     259,
+     267
+    ],
+    "ko": "한가운데: 신성한 시마(결계)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       241,
+       285,
+       271
+      ],
+      "ko": "한가운데: 신성한 시마(결계)",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     158,
+     278,
+     230
+    ],
+    "ko": "불어나는 연꽃",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 35,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       155,
+       296,
+       208
+      ],
+      "ko": "불어나는 연꽃",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     235,
+     299,
+     371
+    ],
+    "ko": "수행자는 빠르게 늘어났습니다.  겨우 스물다섯 명으로 시작한 수행은 금세 꽃피었습니다.  곧 수천 명이 센터로 모여들어, 한 고장의 수행법이 온 나라의 운동이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       209,
+       307,
+       393
+      ],
+      "ko": "수행자는 빠르게 늘어났습니다.\n\n겨우 스물다섯 명으로 시작한\n수행은 금세 꽃피었습니다.\n\n곧 수천 명이 센터로 모여들어,\n한 고장의 수행법이 온 나라의\n운동이 되었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     66,
+     242,
+     138
+    ],
+    "ko": "승가의 수레바퀴",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       78,
+       264,
+       131
+      ],
+      "ko": "승가의 수레바퀴",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     141,
+     258,
+     179
+    ],
+    "ko": "세 가지가 맞물려 이 운동을 이끌었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       134,
+       264,
+       186
+      ],
+      "ko": "세 가지가 맞물려\n이 운동을 이끌었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     104,
+     706,
+     146
+    ],
+    "ko": "1. 물질의 뒷받침 (우 트윈 경의 토대)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       525,
+       97,
+       720,
+       152
+      ],
+      "ko": "1. 물질의 뒷받침\n(우 트윈 경의 토대)",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     267,
+     200,
+     325
+    ],
+    "ko": "2. 정신의 이끎 (마하시 사야도의 청정한 방법)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       53,
+       258,
+       210,
+       334
+      ],
+      "ko": "2. 정신의 이끎\n(마하시 사야도의\n청정한 방법)",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     592,
+     267,
+     762,
+     325
+    ],
+    "ko": "3. 뜨거운 헌신 (재가 수행자들의 쉼 없는 수행)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       597,
+       258,
+       768,
+       334
+      ],
+      "ko": "3. 뜨거운 헌신\n(재가 수행자들의\n쉼 없는 수행)",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     339,
+     562,
+     370
+    ],
+    "ko": "제6차 결집",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       240,
+       332,
+       562,
+       377
+      ],
+      "ko": "제6차 결집",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     58,
+     371,
+     744,
+     413
+    ],
+    "ko": "통달한 스승으로 세계에 알려진 마하시 사야도는 뿟차까(질문자)로 뽑혔습니다. 그는 역사적인 결집을 이끌며, 테라와다 가르침의 청정함이 후대에 이어지도록 엄격히 살폈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       54,
+       367,
+       749,
+       419
+      ],
+      "ko": "통달한 스승으로 세계에 알려진 마하시 사야도는 뿟차까(질문자)로 뽑혔습니다.\n그는 역사적인 결집을 이끌며, 테라와다 가르침의 청정함이 후대에 이어지도록 엄격히 살폈습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     58,
+     299,
+     242,
+     331
+    ],
+    "ko": "온 세계로 번진 숲",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       62,
+       286,
+       352,
+       331
+      ],
+      "ko": "온 세계로 번진 숲",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     58,
+     334,
+     350,
+     390
+    ],
+    "ko": "• 뿌리는 미얀마를 넘어 멀리 뻗었습니다. • 스리랑카 스님들이 와서 수행법을 익혔습니다. • 전법 사절단이 끊임없이 떠나 온 세계에 담마 센터를 세웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       62,
+       327,
+       576,
+       400
+      ],
+      "ko": "• 뿌리는 미얀마를 넘어 멀리 뻗었습니다.\n• 스리랑카 스님들이 와서 수행법을 익혔습니다.\n• 전법 사절단이 끊임없이 떠나 온 세계에 담마 센터를 세웠습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     350,
+     352,
+     389,
+     371
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     350,
+     372,
+     576,
+     390
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Rangoon-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     270,
+     339,
+     531,
+     370
+    ],
+    "ko": "고요한 중심",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       270,
+       332,
+       531,
+       377
+      ],
+      "ko": "고요한 중심",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     96,
+     371,
+     706,
+     413
+    ],
+    "ko": "세계로 크게 뻗어 가는 가운데서도 사야도는 그 움직임에 흔들리지 않았습니다. 조용하고 우뚝한, 타고난 위엄을 지닌 모습으로 세상을 맑은 마음챙김에 붙들어 주었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       54,
+       367,
+       749,
+       419
+      ],
+      "ko": "세계로 크게 뻗어 가는 가운데서도 사야도는 그 움직임에 흔들리지 않았습니다.\n조용하고 우뚝한, 타고난 위엄을 지닌 모습으로 세상을 맑은 마음챙김에 붙들어 주었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

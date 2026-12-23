@@ -1,0 +1,893 @@
+[
+ {
+  "img": "images/08-U-Thwin-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     131,
+     78,
+     670,
+     125
+    ],
+    "ko": "사사나의 토대",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "grow": 6,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       131,
+       71,
+       670,
+       132
+      ],
+      "ko": "사사나의 토대",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     118,
+     338,
+     686,
+     402
+    ],
+    "ko": "마하시 사야도 위빳사나 명상 전통을 떠받치는 글과 도량, 두 기둥",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 6,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       112,
+       333,
+       691,
+       407
+      ],
+      "ko": "마하시 사야도 위빳사나 명상 전통을\n떠받치는 글과 도량, 두 기둥",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     437,
+     112,
+     747,
+     147
+    ],
+    "ko": "세익쿤으로 돌아오다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       437,
+       107,
+       747,
+       152
+      ],
+      "ko": "세익쿤으로 돌아오다",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     437,
+     163,
+     739,
+     357
+    ],
+    "ko": "마하시 사야도는 세익쿤 마을로 돌아와 위빳사나를 펴는 데 온 힘을 쏟았습니다.  관심이 커지자 진리를 구하는 사람들이 감당하기 어려울 만큼 늘어났습니다. 그 많은 수행자를 사야도 혼자서는 더 이상 이끌 수 없게 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       437,
+       163,
+       755,
+       357
+      ],
+      "ko": "마하시 사야도는 세익쿤 마을로 돌아와\n위빳사나를 펴는 데 온 힘을 쏟았습니다.\n\n관심이 커지자 진리를 구하는 사람들이\n감당하기 어려울 만큼 늘어났습니다.\n그 많은 수행자를 사야도 혼자서는\n더 이상 이끌 수 없게 되었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     67,
+     69,
+     357,
+     104
+    ],
+    "ko": "첫 지도자들",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       70,
+       61,
+       357,
+       110
+      ],
+      "ko": "첫 지도자들",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     363,
+     293,
+     744,
+     394
+    ],
+    "ko": "가르침을 이어 가기 위해 마하시 사야도는 경험 많은 제자들에게 일을 맡겼습니다. 사야 짠과 사야 쭈엣이 처음으로 깜맛타나 지도자가 되었습니다. 두 사람은 깊은 선의로 다른 이들의 위빳사나 수행을 이끄는 책임을 맡았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       365,
+       285,
+       755,
+       403
+      ],
+      "ko": "가르침을 이어 가기 위해 마하시 사야도는 경험 많은\n제자들에게 일을 맡겼습니다. 사야 짠과 사야 쭈엣이\n처음으로 깜맛타나 지도자가 되었습니다. 두 사람은\n깊은 선의로 다른 이들의 위빳사나 수행을 이끄는\n책임을 맡았습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     226,
+     69,
+     470,
+     106
+    ],
+    "ko": "중요한 청",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       226,
+       63,
+       470,
+       112
+      ],
+      "ko": "중요한 청",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     373,
+     293,
+     730,
+     394
+    ],
+    "ko": "확실한 기준이 필요하다고 느낀 두 지도자는 마하사띠빳타나 숫따를 두루 풀이한 책을 써 달라고 청했습니다. 앞으로 올 모든 수행자를 이끌 참된 담마의 믿음직한 의지처가 필요했던 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       374,
+       290,
+       752,
+       397
+      ],
+      "ko": "확실한 기준이 필요하다고 느낀 두 지도자는\n마하사띠빳타나 숫따를 두루 풀이한 책을 써 달라고\n청했습니다. 앞으로 올 모든 수행자를 이끌 참된\n담마의 믿음직한 의지처가 필요했던 것입니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     67,
+     69,
+     464,
+     106
+    ],
+    "ko": "마하사띠빳타나 숫따 닛사야",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       70,
+       63,
+       467,
+       110
+      ],
+      "ko": "마하사띠빳타나 숫따 닛사야",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     450,
+     157,
+     528,
+     181
+    ],
+    "ko": "빠리얏띠",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       448,
+       151,
+       530,
+       182
+      ],
+      "ko": "빠리얏띠",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     464,
+     181,
+     517,
+     195
+    ],
+    "ko": "(교학)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       456,
+       174,
+       522,
+       201
+      ],
+      "ko": "(교학)",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     613,
+     157,
+     690,
+     181
+    ],
+    "ko": "빠띠빳띠",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       611,
+       151,
+       693,
+       182
+      ],
+      "ko": "빠띠빳띠",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     621,
+     181,
+     678,
+     195
+    ],
+    "ko": "(수행)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       618,
+       174,
+       682,
+       201
+      ],
+      "ko": "(수행)",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     368,
+     293,
+     747,
+     354
+    ],
+    "ko": "사야도는 청을 받아들여 마하사띠빳타나 숫따 닛사야를 지었습니다. 간단한 안내서를 훌쩍 뛰어넘은 이 책은 기념비적인 걸작이 되어, 경전 용어의 정확한 뜻풀이와 위빳사나의 실제 수행을 막힘없이 이어 주었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       371,
+       284,
+       770,
+       402
+      ],
+      "ko": "사야도는 청을 받아들여 마하사띠빳타나 숫따\n닛사야를 지었습니다. 간단한 안내서를 훌쩍 뛰어넘은\n이 책은 기념비적인 걸작이 되어, 경전 용어의 정확한\n뜻풀이와 위빳사나의 실제 수행을 막힘없이\n이어 주었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     368,
+     354,
+     754,
+     373
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     368,
+     373,
+     720,
+     394
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     751,
+     354,
+     769,
+     374
+    ],
+    "ko": " ",
+    "cover": [
+     229,
+     201,
+     148
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     210,
+     69,
+     594,
+     102
+    ],
+    "ko": "두 가지 쓰임을 갖춘 걸작",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       210,
+       62,
+       594,
+       109
+      ],
+      "ko": "두 가지 쓰임을 갖춘 걸작",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     114,
+     138,
+     331,
+     168
+    ],
+    "ko": "빠리얏띠 (교학)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       114,
+       132,
+       331,
+       174
+      ],
+      "ko": "빠리얏띠 (교학)",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     466,
+     138,
+     693,
+     168
+    ],
+    "ko": "빠띠빳띠 (수행)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       466,
+       132,
+       693,
+       174
+      ],
+      "ko": "빠띠빳띠 (수행)",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     102,
+     198,
+     349,
+     373
+    ],
+    "ko": "• 옛 용어의 정확한 뜻풀이  • 글 속 쓰임새에 대한    깊이 있는 설명  • 경전 말씀의 비교",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       98,
+       198,
+       362,
+       373
+      ],
+      "ko": "• 옛 용어의 정확한 뜻풀이\n\n• 글 속 쓰임새에 대한\n   깊이 있는 설명\n\n• 경전 말씀의 비교",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     450,
+     198,
+     709,
+     394
+    ],
+    "ko": "• 단계별 위빳사나    수행 과정  • 실제 명상에 도움이 되는    믿음직하고 풍부한 길잡이  • 담마를 이루기 위한    참된 의지처",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 4,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       446,
+       188,
+       718,
+       397
+      ],
+      "ko": "• 단계별 위빳사나\n   수행 과정\n\n• 실제 명상에 도움이 되는\n   믿음직하고 풍부한 길잡이\n\n• 담마를 이루기 위한\n   참된 의지처",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     43,
+     53,
+     312,
+     82
+    ],
+    "ko": "1947년 8월, 사가잉",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       45,
+       46,
+       315,
+       87
+      ],
+      "ko": "1947년 8월, 사가잉",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     43,
+     346,
+     755,
+     418
+    ],
+    "ko": "글의 토대가 쓰이는 동안 도량의 토대도 모습을 갖추기 시작했습니다. 1947년 8월 우 트윈 경은 상부 미얀마로 갔습니다. 사가잉에 있는 딸의 집에 머무는 동안, 사사나를 위한 큰 뜻이 떠올랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       45,
+       338,
+       757,
+       425
+      ],
+      "ko": "글의 토대가 쓰이는 동안 도량의 토대도 모습을 갖추기 시작했습니다.\n1947년 8월 우 트윈 경은 상부 미얀마로 갔습니다. 사가잉에 있는\n딸의 집에 머무는 동안, 사사나를 위한 큰 뜻이 떠올랐습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     43,
+     53,
+     282,
+     82
+    ],
+    "ko": "1947년 11월 13일",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       45,
+       46,
+       315,
+       87
+      ],
+      "ko": "1947년 11월 13일",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     301,
+     130,
+     507,
+     146
+    ],
+    "ko": "붓다사사나 눅가하 협회",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "grow": 2,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       298,
+       123,
+       510,
+       150
+      ],
+      "ko": "붓다사사나 눅가하 협회",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     43,
+     346,
+     763,
+     419
+    ],
+    "ko": "우 트윈 경은 존경받는 지도자들과 붓다사사나 눅가하 협회를 세웠습니다. 초대 회장으로 뽑힌 우 트윈 경은 협회의 궁극적인 사명을 정했습니다. 사사나의 교학(빠리얏띠)과 수행(빠띠빳띠)을 함께 북돋우는 일이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       45,
+       338,
+       765,
+       425
+      ],
+      "ko": "우 트윈 경은 존경받는 지도자들과 붓다사사나 눅가하 협회를 세웠습니다.\n초대 회장으로 뽑힌 우 트윈 경은 협회의 궁극적인 사명을 정했습니다.\n사사나의 교학(빠리얏띠)과 수행(빠띠빳띠)을 함께 북돋우는 일이었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     43,
+     53,
+     277,
+     82
+    ],
+    "ko": "1948년 9월 6일",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       45,
+       46,
+       315,
+       87
+      ],
+      "ko": "1948년 9월 6일",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     43,
+     346,
+     755,
+     418
+    ],
+    "ko": "이 사명을 이루려면 넓은 터가 필요했습니다. 우 트윈 경은 아름다운 동산 5에이커를 아낌없이 보시했습니다. 이 뜻깊은 보시가 바로 지금 사사나 예익타가 서 있는 땅이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       45,
+       338,
+       757,
+       425
+      ],
+      "ko": "이 사명을 이루려면 넓은 터가 필요했습니다.\n우 트윈 경은 아름다운 동산 5에이커를 아낌없이 보시했습니다.\n이 뜻깊은 보시가 바로 지금 사사나 예익타가 서 있는 땅이 되었습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-U-Thwin-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     218,
+     26,
+     582,
+     58
+    ],
+    "ko": "하나 된 교학과 수행",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       218,
+       18,
+       582,
+       67
+      ],
+      "ko": "하나 된 교학과 수행",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     51,
+     365,
+     749,
+     427
+    ],
+    "ko": "서둘러 공사를 시작하여 사사나 예익타가 태어났습니다. 마하시 사야도의 믿음직한 저술과 우 트윈 경의 조직하는 안목이 함께 오래갈 안식처를 만들어, 부처님의 깊은 말씀과 삶을 바꾸는 수행을 온전히 하나로 이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       45,
+       356,
+       755,
+       435
+      ],
+      "ko": "서둘러 공사를 시작하여 사사나 예익타가 태어났습니다. 마하시 사야도의\n믿음직한 저술과 우 트윈 경의 조직하는 안목이 함께 오래갈 안식처를 만들어,\n부처님의 깊은 말씀과 삶을 바꾸는 수행을 온전히 하나로 이었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,510 @@
+[
+ {
+  "img": "images/07-Name-Mahasi-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     242,
+     370,
+     562,
+     408
+    ],
+    "ko": "이름의 유래",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       80,
+       362,
+       720,
+       414
+      ],
+      "ko": "이름의 유래",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     411,
+     723,
+     445
+    ],
+    "ko": "소바나 존자는 어떻게 ‘마하시 사야도’가 되었나",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       48,
+       407,
+       755,
+       449
+      ],
+      "ko": "소바나 존자는 어떻게 ‘마하시 사야도’가 되었나",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     574,
+     118,
+     726,
+     162
+    ],
+    "ko": "세익쿤 마을 사원에서",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       570,
+       114,
+       731,
+       171
+      ],
+      "ko": "세익쿤 마을\n사원에서",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     574,
+     173,
+     728,
+     338
+    ],
+    "ko": "소바나 존자는 사사나에 온 힘을 바쳤습니다. 위빳사나 명상을 가르치는 데 몰두하며 실제 수행을 이끌고, 담마에 관한 깊이 있는 책들을 썼습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       570,
+       176,
+       733,
+       350
+      ],
+      "ko": "소바나 존자는\n사사나에 온 힘을\n바쳤습니다. 위빳사나\n명상을 가르치는 데\n몰두하며 실제 수행을\n이끌고, 담마에 관한\n깊이 있는 책들을\n썼습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     94,
+     406,
+     707,
+     426
+    ],
+    "ko": "지혜가 널리 알려지자 그에게 배우려는 이들이 점점 줄지어 찾아왔습니다. 마을 사람들은 사원 이름을 따서 ‘마하시 존자’라 부르기 시작했고, 이것이 자연스레 이름난 호칭이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       64,
+       398,
+       736,
+       448
+      ],
+      "ko": "지혜가 널리 알려지자 그에게 배우려는 이들이 점점 줄지어 찾아왔습니다. 마을 사람들은\n사원 이름을 따서 ‘마하시 존자’라 부르기 시작했고, 이것이 자연스레 이름난 호칭이 되었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     426,
+     731,
+     442
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     66,
+     406,
+     738,
+     426
+    ],
+    "ko": "이름이 널리 알려졌어도 마하시 사야도는 주지(나야까)가 아니었습니다. 행정은 다른 스님이 맡고, 그는 오로지 깜맛타나(명상 주제)를 가르치는 스승으로서 사람들을 해탈로 이끌었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       61,
+       398,
+       741,
+       448
+      ],
+      "ko": "이름이 널리 알려졌어도 마하시 사야도는 주지(나야까)가 아니었습니다. 행정은 다른 스님이 맡고,\n그는 오로지 깜맛타나(명상 주제)를 가르치는 스승으로서 사람들을 해탈로 이끌었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     426,
+     717,
+     442
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     114,
+     360,
+     690,
+     389
+    ],
+    "ko": "사원의 이름은 거대한 북에서 나왔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       96,
+       353,
+       707,
+       394
+      ],
+      "ko": "사원의 이름은 거대한 북에서 나왔습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     392,
+     691,
+     438
+    ],
+    "ko": "길이가 9피트 가까이 되고 둘레는 10피트가 넘는 이 큰북을 두려면 스님 한 분의 꾸띠만 한 집이 필요했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18.5,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       96,
+       388,
+       706,
+       444
+      ],
+      "ko": "길이가 9피트 가까이 되고 둘레는 10피트가 넘는 이 큰북을 두려면\n스님 한 분의 꾸띠만 한 집이 필요했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     203,
+     42,
+     598,
+     88
+    ],
+    "ko": "이름의 뜻풀이",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       203,
+       36,
+       598,
+       95
+      ],
+      "ko": "이름의 뜻풀이",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     130,
+     93,
+     669,
+     138
+    ],
+    "ko": "미얀마에는 스님을 머무는 사원의 이름으로 부르는 전통이 있습니다. 이곳에 자리 잡은 사야도는 그 이름난 마하시 사야도가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       120,
+       87,
+       678,
+       143
+      ],
+      "ko": "미얀마에는 스님을 머무는 사원의 이름으로 부르는 전통이 있습니다.\n이곳에 자리 잡은 사야도는 그 이름난 마하시 사야도가 되었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     590,
+     174,
+     717,
+     197
+    ],
+    "ko": "마하 = 큰",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       584,
+       169,
+       723,
+       203
+      ],
+      "ko": "마하 = 큰",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     605,
+     333,
+     699,
+     355
+    ],
+    "ko": "시 = 북",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       597,
+       327,
+       707,
+       361
+      ],
+      "ko": "시 = 북",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     70,
+     406,
+     731,
+     426
+    ],
+    "ko": "라디오가 없던 시절, 이 큰북은 세익쿤 마을의 시계였습니다. 정확히 한낮에 북을 치면 깊은 울림이 마을 사람들을 예불 자리로 불러 모았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       64,
+       397,
+       736,
+       449
+      ],
+      "ko": "라디오가 없던 시절, 이 큰북은 세익쿤 마을의 시계였습니다.\n정확히 한낮에 북을 치면 깊은 울림이 마을 사람들을 예불 자리로 불러 모았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     86,
+     426,
+     720,
+     444
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     322,
+     381,
+     478,
+     403
+    ],
+    "ko": "큰북",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       304,
+       368,
+       496,
+       407
+      ],
+      "ko": "큰북",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     58,
+     405,
+     742,
+     438
+    ],
+    "ko": "오늘날 역사 깊은 마하시 큰북은 사원의 구족계 시마(결계) 안에 안전하게 모셔져 있습니다. 가장 높은 의식을 위해 봉헌된 이 전각은 큰북과 깊은 정신적 유산을 길이 이어 줍니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       32,
+       398,
+       768,
+       448
+      ],
+      "ko": "오늘날 역사 깊은 마하시 큰북은 사원의 구족계 시마(결계) 안에 안전하게 모셔져 있습니다.\n가장 높은 의식을 위해 봉헌된 이 전각은 큰북과 깊은 정신적 유산을 길이 이어 줍니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
