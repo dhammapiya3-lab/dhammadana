@@ -1,0 +1,682 @@
+[
+ {
+  "img": "images/Dhp-a-06-03-Channa-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     40,
+     700,
+     94
+    ],
+    "ko": "장로의 교만, 그리고 다시 일어선 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     34,
+     356,
+     72
+    ],
+    "ko": "‘나는 다른 이는 아무도 보지 못했다’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       40,
+       16,
+       500,
+       58
+      ],
+      "ko": "‘나는 다른 이는 아무도 보지 못했다’",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     72,
+     392,
+     168
+    ],
+    "ko": "찬나 장로는 부처님의 위대한 출가 때 함께한 동행이었습니다.\n함께한 이 내력은 큰 교만의 뿌리가 되었습니다.\n그는 자신이 남들보다, 특히 두 상수제자보다 낫다고 여겼고,\n자신만이 스승과 남달리 가깝다며 사리뿟따 장로와\n목갈라나 장로를 자주 헐뜯고 욕했습니다.\n그의 교만은 승가에 불화를 일으켰습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "keep": [
+     [
+      345,
+      154,
+      392,
+      168
+     ]
+    ],
+    "parts": [
+     {
+      "rect": [
+       40,
+       60,
+       520,
+       194
+      ],
+      "ko": "찬나 장로는 부처님의 위대한 출가 때 함께한 동행이었습니다.\n함께한 이 내력은 큰 교만의 뿌리가 되었습니다.\n그는 자신이 남들보다, 특히 두 상수제자보다 낫다고 여겼고,\n자신만이 스승과 남달리 가깝다며 사리뿟따 장로와\n목갈라나 장로를 자주 헐뜯고 욕했습니다.\n그의 교만은 승가에 불화를 일으켰습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     28,
+     412,
+     72
+    ],
+    "ko": "연민 어린 훈계",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      32,
+      32,
+      412,
+      70
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     78,
+     350,
+     330
+    ],
+    "ko": "비구들이 찬나 장로의 행동을\n스승께 말씀드렸습니다.\n찬나 장로가 자신과 남에게 끼치는\n해로움을 보신 부처님께서는 그를 불러\n공손하지 못함을 훈계하셨습니다.\n찬나 장로는 부처님 앞에서 잠시\n잠자코 있었지만, 그 교만은\n아직 길들지 않았습니다.\n그는 곧바로 다시\n장로들을 욕했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      32,
+      70,
+      364,
+      170
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     470,
+     30,
+     770,
+     74
+    ],
+    "ko": "귀담아듣지 않은 말씀",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      464,
+      34,
+      704,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     470,
+     80,
+     784,
+     360
+    ],
+    "ko": "부처님께서는 찬나 장로를 불러\n두 번, 세 번 거듭 훈계하셨습니다.\n그때마다 찬나 장로는\n맞서기를 그치지 않았습니다.\n스승께서 설하셨습니다.\n“찬나여, 두 상수제자는 그대에게\n좋은 벗이요 가장 훌륭한 사람이다.\n이처럼 좋은 이들을 벗으로 삼고\n오직 이런 이들을 따르라.”\n그러고는 그를 해로운 길에서 이끌어\n내시려 곧바로 가르침을 주셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      464,
+      72,
+      772,
+      202
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     194,
+     30,
+     606,
+     70
+    ],
+    "ko": "참된 벗에 대한 게송",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     144,
+     216,
+     500,
+     322
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "thr": 95,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     240,
+     212,
+     536,
+     326
+    ],
+    "ko": "나쁜 벗을 가까이하지 말고\n저열한 사람을 가까이하지 마라.\n좋은 벗을 가까이하고\n가장 훌륭한 사람을 가까이하라.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "patch": "fix/Dhammapada/patch/06-03-05.png",
+    "patch_rect": [
+     476,
+     208,
+     660,
+     332
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     280,
+     342,
+     520,
+     374
+    ],
+    "ko": "— 법구경 78",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       268,
+       342,
+       508,
+       374
+      ],
+      "ko": "— 법구경 78",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     552,
+     22,
+     778,
+     60
+    ],
+    "ko": "움직이지 않는 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       484,
+       12,
+       776,
+       54
+      ],
+      "ko": "움직이지 않는 마음",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     60,
+     778,
+     172
+    ],
+    "ko": "스승의 훈계와 게송을 바로 앞에서 듣고도\n찬나 장로의 교만은 꺾이지 않았습니다.\n그는 나가서 이전과 똑같이\n상수제자들을 계속 헐뜯고 욕했습니다.\n비구들이 이를 말씀드리자, 스승께서는\n다른 방법이 필요함을 아셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "keep": [
+     [
+      478,
+      128,
+      494,
+      150
+     ]
+    ],
+    "parts": [
+     {
+      "rect": [
+       484,
+       54,
+       788,
+       180
+      ],
+      "ko": "스승의 훈계와 게송을 바로 앞에서 듣고도\n찬나 장로의 교만은 꺾이지 않았습니다.\n그는 나가서 이전과 똑같이\n상수제자들을 계속 헐뜯고 욕했습니다.\n비구들이 이를 말씀드리자, 스승께서는\n다른 방법이 필요함을 아셨습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     58,
+     250,
+     126
+    ],
+    "ko": "마지막\n지혜로운 방편",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       44,
+       26,
+       256,
+       104
+      ],
+      "ko": "마지막\n지혜로운 방편",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     140,
+     230,
+     236
+    ],
+    "ko": "스승께서 말씀하셨습니다.\n“비구들이여, 내가 살아\n있는 동안은 그대들이\n찬나를 가르칠 수 없다.\n그러나 내가 떠난 뒤에는\n할 수 있다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       44,
+       106,
+       258,
+       244
+      ],
+      "ko": "스승께서 말씀하셨습니다.\n“비구들이여, 내가 살아\n있는 동안은 그대들이\n찬나를 가르칠 수 없다.\n그러나 내가 떠난 뒤에는\n할 수 있다.”",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     244,
+     230,
+     392
+    ],
+    "ko": "반열반이 다가오자 아난다\n존자가 찬나 장로를\n어떻게 대해야 할지\n여쭈었습니다.\n부처님께서는 ‘가장 무거운\n벌(brahmadaṇḍa)’을\n내리라는 마지막 분부를\n하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       44,
+       246,
+       246,
+       434
+      ],
+      "ko": "반열반이 다가오자 아난다\n존자가 찬나 장로를\n어떻게 대해야 할지\n여쭈었습니다.\n부처님께서는 ‘가장 무거운\n벌(brahmadaṇḍa)’을\n내리라는 마지막 분부를\n하셨습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     310,
+     400,
+     350
+    ],
+    "ko": "가장 무거운 침묵",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      38,
+      312,
+      300,
+      350
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     352,
+     770,
+     440
+    ],
+    "ko": "부처님의 반열반 뒤 아난다 장로는 찬나 장로를 불러 가장 무거운 벌을 알렸습니다.\n어떤 비구도 그와 말을 나누지 않게 된 것입니다. 이 따돌림은 앙갚음이 아니라, 교만을 꺾고\n제 행동의 결과를 보게 하려는 마지막 연민의 조치였습니다. 이제 그는 완전히 혼자였습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      38,
+      354,
+      758,
+      436
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     166,
+     14,
+     634,
+     56
+    ],
+    "ko": "“존자시여, 저를 망치지 마십시오”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     54,
+     354,
+     746,
+     436
+    ],
+    "ko": "벌을 들은 찬나 장로는 슬픔과 괴로움에 휩싸였습니다. 자기 행동의 무게와, 당연하게 여기던\n승가에서 따돌려진 무게가 한꺼번에 그를 덮쳤습니다. 부처님께서 계신 덕분에 세 번이나\n그 대가를 면했지만, 이제는 자기 자신을 마주해야 했습니다.\n그는 절망하여 울부짖었고, 마침내 오만이 꺾였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "parts": [
+     {
+      "rect": [
+       40,
+       352,
+       760,
+       442
+      ],
+      "ko": "벌을 들은 찬나 장로는 슬픔과 괴로움에 휩싸였습니다. 자기 행동의 무게와, 당연하게 여기던\n승가에서 따돌려진 무게가 한꺼번에 그를 덮쳤습니다. 부처님께서 계신 덕분에 세 번이나\n그 대가를 면했지만, 이제는 자기 자신을 마주해야 했습니다.\n그는 절망하여 울부짖었고, 마침내 오만이 꺾였습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     44,
+     420,
+     98
+    ],
+    "ko": "뉘우침의 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 42,
+    "wipe": [
+     [
+      42,
+      42,
+      262,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     116,
+     436,
+     420
+    ],
+    "ko": "깊은 뉘우침으로 달라진 찬나 장로는\n수행의 길에 온 힘을 쏟았습니다.\n소임을 충실히 다하고\n부처님의 가르침을 열심히 실천했습니다.\n홀로 떨어진 삶은 괴로웠지만\n제 몫을 했습니다. 교만을 떠받치던\n바깥의 버팀목이 사라지자,\n그는 오직 담마에만\n의지할 수밖에 없었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      42,
+      162,
+      408,
+      428
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     312,
+     740,
+     412
+    ],
+    "ko": "부지런하고 진실한 노력으로 찬나 장로는 오래지 않아\n자신이 오랫동안 가로막아 온 것을 이루었습니다. 모든 번뇌를 없애고\n궁극의 목표인 아라한과에 이르러, 무애해를 갖춘 온전히 깨달은 이가 되었습니다.\n교만한 비구는 더 이상 없었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      86,
+      312,
+      690,
+      402
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-03-Channa-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     44,
+     390,
+     92
+    ],
+    "ko": "마침내 알게 된 벗",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      38,
+      40,
+      330,
+      118
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     106,
+     396,
+     424
+    ],
+    "ko": "‘가장 무거운 벌’은 벌이 아니라\n지극한 연민의 행동이었으며,\n무엇이 필요한지 아신 스승의\n마지막 가르침이었습니다.\n동료들에게서 떨어지자 찬나 장로는\n마침내 게송에서 말한 ‘훌륭한 이들’,\n곧 마음챙김과 지혜, 그리고\n담마 자체를 벗으로\n찾을 수밖에 없었습니다.\n그렇게 하여 그는 스스로\n다시 일어섰습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      38,
+      130,
+      390,
+      402
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

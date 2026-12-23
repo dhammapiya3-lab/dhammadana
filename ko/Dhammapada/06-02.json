@@ -1,0 +1,774 @@
+[
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     150,
+     360,
+     214
+    ],
+    "ko": "훈계란 무엇인가",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 42,
+    "wipe": [
+     [
+      40,
+      130,
+      304,
+      246
+     ]
+    ],
+    "wgrow": 3,
+    "fs": 42,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     222,
+     360,
+     300
+    ],
+    "ko": "훈계를 받아들이는 지혜에 관한\n법구경 이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      44,
+      252,
+      340,
+      334
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     236,
+     38,
+     564,
+     86
+    ],
+    "ko": "시대를 넘어선 가르침",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      236,
+      38,
+      564,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     370,
+     740,
+     442
+    ],
+    "ko": "부처님께서는 지혜로운 이는 이끌어 주는 말을 귀하게 여기고,\n어리석은 이는 싫어한다고 가르치셨습니다. 이 진리는 게송 하나에 담겨 있으며,\n그것이 이 이야기의 핵심이 되는 가르침입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      96,
+      376,
+      704,
+      430
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     220,
+     350,
+     580,
+     448
+    ],
+    "ko": "“훈계하고 가르치며\n나쁜 일에서 막아 주어야 한다.\n그런 이는 참된 이들에게는 사랑받고\n참되지 못한 이들에게는 사랑받지 못한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      264,
+      364,
+      540,
+      448
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     302,
+     372,
+     336
+    ],
+    "ko": "끼따기리에서 시작된 이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 27,
+    "wipe": [
+     [
+      40,
+      314,
+      302,
+      346
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     337,
+     380,
+     446
+    ],
+    "ko": "이 게송은 앗사지와 뿌납바수 비구의 일에서\n나왔습니다. 그들은 상수제자들의 제자였으나\n부끄러움을 모르고 악했습니다. 비구 오백 명을\n거느리고 끼따기리에 살던 그들의 행동은\n머지않아 승가의 화합을 깨뜨리게 됩니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      40,
+      350,
+      376,
+      436
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     206,
+     32,
+     594,
+     72
+    ],
+    "ko": "화합이 깨진 승가",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      206,
+      32,
+      594,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     60,
+     370,
+     740,
+     444
+    ],
+    "ko": "이 비구들은 온갖 그릇된 행동을 했습니다. 꽃나무를 심고,\n재가자들의 신심을 해치면서 옳지 않은 방법으로 필수품을 얻었습니다.\n그들의 행동으로 더럽혀진 승원은 수행에 전념하는 이들이 살기에 알맞지 않은 곳이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      106,
+      376,
+      694,
+      438
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     270,
+     350,
+     306
+    ],
+    "ko": "떠나는 덕 있는 비구들",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      40,
+      314,
+      250,
+      346
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     308,
+     362,
+     440
+    ],
+    "ko": "그들의 행동으로 분위기가 몹시 흐려져\n바르게 사는 비구들은 더 이상 그곳에서\n지낼 수 없었습니다. 그들은 평화롭고\n올곧게 담마를 닦을 수 있는 곳을 찾아\n하나둘 끼따기리를 떠났습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      40,
+      350,
+      370,
+      436
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     370,
+     324,
+     770,
+     358
+    ],
+    "ko": "스승께 전해진 소식",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "wipe": [
+     [
+      490,
+      334,
+      776,
+      366
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     370,
+     358,
+     770,
+     447
+    ],
+    "ko": "끼따기리에서 벌어진 그릇된 행동과 덕 있는 비구들이\n떠난 일이 제따와나에 계신 부처님께 전해졌습니다.\n그들의 소행을 들으신 스승께서는 이런 행동이 계속되어서는\n안 되며 승가를 청정하게 해야 한다고 판단하셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      422,
+      370,
+      776,
+      440
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     350,
+     327,
+     770,
+     359
+    ],
+    "ko": "부름받은 상수제자들",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "wipe": [
+     [
+      416,
+      334,
+      776,
+      366
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     350,
+     358,
+     770,
+     447
+    ],
+    "ko": "이 위기를 풀기 위해 부처님께서는 두 상수제자를\n부르셨습니다. 엇나간 비구들을 바로잡고 승가의 질서를\n되찾는 조심스러운 일을 해내려면 그들의 지혜와\n능력이 필요하다는 것을 아셨기 때문입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      410,
+      370,
+      776,
+      440
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     532,
+     96,
+     780,
+     132
+    ],
+    "ko": "부처님의 분부",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      526,
+      118,
+      746,
+      150
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     532,
+     142,
+     788,
+     372
+    ],
+    "ko": "부처님께서는 분명히 이르셨습니다.\n“그대들의 말을 따르지 않는 이들은\n쫓아내고, 따르는 이들은\n훈계하고 가르쳐라.”\n지혜로운 훈계는 사람됨을\n가늠하는 시험이니,\n지혜로운 이에게는 사랑받고\n지혜 없는 이에게는 미움받는다고\n설명하셨습니다.\n바로 이때 이 게송을 읊으셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      526,
+      162,
+      768,
+      320
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     94,
+     58,
+     440,
+     94
+    ],
+    "ko": "질서를 되찾는 임무",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      104,
+      70,
+      346,
+      100
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     94,
+     98,
+     480,
+     214
+    ],
+    "ko": "부처님의 가르침과 담마의 권위를 지니고\n사리뿟따 장로와 목갈라나 장로는 끼따기리로\n떠났습니다. 그들이 맡은 일은 벌을 주는 데\n그치지 않고, 훈계하고 가르쳐서 마침내\n승가의 청정함을 지키는 것이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      90,
+      104,
+      372,
+      166
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     541,
+     116,
+     780,
+     182
+    ],
+    "ko": "훈계의 열매:\n받아들임",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      536,
+      128,
+      756,
+      190
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     541,
+     192,
+     788,
+     380
+    ],
+    "ko": "끼따기리에 도착한 상수제자들은\n비구들을 훈계하고 가르쳤습니다.\n어떤 이들은 지혜로운 말을 듣고\n자기 잘못을 깨달았습니다.\n그들은 장로들의 훈계를\n고맙게 받아들이고 곧바로\n행동을 고치기 시작하여\n참된 길로 돌아왔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      536,
+      196,
+      766,
+      328
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     541,
+     116,
+     780,
+     182
+    ],
+    "ko": "훈계의 열매:\n다른 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      536,
+      128,
+      756,
+      190
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     541,
+     192,
+     788,
+     370
+    ],
+    "ko": "다른 이들은 이 훈계를 듣고\n출가 생활이 자신에게 맞지\n않는다는 것을 깨달았습니다.\n그들은 그릇되게 계속 사느니\n가사를 벗고 재가의 삶으로\n돌아가는 떳떳한 길을\n택했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      536,
+      196,
+      752,
+      312
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     541,
+     116,
+     780,
+     182
+    ],
+    "ko": "훈계의 열매:\n꼭 필요한 추방",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      536,
+      128,
+      756,
+      190
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     541,
+     192,
+     788,
+     400
+    ],
+    "ko": "끝까지 맞서며 훈계를\n받아들이지도 행동을 고치지도\n않은 몇몇은 추방 갈마\n(pabbājanīyakamma)를\n받았습니다. 이 공식 절차는\n승가의 올곧음을 지키고,\n승가가 참된 수행자들의\n안식처로 남게 하는 데\n꼭 필요했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      536,
+      196,
+      766,
+      328
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     541,
+     112,
+     780,
+     148
+    ],
+    "ko": "펼쳐진 게송의 뜻",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 29,
+    "wipe": [
+     [
+      536,
+      154,
+      746,
+      190
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     541,
+     156,
+     788,
+     400
+    ],
+    "ko": "끼따기리에서 일어난 일은\n부처님의 가르침을 더없이\n잘 보여 줍니다. 똑같은 훈계가\n모두에게 주어졌습니다.\n들을 준비가 된 이들에게는\n행실을 바로잡게 하는\n값진 선물이었습니다.\n그렇지 않은 이들에게는\n반갑지 않은 간섭이었고,\n그들은 승가를\n떠나게 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      536,
+      196,
+      756,
+      344
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-02-Assaji-Punabbasu-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     250,
+     324,
+     550,
+     360
+    ],
+    "ko": "지혜의 표지",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      286,
+      330,
+      514,
+      364
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     364,
+     730,
+     440
+    ],
+    "ko": "이처럼 이 이야기는 훈계와 가르침을 기꺼이 받는 것이 지혜로운 이의 표지임을 보여 줍니다.\n바로잡아 주는 말을 반기는 것은 나약함의 표시가 아니라 성장의 바탕입니다.\n그것은 참된 이들이 소중히 여기는 것이며, 길에서 나아가는 데 꼭 필요한 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      126,
+      370,
+      674,
+      426
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
