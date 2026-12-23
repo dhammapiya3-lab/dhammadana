@@ -1,0 +1,327 @@
+[
+ {
+  "img": "images/17-Europe-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     263,
+     356
+    ],
+    "bbox": [
+     737,
+     1177,
+     1904,
+     1395
+    ],
+    "shape": "box",
+    "en": "Planting on the Dhamma in the West: The 1980 European Mission nS ion of Mahasi asi Sayadaw. adaw. visual 2 chronicle 5 of historic journey.",
+    "conf": 75
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-Europe-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     197,
+     50
+    ],
+    "bbox": [
+     261,
+     122,
+     1061,
+     641
+    ],
+    "shape": "bubble",
+    "en": "The To pes Gootprint. Ohe mission arrived in Jondon, establishing initial training grounds ds at Wat Buddhapadipa. ddhapa dipa. Ohe seed of Dhamma meets Western soil",
+    "conf": 38
+   }
+  ],
+  "loose": [
+   "43)"
+  ]
+ },
+ {
+  "img": "images/17-Europe-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     272,
+     353
+    ],
+    "bbox": [
+     585,
+     1147,
+     2096,
+     1412
+    ],
+    "shape": "box",
+    "en": "Ascending to the Highlands. Leaving the city, the Sayadaw journeyed north into the quiet isolation of the Scottish landscape for deeper cultivation.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-Europe-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     114,
+     287
+    ],
+    "bbox": [
+     281,
+     893,
+     939,
+     1273
+    ],
+    "shape": "bubble",
+    "en": "The Samye Lin de Retreat Six days of intensive ensive Vipassana ip assana practice. In deep stillness, unshakeable mindfulness takes root.",
+    "conf": 57
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-Europe-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     289,
+     57
+    ],
+    "bbox": [
+     602,
+     162,
+     2040,
+     400
+    ],
+    "shape": "box",
+    "en": "Expanding the Lineage. The Scottish course culminated in historic ordinations, formally passing the monastic robe to new practitioners on Western soil.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-Europe-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     293,
+     344
+    ],
+    "bbox": [
+     754,
+     1101,
+     1885,
+     1375
+    ],
+    "shape": "box",
+    "en": "The Birmingham Civic Base Moving south, the mission joined Dr. Rewata Dhamma transitioning from silent retreat to active public engagement",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "=2¢"
+  ]
+ },
+ {
+  "img": "images/17-Europe-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     541,
+     85
+    ],
+    "bbox": [
+     1587,
+     225,
+     2407,
+     506
+    ],
+    "shape": "box",
+    "en": "The Town Hall Discourse. AWestern Western civic space transformed into traditional Dnamma-sabha, inviting public inquiry and dialogue.",
+    "conf": 85
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-Europe-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     261,
+     38
+    ],
+    "bbox": [
+     721,
+     86,
+     1934,
+     334
+    ],
+    "shape": "box",
+    "en": "Establishing the Oakenholt Center. grand estate acquired to serve as permanent affiliated center for continuous Vipassana practice",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-Europe-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     165,
+     154
+    ],
+    "bbox": [
+     304,
+     476,
+     1015,
+     919
+    ],
+    "shape": "bubble",
+    "en": "The New Insight Association Founding an official institution at Oakenholt ensured the long- term capacity and structural survival of the lineage",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/17-Europe-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     227,
+     350
+    ],
+    "bbox": [
+     311,
+     1121,
+     2331,
+     1389
+    ],
+    "shape": "box",
+    "en": "The Four Pillars of the Mission. London: Initial Training. Scotland: Intensive Practice. Birmingham: Sls Discourse. Oakenholt: Permanent Establishment.",
+    "conf": 38
+   }
+  ],
+  "loose": [
+   "ery",
+   "<E2"
+  ]
+ },
+ {
+  "img": "images/17-Europe-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     305,
+     83
+    ],
+    "bbox": [
+     893,
+     248,
+     1749,
+     453
+    ],
+    "shape": "box",
+    "en": "Traversing raversing the Continent. From these British pillars the mission radiated out through the Netherlands, Germany, and France.",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "SSF"
+  ]
+ },
+ {
+  "img": "images/17-Europe-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     306,
+     395
+    ],
+    "bbox": [
+     661,
+     1306,
+     1980,
+     1471
+    ],
+    "shape": "box",
+    "en": "The Global Circuit Completed. The historic 1980 journey concluded, the Sayadaw returning home having successfully planted the Dhamma in the West.",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "AO,",
+   "CAN",
+   "Gys"
+  ]
+ }
+]

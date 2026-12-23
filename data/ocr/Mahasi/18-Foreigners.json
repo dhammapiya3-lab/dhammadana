@@ -1,0 +1,486 @@
+[
+ {
+  "img": "images/18-Foreigners-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Mahasi",
+   "Tradition",
+   "Goes",
+   "Global",
+   "The",
+   "Mahasi",
+   "Meditation",
+   "Center",
+   "transformed",
+   "local",
+   "devotion",
+   "into",
+   "global",
+   "phenomenon.",
+   "Watch",
+   "how",
+   "intense",
+   "spiritual",
+   "magnetism",
+   "necessitated",
+   "unprecedented",
+   "institutional",
+   "evolution.",
+   "THA"
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "international",
+   "seekers",
+   "arrived,",
+   "they",
+   "brought",
+   "unprecedented",
+   "questions.",
+   "Cross-cultural",
+   "teaching",
+   "created",
+   "profound",
+   "logistical",
+   "friction,",
+   "requiring",
+   "highly",
+   "systematic",
+   "response."
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "What",
+   "drew",
+   "the",
+   "world",
+   "Myanmar?",
+   "Pure",
+   "spiritual",
+   "resonance.",
+   "The",
+   "profound",
+   "clarity",
+   "Kammatthana",
+   "meditation",
+   "acted",
+   "undeniable",
+   "magnet",
+   "across",
+   "oceans."
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     225,
+     326
+    ],
+    "bbox": [
+     608,
+     909,
+     2129,
+     1356
+    ],
+    "shape": "bubble",
+    "en": "Language barriers threatened deep understanding. Pe Thin became the indispensable human infrastructure, accurately translating profound insights and bridging two entirely different worlds",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Foreigners-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "Dhamma",
+   "required",
+   "accessible",
+   "texts.",
+   "Translating",
+   "the",
+   "Progress",
+   "Insight",
+   "established",
+   "codified",
+   "roadmap,",
+   "allowing",
+   "foreign",
+   "seekers",
+   "navigate",
+   "their",
+   "practice",
+   "systematically."
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Spontaneous",
+   "questions",
+   "evolved",
+   "into",
+   "systematic",
+   "interviews.",
+   "This",
+   "rigorous",
+   "operational",
+   "process",
+   "guaranteed",
+   "every",
+   "foreign",
+   "seeker",
+   "received",
+   "exact,",
+   "customized",
+   "guidance",
+   "directly",
+   "from",
+   "the",
+   "Sayadaw."
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     208,
+     360
+    ],
+    "bbox": [
+     119,
+     989,
+     2318,
+     1356
+    ],
+    "shape": "bubble",
+    "en": "Engagement ment transcended scended casual inquiry. Westerne are rs committed fully, fully, ta ing higher ordination. The center evolved from temporary retreat intoa permanent crucible for international monastics,",
+    "conf": 54
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Foreigners-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     602,
+     311
+    ],
+    "bbox": [
+     1762,
+     893,
+     2493,
+     1121
+    ],
+    "shape": "bubble",
+    "en": "Patipatti",
+    "conf": 83
+   }
+  ],
+  "loose": [
+   "Pariyatti",
+   "Foreign",
+   "scholars",
+   "heavily",
+   "favored",
+   "theory.",
+   "Sayada",
+   "integrated",
+   "theoretical",
+   "mastery",
+   "(Pariyatti)",
+   "with",
+   "rigorous",
+   "practical",
+   "meditation",
+   "(Patipatti),",
+   "ensuring",
+   "complete,",
+   "balanced",
+   "understanding.",
+   "brilliantly",
+   "CGY"
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     210,
+     188
+    ],
+    "bbox": [
+     208,
+     69,
+     2417,
+     889
+    ],
+    "shape": "bubble",
+    "en": "WHO In the 1, Way eG? 2.007 EO",
+    "conf": 45
+   }
+  ],
+  "loose": [
+   "This",
+   "flawless",
+   "institutional",
+   "machinery",
+   "earned",
+   "unprecedented",
+   "global",
+   "recognition.",
+   "Mahasi",
+   "Sayadaw",
+   "was",
+   "officially",
+   "listed",
+   "global",
+   "registries,",
+   "rare",
+   "and",
+   "monumental",
+   "honor",
+   "for",
+   "Theravada",
+   "monk"
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "This",
+   "inclusion",
+   "was",
+   "never",
+   "pursuit",
+   "fame.",
+   "Instead,",
+   "served",
+   "metric",
+   "pre-eminent",
+   "distinction,",
+   "validating",
+   "the",
+   "center’s",
+   "structural",
+   "genius",
+   "the",
+   "world",
+   "stage."
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "wat",
+   "The",
+   "world",
+   "reached",
+   "back.",
+   "flow",
+   "international",
+   "letters",
+   "poured",
+   "in.",
+   "The",
+   "meditation",
+   "center",
+   "officially",
+   "functioned",
+   "global",
+   "hub",
+   "for",
+   "profound",
+   "Dhamma",
+   "inquiries.",
+   "endless"
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Every",
+   "translated",
+   "and",
+   "systematized",
+   "interview",
+   "served",
+   "one",
+   "ultimate",
+   "purpose.",
+   "Mahasi",
+   "Sayadaw",
+   "built",
+   "this",
+   "vast",
+   "infrastructure",
+   "specifically",
+   "permanently",
+   "safeguard",
+   "the",
+   "future",
+   "the",
+   "Sasana."
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     70,
+     45
+    ],
+    "bbox": [
+     73,
+     73,
+     721,
+     1038
+    ],
+    "shape": "bubble",
+    "en": "yf, eel Dye 1.4 wif Weed",
+    "conf": 35
+   }
+  ],
+  "loose": [
+   "Translation,",
+   "interviews,",
+   "and",
+   "ordination",
+   "were",
+   "never",
+   "isolated",
+   "events.",
+   "Together,",
+   "they",
+   "formed",
+   "deliberate,",
+   "highly",
+   "exportable",
+   "structural",
+   "blueprint",
+   "designed",
+   "for",
+   "exact",
+   "global",
+   "replication."
+  ]
+ },
+ {
+  "img": "images/18-Foreigners-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Mahasi",
+   "Sayadaw",
+   "transformed",
+   "local",
+   "roots",
+   "into",
+   "enduring",
+   "global",
+   "legacy.",
+   "His",
+   "perfectly",
+   "engineered",
+   "spiritual",
+   "infrastructure",
+   "ensures",
+   "that",
+   "universal",
+   "mindfulness",
+   "remains",
+   "accessible",
+   "the",
+   "world",
+   "forever."
+  ]
+ }
+]

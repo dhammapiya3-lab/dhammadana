@@ -1,0 +1,525 @@
+[
+ {
+  "img": "images/21-Passing-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "1982.",
+   "The",
+   "evening",
+   "begins",
+   "profound",
+   "quiet",
+   "the",
+   "Sasana",
+   "Yeiktha.",
+   "Mahasi",
+   "Sayadaw",
+   "rests",
+   "unshakeable",
+   "mindfulness",
+   "(sati),",
+   "embodying",
+   "the",
+   "Dhamma.",
+   "deep",
+   "stillness",
+   "settles",
+   "before",
+   "the",
+   "sudden",
+   "storm",
+   "impermanence",
+   "13,",
+   "Adeep",
+   "ulet",
+   "asana"
+  ]
+ },
+ {
+  "img": "images/21-Passing-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "physical",
+   "reality",
+   "anicca",
+   "(impermanence)",
+   "manifests.",
+   "severe",
+   "medical",
+   "crisis",
+   "strikes",
+   "Yet,",
+   "the",
+   "Sayadaw’s",
+   "posture",
+   "remains",
+   "perfectly",
+   "composed—towering",
+   "with",
+   "natural",
+   "dignity,",
+   "undisturbed",
+   "the",
+   "failing",
+   "the",
+   "physical",
+   "form.",
+   "OF)"
+  ]
+ },
+ {
+  "img": "images/21-Passing-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     204,
+     303
+    ],
+    "bbox": [
+     522,
+     969,
+     2119,
+     1313
+    ],
+    "shape": "box",
+    "en": "News spreads quietly but swiftly. Senior disciples and monastics mobilize immediately. Governed by strict monastic discipline, their movements are deliberate and graceful, gathering to attend to their master in his hour of need",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/21-Passing-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Medical",
+   "professionals",
+   "arrive",
+   "for",
+   "emergency",
+   "evaluation",
+   "Despite",
+   "the",
+   "urgency,",
+   "the",
+   "atmosphere",
+   "remains",
+   "grounded",
+   "deep",
+   "reverence.",
+   "Science",
+   "meets",
+   "unwavering",
+   "spiritual",
+   "composure",
+   "the",
+   "severity",
+   "the",
+   "crisis",
+   "assessed.",
+   "COD"
+  ]
+ },
+ {
+  "img": "images/21-Passing-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "CHK",
+   "The",
+   "decision",
+   "made.",
+   "ambulance",
+   "arrives",
+   "transfer",
+   "the",
+   "unconscious",
+   "Mahasi",
+   "Sayadaw",
+   "Rangoon",
+   "General",
+   "Hospital",
+   "The",
+   "journey",
+   "through",
+   "the",
+   "night",
+   "guarded",
+   "the",
+   "collective",
+   "mindfulness",
+   "and",
+   "silent",
+   "prayers",
+   "his",
+   "devoted",
+   "followers"
+  ]
+ },
+ {
+  "img": "images/21-Passing-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "August",
+   "14,",
+   "1982.",
+   "The",
+   "final",
+   "moments.",
+   "Mahasi",
+   "Sayadaw",
+   "passes",
+   "away",
+   "peacefully",
+   "His",
+   "departure",
+   "masterclass",
+   "his",
+   "own",
+   "teachings—a",
+   "flawless,",
+   "embrace",
+   "impermanence.",
+   "The",
+   "ofa",
+   "era",
+   "Stills.",
+   "quiet",
+   "great"
+  ]
+ },
+ {
+  "img": "images/21-Passing-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     190,
+     285
+    ],
+    "bbox": [
+     294,
+     866,
+     2347,
+     1322
+    ],
+    "shape": "box",
+    "en": "The body is returned to the Sasana Yeiktha. The monastery transforms from center of rigorous practice into focal point of profound grief, as the physical vessel of their beloved teacher comes home.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/21-Passing-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "period",
+   "State",
+   "and",
+   "public",
+   "mourning",
+   "begins.",
+   "The",
+   "nation",
+   "pauses",
+   "Devotees",
+   "from",
+   "all",
+   "walks",
+   "life",
+   "converge,",
+   "united",
+   "vast",
+   "sea",
+   "shared",
+   "reverence",
+   "and",
+   "collective",
+   "grief",
+   "oD,"
+  ]
+ },
+ {
+  "img": "images/21-Passing-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     222,
+     103
+    ],
+    "bbox": [
+     212,
+     255,
+     1223,
+     1203
+    ],
+    "shape": "box",
+    "en": "Organizing farewell worthy of giant Committees coordinate the massive logistics of the funeral procession ensuring every deliberate action honors his monumental contribution to the Theravada tradition. st",
+    "conf": 59
+   }
+  ],
+  "loose": [
+   "DIK"
+  ]
+ },
+ {
+  "img": "images/21-Passing-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "day",
+   "the",
+   "final",
+   "procession",
+   "arrives.",
+   "The",
+   "streets",
+   "Rangoon",
+   "transform",
+   "into",
+   "river",
+   "devotion.",
+   "grand,",
+   "solemn",
+   "march",
+   "carries",
+   "Mahasi",
+   "Sayadaw",
+   "toward",
+   "the",
+   "cremation",
+   "grounds.",
+   "INY",
+   "The"
+  ]
+ },
+ {
+  "img": "images/21-Passing-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "scale",
+   "devotion",
+   "Millions",
+   "line",
+   "the",
+   "streets.",
+   "Monks,",
+   "nuns,",
+   "and",
+   "laypeople",
+   "stand",
+   "shoulder-to-shoulder,",
+   "living",
+   "testament",
+   "the",
+   "countless",
+   "lives",
+   "transformed",
+   "his",
+   "teachings",
+   "line"
+  ]
+ },
+ {
+  "img": "images/21-Passing-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Arrival",
+   "the",
+   "cremation",
+   "grounds.",
+   "The",
+   "physical",
+   "form",
+   "Mahasi",
+   "Sayadaw",
+   "offered",
+   "the",
+   "flames.",
+   "Fire,",
+   "the",
+   "ultimate",
+   "symbol",
+   "dissolution",
+   "INY",
+   "completes",
+   "the",
+   "final",
+   "teaching",
+   "anicca"
+  ]
+ },
+ {
+  "img": "images/21-Passing-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "collective",
+   "final",
+   "homage.",
+   "moment",
+   "silence",
+   "sweeps",
+   "through",
+   "the",
+   "immense",
+   "crowd.",
+   "Gratitude",
+   "eclipses",
+   "grief",
+   "the",
+   "flames",
+   "rise,",
+   "honoring",
+   "lifetime",
+   "supreme",
+   "dedication",
+   "profound"
+  ]
+ },
+ {
+  "img": "images/21-Passing-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "1984:",
+   "The",
+   "grief",
+   "subsides;",
+   "the",
+   "mission",
+   "resumes.",
+   "The",
+   "global",
+   "mandate",
+   "expands",
+   "His",
+   "disciples",
+   "carry",
+   "the",
+   "torch",
+   "Vipassana",
+   "outward,",
+   "ensuring",
+   "his",
+   "profound",
+   "meditative",
+   "lineage",
+   "continues",
+   "branch",
+   "across",
+   "the",
+   "world",
+   "INA",
+   "resumes."
+  ]
+ },
+ {
+  "img": "images/21-Passing-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "SY.",
+   "his",
+   "closest",
+   "disciples",
+   "pass",
+   "into",
+   "the",
+   "Dhamma",
+   "remains",
+   "The",
+   "lineage",
+   "Mahasi",
+   "Sayadaw",
+   "stands",
+   "unshakeable—a",
+   "timeless",
+   "beacon",
+   "mindfulness,",
+   "lighting",
+   "the",
+   "path",
+   "for",
+   "come.",
+   "eventually",
+   "history,",
+   "liberation",
+   "generations",
+   "INZ"
+  ]
+ }
+]

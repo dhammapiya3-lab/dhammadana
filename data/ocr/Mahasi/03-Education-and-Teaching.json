@@ -1,0 +1,376 @@
+[
+ {
+  "img": "images/03-Education-and-Teaching-01-Original.jpg",
+  "size": [
+   2645,
+   1559
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Path",
+   "Mahasi",
+   "Journey",
+   "Preservation",
+   "and",
+   "Insight"
+  ]
+ },
+ {
+  "img": "images/03-Education-and-Teaching-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     69,
+     370
+    ],
+    "bbox": [
+     192,
+     1207,
+     1088,
+     1435
+    ],
+    "shape": "box",
+    "en": "Shin Sobhana mastered the foundational texts early, passing the rigorous Dhammacariya with distinction in 1941. 1941.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     478,
+     378
+    ],
+    "bbox": [
+     1561,
+     1207,
+     2457,
+     1435
+    ],
+    "shape": "box",
+    "en": "At the Taik-kyaung monastery, he meticulously trained new generation of monks, laying the groundwork for massive Theravada revival.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "PAG"
+  ]
+ },
+ {
+  "img": "images/03-Education-and-Teaching-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "illuminated",
+   "the",
+   "Buddha’s",
+   "root",
+   "This",
+   "profound",
+   "textual",
+   "discourses",
+   "through",
+   "architecture",
+   "allowed",
+   "him",
+   "the",
+   "Atthakatha",
+   "protect",
+   "the",
+   "pristine,",
+   "(Commentaries)",
+   "and",
+   "Tika",
+   "original",
+   "meaning",
+   "the",
+   "Dhamma.",
+   "(Sub-commentaries)."
+  ]
+ },
+ {
+  "img": "images/03-Education-and-Teaching-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     294,
+     101
+    ],
+    "bbox": [
+     922,
+     218,
+     1729,
+     598
+    ],
+    "shape": "box",
+    "en": "To preserve the teachings, thousands of monks convened in Yangon for the historic Sixth Council. Their monumental, shared task: to meticulously rehearse, verify, and purify the sacred texts for future generations.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Education-and-Teaching-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "echanics",
+   "Verific",
+   "by,",
+   "Vissajjaka",
+   "(Answerer):",
+   "Pucchaka",
+   "(Questioner):",
+   "Mahasi",
+   "rigorously",
+   "Bhaddanta",
+   "Vicittasarabhivamsa",
+   "provided",
+   "the",
+   "definitive,",
+   "flawless",
+   "responses,",
+   "cross-examined",
+   "the",
+   "assembly,",
+   "demanding",
+   "exact",
+   "scriptural",
+   "citations.",
+   "ensuring",
+   "immaculate",
+   "transmission",
+   "the",
+   "Dhamma.",
+   "Mechanics"
+  ]
+ },
+ {
+  "img": "images/03-Education-and-Teaching-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     298,
+     372
+    ],
+    "bbox": [
+     764,
+     1167,
+     1878,
+     1471
+    ],
+    "shape": "bubble",
+    "en": "Beyond oral rehearsal, he authored definitive translation and commentary on the Mahdsatipatthana Sutta. This masterwork unlocked the core text of mindfulness, bridging ancient Pali wisdom with accessible, living Vipassana practice.",
+    "conf": 45
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Education-and-Teaching-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     560,
+     85
+    ],
+    "bbox": [
+     1822,
+     228,
+     2473,
+     476
+    ],
+    "shape": "box",
+    "en": "In 1959, the scholar-monk crossed the ocean to Sri Lanka. This historic pilgrimage reunited two great Theravada traditions, sparking massive, island-wide revival of insight meditation.",
+    "conf": 88
+   }
+  ],
+  "loose": [
+   "Ne,"
+  ]
+ },
+ {
+  "img": "images/03-Education-and-Teaching-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ESS",
+   "iil",
+   "anh",
+   "ancient",
+   "footsteps,",
+   "honored",
+   "sacred",
+   "relics",
+   "and",
+   "established",
+   "meditation",
+   "centers",
+   "across",
+   "the",
+   "island.",
+   "His",
+   "journey",
+   "connected",
+   "the",
+   "revered",
+   "Cetiya,",
+   "the",
+   "rocky",
+   "heights",
+   "Kurunegala,",
+   "and",
+   "the",
+   "ancient",
+   "stone",
+   "temples",
+   "Pollonnaruwa."
+  ]
+ },
+ {
+  "img": "images/03-Education-and-Teaching-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "Aloka",
+   "Cave,",
+   "where",
+   "ancient",
+   "monastics",
+   "first",
+   "committed",
+   "the",
+   "oral",
+   "scriptures",
+   "writing,",
+   "Sayadaw",
+   "paid",
+   "profound",
+   "homage.",
+   "stood",
+   "exactly",
+   "where",
+   "physical",
+   "preservation",
+   "the",
+   "began."
+  ]
+ },
+ {
+  "img": "images/03-Education-and-Teaching-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Can",
+   "eneath",
+   "the",
+   "majestic",
+   "rock",
+   "temples",
+   "Dambulla,",
+   "guided",
+   "monks,",
+   "nuns,",
+   "and",
+   "lay",
+   "practitioners",
+   "alike.",
+   "His",
+   "clear,",
+   "systematic",
+   "instructions",
+   "cut",
+   "through",
+   "centuries",
+   "practice,",
+   "reawakening",
+   "direct",
+   "realization.",
+   "Beneath",
+   "forgotten",
+   "otten"
+  ]
+ },
+ {
+  "img": "images/03-Education-and-Teaching-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     72,
+     350
+    ],
+    "bbox": [
+     106,
+     1008,
+     565,
+     1448
+    ],
+    "shape": "bubble",
+    "en": "@he Scholar and Ghe Propagator",
+    "conf": 69
+   },
+   {
+    "seed": [
+     677,
+     336
+    ],
+    "bbox": [
+     2083,
+     1008,
+     2543,
+     1448
+    ],
+    "shape": "bubble",
+    "en": "Shin Sobhana’s legacy is perfectly balanced. balanced. As scholar, he fiercely protected the purity of the texts. As teacher, he breathed living, breathing realization back into the world.",
+    "conf": 58
+   }
+  ],
+  "loose": [
+   "(9)"
+  ]
+ }
+]

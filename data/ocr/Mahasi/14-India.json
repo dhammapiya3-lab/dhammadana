@@ -1,0 +1,505 @@
+[
+ {
+  "img": "images/14-India-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "INS",
+   "Returning",
+   "the",
+   "Dhamma",
+   "the",
+   "Motherland",
+   "Mission",
+   "Scope:",
+   "Trace",
+   "the",
+   "original",
+   "footsteps.",
+   "Forge",
+   "spiritual",
+   "diplomacy",
+   "with",
+   "Indian",
+   "leadership.",
+   "global",
+   "Vipassana",
+   "revival.",
+   "G2.",
+   "AS,",
+   "(2)",
+   "Buddha’s"
+  ]
+ },
+ {
+  "img": "images/14-India-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "First",
+   "Footsteps",
+   "Bustling",
+   "Calcutta",
+   "The",
+   "pilgrimage",
+   "began",
+   "amidst",
+   "the",
+   "density",
+   "Calcutta.",
+   "Here,",
+   "early",
+   "anthropological",
+   "observations",
+   "were",
+   "made,",
+   "noting",
+   "the",
+   "profound",
+   "diversity",
+   "the",
+   "Indian",
+   "populace",
+   "through",
+   "the",
+   "steady,",
+   "unbroken",
+   "lens",
+   "mindful",
+   "awareness."
+  ]
+ },
+ {
+  "img": "images/14-India-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     293,
+     349
+    ],
+    "bbox": [
+     658,
+     1137,
+     1984,
+     1399
+    ],
+    "shape": "box",
+    "en": "Grounding the Mission at Jetavana At the ancient Jetavana Monastery, diplomacy paused for devotion. Meditating where the Buddha once taught grounded the entire mission, bridging thousands of years of preserved Dhamma back to its geographic origin.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/14-India-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     78,
+     62
+    ],
+    "bbox": [
+     238,
+     198,
+     1223,
+     489
+    ],
+    "shape": "box",
+    "en": "Statesmanship Meets Spiritual Leadership In New Delhi, the pilgrimage entered the halls of power. The meeting with Prime Minister Nehru marked pivotal intersection: modern global diplomacy welcoming the ancient ambassadorial weight of the Theravada tradition.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/14-India-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     194,
+     340
+    ],
+    "bbox": [
+     304,
+     1065,
+     1187,
+     1326
+    ],
+    "shape": "box",
+    "en": "The Gift: The Complete Pali Canon.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     516,
+     325
+    ],
+    "bbox": [
+     1465,
+     1065,
+     2344,
+     1326
+    ],
+    "shape": "box",
+    "en": "The Significance: Asymbolic and literal return of the Buddha Dhamma to India. Myanmar presented the meticulously preserved teachings back to the motherland.",
+    "conf": 85
+   }
+  ],
+  "loose": [
+   "Exchange",
+   "Ancient",
+   "Wisdom",
+   "ant"
+  ]
+ },
+ {
+  "img": "images/14-India-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     108,
+     91
+    ],
+    "bbox": [
+     248,
+     235,
+     668,
+     1203
+    ],
+    "shape": "box",
+    "en": "Sowing the Seeds of Mindfulness Beyond diplomacy, the mission required active instruction. In the capital, Sayadaw systematically promoted Vipassana, guiding diverse groups of laypeople in the precise, moment-to-moment awareness that defines the tradition.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/14-India-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     528,
+     295
+    ],
+    "bbox": [
+     1491,
+     956,
+     2374,
+     1253
+    ],
+    "shape": "box",
+    "en": "Shifting Toward Monastic Heritage The journey transitioned from the bustling political centers to the quiet isolation of the ancient monastic caves Here, the pilgrimage became study in architectural devotion and historical preservation",
+    "conf": 42
+   }
+  ],
+  "loose": [
+   "alla"
+  ]
+ },
+ {
+  "img": "images/14-India-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     98,
+     99
+    ],
+    "bbox": [
+     248,
+     235,
+     668,
+     1203
+    ],
+    "shape": "box",
+    "en": "Honoring Monumental ax Devotion at Ellora Entering the architectural marvels of the Ellora caves, the mission paid homage to ancient monastic ingenuity. The towering rock-cut temples stood as monumental testaments to centuries of unwavering spiritual dedication",
+    "conf": 49
+   }
+  ],
+  "loose": [
+   "alla"
+  ]
+ },
+ {
+  "img": "images/14-India-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     532,
+     309
+    ],
+    "bbox": [
+     1501,
+     962,
+     2367,
+     1246
+    ],
+    "shape": "box",
+    "en": "Observing the Echoes of Ancient Art At Ajanta, spirituality met art history. Sayadaw closely observed the ancient murals, recognizing the deep artistic lineages that would eventually flow eastward to shape Myanmar’s own temple aesthetics.",
+    "conf": 75
+   }
+  ],
+  "loose": [
+   "alla",
+   "ats",
+   "als",
+   "‘ats"
+  ]
+ },
+ {
+  "img": "images/14-India-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     307,
+     133
+    ],
+    "bbox": [
+     929,
+     377,
+     1131,
+     612
+    ],
+    "shape": "bubble",
+    "en": "SSS “oS",
+    "conf": 46
+   }
+  ],
+  "loose": [
+   "Masterpiece",
+   "Encountered:",
+   "Padmapani",
+   "The",
+   "iconic",
+   "murals",
+   "Ajanta",
+   "revealed",
+   "profound",
+   "‘ats",
+   "stylistic",
+   "grace.",
+   "These",
+   "masterpieces",
+   "served",
+   "vital",
+   "historical",
+   "bridge,",
+   "illuminating",
+   "how",
+   "early",
+   "Buddhist",
+   "virtues",
+   "were",
+   "translated",
+   "into",
+   "visual",
+   "majesty."
+  ]
+ },
+ {
+  "img": "images/14-India-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     159,
+     326
+    ],
+    "bbox": [
+     278,
+     1038,
+     1098,
+     1253
+    ],
+    "shape": "bubble",
+    "en": "Ajanta Lineage: Ajanta Lineage: Soft contours, expressive eyes, and naturalistic warmth",
+    "conf": 96
+   },
+   {
+    "seed": [
+     525,
+     326
+    ],
+    "bbox": [
+     1557,
+     1038,
+     2374,
+     1243
+    ],
+    "shape": "bubble",
+    "en": "Pagan Evolution Pagan Evolution: Adaptation of elegant mudras and deep earth-tone palettes",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "The",
+   "anta-Pagan",
+   "The",
+   "shared",
+   "visual",
+   "vocabulary",
+   "proves",
+   "continuous,",
+   "flowing",
+   "Buddhist",
+   "artistry",
+   "across",
+   "the",
+   "Bay",
+   "heritage",
+   "Bengal.",
+   "flowing"
+  ]
+ },
+ {
+  "img": "images/14-India-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "LY,",
+   "xpanding",
+   "the",
+   "Network",
+   "Westward",
+   "‘The",
+   "pilgrimage",
+   "achieved",
+   "profound",
+   "spiritual",
+   "success",
+   "Bombay.",
+   "extending",
+   "the",
+   "network",
+   "the",
+   "western",
+   "coast,",
+   "the",
+   "mission",
+   "firmly",
+   "re-established",
+   "the",
+   "roots",
+   "Vipassana",
+   "practice",
+   "across",
+   "the",
+   "vast",
+   "Indian",
+   "subcontinent."
+  ]
+ },
+ {
+  "img": "images/14-India-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     116,
+     323
+    ],
+    "bbox": [
+     271,
+     982,
+     1118,
+     1253
+    ],
+    "shape": "box",
+    "en": "Blessing the Southern Coast The final stop in Madras marked the conclusion of the physical itinerary. Looking out across the ocean, blessings were offered before returning home, the Monumental mission in India successfully fulfilled.",
+    "conf": 59
+   }
+  ],
+  "loose": [
+   "Gyr",
+   "VAN"
+  ]
+ },
+ {
+  "img": "images/14-India-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     589,
+     110
+    ],
+    "bbox": [
+     1934,
+     278,
+     2443,
+     1184
+    ],
+    "shape": "box",
+    "en": "The Enduring Legacy of the Pilgrimage The journey forged lasting cultural bridge: 1. Diplomacy: Connecting modern statesmanship with ancient heritage. 2. Art: Documenting the shared visual lineage. 3. Revival: Igniting the global return of Vipassana mindfulness.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "33)",
+   "was"
+  ]
+ }
+]

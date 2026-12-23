@@ -1,0 +1,518 @@
+[
+ {
+  "img": "images/16-Indonesia-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     355,
+     44
+    ],
+    "bbox": [
+     684,
+     93,
+     1980,
+     344
+    ],
+    "shape": "bubble",
+    "en": "Wi Restoring the Sasana",
+    "conf": 48
+   },
+   {
+    "seed": [
+     318,
+     372
+    ],
+    "bbox": [
+     823,
+     1134,
+     1832,
+     1408
+    ],
+    "shape": "bubble",
+    "en": "Mast er’s bluepri for reviving an ancient lineage across the Javanese landscape. ndscape.",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Indonesia-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Mr.",
+   "Boon",
+   "Aun",
+   "answers",
+   "Mahasi",
+   "Sayadaw",
+   "awaits",
+   "with",
+   "the",
+   "calling.",
+   "unshakeable",
+   "mindfulness.",
+   "Master",
+   "shakeable"
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Graceful",
+   "Demeanor",
+   "The",
+   "fertile",
+   "soil",
+   "required",
+   "for",
+   "rigorous",
+   "monastic",
+   "Pioneer",
+   "spirit",
+   "wrapped",
+   "courtly",
+   "elegance.",
+   "discipline.",
+   "Graceful"
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Intensive",
+   "Training",
+   "The",
+   "Precise,",
+   "deliberate",
+   "transmission",
+   "the",
+   "Dhamma.",
+   "Effort:",
+   "Unwavering",
+   "dedication",
+   "the",
+   "meditation",
+   "method.",
+   "The",
+   "Master’s",
+   "The"
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ANS",
+   "The",
+   "mind",
+   "expands",
+   "beyond",
+   "worldly",
+   "confines.",
+   "Clear,",
+   "unshakable",
+   "awareness",
+   "achieved.",
+   "ing",
+   "Liberat"
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Mr.",
+   "Boon",
+   "Aun",
+   "departs.",
+   "Venerable",
+   "Jinarakkhita",
+   "born.",
+   "The",
+   "lineage",
+   "formally",
+   "transferred",
+   "CY)"
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     241,
+     47
+    ],
+    "bbox": [
+     790,
+     149,
+     1852,
+     271
+    ],
+    "shape": "box",
+    "en": "The Platform for Re Revival",
+    "conf": 96
+   },
+   {
+    "seed": [
+     235,
+     282
+    ],
+    "bbox": [
+     717,
+     883,
+     906,
+     965
+    ],
+    "shape": "box",
+    "en": "Ancient ncient aes Heritage",
+    "conf": 31
+   },
+   {
+    "seed": [
+     536,
+     282
+    ],
+    "bbox": [
+     1736,
+     879,
+     1928,
+     969
+    ],
+    "shape": "box",
+    "en": "Modern jodern Context",
+    "conf": 42
+   }
+  ],
+  "loose": [
+   "indonesian",
+   "Confronting",
+   "challenges",
+   "requires",
+   "foundation",
+   "built",
+   "ancient",
+   "truths",
+   "and",
+   "historical",
+   "precedents",
+   "contemporary"
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     328,
+     26
+    ],
+    "bbox": [
+     830,
+     36,
+     1812,
+     278
+    ],
+    "shape": "box",
+    "en": "Diagnostic: eee The Javanese Heritage",
+    "conf": 41
+   }
+  ],
+  "loose": [
+   "Ruined",
+   "stupas",
+   "Living",
+   "Sima",
+   "boundary",
+   "Lost",
+   "monastic",
+   "lineage",
+   "Active,",
+   "authorized",
+   "monastic",
+   "order.",
+   "Revival",
+   "Era:"
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     302,
+     67
+    ],
+    "bbox": [
+     833,
+     142,
+     1812,
+     493
+    ],
+    "shape": "box",
+    "en": "The Precedent Ancient historical ties provide the legal monastic framework to re-establish the order in modern Indonesia.",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Indonesia-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     352,
+     23
+    ],
+    "bbox": [
+     830,
+     36,
+     1812,
+     278
+    ],
+    "shape": "box",
+    "en": "he Sima: Ima: Guard ing the Root SEE",
+    "conf": 43
+   },
+   {
+    "seed": [
+     665,
+     195
+    ],
+    "bbox": [
+     1990,
+     612,
+     2539,
+     906
+    ],
+    "shape": "box",
+    "en": "Sacred acred Demarcation Stones separate the monastic realm from the worldly.",
+    "conf": 75
+   },
+   {
+    "seed": [
+     347,
+     411
+    ],
+    "bbox": [
+     998,
+     1329,
+     1647,
+     1445
+    ],
+    "shape": "box",
+    "en": "The anchor aR of the Sasanal Sasana di",
+    "conf": 54
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Indonesia-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     422,
+     355
+    ],
+    "bbox": [
+     860,
+     1137,
+     1782,
+     1448
+    ],
+    "shape": "box",
+    "en": "on portion Ren Rituals Living monks 4 breathe 3 life into 2£ the boundary. 3 Ancient 2 chants 2 so 8 formally 2 3 anchor 2 ce} the order into Javanese soil.",
+    "conf": 44
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Indonesia-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     159,
+     306
+    ],
+    "bbox": [
+     136,
+     972,
+     982,
+     1359
+    ],
+    "shape": "box",
+    "en": "Empowering Local Autonomy Asealed Sima creates an independent Sangha. The Indonesian order is now self-sustaining and fully authorized.",
+    "conf": 83
+   }
+  ],
+  "loose": [
+   "gE,",
+   "ALY"
+  ]
+ },
+ {
+  "img": "images/16-Indonesia-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     242,
+     48
+    ],
+    "bbox": [
+     747,
+     86,
+     1894,
+     238
+    ],
+    "shape": "box",
+    "en": "The Anatomy of Revival",
+    "conf": 97
+   },
+   {
+    "seed": [
+     538,
+     128
+    ],
+    "bbox": [
+     1637,
+     390,
+     2212,
+     512
+    ],
+    "shape": "box",
+    "en": "Branches: Dynamic Propagation",
+    "conf": 96
+   },
+   {
+    "seed": [
+     502,
+     266
+    ],
+    "bbox": [
+     1455,
+     856,
+     2139,
+     949
+    ],
+    "shape": "box",
+    "en": "Libe Insight",
+    "conf": 55
+   },
+   {
+    "seed": [
+     504,
+     366
+    ],
+    "bbox": [
+     1623,
+     1141,
+     2093,
+     1270
+    ],
+    "shape": "box",
+    "en": "Roots: Sima Monastic Ritual",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/16-Indonesia-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     590,
+     330
+    ],
+    "bbox": [
+     1696,
+     1032,
+     2516,
+     1359
+    ],
+    "shape": "box",
+    "en": "Legacy acy of the Flying Monk Venerable Jinarakkhita carries the Dhamma across the archipelago. IME Master's vers vision, fully reel zed.",
+    "conf": 39
+   }
+  ],
+  "loose": [
+   "are"
+  ]
+ }
+]

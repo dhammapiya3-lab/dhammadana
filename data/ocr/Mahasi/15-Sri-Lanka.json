@@ -1,0 +1,393 @@
+[
+ {
+  "img": "images/15-Sri-Lanka-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     220,
+     151
+    ],
+    "bbox": [
+     519,
+     413,
+     1319,
+     916
+    ],
+    "shape": "box",
+    "en": "The Arrival in Sri Lanka Mahasi Sayadaw journeyed to the historic cradle of Theravada Buddhism. His mission was to bridge ancient heritage with the modern revival of insight meditation, requiring profound spiritual fortitude and strategic foresight.",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     582,
+     79
+    ],
+    "bbox": [
+     1637,
+     212,
+     2430,
+     582
+    ],
+    "shape": "box",
+    "en": "Establishing the Grand Headquarters To anchor the revival of meditation practice, centralized base was essential. The headquarters served as the strategic core, designed to organize resources, coordinate monks, and radiate the Dhamma outward across Sri Lanka.",
+    "conf": 90
+   }
+  ],
+  "loose": [
+   "‘ae"
+  ]
+ },
+ {
+  "img": "images/15-Sri-Lanka-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     361,
+     303
+    ],
+    "bbox": [
+     903,
+     916,
+     1739,
+     1283
+    ],
+    "shape": "box",
+    "en": "Stations for the Three Masters The spatial layout mirrored the spiritual hierarchy. Novices and practitioners progressed through dedicated stations. Three master teachers oversaw the practice, with Mahasi Sayadaw at the pinnacle, ensuring absolute purity and consistency of the meditation method.",
+    "conf": 80
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     107,
+     57
+    ],
+    "bbox": [
+     139,
+     139,
+     936,
+     529
+    ],
+    "shape": "box",
+    "en": "Opening Ceremony of the Main Hall The consecration of the main hall formalized the mission. This ceremonial opening gathered devotees and monks, creating unified monastic community ready to spread the profound practice of insight meditation.",
+    "conf": 85
+   }
+  ],
+  "loose": [
+   "OLY"
+  ]
+ },
+ {
+  "img": "images/15-Sri-Lanka-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     307,
+     289
+    ],
+    "bbox": [
+     883,
+     896,
+     1756,
+     1296
+    ],
+    "shape": "box",
+    "en": "The Strategic Network of Branch Centers. rs. From the central headquarters, the teaching method expanded rapidly. vast network of branch centers took root across Sri Lanka, turni isolated practice into unified, island-wide movement of mindfulness.",
+    "conf": 80
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     581,
+     55
+    ],
+    "bbox": [
+     1650,
+     155,
+     2493,
+     546
+    ],
+    "shape": "box",
+    "en": "Inspection Tour of Regional Centers. Growth required strict oversight. Mahasi Sayadaw embarked on extensive regional tours, personally inspecting the branch centers. His towering presence and exacting standards ensured that the original purity of the meditation method was strictly preserved everywhere.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     387,
+     185
+    ],
+    "bbox": [
+     876,
+     532,
+     1772,
+     952
+    ],
+    "shape": "box",
+    "en": "Pilgrimage to Ancient Sites With the foundation undation secured, the mission’s focus turned inward toward history. ry. TI Sayadaw adaw began sacred pilgrimage to venerate te the ancient sites of Sri Lanka, honoring the very roots of the Therav vada lineage.",
+    "conf": 37
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     145,
+     303
+    ],
+    "bbox": [
+     132,
+     936,
+     1025,
+     1352
+    ],
+    "shape": "box",
+    "en": "Journey to the Alu vihara, The Sayadaw traveled to the Aloka Cave, site of profound historical weight. Entering the quiet stone sanctuary, he sat in deep meditation, direct fy connectin ng with the ancient space through unshakeable min ulness.",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     236,
+     53
+    ],
+    "bbox": [
+     403,
+     119,
+     2238,
+     460
+    ],
+    "shape": "box",
+    "en": "Honoring the Legacy of the Arahats Ancient Arahats inscribed the Pali Canon at Alu Vihara to preserve the Dhamma in text. Millennia later, Mahasi Sayadaw arrived to ensure those exact teachings were preserved through lived experience. The written word and the meditative practice perfectly reunited.",
+    "conf": 74
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     516,
+     68
+    ],
+    "bbox": [
+     1561,
+     106,
+     2513,
+     479
+    ],
+    "shape": "box",
+    "en": "Tra REET vel to the Royal City ty The pilgrimage ascended to Kandy, the Royal City. This journey represented movement from the ancient ascetic caves to the vibrant, living heart rto of Sri Lankan Buddhist devotion and heritage.",
+    "conf": 32
+   }
+  ],
+  "loose": [
+   "ONS"
+  ]
+ },
+ {
+  "img": "images/15-Sri-Lanka-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     258,
+     355
+    ],
+    "bbox": [
+     486,
+     1078,
+     2149,
+     1382
+    ],
+    "shape": "box",
+    "en": "Worshipping ng the Sacred Tooth Relic At the Temple of the Tooth, the Sayadaw paid ultimate homage. Adjusting his robes to bare one shoulder in the traditional mark of deep respect, he venerated the sacred relic, merging his quiet dignity with profound devotion.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Hospitality",
+   "the",
+   "Burmese",
+   "Nuns",
+   "The",
+   "mission",
+   "was",
+   "deeply",
+   "supported",
+   "the",
+   "female",
+   "monastic",
+   "community.",
+   "Burmese",
+   "Theravada",
+   "nuns",
+   "provided",
+   "unwavering",
+   "hospitality,",
+   "ensuring",
+   "the",
+   "monks",
+   "were",
+   "sustained",
+   "they",
+   "traveled,",
+   "seamlessly",
+   "linking",
+   "devotional",
+   "service",
+   "with",
+   "the",
+   "spread",
+   "the",
+   "Dhamma.",
+   "the"
+  ]
+ },
+ {
+  "img": "images/15-Sri-Lanka-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     592,
+     310
+    ],
+    "bbox": [
+     1822,
+     982,
+     2509,
+     1346
+    ],
+    "shape": "box",
+    "en": "The Scholarly Legacy of Daw Vicari Daw Vicari Viedir stood as pillar of both immense hospitality and deep scholastic achievement. Her vital contributions ensured that the mission was not only physically nourished but also intellectually anchored in the highest standards of Theravada scholarship.",
+    "conf": 78
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/15-Sri-Lanka-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     396,
+     35
+    ],
+    "bbox": [
+     817,
+     53,
+     1828,
+     453
+    ],
+    "shape": "box",
+    "en": "Cross-Lineage Companionship Mahasi Sayadaw’s journey was not merely about building centers; it was an act of profound unity. By intertwining the Myanmarese Theravada tradition with Sri Lankan heritage, he forged an unbreakable cross-lineage monastic companionship, bound together forever by the universal, living thread of mindfulness.",
+    "conf": 63
+   }
+  ],
+  "loose": []
+ }
+]

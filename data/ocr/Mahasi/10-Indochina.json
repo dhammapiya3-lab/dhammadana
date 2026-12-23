@@ -1,0 +1,433 @@
+[
+ {
+  "img": "images/10-Indochina-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     292,
+     173
+    ],
+    "bbox": [
+     807,
+     493,
+     1842,
+     1051
+    ],
+    "shape": "box",
+    "en": "The Great Convocation The Sixth Buddhist Council aimed to preserve the Dhamma. Originally national effort, the vision expanded globally, calling for unprecedented unity among all Theravada nations.",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "Gas"
+  ]
+ },
+ {
+  "img": "images/10-Indochina-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Expanding",
+   "the",
+   "Vision",
+   "united",
+   "Sangha",
+   "required",
+   "global",
+   "consensus.",
+   "Burmese",
+   "leaders",
+   "realized",
+   "purely",
+   "national",
+   "council",
+   "lacked",
+   "universal",
+   "authority.",
+   "Viet",
+   "They",
+   "resolved",
+   "invite",
+   "neighboring",
+   "nam",
+   "Buddhist",
+   "realms",
+   "authenticate",
+   "the",
+   "sacred",
+   "texts",
+   "together.",
+   "Cambodia"
+  ]
+ },
+ {
+  "img": "images/10-Indochina-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     320,
+     114
+    ],
+    "bbox": [
+     777,
+     255,
+     1871,
+     803
+    ],
+    "shape": "bubble",
+    "en": "The Diplomatic Mandate 22% four-member diplomatic mission was formed. Their mandate: travel to Thailand, Cambodia, and Vietnam to formally invite foreign Sangha members and secure their vital participation in the monumental Council.",
+    "conf": 49
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Indochina-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Distinguished",
+   "Envoy",
+   "The",
+   "delegation",
+   "Mahasi",
+   "Sayadaw.",
+   "Towering",
+   "with",
+   "quiet",
+   "dignity,",
+   "his",
+   "presence",
+   "exuded",
+   "deep",
+   "mindfulness.",
+   "Accompanied",
+   "esteemed",
+   "ministers",
+   "and",
+   "monastic",
+   "peers",
+   "draped",
+   "mauve",
+   "robes,",
+   "the",
+   "diplomatic",
+   "envoy",
+   "departed"
+  ]
+ },
+ {
+  "img": "images/10-Indochina-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     256,
+     142
+    ],
+    "bbox": [
+     803,
+     364,
+     1845,
+     1098
+    ],
+    "shape": "box",
+    "en": "NG) The Monarchy Debate In Thailand, cultural clash emerged. Officials questioned how newly independent, democratic Burma could legitimately sponsor grand Buddhist Council. Historically, only kings possessed the authority to undertake this sacred duty.",
+    "conf": 77
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Indochina-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     300,
+     270
+    ],
+    "bbox": [
+     668,
+     671,
+     1984,
+     1375
+    ],
+    "shape": "bubble",
+    "en": "Democratic Guardians of the Sasana The Burmese envoy gracefully countered. They explained that Burma’s democratic government and its devout citizens now collec- tively served as patrons of the Sasana, upholding the Dhamma with profound, unified reverence.",
+    "conf": 82
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Indochina-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     239,
+     376
+    ],
+    "bbox": [
+     701,
+     1098,
+     1947,
+     1481
+    ],
+    "shape": "box",
+    "en": "Prodigy of the Tipi To demonstrate their spiritual merit, the delegation highlighted prodigious Burmese monk who had memorized the entire Tipitaka. This astonishing feat deeply moved the Thai Sangha, validating Burma’s spiritual authority. ie",
+    "conf": 51
+   }
+  ],
+  "loose": [
+   "fev"
+  ]
+ },
+ {
+  "img": "images/10-Indochina-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     359,
+     95
+    ],
+    "bbox": [
+     704,
+     241,
+     1944,
+     628
+    ],
+    "shape": "box",
+    "en": "\"Securing the Thai Blessing Convinced by Burma’s profound devotion and monastic excellence, the Thai Sangharaja and royal officials granted their official blessing. Thailand pledged their most revered monks to support the great Council.",
+    "conf": 44
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Indochina-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     366,
+     82
+    ],
+    "bbox": [
+     704,
+     235,
+     1951,
+     628
+    ],
+    "shape": "box",
+    "en": "in Phnom Penh The mission proceeded to cambodia, In santo Phnom Penh, severe miscommunications caused logistical breakdowns. The expected royal welcome was absent, leaving the esteemed delegates stranded without transport in an unfamiliar city.",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Indochina-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     300,
+     105
+    ],
+    "bbox": [
+     701,
+     238,
+     1944,
+     631
+    ],
+    "shape": "box",
+    "en": "The Dietary Crisis Delays triggered critical crisis. Theravada monks cannot consume food after noon. As the sun climbed higher the mission raced against time to secure suitable meal before the strict midday deadline passed",
+    "conf": 46
+   }
+  ],
+  "loose": [
+   "ENG"
+  ]
+ },
+ {
+  "img": "images/10-Indochina-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     232,
+     83
+    ],
+    "bbox": [
+     704,
+     238,
+     1944,
+     631
+    ],
+    "shape": "box",
+    "en": "Sanctuary at Onnalon Monastery Just in time, they reached Onnalon Monastery. Cambodian monks warmly received them, providing alms and sanctuary. Despite the initial chaos, profound monastic brotherhood easily transcended the sudden logistical failures",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Indochina-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     268,
+     89
+    ],
+    "bbox": [
+     694,
+     235,
+     1944,
+     638
+    ],
+    "shape": "box",
+    "en": "\"Pronunciation Pitfalls During formal meetings, new hurdle arose. While sharing identical Pali texts, the distinct Thai, Knmer, and Burmese pronunciations caused widespread confusion. The shared language oft the Dhamma suddenly felt fragmented.",
+    "conf": 41
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Indochina-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     302,
+     348
+    ],
+    "bbox": [
+     496,
+     1032,
+     2162,
+     1375
+    ],
+    "shape": "box",
+    "en": "Mahasi Sayadaw’s Linguistic Rescue Mahasi Sayadaw calmly intervened. Sitting upright with perfect composure, he utilized written Pali and standardized classical articulation to bridge the gap. His Saas brilliance ensured flawless communication and mutual understanding.",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Indochina-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     309,
+     142
+    ],
+    "bbox": [
+     856,
+     350,
+     1779,
+     1101
+    ],
+    "shape": "bubble",
+    "en": "Architectural Wonders of Car Mission successful, the delegation toured Cambodia’s ancient marvels. Amidst majestic ruins and ancient forests, they reflected on the impermanence of mighty empires and the eternal endurance of the Dhamma NN",
+    "conf": 48
+   }
+  ],
+  "loose": [
+   "(os",
+   "VAG",
+   "SAS",
+   "AY,"
+  ]
+ },
+ {
+  "img": "images/10-Indochina-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     376,
+     143
+    ],
+    "bbox": [
+     364,
+     169,
+     2384,
+     1203
+    ],
+    "shape": "bubble",
+    "en": "Vietnam and the Royal Tomb The journey concluded in Vietnam ata historic royal tomb. Having successfully united the Southeast Asian Sangha, the mission returned home, paving the way for historic, internationally recognized Council.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ }
+]

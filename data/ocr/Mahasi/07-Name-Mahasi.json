@@ -1,0 +1,296 @@
+[
+ {
+  "img": "images/07-Name-Mahasi-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "GEN",
+   "The",
+   "Origins",
+   "Title:",
+   "How",
+   "Ashin",
+   "Sobhana",
+   "Became",
+   "Mahasi",
+   "Sayadaw",
+   "adaw",
+   "asi",
+   "YEN"
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "WAS",
+   "the",
+   "Seikkhun",
+   "village",
+   "monastery,",
+   "Venerable",
+   "Ashin",
+   "Sobhana",
+   "devoted",
+   "his",
+   "energy",
+   "the",
+   "Sasana",
+   "immersed",
+   "himself",
+   "teaching",
+   "Vipassana",
+   "meditation,",
+   "offering",
+   "practical",
+   "guidance",
+   "and",
+   "writing",
+   "profound",
+   "books",
+   "the",
+   "Dhamma"
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "wisdom",
+   "stream",
+   "seekers",
+   "lling",
+   "him",
+   "Venerable",
+   "Mahasi",
+   "after",
+   "the",
+   "monastery",
+   "itself,",
+   "organically",
+   "evolving",
+   "into",
+   "his",
+   "legendary",
+   "journeyed",
+   "from",
+   "him."
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Despite",
+   "his",
+   "fame,",
+   "Mahasi",
+   "was",
+   "the",
+   "Chief",
+   "While",
+   "monk",
+   "handled",
+   "duties,",
+   "served",
+   "purely",
+   "the",
+   "Kammatthana",
+   "Meditation",
+   "Teacher,",
+   "guiding",
+   "others",
+   "toward",
+   "liberation",
+   "spite",
+   "Sayadaw",
+   "not",
+   "Nayaka.",
+   "another"
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "monastery",
+   "derived",
+   "its",
+   "name",
+   "from",
+   "massive",
+   "drum.",
+   "Measuring",
+   "nearly",
+   "feet",
+   "long",
+   "with",
+   "circumference",
+   "over",
+   "feet,",
+   "the",
+   "great",
+   "artifact",
+   "required",
+   "shelter",
+   "the",
+   "exact",
+   "size",
+   "monk’s",
+   "kuti."
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     589,
+     171
+    ],
+    "bbox": [
+     1924,
+     562,
+     2397,
+     661
+    ],
+    "shape": "box",
+    "en": "Maha Great",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "Anatomy",
+   "Name",
+   "Burmese",
+   "tradition",
+   "names",
+   "monks",
+   "their",
+   "resident",
+   "monastery.",
+   "the",
+   "Sayadaw",
+   "settled",
+   "here,",
+   "became",
+   "the",
+   "legendary",
+   "Mahasi",
+   "Sayadaw."
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Before",
+   "modern",
+   "radios,",
+   "this",
+   "drum",
+   "was",
+   "Seikkhun’s",
+   "village",
+   "timepiece.",
+   "mid-day,",
+   "deep",
+   "resonance",
+   "called",
+   "the",
+   "local",
+   "community",
+   "gather",
+   "for",
+   "religious",
+   "worship.",
+   "munity",
+   "its",
+   "-day,",
+   "precisely",
+   "reli",
+   "this",
+   "drum",
+   "was"
+  ]
+ },
+ {
+  "img": "images/07-Name-Mahasi-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "(an",
+   "ESS",
+   "The",
+   "Great",
+   "Drum",
+   "Today,",
+   "the",
+   "historic",
+   "Mahasi",
+   "drum",
+   "rests",
+   "safely",
+   "within",
+   "the",
+   "monastery’s",
+   "Ordination",
+   "Sima.",
+   "This",
+   "consecrated",
+   "hall",
+   "dedicated",
+   "the",
+   "highest",
+   "ceremonies,",
+   "forever",
+   "linking",
+   "the",
+   "physical",
+   "artifact",
+   "with",
+   "profound",
+   "spiritual",
+   "legacy."
+  ]
+ }
+]

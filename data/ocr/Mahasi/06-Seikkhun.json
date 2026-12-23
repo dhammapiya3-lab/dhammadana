@@ -1,0 +1,283 @@
+[
+ {
+  "img": "images/06-Seikkhun-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Journey",
+   "the",
+   "Drum",
+   "Amids",
+   "Sayadaw",
+   "Legacy",
+   "How",
+   "Mindfulness",
+   "Forged",
+   "TOD",
+   "Mindfulness"
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     634,
+     123
+    ],
+    "bbox": [
+     2020,
+     380,
+     2536,
+     946
+    ],
+    "shape": "bubble",
+    "en": "Bombs rain near the peaceful Taung-waing-gale retreat. As the physical world descends into chaos, the Sangha is forced to evacuate. Yet, the monastic mind remains an unshakeable fortress.",
+    "conf": 90
+   }
+  ],
+  "loose": [
+   "December",
+   "1941.",
+   "War",
+   "shatters",
+   "Moulmein."
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     50,
+     64
+    ],
+    "bbox": [
+     142,
+     188,
+     1012,
+     582
+    ],
+    "shape": "box",
+    "en": "The Evacuation North. Escaping coastal bombing, the perilous journey tracks from Moulmein, through Mudon, toward the remote northern sanctuary of Seikkhun. physical and spiritual transit away from worldly chaos.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Moulmein"
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     499,
+     334
+    ],
+    "bbox": [
+     1610,
+     1045,
+     2569,
+     1405
+    ],
+    "shape": "box",
+    "en": "Stations overflowed. Trains packed with fleeing masses. The air grew thick with panic. Swirling currents of wartime anxiety gripped the populace, reflecting society entirely unmoored by the sudden invasion.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Seikkhun-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ati",
+   "State",
+   "Chaos",
+   "vs.",
+   "State",
+   "Left:",
+   "Reactive",
+   "fear.",
+   "The",
+   "mind",
+   "enslaved",
+   "Right:",
+   "Unshakeable",
+   "composure.",
+   "Deep",
+   "mindfulness",
+   "external",
+   "storms.",
+   "anchors",
+   "the",
+   "towering",
+   "presence",
+   "the",
+   "Sayadaw.",
+   "Chaos",
+   "Sati",
+   "the"
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "His",
+   "ancestral",
+   "village",
+   "offered",
+   "quiet",
+   "refuge.",
+   "Here",
+   "stood",
+   "modest",
+   "kuti,",
+   "sanctuary",
+   "where",
+   "external",
+   "noise",
+   "faded,",
+   "Arrival",
+   "Seikkhun.",
+   "allowing",
+   "the",
+   "profound",
+   "work",
+   "Vipassana",
+   "take",
+   "root."
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     77,
+     119
+    ],
+    "bbox": [
+     106,
+     321,
+     942,
+     1154
+    ],
+    "shape": "box",
+    "en": "The Gathering at the Kuti. While the world waged war outside, quiet revolution of consciousness mobilized within. Monastics and laypeople converged, drawn by the call of the great drum.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Seikkhun-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Intensive",
+   "Vipassana",
+   "Regimen:",
+   "Monks:",
+   "Strict",
+   "Vinaya",
+   "adherence,",
+   "continuous",
+   "observation",
+   "Nuns:",
+   "Dedicated",
+   "pacing,",
+   "highly",
+   "refined",
+   "focus.",
+   "Laypeople:",
+   "Bridging",
+   "profound",
+   "insight",
+   "with",
+   "daily",
+   "survival."
+  ]
+ },
+ {
+  "img": "images/06-Seikkhun-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Great",
+   "Drum",
+   "Echoes.",
+   "The",
+   "war",
+   "eventually",
+   "passed,",
+   "but",
+   "the",
+   "teachings",
+   "forged",
+   "Seikkhun",
+   "endured.",
+   "The",
+   "statuesque",
+   "monk",
+   "had",
+   "formalized",
+   "method",
+   "liberation",
+   "that",
+   "would",
+   "soon",
+   "resonate",
+   "across",
+   "the",
+   "globe."
+  ]
+ }
+]

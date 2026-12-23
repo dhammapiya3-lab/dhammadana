@@ -1,0 +1,434 @@
+[
+ {
+  "img": "images/12-Japan-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     362,
+     69
+    ],
+    "bbox": [
+     423,
+     106,
+     2324,
+     942
+    ],
+    "shape": "bubble",
+    "en": "The Bridge of Dhamma Mahasi Sayadaw and the Ie 1955 Mission to Establish Theravada in Japan",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-Japan-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "World",
+   "War",
+   "forged",
+   "unexpected",
+   "links",
+   "between",
+   "Japan",
+   "and",
+   "Burma.",
+   "1955,",
+   "dedicated",
+   "monastic",
+   "mission",
+   "from",
+   "Japan",
+   "arrived",
+   "Rangoon,",
+   "seeking",
+   "deeper",
+   "ties",
+   "with",
+   "the",
+   "Theravada",
+   "Sangha.",
+   "new",
+   "era",
+   "spiritual",
+   "exchange",
+   "was",
+   "seeded."
+  ]
+ },
+ {
+  "img": "images/12-Japan-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "profound",
+   "step,",
+   "visiting",
+   "Japanese",
+   "monks",
+   "transitioned",
+   "from",
+   "Mahayana",
+   "traditions",
+   "Theravada.",
+   "They",
+   "donned",
+   "the",
+   "mauve",
+   "robes",
+   "the",
+   "Sangha,",
+   "committing",
+   "strict",
+   "Vinaya",
+   "discipline",
+   "and",
+   "the",
+   "intensive",
+   "practice",
+   "Vipassana."
+  ]
+ },
+ {
+  "img": "images/12-Japan-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "collaborative",
+   "scheme",
+   "emerged.",
+   "Leaders",
+   "drafted",
+   "comprehensive",
+   "strategy",
+   "propagate",
+   "Theravada",
+   "teachings",
+   "across",
+   "Japan,",
+   "harmonizing",
+   "ancient",
+   "Burmese",
+   "spiritual",
+   "heritage",
+   "with",
+   "dedicated",
+   "Japanese",
+   "organization.",
+   "ALD",
+   "historic",
+   "Japan-Burma"
+  ]
+ },
+ {
+  "img": "images/12-Japan-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     369,
+     54
+    ],
+    "bbox": [
+     711,
+     102,
+     2549,
+     774
+    ],
+    "shape": "bubble",
+    "en": "To anchor this mission, artisans replicated Burma’s World Peace Pagoda on Japanese soil. Concurrently, they established the Moji kuti, creating tranquil, permanent sanctuary for pure Theravada practice.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-Japan-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "eminent",
+   "delegation",
+   "prepared",
+   "depart.",
+   "Towering",
+   "with",
+   "quiet",
+   "dignity,",
+   "Mahasi",
+   "Sayadaw",
+   "led",
+   "the",
+   "group.",
+   "His",
+   "presence",
+   "embodied",
+   "deep,",
+   "unshakeable",
+   "mindfulness,",
+   "ready",
+   "establish",
+   "the",
+   "Sasana",
+   "new",
+   "shores."
+  ]
+ },
+ {
+  "img": "images/12-Japan-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Arriving",
+   "Moji,",
+   "the",
+   "delegation",
+   "carefully",
+   "surveyed",
+   "the",
+   "landscape.",
+   "Amidst",
+   "rolling",
+   "hills",
+   "and",
+   "serene",
+   "forests,",
+   "Mahasi",
+   "Sayadaw",
+   "guided",
+   "the",
+   "selection",
+   "the",
+   "precise",
+   "sacred",
+   "grounds",
+   "required",
+   "for",
+   "the",
+   "new",
+   "temple."
+  ]
+ },
+ {
+  "img": "images/12-Japan-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Sangha",
+   "consecrated",
+   "the",
+   "Sima",
+   "boundary.",
+   "Through",
+   "ancient",
+   "chanting",
+   "and",
+   "precise",
+   "rituals,",
+   "they",
+   "established",
+   "pure",
+   "ordination",
+   "space,",
+   "ensuring",
+   "the",
+   "authentic",
+   "transmission",
+   "the",
+   "monastic",
+   "lineage",
+   "Japan."
+  ]
+ },
+ {
+  "img": "images/12-Japan-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "mission",
+   "achieved",
+   "legal",
+   "autonomy",
+   "Kyushu",
+   "The",
+   "mission",
+   "achieved",
+   "legal",
+   "autonomy",
+   "Kyushu",
+   "Island.",
+   "The",
+   "Japanese",
+   "government",
+   "officially",
+   "recognized",
+   "the",
+   "Theravada",
+   "Sangha,",
+   "securing",
+   "their",
+   "right",
+   "independently",
+   "practice,",
+   "ordain,",
+   "and",
+   "govern",
+   "the",
+   "new",
+   "monastic",
+   "community.",
+   "The"
+  ]
+ },
+ {
+  "img": "images/12-Japan-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Strategic",
+   "Planning",
+   "for",
+   "Propagation",
+   "With",
+   "the",
+   "foundation",
+   "secured,",
+   "leaders",
+   "held",
+   "deep",
+   "consultations",
+   "future",
+   "propagation.",
+   "They",
+   "outlined",
+   "long-term",
+   "strategies",
+   "share",
+   "the",
+   "Dhamma,",
+   "bridging",
+   "cultures",
+   "and",
+   "laying",
+   "the",
+   "groundwork",
+   "for",
+   "lasting",
+   "presence.",
+   "Moji"
+  ]
+ },
+ {
+  "img": "images/12-Japan-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "engaged",
+   "deeply",
+   "with",
+   "Japanese",
+   "Setting",
+   "aside",
+   "his",
+   "glasses",
+   "meditate,",
+   "investigated",
+   "Zen",
+   "practices",
+   "directly,",
+   "finding",
+   "profound",
+   "points",
+   "dialogue",
+   "between",
+   "Zen",
+   "mindfulness",
+   "and",
+   "Vipassana",
+   "insight.",
+   "Sayadaw",
+   "traditions."
+  ]
+ },
+ {
+  "img": "images/12-Japan-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Mission",
+   "complete,",
+   "the",
+   "delegation",
+   "returned",
+   "Burma.",
+   "They",
+   "left",
+   "behind",
+   "thriving",
+   "Sima,",
+   "revered",
+   "pagoda,",
+   "and",
+   "permanent",
+   "bridge",
+   "pure",
+   "Dhamma",
+   "connecting",
+   "the",
+   "two",
+   "nations",
+   "forever."
+  ]
+ }
+]
