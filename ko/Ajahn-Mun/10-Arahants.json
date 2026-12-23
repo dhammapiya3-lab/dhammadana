@@ -1029,12 +1029,6 @@
      ],
      [
       459,
-      211,
-      531,
-      237
-     ],
-     [
-      459,
       286,
       531,
       312
@@ -1057,6 +1051,31 @@
     "wcore": 14,
     "wgrow": 3,
     "wthr": 8,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      463,
+      214,
+      508,
+      233
+     ]
+    ],
+    "rect": [
+     463,
+     214,
+     508,
+     233
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcore": 28,
+    "wcut": true,
+    "wgrow": 2.5,
+    "wthr": 16,
     "shape": "box",
     "align": "center",
     "manual": true

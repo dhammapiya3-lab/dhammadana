@@ -538,6 +538,28 @@
    {
     "wipe": [
      [
+      596,
+      402,
+      616,
+      424
+     ]
+    ],
+    "rect": [
+     596,
+     402,
+     616,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
       138,
       363,
       662,

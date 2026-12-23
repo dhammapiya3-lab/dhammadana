@@ -5,22 +5,10 @@
    {
     "wipe": [
      [
-      302,
-      75,
-      365,
-      94
-     ],
-     [
       517,
       62,
       554,
       82
-     ],
-     [
-      115,
-      144,
-      157,
-      163
      ],
      [
       642,
@@ -30,7 +18,7 @@
      ]
     ],
     "rect": [
-     115,
+     517,
      62,
      726,
      202
@@ -65,16 +53,35 @@
     "manual": true
    },
    {
+    "patch": "fix/Ajahn-Mun/patch/12-01a.png",
+    "patch_rect": [
+     296,
+     68,
+     372,
+     103
+    ],
+    "rect": [
+     296,
+     68,
+     372,
+     103
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
     "wipe": [],
     "rect": [
-     291,
-     69,
-     376,
+     284,
+     66,
+     384,
      99
     ],
     "ko": "치앙마이",
     "align": "center",
-    "em": 15,
+    "em": 14,
     "dark": false,
     "shape": "box",
     "manual": true
@@ -83,9 +90,9 @@
     "wipe": [],
     "rect": [
      501,
-     57,
+     55,
      570,
-     86
+     84
     ],
     "ko": "라오스",
     "align": "center",
@@ -95,16 +102,35 @@
     "manual": true
    },
    {
+    "patch": "fix/Ajahn-Mun/patch/12-01b.png",
+    "patch_rect": [
+     106,
+     138,
+     167,
+     170
+    ],
+    "rect": [
+     106,
+     138,
+     167,
+     170
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
     "wipe": [],
     "rect": [
-     99,
-     138,
-     173,
-     167
+     96,
+     135,
+     176,
+     168
     ],
     "ko": "미얀마",
     "align": "center",
-    "em": 15,
+    "em": 14,
     "dark": false,
     "shape": "box",
     "manual": true
@@ -113,9 +139,9 @@
     "wipe": [],
     "rect": [
      630,
-     177,
+     175,
      738,
-     206
+     204
     ],
     "ko": "나콘파놈",
     "align": "center",
