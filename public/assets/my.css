@@ -833,3 +833,5 @@ sup.kn{font-size:.65em;color:var(--ink-soft);line-height:0;margin:0 1px}
 .km-v dl,.km-v dd{min-width:0;overflow-wrap:anywhere}
 .km-mrows select{max-width:100%}
 .km-mrows li{overflow-wrap:anywhere}
+.km-s,.km-st,.km-q{overflow-wrap:anywhere}
+@media (max-width:600px){.km-sec.km-order .km-tw{overflow-x:auto}}
