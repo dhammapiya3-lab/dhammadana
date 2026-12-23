@@ -1,14 +1,62 @@
-Dhammapada 04-11 14 장
-Dhammapada 05-01 15 장
-자동 검수: 문제 의심 0 곳
-R2 에 올림: 105 개 / 한글판 이야기 532 편
-새 그림책: 올린 그림 0 장
-공개 주소 확인: 200 404186바이트
-이야기 Dhammapada/04-11 {'pdf': 6986443, 'zip': 6705126, 'n': 14}
-이야기 Dhammapada/05-01 {'pdf': 9292337, 'zip': 9017608, 'n': 15}
-책 Dhammapada {'pdf': 366222698, 'pdfs': 49161628, 'zip': 365750998, 'stories': 48, 'n': 682}
-내려받기 파일: 3 묶음 새로 만듦
-글로 보기: 532 이야기
+After-Awakening 06-08-First-Teachings 15 장
+After-Awakening 12-Yasas-Going-Forth 11 장
+After-Awakening 13-14-Yasas-Parents 15 장
+After-Awakening 21-35-Miracles 13 장
+After-Awakening 36-38-Kassapa-Brothers 15 장
+After-Awakening 39-40-King-Bimbisara 12 장
+After-Awakening 41-42-Sariputta-and-Others 13 장
+Ajahn-Mun 09-Mind-Reading 10 장
+Ajahn-Mun 10-Arahants 14 장
+Ajahn-Mun 11-Ajahn-Sitha 15 장
+Ajahn-Mun 12-Disciples 9 장
+Dhammapada 04-08 15 장
+Dhammapada 05-05 12 장
+Dhammapada 05-06 14 장
+Dhammapada 05-07 14 장
+Mahasi 16-Indonesia 14 장
+Mahasi 17-Europe 12 장
+Mahasi 18-Foreigners 14 장
+검수 Mahasi/19-Nepal 06번 그림 상자1 [넘침] 한글이 상자에 다 들어가지 않음
+Mahasi 19-Nepal 12 장
+Mahasi 20-Rangoon 10 장
+Mahasi 21-Passing 15 장
+자동 검수: 문제 의심 1 곳
+R2 에 올림: 595 개 / 한글판 이야기 539 편
+새 그림책 올림: New-Jataka/035-Vattaka-en 30 장
+새 그림책 올림: New-Jataka/035-Vattaka 30 장
+새 그림책: 올린 그림 60 장
+공개 주소 확인: 200 1305484바이트
+이야기 After-Awakening/06-08-First-Teachings {'pdf': 16954066, 'zip': 16681316, 'n': 15}
+이야기 After-Awakening/12-Yasas-Going-Forth {'pdf': 13427393, 'zip': 13158697, 'n': 11}
+이야기 After-Awakening/13-14-Yasas-Parents {'pdf': 16411816, 'zip': 16140608, 'n': 15}
+이야기 After-Awakening/21-35-Miracles {'pdf': 14544802, 'zip': 14269672, 'n': 13}
+이야기 After-Awakening/36-38-Kassapa-Brothers {'pdf': 18698941, 'zip': 18417341, 'n': 15}
+이야기 After-Awakening/39-40-King-Bimbisara {'pdf': 15444441, 'zip': 15165257, 'n': 12}
+이야기 After-Awakening/41-42-Sariputta-and-Others {'pdf': 12896225, 'zip': 12610026, 'n': 13}
+책 After-Awakening {'pdf': 185943018, 'pdfs': 18476689, 'zip': 185628319, 'stories': 13, 'n': 164}
+이야기 Ajahn-Mun/09-Mind-Reading {'pdf': 9238031, 'zip': 8977178, 'n': 10}
+이야기 Ajahn-Mun/10-Arahants {'pdf': 15583365, 'zip': 15322402, 'n': 14}
+이야기 Ajahn-Mun/11-Ajahn-Sitha {'pdf': 18518619, 'zip': 18259407, 'n': 15}
+이야기 Ajahn-Mun/12-Disciples {'pdf': 9584829, 'zip': 9327495, 'n': 9}
+책 Ajahn-Mun {'pdf': 163177933, 'pdfs': 16700301, 'zip': 162872908, 'stories': 12, 'n': 154}
+이야기 Dhammapada/04-08 {'pdf': 9290870, 'zip': 9016950, 'n': 15}
+이야기 Dhammapada/05-05 {'pdf': 6589506, 'zip': 6314797, 'n': 12}
+이야기 Dhammapada/05-06 {'pdf': 8941529, 'zip': 8658658, 'n': 14}
+이야기 Dhammapada/05-07 {'pdf': 11236572, 'zip': 10955736, 'n': 14}
+책 Dhammapada {'pdf': 392169475, 'pdfs': 52181785, 'zip': 391684954, 'stories': 51, 'n': 722}
+이야기 Mahasi/16-Indonesia {'pdf': 17468600, 'zip': 17191898, 'n': 14}
+이야기 Mahasi/17-Europe {'pdf': 16324427, 'zip': 16056728, 'n': 12}
+이야기 Mahasi/18-Foreigners {'pdf': 15626579, 'zip': 15353522, 'n': 14}
+이야기 Mahasi/19-Nepal {'pdf': 15018335, 'zip': 14751500, 'n': 12}
+이야기 Mahasi/20-Rangoon {'pdf': 13329922, 'zip': 13067008, 'n': 10}
+이야기 Mahasi/21-Passing {'pdf': 18541629, 'zip': 18280819, 'n': 15}
+책 Mahasi {'pdf': 294104019, 'pdfs': 30180408, 'zip': 293765267, 'stories': 21, 'n': 243}
+이야기 New-Jataka/035-Vattaka {'pdf': 24386727, 'zip': 24203339, 'n': 30}
+책 New-Jataka {'pdf': 831653835, 'pdfs': 146497577, 'zip': 831210238, 'stories': 35, 'n': 1027}
+이야기 New-Jataka/035-Vattaka-en {'pdf': 24286322, 'zip': 24085356, 'n': 30}
+책 New-Jataka-en {'pdf': 831255242, 'pdfs': 147555809, 'zip': 830771461, 'stories': 35, 'n': 1027}
+내려받기 파일: 29 묶음 새로 만듦
+글로 보기: 541 이야기
 To https://github.com/dhammapiya3-lab/dhammadana
  ! [rejected]        storybooks -> storybooks (fetch first)
 error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
