@@ -21,3 +21,6 @@ def shape(sid,n,o,seed=None,tol=9,grow=3,warm=None):
     m=_cv.dilate(m,_cv.getStructuringElement(_cv.MORPH_ELLIPSE,(2*grow+1,)*2)); c=max(_cv.findContours(m,_cv.RETR_EXTERNAL,_cv.CHAIN_APPROX_NONE)[0],key=_cv.contourArea); c=_cv.approxPolyDP(c,0.6,True)[:,0]
     return [[int(x),int(y)] for x,y in c]
 def CARD(o,r,poly=None,f=1.0): return dict(stretch=[list(o),list(r)],poly=poly,f=f,rect=list(r),ko=' ',align='center')
+def scroll(o,w=17,a=13,b=13):
+    """두루마리 모양: 양쪽 막대는 온 높이, 종이는 위 a·아래 b 만큼 안쪽. 새 종이가 옛 막대 끝까지 덮게 새 네모를 위아래로 넉넉히"""
+    x0,y0,x1,y1=o; return [[x0,y0],[x0+w,y0],[x0+w,y0+a],[x1-w,y0+a],[x1-w,y0],[x1,y0],[x1,y1],[x1-w,y1],[x1-w,y1-b],[x0+w,y1-b],[x0+w,y1],[x0,y1]]

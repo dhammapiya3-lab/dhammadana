@@ -1,0 +1,808 @@
+[
+ {
+  "img": "images/15-Buddha-Relics-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      184,
+      50,
+      616,
+      98
+     ],
+     [
+      118,
+      98,
+      682,
+      131
+     ]
+    ],
+    "rect": [
+     118,
+     50,
+     682,
+     131
+    ],
+    "ko": " ",
+    "dark": false,
+    "wgrow": 4,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      173,
+      373,
+      627,
+      414
+     ]
+    ],
+    "rect": [
+     173,
+     373,
+     627,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     36,
+     624,
+     96
+    ],
+    "ko": "아잔 리의 여정",
+    "align": "center",
+    "em": 38,
+    "dark": false,
+    "fs": 39.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     118,
+     89,
+     682,
+     133
+    ],
+    "ko": "기적과 계율, 담마의 길",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     173,
+     361,
+     627,
+     417
+    ],
+    "ko": "세상의 혼란과 신비로운 일들을 헤치며\n궁극의 진리를 찾아간 숲속 스님의 삶의 기록",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      248,
+      53,
+      554,
+      85
+     ],
+     [
+      277,
+      91,
+      523,
+      229
+     ]
+    ],
+    "rect": [
+     248,
+     53,
+     554,
+     229
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     37,
+     560,
+     86
+    ],
+    "ko": "헛것이었던 뱀",
+    "align": "center",
+    "em": 29,
+    "dark": false,
+    "fs": 30.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     272,
+     78,
+     528,
+     240
+    ],
+    "ko": "사람들은 큰 뱀이 여인을\n붙들고 있다는 거짓 소문을 좇아\n법석을 떨었습니다. 무리가 세상의\n헛것에 놀라 허둥댈 때,\n아잔 리는 흔들림 없이\n고요한 명상에\n머물렀습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      293,
+      51,
+      507,
+      85
+     ],
+     [
+      250,
+      90,
+      550,
+      190
+     ]
+    ],
+    "rect": [
+     250,
+     51,
+     550,
+     190
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     37,
+     520,
+     84
+    ],
+    "ko": "두려움을 이기다",
+    "align": "center",
+    "em": 28,
+    "dark": true,
+    "fs": 29.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     79,
+     560,
+     197
+    ],
+    "ko": "무력 충돌로 겁에 질린 마을에서, 사람들은\n해 질 녘이면 달아났습니다. 아잔 리는\n안전을 굳게 약속하며 밤하늘 아래 그들을\n모았습니다. 명상 전각은 평화로 가득 찼고,\n뿌리 깊은 두려움이 걷혔습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": true,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      298,
+      53,
+      502,
+      85
+     ],
+     [
+      274,
+      91,
+      525,
+      229
+     ]
+    ],
+    "rect": [
+     274,
+     53,
+     525,
+     229
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     288,
+     37,
+     512,
+     86
+    ],
+    "ko": "가짜 스님",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     270,
+     77,
+     528,
+     239
+    ],
+    "ko": "당국은 그릇된 여성 출가자들에게\n안마를 받던 가짜 스님의 정체를\n밝혀냈습니다. 가사가 벗겨진 이\n세속의 추문은, 엄격한 승가의\n청정함과 참된 테라와다 계율이\n얼마나 꼭 필요한지를\n뚜렷이 보여 주었습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      232,
+      58,
+      568,
+      98
+     ],
+     [
+      221,
+      104,
+      579,
+      155
+     ]
+    ],
+    "rect": [
+     221,
+     58,
+     579,
+     155
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     224,
+     43,
+     576,
+     98
+    ],
+    "ko": "마음의 아이",
+    "align": "center",
+    "em": 34,
+    "dark": false,
+    "fs": 35.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     205,
+     90,
+     595,
+     186
+    ],
+    "ko": "열다섯 해 동안 아이가 없던 여인이 신기하게도\n아이를 가졌습니다. 여인은 배 속의 아이를 남편이 아니라\n아잔 리의 맑은 마음 공덕에 바친다고 힘주어 말해,\n스님을 놀라게 했습니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": false,
+    "fs": 16.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      50,
+      357,
+      85
+     ],
+     [
+      46,
+      91,
+      320,
+      184
+     ]
+    ],
+    "rect": [
+     46,
+     50,
+     357,
+     184
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     36,
+     368,
+     86
+    ],
+    "ko": "수도로 돌아오다",
+    "align": "left",
+    "em": 31,
+    "dark": false,
+    "fs": 32.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     84,
+     352,
+     235
+    ],
+    "ko": "법랍 높은 병든 스님을 간병하러\n수도로 돌아온 아잔 리는 진줏빛의\n신비로운 사리를 선물 받았습니다.\n이름난 검은 불상에서 나온\n이 사리로 더 깊은 마음의\n탐구가 시작되었습니다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      168,
+      298,
+      627,
+      338
+     ],
+     [
+      56,
+      341,
+      747,
+      416
+     ]
+    ],
+    "rect": [
+     56,
+     298,
+     747,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     286,
+     640,
+     339
+    ],
+    "ko": "검은 불상의 내력",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     333,
+     750,
+     418
+    ],
+    "ko": "전쟁 중에 믿음 없는 한 군인이 숲속 사원에서 빛나는 검은 금합금 불상을\n빼앗았습니다. 갑자기 재산이 불어났지만, 성스러운 불상은 꿈에 나타나\n집으로 돌려보내라고 노여워하며 요구했습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      56,
+      384,
+      93
+     ],
+     [
+      58,
+      102,
+      437,
+      160
+     ]
+    ],
+    "rect": [
+     58,
+     56,
+     437,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     42,
+     400,
+     94
+    ],
+    "ko": "불상의 경고",
+    "align": "left",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     94,
+     478,
+     169
+    ],
+    "ko": "꿈을 무시한 군인은 물러나 부유한 상인이 되었습니다.\n곧 식구들이 큰 병에 걸렸습니다. 숲의 불상은 상인의\n속된 집에 갇혀 있기를 거부하며 다시 경고했습니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      523,
+      117,
+      726,
+      190
+     ],
+     [
+      522,
+      205,
+      742,
+      309
+     ]
+    ],
+    "rect": [
+     522,
+     117,
+     742,
+     309
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     520,
+     98,
+     730,
+     192
+    ],
+    "ko": "숲속의\n안식처",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     523,
+     188,
+     754,
+     324
+    ],
+    "ko": "다급해진 상인은 빛나는\n불상을 아잔 리에게 넘겼습니다.\n참된 숲속 스님의 평화로운\n보살핌으로 돌아오자 불상은\n편히 쉬었고, 식구들의 병도\n신기하게 사라졌습니다.",
+    "align": "left",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      173,
+      82,
+      390,
+      157
+     ],
+     [
+      173,
+      176,
+      443,
+      259
+     ]
+    ],
+    "rect": [
+     173,
+     82,
+     443,
+     259
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     54,
+     408,
+     148
+    ],
+    "ko": "위사카 뿌자 날의\n서원",
+    "align": "left",
+    "em": 30.0,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     147,
+     472,
+     286
+    ],
+    "ko": "확실한 증거를 구하던 아잔 리는\n위사카 뿌자 날 문을 걸어 잠갔습니다.\n빈 그릇들을 차려 놓고 새벽까지\n자지 않고 명상하겠다고 서원하며,\n성스러운 사리에게 몸소\n나타나 보라고 했습니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      173,
+      82,
+      373,
+      155
+     ],
+     [
+      173,
+      176,
+      451,
+      259
+     ]
+    ],
+    "rect": [
+     173,
+     82,
+     451,
+     259
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     88,
+     384,
+     140
+    ],
+    "ko": "새벽의 기적",
+    "align": "left",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     158,
+     456,
+     277
+    ],
+    "ko": "새벽에 눈부신 붉은 빛이 잠긴 방을\n꿰뚫었습니다. 아잔 리는 부처님과\n사리뿟따, 목갈라나, 시왈리의 성스러운\n사리를 보았습니다. 흔들림 없는\n믿음이 기적을 불러온 것입니다.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/15-Buddha-Relics-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      221,
+      312,
+      579,
+      349
+     ],
+     [
+      117,
+      354,
+      683,
+      414
+     ]
+    ],
+    "rect": [
+     117,
+     312,
+     683,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     208,
+     291,
+     592,
+     345
+    ],
+    "ko": "담마의 길",
+    "align": "center",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     341,
+     696,
+     421
+    ],
+    "ko": "아잔 리의 여정은 소문과 두려움과 탐욕에 휘둘리는 세상의 혼란과,\n고요하고 신비로운 담마의 힘이 얼마나 다른지를 보여 줍니다.\n참된 안식처는 오직 잘 닦인, 명상하는 마음 안에 있습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
