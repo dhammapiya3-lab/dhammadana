@@ -25,3 +25,4 @@ EOT
     --ko-none '^(\+\+ )?\([A-Za-zĀ-ž ]+ Jātaka, J[0-9]+\)$'     --ko-none '^\^\^ 제[0-9]+장' --ko-none '^:: [A-Za-zĀ-ž ]*[Vv]agga$' \
     --fn-cost 9 --base 0.2 --none-show $ALIGN_EXTRA
 done
+case " $BOOKS " in *DL-0024*) python3 tools/parallel/addpairs.py DL-0024 en --write;; esac   # 빠진 소제목 짝 (2026-12-23)
