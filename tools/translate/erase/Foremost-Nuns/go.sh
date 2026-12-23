@@ -1,0 +1,1 @@
+cd /home/claude/fn; bash run.sh | grep -v 낱말; rm -rf /tmp/cl; python3 drawb.py >/tmp/w/draw.log; python3 chk.py > /tmp/w/chk.log 2>&1; python3 hurt.py >/tmp/w/hurt.log; python3 longl.py > /tmp/w/longl.log; echo done

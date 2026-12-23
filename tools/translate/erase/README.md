@@ -39,3 +39,10 @@ Foremost-Laymen 방법을 다듬은 것. **색 덮개 책은 이제 이 폴더�
 3. 손으로: man.py 의 `BR('편-쪽','줄/줄/줄')`(/ 가 줄바꿈, 낱말이 바뀌면 same.py 가 알림), `RR`(지울 네모), `LB`·`CC`(이름표 크기·가운데), `p`(글 자리)
 4. 검사: `same.py`(낱말 비교) → `drawb.py`+`cropsb.py`(진짜 큰 원본으로 그려 글판 확대) → `six.py`(온쪽 여덟 장씩) → `chk.py`(남은 영어·선 겹침) → `hurt.py`(지워진 장식) → `longl.py`(통째로 지워진 테두리 선)
 - 모서리 장식·잎이 든 판, 테두리에 바짝 붙은 어두운 판은 RR 로 영어 줄에만 바짝. 테두리가 군데군데 끊기면 `wcut` 를 켜고 네모를 테두리 안쪽에
+
+## 으뜸 비구니들 (2026-12-24, 13편 283쪽) — `Foremost-Nuns/`
+Foremost-Laywomen 방법 그대로, 고친 점만. **다음 색 덮개 책은 이 폴더를 복사해 쓸 것**(책 이름, 기준 커밋 d883bca, 작업 폴더 /home/claude/fn 을 바꾸고 man.py·mkbase.py 의 SEED·panel.py 의 JOIN/TITLE 은 새로).
+- 순서: pdfmap(짝 맞추는 그림은 storybooks-qa 가지) → pdfsetup → `mkbase.py`(덮개 판을 fn/base 에 풀고 seed 상자에 네모를 줌) → words → words2 → `run.sh`(panel→meas→panel→same) → drawb → six·cropsb → `go.sh`(한 바퀴 모두, 약 13분 — 뒤에서 돌릴 것)
+- panel.py: 제목+본문이 이어진 상자는 글자 높이·굵기로 영어 줄을 제목/본문으로 스스로 나눔
+- 새 검사: `cmp.py out.jpg 편-쪽:x0,y0,x1,y1 …`(원본 위·새 그림 아래, 고친 곳 확인용), `specks.py`(지운 그림의 영어 자리 둘레에 남은 점·꼬리)
+- man.py 요령: `W([[네모]])` 는 글 없이 그 네모만 지움(테두리에 붙은 한 글자·마침표) — 반드시 `post=` 로(`pre=` 는 재는 번호가 밀려 글이 깨짐). `tight` 는 영어 인식이 빠진 줄이 있으면 영어가 남으므로 R 을 직접 줄 때는 켜지 말 것
