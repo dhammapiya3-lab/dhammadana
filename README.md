@@ -10,7 +10,7 @@
 |---|---|
 | 새 대화 시작 | `git clone -q --depth 1 -b jataka-tools <주소> /tmp/jt && bash /tmp/jt/start.sh` (도구·글꼴·사이트 저장소까지 한 번에) |
 | 새 이야기 | 앞 이야기 `make.py`를 복사해 인물표·장면만 바꿈, `captions_NNN.json`·`en/captions_NNN_en.json`, `story_NNN.json`(제목·소개, `story_033.json`을 본보기로) |
-| 제미나이 페이지 | `gemini/page.js`(짧은 판)만 붙여 넣음 → `__build` → `__run(1,N)` → `__grabN('jN',[번호],N)` → `__sheet(키들,3)`로 화면에서 먼저 봄 → `__zipJ(키들,'jN_a.zip')`. 탭을 닫지 않으면 다시 넣지 않아도 됨 |
+| 제미나이 페이지 | `gemini/page.js`(짧은 판)만 붙여 넣음 → `__build` → `__run(1,N)` → `__grabN('jN',[번호],N)` → `__sheet(키들,3)`로 화면에서 먼저 봄 → `__zipJ(키들,'jN_a.zip')`. 탭을 닫지 않으면 다시 넣지 않아도 됨. **페이지를 새로 열었을 때는 `(0,eval)(localStorage.__pagejs)` 한 줄이면 됨**(2026-12-24에 page.js를 그 크롬에 저장해 둠; 안 되면 page.js를 붙여 넣기) |
 | 다듬기·합성·미리보기 | `python3 finish.py NNN-이름 [장…]` (표식 지우기, `dots.json` 이마 점, 이야기만의 손질은 `hook.py`) |
 | 묶음 보기 | `python3 sheet.py 'NNN-이름/scene_%02d.jpg' /tmp/a.jpg 3 1 2 3 …` |
 | 올리기("올려줘" 뒤) | `bash push.sh story_NNN.json` (그림·목록·소개·'만든 방법' 새 덩어리, 충돌하면 스스로 다시) |

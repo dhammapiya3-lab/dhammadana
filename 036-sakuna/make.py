@@ -1,0 +1,62 @@
+import json,re,os
+src=open('/home/claude/jataka_new/012-nigrodhamiga/make.py').read()
+exec(src.split('cast={')[0])   # STY, header 그대로
+cast={
+"BUDDHA":"the Buddha (Indian face, brown skin, NOT East Asian; a low ROUNDED usnisa covered with the same tight black curls and NOTHING on top of it — NO pointed tip, NO flame, NO jewel, NO knob or finial on the crown; black tightly curled hair, calm face, long plain BARE earlobes of skin colour with NO earrings and NO holes, orange Theravada robe with right shoulder bare, no forehead mark, soft halo)",
+"MONK":"the monk (about 30, Indian, brown skin, NOT East Asian, a lean long face with thick straight black eyebrows, SHAVED bare head, CLEAN-SHAVEN, slim, ORANGE Theravada robe, right shoulder bare, no forehead mark, NO halo)",
+"MONKS":"other monks (shaved bare heads, clean-shaven, Indian faces with brown skin, NOT East Asian, all in the SAME ORANGE Theravada robes, right shoulder bare, no forehead marks, NO halo)",
+"FARMERS":"village farmers of ancient India (brown skin, NOT East Asian; the HEADMAN about 50 with a grey moustache, white turban and white dhoti; younger men with bare chests, short black hair and plain off-white dhotis; women in modest faded red or green cotton saris; barefoot)",
+"LEADER":"the leader of the birds, the Bodhisatta (a real, natural wild pigeon, clearly LARGER and older than the others, with a SILVER-WHITE head and neck, bronze-green wings and back, pale grey breast, dark wise eye, red feet; NO halo, NO crown)",
+"FLOCK":"the flock (real, natural Indian green imperial pigeons: soft GREY heads and breasts, bronze-green wings and backs, red feet; smaller than the leader, NONE of them has a white head)",
+"TREE":"the great tree (one gigantic old forest tree with a thick ridged trunk, far-spreading heavy branches and a dense dark-green crown, a deep bed of dry brown fallen leaves round its foot)",
+}
+CROWN=" The crown of the BUDDHA's head is a smooth ROUNDED dome of tight black curls with NOTHING on top of it; his earlobes are plain skin without earrings."
+NB=" NO alms bowl anywhere, NOT in anyone's hands, NOT on the ground."
+REAL=" The birds are natural, realistic birds: NOT cartoon, NO human expression, NO clothes, NO smile, NO tears. NO people."
+NF=" NO fire, NO smoke."
+X="COMPLETELY DIFFERENT COMPOSITION — "
+S=[
+# ── 현재 이야기 (1~15)
+(["BUDDHA","MONK"],"In the Jetavana monastery, in the cool shade of a brick-and-wood veranda: the BUDDHA sits on a low seat at the left and explains a subject of meditation; the MONK kneels before him at the right with joined palms, listening closely. ONLY these two. Morning light falls in diagonal beams between the wooden pillars."+NB+CROWN),
+(["MONK"],"The MONK, alone, walks away along a dusty country road through wide open plains toward a far-off little border village at the foot of blue hills, a small cloth bundle over his shoulder. HIGH ANGLE from behind, the winding road making a long diagonal, big cloudy sky."+NB),
+(["MONK"],"A forest clearing near the village: a small neat hut with walls and roof of dry LEAVES and bamboo; the MONK sits cross-legged in its open doorway in quiet meditation, eyes lowered. Seen from the side through ferns and trunks in the foreground, green morning light."+NF+NB),
+(["MONK"],"NIGHT: the little leaf hut in the forest clearing burns brightly, its roof falling in, sparks rising into the dark blue starry sky. The MONK stands safe and unhurt well away from it in the foreground, seen from BEHIND as a dark outline edged with orange light, one arm raised against the glare. The fire is only at the hut; the forest does NOT burn."+NB),
+(["MONK","FARMERS"],"Daytime at the edge of the village with mud houses and thatched roofs: the MONK stands at the left and calmly tells the FARMERS of his trouble, one open hand pointing back toward the forest; the HEADMAN and three farmers, tools on their shoulders, listen, and the HEADMAN points the other way to dry, cracked fields. Eye level, hot light."+NF+NB),
+(["FARMERS"],"The FARMERS water the rice fields: in the foreground two young men swing a woven basket on ropes to scoop water from a canal, others open a gap in a mud bank with hoes, and shining water runs over the cracked earth of the small fields. LOW ANGLE close to the water, splashes, strong sunlight. NO monk."),
+(["FARMERS"],X+"NOT the canal: walking in a slanting line across a muddy ploughed field the FARMERS sow rice by hand, the HEADMAN in front, large, throwing a wide arc of golden seed from a basket on his hip; heavy grey clouds gather. View from the FRONT, low. NO monk."),
+(["FARMERS"],X+"NOT sowing: at the edge of a field of short young GREEN rice shoots the FARMERS build a FENCE: one man hammers a pointed stake into the ground with a wooden mallet, a woman and a man weave thorny branches between the stakes; the fence runs away in a long diagonal. Close side view. NO monk."),
+(["FARMERS"],X+"NO fence: seen from high ABOVE: women and men of the FARMERS, bent low in a scattered row, stand in knee-high bright green rice and pull out weeds, small heaps of weeds on the mud banks between the fields; the fields form a pattern of curves. NO monk."),
+(["FARMERS"],X+"a golden harvest day: in the foreground a man cuts ripe yellow rice with a sickle and a woman carries a big sheaf on her head; behind them on a round threshing floor of beaten earth two oxen walk in a circle over the spread straw, driven by the HEADMAN. Warm dust, late light. NO monk."),
+(["MONK"],"Heavy monsoon rain: the MONK sits all alone cross-legged on a flat stone in the OPEN, at the edge of the forest, with no hut and no roof, his robe drenched and clinging, shoulders drawn in, unable to settle his mind; beside him the black ground where the hut had stood. Grey-blue wet light, slanting rain, puddles, wide view."+NF+NB),
+(["MONK"],"The rains are over: the MONK, tired and thinner, walks through the tall open brick gateway of the Jetavana monastery into its park of trees, a small cloth bundle over his shoulder. LOW ANGLE from inside the gate, he comes TOWARD the viewer, clear autumn sky, long shadows."+NB),
+(["BUDDHA","MONK"],X+"NOT a veranda with pillars: in the park of the Jetavana under a flowering tree the BUDDHA sits cross-legged on a low stone seat at the RIGHT, turned kindly toward the MONK, who has sat down respectfully at one side at the LEFT; one hand of the BUDDHA is slightly open as he asks a question. Three-quarter view, clear daylight."+NB+CROWN),
+(["MONK"],"CLOSE view of the MONK alone, sitting on the ground with joined palms, head a little bowed, telling with an ashamed and weary face how he fared; soft leaves and light blurred behind him. The BUDDHA is NOT visible."+NB),
+(["BUDDHA","MONK"],X+"seen over the shoulder of the MONK, whose shaved head and bare shoulder are dark and near at the lower left: the BUDDHA, facing the viewer, large, calm and earnest, speaks with one hand raised in teaching; behind him the dark trunk of the tree and golden leaves."+NB+CROWN),
+# ── 과거 이야기 (16~28)
+(["TREE","FLOCK"],"Long ago: the immense TREE rises above all the rest of a wide wild forest, its branches spread like a roof, many birds of the FLOCK circling round the crown and sitting in it, very small. Extremely wide view from far below and to one side, early-morning mist, blue hills."+NF+REAL),
+(["LEADER","FLOCK","TREE"],"High in the crown of the TREE: the LEADER sits upright on a thick bough in the middle, and many birds of the FLOCK sit round him on the branches above and below, some preening, some arriving with spread wings, a few nests of twigs in the forks. Eye level among the leaves, dappled sunlight."+NF+REAL),
+([],"EXTREME CLOSE view of two thick dry crossing branches of an old tree rubbing hard against each other in the wind: the bark at the crossing is worn bright and dark, a fine stream of brown wood dust trickles down from it, and one thin thread of blue-grey smoke rises. NO flame yet, NO birds, NO people. Blurred green leaves behind."),
+(["LEADER"],"The LEADER alone, seen in profile CLOSE at the right, bends his neck and looks sharply at the two crossing branches a little way off at the left, from which fine dust falls and one thin thread of smoke rises. Tense quiet, side light in the crown. NO flame."+REAL),
+(["LEADER","TREE"],X+"from ABOVE, over the back and white head of the LEADER, who sits on a high bough in the foreground and looks steeply DOWN along the huge trunk: far below the ground is covered with a deep bed of dry brown leaves, onto which the wood dust sinks. Dizzying depth. NO flame."+REAL),
+(["LEADER","FLOCK"],"The LEADER, large, stands at the end of a high bough with both wings opened wide and beak open, calling a warning; the birds of the FLOCK on the branches before him all turn their heads toward him. LOW ANGLE, bright sky behind his wings, a thin thread of smoke at one edge. NO flame."+REAL),
+(["LEADER","FLOCK"],X+"NOT sitting: all at the same moment the wise birds of the FLOCK burst upward out of the green crown together with the LEADER at their head, wings beating, loose leaves whirling. Seen from straight ABOVE, the birds flying up TOWARD the viewer, the green tree-top and forest floor deep below. NO flame."+REAL),
+(["LEADER","FLOCK"],"The LEADER with his silver-white head flies in front and the wise birds follow in a loose curved line over a broad shining river toward another green forest far away. Side view at the height of the birds, wide calm evening sky, their reflections in the water."+NF+REAL),
+(["FLOCK"],"Back in the old tree: five birds of the FLOCK stay sitting comfortably side by side on a bough, feathers puffed up, one preening, one turning its head away, paying no attention; behind them the thin thread of smoke from the rubbing branches has grown a little thicker. NO white-headed bird. Eye level, medium close view. NO flame."+REAL),
+([],"At the foot of the giant trunk, very low at ground level: a few glowing sparks drift down from above onto the deep bed of dry brown leaves, and the first small tongues of flame lick up among the leaves in the foreground. NO birds, NO people, NO animals. Dark forest shade, small bright light."),
+(["TREE"],"DUSK: the whole TREE seen from a distance against a dark violet sky: flames climb up one side of the trunk and into the lower branches, a mighty column of smoke rises out of the crown and leans to one side. Only THIS ONE tree burns, NOT a wall of fire. NO birds, NO people."),
+(["FLOCK"],"Inside the crown: dense grey and brown smoke fills almost the whole picture; between leaves and branches only the dim, soft outlines of a few birds can be made out, wings half open, lost, not knowing which way to go; a faint orange glow deep in the smoke below. NO flames near the birds, NO burning birds, NO injured birds."+REAL),
+([],"Quiet, pale early morning after the fire: the giant tree stands bare and black, without leaves, in a ring of grey ash, thin smoke drifting; ONE single clean grey feather lies on the ash in the foreground. NO birds, NO animals, NO people, NO flames. Wide low view, mournful silence."),
+# ── 맺음 (29~31)
+(["BUDDHA","MONK"],X+"back in the present, seen from the SIDE in profile: the BUDDHA sits on the low stone seat at the LEFT under the flowering tree, the MONK sits lower at the RIGHT facing him, head humbly bowed, palms joined; a few small birds sit peacefully in the branches above them. Wide view, afternoon light."+NB+CROWN),
+(["MONK"],"CLOSE-UP of the MONK from the front, slightly from below: palms joined, eyes closed, face now clear, peaceful and full of quiet joy, golden light falling on him through leaves. ONLY the MONK."+NB),
+(["BUDDHA","MONK","MONKS"],X+"evening in the Jetavana park, wide HIGH three-quarter view: the BUDDHA sits in the middle on the stone seat under the great tree and explains who was who; the MONK in front and many MONKS sit round him in a half circle, palms joined; a flock of birds crosses the glowing sky in the distance."+NB+CROWN),
+]
+if os.path.exists('redraw.py'):
+    from redraw import R
+    S=[(cs,R.get(i,sc)) for i,(cs,sc) in enumerate(S,1)]
+n=len(S); P=[]
+for i,(cs,sc) in enumerate(S,1):
+    P.append(STY+header+"\n\nCharacters in this picture: "+"; ".join(f"{c} = {cast[c]}" for c in cs)+f"\n\nSCENE {i}/{n} — "+sc)
+json.dump({"header":header,"cast":cast,"scenes":[f"{i} — {s[1]}" for i,s in enumerate(S,1)],"prompts":P},open('scenes.json','w'),ensure_ascii=False,indent=1)
+json.dump({"C":cast,"S":S},open('/tmp/cs36.json','w'),ensure_ascii=False)
+print(n)
