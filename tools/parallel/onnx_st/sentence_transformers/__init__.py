@@ -1,6 +1,6 @@
 """torch 없는 작업 공간에서 align.py 를 돌리기 위한 LaBSE 대신 꾸러미 (2026-12-13, DL-0064)
 huggingface sentence-transformers/LaBSE 의 onnx/model.onnx + 2_Dense(tanh) + 정규화 — sentence-transformers 와 같은 무게·같은 계산.
-준비: pip install --break-system-packages onnxruntime tokenizers safetensors huggingface_hub
+준비: pip install --break-system-packages onnxruntime 'tokenizers<1' safetensors huggingface_hub   (tokenizers 1.0 은 enable_truncation 이 없어 멈춤 — 2026-12-24)
       HF_HUB_DISABLE_XET=1 python3 -c "from huggingface_hub import hf_hub_download as d; [d('sentence-transformers/LaBSE', f) for f in ['onnx/model.onnx','tokenizer.json','2_Dense/model.safetensors']]"
 쓰기: PYTHONPATH=tools/parallel/onnx_st sh tools/parallel/run_dl0064.sh
 """
