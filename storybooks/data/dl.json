@@ -119,11 +119,11 @@
 "zip": 21848175
 },
 "Dhammapada": {
-"n": 496,
-"pdf": 262954338,
-"pdfs": 35326696,
-"stories": 35,
-"zip": 262543054
+"n": 553,
+"pdf": 292985147,
+"pdfs": 39341382,
+"stories": 39,
+"zip": 292555393
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -299,6 +299,26 @@
 "n": 14,
 "pdf": 8287235,
 "zip": 8013816
+},
+"Dhammapada/04-04": {
+"n": 14,
+"pdf": 8385562,
+"zip": 8103771
+},
+"Dhammapada/04-05": {
+"n": 15,
+"pdf": 8126343,
+"zip": 7848711
+},
+"Dhammapada/04-06": {
+"n": 15,
+"pdf": 7970801,
+"zip": 7691512
+},
+"Dhammapada/04-07": {
+"n": 13,
+"pdf": 6647303,
+"zip": 6366007
 },
 "Dipavamsa": {
 "n": 283,
@@ -1214,11 +1234,11 @@
 "zip": 13274216
 },
 "Mahasi": {
-"n": 60,
-"pdf": 70661183,
-"pdfs": 7380078,
-"stories": 6,
-"zip": 70389179
+"n": 126,
+"pdf": 149537836,
+"pdfs": 15563282,
+"stories": 12,
+"zip": 149241612
 },
 "Mahasi/01-Early-Life": {
 "n": 9,
@@ -1249,6 +1269,36 @@
 "n": 9,
 "pdf": 10081904,
 "zip": 9817666
+},
+"Mahasi/07-Name-Mahasi": {
+"n": 8,
+"pdf": 9638886,
+"zip": 9373972
+},
+"Mahasi/08-U-Thwin": {
+"n": 10,
+"pdf": 10602703,
+"zip": 10334495
+},
+"Mahasi/09-Rangoon": {
+"n": 11,
+"pdf": 13494810,
+"zip": 13227230
+},
+"Mahasi/10-Indochina": {
+"n": 15,
+"pdf": 19211829,
+"zip": 18941876
+},
+"Mahasi/11-Sixth-Council": {
+"n": 10,
+"pdf": 13604668,
+"zip": 13341870
+},
+"Mahasi/12-Japan": {
+"n": 12,
+"pdf": 13897335,
+"zip": 13634538
 },
 "Manimekhalai": {
 "n": 204,
@@ -2151,110 +2201,110 @@
 },
 "The-Great-Emancipation": {
 "n": 234,
-"pdf": 247231989,
-"pdfs": 25126677,
+"pdf": 259135943,
+"pdfs": 25607763,
 "stories": 20,
-"zip": 246900775
+"zip": 258804707
 },
 "The-Great-Emancipation/15-The-Courtesan-Ambapali": {
 "n": 12,
-"pdf": 13526606,
-"zip": 13266236
+"pdf": 14090967,
+"zip": 13830597
 },
 "The-Great-Emancipation/16-The-Fortunate-Ones-Sickness": {
 "n": 12,
-"pdf": 12053149,
-"zip": 11791945
+"pdf": 12461068,
+"zip": 12199864
 },
 "The-Great-Emancipation/17-Anandas-Failure": {
 "n": 11,
-"pdf": 12010413,
-"zip": 11750016
+"pdf": 12497059,
+"zip": 12236661
 },
 "The-Great-Emancipation/18-The-Relinquishment-of-the-Life-Process": {
 "n": 11,
-"pdf": 12623475,
-"zip": 12352946
+"pdf": 12984946,
+"zip": 12714417
 },
 "The-Great-Emancipation/29-The-Last-Meal": {
 "n": 10,
-"pdf": 9939823,
-"zip": 9679221
+"pdf": 10366871,
+"zip": 10106267
 },
 "The-Great-Emancipation/30-Bringing-Drinking-Water": {
 "n": 12,
-"pdf": 12660727,
-"zip": 12396270
+"pdf": 13506160,
+"zip": 13241701
 },
 "The-Great-Emancipation/31-The-Story-Concerning-Pukkusa-Mallaputta": {
 "n": 13,
-"pdf": 13527055,
-"zip": 13262420
+"pdf": 14176818,
+"zip": 13912183
 },
 "The-Great-Emancipation/32-Cundas-Great-Gain": {
 "n": 10,
-"pdf": 11118288,
-"zip": 10857122
+"pdf": 11528761,
+"zip": 11267594
 },
 "The-Great-Emancipation/33-Worshipping-the-Realised-One": {
 "n": 11,
-"pdf": 11033353,
-"zip": 10767556
+"pdf": 11370374,
+"zip": 11104575
 },
 "The-Great-Emancipation/34-The-Visit-of-the-Divinities": {
 "n": 14,
-"pdf": 13596910,
-"zip": 13334246
+"pdf": 14229922,
+"zip": 13967255
 },
 "The-Great-Emancipation/35-The-Four-Places-that-Produce-Enthusiasm": {
 "n": 14,
-"pdf": 16186950,
-"zip": 15918988
+"pdf": 16781091,
+"zip": 16513127
 },
 "The-Great-Emancipation/36-Anandas-Marvellous-Qualities": {
 "n": 12,
-"pdf": 12405823,
-"zip": 12140881
+"pdf": 13049853,
+"zip": 12784912
 },
 "The-Great-Emancipation/37-Kusinaras-History": {
 "n": 11,
-"pdf": 11760378,
-"zip": 11498701
+"pdf": 12279348,
+"zip": 12017669
 },
 "The-Great-Emancipation/38-The-Mallas-Worship-the-Fortunate-One": {
 "n": 9,
-"pdf": 11204966,
-"zip": 10936033
+"pdf": 11715911,
+"zip": 11446977
 },
 "The-Great-Emancipation/39-Subhadda-the-Last-Direct-Disciple": {
 "n": 14,
-"pdf": 14854685,
-"zip": 14587349
+"pdf": 15607751,
+"zip": 15340412
 },
 "The-Great-Emancipation/40-The-Last-Instructions-of-the-Realised-One": {
 "n": 8,
-"pdf": 7646072,
-"zip": 7382204
+"pdf": 8109880,
+"zip": 7846011
 },
 "The-Great-Emancipation/41-The-Final-Emancipation": {
 "n": 13,
-"pdf": 13503917,
-"zip": 13240048
+"pdf": 14610250,
+"zip": 14346380
 },
 "The-Great-Emancipation/42-The-Preparation-of-the-Body": {
 "n": 15,
-"pdf": 16698004,
-"zip": 16428190
+"pdf": 17883566,
+"zip": 17613748
 },
 "The-Great-Emancipation/43-The-Story-Concerning-Mahakassapa": {
 "n": 12,
-"pdf": 13128997,
-"zip": 12864327
+"pdf": 13739868,
+"zip": 13475200
 },
 "The-Great-Emancipation/44-The-Distribution-of-the-Relics": {
 "n": 10,
-"pdf": 12707285,
-"zip": 12448545
+"pdf": 13100366,
+"zip": 12841626
 },
 "Thupavamsa": {
 "n": 201,
