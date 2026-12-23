@@ -1,0 +1,520 @@
+[
+ {
+  "img": "images/07-Leaves-Caves-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      128,
+      67,
+      672,
+      118
+     ],
+     [
+      94,
+      118,
+      710,
+      154
+     ]
+    ],
+    "rect": [
+     94,
+     67,
+     710,
+     154
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     56,
+     672,
+     114
+    ],
+    "ko": "산꼭대기의 명상",
+    "align": "center",
+    "em": 37,
+    "dark": false,
+    "fs": 38.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     94,
+     114,
+     710,
+     152
+    ],
+    "ko": "아잔 리 자서전으로 떠나는 여정",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      64,
+      403,
+      251
+     ]
+    ],
+    "rect": [
+     59,
+     64,
+     403,
+     251
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     54,
+     424,
+     253
+    ],
+    "ko": "온전히 홀로 지내고자 아잔 리는\n외딴 산꼭대기로 물러났습니다.\n치열하게 명상하기로 결심하고\n보통 음식을 끊었습니다.\n하루에 나뭇잎 네 줌만으로 버티며,\n바나나 잎으로 지은 작은 오두막에서\n잠도 자지 않고 명상했습니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "fs": 21.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      426,
+      66,
+      752,
+      226
+     ]
+    ],
+    "rect": [
+     426,
+     66,
+     752,
+     226
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     429,
+     59,
+     760,
+     227
+    ],
+    "ko": "깊은 명상 중에, 눈부신 빛의 구가\n산꼭대기에서 날아와\n곁에 내려앉았습니다.\n숨은 멎은 듯했고, 마음은 더없이\n고요하고 자유로워져, 동틀 때까지\n또렷이 깨어 있었습니다.",
+    "align": "left",
+    "em": 20,
+    "dark": true,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      178,
+      67,
+      622,
+      131
+     ]
+    ],
+    "rect": [
+     178,
+     67,
+     622,
+     131
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     172,
+     45,
+     628,
+     152
+    ],
+    "ko": "단식으로 지친 그는, 시다라는 산마을 여인이\n남편이 되어 달라고 애원하는 꿈을 꾸었습니다.\n아잔 리는 단호히 거절했습니다. 뜻을 꺾은 여인은\n서로 존중하는 벗으로 남기로 하고 사라졌습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      128,
+      83,
+      410,
+      182
+     ]
+    ],
+    "rect": [
+     128,
+     83,
+     410,
+     182
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     126,
+     67,
+     432,
+     196
+    ],
+    "ko": "목욕하던 아잔 리는 편하게 쓰려고\n돌로 개울을 막았습니다. 저녁 명상 중에\n저릿한 마비가 다리를 굳히고\n머리 쪽으로 서서히 올라왔습니다.\n죽는구나 여긴 그는 마음을 준비했습니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      312,
+      69,
+      739,
+      166
+     ]
+    ],
+    "rect": [
+     312,
+     69,
+     739,
+     166
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     320,
+     43,
+     744,
+     172
+    ],
+    "ko": "구름이 걷히고 해가 드러나듯\n마음이 밝아지며 저린 기운이 사라졌습니다.\n내면의 빛은 그 개울이 길임을 보여 주었습니다.\n이튿날 아침, 그는 곧바로 돌을 치워\n물이 본래대로 흐르게 했습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      54,
+      51,
+      387,
+      213
+     ]
+    ],
+    "rect": [
+     54,
+     51,
+     387,
+     213
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     43,
+     392,
+     215
+    ],
+    "ko": "단식으로 쇠약해진 그는 꿈에서\n염소 머리에 다람쥐 꼬리가 달린\n이상한 짐승들을 보았습니다.\n낭 짠이라는 신령이 나타나,\n늘 이 무리를 이끌고 폭포를 따라\n바다로 내려간다고 말했습니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "fs": 21.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      64,
+      534,
+      154
+     ]
+    ],
+    "rect": [
+     62,
+     64,
+     534,
+     154
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     46,
+     544,
+     166
+    ],
+    "ko": "산을 떠난 아잔 리는 동료 스님과 다시 만났습니다.\n스승 아잔 만을 찾아 열이틀을 다닌 끝에\n두 스님은 치앙다오 동굴에 이르러,\n쉼 없는 명상에 온몸을 바쳤습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      216,
+      86,
+      586,
+      178
+     ]
+    ],
+    "rect": [
+     216,
+     86,
+     586,
+     178
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     69,
+     586,
+     190
+    ],
+    "ko": "마가 뿌자 날 밤,\n그는 자신의 명상을 부처님께 올렸습니다.\n숨은 전혀 느껴지지 않게 되었습니다.\n마음은 생각 짓기를 멈추고, 더없는 고요와\n드넓은 밝음과 깊은 자유에 들었습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": true,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      261,
+      107,
+      541,
+      216
+     ]
+    ],
+    "rect": [
+     261,
+     107,
+     541,
+     216
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     245,
+     96,
+     560,
+     212
+    ],
+    "ko": "이 깊은 고요 속에서, 태어남과 죽음이\n스쳐 가는 번갯불임을 생생히 보았습니다.\n그는 존재의 원인을 앞뒤로 더듬어,\n실상을 모르는 근본 무지인 무명(avijjā)에\n마침내 이르렀습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     372,
+     437,
+     428,
+     450
+    ],
+    "ko": " ",
+    "cover": [
+     221,
+     182,
+     133
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     360,
+     432,
+     440,
+     450
+    ],
+    "ko": "아잔 리",
+    "align": "center",
+    "em": 11,
+    "fs": 11.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-Leaves-Caves-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      118,
+      70,
+      685,
+      138
+     ]
+    ],
+    "rect": [
+     118,
+     70,
+     685,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     59,
+     700,
+     142
+    ],
+    "ko": "새벽녘, 무명(avijjā)의 본질이 더없이 분명해졌습니다.\n삼매에서 나온 그의 마음은 더없이 가볍고, 열려 있고, 자유로웠습니다.\n사람들을 피하려던 바람에서 시작한 여정은 궁극의 깨달음으로 바뀌었습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

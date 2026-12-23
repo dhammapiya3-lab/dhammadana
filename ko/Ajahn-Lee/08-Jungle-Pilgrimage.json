@@ -1,0 +1,516 @@
+[
+ {
+  "img": "images/08-Jungle-Pilgrimage-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      262,
+      48,
+      539,
+      114
+     ],
+     [
+      278,
+      115,
+      522,
+      162
+     ]
+    ],
+    "rect": [
+     262,
+     48,
+     539,
+     162
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     262,
+     38,
+     539,
+     116
+    ],
+    "ko": "아잔 리의\n밀림 순례",
+    "align": "center",
+    "em": 26,
+    "dark": false,
+    "fs": 27.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     278,
+     108,
+     522,
+     164
+    ],
+    "ko": "믿음과 두려움 없음과\n출리의 여정",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      382,
+      46,
+      755,
+      155
+     ]
+    ],
+    "rect": [
+     382,
+     46,
+     755,
+     155
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     381,
+     34,
+     768,
+     158
+    ],
+    "ko": "아잔 리와 프라 키안은 탑따오 동굴에 이르렀습니다.\n맑은 개울가에서 한 늙은 재가자가 큰 칼로\n힘차게 밀림을 베어 내고 있었습니다.\n스님들과 앉자 사나운 기색이 다 누그러졌습니다.\n그가 바로 고행자 파 할아버지였습니다.",
+    "align": "left",
+    "em": 16.75,
+    "dark": false,
+    "fs": 17.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-03-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Lee/patch/08-03.png",
+    "patch_rect": [
+     438,
+     28,
+     763,
+     162
+    ],
+    "rect": [
+     438,
+     28,
+     763,
+     162
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     39,
+     746,
+     144
+    ],
+    "ko": "파 할아버지는 야생과 깊이 어우러져\n살았습니다. 검은 옷을 입고 하루 한 끼만\n먹으며, 커다란 불상을 지었습니다.\n공작과 원숭이가 과수원을 마음 놓고 돌아다니고,\n산비둘기는 그의 다정한 손에서 쌀을 먹었습니다.",
+    "align": "center",
+    "em": 15,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      387,
+      326,
+      758,
+      403
+     ]
+    ],
+    "rect": [
+     387,
+     326,
+     758,
+     403
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     381,
+     302,
+     765,
+     419
+    ],
+    "ko": "스님들은 밀림을 지나, 야생에서 되찾은\n아름다운 불상이 있는 꼭강 마을에 이르렀습니다.\n얼어붙을 듯한 밤이 내리자, 어두운 산 위에서\n어슬렁대는 호랑이들의 쉼 없는 포효가\n야영지를 에워쌌습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": true,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-05-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Lee/patch/08-05.png",
+    "patch_rect": [
+     478,
+     30,
+     771,
+     170
+    ],
+    "rect": [
+     478,
+     30,
+     771,
+     170
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     494,
+     43,
+     752,
+     154
+    ],
+    "ko": "원시림에 들어가기 전에 마을 노인이\n무서운 경고를 했습니다. “귀신 사당에서\n멈추지 마십시오. 숲 귀신은 사납습니다.\n짐승 모습으로 길손을 겁주어\n밤새 잠 못 들게 합니다.”",
+    "align": "center",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-06-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Lee/patch/08-06.png",
+    "patch_rect": [
+     391,
+     26,
+     775,
+     155
+    ],
+    "rect": [
+     391,
+     26,
+     775,
+     155
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     412,
+     40,
+     752,
+     132
+    ],
+    "ko": "아잔 리는 달아나지 않고 야영을 했습니다.\n동행에게 귀신 사당을 헐어 태우라고 일렀습니다.\n“스님을 당해 내는 귀신은 본 적이 없소.” 하고\n말했지만, 프라 키안은 눈에 띄게 창백해졌습니다.",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-07-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Lee/patch/08-07.png",
+    "patch_rect": [
+     464,
+     15,
+     787,
+     182
+    ],
+    "rect": [
+     464,
+     15,
+     787,
+     182
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     480,
+     31,
+     766,
+     164
+    ],
+    "ko": "속삭이는 소리에 아잔 리는 잠을 깼습니다.\n스님들은 촛불을 켜고 고요한 어둠 속에\n독송했습니다. 날카롭고 기이한 새 울음이\n울렸습니다. 피를 빠는 귀신의 징조였습니다.\n새벽까지 앉아 지새우고 보니, 몇 걸음 앞에\n갓 찍힌 호랑이 발자국이 있었습니다.",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-08-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Lee/patch/08-08.png",
+    "patch_rect": [
+     355,
+     43,
+     749,
+     170
+    ],
+    "rect": [
+     355,
+     43,
+     749,
+     170
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     380,
+     58,
+     726,
+     150
+    ],
+    "ko": "며칠째 맨밥만 먹은 프라 키안은 쇠약해졌습니다.\n타협을 모르는 아잔 리는 엄한 서원을 세웠습니다.\n청하지 않고, 직접 청을 받을 때만 먹겠다는 것이었습니다.\n뜻을 굽히지 않은 그는 동행을 두고 홀로 걸어갔습니다.",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-09-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Lee/patch/08-09.png",
+    "patch_rect": [
+     36,
+     232,
+     298,
+     414
+    ],
+    "rect": [
+     36,
+     232,
+     298,
+     414
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     52,
+     246,
+     282,
+     396
+    ],
+    "ko": "홀로 걷던 아잔 리는 작은 마을을\n지났습니다. 한 여인이 뛰어나와\n드시라고 간청했습니다. 남편이\n사슴을 사냥했기에, 공덕을 지어\n죄에 대한 두려움을 덜려 했습니다.\n아잔 리는 음식을 들고\n축원을 독송했습니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      547,
+      130,
+      746,
+      322
+     ]
+    ],
+    "rect": [
+     547,
+     130,
+     746,
+     322
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     538,
+     114,
+     755,
+     334
+    ],
+    "ko": "남쪽의 한 갈림역에서\n아잔 리는 숫짜이 대령을\n만났습니다. 묻힌 보물을\n찾아다니는 퇴역 장교였습니다.\n홀로 있는 스님을 지켜 드리고픈\n연민으로 마음이 편치 않아,\n그는 잠들 수 없었습니다.\n거듭 돌아와서는 스님의\n기차표를 사 드리겠다고\n우겼습니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      104,
+      232,
+      331,
+      352
+     ]
+    ],
+    "rect": [
+     104,
+     232,
+     331,
+     352
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     212,
+     341,
+     355
+    ],
+    "ko": "기차에 오른 아잔 리는\n남쪽으로 갔습니다. 한밤중 텅 빈\n역에서도 뜻밖에 길동무를 만나\n음식까지 얻었습니다.\n굳건한 두타행의 덕이 지켜 주는\n힘을 보여 준 일이었습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Jungle-Pilgrimage-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      482,
+      61,
+      741,
+      189
+     ]
+    ],
+    "rect": [
+     482,
+     61,
+     741,
+     189
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     474,
+     44,
+     752,
+     201
+    ],
+    "ko": "긴 순례는 코랏에서 끝났습니다.\n아잔 리는 아잔 싱의 사원에\n무사히 이르렀습니다. 죽음이 도사린\n숲과 귀신 사당과 혹독한 단식을\n지나는 동안, 부처님과 담마와 승가에\n온전히 의지한 마음이\n그를 끝까지 이끌어 주었습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
