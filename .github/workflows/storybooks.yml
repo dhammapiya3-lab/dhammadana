@@ -13,6 +13,7 @@ jobs:
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
+        with: { ref: storybooks-src }  # 기다리던 작업도 시작할 때의 최신 판을 받음 — 앞 작업이 이미 만든 그림을 또 만들지 않게 (운영자 요청, 2026-12-24)
       - name: 원본 그림 보관함
         uses: actions/cache@v4
         with:
