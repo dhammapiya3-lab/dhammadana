@@ -42,5 +42,15 @@ jobs:
         run: |
           git add -A
           git commit -q -m "작업 결과 [skip ci]" || echo "바뀐 것 없음"
-          git pull -q --rebase -X theirs || true
-          git push
+          # 저장하는 사이 다른 대화가 올려 거절되면, 새것을 받아 다시 올린다 (2026-12-24)
+          for i in 1 2 3 4 5 6 7 8; do
+            if git pull -q --rebase -X theirs origin storybooks-src; then
+              if git push origin HEAD:storybooks-src; then echo "저장함 (${i}번째)"; exit 0; fi
+            else
+              git rebase --abort 2>/dev/null || true
+            fi
+            echo "저장이 부딪침 (${i}번째) — 다시 해 봄"
+            sleep $((i * 5))
+          done
+          echo "::error::결과를 저장하지 못함 — 다음 작업이 같은 이야기를 다시 그림"
+          exit 1
