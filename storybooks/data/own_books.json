@@ -144,6 +144,10 @@
    {
     "story": "034-Maccha.htm",
     "label": "34 Maccha Jātaka"
+   },
+   {
+    "story": "035-Vattaka.htm",
+    "label": "35 Vaṭṭaka Jātaka"
    }
   ],
   "stories": {
@@ -3386,6 +3390,104 @@
      },
      {
       "img": "images/034-Maccha-29.jpg"
+     }
+    ]
+   },
+   "035-Vattaka.htm": {
+    "file": "035-Vattaka.htm",
+    "title": "35 Vaṭṭaka Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/035-Vattaka-01.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-02.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-03.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-04.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-05.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-06.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-07.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-08.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-09.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-10.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-11.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-12.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-13.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-14.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-15.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-16.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-17.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-18.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-19.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-20.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-21.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-22.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-23.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-24.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-25.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-26.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-27.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-28.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-29.jpg"
+     },
+     {
+      "img": "images/035-Vattaka-30.jpg"
      }
     ]
    }
