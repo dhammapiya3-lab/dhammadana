@@ -71,12 +71,136 @@
 "pdf": 12896225,
 "zip": 12610026
 },
+"Ajahn-Chah": {
+"n": 158,
+"pdf": 178321042,
+"pdfs": 19672681,
+"stories": 12,
+"zip": 178009517
+},
+"Ajahn-Chah/01-A-Life-Inspired": {
+"n": 15,
+"pdf": 18001420,
+"zip": 17730912
+},
+"Ajahn-Chah/02-Off-the-Beaten-Track": {
+"n": 15,
+"pdf": 16760407,
+"zip": 16491985
+},
+"Ajahn-Chah/03-A-Life-Inspiring": {
+"n": 14,
+"pdf": 16043250,
+"zip": 15773573
+},
+"Ajahn-Chah/04-Lifeblood": {
+"n": 15,
+"pdf": 16249965,
+"zip": 15979524
+},
+"Ajahn-Chah/05-The-Heart-of-the-Matter": {
+"n": 14,
+"pdf": 16824797,
+"zip": 16556688
+},
+"Ajahn-Chah/06-Polishing-the-Shell": {
+"n": 13,
+"pdf": 13613881,
+"zip": 13341925
+},
+"Ajahn-Chah/07-Out-of-Compassion": {
+"n": 13,
+"pdf": 15288793,
+"zip": 15018572
+},
+"Ajahn-Chah/08-Dying-to-the-World": {
+"n": 14,
+"pdf": 16441669,
+"zip": 16172415
+},
+"Ajahn-Chah/09-From-Distant-Lands": {
+"n": 12,
+"pdf": 13885096,
+"zip": 13619228
+},
+"Ajahn-Chah/10-A-Broader-Canvas": {
+"n": 11,
+"pdf": 12136760,
+"zip": 11870302
+},
+"Ajahn-Chah/11-Ice-in-the-Sun": {
+"n": 12,
+"pdf": 15604686,
+"zip": 15335220
+},
+"Ajahn-Chah/12-A-Life-Expired": {
+"n": 10,
+"pdf": 10386694,
+"zip": 10121245
+},
+"Ajahn-Lee": {
+"n": 107,
+"pdf": 113281716,
+"pdfs": 10820235,
+"stories": 10,
+"zip": 112996875
+},
+"Ajahn-Lee/01-Early-Life": {
+"n": 10,
+"pdf": 10473614,
+"zip": 10216376
+},
+"Ajahn-Lee/02-Shrines-City": {
+"n": 11,
+"pdf": 13218079,
+"zip": 12954467
+},
+"Ajahn-Lee/03-Missing-Ledger": {
+"n": 10,
+"pdf": 10971861,
+"zip": 10712096
+},
+"Ajahn-Lee/04-Four-Warnings": {
+"n": 11,
+"pdf": 11811195,
+"zip": 11551290
+},
+"Ajahn-Lee/05-Ajahn-Mun": {
+"n": 12,
+"pdf": 11975764,
+"zip": 11711920
+},
+"Ajahn-Lee/06-The-Bone-Yard": {
+"n": 11,
+"pdf": 12936741,
+"zip": 12677988
+},
+"Ajahn-Lee/07-Leaves-Caves": {
+"n": 11,
+"pdf": 10186730,
+"zip": 9914230
+},
+"Ajahn-Lee/08-Jungle-Pilgrimage": {
+"n": 12,
+"pdf": 12948489,
+"zip": 12688707
+},
+"Ajahn-Lee/09-Angkor-Trails": {
+"n": 11,
+"pdf": 12070812,
+"zip": 11799600
+},
+"Ajahn-Lee/10-In-the-Forests": {
+"n": 8,
+"pdf": 9028043,
+"zip": 8771776
+},
 "Ajahn-Mun": {
-"n": 302,
-"pdf": 312926014,
-"pdfs": 31762783,
-"stories": 22,
-"zip": 312566578
+"n": 507,
+"pdf": 537345196,
+"pdfs": 54839177,
+"stories": 39,
+"zip": 536907820
 },
 "Ajahn-Mun/01-Early-Years": {
 "n": 15,
@@ -85,8 +209,8 @@
 },
 "Ajahn-Mun/02-The-Sign": {
 "n": 8,
-"pdf": 8562962,
-"zip": 8302575
+"pdf": 8573575,
+"zip": 8313187
 },
 "Ajahn-Mun/03-Ascetic-Monks": {
 "n": 11,
@@ -110,8 +234,8 @@
 },
 "Ajahn-Mun/07-Sarika-Cave": {
 "n": 27,
-"pdf": 28961400,
-"zip": 28694036
+"pdf": 28991834,
+"zip": 28724471
 },
 "Ajahn-Mun/08-Overcoming-Illness": {
 "n": 9,
@@ -125,8 +249,8 @@
 },
 "Ajahn-Mun/10-Arahants": {
 "n": 14,
-"pdf": 15583365,
-"zip": 15322402
+"pdf": 15582951,
+"zip": 15321987
 },
 "Ajahn-Mun/11-Ajahn-Sitha": {
 "n": 15,
@@ -135,8 +259,8 @@
 },
 "Ajahn-Mun/12-Disciples": {
 "n": 9,
-"pdf": 9584829,
-"zip": 9327495
+"pdf": 9584221,
+"zip": 9326887
 },
 "Ajahn-Mun/13-Asceticism": {
 "n": 11,
@@ -145,13 +269,13 @@
 },
 "Ajahn-Mun/14-Ghosts": {
 "n": 15,
-"pdf": 16422515,
-"zip": 16165097
+"pdf": 16422091,
+"zip": 16164673
 },
 "Ajahn-Mun/15-Teaching": {
 "n": 12,
-"pdf": 15018517,
-"zip": 14757164
+"pdf": 15018475,
+"zip": 14757121
 },
 "Ajahn-Mun/16-Devas": {
 "n": 10,
@@ -185,8 +309,93 @@
 },
 "Ajahn-Mun/22-Powerful-Magic": {
 "n": 8,
-"pdf": 8617349,
-"zip": 8356883
+"pdf": 8617247,
+"zip": 8356781
+},
+"Ajahn-Mun/23-German-Devas": {
+"n": 10,
+"pdf": 11846452,
+"zip": 11580305
+},
+"Ajahn-Mun/24-Brother-Elephant": {
+"n": 10,
+"pdf": 11451477,
+"zip": 11191087
+},
+"Ajahn-Mun/25-Unfinished-Stupa": {
+"n": 13,
+"pdf": 12699572,
+"zip": 12433379
+},
+"Ajahn-Mun/26-Hungry-Ghosts": {
+"n": 14,
+"pdf": 17292986,
+"zip": 17033272
+},
+"Ajahn-Mun/27-Hypercritical-Naga": {
+"n": 13,
+"pdf": 15216516,
+"zip": 14954035
+},
+"Ajahn-Mun/28-Death-of-the-Arahant": {
+"n": 10,
+"pdf": 9680794,
+"zip": 9417981
+},
+"Ajahn-Mun/29-Spiritual-Warrior": {
+"n": 12,
+"pdf": 12099475,
+"zip": 11837374
+},
+"Ajahn-Mun/30-One-Rule": {
+"n": 11,
+"pdf": 13766419,
+"zip": 13504664
+},
+"Ajahn-Mun/31-Self-Assurance": {
+"n": 14,
+"pdf": 15482183,
+"zip": 15216437
+},
+"Ajahn-Mun/32-Past-Lives": {
+"n": 11,
+"pdf": 13606460,
+"zip": 13344431
+},
+"Ajahn-Mun/33-Bodhi-Tree": {
+"n": 10,
+"pdf": 11424969,
+"zip": 11167907
+},
+"Ajahn-Mun/34-Training": {
+"n": 9,
+"pdf": 8333601,
+"zip": 8066330
+},
+"Ajahn-Mun/35-Elderly-Woman": {
+"n": 10,
+"pdf": 11095699,
+"zip": 10836161
+},
+"Ajahn-Mun/36-Dhamma-Therapy": {
+"n": 15,
+"pdf": 16816335,
+"zip": 16548818
+},
+"Ajahn-Mun/37-Final-Illness": {
+"n": 15,
+"pdf": 15825864,
+"zip": 15565107
+},
+"Ajahn-Mun/38-Funeral": {
+"n": 14,
+"pdf": 15566882,
+"zip": 15302294
+},
+"Ajahn-Mun/39-Relics-Transformed": {
+"n": 14,
+"pdf": 16571944,
+"zip": 16306627
 },
 "Asoka": {
 "n": 103,
@@ -236,11 +445,11 @@
 "zip": 21848175
 },
 "Dhammapada": {
-"n": 722,
-"pdf": 393439172,
-"pdfs": 52199047,
-"stories": 51,
-"zip": 392954649
+"n": 847,
+"pdf": 467597090,
+"pdfs": 62261607,
+"stories": 60,
+"zip": 467070903
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -497,6 +706,51 @@
 "pdf": 11236572,
 "zip": 10955736
 },
+"Dhammapada/05-08": {
+"n": 13,
+"pdf": 7486353,
+"zip": 7214668
+},
+"Dhammapada/05-09": {
+"n": 14,
+"pdf": 10895929,
+"zip": 10618424
+},
+"Dhammapada/05-10": {
+"n": 14,
+"pdf": 7628459,
+"zip": 7346916
+},
+"Dhammapada/05-11": {
+"n": 14,
+"pdf": 8764767,
+"zip": 8486654
+},
+"Dhammapada/05-12": {
+"n": 15,
+"pdf": 9116632,
+"zip": 8843629
+},
+"Dhammapada/05-13": {
+"n": 14,
+"pdf": 8340606,
+"zip": 8060795
+},
+"Dhammapada/05-14": {
+"n": 14,
+"pdf": 7898024,
+"zip": 7620653
+},
+"Dhammapada/05-15": {
+"n": 15,
+"pdf": 10102141,
+"zip": 9822067
+},
+"Dhammapada/06-01": {
+"n": 12,
+"pdf": 6371330,
+"zip": 6098647
+},
 "Dipa-Ma": {
 "n": 152,
 "pdf": 204551312,
@@ -745,55 +999,55 @@
 },
 "Foremost-Laywomen": {
 "n": 175,
-"pdf": 456805310,
-"pdfs": 26826184,
+"pdf": 468375353,
+"pdfs": 27031401,
 "stories": 9,
-"zip": 456488771
+"zip": 468058814
 },
 "Foremost-Laywomen/01-Sujata": {
 "n": 15,
-"pdf": 21715469,
-"zip": 21436475
+"pdf": 22330701,
+"zip": 22051707
 },
 "Foremost-Laywomen/02-Visakha": {
 "n": 44,
-"pdf": 182759209,
-"zip": 182464830
+"pdf": 188064213,
+"zip": 187769833
 },
 "Foremost-Laywomen/03-04-Khujjuttara-Samavati": {
 "n": 40,
-"pdf": 151814506,
-"zip": 150964365
+"pdf": 154651970,
+"zip": 153801827
 },
 "Foremost-Laywomen/05-Uttara-Nandamata": {
 "n": 14,
-"pdf": 20790064,
-"zip": 20517048
+"pdf": 21250888,
+"zip": 20977870
 },
 "Foremost-Laywomen/06-Suppavasa": {
 "n": 9,
-"pdf": 11625305,
-"zip": 11348440
+"pdf": 11792559,
+"zip": 11515694
 },
 "Foremost-Laywomen/07-Suppiya": {
 "n": 13,
-"pdf": 18060986,
-"zip": 17783836
+"pdf": 18493967,
+"zip": 18216817
 },
 "Foremost-Laywomen/08-Katiyani": {
 "n": 14,
-"pdf": 20000854,
-"zip": 19719053
+"pdf": 20535850,
+"zip": 20254049
 },
 "Foremost-Laywomen/09-Nakulamata": {
 "n": 14,
-"pdf": 16566383,
-"zip": 16295656
+"pdf": 17190963,
+"zip": 16920236
 },
 "Foremost-Laywomen/10-Kali": {
 "n": 12,
-"pdf": 16227091,
-"zip": 15953398
+"pdf": 16818804,
+"zip": 16545111
 },
 "Foremost-Monks": {
 "n": 802,
@@ -1484,85 +1738,85 @@
 },
 "Mahasi": {
 "n": 243,
-"pdf": 294104019,
-"pdfs": 30180408,
+"pdf": 295299119,
+"pdfs": 30205771,
 "stories": 21,
-"zip": 293765267
+"zip": 294960364
 },
 "Mahasi/01-Early-Life": {
 "n": 9,
-"pdf": 11650097,
-"zip": 11383699
+"pdf": 11730220,
+"zip": 11463822
 },
 "Mahasi/02-Early-Monastic-Life": {
 "n": 10,
-"pdf": 11626453,
-"zip": 11360105
+"pdf": 11702605,
+"zip": 11436257
 },
 "Mahasi/03-Education-and-Teaching": {
 "n": 11,
-"pdf": 13847609,
-"zip": 13576253
+"pdf": 13885948,
+"zip": 13614592
 },
 "Mahasi/04-Jetavan-Sayadaw": {
 "n": 11,
-"pdf": 12637557,
-"zip": 12372212
+"pdf": 12700777,
+"zip": 12435434
 },
 "Mahasi/05-Teaching-Vipassana": {
 "n": 10,
-"pdf": 12149813,
-"zip": 11880479
+"pdf": 12267075,
+"zip": 11997743
 },
 "Mahasi/06-Seikkhun": {
 "n": 9,
-"pdf": 10081904,
-"zip": 9817666
+"pdf": 10142598,
+"zip": 9878360
 },
 "Mahasi/07-Name-Mahasi": {
 "n": 8,
-"pdf": 9638886,
-"zip": 9373972
+"pdf": 9670912,
+"zip": 9405998
 },
 "Mahasi/08-U-Thwin": {
 "n": 10,
-"pdf": 10602703,
-"zip": 10334495
+"pdf": 10759909,
+"zip": 10491701
 },
 "Mahasi/09-Rangoon": {
 "n": 11,
-"pdf": 13494810,
-"zip": 13227230
+"pdf": 13593197,
+"zip": 13325615
 },
 "Mahasi/10-Indochina": {
 "n": 15,
-"pdf": 19211829,
-"zip": 18941876
+"pdf": 19307029,
+"zip": 19037076
 },
 "Mahasi/11-Sixth-Council": {
 "n": 10,
-"pdf": 13604668,
-"zip": 13341870
+"pdf": 13647706,
+"zip": 13384905
 },
 "Mahasi/12-Japan": {
 "n": 12,
-"pdf": 13897335,
-"zip": 13634538
+"pdf": 14018701,
+"zip": 13755904
 },
 "Mahasi/13-Sasana-in-Sri-Lanka": {
 "n": 12,
-"pdf": 14838775,
-"zip": 14568492
+"pdf": 14919469,
+"zip": 14649187
 },
 "Mahasi/14-India": {
 "n": 14,
-"pdf": 18514228,
-"zip": 18251375
+"pdf": 18575512,
+"zip": 18312659
 },
 "Mahasi/15-Sri-Lanka": {
 "n": 14,
-"pdf": 17275119,
-"zip": 17003285
+"pdf": 17345226,
+"zip": 17073391
 },
 "Mahasi/16-Indonesia": {
 "n": 14,
@@ -1683,117 +1937,117 @@
 },
 "New-Jataka": {
 "n": 1027,
-"pdf": 831653835,
-"pdfs": 146497577,
+"pdf": 830899212,
+"pdfs": 146387220,
 "stories": 35,
-"zip": 831210238
+"zip": 830455622
 },
 "New-Jataka-en": {
 "n": 1027,
-"pdf": 831255242,
-"pdfs": 147555809,
+"pdf": 830503040,
+"pdfs": 147444850,
 "stories": 35,
-"zip": 830771461
+"zip": 830019259
 },
 "New-Jataka/001-Apannaka": {
 "n": 30,
-"pdf": 22753187,
-"zip": 22575121
+"pdf": 22669344,
+"zip": 22491277
 },
 "New-Jataka/001-Apannaka-en": {
 "n": 30,
-"pdf": 22760107,
-"zip": 22559425
+"pdf": 22677667,
+"zip": 22476984
 },
 "New-Jataka/002-Vannupatha": {
 "n": 24,
-"pdf": 16552371,
-"zip": 16377234
+"pdf": 16488992,
+"zip": 16313855
 },
 "New-Jataka/002-Vannupatha-en": {
 "n": 24,
-"pdf": 16580808,
-"zip": 16384125
+"pdf": 16516398,
+"zip": 16319715
 },
 "New-Jataka/003-Serivanija": {
 "n": 25,
-"pdf": 19909059,
-"zip": 19733491
+"pdf": 19838213,
+"zip": 19662646
 },
 "New-Jataka/003-Serivanija-en": {
 "n": 25,
-"pdf": 19903975,
-"zip": 19705210
+"pdf": 19834525,
+"zip": 19635762
 },
 "New-Jataka/004-Culasetthi": {
 "n": 37,
-"pdf": 31473651,
-"zip": 31292486
+"pdf": 31366172,
+"zip": 31185006
 },
 "New-Jataka/004-Culasetthi-en": {
 "n": 37,
-"pdf": 31531535,
-"zip": 31328353
+"pdf": 31422962,
+"zip": 31219781
 },
 "New-Jataka/005-Tandulanali": {
 "n": 23,
-"pdf": 19865456,
-"zip": 19691627
+"pdf": 19798506,
+"zip": 19624677
 },
 "New-Jataka/005-Tandulanali-en": {
 "n": 23,
-"pdf": 19885411,
-"zip": 19688699
+"pdf": 19817695,
+"zip": 19620983
 },
 "New-Jataka/006-Devadhamma": {
 "n": 29,
-"pdf": 23130123,
-"zip": 22954435
+"pdf": 23052349,
+"zip": 22876661
 },
 "New-Jataka/006-Devadhamma-en": {
 "n": 29,
-"pdf": 23362996,
-"zip": 23162634
+"pdf": 23285608,
+"zip": 23085247
 },
 "New-Jataka/007-Katthahari": {
 "n": 27,
-"pdf": 23800006,
-"zip": 23623647
+"pdf": 23723205,
+"zip": 23546845
 },
 "New-Jataka/007-Katthahari-en": {
 "n": 27,
-"pdf": 23812798,
-"zip": 23614753
+"pdf": 23736573,
+"zip": 23538527
 },
 "New-Jataka/008-Gamani": {
 "n": 31,
-"pdf": 26600616,
-"zip": 26422700
+"pdf": 26512950,
+"zip": 26335033
 },
 "New-Jataka/008-Gamani-en": {
 "n": 31,
-"pdf": 26532436,
-"zip": 26330818
+"pdf": 26443451,
+"zip": 26241833
 },
 "New-Jataka/009-Maghadeva": {
 "n": 22,
-"pdf": 18803238,
-"zip": 18627511
+"pdf": 18743051,
+"zip": 18567324
 },
 "New-Jataka/009-Maghadeva-en": {
 "n": 22,
-"pdf": 18804828,
-"zip": 18606848
+"pdf": 18746069,
+"zip": 18548089
 },
 "New-Jataka/010-Sukhavihari": {
 "n": 22,
-"pdf": 19078270,
-"zip": 18902903
+"pdf": 19018582,
+"zip": 18843215
 },
 "New-Jataka/010-Sukhavihari-en": {
 "n": 22,
-"pdf": 19057847,
-"zip": 18859937
+"pdf": 18999588,
+"zip": 18801679
 },
 "New-Jataka/011-Lakkhana": {
 "n": 20,
