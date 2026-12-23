@@ -198,6 +198,9 @@ while i < len(ops):
         if kh != '-' and not kp: sys.exit(f'멈춤: 한국어 "{kh}" 를 찾지 못함')
         if oh != '-' and not op: sys.exit(f'멈춤: 원서 "{oh}" 를 찾지 못함')
         if kp and op and has_pair(kp, op): i += 1; continue
+        if kp and oh == '-' and any(x[0] == 'moveor' and x[1] == kh for x in ops[i + 1:]):   # 뒤에서 moveor 로 원서를 받은 곳 — 이미 나뉘어 있으면 건너뜀 (2026-12-24)
+            A0 = owner(True, kp)
+            if A0 and G[A0[0]]['s'][A0[1]]['ko'][0][:2] == list(kp) and G[A0[0]]['s'][A0[1]]['or']: i += 1; continue
         if not kp and op:   # 이미 '원서만 있는 짝'으로 나뉨
             B0 = owner(False, op)
             if B0 and not G[B0[0]]['s'][B0[1]]['ko'] and G[B0[0]]['s'][B0[1]]['or'][0][:2] == list(op): i += 1; continue
