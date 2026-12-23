@@ -71,6 +71,33 @@
 "pdf": 12269202,
 "zip": 11983005
 },
+"Ajahn-Mun": {
+"n": 46,
+"pdf": 50447401,
+"pdfs": 5207837,
+"stories": 4,
+"zip": 50183732
+},
+"Ajahn-Mun/01-Early-Years": {
+"n": 15,
+"pdf": 17527741,
+"zip": 17262638
+},
+"Ajahn-Mun/02-The-Sign": {
+"n": 8,
+"pdf": 8562962,
+"zip": 8302575
+},
+"Ajahn-Mun/03-Ascetic-Monks": {
+"n": 11,
+"pdf": 12806522,
+"zip": 12544081
+},
+"Ajahn-Mun/04-Defilements": {
+"n": 12,
+"pdf": 12337069,
+"zip": 12074664
+},
 "Asoka": {
 "n": 103,
 "pdf": 144685182,
@@ -119,11 +146,11 @@
 "zip": 21848175
 },
 "Dhammapada": {
-"n": 553,
-"pdf": 292985147,
-"pdfs": 39341382,
-"stories": 39,
-"zip": 292555393
+"n": 625,
+"pdf": 334431874,
+"pdfs": 44955503,
+"stories": 44,
+"zip": 333978470
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -319,6 +346,31 @@
 "n": 13,
 "pdf": 6647303,
 "zip": 6366007
+},
+"Dhammapada/04-08": {
+"n": 15,
+"pdf": 9287709,
+"zip": 9013789
+},
+"Dhammapada/04-09": {
+"n": 13,
+"pdf": 5841274,
+"zip": 5559558
+},
+"Dhammapada/04-10": {
+"n": 14,
+"pdf": 8984128,
+"zip": 8695625
+},
+"Dhammapada/04-12": {
+"n": 15,
+"pdf": 9422535,
+"zip": 9144047
+},
+"Dhammapada/05-01": {
+"n": 15,
+"pdf": 9282100,
+"zip": 9007371
 },
 "Dipavamsa": {
 "n": 283,
@@ -1234,11 +1286,11 @@
 "zip": 13274216
 },
 "Mahasi": {
-"n": 126,
-"pdf": 149537836,
-"pdfs": 15563282,
-"stories": 12,
-"zip": 149241612
+"n": 166,
+"pdf": 199375256,
+"pdfs": 20602022,
+"stories": 15,
+"zip": 199064518
 },
 "Mahasi/01-Early-Life": {
 "n": 9,
@@ -1299,6 +1351,21 @@
 "n": 12,
 "pdf": 13897335,
 "zip": 13634538
+},
+"Mahasi/13-Sasana-in-Sri-Lanka": {
+"n": 12,
+"pdf": 14838775,
+"zip": 14568492
+},
+"Mahasi/14-India": {
+"n": 14,
+"pdf": 18514228,
+"zip": 18251375
+},
+"Mahasi/15-Sri-Lanka": {
+"n": 14,
+"pdf": 17275119,
+"zip": 17003285
 },
 "Manimekhalai": {
 "n": 204,
@@ -2201,10 +2268,10 @@
 },
 "The-Great-Emancipation": {
 "n": 234,
-"pdf": 259135943,
-"pdfs": 25607763,
+"pdf": 259159360,
+"pdfs": 25608904,
 "stories": 20,
-"zip": 258804707
+"zip": 258828123
 },
 "The-Great-Emancipation/15-The-Courtesan-Ambapali": {
 "n": 12,
@@ -2218,18 +2285,18 @@
 },
 "The-Great-Emancipation/17-Anandas-Failure": {
 "n": 11,
-"pdf": 12497059,
-"zip": 12236661
+"pdf": 12499527,
+"zip": 12239129
 },
 "The-Great-Emancipation/18-The-Relinquishment-of-the-Life-Process": {
 "n": 11,
-"pdf": 12984946,
-"zip": 12714417
+"pdf": 12989859,
+"zip": 12719330
 },
 "The-Great-Emancipation/29-The-Last-Meal": {
 "n": 10,
-"pdf": 10366871,
-"zip": 10106267
+"pdf": 10367933,
+"zip": 10107329
 },
 "The-Great-Emancipation/30-Bringing-Drinking-Water": {
 "n": 12,
@@ -2248,28 +2315,28 @@
 },
 "The-Great-Emancipation/33-Worshipping-the-Realised-One": {
 "n": 11,
-"pdf": 11370374,
-"zip": 11104575
+"pdf": 11373052,
+"zip": 11107253
 },
 "The-Great-Emancipation/34-The-Visit-of-the-Divinities": {
 "n": 14,
-"pdf": 14229922,
-"zip": 13967255
+"pdf": 14230304,
+"zip": 13967638
 },
 "The-Great-Emancipation/35-The-Four-Places-that-Produce-Enthusiasm": {
 "n": 14,
-"pdf": 16781091,
-"zip": 16513127
+"pdf": 16780933,
+"zip": 16512969
 },
 "The-Great-Emancipation/36-Anandas-Marvellous-Qualities": {
 "n": 12,
-"pdf": 13049853,
-"zip": 12784912
+"pdf": 13054336,
+"zip": 12789395
 },
 "The-Great-Emancipation/37-Kusinaras-History": {
 "n": 11,
-"pdf": 12279348,
-"zip": 12017669
+"pdf": 12282441,
+"zip": 12020762
 },
 "The-Great-Emancipation/38-The-Mallas-Worship-the-Fortunate-One": {
 "n": 9,
@@ -2288,23 +2355,23 @@
 },
 "The-Great-Emancipation/41-The-Final-Emancipation": {
 "n": 13,
-"pdf": 14610250,
-"zip": 14346380
+"pdf": 14610731,
+"zip": 14346861
 },
 "The-Great-Emancipation/42-The-Preparation-of-the-Body": {
 "n": 15,
-"pdf": 17883566,
-"zip": 17613748
+"pdf": 17882655,
+"zip": 17612837
 },
 "The-Great-Emancipation/43-The-Story-Concerning-Mahakassapa": {
 "n": 12,
-"pdf": 13739868,
-"zip": 13475200
+"pdf": 13744437,
+"zip": 13479769
 },
 "The-Great-Emancipation/44-The-Distribution-of-the-Relics": {
 "n": 10,
-"pdf": 13100366,
-"zip": 12841626
+"pdf": 13100723,
+"zip": 12841981
 },
 "Thupavamsa": {
 "n": 201,
