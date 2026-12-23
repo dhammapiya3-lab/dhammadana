@@ -1,0 +1,893 @@
+[
+ {
+  "img": "images/31-Self-Assurance-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      210,
+      24,
+      592,
+      78
+     ],
+     [
+      59,
+      77,
+      181,
+      218
+     ]
+    ],
+    "rect": [
+     59,
+     24,
+     592,
+     218
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     20,
+     592,
+     82
+    ],
+    "ko": "방콕에 있을 때, 왓 보롬니왓의 주지 스님이\n아잔 만과 따로 만나기를 청했습니다.",
+    "align": "center",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     74,
+     186,
+     221
+    ],
+    "ko": "외딴 숲에 홀로\n지내실 때 의심은\n어떻게 푸십니까?\n수도의 학자들\n속에 사는 나도\n쩔쩔맵니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      75,
+      54,
+      373,
+      102
+     ],
+     [
+      195,
+      376,
+      605,
+      413
+     ]
+    ],
+    "rect": [
+     75,
+     54,
+     605,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     49,
+     387,
+     108
+    ],
+    "ko": "저는 밤낮으로 담마와 의논하고 듣습니다.\n제 마음이 곧 싸움터입니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     368,
+     614,
+     420
+    ],
+    "ko": "문제가 일어나면 마음챙김과 지혜가 맞섭니다. 하나를 풀면\n번뇌 하나가 무너지고, 다음 싸움이 준비됩니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      75,
+      78,
+      322,
+      104
+     ],
+     [
+      141,
+      376,
+      666,
+      413
+     ]
+    ],
+    "rect": [
+     75,
+     78,
+     666,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     73,
+     336,
+     110
+    ],
+    "ko": "자신이 곧 자신의 의지처입니다.",
+    "align": "left",
+    "em": 18.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     368,
+     682,
+     420
+    ],
+    "ko": "아잔 만은 경전에서 답을 모으는 대신, 자기 마음 안에서\n그때그때 끊임없이 일어나는 마음챙김과 지혜로 어려운 문제를 풀었습니다.",
+    "align": "center",
+    "em": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      75,
+      54,
+      381,
+      102
+     ],
+     [
+      72,
+      376,
+      370,
+      414
+     ],
+     [
+      432,
+      376,
+      728,
+      414
+     ]
+    ],
+    "rect": [
+     72,
+     54,
+     728,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     46,
+     387,
+     111
+    ],
+    "ko": "주지 스님은 담마에도 중요한\n차이가 있다고 말했습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     369,
+     386,
+     421
+    ],
+    "ko": "경전의 담마: 청정한 제자들이 기록했지만\n뒤에 옮겨 적은 이들이 손질했을 수 있음.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     421,
+     368,
+     746,
+     422
+    ],
+    "ko": "생생한 담마: 마음에서 곧바로, 순수하고\n섞임 없이 일어나는 자연의 이치.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      75,
+      54,
+      277,
+      104
+     ],
+     [
+      101,
+      376,
+      702,
+      414
+     ]
+    ],
+    "rect": [
+     75,
+     54,
+     702,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     50,
+     291,
+     109
+    ],
+    "ko": "초기 제자들은 왜\n부처님께 여쭈었을까요?",
+    "align": "left",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     369,
+     706,
+     421
+    ],
+    "ko": "모든 것을 아시는 부처님의 지혜는 지름길입니다. 스승 없는 수행은 힘겨운\n시행착오라, 거친 길을 홀로 고르려면 굽힘 없는 한결같은 결심이 필요합니다.",
+    "align": "center",
+    "em": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      59,
+      474,
+      122
+     ],
+     [
+      360,
+      173,
+      534,
+      237
+     ]
+    ],
+    "rect": [
+     61,
+     59,
+     534,
+     237
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     54,
+     477,
+     127
+    ],
+    "ko": "방콕을 떠난 아잔 만은\n코랏의 왓 빠 살라완에 이르렀습니다.",
+    "align": "left",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     352,
+     159,
+     542,
+     244
+    ],
+    "ko": "열성적인 제자가 떠보았습니다.\n“그저 도우러 오셨습니까,\n아니면 아직도 열반을\n얻으려고 애쓰십니까?”",
+    "align": "center",
+    "em": 12.6,
+    "dark": false,
+    "fs": 12.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      83,
+      64,
+      704,
+      98
+     ],
+     [
+      130,
+      378,
+      672,
+      414
+     ]
+    ],
+    "rect": [
+     83,
+     64,
+     704,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     77,
+     60,
+     723,
+     103
+    ],
+    "ko": "나는 굶주리지도 미혹하지도 않으니, 찾아 헤매지 않소.",
+    "align": "center",
+    "em": 25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     123,
+     368,
+     677,
+     424
+    ],
+    "ko": "굶주린 사람은 그림자를 움켜쥡니다. 참된 진리인 네 가지 성스러운 진리는 이미\n마음 안에 온전합니다. 이를 다 이해한 그는 그저 남을 도울 뿐이었습니다.",
+    "align": "center",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      538,
+      35,
+      714,
+      86
+     ],
+     [
+      86,
+      290,
+      262,
+      400
+     ]
+    ],
+    "rect": [
+     86,
+     35,
+     714,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     539,
+     21,
+     722,
+     101
+    ],
+    "ko": "덕 있는 한 사람이 온 세상\n돈보다 더 참된 평화를\n가져다줍니다.",
+    "align": "left",
+    "em": 15.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     281,
+     266,
+     410
+    ],
+    "ko": "어리석은 이는 재산을 위해\n무슨 짓이든 합니다.\n그 행위가 몹시 타락해서\n악마조차 지옥에 들이기를\n꺼릴 정도입니다.",
+    "align": "left",
+    "em": 14.75,
+    "dark": false,
+    "fs": 14.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      278,
+      26,
+      522,
+      46
+     ],
+     [
+      269,
+      389,
+      531,
+      438
+     ]
+    ],
+    "rect": [
+     269,
+     26,
+     531,
+     438
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     278,
+     18,
+     522,
+     54
+    ],
+    "ko": "저마다 자기 짐을 져야 합니다.",
+    "align": "center",
+    "em": 18.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     380,
+     539,
+     443
+    ],
+    "ko": "업의 인과법은 재판하는 법이 아니라\n우리 존재 자체의 법이며,\n저마다 제 행위로 스스로 만든 것입니다.",
+    "align": "center",
+    "em": 13.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      224,
+      26,
+      576,
+      51
+     ],
+     [
+      64,
+      94,
+      248,
+      170
+     ]
+    ],
+    "rect": [
+     64,
+     26,
+     576,
+     170
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     218,
+     19,
+     582,
+     56
+    ],
+    "ko": "묻던 이는 의심이 풀리자 용서를 빌었습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     84,
+     250,
+     177
+    ],
+    "ko": "스님의 담마를 듣고 싶었습니다.\n제 마음이 평화로워졌습니다.\n분명하고 정확하신 답은\n제 기대를 뛰어넘었습니다.\n이제 수행해야겠습니다.",
+    "align": "center",
+    "em": 12.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      282,
+      61,
+      517,
+      120
+     ],
+     [
+      144,
+      338,
+      659,
+      397
+     ]
+    ],
+    "rect": [
+     144,
+     61,
+     659,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     282,
+     50,
+     517,
+     131
+    ],
+    "ko": "재산은 이름만\n내 것일 뿐이오.",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     133,
+     326,
+     674,
+     408
+    ],
+    "ko": "어리석으면 재산은 활활 타는 불이 되오. 쓸모없는 것을 퍼 담느라\n정신없이 뛰어다닌다오. 짐승도 그렇게까지 탐닉하지는 않소.\n눈먼 무지가 일을 더 나쁘게 만들 뿐이오.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      154,
+      62,
+      600,
+      149
+     ],
+     [
+      472,
+      339,
+      750,
+      400
+     ]
+    ],
+    "rect": [
+     154,
+     62,
+     750,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     51,
+     656,
+     145
+    ],
+    "ko": "죽은 뒤에 스님들을 청해\n독송하게 해 봐야 소용없소. 그것은\n가려운 데를 긁어 주는 것이 아니오.",
+    "align": "center",
+    "em": 21.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     472,
+     329,
+     750,
+     410
+    ],
+    "ko": "그는 지금 바로 온 힘을 다해\n악을 버리고 물질에 대한\n집착에서 벗어나라고 당부했습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      62,
+      64,
+      298,
+      122
+     ],
+     [
+      75,
+      363,
+      725,
+      403
+     ]
+    ],
+    "rect": [
+     62,
+     64,
+     725,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     57,
+     298,
+     122
+    ],
+    "ko": "아잔 만은\n우돈타니로 갔습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     355,
+     722,
+     412
+    ],
+    "ko": "명상 수행을 깊이 존중한 짜오쿤 담마쩨디는 지칠 줄 모르고 그를 보살폈고,\n우기 안거 동안 그의 심오한 법문을 들으라고 사람들에게 권했습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Self-Assurance-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      72,
+      59,
+      355,
+      114
+     ],
+     [
+      411,
+      339,
+      752,
+      400
+     ]
+    ],
+    "rect": [
+     72,
+     59,
+     752,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     53,
+     355,
+     120
+    ],
+    "ko": "일흔 살에도 아잔 만은\n여전히 빠르고 날렵했습니다.",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     411,
+     329,
+     752,
+     410
+    ],
+    "ko": "건기에는 길 없는 산과 숲을 즐겨 걸었습니다.\n그곳의 삶은 평화롭고 방해받지 않았으며\n더없이 호젓했습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

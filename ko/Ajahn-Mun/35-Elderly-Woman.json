@@ -1,0 +1,518 @@
+[
+ {
+  "img": "images/35-Elderly-Woman-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      123,
+      67,
+      678,
+      158
+     ]
+    ],
+    "rect": [
+     123,
+     67,
+     678,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     123,
+     60,
+     678,
+     165
+    ],
+    "ko": "농프 마을은 외딴 골짜기의 안식처였습니다.\n사방이 산으로 둘러싸여, 두타행을 하는\n고행의 삶에 더없이 알맞고 고요했습니다.",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      64,
+      541,
+      160
+     ]
+    ],
+    "rect": [
+     64,
+     64,
+     541,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     53,
+     552,
+     171
+    ],
+    "ko": "여든이 가까운, 수행이 깊은 흰옷의 재가 여성이\n아잔 만에게 의논하러 자주 먼 길을 왔습니다.\n지팡이에 의지해 몇 번이나 멈추어 쉬었고,\n이르렀을 때는 완전히 지쳐 있었습니다.",
+    "align": "left",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      62,
+      469,
+      160
+     ]
+    ],
+    "rect": [
+     64,
+     62,
+     469,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     53,
+     512,
+     170
+    ],
+    "ko": "아잔 만은 그녀가 힘겹게 찾아오는 것을\n못마땅해하는 척할 때가 많았습니다.\n그러나 그녀는 꾸지람을 들어도 그녀답게 두려움 없이\n당당했고, 그 모습은 늘 그를 즐겁게 했습니다.",
+    "align": "left",
+    "em": 19.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      358,
+      299,
+      747,
+      394
+     ]
+    ],
+    "rect": [
+     358,
+     299,
+     747,
+     394
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     352,
+     293,
+     752,
+     400
+    ],
+    "ko": "남의 마음을 아는 지혜(paracittavijjā)로 그녀는\n견줄 데 없는 그의 해탈을 알아보았습니다.\n그 빛이 온 세상을 감싸는 것을 보고 말했습니다.\n“스님의 마음은 오래전에 저 너머로 가셨습니다.”",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      64,
+      302,
+      282
+     ]
+    ],
+    "rect": [
+     64,
+     64,
+     302,
+     282
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     67,
+     47,
+     314,
+     299
+    ],
+    "ko": "그녀는 가장 높은 마음을 이룬\n스승이 왜 계속 명상하는지\n물었습니다. 그는 웃었습니다.\n“나는 죽는 날까지\n굳세게 명상을\n이어 갈 것이오.\n부처님의 제자는\n결의가 약해지게\n두지 않소.”",
+    "align": "left",
+    "em": 18.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      312,
+      738,
+      402
+     ]
+    ],
+    "rect": [
+     64,
+     312,
+     738,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     308,
+     738,
+     406
+    ],
+    "ko": "그녀의 질문은 남다른 명상 체험에서 곧바로 나왔습니다.\n본래의 성스러운 진리를 깊이 파고드는 그 물음에 마음을 빼앗겨,\n젊은 스님들은 열심히 살금살금 다가와 엿들었습니다.",
+    "align": "center",
+    "em": 22.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      326,
+      757,
+      400
+     ]
+    ],
+    "rect": [
+     170,
+     326,
+     757,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     320,
+     762,
+     406
+    ],
+    "ko": "그녀는 대중의 마음이 얼마나 맑은지 생생히 알아보았습니다.\n사미부터 아잔 만에 이르기까지 갈수록 더 환하게 빛나는\n빛무리가, 장엄하게 늘어선 별들 같다고 했습니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      53,
+      406,
+      178
+     ],
+     [
+      509,
+      53,
+      678,
+      91
+     ],
+     [
+      541,
+      352,
+      736,
+      386
+     ],
+     [
+      381,
+      261,
+      470,
+      315
+     ]
+    ],
+    "rect": [
+     64,
+     53,
+     736,
+     386
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     43,
+     413,
+     187
+    ],
+    "ko": "범천의 세계에 간 그녀는\n왜 스님들만 보이는지 궁금했습니다.\n아잔 만은 높은 경지인 아나함에\n이른 이들만 그곳에 다시\n태어난다고 설명했습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     504,
+     49,
+     685,
+     96
+    ],
+    "ko": "범천의 세계",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     536,
+     346,
+     741,
+     393
+    ],
+    "ko": "인간의 세계",
+    "align": "center",
+    "em": 28,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     376,
+     258,
+     475,
+     320
+    ],
+    "ko": "아나함",
+    "align": "center",
+    "em": 21,
+    "angle": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      93,
+      53,
+      344,
+      83
+     ],
+     [
+      466,
+      53,
+      710,
+      83
+     ],
+     [
+      74,
+      326,
+      725,
+      400
+     ]
+    ],
+    "rect": [
+     74,
+     53,
+     725,
+     400
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     93,
+     47,
+     344,
+     88
+    ],
+    "ko": "바깥의 현상",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     466,
+     47,
+     710,
+     88
+    ],
+    "ko": "안의 현상",
+    "align": "center",
+    "em": 24,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     318,
+     725,
+     408
+    ],
+    "ko": "아잔 만은 그녀의 수행을 적극 바로잡아 주었습니다.\n바깥 현상을 보는 일은 말리고, 그 대신\n안의 현상을 맹렬히 살펴 도와 과를 깨달으라고 가르쳤습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/35-Elderly-Woman-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      53,
+      376,
+      227
+     ]
+    ],
+    "rect": [
+     61,
+     53,
+     376,
+     227
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     54,
+     36,
+     382,
+     244
+    ],
+    "ko": "아잔 만은 그녀가 담마에서\n이룬 것을 크게 칭찬했습니다.\n건강이 나빠져 유행을 그친 그는\n마지막 다섯 해를 농프 마을에서\n보내며, 진리를 찾는\n모든 이가 의지하는\n안식처가 되었습니다.",
+    "align": "center",
+    "em": 21.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

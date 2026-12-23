@@ -1,0 +1,702 @@
+[
+ {
+  "img": "images/39-Relics-Transformed-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      96,
+      326,
+      355
+     ]
+    ],
+    "rect": [
+     70,
+     96,
+     326,
+     355
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     76,
+     331,
+     374
+    ],
+    "ko": "아잔 만을 화장하고\n네 해가 지난 뒤,\n신도 쿤 완은 사리함을\n열어 보고 깜짝 놀랐습니다.\n화장터에서 모은 유골 조각이\n모두 수정처럼 빛나는\n사리 344과로\n변해 있었습니다.\n놀라운 기적의 첫 증거가\n나타난 것입니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      66,
+      69,
+      325,
+      170
+     ]
+    ],
+    "rect": [
+     66,
+     69,
+     325,
+     170
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     64,
+     336,
+     174
+    ],
+    "ko": "기적의 소식이 퍼지자 신심 깊은 이들이\n귀한 사리를 나누어 달라 간청했습니다.\n운 좋게 받은 이는 조용히 간직했습니다.\n타고난 공덕이 없으면 사리를\n지닐 수 없음을 알았기 때문입니다.",
+    "align": "left",
+    "em": 14,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      86,
+      330,
+      704,
+      389
+     ]
+    ],
+    "rect": [
+     86,
+     330,
+     704,
+     389
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     318,
+     726,
+     400
+    ],
+    "ko": "사리는 자연의 법칙을 거슬렀습니다. 한 신도의 사리 둘은 늘어나\n부처님과 담마와 승가를 나타냈습니다. 다른 이의 사리는 하나로 합쳐졌습니다.\n아잔 만이 깎은 머리카락까지도 수정으로 변했습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      491,
+      131,
+      725,
+      310
+     ]
+    ],
+    "rect": [
+     491,
+     131,
+     725,
+     310
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     490,
+     119,
+     733,
+     324
+    ],
+    "ko": "어느 날 아침, 신심 깊은\n공무원이 법랍 높은 스님에게서\n사리 둘을 받았습니다.\n몹시 기뻐한 그는 빈 코담배 병에\n사리를 조심스럽게 넣어\n셔츠 주머니에 간직하고,\n일하는 내내 그 성스러운\n선물에 마음을 두었습니다.",
+    "align": "left",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      83,
+      330,
+      717,
+      389
+     ]
+    ],
+    "rect": [
+     83,
+     330,
+     717,
+     389
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     317,
+     726,
+     401
+    ],
+    "ko": "집에 돌아온 공무원은 믿지 않는 가족 앞에서 병을 열었습니다.\n놀랍게도 사리 둘이 셋이 되어 있었습니다. 기쁨에 떨며 그는\n이것이 아잔 만이 참된 아라한이라는 틀림없는 증거라고 외쳤습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      491,
+      131,
+      722,
+      310
+     ]
+    ],
+    "rect": [
+     491,
+     131,
+     722,
+     310
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     490,
+     119,
+     734,
+     324
+    ],
+    "ko": "그가 사원으로 다시 가자\n법랍 높은 스님이 경고했습니다.\n“늘어난 사리는 공경하지 않으면\n그만큼 쉽게 사라질 수 있소.\n높은 곳에 모시고 날마다\n예경하시오. 참된 청정함은\n심오하여, 번뇌에 물든 이가\n헤아리기는 어렵소.”",
+    "align": "left",
+    "em": 17.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      101,
+      330,
+      699,
+      389
+     ]
+    ],
+    "rect": [
+     101,
+     330,
+     699,
+     389
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     317,
+     726,
+     401
+    ],
+    "ko": "죽기 마련인 뼈가 어떻게 수정이 될까요?\n근본 작용은 마음(찟따)입니다. 모든 존재에게 마음이 있지만,\n마음의 청정함이 그 마음이 깃든 몸의 물질적 실재를 결정합니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      83,
+      88,
+      280,
+      184
+     ],
+     [
+      83,
+      274,
+      411,
+      368
+     ]
+    ],
+    "rect": [
+     83,
+     88,
+     411,
+     368
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     72,
+     288,
+     200
+    ],
+    "ko": "보통 사람의 마음:\n번뇌로 더럽혀져 있다.\n몸의 요소를 깨끗하게 할\n힘이 없다.\n뼈는 재로 남는다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     260,
+     416,
+     388
+    ],
+    "ko": "아리야찟따(성스러운 마음):\n아라한의 완전히 청정한 마음.\n깊은 삼매로 몸의 물질 요소를\n꾸준히 깨끗하게 한다.\n뼈는 사리가 된다.",
+    "align": "left",
+    "em": 18,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      83,
+      126,
+      426,
+      320
+     ],
+     [
+      86,
+      240,
+      240,
+      243
+     ]
+    ],
+    "rect": [
+     83,
+     126,
+     426,
+     320
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     86,
+     112,
+     427,
+     237
+    ],
+    "ko": "변화의 과정:\n청정한 마음은 호흡처럼 생명을\n지탱하는 작용을 써서\n몸의 요소를 실제로 씻어 냅니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     86,
+     234,
+     427,
+     331
+    ],
+    "ko": "날마다 몸에 밴 이 삼매가\n시간이 흐르면서 평범한 물질을\n성스러운 수정으로 바꿉니다.",
+    "align": "left",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      499,
+      186,
+      605,
+      210
+     ],
+     [
+      453,
+      243,
+      554,
+      267
+     ],
+     [
+      50,
+      365,
+      750,
+      406
+     ]
+    ],
+    "rect": [
+     50,
+     186,
+     750,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     494,
+     180,
+     610,
+     215
+    ],
+    "ko": "단다빈냐",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     450,
+     238,
+     558,
+     273
+    ],
+    "ko": "킵빠빈냐",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     43,
+     359,
+     757,
+     413
+    ],
+    "ko": "시간의 요인: 더디게 깨달으면(dandhābhiññā) 청정한 마음이 여러 해 몸을 씻어 반드시 사리가\n남습니다. 죽기 얼마 전에 빠르게 깨달으면(khippābhiññā) 몸을 씻을 시간이 적어 재가 남습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      477,
+      314,
+      746,
+      394
+     ]
+    ],
+    "rect": [
+     477,
+     314,
+     746,
+     394
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     470,
+     292,
+     752,
+     410
+    ],
+    "ko": "아잔 만의 청정한 마음은 산 이들도\n바꾸었습니다. 분노와 복수심에 사로잡힌\n신도들도 그를 떠올리기만 하면 마음이\n곧바로 식었습니다. 보이지 않는 그의 힘이\n따르는 이들의 타는 가슴을 식혔습니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      59,
+      302,
+      142
+     ]
+    ],
+    "rect": [
+     58,
+     59,
+     302,
+     142
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     61,
+     50,
+     315,
+     150
+    ],
+    "ko": "아잔 만은 사십 년 넘게 숲속의\n소박한 기둥집에서 가르쳤습니다.\n그가 길러 낸 수많은 스님이 존경받는\n아잔이 되어, 온 나라의 정신에\n튼튼한 토대를 놓았습니다.",
+    "align": "left",
+    "em": 13.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      141,
+      45,
+      277,
+      67
+     ],
+     [
+      526,
+      45,
+      661,
+      67
+     ],
+     [
+      50,
+      366,
+      752,
+      410
+     ]
+    ],
+    "rect": [
+     50,
+     45,
+     752,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     37,
+     282,
+     74
+    ],
+    "ko": "물질의 발전",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     37,
+     666,
+     74
+    ],
+    "ko": "정신의 발전",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     43,
+     360,
+     758,
+     418
+    ],
+    "ko": "그는 정신의 계발이 없는 물질의 발전은 지옥 불이 번져 가는 것이라고 경고했습니다.\n참된 지성은 이치와 담마로 평화를 가져오며, 그것을 증명할 세속의 졸업장은 필요 없습니다.",
+    "align": "center",
+    "em": 17.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/39-Relics-Transformed-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      218,
+      355,
+      582,
+      418
+     ]
+    ],
+    "rect": [
+     218,
+     355,
+     582,
+     418
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     195,
+     342,
+     605,
+     423
+    ],
+    "ko": "수정 같은 사리는 그의 가르침이 모인 궁극의 결정체입니다.\n담마 안에서 온전히 계발된 마음은 닿는 세상을 깨끗하게\n할 뿐 아니라, 남기고 가는 그릇인 몸까지 영원히\n바꾼다는 것을 보여 주는 물질의 증거입니다.",
+    "align": "center",
+    "em": 13.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

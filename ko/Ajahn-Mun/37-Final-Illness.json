@@ -1,0 +1,722 @@
+[
+ {
+  "img": "images/37-Final-Illness-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      75,
+      312,
+      725,
+      387
+     ]
+    ],
+    "rect": [
+     75,
+     312,
+     725,
+     387
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     75,
+     304,
+     725,
+     395
+    ],
+    "ko": "1949년 3월, 농프 마을 수행처에서 일흔아홉 살 아잔 만의 몸에\n무상함의 마지막 떨림이 나타나기 시작했습니다.\n몸의 요소가 흔들리고, 어떤 약으로도 고칠 수 없는 병이 자리 잡았습니다.",
+    "align": "center",
+    "em": 20.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      70,
+      459,
+      96
+     ],
+     [
+      70,
+      98,
+      565,
+      123
+     ],
+     [
+      70,
+      123,
+      539,
+      150
+     ],
+     [
+      99,
+      363,
+      699,
+      389
+     ]
+    ],
+    "rect": [
+     70,
+     70,
+     699,
+     389
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     62,
+     552,
+     159
+    ],
+    "ko": "나는 아직 서 있는 죽은 나무와 같소.\n아무리 거름을 주고 물을 주어도\n그 나무에 다시 싹이 트고 꽃이 피게 할 수는 없소.",
+    "align": "left",
+    "em": 21.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     357,
+     720,
+     395
+    ],
+    "ko": "그는 무상의 법칙을 받아들이고 세속의 치료를 물리쳤습니다.",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      70,
+      709,
+      149
+     ]
+    ],
+    "rect": [
+     70,
+     70,
+     709,
+     149
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     63,
+     736,
+     156
+    ],
+    "ko": "소식이 퍼지자 스님들과 재가자들이 장마철 물처럼 끊임없이 밀려들었습니다.\n고된 길과 울창한 숲에도 굴하지 않고,\n존경하는 성자를 마지막으로 한 번 뵙고자 했습니다.",
+    "align": "left",
+    "em": 19.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      70,
+      70,
+      731,
+      150
+     ]
+    ],
+    "rect": [
+     70,
+     70,
+     731,
+     150
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     64,
+     736,
+     157
+    ],
+    "ko": "1949년 2월, 네 시간 동안 기적처럼 병이 사라지고 아잔 만은 심오한\n마지막 법문을 했습니다. 그는 우렁차고 굳센 목소리로\n부처님 제자인 아라한들의 절대적인 청정함을 떠올려 주었습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      250,
+      107,
+      554,
+      293
+     ]
+    ],
+    "rect": [
+     250,
+     107,
+     554,
+     293
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     245,
+     91,
+     552,
+     311
+    ],
+    "ko": "그는 참된 덕이 없으면\n가사도 직함도\n빈 껍데기라고 경고했습니다.\n부처님 가르침의 핵심은\n단순하면서도 절대적입니다.\n모든 악을 멀리하고\n선을 풍성히 닦으며\n마음을 깨끗이 하는 것입니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      88,
+      211,
+      347,
+      240
+     ],
+     [
+      88,
+      242,
+      370,
+      358
+     ],
+     [
+      466,
+      211,
+      710,
+      358
+     ]
+    ],
+    "rect": [
+     88,
+     211,
+     710,
+     358
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     91,
+     195,
+     357,
+     343
+    ],
+    "ko": "몸이 쇠해 가도 그는\n번뇌에 조금도\n물러서지 않았습니다.\n날마다 탁발을\n거르지 않았고,",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     469,
+     195,
+     720,
+     343
+    ],
+    "ko": "발우에 담긴 음식을\n하루 한 끼만 들며,\n두타행의 결의를\n온전히 몸소\n보여 주었습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      82,
+      86,
+      558,
+      117
+     ],
+     [
+      82,
+      117,
+      424,
+      205
+     ],
+     [
+      424,
+      152,
+      443,
+      176
+     ]
+    ],
+    "rect": [
+     82,
+     86,
+     558,
+     205
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     83,
+     576,
+     205
+    ],
+    "ko": "자기가 죽으면 엄청난 사람들이 몰려오고, 그들을 먹이려고\n마을의 가축이 도살될 것을 그는 내다보았습니다.\n끝없는 연민으로 그 생명들을 지키려고\n사꼰나콘으로 옮겨 달라고 했습니다.",
+    "align": "left",
+    "em": 19.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      125,
+      50,
+      677,
+      168
+     ]
+    ],
+    "rect": [
+     125,
+     50,
+     677,
+     168
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     112,
+     44,
+     688,
+     173
+    ],
+    "ko": "농프 마을은 가슴이 미어지는 슬픔에 잠겼습니다.\n그가 실려 떠날 때 마을 사람들은 하염없이 울었습니다.\n평화롭던 숲의 안식처는 자신들의 믿음에 그늘이 되어 주던\n큰 나무를 잃고, 문득 쓸쓸해졌습니다.",
+    "align": "center",
+    "em": 22.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      318,
+      741,
+      402
+     ]
+    ],
+    "rect": [
+     59,
+     318,
+     741,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     312,
+     741,
+     408
+    ],
+    "ko": "반푸 마을에서 쉬던 그는 어서 떠나자고 다급히 재촉했습니다.\n잠자기를 마다하며, “활활 타는 몸의 요소 덩어리”라는\n무거운 짐을 더는 질 수 없다고 경고했습니다.",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      318,
+      742,
+      402
+     ]
+    ],
+    "rect": [
+     58,
+     318,
+     742,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     312,
+     742,
+     408
+    ],
+    "ko": "일행은 진정제를 맞은 그를 싣고 거칠고 움푹 파인 길을 달려,\n사꼰나콘의 왓 숫타왓으로 서둘러 갔습니다.\n그가 미리 말한 중대한 순간에 꼭 맞추어 도착했습니다.",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      54,
+      318,
+      746,
+      402
+     ]
+    ],
+    "rect": [
+     54,
+     318,
+     746,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     313,
+     752,
+     407
+    ],
+    "ko": "한밤중, 증세가 심해졌습니다. 큰 제자들과 스님들은\n세 줄로 꼼짝 않고 앉아 아잔 만에게서 눈을 떼지 않았습니다.\n그의 몸에서 생명이 서서히 빠져나가는 것을 말없이 비통하게 지켜보았습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      318,
+      755,
+      402
+     ]
+    ],
+    "rect": [
+     45,
+     318,
+     755,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     313,
+     755,
+     407
+    ],
+    "ko": "새벽 2시 23분, 숨이 더없이 미세해지더니 가만히 고요 속으로 잦아들었습니다.\n아잔 만은 관습의 실재를 모두 뒤로하고\n칸다(khandha)를 내려놓은 뒤 궁극의 행복에 들었습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      312,
+      742,
+      398
+     ]
+    ],
+    "rect": [
+     58,
+     312,
+     742,
+     398
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     308,
+     747,
+     402
+    ],
+    "ko": "견딜 수 없는 공허함이 수행처를 삼켰습니다. 스님들은 깊은 실의에 빠져\n등불 아래를 하염없이 거닐었습니다. 하나뿐인 참된 의지처가\n어둠 속으로 영영 사라진 듯했습니다.",
+    "align": "center",
+    "em": 21.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      54,
+      325,
+      197
+     ],
+     [
+      560,
+      246,
+      747,
+      387
+     ]
+    ],
+    "rect": [
+     53,
+     54,
+     747,
+     387
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     53,
+     339,
+     187
+    ],
+    "ko": "상실감에 짓눌린 제자들은\n살아 있는 귀신이 된 듯했습니다.\n세속의 슬픔과 집착이\n그들의 가슴을 메웠고,",
+    "align": "left",
+    "em": 19.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     571,
+     251,
+     760,
+     397
+    ],
+    "ko": "스승이 평생을 바쳐\n전해 준 바로 그\n담마를 보지 못하게\n눈을 가렸습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/37-Final-Illness-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      54,
+      344,
+      82
+     ],
+     [
+      53,
+      82,
+      410,
+      110
+     ],
+     [
+      53,
+      110,
+      330,
+      283
+     ]
+    ],
+    "rect": [
+     53,
+     54,
+     410,
+     283
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     53,
+     384,
+     285
+    ],
+    "ko": "문득 분명해졌습니다. 세속의 그리움은\n담마에 어긋난다는 것을.\n아잔 만을 참으로 공경하는 길은\n부지런히 수행하는 것입니다.\n궁극의 의지처는\n몸을 지닌 스승이 아니라,\n마음을 힘써 깨끗이 하는 것입니다.",
+    "align": "left",
+    "em": 19.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
