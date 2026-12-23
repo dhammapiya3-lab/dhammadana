@@ -1,0 +1,757 @@
+[
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     333,
+     680,
+     402
+    ],
+    "ko": "사자후",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 60,
+    "wipe": [
+     [
+      189,
+      334,
+      611,
+      400
+     ]
+    ],
+    "wgrow": 3,
+    "fs": 60,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     403,
+     680,
+     442
+    ],
+    "ko": "믿음과 직접 아는 지혜 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      181,
+      406,
+      619,
+      440
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     29,
+     680,
+     74
+    ],
+    "ko": "제따와나에 모인 비구들",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      234,
+      30,
+      566,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     77,
+     712,
+     174
+    ],
+    "ko": "어느 날, 숲에서 명상하며 지내던 비구 서른 명이 제따와나 승원에 왔습니다.\n스승이신 부처님께 예경드리러 온 것입니다. 그들의 얼굴에는\n수행의 진지함과 절제가 드러나 있었습니다. 비구들은 부처님께 다가가\n절을 올리고, 가르침을 들으려고 자리에 앉았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      102,
+      78,
+      698,
+      171
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     30,
+     680,
+     74
+    ],
+    "ko": "스승과 상수제자",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      173,
+      34,
+      627,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     53,
+     78,
+     528,
+     210
+    ],
+    "ko": "부처님께서는 찾아온 비구들에게 깨달음을 얻을\n바탕이 있음을 보시고, 가장 지혜로운 제자인\n사리뿟따 장로를 향하셨습니다. 장로는 깊은 지혜와\n통찰로 이름난 이였습니다. 부처님께서는 장로와의\n문답으로 그 자리의 모든 이를 가르치기로 하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      46,
+      78,
+      528,
+      194
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     29,
+     680,
+     74
+    ],
+    "ko": "깨달음에 관한 물음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      222,
+      32,
+      578,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     53,
+     78,
+     488,
+     299
+    ],
+    "ko": "부처님께서 물으셨습니다.\n“사리뿟따여, 믿음을 닦고 키우면\n불사로 이어지고 불사에서 끝난다는 것을\n그대는 믿는가?”\n\n이는 믿음을 비롯한 다섯 가지 기능을 닦아\n마침내 이르는 결과를 물으신 것이었습니다.\n찾아온 비구들은 온 마음을 기울여\n귀담아들었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      46,
+      78,
+      502,
+      237
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     30,
+     680,
+     74
+    ],
+    "ko": "믿음을 넘어선 대답",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      251,
+      34,
+      549,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     368,
+     83,
+     768,
+     320
+    ],
+    "ko": "사리뿟따 장로가 대답했습니다.\n“세존이시여, 저는 이 일에서\n세존에 대한 믿음으로 나아가지 않습니다.\n불사를 스스로 알지 못하고\n보지 못한 이들은 다른 이에 대한\n믿음으로 나아가야 합니다.\n그러나 저는 스스로 노력하고 통찰하여\n그것을 직접 실현했습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      350,
+      78,
+      758,
+      216
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     29,
+     512,
+     75
+    ],
+    "ko": "의심의 씨앗이 뿌려지다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      38,
+      30,
+      421,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     78,
+     552,
+     214
+    ],
+    "ko": "이 말을 들은 비구들은 마음이 어지러워 서로 수군거리기\n시작했습니다. ‘상수제자인 사리뿟따 장로가 부처님을\n믿지 않는다고 말한 것인가?’ 그들은 장로가 그릇된 견해를\n지녔음을 스스로 인정했다고 여겼습니다. 놀라운 일이었습니다.\n비구들의 얼굴에는 혼란과 걱정이 가득했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      38,
+      77,
+      552,
+      190
+     ],
+     [
+      38,
+      190,
+      120,
+      213
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     30,
+     512,
+     74
+    ],
+    "ko": "부처님의 해명",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      38,
+      32,
+      450,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     78,
+     528,
+     216
+    ],
+    "ko": "스승께서 그들의 생각을 아시고 물으셨습니다.\n“비구들이여, 어찌하여 그렇게 말하는가?”\n그리고 사리뿟따 장로는 스스로 목표에 이르렀기에 남에 대한\n믿음으로 나아가지 않는다고 설명하셨습니다. 통찰과 선정에서\n생긴 직접 아는 지혜가 믿음을 대신하게 되었으니,\n장로에게는 비난받을 것이 없습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      38,
+      77,
+      523,
+      214
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     88,
+     184,
+     712,
+     317
+    ],
+    "ko": "남의 말에 기대어 믿지 않고, 만들어지지 않은 것을 알며,\n다시 태어남의 이음을 끊은 사람,\n기회를 없애고 바라는 마음을 뱉어 버린 이,\n그가 참으로 최상의 사람이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      118,
+      186,
+      682,
+      312
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     240,
+     338,
+     592,
+     374
+    ],
+    "ko": "법구경 게송 97",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      290,
+      339,
+      541,
+      373
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     74,
+     387,
+     154
+    ],
+    "ko": "“남의 말에 기대어\n믿지 않고…”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      38,
+      75,
+      381,
+      152
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     165,
+     384,
+     400
+    ],
+    "ko": "믿음이 없는 사람이 아니라,\n믿음이 무르익어 직접 아는\n지혜가 된 사람입니다.\n그 길을 스스로 걸어\n목적지를 직접 보았기에,\n길에 대한 다른 이의 말을\n더는 믿을 필요가 없습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      38,
+      162,
+      384,
+      397
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     424,
+     74,
+     772,
+     154
+    ],
+    "ko": "“…만들어지지\n않은 것을 알며…”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      418,
+      75,
+      770,
+      152
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     424,
+     165,
+     776,
+     400
+    ],
+    "ko": "‘만들어지지 않은 것’은 열반입니다.\n생겨나지도, 조건 지어지지도,\n변하지도 않는 경지입니다.\n궁극의 실재이며\n모든 괴로움의 끝입니다.\n이것을 안다는 것은 마지막 진리를\n개념이 아니라 살아 있는 체험으로\n직접 실현했다는 뜻입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      418,
+      162,
+      789,
+      397
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     74,
+     387,
+     154
+    ],
+    "ko": "“…다시 태어남의\n이음을 끊은…”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      38,
+      75,
+      288,
+      152
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     165,
+     387,
+     427
+    ],
+    "ko": "이 사람은 한 생에서 다음 생으로\n이끄는 원인과 결과(업)의\n사슬을 끊었습니다.\n윤회에 묶어 두던 무명과 갈애의\n고리가 영원히 끊어졌습니다.\n앞으로 다시 존재하게 할\n땔감이 더는 없습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      38,
+      162,
+      394,
+      426
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     424,
+     38,
+     772,
+     154
+    ],
+    "ko": "“…기회를 없애고\n바라는 마음을 뱉어 버린…”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      418,
+      38,
+      768,
+      152
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     424,
+     163,
+     776,
+     429
+    ],
+    "ko": "그들은 탐욕, 성냄, 어리석음 같은\n번뇌가 일어날 기회를 없앴습니다.\n‘바라는 마음을 뱉어 버림’으로써\n앞으로 다시 존재하려는 갈애와\n세상의 것에 대한\n집착을 버렸습니다.\n그들은 지금 이 순간의\n자유 속에 살아갑니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      418,
+      162,
+      786,
+      427
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     61,
+     45,
+     432,
+     91
+    ],
+    "ko": "함께 이룬 깨달음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      54,
+      46,
+      419,
+      90
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     61,
+     120,
+     336,
+     368
+    ],
+    "ko": "부처님께서 게송을 마치시자,\n숲에 사는 비구 서른 명에게\n그 깊은 뜻이 밝아 왔습니다.\n\n오해는 풀리고\n환한 명료함이 찾아왔습니다.\n\n바로 그 순간 모두가\n깨달음의 가장 높은 단계인\n아라한과를 얻어\n진리를 스스로 실현했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      54,
+      122,
+      342,
+      363
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-08-Sariputta-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     61,
+     45,
+     544,
+     91
+    ],
+    "ko": "믿음에서 지혜로 가는 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      54,
+      46,
+      456,
+      88
+     ],
+     [
+      456,
+      46,
+      531,
+      88
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     61,
+     99,
+     512,
+     261
+    ],
+    "ko": "이 이야기는 수행의 길에 관한 중요한 진리를\n보여 줍니다. 믿음(saddhā)은 꼭 필요한 출발점,\n곧 길을 나서게 하는 신뢰입니다. 그러나 목표는\n직접 아는 지혜(paññā), 스스로 겪어 생긴 지혜입니다.\n\n최상의 사람은 이 여정을 마치고, 믿음을\n자신만의 부정할 수 없는 진리로 바꾼 사람입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      54,
+      99,
+      517,
+      256
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
