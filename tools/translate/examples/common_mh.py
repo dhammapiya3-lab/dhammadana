@@ -23,3 +23,49 @@ def CB(r,ko,cover,em=16,dy=0,whole=True,**k):
     b=C(list(r),' ',cover=list(cover),whole=whole,em=em,**k); c=(r[1]+r[3])/2+dy; h=em*1.25+6
     b['ko']=ko; b['parts']=[{'rect':[r[0]-6,int(c-h/2),r[2]+6,int(c+h/2+1)],'ko':ko,'align':'center'}]
     return b
+# --- 좁은 판에 제목+본문을 겹치지 않게 저절로 앉히기 (13~15편부터)
+from PIL import ImageFont as _IF
+_FN={}
+def _w(s,z):
+    f=_FN.setdefault(z,_IF.truetype(SB+'/pipeline/fonts/GowunDodum-Regular.ttf',int(z*4))); return f.getlength(s)/4
+def brk(text,z,w,mx):
+    """줄 mx 개 안에서 고르게, 되도록 쉼표·마침표 뒤에서 끊기. 안 되면 None. '/' 는 반드시 끊는 자리"""
+    ws=[]
+    for i,s in enumerate(text.split('/')):
+        q=s.split()
+        if i: ws[-1]+='/'
+        ws+=q
+    n=len(ws); best={(0,0):(0,None)}
+    for i in range(n):
+        for k in range(mx):
+            if (i,k) not in best: continue
+            for j in range(i+1,n+1):
+                l=' '.join(ws[i:j]).rstrip('/'); L=_w(l,z)
+                if L>w: break
+                c=best[(i,k)][0]+((w-L)/w)**2*(0.4 if j==n else 1)-(0.12 if l[-1]=='.' else 0.06 if l[-1]==',' else 0)*(j<n)
+                if j==n or True:
+                    if (j,k+1) not in best or c<best[(j,k+1)][0]: best[(j,k+1)]=(c,i,l)
+                if ws[j-1].endswith('/'): break
+    e=[(best[(n,k)][0],k) for k in range(1,mx+1) if (n,k) in best]
+    if not e: return None
+    k=min(e)[1]; out=[]; j=n
+    while j: c,i,l=best[(j,k)]; out.append(l); j=i; k-=1
+    return '\n'.join(out[::-1])
+def PB(pn,title,te,tr,body,br,emax=17,gap=2,align='center',log=True,tk=None,one=False,**k):
+    """pn=판 안에서 글을 써도 되는 네모(800px), tr·br=영어를 지우는 네모, te=제목 크기, body=줄바꿈 없는 본문"""
+    x0,y0,x1,y1=pn; out=[]; hy=y0
+    if one: br=[min(tr[0],br[0]),min(tr[1],br[1]),max(tr[2],br[2]),max(tr[3],br[3])]; tr=br   # 제목·본문 영어를 한 네모로 지움(사이에 꼬리 얼룩이 안 생김)
+    if title: hy=y0+int(te*1.25*(title.count('\n')+1)+4)+gap
+    H=y1-hy; z=emax
+    while z>10:
+        mx=int((H+1)/(z*1.25)); t=mx and brk(body,z,x1-x0-8,mx)
+        if t: break
+        z-=0.5
+    n=t.count('\n')+1; need=z*1.25*n+9; free=max(0,H-z*1.25*n); s=int(free/(3 if title else 2))
+    if log: print(repr((title or body)[:14]),'본문',z,'줄',n,'남음',int(free))
+    if title: out.append(E(tr,title,em=te,t=[x0,y0-7+s,x1,hy+1+s],**{**k,**(tk or {})}))
+    c=hy+s*(2 if title else 1)+z*1.25*n/2 - (s if title else 0) - 4   # 고운돋움은 줄 안에서 조금 아래로 앉으므로 4px 올림
+    more=[]
+    if isinstance(br[0],list): br,more=br[0],br[1:]   # 줄마다 너비가 다르면 지우는 네모를 여럿
+    out+=[EK(a,**k) for a in more]
+    out.append(E(br,t,em=z,t=[x0-2,int(c-need/2),x1+2,int(c+need/2+2)],align=align,**k)); return out

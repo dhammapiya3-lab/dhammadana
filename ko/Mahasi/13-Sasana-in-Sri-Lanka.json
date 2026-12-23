@@ -1,0 +1,1288 @@
+[
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     251,
+     51,
+     549,
+     91
+    ],
+    "ko": "세 겹의 사사나",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       251,
+       45,
+       549,
+       97
+      ],
+      "ko": "세 겹의 사사나",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     91,
+     150,
+     213,
+     318
+    ],
+    "ko": "부처님의 가르침은 세 기둥으로 꽃핍니다. • 빠리얏띠: 경전을 깊이 배움 • 빠띠빳띠: 힘써 닦는 수행 • 빠띠웨다: 몸소 꿰뚫어 앎",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 14,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       90,
+       144,
+       219,
+       322
+      ],
+      "ko": "부처님의 가르침은\n세 기둥으로\n꽃핍니다.\n• 빠리얏띠: 경전을\n깊이 배움\n• 빠띠빳띠: 힘써\n닦는 수행\n• 빠띠웨다: 몸소\n꿰뚫어 앎",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     597,
+     190,
+     706,
+     277
+    ],
+    "ko": "마하시 사야도는 이 셋에 통달하여 온 세계의 정신적 부흥에 불을 지폈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       590,
+       179,
+       714,
+       286
+      ],
+      "ko": "마하시 사야도는\n이 셋에 통달하여\n온 세계의 정신적\n부흥에 불을\n지폈습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     133,
+     354,
+     304,
+     386
+    ],
+    "ko": "사야도의 청정한 마음챙김에 관한 소식이 바다를 건넜습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       80,
+       340,
+       357,
+       391
+      ],
+      "ko": "사야도의 청정한 마음챙김에\n관한 소식이 바다를 건넜습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     459,
+     342,
+     702,
+     398
+    ],
+    "ko": "참된 위빳사나를 찾던 스리랑카의 뛰어난 아난다 마이뜨레야 존자가 미얀마에 와, 우뚝한 사야도에게서 고국이 찾던 길을 보았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 13.0,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       435,
+       339,
+       724,
+       399
+      ],
+      "ko": "참된 위빳사나를 찾던 스리랑카의 뛰어난\n아난다 마이뜨레야 존자가 미얀마에 와,\n우뚝한 사야도에게서 고국이 찾던 길을 보았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     310,
+     414,
+     490,
+     441
+    ],
+    "ko": "첫 번째 다리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "grow": 3,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       309,
+       404,
+       491,
+       446
+      ],
+      "ko": "첫 번째 다리",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     162,
+     186,
+     229,
+     211
+    ],
+    "ko": "스리랑카",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       157,
+       181,
+       234,
+       214
+      ],
+      "ko": "스리랑카",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     594,
+     138,
+     659,
+     162
+    ],
+    "ko": "미얀마",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       594,
+       134,
+       659,
+       166
+      ],
+      "ko": "미얀마",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     310,
+     334,
+     490,
+     365
+    ],
+    "ko": "국경을 넘어",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       240,
+       323,
+       560,
+       366
+      ],
+      "ko": "국경을 넘어",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     109,
+     366,
+     693,
+     398
+    ],
+    "ko": "담마에는 경계가 없습니다. 한량없는 연민에서 세계를 향한 뜻이 또렷해졌습니다. 테라와다 불교의 유서 깊은 터전 스리랑카에 가장 청정한 위빳사나를 되돌려 주려 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.5,
+    "grow": 3,
+    "parts": [
+     {
+      "rect": [
+       88,
+       356,
+       712,
+       403
+      ],
+      "ko": "담마에는 경계가 없습니다. 한량없는 연민에서 세계를 향한 뜻이 또렷해졌습니다.\n테라와다 불교의 유서 깊은 터전 스리랑카에 가장 청정한 위빳사나를 되돌려 주려 했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     286,
+     322,
+     512,
+     350
+    ],
+    "ko": "1955년의 사절단",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       240,
+       312,
+       560,
+       356
+      ],
+      "ko": "1955년의 사절단",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     125,
+     354,
+     675,
+     398
+    ],
+    "ko": "역사적인 여정이 시작되었습니다. 스리랑카에 닿은 마하시 사야도와 헌신적인 사절단은 깊고 고요한 위엄을 섬에 전하며, 널리 퍼질 정신적 부흥을 향해 첫걸음을 내디뎠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "grow": 2,
+    "parts": [
+     {
+      "rect": [
+       80,
+       348,
+       720,
+       397
+      ],
+      "ko": "역사적인 여정이 시작되었습니다. 스리랑카에 닿은 마하시 사야도와 헌신적인 사절단은\n깊고 고요한 위엄을 섬에 전하며, 널리 퍼질 정신적 부흥을 향해 첫걸음을 내디뎠습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     246,
+     48,
+     557,
+     86
+    ],
+    "ko": "한순간에 피어나다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       246,
+       42,
+       557,
+       92
+      ],
+      "ko": "한순간에 피어나다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     272,
+     89,
+     530,
+     110
+    ],
+    "ko": "가르침은 곧바로 뿌리내렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "dark": true,
+    "parts": [
+     {
+      "rect": [
+       272,
+       83,
+       530,
+       117
+      ],
+      "ko": "가르침은 곧바로 뿌리내렸습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     189,
+     250,
+     350,
+     299
+    ],
+    "ko": "신성한 나무의 잎처럼 스리랑카 곳곳에 명상 센터가 돋아났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       178,
+       241,
+       352,
+       308
+      ],
+      "ko": "신성한 나무의 잎처럼\n스리랑카 곳곳에\n명상 센터가 돋아났습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     450,
+     250,
+     675,
+     299
+    ],
+    "ko": "각계각층의 수천 명이 들어와 엄격한 규율을 지키며 해탈의 열매를 맛보려 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.5,
+    "grow": 4,
+    "keep": [
+     [
+      616,
+      237,
+      688,
+      270
+     ]
+    ],
+    "parts": [
+     {
+      "rect": [
+       450,
+       241,
+       680,
+       308
+      ],
+      "ko": "각계각층의 수천 명이\n들어와 엄격한 규율을 지키며\n해탈의 열매를 맛보려 했습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     165,
+     195,
+     200,
+     205
+    ],
+    "ko": "센터 1",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       159,
+       186,
+       206,
+       211
+      ],
+      "ko": "센터 1",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     227,
+     165,
+     262,
+     176
+    ],
+    "ko": "센터 2",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       222,
+       157,
+       268,
+       181
+      ],
+      "ko": "센터 2",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     308,
+     185,
+     343,
+     196
+    ],
+    "ko": "센터 2",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       302,
+       177,
+       349,
+       201
+      ],
+      "ko": "센터 2",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     383,
+     190,
+     418,
+     200
+    ],
+    "ko": "센터 3",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       378,
+       181,
+       424,
+       206
+      ],
+      "ko": "센터 3",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     461,
+     185,
+     496,
+     196
+    ],
+    "ko": "센터 4",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       455,
+       177,
+       502,
+       201
+      ],
+      "ko": "센터 4",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     538,
+     165,
+     573,
+     176
+    ],
+    "ko": "센터 4",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       532,
+       157,
+       578,
+       181
+      ],
+      "ko": "센터 4",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     602,
+     188,
+     638,
+     199
+    ],
+    "ko": "센터 7",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       597,
+       180,
+       643,
+       204
+      ],
+      "ko": "센터 7",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     137,
+     244,
+     172,
+     254
+    ],
+    "ko": "센터 1",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       131,
+       235,
+       178,
+       259
+      ],
+      "ko": "센터 1",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     383,
+     264,
+     418,
+     274
+    ],
+    "ko": "센터 3",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       378,
+       255,
+       424,
+       279
+      ],
+      "ko": "센터 3",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     627,
+     243,
+     662,
+     253
+    ],
+    "ko": "센터 6",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       622,
+       234,
+       668,
+       259
+      ],
+      "ko": "센터 6",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     383,
+     324,
+     418,
+     335
+    ],
+    "ko": "센터 4",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 12.5,
+    "grow": 1,
+    "dark": true,
+    "nobig": true,
+    "parts": [
+     {
+      "rect": [
+       378,
+       316,
+       424,
+       340
+      ],
+      "ko": "센터 4",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     491,
+     107,
+     696,
+     181
+    ],
+    "ko": "지도자를 길러 내다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       448,
+       93,
+       736,
+       192
+      ],
+      "ko": "지도자를\n길러 내다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     461,
+     190,
+     726,
+     211
+    ],
+    "ko": "참된 성장에는 현지의 지도자가 필요합니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       437,
+       185,
+       752,
+       215
+      ],
+      "ko": "참된 성장에는 현지의 지도자가 필요합니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     226,
+     725,
+     341
+    ],
+    "ko": "마하시 사야도는 스리랑카 스님들을 참을성 있게 가르치며 위빳사나 수행의 정확한 방법을 전했습니다. 스님들이 맑은 지혜와 빈틈없는 정확함으로 자기 나라 사람들을 이끌 수 있게 하려는 것이었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       437,
+       213,
+       749,
+       357
+      ],
+      "ko": "마하시 사야도는 스리랑카 스님들을\n참을성 있게 가르치며 위빳사나 수행의\n정확한 방법을 전했습니다.\n스님들이 맑은 지혜와 빈틈없는 정확함으로\n자기 나라 사람들을 이끌 수 있게\n하려는 것이었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     286,
+     314,
+     514,
+     350
+    ],
+    "ko": "닫힌 문",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       61,
+       300,
+       739,
+       349
+      ],
+      "ko": "닫힌 문",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     82,
+     348,
+     718,
+     408
+    ],
+    "ko": "나아가던 길에 거센 저항이 닥쳤습니다. 꼬따왈라 총리의 정부 아래에서 까다로운 행정 절차와 정치적 마찰이 꼭 필요한 시설 지원을 가로막아, 한동안 사사나가 뻗어 나가는 일이 위태로웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       59,
+       339,
+       741,
+       418
+      ],
+      "ko": "나아가던 길에 거센 저항이 닥쳤습니다. 꼬따왈라 총리의 정부 아래에서\n까다로운 행정 절차와 정치적 마찰이 꼭 필요한 시설 지원을 가로막아,\n한동안 사사나가 뻗어 나가는 일이 위태로웠습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     270,
+     314,
+     530,
+     350
+    ],
+    "ko": "문이 열리다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       61,
+       300,
+       739,
+       349
+      ],
+      "ko": "문이 열리다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     83,
+     348,
+     717,
+     408
+    ],
+    "ko": "지도자가 바뀌면서 막힌 길이 뚫렸습니다. 반다라나이께 총리는 사야도가 하는 일의 깊은 가치를 알아보고, 정부의 걸림돌을 치우고 담마가 꽃피도록 나라의 지원을 아끼지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       59,
+       339,
+       741,
+       418
+      ],
+      "ko": "지도자가 바뀌면서 막힌 길이 뚫렸습니다.\n반다라나이께 총리는 사야도가 하는 일의 깊은 가치를 알아보고,\n정부의 걸림돌을 치우고 담마가 꽃피도록 나라의 지원을 아끼지 않았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     219,
+     314,
+     581,
+     350
+    ],
+    "ko": "매카시 로드 센터",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       61,
+       307,
+       739,
+       356
+      ],
+      "ko": "매카시 로드 센터",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     72,
+     348,
+     728,
+     408
+    ],
+    "ko": "오래도록 이어질 도량이 태어났습니다. 행정의 장벽이 걷히자 콜롬보에 매카시 로드 센터가 정식으로 세워져, 곧바로 스리랑카 위빳사나 수행의 살아 뛰는 심장이 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       59,
+       346,
+       741,
+       402
+      ],
+      "ko": "오래도록 이어질 도량이 태어났습니다. 행정의 장벽이 걷히자 콜롬보에 매카시 로드 센터가\n정식으로 세워져, 곧바로 스리랑카 위빳사나 수행의 살아 뛰는 심장이 되었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     314,
+     520,
+     350
+    ],
+    "ko": "신심으로 짓다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       61,
+       300,
+       739,
+       349
+      ],
+      "ko": "신심으로 짓다",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     83,
+     348,
+     717,
+     408
+    ],
+    "ko": "사람들은 뜨거운 헌신으로 힘을 모았습니다. 넉넉한 모금과 지칠 줄 모르는 자원봉사로 꼭 필요한 시설이 빠르게 완성되어, 끊어짐 없는 마음챙김에 꼭 맞춘 고요한 수행 공간이 마련되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       59,
+       339,
+       741,
+       418
+      ],
+      "ko": "사람들은 뜨거운 헌신으로 힘을 모았습니다.\n넉넉한 모금과 지칠 줄 모르는 자원봉사로 꼭 필요한 시설이 빠르게 완성되어,\n끊어짐 없는 마음챙김에 꼭 맞춘 고요한 수행 공간이 마련되었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     509,
+     155,
+     754,
+     186
+    ],
+    "ko": "다시 온 부름 (1958)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       506,
+       146,
+       755,
+       189
+      ],
+      "ko": "다시 온 부름 (1958)",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     190,
+     747,
+     328
+    ],
+    "ko": "담마를 향한 섬사람들의 목마름은 더욱 깊어졌습니다. 세 해 뒤 스리랑카는 훨씬 더 성대하게 두 번째로 청했습니다. 사야도가 놓은 토대를 굳게 다지려면, 그의 우뚝한 정신적 힘이 필요했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       512,
+       190,
+       755,
+       336
+      ],
+      "ko": "담마를 향한 섬사람들의 목마름은\n더욱 깊어졌습니다. 세 해 뒤\n스리랑카는 훨씬 더 성대하게\n두 번째로 청했습니다. 사야도가\n놓은 토대를 굳게 다지려면, 그의\n우뚝한 정신적 힘이 필요했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Sasana-in-Sri-Lanka-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     291,
+     312,
+     509,
+     346
+    ],
+    "ko": "성대한 귀환",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 4,
+    "keep": [
+     [
+      674,
+      373,
+      720,
+      419
+     ]
+    ],
+    "parts": [
+     {
+      "rect": [
+       120,
+       302,
+       680,
+       351
+      ],
+      "ko": "성대한 귀환",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     130,
+     350,
+     696,
+     408
+    ],
+    "ko": "1958년 사야도는 더 많은 명상 스승들과 함께 다시 왔습니다. 이 뜻깊은 마지막 여정은 역사적인 정신의 유대를 굳게 다져, 청정한 위빳사나의 빛이 대대로 스리랑카를 비추게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 4,
+    "keep": [
+     [
+      674,
+      373,
+      720,
+      419
+     ]
+    ],
+    "parts": [
+     {
+      "rect": [
+       118,
+       341,
+       682,
+       414
+      ],
+      "ko": "1958년 사야도는 더 많은 명상 스승들과 함께 다시 왔습니다.\n이 뜻깊은 마지막 여정은 역사적인 정신의 유대를 굳게 다져,\n청정한 위빳사나의 빛이 대대로 스리랑카를 비추게 했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
