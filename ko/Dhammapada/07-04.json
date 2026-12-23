@@ -1,0 +1,797 @@
+[
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     34,
+     560,
+     85
+    ],
+    "ko": "자취를 찾을 수 없는 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      40,
+      37,
+      419,
+      83
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     86,
+     640,
+     189
+    ],
+    "ko": "깨달은 이의 여정은 드넓은 하늘을 나는 새와 같습니다.\n움직임은 우아하고 뜻은 청정하며, 뒤에 자취를 남기지 않습니다.\n이것은 소박한 행동으로 해탈한 마음의 본성에 관한\n깊은 진리를 보여 준 아누룻다 장로의 이야기입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      88,
+      538,
+      165
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     37,
+     376,
+     123
+    ],
+    "ko": "해진 가사,\n만족하는 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      40,
+      38,
+      339,
+      122
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     142,
+     341,
+     395
+    ],
+    "ko": "존경받는 비구 아누룻다 장로는\n가사가 다 해진 것을 알았습니다.\n불평하지도, 새 가사를 바라지도\n않고 쓰레기 더미에서\n버려진 천을 찾기 시작했습니다.\n\n마음은 평화로웠습니다.\n모자람을 걱정하지 않고\n수행에 필요한 것에만\n마음을 두었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      149,
+      328,
+      374
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     461,
+     37,
+     768,
+     131
+    ],
+    "ko": "하늘에서\n지켜본 이",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      454,
+      38,
+      706,
+      130
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     461,
+     168,
+     772,
+     379
+    ],
+    "ko": "높은 하늘 삼십삼천에서\n잘리니라는 천녀가 장로를\n지켜보았습니다. 잘리니는 전생에\n장로의 아내였습니다.\n\n장로에게 필요한 것을 본 천녀는\n담마에 전념하는 장로를\n연민하는 마음에서\n돕기로 마음먹었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      454,
+      170,
+      760,
+      374
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     56,
+     317,
+     288
+    ],
+    "ko": "잘리니는 직접 올리는 보시를\n장로가 받지 않을 것을\n알았습니다. 그래서 저마다 길이가\n열세 완척인 하늘 옷감 세 장을\n장로 앞쪽의 쓰레기 더미에\n두었습니다. 장로가 우연히\n찾아내도록 끝자락만 보이게 하고\n조심스럽게 감추었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      58,
+      314,
+      285
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     333,
+     317,
+     426
+    ],
+    "ko": "헌 천 사이의\n선물",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      40,
+      334,
+      275,
+      424
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     37,
+     384,
+     131
+    ],
+    "ko": "참으로 놀라운\n발견",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      40,
+      37,
+      363,
+      130
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     146,
+     323,
+     381
+    ],
+    "ko": "계속 천을 찾던 아누룻다 장로는\n눈에 띄는 옷감 끝자락을\n보았습니다. 잡아당기자\n훌륭한 하늘 옷감이\n드러났습니다. 놀란 장로는\n‘이것은 참으로 놀라운\n쓰레기 더미로구나!’ 하고\n생각하며 옷감을 가지고\n승원으로 돌아갔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      147,
+      312,
+      376
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     21,
+     720,
+     72
+    ],
+    "ko": "대중이 모여 가사를 짓다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      144,
+      26,
+      658,
+      70
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     75,
+     755,
+     144
+    ],
+    "ko": "아누룻다 장로가 새 가사를 짓는 날, 부처님께서 여든 대장로와\n비구 오백 명과 함께 승원에 오셨습니다. 모두 함께 앉아 일을 도우니,\n바느질이라는 소박한 일이 대중이 함께 힘을 보태는 자리가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      45,
+      77,
+      736,
+      142
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     477,
+     37,
+     776,
+     131
+    ],
+    "ko": "지혜로운 이들이\n함께한 일",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      461,
+      37,
+      763,
+      131
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     477,
+     149,
+     780,
+     381
+    ],
+    "ko": "가장 존경받는 장로들이\n자리에 앉았습니다.\n마하깟사빠 장로는 가사의 아래쪽,\n사리뿟따 장로는 가운데,\n아난다 장로는 위쪽에 앉았습니다.\n\n부처님께서는 몸소 바늘에\n실을 꿰셨고, 마하목갈라나 장로는\n필요한 곳마다 도왔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      469,
+      147,
+      765,
+      330
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     34,
+     720,
+     88
+    ],
+    "ko": "넘치는 보시",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      162,
+      38,
+      640,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     360,
+     768,
+     440
+    ],
+    "ko": "그동안 천녀 잘리니는 가까운 마을에 들어가 모습을 보이지 않은 채 사람들을 일깨웠습니다.\n“거룩하신 아누룻다 장로의 가사를 짓고 있습니다.” 천녀가 권했습니다.\n“부처님과 승가가 모여 계십니다. 가서 공양을 올리십시오.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      45,
+      365,
+      755,
+      437
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     37,
+     384,
+     86
+    ],
+    "ko": "놀라운 공양",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      38,
+      38,
+      368,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     107,
+     379,
+     339
+    ],
+    "ko": "마을 사람들은 엄청나게 많은\n음식을 가져왔습니다. 비구 오백 명이\n모두 배불리 먹고도 음식이\n큰 무더기로 남을 만큼 많았습니다.\n\n마하목갈라나 장로는\n이 세상 것 같지 않은\n커다란 잠부 열매까지 올렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      38,
+      107,
+      362,
+      333
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     400,
+     35,
+     768,
+     86
+    ],
+    "ko": "의심하는 수군거림",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      456,
+      38,
+      763,
+      85
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     400,
+     88,
+     780,
+     205
+    ],
+    "ko": "엄청나게 많은 음식을 보고 몇몇 비구가\n언짢아했습니다. 아누룻다 장로가 많은 후원자를\n자랑하고 싶어 친척들에게\n음식을 차리라고 했으리라 의심하며\n자기들끼리 수군거리기 시작했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      376,
+      90,
+      763,
+      197
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     37,
+     576,
+     86
+    ],
+    "ko": "진실을 아시는 스승",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      38,
+      38,
+      555,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     106,
+     448,
+     238
+    ],
+    "ko": "스승께서 비구들의 생각을 아시고\n무슨 이야기를 하고 있는지 물으셨습니다.\n비구들은 의심을 털어놓으며 말씀드렸습니다.\n“세존이시여, 이 음식은 아누룻다 장로가\n시켜서 가져온 것이라고 저희는 생각합니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      38,
+      107,
+      429,
+      235
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     400,
+     35,
+     780,
+     86
+    ],
+    "ko": "해탈한 마음의 청정함",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      304,
+      38,
+      763,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     400,
+     88,
+     780,
+     205
+    ],
+    "ko": "부처님께서 말씀하셨습니다.\n“비구들이여, 내 아들 아누룻다는 그런 식으로\n말하지 않는다. 번뇌가 다한 이들은\n필수품 이야기로 시간을 보내지 않는다.\n이 음식은 천신의 힘으로 생긴 것이다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      390,
+      90,
+      763,
+      197
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     246,
+     680,
+     360
+    ],
+    "ko": "번뇌가 다하고 음식에도 의지하지 않는 이,\n공하고 표상 없는 해탈이 그가 노니는 곳이니,\n허공을 나는 새들처럼\n그의 발자취는 알기 어렵다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      165,
+      250,
+      643,
+      357
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     280,
+     376,
+     520,
+     411
+    ],
+    "ko": "(법구경 게송 93)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      307,
+      379,
+      493,
+      410
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     35,
+     680,
+     86
+    ],
+    "ko": "매이지 않는 마음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      234,
+      38,
+      566,
+      85
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     93,
+     736,
+     189
+    ],
+    "ko": "아누룻다 장로의 마음은 ‘번뇌’(탐욕, 성냄, 어리석음)에서 벗어났습니다.\n장로는 ‘음식에도 의지하지 않아’ 들어온 것을 집착 없이 받았습니다.\n노니는 곳은 ‘공한’ 해탈, 곧 자아나 욕망의 짐이 없는 해탈이었습니다.\n그러므로 그 길은 세상의 짐작으로는 찾을 수 없었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      101,
+      96,
+      698,
+      184
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-04-Anuruddha-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     26,
+     680,
+     75
+    ],
+    "ko": "자취를 남기지 않음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      261,
+      27,
+      539,
+      74
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     78,
+     736,
+     178
+    ],
+    "ko": "새가 허공에 발자국을 남기지 않듯, 깨달은 이는\n갈애나 미움, 자아의 자취를 남기지 않고 세상을 살아갑니다.\n그 행동은 지혜와 연민에서 나오고, 마음은 세상에 물들지 않습니다.\n그 길은 깊고 미묘하여 끝내 자취를 찾을 수 없습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      82,
+      80,
+      718,
+      176
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

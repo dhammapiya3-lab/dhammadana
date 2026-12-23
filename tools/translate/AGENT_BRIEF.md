@@ -51,3 +51,8 @@
 - haṃsa 는 다른 책들과 같이 '백조', rājahaṃsa 는 '백조의 왕' (기러기·왕기러기 X).
 - 표기: 어두운 법(kaṇha dhamma)·밝은 법(sukka), 홀로 떠나 있음(viveka), 마음의 더러움(cittaklesa), 깨달음의 요소, 움켜쥠을 놓아 버림(ādānapaṭinissagga), 번뇌가 다한 이, 완전한 열반에 이르렀다(parinibbuta, 살아 있는 아라한), 지와까, 맛다꿋치, 여정을 마친 이(gataddhi), 매듭(gantha), 타는 괴로움(pariḷāha), 깨달음의 자리(bodhimaṇḍa), 유행(cārikā), 성자의 계보(ariyavaṃsa), 거처(niketa).
 - dhp_big.py 는 /home/claude/orig 폴더가 있어야 돈다(mkdir -p). 확인 화면이 오면 그만둔다.
+## 7.3~7.5 에서 배운 것 (2026-12-24)
+- 앞선 표기 찾기: `python3 /home/claude/sb/tools/translate/review/dhp_kw.py '낱말' '낱말2'` (한글 grep 은 오류가 남). 원본·한글판 나란히: `review/dhp_side.py <SID>` → /tmp/x/<SID>/sideN.jpg (세 쪽씩).
+- 제목 글자는 도구 상한이 33(800px)이라 em 을 더 키워도 커지지 않음. 오른쪽 맞춤은 지원하지 않으니 왼쪽 맞춤으로.
+- 글 오른쪽 끝이 옆 그림에 바짝 붙으면 줄을 하나 더 끊는다. lay disciple 은 '재가 신자', compassion 은 '연민', 옷감(dussa)은 '장'으로 센다.
+- 표기: 벨랏타시사 장로, 잘리니(천녀), 미가라마따 강당, 공한 해탈(suññato)·표상 없는 해탈(animitto), 노니는 곳(gocara), 쌓아 둠(sannicaya), 음식을 바르게 두루 앎(pariññātabhojana), 감각기능(indriya)·감각의 문을 지키는, 그러한 이(tādi), 자만(māna), 선정의 행복, 잠부 열매, 완척(hattha), 여든 대장로.
