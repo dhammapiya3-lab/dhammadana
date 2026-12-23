@@ -1,0 +1,370 @@
+[
+ {
+  "img": "images/06-Polishing-the-Shell-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     361,
+     95
+    ],
+    "bbox": [
+     714,
+     248,
+     1934,
+     648
+    ],
+    "shape": "bubble",
+    "en": "Polishing ng fae the Shell. Shell. The Monastic Training of Ajahn ahn Chah.",
+    "conf": 49
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     270,
+     58
+    ],
+    "bbox": [
+     549,
+     169,
+     2116,
+     522
+    ],
+    "shape": "bubble",
+    "en": "The Foundation. Wat Pah Pong, 1954. Ajahn ees Chah forged rigorous 5 forest 3 monastery. as His mission: to train true monks, 8 sweeping 2 away worldly dust 3 to reveal pure ace",
+    "conf": 33
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     277,
+     58
+    ],
+    "bbox": [
+     552,
+     169,
+     2116,
+     522
+    ],
+    "shape": "box",
+    "en": "The Probation. ‘Easy to ordain, easy to disrobe.” Newcomers were left alone, tested by silence and neglect. Only those who endured this initial abandonment proved their readiness.",
+    "conf": 65
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     351,
+     69
+    ],
+    "bbox": [
+     803,
+     169,
+     2113,
+     532
+    ],
+    "shape": "bubble",
+    "en": "Going Fort The foundation of liberation. Ajahn Chah taught novices to view the body not with vanity, but as mere hair, nails, teeth, and Skin.",
+    "conf": 74
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Friction",
+   "and",
+   "Frustration.",
+   "Toraman:",
+   "going",
+   "against",
+   "the",
+   "grain.",
+   "intentionally",
+   "frustrating",
+   "desires—sitting",
+   "extreme",
+   "heat",
+   "cold—monks",
+   "observe",
+   "their",
+   "suffering",
+   "and",
+   "let",
+   "go."
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     345,
+     330
+    ],
+    "bbox": [
+     344,
+     1061,
+     2304,
+     1432
+    ],
+    "shape": "box",
+    "en": "Work as ih Mangal labor was meditatio nN. Building mountain road at night was not mere construction; it was crucible for self-sacrifice, endurance, and crushing the ego.",
+    "conf": 35
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     427,
+     277
+    ],
+    "bbox": [
+     1018,
+     876,
+     2503,
+     1389
+    ],
+    "shape": "bubble",
+    "en": "Defeating Sensuality. Sensual desire is trap. To defeat lust, monks learned to dissect the illusion of physical beauty, contemplating the body’s unattractive reality to find profound freedom",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     398,
+     277
+    ],
+    "bbox": [
+     956,
+     823,
+     2519,
+     1402
+    ],
+    "shape": "bubble",
+    "en": "The Forest Walk. Tudong: ascetic wandering. Monks sought seclusion in wild forests and cremation grounds They faced the deep fear of tigers and ghosts armed only with flawless morality.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Teachers",
+   "Nature.",
+   "Domestic",
+   "chickens",
+   "are",
+   "pampered",
+   "and",
+   "heedless.",
+   "Forest",
+   "chickens",
+   "remain",
+   "vigilant",
+   "and",
+   "self-reliant.",
+   "true",
+   "monk",
+   "must",
+   "live",
+   "like",
+   "the",
+   "forest",
+   "chicken."
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Consistency.",
+   "Patipada",
+   "Right",
+   "Practice.",
+   "Like",
+   "rubbing",
+   "sticks",
+   "make",
+   "fire,",
+   "effort",
+   "must",
+   "consistent.",
+   "you",
+   "stop",
+   "rest",
+   "when",
+   "you",
+   "feel",
+   "lazy,",
+   "the",
+   "heat",
+   "vanishes."
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     185,
+     346
+    ],
+    "bbox": [
+     413,
+     1131,
+     2235,
+     1432
+    ],
+    "shape": "box",
+    "en": "The Ultimate Truth. Mai Nae means ‘uncertainty.’ Whatever arises—joy, pain, or doubt—remind yourself: gee not.’ This cle truth uproots all attachment.",
+    "conf": 42
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Way.",
+   "Por",
+   "Dee",
+   "‘just",
+   "right.",
+   "The",
+   "Middle",
+   "Way",
+   "not",
+   "passive.",
+   "actively",
+   "pitches",
+   "effort",
+   "slightly",
+   "higher",
+   "counteract",
+   "the",
+   "powerful",
+   "current",
+   "human",
+   "defilements.",
+   "Middle",
+   "Way."
+  ]
+ },
+ {
+  "img": "images/06-Polishing-the-Shell-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     340,
+     325
+    ],
+    "bbox": [
+     469,
+     972,
+     2182,
+     1448
+    ],
+    "shape": "bubble",
+    "en": "The Polished Shell. Shell. Through relentless friction, the worldly mind is worn away. What remains is the true Samana—a mind completely at peace, pure as 2 polished shell.",
+    "conf": 45
+   }
+  ],
+  "loose": [
+   "Alt"
+  ]
+ }
+]

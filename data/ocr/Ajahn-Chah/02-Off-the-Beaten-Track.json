@@ -1,0 +1,584 @@
+[
+ {
+  "img": "images/02-Off-the-Beaten-Track-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Arrival",
+   "the",
+   "Haunted",
+   "Forest",
+   "March",
+   "1954,",
+   "Ajahn",
+   "Chah",
+   "and",
+   "his",
+   "disciples",
+   "entered",
+   "the",
+   "dense",
+   "Pong",
+   "Forest.",
+   "Guided",
+   "villagers",
+   "hacking",
+   "through",
+   "tangled",
+   "vines,",
+   "they",
+   "sought",
+   "sanctuary",
+   "far",
+   "from",
+   "worldly",
+   "comforts,",
+   "stepping",
+   "into",
+   "jungle",
+   "feared",
+   "locals."
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     119,
+     291
+    ],
+    "bbox": [
+     222,
+     926,
+     883,
+     1283
+    ],
+    "shape": "box",
+    "en": "Settling Under the Guardian’s Watch Villagers quickly erected simple bamboo huts beneath massive mango tree. Local legend warned of Por Daeng, fierce guardian spirit who protected the timber ond doomed intruders. Unfazed, the monks simply meditated.",
+    "conf": 68
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     577,
+     77
+    ],
+    "bbox": [
+     1775,
+     188,
+     2493,
+     512
+    ],
+    "shape": "box",
+    "en": "The Auspicious Boundary During the first Observance Day, as Ajahn Chah taught under the moonlight, brilliant comet streaked across the sky. Without missing word, he used its falling path to map the monastery’s 150-rai physical boundary.",
+    "conf": 89
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     312,
+     58
+    ],
+    "bbox": [
+     836,
+     175,
+     1812,
+     503
+    ],
+    "shape": "bubble",
+    "en": "The Crucible of Austerity Wat Pah Pong was built without capital. Enforcing strict Vinaya, Ajahn Chah rejected fundraising. The monks relied entirely on whatever faithful villagers offered. lf funds for construction did not appear, they simply went without.",
+    "conf": 75
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     535,
+     36
+    ],
+    "bbox": [
+     1524,
+     116,
+     2572,
+     374
+    ],
+    "shape": "box",
+    "en": "Boiling Wood for Robes Monks owned only three thick cotton robes. When cloth wore thin, they hand-stitched patches together. Dyeing was grueling communal labor, requiring monks to boil jackfruit wood chips over open fires for hours to extract the dye.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     313,
+     57
+    ],
+    "bbox": [
+     836,
+     175,
+     1812,
+     503
+    ],
+    "shape": "bubble",
+    "en": "Surviving rviving on Sticky Rice ice Alms-food 5 3 was “4 brutally ad scarce. Monks 3 2 often returned ov 3 with just plain sticky rice. The Mae Chee (nuns) survived on their leftovers. On one occasion, the entire community fed themselves by slicing just three bananas into slivers.",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Enduring",
+   "the",
+   "Fever",
+   "Malaria",
+   "ravaged",
+   "the",
+   "early",
+   "pioneers.",
+   "Rejecting",
+   "hospitals",
+   "cultivate",
+   "ultimate",
+   "patience,",
+   "monks",
+   "treated",
+   "fevers",
+   "with",
+   "intensely",
+   "bitter",
+   "borapet",
+   "vine.",
+   "Even",
+   "when",
+   "radiating",
+   "severe",
+   "heat,",
+   "Ajahn",
+   "Chah",
+   "refused",
+   "modern",
+   "medicine,",
+   "choosing",
+   "instead",
+   "enter",
+   "deep",
+   "meditation."
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Two",
+   "Eras",
+   "Master.",
+   "extreme",
+   "discipline.",
+   "Decades",
+   "later,",
+   "became",
+   "the",
+   "chuckling",
+   "Grandfather",
+   "beloved",
+   "the",
+   "1950s,",
+   "Ajahn",
+   "Chah",
+   "was",
+   "fierce",
+   "Warrior",
+   "King",
+   "forging",
+   "disciples",
+   "through",
+   "the",
+   "West.",
+   "The",
+   "early",
+   "crucible",
+   "demanded",
+   "unyielding",
+   "persona."
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Wheel",
+   "Silent",
+   "Routine",
+   "Life",
+   "was",
+   "unforgiving",
+   "cycle.",
+   "AM,",
+   "the",
+   "bell",
+   "demanded",
+   "the",
+   "forest",
+   "trails",
+   "unison",
+   "and",
+   "hauled",
+   "immediate",
+   "presence.",
+   "Monks",
+   "swept",
+   "well",
+   "water",
+   "using",
+   "heavy",
+   "kerosene",
+   "cans",
+   "bamboo",
+   "poles—all",
+   "conducted",
+   "absolute,",
+   "mindful",
+   "silence.",
+   "mediate",
+   "forest"
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Sitter’s",
+   "Practice",
+   "Observance",
+   "Days,",
+   "the",
+   "community",
+   "renounced",
+   "sleep",
+   "entirely.",
+   "Monks",
+   "sat",
+   "rigid",
+   "the",
+   "dark",
+   "forest",
+   "all",
+   "night,",
+   "battling",
+   "agony",
+   "and",
+   "fatigue.",
+   "Terrified",
+   "their",
+   "sharp",
+   "eyes,",
+   "one",
+   "dared",
+   "the",
+   "first",
+   "break",
+   "posture"
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Coconut",
+   "Dhamma",
+   "Ajahn",
+   "Chah",
+   "taught",
+   "that",
+   "Dhamma",
+   "like",
+   "coconut—it",
+   "has",
+   "top",
+   "bottom",
+   "Practice",
+   "was",
+   "not",
+   "about",
+   "sitting,",
+   "but",
+   "maintaining",
+   "unbroken,",
+   "continuous",
+   "sphere",
+   "mindfulness",
+   "throughout",
+   "every",
+   "single",
+   "posture",
+   "the",
+   "day."
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Defusing",
+   "Worldly",
+   "Anger.",
+   "Strict",
+   "practices",
+   "sparked",
+   "local",
+   "outrage",
+   "when",
+   "villagers",
+   "mistakenly",
+   "thought",
+   "monks",
+   "were",
+   "hoarding",
+   "well",
+   "water.",
+   "Ajahn",
+   "Chah",
+   "calmly",
+   "explained",
+   "they",
+   "simply",
+   "kept",
+   "separate,",
+   "clean",
+   "water",
+   "jar",
+   "for",
+   "ypeople,",
+   "transforming",
+   "angry",
+   "into",
+   "lifelong",
+   "disciple"
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Catch",
+   "Thief",
+   "orchestrated",
+   "non-violent",
+   "trap.",
+   "Monks",
+   "dragged",
+   "massive",
+   "When",
+   "locals",
+   "began",
+   "stealing",
+   "monastery",
+   "fruit,",
+   "Ajahn",
+   "Chah",
+   "thorn",
+   "bushes",
+   "across",
+   "the",
+   "escape",
+   "path",
+   "the",
+   "dark,",
+   "spooking",
+   "the",
+   "thieves",
+   "into",
+   "harmless",
+   "but",
+   "painful",
+   "lesson",
+   "karma.",
+   "Papaya"
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sanctuary",
+   "for",
+   "All",
+   "Beings.",
+   "The",
+   "monastery",
+   "was",
+   "refuge",
+   "for",
+   "more",
+   "than",
+   "just",
+   "humans.",
+   "Ajahn",
+   "Chah",
+   "strictly",
+   "forbade",
+   "villagers",
+   "from",
+   "abandoning",
+   "nwanted",
+   "dogs",
+   "the",
+   "forest,",
+   "ensuring",
+   "the",
+   "protection",
+   "native",
+   "squirrels",
+   "and",
+   "Jungle",
+   "fowl",
+   "for",
+   "future",
+   "generations.",
+   "for"
+  ]
+ },
+ {
+  "img": "images/02-Off-the-Beaten-Track-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Virtue.",
+   "Winning",
+   "Throug",
+   "Urban",
+   "scholars",
+   "initially",
+   "dismissed",
+   "the",
+   "forest",
+   "monks",
+   "uncouth",
+   "renegades.",
+   "But",
+   "through",
+   "quiet",
+   "diplomacy,",
+   "flawless",
+   "discipline,",
+   "and",
+   "profound",
+   "humility,",
+   "Ajahn",
+   "Chah",
+   "disarmed",
+   "his",
+   "critics,",
+   "earning",
+   "deep",
+   "respect",
+   "and",
+   "proving",
+   "the",
+   "undeniable",
+   "power",
+   "the",
+   "austere",
+   "lineage.",
+   "Ne:"
+  ]
+ }
+]

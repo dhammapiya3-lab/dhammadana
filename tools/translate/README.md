@@ -63,3 +63,8 @@ render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 
 - `review/dhp_big.py 이야기 [쪽…]` — 큰 원본을 /home/claude/orig 에 받아 원본·한글판 나란히($XD/bigNN.jpg). `review/dhp_crop.py 나올그림.jpg 이야기:쪽:x0,y0,x1,y1 …` — 한 자리만 크게. `review/dhp_lost.py 이야기…` — 글과 함께 지워진 그림(옷·물감 번짐) 찾기: 제목 금빛 글자도 걸리니 걸린 자리는 눈으로 확인.
 - 그림 위 흰 글자: 획만 골라(top-hat) 지운 조각을 덧대고 글 상자는 `wipe: []` — 옷·얼굴이 검게 뭉개지지 않음(`examples/patch_Dhammapada-05-11-11.py`).
 - 아잔 만 23~26편 (2026-12-24): E 의 em 은 폭만 보고 줄어드니(높이는 저절로 늘림) 두루마리·좁은 판은 줄 수를 먼저 줄이고 AUTO 뒤에 `fs` 를 정함(`examples/Ajahn-Mun-25.py` 끝). 판 위 테두리에 붙은 첫 줄 글자가 남으면 첫 줄만 `w=dict(wcut=True)` 네모로 따로. 획만 골라 지우는 조각(여러 다각형)·간판을 줄마다 옆 색으로 칠하기: `examples/patch_Ajahn-Mun-26.py`.
+
+## 글판을 무늬째 키우기·줄바꿈 자동 (2026-12-24, 아잔 차)
+- `examples/common_ch.py`: `A(지우는 네모, 판 테두리, 줄바꿈 없는 글, ch=모서리 깎임, mg=틈)` — 판 모양(깎인 모서리·둥근 판)에 맞춰 줄을 저절로 끊고 가장 큰 글씨로 앉힘. `TB(…제목, 본문…)` = 제목+본문. D 가 붙으면(DA·DTB·DZT) 어두운 판의 밝은 글.
+- `examples/zoomplate.py`·`ZT(…, sc=배율)`: 판이 좁아 글씨가 14 아래로 작아질 때, 원본 판을 무늬째 도려내 키워 얹고 옛 자리는 둘레 그림으로 메움(조각은 fix/Ajahn-Chah/patch/편-쪽z.png). 얼굴에 닿지 않게 ax·ay·dx·dy 로 자리를 정하고, 도려낸 모양이 틀리면 poly 로 꼭짓점을 줌. 만든 조각은 꼭 눈으로 볼 것.
+- `examples/patch_Ajahn-Chah.py`: 그림 위에 바로 쓰인 영어 지우기 — 기본은 비슷한 그림 조각으로 메움(SHIFTMAP), `hat=`(둘레보다 밝거나 어두운 획만), `soft=`(넓게 깔린 글 자리를 부드럽게). `review/` 의 orig_all·left 는 책 이름을 줘서 그대로 씀.

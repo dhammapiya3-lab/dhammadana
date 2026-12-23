@@ -1,0 +1,313 @@
+[
+ {
+  "img": "images/12-A-Life-Expired-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Stillness",
+   "Flowing:",
+   "Life",
+   "Expired",
+   "The",
+   "Passing",
+   "Luang",
+   "Por",
+   "Chah"
+  ]
+ },
+ {
+  "img": "images/12-A-Life-Expired-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     374,
+     311
+    ],
+    "bbox": [
+     797,
+     889,
+     1852,
+     1418
+    ],
+    "shape": "bubble",
+    "en": "In 1983, frail Luang Por Chah returned to Wat Nong Pah Pong. Surviving over 3,000 days, he passed peacefully on January 16, 1992. He offered no psychic marvels—only gentle, silent departure into the good night.",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-A-Life-Expired-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     395,
+     79
+    ],
+    "bbox": [
+     975,
+     122,
+     2483,
+     780
+    ],
+    "shape": "bubble",
+    "en": "Monks carefully washed his body, dressing him in fresh robes. Placed within an ornate mother- of-pearl casket, he received Royal Funeral Rites Over million devoted followers would bow to him in the year before his cremation.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-A-Life-Expired-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Sangha",
+   "spent",
+   "year",
+   "preparing.",
+   "Built",
+   "without",
+   "financial",
+   "appeals,",
+   "thousands",
+   "volunteered.",
+   "Monks",
+   "laid",
+   "concrete",
+   "roads",
+   "and",
+   "constructed",
+   "new",
+   "Dhamma",
+   "Hall.",
+   "Their",
+   "physical",
+   "labor",
+   "became",
+   "living",
+   "expression",
+   "pure",
+   "devoition",
+   "their",
+   "teacher."
+  ]
+ },
+ {
+  "img": "images/12-A-Life-Expired-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Architects",
+   "designed",
+   "grand",
+   "reliquary",
+   "stupa",
+   "featuring",
+   "50-meter",
+   "inverted",
+   "bell",
+   "base",
+   "and",
+   "32-meter",
+   "spire.",
+   "Monks",
+   "from",
+   "153",
+   "branch",
+   "monasteries",
+   "worked",
+   "harmoniously",
+   "rotating",
+   "shifts,",
+   "building",
+   "the",
+   "brilliant",
+   "white",
+   "monument",
+   "just",
+   "six",
+   "months."
+  ]
+ },
+ {
+  "img": "images/12-A-Life-Expired-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     296,
+     367
+    ],
+    "bbox": [
+     774,
+     1203,
+     1875,
+     1415
+    ],
+    "shape": "bubble",
+    "en": "fe January vast sea 16, of 1993, 1993. green Four forest, hundred white-clad thousand laity, people and six gathered thousand meditating ochre-robed monks surrounded the central white ite stupa in profound, respectful silence",
+    "conf": 65
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-A-Life-Expired-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     276,
+     52
+    ],
+    "bbox": [
+     628,
+     76,
+     2027,
+     1045
+    ],
+    "shape": "bubble",
+    "en": "The King and Queen arrived to offer robes and traditional sandalwood flowers. Despite the immense crowd, scarcely tear was shed. They were not mourners; they celebrated mind freed beyond all worldly descriptions. Fo",
+    "conf": 47
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-A-Life-Expired-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "midnight,",
+   "the",
+   "cremation",
+   "commenced",
+   "Senior",
+   "disciples",
+   "carefully",
+   "slid",
+   "the",
+   "coffin",
+   "into",
+   "the",
+   "crematory",
+   "chamber.",
+   "the",
+   "ceremonial",
+   "royal",
+   "flame",
+   "was",
+   "lit,",
+   "the",
+   "assembled",
+   "monks",
+   "sat",
+   "anchored",
+   "deep,",
+   "silent",
+   "meditation."
+  ]
+ },
+ {
+  "img": "images/12-A-Life-Expired-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     84,
+     46
+    ],
+    "bbox": [
+     10,
+     63,
+     1541,
+     932
+    ],
+    "shape": "bubble",
+    "en": "Suddenly, blocked flue forced fierce flames from the crematory. Discarding outer robes, monks calmly formed fluid human chain, passing water buckets to douse the fire—a final test of mindfulness, or perhaps Luang Por’s mischievous humor. Cy",
+    "conf": 71
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/12-A-Life-Expired-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "fire",
+   "extinguished,",
+   "the",
+   "monks",
+   "returned",
+   "meditation.",
+   "morning",
+   "wind",
+   "blew",
+   "and",
+   "the",
+   "sky",
+   "brightened,",
+   "new",
+   "day",
+   "began.",
+   "The",
+   "physical",
+   "teacher",
+   "was",
+   "gone,",
+   "but",
+   "his",
+   "profound",
+   "stillness",
+   "continued",
+   "flow.",
+   "acold"
+  ]
+ }
+]

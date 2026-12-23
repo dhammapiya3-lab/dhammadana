@@ -1,0 +1,912 @@
+[
+ {
+  "img": "images/03-A-Life-Inspiring-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      264,
+      342,
+      538,
+      427
+     ]
+    ],
+    "rect": [
+     264,
+     342,
+     538,
+     427
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      358,
+      392,
+      378,
+      434
+     ]
+    ],
+    "rect": [
+     358,
+     392,
+     378,
+     434
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     337,
+     541,
+     426
+    ],
+    "ko": "좋은 벗\n아잔 차의 삶과 존재",
+    "align": "center",
+    "em": 30,
+    "dark": false,
+    "fs": 31.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      426,
+      267,
+      712,
+      397
+     ]
+    ],
+    "rect": [
+     426,
+     267,
+     712,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     427,
+     273,
+     727,
+     331
+    ],
+    "ko": "“그가 그렇다면 그런 게지.\n나는 아무것도 아니라오.”",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "angle": -4.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     409,
+     325,
+     719,
+     395
+    ],
+    "ko": "아잔 차는 자신의 깨달음에 대해 고귀한 침묵을\n지켰습니다. 마음속에서라도 정신적 정체성을\n내세우면 괴로움만 낳는다고 가르쳤습니다.",
+    "align": "center",
+    "em": 14,
+    "fs": 14.7,
+    "dark": false,
+    "angle": -4.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-03-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-03z.png",
+    "patch_rect": [
+     278,
+     108,
+     523,
+     355
+    ],
+    "rect": [
+     278,
+     108,
+     523,
+     355
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     294.63,
+     143,
+     505.15,
+     326
+    ],
+    "ko": "사람들은 그가 신통으로\n자연을 부린다고 믿었지만,\n그는 “쇠똥구리도\n난다오”라는 농담으로\n넘겼습니다. 그에게\n으뜸가는 힘은, 미혹한\n마음을 진리로 이끄는\n가르침의 기적이었습니다.",
+    "align": "center",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      474,
+      330,
+      744,
+      411
+     ]
+    ],
+    "rect": [
+     474,
+     330,
+     744,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     455,
+     322,
+     761,
+     420
+    ],
+    "ko": "부유한 시주자들이 재정 안정을 위해 ‘자선\n재단’을 세우자고 하자 그는 거절했습니다.\n“발우와 가사, 이것이 부처님께서 세우신 자선\n재단이오. 이것만 있으면 늘 필요한 것보다\n더 많이 받게 될 것이오.”",
+    "align": "center",
+    "em": 13.5,
+    "dark": false,
+    "fs": 14.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-04a.png",
+    "patch_rect": [
+     306,
+     150,
+     378,
+     196
+    ],
+    "rect": [
+     306,
+     150,
+     378,
+     196
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-04b.png",
+    "patch_rect": [
+     300,
+     272,
+     366,
+     322
+    ],
+    "rect": [
+     300,
+     272,
+     366,
+     322
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     305,
+     165,
+     375,
+     185
+    ],
+    "ko": "자선 재단",
+    "align": "center",
+    "em": 11.5,
+    "fs": 12.1,
+    "dark": false,
+    "angle": 13,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     298,
+     287,
+     368,
+     307
+    ],
+    "ko": "자선 재단",
+    "align": "center",
+    "em": 11.5,
+    "fs": 12.1,
+    "dark": false,
+    "angle": 12,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-05-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-05a.png",
+    "patch_rect": [
+     106,
+     146,
+     336,
+     260
+    ],
+    "rect": [
+     106,
+     146,
+     336,
+     260
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-05b.png",
+    "patch_rect": [
+     464,
+     146,
+     704,
+     260
+    ],
+    "rect": [
+     464,
+     146,
+     704,
+     260
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     90,
+     182,
+     350,
+     206
+    ],
+    "ko": "암살 음모에도, 왕실의 칭호에도",
+    "align": "center",
+    "em": 14,
+    "fs": 14.7,
+    "dark": false,
+    "angle": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     98,
+     200,
+     358,
+     221
+    ],
+    "ko": "똑같이 고요했습니다. “강 위의 다리는",
+    "align": "center",
+    "em": 12.5,
+    "fs": 13.1,
+    "dark": false,
+    "angle": 18,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     461,
+     182,
+     721,
+     204
+    ],
+    "ko": "늘 그대로라오. 물이 불어도 솟지 않고,",
+    "align": "center",
+    "em": 13,
+    "fs": 13.7,
+    "dark": false,
+    "angle": -16.5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     454,
+     199,
+     714,
+     222
+    ],
+    "ko": "물이 줄어도 처지지 않는다오.”",
+    "align": "center",
+    "em": 13.5,
+    "fs": 14.2,
+    "dark": false,
+    "angle": -16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      69,
+      309,
+      318,
+      410
+     ]
+    ],
+    "rect": [
+     69,
+     309,
+     318,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     57,
+     302,
+     330,
+     413
+    ],
+    "ko": "“열반은 죽음의 기슭에 있다.” 담마를\n향한 그의 열정은 절대적이었습니다.\n마음속 번뇌와 정면으로 마주하는\n기쁨을, 기막히게 매운 음식을 먹을\n때의 짜릿한 즐거움에 견주었습니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": false,
+    "fs": 16.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      114,
+      309,
+      296,
+      347
+     ],
+     [
+      488,
+      309,
+      707,
+      347
+     ],
+     [
+      216,
+      384,
+      584,
+      432
+     ]
+    ],
+    "rect": [
+     114,
+     309,
+     707,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-08a.png",
+    "patch_rect": [
+     110,
+     60,
+     296,
+     104
+    ],
+    "rect": [
+     110,
+     60,
+     296,
+     104
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-08b.png",
+    "patch_rect": [
+     540,
+     60,
+     650,
+     104
+    ],
+    "rect": [
+     540,
+     60,
+     650,
+     104
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     114,
+     60,
+     294,
+     96
+    ],
+    "ko": "할아버지",
+    "align": "center",
+    "em": 21,
+    "fs": 22.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     535,
+     60,
+     655,
+     96
+    ],
+    "ko": "호랑이",
+    "align": "center",
+    "em": 21,
+    "fs": 22.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     299,
+     310,
+     353
+    ],
+    "ko": "슬픔에 잠긴 이들을 향한\n끝없는 온기와 인내",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     488,
+     299,
+     710,
+     353
+    ],
+    "ko": "방일한 비구들에게 내리는\n사납고 가차 없는 꾸짖음",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     374,
+     590,
+     436
+    ],
+    "ko": "두 얼굴은 똑같은 한 샘에서 솟았습니다.\n흔들림 없는 연민입니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-09-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-09.png",
+    "patch_rect": [
+     70,
+     336,
+     740,
+     446
+    ],
+    "rect": [
+     70,
+     336,
+     740,
+     446
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     341,
+     728,
+     437
+    ],
+    "ko": "엄격한 율(위나야)의 테두리 안에서, 그의 몸짓 익살은 사람들의 빗장을 풀었습니다.\n병이 아니라 있는 자리를 탓하며 괴로워하는 옴 걸린 개를 흉내 내어,\n웃음으로 깊은 진리를 드러냈습니다.",
+    "align": "center",
+    "em": 18.5,
+    "fs": 19.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      171,
+      334,
+      616,
+      442
+     ]
+    ],
+    "rect": [
+     171,
+     334,
+     616,
+     442
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     161,
+     326,
+     628,
+     447
+    ],
+    "ko": "그는 시주자나 측근에게 얽매이기를\n거부했습니다. 엄청난 재물을 내밀어도,\n눈물로 매달려도, 곧바로 떠나 승가의 화합과\n온전한 독립을 지켰습니다.",
+    "align": "center",
+    "em": 21.0,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-11-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-11.png",
+    "patch_rect": [
+     160,
+     350,
+     632,
+     449
+    ],
+    "rect": [
+     160,
+     350,
+     632,
+     449
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     355,
+     632,
+     442
+    ],
+    "ko": "그는 법문을 준비한 적이 없습니다.\n“가슴에서 나오는 담마는 마르지 않는 샘물처럼 흐르지만,\n기억에서 나온 지식은 항아리에 담긴 빗물과 같소.”",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      331,
+      115,
+      472,
+      208
+     ]
+    ],
+    "rect": [
+     331,
+     115,
+     472,
+     208
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     324,
+     106,
+     479,
+     215
+    ],
+    "ko": "잘 닦인 마음은\n종과 같습니다.\n세상이 치면 지혜롭고\n자비로운 울림으로 답하고,\n그 순간이 지나면 저절로\n깊은 고요로 돌아갑니다.",
+    "align": "center",
+    "em": 12.5,
+    "dark": true,
+    "fs": 13.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      154,
+      85,
+      394,
+      146
+     ]
+    ],
+    "rect": [
+     154,
+     85,
+     394,
+     146
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     145,
+     71,
+     399,
+     154
+    ],
+    "ko": "“파도는 해안 너머로 가지 못한다.”\n감각 대상이 마음에 부딪쳐 와도,\n무상과 무아의 굳건한 인식을 만나면\n부서져 사라질 뿐입니다.",
+    "align": "center",
+    "em": 13.75,
+    "dark": false,
+    "fs": 14.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-14-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-14a.png",
+    "patch_rect": [
+     222,
+     330,
+     406,
+     440
+    ],
+    "rect": [
+     222,
+     330,
+     406,
+     440
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-14b.png",
+    "patch_rect": [
+     396,
+     330,
+     594,
+     440
+    ],
+    "rect": [
+     396,
+     330,
+     594,
+     440
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     207,
+     358,
+     422,
+     429
+    ],
+    "ko": "그는 복잡한 견해를 솜씨 좋게\n베어 냈습니다. 한 철학자가\n“무아를 아는 자는 누구입니까?”\n하고 불교를 반박하자,",
+    "align": "center",
+    "em": 12.5,
+    "fs": 13.1,
+    "dark": false,
+    "angle": 9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     394,
+     358,
+     584,
+     432
+    ],
+    "ko": "아잔 차는 짧은 한마디로\n그 전제를 곧바로 부수었습니다.\n“자아를 아는 자는\n누구요?”",
+    "align": "center",
+    "em": 13,
+    "fs": 13.7,
+    "dark": false,
+    "angle": -9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-A-Life-Inspiring-15-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Ajahn-Chah/patch/03-15z.png",
+    "patch_rect": [
+     184,
+     288,
+     618,
+     450
+    ],
+    "rect": [
+     184,
+     288,
+     618,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     212.92000000000002,
+     354,
+     586.72,
+     434
+    ],
+    "ko": "아잔 차와 함께 앉으면 거울을 보는 듯했습니다.\n더없는 깔랴나밋따(좋은 벗)인 그는 자신을\n향한 헌신을 구하지 않고, 담마를 세상 사람들의 가슴에\n흠 없이 되비추었습니다.",
+    "align": "center",
+    "em": 13.5,
+    "fs": 14.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

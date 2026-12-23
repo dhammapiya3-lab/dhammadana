@@ -1,0 +1,322 @@
+[
+ {
+  "img": "images/09-From-Distant-Lands-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     291,
+     73
+    ],
+    "bbox": [
+     751,
+     188,
+     1898,
+     582
+    ],
+    "shape": "box",
+    "en": "ried Rete Ajahn Chah 1 The Western Sangha Ra, profound cultural collision transformed into global spiritual lineage.",
+    "conf": 30
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-From-Distant-Lands-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     239,
+     323
+    ],
+    "bbox": [
+     641,
+     1058,
+     2030,
+     1425
+    ],
+    "shape": "box",
+    "en": "In 1967, ann Ajahn Sumedho, towering American, arrived at Wat Pah Pong. Ajahn Chah saw in him see cowboy from childhood movie. This unexpected karmic connection sparked the beginning of vast Western Sangha.",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-From-Distant-Lands-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     217,
+     214
+    ],
+    "bbox": [
+     618,
+     668,
+     2053,
+     956
+    ],
+    "shape": "box",
+    "en": "cnn hn Chah taught through direct experience, not words. “Hot water is just name; dip your finger to know it.” To train Westerners, he gently, persistently tugged the rope of the Vinaya—like guiding water buffalo.",
+    "conf": 34
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-From-Distant-Lands-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     283,
+     73
+    ],
+    "bbox": [
+     655,
+     198,
+     1957,
+     516
+    ],
+    "shape": "box",
+    "en": "Westerners arrived valuing spontaneous personal freedom. Ajahn Chah prescribed the Vinaya. Communal rituals, like washing the teacher’s feet, confronted strong egos. By surrendering to shared discipline, profound inner freedom replaced stubborn individualism eS",
+    "conf": 50
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-From-Distant-Lands-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     303,
+     367
+    ],
+    "bbox": [
+     569,
+     909,
+     2638,
+     1481
+    ],
+    "shape": "bubble",
+    "en": "he tis of ihe Mind Thai minds were ‘simple cottages’—uncluttered but harder to expand. Western minds were ‘large houses’—cluttered with intellectual doubt and guilt. They required immense effort to clean, but became incredibly spacious once cleared.",
+    "conf": 54
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-From-Distant-Lands-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     306,
+     382
+    ],
+    "bbox": [
+     569,
+     1190,
+     2083,
+     1458
+    ],
+    "shape": "box",
+    "en": "The Furnace of Hardship Enervating heat, tropical fevers, and heavy sticky rice tested their absolute limits. Ajahn Chah prescribed Ot Ton—patient endurance. Hardship was not punishment, but necessary furnace to burn away wrong views.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Ton"
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     301,
+     386
+    ],
+    "bbox": [
+     569,
+     1190,
+     2083,
+     1461
+    ],
+    "shape": "box",
+    "en": "etn Going ing Against tthe the Stream Practice meant navigating psychological ‘white water.’ Ajahn Chah forced them to confront attachments directly, having them mix sweet and savory food in their bowls to deliberately thwart desires and expose hidden craving.",
+    "conf": 34
+   }
+  ],
+  "loose": [
+   "SID"
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     304,
+     382
+    ],
+    "bbox": [
+     569,
+     1174,
+     2126,
+     1481
+    ],
+    "shape": "bubble",
+    "en": "Humor as Skilf Mean Sensing Western distrust of authority, Ajahn Chah dropped rigid hierarchy. Using sharp humor and disarming moments—like clumsy lizard hunt—he dissolved self-importance, building deep trust through warmth and spontaneous joy.",
+    "conf": 65
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-From-Distant-Lands-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     393,
+     372
+    ],
+    "bbox": [
+     569,
+     1194,
+     2083,
+     1461
+    ],
+    "shape": "box",
+    "en": "Moving the Earth Endless days moving earth for the Uposatha Hall pushed monks to their limits. When the location changed, then changed back, exasperation peaked. The true labor was not moving dirt, but recognizing frustration and letting it",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "(9)"
+  ]
+ },
+ {
+  "img": "images/09-From-Distant-Lands-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     214,
+     382
+    ],
+    "bbox": [
+     569,
+     1190,
+     2086,
+     1465
+    ],
+    "shape": "box",
+    "en": "Wat Nanachat As numbers swelled, Ajahn Chah established branch in cremation forest. This international monastery allowed Western monks to self-govern, teaching them the heavy responsibilities of leadership, translation, and communal harmony.",
+    "conf": 84
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-From-Distant-Lands-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     489,
+     314
+    ],
+    "bbox": [
+     1296,
+     972,
+     2311,
+     1329
+    ],
+    "shape": "box",
+    "en": "The Three-Tiered Path 1. Postulants in white absorbed basics through service. 2. Novices in orange kept ten precepts. 3. Full ordination as Bhikkhus cemented complete transformation of identity.",
+    "conf": 81
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-From-Distant-Lands-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     370,
+     377
+    ],
+    "bbox": [
+     678,
+     1180,
+     1974,
+     1438
+    ],
+    "shape": "bubble",
+    "en": "The Unshakeable Mountain Dhamma, Ajahn Chah bri tidged wor rlds. To his disciples, was an mountain. tai He stripped ipped away cultural atachent fog unified, global Sa ngha anchored entirely in he und stillne of letting",
+    "conf": 38
+   }
+  ],
+  "loose": [
+   "Way"
+  ]
+ }
+]

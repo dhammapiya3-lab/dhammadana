@@ -1,0 +1,648 @@
+[
+ {
+  "img": "images/04-Lifeblood-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      477,
+      91,
+      741,
+      178
+     ]
+    ],
+    "rect": [
+     477,
+     91,
+     741,
+     178
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     463,
+     71,
+     753,
+     110
+    ],
+    "ko": "교법의 생명줄",
+    "align": "center",
+    "em": 22,
+    "dark": true,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     465,
+     102,
+     751,
+     193
+    ],
+    "ko": "율(위나야)은 불교의 길을 살리는\n생명줄입니다. 담마를 배우고\n닦고 깨닫는 데 가장 알맞은 바깥\n조건을 마련해 줍니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      237,
+      54,
+      568,
+      158
+     ]
+    ],
+    "rect": [
+     237,
+     54,
+     568,
+     158
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     220,
+     38,
+     586,
+     170
+    ],
+    "ko": "227가지 계율을 배우던 젊은\n아잔 차는 위기를 맞았습니다.\n지켜야 할 사소한 것이 너무나 많아 도저히\n온전히 지킬 수 없을 것 같았습니다.\n마음이 어지러워진 그는 과연 사람이 이렇게\n살 수 있을까 의심했습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": true,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      214,
+      54,
+      587,
+      157
+     ]
+    ],
+    "rect": [
+     214,
+     54,
+     587,
+     157
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     49,
+     617,
+     160
+    ],
+    "ko": "아잔 만은 마음을 풀어 주는 진리를 일러\n주었습니다. “모든 계율을 다 외울 수는 없소.\n그저 마음을 지키시오.” 지혜로운 부끄러움과 잘못을\n두려워하는 마음을 기르면, 깨어 있는 마음은 일일이\n외우지 않아도 모든 학습계율을 저절로 품게 됩니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": true,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      128,
+      37,
+      672,
+      102
+     ]
+    ],
+    "rect": [
+     128,
+     37,
+     672,
+     102
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     143,
+     34,
+     657,
+     111
+    ],
+    "ko": "계율은 벌이 아니라 번뇌라는 사나운 호랑이를 우리에 가두는\n일입니다. 호랑이는 처음에 율의 황금 창살에 맞서 날뛰지만,\n마침내 갇힘을 받아들여 마음과 사원에 온전한 평화를 가져옵니다.",
+    "align": "center",
+    "em": 17.25,
+    "dark": false,
+    "fs": 18.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      210,
+      54,
+      590,
+      157
+     ]
+    ],
+    "rect": [
+     210,
+     54,
+     590,
+     157
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     43,
+     617,
+     165
+    ],
+    "ko": "삶은 달걀을 부엌에 내놓지 않으려고 찰밥\n속에 숨긴 비구에게 아잔 차의 눈길이 닿았습니다.\n“누구 밥 덩이가 알을 낳았소?”\n그 비구는 자기 탐욕이 몹시 부끄러웠고, 그 뒤로\n음식을 숨기려는 사람은 아무도 없었습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      224,
+      54,
+      582,
+      158
+     ]
+    ],
+    "rect": [
+     224,
+     54,
+     582,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     50,
+     617,
+     158
+    ],
+    "ko": "탁발은 ‘중생을 구하는’ 두타행입니다.\n맨발로 마을을 걷는 비구들의 차분한 몸가짐은\n시주자의 마음을 드높이고, 탁발하는 이와 재가자\n사이에 깊고 말없는 유대를 맺어 줍니다.",
+    "align": "center",
+    "em": 18.75,
+    "dark": false,
+    "fs": 19.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      216,
+      54,
+      586,
+      160
+     ]
+    ],
+    "rect": [
+     216,
+     54,
+     586,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     43,
+     617,
+     165
+    ],
+    "ko": "자급자족은 비구를 땅에 발붙이게 합니다.\n비구들은 파는 옷감을 마다하고 손으로 옷을 지으며,\n바라밀나무 속심을 달여 물을 들입니다.\n이 꼼꼼하고 마음 챙긴 손길이 평범한 천을 공경받는\n‘아라한의 깃발’로 바꿉니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      178,
+      309,
+      634,
+      414
+     ]
+    ],
+    "rect": [
+     178,
+     309,
+     634,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     138,
+     306,
+     665,
+     421
+    ],
+    "ko": "벗에게 동전 주머니를 던져 주고, 아잔 차는 돈을\n영영 버렸습니다. 돈의 힘과 세속의 유혹에서 벗어나\n그가 택한 것은 숲속 황소의 삶이었습니다. 매인 데 없이\n자유로이 거닐며 더없이 만족하는 삶입니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      138,
+      338,
+      667,
+      440
+     ]
+    ],
+    "rect": [
+     138,
+     338,
+     667,
+     440
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     92,
+     333,
+     698,
+     440
+    ],
+    "ko": "감각적 욕망에서 마음을 지키려면, 넘지 말아야 할\n선을 흠 없이 지켜야 합니다. 서로 엄격히 떨어져 지내면\n사소한 만남이 출가 생활의 파멸로 자라나지 않아, 비구들도 흰옷\n입은 매치들도 아주 안전하게 수행할 수 있습니다.",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      107,
+      643,
+      256
+     ]
+    ],
+    "rect": [
+     160,
+     107,
+     643,
+     256
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     116,
+     103,
+     689,
+     256
+    ],
+    "ko": "절은 자만을 고칩니다. 비구들은 하루에\n백 번이 넘게 이마를 바닥에 대며, 온몸으로\n지금 이 순간에 발을 딛습니다. 그렇게 ‘나’를\n닳아 없애고 삼보의 덕을 드높입니다.",
+    "align": "center",
+    "em": 27,
+    "dark": false,
+    "fs": 28.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      498,
+      85,
+      720,
+      173
+     ]
+    ],
+    "rect": [
+     498,
+     85,
+     720,
+     173
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     468,
+     64,
+     751,
+     190
+    ],
+    "ko": "대중이 많다고 꼭 어지럽지는\n않습니다. 많은 다리가 박자를\n맞춰 한 몸처럼 움직이는 노래기처럼,\n함께 숲길을 쓰는 수백 명의 비구들은\n타협 없는 규율을 함께 지키는 데서\n화합이 흘러나옴을 보여 줍니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": true,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      427,
+      88,
+      746,
+      189
+     ]
+    ],
+    "rect": [
+     427,
+     88,
+     746,
+     189
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     406,
+     68,
+     770,
+     203
+    ],
+    "ko": "스승을 섬기는 일은 헌신을 닦는\n살아 있는 명상입니다. 젊은 비구들은\n장로의 발을 정성껏 씻기고 용품을\n챙기며 깊은 겸손을 기르고, 말없이 늘\n지켜보며 담마를 몸에 익힙니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      246,
+      75,
+      555,
+      152
+     ]
+    ],
+    "rect": [
+     246,
+     75,
+     555,
+     152
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     230,
+     59,
+     572,
+     167
+    ],
+    "ko": "두타행은 ‘나’를 갈아 냅니다. 달빛 어린\n숲에서 소박한 우산 천막 아래 지내며, 비구들은\n가장 깊은 두려움과 집착을 마주합니다.\n이렇게 깊이 무방비한 가운데 마음은 남달리\n깨어나 통찰할 채비를 갖춥니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      221,
+      75,
+      560,
+      150
+     ]
+    ],
+    "rect": [
+     221,
+     75,
+     560,
+     150
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     228,
+     67,
+     572,
+     159
+    ],
+    "ko": "포살일이면 온 승가가 ‘네삿지까’, 곧 눕지\n않겠다는 서원을 지킵니다. 길고 어두운 밤 내내\n꼿꼿이 앉아, 편안함의 한계를 넘어 졸음과\n싸우며 숨어 있던 정신의 힘을 찾아냅니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      253,
+      75,
+      549,
+      150
+     ]
+    ],
+    "rect": [
+     253,
+     75,
+     549,
+     150
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     239,
+     66,
+     561,
+     157
+    ],
+    "ko": "율의 규칙은 짐이 아니라 더없는 해탈의\n도구입니다. 흔들림 없는 규율과 마음 챙긴\n절제로, 한때 날뛰던 마음의 호랑이는 온전히\n길들어 스승의 발치에서 평화로이 쉽니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

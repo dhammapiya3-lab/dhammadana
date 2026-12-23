@@ -1,0 +1,410 @@
+[
+ {
+  "img": "images/07-Out-of-Compassion-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Stillness",
+   "Flowing:",
+   "Out",
+   "Compassion",
+   "Ajahn",
+   "Chah",
+   "returned",
+   "the",
+   "forests",
+   "Isan,",
+   "not",
+   "escape",
+   "the",
+   "world,",
+   "but",
+   "guide",
+   "his",
+   "people",
+   "from",
+   "confusion",
+   "peace.",
+   "offered",
+   "true",
+   "refuge",
+   "community",
+   "burdened",
+   "superstition",
+   "and",
+   "suffering.",
+   "confusion"
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Driven",
+   "fear",
+   "and",
+   "worldly",
+   "desires,",
+   "villagers",
+   "sought",
+   "false",
+   "refuges.",
+   "prayed",
+   "termite",
+   "mounds",
+   "for",
+   "lottery",
+   "numbers",
+   "and",
+   "relied",
+   "astrology",
+   "avoid",
+   "misfortune,",
+   "unaware",
+   "that",
+   "such",
+   "superstitions",
+   "only",
+   "deepened",
+   "their",
+   "entanglement",
+   "suffering.",
+   "ven",
+   "unaware"
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Chah",
+   "introduced",
+   "Right",
+   "View.",
+   "taught",
+   "that",
+   "auspiciousness",
+   "comes",
+   "not",
+   "from",
+   "the",
+   "stars,",
+   "but",
+   "from",
+   "virtuous",
+   "actions.",
+   "guided",
+   "abandon",
+   "spirit",
+   "worship,",
+   "provi",
+   "that",
+   "true",
+   "arises",
+   "only",
+   "from",
+   "cultivating",
+   "pure",
+   "mind.",
+   "worship,",
+   "protection",
+   "arises",
+   "only",
+   "from",
+   "only",
+   "ON)"
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     361,
+     114
+    ],
+    "bbox": [
+     1045,
+     317,
+     1604,
+     1227
+    ],
+    "shape": "box",
+    "en": "Merit is not simply offering goods to earn worldly rewards. True merit is the inner cleansing of the mind. As Ajahn Chah taught, making merit without abandoning harmful habits is like storing fresh meat without salt- -it will inevitably rot.",
+    "conf": 68
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Out-of-Compassion-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     117,
+     96
+    ],
+    "bbox": [
+     142,
+     222,
+     724,
+     1319
+    ],
+    "shape": "box",
+    "en": "Virtue is the foundation of peace. Keeping the Precepts— refraining from killing, stealing, abuse, lying, and intoxication—elevates us to true humanity. Without this boundary, families suffer endless strife; with it, profound, fearless inner coolness arises.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Out-of-Compassion-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     249,
+     377
+    ],
+    "bbox": [
+     681,
+     1160,
+     1967,
+     1442
+    ],
+    "shape": "box",
+    "en": "Ajahn Chah varied warned that family life (khrop Han Rhrua) is confined space of shared struggles. Tensions are inevitable. But by cultivating mutual respect and patient endurance, couples el prevent these daily fires from burning down their bone",
+    "conf": 34
+   }
+  ],
+  "loose": [
+   "|-4",
+   "all"
+  ]
+ },
+ {
+  "img": "images/07-Out-of-Compassion-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     565,
+     76
+    ],
+    "bbox": [
+     1620,
+     198,
+     2500,
+     724
+    ],
+    "shape": "box",
+    "en": "Raising children requires the mindful focus of potter shaping clay. If children disobey, parents must not let anger dirty their own hearts. Shape the clay with firm compassion, knowing that true Dhamma practice happens amidst the mess of daily life.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Out-of-Compassion-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     640,
+     71
+    ],
+    "bbox": [
+     1845,
+     198,
+     2500,
+     1134
+    ],
+    "shape": "box",
+    "en": "Worldly complacency is like chicken happily eating grain, unaware the farmer is fattening it for the market. Deluded by fleeting pleasures, we fail to see the knife of mortality awaiting us. Dhamma practice wakes us from this heedless slumber.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Out-of-Compassion-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     87,
+     266
+    ],
+    "bbox": [
+     179,
+     810,
+     949,
+     1233
+    ],
+    "shape": "box",
+    "en": "To survive the blows of life, we must train our minds like boxers striking sandbag. By constantly reflecting on impermanence, we prepare for the inevitable loss of health, wealth, and loved ones, ensuring we are not knocked out by grief.",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Out-of-Compassion-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     597,
+     93
+    ],
+    "bbox": [
+     1852,
+     198,
+     2500,
+     1131
+    ],
+    "shape": "box",
+    "en": "When faced with overwhelming joy or crushing sorrow, Ajahn Chah offered simple mantra: “That's all it is.” Everything leaves us. By fulfilling our worldly duties without clinging to the results, our suffering naturally recedes.",
+    "conf": 80
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Out-of-Compassion-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     122,
+     114
+    ],
+    "bbox": [
+     288,
+     331,
+     985,
+     1170
+    ],
+    "shape": "box",
+    "en": "Our bodies are merely borrowed from nature. As they age and break down, we must not let our minds deteriorate with them. If you can see the glass as already broken, you will not suffer when it finally shatters.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Out-of-Compassion-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     154,
+     87
+    ],
+    "bbox": [
+     456,
+     222,
+     1094,
+     572
+    ],
+    "shape": "box",
+    "en": "In our final moments, the mind is our only refuge. Guiding dying disciple, Ajahn Chah whispered, “You've borrowed this body; now you must return it. Let it go.” With these words, the man’s groans ceased, and he died at peace.",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Out-of-Compassion-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "mind",
+   "itself",
+   "naturally",
+   "pure",
+   "and",
+   "peace.",
+   "only",
+   "the",
+   "winds",
+   "craving",
+   "that",
+   "cause",
+   "flutter.",
+   "Look",
+   "past",
+   "the",
+   "turbulence.",
+   "Find",
+   "the",
+   "original",
+   "mind—",
+   "the",
+   "still",
+   "leaf—and",
+   "discover",
+   "the",
+   "path",
+   "true",
+   "freedom."
+  ]
+ }
+]

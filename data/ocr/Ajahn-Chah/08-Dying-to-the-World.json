@@ -1,0 +1,500 @@
+[
+ {
+  "img": "images/08-Dying-to-the-World-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "tine",
+   "Wor",
+   "Tine",
+   "Nums",
+   "Wat",
+   "Chronicle",
+   "Sila,",
+   "Viriya,",
+   "and",
+   "the",
+   "Life",
+   "Ajahn"
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     214,
+     333
+    ],
+    "bbox": [
+     403,
+     1071,
+     2245,
+     1435
+    ],
+    "shape": "box",
+    "en": "The historical Bhikkhuni order vanished over millennium ago. In Southeast Asia, women seeking renunciation took up the white robes of the maechee. Living by eight precepts, they were historically viewed by society merely as pious women serving temples to earn merit.",
+    "conf": 88
+   }
+  ],
+  "loose": [
+   "EX,"
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     157,
+     42
+    ],
+    "bbox": [
+     360,
+     119,
+     876,
+     212
+    ],
+    "shape": "box",
+    "en": "‘The Merit Seeke Seeker",
+    "conf": 79
+   },
+   {
+    "seed": [
+     603,
+     50
+    ],
+    "bbox": [
+     1775,
+     119,
+     2288,
+     212
+    ],
+    "shape": "box",
+    "en": "The Samana",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "The",
+   "Samana",
+   "Matrix",
+   "Traditional:",
+   "Temple",
+   "servant.",
+   "Seeks",
+   "merit.",
+   "Relies",
+   "social",
+   "privilege.",
+   "Ajahn",
+   "Chah’s",
+   "Way:",
+   "Forest",
+   "ascetic.",
+   "Seeks",
+   "Nibbana.",
+   "Battles",
+   "defilements",
+   "directly.",
+   "“Everyone",
+   "here—monks,",
+   "novices,",
+   "and",
+   "maechees—are",
+   "samanas.",
+   "Know",
+   "the",
+   "duties",
+   "samana.”",
+   "ana"
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     205,
+     370
+    ],
+    "bbox": [
+     493,
+     1137,
+     2159,
+     1442
+    ],
+    "shape": "bubble",
+    "en": "To earn her ordination and found the community, Pim Utaigorn ae had to pass terrifying test: survive alone in haunted, isolated forest clearing. She endured the fear of the dark and the spirits. In 1956, Ajahn Chah ordained her, establishing the Maechee Section.",
+    "conf": 60
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Dying-to-the-World-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     266,
+     171
+    ],
+    "bbox": [
+     628,
+     446,
+     2020,
+     1094
+    ],
+    "shape": "bubble",
+    "en": "The training was take-no-prisoners war against defilements. Maechees awoke at 3:00 AM ate one meal daily from single bowl, and consumed only rice and salt when food was scarce “Look on food as medicine,’ Ajahn Chah taught Eat enough to maintain your body.",
+    "conf": 68
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Dying-to-the-World-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     302,
+     360
+    ],
+    "bbox": [
+     569,
+     1124,
+     2083,
+     1465
+    ],
+    "shape": "box",
+    "en": "The Pillars of Harmony. 5 Ajahn Chah authored strict, unique Vinaya for the maechees to safeguard their practice: Body: Frugality, strict segregation, mindful labor. Speech: Noble silence, abstaining from idle chatter. Mind: Eradicating wrong views, nursing the sick with loving-kindness.",
+    "conf": 69
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Dying-to-the-World-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     569,
+     111
+    ],
+    "bbox": [
+     1719,
+     175,
+     2556,
+     1359
+    ],
+    "shape": "bubble",
+    "en": "Escaping the Trap Hearing Ajahn Chah describe lay life, young Boonyu realized her freedom child is noose around the neck spouse is rope pinning the arms Wealth is shackle around the legs She ordained, eventually becoming the beloved head nun",
+    "conf": 79
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Dying-to-the-World-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     243,
+     359
+    ],
+    "bbox": [
+     598,
+     1170,
+     2053,
+     1468
+    ],
+    "shape": "box",
+    "en": "Meditation alternated with relentless, mindful labor. Working in noble silence, the maechees cultivated the gardens, prepared food for over hundred monastics, and proudly fired the thousands of bricks used to build the monastery walls.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Dying-to-the-World-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     116,
+     59
+    ],
+    "bbox": [
+     96,
+     162,
+     979,
+     509
+    ],
+    "shape": "bubble",
+    "en": "Senior maechees were permitted to practice tudong in remote, wild forests. Living alone under simple umbrella-tents (glots), they came face-to-face with their terror of wild animals and malevolent spirits, unlocking profound alertness and spiritual energy.",
+    "conf": 86
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/08-Dying-to-the-World-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Dhammic",
+   "Love",
+   "prevent",
+   "scandal,",
+   "Ajahn",
+   "Chah",
+   "maintained",
+   "strict",
+   "segregation.",
+   "rarely",
+   "spoke",
+   "maechees",
+   "individually",
+   "and",
+   "never",
+   "made",
+   "eye",
+   "contact",
+   "“Tt’s",
+   "not",
+   "worldly",
+   "love",
+   "where",
+   "you",
+   "say",
+   "nice",
+   "things",
+   "explained.",
+   "“Even",
+   "aloof,",
+   "feel",
+   "inner",
+   "accord",
+   "with",
+   "all",
+   "you"
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Pineapple",
+   "Distribution",
+   "When",
+   "arare,",
+   "exotic",
+   "pineapple",
+   "was",
+   "grown",
+   "the",
+   "garden,",
+   "Ajahn",
+   "Chah",
+   "ensured",
+   "was",
+   "cut",
+   "into",
+   "exactly",
+   "equal",
+   "slices—one",
+   "for",
+   "each",
+   "the",
+   "monks",
+   "and",
+   "maechees.",
+   "His",
+   "strict",
+   "impartiality",
+   "meant",
+   "everyone",
+   "shared",
+   "equally",
+   "the",
+   "simple",
+   "treats",
+   "monastic",
+   "life.",
+   "1on",
+   "tribut",
+   "hen",
+   "rare,"
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "foundation",
+   "wisdom",
+   "accepting",
+   "admonishment.",
+   "Ajahn",
+   "Chah",
+   "likened",
+   "this",
+   "Zen",
+   "master",
+   "striking",
+   "drowsy",
+   "student",
+   "with",
+   "stick.",
+   "challenged",
+   "the",
+   "maechees",
+   "receive",
+   "all",
+   "the",
+   "criticism—fair",
+   "unfair—by",
+   "simply",
+   "saying",
+   "“Thank",
+   "you”",
+   "and",
+   "letting",
+   "their",
+   "conceit."
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     169,
+     82
+    ],
+    "bbox": [
+     225,
+     225,
+     1147,
+     1322
+    ],
+    "shape": "box",
+    "en": "The Burden of the Aggregates Ajahn Chah taught that beautiful teacup causes anxiety until ili it breaks. “The suffering comes with the attachment. When we put down the burden of the five aggregates, we feel lightness. Seeing their true nature is liberation",
+    "conf": 89
+   }
+  ],
+  "loose": [
+   "Form,",
+   "Feeling,",
+   "Perception,",
+   "Formation,",
+   "Consciousness",
+   "Liberation."
+  ]
+ },
+ {
+  "img": "images/08-Dying-to-the-World-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "days",
+   "and",
+   "nights",
+   "are",
+   "relentlessly",
+   "passing.",
+   "maechees",
+   "face",
+   "the",
+   "Buddha’s",
+   "Ajahn",
+   "Chah",
+   "asked",
+   "the",
+   "ultimate",
+   "question:",
+   "“What",
+   "are",
+   "you",
+   "doing",
+   "right",
+   "now?",
+   "Are",
+   "you",
+   "conducting",
+   "yourself",
+   "like",
+   "samana",
+   "yet?”"
+  ]
+ }
+]

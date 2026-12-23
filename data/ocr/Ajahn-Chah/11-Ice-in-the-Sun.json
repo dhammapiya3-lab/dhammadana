@@ -1,0 +1,314 @@
+[
+ {
+  "img": "images/11-Ice-in-the-Sun-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     339,
+     306
+    ],
+    "bbox": [
+     704,
+     870,
+     1944,
+     1405
+    ],
+    "shape": "bubble",
+    "en": "Ice in the Sun The Waning Years of Ajahn Chah biography of stillness, sickness, and the ultimate teaching on impermanence.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     199,
+     69
+    ],
+    "bbox": [
+     463,
+     126,
+     2185,
+     483
+    ],
+    "shape": "bubble",
+    "en": "“This body is like block of ice. Put it in the sun and you can see the degeneration... We are born carrying sickness, old age, and death within us.",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     200,
+     61
+    ],
+    "bbox": [
+     463,
+     126,
+     2185,
+     674
+    ],
+    "shape": "bubble",
+    "en": "“In his middle years, his physical endurance was legendary. Lacking medicine in the forest, he endured intense pain with total detachment. Once, he extracted rotting tooth by tying it to rock and throwing it into the jungle.”",
+    "conf": 49
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     196,
+     66
+    ],
+    "bbox": [
+     463,
+     126,
+     2185,
+     483
+    ],
+    "shape": "bubble",
+    "en": "“Our SS} body is like Ss horse. a2 If it gets ill, we look after it. If it’s going flat out on its way, and we Gh can’t hold on, we let it go. Don’t make it suffer. Just be the ‘one who knows 39)",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     211,
+     315
+    ],
+    "bbox": [
+     463,
+     982,
+     2185,
+     1408
+    ],
+    "shape": "bubble",
+    "en": "‘By “By age sixty, his uncompromising spiritual efforts rewarded his mind, but his body paid the price. Diabetes and cerebral insufficiency took hold. He remarked he was surprised his severely tested body had lasted as long as it did.”",
+    "conf": 84
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     200,
+     86
+    ],
+    "bbox": [
+     512,
+     145,
+     2182,
+     721
+    ],
+    "shape": "bubble",
+    "en": "“During his 1981 Rains Retreat, despite failing health, his teaching remained brilliant. To explain continual mindfulness, he poured water from kettle—first in drops, then steady stream. His mind, he taught, was like “still flowing water.",
+    "conf": 75
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     256,
+     64
+    ],
+    "bbox": [
+     565,
+     73,
+     2109,
+     572
+    ],
+    "shape": "bubble",
+    "en": "June 1982: Ajahn Chah returned to Wat Pah Pong. Exhausted and frail, he offered no rousing talk. In weak voice, he delegated his duties, emphasizing harmony. It was the final public address of his life.",
+    "conf": 87
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     230,
+     63
+    ],
+    "bbox": [
+     585,
+     40,
+     2513,
+     975
+    ],
+    "shape": "bubble",
+    "en": "As strokes robbed him of speech and mobility, seeing their revered teacher dissolve was deeply distressing for the monks. Ultimately, his failing body became profound, living teaching on anatta (not-self)",
+    "conf": 84
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     190,
+     69
+    ],
+    "bbox": [
+     403,
+     136,
+     2258,
+     512
+    ],
+    "shape": "bubble",
+    "en": "For 5 3 ea decade, Aja hn Chah aie was Ss wy silent and 3 bedridden. 3 3S His room became temple. Monks instituted rigorous, round-the-clock nursing shifts, ifts blending modern geriatric hygiene with meticulous monastic discipline. ipline. He was treated with absolute, unwavering reverence.",
+    "conf": 42
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     180,
+     75
+    ],
+    "bbox": [
+     403,
+     136,
+     2295,
+     592
+    ],
+    "shape": "bubble",
+    "en": "Though his body was broken, visiting masters recognized his enduring liberation. Ajahn Phut emerged from meditating beside him and declared: “Luang Por’s mind is like the full moon. 4 It is very radiant. His mind is peaceful and still at all times.”",
+    "conf": 82
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     180,
+     79
+    ],
+    "bbox": [
+     403,
+     139,
+     2258,
+     509
+    ],
+    "shape": "bubble",
+    "en": "Time cally finally ran out. Early on January 16, 1992, Ajahn Chah passed wy away. The block aos of ice had completely 2 melted. He had finished <3 his work, tk, leaving his body in accordance with the laws of nature.",
+    "conf": 38
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/11-Ice-in-the-Sun-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     212,
+     198
+    ],
+    "bbox": [
+     403,
+     575,
+     2258,
+     985
+    ],
+    "shape": "box",
+    "en": "His tragic decade of illness forged miracle. Instead of fracturing without their active leader, the Sangha united. Bound by the shared devotion of nursing him, his community grew exponentially, spreading his teachings of stillness worldwide.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ }
+]

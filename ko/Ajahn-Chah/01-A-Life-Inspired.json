@@ -1,0 +1,877 @@
+[
+ {
+  "img": "images/01-A-Life-Inspired-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      280,
+      360,
+      523,
+      435
+     ],
+     [
+      384,
+      392,
+      416,
+      408
+     ]
+    ],
+    "rect": [
+     280,
+     360,
+     523,
+     435
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     347,
+     539,
+     389
+    ],
+    "ko": "감화를 받은 삶",
+    "align": "center",
+    "em": 25,
+    "dark": true,
+    "fs": 26.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     264,
+     380,
+     539,
+     440
+    ],
+    "ko": "아잔 차, 젊은 날의 여정\n(1918~1954)",
+    "align": "center",
+    "em": 19,
+    "dark": true,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      272,
+      349,
+      534,
+      429
+     ]
+    ],
+    "rect": [
+     272,
+     349,
+     534,
+     429
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     260,
+     343,
+     545,
+     431
+    ],
+    "ko": "메마르고 척박한 이산 고원에서 불교 출가\n전통이 크게 꽃피었습니다. 겨우 먹고살던\n고된 농촌에서 태어난 소년 차는 일찍부터\n노란 가사의 고요한 평화에 이끌렸습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": true,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      496,
+      59,
+      747,
+      139
+     ]
+    ],
+    "rect": [
+     496,
+     59,
+     747,
+     139
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     483,
+     59,
+     760,
+     139
+    ],
+    "ko": "다부진 몸집 때문에 ‘황소개구리’라 불린\n어린 사미는 타고난 지도자였습니다.\n쾌활하고 눈썰미 좋은 그는 악행을 본디 깊이\n두려워했고, 출가 생활에 절로 끌렸습니다.",
+    "align": "center",
+    "em": 13.5,
+    "dark": true,
+    "fs": 14.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      336,
+      312,
+      419
+     ]
+    ],
+    "rect": [
+     45,
+     336,
+     312,
+     419
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     12,
+     321,
+     348,
+     432
+    ],
+    "ko": "잠시 재가의 삶으로 돌아가 쓰라린\n환멸을 맛보았습니다. 가장 친한 벗에게\n첫사랑을 잃고 세속 향락의 추한 실상을\n마주하자, 차에게 세상은 오래갈 평화라곤\n없는 텅 비고 지루한 곳으로 보였습니다.",
+    "align": "center",
+    "em": 15.25,
+    "dark": true,
+    "fs": 16.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      214,
+      56,
+      590,
+      125
+     ]
+    ],
+    "rect": [
+     214,
+     56,
+     590,
+     125
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     185,
+     46,
+     618,
+     133
+    ],
+    "ko": "아버지의 죽음은 세속의 모든 집착을 부수었습니다.\n죽음과 정면으로 마주한 그는 부처님의 길에 온 생애를 바쳐,\n어떤 괴로움이 따르더라도 바로 이번 생에 진리를 깨닫겠다고\n엄숙히 맹세했습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      486,
+      326,
+      755,
+      408
+     ]
+    ],
+    "rect": [
+     486,
+     326,
+     755,
+     408
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/01-06.png",
+    "patch_rect": [
+     150,
+     270,
+     374,
+     366
+    ],
+    "rect": [
+     150,
+     270,
+     374,
+     366
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     180,
+     296,
+     344,
+     333
+    ],
+    "ko": "동파야옌",
+    "align": "center",
+    "em": 22,
+    "fs": 23.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     454,
+     312,
+     782,
+     419
+    ],
+    "ko": "편안한 마을 절을 떠나\n두려운 두타행(뚜동)의 삶에 들어섰습니다.\n맨발로 열병이 도는 울창한 동파야옌 숲으로\n들어가, 가장 깊은 번뇌를 닳아 없애려고\n극심한 고난을 끌어안았습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": true,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      422,
+      325,
+      738,
+      408
+     ]
+    ],
+    "rect": [
+     422,
+     325,
+     738,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     401,
+     312,
+     759,
+     418
+    ],
+    "ko": "전설적인 스승 아잔 만과의 뜻깊은 만남이\n그의 길을 밝혔습니다. “지혜로운 부끄러움과\n결과에 대한 두려움을 수호자로 삼으시오.”\n이 가르침에 의심이 부서진 것을 느끼며,\n차는 청정한 담마의 보배를 품고 떠났습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      174,
+      42,
+      635,
+      93
+     ]
+    ],
+    "rect": [
+     174,
+     42,
+     635,
+     93
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     140,
+     30,
+     671,
+     101
+    ],
+    "ko": "칠흑 같은 화장터 숲에서 온몸이 얼어붙는 공포가 덮쳤습니다.\n어슬렁거리는 짐승들의 소리와 숨 막히는 죽음의 기운 앞에서, 그는 가장\n큰 두려움을 억지로 마주했습니다. “죽을 때가 되었다면, 죽으리라.”",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      45,
+      370,
+      130
+     ]
+    ],
+    "rect": [
+     58,
+     45,
+     370,
+     130
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     49,
+     33,
+     380,
+     139
+    ],
+    "ko": "오래된 밀림 길에 누워 자다가\n호랑이의 거친 숨소리에 깨어났습니다. 그는\n모든 것을 맡기고 짐승에게 목숨을 내주었습니다.\n남김없이 내려놓자 공포는 사라지고,\n흔들리지 않는 깊은 평화가 찾아왔습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      467,
+      328,
+      750,
+      411
+     ]
+    ],
+    "rect": [
+     467,
+     328,
+     750,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      488,
+      392,
+      499,
+      410
+     ]
+    ],
+    "rect": [
+     488,
+     392,
+     499,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     457,
+     322,
+     762,
+     415
+    ],
+    "ko": "말없는 스승 아잔 낀나리 밑에서, 수행은\n목표로 내달리는 일이 아님을 배웠습니다.\n“뭐가 그리 급하오?” 스승이 물었습니다.\n“이 바느질이 그대의 명상이오. 머릿속에 갈망이\n넘치는데 그대는 모르고 있구려.”",
+    "align": "center",
+    "em": 12.75,
+    "dark": false,
+    "fs": 13.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      158,
+      360,
+      645,
+      411
+     ]
+    ],
+    "rect": [
+     158,
+     360,
+     645,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/01-11a.png",
+    "patch_rect": [
+     212,
+     203,
+     322,
+     252
+    ],
+    "rect": [
+     212,
+     203,
+     322,
+     252
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Chah/patch/01-11b.png",
+    "patch_rect": [
+     500,
+     205,
+     622,
+     252
+    ],
+    "rect": [
+     500,
+     205,
+     622,
+     252
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     148,
+     350,
+     654,
+     417
+    ],
+    "ko": "좋은 용품을 바라는 마음에 시달리던 그는 더없는 소박함을\n끌어안았습니다. 걸으면 질그릇 같은 소리가 나는 뻣뻣한 손베 가사를\n보시받아, 여러 해 고맙게 입으며 세속의 불만을 차츰 닳아 없앴습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 15.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     209,
+     205,
+     319,
+     231
+    ],
+    "ko": "서걱서걱",
+    "align": "center",
+    "em": 15,
+    "fs": 15.8,
+    "dark": true,
+    "angle": -13,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     498,
+     205,
+     608,
+     231
+    ],
+    "ko": "서걱서걱",
+    "align": "center",
+    "em": 15,
+    "fs": 15.8,
+    "dark": true,
+    "angle": 8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      360,
+      642,
+      411
+     ]
+    ],
+    "rect": [
+     160,
+     360,
+     642,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      172,
+      361,
+      184,
+      379
+     ],
+     [
+      162,
+      398,
+      173,
+      412
+     ]
+    ],
+    "rect": [
+     162,
+     361,
+     184,
+     412
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     148,
+     351,
+     654,
+     416
+    ],
+    "ko": "애욕이 사나운 환영의 폭풍이 되어 돌아왔습니다. 생생한 여인들의 환영에\n둘러싸여 마음은 치열한 싸움터가 되었습니다. 그는 눈부신 지혜가 아니라 이를\n악문 인내로, 굴하지 않고 이 고통스러운 공세를 견뎌 냈습니다.",
+    "align": "center",
+    "em": 14.0,
+    "dark": false,
+    "fs": 14.7,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      360,
+      643,
+      411
+     ]
+    ],
+    "rect": [
+     160,
+     360,
+     643,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     148,
+     349,
+     654,
+     418
+    ],
+    "ko": "아잔 왕의 가르침대로 마음의 한계와 싸우기를 멈추었습니다. 엄청난\n굉음과 함께 몸이 한낱 요소들로 흩어졌고, 관습의 세계는 허공의 요소\n속으로 남김없이 사라져 꿰뚫을 수 없는 절대의 고요만 남았습니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 15.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      123,
+      237,
+      304
+     ],
+     [
+      547,
+      80,
+      731,
+      104
+     ],
+     [
+      472,
+      222,
+      731,
+      246
+     ],
+     [
+      466,
+      373,
+      650,
+      397
+     ]
+    ],
+    "rect": [
+     50,
+     80,
+     731,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     93,
+     249,
+     348
+    ],
+    "ko": "철저한 인내로 그의 계는\n무너지지 않게 되었습니다.\n죽음과 욕망을 마주하며\n삼매는 흔들리지\n않게 되었습니다.\n마침내 실재를 한낱 요소로\n보자 지혜가 꽃피었습니다.\n끝없이 변하는 세상에서도\n조금도 흔들리지\n않는 ‘본래의 마음’이\n드러났습니다.",
+    "align": "center",
+    "em": 16.75,
+    "dark": false,
+    "fs": 17.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     538,
+     71,
+     744,
+     105
+    ],
+    "ko": "지혜: 본래의 마음",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     464,
+     214,
+     741,
+     248
+    ],
+    "ko": "삼매: 공포와 애욕을 마주함",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     364,
+     661,
+     398
+    ],
+    "ko": "계: 치열한 인내",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/01-A-Life-Inspired-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      224,
+      62,
+      570,
+      138
+     ]
+    ],
+    "rect": [
+     224,
+     62,
+     570,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     206,
+     50,
+     598,
+     145
+    ],
+    "ko": "1954년, 그는 깊은 은혜를 갚고자 고향 마을로\n돌아왔습니다. 힘겹게 길을 찾던 이는 깨어난 스승이\n되어, 왓 빠퐁을 세우고 담마의 서늘한 그늘을\n세상과 나눌 준비를 마쳤습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

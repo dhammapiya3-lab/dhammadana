@@ -1,0 +1,468 @@
+[
+ {
+  "img": "images/04-Lifeblood-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Lifeblood",
+   "the",
+   "Dispensation",
+   "Vinaya",
+   "the",
+   "lifeblood",
+   "the",
+   "Buddhist",
+   "path.",
+   "provides",
+   "the",
+   "optimum",
+   "external",
+   "conditions",
+   "for",
+   "the",
+   "study,",
+   "practice,",
+   "and",
+   "realization",
+   "the",
+   "Dhamma.",
+   "<@3",
+   "ides",
+   "opti",
+   "ternal",
+   "conditions",
+   "the"
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Studying",
+   "the",
+   "227",
+   "young",
+   "Ajahn",
+   "faced",
+   "crisis.",
+   "The",
+   "sheer",
+   "volume",
+   "minor",
+   "observances",
+   "felt",
+   "impossible",
+   "perfectly",
+   "maintain.",
+   "His",
+   "mind",
+   "turmoil,",
+   "doubted",
+   "any",
+   "human",
+   "could",
+   "truly",
+   "live",
+   "this",
+   "way.",
+   "aie",
+   "un?",
+   "rules,"
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Luang",
+   "Mun",
+   "offered",
+   "liberating",
+   "truth:",
+   "“You",
+   "cannot",
+   "memorize",
+   "every",
+   "rule;",
+   "just",
+   "guard",
+   "the",
+   "mind.”",
+   "cultivating",
+   "wise",
+   "shame",
+   "and",
+   "fear",
+   "wrongdoing,",
+   "vigilant",
+   "heart",
+   "naturally",
+   "encompasses",
+   "every",
+   "training",
+   "rule",
+   "without",
+   "exhaustive",
+   "memorization."
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     148,
+     35
+    ],
+    "bbox": [
+     288,
+     93,
+     2361,
+     380
+    ],
+    "shape": "bubble",
+    "en": "Discipline is not punishment; it is caging the wild tiger of defilement Though the tiger initially rages against the golden bars of the Vinaya it eventually accepts confinement, bringing total peace to the mind and the monastery.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Mig"
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     234,
+     53
+    ],
+    "bbox": [
+     635,
+     129,
+     2014,
+     549
+    ],
+    "shape": "bubble",
+    "en": "Luang Por’s gaze fell upon monk who had wrapped boiled egg in sticky rice to conceal it, so as not to have to take it to the kitchen. Luang Por asked, “Whose ball of rice has laid an egg?” The monk concerned was greatly embarrassed by his greed and no one else ever tried to conceal food again.",
+    "conf": 86
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Lifeblood-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     248,
+     52
+    ],
+    "bbox": [
+     635,
+     129,
+     2014,
+     549
+    ],
+    "shape": "bubble",
+    "en": "Alms-round is an ascetic practice to ‘save sentient beings.’ Walking barefoot through local villages, the monks’ composed demeanour uplifts donors, forging profound, silent bond between the mendicant and the laity",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Lifeblood-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     248,
+     52
+    ],
+    "bbox": [
+     638,
+     129,
+     2014,
+     549
+    ],
+    "shape": "bubble",
+    "en": "Self-sufficiency grounds the monk. Refusing commercial cloth, they hand-sew their garments and boil jackfruit heartwood for dye. This meticulous, mindful care transforms simple piece of cloth into the revered ‘banner of the arahants.’",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Lifeblood-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     208,
+     310
+    ],
+    "bbox": [
+     486,
+     985,
+     2166,
+     1428
+    ],
+    "shape": "bubble",
+    "en": "Tossing pouch of coins to friend, Ajahn Chah permanently renounced money. Living free of financial power and worldly temptation, he chose the life of forest bull—untethered, free to roam, and perfectly content.",
+    "conf": 88
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Lifeblood-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     168,
+     336
+    ],
+    "bbox": [
+     341,
+     1091,
+     2311,
+     1475
+    ],
+    "shape": "box",
+    "en": "To protect the heart from sensual desire, boundaries must be impeccable. Strict physical separation prevents minor interactions from blossoming into monastic ruin, allowing both monks and white-robed Mae Chee to practice in total safety.",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "wes"
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Bowing",
+   "cures",
+   "conceit.",
+   "Pressing",
+   "their",
+   "foreheads",
+   "the",
+   "floor",
+   "over",
+   "hundred",
+   "times",
+   "day,",
+   "the",
+   "monks",
+   "physically",
+   "ground",
+   "themselves",
+   "the",
+   "present",
+   "moment,",
+   "wearing",
+   "away",
+   "the",
+   "ego",
+   "and",
+   "elevating",
+   "the",
+   "virtues",
+   "the",
+   "Triple",
+   "Gem"
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "massive",
+   "community",
+   "need",
+   "not",
+   "chaotic.",
+   "Like",
+   "many-legged",
+   "millipede",
+   "moving",
+   "perfect,",
+   "rhythmic",
+   "unison,",
+   "hundreds",
+   "monks",
+   "sweeping",
+   "the",
+   "forest",
+   "paths",
+   "together",
+   "demonstrate",
+   "that",
+   "harmony",
+   "flows",
+   "from",
+   "shared,",
+   "uncompromising",
+   "discipline.",
+   "Aah"
+  ]
+ },
+ {
+  "img": "images/04-Lifeblood-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     445,
+     87
+    ],
+    "bbox": [
+     1332,
+     198,
+     2543,
+     701
+    ],
+    "shape": "bubble",
+    "en": "Duties to the teacher are an active meditation on devotion. By attentively washing the elder’s feet and preparing his requisites, junior monks cultivate deep humility and absorb the Dhamma through silent, continuous observation.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Lifeblood-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     274,
+     75
+    ],
+    "bbox": [
+     764,
+     185,
+     1881,
+     565
+    ],
+    "shape": "bubble",
+    "en": "Ascetic practices abrade the ego. Dwelling under simple umbrella tent in the moonlit forest, monks face their deepest fears and attachments. In this profound vulnerability, the mind becomes exceptionally alert and ready for insight.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Lifeblood-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     276,
+     74
+    ],
+    "bbox": [
+     764,
+     182,
+     1881,
+     565
+    ],
+    "shape": "bubble",
+    "en": "On Observance Day, the entire Sangha undertakes ‘Nesajjika’—the vow to not lie down. Sitting upright through the long dark night, they push beyond their comfort zones to battle drowsiness and discover hidden reserves of spiritual energy.",
+    "conf": 45
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Lifeblood-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     275,
+     73
+    ],
+    "bbox": [
+     784,
+     208,
+     1861,
+     542
+    ],
+    "shape": "bubble",
+    "en": "The rules of the Vinaya are not burdens, but tools of supreme liberation. Through unwavering discipline and mindful restraint, the once-raging tiger of the mind is entirely tamed, resting peacefully at the feet of the master.",
+    "conf": 89
+   }
+  ],
+  "loose": []
+ }
+]
