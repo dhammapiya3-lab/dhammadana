@@ -15,6 +15,9 @@
 PDF 두 권 나눠 받기 (운영자 요청 2026-12-20 — 추가 선택, 전체 PDF 도 그대로): 내용 양이 반쯤 되는 잠언 앞에서
 새 쪽으로 시작하게(break-before) 전체 PDF 를 만들고 그 쪽에서 잘라 <ID>-1.pdf(표지~앞 잠언) · <ID>-2.pdf(표지 + 그 잠언~끝).
 쪽 번호는 전체 PDF 그대로 이어짐. index.json 의 parts.
+장마다 따로 (운영자 요청 2026-12-24 — DL-0001, BOOKS 의 vol: 'ch'): 양이 많아 전체 한 파일이 25MB(Cloudflare Pages 한도)를 넘는 책은
+전체 파일을 만들지 않고 책의 장마다 <ID>-<N>.pdf · .docx · .txt 를 만든다(표지마다 장 이름, 단락 번호는 책 전체 번호 그대로).
+index.json 의 vols [{n, my, ko, a, b, pdf, docx, txt}]. 만든 파일이 하나라도 25MB 를 넘으면 멈춤.
 """
 import sys, os, re, json, html, hashlib, subprocess, datetime, tempfile
 from docx import Document
@@ -22,6 +25,11 @@ from docx.shared import Pt, Cm, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
+from docx.oxml.document import CT_Body
+
+# python-docx 는 문단을 더할 때마다 문서 끝의 sectPr 을 처음부터 찾아 문단이 많으면 아주 느려짐 — 늘 맨 끝이므로 바로 봄
+_ffi = CT_Body.first_child_found_in
+CT_Body.first_child_found_in = lambda self, *tags: self[-1] if tags == ('w:sectPr',) and len(self) and self[-1].tag == qn('w:sectPr') else _ffi(self, *tags)
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 OUT = os.path.join(ROOT, 'tools/out/my-talklearn')
@@ -48,6 +56,10 @@ def prepare(D):
     return ui
 
 
+def vol_my(v):
+    return f"({MYD(v['n'])}) {v['my']}"
+
+
 def pos_of(D, p):
     return f"{D['pos'].get(p, '')} ({p})" if p else ''
 
@@ -66,6 +78,8 @@ h2 small{font-size:10.5pt;color:#8c4a22;font-weight:400;margin-left:6pt}
 .cover .ko{font-size:15pt;margin:4pt 0 14pt}.cover .by{font-size:12pt}
 .cover .lt{margin-top:24pt;font-size:13pt;color:#8c4a22}.cover .d{margin:18pt auto 0;max-width:140mm;font-size:10pt;color:#555}
 .cover .lic{margin-top:16pt;font-size:9pt;color:#444;border-top:0.6pt solid #e7d6b8;padding-top:8pt}
+.cover.cv{padding-top:18mm}
+.cover .vol{font-size:14pt;font-weight:700;color:#7a3e1d;margin:0 0 14pt}
 .cover .u{margin-top:30pt;font-size:9.5pt;color:#666}
 .unit{margin-top:22pt;padding-top:4pt}
 .unit.brk{break-before:page;margin-top:0}
@@ -90,7 +104,9 @@ table.nis td:first-child{background:#fbf3e4;white-space:nowrap}
 
 def to_html(D, ui):
     f = os.path.join(ROOT, 'public/fonts/noto-myanmar')
-    o = [f"<section class='cover'><h1>{esc(D['title_my'])}</h1><p class='ko' lang='ko'>『{esc(D['title_ko'])}』</p>"
+    vol = D.get('vol')
+    o = [f"<section class='cover{' cv' if vol else ''}'><h1>{esc(D['title_my'])}</h1><p class='ko' lang='ko'>『{esc(D['title_ko'])}』</p>"
+         + (f"<p class='vol'>{esc(vol_my(vol))}<br><span lang='ko'>{esc(vol['ko'])}</span></p>" if vol else '') +
          f"<p class='by'>{esc(D['by'])}<br><span lang='ko'>{esc(D['by_ko'])}</span></p>"
          f"<p class='lt'>{esc(ui('learn_talk'))}<br><span lang='ko'>{esc(ui('learn_talk', 'ko'))}</span></p>"
          f"<p class='d'>{esc(ui('tl_desc'))}</p><p class='d ai'>{esc(ui('tl_ai_note'))}<br><span lang='ko'>{esc(ui('tl_ai_note', 'ko'))}</span></p>"
@@ -134,7 +150,8 @@ def to_html(D, ui):
 
 # ---------------- TXT ----------------
 def to_txt(D, ui):
-    o = [D['title_my'], f"『{D['title_ko']}』", D['by'], D['by_ko'], '', ui('learn_talk'), ui('learn_talk', 'ko'), '',
+    vol = D.get('vol')
+    o = [D['title_my'], f"『{D['title_ko']}』"] + ([vol_my(vol), vol['ko']] if vol else []) + [D['by'], D['by_ko'], '', ui('learn_talk'), ui('learn_talk', 'ko'), '',
          ui('tl_desc'), '', ui('tl_ai_note'), ui('tl_ai_note', 'ko'), '', ui('tl_license'), ui('tl_license', 'ko'), LIC_URLS, '', D['url'], D['date'], '']
     for u in D['units']:
         d = u['d'] or {}
@@ -201,9 +218,11 @@ def to_docx(D, ui, path):
     for a in ('w:ascii', 'w:hAnsi', 'w:cs'): rf.set(qn(a), MY_FONT_DOCX)
     rf.set(qn('w:eastAsia'), KO_FONT_DOCX); rpr.insert(0, rf)
     C = WD_ALIGN_PARAGRAPH.CENTER
+    vol = D.get('vol')
     for _ in range(6): para(doc)
     para(doc, D['title_my'], 22, True, '7A3E1D', align=C)
     para(doc, f"『{D['title_ko']}』", 15, align=C, after=10)
+    if vol: para(doc, vol_my(vol), 14, True, '7A3E1D', align=C); para(doc, vol['ko'], 13, True, '7A3E1D', align=C, after=10)
     para(doc, D['by'], 12, align=C); para(doc, D['by_ko'], 11, align=C, after=16)
     para(doc, ui('learn_talk'), 13, False, '8C4A22', align=C); para(doc, ui('learn_talk', 'ko'), 12, False, '8C4A22', align=C, after=12)
     para(doc, ui('tl_desc'), 10, align=C, after=8)
@@ -214,7 +233,7 @@ def to_docx(D, ui, path):
     para(doc, D['url'], 9, color='666666', align=C); para(doc, D['date'], 9, color='666666', align=C)
     for u in D['units']:
         d = u['d'] or {}
-        if u['n']: para(doc, after=10)
+        if u is not D['units'][0]: para(doc, after=10)
         else: doc.add_page_break()
         h = doc.add_heading(level=2); fonts(h.add_run(u['head_my']), 15, True, '7A3E1D'); fonts(h.add_run('   ' + u['head_ko']), 11, False, '8C4A22')
         t = doc.add_table(rows=1, cols=1); t.style = 'Table Grid'; c = t.rows[0].cells[0]; shade(c, 'FBF6EC')
@@ -318,6 +337,19 @@ def chrome():
     sys.exit('크롬을 찾지 못함')
 
 
+def build(D, ui, base, opts=()):
+    """자료 하나 → base.txt · base.docx · base.pdf"""
+    open(base + '.txt', 'w', encoding='utf-8').write(to_txt(D, ui))
+    to_docx(D, ui, base + '.docx')
+    with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf-8') as h:
+        h.write(to_html(D, ui)); hp = h.name
+    subprocess.run([chrome(), '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer', *opts,
+                    '--allow-file-access-from-files', '--print-to-pdf=' + base + '.pdf', 'file://' + hp], check=True, capture_output=True)
+    os.unlink(hp)
+    return {'pdf': {'bytes': os.path.getsize(base + '.pdf'), 'pages': pdf_pages(base + '.pdf')},
+            'docx': {'bytes': os.path.getsize(base + '.docx')}, 'txt': {'bytes': os.path.getsize(base + '.txt')}}
+
+
 for bid in ids:
     raw = open(os.path.join(OUT, bid + '.export.json'), 'rb').read()
     src = hashlib.md5(raw).hexdigest()[:10] + '-' + SELF
@@ -328,18 +360,21 @@ for bid in ids:
     D = json.loads(raw)
     D['date'] = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime('%Y-%m-%d')
     ui = prepare(D)
-    D['_split'] = split_at(D)
     base = os.path.join(dst, bid)
-    open(base + '.txt', 'w', encoding='utf-8').write(to_txt(D, ui))
-    to_docx(D, ui, base + '.docx')
-    with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf-8') as h:
-        h.write(to_html(D, ui)); hp = h.name
-    subprocess.run([chrome(), '--headless=new', '--no-sandbox', '--disable-gpu', '--no-pdf-header-footer',
-                    '--allow-file-access-from-files', '--print-to-pdf=' + base + '.pdf', 'file://' + hp], check=True, capture_output=True)
-    os.unlink(hp)
-    parts = write_parts(D, base)
-    meta = {'src': src, 'date': D['date'], 'units': len(D['units']), 'done': sum(1 for u in D['units'] if u['d']),
-            'pdf': {'bytes': os.path.getsize(base + '.pdf'), 'pages': pdf_pages(base + '.pdf')}, 'parts': parts,
-            'docx': {'bytes': os.path.getsize(base + '.docx')}, 'txt': {'bytes': os.path.getsize(base + '.txt')}}
+    meta = {'src': src, 'date': D['date'], 'units': len(D['units']), 'done': sum(1 for u in D['units'] if u['d'])}
+    if D.get('vols'):   # 장마다 따로
+        meta['vols'] = []
+        for v in D['vols']:
+            us = [u for u in D['units'] if u['ch'] == v['ch'] or (u['title'] and v['n'] == 1)]
+            m = build({**D, 'vol': v, 'units': us}, ui, f"{base}-{v['n']}", ['--disable-pdf-tagging'])
+            meta['vols'].append({'n': v['n'], 'my': v['my'], 'ko': v['ko'], 'a': max(1, us[0]['n']), 'b': us[-1]['n'], **m})
+            print(bid, meta['vols'][-1], flush=True)
+        if sum(v['b'] - v['a'] + 1 for v in meta['vols']) != len(D['units']) - 1: sys.exit('장으로 나눈 단락 수가 전체와 다름')
+    else:
+        D['_split'] = split_at(D)
+        m = build(D, ui, base)
+        meta.update({'pdf': m['pdf'], 'parts': write_parts(D, base), 'docx': m['docx'], 'txt': m['txt']})
+    big = [f for f in os.listdir(dst) if os.path.getsize(os.path.join(dst, f)) > 25 * 1024 * 1024]
+    if big: sys.exit(f'25MB 를 넘는 파일(Cloudflare Pages 에 올릴 수 없음): {big}')
     json.dump(meta, open(mf, 'w'), ensure_ascii=False, indent=1)
     print(bid, meta)

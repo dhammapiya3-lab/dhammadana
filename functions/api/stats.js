@@ -6,6 +6,7 @@ const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const addDay = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
 const inc = (o, k) => { if (k) o[k] = (o[k] || 0) + 1; };
 
+const isMy = p => /^\/my(\/|$)/.test(p || '');
 const empty = () => ({ views: 0, vids: [], pages: {}, titles: {}, refs: {}, dev: {}, ctry: {}, read: 0, books: {}, breaders: {}, btitles: {}, sread: 0, svids: [] });
 const getJ = async (env, k) => { const o = await env.PAPER.get(k); if (!o) return null; try { return await o.json(); } catch (e) { return null; } };
 
@@ -42,6 +43,11 @@ async function getDay(env, d, today, B) {
         if (r.v && /^\/simple\//.test(r.p || '')) { sum.svids = sum.svids || []; if (!sum.svids.includes(r.v)) sum.svids.push(r.v); }  // 단순 모드 화면을 연 기기
         inc(sum.pages, r.p); if (r.t && r.p) sum.titles[r.p] = r.t;
         inc(sum.refs, r.r); inc(sum.dev, r.d); inc(sum.ctry, r.c);
+        if (isMy(r.p)) {  // 미얀마어 화면(/my/) — 도서관 숫자에도 들어가고 여기 따로도 모음 (2026-12-24). 연 횟수는 pages 에서 셈(지난 날도 나오게)
+          const g = sum.my || (sum.my = { vids: [], refs: {}, dev: {}, ctry: {} });
+          if (r.v && !g.vids.includes(r.v)) g.vids.push(r.v);
+          inc(g.refs, r.r); inc(g.dev, r.d); inc(g.ctry, r.c);
+        }
       }
     }
     if (take.length < l.objects.length || (l.truncated && B.n <= 0)) { left = true; break; }
@@ -86,13 +92,16 @@ export async function onRequestGet({ request, env }) {
   const add = (a, b) => { for (const k in b) a[k] = (a[k] || 0) + b[k]; };
   const sbAll = new Set(), sbPages = {}, sbTitles = {}, sbRefs = {}, sbDev = {};
   const psAll = new Set(), psPages = {}, psTitles = {}, psRefs = {}, psDev = {};
+  const myAll = new Set(), myPages = {}, myRefs = {}, myDev = {}, myCtry = {};
   const ds = []; for (let i = n - 1; i >= 0; i--) ds.push(addDay(today, -i));
   const res = [];
   for (let i = 0; i < ds.length; i += 31) res.push(...await Promise.all(ds.slice(i, i + 31).map(d => getDay(env, d, today, B))));  // 여러 날을 한꺼번에 (1년도 빨리)
   const mem = await members(env).catch(() => null);
   ds.forEach((d, i) => {
-    const s = res[i];
-    days.push({ date: d, views: s.views, visitors: s.vids.length, read: s.read || 0, sread: s.sread || 0, svisitors: (s.svids || []).length, joined: mem ? mem.byDay[d] || 0 : 0, sbviews: s.sb ? s.sb.views : 0, sbvisitors: s.sb ? s.sb.vids.length : 0, psviews: s.ps ? s.ps.views : 0, psvisitors: s.ps ? s.ps.vids.length : 0 });
+    const s = res[i], mp = Object.fromEntries(Object.entries(s.pages).filter(([p]) => isMy(p))), mv = Object.values(mp).reduce((a, b) => a + b, 0);
+    add(myPages, mp);
+    if (s.my) { s.my.vids.forEach(v => myAll.add(v)); add(myRefs, s.my.refs); add(myDev, s.my.dev); add(myCtry, s.my.ctry); }
+    days.push({ date: d, views: s.views, visitors: s.vids.length, read: s.read || 0, sread: s.sread || 0, svisitors: (s.svids || []).length, joined: mem ? mem.byDay[d] || 0 : 0, sbviews: s.sb ? s.sb.views : 0, sbvisitors: s.sb ? s.sb.vids.length : 0, psviews: s.ps ? s.ps.views : 0, psvisitors: s.ps ? s.ps.vids.length : 0, myviews: mv, myvisitors: s.my ? s.my.vids.length : 0 });
     if (s.ps) { s.ps.vids.forEach(v => psAll.add(v)); add(psPages, s.ps.pages); add(psRefs, s.ps.refs); add(psDev, s.ps.dev); Object.assign(psTitles, s.ps.titles); }
     if (s.sb) { s.sb.vids.forEach(v => sbAll.add(v)); add(sbPages, s.sb.pages); add(sbRefs, s.sb.refs); add(sbDev, s.sb.dev); Object.assign(sbTitles, s.sb.titles); }
     (s.svids || []).forEach(v => sall.add(v));
@@ -106,8 +115,10 @@ export async function onRequestGet({ request, env }) {
   for (const p in pages) { const m = p.match(/^\/(?:simple\/book\/([A-Z]{1,4}-\d+)\/read|read\/([A-Z]{1,4}-\d+))/); if (m) m[1] = m[1] || m[2]; if (m) { opens[m[1]] = (opens[m[1]] || 0) + pages[p]; if (!btitles[m[1]] && titles[p]) btitles[m[1]] = titles[p].replace(/\s*읽기$/, ''); } }
   const bk = [...new Set([...Object.keys(books), ...Object.keys(opens)])].map(b => ({ id: b, title: btitles[b] || b, read: books[b] || 0, readers: breaders[b] ? breaders[b].size : 0, opens: opens[b] || 0 }))
     .sort((a, b) => b.read - a.read || b.readers - a.readers || b.opens - a.opens);
+  const mySec = {}; for (const p in myPages) { const k = p.split('/')[2] || ''; mySec[k] = (mySec[k] || 0) + myPages[p]; }  // 메뉴마다: /my/<첫 폴더>/
   return json({ ready: true, more: B.left, today, days, visitors: all.size, views: days.reduce((a, b) => a + b.views, 0), read: days.reduce((a, b) => a + b.read, 0), sread: days.reduce((a, b) => a + (b.sread || 0), 0), svisitors: sall.size, books: bk, members: mem ? { total: mem.total, joined: ds.reduce((a, d) => a + (mem.byDay[d] || 0), 0), first: Object.keys(mem.byDay).filter(d => d !== '?').sort()[0] || '' } : null,
     pages: top(pages).map(([p, c]) => [p, c, titles[p] || '']), refs: top(refs, 20), dev, ctry: top(ctry, 10),
+    my: { visitors: myAll.size, views: days.reduce((a, b) => a + b.myviews, 0), secs: top(mySec), pages: top(myPages).map(([p, c]) => [p, c, titles[p] || '']), refs: top(myRefs, 20), dev: myDev, ctry: top(myCtry, 10) },
     sb: { visitors: sbAll.size, views: days.reduce((a, b) => a + b.sbviews, 0), pages: top(sbPages).map(([p, c]) => [p, c, sbTitles[p] || '']), refs: top(sbRefs, 20), dev: sbDev },
     ps: { visitors: psAll.size, views: days.reduce((a, b) => a + (b.psviews || 0), 0), pages: top(psPages).map(([p, c]) => [p, c, psTitles[p] || '']), refs: top(psRefs, 20), dev: psDev } });
 }

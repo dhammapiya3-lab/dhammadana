@@ -12696,7 +12696,7 @@
        "လုံးဝ (အငြင်းနဲ့ တွဲ၍)",
        "부사",
        "전혀",
-       "«လုံးဝ (အငြင်းနဲ့ တွဲ၍)»။",
+       "«လုံးဝ (အငြင်းနဲ့ တွဲပြီး)»။",
        "jeonhyeo"
       ],
       [
@@ -24110,6 +24110,12 @@
        "pt": "-아/어 버리다",
        "my": "«လုံးဝ …သွားတယ်» လို့ ပြတယ်။ ပြီးဆုံးသွားခြင်း (ဒါမှမဟုတ်) နှမြောခြင်းကို ပြောတယ်။",
        "ex": "제거해 버렸습니다. (ဖယ်ရှား ပစ်လိုက်ပါပြီ။)"
+      },
+      {
+       "pt": "-았/었- (과거)",
+       "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
+       "ex": "버렸습니다 (ပစ်လိုက်ပါပြီ)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -42237,7 +42243,7 @@
        "명사",
        "숫따anamatagga-sutta」에서 = 숫따 + 에서",
        "«သုတ် (ပါဠိ sutta)»။ 에서 : «…မှာ၊ …က»",
-       "suttta"
+       "sutta"
       ],
       [
        "설하다",
@@ -43469,7 +43475,7 @@
        "명사",
        "숫따」에서 = 숫따 + 에서",
        "«သုတ် (ပါဠိ sutta)»။ 에서 : «…မှာ၊ …က»",
-       "suttta"
+       "sutta"
       ],
       [
        "설하다",
@@ -55307,7 +55313,7 @@
        "명사",
        "숫따abhisanda-sutta(A8.39)」에서 = 숫따 + 에서",
        "«သုတ် (ပါဠိ sutta)»။ 에서 : «…မှာ၊ …က»",
-       "suttta"
+       "sutta"
       ],
       [
        "마하다나",
@@ -55363,7 +55369,7 @@
        "명사",
        "앙굿따라 니까야에 = 앙굿따라 니까야 + 에",
        "ပါဠိ သုတ္တန် ငါးကျမ်းထဲက «အင်္ဂုတ္တရနိကာယ်»။ ကိုရီးယားမှာ ကျမ်းအမည်ကို 『 』၊ သုတ်အမည်ကို 「 」 နဲ့ ညှပ်ရေးတယ်။",
-       "anggutttara nikkaya"
+       "angguttara nikkaya"
       ],
       [
        "아비산다 숫따",
@@ -55371,7 +55377,7 @@
        "명사",
        "아비산다 숫따에서 = 아비산다 숫따 + 에서",
        "«အဘိသန္ဒသုတ်» — A8.39 က အင်္ဂုတ္တရနိကာယ် အဋ္ဌကနိပါတ် သုတ်နံပါတ် ၃၉။ 숫따 = ပါဠိ sutta «သုတ်»။",
-       "abisanda suttta"
+       "abisanda sutta"
       ]
      ],
      "grammar": [
@@ -55428,7 +55434,7 @@
        "ex": "‘마하다나’란 («မဟာဒါန» ဆိုတာ)"
       }
      ],
-     "rom": "butdakkeseoneun 『anggutttara nikkaya aṅguttara-nikāya』e inneun 「abisanda suttta abhisanda-sutta(A8.39)」eseo ‘mahadana mahā-dāna’ran ‘widaehan bosi, gogwihan bosi, mugunghan bosi’rago seolhasyeotseumnida."
+     "rom": "butdakkeseoneun 『angguttara nikkaya aṅguttara-nikāya』e inneun 「abisanda sutta abhisanda-sutta(A8.39)」eseo ‘mahadana mahā-dāna’ran ‘widaehan bosi, gogwihan bosi, mugunghan bosi’rago seolhasyeotseumnida."
     },
     {
      "nis": [
@@ -59339,7 +59345,7 @@
        "명사",
        "숫따velāma-sutta(A9.20)」에서는 = 숫따 + 에서 + 는",
        "«သုတ် (ပါဠိ sutta)»။ 에서 : «…မှာ၊ …က» · 는 : «…ကတော့»",
-       "suttta"
+       "sutta"
       ],
       [
        "물건",
@@ -62238,7 +62244,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။ 다시 말해 = «တစ်နည်းအားဖြင့်၊ ပြန်ပြောရရင်»။",
+       "«ပြန်»။ 다시 말해 = «တစ်နည်းအားဖြင့်၊ ပြန်ပြောရရင်»။",
        "dasi"
       ],
       [
@@ -63455,7 +63461,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။ 다시 말해 = «တစ်နည်းအားဖြင့်»။",
+       "«ပြန်»။ 다시 말해 = «တစ်နည်းအားဖြင့်»။",
        "dasi"
       ],
       [
@@ -69700,7 +69706,7 @@
        "명사",
        "사리뿟따",
        "ဘုရားရှင်ရဲ့ လက်ယာတော်ရံ အဂ္ဂသာဝက။",
-       "saripputtta"
+       "saripputta"
       ],
       [
        "당시",
@@ -69804,7 +69810,7 @@
        "ex": "설하셨습니다 (ဟောတော်မူခဲ့ပါတယ်)"
       }
      ],
-     "rom": "atsaji assaji jonjakkeseo saripputtta sāriputta jonjaege(saripputtta jonjaneun geu dangsi uppattitsa upatissaraneun ireumui oedoyeotseumnida) beobeul seolhasyeotseumnida."
+     "rom": "atsaji assaji jonjakkeseo saripputta sāriputta jonjaege(saripputta jonjaneun geu dangsi uppattitsa upatissaraneun ireumui oedoyeotseumnida) beobeul seolhasyeotseumnida."
     },
     {
      "nis": [
@@ -71122,7 +71128,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -71344,7 +71350,7 @@
        "명사",
        "숫따(A8.39)」에서 = 숫따 + 에서",
        "«သုတ် (ပါဠိ sutta)»။ 에서 : «…မှာ၊ …က»",
-       "suttta"
+       "sutta"
       ],
       [
        "실라",
@@ -72054,7 +72060,7 @@
        "ဤသို့ ဖြစ်သည်",
        "형용사",
        "이러한 = 이러하다 + -ㄴ",
-       "«ဤသို့ ဖြစ်တယ်»။ -ㄴ : «…တဲ့»",
+       "«ဒီလို ဖြစ်တယ်»။ -ㄴ : «…တဲ့»",
        "ireohada"
       ],
       [
@@ -73053,7 +73059,7 @@
        "လုံးဝ (အငြင်းနဲ့ တွဲ၍)",
        "부사",
        "전혀",
-       "«လုံးဝ (အငြင်းနဲ့ တွဲ၍)»။",
+       "«လုံးဝ (အငြင်းနဲ့ တွဲပြီး)»။",
        "jeonhyeo"
       ],
       [
@@ -75411,7 +75417,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것은 = 이것 + 은",
-       "«ဒါ၊ ဤအရာ»။ 은 : «…ကတော့»",
+       "«ဒါ၊ ဒီဟာ»။ 은 : «…ကတော့»",
        "igeot"
       ],
       [
@@ -79128,7 +79134,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것은 = 이것 + 은",
-       "«ဒါ၊ ဤအရာ»။ 은 : «…ကတော့»",
+       "«ဒါ၊ ဒီဟာ»။ 은 : «…ကတော့»",
        "igeot"
       ],
       [
@@ -94886,7 +94892,7 @@
        "명사",
        "‘빠라찟따위자나나’를 = 빠라찟따위자나나 + 를",
        "«ပရစိတ္တဝိဇာနန — သူတစ်ပါးစိတ်ကို သိခြင်း»။ ပါဠိ para «သူတစ်ပါး» + citta «စိတ်» + vijānana «သိခြင်း»။",
-       "pparajjitttawijanana"
+       "pparajjittawijanana"
       ],
       [
        "쩨또빠리야냐나",
@@ -99511,7 +99517,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것과 = 이것 + 과",
-       "«ဒါ၊ ဤအရာ»။ 과 : «…နဲ့»",
+       "«ဒါ၊ ဒီဟာ»။ 과 : «…နဲ့»",
        "igeot"
       ],
       [
@@ -104924,7 +104930,7 @@
        "명사",
        "숫따duccaritavipāka-sutta(A8:40)」에서 = 숫따 + 에서",
        "«သုတ် (ပါဠိ sutta)»။ 에서 : «…မှာ၊ …က»",
-       "suttta"
+       "sutta"
       ],
       [
        "음주",
@@ -104980,7 +104986,7 @@
        "명사",
        "앙굿따라 니까야에 = 앙굿따라 니까야 + 에",
        "«အင်္ဂုတ္တရ နိကာယ»။ 에 속한 = «…မှာ ပါဝင်တဲ့»။ 『 』 က ကျမ်းစာအုပ် အမည်ကို ပြတဲ့ အမှတ်အသား။",
-       "anggutttara nikkaya"
+       "angguttara nikkaya"
       ],
       [
        "둣짜리따위빠까 숫따",
@@ -122626,7 +122632,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해 = 대하다 + -어",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -122811,7 +122817,7 @@
      "vocab": [],
      "grammar": [],
      "note": "ဒီ ကိုရီးယား ကြောင်းမှာ မူရင်း ပထမ ကြောင်းရဲ့ နောက်ပိုင်း «နေဝ ဒဿေန္တိ ဘီသနံ» နဲ့ ဒုတိယ ကြောင်း «ယမှိ စေဝါနုယုဉ္ဇန္တော၊ ရတ္တိန္ဒိဝ မတန္ဒိတော» (yamhi cevānuyuñjanto, rattindivamatandito) ပါတယ်။ «얌히» က yamhi အသံထွက် — မူရင်းမှာ «ယဉှိ» လို့ ရေးထားတယ် (ပါဠိ «ယမှိ»)။",
-     "rom": "ne-wa datsen-tti bi-sanang yamhi jje-wa-nuyunjantto- ratttindiwa mattanditto-"
+     "rom": "ne-wa datsen-tti bi-sanang yamhi jje-wa-nuyunjantto- rattindiwa mattanditto-"
     },
     {
      "nis": [
@@ -122831,7 +122837,7 @@
      "vocab": [],
      "grammar": [],
      "note": "ကိုရီးယား ဒီကြောင်းမှာ «သုခံ သုပတိ သုတ္တော စ» (sukhaṃ supati sutto ca) ပဲ ပါပြီး မူရင်း တတိယ ကြောင်းရဲ့ «ပါပံ ကိဉ္စိ န ပဿတိ» ကို နောက်ကြောင်းမှာ ထည့်ထားတယ်။",
-     "rom": "sukang suppatti suttto-jja"
+     "rom": "sukang suppatti sutto-jja"
     },
     {
      "nis": [
@@ -122871,7 +122877,7 @@
      "vocab": [],
      "grammar": [],
      "note": "ဒီ ကိုရီးယား ကြောင်းမှာ «ပါပံ ကိဉ္စိ န ပဿတိ» နဲ့ နောက်ဆုံး ကြောင်း «ဧဝမာဒိ ဂုဏူပေတံ၊ ပရိတ္တံ တံ ဘဏာမ ဟေ» (evamādi guṇūpetaṃ, parittaṃ taṃ bhaṇāma he) ပါတယ်။ «에-와마-디» က evamādi အသံထွက် — မူရင်းမှာ «ဝေမာဒိ» လို့ ရေးထားတယ် (ပါဠိ «ဧဝမာဒိ»)။ «빠-빵낀찌»၊ «빠릿땅땅» မှာ ကိုရီးယားက ပါဠိ စကားလုံး နှစ်လုံးစီကို ဆက်ရေးထားတယ်။",
-     "rom": "ppa-ppangkkinjji na ppatsatti e-wama-di gunu-ppe-ttang pparitttangttang bana-ma he-"
+     "rom": "ppa-ppangkkinjji na ppatsatti e-wama-di gunu-ppe-ttang pparittangttang bana-ma he-"
     }
    ]
   },
@@ -128279,7 +128285,7 @@
       ]
      ],
      "note": "မူရင်း «ယဉှိစေဝါ နုယုဉ္ဇန္တော၊ ရတ္တိန္ဒိဝ မတန္ဒိတော» (yamhi cevānuyuñjanto, rattindivamatandito) ရဲ့ ရှေ့ပိုင်း «ယဉှိစေဝါ နုယုဉ္ဇန္တော» ကို ကိုရီးယားက ဒီကြောင်းမှာ မထည့်ဘဲ နောက်ပိုင်း «ရတ္တိန္ဒိဝ မတန္ဒိတော» ကနေ စထားတယ် (ရှေ့ စာပိုဒ် ၉၆ မှာ ပါပြီးသား)။ ပါဠိ စကားတွေကို ကိုရီးယား အက္ခရာနဲ့ အသံထွက်အတိုင်း ရေးထားတယ် («-» က သရရှည်)။ မူရင်း «ချမ်းချမ်းသာသာ အိပ်ရမယ်တဲ့» ကို ကိုရီးယားက နောက်ကြောင်း (행복하게 잠든다) မှာ ထည့်ထားတယ်။ ပါဠိ စကားတွေကို ကိုရီးယား ဝေါဟာရ စာရင်းမှာ မထည့်ဘူး။",
-     "rom": "ratttindiwa mattanditto-’ (i jaaegwaneul kkeunimeopsi yeolsimhi jeongjinhandamyeon) ‘sukang suppatti’",
+     "rom": "rattindiwa mattanditto-’ (i jaaegwaneul kkeunimeopsi yeolsimhi jeongjinhandamyeon) ‘sukang suppatti’",
      "vocab": [
       [
        "이",
@@ -128968,7 +128974,7 @@
       ]
      ],
      "note": "ကိုရီးယားမှာ ပါဠိ «သုတ္တော စ၊ ပါပံ ကိဉ္စိ န ပဿတိ» (sutto ca pāpaṃ kiñci na passati) ကိုပဲ ကိုရီးယား အက္ခရာနဲ့ အသံထွက်အတိုင်း ရေးထားတယ် («-» က သရရှည်)။ မူရင်း ရှေ့ပိုင်း «အဲဒီ အကျိုးပြ မေတ္တာသုတ်က ယူပြီးတော့» နဲ့ «သုခံ သုပတိ» (ရှေ့ စာပိုဒ် ၁၀၆ မှာ ပါပြီးသား)၊ နောက်ဆုံး «အေး. . .» ကို ကိုရီးယားက ဒီမှာ မပြန်ထားဘူး။ ဒီ ပါဠိ စကားတွေကို ကိုရီးယား ဝေါဟာရ စာရင်းမှာ မထည့်ဘူး။",
-     "rom": "‘suttto-jja ppa-ppangkkinjji na ppatsatti’",
+     "rom": "‘sutto-jja ppa-ppangkkinjji na ppatsatti’",
      "vocab": [],
      "grammar": []
     },
@@ -145445,7 +145451,7 @@
        "명사",
        "살라후까웃띠",
        "«သလ္လဟုကဝုတ္တိ (ပါဠိ)၊ ပေါ့ပါးစွာ အသက်မွေးသူ»။",
-       "sallahukkauttti"
+       "sallahukkautti"
       ],
       [
        "산뚯사꼬",
@@ -150124,7 +150130,7 @@
        "ရပါမယ်။"
       ]
      ],
-     "rom": "‘sallahukkauttti’ gabyeopge saenggyereul yujihaeya hamnida.",
+     "rom": "‘sallahukkautti’ gabyeopge saenggyereul yujihaeya hamnida.",
      "vocab": [
       [
        "살라후까웃띠",
@@ -150132,7 +150138,7 @@
        "명사",
        "‘살라후까웃띠’",
        "ပါဠိ sallahukavutti «ပေါ့ပေါ့ပါးပါး အသက်မွေးသူ» ရဲ့ ကိုရီးယား အသံထွက်။ sallahuka «ပေါ့ပါးသော» + vutti «အသက်မွေးမှု»။ 웃 ရဲ့ ㅅ အောက်ခံကြောင့် 띠 က တင်းတဲ့ အသံ။ [살라후까욷띠]။",
-       "sallahukkauttti"
+       "sallahukkautti"
       ],
       [
        "가볍다",
@@ -153856,7 +153862,7 @@
        "명사",
        "보디삿따",
        "«ဘုရားလောင်း»။ ကိုရီးယားမှာ အများကိန်း 들 မထည့်ပေမဲ့ «ဘုရားလောင်းတွေ» အဓိပ္ပာယ်။ [보디삳따]။",
-       "bodisattta"
+       "bodisatta"
       ],
       [
        "정도",
@@ -155274,7 +155280,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것도 = 이것 + 도",
-       "«ဒါ၊ ဤအရာ»။ 도 = «…လည်း»။ [이걷또]။",
+       "«ဒါ၊ ဒီဟာ»။ 도 = «…လည်း»။ [이걷또]။",
        "igeot"
       ],
       [
@@ -165715,7 +165721,7 @@
        "명사",
        "‘삽바삿따-",
        "ပါဠိ sabbasattā «သတ္တဝါ အားလုံး» ရဲ့ ကိုရီးယား အသံထွက် («-» က သရရှည်)။",
-       "sapbasattta"
+       "sapbasatta"
       ],
       [
        "바완뚜",
@@ -165731,7 +165737,7 @@
        "명사",
        "수키땃따-’",
        "ပါဠိ sukhitattā «စိတ်ချမ်းသာကြတဲ့သူ»။ 삽바삿따- 바완뚜 수키땃따- = «သတ္တဝါ အားလုံး စိတ်ချမ်းသာကြပါစေ»။",
-       "sukittattta"
+       "sukittatta"
       ],
       [
        "여기",
@@ -169033,7 +169039,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။",
+       "«ပြန်»။",
        "dasi"
       ],
       [
@@ -172805,7 +172811,7 @@
        "ပုတ္တံ"
       ]
      ],
-     "rom": "geu dwieneun silcheonhaeya hamnida. 8. ma-tta- yata- niyang pputtta",
+     "rom": "geu dwieneun silcheonhaeya hamnida. 8. ma-tta- yata- niyang pputta",
      "vocab": [
       [
        "뒤",
@@ -173998,7 +174004,7 @@
        "အပရိမာဏံ"
       ]
      ],
-     "rom": "9. metttan jja sapba ro-kkaseuming ma-nasang ba-waye- apparima-nang",
+     "rom": "9. mettan jja sapba ro-kkaseuming ma-nasang ba-waye- apparima-nang",
      "vocab": [],
      "grammar": [],
      "note": "မေတ္တသုတ် ဂါထာ ၉ ရဲ့ ပထမ ကြောင်း — ပါဠိ «မေတ္တဉ္စ သဗ္ဗလောကသ္မိံ မာနသံ ဘာဝယေ အပရိမာဏံ» (mettañca sabbalokasmiṃ mānasaṃ bhāvaye aparimāṇaṃ — လောကအားလုံးအပေါ်မှာ အတိုင်းအတာ မရှိတဲ့ မေတ္တာစိတ်ကို ပွားများရာ) ကို ကိုရီးယား အက္ခရာနဲ့ အသံထွက်အတိုင်း ရေးထားတယ် («-» က သရရှည်)။ ကိုရီးယားက mettañca ကို «멧딴 짜» လို့ ခွဲရေးထားတယ် (ca «လည်း၊ နှင့်»)။ ဒီ ပါဠိ စကားတွေကို ကိုရီးယား ဝေါဟာရ စာရင်းမှာ မထည့်ဘူး။"
@@ -174130,7 +174136,7 @@
        "ပါမယ်။"
       ]
      ],
-     "rom": "asamba-dang awe-ra masappatttang ‘modeun sesang wie geureon maeumeul dul su itdorok(metttan jja sapbaro-kkaseuming ma-nasang ba-waye apparima-nang), banghyangeuro malhajamyeon wie itdeun araee itdeun eodie itdeun(utdang ado- jja ttiriyanjja) sesange inneun modeun jonjaedeuri haengbokagireul…’ ireoke jaaeui maeumeul jeungjangsikyeoya hamnida.",
+     "rom": "asamba-dang awe-ra masappattang ‘modeun sesang wie geureon maeumeul dul su itdorok(mettan jja sapbaro-kkaseuming ma-nasang ba-waye apparima-nang), banghyangeuro malhajamyeon wie itdeun araee itdeun eodie itdeun(utdang ado- jja ttiriyanjja) sesange inneun modeun jonjaedeuri haengbokagireul…’ ireoke jaaeui maeumeul jeungjangsikyeoya hamnida.",
      "vocab": [
       [
        "모든",
@@ -187141,7 +187147,7 @@
       ]
      ],
      "note": "မူရင်း «အဲဒါတွေ» ကို ကိုရီးယားက «앞에 열거한 이 재산들» («ရှေ့မှာ ရေတွက်ပြခဲ့တဲ့ ဒီ ဥစ္စာတွေ») လို့ ဖြည့်ရှင်းထားတယ် — ကြည်နူးမှု၊ ပီတိ၊ ပဿဒ္ဓိ၊ သုခ၊ သမာဓိ၊ ဉာဏ် တွေကို ဥစ္စာလို့ တင်စားတာ။ မူရင်း «ဆုံးရှုံးနိုင်တယ်ပေါ့» ကို «모두 잃어 버립니다» («အားလုံး ဆုံးရှုံးသွားပါတယ်») လို့ အားပိုထည့် ပြန်တယ်။ «잃어 버립니다» ကို ဒီစာအုပ် တခြားနေရာမှာ «잃어버립니다» လို့ ကပ်ရေးတယ်။",
-     "rom": "jigyega cheongjeonghaji motamyeon ape yeolgeohan i jaesandeureul modu ileo beorimnida.",
+     "rom": "jigyega cheongjeonghaji motamyeon ape yeolgeohan i jaesandeureul modu ireo beorimnida.",
      "vocab": [
       [
        "지계",
@@ -189730,7 +189736,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대한 = 대하다 + -ㄴ",
-       "«…နှင့် ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
+       "«…နဲ့ ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
        "daehada"
       ],
       [
@@ -195716,7 +195722,7 @@
       ]
      ],
      "note": "မူရင်း «နံပါတ်တစ် ပုဂ္ဂိုလ်» ကို «가장 수승한 분들» («အမြင့်မြတ်ဆုံး ပုဂ္ဂိုလ်တွေ») လို့ ပြန်တယ်။ နောက်ဆုံးဝါကျ «사리뿟따 존자가 그런 경우입니다» က မူရင်း နောက်တစ်ကြောင်းရဲ့ အစ «ရှင်သာရိပုတ္တရာတို့လို ပုဂ္ဂိုလ်မျိုးတွေ» နဲ့ ကိုက်တယ် — ဝါကျ နယ်နိမိတ် မတူဘူး။",
-     "rom": "beommuneul deunneun cheongjungui jarieseogeon eotteon jarieseoigeon gareuchineun sarami mareul haneun jeuksi kkaedareumeul eonneun jonjae, ireon jonjaedeureun gajang suseunghan bundeurimnida. aju huigwihamnida. saripputtta jonjaga geureon gyeonguimnida.",
+     "rom": "beommuneul deunneun cheongjungui jarieseogeon eotteon jarieseoigeon gareuchineun sarami mareul haneun jeuksi kkaedareumeul eonneun jonjae, ireon jonjaedeureun gajang suseunghan bundeurimnida. aju huigwihamnida. saripputta jonjaga geureon gyeonguimnida.",
      "vocab": [
       [
        "법문",
@@ -195876,7 +195882,7 @@
        "명사",
        "사리뿟따",
        "«အရှင်သာရိပုတ္တရာ»။",
-       "saripputtta"
+       "saripputta"
       ],
       [
        "존자",
@@ -196822,7 +196828,7 @@
       ]
      ],
      "note": "မူရင်း «ဒါလေး အတိုချုပ် ဟောလိုက်တာနဲ့» ကို «짧은 게송을 읊어 주자» («ဂါထာတိုလေး ရွတ်ပြလိုက်တော့») လို့ ပြန်တယ်။ «그 자리에서» («အဲဒီနေရာမှာပဲ၊ ချက်ချင်း») နဲ့ «အရှင်သာရိပုတ္တရာ» ဆိုတဲ့ နာမည်ကို ကိုရီးယားမှာ ဖြည့်ထားတယ်။",
-     "rom": "ireon naeyongui jjalbeun gesongeul eulpeo juja, saripputtta jonjaga geu jarieseo wanjeonhi kkaedatseumnida.",
+     "rom": "ireon naeyongui jjalbeun gesongeul eulpeo juja, saripputta jonjaga geu jarieseo wanjeonhi kkaedatseumnida.",
      "vocab": [
       [
        "이런",
@@ -196878,7 +196884,7 @@
        "명사",
        "사리뿟따",
        "«အရှင်သာရိပုတ္တရာ»။",
-       "saripputtta"
+       "saripputta"
       ],
       [
        "존자",
@@ -197822,7 +197828,7 @@
       ]
      ],
      "note": "မူရင်း «ရှင်သာရိပုတ္တရာလို ပုဂ္ဂိုလ်မျိုးကို ဥဂ္ဃဋိတညူလို့ ခေါ်တယ်» — ကိုရီးယားက «이렇게 들어서 단숨에 깨달음을 얻는» («ဒီလို နာပြီး တစ်ခါတည်းနဲ့ သိမြင်တဲ့») ကို ဖြည့်ထားတယ်။",
-     "rom": "ireoke deureoseo dansume kkaedareumeul eonneun saripputtta gateun jonjaereul ‘ukgattittannyu’rago bureumnida.",
+     "rom": "ireoke deureoseo dansume kkaedareumeul eonneun saripputta gateun jonjaereul ‘ukgattittannyu’rago bureumnida.",
      "vocab": [
       [
        "이렇게",
@@ -197870,7 +197876,7 @@
        "명사",
        "사리뿟따",
        "«အရှင်သာရိပုတ္တရာ»။",
-       "saripputtta"
+       "saripputta"
       ],
       [
        "같다",
@@ -208489,7 +208495,7 @@
        "မဟုတ်ပါဘူး။"
       ]
      ],
-     "rom": "ppallieoro malhajamyeon ‘sapppurisuppasangsewa, satdammatsawana’imnida. matji anseumnikka? saripputtta jonjaga jeo honja sudawon gwareul eodeul su isseotdeon ge animnida.",
+     "rom": "ppallieoro malhajamyeon ‘sapppurisuppasangsewa, satdammatsawana’imnida. matji anseumnikka? saripputta jonjaga jeo honja sudawon gwareul eodeul su isseotdeon ge animnida.",
      "vocab": [
       [
        "빨리어",
@@ -208545,7 +208551,7 @@
        "명사",
        "사리뿟따",
        "«အရှင်သာရိပုတ္တရာ»။",
-       "saripputtta"
+       "saripputta"
       ],
       [
        "존자",
@@ -208822,7 +208828,7 @@
        "ကြိုးစားခဲ့ပါတယ်။"
       ]
      ],
-     "rom": "saripputtta jonjaneun atsaji jangnoreul mannagi wihae noryeokaetseumnida.",
+     "rom": "saripputta jonjaneun atsaji jangnoreul mannagi wihae noryeokaetseumnida.",
      "vocab": [
       [
        "사리뿟따",
@@ -208830,7 +208836,7 @@
        "명사",
        "사리뿟따",
        "«အရှင်သာရိပုတ္တရာ»။",
-       "saripputtta"
+       "saripputta"
       ],
       [
        "존자",
@@ -213630,7 +213636,7 @@
        "«ဓမ္မာနုဓမ္မပဋိပတ္တိ (dhammānudhammap-paṭipatti)» ပါ။"
       ]
      ],
-     "rom": "du beonjjaeneun ‘dammanudammapppattippattti(dhammānudhammap-paṭipatti)’imnida.",
+     "rom": "du beonjjaeneun ‘dammanudammapppattippatti(dhammānudhammap-paṭipatti)’imnida.",
      "vocab": [
       [
        "두",
@@ -213654,7 +213660,7 @@
        "명사",
        "담마누담맙빠띠빳띠",
        "ပါဠိ dhammānudhammappaṭipatti ရဲ့ ကိုရီးယား အသံထွက် — «(လောကုတ္တရာ) တရားနဲ့ လျော်ညီတဲ့ တရားကို ကျင့်ခြင်း»။ အောက်ဝါကျမှာ စကားလုံး သုံးလုံး ခွဲပြတယ်။",
-       "dammanudammapppattippattti"
+       "dammanudammapppattippatti"
       ]
      ],
      "grammar": [
@@ -213694,7 +213700,7 @@
        "«ဓမ္မ (dhamma)» + «အနုဓမ္မ (anudhamma)» + «ပဋိပတ္တိ (paṭipatti)»။"
       ]
      ],
-     "rom": "se daneoui hapseongeoimnida : ‘damma(dhamma)’+‘anudamma(anudhamma)’+‘ppattippattti(paṭipatti)’.",
+     "rom": "se daneoui hapseongeoimnida : ‘damma(dhamma)’+‘anudamma(anudhamma)’+‘ppattippatti(paṭipatti)’.",
      "vocab": [
       [
        "세",
@@ -213742,7 +213748,7 @@
        "명사",
        "빠띠빳띠",
        "ပါဠိ paṭipatti ရဲ့ အသံထွက် — «ကျင့်ခြင်း၊ အကျင့်»။",
-       "ppattippattti"
+       "ppattippatti"
       ]
      ],
      "grammar": [
@@ -213765,7 +213771,7 @@
        "«ပဋိပတ္တိ» ဆိုတာက"
       ]
      ],
-     "rom": "‘ppattippattti’ran",
+     "rom": "‘ppattippatti’ran",
      "vocab": [
       [
        "빠띠빳띠",
@@ -213773,7 +213779,7 @@
        "명사",
        "빠띠빳띠란 = 빠띠빳띠 + 란",
        "«ပဋိပတ္တိ»။ …란 = «…ဆိုတာ»။",
-       "ppattippattti"
+       "ppattippatti"
       ]
      ],
      "grammar": [
@@ -214487,7 +214493,7 @@
        "ပါတယ်။"
       ]
      ],
-     "rom": "ttaraseo, dammanudammapppattippatttihandaneun geoseun chiyeolhage banbokayeo samhageul dakka hogeun chiyeolhage banbokayeo wippatsana suhaengeul hayeo ‘damma(dowa gwa geurigo yeolban)’reul eodeoganeun gwajeongirago malhal su itseumnida.",
+     "rom": "ttaraseo, dammanudammapppattippattihandaneun geoseun chiyeolhage banbokayeo samhageul dakka hogeun chiyeolhage banbokayeo wippatsana suhaengeul hayeo ‘damma(dowa gwa geurigo yeolban)’reul eodeoganeun gwajeongirago malhal su itseumnida.",
      "vocab": [
       [
        "담마누담맙빠띠빳띠",
@@ -214495,7 +214501,7 @@
        "명사",
        "담마누담맙빠띠빳띠한다는 = 담마누담맙빠띠빳띠 + 하다 + -ㄴ다는",
        "«ဓမ္မာနုဓမ္မပဋိပတ္တိ»။ နာမ်နောက်မှာ 하다 ကပ်ပြီး «…ကို ကျင့်တယ်»။",
-       "dammanudammapppattippattti"
+       "dammanudammapppattippatti"
       ],
       [
        "것",
@@ -216870,7 +216876,7 @@
        "တာ ဖြစ်ပါတယ်။"
       ]
      ],
-     "rom": "yeogiseo jipgo neomeogal geosi itseumnida. saripputtta jonjaga suhaenghaji anko sudawon gwareul jeungdeukaetdago saenggakasimyeon an doemnida. beommuneul deureul ttae, deunneun dongan wippatsanaro gwanchalhaetgi ttaemune beobeul eodeul su isseotdeon geosimnida.",
+     "rom": "yeogiseo jipgo neomeogal geosi itseumnida. saripputta jonjaga suhaenghaji anko sudawon gwareul jeungdeukaetdago saenggakasimyeon an doemnida. beommuneul deureul ttae, deunneun dongan wippatsanaro gwanchalhaetgi ttaemune beobeul eodeul su isseotdeon geosimnida.",
      "vocab": [
       [
        "여기",
@@ -216918,7 +216924,7 @@
        "명사",
        "사리뿟따",
        "«အရှင်သာရိပုတ္တရာ»။",
-       "saripputtta"
+       "saripputta"
       ],
       [
        "존자",
@@ -219003,7 +219009,7 @@
        "အရာ ဖြစ်ပါတယ်။"
       ]
      ],
-     "rom": "‘yoniso manasikkara, dammanudammapppattippattti’ran seuseuro haeya haneun geosimnida.",
+     "rom": "‘yoniso manasikkara, dammanudammapppattippatti’ran seuseuro haeya haneun geosimnida.",
      "vocab": [
       [
        "요니소",
@@ -219027,7 +219033,7 @@
        "명사",
        "담마누담맙빠띠빳띠란 = 담마누담맙빠띠빳띠 + 란",
        "«ဓမ္မာနုဓမ္မပဋိပတ္တိ»။",
-       "dammanudammapppattippattti"
+       "dammanudammapppattippatti"
       ],
       [
        "스스로",
@@ -219282,7 +219288,7 @@
        "စကားတော် ဖြစ်ပါတယ်။"
       ]
      ],
-     "rom": "ineun『anggutttara nikkaya』e sillin butdaui malsseumimnida.",
+     "rom": "ineun『angguttara nikkaya』e sillin butdaui malsseumimnida.",
      "vocab": [
       [
        "앙굿따라 니까야",
@@ -219290,7 +219296,7 @@
        "명사",
        "앙굿따라 니까야에 = 앙굿따라 니까야 + 에",
        "ပါဠိ Aṅguttara Nikāya ရဲ့ အသံထွက်။ 『 』 က စာအုပ်နာမည်ကို ပြတဲ့ အမှတ်။",
-       "anggutttara nikkaya"
+       "angguttara nikkaya"
       ],
       [
        "실리다",
@@ -220020,7 +220026,7 @@
        "«ပညာ (ဉာဏ်)» ဖြစ်ပါတယ်။"
       ]
      ],
-     "rom": "4. geodeupaeseo wippatsanareul dakkeum (dammanudammapppattippattti) ittae seongchwihage doeneun gyeolgwaga ‘ppannya(jihye)’imnida.",
+     "rom": "4. geodeupaeseo wippatsanareul dakkeum (dammanudammapppattippatti) ittae seongchwihage doeneun gyeolgwaga ‘ppannya(jihye)’imnida.",
      "vocab": [
       [
        "거듭하다",
@@ -220052,7 +220058,7 @@
        "명사",
        "담마누담맙빠띠빳띠",
        "«ဓမ္မာနုဓမ္မပဋိပတ္တိ»။",
-       "dammanudammapppattippattti"
+       "dammanudammapppattippatti"
       ],
       [
        "이때",
@@ -221543,7 +221549,7 @@
        "ကြည့်ကြရအောင်။"
       ]
      ],
-     "rom": "「mahasattippattana suttta(daenyeomcheogyeong. D22)」e inneun ‘dammanuppatsana(beomnyeomcheo)’ pyeoneul bopsida.",
+     "rom": "「mahasattippattana sutta(daenyeomcheogyeong. D22)」e inneun ‘dammanuppatsana(beomnyeomcheo)’ pyeoneul bopsida.",
      "vocab": [
       [
        "마하사띠빳타나",
@@ -221559,7 +221565,7 @@
        "명사",
        "숫따",
        "ပါဠိ sutta — «သုတ်»။ ကိုရီးယား တရားစာအုပ်တွေမှာ 경 (သုတ်) လို့လည်း ရေးတယ်။",
-       "suttta"
+       "sutta"
       ],
       [
        "대념처경",
@@ -225463,7 +225469,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것을 = 이것 + 을",
-       "«ဒါ၊ ဤအရာ»။ 을 : «…ကို»",
+       "«ဒါ၊ ဒီဟာ»။ 을 : «…ကို»",
        "igeot"
       ],
       [
@@ -225848,7 +225854,7 @@
        "ခေါ်ပါတယ်။"
       ]
      ],
-     "rom": "「mahasattippattana suttta(daenyeomcheogyeong)」eseoneun ‘bareun gyeonhae’reul ‘samppajannyasampajañña’rago bureumnida.",
+     "rom": "「mahasattippattana sutta(daenyeomcheogyeong)」eseoneun ‘bareun gyeonhae’reul ‘samppajannyasampajañña’rago bureumnida.",
      "vocab": [
       [
        "마하사띠빳타나",
@@ -225864,7 +225870,7 @@
        "명사",
        "숫따(대념처경)에서는 = 숫따 + 에서 + 는",
        "«သုတ် (ပါဠိ sutta)»။ 에서 : «…မှာ၊ …က» · 는 : «…ကတော့»",
-       "suttta"
+       "sutta"
       ],
       [
        "대념처경",
@@ -229766,7 +229772,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -231414,7 +231420,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -233246,7 +233252,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -236080,7 +236086,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -237137,6 +237143,12 @@
        "pt": "-지 못하다",
        "my": "«…မနိုင်၊ …မရ» လို့ စွမ်းရည်မရှိပြီး မဖြစ်ခြင်းကို ပြတယ်။",
        "ex": "보지 못했습니다 (မမြင် ခဲ့ရပါဘူး)"
+      },
+      {
+       "pt": "-았/었- (과거)",
+       "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
+       "ex": "못했습니다 (ခဲ့ရပါဘူး)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -246018,7 +246030,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해 = 대하다 + -여",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -246349,7 +246361,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것은 = 이것 + 은",
-       "«ဒါ၊ ဤအရာ»။ 은 : «…ကတော့»",
+       "«ဒါ၊ ဒီဟာ»။ 은 : «…ကတော့»",
        "igeot"
       ],
       [
@@ -246890,7 +246902,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။",
+       "«ပြန်»။",
        "dasi"
       ],
       [
@@ -249691,7 +249703,7 @@
       ]
      ],
      "note": "မူရင်းမှာ «ကမ္ဘာ့အေးက ထုတ်ဝေတဲ့ ပိဋကတ်» — ကိုရီးယားမှာ «သာသနာရေးဝန်ကြီးဌာနက» လို့ ပြန်ထားတယ်။ M26 က မဇ္ဈိမနိကာယ် သုတ်အမှတ် ၂၆ (ကိုရီးယားစာအုပ်က ဖြည့်ထားတာ)။",
-     "rom": "yeoseot beonjjae sanggagyeoljip ttae miyanma jonggyoseongeseo chulpanhan samjangui 『matjima nikkaya』 ane 「ppasarasi sutttapāsarāsi-sutta(M26)」ga itseumnida.",
+     "rom": "yeoseot beonjjae sanggagyeoljip ttae miyanma jonggyoseongeseo chulpanhan samjangui 『matjima nikkaya』 ane 「ppasarasi suttapāsarāsi-sutta(M26)」ga itseumnida.",
      "vocab": [
       [
        "번째",
@@ -249795,7 +249807,7 @@
        "명사",
        "숫따가 = 숫따 + 가",
        "«သုတ်»။ 가 က ကွင်းစကွင်းပိတ် နောက်မှာ ကပ်ထားတယ်။",
-       "suttta"
+       "sutta"
       ],
       [
        "있다",
@@ -250443,7 +250455,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -250959,7 +250971,7 @@
        "ခေါ်ပါတယ်။"
       ]
      ],
-     "rom": "「ariyappariyesana suttta(M26)」eul 「ppasarasi suttta」rago hamnida.",
+     "rom": "「ariyappariyesana sutta(M26)」eul 「ppasarasi sutta」rago hamnida.",
      "vocab": [
       [
        "아리야빠리예사나",
@@ -250975,7 +250987,7 @@
        "명사",
        "숫따(M26)을 = 숫따 + 을, 숫따라고 = 숫따 + 라고",
        "«သုတ်»။ ကွင်းထဲက M26 (이십육) နဲ့ ဆုံးလို့ 를 အစား 을 ကပ်ထားတယ်။",
-       "suttta"
+       "sutta"
       ],
       [
        "빠사라시",
@@ -251052,7 +251064,7 @@
       ]
      ],
      "note": "မူရင်းက မတူဘူး — «အင်္ဂုတ္တရနိကာယ်မှာ ပရိယေသနသုတ် ဆိုပြီး ဟောထားတာ ရှိတယ်» (အဲဒါက သီးခြားသုတ် တစ်သုတ်)။ ကိုရီးယားမှာတော့ သုတ်တစ်ခုတည်းရဲ့ နာမည်နှစ်မျိုးလို ပြန်ထားတယ်။",
-     "rom": "miyanmaeseoneun ppasarasi suttta, ppariyesana suttta du gaji ireumeuro nawa itseumnida.",
+     "rom": "miyanmaeseoneun ppasarasi sutta, ppariyesana sutta du gaji ireumeuro nawa itseumnida.",
      "vocab": [
       [
        "미얀마",
@@ -251076,7 +251088,7 @@
        "명사",
        "숫따",
        "«သုတ် (ပါဠိ sutta)»။",
-       "suttta"
+       "sutta"
       ],
       [
        "빠리예사나",
@@ -254066,7 +254078,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해 = 대하다 + -여",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -255202,7 +255214,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -255824,7 +255836,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။",
+       "«ပြန်»။",
        "dasi"
       ],
       [
@@ -255928,7 +255940,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대한 = 대하다 + -ㄴ",
-       "«…နှင့် ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
+       "«…နဲ့ ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
        "daehada"
       ],
       [
@@ -256073,7 +256085,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대한 = 대하다 + -ㄴ",
-       "«…နှင့် ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
+       "«…နဲ့ ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
        "daehada"
       ],
       [
@@ -257050,7 +257062,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것을 = 이것 + 을",
-       "«ဒါ၊ ဤအရာ»။ 을 : «…ကို»",
+       "«ဒါ၊ ဒီဟာ»။ 을 : «…ကို»",
        "igeot"
       ],
       [
@@ -258199,7 +258211,7 @@
        "ဤသို့ ဖြစ်သည်",
        "형용사",
        "이러한 = 이러하다 + -ㄴ",
-       "«ဤသို့ ဖြစ်တယ်»။ -ㄴ : «…တဲ့»",
+       "«ဒီလို ဖြစ်တယ်»။ -ㄴ : «…တဲ့»",
        "ireohada"
       ],
       [
@@ -259224,7 +259236,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것을 = 이것 + 을",
-       "«ဒါ၊ ဤအရာ»။ 을 : «…ကို»",
+       "«ဒါ၊ ဒီဟာ»။ 을 : «…ကို»",
        "igeot"
       ],
       [
@@ -260731,7 +260743,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해 = 대하다 + -여",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -262658,7 +262670,7 @@
        "ကြည့်ကြပါစို့။"
       ]
      ],
-     "rom": "「manggalla suttta(chukbokgyeong. Sn2:4)」reul bopsida.",
+     "rom": "「manggalla sutta(chukbokgyeong. Sn2:4)」reul bopsida.",
      "vocab": [
       [
        "망갈라",
@@ -262690,7 +262702,7 @@
        "명사",
        "숫따",
        "ပါဠိ sutta «သုတ်»။",
-       "suttta"
+       "sutta"
       ]
      ],
      "grammar": [
@@ -263076,7 +263088,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해서 = 대하다 + -어서",
-       "«…နှင့် ပတ်သက်တယ်»။ -어서 : «…ပြီး၊ …လို့»",
+       "«…နဲ့ ပတ်သက်တယ်»။ -어서 : «…ပြီး၊ …လို့»",
        "daehada"
       ],
       [
@@ -263646,7 +263658,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -265892,7 +265904,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -266192,7 +266204,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -268828,7 +268840,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -269011,7 +269023,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해 = 대하다 + -여",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -277837,7 +277849,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것을 = 이것 + 을",
-       "«ဒါ၊ ဤအရာ»။ 을 : «…ကို»",
+       "«ဒါ၊ ဒီဟာ»။ 을 : «…ကို»",
        "igeot"
       ],
       [
@@ -278249,7 +278261,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။",
+       "«ပြန်»။",
        "dasi"
       ],
       [
@@ -278727,7 +278739,7 @@
        "လုံးဝ (အငြင်းနဲ့ တွဲ၍)",
        "부사",
        "전혀",
-       "«လုံးဝ (အငြင်းနဲ့ တွဲ၍)»။",
+       "«လုံးဝ (အငြင်းနဲ့ တွဲပြီး)»။",
        "jeonhyeo"
       ],
       [
@@ -280355,7 +280367,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -280491,7 +280503,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -280880,7 +280892,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -284608,7 +284620,7 @@
        "လုံးဝ (အငြင်းနဲ့ တွဲ၍)",
        "부사",
        "전혀",
-       "«လုံးဝ (အငြင်းနဲ့ တွဲ၍)»။",
+       "«လုံးဝ (အငြင်းနဲ့ တွဲပြီး)»။",
        "jeonhyeo"
       ],
       [
@@ -284648,7 +284660,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -287375,7 +287387,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것만 = 이것 + 만",
-       "«ဒါ၊ ဤအရာ»။ 만 : «…သာ၊ …ပဲ»",
+       "«ဒါ၊ ဒီဟာ»။ 만 : «…သာ၊ …ပဲ»",
        "igeot"
       ],
       [
@@ -287433,7 +287445,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것만 = 이것 + 만",
-       "«ဒါ၊ ဤအရာ»။ 만 : «…သာ၊ …ပဲ»",
+       "«ဒါ၊ ဒီဟာ»။ 만 : «…သာ၊ …ပဲ»",
        "igeot"
       ],
       [
@@ -290623,7 +290635,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해서는 = 대하다 + -어서 + 는",
-       "«…နှင့် ပတ်သက်တယ်»။ -어서 : «…ပြီး၊ …လို့» · 는 : «…ကတော့»",
+       "«…နဲ့ ပတ်သက်တယ်»။ -어서 : «…ပြီး၊ …လို့» · 는 : «…ကတော့»",
        "daehada"
       ],
       [
@@ -292513,7 +292525,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -293073,7 +293085,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대한 = 대하다 + -ㄴ",
-       "«…နှင့် ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
+       "«…နဲ့ ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
        "daehada"
       ],
       [
@@ -293474,7 +293486,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것을 = 이것 + 을",
-       "«ဒါ၊ ဤအရာ»။ 을 : «…ကို»",
+       "«ဒါ၊ ဒီဟာ»။ 을 : «…ကို»",
        "igeot"
       ],
       [
@@ -295863,7 +295875,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -296006,7 +296018,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။",
+       "«ပြန်»။",
        "dasi"
       ],
       [
@@ -296145,7 +296157,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။",
+       "«ပြန်»။",
        "dasi"
       ],
       [
@@ -296682,6 +296694,12 @@
        "a": 1
       },
       {
+       "pt": "명사 + 의",
+       "my": "ပိုင်ဆိုင်မှု ဒါမှမဟုတ် ဆက်စပ်မှု («…ရဲ့») ကို ပြတယ်။ 의 ကို [에] လို့လည်း အသံထွက်လေ့ ရှိတယ်။",
+       "ex": "과(果)의 (ဖိုလ်)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "드셨습니다 (ဝင်စားတော်မူခဲ့ပါတယ်)",
@@ -296767,7 +296785,7 @@
        "일어나다",
        "ထသည်",
        "동사",
-       "일어나",
+       "일어나 = 일어나다 + -아",
        "선정에서 일어나다 «သမာပတ်က ထတယ်»။ «ဖြစ်ပေါ်တယ်» ဆိုတဲ့ 일어나다 နဲ့ ရုပ်တူတယ်။ -아 : «…ပြီး»",
        "ireonada"
       ],
@@ -296825,7 +296843,7 @@
        "명사",
        "숫따",
        "«သုတ် (ပါဠိ sutta)»။ 경 «သုတ်» နဲ့ အတူတူပါပဲ။ ဒီဝါကျမှာ သုတ်နှစ်ခုရဲ့ ပါဠိအမည်ထဲမှာ ပါတယ်။",
-       "suttta"
+       "sutta"
       ],
       [
        "무아특성경",
@@ -297213,6 +297231,18 @@
        "ex": "쉬고 계셨습니다 (နားနေ တော်မူခဲ့ပါတယ်)"
       },
       {
+       "pt": "-(으)시- (높임)",
+       "my": "ကတ္တားကို ရိုသေကြောင်း ပြတဲ့ နောက်ဆက် ဖြစ်တယ်။ 설하다 → 설하십니다 = «ဟောတော်မူပါတယ်»။",
+       "ex": "드셔서 (ဝင်တော်မူပြီး)",
+       "a": 1
+      },
+      {
+       "pt": "-았/었- (과거)",
+       "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
+       "ex": "계셨습니다 (တော်မူခဲ့ပါတယ်)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "계셨습니다 (တော်မူခဲ့ပါတယ်)",
@@ -297598,7 +297628,7 @@
        "ရှိတော်မူသည် (ရှိသည် ရဲ့ ရိုသေစကား)",
        "동사",
        "계시는데 = 계시다 + -는데",
-       "«ရှိတော်မူတယ် (ရှိတယ် ရဲ့ ရိုသေစကား)»။ -는데 : «…ပေမဲ့၊ …တော့»",
+       "«နေတော်မူတယ်»။ 앉아 계시다 «ထိုင်နေတော်မူတယ်»။ -는데 : «…နေတာကို» (နောက်ခံအခြေအနေ)",
        "gyesida"
       ],
       [
@@ -297647,10 +297677,9 @@
        "ex": "다가와서는 (အနားရောက်လာပြီး)"
       },
       {
-       "pt": "-는데 (대조)",
-       "my": "«…ပေမဲ့» လို့ ရှေ့နဲ့ ဆန့်ကျင်တဲ့ အကြောင်းကို ဆက်ပြောတယ်။",
-       "ex": "계시는데 (တော်မူနေတာကို)",
-       "a": 1
+       "pt": "-는데 (배경)",
+       "my": "နောက်မှာ ဖြစ်လာမယ့်အကြောင်းအတွက် နောက်ခံ အခြေအနေကို အရင် ပြောပြတယ် — «…နေတာကို၊ …နေတုန်း»။ «…ပေမဲ့» လို့ ဆန့်ကျင်တာ မဟုတ်ဘူး။",
+       "ex": "계시는데 (တော်မူနေတာကို)"
       },
       {
        "pt": "명사 + 없이",
@@ -298644,7 +298673,7 @@
        "သားကြီးက"
       ],
       [
-       "옥쇄를",
+       "옥새를",
        "မင်းတံဆိပ်ကို"
       ],
       [
@@ -298656,7 +298685,7 @@
        "ခဲ့တာ ဖြစ်ပါတယ်။"
       ]
      ],
-     "rom": "jungjeoni naeun keunadeuri okswaereul badeun geomnida.",
+     "rom": "jungjeoni naeun keunadeuri oksaereul badeun geomnida.",
      "vocab": [
       [
        "중전",
@@ -298683,12 +298712,12 @@
        "keunadeul"
       ],
       [
-       "옥쇄",
+       "옥새",
        "မင်းတံဆိပ် (မင်းရဲ့ တံဆိပ်တော်)",
        "명사",
-       "옥쇄를 = 옥쇄 + 를",
-       "옥쇄를 받다 «မင်းတံဆိပ် ရတယ်» = မင်းဖြစ်တယ်။",
-       "okswae"
+       "옥새를 = 옥새 + 를",
+       "옥새를 받다 «မင်းတံဆိပ် ရတယ်» = မင်းဖြစ်တယ်။",
+       "oksae"
       ],
       [
        "받다",
@@ -298719,11 +298748,11 @@
       {
        "pt": "명사 + 을/를",
        "my": "ကံ («…ကို») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 을၊ သရနဲ့ ဆုံးရင် 를 ကို သုံးတယ်။",
-       "ex": "옥쇄를 (မင်းတံဆိပ်ကို)",
+       "ex": "옥새를 (မင်းတံဆိပ်ကို)",
        "a": 1
       }
      ],
-     "note": "မူရင်းမှာ «မင်းဖြစ်တာ» လို့ ပါတယ်။ ကိုရီးယားမှာ 옥쇄를 받다 «မင်းတံဆိပ်ကို ရတယ်» လို့ ပုံဆောင်ပြီး ပြန်ထားတယ်။ စံစာလုံးပေါင်းက 옥새 ဖြစ်တယ်၊ စာအုပ်မှာ 옥쇄 လို့ ပါနေတယ်။"
+     "note": "မူရင်းမှာ «မင်းဖြစ်တာ» လို့ ပါတယ်။ ကိုရီးယားမှာ 옥새를 받다 «မင်းတံဆိပ်ကို ရတယ်» လို့ ပုံဆောင်ပြီး ပြန်ထားတယ်။"
     },
     {
      "nis": [
@@ -298911,12 +298940,8 @@
     {
      "nis": [
       [
-       "그",
-       "အဲဒီ"
-      ],
-      [
-       "중",
-       "အထဲက"
+       "그중",
+       "အဲဒီအထဲက"
       ],
       [
        "30명이",
@@ -298935,15 +298960,15 @@
        "နေခဲ့ပါတယ်။"
       ]
      ],
-     "rom": "geu jung samsimmyeongi murireul irueo saratseumnida.",
+     "rom": "geujung samsimmyeongi murireul irueo saratseumnida.",
      "vocab": [
       [
-       "중",
-       "ထဲ",
-       "의존명사",
-       "중",
-       "«ထဲ»။",
-       "jung"
+       "그중",
+       "အဲဒီအထဲ",
+       "명사",
+       "그중",
+       "그 «အဲဒီ» + 중 «ထဲ» — စကားလုံးတစ်လုံးအဖြစ် ကပ်ရေးတယ်။ ဒီမှာ «အဲဒီအထဲက» လို့ ကြိယာဝိသေသနလို သုံးထားတယ်။",
+       "geujung"
       ],
       [
        "명",
@@ -299010,7 +299035,7 @@
        "a": 1
       }
      ],
-     "note": "그 중 က «အဲဒီအထဲက» ကို ဆိုလိုတယ် (그 «အဲဒီ» + 중 «ထဲ»)။ မူရင်းမှာ သူတို့ဟာ ပသေနဒီမင်းနဲ့ အဖေတူ အမေကွဲ ညီအစ်ကိုတွေလို့ ရှင်းထားတယ်။"
+     "note": "မူရင်းမှာ သူတို့ဟာ ပသေနဒီမင်းနဲ့ အဖေတူ အမေကွဲ ညီအစ်ကိုတွေလို့ ရှင်းထားတယ်။"
     },
     {
      "nis": [
@@ -299813,15 +299838,11 @@
        "ကချေသည် အမျိုးသမီးကို"
       ],
       [
-       "데려",
-       "ခေါ်"
-      ],
-      [
-       "왔습니다.",
-       "လာခဲ့ပါတယ်။"
+       "데려왔습니다.",
+       "ခေါ်လာခဲ့ပါတယ်။"
       ]
      ],
-     "rom": "geu wangjareul wihae ginyeoreul deryeo watseumnida.",
+     "rom": "geu wangjareul wihae ginyeoreul deryeowatseumnida.",
      "vocab": [
       [
        "왕자",
@@ -299848,20 +299869,12 @@
        "ginyeo"
       ],
       [
-       "데리다",
-       "(လူ၊ သတ္တဝါကို) ခေါ်ဆောင်သည်",
+       "데려오다",
+       "ခေါ်လာသည်",
        "동사",
-       "데려 = 데리다 + -어",
-       "«(လူ၊ သတ္တဝါကို) ခေါ်ဆောင်တယ်»။",
-       "derida"
-      ],
-      [
-       "오다",
-       "လာသည်",
-       "동사",
-       "왔습니다 = 오다 + -았 + -습니다",
-       "«လာတယ်»။ -았 : အတိတ် · -습니다 : ယဉ်ကျေးတဲ့ အဆုံးသတ်",
-       "oda"
+       "데려왔습니다 = 데려오다 + -았 + -습니다",
+       "데리다 «ခေါ်ဆောင်တယ်» + 오다 «လာတယ်» — တစ်လုံးတည်း ကပ်ရေးတယ်။ ပစ္စည်းဆိုရင် 가져오다 «ယူလာတယ်» ကို သုံးတယ်။ -았 : အတိတ် · -습니다 : ယဉ်ကျေးတဲ့ အဆုံးသတ်",
+       "deryeooda"
       ]
      ],
      "grammar": [
@@ -299873,17 +299886,17 @@
       {
        "pt": "-았/었- (과거)",
        "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
-       "ex": "왔습니다 (လာခဲ့ပါတယ်)",
+       "ex": "데려왔습니다 (ခေါ်လာခဲ့ပါတယ်)",
        "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
-       "ex": "왔습니다 (လာခဲ့ပါတယ်)",
+       "ex": "데려왔습니다 (ခေါ်လာခဲ့ပါတယ်)",
        "a": 1
       }
      ],
-     "note": "မူရင်းမှာ «အငှား အမျိုးသမီးတစ်ယောက်» လို့ ပါတယ်။ ကိုရီးယားမှာ 기녀 လို့ ပြန်ထားတယ်။ 데려 왔습니다 ကို စံစာလုံးပေါင်းအရ 데려왔습니다 လို့ ကပ်ရေးတယ်။"
+     "note": "မူရင်းမှာ «အငှား အမျိုးသမီးတစ်ယောက်» လို့ ပါတယ်။ ကိုရီးယားမှာ 기녀 လို့ ပြန်ထားတယ်။"
     },
     {
      "nis": [
@@ -300440,16 +300453,9 @@
        "ex": "마주치자 (ဆုံတွေ့တော့)"
       },
       {
-       "pt": "-(으)ㄴ (형용사 관형형)",
-       "my": "နာမဝိသေသနကို နာမ်ရှေ့မှာ ထားတဲ့အခါ -(으)ㄴ ထည့်တယ် («…တဲ့»)။ ဗျည်းဆုံး -은၊ သရဆုံး -ㄴ။",
-       "ex": "여쭌 (မေးလျှောက်)",
-       "a": 1
-      },
-      {
-       "pt": "명사 + 입니다",
-       "my": "«…ဖြစ်ပါတယ်» — ယဉ်ကျေးတဲ့ စာရေးဟန်၊ တရားဟောဟန်။ စကားပြောမှာ «-이에요/예요»။",
-       "ex": "것입니다 (တာ ဖြစ်ပါတယ်)",
-       "a": 1
+       "pt": "-(으)ㄴ 겁니다 (= -(으)ㄴ 것입니다)",
+       "my": "«…တာ ဖြစ်ပါတယ်» လို့ ဖြစ်ပြီးသား အကြောင်းကို ရှင်းပြတယ်။ 겁니다 ဟာ 것입니다 ရဲ့ စကားပြော အတိုကောက်။",
+       "ex": "여쭌 것입니다 (မေးလျှောက် တာ ဖြစ်ပါတယ်)"
       }
      ]
     },
@@ -300610,7 +300616,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။",
+       "«ပြန်»။",
        "dasi"
       ],
       [
@@ -301296,6 +301302,12 @@
        "a": 1
       },
       {
+       "pt": "-는가?",
+       "my": "«…သလား» လို့ မေးတယ်။ စာရေးဟန်၊ ကိုယ့်ကိုယ်ကို မေးတဲ့ပုံမှာ သုံးတယ်။ 있다·없다 နဲ့ ကြိယာ + -는가၊ နာမဝိသေသန + -(으)ㄴ가။",
+       "ex": "이익이겠는가? (အကျိုးရှိမလဲ)",
+       "a": 1
+      },
+      {
        "pt": "명사 + 이다",
        "my": "«…ဖြစ်တယ်» — -입니다 ရဲ့ ရိုးရိုးပုံစံ (ယဉ်ကျေးမှု မပါဘူး)။ ဆောင်ပုဒ်၊ ကိုးကားချက်၊ စာရေးဟန်မှာ တွေ့ရတယ်။",
        "ex": "이익이겠는가? (အကျိုးရှိမလဲ)",
@@ -301406,7 +301418,7 @@
    "hand": "2026-12-24"
   },
   "o433": {
-   "ko_check": "붓다께서 “자기 자신을 찾는 것과 여성을 찾는 것 중에서 그들에게 어떤 것이 더 이익이겠는가?”라고 물으시니,",
+   "ko_check": "붓다께서 “자기 자신을 찾는 것과 여성을 찾는 것 중에서 그대들에게 어떤 것이 더 이익이겠는가?”라고 물으시니,",
    "sents": [
     {
      "nis": [
@@ -301447,8 +301459,8 @@
        "ထဲက"
       ],
       [
-       "그들에게",
-       "သူတို့အတွက်"
+       "그대들에게",
+       "မင်းတို့အတွက်"
       ],
       [
        "어떤",
@@ -301471,7 +301483,7 @@
        "မေးတော်မူတော့"
       ]
      ],
-     "rom": "butdakkeseo “jagi jasineul channeun geotgwa yeoseongeul channeun geot jungeseo geudeurege eotteon geosi deo iigigenneunga?”rago mureusini,",
+     "rom": "butdakkeseo “jagi jasineul channeun geotgwa yeoseongeul channeun geot jungeseo geudaedeurege eotteon geosi deo iigigenneunga?”rago mureusini,",
      "vocab": [
       [
        "붓다",
@@ -301530,12 +301542,12 @@
        "jung"
       ],
       [
-       "그들",
-       "သူတို့",
+       "그대",
+       "မင်း၊ သင် (စာဟန်)",
        "대명사",
-       "그들에게 = 그들 + 에게",
-       "«သူတို့»။ 에게 : «…ကို၊ …ဆီ»",
-       "geudeul"
+       "그대들에게 = 그대 + 들 + 에게",
+       "ဘုရားရှင်က မင်းသားတွေကို တိုက်ရိုက် မေးတော်မူတာ — «မင်းတို့အတွက်»။ 에게 : «…ကို၊ …ဆီ»",
+       "geudae"
       ],
       [
        "어떤",
@@ -301603,7 +301615,7 @@
       {
        "pt": "명사 + 에게",
        "my": "လူ ဒါမှမဟုတ် သတ္တဝါကို «…ကို၊ …ဆီ၊ …အတွက်» လို့ ညွှန်ပြတယ်။",
-       "ex": "그들에게 (သူတို့အတွက်)",
+       "ex": "그대들에게 (မင်းတို့အတွက်)",
        "a": 1
       },
       {
@@ -301630,12 +301642,18 @@
        "a": 1
       },
       {
+       "pt": "-는가?",
+       "my": "«…သလား» လို့ မေးတယ်။ စာရေးဟန်၊ ကိုယ့်ကိုယ်ကို မေးတဲ့ပုံမှာ သုံးတယ်။ 있다·없다 နဲ့ ကြိယာ + -는가၊ နာမဝိသေသန + -(으)ㄴ가။",
+       "ex": "이익이겠는가?라고 (အကျိုးရှိမလဲ လို့)",
+       "a": 1
+      },
+      {
        "pt": "-(으)니",
        "my": "«…လို့၊ …တဲ့ကြောင့်» လို့ အကြောင်းရင်းကို ပြတယ်။",
        "ex": "물으시니 (မေးတော်မူတော့)"
       }
      ],
-     "note": "မူရင်းမှာ «စဉ်းစားကြည့်တော့ ဒါ ရိုးရိုးစကား မဟုတ်ဘူး၊ philosophy ပဲ» ဆိုတဲ့ မှတ်ချက်က ဒီနေရာမှာ ပါတယ်၊ ကိုရီးယားမှာ ဒီအပိုဒ်ရဲ့ နောက်ဆုံးဝါကျကို ရွှေ့ထားတယ်။ ကိုးကားထဲမှာ 그들에게 «သူတို့အတွက်» လို့ ပါပေမဲ့ အဓိပ္ပာယ်အရ 그대들에게 «မင်းတို့အတွက်» ဖြစ်ပုံရတယ်။"
+     "note": "မူရင်းမှာ «စဉ်းစားကြည့်တော့ ဒါ ရိုးရိုးစကား မဟုတ်ဘူး၊ philosophy ပဲ» ဆိုတဲ့ မှတ်ချက်က ဒီနေရာမှာ ပါတယ်၊ ကိုရီးယားမှာ ဒီအပိုဒ်ရဲ့ နောက်ဆုံးဝါကျကို ရွှေ့ထားတယ်။"
     },
     {
      "nis": [
@@ -302403,7 +302421,7 @@
        "စိတ်ကူး၊ အတွေး",
        "명사",
        "상상도 = 상상 + 도",
-       "«စိတ်ကူး၊ အတွေး»။ 도 : «…လည်း»",
+       "«စိတ်ကူး၊ အတွေး»။ 도 : «…တောင်»",
        "sangsang"
       ],
       [
@@ -302491,7 +302509,7 @@
        "ကြပါဘူး။"
       ]
      ],
-     "rom": "jagi jasineul ileobeoryeotdaneun geoseul alji motamnida.",
+     "rom": "jagi jasineul ireobeoryeotdaneun geoseul alji motamnida.",
      "vocab": [
       [
        "자기",
@@ -303171,7 +303189,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -303487,7 +303505,7 @@
        "အတ္တဒိဋ္ဌိ၊ ငါရှိသည်ဟူသော အယူ",
        "명사",
        "유아견을 = 유아견 + 을",
-       "«အတ္တဒိဋ္ဌိ၊ ငါရှိသည်ဟူသော အယူ»။ 을 : «…ကို»",
+       "«အတ္တအယူ၊ ငါရှိတယ်ဆိုတဲ့ အယူ»။ 을 : «…ကို»",
        "yuagyeon"
       ],
       [
@@ -303981,6 +303999,12 @@
        "a": 1
       },
       {
+       "pt": "명사 + 은/는",
+       "my": "အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။",
+       "ex": "건 (တာတော့)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "아닙니다 (မဟုတ်ပါဘူး)",
@@ -304046,6 +304070,12 @@
        "pt": "-았/었- (과거)",
        "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
        "ex": "설하셨습니다 (ဟောတော်မူခဲ့ပါတယ်)",
+       "a": 1
+      },
+      {
+       "pt": "명사 + 은/는",
+       "my": "အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။",
+       "ex": "붓다께서는 (ဘုရားရှင်က)",
        "a": 1
       },
       {
@@ -304175,6 +304205,12 @@
        "ex": "있습니까 (ရှိပါသလား)"
       },
       {
+       "pt": "명사 + 을/를",
+       "my": "ကံ («…ကို») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 을၊ သရနဲ့ ဆုံးရင် 를 ကို သုံးတယ်။",
+       "ex": "앗따(자아)를 (အတ္တ ကို)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "없습니다! (မရှိပါဘူး)",
@@ -304273,7 +304309,7 @@
        "ဆိုလိုသည်မှာ",
        "부사",
        "즉",
-       "«ဆိုလိုသည်မှာ»။",
+       "«ဆိုလိုတာက»။",
        "jeuk"
       ],
       [
@@ -304489,6 +304525,12 @@
        "a": 1
       },
       {
+       "pt": "명사 + 만",
+       "my": "«…ပဲ၊ …သာ» လို့ ပြတယ်။",
+       "ex": "단어에만 (စကားလုံးမှာပဲ)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "합니다 (ပါမယ်)",
@@ -304615,7 +304657,7 @@
        "ပြန်၍",
        "부사",
        "다시",
-       "«ပြန်၍»။",
+       "«ပြန်»။",
        "dasi"
       ],
       [
@@ -304889,6 +304931,12 @@
        "pt": "명사 + 은/는",
        "my": "အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။",
        "ex": "명은 (လူတွေက)",
+       "a": 1
+      },
+      {
+       "pt": "-는가?",
+       "my": "«…သလား» လို့ မေးတယ်။ စာရေးဟန်၊ ကိုယ့်ကိုယ်ကို မေးတဲ့ပုံမှာ သုံးတယ်။ 있다·없다 နဲ့ ကြိယာ + -는가၊ နာမဝိသေသန + -(으)ㄴ가။",
+       "ex": "이익이겠는가?라고 (အကျိုးရှိမလဲ လို့)",
        "a": 1
       },
       {
@@ -305281,7 +305329,7 @@
        "다나",
        "ဒါန (ပါဠိ dāna)",
        "명사",
-       "다나에 = 다나 + 에",
+       "다나",
        "ကွင်းထဲမှာ 보시 ရဲ့ ပါဠိစကားကို ပြထားတယ်။",
        "dana"
       ],
@@ -305384,7 +305432,7 @@
        "실라",
        "သီလ (ပါဠိ sīla)",
        "명사",
-       "실라에 = 실라 + 에",
+       "실라",
        "ကွင်းထဲမှာ 계율 ရဲ့ ပါဠိစကားကို ပြထားတယ်။",
        "silla"
       ],
@@ -305393,7 +305441,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대하여 = 대하다 + -여",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -305730,7 +305778,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해 = 대하다 + -여",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -306065,7 +306113,7 @@
        "다나",
        "ဒါန (ပါဠိ dāna)",
        "명사",
-       "다나에 = 다나 + 에",
+       "다나",
        "보시 ရဲ့ ပါဠိစကား။",
        "dana"
       ],
@@ -306261,7 +306309,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대해 = 대하다 + -여",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -306403,7 +306451,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것만으로는 = 이것 + 만 + 으로 + 는",
-       "«ဒါ၊ ဤအရာ»။ 만 : «…သာ၊ …ပဲ» · 으로 : «…နဲ့၊ …အဖြစ်၊ …ဆီ» · 는 : «…ကတော့»",
+       "«ဒါ၊ ဒီဟာ»။ 만 : «…သာ၊ …ပဲ» · 으로 : «…နဲ့၊ …အဖြစ်၊ …ဆီ» · 는 : «…ကတော့»",
        "igeot"
       ],
       [
@@ -306799,7 +306847,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대하여 = 대하다 + -여",
-       "«…နှင့် ပတ်သက်တယ်»။",
+       "«…နဲ့ ပတ်သက်တယ်»။",
        "daehada"
       ],
       [
@@ -308113,7 +308161,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것을 = 이것 + 을",
-       "«ဒါ၊ ဤအရာ»။ 을 : «…ကို»",
+       "«ဒါ၊ ဒီဟာ»။ 을 : «…ကို»",
        "igeot"
       ],
       [
@@ -308215,6 +308263,12 @@
        "pt": "형용사 + -아지다/어지다",
        "my": "နာမဝိသေသနကို «…လာတယ်» ဆိုတဲ့ ပြောင်းလဲမှုအဖြစ် ပြောင်းပေးတယ်။",
        "ex": "활기차졌습니다 (တက်ကြွလာခဲ့ပါတယ်)"
+      },
+      {
+       "pt": "-았/었- (과거)",
+       "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
+       "ex": "활기차졌습니다 (တက်ကြွလာခဲ့ပါတယ်)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -309391,6 +309445,12 @@
        "a": 1
       },
       {
+       "pt": "명사 + 은/는",
+       "my": "အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။",
+       "ex": "붓다께서는 (ဘုရားရှင်က)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "단련시키셨습니다 (လေ့ကျင့်ပေးတော်မူခဲ့ပါတယ်)",
@@ -310130,7 +310190,7 @@
        "…နှင့် ပတ်သက်သည်",
        "동사",
        "대한 = 대하다 + -ㄴ",
-       "«…နှင့် ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
+       "«…နဲ့ ပတ်သက်တယ်»။ -ㄴ : «…တဲ့»",
        "daehada"
       ],
       [
@@ -310227,8 +310287,8 @@
        "찾음",
        "ရှာဖွေခြင်း",
        "명사",
-       "찾음는 = 찾음 + 는",
-       "«ရှာဖွေခြင်း»။ 는 : «…ကတော့»",
+       "찾음",
+       "«ရှာဖွေခြင်း»။",
        "chajeum"
       ],
       [
@@ -310263,6 +310323,12 @@
        "pt": "-았/었- (과거)",
        "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
        "ex": "멈췄습니다 (ရပ်တန့်သွားခဲ့ပါတယ်)",
+       "a": 1
+      },
+      {
+       "pt": "명사 + 은/는",
+       "my": "အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။",
+       "ex": "까메사나(감각적인 대상을 찾음)는 (ကာမေသနာ (ကာမဂုဏ်အာရုံကို ရှာဖွေခြင်း) ကတော့)",
        "a": 1
       },
       {
@@ -310315,7 +310381,7 @@
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것이 = 이것 + 이",
-       "«ဒါ၊ ဤအရာ»။ 이 : «…က»",
+       "«ဒါ၊ ဒီဟာ»။ 이 : «…က»",
        "igeot"
       ],
       [
@@ -310669,12 +310735,6 @@
        "ex": "빠와pāvā라는 지역에 (ပါဝါ ဆိုတဲ့ ဒေသကို)"
       },
       {
-       "pt": "명사 + 과/와",
-       "my": "«…နဲ့» လို့ တွဲဖက်ခြင်း၊ တွေ့ဆုံခြင်းကို ပြတယ်။ ဗျည်းဆုံး 과၊ သရဆုံး 와။",
-       "ex": "‘빠와pāvā’라는 (‘ပါဝါ’ ဆိုတဲ့)",
-       "a": 1
-      },
-      {
        "pt": "명사 + 에 (곳)",
        "my": "«…မှာ၊ …ကို» လို့ နေရာ ဒါမှမဟုတ် ရောက်ရာ ဦးတည်ရာကို ပြတယ်။ 사이에 있다 = «ကြားမှာ ရှိတယ်»၊ 도시에 들어가다 = «မြို့ထဲကို ဝင်တယ်»။",
        "ex": "지역에 (ဒေသကို)",
@@ -310862,8 +310922,8 @@
        "보시",
        "ဒါန၊ အလှူ",
        "명사",
-       "보시를 = 보시 + 를",
-       "«ဒါန၊ အလှူ»။ 를 : «…ကို»",
+       "보시",
+       "«ဒါန၊ အလှူ»။",
        "bosi"
       ],
       [
@@ -310901,6 +310961,12 @@
        "pt": "-게 되다",
        "my": "«…လာတယ်၊ …ဖြစ်လာတယ်» လို့ အခြေအနေကြောင့် ဖြစ်လာခြင်းကို ပြတယ်။",
        "ex": "시작하게 됩니다 (စတင် လာပါတယ်)"
+      },
+      {
+       "pt": "명사 + 을/를",
+       "my": "ကံ («…ကို») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 을၊ သရနဲ့ ဆုံးရင် 를 ကို သုံးတယ်။",
+       "ex": "까티나kathina(해제 가사 보시)를 (ကထိန် (ဝါကျွတ် သင်္ကန်းလှူခြင်း) ကို)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -311366,8 +311432,8 @@
        "보시",
        "ဒါန၊ အလှူ",
        "명사",
-       "보시를 = 보시 + 를",
-       "«ဒါန၊ အလှူ»။ 를 : «…ကို»",
+       "보시",
+       "«ဒါန၊ အလှူ»။",
        "bosi"
       ],
       [
@@ -311488,7 +311554,7 @@
        "a": 1
       }
      ],
-     "note": "မူရင်းမှာ «ဘုရားဆီလာတဲ့အခါမှ ကထိန်ကို ခွင့်ပြုတယ်» လို့ပဲ ပါတယ်။ မိုးရွာထဲ ခြေဗလာနဲ့ လာတာ၊ သံဃာအားလုံးကို ခွင့်ပြုတာကို ကိုရီးယားမှာ ထည့်ထားတယ်။"
+     "note": "မူရင်းမှာ «ဘုရားဆီလာတဲ့အခါမှ ကထိန်ကို ခွင့်ပြုတယ်» လို့ပဲ ပါတယ်။ မိုးရွာထဲ ခြေဗလာနဲ့ လာတာ၊ သံဃာအားလုံးကို ခွင့်ပြုတာကို ကိုရီးယားမှာ ထည့်ထားတယ်။ ကိုရီးယားစာအုပ်မှာ ဒီဝါကျက စာမျက်နှာ ၂၃၃ ကနေ ၂၃၄ ကို ကူးသွားတယ်။"
     },
     {
      "nis": [
@@ -311545,7 +311611,7 @@
        "명사",
        "숫따를 = 숫따 + 를",
        "«သုတ် (ပါဠိ sutta)»။ 를 : «…ကို»",
-       "suttta"
+       "sutta"
       ],
       [
        "설해주다",
@@ -311571,6 +311637,12 @@
        "pt": "-아/어 주다",
        "my": "«…ပေးတယ်» — တစ်ပါးသူအတွက် ပြုလုပ်ပေးခြင်း။ 하다 + -여 주다 → 해 주다 (해주다)။",
        "ex": "설해주십니다 (ဟောပေးတော်မူပါတယ်)"
+      },
+      {
+       "pt": "명사 + 을/를",
+       "my": "ကံ («…ကို») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 을၊ သရနဲ့ ဆုံးရင် 를 ကို သုံးတယ်။",
+       "ex": "숫따를 (သုတ် ကို)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -312022,7 +312094,7 @@
        "명사",
        "숫따를 = 숫따 + 를",
        "«သုတ် (ပါဠိ sutta)»။ 를 : «…ကို»",
-       "suttta"
+       "sutta"
       ],
       [
        "설하다",
@@ -312044,6 +312116,12 @@
        "pt": "-(으)시- (높임)",
        "my": "ကတ္တားကို ရိုသေကြောင်း ပြတဲ့ နောက်ဆက် ဖြစ်တယ်။ 설하다 → 설하십니다 = «ဟောတော်မူပါတယ်»။",
        "ex": "설하십니다 (ဟောတော်မူပါတယ်)"
+      },
+      {
+       "pt": "명사 + 을/를",
+       "my": "ကံ («…ကို») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 을၊ သရနဲ့ ဆုံးရင် 를 ကို သုံးတယ်။",
+       "ex": "숫따를 (သုတ် ကို)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -312410,6 +312488,12 @@
        "a": 1
       },
       {
+       "pt": "명사 + 만",
+       "my": "«…ပဲ၊ …သာ» လို့ ပြတယ်။",
+       "ex": "하나에만 (တစ်ခုတည်းကိုပဲ)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "어렵습니다 (ခက်ပါတယ်)",
@@ -312453,7 +312537,7 @@
        "동사",
        "북돋아 = 북돋다 + -아",
        "«အားပေးတယ်၊ အားမြှင့်ပေးတယ်»။",
-       "bukdoda"
+       "bukdotda"
       ],
       [
        "주다",
@@ -312924,7 +313008,7 @@
        "사마디",
        "သမာဓိ (ပါဠိ samādhi)",
        "명사",
-       "사마디",
+       "사마디(선정, 집중)가 = 사마디 + 가",
        "«သမာဓိ»။ ကွင်းထဲမှာ 선정 «ဈာန်»၊ 집중 «တည်ကြည်မှု» လို့ ရှင်းထားတယ်။",
        "samadi"
       ],
@@ -312940,8 +313024,8 @@
        "집중",
        "သမာဓိ၊ အာရုံစူးစိုက်မှု",
        "명사",
-       "집중가 = 집중 + 가",
-       "«သမာဓိ၊ အာရုံစူးစိုက်မှု»။ 가 : «…က»",
+       "집중",
+       "«သမာဓိ၊ အာရုံစူးစိုက်မှု»။",
        "jipjung"
       ],
       [
@@ -313013,6 +313097,12 @@
        "pt": "-다고 (간접 인용)",
        "my": "အခြားသူရဲ့ စကား ဒါမှမဟုတ် အတွေးကို ကိုးကားခြင်း — မြန်မာ \"…လို့/…ဟု\" နဲ့ တူတယ်။",
        "ex": "했다고 (သိသွားပြီလို့)"
+      },
+      {
+       "pt": "명사 + 이/가",
+       "my": "ဝါကျရဲ့ ကတ္တား («…က») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 이၊ သရနဲ့ ဆုံးရင် 가 ကို သုံးတယ်။",
+       "ex": "사마디(선정, 집중)가 (သမာဓိ (ဈာန်၊ တည်ကြည်မှု) က)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -313496,6 +313586,12 @@
        "ex": "숙고해 주어야 (သေချာ စဉ်းစား ပေးရ)"
       },
       {
+       "pt": "명사 + 을/를",
+       "my": "ကံ («…ကို») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 을၊ သရနဲ့ ဆုံးရင် 를 ကို သုံးတယ်။",
+       "ex": "담마를 (ဓမ္မ ကို)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "합니다 (ပါမယ်)",
@@ -313589,7 +313685,7 @@
        "명사",
        "숫따가 = 숫따 + 가",
        "«သုတ် (ပါဠိ sutta)»။ 가 : «…က»",
-       "suttta"
+       "sutta"
       ],
       [
        "그들",
@@ -313656,6 +313752,12 @@
        "pt": "-아/어 주다",
        "my": "«…ပေးတယ်» — တစ်ပါးသူအတွက် ပြုလုပ်ပေးခြင်း။ 하다 + -여 주다 → 해 주다 (해주다)။",
        "ex": "일깨워 줍니다 (နှိုးဆော် ပေးပါတယ်)"
+      },
+      {
+       "pt": "명사 + 이/가",
+       "my": "ဝါကျရဲ့ ကတ္တား («…က») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 이၊ သရနဲ့ ဆုံးရင် 가 ကို သုံးတယ်။",
+       "ex": "지혜가 (ဉာဏ်က)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -313727,7 +313829,7 @@
        "အလွန်၊ အင်မတန်",
        "부사",
        "몹시도 = 몹시 + 도",
-       "«အလွန်၊ အင်မတန်»။ 도 : «…လည်း»",
+       "«အလွန်၊ အင်မတန်»။ 도 က အလေးထားဖို့ ထည့်တာ။",
        "mopsi"
       ],
       [
@@ -313862,6 +313964,12 @@
        "pt": "-기에 마땅하다",
        "my": "«…ဖို့ သင့်တော်တယ်၊ …ထိုက်တယ်» လို့ ပြတယ်။ ကြိယာ + -기 (နာမ် ပြုတဲ့ နောက်ဆက်) + 에 + 마땅하다။ «-기 때문에» ရဲ့ အတိုကောက် -기에 («…လို့») နဲ့ မတူဘူး။",
        "ex": "질리기에 마땅하다 (ငြီးငွေ့ဖို့ ထိုက်တယ်)"
+      },
+      {
+       "pt": "명사 + 은/는",
+       "my": "အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။",
+       "ex": "상사라는 (သံသရာက)",
+       "a": 1
       },
       {
        "pt": "-다 (평서형)",
@@ -314006,7 +314114,7 @@
        "လိုအပ်ချက်",
        "명사",
        "필요도 = 필요 + 도",
-       "«လိုအပ်ချက်»။ 도 : «…လည်း»",
+       "«လိုအပ်ချက်»။ 도 : «…တောင်»",
        "piryo"
       ],
       [
@@ -314150,8 +314258,8 @@
        "ex": "죽어야 했던 (သေခဲ့ ရတဲ့)"
       },
       {
-       "pt": "-던 + 명사",
-       "my": "«…ခဲ့တဲ့ (…နေခဲ့တဲ့)» လို့ အတိတ်မှာ ဆက်တိုက် ဖြစ်နေခဲ့တာကို နာမ်ရှေ့မှာ ပြတယ်။",
+       "pt": "-았던/었던 + 명사",
+       "my": "«…ခဲ့ဖူးတဲ့» လို့ အတိတ်က အတွေ့အကြုံကို ပြန်သတိရပြီး ဖော်ပြတယ်။",
        "ex": "했던 생들만 (ရတဲ့ ဘဝတွေကိုပဲ)"
       },
       {
@@ -314281,7 +314389,7 @@
        "ဖြည့်သည်",
        "동사",
        "채우고도 = 채우다 + -고 + 도",
-       "«ဖြည့်တယ်»။ -고 : «…ပြီး» · 도 : «…လည်း»",
+       "«ဖြည့်တယ်»။ -고 : «…ပြီး» · 도 : «…တောင်»",
        "chaeuda"
       ],
       [
@@ -314331,6 +314439,12 @@
        "pt": "-(으)면",
        "my": "«…ရင်» လို့ အခြေအနေကို ပြတယ်။",
        "ex": "모으면 (စုရင်)"
+      },
+      {
+       "pt": "-다 (평서형)",
+       "my": "«…တယ်» လို့ ယဉ်ကျေးမှု မပါတဲ့ ရိုးရိုး အဆုံးသတ် ပုံစံ ဖြစ်တယ်။ ကိုးကားချက်၊ စာရေးဟန်၊ ကိုယ့်ဘာသာ စဉ်းစားတာမှာ တွေ့ရတယ်။ ယဉ်ကျေးရင် -(스)ㅂ니다။",
+       "ex": "넘친다 (လျှံကျတယ်)",
+       "a": 1
       },
       {
        "pt": "-고도",
@@ -315103,7 +315217,7 @@
        "အလွန်၊ အင်မတန်",
        "부사",
        "몹시도 = 몹시 + 도",
-       "«အလွန်၊ အင်မတန်»။ 도 : «…လည်း»",
+       "«အလွန်၊ အင်မတန်»။ 도 က အလေးထားဖို့ ထည့်တာ။",
        "mopsi"
       ],
       [
@@ -315199,7 +315313,7 @@
        "ရေ",
        "명사",
        "물보다도 = 물 + 보다 + 도",
-       "«ရေ»။ 보다 : «…ထက်» · 도 : «…လည်း»",
+       "«ရေ»။ 보다 : «…ထက်» · 도 : «…တောင်»",
        "mul"
       ],
       [
@@ -315382,6 +315496,12 @@
        "pt": "명사 + 이/가 아니다",
        "my": "\"…မဟုတ်\" — 이다 (ဖြစ်တယ်) ရဲ့ ငြင်းဆိုပုံ။ 아닙니다 = မဟုတ်ပါ။",
        "ex": "사실이 아닙니다 (အချက် မဟုတ်ပါဘူး)"
+      },
+      {
+       "pt": "명사 + 만",
+       "my": "«…ပဲ၊ …သာ» လို့ ပြတယ်။",
+       "ex": "그들에게만 (သူတို့နဲ့ပဲ)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -316428,7 +316548,7 @@
        "명사",
        "숫따에서 = 숫따 + 에서",
        "«သုတ် (ပါဠိ sutta)»။ 에서 : «…မှာ၊ …က»",
-       "suttta"
+       "sutta"
       ],
       [
        "붓다",
@@ -316473,6 +316593,18 @@
        "pt": "-았/었- (과거)",
        "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
        "ex": "설하셨습니다 (ဟောတော်မူခဲ့ပါတယ်)",
+       "a": 1
+      },
+      {
+       "pt": "명사 + 은/는",
+       "my": "အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။",
+       "ex": "상사라(윤회)는 (သံသရာက)",
+       "a": 1
+      },
+      {
+       "pt": "명사 + 에서",
+       "my": "«…ကနေ၊ …မှာ» လို့ စတင်ရာ ဒါမှမဟုတ် ဖြစ်ရာ နေရာကို ပြတယ်။",
+       "ex": "숫따에서 (သုတ် မှာ)",
        "a": 1
       },
       {
@@ -316712,8 +316844,8 @@
        "a": 1
       },
       {
-       "pt": "명사 + 에 (곳)",
-       "my": "«…မှာ၊ …ကို» လို့ နေရာ ဒါမှမဟုတ် ရောက်ရာ ဦးတည်ရာကို ပြတယ်။ 사이에 있다 = «ကြားမှာ ရှိတယ်»၊ 도시에 들어가다 = «မြို့ထဲကို ဝင်တယ်»။",
+       "pt": "명사 + 에",
+       "my": "«…ကို/…အတွက်» လို့ လက်ခံသူကို ပြတယ်။",
        "ex": "잔인함에 (ရက်စက်မှုကို)",
        "a": 1
       },
@@ -316743,6 +316875,18 @@
        "pt": "-도록",
        "my": "«…အောင်» လို့ ရည်ရွယ်ချက်ကို ပြတယ်။ -도록 하다 ဆိုရင် «…အောင် လုပ်တယ်» ဖြစ်တယ်။",
        "ex": "여물도록 (ရင့်မှည့်လာအောင်)"
+      },
+      {
+       "pt": "명사 + 은/는",
+       "my": "အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။",
+       "ex": "붓다께서는 (ဘုရားရှင်က)",
+       "a": 1
+      },
+      {
+       "pt": "명사 + 이/가",
+       "my": "ဝါကျရဲ့ ကတ္တား («…က») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 이၊ သရနဲ့ ဆုံးရင် 가 ကို သုံးတယ်။",
+       "ex": "지혜가 (ဉာဏ်က)",
+       "a": 1
       },
       {
        "pt": "-(스)ㅂ니다",
@@ -316792,7 +316936,7 @@
        "명사",
        "숫따를 = 숫따 + 를",
        "«သုတ် (ပါဠိ sutta)»။ 를 : «…ကို»",
-       "suttta"
+       "sutta"
       ],
       [
        "듣다",
@@ -316840,6 +316984,12 @@
        "pt": "-았/었- (과거)",
        "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
        "ex": "생각했습니다 (စဉ်းစားခဲ့ကြပါတယ်)",
+       "a": 1
+      },
+      {
+       "pt": "명사 + 을/를",
+       "my": "ကံ («…ကို») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 을၊ သရနဲ့ ဆုံးရင် 를 ကို သုံးတယ်။",
+       "ex": "숫따를 (သုတ် ကို)",
        "a": 1
       },
       {
@@ -316925,7 +317075,7 @@
        "အလွန်၊ အင်မတန်",
        "부사",
        "몹시도 = 몹시 + 도",
-       "«အလွန်၊ အင်မတန်»။ 도 : «…လည်း»",
+       "«အလွန်၊ အင်မတန်»။ 도 က အလေးထားဖို့ ထည့်တာ။",
        "mopsi"
       ],
       [
@@ -317498,8 +317648,8 @@
        "ex": "치솟아서 (ထိုးတက်လာပြီး)"
       },
       {
-       "pt": "명사 + 에 (곳)",
-       "my": "«…မှာ၊ …ကို» လို့ နေရာ ဒါမှမဟုတ် ရောက်ရာ ဦးတည်ရာကို ပြတယ်။ 사이에 있다 = «ကြားမှာ ရှိတယ်»၊ 도시에 들어가다 = «မြို့ထဲကို ဝင်တယ်»။",
+       "pt": "명사 + 에 (때)",
+       "my": "အချိန်ကို ပြတဲ့ ဝိဘတ်ပါ — «…မှာ» လို့ အဓိပ္ပာယ်ရတယ်။",
        "ex": "마지막엔 (နောက်ဆုံးမှာတော့)",
        "a": 1
       },
@@ -317758,6 +317908,12 @@
        "ex": "찾기 시작했습니다 (ရှာဖို့ စတင်ခဲ့ကြပါတယ်)"
       },
       {
+       "pt": "-았/었- (과거)",
+       "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
+       "ex": "시작했습니다 (စတင်ခဲ့ကြပါတယ်)",
+       "a": 1
+      },
+      {
        "pt": "-(스)ㅂ니다",
        "my": "ယဉ်ကျေးတဲ့ ပုံမှန်ပြောဆိုခြင်းရဲ့ အဆုံးသတ် (စာရေးဟန်၊ တရားဟောဟန်) ဖြစ်တယ်။ ဗျည်းနဲ့ဆုံးရင် -습니다၊ သရနဲ့ဆုံးရင် -ㅂ니다။",
        "ex": "시작했습니다 (စတင်ခဲ့ကြပါတယ်)",
@@ -317828,7 +317984,7 @@
        "명사",
        "숫따의 = 숫따 + 의",
        "«သုတ် (ပါဠိ sutta)»။ 의 : «…ရဲ့»",
-       "suttta"
+       "sutta"
       ],
       [
        "설법",
@@ -317900,6 +318056,12 @@
        "pt": "-았/었- (과거)",
        "my": "အတိတ်ကာလ (\"…ခဲ့\") ကို ပြတယ်။ -았/었습니다 = \"…ခဲ့ပါတယ်\"။",
        "ex": "되었습니다 (ဖြစ်သွားခဲ့ကြပါတယ်)",
+       "a": 1
+      },
+      {
+       "pt": "명사 + 의",
+       "my": "ပိုင်ဆိုင်မှု ဒါမှမဟုတ် ဆက်စပ်မှု («…ရဲ့») ကို ပြတယ်။ 의 ကို [에] လို့လည်း အသံထွက်လေ့ ရှိတယ်။",
+       "ex": "숫따의 (သုတ် ရဲ့)",
        "a": 1
       },
       {
@@ -318650,6 +318812,12 @@
        "ex": "찾고 있다 (ရှာ နေတယ်)"
       },
       {
+       "pt": "명사 + 이/가",
+       "my": "ဝါကျရဲ့ ကတ္တား («…က») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 이၊ သရနဲ့ ဆုံးရင် 가 ကို သုံးတယ်။",
+       "ex": "우리들이 (တို့တစ်တွေက)",
+       "a": 1
+      },
+      {
        "pt": "-다 (평서형)",
        "my": "«…တယ်» လို့ ယဉ်ကျေးမှု မပါတဲ့ ရိုးရိုး အဆုံးသတ် ပုံစံ ဖြစ်တယ်။ ကိုးကားချက်၊ စာရေးဟန်၊ ကိုယ့်ဘာသာ စဉ်းစားတာမှာ တွေ့ရတယ်။ ယဉ်ကျေးရင် -(스)ㅂ니다။",
        "ex": "있다 (နေတယ်)"
@@ -318664,12 +318832,8 @@
        "ဒါကိုပဲ"
       ],
       [
-       "한",
-       "တစ်"
-      ],
-      [
-       "평생",
-       "သက်လုံး"
+       "한평생",
+       "တစ်သက်လုံး"
       ],
       [
        "찾아다니면",
@@ -318700,31 +318864,23 @@
        "မရှိဘူး"
       ]
      ],
-     "rom": "igeonman han pyeongsaeng chajadanimyeon yunhoeui gamogeseo jeoldae talchulhal ri eopda.",
+     "rom": "igeonman hanpyeongsaeng chajadanimyeon yunhoeui gamogeseo jeoldae talchulhal ri eopda.",
      "vocab": [
       [
        "이것",
        "ဒါ၊ ဤအရာ",
        "대명사",
        "이것만 = 이것 + 만",
-       "«ဒါ၊ ဤအရာ»။ 만 : «…သာ၊ …ပဲ»",
+       "«ဒါ၊ ဒီဟာ»။ 만 : «…သာ၊ …ပဲ»",
        "igeot"
       ],
       [
-       "한",
-       "တစ်",
-       "관형사",
-       "한",
-       "«တစ်»။",
-       "han"
-      ],
-      [
-       "평생",
-       "တစ်သက်တာ၊ ဘဝတစ်လျှောက်လုံး",
+       "한평생",
+       "တစ်သက်လုံး",
        "명사",
-       "평생",
-       "한 평생 «တစ်သက်လုံး»။",
-       "pyeongsaeng"
+       "한평생",
+       "«တစ်သက်လုံး» — 한 «တစ်» + 평생 «တစ်သက်တာ»။ တစ်လုံးတည်း ကပ်ရေးတယ်။",
+       "hanpyeongsaeng"
       ],
       [
        "찾아다니다",
