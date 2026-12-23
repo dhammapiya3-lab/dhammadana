@@ -481,6 +481,21 @@
      ]
     },
     {
+     "slug": "Ajahn-Lee",
+     "title": "The Autobiography of Ajahn Lee",
+     "lines": [
+      "(Bupparam Lanna Style, 22 Chapters, 243 Posters)"
+     ],
+     "tags": [
+      "Monastics",
+      "Autobiography",
+      "Thailand",
+      "Ascetics",
+      "Meditation",
+      "Modern"
+     ]
+    },
+    {
      "slug": "Pure-Inspiration",
      "title": "Pure Inspiration, Ven. Ñāṇavimala Mahāthera\nRecollections of his Life, Practice and Teachings",
      "lines": [
@@ -40094,6 +40109,1016 @@
       },
       {
        "img": "images/12-A-Life-Expired-10-Original.jpg"
+      }
+     ]
+    }
+   }
+  },
+  "Ajahn-Lee": {
+   "slug": "Ajahn-Lee",
+   "title": "The Autobiography of Ajahn Lee",
+   "style": "Bupparam Lanna Style",
+   "summary": "high-definition creative commons posters from The Autobiography of Ajahn Lee together with further information.\nSource of the Stories",
+   "intro": "Born in Ubon Ratchathani in 1907, Chaalee grows up restless before ordaining at twenty, feeling dissatisfied with lax monastic life until meeting Phra Ajahn Mun and reordaining in the Dhammayutika forest tradition. Through strict discipline, solitary forest and cemetery stays, caves, and grueling training under Ajahn Mun, he matures into a respected meditation teacher. His travels span rural Thailand, Cambodia, Burma, and India, where he visits sacred Buddhist sites, encounters miraculous relics, and faces illness, doubts, and opposition. Establishing numerous monasteries, culminating in Wat Asokaram and its 2500th-year Buddhist Ajahn Lee draws practical wisdom from nature and hardship, dictating his memoir during later illness while remaining devoted to the wandering contemplative path.",
+   "keywords": "Monastics, Autobiography, Thailand, Ascetics, Meditation, Modern",
+   "cover": "Ajahn-Lee.jpg",
+   "toc": [
+    {
+     "pdf": "Ajahn-Lee.pdf",
+     "label": "PDF (320 MB)"
+    },
+    {
+     "story": "01-Early-Life.htm",
+     "label": "01 Early Life"
+    },
+    {
+     "story": "02-Shrines-City.htm",
+     "label": "02 Fire Shrines and the City"
+    },
+    {
+     "story": "03-Missing-Ledger.htm",
+     "label": "03 The Missing Ledger"
+    },
+    {
+     "story": "04-Four-Warnings.htm",
+     "label": "04 Four Warnings"
+    },
+    {
+     "story": "05-Ajahn-Mun.htm",
+     "label": "05 Under Ajahn Mun’s Watch"
+    },
+    {
+     "story": "06-The-Bone-Yard.htm",
+     "label": "06 The Bone Yard"
+    },
+    {
+     "story": "07-Leaves-Caves.htm",
+     "label": "07 Leaves, Caves and Grandfather Phaa"
+    },
+    {
+     "story": "08-Jungle-Pilgrimage.htm",
+     "label": "08 A Jungle Pilgrimage"
+    },
+    {
+     "story": "09-Angkor-Trails.htm",
+     "label": "09 Squirrels, Scythes and Angkor Trails"
+    },
+    {
+     "story": "10-In-the-Forests.htm",
+     "label": "10 In the Forests"
+    },
+    {
+     "story": "11-Many-Trials.htm",
+     "label": "11 Many Trials"
+    },
+    {
+     "story": "12-India.htm",
+     "label": "12 Pilgrimage to India"
+    },
+    {
+     "story": "13-Return-to-India.htm",
+     "label": "13 Return to India via Burma"
+    },
+    {
+     "story": "14-Helping-Others.htm",
+     "label": "14 Helping Others"
+    },
+    {
+     "story": "15-Buddha-Relics.htm",
+     "label": "15 Buddha Relics"
+    },
+    {
+     "story": "16-Fever.htm",
+     "label": "16 Fever in the Hills"
+    },
+    {
+     "story": "17-More-Relics.htm",
+     "label": "17 More Relics Appear"
+    },
+    {
+     "story": "18-Prophecies.htm",
+     "label": "18 Prophecies about the Future"
+    },
+    {
+     "story": "19-Cremation.htm",
+     "label": "19 The Cremation Council"
+    },
+    {
+     "story": "20-Wat-Asokaram.htm",
+     "label": "20 Wat Asokaram"
+    },
+    {
+     "story": "21-Buddha-Jayanti.htm",
+     "label": "21 The Buddha Jayanti of 1956"
+    },
+    {
+     "story": "22-Nature-Lessons.htm",
+     "label": "22 Learning from Nature"
+    }
+   ],
+   "stories": {
+    "01-Early-Life.htm": {
+     "file": "01-Early-Life.htm",
+     "title": "01 Early Life",
+     "summary": "high-definition creative commons posters depicting Early Life from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Born in Double-Marsh Village in 1907, young Chaalee grows up restless, loses his mother at eleven, and clashes with his father before seeking work away from home. Ordained at twenty, he feels uneasy with lax monastic habits until preaching at a festival leads him to Ajahn Bot and then Ajahn Mun. Taught the meditation word Buddho, he leaves family claims behind and reordains in the Dhammayutika sect in 1927.",
+     "items": [
+      {
+       "img": "images/01-Early-Life-01-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-02-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-03-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-04-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-05-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-06-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-07-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-08-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-09-Original.jpg"
+      },
+      {
+       "img": "images/01-Early-Life-10-Original.jpg"
+      }
+     ]
+    },
+    "02-Shrines-City.htm": {
+     "file": "02-Shrines-City.htm",
+     "title": "02 Fire, Shrines, and the City",
+     "summary": "high-definition creative commons posters depicting Fire, Shrines, and the City from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "During the rains at OxHead Village, Ajahn Lee battles discouragement and outlasts a fellow monk in a night-long meditation contest. Visiting home afterward, he refuses meat killed for him, leads villagers to burn spirit shrines, and endures jealousy and a public sermon debate. Wandering through Yasothon, Khon Kaen, and Nam Phong, he falls ill and travels by train to Bangkok’s Wat Sra Pathum.",
+     "items": [
+      {
+       "img": "images/02-Shrines-City-01-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-02-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-03-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-04-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-05-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-06-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-07-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-08-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-09-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-10-Original.jpg"
+      },
+      {
+       "img": "images/02-Shrines-City-11-Original.jpg"
+      }
+     ]
+    },
+    "03-Missing-Ledger.htm": {
+     "file": "03-Missing-Ledger.htm",
+     "title": "03 The Missing Ledger",
+     "summary": "high-definition creative commons posters depicting The Missing Ledger from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "At Wat Sra Pathum, Ajahn Lee tends his preceptor while meditating earnestly, then travels north to Nakhorn Sawan during the hot season. There, a bull elephant in rut charges toward his hut until a whispered warning turns him back. Returning to Bangkok, he takes on temple accounting, uncovers over 900 baht stolen by a servant boy, and reports it honestly.",
+     "items": [
+      {
+       "img": "images/03-Missing-Ledger-01-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-02-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-03-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-04-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-05-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-06-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-07-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-08-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-09-Original.jpg"
+      },
+      {
+       "img": "images/03-Missing-Ledger-10-Original.jpg"
+      }
+     ]
+    },
+    "04-Four-Warnings.htm": {
+     "file": "04-Four-Warnings.htm",
+     "title": "04 Four Warnings",
+     "summary": "high-definition creative commons posters depicting Four Warnings from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Feeling the worldly pull during his third rains in Bangkok, Ajahn Lee sits inside a chedi and imagines disrobing, working as a clerk, marrying, and facing family strife—a mental rehearsal that cools his desire to leave robes. Four unsettling alms-round incidents further warn him against carelessness. After dreaming of Ajahn Mun, he meets him at a funeral and receives permission to travel north.",
+     "items": [
+      {
+       "img": "images/04-Four-Warnings-01-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-02-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-03-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-04-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-05-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-06-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-07-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-08-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-09-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-10-Original.jpg"
+      },
+      {
+       "img": "images/04-Four-Warnings-11-Original.jpg"
+      }
+     ]
+    },
+    "05-Ajahn-Mun.htm": {
+     "file": "05-Ajahn-Mun.htm",
+     "title": "05 Under Ajahn Mun’s Watch",
+     "summary": "high-definition creative commons posters depicting Under Ajahn Mun’s Watch from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Traveling with Ajahn Mun to Uttaradit and Chieng Mai, Ajahn Lee spends the 1931 rains at Wat Chedi Luang, refusing to leave for the hills despite his teacher’s harsh discipline. Ajahn Mun trains him through silence, careful chores, patched cast-off garments, and alms-round reflections on impermanence. Peeking through a banana-leaf wall, Ajahn Lee learns to arrange his teacher’s room without a single item moved.",
+     "items": [
+      {
+       "img": "images/05-Ajahn-Mun-01-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-02-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-03-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-04-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-05-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-06-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-07-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-08-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-09-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-10-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-11-Original.jpg"
+      },
+      {
+       "img": "images/05-Ajahn-Mun-12-Original.jpg"
+      }
+     ]
+    },
+    "06-The-Bone-Yard.htm": {
+     "file": "06-The-Bone-Yard.htm",
+     "title": "06 The Bone Yard",
+     "summary": "high-definition creative commons posters depicting The Bone Yard from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "After Ajahn Mun departs Wat Chedi Luang, Ajahn Lee camps near Doi Khaw Maw, surviving a night-long tiger vigil in an abandoned temple before climbing the peak and receiving food from an elderly woman. He explores Dark Cave and GoldenGourd Cave, then stays in a cemetery with Phra Choei, who flees at night when a corpse is brought in for burial.",
+     "items": [
+      {
+       "img": "images/06-The-Bone-Yard-01-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-02-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-03-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-04-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-05-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-06-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-07-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-08-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-09-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-10-Original.jpg"
+      },
+      {
+       "img": "images/06-The-Bone-Yard-11-Original.jpg"
+      }
+     ]
+    },
+    "07-Leaves-Caves.htm": {
+     "file": "07-Leaves-Caves.htm",
+     "title": "07 Leaves, Caves, and Grandfather Phaa",
+     "summary": "high-definition creative commons posters depicting Leaves, Caves, and Grandfather Phaa from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Determined to live apart from people at Huei Awm Kaew, Ajahn Lee eats forest leaves, experiences luminous visions and dream encounters, and removes stream stones after a nighttime numbness fades. At Chieng Dao Cave on Magha Puja, stillness brings deep insight into birth, death, and ignorance. Afterward he and Phra Khien visit Grandfather Phaa at Tab Tao Cave, where tame birds and monkeys gather.",
+     "items": [
+      {
+       "img": "images/07-Leaves-Caves-01-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-02-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-03-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-04-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-05-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-06-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-07-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-08-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-09-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-10-Original.jpg"
+      },
+      {
+       "img": "images/07-Leaves-Caves-11-Original.jpg"
+      }
+     ]
+    },
+    "08-Jungle-Pilgrimage.htm": {
+     "file": "08-Jungle-Pilgrimage.htm",
+     "title": "08 A Jungle Pilgrimage",
+     "summary": "high-definition creative commons posters depicting A Jungle Pilgrimage from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Crossing remote jungle with Phra Khien and a layman, Ajahn Lee camps beside spirit shrines despite warnings of fierce spirits and tigers, staying awake chanting through the night. Near Lampang, after days eating plain rice, a villager invites him to share barking deer meat. Traveling south, he meets Colonel Sutjai, who buys his train ticket to Korat, where Ajahn Singh welcomes him.",
+     "items": [
+      {
+       "img": "images/08-Jungle-Pilgrimage-01-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-02-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-03-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-04-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-05-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-06-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-07-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-08-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-09-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-10-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-11-Original.jpg"
+      },
+      {
+       "img": "images/08-Jungle-Pilgrimage-12-Original.jpg"
+      }
+     ]
+    },
+    "09-Angkor-Trails.htm": {
+     "file": "09-Angkor-Trails.htm",
+     "title": "09 Squirrels, Scythes, and Angkor Trails",
+     "summary": "high-definition creative commons posters depicting Squirrels, Scythes, and Angkor Trails from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "In Krathoag, a sudden gathering of squirrels warns Ajahn Lee of trouble before an attacker grazes Phra Yen with a scythe; Ajahn Lee asks police to release the offender, winning local respect. He nurses his aging father in Ubon until his death, then leads followers through Buriram into Cambodia, visiting Angkor Wat and Phnom Kulen and preaching in Cambodian.",
+     "items": [
+      {
+       "img": "images/09-Angkor-Trails-01-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-02-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-03-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-04-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-05-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-06-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-07-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-08-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-09-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-10-Original.jpg"
+      },
+      {
+       "img": "images/09-Angkor-Trails-11-Original.jpg"
+      }
+     ]
+    },
+    "10-In-the-Forests.htm": {
+     "file": "10-In-the-Forests.htm",
+     "title": "10 In the Forests",
+     "summary": "high-definition creative commons posters depicting In the Forests from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Spending the 1934 rains at Baan Takhro, Ajahn Lee endures seven flash floods and teaches villagers to abandon poison and cattle theft. Moving on to Chanthaburi, he settles at Khlawng Kung Cemetery, overcomes jealous rumors and a fraud accusation, and wins wide support. On a trip to Trat and Laem Ngob, his goodwill meditation disperses a cloud of sea mosquitoes.",
+     "items": [
+      {
+       "img": "images/10-In-the-Forests-01-Original.jpg"
+      },
+      {
+       "img": "images/10-In-the-Forests-02-Original.jpg"
+      },
+      {
+       "img": "images/10-In-the-Forests-03-Original.jpg"
+      },
+      {
+       "img": "images/10-In-the-Forests-04-Original.jpg"
+      },
+      {
+       "img": "images/10-In-the-Forests-05-Original.jpg"
+      },
+      {
+       "img": "images/10-In-the-Forests-06-Original.jpg"
+      },
+      {
+       "img": "images/10-In-the-Forests-07-Original.jpg"
+      },
+      {
+       "img": "images/10-In-the-Forests-08-Original.jpg"
+      }
+     ]
+    },
+    "11-Many-Trials.htm": {
+     "file": "11-Many-Trials.htm",
+     "title": "11 Many Trials",
+     "summary": "high-definition creative commons posters depicting Many Trials from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Struck by severe stomach pain during the rains, Ajahn Lee sees a vision of a starved pet dove and vows to wander alone. In Rayong, red ants swarm his mat without biting after his vow of goodwill, while a Chinese woman urges him to let her join him. In 1939 he travels with Nai Chin through Burma by truck, boat, and train to Calcutta.",
+     "items": [
+      {
+       "img": "images/11-Many-Trials-01-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-02-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-03-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-04-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-05-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-06-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-07-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-08-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-09-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-10-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-11-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-12-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-13-Original.jpg"
+      },
+      {
+       "img": "images/11-Many-Trials-14-Original.jpg"
+      }
+     ]
+    },
+    "12-India.htm": {
+     "file": "12-India.htm",
+     "title": "12 Pilgrimage to India",
+     "summary": "high-definition creative commons posters depicting Pilgrimage to India from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "At Calcutta’s Maha Bodhi Society, Ajahn Lee is saddened by the small number of Buddhists in India before traveling to Sarnath, Kusinara, and Bodhgaya. At the Ganges in Benares he observes Hindu bathing rites, then surveys ancient Buddhist ruins and stupas. Returning to Rangoon and Thailand in 1940 as war looms, he eventually establishes eleven monasteries across Chanthaburi province.",
+     "items": [
+      {
+       "img": "images/12-India-01-Original.jpg"
+      },
+      {
+       "img": "images/12-India-02-Original.jpg"
+      },
+      {
+       "img": "images/12-India-03-Original.jpg"
+      },
+      {
+       "img": "images/12-India-04-Original.jpg"
+      },
+      {
+       "img": "images/12-India-05-Original.jpg"
+      },
+      {
+       "img": "images/12-India-06-Original.jpg"
+      },
+      {
+       "img": "images/12-India-07-Original.jpg"
+      },
+      {
+       "img": "images/12-India-08-Original.jpg"
+      },
+      {
+       "img": "images/12-India-09-Original.jpg"
+      },
+      {
+       "img": "images/12-India-10-Original.jpg"
+      }
+     ]
+    },
+    "13-Return-to-India.htm": {
+     "file": "13-Return-to-India.htm",
+     "title": "13 Return to India via Burma",
+     "summary": "high-definition creative commons posters depicting Return to India via Burma from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "After the war, Ajahn Lee resolves to visit India again in 1949 despite having only 70 baht at first. Supporters raise funds, and helpful officials arrange currency exchange at the official rate, passports, and visas. Flying to Rangoon in February 1950 amid unrest, he meets elderly Princess Sudanta Chandadevi, daughter of King Thibaw, and asks the Thai embassy to assist her.",
+     "items": [
+      {
+       "img": "images/13-Return-to-India-01-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-02-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-03-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-04-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-05-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-06-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-07-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-08-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-09-Original.jpg"
+      },
+      {
+       "img": "images/13-Return-to-India-10-Original.jpg"
+      }
+     ]
+    },
+    "14-Helping-Others.htm": {
+     "file": "14-Helping-Others.htm",
+     "title": "14 Helping Others",
+     "summary": "high-definition creative commons posters depicting Helping Others from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Flying on to Calcutta, Ajahn Lee overcomes bank currency hurdles when a Thai diplomat and a Maha Bodhi friend assist him, then spends the 1950 rains at Sarnath where lights flicker around the chedi. Returning to Rangoon for temple plans before withdrawing amid Bangkok interference, he later teaches in Ratchaburi and meets former gangsters in Surat Thani who turn themselves in.",
+     "items": [
+      {
+       "img": "images/14-Helping-Others-01-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-02-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-03-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-04-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-05-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-06-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-07-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-08-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-09-Original.jpg"
+      },
+      {
+       "img": "images/14-Helping-Others-10-Original.jpg"
+      }
+     ]
+    },
+    "15-Buddha-Relics.htm": {
+     "file": "15-Buddha-Relics.htm",
+     "title": "15 Buddha Relics",
+     "summary": "high-definition creative commons posters depicting Buddha Relics from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "In southern Thailand, Ajahn Lee teaches meditation, dismisses rumors of a giant snake trapping a woman, and returns to Bangkok to tend the ailing Somdet. A follower offers relics from a Buddha image brought from Keng Tung, sparking his curiosity. At Lopburi on Visakha Puja, he meditates all night and finds relics appearing inside locked receptacles.",
+     "items": [
+      {
+       "img": "images/15-Buddha-Relics-01-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-02-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-03-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-04-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-05-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-06-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-07-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-08-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-09-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-10-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-11-Original.jpg"
+      },
+      {
+       "img": "images/15-Buddha-Relics-12-Original.jpg"
+      }
+     ]
+    },
+    "16-Fever.htm": {
+     "file": "16-Fever.htm",
+     "title": "16 Fever in the Hills",
+     "summary": "high-definition creative commons posters depicting Fever in the Hills from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Spending the rains in remote Chieng Mai hill country, Ajahn Lee suffers high fever, dizzy spells, and a dream encounter with a spirit before recovering and descending to Lampang. Dreaming of his head severed, he returns to care for the Somdet at Wat Boromnivasa and teaches him breathing meditation, inspiring regular meditation classes and drawing nuns and laypeople.",
+     "items": [
+      {
+       "img": "images/16-Fever-01-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-02-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-03-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-04-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-05-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-06-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-07-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-08-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-09-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-10-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-11-Original.jpg"
+      },
+      {
+       "img": "images/16-Fever-12-Original.jpg"
+      }
+     ]
+    },
+    "17-More-Relics.htm": {
+     "file": "17-More-Relics.htm",
+     "title": "17 More Relics Appear",
+     "summary": "high-definition creative commons posters depicting More Relics Appear from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "At Wat Boromnivasa, Ajahn Lee stays up through Visakha Puja and sees relics appear in the ordination hall while jealous rumors and an anonymous letter circulate. Relics multiply in the Somdet’s room and later appear during the Wat Supat centenary celebration in Ubon. Returning to Bangkok, Ajahn Lee nurses the Somdet through worsening asthma until his passing and oversees kitchen arrangements.",
+     "items": [
+      {
+       "img": "images/17-More-Relics-01-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-02-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-03-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-04-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-05-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-06-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-07-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-08-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-09-Original.jpg"
+      },
+      {
+       "img": "images/17-More-Relics-10-Original.jpg"
+      }
+     ]
+    },
+    "18-Prophecies.htm": {
+     "file": "18-Prophecies.htm",
+     "title": "18 Prophecies about the Future",
+     "summary": "high-definition creative commons posters depicting Prophecies about the Future from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "At Phra Sabai Cave, Ajahn Lee recovers from stomach illness and plans a chedi, then travels to Phitsanuloke where his samadhi and blessings help Mae Fyyn recover from three years of paralysis. In the Phaa Bing hills, a giant figure named Sañcicco Devaputta warns of tainted water and offers a remedy. Afterward Ajahn Lee climbs Phuu Kradyng Plateau with companions.",
+     "items": [
+      {
+       "img": "images/18-Prophecies-01-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-02-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-03-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-04-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-05-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-06-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-07-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-08-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-09-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-10-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-11-Original.jpg"
+      },
+      {
+       "img": "images/18-Prophecies-12-Original.jpg"
+      }
+     ]
+    },
+    "19-Cremation.htm": {
+     "file": "19-Cremation.htm",
+     "title": "19 The Cremation Council",
+     "summary": "high-definition creative commons posters depicting The Cremation Council from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Descending Phuu Kradyng, Ajahn Lee refuses car rides to seek forest solitude, walking with remaining companions through fierce wind and rain that tears away a shelter roof. Summoned to Bangkok for the Somdet’s cremation arrangements, he challenges plans to prioritize a hospital budget over the funeral, helping set clear cremation priorities and supporting Chao Khun Dhammapitok.",
+     "items": [
+      {
+       "img": "images/19-Cremation-01-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-02-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-03-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-04-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-05-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-06-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-07-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-08-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-09-Original.jpg"
+      },
+      {
+       "img": "images/19-Cremation-10-Original.jpg"
+      }
+     ]
+    },
+    "20-Wat-Asokaram.htm": {
+     "file": "20-Wat-Asokaram.htm",
+     "title": "20 Wat Asokaram",
+     "summary": "high-definition creative commons posters depicting Wat Asokaram from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "At Wat Asokaram on land donated at White Mother’s Field, Ajahn Lee prepares for the 2500th-year Buddhist festival in 1957 after dreams and relics urge him to enshrine relics in a chedi. Over one million small Buddha images are made, and donations flow in without solicitation. In May 1957, large-scale ordinations bring 2,407 monks, novices, nuns, and lay practitioners.",
+     "items": [
+      {
+       "img": "images/20-Wat-Asokaram-01-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-02-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-03-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-04-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-05-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-06-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-07-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-08-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-09-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-10-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-11-Original.jpg"
+      },
+      {
+       "img": "images/20-Wat-Asokaram-12-Original.jpg"
+      }
+     ]
+    },
+    "21-Buddha-Jayanti.htm": {
+     "file": "21-Buddha-Jayanti.htm",
+     "title": "21 The Buddha Jayanti of 1956",
+     "summary": "high-definition creative commons posters depicting The Buddha Jayanti of 1956 from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "During the festival, Ajahn Lee leads a procession to the Temple of the Emerald Buddha to establish an endowment, receives Bodhi saplings, and records festival income, expenses, and community offerings. Reflecting on his dry-season wanderings, he compares a stationary monk to a train idle at the station and values the alertness of forest life.",
+     "items": [
+      {
+       "img": "images/21-Buddha-Jayanti-01-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-02-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-03-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-04-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-05-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-06-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-07-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-08-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-09-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-10-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-11-Original.jpg"
+      },
+      {
+       "img": "images/21-Buddha-Jayanti-12-Original.jpg"
+      }
+     ]
+    },
+    "22-Nature-Lessons.htm": {
+     "file": "22-Nature-Lessons.htm",
+     "title": "22 Learning from Nature",
+     "summary": "high-definition creative commons posters depicting Learning from Nature from The Autobiography of Ajahn Lee together with further information.",
+     "intro": "Drawing lessons from ascetics, a bear encounter, hiding chicks, climbing vines, and sleeping trees, Ajahn Lee explains how nature teaches mindfulness and inner calm. Honored with ecclesiastical titles, he spends the rains at Wat Asokaram, enters naval hospital care in late 1959, raises funds for beds, writes a booklet on relieving suffering, and reviews his decades of teaching.",
+     "items": [
+      {
+       "img": "images/22-Nature-Lessons-01-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-02-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-03-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-04-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-05-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-06-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-07-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-08-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-09-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-10-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-11-Original.jpg"
+      },
+      {
+       "img": "images/22-Nature-Lessons-12-Original.jpg"
       }
      ]
     }
