@@ -117,6 +117,24 @@ function siteCard(g0,last,o){
 }
 function sbCard(j){ const last=j.days[j.days.length-1]||{};
   return siteCard(j.sb,last,{k:'sb',name:'그림책 사이트',url:SBU,pagesTitle:'많이 연 그림책 화면'})+siteCard(j.ps,last,{k:'ps',name:'빠알리어 공부',url:PSU,pagesTitle:'많이 연 화면'}); }
+// 미얀마어 사이트(/my/, 2026-12-24) — 도서관과 같은 주소라 위 도서관 숫자에도 들어 있음
+const MYS={'':'첫 화면',book:'책 소개',read:'책 읽기',talk:'법문집으로 배우는 한국어',learn:'경전으로 배우는 한국어',lecture:'한국어 강의',textbook:'한국어 교재',temples:'한국의 미얀마 사원',search:'검색',mynotes:'내 서재',account:'로그인·회원 가입',font:'글꼴(저지) 안내'};
+function myCard(j){
+  const g=j.my; if(!g) return '';
+  const last=j.days[j.days.length-1]||{}, dT=Object.values(g.dev).reduce((a,b)=>a+b,0)||1, mx=Math.max(1,...j.days.map(d=>d.myviews||0)), md=s=>s.slice(5).replace('-','/');
+  const sec=k=>MYS[k]||k, h=t=>`<h2 style="font-size:15px;margin-top:14px">${t}</h2>`;
+  return `<div class="card" id="myCard"><h2>미얀마어 사이트 <span class="note" style="font-weight:400">(dhammadana.kr/my/)</span></h2>
+    <div class="kpi" style="margin:0"><div><b>${num(g.visitors)}</b><span>방문자 (기기 수)</span></div><div><b>${num(g.views)}</b><span>화면을 연 횟수</span></div>
+    <div><b>${num(last.myvisitors)}</b><span>오늘 방문자</span></div><div><b>${num(last.myviews)}</b><span>오늘 연 횟수</span></div></div>
+    ${!g.views?'<p class="note"><b>이 기간에는 기록이 없습니다.</b></p>':`${j.days.length>1?`${h('날짜별')}<div class="lg"><span><i style="background:var(--robe)"></i>방문자</span><span><i style="background:var(--robe-soft)"></i>연 횟수</span></div>
+      <div class="chart" style="height:110px">${j.days.map(d=>`<div class="c" title="${d.date} · 방문자 ${d.myvisitors||0} · 연 횟수 ${d.myviews||0}"><div class="v" style="height:${(d.myviews||0)/mx*100}%"></div><div class="u" style="height:${(d.myvisitors||0)/mx*100}%"></div></div>`).join('')}</div>
+      <div class="axis"><span>${md(j.days[0].date)}</span><span>${md(last.date)}</span></div>`:''}
+    <div class="two"><div>${h('메뉴마다 연 횟수')}${table(g.secs.map(([k,c])=>`<tr><td>${esc(sec(k))}</td><td class="n">${num(c)}</td></tr>`))}</div>
+      <div>${h('들어온 곳')}${table(g.refs.map(([r,c])=>`<tr><td>${esc(r)}</td><td class="n">${num(c)}</td></tr>`))}
+      ${h('기기 · 나라')}${table([...Object.entries(g.dev).map(([k,c])=>`<tr><td>${DEV[k]||esc(k)}</td><td class="n">${Math.round(c/dT*100)}%</td></tr>`),...g.ctry.map(([k,c])=>`<tr><td>${esc(CT[k]||ctName(k))}</td><td class="n">${num(c)}</td></tr>`)])}</div></div>
+    ${h('많이 연 화면')}${table(g.pages.map(([p,c,t])=>`<tr><td>${esc(sec(p.split('/')[2]||''))}${t.includes(' · ')?` — <span class="my-t" lang="my">${esc(t.replace(/ · [^·]*$/,''))}</span>`:''}<br><small><a href="${esc(p)}" target="_blank" rel="noopener">${esc(p)}</a></small></td><td class="n">${num(c)}</td></tr>`))}`}
+    <p class="note">도서관과 같은 주소 안에 있어 위 '방문자'와 아래 '많이 연 화면'에도 함께 들어 있고, 여기에는 미얀마어 화면만 따로 모아 보입니다. 연 횟수는 미얀마어 사이트를 연 때부터 모두 나오고, 방문자·들어온 곳·기기·나라는 2026년 12월 24일부터 셉니다. 관리자 화면에 들어간 적이 있는 기기는 저절로 빠집니다.</p></div>`;
+}
 function table(rows){ return rows.length?`<table>${rows.join('')}</table>`:'<p class="note">아직 기록이 없습니다.</p>'; }
 async function load(){
   drawRange(); $('#out').innerHTML='<p class="note" style="margin-top:16px">불러오는 중… (처음에는 조금 걸릴 수 있습니다)</p>';
@@ -142,6 +160,7 @@ async function load(){
     <div><b>${num(j.days[j.days.length-1].joined||0)}</b><span>오늘 가입</span></div></div>
     ${DAYS>1&&j.members.joined?`<p class="note" style="margin-top:10px">가입한 날: ${j.days.filter(d=>d.joined).reverse().map(d=>`${md(d.date)} ${d.joined}명`).join(' · ')}</p>`:''}
     <p class="note">'독서 기록 이어 보기' 회원(/account/)입니다. 탈퇴한 회원은 빠집니다. 아이디·이메일 같은 회원 정보는 여기에 보이지 않고, 가입한 날짜만 셉니다.${j.members.first?` 첫 회원 가입: ${esc(j.members.first)}.`:''}</p></div>`:''}
+  ${myCard(j)}
   ${sbCard(j)}
   ${j.days.length>1?`<div class="card"><h2>날짜별</h2><div class="lg"><span><i style="background:var(--robe)"></i>방문자</span><span><i style="background:var(--robe-soft)"></i>읽은 쪽 수</span></div>
     <div class="chart">${j.days.map(d=>`<div class="c" title="${d.date} · 방문자 ${d.visitors} · 읽은 쪽 ${R(d)}"><div class="v" style="height:${R(d)/mx*100}%"></div><div class="u" style="height:${d.visitors/mx*100}%"></div></div>`).join('')}</div>

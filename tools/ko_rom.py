@@ -24,7 +24,7 @@ def word(w):
     if o=='ㅇ':
       if c=='ㅇ': continue
       if c=='ㅎ': a[2]=''; continue
-      if c in ('ㄶ','ㅀ'): a[2]=SPLIT[c][0]; continue
+      if c in ('ㄶ','ㅀ'): a[2]=''; b[0]=SPLIT[c][0]; continue   # 잃어 [이러] ireo · 많아 [마나] mana
       if c in SPLIT: a[2],b[0]=SPLIT[c]
       else:
         if c in ('ㄷ','ㅌ') and b[1]==20: b[0]='ㅈ' if c=='ㄷ' else 'ㅊ'
@@ -54,6 +54,6 @@ def word(w):
       r+=on+JUNG[x[1]]+CO[cc]; prevl=(cc=='ㄹ')
     else: r+=x; prevl=False
   return r
-def rom(t): return re.sub(r'[가-힣]+',lambda m:word(m.group()),t)
+def rom(t): return re.sub(r'[가-힣]+',lambda m:word(m.group()).replace('ttt','tt'),t)   # 삿따 satta
 if __name__=='__main__':
   for t in ['내가 무엇을 하고 싶은지 분명하고 확실하게 알도록 하십시오.','그러면 하루해가 질 때마다 목표에 더 가까워져 있을 것입니다.','독립','신라','좋아요','많다','굳이','같이','읽다','닭이','앉아','국물','입니다','삶','설날','몰라요','젊은이']: print(rom(t))
