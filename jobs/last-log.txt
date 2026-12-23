@@ -1,51 +1,71 @@
-원본 못 받음 — 건너뜀: After-Awakening/01-03-After-Awakening images/01-03-After-Awakening-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/04-Tapussa-Bhallika images/04-Tapussa-Bhallika-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/05-Brahmas-Request images/05-Brahmas-Request-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/06-08-First-Teachings images/06-08-First-Teachings-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/10-11-Further-Attainments images/10-11-Further-Attainments-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/12-Yasas-Going-Forth images/12-Yasas-Going-Forth-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/13-14-Yasas-Parents images/13-14-Yasas-Parents-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/15-16-Yasas-Friends images/15-16-Yasas-Friends-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/20-Good-Group-of-Friends images/20-Good-Group-of-Friends-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/21-35-Miracles images/21-35-Miracles-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/36-38-Kassapa-Brothers images/36-38-Kassapa-Brothers-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/39-40-King-Bimbisara images/39-40-King-Bimbisara-01-Original.jpg
-원본 못 받음 — 건너뜀: After-Awakening/41-42-Sariputta-and-Others images/41-42-Sariputta-and-Others-01-Original.jpg
+After-Awakening 01-03-After-Awakening 14 장
+After-Awakening 04-Tapussa-Bhallika 11 장
+After-Awakening 05-Brahmas-Request 12 장
+After-Awakening 06-08-First-Teachings 15 장
+After-Awakening 10-11-Further-Attainments 12 장
+After-Awakening 12-Yasas-Going-Forth 11 장
+After-Awakening 13-14-Yasas-Parents 15 장
+After-Awakening 15-16-Yasas-Friends 11 장
+After-Awakening 20-Good-Group-of-Friends 10 장
+After-Awakening 21-35-Miracles 13 장
+After-Awakening 36-38-Kassapa-Brothers 15 장
+After-Awakening 39-40-King-Bimbisara 12 장
+After-Awakening 41-42-Sariputta-and-Others 13 장
+Dhammapada 04-11 14 장
+Dhammapada 05-02 15 장
+Dhammapada 05-03 15 장
+Dhammapada 05-04 13 장
+Mahasi 16-Indonesia 14 장
+Mahasi 17-Europe 12 장
+Mahasi 18-Foreigners 14 장
+Mahasi 19-Nepal 12 장
+Mahasi 20-Rangoon 10 장
+Mahasi 21-Passing 15 장
 자동 검수: 문제 의심 0 곳
-R2 에 올림: 47 개 / 한글판 이야기 522 편
+R2 에 올림: 643 개 / 한글판 이야기 532 편
 새 그림책: 올린 그림 0 장
-공개 주소 확인: 404 27150바이트
-내려받기 파일: 0 묶음 새로 만듦
-글로 보기: 522 이야기
-Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="yKAhpp7'
+공개 주소 확인: 200 1408435바이트
+이야기 After-Awakening/01-03-After-Awakening {'pdf': 17293203, 'zip': 17024178, 'n': 14}
+이야기 After-Awakening/04-Tapussa-Bhallika {'pdf': 12608046, 'zip': 12335064, 'n': 11}
+이야기 After-Awakening/05-Brahmas-Request {'pdf': 13028810, 'zip': 12757042, 'n': 12}
+이야기 After-Awakening/06-08-First-Teachings {'pdf': 16953035, 'zip': 16680285, 'n': 15}
+이야기 After-Awakening/10-11-Further-Attainments {'pdf': 12890487, 'zip': 12618350, 'n': 12}
+이야기 After-Awakening/12-Yasas-Going-Forth {'pdf': 13427080, 'zip': 13158384, 'n': 11}
+이야기 After-Awakening/13-14-Yasas-Parents {'pdf': 16410403, 'zip': 16139195, 'n': 15}
+이야기 After-Awakening/15-16-Yasas-Friends {'pdf': 11886329, 'zip': 11615279, 'n': 11}
+이야기 After-Awakening/20-Good-Group-of-Friends {'pdf': 13111088, 'zip': 12836396, 'n': 10}
+이야기 After-Awakening/21-35-Miracles {'pdf': 14545557, 'zip': 14270427, 'n': 13}
+이야기 After-Awakening/36-38-Kassapa-Brothers {'pdf': 18698759, 'zip': 18417159, 'n': 15}
+이야기 After-Awakening/39-40-King-Bimbisara {'pdf': 15442781, 'zip': 15163598, 'n': 12}
+이야기 After-Awakening/41-42-Sariputta-and-Others {'pdf': 12895425, 'zip': 12609226, 'n': 13}
+책 After-Awakening {'pdf': 185938375, 'pdfs': 18475644, 'zip': 185623676, 'stories': 13, 'n': 164}
+이야기 Dhammapada/04-11 {'pdf': 6954190, 'zip': 6672873, 'n': 14}
+이야기 Dhammapada/05-02 {'pdf': 9349606, 'zip': 9065356, 'n': 15}
+이야기 Dhammapada/05-03 {'pdf': 9182050, 'zip': 8906595, 'n': 15}
+이야기 Dhammapada/05-04 {'pdf': 7360077, 'zip': 7082715, 'n': 13}
+책 Dhammapada {'pdf': 366180208, 'pdfs': 49154634, 'zip': 365708508, 'stories': 48, 'n': 682}
+이야기 Mahasi/16-Indonesia {'pdf': 17470481, 'zip': 17193779, 'n': 14}
+이야기 Mahasi/17-Europe {'pdf': 16325155, 'zip': 16057457, 'n': 12}
+이야기 Mahasi/18-Foreigners {'pdf': 15619783, 'zip': 15346726, 'n': 14}
+이야기 Mahasi/19-Nepal {'pdf': 15016425, 'zip': 14749590, 'n': 12}
+이야기 Mahasi/20-Rangoon {'pdf': 13330823, 'zip': 13067910, 'n': 10}
+이야기 Mahasi/21-Passing {'pdf': 18546479, 'zip': 18285669, 'n': 15}
+책 Mahasi {'pdf': 294103674, 'pdfs': 30177398, 'zip': 293764923, 'stories': 21, 'n': 243}
+내려받기 파일: 26 묶음 새로 만듦
+글로 보기: 532 이야기
 18-Verses-2
-Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="jytfao6'
 08-Light-of-Asia
-Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="xJjrnGw'
 04-Kalavaliya-the-Treasurer
-Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="ZnDh88e'
 34-Woodpecker
-Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="b31APY4'
 20-The-Brahmin-Soma
-Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="4FpWaP9'
 29-30-Escape-from-Samsara
-Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="GJtDyKE'
 13-11
-Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="mTjhq/T'
 08-Last-Years
-Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="5fre3TR'
 5-The-Complete-Emancipation-of-the-Elders
-Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="5fxlIUt'
 22-Vasabha-to-Mahasena
-Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="7VaUHfI'
 SL-11-The-Great-Shrine
-Sasanavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="6Ll9S0c'
 08-10-Three-Countries
-Jataka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="idkZaBF'
 050-The-Kings-Stratagem
-Mahasi: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="Wg6JYPp'
 21-Passing
-Foremost-Laymen: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="PW75G7t'
-Foremost-Laymen : 세 장 연속 못 받아 이 책 미리보기는 멈춤
-Ajahn-Mun: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="ip4lgQa'
+10-Nakulapitu
 39-Relics-Transformed
