@@ -1,0 +1,674 @@
+[
+ {
+  "img": "images/08-Overcoming-Illness-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     51,
+     282,
+     200
+    ],
+    "ko": "내 명상은 말로 할 수 없는 평화 속에 깊어졌습니다. 몸의 불편은 모두 사라졌습니다. 밤이 깊으면 땅에 사는 천신들이 신비로운 기운에 이끌려 둘레의 숲에서 내 동굴로 모여들어 귀를 기울였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       48,
+       46,
+       301,
+       227
+      ],
+      "ko": "내 명상은 말로 할 수 없는\n평화 속에 깊어졌습니다.\n몸의 불편은 모두 사라졌습니다.\n밤이 깊으면 땅에 사는 천신들이\n신비로운 기운에 이끌려 둘레의\n숲에서 내 동굴로 모여들어\n귀를 기울였습니다.",
+      "align": "left"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     197,
+     251,
+     218
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     275,
+     171,
+     528,
+     278
+    ],
+    "ko": "한데에 앉아 부처님의 깊은 담마를 되새기니, 깊은 만족이 차올랐습니다. 궁극의 깨달음, 곧 괴로움의 완전한 소멸은 아직 앞에 있었지만, 내 길이 참되다는 것을 알았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.25,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       267,
+       160,
+       538,
+       288
+      ],
+      "ko": "한데에 앉아 부처님의 깊은 담마를\n되새기니, 깊은 만족이 차올랐습니다.\n궁극의 깨달음, 곧 괴로움의 완전한\n소멸은 아직 앞에 있었지만,\n내 길이 참되다는 것을 알았습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     283,
+     173,
+     528,
+     261
+    ],
+    "ko": "큰 원숭이 무리가 먹이를 찾아와 나의 고요가 깨졌습니다. 우두머리는 곧바로 나를 알아보았습니다. 의심에 차 잔뜩 긴장한 채 나뭇가지를 오가며, 사람이 있으니 위험하리라고 본능으로 짐작했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.0,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       269,
+       155,
+       555,
+       298
+      ],
+      "ko": "큰 원숭이 무리가 먹이를 찾아와\n나의 고요가 깨졌습니다. 우두머리는\n곧바로 나를 알아보았습니다. 의심에 차\n잔뜩 긴장한 채 나뭇가지를 오가며,\n사람이 있으니 위험하리라고\n본능으로 짐작했습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     301,
+     258,
+     512,
+     279
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     444,
+     67,
+     645,
+     86
+    ],
+    "ko": "그 불안을 느끼고, 나는 말없이 자애의 마음을 보냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       416,
+       55,
+       674,
+       113
+      ],
+      "ko": "그 불안을 느끼고, 나는 말없이\n자애의 마음을 보냈습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     424,
+     85,
+     665,
+     105
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     422,
+     112,
+     667,
+     173
+    ],
+    "ko": "나를 두려워하지 않아도 된다. 해치러 온 것이 아니라 담마를 닦으러 왔다. 마음껏 먹이를 찾으렴.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       416,
+       109,
+       675,
+       209
+      ],
+      "ko": "나를 두려워하지 않아도 된다.\n해치러 온 것이 아니라\n담마를 닦으러 왔다.\n마음껏 먹이를 찾으렴.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     186,
+     102,
+     226,
+     124
+    ],
+    "ko": "꼭",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 1,
+    "parts": [
+     {
+      "rect": [
+       178,
+       90,
+       234,
+       139
+      ],
+      "ko": "꼭",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     146,
+     201,
+     169
+    ],
+    "ko": "꼭",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 1,
+    "parts": [
+     {
+      "rect": [
+       152,
+       133,
+       208,
+       182
+      ],
+      "ko": "꼭",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     410,
+     62,
+     449,
+     83
+    ],
+    "ko": "꼭",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 1,
+    "parts": [
+     {
+      "rect": [
+       400,
+       48,
+       458,
+       98
+      ],
+      "ko": "꼭",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     84,
+     555,
+     104
+    ],
+    "ko": "꼭",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 1,
+    "parts": [
+     {
+      "rect": [
+       509,
+       69,
+       566,
+       118
+      ],
+      "ko": "꼭",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     413,
+     210,
+     489,
+     258
+    ],
+    "ko": "꼭",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 48,
+    "grow": 1,
+    "parts": [
+     {
+      "rect": [
+       406,
+       192,
+       507,
+       277
+      ],
+      "ko": "꼭",
+      "align": "center"
+     }
+    ],
+    "max": 52,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     486,
+     226,
+     502,
+     253
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 1,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     43,
+     322,
+     445,
+     402
+    ],
+    "ko": "우두머리는 순식간에 무리에게 달려가 외쳤습니다. “꼭, 서두르지 마! 위험해!” 다른 원숭이들도 바로 겁에 질려 “꼭, 꼭? 어디, 어디?” 다급한 소리가 온 숲에 울려 퍼졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       40,
+       310,
+       451,
+       410
+      ],
+      "ko": "우두머리는 순식간에 무리에게 달려가 외쳤습니다.\n“꼭, 서두르지 마! 위험해!”\n다른 원숭이들도 바로 겁에 질려 “꼭, 꼭? 어디, 어디?”\n다급한 소리가 온 숲에 울려 퍼졌습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     262,
+     246,
+     547,
+     293
+    ],
+    "ko": "우두머리는 이 가지에서 저 가지로 조심조심 뛰어 살금살금 살피러 왔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       253,
+       239,
+       560,
+       297
+      ],
+      "ko": "우두머리는 이 가지에서 저 가지로\n조심조심 뛰어 살금살금 살피러 왔습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     304,
+     557,
+     374
+    ],
+    "ko": "나는 꼼짝 않고 앉아, 내 뜻을 거듭 가늠하는 원숭이의 속마음을 말없이 읽었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.75,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       253,
+       304,
+       570,
+       371
+      ],
+      "ko": "나는 꼼짝 않고 앉아, 내 뜻을 거듭 가늠하는\n원숭이의 속마음을 말없이 읽었습니다.",
+      "align": "center"
+     }
+    ],
+    "max": 16.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     213,
+     336,
+     586,
+     406
+    ],
+    "ko": "내가 해치지 않음을 안 우두머리는 친구들에게 돌아갔습니다. “꼭, 가도 돼. 위험하지 않아.” 온 무리가 천천히 내려와, 더는 의심하지 않고 동굴 둘레에서 편안히 먹이를 찾았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 15.0,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       195,
+       321,
+       605,
+       420
+      ],
+      "ko": "내가 해치지 않음을 안 우두머리는 친구들에게 돌아갔습니다.\n“꼭, 가도 돼. 위험하지 않아.”\n온 무리가 천천히 내려와, 더는 의심하지 않고\n동굴 둘레에서 편안히 먹이를 찾았습니다.",
+      "align": "center"
+     }
+    ],
+    "max": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     96,
+     48,
+     315,
+     78
+    ],
+    "ko": "사람의 지각",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       88,
+       40,
+       323,
+       85
+      ],
+      "ko": "사람의 지각",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     461,
+     48,
+     725,
+     78
+    ],
+    "ko": "동물의 의식",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       456,
+       40,
+       730,
+       85
+      ],
+      "ko": "동물의 의식",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     309,
+     294,
+     336
+    ],
+    "ko": "그저 숲의 소음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       112,
+       302,
+       302,
+       341
+      ],
+      "ko": "그저 숲의 소음",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     309,
+     664,
+     336
+    ],
+    "ko": "정확한 뜻",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       512,
+       302,
+       672,
+       341
+      ],
+      "ko": "정확한 뜻",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     46,
+     368,
+     765,
+     408
+    ],
+    "ko": "사람에게 그 울음은 숲의 소음일 뿐이지만, 동물의 의식은 흘러 소리에 정확한 뜻을 불어넣습니다. 사람의 의식이 말을 빚듯 울음마다 분명한 뜻을 전합니다. 나는 한마디도 빠짐없이 알아들었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       29,
+       361,
+       774,
+       415
+      ],
+      "ko": "사람에게 그 울음은 숲의 소음일 뿐이지만, 동물의 의식은 흘러 소리에 정확한 뜻을 불어넣습니다.\n사람의 의식이 말을 빚듯 울음마다 분명한 뜻을 전합니다. 나는 한마디도 빠짐없이 알아들었습니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-Overcoming-Illness-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     99,
+     363,
+     702,
+     434
+    ],
+    "ko": "원숭이들이 본능적으로 겁먹는 것은 사람이 오랫동안 사냥해 왔기 때문입니다. 그러나 야생 동물은 스님들 곁에서 참된 안식처를 찾습니다. 동물도 우리와 같은 감정을 지니며, 하루하루 두려움 없이 살아갈 곳을 바랄 뿐입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19.5,
+    "grow": 4,
+    "parts": [
+     {
+      "rect": [
+       53,
+       355,
+       749,
+       442
+      ],
+      "ko": "원숭이들이 본능적으로 겁먹는 것은 사람이 오랫동안 사냥해 왔기 때문입니다.\n그러나 야생 동물은 스님들 곁에서 참된 안식처를 찾습니다. 동물도 우리와 같은\n감정을 지니며, 하루하루 두려움 없이 살아갈 곳을 바랄 뿐입니다.",
+      "align": "center"
+     }
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
