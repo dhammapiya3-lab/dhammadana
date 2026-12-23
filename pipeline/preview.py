@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from fetch_ocr import get, BASE
 cat = json.load(open("data/catalog.json", encoding="utf-8"))
 slug = sys.argv[1]; only = set(sys.argv[2:]); fails = 0
+BIG = set(open("jobs/review_big.txt").read().split()) if os.path.exists("jobs/review_big.txt") else set()
 for sf, st in cat["books"][slug]["stories"].items():
     if only and sf not in only: continue
     sid = sf.rsplit(".", 1)[0]
@@ -26,6 +27,8 @@ for sf, st in cat["books"][slug]["stories"].items():
                 print(slug, ": 세 장 연속 못 받아 이 책 미리보기는 멈춤", flush=True); sys.exit(0)
             continue
         fails = 0
+        if slug in BIG:  # 검수 대화용 큰 원본(1600px) — jobs/review_big.txt 에 적은 책만, 보관함에 있는 그림으로 (2026-12-24)
+            g = f"review/_big/{slug}/{sid}/{n:02d}.jpg"; os.makedirs(os.path.dirname(g), exist_ok=True); im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS).save(g, quality=92)
         im = im.resize((800, round(im.height * 800 / im.width)), Image.LANCZOS)
         o = f"review/{slug}/{sid}/{n:02d}.jpg"; os.makedirs(os.path.dirname(o), exist_ok=True); im.save(o, quality=80)
     print(sid, flush=True)
