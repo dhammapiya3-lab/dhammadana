@@ -30,7 +30,7 @@ export function lecturePages({ layout, T, UI, esc, MYD }) {
     const items = L.filter(x => x.no >= a.from && x.no < to).map(x => `<li><a href="/my/lecture/${x.no}/"><span class="tn">${MYD(x.no)}</span><span class="tt" lang="ko">${esc(x.title)}</span>${nPages(x.no) ? `<span class="tk lec-has">▶ ${T('lec_video')} · ${T('lec_has_book')}</span>` : `<span class="tk">▶ ${T('lec_video')}</span>`}</a></li>`).join('');
     return `<h2>${T(a.key)} <small lang="ko">${esc(a.ko)}</small></h2><ol class="toc lec-list">${items}</ol>`;
   }).join('\n');
-  pages['my/lecture/index.html'] = layout({ title: UI.ko_lecture.my, cls: 'lec-page', desc: UI.lec_desc.my, body: `<section class="hero"><div class="wrap"><h1>${T('ko_lecture')}</h1><p><span lang="ko">${esc(D.title)} (미얀마어판)</span></p><p>${T('lec_desc')}</p></div></section>
+  pages['my/lecture/index.html'] = layout({ title: UI.ko_lecture.my, cls: 'lec-page', desc: UI.lec_desc.my, lrb: 'lecture', body: `<section class="hero"><div class="wrap"><h1>${T('ko_lecture')}</h1><p><span lang="ko">${esc(D.title)} (미얀마어판)</span></p><p>${T('lec_desc')}</p></div></section>
 <div class="wrap lec-wrap">
 ${groups}
 <section class="lec-zip" aria-labelledby="lecZipH"><h2 id="lecZipH">${T('lec_zip_head')}</h2>
@@ -51,7 +51,7 @@ ${credit}
 <button type="button" class="lb-btn" data-lb="1" aria-label="${T('lec_next')}">›</button></div>
 <p class="muted small lb-keys">${T('lec_keys')}</p></div>` : `<div class="lec-book none"><p>${T('lec_book_soon')}</p></div>`;
     const nav = `<nav class="chnav" aria-label="${T('lesson_list')}">${i > 0 ? `<a href="/my/lecture/${L[i - 1].no}/" rel="prev">‹ ${T('prev_lesson')}</a>` : '<span></span>'}<a href="/my/lecture/">${T('lesson_list')}</a>${i < L.length - 1 ? `<a href="/my/lecture/${L[i + 1].no}/" rel="next">${T('next_lesson')} ›</a>` : '<span></span>'}</nav>`;
-    pages[`my/lecture/${x.no}/index.html`] = layout({ title: `${UI.lec_lesson.my.replace('{n}', MYD(x.no))} ${x.title} · ${UI.ko_lecture.my}`, cls: 'lec-page lec-one', body: `<div class="wrap lec-wrap lec-one">
+    pages[`my/lecture/${x.no}/index.html`] = layout({ title: `${UI.lec_lesson.my.replace('{n}', MYD(x.no))} ${x.title} · ${UI.ko_lecture.my}`, cls: 'lec-page lec-one', lr: { k: 'lecture', c: '', t: UI.ko_lecture.my, ko: '한국어 강의', s: `${UI.lec_lesson.my.replace('{n}', MYD(x.no))} ${x.title}`, p: `${MYD(x.no)} / ${MYD(L.length)}` }, body: `<div class="wrap lec-wrap lec-one">
 <div class="lec-top"><p class="lec-crumb"><a href="/my/lecture/">${T('ko_lecture')}</a> › ${T(a.key)}</p>${n ? `<span class="lec-lay" role="group" aria-label="${T('lec_lay')}"><button type="button" data-lay="side" aria-pressed="true">▥ ${T('lec_side')}</button><button type="button" data-lay="stack" aria-pressed="false">▤ ${T('lec_stack')}</button></span>` : ''}</div>
 <h1 class="lec-h"><span class="chn">${ltn(x.no)}</span> <span lang="ko">${esc(x.title)}</span></h1>
 <div class="lec-grid${n ? '' : ' nobook'}">

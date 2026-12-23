@@ -89,10 +89,18 @@
   const acc = () => ({ token: get('dd-acct') || '', id: get('dd-acct-id') || '' });
   const syncT = () => { try { return JSON.parse(get('dd-my-synct') || '{}'); } catch (e) { return {}; } };
   let sTimer = null, syncing = false, again = false;
-  function syncMark(k) {
+  // 이어서 배우기 — 교재마다 마지막으로 보던 곳 dd-my-pos-<교재>(서버 my-pos-<교재>), 교재마다 나중에 배운 쪽이 이김. 지우면 null
+  const PK = 'dd-my-pos-';
+  const posKeys = () => { const a = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(PK)) a.push(k.slice(3)); } } catch (e) {} return a; };
+  const posGet = k => { try { return JSON.parse(get(PK + k) || 'null'); } catch (e) { return null; } };
+  const posAll = pre => posKeys().map(k => posGet(k.slice(7))).filter(x => x && x.k && x.u && x.k.startsWith(pre || '')).sort((a, b) => (b.ts || 0) - (a.ts || 0));
+  const posSet = (k, v) => { set(PK + k, JSON.stringify(v)); syncMark('my-pos-' + k, v ? 15000 : 2000); };
+  let lrFlush = () => {};
+  function syncMark(k, ms) {
     const m = syncT(); m[k] = Date.now(); set('dd-my-synct', JSON.stringify(m));
     if (!acc().token) return;
-    clearTimeout(sTimer); sTimer = setTimeout(() => { sTimer = null; syncNow(); }, 2000);
+    if (ms > 2000 && sTimer) return;   // 보던 곳은 자주 바뀌므로 15초 모아서 (화면을 떠날 때는 바로)
+    clearTimeout(sTimer); sTimer = setTimeout(() => { sTimer = null; syncNow(); }, ms || 2000);
   }
   const itemKey = (k, x) => k === 'my-col-m' ? (x.lec + '\u0001' + x.ts + '\u0001' + x.text) : colKey(x);
   async function syncNow() {
@@ -102,6 +110,7 @@
       const m = syncT(), first = get('dd-my-synced') !== A.id, data = {};
       const loc = k => { try { return JSON.parse(get('dd-' + k) || '[]'); } catch (e) { return []; } };
       if (!first) SK.forEach(k => { if (m[k]) data[k] = { v: loc(k), t: m[k] }; });
+      if (!first) posKeys().forEach(k => { if (m[k]) data[k] = { v: posGet(k.slice(7)), t: m[k] }; });
       const body = JSON.stringify({ op: 'sync', token: A.token, data });
       const r = await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body, keepalive: new Blob([body]).size < 60000 });
       let j = {}; try { j = await r.json(); } catch (e) {}
@@ -118,6 +127,7 @@
           if (JSON.stringify(v) !== JSON.stringify(mine)) { set('dd-' + k, JSON.stringify(v)); changed = true; }
           mm[k] = add.length ? up[k].t : (sv ? sv.t : (mm[k] || 0));
         });
+        posKeys().forEach(k => { const x = j.data[k]; if (mm[k] && (!x || mm[k] > x.t)) up[k] = { v: posGet(k.slice(7)), t: mm[k] }; });
         if (Object.keys(up).length) await fetch('/api/account', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ op: 'sync', token: A.token, data: up }) });
         set('dd-my-synced', A.id);
       } else {
@@ -126,6 +136,10 @@
           const nv = JSON.stringify(x.v); if (get('dd-' + k) !== nv) { set('dd-' + k, nv); changed = true; } mm[k] = x.t;
         });
       }
+      Object.keys(j.data).forEach(k => {
+        const x = j.data[k]; if (!k.startsWith('my-pos-') || !x || !(x.t > (mm[k] || 0))) return;
+        const nv = JSON.stringify(x.v); if (get('dd-' + k) !== nv) { set('dd-' + k, nv); changed = true; } mm[k] = x.t;
+      });
       set('dd-my-synct', JSON.stringify(mm));
       if (changed) redraws.forEach(f => { try { f(); } catch (e) {} });
     } catch (e) {} finally { syncing = false; if (again) { again = false; syncNow(); } }
@@ -197,6 +211,7 @@
     draw();
   }
   document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible') lrFlush();
     if (!acc().token) return;
     if (document.visibilityState === 'visible') syncNow();
     else if (sTimer) { clearTimeout(sTimer); sTimer = null; syncNow(); }   // 떠날 때 남은 것을 바로 보냄
@@ -220,19 +235,93 @@
     const speakK = t => { const ss = window.speechSynthesis; ss.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.85; const v = ss.getVoices().find(x => /^ko/i.test(x.lang)); if (v) u.voice = v; ss.speak(u); };
     document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.km-say'); if (!b) return; e.preventDefault(); e.stopPropagation(); speakK(b.dataset.say.replace(/\n/g, ' ')); });
   }
+  // ── 이어서 배우기 (운영자 요청 2026-12-24) ── 다섯 곳(법문집·경전으로 배우는 한국어, 한국어 강의·교재, 책 읽기) 화면의 <main data-lr> 가 교재·과 이름을 알려 줌.
+  // 적는 때: 화면을 만진 뒤(넘기기·누르기·키) 1.2초, 또는 새로 연 화면에 5초 넘게 있을 때, 화면을 떠날 때. 주소 끝 ?r=1 로 열면 적어 둔 곳으로.
+  const LM = document.getElementById('main'), LRT = (() => { try { return JSON.parse(LM.dataset.lrt || '{}'); } catch (e) { return {}; } })();
+  const lrE = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const lrMd = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
+  const lrUrl = x => /^\/my\/[\w./-]+$/.test(x.u) ? (x.k === 'lecture' && x.i ? x.u + '#p=' + (+x.i) : x.u + '?r=1') : '/my/';
+  const lrHtml = x => {
+    const at = x.k === 'lecture' ? (x.i ? (LRT.lec_memo_pg || '').replace('{n}', lrMd(+x.i)) : '') : x.n ? (LRT.lr_sent || '').replace('{n}', lrMd(+x.n)) : '';
+    return '<div class="mn-t lr-i">' + (x.c ? '<p class="mn-src">' + lrE(x.c) + '</p>' : '') + '<p class="lr-t">' + lrE(x.t) + (x.ko ? ' <span lang="ko" class="muted small">' + lrE(x.ko) + '</span>' : '') + '</p>' +
+      '<p class="lr-s">' + lrE([[x.s, x.p ? '(' + x.p + ')' : ''].filter(Boolean).join(' '), at].filter(Boolean).join(' · ')) + ' <span class="mn-src">' + lrE(new Date(x.ts || 0).toLocaleDateString()) + '</span></p>' +
+      '<p class="btns lr-b"><a class="btn pri" href="' + lrE(lrUrl(x)) + '">' + lrE(/^book-/.test(x.k) ? LRT.lr_read : LRT.lr_go) + ' ›</a></p></div>';
+  };
+  if (LM && LM.dataset.lrb) {   // 목록 화면 맨 위 칸 — 가장 나중에 배운 것 하나
+    const box = document.createElement('div'); box.className = 'wrap lr-wrap';
+    const drawB = () => { const x = posAll(LM.dataset.lrb)[0]; box.hidden = !x; box.innerHTML = x ? '<section class="lr-box" aria-label="' + lrE(LRT.lr_last) + '"><p class="lr-h">' + lrE(LRT.lr_last) + '</p>' + lrHtml(x) + '</section>' : ''; };
+    const hero = LM.querySelector('.hero'), bh = LM.querySelector('.bk-head');
+    if (hero) hero.after(box); else if (bh) { box.className = 'lr-wrap'; bh.after(box); } else LM.prepend(box);
+    drawB(); redraws.push(drawB);
+  }
+  if (LM && LM.dataset.lr) {
+    const LR = JSON.parse(LM.dataset.lr), kind = LR.k.split('-')[0], path = location.pathname.replace(/\/?$/, '/');
+    const SEL = { talk: '.tl-sents > .tl-s', learn: '#kmLesson h2, #kmLesson .km-v, #kmLesson .km-s, #kmLesson .km-g, #kmLesson .km-st', tb: '.tb-body > *', book: '.chap .blk' }[kind];
+    const els = () => SEL ? [...LM.querySelectorAll(SEL)] : [];
+    const line = () => { const b = LM.querySelector('.rbar'); return (b ? Math.max(0, b.getBoundingClientRect().bottom) : 0) + 16; };
+    const snip = el => el.textContent.replace(/\s+/g, '').slice(0, 40);
+    let touched = false, tm = null;
+    const now = () => {   // 화면 맨 위(위 막대 아래) 줄을 지난 마지막 문장·문단
+      if (kind === 'lecture') { const c = document.getElementById('lbCur'); return { i: c ? +c.textContent || 0 : 0 }; }
+      const a = els(), y = line() + 8; let i = -1;
+      a.forEach((el, j) => { const r = el.getBoundingClientRect(); if ((r.width || r.height) && r.top <= y) i = j; });
+      return i < 0 ? { i: -1 } : { i, x: snip(a[i]), ...(kind === 'talk' ? { n: i + 1 } : {}) };
+    };
+    const save = () => {
+      clearTimeout(tm); tm = null;
+      if (kind === 'learn' && !els().length) return;   // 과 내용을 아직 못 받음
+      const w = now(), old = posGet(LR.k); if (old && old.u === path && old.i === w.i && old.x === w.x) return;
+      const h = kind === 'learn' ? LM.querySelector('.km-tmy') : null;
+      posSet(LR.k, { ...LR, ...(h ? { s: h.textContent.trim() } : {}), u: path, ...w, ts: Date.now() });
+    };
+    const soon = () => { touched = true; clearTimeout(tm); tm = setTimeout(save, 1200); };
+    ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(e => addEventListener(e, soon, { passive: true }));
+    addEventListener('scroll', () => { if (touched) soon(); }, { passive: true });
+    lrFlush = () => { if (tm) save(); };
+    // 새로 고침·브라우저가 되살린 옛 화면이 더 새 자리를 덮지 않게, 새로 찾아온 화면만 5초 뒤에 적음
+    const nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    if (!nav || nav.type === 'navigate') setTimeout(() => { if (!touched && document.visibilityState === 'visible') save(); }, 5000);
+    if (/[?&]r=1\b/.test(location.search)) {
+      const P = posGet(LR.k);
+      try { history.replaceState(history.state, '', path + location.hash); } catch (e) {}
+      if (P && P.u === path && P.i >= 0 && SEL) {
+        const t0 = Date.now(); let el = null, ok = 0;
+        // 교재가 고쳐져 순번이 밀렸으면 첫머리 글이 같은 가장 가까운 곳
+        const find = () => { const a = els(), e = a[P.i]; if (!P.x || (e && snip(e) === P.x)) return e; return a.map((z, j) => [Math.abs(j - P.i), z]).filter(z => snip(z[1]) === P.x).sort((p, q) => p[0] - q[0]).map(z => z[1])[0] || e; };
+        const step = () => {   // 글꼴·그림·과 내용이 늦게 와도 자리를 다시 맞춤, 직접 넘기면 그만
+          if (touched || Date.now() - t0 > 15000) return;
+          const e = find();
+          if (e && e.getClientRects().length) {
+            if (e !== el) {
+              if (el) el.classList.remove('q-at');
+              el = e; ok = Date.now(); e.classList.add('q-at'); setTimeout(() => e.classList.remove('q-at'), 6000);
+              if (!e.hasAttribute('tabindex')) e.setAttribute('tabindex', '-1'); try { e.focus({ preventScroll: true }); } catch (x) {}
+            }
+            const d = e.getBoundingClientRect().top - line(); if (Math.abs(d) > 3) scrollBy({ top: d, behavior: 'instant' });
+            if (Date.now() - ok > 4000) return;
+          }
+          setTimeout(step, 120);
+        };
+        step();
+      }
+    }
+  }
   const mn = document.getElementById('myNotes');
   if (mn) {
     const list = document.getElementById('mnList'), esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-    let tab = 's';
+    let tab = posAll().length ? 'r' : 's';
     const draw = () => {
       mn.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
       ['s', 'w', 'm'].forEach(t => { const n = mn.querySelector('[data-n="' + t + '"]'); if (n) n.textContent = '(' + colGet(t).length + ')'; });
+      { const P = posAll(), n = mn.querySelector('[data-n="r"]'); if (n) n.textContent = '(' + P.length + ')';
+        if (tab === 'r') { list.innerHTML = P.length ? P.map(x => '<div class="mn-item">' + lrHtml(x) + '<button type="button" data-pdel="' + esc(x.k) + '" aria-label="' + esc(LRT.mn_del + ': ' + x.t) + '">' + esc(LRT.mn_del) + '</button></div>').join('') : '<p class="muted">' + esc(LRT.lr_empty) + '</p>'; return; } }
       const a = colGet(tab), md = n => String(n).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
       if (tab === 'm') { list.innerHTML = a.length ? a.map((x, i) => '<div class="mn-item"><div class="mn-t"><p class="mn-memo">' + esc(x.text) + '</p><a class="mn-src" href="' + esc(x.url) + '">' + esc(x.src) + (x.pg ? ' · ' + esc(mn.dataset.pg.replace('{n}', md(x.pg))) : '') + '</a> <span class="mn-src">' + esc(new Date(x.ts).toLocaleDateString()) + '</span></div><button type="button" data-del="' + i + '">' + esc(mn.dataset.del) + '</button></div>').join('') : '<p class="muted">' + esc(mn.dataset.mempty) + '</p>'; return; }
       list.innerHTML = a.length ? a.map((x, i) => '<div class="mn-item"><div class="mn-t">' + (tab === 's' ? '<p style="margin:0">' + esc(x.my) + '</p><p lang="ko" style="margin:2px 0">' + esc(x.ko) + '</p>' : '<p style="margin:0"><b lang="ko">' + esc(x.ko) + '</b> — ' + esc(x.my) + '</p>') + '<a class="mn-src" href="' + esc(x.url) + '">' + esc(x.src) + '</a></div><button type="button" data-del="' + i + '">' + esc(mn.dataset.del) + '</button></div>').join('') : '<p class="muted">' + esc(mn.dataset.empty) + '</p>';
     };
     mn.addEventListener('click', e => {
       const tb = e.target.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; draw(); return; }
+      const pd = e.target.closest('[data-pdel]'); if (pd) { posSet(pd.dataset.pdel, null); draw(); return; }
       const d = e.target.closest('[data-del]'); if (d) { const a = colGet(tab); a.splice(+d.dataset.del, 1); colSet(tab, a); draw(); }
     });
     if (location.hash === '#m') tab = 'm';

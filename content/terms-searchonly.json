@@ -447,50 +447,52 @@
     "히나나마",
     "아와깐나까"
   ],
-  "ajahnmun": [
-    "아잔 문",
-    "Ajahn Mun",
-    "Bhūridatta",
-    "부리닷따"
+  "ariyasaṅgha": [
+    "ariya saṅgha",
+    "ariya-saṇgha",
+    "아리야상가"
   ],
-  "ajahnchah": [
-    "Ajahn Chah",
-    "아잔 차 스님"
+  "sammutisaṅgha": [
+    "sammuti-saṇgha",
+    "삼무띠 상가"
   ],
-  "ajahnlee": [
-    "Ajahn Lee"
+  "nidhikaṇḍasutta": [
+    "니디깐다 숫따",
+    "재보(財寶)의 축적",
+    "Nidhikaṇḍa"
   ],
-  "ajahnsao": [
-    "Ajahn Sao",
-    "깐따실로"
+  "khamāpana": [
+    "Khamāpanākamma",
+    "카마빠나"
   ],
-  "ajahnmahabua": [
-    "아잔 마하부와",
-    "Ajahn Maha Bua",
-    "루앙따 마하부와"
+  "paṃsukūlagāthā": [
+    "Paṃsukula gāthā",
+    "빰수꿀라 가타",
+    "빵수꿀라 가타"
   ],
-  "dipama": [
-    "Dipa Ma",
-    "나니 발라 바루아",
-    "빛의 어머니"
+  "ṭhānāṭhānañāṇa": [
+    "Ṭhānaṭhānakosalla ñāṇa",
+    "타나타나 냐나",
+    "타나타나냐나"
   ],
-  "munindra": [
-    "Munindra"
+  "jhānavimokkhasamādhisamāpattiñāṇa": [
+    "jhānavimokkhasamādhi ñāṇa",
+    "자나위목카사마디사마빳띠 냐나"
   ],
-  "watnongpahpong": [
-    "왓 농 빠퐁",
-    "Wat Pah Pong",
-    "Wat Nong Pah Pong",
-    "왓 빠 나나찻",
-    "Wat Pah Nanachat"
+  "dibbacakkhu": [
+    "catupapata ñāṇa",
+    "짜뚜빠빠따냐나"
   ],
-  "maechi": [
-    "Maechi",
-    "mae chi",
-    "แม่ชี"
+  "mahasisayadaw": [
+    "소바나 존자"
   ],
-  "mahasicenter": [
-    "Thathana Yeiktha",
-    "사사나 예익따"
+  "sudhammatthera": [
+    "Sudhamma",
+    "수담마 테라"
+  ],
+  "dhutaṅga": [
+    "뚜동",
+    "ธุดงค์",
+    "thudong"
   ]
 }
