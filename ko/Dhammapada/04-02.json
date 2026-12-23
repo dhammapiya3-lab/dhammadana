@@ -1,0 +1,695 @@
+[
+ {
+  "img": "images/Dhp-a-04-02-Mirage-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     98,
+     64,
+     702,
+     109
+    ],
+    "ko": "이 몸이 물거품과 같다고 알고",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "grow": 3,
+    "thr": 60,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     174,
+     116,
+     626,
+     148
+    ],
+    "ko": "아지랑이를 관한 장로 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     544,
+     134,
+     788,
+     226
+    ],
+    "ko": "부지런히 수행하던\n한 비구가 어려운\n벽에 부딪혔습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     544,
+     232,
+     790,
+     352
+    ],
+    "ko": "한 비구가 온 힘을 다해 정진했지만\n아라한과를 얻을 수 없었습니다.\n다른 방법이 필요하다고 여긴 그는\n숲 어귀로 돌아가 스승께\n새로운 지도를 받기로 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     26,
+     366,
+     724,
+     405
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     26,
+     364,
+     724,
+     398
+    ],
+    "ko": "길에서 세상은 그에게 일렁이는 환영을 보여 주었습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     26,
+     398,
+     774,
+     449
+    ],
+    "ko": "길을 가던 그는 더운 철에 흔히 생기는 아지랑이를 보았습니다. 멀리서는 실체가 있는\n진짜처럼 보였지만, 실은 거기에 없는 것이 그려 낸 완벽한 모습이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     544,
+     128,
+     790,
+     228
+    ],
+    "ko": "다가가자\n환영은 사라지고\n깊은 진리가 드러났습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     544,
+     232,
+     790,
+     342
+    ],
+    "ko": "“더운 철에 보이는 이 아지랑이가\n멀리 있는 이에게는 실체처럼 보이나\n가까이 다가가면 사라지듯이,\n이 존재도 일어나고 사라지는 것이기에\n그와 같이 실체가 없다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     544,
+     346,
+     790,
+     412
+    ],
+    "ko": "그는 이 통찰에 마음을 굳게 두고\n아지랑이를 명상주제로 삼았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     26,
+     344,
+     272,
+     375
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     26,
+     374,
+     392,
+     406
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     26,
+     338,
+     330,
+     396
+    ],
+    "ko": "길에 지친 그는\n아찌라와띠 강가에서 쉬었습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "grow": 2,
+    "thr": 60,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     26,
+     396,
+     520,
+     449
+    ],
+    "ko": "시원한 물에 몸을 씻고 폭포 가까운 나무 그늘에 앉았습니다.\n마음은 여전히 물질의 본성을 관하고 있었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     518,
+     22,
+     546,
+     52
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     545,
+     22,
+     790,
+     114
+    ],
+    "ko": "세찬 물살 속에서\n새로운 가르침이\n일어났다 터졌습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     545,
+     118,
+     790,
+     214
+    ],
+    "ko": "그는 앉아서, 물이 바위에 부딪치는\n힘으로 큰 거품 덩이들이 솟는 것을\n지켜보았습니다. 거품은 문득 나타나\n한껏 부풀었다가 이내 사라졌습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     412,
+     246,
+     606,
+     332
+    ],
+    "ko": "거품의 생애에서\n모든 것의 생애를\n보았습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     336,
+     614,
+     394
+    ],
+    "ko": "“이 존재도 이와 같이\n생겨나고, 이와 같이 터진다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     412,
+     394,
+     616,
+     446
+    ],
+    "ko": "이 통찰은 명상을 붙드는\n두 번째 닻이 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     108,
+     312,
+     210
+    ],
+    "ko": "스승께서는 향실에서\n장로의 마음이\n무르익는 것을 보셨습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     218,
+     318,
+     356
+    ],
+    "ko": "향실에 앉아 계시던 스승께서는\n비구의 향상을 아시고,\n그의 이해를 확고히 해 줄 때가\n되었음을 아셨습니다.\n비구가 얻은 두 가지 통찰이\n완전한 해탈의 토대임을 아셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     226,
+     74,
+     574,
+     138
+    ],
+    "ko": "부처님의 음성이 청정한 담마의\n게송으로 먼 곳까지 이르렀습니다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "grow": 5,
+    "smooth": 25,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     254,
+     294,
+     550,
+     384
+    ],
+    "ko": "이 몸이 물거품과 같다고 알고,\n아지랑이 같은 성질임을 깨달은 이는,\n마라의 꽃화살을 끊고서\n죽음의 왕이 보지 못하는 곳으로 가리라.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 3,
+    "thr": 60,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     86,
+     28,
+     714,
+     74
+    ],
+    "ko": "게송은 먼저 비구 스스로 깨달은 것을 확인해 줍니다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     316,
+     350,
+     386
+    ],
+    "ko": "“이 몸이 물거품과\n같다고 알고…”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     46,
+     390,
+     354,
+     442
+    ],
+    "ko": "— 부서지기 쉽고 한순간뿐이며\n일어나고 사라지는 본성을 아는 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     456,
+     316,
+     742,
+     386
+    ],
+    "ko": "“…아지랑이 같은\n성질임을 깨달은 이는,”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     444,
+     390,
+     756,
+     442
+    ],
+    "ko": "— 실체처럼 보이는 그 모습이 환영이며\n고유한 본질이 비어 있음을 보는 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     446,
+     38,
+     760,
+     112
+    ],
+    "ko": "이 분명한 봄이\n모든 위험을 넘어서는 열쇠입니다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     460,
+     140,
+     740,
+     212
+    ],
+    "ko": "“…마라의 꽃화살을\n끊고서”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     446,
+     212,
+     762,
+     284
+    ],
+    "ko": "— 이렇게 이해하면\n유혹과 집착의 꾐은 힘을 잃습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     448,
+     316,
+     756,
+     388
+    ],
+    "ko": "“죽음의 왕이 보지 못하는\n곳으로 가리라.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     432,
+     390,
+     772,
+     442
+    ],
+    "ko": "— 몸의 참된 본성을 봄으로써\n죽음의 두려움과 죽음이라는 끝을 넘어섭니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     503,
+     48,
+     780,
+     116
+    ],
+    "ko": "게송이 끝나자\n애써 온 싸움도 그쳤습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     503,
+     118,
+     790,
+     210
+    ],
+    "ko": "그 순간 장로는 마지막 목표인 아라한과를\n온전한 무애해와 함께 얻었습니다.\n좌절에서 시작된 여정은\n완전한 평화로 끝났습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-02-Mirage-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     38,
+     16,
+     350,
+     72
+    ],
+    "ko": "찾아낸 지혜로 세상을 보며\n그는 돌아왔습니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     74,
+     350,
+     122
+    ],
+    "ko": "“…스승의 황금빛 몸을 찬탄하고\n칭송하고 예경하며 돌아왔다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     38,
+     122,
+     400,
+     146
+    ],
+    "ko": "게송 46, Marīcikammaṭṭhānikattherassa Vatthu",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 12,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
