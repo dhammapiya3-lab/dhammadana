@@ -1,0 +1,514 @@
+[
+ {
+  "img": "images/10-In-the-Forests-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      144,
+      51,
+      658,
+      98
+     ],
+     [
+      141,
+      102,
+      661,
+      147
+     ]
+    ],
+    "rect": [
+     141,
+     51,
+     661,
+     147
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     37,
+     666,
+     94
+    ],
+    "ko": "아잔 리의 숲속 여정",
+    "align": "center",
+    "em": 36,
+    "dark": false,
+    "fs": 37.8,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     120,
+     93,
+     680,
+     152
+    ],
+    "ko": "큰물과 도둑 마을, 정치의 올가미, 사람 손 닿지 않은 깊은 숲을\n굳센 마음으로 헤쳐 간 길의 그림 연대기",
+    "align": "center",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-In-the-Forests-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      61,
+      312,
+      147
+     ],
+     [
+      62,
+      157,
+      304,
+      242
+     ]
+    ],
+    "rect": [
+     61,
+     61,
+     312,
+     242
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     48,
+     352,
+     145
+    ],
+    "ko": "반따크로에서\n겪은 고난",
+    "align": "left",
+    "em": 33,
+    "dark": false,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     64,
+     142,
+     368,
+     267
+    ],
+    "ko": "깊은 산속 개울가의 낡은 정자에서\n아잔 리와 동행들은 우기를 견뎠습니다.\n갑작스러운 큰물이 일곱 번이나 덮쳐,\n스님들은 차오르는 물을 피해\n서까래 위에서 자야 했습니다.",
+    "align": "left",
+    "em": 17.25,
+    "dark": false,
+    "fs": 18.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-In-the-Forests-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      197,
+      48,
+      621,
+      93
+     ],
+     [
+      227,
+      98,
+      574,
+      181
+     ]
+    ],
+    "rect": [
+     197,
+     48,
+     621,
+     181
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     24,
+     624,
+     78
+    ],
+    "ko": "도둑 마을을 바로잡다",
+    "align": "center",
+    "em": 34,
+    "dark": false,
+    "fs": 35.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     78,
+     595,
+     199
+    ],
+    "ko": "마을은 독을 만드는 이들과 소도둑에\n시달렸습니다. 아잔 리는 꾸준히 가르쳐, 해로운\n삶을 버리도록 이끌었습니다. 마침내 많은 마을\n사람이 독 만들기와 큰 짐승 죽이기를\n그만두고, 덕 있는 삶을 받아들였습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-In-the-Forests-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      50,
+      642,
+      93
+     ],
+     [
+      243,
+      98,
+      557,
+      181
+     ]
+    ],
+    "rect": [
+     160,
+     50,
+     642,
+     181
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     24,
+     642,
+     79
+    ],
+    "ko": "제도의 목줄을 벗어나",
+    "align": "center",
+    "em": 34,
+    "dark": false,
+    "fs": 35.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     221,
+     76,
+     584,
+     198
+    ],
+    "ko": "가르침의 성과가 도지사의 귀에 들어갔습니다.\n도지사는 아잔 리를 붙들어 두고 도둑 떼를\n없애려 했습니다. 정치에 얽힐 위험을\n알아차린 아잔 리는, 목줄이 채워지기 전에\n숲으로 벗어나기로 말없이 마음먹었습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-In-the-Forests-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      200,
+      50,
+      602,
+      91
+     ],
+     [
+      221,
+      98,
+      581,
+      165
+     ]
+    ],
+    "rect": [
+     200,
+     50,
+     602,
+     165
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     25,
+     610,
+     80
+    ],
+    "ko": "원시림에서 길을 잃다",
+    "align": "center",
+    "em": 34,
+    "dark": true,
+    "fs": 35.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     79,
+     602,
+     180
+    ],
+    "ko": "사깨오 근처에서 홀로 지낼 곳을 찾아\n스님들은 밤새 걸었습니다. 어둡고 빽빽한 원시림에서\n방향을 완전히 잃고 새벽까지 걸었지만,\n와 보니 바로 처음 떠난 그 자리였습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": true,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-In-the-Forests-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      525,
+      102,
+      739,
+      234
+     ],
+     [
+      528,
+      245,
+      738,
+      349
+     ]
+    ],
+    "rect": [
+     525,
+     102,
+     739,
+     349
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     512,
+     91,
+     754,
+     235
+    ],
+    "ko": "짐승들 곁에서\n명상하다",
+    "align": "center",
+    "em": 32,
+    "dark": false,
+    "fs": 33.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     531,
+     233,
+     762,
+     400
+    ],
+    "ko": "그들은 호랑이와 곰과\n코끼리에 둘러싸인 외딴 은신처,\n차깐 동굴로 물러났습니다.\n깊고 고요한 밤, 아잔 리는\n명상하며 앉아, 들코끼리가\n어둠 속에서 나뭇가지 꺾는\n소리를 들었습니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-In-the-Forests-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      149,
+      110,
+      370,
+      190
+     ],
+     [
+      152,
+      195,
+      366,
+      291
+     ]
+    ],
+    "rect": [
+     149,
+     110,
+     370,
+     291
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     152,
+     93,
+     384,
+     189
+    ],
+    "ko": "거대한 숲을\n가로질러",
+    "align": "left",
+    "em": 33,
+    "dark": true,
+    "fs": 34.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     154,
+     178,
+     408,
+     322
+    ],
+    "ko": "동굴을 떠난 그들은 사람이\n살지 않는 칠십 킬로미터의\n드넓은 거친 자연으로 들어갔습니다.\n이틀 밤낮을 인간 세상과 완전히\n끊긴 채, 깊은 숲 한가운데\n하늘을 지붕 삼아 잤습니다.",
+    "align": "left",
+    "em": 15.5,
+    "dark": true,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-In-the-Forests-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      243,
+      67,
+      616,
+      109
+     ],
+     [
+      258,
+      112,
+      531,
+      184
+     ]
+    ],
+    "rect": [
+     243,
+     67,
+     616,
+     184
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     31,
+     621,
+     85
+    ],
+    "ko": "짠타부리에 닿다",
+    "align": "center",
+    "em": 34,
+    "dark": false,
+    "fs": 35.7,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     82,
+     560,
+     218
+    ],
+    "ko": "숲을 나온 그들은 죄의 연못 산을 돌아\n클룽군에 이르렀습니다. 고된 여정은\n기쁜 소식으로 끝났습니다. 믿음직한\n전직 관리가 물러나 이곳에 살고 있어,\n거친 자연을 지나온 그들에게 평화로운\n의지처가 되어 주었습니다.",
+    "align": "left",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
