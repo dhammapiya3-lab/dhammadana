@@ -251,8 +251,11 @@ for (const [k, v] of Object.entries(TEXTS)) put(`t/${k}.json`, JSON.stringify(v)
 // 한글 그림과 '글로 보기' 글이 준비된 이야기만 — 새 이야기는 저절로 더해짐. 책을 넓힐 때는 SIMPLE_BOOKS 에 책 이름을 더함(지금은 새로 그린 자따까만 시험).
 // 그림 해설: data/scene/<책>/<이야기>.json = 장마다 한두 문장의 배열(보이는 것만, 글과 겹치지 않게). 장 수가 글과 다르면 싣지 않고 경고. 파일이 없으면 도서관에 해설 줄이 안 보임.
 { const SIMPLE_BOOKS = ['New-Jataka'];
+  // 해설을 쓴(다시 본) 때의 그림 판 번호(stamp.json 값) — 그 뒤 그림이 바뀌었으면 빌드 기록에 경고 (운영자 요청, 2026-12-24)
+  const SEEN = (() => { try { return rd('scene/_stamp.json'); } catch (e) { return {}; } })();
   const scene = (key, n) => { const f = path.join(ROOT, 'data', 'scene', key + '.json'); if (!fs.existsSync(f)) return 0;
     const L = JSON.parse(fs.readFileSync(f, 'utf8')); if (L.length !== n || L.some(x => !x)) { console.warn('그림 해설 장 수가 글과 다름:', key, L.length, n); return 0; }
+    if (SEEN[key] !== STAMP[key]) console.warn('그림이 바뀐 뒤 해설을 다시 보지 않음:', key, '— 그림과 맞춰 보고 data/scene/_stamp.json 을', STAMP[key], '로');
     put(`scene/${key}.json`, JSON.stringify(L)); return 1; };
   const cats = KO.tiers.flatMap(t => t.sections.map(([name, bs]) => ({ name: name || t.name, books: bs.filter(b => SIMPLE_BOOKS.includes(b) && PUB.has(b)).map(slug => ({ slug, title: bookInfo(slug).title, sub: bookInfo(slug).sub,
     stories: CAT.books[slug].toc.filter(x => x.story).map(x => CAT.books[slug].stories[x.story]).map(s => ({ s, id: sid(s.file), k: `${slug}/${sid(s.file)}` })).filter(x => READY[x.k] && (TEXTS[x.k] || []).length)
