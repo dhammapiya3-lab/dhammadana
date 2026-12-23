@@ -1,0 +1,532 @@
+[
+ {
+  "img": "images/Dhp-a-06-10-Listening-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     5,
+     314,
+     45
+    ],
+    "ko": "저 언덕에 이르는 이는 적다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      37,
+      37,
+      304,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     42,
+     314,
+     152
+    ],
+    "ko": "사왓티의 어느 거리에 사는\n사람들이 한뜻으로 모였습니다.\n그들은 함께 보시를 올리고,\n어둠 속에서 지혜를 구하며 밤새\n담마를 듣기로 마음먹었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      37,
+      78,
+      309,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     43,
+     680,
+     94
+    ],
+    "ko": "보이지 않는 흐름",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      224,
+      45,
+      576,
+      93
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     101,
+     736,
+     176
+    ],
+    "ko": "마음은 굳게 먹었지만 그 밤은 쉽지 않았습니다. 어떤 이들은 감각적 욕망에 사로잡혀\n집으로 돌아갔습니다. 다른 이들은 성냄에 붙들렸습니다. 많은 이가 해태와 혼침에 빠져\n앉은 자리에서 꾸벅꾸벅 조느라 가르침을 듣지 못했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      112,
+      102,
+      690,
+      173
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     43,
+     680,
+     94
+    ],
+    "ko": "지새우지 못한 밤",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      269,
+      45,
+      531,
+      93
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     101,
+     736,
+     176
+    ],
+    "ko": "한뜻으로 시작한 모임은 이어지지 못했습니다.\n이런 마음속 장애에 짓눌린 사람들은 밤새도록 담마를 듣지 못하고\n하나둘 집으로 돌아갔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      112,
+      102,
+      690,
+      173
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     43,
+     680,
+     94
+    ],
+    "ko": "이튿날 아침의 물음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      206,
+      45,
+      592,
+      98
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     101,
+     736,
+     176
+    ],
+    "ko": "이튿날 비구들이 그 일을 들었습니다. 그들은 설법당에 모여\n무슨 일이 있었는지 이야기하며, 듣고자 했던 그 많은 이가\n어째서 듣지 못했는지 물었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      112,
+      102,
+      690,
+      173
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     43,
+     680,
+     94
+    ],
+    "ko": "스승께서 오시다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      237,
+      45,
+      563,
+      93
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     101,
+     736,
+     176
+    ],
+    "ko": "비구들이 이야기하고 있을 때 스승께서 설법당에 들어오셨습니다. 스승께서 물으셨습니다.\n“비구들이여, 지금 무슨 이야기를 하며 앉아 있는가?”\n비구들이 말씀드리자, 스승께서는 그 일에 관해 가르침을 펴려 하셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      112,
+      102,
+      690,
+      173
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     26,
+     680,
+     75
+    ],
+    "ko": "존재의 두 기슭",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      206,
+      29,
+      594,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     82,
+     736,
+     155
+    ],
+    "ko": "부처님께서 설명하셨습니다. “비구들이여, 이 세상의 중생들은 대부분 존재에 매여 있고,\n존재의 영역에 집착하며 살아간다. 저 언덕에 이르는 이들은 수가 적다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      112,
+      83,
+      690,
+      152
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     440,
+     48,
+     776,
+     93
+    ],
+    "ko": "대부분은 기슭을 따라 달린다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      436,
+      50,
+      778,
+      93
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     163,
+     776,
+     253
+    ],
+    "ko": "“사람들 가운데 저 언덕에\n이르는 이들은 적고\n그 밖의 사람들은 이쪽 기슭을\n따라 달릴 뿐이다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      448,
+      162,
+      765,
+      211
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     24,
+     22,
+     368,
+     99
+    ],
+    "ko": "죽음의 영역을\n건너는 이들",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      56,
+      21,
+      344,
+      99
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     6,
+     251,
+     378,
+     416
+    ],
+    "ko": "“사람들 가운데 저 언덕에 이르는 이들은 적고\n그 밖의 사람들은 이쪽 기슭을 따라 달릴 뿐이다.\n그러나 바르게 설해진 담마에서\n담마를 따라 사는 이들,\n그들은 건너기 몹시 어려운 죽음의 영역을 건너\n저 언덕에 이를 것이다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16.5,
+    "wipe": [
+     [
+      16,
+      254,
+      352,
+      389
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     61,
+     90,
+     400,
+     194
+    ],
+    "ko": "저 언덕으로\n가는 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      53,
+      94,
+      330,
+      194
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     61,
+     206,
+     419,
+     360
+    ],
+    "ko": "사람들 가운데 저 언덕에 이르는 이들은 적고\n그 밖의 사람들은 이쪽 기슭을 따라 달릴 뿐이다.\n그러나 바르게 설해진 담마에서\n담마를 따라 사는 이들,\n그들은 건너기 몹시 어려운 죽음의 영역을 건너\n저 언덕에 이를 것이다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      53,
+      210,
+      365,
+      341
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-10-Listening-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     61,
+     90,
+     400,
+     194
+    ],
+    "ko": "이해가\n맺은 열매",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      53,
+      94,
+      339,
+      197
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     61,
+     197,
+     419,
+     322
+    ],
+    "ko": "가르침이 끝나자, 듣고 있던 많은 비구가\n수다원과 등을 얻었습니다. 길을 분명하게\n설명해 주신 덕분에 그들은 스스로 건너는 데\n필요한 통찰을 얻었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      53,
+      211,
+      352,
+      342
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

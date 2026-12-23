@@ -1,0 +1,692 @@
+[
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     104,
+     77,
+     592,
+     152
+    ],
+    "ko": "법다운 길",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 46,
+    "wipe": [
+     [
+      200,
+      94,
+      596,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "fs": 46,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     155,
+     592,
+     221
+    ],
+    "ko": "참된 번영을 가르쳐 주는\n담미까 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      170,
+      152,
+      549,
+      216
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     78,
+     376,
+     117
+    ],
+    "ko": "한 재가자의 마음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      37,
+      101,
+      368,
+      141
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     120,
+     381,
+     355
+    ],
+    "ko": "옛 도시 사왓티에 법답고 평온하게\n살아가는 재가 신자 담미까가 있었습니다.\n그러나 그의 마음속에서는 더 깊은 부름이\n일었습니다. 출가하여 괴로움에서 벗어나는\n길을 찾고 싶다는 바람이었습니다.\n가족을 향한 깊은 사랑과 가정의 의무에\n매인 사람은 어떻게 지혜로 가는 길을\n걸을 수 있을까요?\n이것은 그의 이야기입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      152,
+      384,
+      350
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     8,
+     640,
+     51
+    ],
+    "ko": "출가를 향한 부름",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      216,
+      8,
+      584,
+      51
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     363,
+     768,
+     446
+    ],
+    "ko": "어느 날 담미까가 아내에게 말했습니다. “여보, 나는 출가하고 싶소.”\n아내는 부드럽게 대답했습니다. “서방님, 제 배 속의 아이를 낳을 때까지 기다려 주세요.”\n그는 그러기로 하고, 가족을 향한 사랑과 괴로움에서 벗어나려는 부름을 함께 마음에 품었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      366,
+      763,
+      445
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     455,
+     78,
+     768,
+     118
+    ],
+    "ko": "사랑의 끈",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      448,
+      101,
+      709,
+      139
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     455,
+     122,
+     780,
+     371
+    ],
+    "ko": "세월이 흘러 아이가 태어나고\n걸을 만큼 자랐습니다.\n담미까는 아내에게 다시 물었습니다.\n아내는 다정하게 대답했습니다.\n“서방님, 이 아이가 다 자랄 때까지\n기다려 주세요.”\n가정생활이 끄는 힘은 강했고, 그것은\n그가 이룬 법다운 가정의 증거였습니다.\n그러나 담마의 부름은\n사라지지 않았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      448,
+      150,
+      757,
+      368
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     74,
+     376,
+     114
+    ],
+    "ko": "흔들리지 않는 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      34,
+      101,
+      370,
+      142
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     364,
+     287,
+     397,
+     327
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "patch": "fix/Dhammapada/patch/06-09-05.png",
+    "patch_rect": [
+     364,
+     287,
+     397,
+     327
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     117,
+     379,
+     381
+    ],
+    "ko": "담미까는 마침내 마음을 굳혔습니다.\n그는 생각했습니다.\n‘아내가 허락하든 허락하지 않든\n내게 무슨 차이가 있겠는가?\n나는 스스로 괴로움에서 벗어나리라.’\n그의 결심은 분노가 아니라\n분명하고 굳센 자신의 확신에서\n나온 것이었습니다.\n그는 출가의 길을 택했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      45,
+      150,
+      379,
+      389
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     78,
+     376,
+     118
+    ],
+    "ko": "정진의 열매",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      43,
+      101,
+      362,
+      142
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     122,
+     379,
+     355
+    ],
+    "ko": "출가한 담미까는\n자신의 명상 주제에 전념했습니다.\n크게 애쓰고 정진하여\n마음에서 모든 번뇌를 씻어 냈습니다.\n그는 청정한 삶의 완성에 이르러\n궁극의 진리를 깨닫고\n아라한과의 깊은 평화를 얻었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      45,
+      152,
+      368,
+      368
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     77,
+     384,
+     118
+    ],
+    "ko": "담마를 나누다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      37,
+      86,
+      370,
+      128
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     122,
+     387,
+     373
+    ],
+    "ko": "이제 장로가 된 담미까는 사왓티로\n돌아왔습니다. 그가 가족을 찾은 것은\n옛 삶을 되찾기 위해서가 아니라\n가장 큰 선물인 담마의 가르침을\n주기 위해서였습니다.\n그는 먼저 아들을 가르쳤고, 아들은\n아버지의 지혜와 고요함에\n깊은 감화를 받았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      37,
+      144,
+      373,
+      378
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     18,
+     560,
+     64
+    ],
+    "ko": "온 가족의 깨달음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      37,
+      18,
+      381,
+      66
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     331,
+     760,
+     440
+    ],
+    "ko": "담마에 감화를 받은 담미까의 아들도 출가하여 머지않아 아라한과를 얻었습니다.\n남편과 아들이 길을 찾은 것을 보고, 담미까의 옛 아내는 세속에서 자신이\n할 일이 끝났음을 깨달았습니다. 아내도 출가하여 아라한이 되었습니다.\n온 가족이 해탈을 얻었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      334,
+      757,
+      437
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     42,
+     376,
+     83
+    ],
+    "ko": "지혜로운 이들의 대화",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      37,
+      42,
+      314,
+      122
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     83,
+     379,
+     352
+    ],
+    "ko": "설법당에서 비구들은 담미까의 이야기에\n감탄했습니다. 그들이 말했습니다.\n“그는 담마에 그토록 굳건히 서 있었기에\n아라한과를 얻고 아들에게\n본보기가 되었습니다.”\n\n스승께서 오셔서 그들이 나누던\n이야기를 들으시고, 깊은 가르침을\n들려주려 하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      134,
+      376,
+      298
+     ],
+     [
+      352,
+      243,
+      391,
+      272
+     ],
+     [
+      37,
+      312,
+      352,
+      424
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     185,
+     24,
+     640,
+     134
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "patch": "fix/Dhammapada/patch/06-09-10.png",
+    "patch_rect": [
+     185,
+     24,
+     640,
+     134
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     32,
+     640,
+     125
+    ],
+    "ko": "법다움에 관한\n부처님의 게송 (법구경 84)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     24,
+     22,
+     382,
+     61
+    ],
+    "ko": "참된 번영의 바탕",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      29,
+      27,
+      378,
+      61
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     21,
+     66,
+     387,
+     170
+    ],
+    "ko": "‘자신을 위해서도 남을 위해서도\n아들도 재물도 왕국도 바라지 않고\n법답지 않게 자신의 번영을 바라지 않는 이,\n그가 바로 계를 갖추고 지혜로우며 법다운 이다.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      27,
+      90,
+      379,
+      170
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     432,
+     112,
+     755,
+     152
+    ],
+    "ko": "나와 남을 넘어",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      459,
+      123,
+      723,
+      160
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     424,
+     162,
+     788,
+     371
+    ],
+    "ko": "부처님의 가르침은 담미까가 한 일의 뜻을\n밝혀 줍니다. 비록 남을 위해서라도\n법답지 않게 무언가를 얻는 데에는\n참된 번영이 없습니다.\n지혜로운 이의 바탕은 계(sīla)와 지혜(paññā),\n그리고 법다움(dhamma) 자체입니다.\n담미까와 그 가족에게 그러했듯이,\n이것만이 참된 평화로 이끄는 번영입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      410,
+      182,
+      778,
+      344
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-06-09-Dhammika-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     189,
+     600,
+     275
+    ],
+    "ko": "길이 곧 목적지",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 46,
+    "wipe": [
+     [
+      190,
+      210,
+      608,
+      253
+     ]
+    ],
+    "wgrow": 3,
+    "fs": 46,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
