@@ -1,0 +1,402 @@
+[
+ {
+  "img": "images/07-Truthfulness-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Perfection",
+   "Gruthfulness",
+   "Like",
+   "the",
+   "morning",
+   "star",
+   "that",
+   "never",
+   "deviates,",
+   "truth",
+   "unbending",
+   "and",
+   "straight."
+  ]
+ },
+ {
+  "img": "images/07-Truthfulness-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     173,
+     82
+    ],
+    "bbox": [
+     433,
+     231,
+     827,
+     466
+    ],
+    "shape": "bubble",
+    "en": "CONVENTIONAL TRUTH (sammuti-sacca)",
+    "conf": 92
+   },
+   {
+    "seed": [
+     471,
+     82
+    ],
+    "bbox": [
+     1405,
+     231,
+     1802,
+     466
+    ],
+    "shape": "bubble",
+    "en": "ULTIMATE TRUTH (paramattha-sacca)",
+    "conf": 91
+   },
+   {
+    "seed": [
+     299,
+     346
+    ],
+    "bbox": [
+     790,
+     1104,
+     1852,
+     1362
+    ],
+    "shape": "box",
+    "en": "The Buddha taught two truths: Conventional (sammuti-sacca), based on shapes and names; and Ultimate (paramattha-sacca), the reality of mind (citta) and matter (rupa).",
+    "conf": 39
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Truthfulness-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     504,
+     123
+    ],
+    "bbox": [
+     1570,
+     307,
+     2238,
+     1068
+    ],
+    "shape": "box",
+    "en": "16) Worldlings crave pleasures, pleasures, ignorant of their fleeting nature. The Noble Truth of Suffering reveals that the five aggregates inevitably change. The Cause is craving Pres, itself.",
+    "conf": 41
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Truthfulness-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     296,
+     340
+    ],
+    "bbox": [
+     790,
+     1104,
+     1852,
+     1362
+    ],
+    "shape": "box",
+    "en": "Nibbana is not palatial city It is the unconditioned element. Like great flame gone extinct, it is the absolute peace of cessation.",
+    "conf": 83
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Truthfulness-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "TA)",
+   "Wir",
+   "Noble",
+   "Eightfold",
+   "Path",
+   "the",
+   "Middle",
+   "Practice",
+   "(majjhima-patipa",
+   "avoids",
+   "both",
+   "self-indulgence",
+   "and",
+   "self-mortification,",
+   "tuning",
+   "the",
+   "mind",
+   "perfectly",
+   "realize",
+   "Nibbana.",
+   "ing"
+  ]
+ },
+ {
+  "img": "images/07-Truthfulness-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     215,
+     339
+    ],
+    "bbox": [
+     430,
+     1114,
+     2212,
+     1365
+    ],
+    "shape": "box",
+    "en": "Beyond doctrine lies the Truth of Practice (patipatti-sacca). Bodhisattas wield truthful speech to alter reality through three paths: convincing others, fulfilling wishes, and avoiding falsehood.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "DE?"
+  ]
+ },
+ {
+  "img": "images/07-Truthfulness-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     536,
+     182
+    ],
+    "bbox": [
+     1696,
+     512,
+     2338,
+     929
+    ],
+    "shape": "box",
+    "en": "1. Truth to Convince (sadda-hapana-sacca) When their lotus food vanished Maha Kajicana and his companions uttered dreadful oaths of truth to prove their innocence to Sakka",
+    "conf": 64
+   }
+  ],
+  "loose": [
+   "(3)"
+  ]
+ },
+ {
+  "img": "images/07-Truthfulness-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     205,
+     349
+    ],
+    "bbox": [
+     430,
+     1114,
+     2212,
+     1365
+    ],
+    "shape": "box",
+    "en": "2. 2. Truth to Fulfill Wish (icch By proclaiming the absolute truth of Suvannasama’s past virtue, Ban his parents’ words drew the deadly poison from his chest.",
+    "conf": 51
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Truthfulness-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     574,
+     316
+    ],
+    "bbox": [
+     1732,
+     982,
+     2536,
+     1402
+    ],
+    "shape": "box",
+    "en": "King Sivi gave both eyes toa blind Brahmin. Ohrough the sheer power of truthfully declaring the joy of his sacrifice, his eyesight was miraculously restored.",
+    "conf": 52
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/07-Truthfulness-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     206,
+     344
+    ],
+    "bbox": [
+     430,
+     1114,
+     2212,
+     1365
+    ],
+    "shape": "box",
+    "en": "3. Truth to Avoid Lies (musd-viramana- saan When staked in dice game, the Wise Vidhura truthfully declared himself ‘3 voluntary servant, ultimate truth over his own freedom.",
+    "conf": 45
+   }
+  ],
+  "loose": [
+   "OF)"
+  ]
+ },
+ {
+  "img": "images/07-Truthfulness-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     241,
+     343
+    ],
+    "bbox": [
+     430,
+     1114,
+     2212,
+     1365
+    ],
+    "shape": "box",
+    "en": "This power continued after the Buddha. Ven. Maha Mi tta instructed his sister, nun, to proclaim his lifelong p,purity. purity. Her er truthful utterance instantly cured their mother’ cancer.",
+    "conf": 46
+   }
+  ],
+  "loose": [
+   "ata",
+   "Gyr"
+  ]
+ },
+ {
+  "img": "images/07-Truthfulness-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     228,
+     173
+    ],
+    "bbox": [
+     430,
+     552,
+     2212,
+     691
+    ],
+    "shape": "box",
+    "en": "Immediate Truth (vaci-bheda-siddhi-sacca) alters reality instantly,",
+    "conf": 62
+   },
+   {
+    "seed": [
+     212,
+     345
+    ],
+    "bbox": [
+     430,
+     1114,
+     2212,
+     1365
+    ],
+    "shape": "box",
+    "en": "Follow-up Truth (pacchanurakkhana-sacca) 3 binds the speaker to future action, requiring unwavering commitment. 6a",
+    "conf": 47
+   }
+  ],
+  "loose": [
+   "land"
+  ]
+ },
+ {
+  "img": "images/07-Truthfulness-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     289,
+     96
+    ],
+    "bbox": [
+     922,
+     231,
+     1726,
+     546
+    ],
+    "shape": "box",
+    "en": "The supreme perfection is keeping one's word at the cost of life. King Maha Sutasoma voluntarily returned to cannibal to honor his promise, truth is the highest refuge.",
+    "conf": 77
+   }
+  ],
+  "loose": [
+   "WAG"
+  ]
+ }
+]

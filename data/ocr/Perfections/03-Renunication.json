@@ -1,0 +1,281 @@
+[
+ {
+  "img": "images/03-Renunication-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     279,
+     371
+    ],
+    "bbox": [
+     635,
+     1213,
+     2010,
+     1442
+    ],
+    "shape": "bubble",
+    "en": "The os Perfection es em of Renunciati 3 Os on. a2 Unrolling the path of Nekkhamma: escaping the cycle 3 of existences 4 2 3 2 to find ultimate 2 emancipation. 3",
+    "conf": 48
+   }
+  ],
+  "loose": [
+   "LIS"
+  ]
+ },
+ {
+  "img": "images/03-Renunication-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     204,
+     53
+    ],
+    "bbox": [
+     516,
+     129,
+     2126,
+     360
+    ],
+    "shape": "bubble",
+    "en": "True renunciation brings emancipation from Samsara. The Buddha likens three states of existence to prisons: ensual, Fine and nd Formless.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "coy",
+   "‘oP"
+  ]
+ },
+ {
+  "img": "images/03-Renunication-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     214,
+     41
+    ],
+    "bbox": [
+     516,
+     129,
+     2126,
+     360
+    ],
+    "shape": "box",
+    "en": "Emancipation requires conquering two desires: the external pleasant object, and the internal mental ental defilement of greed.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Renunication-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     128,
+     48
+    ],
+    "bbox": [
+     350,
+     145,
+     2295,
+     317
+    ],
+    "shape": "box",
+    "en": "Th oughts are the roots of action. Wrong thoughts—Sensuous, Hateful, Cruel—wither the mind. Right thoughts—Renunciation, Hatelessness, Non-violence—make it bloom.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "OR?"
+  ]
+ },
+ {
+  "img": "images/03-Renunication-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     95,
+     54
+    ],
+    "bbox": [
+     192,
+     162,
+     1402,
+     407
+    ],
+    "shape": "bubble",
+    "en": "Sensuality arises from thoughts of pleasant objects. When mindfulness severs the thought, sensuality arises no more.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/03-Renunication-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     195,
+     376
+    ],
+    "bbox": [
+     555,
+     1227,
+     2142,
+     1385
+    ],
+    "shape": "box",
+    "en": "Does the robe make the renunciation, or the renunciation make the robe? Like cutting wood to build house, the deep intention to renounce is the true anchor.",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "Ay."
+  ]
+ },
+ {
+  "img": "images/03-Renunication-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     273,
+     54
+    ],
+    "bbox": [
+     780,
+     162,
+     1861,
+     407
+    ],
+    "shape": "bubble",
+    "en": "Isolation is not automatically virtuous. Of five motivations for forest dwelling, only two lead to true emancipation. 2",
+    "conf": 75
+   }
+  ],
+  "loose": [
+   "CEE",
+   "DAS"
+  ]
+ },
+ {
+  "img": "images/03-Renunication-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     208,
+     390
+    ],
+    "bbox": [
+     555,
+     1217,
+     2090,
+     1435
+    ],
+    "shape": "box",
+    "en": "True renunciation is mental eradication, not physical location. Seekers in the distant Himalayas and kings in local mango groves both achieved perfection by abandoning greed.",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "Gyr",
+   "Gye"
+  ]
+ },
+ {
+  "img": "images/03-Renunication-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     239,
+     59
+    ],
+    "bbox": [
+     585,
+     162,
+     2056,
+     407
+    ],
+    "shape": "box",
+    "en": "Breaking heavier chains yields higher perfection. Youthful, unmarried renouncers carry lighter burdens than older rulers tightly bound by family and kingdom.",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "Gyr",
+   "Gyr",
+   "WAS"
+  ]
+ },
+ {
+  "img": "images/03-Renunication-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     440,
+     294
+    ],
+    "bbox": [
+     1389,
+     939,
+     2433,
+     1286
+    ],
+    "shape": "box",
+    "en": "True perfection requires ultimate sacrifice. Stirred by single grey hair, King Cila Sutasoma abandoned his weeping kingdom, proving his supreme spiritual resolve.",
+    "conf": 78
+   }
+  ],
+  "loose": []
+ }
+]

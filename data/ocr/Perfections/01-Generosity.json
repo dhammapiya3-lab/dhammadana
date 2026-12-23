@@ -1,0 +1,598 @@
+[
+ {
+  "img": "images/01-Generosity-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Visual",
+   "Guide",
+   "Dana",
+   "Discover",
+   "the",
+   "mechanics",
+   "merit",
+   "and",
+   "the",
+   "path",
+   "ultimate",
+   "relinquishment.",
+   "Generosity",
+   "ide",
+   "Perfect"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     519,
+     137
+    ],
+    "bbox": [
+     1362,
+     284,
+     1941,
+     721
+    ],
+    "shape": "bubble",
+    "en": "omy ee Ss",
+    "conf": 48
+   }
+  ],
+  "loose": [
+   "Dana",
+   "the",
+   "pure",
+   "volition",
+   "give.",
+   "True",
+   "generosity",
+   "quires",
+   "four",
+   "aligned",
+   "conditions:",
+   "willing",
+   "present",
+   "supporter",
+   "recipient",
+   "Suitable",
+   "Pure",
+   "objects",
+   "intention",
+   "ile"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     257,
+     88
+    ],
+    "bbox": [
+     218,
+     198,
+     1260,
+     982
+    ],
+    "shape": "bubble",
+    "en": "Sea “IPS il ll fi if LIS",
+    "conf": 35
+   },
+   {
+    "seed": [
+     173,
+     305
+    ],
+    "bbox": [
+     238,
+     995,
+     1240,
+     1309
+    ],
+    "shape": "box",
+    "en": "Dana (Generosity) Handing over possession, often expecting future heavenly results.",
+    "conf": 95
+   },
+   {
+    "seed": [
+     490,
+     304
+    ],
+    "bbox": [
+     1405,
+     995,
+     2404,
+     1309
+    ],
+    "shape": "box",
+    "en": "Pariccaga (Charity) Utter relinquishment. Banishing ownership entirely and abandoning property without recipient present.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "ta)",
+   "nad"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     105,
+     127
+    ],
+    "bbox": [
+     179,
+     169,
+     1240,
+     1309
+    ],
+    "shape": "bubble",
+    "en": "2, was: 6) Maha-pariccaga: Ultimate Sacrifices Gye -To attain Perfect Awakening, extraordinary relinquishments are required 5 6 ne if",
+    "conf": 46
+   }
+  ],
+  "loose": [
+   "Wealth",
+   "Kingdom",
+   "Wife",
+   "and",
+   "children",
+   "Limbs",
+   "Eyes",
+   "ile",
+   "Wealth",
+   "ta)",
+   "sor"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Enslaving",
+   "vs.",
+   "Freeing",
+   "Gifts",
+   "Enslaving",
+   "vs.",
+   "Freeing",
+   "Gifts",
+   "Offerings",
+   "made",
+   "for",
+   "future",
+   "worldly",
+   "pleasures",
+   "enslave",
+   "Craving",
+   "(dasa-dana).",
+   "Offerings",
+   "Sys",
+   "made",
+   "eradicate",
+   "Craving",
+   "and",
+   "attain",
+   "Nibbana",
+   "bring",
+   "true",
+   "freedom",
+   "(bhujissa-dana).",
+   "EO.",
+   "Sed",
+   "€03"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     254,
+     10
+    ],
+    "bbox": [
+     744,
+     3,
+     1898,
+     169
+    ],
+    "shape": "box",
+    "en": "Two Paths of Offering",
+    "conf": 96
+   },
+   {
+    "seed": [
+     108,
+     301
+    ],
+    "bbox": [
+     182,
+     850,
+     1131,
+     1299
+    ],
+    "shape": "bubble",
+    "en": "pte dina: Giving Givi the teachings. The Buddha declared this the noblest gift.",
+    "conf": 32
+   }
+  ],
+  "loose": [
+   "Amisa-dana:",
+   "Giving",
+   "support",
+   "(food,",
+   "shelter).",
+   "Essential,",
+   "but",
+   "worldly.",
+   "ty?)",
+   "€03",
+   "material"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Dukkara-dana:",
+   "The",
+   "Difficult",
+   "Gift",
+   "The",
+   "value",
+   "gift",
+   "lies",
+   "the",
+   "sacrifice.",
+   "Giving",
+   "hard-earned",
+   "life",
+   "savings",
+   "out",
+   "intense",
+   "piety",
+   "yields",
+   "immeasurable",
+   "merit.",
+   "€03"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Sy?",
+   "Gyd",
+   "Asadisa-dana:",
+   "The",
+   "Unrivalled",
+   "Gift.",
+   "Given",
+   "once",
+   "per",
+   "time.",
+   "King",
+   "Pasenadi",
+   "500",
+   "Arahats",
+   "feast",
+   "shaded",
+   "500",
+   "elephants.",
+   "matchless",
+   "display",
+   "devotion.",
+   "offered",
+   "fal",
+   "tion."
+  ]
+ },
+ {
+  "img": "images/01-Generosity-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Individuals",
+   "vs.",
+   "The",
+   "Sangha.",
+   "Giving",
+   "individuals",
+   "varies",
+   "merit",
+   "based",
+   "personal",
+   "virtue.",
+   "Giving",
+   "the",
+   "entire",
+   "Noble",
+   "Community",
+   "(Sanghika-dana)",
+   "transcends",
+   "personal",
+   "attachment,",
+   "bringing",
+   "inestimable",
+   "benefits.",
+   "Sy?"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     86,
+     203
+    ],
+    "bbox": [
+     261,
+     595,
+     331,
+     1035
+    ],
+    "shape": "box",
+    "en": "Tl Pu ipien Rec",
+    "conf": 75
+   },
+   {
+    "seed": [
+     341,
+     373
+    ],
+    "bbox": [
+     1091,
+     1233,
+     1551,
+     1293
+    ],
+    "shape": "box",
+    "en": "Supporter Purity",
+    "conf": 96
+   }
+  ],
+  "loose": [
+   "The",
+   "Four",
+   "Purities",
+   "Gifts",
+   "gift’s",
+   "power",
+   "depends",
+   "the",
+   "moral",
+   "virtue",
+   "the",
+   "supporter",
+   "and",
+   "the",
+   "recipient.",
+   "When",
+   "both",
+   "are",
+   "morally",
+   "pure,",
+   "the",
+   "karmic",
+   "harvest",
+   "boundless."
+  ]
+ },
+ {
+  "img": "images/01-Generosity-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     143,
+     321
+    ],
+    "bbox": [
+     225,
+     1058,
+     2417,
+     1309
+    ],
+    "shape": "box",
+    "en": "True Generosity Requires Wholesome Consciousness. Offerings of intoxicants or illicit pleasures are unrighteous (adhammika-dana) Even great gifts corrupt if given out of fear, anger, or worldly desire",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "€03",
+   "€o2"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     228,
+     56
+    ],
+    "bbox": [
+     258,
+     185,
+     2417,
+     853
+    ],
+    "shape": "bubble",
+    "en": "Three Moments of Volition The strength of gift relies on mental purity at three critical moments 1. Profound happiness before giving. 2. clear mind during 3. Rejoicing without remorse after",
+    "conf": 79
+   }
+  ],
+  "loose": [
+   "ats"
+  ]
+ },
+ {
+  "img": "images/01-Generosity-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     227,
+     57
+    ],
+    "bbox": [
+     347,
+     185,
+     2295,
+     314
+    ],
+    "shape": "bubble",
+    "en": "The Power of Faith (Saddha)",
+    "conf": 71
+   },
+   {
+    "seed": [
+     79,
+     350
+    ],
+    "bbox": [
+     225,
+     1154,
+     2417,
+     1309
+    ],
+    "shape": "box",
+    "en": "Faith is like Universal Monarch’s ruby dropped into muddy water. It instantly settles impurities, clearing grief and worry SO virtues perfectly reflect within.",
+    "conf": 41
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/01-Generosity-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     485,
+     83
+    ],
+    "bbox": [
+     1455,
+     261,
+     2318,
+     1233
+    ],
+    "shape": "box",
+    "en": "Elements that Strengthen Giving: 1. Morally virtuous giver. 2. Morally virtuous recipient. 3. Offering acquired justly. 4. Mind joyful before, during, after. 5. Unwavering faith in cause and effect.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/01-Generosity-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Gy?",
+   "aramattha-dana:",
+   "The",
+   "Untarnished",
+   "Gift",
+   "True",
+   "generosity",
+   "uncorrupted",
+   "craving",
+   "wrong",
+   "view.",
+   "ignores",
+   "heavenly",
+   "rewards,",
+   "seeking",
+   "only",
+   "utter",
+   "relinquishment",
+   "and",
+   "the",
+   "profound",
+   "peace",
+   "Nibbana.",
+   "(2)",
+   "Aparamattha-dana:",
+   "€02"
+  ]
+ }
+]

@@ -1,0 +1,427 @@
+[
+ {
+  "img": "images/09-Loving-Kindness-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     324,
+     386
+    ],
+    "bbox": [
+     913,
+     1220,
+     1736,
+     1438
+    ],
+    "shape": "bubble",
+    "en": "The Perfection of Loving-Kindness (Metta-Parami). Parami). The Path to Unbounded Benevolence.",
+    "conf": 85
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-Loving-Kindness-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     111,
+     75
+    ],
+    "bbox": [
+     314,
+     231,
+     724,
+     284
+    ],
+    "shape": "box",
+    "en": "EROTIC CRAVING",
+    "conf": 96
+   },
+   {
+    "seed": [
+     323,
+     79
+    ],
+    "bbox": [
+     1061,
+     231,
+     1587,
+     284
+    ],
+    "shape": "box",
+    "en": "PROXIMITY-BASED xIMIT ASED AFFECTION Ee",
+    "conf": 47
+   },
+   {
+    "seed": [
+     650,
+     72
+    ],
+    "bbox": [
+     1914,
+     231,
+     2347,
+     284
+    ],
+    "shape": "box",
+    "en": "PURE LOVING-KINDNESS crocs:",
+    "conf": 43
+   },
+   {
+    "seed": [
+     113,
+     365
+    ],
+    "bbox": [
+     202,
+     1184,
+     2450,
+     1329
+    ],
+    "shape": "box",
+    "en": "4 Craving (tanha-pema) is passion. Affection (geha-sita-pema) is greed based on proximity. Both are unwholesome. Metta-pema is pure, unbounded benevolence wishing well-being from afar.",
+    "conf": 82
+   }
+  ],
+  "loose": [
+   "Nin"
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     106,
+     358
+    ],
+    "bbox": [
+     202,
+     1184,
+     2450,
+     1329
+    ],
+    "shape": "box",
+    "en": "Hatelessness (adosa-cetasika) arises during tole) many good 2) ae) me) Metta is isa specific subset 72) of hatelessness that contemplates living beings with one thought: “May they be well and happy.”",
+    "conf": 46
+   }
+  ],
+  "loose": [
+   "(ES"
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     105,
+     360
+    ],
+    "bbox": [
+     202,
+     1184,
+     2450,
+     1329
+    ],
+    "shape": "box",
+    "en": "Before developing metta, one cultivates fifteen virtues (mettd-pubba-bhaga These include uprightness, gentleness, contentment, and traveling light—unburdened —unburdened by unnecessary duties, like bird with only its wings.",
+    "conf": 45
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-Loving-Kindness-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     146,
+     382
+    ],
+    "bbox": [
+     337,
+     1250,
+     2311,
+     1425
+    ],
+    "shape": "box",
+    "en": "Metta is directed toward five unlimited (anodhisa) groups encompassing all breathing beings, and seven limited (odhisa) groups including females, males, Devas, humans, noble ones, and Petas.",
+    "conf": 69
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-Loving-Kindness-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     230,
+     367
+    ],
+    "bbox": [
+     337,
+     1151,
+     2318,
+     1438
+    ],
+    "shape": "bubble",
+    "en": "Directing Foul four wishes—freedom from Tale enmity, ill-will, unhappiness, and keeping oneself happy—to twelve categories across ten spatial directions, plus non-directional wishes, yields 528 modes of suffusing mettd.",
+    "conf": 36
+   }
+  ],
+  "loose": [
+   "ING"
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     189,
+     365
+    ],
+    "bbox": [
+     337,
+     1174,
+     2318,
+     1445
+    ],
+    "shape": "bubble",
+    "en": "To steady the wandering mind, mettd can be developed by categorizing beings into pairs (frightened/unfrightened, seen/unseen) or triads (tall/short/medium).",
+    "conf": 66
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-Loving-Kindness-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Warning:",
+   "Passion",
+   "(raga)",
+   "deceives",
+   "masquerading",
+   "loving-kindness.",
+   "Extinguishing",
+   "anger",
+   "creates",
+   "but",
+   "allowing",
+   "attachment",
+   "arise",
+   "destroys",
+   "it.",
+   "(0)"
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     251,
+     360
+    ],
+    "bbox": [
+     337,
+     1174,
+     2314,
+     1428
+    ],
+    "shape": "bubble",
+    "en": "Sustained by mettd, Bodhisatta Suvannasama ama lived in the forest. 2 vo No beast 3 Pay feared Gs) him, and he feared no beast. Even oO timid Kinnaras na approached 3) him joyfully.",
+    "conf": 36
+   }
+  ],
+  "loose": [
+   "Gey"
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     220,
+     364
+    ],
+    "bbox": [
+     337,
+     1167,
+     2311,
+     1425
+    ],
+    "shape": "bubble",
+    "en": "Ven. Visakha’s mettd was so strong it caused local Devas and Yakkhas to love one another. When he prepared to leave, the tree spirit wept.",
+    "conf": 89
+   }
+  ],
+  "loose": [
+   "USS",
+   "phy"
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     189,
+     359
+    ],
+    "bbox": [
+     337,
+     1170,
+     2311,
+     1425
+    ],
+    "shape": "bubble",
+    "en": "Animals feel the power of mettad. When repentant hunter tenderly nursed trapped golden goose with loving-kindness, the deep snare wounds healed instantly.",
+    "conf": 59
+   }
+  ],
+  "loose": [
+   "phy"
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     158,
+     359
+    ],
+    "bbox": [
+     341,
+     1184,
+     2314,
+     1428
+    ],
+    "shape": "bubble",
+    "en": "Unjustly imprisoned, Bodhisattas directed mettd ‘aan toward thei their captors and attained absorption (jhana). Their pure loving- kindness caused the cruel kings to burn with heat until surrendering.",
+    "conf": 30
+   }
+  ],
+  "loose": [
+   "INK"
+  ]
+ },
+ {
+  "img": "images/09-Loving-Kindness-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     181,
+     360
+    ],
+    "bbox": [
+     337,
+     1177,
+     2311,
+     1425
+    ],
+    "shape": "bubble",
+    "en": "Trainers iners use whips and goads. The Buddha subdued fe the mad, charging elephant Nalagiri using no weapons—only the pure, overwhelming power of his loving-kindness.",
+    "conf": 56
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/09-Loving-Kindness-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     166,
+     376
+    ],
+    "bbox": [
+     334,
+     1184,
+     2314,
+     1425
+    ],
+    "shape": "bubble",
+    "en": "Metta ettd ttd is an ultimate reality, sublime abode (Brahma-vihara), path to absorption (jhdna), and the ultimate protection for all living beings across the universe.",
+    "conf": 75
+   }
+  ],
+  "loose": []
+ }
+]

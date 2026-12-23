@@ -1,0 +1,438 @@
+[
+ {
+  "img": "images/10-Equanimity-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     521,
+     83
+    ],
+    "bbox": [
+     1478,
+     208,
+     2423,
+     1256
+    ],
+    "shape": "bubble",
+    "en": "VT AY SI “NR fie oO 4 CaN (EE ONS INO VIN NS (oy GN ye SS Oc Qe IN",
+    "conf": 40
+   },
+   {
+    "seed": [
+     282,
+     353
+    ],
+    "bbox": [
+     770,
+     1078,
+     1871,
+     1445
+    ],
+    "shape": "bubble",
+    "en": "The Perfection of Equanimity (Upekkha Parami) Mastering the balanced mind.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Equanimity-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Indifference",
+   "means",
+   "“taking",
+   "balanced",
+   "view.”",
+   "often",
+   "mistaken",
+   "for",
+   "apathy",
+   "negligence.",
+   "True",
+   "equanimity",
+   "pays",
+   "deliberate",
+   "attention",
+   "objects",
+   "sorrow",
+   "and",
+   "happiness,",
+   "maintaining",
+   "unshakeable",
+   "neutrality.",
+   "The",
+   "Myth"
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     274,
+     100
+    ],
+    "bbox": [
+     714,
+     255,
+     1961,
+     618
+    ],
+    "shape": "box",
+    "en": "The Root of Balance: Kammassaka Equanimity relies on one truth: kammassaka. All beings own their deeds. Happiness and suffering are the heritage of their own actions. Recognizing this allows us to care without agonizing over uncontrollable outcomes.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Equanimity-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     114,
+     144
+    ],
+    "bbox": [
+     218,
+     374,
+     909,
+     1190
+    ],
+    "shape": "box",
+    "en": "The 132 Methods of Equanimity Applying kammassaka branches into twelve categories of beings across ten directions, plus twelve non-directional applications. This yields 132 distinct methods of perfect balance",
+    "conf": 91
+   },
+   {
+    "seed": [
+     502,
+     383
+    ],
+    "bbox": [
+     1574,
+     1253,
+     1941,
+     1326
+    ],
+    "shape": "box",
+    "en": "1 Principle",
+    "conf": 96
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Equanimity-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     316,
+     365
+    ],
+    "bbox": [
+     555,
+     1164,
+     2093,
+     1465
+    ],
+    "shape": "box",
+    "en": "The Value of Difficult Unwholesome states like greed and hate arise effortlessly, like weeds. Perfections require immense exertion, like mining for gold. True equanimity is exalted because it is far rarer and harder to cultivate than loving-kindness.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Equanimity-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     309,
+     359
+    ],
+    "bbox": [
+     555,
+     1164,
+     2093,
+     1465
+    ],
+    "shape": "box",
+    "en": "Spectrum of Difficulty foe pulls us toward hate and envy. friend pulls us toward attachment and distress. True upekkha requires treating all three—foe, friend, and neutral—with absolute impartiality.",
+    "conf": 80
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Equanimity-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     296,
+     69
+    ],
+    "bbox": [
+     827,
+     205,
+     1842,
+     380
+    ],
+    "shape": "box",
+    "en": "Metta vs. Upekkha",
+    "conf": 93
+   },
+   {
+    "seed": [
+     105,
+     210
+    ],
+    "bbox": [
+     212,
+     668,
+     711,
+     1051
+    ],
+    "shape": "box",
+    "en": "Metta (Loving-kindness): Wishes welfare for beings Easier to develop Reaches lower absorption (jhdna)",
+    "conf": 79
+   },
+   {
+    "seed": [
+     648,
+     212
+    ],
+    "bbox": [
+     1941,
+     622,
+     2440,
+     1008
+    ],
+    "shape": "box",
+    "en": "Upekkha (Equanimity): Observes beings’ deeds neutrally Exceedingly difficult Reaches the highest absorption (jhana)",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "€@5",
+   "€@5",
+   "€@5",
+   "“ys"
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     509,
+     76
+    ],
+    "bbox": [
+     1511,
+     69,
+     2576,
+     638
+    ],
+    "shape": "bubble",
+    "en": "Story of Bristling Hair To test his equanimity against the vicissitudes of life, the Bodhisatta abandoned his immense wealth. Wandering in tattered remnants, he endured the insolence of others to perfect his mind.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "ees"
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     273,
+     60
+    ],
+    "bbox": [
+     684,
+     76,
+     1977,
+     641
+    ],
+    "shape": "bubble",
+    "en": "The Ultimate Test in the Cemetery Resting his head on skull, the Bodhisatta endured relentless torment. Fickle-minded children spat, threw ashes, and mocked him daily. He saw this not as torment, but as the perfect opportunity.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Equanimity-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     258,
+     358
+    ],
+    "bbox": [
+     615,
+     1157,
+     2033,
+     1448
+    ],
+    "shape": "box",
+    "en": "The Extinction of Love and Hate The Bodhisatta oO showed fo} oD no aversion to the cruel, and no affection to the wise who honored him. Stilling ing both hate and love, 7 he achieved sublime ime upekkha.",
+    "conf": 48
+   }
+  ],
+  "loose": [
+   "Ves)",
+   "NOY"
+  ]
+ },
+ {
+  "img": "images/10-Equanimity-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     323,
+     92
+    ],
+    "bbox": [
+     1002,
+     255,
+     1650,
+     489
+    ],
+    "shape": "box",
+    "en": "The Imposters of Equanimity",
+    "conf": 92
+   },
+   {
+    "seed": [
+     331,
+     160
+    ],
+    "bbox": [
+     1035,
+     489,
+     1623,
+     1124
+    ],
+    "shape": "box",
+    "en": "Beware the imposters. Delusion (moha) and indolence (kosajja) disguise themselves as equanimity. Reluctance to do good or extreme absent-mindedness is deception. True equanimity is vividly aware, deeply attentive, and flawlessly serene.",
+    "conf": 91
+   },
+   {
+    "seed": [
+     88,
+     225
+    ],
+    "bbox": [
+     225,
+     691,
+     463,
+     929
+    ],
+    "shape": "box",
+    "en": "(Indolence kosajja)",
+    "conf": 87
+   },
+   {
+    "seed": [
+     680,
+     225
+    ],
+    "bbox": [
+     2189,
+     691,
+     2427,
+     929
+    ],
+    "shape": "box",
+    "en": "(Delusion moha)",
+    "conf": 76
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/10-Equanimity-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     297,
+     320
+    ],
+    "bbox": [
+     737,
+     929,
+     1904,
+     1451
+    ],
+    "shape": "bubble",
+    "en": "The Ultimate Balance Sukha-dukkhe -dukkhe tula-bhuto. bhuto. “In suffering and happiness, you 5 should be like the scales of balance.” When specific neutrality (tatra-majjhattata) ajjhattata) is perfected, the mind is unshakeable. This is the noble Awakening of Equanimity.",
+    "conf": 52
+   }
+  ],
+  "loose": []
+ }
+]

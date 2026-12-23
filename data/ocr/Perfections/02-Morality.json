@@ -1,0 +1,697 @@
+[
+ {
+  "img": "images/02-Morality-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     234,
+     63
+    ],
+    "bbox": [
+     674,
+     152,
+     1967,
+     469
+    ],
+    "shape": "bubble",
+    "en": "The Perfection of Morality 9°) 1 Guide to Sila in the Great Chronicles",
+    "conf": 48
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Morality-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     123,
+     147
+    ],
+    "bbox": [
+     327,
+     288,
+     1210,
+     1164
+    ],
+    "shape": "bubble",
+    "en": "The Essence of Morality Like yak sacrificing its life to save its tail, one must preserve morality at all costs. Sila is the pure volition to abstain from wrong action and the steadfast commitment to right view.",
+    "conf": 88
+   }
+  ],
+  "loose": [
+   "Ao,"
+  ]
+ },
+ {
+  "img": "images/02-Morality-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     283,
+     43
+    ],
+    "bbox": [
+     876,
+     60,
+     1766,
+     334
+    ],
+    "shape": "bubble",
+    "en": "The Four Foundations",
+    "conf": 94
+   },
+   {
+    "seed": [
+     112,
+     224
+    ],
+    "bbox": [
+     364,
+     701,
+     1124,
+     767
+    ],
+    "shape": "box",
+    "en": "Characteristic: Directing actions correctly.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     487,
+     214
+    ],
+    "bbox": [
+     1537,
+     701,
+     2268,
+     767
+    ],
+    "shape": "box",
+    "en": "Funetion: Preventing immorality.",
+    "conf": 91
+   },
+   {
+    "seed": [
+     95,
+     380
+    ],
+    "bbox": [
+     304,
+     1227,
+     1177,
+     1309
+    ],
+    "shape": "box",
+    "en": "Manifestation: Purity of thought, word, and deed.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     483,
+     370
+    ],
+    "bbox": [
+     1521,
+     1220,
+     2285,
+     1316
+    ],
+    "shape": "bubble",
+    "en": "Proximate Cause: Deep conscience and concern for doing",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "Mow"
+  ]
+ },
+ {
+  "img": "images/02-Morality-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     282,
+     41
+    ],
+    "bbox": [
+     876,
+     60,
+     1766,
+     334
+    ],
+    "shape": "bubble",
+    "en": "The Fruits of Virtue",
+    "conf": 90
+   },
+   {
+    "seed": [
+     109,
+     101
+    ],
+    "bbox": [
+     261,
+     314,
+     744,
+     450
+    ],
+    "shape": "bubble",
+    "en": "1. Great wealth through mindfulness",
+    "conf": 82
+   },
+   {
+    "seed": [
+     596,
+     96
+    ],
+    "bbox": [
+     1898,
+     314,
+     2380,
+     450
+    ],
+    "shape": "bubble",
+    "en": "3. Fearless confidence in any assembly.",
+    "conf": 90
+   },
+   {
+    "seed": [
+     99,
+     210
+    ],
+    "bbox": [
+     248,
+     678,
+     638,
+     803
+    ],
+    "shape": "bubble",
+    "en": "2. Stainless reputation",
+    "conf": 97
+   },
+   {
+    "seed": [
+     632,
+     206
+    ],
+    "bbox": [
+     1984,
+     678,
+     2400,
+     803
+    ],
+    "shape": "bubble",
+    "en": "4. peaceful unconfused death",
+    "conf": 92
+   },
+   {
+    "seed": [
+     349,
+     390
+    ],
+    "bbox": [
+     1061,
+     1283,
+     1580,
+     1405
+    ],
+    "shape": "box",
+    "en": "5. Happy rat and ultimate liberation",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Morality-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     304,
+     41
+    ],
+    "bbox": [
+     876,
+     60,
+     1766,
+     334
+    ],
+    "shape": "bubble",
+    "en": "The Dual Path",
+    "conf": 95
+   },
+   {
+    "seed": [
+     151,
+     353
+    ],
+    "bbox": [
+     294,
+     1160,
+     1197,
+     1369
+    ],
+    "shape": "box",
+    "en": "Caritta (Performance): Actions leading to purity, like fulfilling duties. Requires relentless energy.",
+    "conf": 92
+   },
+   {
+    "seed": [
+     470,
+     353
+    ],
+    "bbox": [
+     1461,
+     1160,
+     2347,
+     1372
+    ],
+    "shape": "box",
+    "en": "Varitta (Avoidance): Abstaining from harmful deeds like killing or stealing. ess uires deep ep faith.",
+    "conf": 33
+   }
+  ],
+  "loose": [
+   "00)"
+  ]
+ },
+ {
+  "img": "images/02-Morality-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     317,
+     43
+    ],
+    "bbox": [
+     876,
+     60,
+     1769,
+     334
+    ],
+    "shape": "bubble",
+    "en": "Spectrum of Precepts",
+    "conf": 89
+   },
+   {
+    "seed": [
+     467,
+     140
+    ],
+    "bbox": [
+     1511,
+     413,
+     2390,
+     1101
+    ],
+    "shape": "box",
+    "en": "The Spectrum of Precepts Householders: 5 permanent precepts up to 8 on observance days Novices: 10 precepts Monastics: Unlimited purity through 227 or 311 Patimokkha rules Astepped stepped path of progressive purification",
+    "conf": 78
+   }
+  ],
+  "loose": [
+   "(08S"
+  ]
+ },
+ {
+  "img": "images/02-Morality-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     282,
+     42
+    ],
+    "bbox": [
+     876,
+     60,
+     1769,
+     334
+    ],
+    "shape": "bubble",
+    "en": "The Quality of Virtue",
+    "conf": 96
+   },
+   {
+    "seed": [
+     112,
+     363
+    ],
+    "bbox": [
+     281,
+     1160,
+     843,
+     1372
+    ],
+    "shape": "bubble",
+    "en": "Low: Observed for fame or pride",
+    "conf": 96
+   },
+   {
+    "seed": [
+     331,
+     362
+    ],
+    "bbox": [
+     1025,
+     1160,
+     1617,
+     1372
+    ],
+    "shape": "bubble",
+    "en": "Middle: Observed for happy future rebirth",
+    "conf": 95
+   },
+   {
+    "seed": [
+     545,
+     357
+    ],
+    "bbox": [
+     1689,
+     1160,
+     2440,
+     1372
+    ],
+    "shape": "bubble",
+    "en": "Finest: Observed solely to liberate all beings. True perfection demands the finest volition, unclouded by greed.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "ZEN",
+   "ORS",
+   "AGS"
+  ]
+ },
+ {
+  "img": "images/02-Morality-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     271,
+     191
+    ],
+    "bbox": [
+     833,
+     555,
+     1809,
+     1194
+    ],
+    "shape": "bubble",
+    "en": "The Four Monastic Pillars The highest supermundane Sila rests on four essential pillars: 1. Patimokkha (Monastic Rules) 2. Sense Restraint 3. Pure Livelihood 4, Mindful Requisites",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Morality-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     253,
+     335
+    ],
+    "bbox": [
+     446,
+     1101,
+     2195,
+     1402
+    ],
+    "shape": "box",
+    "en": "Pillar 1: Patimokkha Restraint The monastic maintains flawless conduct, avoids improper resorts like taverns, and sees immense danger in the slightest fault. He associates only with wise friends who speak the Dhamma.",
+    "conf": 59
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Morality-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     419,
+     310
+    ],
+    "bbox": [
+     1306,
+     965,
+     2433,
+     1402
+    ],
+    "shape": "bubble",
+    "en": "Pillar 2: Guarding the Senses Guarding the doors of perception. Like Ven. Maha Tissa, who saw only skeleton where others saw beautiful woman, extinguishing the fires of lust at their source.",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "€@3"
+  ]
+ },
+ {
+  "img": "images/02-Morality-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     310,
+     320
+    ],
+    "bbox": [
+     397,
+     1058,
+     2245,
+     1408
+    ],
+    "shape": "box",
+    "en": "Pillar 3: Pure Livelihood Monastics must not boast, hint, flatter, or act as matchmakers. Sustenance must be acquired through humble, silent alms rounds, free from worldly manipulation.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Morality-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     235,
+     348
+    ],
+    "bbox": [
+     446,
+     1101,
+     2195,
+     1402
+    ],
+    "shape": "box",
+    "en": "Pillar 4: Mindful Requisites Robes, food, shelter, and medicine are merely elements. They are used not for beautification or worldly pleasure, but solely to sustain the body for noble practice.",
+    "conf": 88
+   }
+  ],
+  "loose": [
+   "DAD"
+  ]
+ },
+ {
+  "img": "images/02-Morality-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     255,
+     27
+    ],
+    "bbox": [
+     787,
+     46,
+     1855,
+     205
+    ],
+    "shape": "box",
+    "en": "The Four Kind of Usage ge",
+    "conf": 96
+   },
+   {
+    "seed": [
+     155,
+     200
+    ],
+    "bbox": [
+     400,
+     658,
+     1118,
+     797
+    ],
+    "shape": "box",
+    "en": "Thief: Immoral use by the corrupt.",
+    "conf": 97
+   },
+   {
+    "seed": [
+     480,
+     201
+    ],
+    "bbox": [
+     1534,
+     658,
+     2261,
+     797
+    ],
+    "shape": "box",
+    "en": "Debt: Lawful use without mindful reflection",
+    "conf": 96
+   },
+   {
+    "seed": [
+     132,
+     382
+    ],
+    "bbox": [
+     400,
+     1243,
+     1118,
+     1372
+    ],
+    "shape": "box",
+    "en": "Inheritance: Use by noble learners on the path.",
+    "conf": 96
+   },
+   {
+    "seed": [
+     478,
+     378
+    ],
+    "bbox": [
+     1547,
+     1240,
+     2261,
+     1372
+    ],
+    "shape": "box",
+    "en": "Mast er: Use by an Arahat, perfectly free from craving.",
+    "conf": 95
+   }
+  ],
+  "loose": [
+   "ata"
+  ]
+ },
+ {
+  "img": "images/02-Morality-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     276,
+     328
+    ],
+    "bbox": [
+     423,
+     1084,
+     2218,
+     1415
+    ],
+    "shape": "box",
+    "en": "‘Repairing the Tears Craving and minor lusts tear the fabric of morality. Purity is restored by confessing faults, renewing restraint, and abandoning wrong livelihood. Keep the cloth of virtue unblemished",
+    "conf": 73
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/02-Morality-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     195,
+     328
+    ],
+    "bbox": [
+     423,
+     1084,
+     2215,
+     1415
+    ],
+    "shape": "box",
+    "en": "The Ultimate mate Goal: Calmed Purity ty The ultimate Sila is untouched by worldly views or desires. It is the morality of the Awakened Ones, where the fires of defilement are forever extinguished in perfect peace.",
+    "conf": 81
+   }
+  ],
+  "loose": [
+   "ING"
+  ]
+ }
+]

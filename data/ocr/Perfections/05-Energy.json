@@ -1,0 +1,572 @@
+[
+ {
+  "img": "images/05-Energy-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Perfection",
+   "Ene",
+   "Viriya",
+   "Parami",
+   "The",
+   "Mechanics",
+   "Supreme",
+   "Exertion",
+   "Theravada",
+   "Buddhism."
+  ]
+ },
+ {
+  "img": "images/05-Energy-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Lion’s",
+   "Effort",
+   "Bodhisatta",
+   "applies",
+   "uniform",
+   "energy",
+   "both",
+   "ordinary",
+   "and",
+   "arduous",
+   "tasks.",
+   "Maximum",
+   "exertion",
+   "remains",
+   "absolute,",
+   "whether",
+   "hunting",
+   "rabbit",
+   "elephant.",
+   "AO)"
+  ]
+ },
+ {
+  "img": "images/05-Energy-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     142,
+     347
+    ],
+    "bbox": [
+     417,
+     1131,
+     2248,
+     1283
+    ],
+    "shape": "box",
+    "en": "Ven. Sariputta required psychic powers to project his voice. Because of past uniform exertion, th Buddha’s ha’s natural voice effortlessly reaches every listener with equal clarity.",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "wakening",
+   "Sound",
+   "Wave",
+   "€@2",
+   "Awakening"
+  ]
+ },
+ {
+  "img": "images/05-Energy-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Resolve",
+   "The",
+   "Let",
+   "only",
+   "skin,",
+   "sinews,",
+   "and",
+   "bones",
+   "remain;",
+   "let",
+   "€@2",
+   "blood",
+   "and",
+   "flesh",
+   "dry",
+   "up.",
+   "This",
+   "supreme",
+   "effort",
+   "forged",
+   "the",
+   "diamond",
+   "insight,",
+   "securing",
+   "omniscience",
+   "Ultimate"
+  ]
+ },
+ {
+  "img": "images/05-Energy-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "MED",
+   "The",
+   "Ener",
+   "Energy",
+   "miscellaneous",
+   "mental",
+   "concomitant",
+   "pakinnaka-cetasika.",
+   "acts",
+   "engine,",
+   "neither",
+   "moral",
+   "nor",
+   "immoral",
+   "inherently.",
+   "ndeterminate",
+   "Wholesome",
+   "Unwholesome",
+   "AP,",
+   "Ener",
+   "Virlya",
+   "Mechanics",
+   "Only",
+   "Effort",
+   "builds",
+   "perfection.",
+   "olesome",
+   "irlya"
+  ]
+ },
+ {
+  "img": "images/05-Energy-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     271,
+     114
+    ],
+    "bbox": [
+     873,
+     364,
+     1210,
+     532
+    ],
+    "shape": "box",
+    "en": "Disturbing Mind",
+    "conf": 96
+   },
+   {
+    "seed": [
+     406,
+     123
+    ],
+    "bbox": [
+     1280,
+     367,
+     1653,
+     529
+    ],
+    "shape": "box",
+    "en": "Aversion",
+    "conf": 97
+   },
+   {
+    "seed": [
+     516,
+     131
+    ],
+    "bbox": [
+     1706,
+     347,
+     2080,
+     549
+    ],
+    "shape": "box",
+    "en": "Worldly Panic",
+    "conf": 96
+   },
+   {
+    "seed": [
+     280,
+     194
+    ],
+    "bbox": [
+     873,
+     598,
+     1210,
+     767
+    ],
+    "shape": "box",
+    "en": "Concern",
+    "conf": 97
+   },
+   {
+    "seed": [
+     381,
+     192
+    ],
+    "bbox": [
+     1260,
+     579,
+     1673,
+     784
+    ],
+    "shape": "box",
+    "en": "Wholesomeness",
+    "conf": 92
+   },
+   {
+    "seed": [
+     526,
+     194
+    ],
+    "bbox": [
+     1723,
+     598,
+     2060,
+     767
+    ],
+    "shape": "box",
+    "en": "Fear of Evil",
+    "conf": 96
+   },
+   {
+    "seed": [
+     536,
+     253
+    ],
+    "bbox": [
+     1726,
+     833,
+     2060,
+     998
+    ],
+    "shape": "box",
+    "en": "Spiritual Sustenance",
+    "conf": 92
+   }
+  ],
+  "loose": [
+   "Urgency",
+   "Root",
+   "Utility",
+   "The",
+   "Urgency",
+   "Samvega",
+   "Matrix",
+   "Only",
+   "Urgency",
+   "rooted",
+   "Knowledge",
+   "sustains",
+   "the",
+   "Perfection",
+   "Energy."
+  ]
+ },
+ {
+  "img": "images/05-Energy-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     301,
+     63
+    ],
+    "bbox": [
+     767,
+     195,
+     1865,
+     334
+    ],
+    "shape": "box",
+    "en": "The he Four Right Exertions sammappadhana",
+    "conf": 92
+   },
+   {
+    "seed": [
+     320,
+     232
+    ],
+    "bbox": [
+     737,
+     767,
+     1243,
+     820
+    ],
+    "shape": "box",
+    "en": "Prevent new evil",
+    "conf": 49
+   },
+   {
+    "seed": [
+     453,
+     233
+    ],
+    "bbox": [
+     1428,
+     767,
+     1934,
+     820
+    ],
+    "shape": "box",
+    "en": "Arouse new good. goo",
+    "conf": 47
+   },
+   {
+    "seed": [
+     462,
+     368
+    ],
+    "bbox": [
+     1438,
+     1213,
+     1941,
+     1270
+    ],
+    "shape": "box",
+    "en": "Maintain intai existing good.",
+    "conf": 87
+   }
+  ],
+  "loose": [
+   "Good",
+   "Evil"
+  ]
+ },
+ {
+  "img": "images/05-Energy-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     415,
+     154
+    ],
+    "bbox": [
+     959,
+     288,
+     1686,
+     1365
+    ],
+    "shape": "box",
+    "en": "9 if NS External Action Avoiding the indolent associating strictly with sense of dedication bas",
+    "conf": 31
+   },
+   {
+    "seed": [
+     85,
+     332
+    ],
+    "bbox": [
+     245,
+     1048,
+     770,
+     1326
+    ],
+    "shape": "box",
+    "en": "Internal Reflection Reviewing the path lineage, and the profound dangers of the worlds",
+    "conf": 96
+   },
+   {
+    "seed": [
+     631,
+     323
+    ],
+    "bbox": [
+     1875,
+     1048,
+     2414,
+     1326
+    ],
+    "shape": "box",
+    "en": "Monastic Duty: Honoring devotees’ alms; inheriting the Teacher’s true legacy.",
+    "conf": 89
+   }
+  ],
+  "loose": [
+   "Cultivating",
+   "Factors",
+   "Synthesized",
+   "€03"
+  ]
+ },
+ {
+  "img": "images/05-Energy-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     91,
+     276
+    ],
+    "bbox": [
+     169,
+     797,
+     1336,
+     1270
+    ],
+    "shape": "bubble",
+    "en": "Effort Prince Janaka swam for seven days after shipwreck without explicit religious intent. Yet, entirely free from greed, hatred, and delusion, his pure survival resolve flawlessly fulfilled ihe Perfection of Energy.",
+    "conf": 76
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/05-Energy-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     363,
+     302
+    ],
+    "bbox": [
+     956,
+     975,
+     1686,
+     1319
+    ],
+    "shape": "box",
+    "en": "Scaring snake to save frog leaves the snake hungry If the intent is solely to save the frog, the action is blameless",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "Volition",
+   "Ide",
+   "The",
+   "ats",
+   "€03",
+   "ate"
+  ]
+ },
+ {
+  "img": "images/05-Energy-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     579,
+     58
+    ],
+    "bbox": [
+     1732,
+     73,
+     2523,
+     1365
+    ],
+    "shape": "bubble",
+    "en": "Omniscience Power bala",
+    "conf": 90
+   },
+   {
+    "seed": [
+     501,
+     204
+    ],
+    "bbox": [
+     1442,
+     674,
+     2004,
+     1127
+    ],
+    "shape": "box",
+    "en": "Path Factor magganga",
+    "conf": 92
+   },
+   {
+    "seed": [
+     456,
+     379
+    ],
+    "bbox": [
+     1481,
+     1190,
+     1964,
+     1332
+    ],
+    "shape": "box",
+    "en": "Predominance adhipati",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "The",
+   "Architecture",
+   "Awakening",
+   "Energy",
+   "scales",
+   "across",
+   "the",
+   "Factors",
+   "Awakening",
+   "Bodhipakkhiya-dhamma",
+   "transforms",
+   "structurally",
+   "from",
+   "Predominance,",
+   "Faculty,",
+   "Power,",
+   "and",
+   "Faculty",
+   "indriya",
+   "finally",
+   "Path",
+   "Factor—the",
+   "steel",
+   "omniscience",
+   "ata",
+   "The"
+  ]
+ }
+]

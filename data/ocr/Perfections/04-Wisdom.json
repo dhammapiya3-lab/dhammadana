@@ -1,0 +1,599 @@
+[
+ {
+  "img": "images/04-Wisdom-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Perfection",
+   "Wisdom",
+   "Va)",
+   "Panna-Paramita",
+   "comprehensive",
+   "guide",
+   "understanding,",
+   "categorizing,",
+   "and",
+   "devel",
+   "oping",
+   "true",
+   "wisdom",
+   "according",
+   "the",
+   "Great",
+   "arami",
+   "Chronicles."
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Wisdom",
+   "(Panna)",
+   "overcomes",
+   "ignorance",
+   "illuminating",
+   "true",
+   "nature.",
+   "acts",
+   "through",
+   "three",
+   "characteristics:",
+   "The",
+   "Physician",
+   "The",
+   "Lamp:",
+   "Dispels",
+   "between",
+   "wholesome",
+   "and",
+   "The",
+   "Arrow:",
+   "Penetrates",
+   "the",
+   "darkness",
+   "delusion.",
+   "unwholesome.",
+   "target",
+   "orance",
+   "The",
+   "unerringly."
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     120,
+     91
+    ],
+    "bbox": [
+     235,
+     235,
+     1121,
+     1233
+    ],
+    "shape": "box",
+    "en": "7 The Abhidhamma defines three sequential origins of wisdom: 1. Hearing (suta-maya): Learning from the wise. The foundation. 2. Thinking (cinta-maya): Reasoning independently. 3. Meditation (bhavana-maya): Experiencing absorption directly. Basic wisdom must be heard before it can be reasoned. ain",
+    "conf": 31
+   }
+  ],
+  "loose": [
+   "Hearing",
+   "(suta-maya)"
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Discourse",
+   "about",
+   "Poets",
+   "identifies",
+   "four",
+   "kinds",
+   "wise",
+   "persons",
+   "(kavi)",
+   "Original",
+   "Thinkers:",
+   "Attain",
+   "independently.",
+   "Learners:",
+   "Recite",
+   "what",
+   "they",
+   "hear.",
+   "Interpreters:",
+   "Deduce",
+   "meani",
+   "Improvisers:",
+   "Penetrate",
+   "meanin",
+   "based",
+   "known",
+   "problems",
+   "with",
+   "ready",
+   "speech.",
+   "The",
+   "course",
+   "nkers:",
+   "rs:",
+   "Recite",
+   "what",
+   "Gye",
+   "instantly"
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "PURE",
+   "KNOWLEDGE",
+   "IMMORAL",
+   "ACTION",
+   "Mr)",
+   "Can",
+   "wisdom",
+   "exist",
+   "flawed",
+   "actions?",
+   "Genuine",
+   "wisdom",
+   "simply",
+   "knowing",
+   "reality.",
+   "Sulasa’s",
+   "realization",
+   "how",
+   "defeat",
+   "the",
+   "robber",
+   "was",
+   "blameless",
+   "wisdom.",
+   "Her",
+   "subsequent",
+   "choice",
+   "kill",
+   "him",
+   "was",
+   "immoral.",
+   "Wisdom",
+   "observes",
+   "without",
+   "fault;",
+   "defilements",
+   "cause",
+   "evil",
+   "deeds.",
+   "ons?",
+   "ply"
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Wisdom",
+   "judged",
+   "its",
+   "extent,",
+   "not",
+   "just",
+   "its",
+   "subject.",
+   "Lower",
+   "Wisdom:",
+   "Mastery",
+   "trades,",
+   "carpentry,",
+   "calculation.",
+   "Higher",
+   "Wisdom:",
+   "Comprehension",
+   "Impermanence",
+   "and",
+   "the",
+   "Noble",
+   "Truths.",
+   "Bodhisatta",
+   "seeks",
+   "all",
+   "standards",
+   "wisdom,",
+   "high",
+   "and",
+   "low."
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Abhidhamma",
+   "outlines",
+   "seven",
+   "practices",
+   "cultivate",
+   "profound",
+   "wisdom:",
+   "Asking",
+   "questions",
+   "Avoiding",
+   "fools",
+   "Inner",
+   "and",
+   "outer",
+   "purity",
+   "Associating",
+   "with",
+   "the",
+   "wise",
+   "Balancing",
+   "the",
+   "faculties",
+   "Deep",
+   "reflection",
+   "Inclination",
+   "the",
+   "mind",
+   "The"
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Inner",
+   "and",
+   "Outer",
+   "Purity:",
+   "Keep",
+   "Ask",
+   "Constantly:",
+   "Approach",
+   "nails,",
+   "garments,",
+   "and",
+   "dwellings",
+   "clean.",
+   "anyone",
+   "who",
+   "can",
+   "answer,",
+   "Impurity",
+   "creates",
+   "turbid",
+   "oil",
+   "that",
+   "dims",
+   "regardless",
+   "status.",
+   "the",
+   "bright",
+   "flame",
+   "wisdom.",
+   "AGS",
+   "6),"
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Perfect",
+   "Balance:",
+   "Five",
+   "spiritual",
+   "faculties",
+   "govern",
+   "consciousness.",
+   "one",
+   "too",
+   "strong,",
+   "the",
+   "others",
+   "fail.",
+   "They",
+   "must",
+   "maintained",
+   "perfect",
+   "equilibrium.",
+   "Mindfulness",
+   "the",
+   "exception.",
+   "Like",
+   "salt",
+   "meal,",
+   "there",
+   "can",
+   "never",
+   "excess",
+   "mindfulness.",
+   "(AR"
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Faith",
+   "vs.",
+   "Wisdom:",
+   "Excess",
+   "Faith:",
+   "Leads",
+   "blind",
+   "devotion",
+   "false",
+   "paths.",
+   "Excess",
+   "Wisdom:",
+   "Leads",
+   "craftiness,",
+   "arrogance,",
+   "and",
+   "avoiding",
+   "true",
+   "merit.",
+   "Balance:",
+   "One",
+   "discerns",
+   "who",
+   "worthy",
+   "reverence",
+   "with",
+   "absolute",
+   "clarity."
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     214,
+     74
+    ],
+    "bbox": [
+     473,
+     175,
+     2166,
+     549
+    ],
+    "shape": "box",
+    "en": "Energy vs. Concentration: Excess Energy: Creates agitation, restlessness, and unsteadiness. Excess Concentration: Overwhelms the mind with idleness and indolence. In Balance: Idleness and restlessness vanish, leading swiftly to deep absorption (jhana).",
+    "conf": 62
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Wisdom-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     85,
+     333
+    ],
+    "bbox": [
+     179,
+     1045,
+     1151,
+     1306
+    ],
+    "shape": "box",
+    "en": "4, Avoid Fools: Keep away from those unable to discern reality or aggregates.",
+    "conf": 86
+   },
+   {
+    "seed": [
+     485,
+     332
+    ],
+    "bbox": [
+     1488,
+     1045,
+     2463,
+     1306
+    ],
+    "shape": "box",
+    "en": "5. Associate with the Wise: Do not merely exist near them. True association means actively acquiring knowledge and adopting their moral practices.",
+    "conf": 84
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/04-Wisdom-13-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Deep",
+   "Reflection:",
+   "review",
+   "Constant",
+   "Inclination:",
+   "all",
+   "four",
+   "postures—",
+   "profound",
+   "phenomena.",
+   "Wisdom",
+   "scales",
+   "the",
+   "size",
+   "walking,",
+   "standing,",
+   "sitting,",
+   "lying",
+   "down—the",
+   "the",
+   "profound",
+   "subjects",
+   "burns.",
+   "mind",
+   "must",
+   "remain",
+   "continuously",
+   "bent",
+   "toward",
+   "developing",
+   "wisdom.",
+   "(4;"
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-14-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Mundane",
+   "vs.",
+   "Supermundane:",
+   "Bodhisatta",
+   "intentionally",
+   "pauses",
+   "their",
+   "perfection",
+   "wisdom",
+   "the",
+   "mundane",
+   "level.",
+   "They",
+   "not",
+   "cross",
+   "into",
+   "supermundane",
+   "wisdom",
+   "before",
+   "their",
+   "final",
+   "life;",
+   "otherwise,",
+   "they",
+   "would",
+   "pass",
+   "into",
+   "Nibbana",
+   "early",
+   "and",
+   "could",
+   "not",
+   "become",
+   "Buddha",
+   "ate",
+   "€03",
+   "ats"
+  ]
+ },
+ {
+  "img": "images/04-Wisdom-15-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "Listen",
+   "humbly,",
+   "then",
+   "think",
+   "deeply",
+   "Know",
+   "reality",
+   "without",
+   "moral",
+   "flaw.",
+   "Balance",
+   "your",
+   "spiritual",
+   "faculties.",
+   "Anchor",
+   "everything",
+   "mindfulness",
+   "There",
+   "light",
+   "like",
+   "wisdom",
+   "Perfection"
+  ]
+ }
+]
