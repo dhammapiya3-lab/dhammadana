@@ -1,0 +1,587 @@
+[
+ {
+  "img": "images/20-Wat-Asokaram-01-Original.jpg",
+  "boxes": [
+   {
+    "inp": [
+     [
+      154,
+      99,
+      646,
+      163
+     ],
+     [
+      85,
+      283,
+      725,
+      326
+     ],
+     [
+      152,
+      326,
+      656,
+      374
+     ]
+    ],
+    "ithr": 90,
+    "igrow": 2.5,
+    "icore": 1,
+    "rect": [
+     85,
+     99,
+     725,
+     374
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "inp": [
+     [
+      280,
+      336,
+      304,
+      356
+     ]
+    ],
+    "ithr": 100,
+    "igrow": 2.5,
+    "icore": 0,
+    "rect": [
+     280,
+     336,
+     304,
+     356
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     152,
+     79,
+     648,
+     165
+    ],
+    "ko": "아소까람 축제",
+    "align": "center",
+    "em": 50,
+    "fs": 52.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     85,
+     271,
+     723,
+     371
+    ],
+    "ko": "불교 스물다섯 세기를 기리는\n아잔 리의 마음의 여정과 큰 뜻",
+    "align": "center",
+    "em": 33,
+    "fs": 34.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      101,
+      85,
+      709,
+      163
+     ]
+    ],
+    "rect": [
+     101,
+     85,
+     709,
+     163
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     71,
+     720,
+     163
+    ],
+    "ko": "1954년, 신심 깊은 신도들이 22에이커(약 2만 7천 평)의 땅을\n보시했습니다. 아잔 리와 다섯 스님은 이곳에\n왓 아소까람의 터전을 세웠습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      101,
+      85,
+      686,
+      162
+     ]
+    ],
+    "rect": [
+     101,
+     85,
+     686,
+     162
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     71,
+     712,
+     164
+    ],
+    "ko": "외딴 동굴에서 길을 묻고자 아잔 리는 밤새 등불을 켜 두었습니다.\n꿈에 한 천신이 나타나, 그의 큰 축제가\n훌륭히 이루어지리라고 약속했습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": true,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      101,
+      85,
+      702,
+      163
+     ]
+    ],
+    "rect": [
+     101,
+     85,
+     702,
+     163
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     102,
+     73,
+     712,
+     166
+    ],
+    "ko": "깊은 명상이 지난 업을 드러냈습니다. 먼 전생에 아잔 리는\n중요한 승가 모임에 빠졌습니다. 그 옛 의무를 다하고자,\n성스러운 사리를 모실 큰 탑을 세울 운명이었습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      107,
+      62,
+      693,
+      149
+     ]
+    ],
+    "rect": [
+     107,
+     62,
+     693,
+     149
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     56,
+     704,
+     153
+    ],
+    "ko": "그는 축제가 잘될 것이라면 부처님의 수명과 같은\n꼭 여든 과의 성스러운 사리가 오리라고 서원했습니다.\n새벽에 주머니를 열어 세어 보니 꼭 여든 과였습니다.",
+    "align": "center",
+    "em": 22,
+    "dark": false,
+    "fs": 23.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      98,
+      62,
+      702,
+      176
+     ]
+    ],
+    "rect": [
+     98,
+     62,
+     702,
+     176
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     55,
+     712,
+     176
+    ],
+    "ko": "아잔 리는 자신이 축제를 기릴 세 가지 길을 헤아려,\n가장 높은 길을 골랐습니다. 이레 동안 온전히 몸 바쳐\n궁극의 앎의 능력을 얻겠다는 엄격한 서원이었습니다.\n담마를 위해 목숨도 내놓을 각오였습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      104,
+      62,
+      702,
+      174
+     ]
+    ],
+    "rect": [
+     104,
+     62,
+     702,
+     174
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     54,
+     704,
+     175
+    ],
+    "ko": "준비에는 엄청난 힘이 들었습니다.\n성스러운 흙과 오래된 물, 경전을 태운 재로\n모두가 쉼 없이 일해, 축제에 올 이들에게 줄\n작은 점토 불상을 백만 개 넘게 빚었습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      104,
+      62,
+      698,
+      147
+     ]
+    ],
+    "rect": [
+     104,
+     62,
+     698,
+     147
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     55,
+     704,
+     148
+    ],
+    "ko": "늦은 밤 작은 불상을 빚는데, 성스러운 사리가 허공에\n나타나 고요히 명상하는 부처님의 모습을 비추었습니다.\n아잔 리는 이를 보고 새 틀을 만들었습니다.",
+    "align": "center",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      152,
+      160,
+      645,
+      286
+     ]
+    ],
+    "rect": [
+     152,
+     160,
+     645,
+     286
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     149,
+     160,
+     645,
+     285
+    ],
+    "ko": "큰 계획은 어마어마한 규모였습니다.\n작은 불상 백만 개를 나누고, 거대한 불상 다섯을 주조하고,\n꼭 여든 명의 비구와 여든 명의 사미,\n흰옷 입은 수행자 백예순 명에게 계를 주는 것이었습니다.",
+    "align": "center",
+    "em": 18,
+    "dark": false,
+    "fs": 18.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      376,
+      162,
+      400,
+      186
+     ],
+     [
+      248,
+      256,
+      280,
+      285
+     ]
+    ],
+    "rect": [
+     248,
+     162,
+     400,
+     285
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      115,
+      160,
+      686,
+      286
+     ]
+    ],
+    "rect": [
+     115,
+     160,
+     686,
+     286
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     112,
+     155,
+     688,
+     285
+    ],
+    "ko": "궁극의 목표는 봉우리가 열셋인 웅장한 탑이었습니다.\n삼 층으로 세워질 이 큰 탑은\n성스러운 사리를 모시고, 대대로\n명상하는 곳이 될 것이었습니다.",
+    "align": "center",
+    "em": 20.5,
+    "dark": false,
+    "fs": 21.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      166,
+      160,
+      634,
+      318
+     ]
+    ],
+    "rect": [
+     166,
+     160,
+     634,
+     318
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     157,
+     634,
+     315
+    ],
+    "ko": "공사는 아주 적은 돈으로 시작되었습니다.\n보시를 청한 적이 없는데도 기뻐하는 후원자들이\n끊임없이 찾아왔습니다. 그들은 순수한 신심으로\n힘든 줄 모르고 돈을 대고\n커다란 쉼터와 정자들을 지었습니다.",
+    "align": "center",
+    "em": 19.5,
+    "dark": false,
+    "fs": 20.5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Wat-Asokaram-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      146,
+      64,
+      656,
+      189
+     ]
+    ],
+    "rect": [
+     146,
+     64,
+     656,
+     189
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     59,
+     656,
+     187
+    ],
+    "ko": "흔들림 없는 믿음과 공동체의 화합으로\n큰 뜻은 온전히 이루어져,\n깊고 오래가는 신심으로\n불교 스물다섯 세기를 기렸습니다.",
+    "align": "center",
+    "em": 21.5,
+    "dark": false,
+    "fs": 22.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

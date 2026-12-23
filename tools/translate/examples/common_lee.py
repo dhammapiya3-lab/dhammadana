@@ -24,3 +24,6 @@ def CARD(o,r,poly=None,f=1.0): return dict(stretch=[list(o),list(r)],poly=poly,f
 def scroll(o,w=17,a=13,b=13):
     """두루마리 모양: 양쪽 막대는 온 높이, 종이는 위 a·아래 b 만큼 안쪽. 새 종이가 옛 막대 끝까지 덮게 새 네모를 위아래로 넉넉히"""
     x0,y0,x1,y1=o; return [[x0,y0],[x0+w,y0],[x0+w,y0+a],[x1-w,y0+a],[x1-w,y0],[x1,y0],[x1,y1],[x1-w,y1],[x1-w,y1-b],[x0+w,y1-b],[x0+w,y1],[x0,y1]]
+def INP(*rs,thr=90,grow=2.5,core=1):
+    """그림 위에 바로 얹힌 굵고 진한 글자 지우기(render.py inp). core=0 이면 줄표 같은 가는 획도. 글은 뒤에 FR 로"""
+    return dict(inp=[list(r) for r in rs],ithr=thr,igrow=grow,icore=core,rect=[min(r[0] for r in rs),min(r[1] for r in rs),max(r[2] for r in rs),max(r[3] for r in rs)],ko=' ',align='center')

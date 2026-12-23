@@ -1,0 +1,656 @@
+[
+ {
+  "img": "images/19-Cremation-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      224,
+      181,
+      576,
+      234
+     ],
+     [
+      227,
+      237,
+      573,
+      269
+     ]
+    ],
+    "rect": [
+     224,
+     181,
+     576,
+     269
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     161,
+     584,
+     234
+    ],
+    "ko": "결심의 길:\n아잔 리 삶의 장면들",
+    "align": "center",
+    "em": 24,
+    "dark": true,
+    "fs": 25.2,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     210,
+     227,
+     590,
+     278
+    ],
+    "ko": "길들지 않은 란 숲에서 방콕의 관료적인 전각까지,\n한 테라와다 스승의 계율을 그려 낸 여정",
+    "align": "center",
+    "em": 15.5,
+    "dark": true,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      51,
+      38,
+      386,
+      131
+     ]
+    ],
+    "rect": [
+     51,
+     38,
+     386,
+     131
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     35,
+     390,
+     134
+    ],
+    "ko": "춤패로 떠나며 아잔 리는 차를 태워 주겠다는\n모든 청을 사양했습니다.\n“승용차든 트럭이든 타라는 청은 받지 않겠소.\n숲에서 홀로 지낼 곳을 찾아갈 것이오.”",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      394,
+      34,
+      771,
+      102
+     ]
+    ],
+    "rect": [
+     394,
+     34,
+     771,
+     102
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     394,
+     18,
+     779,
+     114
+    ],
+    "ko": "몸의 고생은 심했습니다. 심한 더위와 이질과 피로에\n시달린 프라 빨랏 시와 나이 만은 더 갈 수 없었습니다.\n아잔 리는 두 사람을 먼저 보내 쉬게 하고,\n원시림으로 계속 들어갔습니다.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      539,
+      310,
+      760,
+      411
+     ]
+    ],
+    "rect": [
+     539,
+     310,
+     760,
+     411
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      526,
+      298,
+      772,
+      425
+     ],
+     [
+      474,
+      282,
+      776,
+      432
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     474,
+     282,
+     776,
+     432
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     486,
+     288,
+     764,
+     422
+    ],
+    "ko": "허술한 풀집에 몸을 피했으나, 갑자기\n거센 폭풍이 지붕을 날려 버렸습니다.\n흠뻑 젖어 추위에 떨던 아잔 리와\n길동무는, 바람이 마침내 잦아들 때까지\n덤불 속에 웅크리고 있었습니다.",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      189,
+      62,
+      616,
+      139
+     ]
+    ],
+    "rect": [
+     189,
+     62,
+     616,
+     139
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     176,
+     55,
+     629,
+     141
+    ],
+    "ko": "몸이 나은 제자들과 다시 만난 뒤, 급한 소식이 왔습니다.\n방콕에서 치를 솜뎃의 다비 날짜가 정해진 것입니다.\n1956년 6월, 아잔 리는 남쪽으로 가는 급행열차를 탔습니다.",
+    "align": "center",
+    "em": 17.0,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      211,
+      45,
+      590,
+      90
+     ]
+    ],
+    "rect": [
+     211,
+     45,
+     590,
+     90
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      202,
+      32,
+      599,
+      101
+     ],
+     [
+      190,
+      27,
+      612,
+      134
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     190,
+     27,
+     612,
+     134
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     204,
+     33,
+     598,
+     122
+    ],
+    "ko": "왓 보롬니왓에서 관료들이 솜뎃의 다비 기금을\n정신 병원 짓는 데 돌리려 계획하는 동안,\n법랍 높은 스님들은 말없이 앉아 있었습니다.\n장례를 지키려는 목소리는 하나도 없었습니다.",
+    "align": "center",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      331,
+      323,
+      405
+     ]
+    ],
+    "rect": [
+     46,
+     331,
+     323,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      34,
+      321,
+      331,
+      415
+     ],
+     [
+      31,
+      306,
+      378,
+      420
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     31,
+     306,
+     378,
+     420
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     44,
+     314,
+     366,
+     408
+    ],
+    "ko": "아잔 리가 나서서 기회주의자들에게 맞섰습니다.\n“우리는 병원 이야기를 하러 모인 것이 아니오.\n시신 이야기를 하러 모였소. 솜뎃의 몸이\n아직 누워 있으니, 그것부터 보살펴야 하오.”",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      477,
+      45,
+      752,
+      141
+     ]
+    ],
+    "rect": [
+     477,
+     45,
+     752,
+     141
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      467,
+      35,
+      763,
+      150
+     ],
+     [
+      424,
+      32,
+      767,
+      176
+     ]
+    ],
+    "poly": null,
+    "f": 1.2,
+    "rect": [
+     424,
+     32,
+     767,
+     176
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     432,
+     36,
+     759,
+     170
+    ],
+    "ko": "관료들은 물러났습니다. 이튿날 아침\n짜오쿤 담마삐똑은 솜뎃의 비밀 유언을 밝히고,\n자신이 일을 맡게 되었음을 알렸습니다.\n아잔 리의 대담한 개입이\n장례 의식의 청정한 뜻을 지켜 냈습니다.",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      368,
+      738,
+      402
+     ]
+    ],
+    "rect": [
+     61,
+     368,
+     738,
+     402
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     354,
+     752,
+     409
+    ],
+    "ko": "다비는 왓 프라 시 마하탓에서 바르게 치러져, 입적한 스승을 기렸습니다.\n굽히지 않는 계율로 아잔 리는 계보의 전통이 세속 정치에 더럽혀지지 않게 지켰습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Cremation-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      237,
+      30,
+      565,
+      54
+     ],
+     [
+      91,
+      88,
+      338,
+      141
+     ],
+     [
+      472,
+      88,
+      704,
+      141
+     ]
+    ],
+    "rect": [
+     91,
+     30,
+     704,
+     141
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     21,
+     640,
+     57
+    ],
+    "ko": "아잔 리의 길에는 두 가지 견딤이 필요했습니다.",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      58,
+      75,
+      369,
+      152
+     ],
+     [
+      46,
+      72,
+      382,
+      160
+     ]
+    ],
+    "poly": null,
+    "f": 2,
+    "rect": [
+     46,
+     72,
+     382,
+     160
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      430,
+      75,
+      745,
+      152
+     ],
+     [
+      418,
+      72,
+      758,
+      160
+     ]
+    ],
+    "poly": null,
+    "f": 2,
+    "rect": [
+     418,
+     72,
+     758,
+     160
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     70,
+     79,
+     358,
+     148
+    ],
+    "ko": "자연의 시험 (숲):\n혹독한 날씨와 병과 외로움을 견디며\n안의 계율을 벼려 냄.",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     444,
+     79,
+     732,
+     148
+    ],
+    "ko": "사회의 시험 (도시):\n정치와 기회주의를 견디며\n청정한 뜻과 의리를 지킴.",
+    "align": "center",
+    "em": 16,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

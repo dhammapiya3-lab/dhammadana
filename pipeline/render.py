@@ -247,6 +247,15 @@ def render(src_path, boxes):
             out[py0:py1, px0:px1] = np.clip(out[py0:py1, px0:px1] * (1 - m_) + pt_ * m_, 0, 255).astype(np.uint8)
             layout.append((tuple(round(v * kk) for v in b["rect"]), b["ko"], b.get("align", "center"), b.get("em", TARGET) * kk, b.get("dark", False), None, b.get("fs")))
             continue
+        if b.get("inp") and b.get("rect"):  # 그림(나뭇잎·가사) 위에 바로 얹힌 굵고 진한 글자: 네모들 안의 진한 획만 찾아 둘레 그림으로 메움(cv2.inpaint). inp: 네모들(800px), ithr: 이보다 어두우면 글자, igrow: 획 둘레 넓히기 (2026-12-24, 아잔 리 20편 1쪽)
+            kk = W / 800; z_ = min(1.0, 2 / kk); e_ = lambda v: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * max(1, round(v * kk * z_)) + 1,) * 2); pd = int(14 * kk)
+            for r in b["inp"]:
+                x0, y0, x1, y1 = [round(v * kk) for v in r]; a0, b0, a1, b1 = max(0, x0 - pd), max(0, y0 - pd), min(W, x1 + pd), min(H, y1 + pd); c_ = out[b0:b1, a0:a1]
+                s_ = cv2.resize(c_, None, fx=z_, fy=z_, interpolation=cv2.INTER_AREA); g_ = cv2.cvtColor(s_, cv2.COLOR_BGR2GRAY); m_ = np.zeros_like(g_); q = [round(v * z_) for v in (x0 - a0, y0 - b0, x1 - a0, y1 - b0)]
+                m_[q[1]:q[3], q[0]:q[2]] = (g_ < b.get("ithr", 90))[q[1]:q[3], q[0]:q[2]]; core_ = cv2.erode(m_, e_(0.9)) if b.get('icore', 1) else m_; n_, l_ = cv2.connectedComponents(m_, connectivity=8); ok_ = np.bincount(l_[core_ > 0], minlength=n_) > 0; ok_[0] = False
+                m_ = cv2.dilate(ok_[l_].astype(np.uint8), e_(b.get("igrow", 2.5))); f_ = cv2.inpaint(s_, m_, 3 * kk * z_, cv2.INPAINT_TELEA); m_ = cv2.GaussianBlur(m_.astype(np.float32), (3, 3), 0)
+                f_, m_ = [cv2.resize(v, (a1 - a0, b1 - b0), interpolation=cv2.INTER_LINEAR) for v in (f_, m_)]; m_ = m_[..., None]; out[b0:b1, a0:a1] = np.clip(c_ * (1 - m_) + f_ * m_, 0, 255).astype(np.uint8)
+            continue
         if b.get("stretch") and b.get("rect"):  # 작은 글 카드를 그림 원본 크기에서 바로 키움 — stretch: [원래 카드 네모, 새 네모](800px 기준), poly: 카드 모양(원래 자리 좌표, 800px) 안만 옮김, f: 가장자리 흐림. 영어를 wipe 로 지운 뒤에 두고, 새 카드가 옛 카드를 다 덮게 (2026-12-24, 아잔 리 11편부터)
             kk = W / 800; (ox0, oy0, ox1, oy1), (nx0, ny0, nx1, ny1) = [[round(v * kk) for v in q] for q in b["stretch"]]
             c_ = cv2.resize(out[oy0:oy1, ox0:ox1], (nx1 - nx0, ny1 - ny0), interpolation=cv2.INTER_CUBIC); m_ = np.zeros(c_.shape[:2], np.uint8)

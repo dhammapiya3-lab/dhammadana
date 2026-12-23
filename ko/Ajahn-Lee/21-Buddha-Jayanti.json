@@ -1,0 +1,690 @@
+[
+ {
+  "img": "images/21-Buddha-Jayanti-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      254,
+      269,
+      547,
+      315
+     ],
+     [
+      258,
+      322,
+      542,
+      381
+     ]
+    ],
+    "rect": [
+     254,
+     269,
+     547,
+     381
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     259,
+     568,
+     295
+    ],
+    "ko": "불기 2500년 축제: 아잔 리 자서전",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     291,
+     568,
+     382
+    ],
+    "ko": "1957년 5월, 불교 스물다섯 세기를 기리려\n수천 명이 왓 아소까람에 모였습니다.\n이 큰 축제는 믿음과 공동체, 흔들림 없는\n신심의 오래갈 증거가 되었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      285,
+      170,
+      518,
+      277
+     ]
+    ],
+    "rect": [
+     285,
+     170,
+     518,
+     277
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "stretch": [
+     [
+      244,
+      117,
+      556,
+      330
+     ],
+     [
+      240,
+      82,
+      560,
+      333
+     ]
+    ],
+    "poly": [
+     [
+      246,
+      224
+     ],
+     [
+      262,
+      203
+     ],
+     [
+      262,
+      172
+     ],
+     [
+      290,
+      146
+     ],
+     [
+      352,
+      145
+     ],
+     [
+      362,
+      130
+     ],
+     [
+      400,
+      118
+     ],
+     [
+      438,
+      130
+     ],
+     [
+      448,
+      145
+     ],
+     [
+      510,
+      146
+     ],
+     [
+      538,
+      172
+     ],
+     [
+      538,
+      203
+     ],
+     [
+      554,
+      224
+     ],
+     [
+      538,
+      250
+     ],
+     [
+      538,
+      276
+     ],
+     [
+      510,
+      302
+     ],
+     [
+      448,
+      304
+     ],
+     [
+      438,
+      318
+     ],
+     [
+      400,
+      329
+     ],
+     [
+      362,
+      318
+     ],
+     [
+      352,
+      304
+     ],
+     [
+      290,
+      302
+     ],
+     [
+      262,
+      276
+     ],
+     [
+      262,
+      250
+     ]
+    ],
+    "f": 1.0,
+    "rect": [
+     240,
+     82,
+     560,
+     333
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     262,
+     118,
+     538,
+     296
+    ],
+    "ko": "모인 이들은 기대를 훨씬 넘었습니다.\n비구 637명, 사미 144명, 여성\n출가자 1,240명 등 이천 명 넘는 이가\n계를 받으려 했습니다. 신심 깊은\n후원자들이 스스로 138,000바트를\n보시해, 필요한 물품이 넘쳐 돕겠다는\n이들을 돌려보내야 했습니다.",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      192,
+      35,
+      570,
+      69
+     ]
+    ],
+    "rect": [
+     192,
+     35,
+     570,
+     69
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      270,
+      230,
+      531,
+      278
+     ]
+    ],
+    "rect": [
+     270,
+     230,
+     531,
+     278
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     187,
+     23,
+     576,
+     77
+    ],
+    "ko": "축제는 날마다 엄격한 일과를 따랐습니다. 아침과\n오후에는 부처님 사리에 예경하며 독송했습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 17.9,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     261,
+     217,
+     541,
+     288
+    ],
+    "ko": "저녁에는 환한 촛불 행렬로 절정에\n이르고, 이어 자정까지 큰 전각에서\n깊고 고요한 명상을 했습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": true,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      51,
+      442,
+      202
+     ]
+    ],
+    "rect": [
+     56,
+     51,
+     442,
+     202
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     36,
+     464,
+     211
+    ],
+    "ko": "아잔 리는 에메랄드 불상 사원을 위한\n기금을 처음 세웠습니다. 기쁨에 찬 행렬이\n성스러운 사리와 숲속 가사 열다섯 벌을\n모시고 갔습니다. 왕실에서 따뜻이\n맞이했고, 오래 이어질 이 기금은\n곧 5만 바트를 넘었습니다.",
+    "align": "left",
+    "em": 21,
+    "dark": false,
+    "fs": 22.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      206,
+      45,
+      595,
+      147
+     ]
+    ],
+    "rect": [
+     206,
+     45,
+     595,
+     147
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     197,
+     32,
+     605,
+     156
+    ],
+    "ko": "인도에서 온 성스러운 보리수 묘목은 강을 따라왔습니다.\n황금 연꽃 고을에서 짜오프라야강을 내려오는\n아름다운 배 행렬에 실려 왔고, 환호하는 사람들과\n공무원들, 신심 깊은 신도들이 북적이는\n강기슭에 모여 맞이했습니다.",
+    "align": "center",
+    "em": 16.25,
+    "dark": false,
+    "fs": 17.1,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      160,
+      53,
+      640,
+      144
+     ]
+    ],
+    "rect": [
+     160,
+     53,
+     640,
+     144
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     144,
+     42,
+     656,
+     151
+    ],
+    "ko": "성스러운 보리수 네 그루를 사원에 정성껏 심었고,\n뒤에 인도에서 바로 가져온 두 그루가 더해졌습니다.\n위대한 보리수의 후손인 이 여섯 그루는, 뜻깊은 축제의\n살아 숨 쉬는 기념비로 오늘도 서 있습니다.",
+    "align": "center",
+    "em": 19,
+    "dark": false,
+    "fs": 19.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      334,
+      744,
+      403
+     ]
+    ],
+    "rect": [
+     61,
+     334,
+     744,
+     403
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     321,
+     744,
+     409
+    ],
+    "ko": "돈이 잠시 모자라자 위원회는 정부에 도움을 청하는 편지를 썼습니다.\n아잔 리는 그 문서를 화덕에 태우라고 단호히 이르며 말했습니다.\n“이 축제에 먹을 것이 모자란다면, 나는 기꺼이 굶겠소.”",
+    "align": "center",
+    "em": 20,
+    "dark": false,
+    "fs": 21.0,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      224,
+      56,
+      579,
+      112
+     ]
+    ],
+    "rect": [
+     224,
+     56,
+     579,
+     112
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     213,
+     35,
+     587,
+     150
+    ],
+    "ko": "사원은 모자란 적이 없었습니다. 신도들이 스스로\n넉넉한 음식과 약을 대고 경비를 섰습니다.\n장엄한 청동 불상 다섯을 주조하는 데 61,000바트가\n넘게 들었지만, 재가 후원자들이 모두 대어\n사원의 돈은 한 푼도 쓰지 않았습니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 16.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      213,
+      40,
+      587,
+      102
+     ]
+    ],
+    "rect": [
+     213,
+     40,
+     587,
+     102
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     200,
+     28,
+     600,
+     124
+    ],
+    "ko": "마흔다섯 지방의 신도들이 함께했습니다.\n전통 춤극과 그림자극, 독송이 밤을 가득 채웠습니다.\n이 문화 공양은 모두 신도들이 기쁘고 흔들림 없는\n믿음에서 스스로 마련하고 후원한 것이었습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": true,
+    "fs": 17.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      216,
+      40,
+      586,
+      104
+     ]
+    ],
+    "rect": [
+     216,
+     40,
+     586,
+     104
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     181,
+     24,
+     619,
+     116
+    ],
+    "ko": "스스로 우러난 보시로 큰돈이 남았습니다.\n남은 돈 30만 바트 남짓과 그 밖의 많은 재산으로 새 정자들을\n짓고 필요한 길을 고쳤으며, 긴 안거 동안 남아서\n명상하는 많은 수행자를 뒷받침했습니다.",
+    "align": "center",
+    "em": 15.5,
+    "dark": false,
+    "fs": 16.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      50,
+      525,
+      138
+     ]
+    ],
+    "rect": [
+     56,
+     50,
+     525,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     59,
+     36,
+     534,
+     143
+    ],
+    "ko": "안거를 마친 아잔 리는 북쪽 람빵으로 갔습니다.\n프라사바이 동굴에서 제자들과 함께 장엄한 탑을 완성해\n성스러운 사리를 모시고, 반겨 맞는 동굴 어귀에\n인도에서 온 보리수를 한 그루 더 심었습니다.",
+    "align": "left",
+    "em": 18.5,
+    "dark": false,
+    "fs": 19.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Buddha-Jayanti-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      197,
+      51,
+      605,
+      125
+     ]
+    ],
+    "rect": [
+     197,
+     51,
+     605,
+     125
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     35,
+     610,
+     136
+    ],
+    "ko": "불기 2500년 축제는 아잔 리의 여정에서 우뚝한\n봉우리였습니다. 맑은 뜻과 흔들림 없는 믿음,\n함께 지은 공덕으로, 담마가 대대로 꽃피울\n오래갈 마음의 안식처가 이루어졌습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "fs": 18.4,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
