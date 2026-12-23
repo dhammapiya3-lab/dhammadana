@@ -32,7 +32,7 @@ for x in json.load(open(R+'/tools/dl0086_fixes.json')):
                 if a!=b: edit(p,i,i+1,b,('따옴표',x['g']))
         continue
     a,b,g=x['a'],x['b'],x['g']
-    if '6번' in g: c='글 다듬기·통일 (운영자가 정하신 꼴)'
+    if '6번' in g or '원서' in g: c='글 다듬기·통일 (운영자가 정하신 꼴)'
     elif '5번' in g: c='빠알리어 한글 표기'
     elif '1번' in g or b in('고통스러운','내디딜 때') or b.endswith(')와') or b.endswith(')를'): c='오자·맞춤법'
     elif '2번' in g or 'lakkhaṇa' in b and '8-1' in g: c='빠알리어 로마자'
@@ -68,6 +68,7 @@ for p,t in OP.items():
             while H<len(t) and not t[H].isspace(): H+=1
         if t[L:H].endswith('있도록'):
             while L and t[L-1]!='\n': L-=1
+        if any('원서' in s[1] for s in ss): H=t.index('기간을',H)+3   # 원문대로 고친 구절은 끝까지 보임
         # 나중 글: 원래 자리가 [L,H] 안인 글자
         i0=next(i for i,c in enumerate(cur[p]) if c[1]>=L and c[2]>L or c[1]==L==c[2] and L==lo)
         i1=max(i for i,c in enumerate(cur[p]) if c[2]<=H and c[1]<=H)+1
