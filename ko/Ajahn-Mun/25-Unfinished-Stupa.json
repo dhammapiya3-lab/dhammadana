@@ -1,0 +1,606 @@
+[
+ {
+  "img": "images/25-Unfinished-Stupa-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      210,
+      362,
+      592,
+      413
+     ]
+    ],
+    "rect": [
+     210,
+     362,
+     592,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     202,
+     346,
+     598,
+     423
+    ],
+    "ko": "치앙마이 깊은 산속, 아잔 만 부리닷따는 밤마다\n그의 숲속 거처 밖을 서성이는 불안한 두 영혼,\n한 여인과 어린 사미를 보았습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      346,
+      59,
+      531,
+      130
+     ]
+    ],
+    "rect": [
+     346,
+     59,
+     531,
+     130
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     328,
+     50,
+     547,
+     133
+    ],
+    "ko": "아잔 만이 묻자 영혼들은 괴로움을\n털어놓았습니다. 함께 짓던 탑을 못다\n짓고 죽어, 회한으로 탑에 묶인 채\n세간의 의무에 갇혀 불안해했습니다.",
+    "align": "center",
+    "em": 13.0,
+    "dark": false,
+    "fs": 13.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      291,
+      333,
+      509,
+      397
+     ]
+    ],
+    "rect": [
+     291,
+     333,
+     509,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     269,
+     324,
+     530,
+     404
+    ],
+    "ko": "“돌이킬 수 없는 과거, 익지 않은 미래에\n매달리지 마시오.” 아잔 만이 타일렀습니다.\n“못 이룰 소원으로 죽음을 부정하면 잘못만\n더하오. 뜻있는 일은 오직 지금 이룰 수 있소.”",
+    "align": "center",
+    "em": 12.75,
+    "dark": false,
+    "fs": 12.9,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      379,
+      750,
+      416
+     ]
+    ],
+    "rect": [
+     58,
+     379,
+     750,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     37,
+     370,
+     771,
+     422
+    ],
+    "ko": "그는 그들의 세간적 견해를 깨뜨렸습니다. 탑을 짓는 것은 벽돌이 아니라 공덕을 얻으려는 것입니다.\n보시한 물질은 반드시 무너집니다. 참된 보답은 너그러운 노력으로 얻은 내면의 덕이며, 마땅히 그대의 것입니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      450,
+      336,
+      720,
+      382
+     ]
+    ],
+    "rect": [
+     450,
+     336,
+     720,
+     382
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     442,
+     324,
+     728,
+     389
+    ],
+    "ko": "마음이 곧 성소입니다. 지은 공덕에 만족했다면\n무사히 떠났을 것입니다. 공덕은 결코 상하지 않고\n영원히 선합니다—아깔리까(akāliko).",
+    "align": "center",
+    "em": 13.0,
+    "dark": false,
+    "fs": 13.6,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Mun/patch/25-05.png",
+    "patch_rect": [
+     422,
+     150,
+     502,
+     226
+    ],
+    "rect": [
+     422,
+     150,
+     502,
+     226
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      200,
+      363,
+      600,
+      413
+     ]
+    ],
+    "rect": [
+     200,
+     363,
+     600,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     192,
+     352,
+     610,
+     421
+    ],
+    "ko": "좋은 곳에 태어나도록, 아잔 만은 계와 그 열매를 가르쳤습니다.\n1. 살생을 삼감: 건강하게 오래 사는 보답이 있습니다.\n2. 훔치는 일을 삼감: 재산이 범죄로부터 지켜집니다.",
+    "align": "center",
+    "em": 14.75,
+    "dark": false,
+    "fs": 14.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      210,
+      361,
+      592,
+      378
+     ]
+    ],
+    "rect": [
+     210,
+     361,
+     592,
+     378
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcut": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      205,
+      374,
+      598,
+      417
+     ]
+    ],
+    "rect": [
+     205,
+     374,
+     598,
+     417
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [
+     [
+      792,
+      435,
+      798,
+      446
+     ]
+    ],
+    "rect": [
+     792,
+     435,
+     798,
+     446
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     190,
+     354,
+     611,
+     420
+    ],
+    "ko": "3. 남의 배우자를 범하지 않음: 원치 않는 간섭 없이 가족이 흡족하게 삽니다.\n4. 거짓말을 삼감: 믿음과 정직함을 기르고,\n사람과 천신 모두에게 깊은 공경을 받습니다.",
+    "align": "center",
+    "em": 12.5,
+    "dark": false,
+    "fs": 13.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      117,
+      350,
+      686,
+      413
+     ]
+    ],
+    "rect": [
+     117,
+     350,
+     686,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     112,
+     337,
+     698,
+     423
+    ],
+    "ko": "5. 취하게 하는 술을 삼감: 온전한 정신과 영리함과 지성이 지켜집니다.\n이런 규범을 지키면 살아 있는 존재들이 서로 믿게 됩니다. 이 보호하는\n힘은 다음 생에 높은 천상에 태어날 것을 보장합니다.",
+    "align": "left",
+    "em": 19.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      253,
+      174,
+      549,
+      251
+     ]
+    ],
+    "rect": [
+     253,
+     174,
+     549,
+     251
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     245,
+     148,
+     557,
+     272
+    ],
+    "ko": "담마를 듣고 기뻐한 누이와 남동생은\n오계를 청했습니다. 계를 받자,\n쌓아 온 공덕의 힘이 곧바로 그들을\n불안한 처지에서 벗어나게 하여\n삼십삼천에 태어나게 했습니다.",
+    "align": "center",
+    "em": 17.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      368,
+      632,
+      424
+     ]
+    ],
+    "rect": [
+     170,
+     368,
+     632,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     157,
+     354,
+     645,
+     427
+    ],
+    "ko": "빛나는 천신이 된 둘은 자주 돌아와 아잔 만의 가르침을 들었습니다.\n그들은 세간에 대한 집착의 위험을 밝혀 준 것에 감사했습니다.\n그 집착 때문에 고대하던 천상의 삶이 부질없이 늦어졌던 것입니다.",
+    "align": "center",
+    "em": 16,
+    "dark": false,
+    "fs": 15.8,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      51,
+      46,
+      254,
+      130
+     ]
+    ],
+    "rect": [
+     51,
+     46,
+     254,
+     130
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     46,
+     33,
+     277,
+     139
+    ],
+    "ko": "아잔 만이 마지막으로 경고했습니다.\n죽는 순간이 매우 중요합니다. 몸을\n떠나는 마음이 홀린 생각이나 성내고\n앙갚음하려는 생각을 붙잡으면,\n비참한 세계로 곤두박질칩니다.",
+    "align": "left",
+    "em": 14.25,
+    "dark": false,
+    "fs": 14.2,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      146,
+      358,
+      664,
+      413
+     ]
+    ],
+    "rect": [
+     146,
+     358,
+     664,
+     413
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     344,
+     672,
+     421
+    ],
+    "ko": "물질의 행복도 정신의 행복도 오로지 마음에 달려 있습니다. 사람으로 태어난\n이때를 단단히 붙들어 감정의 집착을 바로 지금 끊어야 합니다.\n막다른 곳에 몰렸을 때 스스로를 지킬 수 있게, 온전히 준비해 두는 것입니다.",
+    "align": "center",
+    "em": 15.75,
+    "dark": false,
+    "fs": 16,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Unfinished-Stupa-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      61,
+      304,
+      261,
+      392
+     ]
+    ],
+    "rect": [
+     61,
+     304,
+     261,
+     392
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     294,
+     269,
+     399
+    ],
+    "ko": "이 깊은 진리에 크게 기뻐한\n천신들은 아잔 만을 세 번 돌고,\n깊이 공경하며 빈터 끝으로\n물러나, 바람에 실린 솜털처럼\n밤하늘로 떠올랐습니다.",
+    "align": "center",
+    "em": 14.5,
+    "dark": false,
+    "fs": 14.3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

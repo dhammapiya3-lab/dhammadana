@@ -1,0 +1,650 @@
+[
+ {
+  "img": "images/26-Hungry-Ghosts-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      51,
+      51,
+      365,
+      160
+     ]
+    ],
+    "rect": [
+     51,
+     51,
+     365,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     51,
+     37,
+     386,
+     184
+    ],
+    "ko": "외딴 깊은 숲에서 아잔 만은 밤마다\n무거운 책임을 다했습니다. 공덕을 기다리는\n아귀를 비롯한 여러 세계의 존재들이\n그의 연민을 구했습니다. 살아 있는 친척을\n찾아 말할 수 없는 괴로움을 덜어 주기를\n바란 것입니다.",
+    "align": "left",
+    "em": 17.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Mun/patch/26-01.png",
+    "patch_rect": [
+     440,
+     204,
+     500,
+     242
+    ],
+    "rect": [
+     440,
+     204,
+     500,
+     242
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     443,
+     208.5,
+     497,
+     234.5
+    ],
+    "ko": "아잔 만",
+    "align": "center",
+    "em": 12,
+    "fs": 11.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      42,
+      194,
+      286,
+      317
+     ]
+    ],
+    "rect": [
+     42,
+     194,
+     286,
+     317
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     43,
+     154,
+     293,
+     342
+    ],
+    "ko": "귀신들은 남에게만\n기대는 별난 삶을 삽니다.\n수천 년 지옥에 갇힌\n‘오래된’ 귀신들은 제 핏줄을\n잊어버립니다. 마침내 풀려나\n낮은 세계로 가도, 떠돌이\n짐승처럼 가난하고,\n공덕을 회향해 줄\n가족도 없습니다.",
+    "align": "left",
+    "em": 15,
+    "dark": false,
+    "fs": 15,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      187,
+      50,
+      614,
+      104
+     ]
+    ],
+    "rect": [
+     187,
+     50,
+     614,
+     104
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     34,
+     664,
+     113
+    ],
+    "ko": "공덕은 스스로에게 의지하는 바탕이 됩니다. 모든 존재는 자기 업의 산물입니다.\n자기 행위의 결과를 겪는 일은 누구도 대신해 줄 수 없습니다.\n저마다 자기 업의 운명을 홀로 책임집니다.",
+    "align": "center",
+    "em": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      50,
+      374,
+      138
+     ]
+    ],
+    "rect": [
+     46,
+     50,
+     374,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     37,
+     387,
+     158
+    ],
+    "ko": "보이지 않는 세계의 이야기를 들은 큰 제자가\n운명을 가를 제안을 했습니다. “사람들은 이런\n세계를 보지 못해 행위의 결과를 모릅니다.\n이 놀라운 일들을 널리 밝혀 주시면 어떻습니까?\n모두 스님의 재능을 알아줄 것입니다.”",
+    "align": "left",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      51,
+      346,
+      138
+     ]
+    ],
+    "rect": [
+     46,
+     51,
+     346,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     38,
+     347,
+     160
+    ],
+    "ko": "아잔 만의 대답은 단호했습니다.\n“그런 미친 짓은 우리 둘 다 망칠 것이오.\n내가 널리 말하면 다 미치광이가 될 것이오.\n어떤 스님 정신병원이 우리를 모두\n받아 주겠소?”",
+    "align": "left",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      50,
+      355,
+      138
+     ]
+    ],
+    "rect": [
+     46,
+     50,
+     355,
+     138
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     29,
+     368,
+     160
+    ],
+    "ko": "부처님께서는 모든 현상을 분명히 아셨지만,\n나무랄 데 없이 신중하게 가르치셨습니다.\n담마는 가장 높은 진리이지만 사람의 참여에\n기댑니다. 지혜로운 스승은 사회의 예의와\n담마의 진리를 조화롭게 해야 합니다.",
+    "align": "left",
+    "em": 16.25,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      50,
+      749,
+      86
+     ]
+    ],
+    "rect": [
+     46,
+     50,
+     749,
+     86
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     43,
+     39,
+     757,
+     97
+    ],
+    "ko": "아잔 만은 비유를 들었습니다. “붐비는 시장에서 큰돈을 지녔다면, 드러내 보이겠소, 숨겨 두겠소?”\n초자연적인 앎도 똑같이 조심스럽게 다루어야 사람들에게 해가 되지 않습니다.",
+    "align": "center",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      50,
+      405,
+      122
+     ]
+    ],
+    "rect": [
+     46,
+     50,
+     405,
+     122
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     39,
+     416,
+     158
+    ],
+    "ko": "제자는 뜻을 굽혔습니다. “저는 사람들이 감화되리라\n여겼습니다. 어리석은 이가 지혜로운 이보다 많다는\n생각은 못했습니다. 분별 있는 이가 조심스레 이끌지\n않고, 놀랍지만 알아듣지 못할 진리를 퍼뜨리면\n파멸만 부릅니다.”",
+    "align": "left",
+    "em": 15.75,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      347,
+      750,
+      406
+     ]
+    ],
+    "rect": [
+     50,
+     347,
+     750,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     45,
+     334,
+     755,
+     410
+    ],
+    "ko": "정신의 노력에는 깊은 분별이 필요합니다. 바른 삼매조차 바른 견해의 살피는 지혜에 기댑니다.\n일어나는 현상을 분석할 지혜가 없으면, 스님은 혼수상태 같은 삼매에 빠져\n나타나는 광경마다 헤어날 길 없이 집착할 위험이 있습니다.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 16.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      50,
+      424,
+      122
+     ]
+    ],
+    "rect": [
+     46,
+     50,
+     424,
+     122
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     32,
+     429,
+     139
+    ],
+    "ko": "우리는 번뇌에 굴복하려고 여기 있는 것이 아닙니다.\n담마와 계율의 원칙은 스님을 지켜 주는 갑옷입니다.\n마음챙김과 지혜는 마음의 교활한 속임수를\n이겨 내는 데 꼭 필요한 무기입니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Ajahn-Mun/patch/26-10.png",
+    "patch_rect": [
+     424,
+     170,
+     570,
+     240
+    ],
+    "rect": [
+     424,
+     170,
+     570,
+     240
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     185,
+     568,
+     215
+    ],
+    "ko": "마음챙김과 지혜",
+    "align": "center",
+    "em": 15,
+    "angle": 17,
+    "dark": false,
+    "fs": 14,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      50,
+      325,
+      157
+     ]
+    ],
+    "rect": [
+     46,
+     50,
+     325,
+     157
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     34,
+     339,
+     182
+    ],
+    "ko": "아잔 만의 정진은 쉼 없는 터빈,\n밤낮으로 도는 담마의 바퀴처럼\n번뇌를 흔적까지 모조리 끊어 냈습니다.\n잠잘 때에만 숨을 돌리고,\n깨어나면 곧바로 치열한 싸움으로\n돌아갔습니다.",
+    "align": "left",
+    "em": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      437,
+      50,
+      754,
+      139
+     ]
+    ],
+    "rect": [
+     437,
+     50,
+     754,
+     139
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     432,
+     28,
+     758,
+     160
+    ],
+    "ko": "윤회를 넘어서려면 아낌없는 노력과\n죽을 각오가 필요합니다.\n“나는 과거에 이미 셀 수 없이 죽었소.”\n그가 가르쳤습니다. “내 몸이 수행의 무게를\n견디지 못한다면, 그저 죽을 수밖에 없소.”",
+    "align": "center",
+    "em": 17.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      96,
+      50,
+      704,
+      104
+     ]
+    ],
+    "rect": [
+     96,
+     50,
+     704,
+     104
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     96,
+     34,
+     704,
+     110
+    ],
+    "ko": "참된 싸움터는 오로지 안에 있습니다. 모든 그릇된 판단과 모든 지혜를\n낳는 것은 오직 마음입니다. 바깥의 초자연적인 놀라움에 마음 쓰지 말고,\n자기 생각과 행동이 미혹을 키우는지 담마를 낳는지 살펴보십시오.",
+    "align": "center",
+    "em": 17,
+    "dark": false,
+    "fs": 16.6,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/26-Hungry-Ghosts-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      51,
+      306,
+      426,
+      397
+     ]
+    ],
+    "rect": [
+     51,
+     306,
+     426,
+     397
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     53,
+     287,
+     429,
+     415
+    ],
+    "ko": "아잔 만의 매서운 꾸중은 제자들의 재치 있는 물음에\n이끌려 나올 때가 많았습니다. 도전을 받으면\n그의 가슴속 담마가 일렁여, 잊을 수 없는\n불같은 법문으로 쏟아졌고, 듣는 이들을 여느\n가르침의 테두리 너머로 멀리 이끌었습니다.",
+    "align": "left",
+    "em": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -62,3 +62,4 @@ render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 
 ## 법구경 큰 원본 검수 (2026-12-24, 5.11~5.13편)
 - `review/dhp_big.py 이야기 [쪽…]` — 큰 원본을 /home/claude/orig 에 받아 원본·한글판 나란히($XD/bigNN.jpg). `review/dhp_crop.py 나올그림.jpg 이야기:쪽:x0,y0,x1,y1 …` — 한 자리만 크게. `review/dhp_lost.py 이야기…` — 글과 함께 지워진 그림(옷·물감 번짐) 찾기: 제목 금빛 글자도 걸리니 걸린 자리는 눈으로 확인.
 - 그림 위 흰 글자: 획만 골라(top-hat) 지운 조각을 덧대고 글 상자는 `wipe: []` — 옷·얼굴이 검게 뭉개지지 않음(`examples/patch_Dhammapada-05-11-11.py`).
+- 아잔 만 23~26편 (2026-12-24): E 의 em 은 폭만 보고 줄어드니(높이는 저절로 늘림) 두루마리·좁은 판은 줄 수를 먼저 줄이고 AUTO 뒤에 `fs` 를 정함(`examples/Ajahn-Mun-25.py` 끝). 판 위 테두리에 붙은 첫 줄 글자가 남으면 첫 줄만 `w=dict(wcut=True)` 네모로 따로. 획만 골라 지우는 조각(여러 다각형)·간판을 줄마다 옆 색으로 칠하기: `examples/patch_Ajahn-Mun-26.py`.
