@@ -1,0 +1,680 @@
+[
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     108,
+     148,
+     692,
+     318
+    ],
+    "patch": "fix/Dhammapada/patch/04-07-01.png",
+    "patch_rect": [
+     100,
+     135,
+     700,
+     328
+    ],
+    "whole": true,
+    "align": "center",
+    "em": 62,
+    "ko": "마치\n아름다운 꽃처럼…",
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     36,
+     360,
+     72
+    ],
+    "ko": "향기 없는 빛깔",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     36,
+     760,
+     72
+    ],
+    "ko": "향기 있는 빛깔",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     342,
+     350,
+     442
+    ],
+    "ko": "빛깔은 고와도 향기가 없는\n아름다운 꽃과 같이,\n잘 설해진 말씀도 행하지 않는 이에게는\n열매가 없다. (법구경 51)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     450,
+     342,
+     750,
+     442
+    ],
+    "ko": "빛깔도 곱고 향기도 있는\n아름다운 꽃과 같이,\n잘 설해진 말씀은 행하는 이에게\n열매가 있다. (법구경 52)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     342,
+     610,
+     378
+    ],
+    "ko": "왕, 그리고 왕 중의 왕",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 31,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     381,
+     750,
+     447
+    ],
+    "ko": "사왓티에서 아나함이자 삼장에 통달한 지혜로운 재가 신자 찻따빠니가\n스승의 가르침을 들으며 앉아 있었습니다. 그때 빠세나디 왕도 예를 올리러 왔습니다.\n왕이 다가오는 것을 본 찻따빠니는 선택의 갈림길에 섰습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     46,
+     392,
+     94
+    ],
+    "ko": "공경의 문제",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     124,
+     392,
+     178
+    ],
+    "ko": "왕이 가까이 왔으나 찻따빠니는\n일어나지 않았습니다. 그의 생각은 분명했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     194,
+     388,
+     328
+    ],
+    "ko": "‘나는 왕 중의 왕 앞에 앉아 있으니,\n그분의 한 지방을 다스리는 왕을 보고\n일어날 까닭이 없다…\n내가 일어나면 왕을 공경하는 것이 되고\n스승을 공경하는 것이 되지 않는다.’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     42,
+     344,
+     392,
+     404
+    ],
+    "ko": "자기를 업신여겼다고 여긴 빠세나디 왕의\n마음은 분노로 가득 찼습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     6,
+     610,
+     46
+    ],
+    "ko": "지혜로운 이를 칭찬하시다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     332,
+     750,
+     438
+    ],
+    "ko": "스승께서 왕이 화난 것을 보시고 말씀하셨습니다.\n“대왕이여, 이 재가 신자 찻따빠니는 지혜로운 사람으로, 담마를 알고\n삼장에 통달했으며, 순탄할 때나 어려울 때나 만족합니다.”\n스승의 칭찬을 듣는 동안 왕의 분노는 가라앉았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     190,
+     6,
+     610,
+     46
+    ],
+    "ko": "궁전으로 부르다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     76,
+     784,
+     176
+    ],
+    "ko": "그 뒤 왕이 찻따빠니를 궁전으로 불렀습니다.\n왕 앞에 나아가기 전에 이 재가 신자는\n양산을 내려놓고 신발을 벗었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     192,
+     784,
+     268
+    ],
+    "ko": "“그러니까 오늘은 내가 왕인 줄\n아셨나 보오.” 하고 왕이 따졌습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     282,
+     784,
+     434
+    ],
+    "ko": "찻따빠니가 대답했습니다.\n“대왕께서 왕이신 줄은 늘 알고 있었습니다.\n제가 왕 중의 왕 앞에 앉아 있으면서\n대왕을 보고 일어났다면, 스승께\n불경을 저질렀을 것입니다.\n그래서 일어나지 않았습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     230,
+     20,
+     570,
+     62
+    ],
+    "ko": "신중한 거절",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     88,
+     796,
+     194
+    ],
+    "ko": "감명받은 왕은 찻따빠니에게 내전에서\n담마를 외워 달라고 청했습니다.\n찻따빠니는 사양했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     214,
+     796,
+     248
+    ],
+    "ko": "“왜 안 된다는 것이오?” 왕이 물었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     262,
+     796,
+     448
+    ],
+    "ko": "“왕의 집은 큰 비난을 받기 쉽습니다…\n재가자가 비구의 소임을 하고 다니는\n것은 비난받을 일입니다.\n비구 한 분을 모셔 와\n담마를 외워 달라고 청하십시오.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     20,
+     600,
+     62
+    ],
+    "ko": "스승이 정해지다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     88,
+     796,
+     272
+    ],
+    "ko": "왕은 지혜로운 조언을 받아들여\n스승께 청을 전했습니다.\n부처님께서는 부처님들이 어느 한 곳에만\n늘 다니실 수는 없다고 설명하시고,\n그 일을 아난다 장로에게 맡기셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     290,
+     796,
+     428
+    ],
+    "ko": "장로는 정기적으로 가서 왕의 두 왕비,\n말리까 왕비와 와사바캇띠야 왕비에게\n담마를 가르치는 일을 맡았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     6,
+     640,
+     46
+    ],
+    "ko": "마음의 두 정원",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     358,
+     388,
+     436
+    ],
+    "ko": "말리까 왕비는 철저히 배우고,\n충실히 되풀이해 익히며,\n스승의 가르침을 잘 따랐습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     426,
+     334,
+     784,
+     436
+    ],
+    "ko": "그러나 와사바캇띠야는 철저히 배우지도 않고,\n충실히 되풀이해 익히지도 않았으며,\n받은 가르침을 다 익히지도 못했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     230,
+     20,
+     570,
+     62
+    ],
+    "ko": "스승의 물음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     88,
+     784,
+     196
+    ],
+    "ko": "어느 날 스승께서 아난다 장로에게\n물으셨습니다. “아난다여, 그대의 여성\n재가 신자들은 담마를 잘 익히고 있는가?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     208,
+     790,
+     449
+    ],
+    "ko": "장로가 두 사람의 배움을 아뢰었습니다.\n“세존이시여, 말리까는 철저히 배우고\n충실히 되풀이해 익히며\n철저히 이해할 수 있습니다…\n그러나 세존의 친족 여인은\n철저히 배우지도 않고\n충실히 되풀이해 익히지도 않으며\n철저히 이해하지도 못합니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     42,
+     640,
+     90
+    ],
+    "ko": "향기 없는 꽃",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     394,
+     122,
+     784,
+     240
+    ],
+    "ko": "장로의 대답을 들으신 스승께서는,\n충실히 듣고 실천하지 않는 이에게는\n담마가 이롭지 않다고 설명하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     426,
+     270,
+     776,
+     386
+    ],
+    "ko": "“빛깔은 고와도 향기가 없는\n아름다운 꽃과 같이,\n잘 설해진 말씀도 행하지 않는 이에게는\n열매가 없다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     42,
+     640,
+     92
+    ],
+    "ko": "향기 있는 꽃",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     394,
+     124,
+     784,
+     240
+    ],
+    "ko": "그러나 충실히 듣고, 배우고, 되풀이해 익히고,\n가르치는 이에게는 담마가 풍성한 열매와\n갖가지 복을 돌려줍니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     430,
+     272,
+     776,
+     386
+    ],
+    "ko": "빛깔도 곱고 향기도 있는\n아름다운 꽃과 같이,\n잘 설해진 말씀은 행하는 이에게\n열매가 있다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-07-Chattapani-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     42,
+     640,
+     92
+    ],
+    "ko": "실천의 향기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     140,
+     362,
+     660,
+     424
+    ],
+    "ko": "지혜로운 말씀의 아름다움은 들음에 있습니다.\n그 참된 향기는 오직 실천을 통해서만 퍼집니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

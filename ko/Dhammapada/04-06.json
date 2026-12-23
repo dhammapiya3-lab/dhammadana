@@ -1,0 +1,428 @@
+[
+ {
+  "img": "images/Dhp-a-04-06-Pathika-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     352,
+     178,
+     746,
+     236
+    ],
+    "ko": "자신을 비추는 거울",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     364,
+     242,
+     734,
+     308
+    ],
+    "ko": "우리가 한 일과 하지 않은 일에\n참으로 마음을 두라는 비유",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     440,
+     326,
+     660,
+     356
+    ],
+    "ko": "법구경 게송 50",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     100,
+     331,
+     700,
+     388
+    ],
+    "ko": "사왓티에서 한 신심 깊은 여인이 빠티까라는 고행자를\n친아들처럼 여기며 필요한 것을 보살폈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     100,
+     390,
+     700,
+     442
+    ],
+    "ko": "그러나 이웃들이 부처님의 가르침을 찬탄하는 말을 듣고,\n직접 듣고 싶다는 깊은 바람이 마음에 뿌리내렸습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     464,
+     160,
+     774,
+     244
+    ],
+    "ko": "여인이 승원에 가서\n담마를 듣게 해 달라고 청할 때마다\n고행자는 못 하게 막았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     464,
+     248,
+     774,
+     300
+    ],
+    "ko": "“가지 마십시오.”\n그는 고집하며 길을 막았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     90,
+     361,
+     710,
+     442
+    ],
+    "ko": "여인은 물러서지 않고 결심했습니다.\n‘이 아지와까가 승원에 가서 담마를 듣지 못하게 하니,\n스승을 내 집으로 초대해 바로 여기서 담마를 들어야겠다.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     384,
+     750,
+     440
+    ],
+    "ko": "여인은 스승을 초대하려고 아들을 보냈습니다. 그러나 질투심에 찬 고행자가\n소년을 가로막고, 속임수를 꾸며 전할 말을 비틀었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     414,
+     133,
+     752,
+     256
+    ],
+    "ko": "빠티까가 소년에게 일렀습니다.\n“스승을 초대할 때 우리 집이 어디인지\n말하지 마라. 가까이 사는 척하다가\n다른 길로 달아나 이리로 돌아오너라.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     414,
+     268,
+     752,
+     348
+    ],
+    "ko": "속셈은 뻔했습니다.\n‘그를 위해 차린 좋은 음식을\n우리 둘이 먹자.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     371,
+     760,
+     447
+    ],
+    "ko": "이웃들이 귀한 손님을 맞으려고 집을 꾸미는 동안, 고행자와 소년은 뒷방에 숨어\n손님에게 드릴 음식을 먹을 궁리를 했습니다.\n그들은 그 손님이 끝내 오지 않기를 바랐습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     60,
+     393,
+     740,
+     448
+    ],
+    "ko": "그러나 부처님들께는 길잡이가 필요 없습니다. 깨달으신 날 모든 길이 환히 드러납니다.\n스승께서는 곧장 여인의 집 문 앞으로 걸어가셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     482,
+     120,
+     778,
+     246
+    ],
+    "ko": "공양을 마치신 스승께서\n법문을 시작하셨습니다.\n재가 신자는 귀 기울여 들으며\n그 감미로운 음성에 찬탄했습니다.\n“훌륭하십니다! 훌륭하십니다!”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     482,
+     260,
+     778,
+     342
+    ],
+    "ko": "뒷방에서 여인의 찬탄을 들은\n아지와까는 더 이상\n자신을 억누를 수 없었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     361,
+     560,
+     394
+    ],
+    "ko": "고행자가 뛰쳐나왔습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     110,
+     395,
+     690,
+     447
+    ],
+    "ko": "“할망구야, 이런 자를 그렇게 찬탄하다니 너는 끝장이다!”\n그는 이렇게 악을 쓰며 여인과 스승을 함께 욕하고는 달아났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     490,
+     144,
+     782,
+     202
+    ],
+    "ko": "고행자의 욕설에 여인의\n집중은 산산이 깨졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     490,
+     216,
+     782,
+     342
+    ],
+    "ko": "여인은 스승께 털어놓았습니다.\n“세존이시여,\n저 사람의 모욕적인 말 때문에\n제 마음이 몹시 어지럽습니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     488,
+     145,
+     784,
+     344
+    ],
+    "ko": "스승께서 부드럽게 말씀하셨습니다.\n“남은 음식이나 먹는\n그런 자의 말은 마음에 두지 말고,\n그런 자에게는\n관심도 기울이지 말아야 합니다.\n오직 자기가 저지른 잘못과\n할 일을 하지 않은 잘못만\n살펴야 합니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-13-Original.jpg",
+  "boxes": []
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     74,
+     112,
+     732,
+     354
+    ],
+    "ko": "남의 거슬리는 말도,\n남이 한 일과 하지 않은 일도 살피지 말고,\n오직 자기가 한 일과\n하지 않은 일을 살펴야 하리.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-04-06-Pathika-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     356,
+     684,
+     434
+    ],
+    "ko": "가르침이 끝나자 재가 신자는 수다원과에 확고히 섰습니다.\n남의 허물을 찾아 밖을 보지 않고 자신이라는 거울을 들여다봄으로써\n마음이 해탈한 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "grow": 5,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
