@@ -29,3 +29,6 @@ for cap,out,font in ((f'captions_{no}.json','out',None),(f'en/captions_{no}_en.j
 have=[n for n in range(1,N+1) if os.path.exists(P+f'out/{n:02d}.jpg')]
 for k in range(0,len(have),20): subprocess.run(['python3',T+'sheet.py',P+'out/%02d.jpg',P+f'preview_{k//20+1}.jpg','2',*map(str,have[k:k+20])],check=True)
 print('미리보기',(len(have)+19)//20,'장')
+# 별 표식 검사 (운영자 요청, 2026-12-24): 완성본에 제미나이 ✦ 나 모서리 자국이 남으면 알림. star_*.jpg 는 꼭 눈으로 볼 것
+for out in ('out','out_en'):
+    r=subprocess.run(['python3',T+'starcheck.py',P+out,'--sheet',P+f'star_{out}.jpg'],capture_output=True,text=True); print(out,r.stdout.strip() or r.stderr[-300:])
