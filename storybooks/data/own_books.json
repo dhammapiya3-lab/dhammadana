@@ -136,6 +136,10 @@
    {
     "story": "032-Nacca.htm",
     "label": "32 Nacca Jātaka"
+   },
+   {
+    "story": "033-Sammodamana.htm",
+    "label": "33 Sammodamāna Jātaka"
    }
   ],
   "stories": {
@@ -3161,6 +3165,128 @@
      },
      {
       "img": "images/032-Nacca-28.jpg"
+     }
+    ]
+   },
+   "033-Sammodamana.htm": {
+    "file": "033-Sammodamana.htm",
+    "title": "33 Sammodamāna Jātaka",
+    "summary": "",
+    "intro": "",
+    "items": [
+     {
+      "img": "images/033-Sammodamana-01.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-02.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-03.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-04.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-05.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-06.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-07.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-08.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-09.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-10.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-11.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-12.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-13.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-14.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-15.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-16.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-17.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-18.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-19.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-20.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-21.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-22.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-23.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-24.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-25.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-26.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-27.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-28.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-29.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-30.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-31.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-32.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-33.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-34.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-35.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-36.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-37.jpg"
+     },
+     {
+      "img": "images/033-Sammodamana-38.jpg"
      }
     ]
    }
