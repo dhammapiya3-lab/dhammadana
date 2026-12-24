@@ -505,11 +505,11 @@
 "zip": 21848175
 },
 "Dhammapada": {
-"n": 1084,
-"pdf": 601164818,
-"pdfs": 79846602,
+"n": 1085,
+"pdf": 601952230,
+"pdfs": 79919976,
 "stories": 78,
-"zip": 600561516
+"zip": 601348620
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -722,9 +722,9 @@
 "zip": 8695625
 },
 "Dhammapada/04-11": {
-"n": 14,
-"pdf": 6986443,
-"zip": 6705126
+"n": 15,
+"pdf": 7773845,
+"zip": 7492116
 },
 "Dhammapada/04-12": {
 "n": 15,
@@ -1149,10 +1149,10 @@
 },
 "Foremost-Laywomen": {
 "n": 175,
-"pdf": 468375353,
-"pdfs": 27031401,
+"pdf": 468372569,
+"pdfs": 27030923,
 "stories": 9,
-"zip": 468058814
+"zip": 468056030
 },
 "Foremost-Laywomen/01-Sujata": {
 "n": 15,
@@ -1161,8 +1161,8 @@
 },
 "Foremost-Laywomen/02-Visakha": {
 "n": 44,
-"pdf": 188064213,
-"zip": 187769833
+"pdf": 188061429,
+"zip": 187767049
 },
 "Foremost-Laywomen/03-04-Khujjuttara-Samavati": {
 "n": 40,
@@ -1398,35 +1398,35 @@
 },
 "Foremost-Nuns": {
 "n": 283,
-"pdf": 386835780,
-"pdfs": 40897130,
+"pdf": 396855396,
+"pdfs": 41123842,
 "stories": 13,
-"zip": 386483098
+"zip": 396502711
 },
 "Foremost-Nuns/01-Maha-Pajapati-Gotami": {
 "n": 30,
-"pdf": 42655614,
-"zip": 42375566
+"pdf": 43660525,
+"zip": 43380477
 },
 "Foremost-Nuns/02-Khema": {
 "n": 37,
-"pdf": 52988466,
-"zip": 52713571
+"pdf": 54643883,
+"zip": 54368988
 },
 "Foremost-Nuns/03-Uppalavanna": {
 "n": 37,
-"pdf": 49001262,
-"zip": 48721081
+"pdf": 50547708,
+"zip": 50267525
 },
 "Foremost-Nuns/04-Patacara": {
 "n": 30,
-"pdf": 36893185,
-"zip": 36618654
+"pdf": 38070561,
+"zip": 37796027
 },
 "Foremost-Nuns/05-Dhammadinna": {
 "n": 22,
-"pdf": 29280929,
-"zip": 29010601
+"pdf": 30013220,
+"zip": 29742889
 },
 "Foremost-Nuns/06-Nanda": {
 "n": 12,
@@ -1435,38 +1435,38 @@
 },
 "Foremost-Nuns/07-Sona": {
 "n": 15,
-"pdf": 18522057,
-"zip": 18257307
+"pdf": 19028037,
+"zip": 18763287
 },
 "Foremost-Nuns/08-Sakula": {
 "n": 15,
-"pdf": 24087462,
-"zip": 23820046
+"pdf": 24668526,
+"zip": 24401112
 },
 "Foremost-Nuns/09-Bhadda-Kundalakesa": {
 "n": 25,
-"pdf": 33238188,
-"zip": 32960439
+"pdf": 34134627,
+"zip": 33856879
 },
 "Foremost-Nuns/10-Bhadda-Kapilani": {
 "n": 11,
-"pdf": 14124308,
-"zip": 13855285
+"pdf": 14149051,
+"zip": 13880028
 },
 "Foremost-Nuns/11-Bhadda-Kaccana": {
 "n": 13,
-"pdf": 20190882,
-"zip": 19922656
+"pdf": 20766546,
+"zip": 20498319
 },
 "Foremost-Nuns/12-Kisa-Gotami": {
 "n": 23,
-"pdf": 34733477,
-"zip": 34461851
+"pdf": 35958692,
+"zip": 35687067
 },
 "Foremost-Nuns/13-Singalakamata": {
 "n": 13,
-"pdf": 18845820,
-"zip": 18575237
+"pdf": 18939893,
+"zip": 18669309
 },
 "Four-Rich-Men": {
 "n": 55,
@@ -1664,180 +1664,180 @@
 },
 "Jatakamala": {
 "n": 500,
-"pdf": 457501900,
-"pdfs": 45743010,
+"pdf": 486613396,
+"pdfs": 46602089,
 "stories": 34,
-"zip": 457060930
+"zip": 486172356
 },
 "Jatakamala/01-Tigress": {
 "n": 15,
-"pdf": 13636352,
-"zip": 13350617
+"pdf": 14511346,
+"zip": 14233914
 },
 "Jatakamala/02-Sibi": {
 "n": 15,
-"pdf": 14076883,
-"zip": 13801174
+"pdf": 14952163,
+"zip": 14676453
 },
 "Jatakamala/03-Gruel": {
 "n": 15,
-"pdf": 13364966,
-"zip": 13078390
+"pdf": 14277226,
+"zip": 14000129
 },
 "Jatakamala/04-Guild": {
 "n": 15,
-"pdf": 12415062,
-"zip": 12129038
+"pdf": 13649746,
+"zip": 13366833
 },
 "Jatakamala/05-Avisahya": {
 "n": 13,
-"pdf": 13090882,
-"zip": 12805245
+"pdf": 13677112,
+"zip": 13390914
 },
 "Jatakamala/06-Hare": {
 "n": 15,
-"pdf": 12688082,
-"zip": 12413784
+"pdf": 13542708,
+"zip": 13268410
 },
 "Jatakamala/07-Agastya": {
 "n": 15,
-"pdf": 13346802,
-"zip": 13071906
+"pdf": 14283095,
+"zip": 14008195
 },
 "Jatakamala/08-Maitribala": {
 "n": 15,
-"pdf": 13263361,
-"zip": 12981921
+"pdf": 13739370,
+"zip": 13457930
 },
 "Jatakamala/09-Visvantara": {
 "n": 15,
-"pdf": 11611059,
-"zip": 11333205
+"pdf": 12508044,
+"zip": 12230188
 },
 "Jatakamala/10-Sacrifice": {
 "n": 14,
-"pdf": 12354153,
-"zip": 12082366
+"pdf": 13600789,
+"zip": 13328998
 },
 "Jatakamala/11-Sakra": {
 "n": 15,
-"pdf": 16328440,
-"zip": 16055352
+"pdf": 17033657,
+"zip": 16760570
 },
 "Jatakamala/12-Brahman": {
 "n": 15,
-"pdf": 10167279,
-"zip": 9890070
+"pdf": 11752727,
+"zip": 11475518
 },
 "Jatakamala/13-Unmadayanti": {
 "n": 15,
-"pdf": 14043449,
-"zip": 13766548
+"pdf": 14826165,
+"zip": 14549264
 },
 "Jatakamala/14-Suparaga": {
 "n": 15,
-"pdf": 14033906,
-"zip": 13756657
+"pdf": 15003364,
+"zip": 14726113
 },
 "Jatakamala/15-Fish": {
 "n": 15,
-"pdf": 14488076,
-"zip": 14213327
+"pdf": 15270757,
+"zip": 14996006
 },
 "Jatakamala/16-Quail": {
 "n": 13,
-"pdf": 13109550,
-"zip": 12830878
+"pdf": 13861846,
+"zip": 13583166
 },
 "Jatakamala/17-Jar": {
 "n": 15,
-"pdf": 16474386,
-"zip": 16196985
+"pdf": 17040952,
+"zip": 16763545
 },
 "Jatakamala/18-Childless": {
 "n": 14,
-"pdf": 11032032,
-"zip": 10751247
+"pdf": 11729396,
+"zip": 11448611
 },
 "Jatakamala/19-Lotus-Stalks": {
 "n": 15,
-"pdf": 13117498,
-"zip": 12839252
+"pdf": 13937021,
+"zip": 13658773
 },
 "Jatakamala/20-Treasurer": {
 "n": 15,
-"pdf": 10457537,
-"zip": 10178024
+"pdf": 11826382,
+"zip": 11546869
 },
 "Jatakamala/21-Cuddabodhi": {
 "n": 13,
-"pdf": 10067968,
-"zip": 9792391
+"pdf": 11104944,
+"zip": 10829367
 },
 "Jatakamala/22-Swans": {
 "n": 13,
-"pdf": 13505441,
-"zip": 13226311
+"pdf": 13905027,
+"zip": 13625896
 },
 "Jatakamala/23-Mahabodhi": {
 "n": 15,
-"pdf": 14783733,
-"zip": 14506563
+"pdf": 15643509,
+"zip": 15366337
 },
 "Jatakamala/24-Great-Ape": {
 "n": 15,
-"pdf": 16077113,
-"zip": 15799624
+"pdf": 16715940,
+"zip": 16438451
 },
 "Jatakamala/25-Sarabha": {
 "n": 15,
-"pdf": 15243983,
-"zip": 14966353
+"pdf": 16094656,
+"zip": 15817021
 },
 "Jatakamala/26-Ruru": {
 "n": 15,
-"pdf": 16763862,
-"zip": 16486770
+"pdf": 17730884,
+"zip": 17453790
 },
 "Jatakamala/27-Great-Monkey": {
 "n": 15,
-"pdf": 15283898,
-"zip": 14997378
+"pdf": 15950563,
+"zip": 15664039
 },
 "Jatakamala/28-Ksantivadin": {
 "n": 15,
-"pdf": 17044666,
-"zip": 16766985
+"pdf": 17731086,
+"zip": 17453405
 },
 "Jatakamala/29-Brahmaloka": {
 "n": 15,
-"pdf": 13761087,
-"zip": 13476753
+"pdf": 14581306,
+"zip": 14296968
 },
 "Jatakamala/30-Elephant": {
 "n": 15,
-"pdf": 13845342,
-"zip": 13569546
+"pdf": 14435543,
+"zip": 14159747
 },
 "Jatakamala/31-Sutasoma": {
 "n": 15,
-"pdf": 13311404,
-"zip": 13028475
+"pdf": 14166675,
+"zip": 13883740
 },
 "Jatakamala/32-Ayogrha": {
 "n": 15,
-"pdf": 15084211,
-"zip": 14805211
+"pdf": 15962054,
+"zip": 15683051
 },
 "Jatakamala/33-Buffalo": {
 "n": 15,
-"pdf": 14009134,
-"zip": 13733638
+"pdf": 14721335,
+"zip": 14445833
 },
 "Jatakamala/34-Woodpecker": {
 "n": 15,
-"pdf": 14656362,
-"zip": 14378951
+"pdf": 15861703,
+"zip": 15584283
 },
 "Light-of-Asia": {
 "n": 118,
