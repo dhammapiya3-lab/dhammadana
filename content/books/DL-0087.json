@@ -64,8 +64,8 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "file",
-        "url": "pdf/DL-0087/DL-0087_초판.pdf",
+        "mode": "none",
+        "url": "",
         "site": "",
         "created": ""
       },
@@ -94,7 +94,7 @@
         "site": "",
         "created": ""
       },
-      "reader": true,
+      "reader": false,
       "sources": [
         {
           "file": "pdf",
@@ -129,8 +129,8 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
+        "mode": "file",
+        "url": "pdf/DL-0087/DL-0087_초판.pdf",
         "site": "",
         "created": ""
       },
@@ -159,7 +159,7 @@
         "site": "",
         "created": ""
       },
-      "reader": false,
+      "reader": true,
       "sources": [
         {
           "file": "pdf",

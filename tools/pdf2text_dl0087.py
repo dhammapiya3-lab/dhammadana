@@ -13,7 +13,7 @@ PDF 41쪽 (한글 파일을 Microsoft Print To PDF 로 낸 A4, 2025-11-06). PDF 
 import sys, re, json, os, collections
 import pymupdf
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BK, ED = 'DL-0087', '초판'
+BK, ED = 'DL-0087', '초판 2쇄'
 JF = os.path.join(REPO, 'tools/dl0087_joins.json')
 src = pymupdf.open([a for a in sys.argv[1:] if not a.startswith('--')][0])
 MK = '--joins' in sys.argv
