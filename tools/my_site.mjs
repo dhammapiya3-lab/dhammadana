@@ -70,7 +70,9 @@ function myClean(t) {
 export const noMark = s => String(s || '').replace(/\u0002[^\u0003]*\u0003?/g, '');
 const brT = s => br(s).replace(/\u0002(?:p\d+-(?=\d+\u0003))?([^\u0003]*)\u0003/g, '<sup class="kn">$1</sup>').replace(/[\u0002\u0003]/g, '');
 // 한국어 문단 자리 '쪽 순번:문단 순번' — 오디오북이 지금 듣는 문단을 찾는 데 씀 (운영자 요청 2026-12-25)
-const kAt = k => k && k.length ? ` data-k="${[].concat(k).join(' ')}"` : '';
+// 여러 문단이 이어지거나 문단 일부만 든 줄은 [열쇠, 글자 a, 글자 b] — data-h 'a-b'(그 문단 글자·숫자만 센 자리, content/audio-sents 와 같은 셈)로 듣는 문장을 찾음
+const kAt = k => { if (!k || !k.length) return ''; const L = [].concat(k).map(x => Array.isArray(x) ? x : [x]); return ` data-k="${L.map(x => x[0]).join(' ')}"${L.some(x => x.length > 1) ? ` data-h="${L.map(x => x[1] + '-' + x[2]).join(' ')}"` : ''}`; };
+const letN = s => (noMark(koClean(s)).match(/[\p{L}\p{N}]/gu) || []).length;
 const brP = (t, k) => ((h, a) => a ? h.replace(/^<(p|table)/, '<$1' + a) : h)(/^\s*\|/.test(t) && t.split('\n').every(l => /^\s*\|/.test(l)) ? `<table class="tr-tb">${t.split('\n').filter(l => !/^\s*\|[\s:|-]+$/.test(l)).map(l => `<tr>${l.trim().replace(/^\||\|$/g, '').split('|').map(x => `<td>${brT(x.trim())}</td>`).join('')}</tr>`).join('')}</table>` : `<p>${brT(t)}</p>`, kAt(k));
 // 원서 쪽 이름 '1권 28' → 'အတွဲ ၁ — ၂၈' (미얀마어 화면에 한글 '권'이 보이지 않게)
 const pgMy = s => MYD(String(s).replace(/^(\d+)권\s*/, 'အတွဲ $1 — '));
@@ -321,7 +323,7 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
         out[ri][3].push(t);
       }
     }
-    return out.map(([m, k, h, e], i) => [m, k, h, e.join(' '), [...new Set((rows[i][5] || []).map(x => x[0]))]]);
+    return out.map(([m, k, h, e], i) => [m, k, h, e.join(' '), (rows[i][5] || []).map(([q, a, z]) => { const a0 = letN(ko(q).slice(0, a)); return [q, a0, a0 + letN(ko(q).slice(a, z))]; })]);
   }
   // 영어 짝 묶음을 미얀마어 묶음에 (한국어 열쇠가 겹치는 첫 묶음)
   if (en) {
@@ -383,7 +385,7 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
     const fr = typeof b.ch === 'string' && !tch ? (extra.front || [])[+b.ch.slice(1)] || {} : null;
     if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, only: tch ? b.ch.slice(1) : '', ko_t: tch ? (b.ch === 'tko' ? '한국어 번역본에만 있는 글' : '영어 번역본에만 있는 글') : fr ? fr.ko_t || '' : (top[b.ch] || {}).title || '', my_t0: fr ? fr.my_t || '' : '', blocks: [] });
     const talk = en || b.extra || b.tr ? null : sentRows(b.tb || b, true), sents = b.extra || b.tr ? null : sentRows(b);
-    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn, oi: o }; }), ...(j => ({ ko: j.map(x => x.t), kk: j.map(x => x.k) }))(joinCont(b.ko)), sents, talk, fnc: b.fnc, en: b.en || [], x: !!b.extra, nk: b.nk, ne: b.ne, nk2: b.nk2, ne2: b.ne2,
+    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn, oi: o }; }), ...(j => ({ ko: j.map(x => x.t), kk: j.map(x => x.k.length > 1 ? x.k.map(q => [q, 0, letN(ko(q))]) : x.k) }))(joinCont(b.ko)), sents, talk, fnc: b.fnc, en: b.en || [], x: !!b.extra, nk: b.nk, ne: b.ne, nk2: b.nk2, ne2: b.ne2,
       ...(b.tr ? { tr: b.tr, sec: b.sec || '', items: b.ko.map(k => { const r = ko(k), m = r.match(/^\s*\[\^([^\]]*)\]:/); return { k, h: /^\s*#{1,6} /.test(r), fn: m ? m[1] : '', t: koClean(r) }; }).filter(x => x.t) } : {}) });
   }
   for (const c of chapters) {
