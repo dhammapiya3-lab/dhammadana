@@ -670,5 +670,49 @@
     "Tissa brahmā",
     "Tissamahābrahmā",
     "tisso brahmā"
+  ],
+  "Mūlamadhyamakakārikā": [
+    "근본중송",
+    "중송",
+    "Mūlamadhyamakakārikā",
+    "Madhyamakakārikā"
+  ],
+  "Vimśatikā": [
+    "유식이십론",
+    "유식 이십론",
+    "유식20론",
+    "唯識二十論",
+    "Viṃśatikā",
+    "Vimsatika"
+  ],
+  "āgama": [
+    "4부 아함",
+    "4부 아함경",
+    "아함",
+    "한역 아함",
+    "아함부",
+    "阿含"
+  ],
+  "dīrghāgama": [
+    "長阿含經",
+    "Dīrghāgama",
+    "Dirgha Agama"
+  ],
+  "madhyamāgama": [
+    "중아함경",
+    "中阿含經",
+    "Madhyamāgama",
+    "Madhyama Agama"
+  ],
+  "saṃyuktāgama": [
+    "雜阿含經",
+    "Saṃyuktāgama",
+    "Samyukta Agama"
+  ],
+  "ekottarikāgama": [
+    "증일아함경",
+    "增壹阿含經",
+    "Ekottarikāgama",
+    "Ekottara Agama"
   ]
 }
