@@ -886,7 +886,7 @@ html.mode-contrast u.my-ul{background:none;border-bottom:3px solid #ff0}
 .rb-tools button[data-rp]{white-space:nowrap}
 .rb-tools button[data-rp][aria-expanded=true]{background:var(--robe);border-color:var(--robe);color:#fff}
 .rb-tools button[data-rp=au].on{border-color:var(--robe);box-shadow:inset 0 0 0 2px var(--robe)}
-html.mode-contrast .rb-tools button[data-rp][aria-expanded=true],html.mode-contrast .rbar .vmode button[aria-pressed=true],html.mode-contrast .rb-tools .rb-bm[aria-pressed=true],html.mode-contrast .rd-say.on{color:#000}
+html.mode-contrast .rb-tools button[data-rp][aria-expanded=true],html.mode-contrast .rbar .vmode button[aria-pressed=true],html.mode-contrast .rb-tools .rb-bm[aria-pressed=true]{color:#000}
 .rp{position:absolute;z-index:6;top:100%;right:max(8px,calc(50% - 540px));width:min(480px,calc(100% - 16px));overflow:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:0 0 14px 14px;box-shadow:0 10px 26px rgba(0,0,0,.2);padding:0 16px 16px;font-size:16px;line-height:1.8}
 .rp[hidden]{display:none}
 .rp-h{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);padding:10px 0 6px;border-bottom:1px solid var(--line);margin-bottom:8px}
@@ -928,9 +928,6 @@ html.mode-contrast .rb-tools button[data-rp][aria-expanded=true],html.mode-contr
 .ra-l button:hover{background:var(--paper-2)}.ra-l button.on{background:var(--robe-soft);font-weight:600}
 .ra-l small{color:var(--ink-soft);flex:none}
 .ra-l em{font:normal 12px/1.6 var(--my);color:var(--robe);border:1px solid currentColor;border-radius:999px;padding:0 8px;white-space:nowrap;display:inline-block}
-.rd-say{border:1px solid var(--line);background:var(--card);color:inherit;border-radius:999px;font-size:13px;line-height:1;min-width:34px;min-height:28px;padding:0 7px;margin-left:6px;cursor:pointer;vertical-align:middle;-webkit-user-select:none;user-select:none;touch-action:manipulation}
-.rd-say::before{content:"🔊"}.rd-say.on::before{content:"■"}
-.rd-say.on{background:var(--robe);color:#fff}.rd-say:hover,.rd-say:focus-visible{border-color:var(--robe)}
 .my-shd a.btn{text-decoration:none}
 /* 줄 간격 --lh · 문단 사이 --pg (읽기 화면 본문만) */
 .chap .my,.chap .srow .sm{line-height:calc(2.15*var(--lh,1))}
@@ -943,4 +940,24 @@ html.mode-contrast .rb-tools button[data-rp][aria-expanded=true],html.mode-contr
 .chap .srow.nomy .sk{margin-top:0}
 .chap.only .blk .ko,.chap.only .blk .en{line-height:calc(1.9*var(--lh,1))}
 @media (max-width:600px){.rbar .rb-tools>button{padding:0 9px;font-size:14px;min-height:40px}.rb-tools button[data-rp=toc] span,.rb-tools button[data-rp=find] span{display:none}.rb-tools{gap:6px}.rp{right:0;width:100%;border-radius:0 0 14px 14px;border-width:0 0 1px}.rp .vmode button{padding:2px 9px}}
-@media print{.rp,.rd-say{display:none!important}}
+@media print{.rp{display:none!important}}
+
+/* 한국어 이어 듣기 — 듣는 문단·문장 표시와 아래 재생 막대 (운영자 요청 2026-12-25) */
+.rb-tools .rb-say.on,.rb-tools .rb-full[aria-pressed=true]{background:var(--robe);border-color:var(--robe);color:#fff}
+.chap .rd-now,.chap .au-now{background:var(--robe-soft);box-shadow:-4px 0 0 var(--robe),0 0 0 4px var(--robe-soft);border-radius:2px}
+::highlight(rd-sent){background-color:#ffe27a;color:#222}
+.rd-pl{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:55;display:flex;align-items:center;gap:4px;max-width:calc(100vw - 12px);background:#2b2420;border-radius:999px;padding:5px 8px;box-shadow:0 6px 20px rgba(0,0,0,.35);font-family:var(--my)}
+.rd-pl[hidden],.rd-pl [hidden]{display:none}
+.rd-pl button{border:0;background:none;color:#fff;font:inherit;font-size:16px;line-height:1.5;min-width:44px;min-height:44px;padding:0 6px;border-radius:999px;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+.rd-pl .w{font-size:14px;background:rgba(255,255,255,.14);padding:0 12px;min-height:38px}
+.rd-pl .pp{background:#fff;color:#2b2420}
+.rd-pl button:hover,.rd-pl button:focus-visible{outline:2px solid #FFD98A;outline-offset:-2px}
+html.has-rdpl .my-toast{bottom:84px}html.has-rdpl .chap{padding-bottom:90px}
+html.mode-contrast .rb-tools .rb-say.on,html.mode-contrast .rb-tools .rb-full[aria-pressed=true]{color:#000}html.mode-contrast .rd-pl{border:2px solid #ffe500}
+@media print{.rd-pl{display:none!important}}
+/* 전체 화면으로 읽기 (운영자 요청 2026-12-25) */
+html.rd-full body>header,html.rd-full #zgBar{display:none}
+html.rd-full .rbar{transition:transform .2s}
+html.rd-hide .rbar{transform:translateY(-105%)}
+@media (prefers-reduced-motion:reduce){html.rd-full .rbar{transition:none}}
+@media (min-width:601px){.rbar .rb-tools{gap:7px}.rb-tools button[data-rp=find] span{display:none}.rbar .rb-tools>button{padding-left:9px;padding-right:9px}}
