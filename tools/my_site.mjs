@@ -26,8 +26,12 @@ const KM_BASE = 'https://palistudy.dhammadana.kr/suttalog/kmbook/';
 const KMNOTES = () => Object.fromEntries(((JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8')).km_notes || {}).items || []).map(x => [x.ko, x.my]));
 const KMN = KMNOTES();
 const AV = f => crypto.createHash('md5').update(fs.readFileSync(path.join(root, 'public/assets', f))).digest('hex').slice(0, 8);
+const RD2 = ['rd_find', 'rd_find_ph', 'rd_go', 'rd_nopg', 'rd_set', 'rd_lh', 'rd_pg', 'rd_n0', 'rd_n1', 'rd_n2', 'rd_n3', 'rd_say', 'rd_stop', 'rd_novoice', 'rd_au', 'rd_au_note', 'rd_au_h', 'rd_au_m', 'rd_au_fail', 'rd_rate', 'rd_share', 'rd_share_app', 'rd_share_paste', 'rd_mail', 'rd_here'];
 // 책 읽기 화면 밑줄·책갈피 글자 (my.js 가 씀 — 운영자 요청 2026-12-24)
-const RDK = ['ul_do', 'ul_note', 'ul_copy', 'ul_copied', 'ul_done', 'ul_h', 'ul_memo', 'ul_save', 'ul_saved', 'ul_del', 'ul_deld', 'ul_close', 'ul_open', 'ul_lost', 'bm_done', 'bm_deld', 'my_notes'];
+const RDK = ['ul_do', 'ul_note', 'ul_copy', 'ul_copied', 'ul_done', 'ul_h', 'ul_memo', 'ul_save', 'ul_saved', 'ul_del', 'ul_deld', 'ul_close', 'ul_open', 'ul_lost', 'bm_done', 'bm_deld', 'my_notes',
+  // 목차 창·책 안 찾기·글자와 간격·한국어 듣기·오디오북·공유 (운영자 요청 2026-12-24)
+  'contents', 'font_size', 'smaller', 'bigger', 'search_btn', 'search_n', 'search_none', 'search_more', 'search_loading', 'search_fail', 'search_also', 'orig_page',
+  ...RD2];
 const KMLIB = (() => { const sb = { self: {} }; new Function('self', fs.readFileSync(path.join(root, 'public/assets/kmbook.js'), 'utf8'))(sb.self); return sb.self.KMBOOK; })();
 export async function kmFetch() {
   const get = async (env, name, json) => {
@@ -66,6 +70,8 @@ function myClean(t) {
 export const noMark = s => String(s || '').replace(/\u0002[^\u0003]*\u0003?/g, '');
 const brT = s => br(s).replace(/\u0002(?:p\d+-(?=\d+\u0003))?([^\u0003]*)\u0003/g, '<sup class="kn">$1</sup>').replace(/[\u0002\u0003]/g, '');
 const brP = t => /^\s*\|/.test(t) && t.split('\n').every(l => /^\s*\|/.test(l)) ? `<table class="tr-tb">${t.split('\n').filter(l => !/^\s*\|[\s:|-]+$/.test(l)).map(l => `<tr>${l.trim().replace(/^\||\|$/g, '').split('|').map(x => `<td>${brT(x.trim())}</td>`).join('')}</tr>`).join('')}</table>` : `<p>${brT(t)}</p>`;
+// 원서 쪽 이름 '1권 28' → 'အတွဲ ၁ — ၂၈' (미얀마어 화면에 한글 '권'이 보이지 않게)
+const pgMy = s => MYD(String(s).replace(/^(\d+)권\s*/, 'အတွဲ $1 — '));
 const br = s => esc(s).replace(/\n/g, '<br>');
 // 영어 원서 글 — 각주 표시만 빼고 그대로 (a·e 가 있으면 그 자리만)
 const enClean = (t, a, e) => String(a == null ? t : String(t).slice(a, e)).replace(/^\[\^[^\]]*\]:\s?/, '').replace(/\[\^([^\]]*)\]/g, '\u0002$1\u0003').replace(/\*\*/g, '').trim();
@@ -387,7 +393,7 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
   return chapters;
 }
 
-export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYDL = {}, safeName = x => String(x) }) {
+export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYDL = {}, AUDIO = {}, safeName = x => String(x) }) {
   const UI = JSON.parse(fs.readFileSync(path.join(root, 'content/my-ui.json'), 'utf8'));
   const chT = c => c.only ? UI['tr_only_' + c.only].my : (c.my_t || c.ko_t);
   const T = (k, n) => esc((UI[k] || {}).my || k).replace('{n}', n == null ? '' : MYD(n));
@@ -437,7 +443,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/my.css?v=${AV('my.css')}">
-<script>try{var r=document.documentElement,m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m==='bday')m='day';if(m==='bnight')m='night';if(m!=='auto')r.classList.add('mode-'+m);var z=+JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(z>0)r.classList.add('sfs-'+z)}catch(e){}try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko');if(localStorage.getItem('dd-my-en')==='0')document.documentElement.classList.add('no-en');if(localStorage.getItem('dd-my-lec')==='stack')document.documentElement.classList.add('lec-stack')}catch(e){}</script>
+<script>try{var r=document.documentElement,m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m==='bday')m='day';if(m==='bnight')m='night';if(m!=='auto')r.classList.add('mode-'+m);var z=+JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(z>0)r.classList.add('sfs-'+z)}catch(e){}try{var f=localStorage.getItem('dd-my-fs');if(f)document.documentElement.style.setProperty('--fs',f+'px');['lh','pg'].forEach(function(k){var v=localStorage.getItem('dd-my-'+k);if(v)document.documentElement.style.setProperty('--'+k,v)});if(localStorage.getItem('dd-my-ko')==='0')document.documentElement.classList.add('no-ko');if(localStorage.getItem('dd-my-en')==='0')document.documentElement.classList.add('no-en');if(localStorage.getItem('dd-my-lec')==='stack')document.documentElement.classList.add('lec-stack')}catch(e){}</script>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">${T('skip_main')}</a>
@@ -597,8 +603,15 @@ ${b.translator ? `<dt>${T('translator')}</dt><dd>${b.translator_my ? `${esc(b.tr
 <h2>${T('contents')}</h2>${toc}
 ${bkNotes(b, en)}</div>` });
 
+    // 책 읽기 화면의 목차 창·쪽 번호로 가기(<ID>.toc.json)·책 안 찾기(<ID>.text.json) 자료 — my.js 가 누를 때 받음 (운영자 요청 2026-12-24)
+    // 문단 묶음 자리 = [장 순번, 그 장 안 .blk 순번] · h [장, 묶음, 묶음 안 몇 번째 제목, 미얀마어, 한국어] · pg [쪽 이름, 장, 묶음, 묶음 안 몇 번째 문단] · 찾기 줄 [장, 묶음, 말(0 미얀마어·1 한국어·2 영어), 글]
+    const RT = { ch: chapters.map(c => [chT(c), (c.ko_t || '').trim()]), h: [], pg: [] }, RX = [];
+    const rowsOf = (ci, bi, l, h) => h.replace(/<sup class="kn">[^<]*<\/sup>/g, '').replace(/<span class="(?:opg|fnl)">[^<]*<\/span>/g, '').replace(/<p class="tr-l">[^<]*<\/p>/g, '').replace(/<br>/g, ' ').split(/<\/(?:p|h3|td|figcaption)>/).forEach(x => {
+      const t = x.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+      if (t.length > 1) RX.push([ci, bi, l, t]);
+    });
     chapters.forEach((c, i) => {
-      let lastPg = null;
+      let lastPg = null, curPg = '';
       const same = (a, b) => String(a || '').replace(/\s+/g, '') === String(b || '').replace(/\s+/g, '');
       const first = c.blocks[0];
       if (first && first.my.length === 1 && first.my[0].k === 'h' && same(first.my[0].t, c.my_t) && (!first.ko.length || (first.ko.length === 1 && same(noMark(first.ko[0]), c.ko_t)))) c.blocks = first.en.length ? [{ tr: 'en', lab: '', items: [], my: [], ko: [], en: first.en, nk: first.nk, ne: first.ne, nk2: first.nk2, ne2: first.ne2 }, ...c.blocks.slice(1)] : c.blocks.slice(1);
@@ -612,17 +625,20 @@ ${bkNotes(b, en)}</div>` });
       const figC = x => { const o = typeof x === 'string' ? { t: x } : x; return `${o.l ? `${T(o.l)} — ` : ''}${o.est ? `<span class="est">${esc(o.t)}*</span>` : esc(o.t)}`; };
       const figA = x => `${x.cs ? ` colspan="${x.cs}" class="cn"` : ''}${x.rs ? ` rowspan="${x.rs}"` : ''}`;
       const figT = (f, t) => `<section class="mfig-t" aria-label="${T('fig_text')}"><p class="mfig-h">${esc(t)} — ${T('fig_text')}</p><div class="mfig-s" tabindex="0" role="group" aria-label="${T('fig_text')}"><table><thead><tr>${f.head.map(x => `<th scope="col">${figC(x)}${x.est ? `<br><small>(${T('fig_est')})</small>` : ''}</th>`).join('')}</tr></thead><tbody>${f.rows.map(r => `<tr>${r.map(x => `<td${figA(x)}>${figC(x)}</td>`).join('')}</tr>`).join('')}${(f.foot || []).map(r => `<tr>${r.map(x => `<td colspan="${f.head.length}" class="cn">${figC(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${f.est ? `<p class="mfig-n">${T('fig_est_note')}<br><span lang="ko">${esc(UI.fig_est_note.ko)}</span></p>` : ''}</section>`;
-      const blocks = c.blocks.map(bl => {
+      const blocks = c.blocks.map((bl, bi) => {
         if (bl.tr) {   // 미얀마어와 짝이 없는 한국어·영어 (운영자 지침 2026-12-23)
           const onlyFn = (bl.items || []).every(x => x.fn) && bl.en.every(x => x.fn);
           const k = (bl.items || []).length ? `<div class="ko" lang="ko">${bl.items.map(x => x.h ? `<p class="kh3">${brT(x.t)}</p>` : x.fn ? `<p class="fn">${fnl(x.fn, '각주')}${brT(x.t)}</p>` : brP(x.t)).join('')}</div>` : '';
           const e = bl.en.length ? `<div class="en" lang="en">${bl.en.map(x => `<p${x.h ? ' class="eh"' : x.fn ? ' class="fn"' : ''}>${x.fn ? fnl(x.fn, 'Note') : ''}${brT(x.t)}</p>`).join('')}</div>` : (en && k ? '<div class="en"></div>' : '');
-          return `${nt(bl)}${bl.sec && !(bl.items[0] && bl.items[0].h && same(noMark(bl.items[0].t), bl.sec)) ? `<h2 class="tr-sec" lang="ko">${esc(bl.sec)}</h2>` : ''}<div class="blk tr tr-${k ? 'ko' : 'en'}${k && bl.en.length ? ' tr-both' : ''}"><div class="my">${c.only || bl.lab === '' ? '' : `<p class="tr-l">${T(onlyFn ? 'tr_note' : 'tr_none')}</p>`}</div>${k}${e}</div>`;
+          rowsOf(i, bi, 1, k); rowsOf(i, bi, 2, e);
+          return `${nt(bl)}${bl.sec && !(bl.items[0] && bl.items[0].h && same(noMark(bl.items[0].t), bl.sec)) ? `<h2 class="tr-sec" lang="ko">${esc(bl.sec)}</h2>` : ''}<div class="blk tr tr-${k ? 'ko' : 'en'}${k && bl.en.length ? ' tr-both' : ''}"${curPg ? ` data-pg="${esc(curPg)}"` : ''}><div class="my">${c.only || bl.lab === '' ? '' : `<p class="tr-l">${T(onlyFn ? 'tr_note' : 'tr_none')}</p>`}</div>${k}${e}</div>`;
         }
         const pgs = bl.my.map(o => o.pg).filter(Boolean);
         let mark = '';
-        if (pgs.length && pgs[0] !== lastPg) { mark = `<span class="opg">${T('orig_page', '§').replace('§', esc(MYD(pgs[0])))}</span>`; }
-        if (pgs.length) lastPg = pgs[pgs.length - 1];
+        if (pgs.length && pgs[0] !== lastPg) { mark = `<span class="opg">${T('orig_page', '§').replace('§', esc(pgMy(pgs[0])))}</span>`; }
+        { let lp = lastPg; bl.my.forEach((o, j) => { if (o.pg && o.pg !== lp) RT.pg.push([lp = o.pg, i, bi, j]); }); }
+        if (pgs.length) { lastPg = pgs[pgs.length - 1]; curPg = pgMy(pgs[0]) + (lastPg !== pgs[0] ? '–' + MYD((lastPg.match(/(\d+|\([^)]*\))$/) || [lastPg])[0]) : ''); }
+        bl.my.filter(o => o.k === 'h').forEach((o, j) => RT.h.push([i, bi, j, o.t.replace(/\s+/g, ' ').trim(), j ? '' : (k => k.length <= 60 ? k : '')(noMark(bl.ko.length === 1 ? bl.ko[0] : '').replace(/\s+/g, ' ').trim())]));
         const figs = [];
         const myH = bl.my.map(o => {
           if (o.k === 'h') { const f = figOf(o); if (f) figs.push([f, o.t]); return `<h3 class="mh">${br(o.t)}</h3>${f ? figH(f, o.t) : ''}`; }
@@ -634,12 +650,13 @@ ${bkNotes(b, en)}</div>` });
         const enH = en ? (bl.en.length ? `<div class="en" lang="en">${bl.en.map(o => o.h ? `<p class="eh">${brT(o.t)}</p>` : `<p>${brT(o.t)}</p>`).join('')}</div>` : (bl.ko.length ? '<div class="en"></div>' : '')) : '';
         const extra = bl.my.filter(o => o.k === 'sep' || (o.fn && !(bl.fnc && bl.fnc.has(o.oi)))).map(o => o.k === 'sep' ? `<p class="sep" aria-hidden="true">${esc(o.t)}</p>` : `<p class="fn"><span class="fnl">${T('footnote')}</span> ${br(o.t)}</p>`).join('');
         const sH = bl.sents ? `<div class="sents">${mark}${bl.sents.map(([m, k, h, e]) => { const eh = e ? `<p class="se" lang="en">${brT(e)}</p>` : ''; return h ? `<div class="srow sh"><h3 class="mh">${br(m)}</h3>${figs.filter(x => same(x[1], m)).map(x => figH(...x)).join('')}${k ? `<p class="sk" lang="ko">${brT(k)}</p>` : ''}${eh}</div>` : `<div class="srow${m ? '' : ' nomy'}">${m ? `<p class="sm">${br(m)}</p>` : ''}${k ? `<p class="sk" lang="ko">${brT(k)}</p>` : ''}${eh}</div>`; }).join('')}${extra}</div>` : '';
-        return `${nt(bl)}<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"><div class="my">${mark}${myH}</div>${koH}${enH}${sH}</div>${figs.map(x => figT(...x)).join('')}`;
+        rowsOf(i, bi, 0, myH); rowsOf(i, bi, 1, koH); rowsOf(i, bi, 2, enH);
+        return `${nt(bl)}<div class="blk${bl.ko.length ? '' : ' solo'}${bl.sents ? ' has-s' : ''}"${curPg ? ` data-pg="${esc(curPg)}"` : ''}><div class="my">${mark}${myH}</div>${koH}${enH}${sH}</div>${figs.map(x => figT(...x)).join('')}`;
       }).join('\n');
       const nav = `<nav class="chnav" aria-label="${T('contents')}">${i > 0 ? `<a href="/my/read/${id}/${i}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/book/${id}/">${T('contents')}</a>${i < n - 1 ? `<a href="/my/read/${id}/${i + 2}/" rel="next">${T('next')} ›</a>` : `<span class="muted">${T('end_of_book')}</span>`}</nav>`;
       pages[`my/read/${id}/${i + 1}/index.html`] = layout({ title: `${chT(c)} · ${par.title}`, cls: 'reader', lr: { k: `book-${id}`, c: UI.books.my, t: par.title, ko: b.title, s: chT(c), p: `${MYD(i + 1)} / ${MYD(chapters.length)}` }, body: `<div class="rbar"><div class="wrap">
 <a class="rb-book" href="/my/book/${id}/">${esc(par.title)}</a>
-<span class="rb-tools"><span class="sr">${T('font_size')}</span><button type="button" data-fs="-1" aria-label="${T('smaller')}">က−</button><button type="button" data-fs="1" aria-label="${T('bigger')}">က+</button>
+<span class="rb-tools" id="rdBar" data-id="${id}"${AUDIO[id] ? ` data-au="/data/audio/${id}.json"` : ''}><button type="button" data-rp="toc" aria-expanded="false">☰ <span>${T('contents')}</span></button><button type="button" data-rp="find" aria-expanded="false" aria-label="${T('rd_find')}">🔍 <span>${T('search_btn')}</span></button><button type="button" data-rp="set" aria-expanded="false" aria-label="${T('rd_set')}">က<span style="font-size:1.25em">က</span></button>${AUDIO[id] ? `<button type="button" data-rp="au" aria-expanded="false" aria-label="${T('rd_au')}">🎧</button>` : ''}
 <span class="vmode" role="group" aria-label="${T('view_mode')}"><button type="button" data-vm="para" aria-pressed="true">${T('by_para')}</button><button type="button" data-vm="sent" aria-pressed="false">${T('by_sent')}</button></span>
 <button type="button" id="bmBtn" class="rb-bm" aria-pressed="false" aria-label="${T('bm_lab')}">🔖 <span>${T('bm_do')}</span></button>
 <label class="kot"><input type="checkbox" id="showKo" checked> ${T('show_ko')}</label>${en ? `<label class="kot"><input type="checkbox" id="showEn" checked> ${T('show_en')}</label>` : ''}</span>
@@ -651,6 +668,10 @@ ${blocks}
 ${nav}
 </article>` });
     });
+    pages[`my/data/${id}.toc.json`] = JSON.stringify(RT);
+    pages[`my/data/${id}.text.json`] = JSON.stringify(RX);
+    const dv = crypto.createHash('md5').update(pages[`my/data/${id}.toc.json`] + pages[`my/data/${id}.text.json`]).digest('hex').slice(0, 8);   // 본문이 바뀌면 새로 받게
+    chapters.forEach((c, i) => { const p = `my/read/${id}/${i + 1}/index.html`; pages[p] = pages[p].replace('id="rdBar"', `id="rdBar" data-v="${dv}"`); });
   }
   // 「법문집으로 배우는 한국어」 — tools/my_talklearn.mjs (운영자 요청 2026-12-17)
   Object.assign(pages, talkPages({ list, layout, T, UI, esc, br, MYD }));
@@ -681,6 +702,7 @@ ${nav}
   {
     let en = {}; try { en = JSON.parse(fs.readFileSync(path.join(root, 'content/my-search-en.json'), 'utf8')); } catch (e) {}
     const ix = searchIndex(pages, en);
+    pages['my/data/en.json'] = JSON.stringify(ix.en);   // 책 안 찾기에서 영어 불교 용어 → 빠알리어
     pages['my/search.json'] = ix.json;
     console.log(`미얀마어 검색: ${ix.pages}쪽 · ${ix.lines}줄 · ${(ix.json.length / 1048576).toFixed(1)}MB`);
     const cats = SEARCH_CATS.map(([k, l]) => [k, UI[l].my]);
