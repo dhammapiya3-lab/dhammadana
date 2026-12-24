@@ -944,3 +944,23 @@ html.mode-contrast .rb-tools button[data-rp][aria-expanded=true],html.mode-contr
 .chap.only .blk .ko,.chap.only .blk .en{line-height:calc(1.9*var(--lh,1))}
 @media (max-width:600px){.rbar .rb-tools>button{padding:0 9px;font-size:14px;min-height:40px}.rb-tools button[data-rp=toc] span,.rb-tools button[data-rp=find] span{display:none}.rb-tools{gap:6px}.rp{right:0;width:100%;border-radius:0 0 14px 14px;border-width:0 0 1px}.rp .vmode button{padding:2px 9px}}
 @media print{.rp,.rd-say{display:none!important}}
+
+/* 한국어 이어 듣기 — 듣는 문단·문장 표시와 아래 재생 막대 (운영자 요청 2026-12-25) */
+.rb-tools .rb-say.on,.rb-tools .rb-full[aria-pressed=true]{background:var(--robe);border-color:var(--robe);color:#fff}
+.chap .rd-now{background:var(--robe-soft);box-shadow:-4px 0 0 var(--robe),0 0 0 4px var(--robe-soft);border-radius:2px}
+::highlight(rd-sent){background-color:#ffe27a;color:#222}
+.rd-pl{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:55;display:flex;align-items:center;gap:4px;max-width:calc(100vw - 12px);background:#2b2420;border-radius:999px;padding:5px 8px;box-shadow:0 6px 20px rgba(0,0,0,.35);font-family:var(--my)}
+.rd-pl[hidden]{display:none}
+.rd-pl button{border:0;background:none;color:#fff;font:inherit;font-size:16px;line-height:1.5;min-width:44px;min-height:44px;padding:0 6px;border-radius:999px;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+.rd-pl .w{font-size:14px;background:rgba(255,255,255,.14);padding:0 12px;min-height:38px}
+.rd-pl .pp{background:#fff;color:#2b2420}
+.rd-pl button:hover,.rd-pl button:focus-visible{outline:2px solid #FFD98A;outline-offset:-2px}
+html.has-rdpl .my-toast{bottom:84px}html.has-rdpl .chap{padding-bottom:90px}
+html.mode-contrast .rb-tools .rb-say.on,html.mode-contrast .rb-tools .rb-full[aria-pressed=true]{color:#000}html.mode-contrast .rd-pl{border:2px solid #ffe500}
+@media print{.rd-pl{display:none!important}}
+/* 전체 화면으로 읽기 (운영자 요청 2026-12-25) */
+html.rd-full body>header,html.rd-full #zgBar{display:none}
+html.rd-full .rbar{transition:transform .2s}
+html.rd-hide .rbar{transform:translateY(-105%)}
+@media (prefers-reduced-motion:reduce){html.rd-full .rbar{transition:none}}
+@media (min-width:601px){.rbar .rb-tools{gap:7px}.rb-tools button[data-rp=find] span{display:none}.rbar .rb-tools>button{padding-left:9px;padding-right:9px}}

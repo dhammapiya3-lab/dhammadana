@@ -675,22 +675,107 @@
         ['lh', 'pg'].forEach(k => { if (b.dataset[k]) keep(() => { root.style.setProperty('--' + k, b.dataset[k]); set('dd-my-' + k, b.dataset[k]); }); });
       }); show();
     };
-    // 🔊 한국어 소리 — 한국어 문단(문단마다)·문장(문장마다) 끝 단추. 기기의 한국어 음성으로, 다시 누르면 멈춤. 단추 글자는 꾸밈(::before)이라 복사·밑줄·찾기에 섞이지 않음
-    let au = null;
-    if ('speechSynthesis' in window) {
-      const ss = speechSynthesis; let on = null, seq = 0; ss.getVoices();
-      const stopS = () => { seq++; ss.cancel(); if (on) { on.classList.remove('on'); on.setAttribute('aria-label', LRT.rd_say); on = null; } };
-      const textOf = e => { const c = e.cloneNode(true); c.querySelectorAll('sup,button,.fnl').forEach(x => x.remove()); c.querySelectorAll('br').forEach(x => x.replaceWith(' ')); return c.textContent.replace(/[(\[（][^()\[\]（）가-힣]*[)\]）]/g, ' ').replace(/[“”‘’"'『』「」※•*]/g, ' ').replace(/\s+/g, ' ').trim(); };   // 한글이 없는 괄호 풀이(로마자·한자)는 읽지 않음
-      const chunks = t => { const a = []; t.split(/(?<=[.?!…])\s+/).forEach(x => { while (x.length > 160) { let j = Math.max(x.lastIndexOf(', ', 150), 0) + 1; if (j < 40) j = x.lastIndexOf(' ', 150); if (j < 40) j = 150; a.push(x.slice(0, j)); x = x.slice(j).trim(); } if (/[가-힣a-z0-9]/i.test(x)) a.push(x); }); return a; };   // 긴 글은 크롬이 중간에 멈추므로 나눠 읽음
-      const play = b => {
-        if (on === b) return stopS(); stopS(); if (au) au.pause();
-        const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { toast(LRT.rd_novoice); return; }
-        const a = chunks(textOf(b.parentNode)), my = seq; if (!a.length) return; on = b; b.classList.add('on'); b.setAttribute('aria-label', LRT.rd_stop);
-        a.forEach((t, i) => { const u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.85; if (v) u.voice = v; const end = e => { if (my !== seq) return; if (e.type === 'error' && !/^(canceled|interrupted)$/.test(e.error || '')) { if (/language|voice/.test(e.error || '')) toast(LRT.rd_novoice); stopS(); } else if (i === a.length - 1) stopS(); }; u.onend = end; u.onerror = end; ss.speak(u); });
+    // 🔊 한국어 소리 — 한국어 문단(문단마다)·문장(문장마다) 끝 단추와 위 막대 '듣기'. 기기의 한국어 음성으로 **이어서** 읽고, 듣는 문단(.rd-now)·문장(CSS.highlights 'rd-sent')을 표시하며 화면이 따라감 (운영자 요청 2026-12-25)
+    // 아래 재생 막대(#rdPl): 앞·멈춤·다음, 이어서/하나만(dd-my-scont), 빠르기(dd-my-srate). 단추 글자는 꾸밈(::before)이라 복사·밑줄·찾기에 섞이지 않음
+    let au = null; const sayAll = rd.querySelector('.rb-say');
+    if (!('speechSynthesis' in window) || !chap.querySelector('.ko')) { if (sayAll) sayAll.remove(); } else {
+      const ss = speechSynthesis, RATES = ['0.7', '0.85', '1', '1.2']; ss.getVoices();
+      let el = null, Q = [], qi = 0, seq = 0, playing = false, utt = null, handT = 0, wake = null;
+      const cont = () => get('dd-my-scont') !== '0', rate = () => RATES.includes(get('dd-my-srate')) ? get('dd-my-srate') : '0.85';
+      const clean = t => t.replace(/[(\[（][^()\[\]（）가-힣]*[)\]）]/g, ' ').replace(/[“”‘’"'『』「」※•*]/g, ' ').replace(/\s+/g, ' ').trim();   // 한글이 없는 괄호 풀이(로마자·한자)는 읽지 않음
+      // 문단·문장 줄 → [{읽을 글, 그 자리(Range)}] — 문장마다, 긴 문장은 쉼표에서 나눔(크롬이 긴 글을 중간에 멈춤)
+      const parts = e => {
+        const tw = document.createTreeWalker(e, 5, { acceptNode: n => n.nodeType === 1 ? (n.matches('sup,button,.fnl') ? 2 : n.tagName === 'BR' ? 1 : 3) : 1 }), at = []; let s = '';
+        for (let n; (n = tw.nextNode());) { if (n.nodeType === 1) { s += '\n'; at.push([null, 0]); } else for (let i = 0; i < n.data.length; i++) { s += n.data[i]; at.push([n, i]); } }
+        const cut = []; let b = 0, d = 0;
+        for (let i = 0; i < s.length; i++) {
+          const c = s[i]; if (/[(\[（]/.test(c)) d++; else if (/[)\]）]/.test(c)) d = Math.max(0, d - 1);
+          const len = i + 1 - b, end = i + 1 >= s.length || /\s/.test(s[i + 1]);
+          if (end && ((!d && /[.?!…。][”’"')\]」』]*$/.test(s.slice(Math.max(b, i - 3), i + 1)) && len > 4) || (len > 90 && !d && c === ',') || len > 180)) { cut.push([b, i + 1]); b = i + 1; }
+        }
+        if (b < s.length) cut.push([b, s.length]);
+        return cut.map(([x, y]) => { while (x < y && (/\s/.test(s[x]) || !at[x][0])) x++; while (y > x && (/\s/.test(s[y - 1]) || !at[y - 1][0])) y--; const t = clean(s.slice(x, y)); if (!/[가-힣a-z0-9]/i.test(t)) return null; const r = document.createRange(); r.setStart(at[x][0], at[x][1]); r.setEnd(at[y - 1][0], at[y - 1][1] + 1); return { t, r }; }).filter(Boolean);
+      };
+      const mark = r => { try { if (window.Highlight && CSS.highlights) { if (r) CSS.highlights.set('rd-sent', new Highlight(r)); else CSS.highlights.delete('rd-sent'); } } catch (e) {} };
+      const pl = document.createElement('div'); pl.className = 'rd-pl'; pl.id = 'rdPl'; pl.hidden = true; pl.setAttribute('role', 'group'); pl.setAttribute('aria-label', LRT.rd_say);
+      pl.innerHTML = '<button type="button" data-k="prev" aria-label="' + lrE(LRT.rd_sprev) + '">⏮&#xFE0E;</button><button type="button" data-k="pp" class="pp"></button><button type="button" data-k="next" aria-label="' + lrE(LRT.rd_snext) + '">⏭&#xFE0E;</button><button type="button" data-k="cont" class="w"></button><button type="button" data-k="rate" class="w"></button><button type="button" data-k="x" aria-label="' + lrE(LRT.ul_close) + '">✕</button>'; H.append(pl);
+      const K = k => pl.querySelector('[data-k="' + k + '"]');
+      const lockOn = () => { if (playing && cont() && navigator.wakeLock && !wake) navigator.wakeLock.request('screen').then(w => { wake = w; w.addEventListener('release', () => { wake = null; }); if (!playing) w.release(); }, () => {}); }, lockOff = () => { if (wake) wake.release().catch(() => {}); };
+      const show = () => {
+        pl.hidden = !el; H.classList.toggle('has-rdpl', !!el);
+        K('pp').textContent = playing ? '❚❚' : '▶\uFE0E'; K('pp').setAttribute('aria-label', playing ? LRT.rd_stop : LRT.rd_say);
+        K('cont').textContent = cont() ? LRT.rd_cont : LRT.rd_one; K('rate').textContent = lrMd(rate()) + '×'; K('rate').setAttribute('aria-label', LRT.rd_rate + ' ' + lrMd(rate()));
+        chap.querySelectorAll('.rd-now').forEach(e => { if (e !== el) e.classList.remove('rd-now'); }); if (el) el.classList.add('rd-now');
+        chap.querySelectorAll('.rd-say.on').forEach(b => { b.classList.remove('on'); b.setAttribute('aria-label', LRT.rd_say); });
+        const b = el && playing && el.querySelector('.rd-say'); if (b) { b.classList.add('on'); b.setAttribute('aria-label', LRT.rd_stop); }
+        if (sayAll) { sayAll.classList.toggle('on', playing); sayAll.setAttribute('aria-pressed', String(playing)); }
+        if (playing) lockOn(); else lockOff();
+      };
+      const halt = () => { seq++; ss.cancel(); playing = false; }, pause = () => { if (playing) { halt(); show(); } }, shut = () => { halt(); el = null; mark(null); show(); };
+      const list = () => [...chap.querySelectorAll('.rd-say')].map(b => b.parentNode).filter(visE);
+      const step = d => { const L = [...chap.querySelectorAll('.rd-say')].map(b => b.parentNode), i = L.indexOf(el); for (let j = i + d; j >= 0 && j < L.length; j += d) if (visE(L[j])) return L[j]; return null; };
+      // 읽는 문장이 막대에 가리거나 화면 밖이면 옮김 — 직접 넘긴 뒤 8초는 그대로 둠(한국어 도서관 오디오북과 같음)
+      ['wheel', 'touchmove'].forEach(n => addEventListener(n, e => { if (!(e.target.closest && e.target.closest('.rd-pl'))) handT = Date.now(); }, { passive: true })); addEventListener('keydown', e => { if (/^(Arrow(Up|Down)|Page(Up|Down)|Home|End)$/.test(e.key)) handT = Date.now(); });
+      const follow = (r, now) => { if (!now && Date.now() - handT < 8000) return; const a = r.getBoundingClientRect(), t = bar.getBoundingClientRect().bottom, b = innerHeight - pl.offsetHeight - 24; if (!a.height || (a.top >= t + 6 && a.bottom <= b)) return; scrollBy({ top: a.top - t - Math.min(90, (b - t) / 4), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth' }); };
+      const fin = () => {   // 한 문단·문장 줄을 다 읽음
+        const n = cont() && step(1); if (n) return play(n, 0);
+        const nx = cont() && !n && chap.querySelector('.chnav a[rel="next"]'); halt(); show(); mark(null);
+        if (nx) location.href = nx.getAttribute('href') + '?say=1';   // 다음 장으로 — 브라우저가 저절로 소리 내는 것을 막으면 ▶ 를 한 번 누르게
+      };
+      const say = auto => {
+        const p = Q[qi], my = ++seq; if (!p) return fin();
+        const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { toast(LRT.rd_novoice); return shut(); }
+        const u = utt = new SpeechSynthesisUtterance(p.t); u.lang = 'ko-KR'; u.rate = +rate(); if (v) u.voice = v;
+        u.onend = () => { if (my !== seq) return; qi++; say(); };
+        u.onerror = e => { if (my !== seq || /^(canceled|interrupted)$/.test(e.error || '')) return; if (/language|voice/.test(e.error || '')) toast(LRT.rd_novoice); pause(); };
+        if (auto) { let ok = false; u.onstart = () => { ok = true; }; setTimeout(() => { if (!ok && my === seq) { pause(); toast(LRT.rd_press); } }, 2500); }
+        mark(p.r); follow(p.r, auto); ss.speak(u);
+      };
+      const play = (e, i, auto) => { seq++; ss.cancel(); if (au) au.pause(); if (e !== el || !Q.length) { el = e; Q = parts(e); } qi = i || 0; if (!Q.length) { playing = true; return fin(); } playing = true; show(); say(auto); };
+      const fromTop = auto => {   // 화면 맨 위에 보이는 한국어부터
+        if (!list().length) { const c = document.getElementById('showKo'); if (c && !c.checked) c.click(); }
+        const L = list(), y = bar.getBoundingClientRect().bottom + 4, e = L.find(x => x.getBoundingClientRect().bottom > y + 12) || L[L.length - 1]; if (e) play(e, 0, auto);
       };
       chap.querySelectorAll('.ko > p, .sk').forEach(e => { if (!/[가-힣]/.test(e.textContent)) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'rd-say'; b.setAttribute('aria-label', LRT.rd_say); e.append(b); });
-      chap.addEventListener('click', e => { const b = e.target.closest('.rd-say'); if (b) { e.preventDefault(); play(b); } });
-      addEventListener('pagehide', stopS); rd.addEventListener('rd-au', stopS);
+      chap.addEventListener('click', e => { const b = e.target.closest('.rd-say'); if (!b) return; e.preventDefault(); handT = 0; if (playing && b.parentNode === el) shut(); else play(b.parentNode, 0); });
+      if (sayAll) sayAll.addEventListener('click', () => { handT = 0; rpShut(false); if (playing) pause(); else if (el && visE(el) && Q[qi]) { const r = el.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) play(el, qi); else fromTop(); } else fromTop(); });
+      pl.addEventListener('click', e => {
+        const b = e.target.closest('[data-k]'), k = b && b.dataset.k; if (!k) return; if (k !== 'cont' && k !== 'rate') handT = 0;
+        if (k === 'x') return shut(); if (k === 'pp') return playing ? pause() : visE(el) ? play(el, Q[qi] ? qi : 0) : fromTop();
+        if (k === 'cont') { set('dd-my-scont', cont() ? '0' : '1'); return show(); }
+        if (k === 'rate') { set('dd-my-srate', RATES[(RATES.indexOf(rate()) + 1) % RATES.length]); return playing ? play(el, qi) : show(); }
+        if (k === 'next') { if (Q[qi + 1]) return play(el, qi + 1); const n = step(1); return n ? play(n, 0) : undefined; }
+        if (k === 'prev') { if (qi > 0) return play(el, Math.min(qi, Q.length) - 1); const n = step(-1); if (n) { play(n, 0); if (Q.length > 1) play(n, Q.length - 1); } else play(el, 0); }
+      });
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) lockOn(); });
+      addEventListener('pagehide', () => { halt(); }); rd.addEventListener('rd-au', shut);
+      if (new URLSearchParams(location.search).get('say') === '1') { history.replaceState(null, '', location.pathname); const go = () => setTimeout(() => { const L = list(); if (L[0]) play(L[0], 0, true); }, 400); if (document.readyState === 'complete') go(); else addEventListener('load', go); }
+    }
+    // ⛶ 전체 화면으로 읽기 (운영자 요청 2026-12-25 — 한국어 도서관처럼): 브라우저 주소창·사이트 머리·위 막대를 가림. 휴대폰은 글을 한 번 누르면, 컴퓨터는 마우스를 맨 위로 올리면 막대가 나옴
+    // 전체 화면을 못 쓰는 브라우저(아이폰)는 사이트 머리·막대만 가림. 장을 넘기면 브라우저가 전체 화면을 끄므로 이 탭에 적어 두고(sessionStorage) 다음 화면을 처음 누를 때 다시 켬
+    const fb = rd.querySelector('.rb-full'); if (fb) {
+      const fsE = () => document.fullscreenElement || document.webkitFullscreenElement, SS = v => { try { if (v === undefined) return sessionStorage.getItem('dd-my-full') === '1'; if (v) sessionStorage.setItem('dd-my-full', '1'); else sessionStorage.removeItem('dd-my-full'); } catch (e) { return false; } };
+      const canF = !!(H.requestFullscreen || H.webkitRequestFullscreen), touch = matchMedia('(hover:none)').matches; let full = false, going = false, again = false;
+      const enter = () => { if (!canF || fsE()) return; try { const p = (H.requestFullscreen || H.webkitRequestFullscreen).call(H); if (p && p.catch) p.catch(() => {}); } catch (e) {} };
+      const hide = v => H.classList.toggle('rd-hide', full && v && !open && !(bar.contains(document.activeElement) && document.activeElement.matches(':focus-visible')));
+      const setF = (v, first) => {
+        const i = topB(), y = blks[i] ? blks[i].getBoundingClientRect().top : 0, deep = scrollY > 0; full = v; H.classList.toggle('rd-full', v); fb.setAttribute('aria-pressed', String(v)); fb.setAttribute('aria-label', v ? LRT.rd_unfull : LRT.rd_full); SS(v);
+        if (deep && blks[i]) scrollBy({ top: blks[i].getBoundingClientRect().top - y, behavior: 'instant' });
+        if (v) { if (first) toast(touch ? LRT.rd_full_t : LRT.rd_full_m); setTimeout(() => hide(true), first ? 700 : 0); } else hide(false);
+      };
+      fb.addEventListener('click', () => { rpShut(false); if (full) { setF(false); if (fsE()) (document.exitFullscreen || document.webkitExitFullscreen).call(document); } else { again = false; enter(); setF(true, true); fb.blur(); } });
+      ['fullscreenchange', 'webkitfullscreenchange'].forEach(n => document.addEventListener(n, () => { if (!fsE() && full && !going) setF(false); }));   // Esc·뒤로 가기로 나감
+      addEventListener('beforeunload', () => { going = true; }); addEventListener('pagehide', () => { going = true; }); addEventListener('pageshow', () => { going = false; });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && full && !fsE() && !open && !document.querySelector('dialog[open]')) setF(false); });
+      let ty = 0; addEventListener('touchstart', e => { ty = e.touches[0].clientY; }, { passive: true }); addEventListener('touchmove', e => { if (full && Math.abs(e.touches[0].clientY - ty) > 12 && !(e.target.closest && e.target.closest('.rbar'))) hide(true); }, { passive: true });
+      addEventListener('wheel', e => { if (full && !(e.target.closest && e.target.closest('.rbar'))) hide(true); }, { passive: true });
+      if (!touch) document.addEventListener('mousemove', e => { if (!full) return; if (e.clientY < 40) hide(false); else if (!bar.contains(e.target) && e.clientY > bar.getBoundingClientRect().bottom + 30) hide(true); });
+      bar.addEventListener('focusin', () => { if (full) hide(false); });
+      document.addEventListener('click', e => {
+        if (!full) return; if (again) { again = false; if (!e.target.closest('a')) enter(); }
+        if (touch && chap.contains(e.target) && !e.target.closest('a,button,u,summary,input,label,sup') && !String(getSelection())) hide(!H.classList.contains('rd-hide'));
+      });
+      if (SS()) { again = true; setF(true); }
     }
     // 🎧 한국어 오디오북 — 장 고르기·듣던 곳 기억(dd-my-au-<책>)·빠르기(dd-my-aur). 미얀마어 원서와 차례가 달라 글 따라가기는 하지 않음
     INIT.au = () => {
