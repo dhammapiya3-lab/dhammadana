@@ -1,178 +1,125 @@
-새 그림책 올림: New-Jataka/002-Vannupatha-en 24 장
-새 그림책 올림: New-Jataka/002-Vannupatha 24 장
-새 그림책 올림: New-Jataka/005-Tandulanali-en 23 장
-새 그림책 올림: New-Jataka/005-Tandulanali 23 장
-새 그림책 올림: New-Jataka/036-Sakuna-en 31 장
-새 그림책 올림: New-Jataka/036-Sakuna 31 장
-새 그림책: 올린 그림 156 장
-R2 에 올림: 53 개 / 한글판 이야기 624 편
-글로 보기: 624 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 새로 그린 그림책
-그릴 이야기 49편, 30편씩
-Ajahn-Lee 11-Many-Trials 14 장
-Ajahn-Lee 12-India 10 장
-Ajahn-Lee 13-Return-to-India 10 장
-Ajahn-Lee 14-Helping-Others 10 장
-Ajahn-Lee 15-Buddha-Relics 12 장
-Ajahn-Lee 16-Fever 12 장
-Ajahn-Lee 17-More-Relics 10 장
-Ajahn-Lee 18-Prophecies 12 장
-Ajahn-Lee 19-Cremation 10 장
-Ajahn-Lee 20-Wat-Asokaram 12 장
-Ajahn-Lee 21-Buddha-Jayanti 12 장
-Ajahn-Lee 22-Nature-Lessons 12 장
-Ajahn-Mun 33-Bodhi-Tree 10 장
-Ajahn-Mun 35-Elderly-Woman 10 장
-Ajahn-Mun 36-Dhamma-Therapy 15 장
-Ajahn-Mun 37-Final-Illness 15 장
-Ajahn-Mun 38-Funeral 14 장
-Dhammapada 06-02 15 장
-Dhammapada 06-03 12 장
-Dhammapada 06-04 14 장
-Dhammapada 06-05 12 장
-Dhammapada 06-06 10 장
-Dhammapada 06-07 14 장
-Dhammapada 06-08 14 장
-Dhammapada 06-09 13 장
-Dhammapada 06-10 10 장
-Dhammapada 06-11 12 장
-Dhammapada 07-01 15 장
-Dhammapada 07-02 12 장
-Dhammapada 07-03 13 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 785 개 / 한글판 이야기 649 편
-공개 주소 확인: 200 1180504바이트
-글로 보기: 649 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 30/49편
-== 묶음 끝: 30/49편, 21분 지남
-Dhammapada 07-04 15 장
-Dhammapada 07-05 12 장
-Dhammapada 07-06 15 장
-Dhammapada 07-07 15 장
-Dhammapada 07-08 14 장
-원본 못 받음 — 건너뜀: Foremost-Nuns/01-Maha-Pajapati-Gotami images/01-Maha-Pajapati-Gotami-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/02-Khema images/02-Khema-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/03-Uppalavanna images/03-Uppalavanna-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/04-Patacara images/04-Patacara-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/05-Dhammadinna images/05-Dhammadinna-01-Original.jpg
-Foremost-Nuns 06-Nanda 12 장
-원본 못 받음 — 건너뜀: Foremost-Nuns/07-Sona images/07-Sona-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/08-Sakula images/08-Sakula-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/09-Bhadda-Kundalakesa images/09-Bhadda-Kundalakesa-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/10-Bhadda-Kapilani images/10-Bhadda-Kapilani-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/11-Bhadda-Kaccana images/11-Bhadda-Kaccana-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/12-Kisa-Gotami images/12-Kisa-Gotami-01-Original.jpg
-원본 못 받음 — 건너뜀: Foremost-Nuns/13-Singalakamata images/13-Singalakamata-01-Original.jpg
-Mahasi 04-Jetavan-Sayadaw 11 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 241 개 / 한글판 이야기 654 편
-공개 주소 확인: 200 431442바이트
+새 그림책: 올린 그림 0 장
+R2 에 올림: 53 개 / 한글판 이야기 654 편
 글로 보기: 654 이야기
 사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 49/49편
-== 묶음 끝: 49/49편, 43분 지남
-이야기 Ajahn-Lee/11-Many-Trials {'pdf': 14863911, 'zip': 14603753, 'n': 14}
-이야기 Ajahn-Lee/12-India {'pdf': 11778343, 'zip': 11520682, 'n': 10}
-이야기 Ajahn-Lee/13-Return-to-India {'pdf': 10169102, 'zip': 9902766, 'n': 10}
-이야기 Ajahn-Lee/14-Helping-Others {'pdf': 10557496, 'zip': 10295366, 'n': 10}
-이야기 Ajahn-Lee/15-Buddha-Relics {'pdf': 13006101, 'zip': 12746962, 'n': 12}
-이야기 Ajahn-Lee/16-Fever {'pdf': 12096638, 'zip': 11836009, 'n': 12}
-이야기 Ajahn-Lee/17-More-Relics {'pdf': 10813057, 'zip': 10553514, 'n': 10}
-이야기 Ajahn-Lee/18-Prophecies {'pdf': 12709580, 'zip': 12445640, 'n': 12}
-이야기 Ajahn-Lee/19-Cremation {'pdf': 10153047, 'zip': 9895820, 'n': 10}
-이야기 Ajahn-Lee/20-Wat-Asokaram {'pdf': 12234856, 'zip': 11973496, 'n': 12}
-이야기 Ajahn-Lee/21-Buddha-Jayanti {'pdf': 14333029, 'zip': 14064317, 'n': 12}
-이야기 Ajahn-Lee/22-Nature-Lessons {'pdf': 14015401, 'zip': 13752556, 'n': 12}
-책 Ajahn-Lee {'pdf': 256919713, 'pdfs': 24632154, 'zip': 256584496, 'stories': 22, 'n': 243}
-이야기 Ajahn-Mun/33-Bodhi-Tree {'pdf': 11420620, 'zip': 11163558, 'n': 10}
-이야기 Ajahn-Mun/35-Elderly-Woman {'pdf': 11098472, 'zip': 10838934, 'n': 10}
-이야기 Ajahn-Mun/36-Dhamma-Therapy {'pdf': 16817859, 'zip': 16550342, 'n': 15}
-이야기 Ajahn-Mun/37-Final-Illness {'pdf': 15827564, 'zip': 15566806, 'n': 15}
-이야기 Ajahn-Mun/38-Funeral {'pdf': 15568641, 'zip': 15304053, 'n': 14}
-책 Ajahn-Mun {'pdf': 537348601, 'pdfs': 54840317, 'zip': 536911226, 'stories': 39, 'n': 507}
-이야기 Dhammapada/06-02 {'pdf': 8528265, 'zip': 8241216, 'n': 15}
-이야기 Dhammapada/06-03 {'pdf': 6844437, 'zip': 6570556, 'n': 12}
-이야기 Dhammapada/06-04 {'pdf': 9583098, 'zip': 9304630, 'n': 14}
-이야기 Dhammapada/06-05 {'pdf': 7527994, 'zip': 7252915, 'n': 12}
-이야기 Dhammapada/06-06 {'pdf': 6126303, 'zip': 5845678, 'n': 10}
-이야기 Dhammapada/06-07 {'pdf': 8998512, 'zip': 8721755, 'n': 14}
-이야기 Dhammapada/06-08 {'pdf': 7758616, 'zip': 7481973, 'n': 14}
-이야기 Dhammapada/06-09 {'pdf': 7769253, 'zip': 7492901, 'n': 13}
-이야기 Dhammapada/06-10 {'pdf': 6004310, 'zip': 5727787, 'n': 10}
-이야기 Dhammapada/06-11 {'pdf': 7055507, 'zip': 6772736, 'n': 12}
-이야기 Dhammapada/07-01 {'pdf': 9749995, 'zip': 9472388, 'n': 15}
-이야기 Dhammapada/07-02 {'pdf': 6660418, 'zip': 6382631, 'n': 12}
-이야기 Dhammapada/07-03 {'pdf': 6811002, 'zip': 6532450, 'n': 13}
-이야기 Dhammapada/07-04 {'pdf': 8487293, 'zip': 8210570, 'n': 15}
-이야기 Dhammapada/07-05 {'pdf': 6132179, 'zip': 5852674, 'n': 12}
-이야기 Dhammapada/07-06 {'pdf': 8013813, 'zip': 7735285, 'n': 15}
-이야기 Dhammapada/07-07 {'pdf': 8328502, 'zip': 8046092, 'n': 15}
-이야기 Dhammapada/07-08 {'pdf': 8120456, 'zip': 7838160, 'n': 14}
-책 Dhammapada {'pdf': 601164818, 'pdfs': 79846602, 'zip': 600561516, 'stories': 78, 'n': 1084}
-이야기 Foremost-Nuns/06-Nanda {'pdf': 15448935, 'zip': 15184781, 'n': 12}
-책 Foremost-Nuns {'pdf': 386835780, 'pdfs': 40897130, 'zip': 386483098, 'stories': 13, 'n': 283}
-이야기 Mahasi/04-Jetavan-Sayadaw {'pdf': 12701509, 'zip': 12436166, 'n': 11}
-책 Mahasi {'pdf': 295299851, 'pdfs': 30205857, 'zip': 294961096, 'stories': 21, 'n': 243}
-이야기 New-Jataka/002-Vannupatha {'pdf': 16485117, 'zip': 16309980, 'n': 24}
-이야기 New-Jataka/005-Tandulanali {'pdf': 19777708, 'zip': 19603879, 'n': 23}
-이야기 New-Jataka/036-Sakuna {'pdf': 24249120, 'zip': 24069300, 'n': 31}
-책 New-Jataka {'pdf': 854955834, 'pdfs': 150611914, 'zip': 854502988, 'stories': 36, 'n': 1058}
-이야기 New-Jataka/002-Vannupatha-en {'pdf': 16512764, 'zip': 16316082, 'n': 24}
-이야기 New-Jataka/005-Tandulanali-en {'pdf': 19796896, 'zip': 19600184, 'n': 23}
-이야기 New-Jataka/036-Sakuna-en {'pdf': 24233092, 'zip': 24032902, 'n': 31}
-책 New-Jataka-en {'pdf': 854523583, 'pdfs': 151689659, 'zip': 854030795, 'stories': 36, 'n': 1058}
-내려받기 파일: 50 묶음 새로 만듦
+도중 저장: 바뀐 것 없음
+그릴 이야기 48편, 30편씩
+Dhammapada 04-11 15 장
+Foremost-Laywomen 02-Visakha 44 장
+Foremost-Nuns 01-Maha-Pajapati-Gotami 30 장
+Foremost-Nuns 02-Khema 37 장
+Foremost-Nuns 03-Uppalavanna 37 장
+Foremost-Nuns 04-Patacara 30 장
+Foremost-Nuns 05-Dhammadinna 22 장
+Foremost-Nuns 07-Sona 15 장
+Foremost-Nuns 08-Sakula 15 장
+Foremost-Nuns 09-Bhadda-Kundalakesa 25 장
+Foremost-Nuns 10-Bhadda-Kapilani 11 장
+Foremost-Nuns 11-Bhadda-Kaccana 13 장
+Foremost-Nuns 12-Kisa-Gotami 23 장
+Foremost-Nuns 13-Singalakamata 13 장
+Jatakamala 01-Tigress 15 장
+Jatakamala 02-Sibi 15 장
+Jatakamala 03-Gruel 15 장
+Jatakamala 04-Guild 15 장
+Jatakamala 05-Avisahya 13 장
+Jatakamala 06-Hare 15 장
+Jatakamala 07-Agastya 15 장
+Jatakamala 08-Maitribala 15 장
+Jatakamala 09-Visvantara 15 장
+Jatakamala 10-Sacrifice 14 장
+Jatakamala 11-Sakra 15 장
+Jatakamala 12-Brahman 15 장
+Jatakamala 13-Unmadayanti 15 장
+Jatakamala 14-Suparaga 15 장
+Jatakamala 15-Fish 15 장
+Jatakamala 16-Quail 13 장
+자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
+R2 에 올림: 1183 개 / 한글판 이야기 654 편
+공개 주소 확인: 200 404186바이트
 글로 보기: 654 이야기
-To https://github.com/dhammapiya3-lab/dhammadana
- ! [rejected]        storybooks -> storybooks (fetch first)
-error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-사이트에 냄 (2번째)
+사이트에 냄 (1번째)
+도중 저장함 (1번째): 작업 기록: 그림 30/48편
+== 묶음 끝: 30/48편, 51분 지남
+Jatakamala 17-Jar 15 장
+Jatakamala 18-Childless 14 장
+Jatakamala 19-Lotus-Stalks 15 장
+Jatakamala 20-Treasurer 15 장
+Jatakamala 21-Cuddabodhi 13 장
+Jatakamala 22-Swans 13 장
+Jatakamala 23-Mahabodhi 15 장
+Jatakamala 24-Great-Ape 15 장
+Jatakamala 25-Sarabha 15 장
+Jatakamala 26-Ruru 15 장
+Jatakamala 27-Great-Monkey 15 장
+Jatakamala 28-Ksantivadin 15 장
+Jatakamala 29-Brahmaloka 15 장
+Jatakamala 30-Elephant 15 장
+Jatakamala 31-Sutasoma 15 장
+Jatakamala 32-Ayogrha 15 장
+Jatakamala 33-Buffalo 15 장
+Jatakamala 34-Woodpecker 15 장
+자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
+R2 에 올림: 583 개 / 한글판 이야기 654 편
+공개 주소 확인: 200 1015965바이트
+글로 보기: 654 이야기
+사이트에 냄 (1번째)
+도중 저장함 (1번째): 작업 기록: 그림 48/48편
+== 묶음 끝: 48/48편, 65분 지남
+이야기 Dhammapada/04-11 {'pdf': 7773845, 'zip': 7492116, 'n': 15}
+책 Dhammapada {'pdf': 601952230, 'pdfs': 79919976, 'zip': 601348620, 'stories': 78, 'n': 1085}
+이야기 Foremost-Laywomen/02-Visakha {'pdf': 188061429, 'zip': 187767049, 'n': 44}
+책 Foremost-Laywomen {'pdf': 468372569, 'pdfs': 27030923, 'zip': 468056030, 'stories': 9, 'n': 175}
+이야기 Foremost-Nuns/01-Maha-Pajapati-Gotami {'pdf': 43660525, 'zip': 43380477, 'n': 30}
+이야기 Foremost-Nuns/02-Khema {'pdf': 54643883, 'zip': 54368988, 'n': 37}
+이야기 Foremost-Nuns/03-Uppalavanna {'pdf': 50547708, 'zip': 50267525, 'n': 37}
+이야기 Foremost-Nuns/04-Patacara {'pdf': 38070561, 'zip': 37796027, 'n': 30}
+이야기 Foremost-Nuns/05-Dhammadinna {'pdf': 30013220, 'zip': 29742889, 'n': 22}
+이야기 Foremost-Nuns/07-Sona {'pdf': 19028037, 'zip': 18763287, 'n': 15}
+이야기 Foremost-Nuns/08-Sakula {'pdf': 24668526, 'zip': 24401112, 'n': 15}
+이야기 Foremost-Nuns/09-Bhadda-Kundalakesa {'pdf': 34134627, 'zip': 33856879, 'n': 25}
+이야기 Foremost-Nuns/10-Bhadda-Kapilani {'pdf': 14149051, 'zip': 13880028, 'n': 11}
+이야기 Foremost-Nuns/11-Bhadda-Kaccana {'pdf': 20766546, 'zip': 20498319, 'n': 13}
+이야기 Foremost-Nuns/12-Kisa-Gotami {'pdf': 35958692, 'zip': 35687067, 'n': 23}
+이야기 Foremost-Nuns/13-Singalakamata {'pdf': 18939893, 'zip': 18669309, 'n': 13}
+책 Foremost-Nuns {'pdf': 396855396, 'pdfs': 41123842, 'zip': 396502711, 'stories': 13, 'n': 283}
+이야기 Jatakamala/01-Tigress {'pdf': 14511346, 'zip': 14233914, 'n': 15}
+이야기 Jatakamala/02-Sibi {'pdf': 14952163, 'zip': 14676453, 'n': 15}
+이야기 Jatakamala/03-Gruel {'pdf': 14277226, 'zip': 14000129, 'n': 15}
+이야기 Jatakamala/04-Guild {'pdf': 13649746, 'zip': 13366833, 'n': 15}
+이야기 Jatakamala/05-Avisahya {'pdf': 13677112, 'zip': 13390914, 'n': 13}
+이야기 Jatakamala/06-Hare {'pdf': 13542708, 'zip': 13268410, 'n': 15}
+이야기 Jatakamala/07-Agastya {'pdf': 14283095, 'zip': 14008195, 'n': 15}
+이야기 Jatakamala/08-Maitribala {'pdf': 13739370, 'zip': 13457930, 'n': 15}
+이야기 Jatakamala/09-Visvantara {'pdf': 12508044, 'zip': 12230188, 'n': 15}
+이야기 Jatakamala/10-Sacrifice {'pdf': 13600789, 'zip': 13328998, 'n': 14}
+이야기 Jatakamala/11-Sakra {'pdf': 17033657, 'zip': 16760570, 'n': 15}
+이야기 Jatakamala/12-Brahman {'pdf': 11752727, 'zip': 11475518, 'n': 15}
+이야기 Jatakamala/13-Unmadayanti {'pdf': 14826165, 'zip': 14549264, 'n': 15}
+이야기 Jatakamala/14-Suparaga {'pdf': 15003364, 'zip': 14726113, 'n': 15}
+이야기 Jatakamala/15-Fish {'pdf': 15270757, 'zip': 14996006, 'n': 15}
+이야기 Jatakamala/16-Quail {'pdf': 13861846, 'zip': 13583166, 'n': 13}
+이야기 Jatakamala/17-Jar {'pdf': 17040952, 'zip': 16763545, 'n': 15}
+이야기 Jatakamala/18-Childless {'pdf': 11729396, 'zip': 11448611, 'n': 14}
+이야기 Jatakamala/19-Lotus-Stalks {'pdf': 13937021, 'zip': 13658773, 'n': 15}
+이야기 Jatakamala/20-Treasurer {'pdf': 11826382, 'zip': 11546869, 'n': 15}
+이야기 Jatakamala/21-Cuddabodhi {'pdf': 11104944, 'zip': 10829367, 'n': 13}
+이야기 Jatakamala/22-Swans {'pdf': 13905027, 'zip': 13625896, 'n': 13}
+이야기 Jatakamala/23-Mahabodhi {'pdf': 15643509, 'zip': 15366337, 'n': 15}
+이야기 Jatakamala/24-Great-Ape {'pdf': 16715940, 'zip': 16438451, 'n': 15}
+이야기 Jatakamala/25-Sarabha {'pdf': 16094656, 'zip': 15817021, 'n': 15}
+이야기 Jatakamala/26-Ruru {'pdf': 17730884, 'zip': 17453790, 'n': 15}
+이야기 Jatakamala/27-Great-Monkey {'pdf': 15950563, 'zip': 15664039, 'n': 15}
+이야기 Jatakamala/28-Ksantivadin {'pdf': 17731086, 'zip': 17453405, 'n': 15}
+이야기 Jatakamala/29-Brahmaloka {'pdf': 14581306, 'zip': 14296968, 'n': 15}
+이야기 Jatakamala/30-Elephant {'pdf': 14435543, 'zip': 14159747, 'n': 15}
+이야기 Jatakamala/31-Sutasoma {'pdf': 14166675, 'zip': 13883740, 'n': 15}
+이야기 Jatakamala/32-Ayogrha {'pdf': 15962054, 'zip': 15683051, 'n': 15}
+이야기 Jatakamala/33-Buffalo {'pdf': 14721335, 'zip': 14445833, 'n': 15}
+이야기 Jatakamala/34-Woodpecker {'pdf': 15861703, 'zip': 15584283, 'n': 15}
+책 Jatakamala {'pdf': 486613396, 'pdfs': 46602089, 'zip': 486172356, 'stories': 34, 'n': 500}
+내려받기 파일: 52 묶음 새로 만듦
+글로 보기: 654 이야기
+사이트에 냄 (1번째)
 도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 120분 지남. 그리기 실패 0편
-Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="kYtKqoU'
-18-Verses-2
-Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="6y0FqXj'
-08-Light-of-Asia
-Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="u8RRt9H'
-04-Kalavaliya-the-Treasurer
-Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="QThqgfw'
-34-Woodpecker
-Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="Nn3N6E8'
-20-The-Brahmin-Soma
-Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="uVnRedv'
-29-30-Escape-from-Samsara
-Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="1jfAvt3'
-13-11
-Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="xP1sjBX'
-08-Last-Years
-Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="5YcaCoU'
-5-The-Complete-Emancipation-of-the-Elders
-Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="D8OC79l'
-22-Vasabha-to-Mahasena
-Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="jVqw+Hv'
-SL-11-The-Great-Shrine
-Sasanavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="z4kb3kU'
-08-10-Three-Countries
-Jataka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="qGLrxBb'
-050-The-Kings-Stratagem
-Mahasi: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="W8A4AlW'
-21-Passing
-Foremost-Laymen: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="XFx970d'
-10-Nakulapitu
-Ajahn-Mun: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="bFoGrPp'
-39-Relics-Transformed
-Ajahn-Chah: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="NErsgF9'
-12-A-Life-Expired
-Dipa-Ma: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="U18MpsZ'
-13-The-Legacy-Continues
-Perfections: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="ECoX6nM'
-10-Equanimity
-Ajahn-Lee: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="WkCQLIQ'
-22-Nature-Lessons
+== 내려받기 파일 끝: 104분 지남. 그리기 실패 0편
