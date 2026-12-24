@@ -148,7 +148,13 @@
       "note": ""
     }
   ],
-  "audiobook": null,
+  "audiobook": {
+    "narrator": "",
+    "producer": "빤디따라마 위빳싸나 수행센터",
+    "made": "",
+    "source": "",
+    "source_note": "빤디따라마 카페에서 받음"
+  },
   "license": "CC BY-NC-ND",
   "added": "2026-12-23",
   "order": null,
