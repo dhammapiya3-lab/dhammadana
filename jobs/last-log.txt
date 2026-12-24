@@ -1,125 +1,31 @@
 새 그림책: 올린 그림 0 장
 R2 에 올림: 53 개 / 한글판 이야기 654 편
 글로 보기: 654 이야기
-사이트에 냄 (1번째)
+사이트: 바뀐 것 없음
 도중 저장: 바뀐 것 없음
-그릴 이야기 48편, 30편씩
-Dhammapada 04-11 15 장
-Foremost-Laywomen 02-Visakha 44 장
-Foremost-Nuns 01-Maha-Pajapati-Gotami 30 장
-Foremost-Nuns 02-Khema 37 장
-Foremost-Nuns 03-Uppalavanna 37 장
-Foremost-Nuns 04-Patacara 30 장
-Foremost-Nuns 05-Dhammadinna 22 장
-Foremost-Nuns 07-Sona 15 장
-Foremost-Nuns 08-Sakula 15 장
-Foremost-Nuns 09-Bhadda-Kundalakesa 25 장
-Foremost-Nuns 10-Bhadda-Kapilani 11 장
-Foremost-Nuns 11-Bhadda-Kaccana 13 장
-Foremost-Nuns 12-Kisa-Gotami 23 장
-Foremost-Nuns 13-Singalakamata 13 장
-Jatakamala 01-Tigress 15 장
-Jatakamala 02-Sibi 15 장
-Jatakamala 03-Gruel 15 장
-Jatakamala 04-Guild 15 장
-Jatakamala 05-Avisahya 13 장
-Jatakamala 06-Hare 15 장
-Jatakamala 07-Agastya 15 장
-Jatakamala 08-Maitribala 15 장
-Jatakamala 09-Visvantara 15 장
-Jatakamala 10-Sacrifice 14 장
-Jatakamala 11-Sakra 15 장
-Jatakamala 12-Brahman 15 장
-Jatakamala 13-Unmadayanti 15 장
-Jatakamala 14-Suparaga 15 장
-Jatakamala 15-Fish 15 장
-Jatakamala 16-Quail 13 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 1183 개 / 한글판 이야기 654 편
-공개 주소 확인: 200 404186바이트
+그릴 이야기 0편, 30편씩
+내려받기 파일: 0 묶음 새로 만듦
 글로 보기: 654 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 30/48편
-== 묶음 끝: 30/48편, 51분 지남
-Jatakamala 17-Jar 15 장
-Jatakamala 18-Childless 14 장
-Jatakamala 19-Lotus-Stalks 15 장
-Jatakamala 20-Treasurer 15 장
-Jatakamala 21-Cuddabodhi 13 장
-Jatakamala 22-Swans 13 장
-Jatakamala 23-Mahabodhi 15 장
-Jatakamala 24-Great-Ape 15 장
-Jatakamala 25-Sarabha 15 장
-Jatakamala 26-Ruru 15 장
-Jatakamala 27-Great-Monkey 15 장
-Jatakamala 28-Ksantivadin 15 장
-Jatakamala 29-Brahmaloka 15 장
-Jatakamala 30-Elephant 15 장
-Jatakamala 31-Sutasoma 15 장
-Jatakamala 32-Ayogrha 15 장
-Jatakamala 33-Buffalo 15 장
-Jatakamala 34-Woodpecker 15 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 583 개 / 한글판 이야기 654 편
-공개 주소 확인: 200 1015965바이트
-글로 보기: 654 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 48/48편
-== 묶음 끝: 48/48편, 65분 지남
-이야기 Dhammapada/04-11 {'pdf': 7773845, 'zip': 7492116, 'n': 15}
-책 Dhammapada {'pdf': 601952230, 'pdfs': 79919976, 'zip': 601348620, 'stories': 78, 'n': 1085}
-이야기 Foremost-Laywomen/02-Visakha {'pdf': 188061429, 'zip': 187767049, 'n': 44}
-책 Foremost-Laywomen {'pdf': 468372569, 'pdfs': 27030923, 'zip': 468056030, 'stories': 9, 'n': 175}
-이야기 Foremost-Nuns/01-Maha-Pajapati-Gotami {'pdf': 43660525, 'zip': 43380477, 'n': 30}
-이야기 Foremost-Nuns/02-Khema {'pdf': 54643883, 'zip': 54368988, 'n': 37}
-이야기 Foremost-Nuns/03-Uppalavanna {'pdf': 50547708, 'zip': 50267525, 'n': 37}
-이야기 Foremost-Nuns/04-Patacara {'pdf': 38070561, 'zip': 37796027, 'n': 30}
-이야기 Foremost-Nuns/05-Dhammadinna {'pdf': 30013220, 'zip': 29742889, 'n': 22}
-이야기 Foremost-Nuns/07-Sona {'pdf': 19028037, 'zip': 18763287, 'n': 15}
-이야기 Foremost-Nuns/08-Sakula {'pdf': 24668526, 'zip': 24401112, 'n': 15}
-이야기 Foremost-Nuns/09-Bhadda-Kundalakesa {'pdf': 34134627, 'zip': 33856879, 'n': 25}
-이야기 Foremost-Nuns/10-Bhadda-Kapilani {'pdf': 14149051, 'zip': 13880028, 'n': 11}
-이야기 Foremost-Nuns/11-Bhadda-Kaccana {'pdf': 20766546, 'zip': 20498319, 'n': 13}
-이야기 Foremost-Nuns/12-Kisa-Gotami {'pdf': 35958692, 'zip': 35687067, 'n': 23}
-이야기 Foremost-Nuns/13-Singalakamata {'pdf': 18939893, 'zip': 18669309, 'n': 13}
-책 Foremost-Nuns {'pdf': 396855396, 'pdfs': 41123842, 'zip': 396502711, 'stories': 13, 'n': 283}
-이야기 Jatakamala/01-Tigress {'pdf': 14511346, 'zip': 14233914, 'n': 15}
-이야기 Jatakamala/02-Sibi {'pdf': 14952163, 'zip': 14676453, 'n': 15}
-이야기 Jatakamala/03-Gruel {'pdf': 14277226, 'zip': 14000129, 'n': 15}
-이야기 Jatakamala/04-Guild {'pdf': 13649746, 'zip': 13366833, 'n': 15}
-이야기 Jatakamala/05-Avisahya {'pdf': 13677112, 'zip': 13390914, 'n': 13}
-이야기 Jatakamala/06-Hare {'pdf': 13542708, 'zip': 13268410, 'n': 15}
-이야기 Jatakamala/07-Agastya {'pdf': 14283095, 'zip': 14008195, 'n': 15}
-이야기 Jatakamala/08-Maitribala {'pdf': 13739370, 'zip': 13457930, 'n': 15}
-이야기 Jatakamala/09-Visvantara {'pdf': 12508044, 'zip': 12230188, 'n': 15}
-이야기 Jatakamala/10-Sacrifice {'pdf': 13600789, 'zip': 13328998, 'n': 14}
-이야기 Jatakamala/11-Sakra {'pdf': 17033657, 'zip': 16760570, 'n': 15}
-이야기 Jatakamala/12-Brahman {'pdf': 11752727, 'zip': 11475518, 'n': 15}
-이야기 Jatakamala/13-Unmadayanti {'pdf': 14826165, 'zip': 14549264, 'n': 15}
-이야기 Jatakamala/14-Suparaga {'pdf': 15003364, 'zip': 14726113, 'n': 15}
-이야기 Jatakamala/15-Fish {'pdf': 15270757, 'zip': 14996006, 'n': 15}
-이야기 Jatakamala/16-Quail {'pdf': 13861846, 'zip': 13583166, 'n': 13}
-이야기 Jatakamala/17-Jar {'pdf': 17040952, 'zip': 16763545, 'n': 15}
-이야기 Jatakamala/18-Childless {'pdf': 11729396, 'zip': 11448611, 'n': 14}
-이야기 Jatakamala/19-Lotus-Stalks {'pdf': 13937021, 'zip': 13658773, 'n': 15}
-이야기 Jatakamala/20-Treasurer {'pdf': 11826382, 'zip': 11546869, 'n': 15}
-이야기 Jatakamala/21-Cuddabodhi {'pdf': 11104944, 'zip': 10829367, 'n': 13}
-이야기 Jatakamala/22-Swans {'pdf': 13905027, 'zip': 13625896, 'n': 13}
-이야기 Jatakamala/23-Mahabodhi {'pdf': 15643509, 'zip': 15366337, 'n': 15}
-이야기 Jatakamala/24-Great-Ape {'pdf': 16715940, 'zip': 16438451, 'n': 15}
-이야기 Jatakamala/25-Sarabha {'pdf': 16094656, 'zip': 15817021, 'n': 15}
-이야기 Jatakamala/26-Ruru {'pdf': 17730884, 'zip': 17453790, 'n': 15}
-이야기 Jatakamala/27-Great-Monkey {'pdf': 15950563, 'zip': 15664039, 'n': 15}
-이야기 Jatakamala/28-Ksantivadin {'pdf': 17731086, 'zip': 17453405, 'n': 15}
-이야기 Jatakamala/29-Brahmaloka {'pdf': 14581306, 'zip': 14296968, 'n': 15}
-이야기 Jatakamala/30-Elephant {'pdf': 14435543, 'zip': 14159747, 'n': 15}
-이야기 Jatakamala/31-Sutasoma {'pdf': 14166675, 'zip': 13883740, 'n': 15}
-이야기 Jatakamala/32-Ayogrha {'pdf': 15962054, 'zip': 15683051, 'n': 15}
-이야기 Jatakamala/33-Buffalo {'pdf': 14721335, 'zip': 14445833, 'n': 15}
-이야기 Jatakamala/34-Woodpecker {'pdf': 15861703, 'zip': 15584283, 'n': 15}
-책 Jatakamala {'pdf': 486613396, 'pdfs': 46602089, 'zip': 486172356, 'stories': 34, 'n': 500}
-내려받기 파일: 52 묶음 새로 만듦
-글로 보기: 654 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 104분 지남. 그리기 실패 0편
+사이트: 바뀐 것 없음
+도중 저장: 바뀐 것 없음
+== 내려받기 파일 끝: 1분 지남. 그리기 실패 0편
+18-Verses-2
+08-Light-of-Asia
+04-Kalavaliya-the-Treasurer
+34-Woodpecker
+20-The-Brahmin-Soma
+29-30-Escape-from-Samsara
+13-11
+08-Last-Years
+5-The-Complete-Emancipation-of-the-Elders
+22-Vasabha-to-Mahasena
+SL-11-The-Great-Shrine
+08-10-Three-Countries
+050-The-Kings-Stratagem
+21-Passing
+10-Nakulapitu
+39-Relics-Transformed
+12-A-Life-Expired
+13-The-Legacy-Continues
+10-Equanimity
+22-Nature-Lessons
