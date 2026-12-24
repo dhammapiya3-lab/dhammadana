@@ -22444,15 +22444,12 @@ arahani doemyeon saenge daehan galgu (bawesana)ga wanjeonhi sarajimnida.
 ■ ၂၀.
 နောက်တစ်ခုရှာတာ နံပါတ်(၃)က ဘာတုန်း ဆိုတော့ “ဗြဟ္မစရိယေသနာ” -
 세 번째는 ‘브라흐마짜리예사나brahmacariyesanā’ 입니다.
-se beonjjaeneun ‘beuraheumajjariyesana (brahmacariyesanā)’ imnida.
+se beonjjaeneun ‘beuraheumajjariyesana (brahmacariyesanā)’imnida.
 
 [ကိုရီးယား - မြန်မာ နိဿယ]
   세 — သုံး
   번째는 — ခုမြောက်ကတော့
-  ‘브라흐마짜리예사나brahmacariyesanā’ — ‘ဗြဟ္မစရိယေသနာ (brahmacariyesanā)’
-  입니다. — ဖြစ်ပါတယ်။
-
-※ စာအုပ်မှာ 입니다 ကို နောက်တစ်ကြောင်းမှာ ခွဲရိုက်ထားပေမဲ့ ရှေ့စကားလုံးနဲ့ ဆက်ဖတ်ရတယ်။
+  ‘브라흐마짜리예사나brahmacariyesanā’입니다. — ‘ဗြဟ္မစရိယေသနာ (brahmacariyesanā)’ ဖြစ်ပါတယ်။
 
 [ဝေါဟာရစာရင်း]
   • 세 (se) · နာမ်ရှေ့ထား စကားလုံး (관형사) — သုံး
@@ -22468,7 +22465,7 @@ se beonjjaeneun ‘beuraheumajjariyesana (brahmacariyesanā)’ imnida.
 [ကိုရီးယားသဒ္ဒါ ရှင်းလင်းချက်]
   • 명사 + 입니다
     «…ဖြစ်ပါတယ်» — ယဉ်ကျေးတဲ့ စာရေးဟန်၊ တရားဟောဟန်။ စကားပြောမှာ «-이에요/예요»။
-    ‘브라흐마짜리예사나brahmacariyesanā’ 입니다 (‘ဗြဟ္မစရိယေသနာ (brahmacariyesanā)’ ဖြစ်ပါတယ်)
+    ‘브라흐마짜리예사나brahmacariyesanā’입니다 (‘ဗြဟ္မစရိယေသနာ (brahmacariyesanā)’ ဖြစ်ပါတယ်)
   • 명사 + 은/는
     အကြောင်းအရာ («…ဟာ၊ …ကတော့») ကို ပြတယ်။ ဗျည်းဆုံး 은၊ သရဆုံး 는။
     번째는 (ခုမြောက်ကတော့)
@@ -31156,7 +31153,7 @@ geureogo naseo 「anamattakga sutta」reul seolhaejusimnida.
 다른 이들은 법을 모른다.’
 이렇게 됩니다.
 아닙니다. 사유해 볼 수 있어야 합니다.
-위빳사나 지혜가 성숙되도록 틈날 때마다 ‘담마’를 숙고해 주어야 합니다.
+위빳사나 지혜가 성숙되도록 틈날 때마다 ‘담마’를 숙고해주어야 합니다.
 (မူရင်း စာမျက်နှာ 『ရှာဖွေခြင်းနှင့် ရရှိခြင်း』 ၅၀)
 
 ■ ၁.
@@ -31999,8 +31996,8 @@ animnida. sayuhae bol su isseoya hamnida.
 
 ■ ၁၉.
 ဝိပဿနာဉာဏ် ရင့်သန်လာအောင် တရားဆိုတာ အလွတ်လည်း ဆင်ခြင်ပေးရတယ်။
-위빳사나 지혜가 성숙되도록 틈날 때마다 ‘담마’를 숙고해 주어야 합니다.
-wippatsana jihyega seongsukdoedorok teumnal ttaemada ‘damma’reul sukgohae jueoya hamnida.
+위빳사나 지혜가 성숙되도록 틈날 때마다 ‘담마’를 숙고해주어야 합니다.
+wippatsana jihyega seongsukdoedorok teumnal ttaemada ‘damma’reul sukgohaejueoya hamnida.
 
 [ကိုရီးယား - မြန်မာ နိဿယ]
   위빳사나 — ဝိပဿနာ
@@ -32009,8 +32006,7 @@ wippatsana jihyega seongsukdoedorok teumnal ttaemada ‘damma’reul sukgohae ju
   틈날 — အချိန်ရတဲ့
   때마다 — အခါတိုင်း
   ‘담마’를 — ‘ဓမ္မ’ ကို
-  숙고해 — သေချာ စဉ်းစား
-  주어야 — ပေးရ
+  숙고해주어야 — သေချာ စဉ်းစားပေးရ
   합니다. — ပါမယ်။
 
 ※ ကိုရီးယားစာအုပ်မှာ ဒီဝါကျက စာမျက်နှာ ၂၃၄ ကနေ ၂၃၅ ကို ကူးသွားတယ်။
@@ -32059,7 +32055,7 @@ wippatsana jihyega seongsukdoedorok teumnal ttaemada ‘damma’reul sukgohae ju
     주어야 합니다 (ပေးရ ပါမယ်)
   • -아/어 주다
     «…ပေးတယ်» — တစ်ပါးသူအတွက် ပြုလုပ်ပေးခြင်း။ 하다 + -여 주다 → 해 주다 (해주다)။
-    숙고해 주어야 (သေချာ စဉ်းစား ပေးရ)
+    숙고해주어야 (သေချာ စဉ်းစား ပေးရ)
   • 명사 + 을/를
     ကံ («…ကို») ကို ပြတယ်။ ဗျည်းနဲ့ ဆုံးရင် 을၊ သရနဲ့ ဆုံးရင် 를 ကို သုံးတယ်။
     담마를 (ဓမ္မ ကို)

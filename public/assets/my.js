@@ -77,6 +77,7 @@
     vmSet(get('dd-my-vm') === 'sent' ? 'sent' : 'para');
     vms.forEach(b => b.addEventListener('click', () => { vmSet(b.dataset.vm); set('dd-my-vm', b.dataset.vm); }));
   }
+  let hlGo = null, EN = {};   // hlGo(찾은 말, 줄 첫머리, 문단 묶음) — 찾은 말 표시(맨 아래), EN 영어 불교 용어 → 빠알리어
   // 「법문집으로 배우는 한국어」 문장 수집(☆)·단어장(＋) — 이 기기 localStorage dd-my-col-s · dd-my-col-w, 내 서재(/my/mynotes/)에서 모아 봄 (운영자 요청 2026-12-17)
   const COLK = { s: 'dd-my-col-s', w: 'dd-my-col-w', m: 'dd-my-col-m' }; // m: 한국어 강의 공부 메모
   const colGet = t => { try { return JSON.parse(get(COLK[t]) || '[]'); } catch (e) { return []; } };
@@ -283,6 +284,15 @@
     step();
   };
   colGo(); addEventListener('hashchange', colGo);
+  // 단락 목록의 장 접기 (.tl-ch): 주소 #c3 이면 그 장을 펼쳐 보이고, 펼쳐 둔 장은 이 창을 닫을 때까지 기억 — 단락을 보고 돌아와도 그대로 (운영자 요청 2026-12-24)
+  const chs = [...document.querySelectorAll('.tl-ch')];
+  if (chs.length) {
+    const K = 'dd-my-tlch-' + location.pathname;
+    try { const o = JSON.parse(sessionStorage.getItem(K) || '[]'); chs.forEach(d => { if (o.includes(d.id)) d.open = true; }); } catch (e) {}
+    const chGo = () => { const d = chs.find(x => '#' + x.id === location.hash); if (d) { d.open = true; requestAnimationFrame(() => d.scrollIntoView({ block: 'start' })); } };
+    chs.forEach(d => d.addEventListener('toggle', () => { try { sessionStorage.setItem(K, JSON.stringify(chs.filter(x => x.open).map(x => x.id))); } catch (e) {} }));
+    chGo(); addEventListener('hashchange', chGo);
+  }
   // 🔊 한국어 소리 — 기기에 든 한국어 음성으로 (운영자 요청 2026-12-19, 「법문집으로 배우는 한국어」). 음성 읽기를 못 하는 기기면 단추를 숨긴 채 둠
   const says = document.querySelectorAll('.tl-say');
   if (says.length && 'speechSynthesis' in window) {
@@ -416,12 +426,35 @@
     // 알림 한 줄 (내 서재로 가는 링크)
     const H = document.documentElement, toastE = document.createElement('div'); toastE.className = 'my-toast'; toastE.setAttribute('role', 'status'); H.append(toastE);
     let tT = null; const toast = (t, link) => { toastE.innerHTML = lrE(t) + (link ? ' <a href="/my/mynotes/#' + link + '">' + lrE(LRT.my_notes) + ' ›</a>' : ''); toastE.classList.add('on'); clearTimeout(tT); tT = setTimeout(() => toastE.classList.remove('on'), 4000); };
-    const copyT = t => { const src = '“' + t + '” — ' + LR.t + ' · ' + LR.s + ' (https://dhammadana.kr' + path + ')'; const ok = () => toast(LRT.ul_copied);
+    // 출처 — 책 · 장 · 원서 쪽, 그 문단으로 가는 주소 (운영자 요청 2026-12-24)
+    const srcOf = r => {
+      const b = r.g && r.g[0] ? blkOf(r.g[0].i, r.g[0].x, r.g[0].t, r.l) : null, i = b ? blks.indexOf(b) : -1, pg = b && b.dataset.pg;
+      const url = 'https://dhammadana.kr' + path + (i >= 0 ? '#b=' + i : ''), src = [LR.t + (r.l === 'ko' && LR.ko ? ' (' + LR.ko + ')' : ''), LR.s, pg ? LRT.orig_page.replace('{n}', pg) : ''].filter(Boolean).join(' · ');
+      return { url, q: '“' + r.t + '” — ' + src, all: '“' + r.t + '” — ' + src + ' (' + url + ')' };
+    };
+    const copyS = (src, ok) => {
       const old = () => { const a = document.createElement('textarea'); a.value = src; a.style.cssText = 'position:fixed;opacity:0'; document.body.append(a); a.select(); try { document.execCommand('copy'); ok(); } catch (e) {} a.remove(); };
       if (navigator.clipboard) navigator.clipboard.writeText(src).then(ok, old); else old(); };
+    const copyT = r => copyS(srcOf(r).all, () => toast(LRT.ul_copied));
+    // 공유 창 — 미얀마에서 많이 쓰는 앱. 페이스북은 주소만 받으므로 글은 복사해 두고 알림
+    const shd = document.createElement('dialog'); shd.className = 'my-dlg my-shd'; shd.setAttribute('aria-labelledby', 'myShdH');
+    shd.innerHTML = '<form method="dialog"><h2 id="myShdH">' + lrE(LRT.rd_share) + '</h2><blockquote></blockquote><p class="mn-src"></p><p class="btns">' + (navigator.share ? '<button type="button" class="btn pri" data-s="app">' + lrE(LRT.rd_share_app) + '</button>' : '') + '<a class="btn" data-s="fb" target="_blank" rel="noopener">Facebook</a><a class="btn" data-s="vb">Viber</a><a class="btn" data-s="tg" target="_blank" rel="noopener">Telegram</a><a class="btn" data-s="ml">' + lrE(LRT.rd_mail) + '</a><button type="button" class="btn" data-s="cp">' + lrE(LRT.ul_copy) + '</button><button type="submit" class="btn">' + lrE(LRT.ul_close) + '</button></p></form>'; H.append(shd);
+    let shX = null;
+    const share = r => {
+      shX = srcOf(r); const u = encodeURIComponent, q = shd.querySelector('blockquote'), A = k => shd.querySelector('[data-s="' + k + '"]'); q.textContent = r.t; q.lang = r.l; shd.querySelector('.mn-src').textContent = shX.q.slice(r.t.length + 5);
+      A('fb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + u(shX.url); A('vb').href = 'viber://forward?text=' + u(shX.q + '\n' + shX.url); A('tg').href = 'https://t.me/share/url?url=' + u(shX.url) + '&text=' + u(shX.q); A('ml').href = 'mailto:?subject=' + u(LR.t) + '&body=' + u(shX.q + '\n\n' + shX.url);
+      if (shd.showModal) shd.showModal(); else shd.setAttribute('open', '');
+    };
+    shd.addEventListener('click', e => {
+      const b = e.target.closest('[data-s]'), k = b && b.dataset.s, shut = () => { if (shd.close) shd.close(); else shd.removeAttribute('open'); };
+      if (e.target === shd) return shut(); if (!k) return;
+      if (k === 'fb') copyS(shX.all, () => toast(LRT.rd_share_paste)); if (k === 'cp') copyS(shX.all, () => toast(LRT.ul_copied));
+      if (k === 'app') navigator.share({ text: shX.q, url: shX.url }).catch(() => {});
+      setTimeout(shut, 50);
+    });
     // 글을 고르면 뜨는 작은 창
     const pop = document.createElement('div'); pop.className = 'my-pop'; pop.setAttribute('role', 'toolbar'); pop.setAttribute('aria-label', LRT.ul_h); pop.hidden = true;
-    pop.innerHTML = '<button type="button" data-p="u">' + lrE(LRT.ul_do) + '</button><button type="button" data-p="m">' + lrE(LRT.ul_note) + '</button><button type="button" data-p="c">' + lrE(LRT.ul_copy) + '</button>'; H.append(pop);
+    pop.innerHTML = '<button type="button" data-p="u">' + lrE(LRT.ul_do) + '</button><button type="button" data-p="m">' + lrE(LRT.ul_note) + '</button><button type="button" data-p="c">' + lrE(LRT.ul_copy) + '</button><button type="button" data-p="s">' + lrE(LRT.rd_share) + '</button>'; H.append(pop);
     let sel = null, hold = 0, sT = null;
     const COMB = /[\u102b-\u103e\u1056-\u1059\u105e-\u1060\u1062-\u1064\u1067-\u106d\u1071-\u1074\u1082-\u108d\u109a-\u109d\u0300-\u036f]/;
     const pick = () => {   // 고른 곳 → 처음 고른 말의 글만, 문단 묶음마다
@@ -468,20 +501,22 @@
     pop.addEventListener('click', e => {
       const b = e.target.closest('[data-p]'), p = sel; if (!b || !p) return; hold = 0; pop.hidden = true; sel = null;
       try { getSelection().removeAllRanges(); } catch (x) {}
-      if (b.dataset.p === 'c') { copyT(p.t); return; }
+      if (b.dataset.p === 'c') { copyT(p); return; }
+      if (b.dataset.p === 's') { share(p); return; }
       const r = { k: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), id: book, u: path, l: p.l, g: p.g, t: p.t, m: '', b: LR.t, s: LR.s, ts: Date.now() };
       markPut('my-ul', r); drawU(); if (b.dataset.p === 'm') openU(r.k); else toast(LRT.ul_done, 'u');
     });
     // 밑줄을 누르면: 메모 적기 · 복사 · 지우기
     const dlg = document.createElement('dialog'); dlg.className = 'my-dlg'; dlg.setAttribute('aria-labelledby', 'myDlgH');
-    dlg.innerHTML = '<form method="dialog"><h2 id="myDlgH">' + lrE(LRT.ul_h) + '</h2><blockquote></blockquote><label>' + lrE(LRT.ul_memo) + '<textarea rows="4"></textarea></label><p class="btns"><button type="button" class="btn pri" data-d="s">' + lrE(LRT.ul_save) + '</button><button type="button" class="btn" data-d="c">' + lrE(LRT.ul_copy) + '</button><button type="button" class="btn" data-d="x">' + lrE(LRT.ul_del) + '</button><button type="submit" class="btn">' + lrE(LRT.ul_close) + '</button></p></form>'; H.append(dlg);
+    dlg.innerHTML = '<form method="dialog"><h2 id="myDlgH">' + lrE(LRT.ul_h) + '</h2><blockquote></blockquote><label>' + lrE(LRT.ul_memo) + '<textarea rows="4"></textarea></label><p class="btns"><button type="button" class="btn pri" data-d="s">' + lrE(LRT.ul_save) + '</button><button type="button" class="btn" data-d="c">' + lrE(LRT.ul_copy) + '</button><button type="button" class="btn" data-d="h">' + lrE(LRT.rd_share) + '</button><button type="button" class="btn" data-d="x">' + lrE(LRT.ul_del) + '</button><button type="submit" class="btn">' + lrE(LRT.ul_close) + '</button></p></form>'; H.append(dlg);
     let cur = null; const TA = dlg.querySelector('textarea');
     const openU = k => { cur = markGet('my-ul').find(x => x.k === k); if (!cur) return; const q = dlg.querySelector('blockquote'); q.textContent = cur.t; q.lang = cur.l; TA.value = cur.m || ''; if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); TA.focus(); };
     const closeU = () => { if (dlg.close) dlg.close(); else dlg.removeAttribute('open'); };
     dlg.addEventListener('click', e => {
       if (e.target === dlg) { if (TA.value.trim() === (cur.m || '')) closeU(); return; }
       const b = e.target.closest('[data-d]'); if (!b || !cur) return;
-      if (b.dataset.d === 'c') { closeU(); copyT(cur.t); return; }
+      if (b.dataset.d === 'c') { closeU(); copyT(cur); return; }
+      if (b.dataset.d === 'h') { closeU(); share(cur); return; }
       if (b.dataset.d === 's') { markPut('my-ul', { ...cur, m: TA.value.trim(), ts: Date.now() }); toast(LRT.ul_saved, 'u'); } else { markDel('my-ul', cur.k); toast(LRT.ul_deld); }
       closeU(); drawU();
     });
@@ -522,6 +557,164 @@
       step();
     };
     goM(); addEventListener('hashchange', goM);
+    // ── 읽기 화면 창: 목차 · 이 책에서 찾기(쪽 번호로 가기) · 글자와 간격 · 한국어 오디오북 (운영자 요청 2026-12-24) ──
+    const rd = document.getElementById('rdBar'), bar = LM.querySelector('.rbar'), chNo = +path.split('/')[4], bookU = '/my/read/' + book + '/';
+    const jget = {}, getJ = k => jget[k] || (jget[k] = fetch('/my/data/' + (k === 'en' ? 'en.json' : book + '.' + k + '.json') + '?v=' + rd.dataset.v).then(r => { if (!r.ok) throw 0; return r.json(); }).catch(e => { delete jget[k]; throw e; }));
+    const visE = e => !!(e && e.getClientRects().length);
+    // 문단 묶음 i (그 안 h 번째 제목)로 — 글꼴이 늦게 와도 3초 동안 자리를 맞춤, 직접 넘기면 그만
+    const goBlk = (i, h, k) => {   // k: 묶음 안 k 번째 원서 문단(쪽 번호로 갈 때)
+      const b = blks[i]; if (!b) return;
+      if (!visE(b)) ['showKo', 'showEn'].forEach(c => { const x = document.getElementById(c); if (!visE(b) && x && !x.checked) x.click(); });   // 숨긴 번역만 있는 묶음
+      let e = b; if (h != null) { const f = [...b.querySelectorAll('.my h3')][h], t = f && flat(f.textContent); e = [...b.querySelectorAll('h3')].find(x => visE(x) && flat(x.textContent) === t) || b; }
+      if (k) { const f = [...b.querySelectorAll('.my > p, .my > h3')][k], t = f && flat(f.textContent).slice(0, 24); e = visE(f) ? f : (t && [...b.querySelectorAll('.sents .sm, .sents h3')].find(x => flat(x.textContent).startsWith(t))) || b; }
+      const t0 = Date.now(); let stop = false; e.classList.add('q-at'); setTimeout(() => e.classList.remove('q-at'), 6000);
+      e.setAttribute('tabindex', '-1'); try { e.focus({ preventScroll: true }); } catch (x) {}
+      setTimeout(() => ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(n => addEventListener(n, () => { stop = true; }, { passive: true, once: true })), 0);
+      const step = () => { if (stop || Date.now() - t0 > 3000) return; const d = e.getBoundingClientRect().top - bar.getBoundingClientRect().bottom - 14; if (Math.abs(d) > 3) scrollBy({ top: d, behavior: 'instant' }); setTimeout(step, 120); };
+      step();
+    };
+    const goTo = (c, i, h, k) => { if (c + 1 === chNo) { rpShut(false); goBlk(i, h, k); } else location.href = bookU + (c + 1) + '/#b=' + i + (h ? '.' + h : k ? 'p' + k : ''); };
+    const goB = () => { const m = location.hash.match(/^#b=(\d+)(?:([.p])(\d+))?$/); if (m) goBlk(+m[1], m[2] === '.' ? +m[3] : m[2] ? null : visE(blks[+m[1]] && blks[+m[1]].querySelector('h3')) ? 0 : null, m[2] === 'p' ? +m[3] : 0); };
+    goB(); addEventListener('hashchange', goB);
+    // 창 하나씩만 열림 — 위 막대 바로 아래
+    const RP = {}, LAB = { toc: LRT.contents, find: LRT.rd_find, set: LRT.rd_set, au: LRT.rd_au }; let open = '';
+    const mkP = (k, h) => { const d = document.createElement('section'); d.className = 'rp rp-' + k; d.id = 'rp-' + k; d.hidden = true; d.setAttribute('role', 'dialog'); d.setAttribute('aria-labelledby', 'rpH-' + k); d.innerHTML = '<div class="rp-h"><h2 id="rpH-' + k + '" tabindex="-1">' + lrE(LAB[k]) + '</h2><button type="button" class="rp-x" aria-label="' + lrE(LRT.ul_close) + '">✕</button></div><div class="rp-b">' + h + '</div>'; bar.append(d); return (RP[k] = d); };
+    const btnOf = k => rd.querySelector('[data-rp="' + k + '"]');
+    const rpShut = back => { if (!open) return; const k = open; open = ''; RP[k].hidden = true; btnOf(k).setAttribute('aria-expanded', 'false'); if (back) btnOf(k).focus({ preventScroll: true }); };
+    const fit = () => { if (!open) return; const r = bar.getBoundingClientRect(), z = bar.offsetHeight ? r.height / bar.offsetHeight : 1; RP[open].style.maxHeight = Math.max(200, (innerHeight - r.bottom - 10) / z) + 'px'; };
+    addEventListener('resize', fit);
+    const rpOpen = k => {
+      if (open === k) return rpShut(true); rpShut(false); if (!RP[k]) INIT[k]();
+      const top = bar.getBoundingClientRect().top; if (top > 0) scrollBy({ top, behavior: 'instant' });   // 막대를 화면 맨 위에 붙여 창 자리를 넓힘
+      open = k; RP[k].hidden = false; btnOf(k).setAttribute('aria-expanded', 'true'); fit(); (k === 'find' ? RP[k].querySelector('input') : RP[k].querySelector('h2')).focus({ preventScroll: true }); if (SHOW[k]) SHOW[k]();
+    };
+    rd.addEventListener('click', e => { const b = e.target.closest('[data-rp]'); if (b) rpOpen(b.dataset.rp); });
+    bar.addEventListener('click', e => { if (e.target.closest('.rp-x')) rpShut(true); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && open && !document.querySelector('dialog[open]')) rpShut(true); });
+    document.addEventListener('pointerdown', e => { if (open && !bar.contains(e.target)) rpShut(false); });
+    const INIT = {}, SHOW = {}, failP = '<p class="muted">' + lrE(LRT.search_fail) + '</p>', waitP = '<p class="muted">' + lrE(LRT.search_loading) + '</p>';
+    // 목차 — 장마다 접기, 지금 장은 펼침, 지금 읽는 제목 표시
+    INIT.toc = () => mkP('toc', waitP);
+    SHOW.toc = () => {
+      const box = RP.toc.querySelector('.rp-b');
+      const cur = () => { const i = topB(); box.querySelectorAll('.on').forEach(x => { x.classList.remove('on'); x.removeAttribute('aria-current'); }); const a = [...box.querySelectorAll('[data-c="' + (chNo - 1) + '"][data-b]')].filter(x => +x.dataset.b <= i).pop() || box.querySelector('.tc-l[data-c="' + (chNo - 1) + '"]'); if (a) { a.classList.add('on'); a.setAttribute('aria-current', 'true'); const d = a.closest('details'); if (d) d.open = true; box.parentNode.scrollTop = Math.max(0, a.getBoundingClientRect().top - box.getBoundingClientRect().top - 90); } };
+      if (box.dataset.ok) return cur();
+      getJ('toc').then(T => {
+        box.innerHTML = '<ol class="tc">' + T.ch.map((c, i) => {
+          const H = T.h.filter(x => x[0] === i), nm = '<span class="tn">' + lrMd(i + 1) + '</span><span class="tt">' + lrE(c[0]) + (c[1] && c[1] !== c[0] ? '<small lang="ko">' + lrE(c[1]) + '</small>' : '') + '</span>', a = '<a class="tc-l" data-c="' + i + '" href="' + bookU + (i + 1) + '/">' + nm + '</a>';
+          return '<li' + (i + 1 === chNo ? ' class="now"' : '') + '>' + (H.length ? '<details' + (i + 1 === chNo ? ' open' : '') + '><summary aria-label="' + lrE(c[0]) + ' (' + H.length + ')"></summary><ul>' + H.map(x => '<li><a href="' + bookU + (i + 1) + '/#b=' + x[1] + (x[2] ? '.' + x[2] : '') + '" data-c="' + i + '" data-b="' + x[1] + '" data-h="' + x[2] + '">' + lrE(x[3]) + (x[4] ? '<small lang="ko">' + lrE(x[4]) + '</small>' : '') + '</a></li>').join('') + '</ul></details>' : '') + a + '</li>';
+        }).join('') + '</ol>'; box.dataset.ok = '1'; cur();
+      }, () => { box.innerHTML = failP; });
+      if (!box.dataset.ev) { box.dataset.ev = '1'; box.addEventListener('click', e => {
+        const a = e.target.closest('a[data-c]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        if (+a.dataset.c + 1 === chNo) { e.preventDefault(); if (a.dataset.b != null) goTo(+a.dataset.c, +a.dataset.b, +a.dataset.h); else { rpShut(false); scrollTo({ top: scrollY + chap.getBoundingClientRect().top - bar.offsetHeight, behavior: 'instant' }); } }
+      }); }
+    };
+    // 이 책에서 찾기 — 낱말(미얀마어·한국어·영어·로마자 빠알리), 숫자면 원서 쪽으로 가기
+    INIT.find = () => {
+      const p = mkP('find', '<form role="search" class="rf"><input type="search" enterkeyhint="search" autocomplete="off" aria-label="' + lrE(LRT.rd_find_ph) + '" placeholder="' + lrE(LRT.rd_find_ph) + '"><button type="submit" class="btn pri">' + lrE(LRT.search_btn) + '</button></form><div class="rf-pg"></div><p class="rf-n muted" role="status"></p><div class="rf-r"></div>');
+      const inp = p.querySelector('input'), P = p.querySelector('.rf-pg'), N = p.querySelector('.rf-n'), R = p.querySelector('.rf-r'); let D = null, T = null, tm = null, res = [], lim = 60, mk = [];
+      const load = () => D ? Promise.resolve() : Promise.all([getJ('text'), getJ('toc'), getJ('en').catch(() => ({}))]).then(([x, t, en]) => { Object.assign(EN, en); T = t; D = x.map(r => { const n = NZ(r[3]); return [r, n, CP(n), null]; }); });
+      const pgName = s => { const m = String(s).match(/^(\d+)권\s*(.*)$/); return LRT.orig_page.replace('{n}', lrMd(m ? 'အတွဲ ' + m[1] + ' — ' + m[2] : s)); };
+      const pages = q => {   // '74' · '၇၄' · '74쪽' · 'p.74' → [[보일 이름, 장, 묶음]] 권·책이 여럿이면 여럿
+        const m = q.trim().match(/^(?:p\.?|page|စာမျက်နှာ)?\s*([0-9၀-၉]{1,4})\s*(?:쪽|페이지|page)?$/i); if (!m) return null;
+        const n = +m[1].replace(/[၀-၉]/g, d => '၀၁၂၃၄၅၆၇၈၉'.indexOf(d)), by = new Map();
+        T.pg.forEach(x => { const k = String(x[0]).match(/^(.*?)(\d+)$/); if (!k) return; const a = by.get(k[1]) || []; a.push([+k[2], x]); by.set(k[1], a); });
+        const out = []; by.forEach((a, pre) => { const hit = a.find(z => z[0] === n); if (hit) { out.push([pgName(hit[1][0]), hit[1][1], hit[1][2], hit[1][3]]); return; }
+          const lo = a.filter(z => z[0] < n).pop(); if (lo && a.some(z => z[0] > n)) out.push([pgName(pre + n), lo[1][1], lo[1][2], lo[1][3]]); });   // 앞쪽에서 시작한 문단이 그 쪽을 다 채운 곳
+        return out;
+      };
+      const find = q => {
+        const qn = NZ(q), qc = CP(qn), toks = qn.split(' ').filter(Boolean); if (!qc) return [[], []];
+        const rg = romGroups(q), forms = [], out = [];
+        D.forEach(d => {
+          const [r, ln, lc] = d; let s = hasQ(ln, qn) || hasQ(lc, qc) || (toks.length > 1 && toks.every(t => hasQ(ln, t))), hl = q.trim();
+          if (!s && rg && r[2] === 0) { const C = d[3] || (d[3] = (c => [c, c.toLowerCase(), FOLD(c.toLowerCase())])(myRom(r[3].normalize('NFC')))); if (rg.G.every(g => romHit(C[0], C[1], C[2], g))) { const f = romForms(r[3], rg.G.flat()); if (f.length) { s = true; hl = f[0]; f.forEach(x => { if (!forms.includes(x)) forms.push(x); }); } } }
+          if (s) out.push([r, hl]);
+        });
+        return [out, [...new Set([q.trim(), ...toks, ...forms])].filter(Boolean).sort((a, b) => b.length - a.length)];
+      };
+      const row = ([r, hl], i) => {
+        const re = tokRe(mk), m = re && re.exec(r[3]), at = m ? Math.max(0, m.index - 40) : 0; let t = r[3].slice(at, at + 150); if (at) t = '…' + t.replace(/^[\u102b-\u103e]+/, ''); if (at + 150 < r[3].length) t += '…';
+        return '<li><a data-i="' + i + '" lang="' + ['my', 'ko', 'en'][r[2]] + '" href="' + bookU + (r[0] + 1) + '/?hl=' + encodeURIComponent(hl) + '&amp;at=' + encodeURIComponent(r[3].slice(0, 40)) + '&amp;b=' + r[1] + '">' + markIn(t, mk) + '</a></li>';
+      };
+      const draw = () => {
+        let c = -1, h = ''; res.slice(0, lim).forEach((x, i) => { if (x[0][0] !== c) { h += (c >= 0 ? '</ul>' : '') + '<h3>' + lrMd(x[0][0] + 1) + ' ' + lrE(T.ch[x[0][0]][0]) + '</h3><ul>'; c = x[0][0]; } h += row(x, i); });
+        R.innerHTML = h + (c >= 0 ? '</ul>' : '') + (res.length > lim ? '<button type="button" class="btn rf-m">' + lrE(LRT.search_more.replace('{n}', lrMd(res.length - lim))) + '</button>' : '');
+      };
+      const run = async () => {
+        const q = inp.value; lim = 60; if (!CP(NZ(q))) { P.innerHTML = R.innerHTML = N.textContent = ''; return; }
+        if (!D) { N.textContent = LRT.search_loading; try { await load(); } catch (e) { N.textContent = LRT.search_fail; return; } if (q !== inp.value) return; }
+        const pg = pages(q); P.innerHTML = pg ? pg.map(x => '<button type="button" class="btn pri" data-c="' + x[1] + '" data-b="' + x[2] + '" data-k="' + x[3] + '">' + lrE(LRT.rd_go.replace('{p}', x[0])) + '</button>').join('') || '<p class="muted">' + lrE(LRT.rd_nopg) + '</p>' : '';
+        let [o, k] = find(q);
+        if (/[\u1000-\u109f]/.test(q) && ZGSIG(q)) { try { const Z = await zgLoad(); if (Z.prob(q) > 0.5) { const f = find(Z.z2u(q)); if (f[0].length > o.length) [o, k] = f; } } catch (e) {} if (q !== inp.value) return; }
+        res = o; mk = k; N.textContent = res.length ? LRT.search_n.replace('{n}', lrMd(res.length)) : pg ? '' : LRT.search_none; draw(); p.scrollTop = 0;
+      };
+      inp.addEventListener('focus', () => load().catch(() => {}), { once: true });
+      inp.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 250); });
+      p.querySelector('form').addEventListener('submit', e => { e.preventDefault(); clearTimeout(tm); run().then(() => { const b = P.querySelector('button'); if (b && P.children.length === 1) b.click(); }); });
+      p.addEventListener('click', e => {
+        if (e.target.closest('.rf-m')) { const n = lim; lim += 200; draw(); const a = R.querySelector('a[data-i="' + n + '"]'); if (a) a.focus({ preventScroll: true }); return; }
+        const g = e.target.closest('.rf-pg button'); if (g) { goTo(+g.dataset.c, +g.dataset.b, null, +g.dataset.k); return; }
+        const a = e.target.closest('a[data-i]'); if (!a) return; const [r, hl] = res[+a.dataset.i];
+        const c = r[2] && document.getElementById(r[2] === 1 ? 'showKo' : 'showEn'); if (c && !c.checked) c.click();   // 숨긴 번역에서 찾았으면 보이게
+        if (r[0] + 1 !== chNo || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault(); rpShut(false); hlGo(hl, r[3].slice(0, 40), blks[r[1]]);
+      });
+    };
+    // 글자와 간격 — 글자 크기 · 줄 간격(dd-my-lh) · 문단 사이(dd-my-pg), 이 기기에 기억. 머리 스크립트가 열 때 바로 적용
+    INIT.set = () => {
+      const G = (k, l, a) => '<div class="rs" role="radiogroup" aria-label="' + lrE(l) + '"><span>' + lrE(l) + '</span><span class="vmode">' + a.map(([v, t]) => '<button type="button" role="radio" data-' + k + '="' + v + '">' + lrE(t) + '</button>').join('') + '</span></div>';
+      const p = mkP('set', '<div class="rs"><span>' + lrE(LRT.font_size) + '</span><span class="rs-f"><button type="button" data-f="-2" aria-label="' + lrE(LRT.smaller) + '">က−</button><output></output><button type="button" data-f="2" aria-label="' + lrE(LRT.bigger) + '">က+</button></span></div>' +
+        G('lh', LRT.rd_lh, [['.85', LRT.rd_n0], ['1', LRT.rd_n1], ['1.18', LRT.rd_n2], ['1.36', LRT.rd_n3]]) + G('pg', LRT.rd_pg, [['.4', LRT.rd_n0], ['1', LRT.rd_n1], ['2', LRT.rd_n2], ['3.2', LRT.rd_n3]]));
+      const fs = () => parseFloat(get('dd-my-fs')) || 18, show = () => { p.querySelector('output').textContent = lrMd(fs()); ['lh', 'pg'].forEach(k => p.querySelectorAll('[data-' + k + ']').forEach(b => { const v = b.dataset[k] === (get('dd-my-' + k) || '1'); b.setAttribute('aria-checked', String(v)); b.setAttribute('aria-pressed', String(v)); })); };
+      const keep = f => { const i = topB(), y = blks[i] ? blks[i].getBoundingClientRect().top : 0; f(); if (blks[i]) scrollBy({ top: blks[i].getBoundingClientRect().top - y, behavior: 'instant' }); show(); };   // 읽던 문단이 달아나지 않게
+      p.addEventListener('click', e => {
+        const b = e.target.closest('button'); if (!b) return;
+        if (b.dataset.f) keep(() => { const v = Math.max(14, Math.min(32, fs() + +b.dataset.f)); root.style.setProperty('--fs', v + 'px'); set('dd-my-fs', v); });
+        ['lh', 'pg'].forEach(k => { if (b.dataset[k]) keep(() => { root.style.setProperty('--' + k, b.dataset[k]); set('dd-my-' + k, b.dataset[k]); }); });
+      }); show();
+    };
+    // 🔊 한국어 소리 — 한국어 문단(문단마다)·문장(문장마다) 끝 단추. 기기의 한국어 음성으로, 다시 누르면 멈춤. 단추 글자는 꾸밈(::before)이라 복사·밑줄·찾기에 섞이지 않음
+    let au = null;
+    if ('speechSynthesis' in window) {
+      const ss = speechSynthesis; let on = null, seq = 0; ss.getVoices();
+      const stopS = () => { seq++; ss.cancel(); if (on) { on.classList.remove('on'); on.setAttribute('aria-label', LRT.rd_say); on = null; } };
+      const textOf = e => { const c = e.cloneNode(true); c.querySelectorAll('sup,button,.fnl').forEach(x => x.remove()); c.querySelectorAll('br').forEach(x => x.replaceWith(' ')); return c.textContent.replace(/[(\[（][^()\[\]（）가-힣]*[)\]）]/g, ' ').replace(/[“”‘’"'『』「」※•*]/g, ' ').replace(/\s+/g, ' ').trim(); };   // 한글이 없는 괄호 풀이(로마자·한자)는 읽지 않음
+      const chunks = t => { const a = []; t.split(/(?<=[.?!…])\s+/).forEach(x => { while (x.length > 160) { let j = Math.max(x.lastIndexOf(', ', 150), 0) + 1; if (j < 40) j = x.lastIndexOf(' ', 150); if (j < 40) j = 150; a.push(x.slice(0, j)); x = x.slice(j).trim(); } if (/[가-힣a-z0-9]/i.test(x)) a.push(x); }); return a; };   // 긴 글은 크롬이 중간에 멈추므로 나눠 읽음
+      const play = b => {
+        if (on === b) return stopS(); stopS(); if (au) au.pause();
+        const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { toast(LRT.rd_novoice); return; }
+        const a = chunks(textOf(b.parentNode)), my = seq; if (!a.length) return; on = b; b.classList.add('on'); b.setAttribute('aria-label', LRT.rd_stop);
+        a.forEach((t, i) => { const u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.85; if (v) u.voice = v; const end = e => { if (my !== seq) return; if (e.type === 'error' && !/^(canceled|interrupted)$/.test(e.error || '')) { if (/language|voice/.test(e.error || '')) toast(LRT.rd_novoice); stopS(); } else if (i === a.length - 1) stopS(); }; u.onend = end; u.onerror = end; ss.speak(u); });
+      };
+      chap.querySelectorAll('.ko > p, .sk').forEach(e => { if (!/[가-힣]/.test(e.textContent)) return; const b = document.createElement('button'); b.type = 'button'; b.className = 'rd-say'; b.setAttribute('aria-label', LRT.rd_say); e.append(b); });
+      chap.addEventListener('click', e => { const b = e.target.closest('.rd-say'); if (b) { e.preventDefault(); play(b); } });
+      addEventListener('pagehide', stopS); rd.addEventListener('rd-au', stopS);
+    }
+    // 🎧 한국어 오디오북 — 장 고르기·듣던 곳 기억(dd-my-au-<책>)·빠르기(dd-my-aur). 미얀마어 원서와 차례가 달라 글 따라가기는 하지 않음
+    INIT.au = () => {
+      const p = mkP('au', '<p class="ra-k muted small"></p><p class="ra-t" lang="ko"></p><audio controls preload="none"></audio><div class="rs" role="radiogroup" aria-label="' + lrE(LRT.rd_rate) + '"><span>' + lrE(LRT.rd_rate) + '</span><span class="vmode">' + ['0.7', '0.85', '1', '1.2', '1.5'].map(v => '<button type="button" role="radio" data-r="' + v + '">' + lrMd(v) + '×</button>').join('') + '</span></div><p class="muted small">' + lrE(LRT.rd_au_note) + '</p><ol class="ra-l" lang="ko"></ol>');
+      const A = p.querySelector('audio'), L = p.querySelector('.ra-l'), K = 'dd-my-au-' + book, B = btnOf('au'); let C = [], i = -1, seek = 0, last = 0; au = A;
+      const saved = () => { try { return JSON.parse(get(K) || 'null'); } catch (e) { return null; } }, keepA = () => { if (i >= 0 && C[i]) set(K, JSON.stringify({ n: C[i].n, t: Math.floor(A.currentTime || seek) })); };
+      const rate = v => { A.defaultPlaybackRate = A.playbackRate = +v; p.querySelectorAll('[data-r]').forEach(b => { const o = b.dataset.r === v; b.setAttribute('aria-checked', String(o)); b.setAttribute('aria-pressed', String(o)); }); };
+      const mm = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+      const pickA = (j, t, go) => { i = j; seek = t || 0; A.src = C[j].url; rate(get('dd-my-aur') || '1'); p.querySelector('.ra-t').textContent = C[j].title + (seek ? ' · ' + mm(seek) : ''); L.querySelectorAll('button').forEach((b, x) => { b.classList.toggle('on', x === j); if (x === j) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+        if ('mediaSession' in navigator) try { navigator.mediaSession.metadata = new MediaMetadata({ title: C[j].title, artist: LR.ko || LR.t, album: LR.t }); } catch (e) {}
+        if (go) A.play().catch(() => {}); };
+      A.addEventListener('loadedmetadata', () => { if (seek) { A.currentTime = seek; seek = 0; } });
+      A.addEventListener('timeupdate', () => { if (Math.abs(A.currentTime - last) > 5) { last = A.currentTime; keepA(); } });
+      A.addEventListener('play', () => { rd.dispatchEvent(new Event('rd-au')); B.classList.add('on'); }); A.addEventListener('pause', () => { B.classList.remove('on'); keepA(); });
+      A.addEventListener('ended', () => { if (i + 1 < C.length) pickA(i + 1, 0, true); }); A.addEventListener('error', () => { if (A.getAttribute('src')) toast(LRT.rd_au_fail); });
+      addEventListener('pagehide', keepA);
+      p.addEventListener('click', e => { const r = e.target.closest('[data-r]'), l = e.target.closest('[data-j]'); if (r) { rate(r.dataset.r); set('dd-my-aur', r.dataset.r); } if (l) { last = 0; pickA(+l.dataset.j, 0, true); p.scrollTop = 0; } });
+      fetch(rd.dataset.au).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
+        C = d.chapters; p.querySelector('.ra-k').textContent = /사람|스님|녹음/.test(d.voice) && !/기계/.test(d.voice) ? LRT.rd_au_h : LRT.rd_au_m;
+        const kt = flat((chap.querySelector('.ch-t small') || {}).textContent), here = kt.length > 1 ? C.findIndex(c => c.title.split(' · ').some(x => flat(x) === kt || (flat(x).length > 4 && (kt.includes(flat(x)) || flat(x).includes(kt))))) : -1;   // 지금 읽는 장
+        L.innerHTML = C.map((c, j) => '<li><button type="button" data-j="' + j + '"><span>' + lrE(c.title) + (j === here ? ' <em lang="my">' + lrE(LRT.rd_here) + '</em>' : '') + '</span><small>' + mm(c.dur) + '</small></button></li>').join('');
+        const s = saved(), sj = s ? C.findIndex(c => c.n === s.n) : -1; if (sj >= 0) pickA(sj, s.t); else pickA(Math.max(0, here), 0);
+      }).catch(() => { L.innerHTML = '<li lang="my">' + lrE(LRT.rd_au_fail) + '</li>'; });
+    };
   }
   const mn = document.getElementById('myNotes');
   if (mn) {
@@ -1180,12 +1373,23 @@
     for (const [v, cut, ex] of vars) romAt(C, L, FOLD(L), v, cut, ex, (i, e) => { const f = s.slice(map[i][0], map[e - 1][1]); if (f && !out.includes(f)) out.push(f); });
     return out;
   }
+  // 로마자 찾기 묶음 — 찾을 말 낱말마다 [접은 로마자 꼴…] (영어 불교 용어면 그 빠알리어 꼴도), 미얀마·한글이 들면 쓰지 않음
+  function romGroups(q) {
+    if (!/[a-z\u00c0-\u024f\u1e00-\u1eff]/i.test(q) || /[\u1000-\u109f\uac00-\ud7a3]/.test(q)) return null;
+    const lo = q.toLowerCase().replace(/\s+/g, ' ').trim(), enOf = w => EN[w] || (w.length > 3 && /s$/.test(w) && EN[w.slice(0, -1)]) || null, used = [];
+    const grp = (w, pali) => { const v = qVars(w); (pali || []).forEach(p => qVars(p).forEach(x => { x[2] = true; if (!v.some(y => y[0] === x[0])) v.push(x); })); /* 목록의 빠알리어는 길이까지 맞춤 */ if (pali) used.push([w, pali]); return v; };
+    let G;
+    if (enOf(lo) || lo.indexOf(' ') < 0) G = [grp(lo, enOf(lo))];
+    else G = lo.split(' ').map(w => grp(w, enOf(w)));
+    G = G.filter(g => g.length);
+    return G.length ? { G, used } : null;
+  }
   const SR = document.getElementById('mySearch');
   if (SR) {
     const cats = JSON.parse(SR.dataset.cats || '[]'), say = JSON.parse(SR.dataset.say || '{}');
     const sayN = (k, n) => (say[k] || '').replace('{n}', MYDJ(n));
     const inp = SR.querySelector('input[name=q]'), sum = SR.querySelector('.srch-sum'), res = SR.querySelector('.srch-res'), chips = SR.querySelector('.srch-cats');
-    let IX = null, ixP = null, cat = '', last = null, timer = null, EN = {}, ROM = false;
+    let IX = null, ixP = null, cat = '', last = null, timer = null, ROM = false;
     const load = () => ixP || (ixP = fetch(SR.dataset.src).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => {
       EN = d.en || {};
       IX = d.p.map(([u, t, c, ls]) => ({ u, t, c, ls, n: ls.map(l => { const n = NZ(l); return [n, CP(n)]; }), tn: NZ(t) }));
@@ -1194,17 +1398,6 @@
     const pq = new URLSearchParams(location.search);
     if (pq.get('q')) inp.value = pq.get('q');
     if (pq.get('c')) cat = pq.get('c');
-    // 로마자 찾기 묶음 — 찾을 말 낱말마다 [접은 로마자 꼴…] (영어 불교 용어면 그 빠알리어 꼴도), 미얀마·한글이 들면 쓰지 않음
-    function romGroups(q) {
-      if (!/[a-z\u00c0-\u024f\u1e00-\u1eff]/i.test(q) || /[\u1000-\u109f\uac00-\ud7a3]/.test(q)) return null;
-      const lo = q.toLowerCase().replace(/\s+/g, ' ').trim(), enOf = w => EN[w] || (w.length > 3 && /s$/.test(w) && EN[w.slice(0, -1)]) || null, used = [];
-      const grp = (w, pali) => { const v = qVars(w); (pali || []).forEach(p => qVars(p).forEach(x => { x[2] = true; if (!v.some(y => y[0] === x[0])) v.push(x); })); /* 목록의 빠알리어는 길이까지 맞춤 */ if (pali) used.push([w, pali]); return v; };
-      let G;
-      if (enOf(lo) || lo.indexOf(' ') < 0) G = [grp(lo, enOf(lo))];
-      else G = lo.split(' ').map(w => grp(w, enOf(w)));
-      G = G.filter(g => g.length);
-      return G.length ? { G, used } : null;
-    }
     function search(q) {
       const qn = NZ(q), qc = CP(qn), toks = qn.split(' ').filter(Boolean);
       if (!qc) return null;
@@ -1303,10 +1496,12 @@
   (function () {
     const pq = new URLSearchParams(location.search), q = (pq.get('hl') || '').trim(), at = pq.get('at') || '';
     const main = document.getElementById('main');
-    if (!q || !main || document.getElementById('mySearch')) return;
+    if (!main || document.getElementById('mySearch')) return;
+    hlGo = (q, at, box) => {
+    main.querySelectorAll('mark.q-hl').forEach(m => { const p = m.parentNode; m.replaceWith(...m.childNodes); p.normalize(); });
+    main.querySelectorAll('.q-at').forEach(e => e.classList.remove('q-at'));
     const toks = [...new Set([q, ...q.split(/\s+/)])].filter(t => t.length > 0).sort((a, b) => b.length - a.length);
     const re = new RegExp(toks.map(x => reEsc(x) + MYLA(x)).join('|'), 'gi');
-    const go = () => {
       const tw = document.createTreeWalker(main, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentNode.closest('script,style,mark,textarea,select,button') ? 2 : 1 });
       const reT = new RegExp(re.source, 'i'), ns = []; while (tw.nextNode()) if (reT.test(tw.currentNode.nodeValue)) ns.push(tw.currentNode);
       ns.forEach(n => { re.lastIndex = 0; const f = document.createDocumentFragment(), t = n.nodeValue; let i = 0, m;
@@ -1316,10 +1511,10 @@
       const C = s => s.replace(/\s+/g, '');
       let tgt = null;
       if (at) {
-        const a = C(at), cand = [...main.querySelectorAll('p,h1,h2,h3,h4,li,td,th,dd,dt,summary,figcaption,.srow')].filter(el => C(el.textContent).includes(a));
+        const a = C(at), cand = [...(box || main).querySelectorAll('p,h1,h2,h3,h4,li,td,th,dd,dt,summary,figcaption,.srow')].filter(el => C(el.textContent).includes(a));
         tgt = cand.find(vis) || cand[0] || null;
       }
-      if (!tgt || !vis(tgt)) tgt = [...main.querySelectorAll('mark.q-hl')].find(vis) || tgt || main.querySelector('mark.q-hl');
+      if (!tgt || !vis(tgt)) tgt = [...(box || main).querySelectorAll('mark.q-hl')].find(vis) || (box && vis(box) ? box : null) || tgt || main.querySelector('mark.q-hl');
       if (!tgt) return;
       for (let d = tgt.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
       const blk = tgt.closest('p,h1,h2,h3,h4,li,td,dd,.srow,.blk') || tgt;
@@ -1328,6 +1523,8 @@
       setTimeout(() => blk.classList.remove('q-at'), 6000);
     };
     // 교재처럼 화면이 그린 뒤에 내용이 바뀌는 쪽도 있으니 조금 뒤에
+    if (!q) return;
+    const bx = /^\d+$/.test(pq.get('b') || '') ? main.querySelectorAll('.chap .blk')[+pq.get('b')] : null, go = () => hlGo(q, at, bx);   // b: 책 안 찾기에서 온 문단 묶음 순번
     if (document.readyState === 'complete') setTimeout(go, 60); else addEventListener('load', () => setTimeout(go, 60));
   })();
 })();

@@ -61,3 +61,4 @@
 - 켜는 곳: tools/my_talklearn.mjs BOOKS 의 `dl: true` (지금 DL-0005, 2026-12-24 운영자 요청으로 DL-0001). 새 책은 해설을 다 만든 뒤 켠다.
 - **양이 많은 책은 장마다 따로** (2026-12-24 DL-0001 — 모두 3,963쪽이라 한 파일로는 Cloudflare Pages 한도 25MB 를 넘고, 만드는 데도 너무 오래 걸림): BOOKS 의 `vol: 'ch'` → 전체 파일 없이 책의 장마다 `<ID>-<N>.pdf·docx·txt`(제목은 첫 권에, 단락 번호는 책 전체 번호 그대로), index.json `vols`, 화면은 장마다 PDF·Word·TXT 단추. 장 나눔은 미얀마어 화면 장(volsOf). 25MB 를 넘는 파일이 있으면 도구가 멈춘다. DOCX 가 문단이 많으면 아주 느리던 것(문단을 더할 때마다 문서 처음부터 찾음)은 도구 첫머리에서 고침 — DL-0001 전체 3분.
 - 해설을 고쳐 main 에 올리면 GitHub Actions(my-talklearn-files)가 파일을 저절로 다시 만들어 올린다. 올라온 뒤 Actions 화면에서 초록 표시인지 본다.
+- **단락 목록도 장마다 접기** (운영자 요청 2026-12-24 — DL-0001 단락이 257개라 길던 것): BOOKS 에 `vol: 'ch'` 인 책은 목록 화면 `/my/talk/<ID>/` 이 장 제목 줄(미얀마어·한국어 이름, 단락 번호 범위·개수)로 접혀 있고 누르면 그 장의 단락이 펼쳐짐(details.tl-ch#c<N> — tools/my_talklearn.mjs listH, my.css 끝). 펼친 장은 창을 닫을 때까지 기억(sessionStorage dd-my-tlch-…, my.js), 단락 화면의 목록·책 이름 링크는 `#c<N>` 으로 그 장이 펼쳐진 자리로. 다른 책(DL-0005)은 예전 목록 그대로.
