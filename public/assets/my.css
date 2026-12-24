@@ -867,3 +867,80 @@ html.mode-contrast u.my-ul{background:none;border-bottom:3px solid #ff0}
 .mn-q{margin:0;overflow-wrap:anywhere}
 .mn-um{margin:4px 0;padding-left:10px;border-left:3px solid var(--line)}
 @media print{.my-pop,.my-toast{display:none!important}}
+
+/* 「법문집으로 배우는 한국어」 단락 목록 — 장마다 접기 (운영자 요청 2026-12-24) */
+.tl-ch{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:var(--card,#fff);scroll-margin-top:12px}
+.tl-ch>summary{display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:48px;cursor:pointer;list-style:none;touch-action:manipulation}
+.tl-ch>summary::-webkit-details-marker{display:none}
+.tl-ch>summary::before{content:'';flex:none;width:9px;height:9px;margin:0 4px 0 2px;border:solid var(--robe);border-width:0 2.5px 2.5px 0;transform:rotate(-45deg)}
+.tl-ch[open]>summary::before{transform:rotate(45deg)}
+.tl-ch[open]>summary{border-bottom:1px solid var(--line)}
+.tl-ch>summary:hover b{color:var(--robe)}
+.tl-ch-t{flex:1;min-width:0}.tl-ch-t b{display:block}.tl-ch-t .tk{display:block;font-size:.85em;color:var(--ink-soft);word-break:keep-all}
+.tl-ch-n{flex:none;text-align:right;font-size:.82em;color:var(--ink-soft)}
+.tl-ch>.toc{margin:0;padding:0 10px;border-top:0}
+.tl-ch>.toc li:last-child a{border-bottom:0}
+.tl-ch>.toc a{grid-template-columns:2.4em 1fr auto}
+
+/* 책 읽기 — 목차·찾기·글자와 간격·오디오북 창, 한국어 듣기, 줄·문단 간격 (운영자 요청 2026-12-24) */
+.rb-tools button[data-rp]{white-space:nowrap}
+.rb-tools button[data-rp][aria-expanded=true]{background:var(--robe);border-color:var(--robe);color:#fff}
+.rb-tools button[data-rp=au].on{border-color:var(--robe);box-shadow:inset 0 0 0 2px var(--robe)}
+html.mode-contrast .rb-tools button[data-rp][aria-expanded=true],html.mode-contrast .rbar .vmode button[aria-pressed=true],html.mode-contrast .rb-tools .rb-bm[aria-pressed=true],html.mode-contrast .rd-say.on{color:#000}
+.rp{position:absolute;z-index:6;top:100%;right:max(8px,calc(50% - 540px));width:min(480px,calc(100% - 16px));overflow:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:0 0 14px 14px;box-shadow:0 10px 26px rgba(0,0,0,.2);padding:0 16px 16px;font-size:16px;line-height:1.8}
+.rp[hidden]{display:none}
+.rp-h{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);padding:10px 0 6px;border-bottom:1px solid var(--line);margin-bottom:8px}
+.rp-h h2{margin:0;font-size:17px;outline:0}
+.rp-x{border:0;background:none;color:var(--ink);font-size:18px;min-width:44px;min-height:44px;cursor:pointer;border-radius:8px}
+.rp-x:hover{background:var(--paper-2)}
+.rp .btn{font:inherit;font-size:15px;cursor:pointer}
+.tc,.tc ul,.rf-r ul,.ra-l{list-style:none;margin:0;padding:0}
+.tc>li{position:relative;border-bottom:1px solid var(--line);display:flex;flex-direction:column}
+.tc>li>a{order:1;display:flex;gap:10px;padding:8px 48px 8px 6px;color:var(--ink)}
+.tc>li>details{order:2}
+.tc .tn{flex:none;min-width:1.6em;color:var(--ink-soft)}
+.tc small{display:block;font-size:.8em;color:var(--ink-soft);line-height:1.6}
+.tc summary{position:absolute;right:0;top:2px;width:44px;height:44px;list-style:none;cursor:pointer;display:grid;place-items:center;border-radius:8px}
+.tc summary::-webkit-details-marker{display:none}
+.tc summary::before{content:'';width:9px;height:9px;border:solid var(--robe);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.tc details[open] summary::before{transform:rotate(-135deg)}
+.tc ul{padding:0 0 8px 34px}
+.tc ul a{display:block;padding:6px 8px;color:var(--ink);font-size:15px;border-left:2px solid var(--line)}
+.tc a:hover{background:var(--paper-2);text-decoration:none}
+.tc a.on{background:var(--robe-soft);border-radius:6px;font-weight:600}
+.rf{display:flex;gap:8px;margin:0 0 8px}
+.rf input{flex:1;min-width:0;height:44px;border:1px solid var(--line);border-radius:8px;padding:0 12px;background:var(--paper);color:var(--ink);font:16px var(--my)}
+.rf .btn{margin:0;flex:none}
+.rf-pg{display:flex;flex-direction:column;gap:6px}.rf-pg p{margin:0}
+.rf-pg .btn{margin:0;text-align:left;white-space:normal}
+.rf-n{margin:6px 0;font-size:14px}
+.rf-r h3{margin:10px 0 2px;font-size:14px;color:var(--ink-soft);font-weight:600}
+.rf-r a{display:block;color:var(--ink);padding:7px 6px;border-bottom:1px dotted var(--line);font-size:15px;overflow-wrap:anywhere}
+.rf-r a:hover{background:var(--paper-2);text-decoration:none}
+.rf-r mark,.chap mark.q-hl{background:#ffe27a;color:#222;border-radius:2px}
+.rs{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.rp .vmode button,.rs-f button{min-height:42px;padding:2px 12px;font-size:15px}
+.rs-f{display:inline-flex;align-items:center;gap:12px}
+.rs-f button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;min-width:54px;font-family:inherit;cursor:pointer}
+.ra-k,.ra-t{margin:0}.ra-t{font-weight:600}
+.rp audio{display:block;width:100%;margin:8px 0}
+.ra-l button{display:flex;width:100%;gap:10px;justify-content:space-between;align-items:center;text-align:left;border:0;border-bottom:1px dotted var(--line);background:none;color:var(--ink);font:inherit;font-size:15px;min-height:44px;padding:6px;cursor:pointer}
+.ra-l button:hover{background:var(--paper-2)}.ra-l button.on{background:var(--robe-soft);font-weight:600}
+.ra-l small{color:var(--ink-soft);flex:none}
+.ra-l em{font:normal 12px/1.6 var(--my);color:var(--robe);border:1px solid currentColor;border-radius:999px;padding:0 8px;white-space:nowrap;display:inline-block}
+.rd-say{border:1px solid var(--line);background:var(--card);color:inherit;border-radius:999px;font-size:13px;line-height:1;min-width:34px;min-height:28px;padding:0 7px;margin-left:6px;cursor:pointer;vertical-align:middle;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+.rd-say::before{content:"🔊"}.rd-say.on::before{content:"■"}
+.rd-say.on{background:var(--robe);color:#fff}.rd-say:hover,.rd-say:focus-visible{border-color:var(--robe)}
+.my-shd a.btn{text-decoration:none}
+/* 줄 간격 --lh · 문단 사이 --pg (읽기 화면 본문만) */
+.chap .my,.chap .srow .sm{line-height:calc(2.15*var(--lh,1))}
+.chap .my .mh{line-height:calc(1.9*var(--lh,1))}
+.chap .ko,.chap .srow .sk,.chap .en,.chap .srow .se{line-height:calc(1.75*var(--lh,1))}
+.chap .blk{padding:calc(6px*var(--pg,1)) 0 calc(10px*var(--pg,1))}
+.chap .blk p{margin-top:calc(.35em*var(--pg,1));margin-bottom:calc(.35em*var(--pg,1))}
+.chap .srow{padding:calc(6px*var(--pg,1)) 0}
+.chap .srow p{margin-bottom:0}.chap .srow .sm{margin-top:0}.chap .srow .sk,.chap .srow .se{margin-top:calc(2px*var(--pg,1))}
+.chap .srow.nomy .sk{margin-top:0}
+.chap.only .blk .ko,.chap.only .blk .en{line-height:calc(1.9*var(--lh,1))}
+@media (max-width:600px){.rbar .rb-tools>button{padding:0 9px;font-size:14px;min-height:40px}.rb-tools button[data-rp=toc] span,.rb-tools button[data-rp=find] span{display:none}.rb-tools{gap:6px}.rp{right:0;width:100%;border-radius:0 0 14px 14px;border-width:0 0 1px}.rp .vmode button{padding:2px 9px}}
+@media print{.rp,.rd-say{display:none!important}}

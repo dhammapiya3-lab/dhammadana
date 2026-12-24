@@ -59,5 +59,5 @@ export function searchIndex(pages, en = {}) {
   // 영어 불교 용어 → 빠알리어 (content/my-search-en.json — 운영자 요청 2026-12-20 '영어나 빠알리어로도 검색')
   const E = {}; for (const [k, v] of Object.entries(en || {})) if (!k.startsWith('_') && Array.isArray(v)) E[k.toLowerCase().trim()] = v;
   const json = JSON.stringify({ p: P, en: E });
-  return { json, v: crypto.createHash('md5').update(json).digest('hex').slice(0, 10), pages: P.length, lines: P.reduce((n, x) => n + x[3].length, 0) };
+  return { json, en: E, v: crypto.createHash('md5').update(json).digest('hex').slice(0, 10), pages: P.length, lines: P.reduce((n, x) => n + x[3].length, 0) };
 }

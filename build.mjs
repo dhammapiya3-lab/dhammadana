@@ -1517,7 +1517,7 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
 /* ---------- 쓰기 ---------- */
 // 미얀마어 화면 /my/ (운영자 요청, 2026-12-17) — tools/my_site.mjs
 const MYDL = {};  // 미얀마어 화면에서 받는 파일 이름 {책: {orig_my|orig_en|pdf: 이름}} — downloads.json 의 my
-{ const { myPages, kmFetch } = await import('./tools/my_site.mjs'); const KM = await kmFetch(); for (const [p, h] of Object.entries(myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS, MYDL, safeName }))) put(p, h); }
+{ const { myPages, kmFetch } = await import('./tools/my_site.mjs'); const KM = await kmFetch(); for (const [p, h] of Object.entries(myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS, MYDL, AUDIO, safeName }))) put(p, h); }
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(path.join(ROOT, 'public'), OUT, { recursive: true });
 // 대표 주소(canonical): 같은 화면이 여러 주소(?pub=… 같은 찾아보기 주소, 끝의 / 유무, pages.dev 주소 등)로 열려도

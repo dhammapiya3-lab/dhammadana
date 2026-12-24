@@ -108,11 +108,20 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
     const tu = titleUnit(x);
     const ok = u => { const d = L.units[u.key]; return d && nsp(d.ko_check) === nsp(u.rows[0][1]) ? d : null; };
     const done = units.filter(ok).length;
+    // 단락 목록 — 양이 많은 책(BOOKS 의 vol: 'ch')은 책의 장마다 접어 두고, 장 제목을 누르면 그 장의 단락이 펼쳐짐 (운영자 요청 2026-12-24)
+    const li = (u, i) => `<li><a href="/my/talk/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(u.rows[0][0].slice(0, 60))}${u.rows[0][0].length > 60 ? '…' : ''}<span class="tk" lang="ko">${esc(u.rows[0][1].slice(0, 50))}${u.rows[0][1].length > 50 ? '…' : ''}</span></span>${ok(u) ? '<span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></li>`;
+    const vols = BOOKS[id].vol ? volsOf(x, units) : [];
+    const listH = vols.length > 1
+      ? vols.map(v => { const us = units.map((u, i) => [u, i]).filter(([u]) => u.ch === v.ch), a = us[0][1] + 1, b = us[us.length - 1][1] + 1;
+        return `<details class="tl-ch" id="c${v.n}"><summary><span class="tl-ch-t"><b>${esc(v.my)}</b><span class="tk" lang="ko">${esc(v.ko)}</span></span><span class="tl-ch-n">${MYD(a)}–${MYD(b)}<br>${TB('tl_count', us.length)}</span></summary><ol class="toc tl-list" start="${a}">${us.map(([u, i]) => li(u, i)).join('')}</ol></details>`; }).join('')
+      : `<ol class="toc tl-list">${units.map(li).join('')}</ol>`;
+    // 단락 화면의 '목록' 링크는 그 단락이 든 장이 펼쳐진 목록으로
+    const listUrl = u => { const v = vols.length > 1 && vols.find(v => v.ch === u.ch); return `/my/talk/${id}/${v ? '#c' + v.n : ''}`; };
     pages[`my/talk/${id}/index.html`] = layout({ title: `${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk', lrb: `talk-${id}`, body: `${hero(`<p>${esc(x.par.title)} · <span lang="ko">『${esc(x.b.title)}』</span></p>`)}
 <div class="wrap sec">
 <p class="muted">${TB('tl_count', units.length)} · ${T('tl_ready', done)}</p>${aiNote}${dlBox(x)}${licNote}
 <p class="tl-title-l"><a href="/my/talk/${id}/title/"><span class="tn">${T('tl_title')}</span> <span class="tt">${esc(x.par.title)} <span class="tk" lang="ko">『${esc(x.b.title)}』</span></span>${ok(tu) ? ' <span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></p>
-<ol class="toc tl-list">${units.map((u, i) => `<li><a href="/my/talk/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(u.rows[0][0].slice(0, 60))}${u.rows[0][0].length > 60 ? '…' : ''}<span class="tk" lang="ko">${esc(u.rows[0][1].slice(0, 50))}${u.rows[0][1].length > 50 ? '…' : ''}</span></span>${ok(u) ? '<span class="tl-ok" aria-label="✓">✓</span>' : ''}</a></li>`).join('')}</ol></div>` });
+${listH}</div>` });
 
     const seenG = new Set();   // 책 차례대로 나온 문법 이름
     const all = [tu, ...units], slug = i => i === 0 ? 'title' : String(i);
@@ -140,9 +149,9 @@ export function talkPages({ list, layout, T, UI, esc, br, MYD }) {
       const perSent = !!(d && (d.sents || []).some(s => (s.vocab && s.vocab.length) || (s.grammar && s.grammar.length)));
       const vocab = d && d.vocab && d.vocab.length ? vocTable(d.vocab) : `<p class="muted">${T('tl_soon')}</p>`;
       const gram = d && d.grammar && d.grammar.length ? gramList(d.grammar) : `<p class="muted">${T('tl_soon')}</p>`;
-      const nav = `<nav class="chnav" aria-label="${TB('tl_list')}">${i > 0 ? `<a href="/my/talk/${id}/${slug(i - 1)}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="/my/talk/${id}/">${TB('tl_list')}</a>${i < all.length - 1 ? `<a href="/my/talk/${id}/${slug(i + 1)}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
+      const nav = `<nav class="chnav" aria-label="${TB('tl_list')}">${i > 0 ? `<a href="/my/talk/${id}/${slug(i - 1)}/" rel="prev">‹ ${T('prev')}</a>` : '<span></span>'}<a href="${listUrl(u)}">${TB('tl_list')}</a>${i < all.length - 1 ? `<a href="/my/talk/${id}/${slug(i + 1)}/" rel="next">${T('next')} ›</a>` : '<span></span>'}</nav>`;
       pages[`my/talk/${id}/${slug(i)}/index.html`] = layout({ title: `${u.title ? UI.tl_title.my : MYD(n)} · ${x.par.title} · ${UI.learn_talk.my}`, cls: 'talk tl-page', lr: { k: `talk-${id}`, c: UI.learn_talk.my, t: x.par.title, ko: x.b.title, s: u.title ? UI.tl_title.my : `${MYD(n)} ${(UI[un && UI['tl_unit_' + un] ? 'tl_unit_' + un : 'tl_unit']).my}`, p: u.title ? '' : `${MYD(n)} / ${MYD(units.length)}` }, body: `<article class="wrap tl">
-<p class="tl-crumb"><a href="/my/talk/">${T('learn_talk')}</a> › <a href="/my/talk/${id}/">${esc(x.par.title)}</a></p>
+<p class="tl-crumb"><a href="/my/talk/">${T('learn_talk')}</a> › <a href="${listUrl(u)}">${esc(x.par.title)}</a></p>
 <h1 class="ch-t">${u.title ? T('tl_title') : `<span class="chn">${MYD(n)}</span> ${TB('tl_unit')}`}</h1>
 <section class="tl-whole"><div class="tl-wmy">${u.rows.map(r => `<p>${br(r[0])}</p>`).join('')}</div><div class="tl-wko" lang="ko">${u.rows.map(r => `<p>${br(r[1])}</p>`).join('')}</div>
 ${u.title ? '' : `<p class="muted small">${T('orig_page', '§').replace('§', esc(MYD(u.pg)))} · <span lang="ko">『${esc(x.b.title)}』</span></p>`}</section>
