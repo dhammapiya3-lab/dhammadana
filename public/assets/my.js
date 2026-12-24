@@ -283,6 +283,15 @@
     step();
   };
   colGo(); addEventListener('hashchange', colGo);
+  // 단락 목록의 장 접기 (.tl-ch): 주소 #c3 이면 그 장을 펼쳐 보이고, 펼쳐 둔 장은 이 창을 닫을 때까지 기억 — 단락을 보고 돌아와도 그대로 (운영자 요청 2026-12-24)
+  const chs = [...document.querySelectorAll('.tl-ch')];
+  if (chs.length) {
+    const K = 'dd-my-tlch-' + location.pathname;
+    try { const o = JSON.parse(sessionStorage.getItem(K) || '[]'); chs.forEach(d => { if (o.includes(d.id)) d.open = true; }); } catch (e) {}
+    const chGo = () => { const d = chs.find(x => '#' + x.id === location.hash); if (d) { d.open = true; requestAnimationFrame(() => d.scrollIntoView({ block: 'start' })); } };
+    chs.forEach(d => d.addEventListener('toggle', () => { try { sessionStorage.setItem(K, JSON.stringify(chs.filter(x => x.open).map(x => x.id))); } catch (e) {} }));
+    chGo(); addEventListener('hashchange', chGo);
+  }
   // 🔊 한국어 소리 — 기기에 든 한국어 음성으로 (운영자 요청 2026-12-19, 「법문집으로 배우는 한국어」). 음성 읽기를 못 하는 기기면 단추를 숨긴 채 둠
   const says = document.querySelectorAll('.tl-say');
   if (says.length && 'speechSynthesis' in window) {

@@ -867,3 +867,17 @@ html.mode-contrast u.my-ul{background:none;border-bottom:3px solid #ff0}
 .mn-q{margin:0;overflow-wrap:anywhere}
 .mn-um{margin:4px 0;padding-left:10px;border-left:3px solid var(--line)}
 @media print{.my-pop,.my-toast{display:none!important}}
+
+/* 「법문집으로 배우는 한국어」 단락 목록 — 장마다 접기 (운영자 요청 2026-12-24) */
+.tl-ch{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:var(--card,#fff);scroll-margin-top:12px}
+.tl-ch>summary{display:flex;align-items:center;gap:12px;padding:12px 14px;min-height:48px;cursor:pointer;list-style:none;touch-action:manipulation}
+.tl-ch>summary::-webkit-details-marker{display:none}
+.tl-ch>summary::before{content:'';flex:none;width:9px;height:9px;margin:0 4px 0 2px;border:solid var(--robe);border-width:0 2.5px 2.5px 0;transform:rotate(-45deg)}
+.tl-ch[open]>summary::before{transform:rotate(45deg)}
+.tl-ch[open]>summary{border-bottom:1px solid var(--line)}
+.tl-ch>summary:hover b{color:var(--robe)}
+.tl-ch-t{flex:1;min-width:0}.tl-ch-t b{display:block}.tl-ch-t .tk{display:block;font-size:.85em;color:var(--ink-soft);word-break:keep-all}
+.tl-ch-n{flex:none;text-align:right;font-size:.82em;color:var(--ink-soft)}
+.tl-ch>.toc{margin:0;padding:0 10px;border-top:0}
+.tl-ch>.toc li:last-child a{border-bottom:0}
+.tl-ch>.toc a{grid-template-columns:2.4em 1fr auto}
