@@ -5,7 +5,7 @@ The Way to the Happiness of Peace ⓒ Inward Path Publisher, 1997.
 Effort, Heedfulness & the Yogi ⓒ Sayadaw U Pandita, 2002~2004.
 
 :: 이 책의 저작권은 「미얀마 빤디따라마 국제 명상센터」의 한국분원인
-「빤디따라마 서울 위빳싸나 명상센터」에 있습니다. 무단 전재 및 무단 복제를 금합니다.
+「빤디따라마 서울 위빳싸나 명상센터」에 있습니다.
 
 <<< 3 >>>
 ^^ 평화로운
