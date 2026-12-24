@@ -726,9 +726,10 @@
         const p = Q[qi], my = ++seq; if (!p) return fin();
         const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { toast(LRT.rd_novoice); return shut(); }
         const u = utt = new SpeechSynthesisUtterance(p.t); u.lang = 'ko-KR'; u.rate = +rate(); if (v) u.voice = v;
-        u.onend = () => { if (my !== seq) return; qi++; say(); };
-        u.onerror = e => { if (my !== seq || /^(canceled|interrupted)$/.test(e.error || '')) return; if (/language|voice/.test(e.error || '')) toast(LRT.rd_novoice); pause(); };
-        if (auto) { let ok = false; u.onstart = () => { ok = true; }; setTimeout(() => { if (!ok && my === seq) { pause(); toast(LRT.rd_press); } }, 2500); }
+        let ok = false; const t0 = performance.now(), blocked = () => { pause(); toast(LRT.rd_press); }; u.onstart = () => { ok = true; };
+        u.onend = () => { if (my !== seq) return; if (!ok && performance.now() - t0 < 80) return blocked(); qi++; say(); };   // 소리를 막은 브라우저는 오류 없이 바로 '끝남'만 알림 — 줄줄이 넘어가지 않게
+        u.onerror = e => { if (my !== seq || /^(canceled|interrupted)$/.test(e.error || '')) return; if (/language|voice/.test(e.error || '')) toast(LRT.rd_novoice); if (e.error === 'not-allowed') blocked(); else pause(); };
+        if (auto) setTimeout(() => { if (!ok && my === seq) blocked(); }, 2500);
         mark(p.r); follow(p.r, auto); ss.speak(u);
       };
       const play = (e, i, auto) => { seq++; ss.cancel(); if (au) au.pause(); if (e !== el || !Q.length) { el = e; Q = parts(e); } qi = i || 0; if (!Q.length) { playing = true; return fin(); } playing = true; show(); say(auto); };
