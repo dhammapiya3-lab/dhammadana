@@ -298,7 +298,7 @@
       { const ns = nv.querySelector('.sv-say'); if (sayBtn) sayBtn.hidden = !ns; }
       if (back) requestAnimationFrame(() => go(pages.length - 1, false)); else { track.scrollTo({ left: 0 }); show(0); }
       if (V.on) { V.title = true; V.i = -1; vLoad().then(ok => ok ? vPage(0) : vStop('다음 이야기에는 읽어 줄 글이 아직 없습니다.')); }
-    } catch (e) { location.href = url; }
+    } catch (e) { location.href = back ? url : url + '#p1'; }  // 인터넷이 끊겨 새로 열 때도 다음 이야기는 1쪽부터
     sv.classList.remove('loading');
   };
   addEventListener('popstate', () => location.reload());

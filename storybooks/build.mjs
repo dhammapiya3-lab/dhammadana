@@ -185,6 +185,7 @@ for (const slug of Object.keys(CAT.books).filter(b => PUB.has(b))) {
   <div class="sv-thumbs">${imgs.map((x, j) => `<button data-i="${j}"><img src="${S.img_base}/${key}/s/${x}.jpg${vq}" alt="${j + 1}쪽" loading="lazy"></button>`).join('')}</div>`
       : B.own ? `<div class="notyet"><p>이 이야기의 그림은 지금 새로 그리고 있습니다. 완성되는 대로 올립니다.</p></div>`
       : `<div class="notyet"><p>이 이야기의 그림은 아직 우리말로 옮기는 중입니다.</p><p><a class="btn" href="${S.orig_url}${slug}/${s.file}">${U.en_link} ↗</a></p></div>`;
+    // 아래 이전·다음 이야기 링크는 늘 1쪽부터(#p1) — 전에 보다 만 쪽에서 열려 엉뚱한 중간 그림이 나왔음 (운영자 알림, 2026-12-25). 이어 읽기는 차례·내 서재에서
     put(`${key}/index.html`, layout({ title: `${ST(s)} — ${b.title}`, page: 'story', desc: k.intro || s.intro, body: `<div class="wrap story">
   <nav class="crumb"><a href="/">${U.home}</a> › <a href="/${slug}/">${esc(b.title)}</a></nav>
   <h1${lang === 'en' ? ' lang="en"' : ''}>${esc(ST(s))}</h1>
@@ -193,7 +194,7 @@ for (const slug of Object.keys(CAT.books).filter(b => PUB.has(b))) {
   ${n && DL[key] ? (lang === 'en' ? `<p class="dl-row story-dl" lang="en"><span class="muted">Download this story</span><a class="btn" href="${dlUrl(`${key}.pdf`, `${B.title} - ${ST(s)}.pdf`)}">PDF <small>${mb(DL[key].pdf)}</small></a><a class="btn" href="${dlUrl(`${key}.zip`, `${B.title} - ${ST(s)} (images).zip`)}">Images ZIP <small>${mb(DL[key].zip)}</small></a></p>`
     : `<p class="dl-row story-dl"><span class="muted">이 이야기 내려받기</span><a class="btn" href="${dlUrl(`${key}.pdf`, `${b.title} - ${ST(s)}.pdf`)}">PDF <small>${mb(DL[key].pdf)}</small></a><a class="btn" href="${dlUrl(`${key}.zip`, `${b.title} - ${ST(s)} (그림 파일).zip`)}">그림 파일 ZIP <small>${mb(DL[key].zip)}</small></a></p>`) : ''}
   <div class="prose"${lang === 'en' ? ' lang="en"' : ''}>${k.intro ? paras(k.intro) : (s.intro ? `<p lang="en" class="muted">${esc(s.intro)}</p>` : '')}</div>
-  <nav class="pn">${prev ? `<a href="${href(prev)}">← ${esc(ST(prev))}</a>` : '<span></span>'}${next ? `<a href="${href(next)}">${esc(ST(next))} →</a>` : '<span></span>'}</nav>
+  <nav class="pn">${prev ? `<a href="${href(prev)}#p1">← ${esc(ST(prev))}</a>` : '<span></span>'}${next ? `<a href="${href(next)}#p1">${esc(ST(next))} →</a>` : '<span></span>'}</nav>
   ${B.own ? '' : `<p class="orig"><a href="${S.orig_url}${slug}/${s.file}">${U.en_link} ↗</a></p>`}</div>` }));
     }
   });
