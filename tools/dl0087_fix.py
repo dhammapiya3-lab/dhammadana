@@ -22,6 +22,8 @@ def quotes(t):
 for x in json.load(open(os.path.join(R, 'tools/dl0087_fixes.json'))):
     if x.get('op') == 'quotes':
         u = quotes(t); q += sum(a != b for a, b in zip(t, u)); t = u; continue
+    for e in d['toc']:      # 읽기 목차의 장 제목도 같이
+        if x['a'] in e['title']: e['title'] = e['title'].replace(x['a'], x['b']); n += 1
     k = t.count(x['a'])
     if k == 0: done += x['n']; continue
     if k != x['n']: sys.exit(f"곳 수 다름: {x['a']} 목록 {x['n']} 본문 {k} — 아무것도 쓰지 않음")

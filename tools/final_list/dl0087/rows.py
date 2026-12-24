@@ -44,7 +44,7 @@ for x in json.load(open(R + '/tools/dl0087_fixes.json')):
     elif any(b.endswith(p) for p in PALI) and '후 ' not in b:
         c, g = '빠알리어·미얀마어 한글 표기', '표기 통일' if '교정 목록' not in x['g'] else '교정 목록 가'
     elif '띄어쓰기' in x['g']: c, g = '띄어쓰기', '교정 목록 나'
-    else: c, g = SPELL, '교정 목록 가' if '교정 목록' in x['g'] else '교정 목록 다'
+    else: c, g = SPELL, '교정 목록 가' if '교정 목록' in x['g'] else '운영자 요청' if '제목' in x['g'] else '교정 목록 다'
     at = [m.start() for m in re.finditer(re.escape(a), S())]; assert len(at) == x['n'], (a, at)
     for k in reversed(at):
         for tag, i1, i2, j1, j2 in reversed(difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()):
@@ -81,6 +81,7 @@ for lo, hi, ss in g:
     first = next(i for i in ix if cur[i][1] >= lo and not cur[i][0].isspace())
     rows.append(dict(cat=cs[0], page=pg[cum[first]], before=cl(O[L:H]), after=cl(''.join(cur[i][0] for i in range(ix[0], ix[-1] + 1))),
                      src=', '.join(sorted({s[1] for s in ss})), n=1))
+rows.append(dict(cat=SPELL, page='책 소개 — 차례', before='담마짝까 (dhammacakka ․ 법륜)이란 무엇인가?', after='담마짝까 (dhammacakka ․ 법륜)란 무엇인가?', src='운영자 요청', n=1))
 assert all(r['before'] != r['after'] and '\n' not in r['before'] for r in rows)
 json.dump(rows, open(sys.argv[2], 'w'), ensure_ascii=False, indent=1)
 print(len(rows), '곳 · 낱개 고침', len(ED), Counter(r['cat'] for r in rows))

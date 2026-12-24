@@ -25,7 +25,7 @@ for k, x in enumerate(R, 1): ws.append([k, x['cat'], x['page'], x['before'], x['
 last = ws.max_row
 for row in ws.iter_rows(min_row=6, max_row=last):
     for c in row: c.font = F; c.alignment = W; c.quotePrefix = False
-for a, w in zip('ABCDEFG', [6, 26, 8, 44, 44, 34, 7]): ws.column_dimensions[a].width = w
+for a, w in zip('ABCDEFG', [6, 26, 12, 44, 44, 34, 7]): ws.column_dimensions[a].width = w
 ws.freeze_panes = 'A6'; ws.auto_filter.ref = f'A5:G{last}'; ws.print_title_rows = '5:5'
 c = wb.create_sheet('검토해볼 부분')
 c['A1'] = '검토해볼 부분 — 본문은 아직 그대로입니다'; c['A1'].font = T
