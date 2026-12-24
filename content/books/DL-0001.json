@@ -136,6 +136,7 @@
         "site": "",
         "created": ""
       },
+      "pdf_more": [],
       "pdf_print": {
         "mode": "none",
         "url": "",
@@ -195,6 +196,7 @@
         "site": "",
         "created": "2023년 11월 17일"
       },
+      "pdf_more": [],
       "pdf_print": {
         "mode": "file",
         "url": "pdf/DL-0001/DL-0001_개정판_인쇄용.pdf",
@@ -208,10 +210,10 @@
         "created": "2023년 5월 11일"
       },
       "epub": {
-        "site": "",
-        "created": "2026년 12월 6일",
         "mode": "file",
-        "url": "epub/DL-0001/DL-0001_개정판.epub"
+        "url": "epub/DL-0001/DL-0001_개정판.epub",
+        "site": "",
+        "created": "2026년 12월 24일"
       },
       "hwp": {
         "mode": "none",
