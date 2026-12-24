@@ -13,6 +13,7 @@ fix() {   # 권마다: 제목 나눔 → 손 바로잡기(두 번) → 게송 �
   python3 tools/parallel/mark_verse.py DL-0086 my --write
   cp $J $T/DL-0086.v$1.my.json
 }
+python3 tools/dl0086_pages.py --a4 --write   # 손 짝은 화면용 PDF 쪽(1~53) 기준 — 끝에서 종이책 쪽으로 되돌림 (2026-12-24)
 python3 tools/parallel/my_dl0086.py
 if [ "${V:-1}" = 1 ]; then
   # 빤디따라마 사야도의 머리말(원서 1~5쪽, 문단 0~10)은 한국어판에 없음
@@ -37,4 +38,5 @@ EOF
   fix 2
 fi
 python3 tools/parallel/merge_dl0086.py
+python3 tools/dl0086_pages.py --book --write
 python3 tools/parallel/check_pairs.py DL-0086

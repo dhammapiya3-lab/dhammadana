@@ -82,6 +82,8 @@ export function orderOf(id) {
 export function myBook(id, par, text, extra = null, en = null, printed = null) {
   const pages = text.pages;
   const ko = key => { const [p, j] = String(key).split(':').map(Number); const pg = pages[p - 1]; if (!pg) return ''; return paras(pg.text)[j] ?? ''; };
+  // 종이책 쪽 끝에서 나뉜 문단은 여기(원서 차례 화면, 쪽 표시 없음)서는 한 문단으로 — 텍스트 JSON cont {쪽 순번: 이음 글자} 이 있는 책만 (DL-0086, 2026-12-24)
+  const joinCont = ks => ks.reduce((r, k, i) => { const [p, j] = String(k).split(':').map(Number), sep = j === 0 && text.cont ? text.cont[p] : null, t = koClean(ko(k)); if (sep && i && String(ks[i - 1]).split(':')[0] === String(p - 1) && r.length) r[r.length - 1] += sep + t; else r.push(t); return r; }, []);
   const top = (text.toc || []).filter(x => !/^\s/.test(x.title)).sort((a, b) => a.page - b.page);
   const chOf = p => { let c = -1; top.forEach((x, i) => { if (x.page <= p) c = i; }); return Math.max(0, c); };
   const gOf = {}; par.groups.forEach((g, gi) => (g.or || []).forEach(o => { if (!(o in gOf)) gOf[o] = gi; }));
@@ -373,7 +375,7 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
     const fr = typeof b.ch === 'string' && !tch ? (extra.front || [])[+b.ch.slice(1)] || {} : null;
     if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, only: tch ? b.ch.slice(1) : '', ko_t: tch ? (b.ch === 'tko' ? '한국어 번역본에만 있는 글' : '영어 번역본에만 있는 글') : fr ? fr.ko_t || '' : (top[b.ch] || {}).title || '', my_t0: fr ? fr.my_t || '' : '', blocks: [] });
     const talk = en || b.extra || b.tr ? null : sentRows(b.tb || b, true), sents = b.extra || b.tr ? null : sentRows(b);
-    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn, oi: o }; }), ko: b.ko.map(k => koClean(ko(k))).filter(Boolean), sents, talk, fnc: b.fnc, en: b.en || [], x: !!b.extra, nk: b.nk, ne: b.ne, nk2: b.nk2, ne2: b.ne2,
+    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn, oi: o }; }), ko: joinCont(b.ko).filter(Boolean), sents, talk, fnc: b.fnc, en: b.en || [], x: !!b.extra, nk: b.nk, ne: b.ne, nk2: b.nk2, ne2: b.ne2,
       ...(b.tr ? { tr: b.tr, sec: b.sec || '', items: b.ko.map(k => { const r = ko(k), m = r.match(/^\s*\[\^([^\]]*)\]:/); return { h: /^\s*#{1,6} /.test(r), fn: m ? m[1] : '', t: koClean(r) }; }).filter(x => x.t) } : {}) });
   }
   for (const c of chapters) {

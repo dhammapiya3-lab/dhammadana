@@ -8,6 +8,7 @@ import json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 F = os.path.join(R, 'content/texts/DL-0086.json')
 d = json.load(open(F))
+if '=== 94쪽 ===' in d['body']: sys.exit('본문이 종이책 쪽입니다 — 먼저 python3 tools/dl0086_pages.py --a4 --write (끝나면 --book --write)')
 parts = re.split(r'(=== \d+쪽 ===\n)', d['body'])
 idx = {re.search(r'\d+', parts[i]).group(): i + 1 for i in range(1, len(parts), 2)}
 

@@ -5,6 +5,7 @@
 import json,re,sys,difflib,os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..')
 O=json.load(open(sys.argv[1]))['body']; N=json.load(open(R+'/content/texts/DL-0086.json'))['body']
+if '=== 94쪽 ===' in N: sys.exit('본문이 종이책 쪽입니다 — 먼저 python3 tools/dl0086_pages.py --a4 --write (끝나면 --book --write)')
 def pages(b):
     p=re.split(r'(=== \d+쪽 ===\n)',b); return {re.search(r'\d+',p[i]).group():p[i+1] for i in range(1,len(p),2)}
 OP,NP=pages(O),pages(N)
