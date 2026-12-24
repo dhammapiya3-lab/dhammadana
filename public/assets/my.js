@@ -781,11 +781,15 @@
     }
     // 🎧 한국어 오디오북 — 장 고르기·듣던 곳 기억(dd-my-au-<책>)·빠르기(dd-my-aur). 듣는 문단(.au-now)을 표시하고 화면이 따라감: sync 의 '쪽:문단' = 한국어 문단 data-k, 다른 장이면 그 장으로(/my/data/<책>.au.json) — 운영자 요청 2026-12-25. 아래 막대 #auPl
     let auGo = false, auFrom = null;
+    // 고른 글자의 [문단 열쇠, 그 문단에서 몇째 글자] (data-k·data-h)
+    const lp = (e, n, o) => {
+      const cnt = d => { d.querySelectorAll('sup,button,.fnl').forEach(x => x.remove()); return (d.textContent.match(/[\p{L}\p{N}]/gu) || []).length; }, g = document.createRange(); g.setStart(e, 0); g.setEnd(n, o); let c = cnt(g.cloneContents());
+      const ks = e.dataset.k.split(' '); if (!e.dataset.h) return [ks[0], c]; const hs = e.dataset.h.split(' ').map(x => x.split('-').map(Number)); for (let j = 0; j < ks.length; j++) { const w = hs[j][1] - hs[j][0]; if (c < w || j === ks.length - 1) return [ks[j], hs[j][0] + c]; c -= w; } };
     if (rd.dataset.au) hear.a = (n, o) => {   // 고른 글이 든 문단에서, 글자 수로 어림한 자리의 조금 앞부터
       const E = [...chap.querySelectorAll('[data-k]')].filter(visE), e = E.find(x => x.contains(n)) || E.find(x => n.compareDocumentPosition(x) & 4); if (!e) return;
       const key = e.dataset.k.split(' ')[0], R = E.filter(x => x.dataset.k.split(' ').includes(key)), len = x => x.textContent.length; let at = 0; for (const x of R) { if (x === e) break; at += len(x); }
       if (e.contains(n)) { const g = document.createRange(); g.setStart(e, 0); g.setEnd(n, o); at += g.toString().length; }
-      auFrom = [E.slice(E.indexOf(e)).flatMap(x => x.dataset.k.split(' ')).filter((x, j, a) => a.indexOf(x) === j), at / Math.max(1, R.reduce((a, x) => a + len(x), 0))];
+      auFrom = [E.slice(E.indexOf(e)).flatMap(x => x.dataset.k.split(' ')).filter((x, j, a) => a.indexOf(x) === j), at / Math.max(1, R.reduce((a, x) => a + len(x), 0)), e.contains(n) ? lp(e, n, o) : null];
       if (RP.au) rd.dispatchEvent(new Event('rd-from')); else INIT.au(); };
     INIT.au = () => {
       const p = mkP('au', '<p class="ra-k muted small"></p><p class="ra-t" lang="ko"></p><audio controls preload="none"></audio><div class="rs" role="radiogroup" aria-label="' + lrE(LRT.rd_rate) + '"><span>' + lrE(LRT.rd_rate) + '</span><span class="vmode">' + ['0.7', '0.85', '1', '1.2', '1.5'].map(v => '<button type="button" role="radio" data-r="' + v + '">' + lrMd(v) + '×</button>').join('') + '</span></div><p class="muted small">' + lrE(LRT.rd_au_note) + '</p><ol class="ra-l" lang="ko"></ol>');
@@ -808,28 +812,45 @@
       ap.innerHTML = '<button type="button" data-k="prev" aria-label="' + lrE(LRT.rd_pprev) + '">⏮&#xFE0E;</button><button type="button" data-k="pp" class="pp"></button><button type="button" data-k="next" aria-label="' + lrE(LRT.rd_pnext) + '">⏭&#xFE0E;</button><button type="button" data-k="go" class="w" hidden>📍 ' + lrE(LRT.rd_au_go) + '</button><button type="button" data-k="rate" class="w"></button><button type="button" data-k="x" aria-label="' + lrE(LRT.ul_close) + '">✕</button>'; H.append(ap);
       const AK = x => ap.querySelector('[data-k="' + x + '"]'), noJump = /iP(hone|ad|od)/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && /Safari/.test(navigator.userAgent) && !/Chrom/.test(navigator.userAgent));   // 사파리는 화면을 옮기면 소리를 막으므로 저절로 장을 옮기지 않고 📍 단추로
       const auShow = () => { ap.hidden = !on; if (on) H.classList.add('has-rdpl'); AK('pp').textContent = A.paused ? '▶\uFE0E' : '❚❚'; AK('pp').setAttribute('aria-label', A.paused ? LRT.rd_au : LRT.rd_stop); const v = get('dd-my-aur') || '1'; AK('rate').textContent = lrMd(v) + '×'; AK('rate').setAttribute('aria-label', LRT.rd_rate + ' ' + lrMd(v)); };
-      const unmark = () => chap.querySelectorAll('.au-now').forEach(e => e.classList.remove('au-now')), auOff = () => { on = false; k = -1; unmark(); AK('go').hidden = true; ap.hidden = true; H.classList.remove('has-rdpl'); };
+      const unmark = () => chap.querySelectorAll('.au-now').forEach(e => e.classList.remove('au-now')), auOff = () => { on = false; k = q = -1; unmark(); hl([]); AK('go').hidden = true; ap.hidden = true; H.classList.remove('has-rdpl'); };
       const sy = () => (C[i] || {}).sync || [], keyOf = j => sy()[j][1] + ':' + sy()[j][2];
       const kAt = t => { const S = sy(); let q = -1; for (let j = 0; j < S.length && S[j][0] <= t + 0.05; j++) q = j; return q; };
       const chAt = j => { const S = sy(); for (; j < S.length; j++) { const c = KC && KC[keyOf(j)]; if (c != null) return c; } return null; };   // 장 제목처럼 화면에 자리가 없는 곳은 바로 다음 문단의 장
+      // 듣는 문장 (운영자 요청 2026-12-25): ss [[초, 쪽, 문단, 글자 a, 글자 b, …]] 의 글자·숫자 자리를 화면 글에서 찾아 노란 표시 — 이어 듣기와 같은 모양(rd-sent)
+      let q = -1, sR = []; const ssOf = () => (C[i] || {}).ss || [], LETR = /[\p{L}\p{N}]/u, hl = L => { sR = L; try { if (window.Highlight && CSS.highlights) { if (L.length) CSS.highlights.set('rd-sent', new Highlight(...L)); else CSS.highlights.delete('rd-sent'); } } catch (e) {} };
+      const sAt = t => { const S = ssOf(); let a = 0, z = S.length; while (a < z) { const m = (a + z) >> 1; if (S[m][0] <= t + 0.05) a = m + 1; else z = m; } a--; return a >= 0 && k >= 0 && S[a][0] >= sy()[k][0] - 0.05 ? a : -1; };   // 지금 문단의 문장만
+      const spans = r => { const o = []; for (let j = 1; j + 3 < r.length; j += 4) if (r[j + 3] > r[j + 2]) o.push([r[j] + ':' + r[j + 1], r[j + 2], r[j + 3]]); return o; };
+      const rngs = r => spans(r).flatMap(([key, a, b]) => [...chap.querySelectorAll('[data-k~="' + key + '"]')].filter(visE).flatMap(e => {
+        const ks = e.dataset.k.split(' '), hs = (e.dataset.h || '').split(' ').map(x => x.split('-').map(Number)), at = [], s = [];
+        const w = document.createTreeWalker(e, 5, { acceptNode: n => n.nodeType === 1 ? (n.matches('sup,button,.fnl') ? 2 : n.tagName === 'BR' ? 1 : 3) : 1 }); for (let n; (n = w.nextNode());) if (n.nodeType === 1) s.push(null); else for (let c = 0; c < n.data.length; c++) { const lo = /[\uDC00-\uDFFF]/.test(n.data[c]); if (!lo && LETR.test(String.fromCodePoint(n.data.codePointAt(c)))) at.push(s.length); s.push([n, c]); }
+        let base = 0; const out = [];
+        ks.forEach((x, j) => {
+          const [h0, h1] = e.dataset.h ? hs[j] : [0, at.length], u = Math.max(a, h0), v = Math.min(b, h1);
+          if (x === key && v > u) { let p = at[base + u - h0], z = at[base + v - h0 - 1]; const ch = c => s[c] ? s[c][0].data[s[c][1]] : '\n'; if (p != null && z != null) {
+            while (p > 0 && !/\s/.test(ch(p - 1)) && !LETR.test(ch(p - 1))) p--; while (z + 1 < s.length && !/\s/.test(ch(z + 1)) && !LETR.test(ch(z + 1))) z++;
+            const g = document.createRange(); g.setStart(s[p][0], s[p][1]); g.setEnd(s[z][0], s[z][1] + 1); out.push(g); } }
+          base += h1 - h0;
+        }); return out; }));
       const jump = () => { const c = chAt(Math.max(0, k)); if (c == null || leaving) return; leaving = true; keepA(); location.href = bookU + (c + 1) + '/?au=1'; };
       const look = force => {
         if (!on || document.hidden || k < 0 || leaving || seek) return;
         const c = chAt(k), free = force || Date.now() - hand > 8000, other = c != null && c !== chNo - 1; AK('go').hidden = !other;
-        if (other) { unmark(); const c2 = chAt(k + 1); if (free && !A.paused && !noJump && (c2 == null || c2 === c)) jump(); return; }
-        const E = [...chap.querySelectorAll('[data-k~="' + keyOf(k) + '"]')]; let L = E.filter(visE); if (!L.length && E.length) L = [E[0].closest('.blk')].filter(x => x && visE(x));   // 한국어 번역을 숨겨 두었으면 그 묶음에
-        chap.querySelectorAll('.au-now').forEach(e => { if (!L.includes(e)) e.classList.remove('au-now'); }); L.forEach(e => e.classList.add('au-now'));
+        if (other) { unmark(); hl([]); const c2 = chAt(k + 1); if (free && !A.paused && !noJump && (c2 == null || c2 === c)) jump(); return; }
+        const S1 = q >= 0 ? spans(ssOf()[q]) : [], E = (S1.length ? S1.map(x => x[0]) : [keyOf(k)]).flatMap(x => [...chap.querySelectorAll('[data-k~="' + x + '"]')]); let L = E.filter(visE); if (!L.length && E.length) L = [E[0].closest('.blk')].filter(x => x && visE(x));   // 한국어 번역을 숨겨 두었으면 그 묶음에
+        chap.querySelectorAll('.au-now').forEach(e => { if (!L.includes(e)) e.classList.remove('au-now'); }); L.forEach(e => e.classList.add('au-now')); hl(S1.length ? rngs(ssOf()[q]) : []);
         if (!L.length || !free || (A.paused && !force) || Date.now() - moved < 1200) return;
         const S = sy(), t0 = S[k][0], t1 = k + 1 < S.length ? S[k + 1][0] : C[i].dur || t0 + 1, fr = Math.min(1, Math.max(0, (A.currentTime - t0) / Math.max(1, t1 - t0)));
         // 여러 문장 줄이면 글자 수로 지금 줄을 어림해 화면에 둠, 화면보다 긴 문단은 읽는 만큼 글을 올림
-        const n = L.map(e => e.textContent.length), all = n.reduce((a, b) => a + b, 0); let q = 0, g = fr * all; while (q < L.length - 1 && g > n[q]) g -= n[q++];
-        const r = L[q].getBoundingClientRect(), t = bar.getBoundingClientRect().bottom, t2 = Math.max(0, t), b = innerHeight - ap.offsetHeight - 24, v = b - t2; if (!r.height) return;
-        let y = null; if (r.height > v * 0.6) { const l = r.top + r.height * Math.min(1, g / Math.max(1, n[q])); if (l < t2 + 10 || l > t2 + v * 0.7) y = l - t2 - v / 4; } else if (r.top < t2 + 6 || r.bottom > b) y = r.top - t2 - Math.min(90, v / 4);
+        const n = L.map(e => e.textContent.length), all = n.reduce((a, b) => a + b, 0); let w = 0, g = fr * all; while (w < L.length - 1 && g > n[w]) g -= n[w++];
+        const r = (sR[0] || L[w]).getBoundingClientRect(), t = bar.getBoundingClientRect().bottom, t2 = Math.max(0, t), b = innerHeight - ap.offsetHeight - 24, v = b - t2; if (!r.height) return;
+        let y = null; if (r.height > v * 0.6) { const l = r.top + r.height * (sR.length ? 0 : Math.min(1, g / Math.max(1, n[w]))); if (l < t2 + 10 || l > t2 + v * 0.7) y = l - t2 - v / 4; } else if (r.top < t2 + 6 || r.bottom > b) y = r.top - t2 - Math.min(90, v / 4);
         if (y != null && Math.abs(y) > 4) { moved = Date.now(); scrollBy({ top: y, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth' }); }
       };
-      const tick = force => { const q = kAt(A.currentTime); if (q !== k) { k = q; moved = 0; } look(force); };
+      const tick = force => { const j = kAt(A.currentTime); if (j !== k) { k = j; moved = 0; } const s = sAt(A.currentTime); if (s !== q) { q = s; moved = 0; } look(force); };
+      setInterval(() => { if (on && !A.paused && !document.hidden && !seek && ssOf().length && (sAt(A.currentTime) !== q || kAt(A.currentTime) !== k)) tick(); }, 100);   // timeupdate(0.25초)보다 빨리 문장을 바꿈
       from = () => {
-        if (!auFrom || !C.length) return false; const [ks, fr] = auFrom; auFrom = null;
+        if (!auFrom || !C.length) return false; const [ks, fr, L] = auFrom; auFrom = null;
+        if (L) for (let j = 0; j < C.length; j++) { const r = (C[j].ss || []).find(r => spans(r).some(([key, a, b]) => key === L[0] && a <= L[1] && L[1] < b)); if (!r) continue; const t = Math.max(0, r[0] - 0.02); hand = moved = last = 0; if (j === i && A.readyState > 0) A.currentTime = t; else pickA(j, t); A.play().catch(stuck); return true; }   // 문장 시각이 있으면 그 문장 처음부터
         for (let q = 0; q < ks.length; q++) for (let j = 0; j < C.length; j++) {
           const S = C[j].sync || [], x = S.findIndex(z => z[1] + ':' + z[2] === ks[q]); if (x < 0) continue;
           const t0 = S[x][0], t1 = x + 1 < S.length ? S[x + 1][0] : C[j].dur || t0, t = q ? t0 : Math.max(t0, t0 + (t1 - t0) * fr - (fr > 0.02 ? 1.5 : 0)); hand = 0; moved = 0; last = 0;
@@ -839,7 +860,7 @@
       }; rd.addEventListener('rd-from', () => from());
       const goK = j => { hand = 0; const S = sy(); if (S[j]) { A.currentTime = S[j][0]; tick(true); if (A.paused) A.play().catch(() => {}); } };
       ['wheel', 'touchmove'].forEach(n => addEventListener(n, e => { if (!(e.target.closest && e.target.closest('.rd-pl'))) hand = Date.now(); }, { passive: true })); addEventListener('keydown', e => { if (/^(Arrow(Up|Down)|Page(Up|Down)|Home|End)$/.test(e.key)) hand = Date.now(); });
-      A.addEventListener('play', () => { on = true; hand = 0; if (open === 'au') rpShut(false); auShow(); }); A.addEventListener('pause', auShow); A.addEventListener('timeupdate', () => tick()); A.addEventListener('seeked', () => tick()); A.addEventListener('loadstart', () => { k = -1; });
+      A.addEventListener('play', () => { on = true; hand = 0; if (open === 'au') rpShut(false); auShow(); }); A.addEventListener('pause', auShow); A.addEventListener('timeupdate', () => tick()); A.addEventListener('seeked', () => tick()); A.addEventListener('loadstart', () => { k = q = -1; });
       document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); }); rd.addEventListener('rd-tts', auOff); rd.addEventListener('rd-stuck', () => { on = true; auShow(); tick(); });
       ap.addEventListener('click', e => {
         const b = e.target.closest('[data-k]'), x = b && b.dataset.k; if (!x) return;
