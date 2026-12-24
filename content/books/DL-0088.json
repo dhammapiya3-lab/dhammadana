@@ -64,10 +64,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0088/DL-0088_초판.pdf"
       },
       "pdf_more": [],
       "pdf_print": {
