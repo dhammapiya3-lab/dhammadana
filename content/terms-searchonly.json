@@ -12,7 +12,11 @@
     "သီးလုံး ဆရာတော်",
     "아신 짠디마",
     "အရှင်စန္ဒိမာ",
-    "Ashin Candimā"
+    "Ashin Candimā",
+    "짠디마",
+    "짠디말랑까라",
+    "စန္ဒိမာ",
+    "Candimā"
   ],
   "mingunjetavan": [
     "밍군 제따운 사야도",
@@ -26,7 +30,10 @@
     "U Nārada",
     "Ashin Nārada",
     "묘흘라 스님",
-    "မြို့လှဘုန်းကြီး"
+    "မြို့လှဘုန်းကြီး",
+    "마웅 따뵤",
+    "မောင်သာဗျော်",
+    "Mingun Jetavan Sayadaw"
   ],
   "aletawyasayadaw": [
     "우 민주따",
@@ -517,31 +524,73 @@
     "아잔 문",
     "Ajahn Mun",
     "Bhūridatta",
-    "부리닷따"
+    "부리닷따",
+    "부리닷또",
+    "아잔 만 부리닷또",
+    "ภูริทตฺโต",
+    "มั่น ภูริทตฺโต",
+    "หลวงปู่มั่น",
+    "Bhūridatto"
   ],
   "ajahnchah": [
     "Ajahn Chah",
-    "아잔 차 스님"
+    "아잔 차 스님",
+    "수밧도",
+    "아잔 차 수밧도",
+    "수밧다",
+    "ชา สุภทฺโท",
+    "สุภทฺโท",
+    "หลวงพ่อชา",
+    "หลวงปู่ชา",
+    "Subhaddo"
   ],
   "ajahnlee": [
-    "Ajahn Lee"
+    "Ajahn Lee",
+    "담마다로",
+    "아잔 리 담마다로",
+    "담마다라",
+    "찰리 나리웡",
+    "ลี ธมฺมธโร",
+    "ธมฺมธโร",
+    "ท่านพ่อลี",
+    "Dhammadharo",
+    "Dhammadhara"
   ],
   "ajahnsao": [
     "Ajahn Sao",
-    "깐따실로"
+    "깐따실로",
+    "깐따실라",
+    "아잔 사오 깐따실로",
+    "เสาร์ กนฺตสีโล",
+    "กนฺตสีโล",
+    "หลวงปู่เสาร์",
+    "Kantasīlo",
+    "Kantasīla"
   ],
   "ajahnmahabua": [
     "아잔 마하부와",
     "Ajahn Maha Bua",
-    "루앙따 마하부와"
+    "루앙따 마하부와",
+    "냐나삼빤노",
+    "아짠 마하 부와 냐나삼빤노",
+    "냐나삼빤나",
+    "บัว ญาณสมฺปนฺโน",
+    "ญาณสมฺปนฺโน",
+    "หลวงตามหาบัว",
+    "หลวงตาบัว",
+    "Ñāṇasampanno"
   ],
   "dipama": [
     "Dipa Ma",
     "나니 발라 바루아",
-    "빛의 어머니"
+    "빛의 어머니",
+    "Nani Bala Barua",
+    "디빠마"
   ],
   "munindra": [
-    "Munindra"
+    "Munindra",
+    "아나가리까 무닌드라",
+    "Anagarika Munindra"
   ],
   "watnongpahpong": [
     "왓 농 빠퐁",
@@ -813,5 +862,25 @@
     "Bhaddanta Kosala",
     "Shwe Oo Min Sayadaw",
     "ရွှေဥမင်ဆရာတော်"
+  ],
+  "sirisumangala": [
+    "힉까두웨 수망갈라",
+    "수망갈라 스님",
+    "හික්කඩුවේ ශ්‍රී සුමංගල",
+    "සුමංගල",
+    "Hikkaduwe Sri Sumangala",
+    "Hikkaduve Siri Sumangala",
+    "Sumaṅgala"
+  ],
+  "dharmapala": [
+    "시리 데와밋따 담마빨라",
+    "스리 데와밋따 담마빨라",
+    "데와밋따 담마빨라",
+    "데이비드 헤와위따르네",
+    "අනගාරික ධර්මපාල",
+    "සිරි දේවමිත්ත ධම්මපාල",
+    "Anagarika Dharmapala",
+    "Siri Devamitta Dhammapāla",
+    "Sri Devamitta Dhammapala"
   ]
 }
