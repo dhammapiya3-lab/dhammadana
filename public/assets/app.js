@@ -4843,7 +4843,7 @@ async function initSimpleTerm() {
   const L = e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
   box.innerHTML = `<p class="s-sub">빠알리어 <span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? ` (${esc(e.say)})` : ''}${e.orig ? ` · ${esc(e.kind || '')} <span${L ? ` lang="${L}"` : ''}>${esc(e.orig)}</span>` : ''}</p>
 <p><button type="button" class="s-btn" id="sTbmBtn" aria-pressed="${tb()}">${tbBtn(tb())}</button></p>
-<h2>쉬운 설명</h2><p>${P(e.easy)}</p>
+<h2>쉬운 설명</h2><p class="t-para">${P(e.easy)}</p>
 ${e.word ? `<h2>낱말 뜻</h2><p>${P(e.word)}</p>` : ''}
 <h2>책 속 표기</h2><p>${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ') || '—'}</p>${e.n ? `<p>도서관 책 ${num(e.nb || 0)}권에 ${num(e.n)}번 나옵니다.</p>` : ''}
 ${(e.homl || []).map(h => `<h2>같은 표기 ‘${esc(h.w)}’, 다른 원어</h2><ul>${h.all.map(x => `<li>${x.id === e.id ? `${esc(h.w)}${x.no} — 빠알리어 ${P(x.pali)} (지금 보는 용어)` : lk(x.id, `${esc(h.w)}${x.no}${x.ko && x.ko !== h.w ? ' · ' + esc(x.ko) : ''} — 빠알리어 ${P(x.pali)}`)}${x.n != null ? ` · 책에 ${num(x.n)}번` : ''}</li>`).join('')}</ul>`).join('')}
