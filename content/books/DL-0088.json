@@ -24,7 +24,7 @@
   "stores": [],
   "videos": [],
   "book_type": "법문집",
-  "original_title": "",
+  "original_title": "The Way to the Happiness of Peace & Effort, Heedfulness & the Yogi",
   "original_language": [
     "영어"
   ],
@@ -64,10 +64,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0088/DL-0088_초판.pdf"
+        "url": "pdf/DL-0088/DL-0088_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_more": [],
       "pdf_print": {
