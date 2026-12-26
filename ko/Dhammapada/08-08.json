@@ -1,0 +1,802 @@
+[
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     94,
+     552,
+     149
+    ],
+    "ko": "소년 디가유 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      276,
+      70,
+      538,
+      154
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     245,
+     157,
+     571,
+     210
+    ],
+    "ko": "보호의 힘과 장수의 참된 원인을 전하는\n『법구경 주석서』 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      264,
+      162,
+      550,
+      197
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     104,
+     14,
+     696,
+     51
+    ],
+    "ko": "디가람비까의 두 바라문이 마흔여덟 해 동안 고행했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      168,
+      29,
+      634,
+      53
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     144,
+     51,
+     656,
+     102
+    ],
+    "ko": "한 사람은 숲에 남았습니다. 다른 한 사람은 대가 끊길까 두려워\n세속으로 돌아가 아내를 맞고 아들을 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      190,
+      59,
+      610,
+      98
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     432,
+     14,
+     781,
+     67
+    ],
+    "ko": "부모가 고행자에게 예경하자\n그는 “오래 살기를!” 하고 축복했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      442,
+      29,
+      763,
+      69
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     432,
+     69,
+     781,
+     122
+    ],
+    "ko": "그러나 아이가 절할 때\n고행자는 아무 말이 없었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      432,
+      77,
+      774,
+      98
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     13,
+     416,
+     40
+    ],
+    "ko": "“존자시여, 아이에게는 왜 아무 말씀이 없으십니까?”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      64,
+      30,
+      352,
+      53
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     6,
+     45,
+     442,
+     98
+    ],
+    "ko": "“바라문이여, 아이에게 재난이 닥칠 것입니다.\n이레밖에 살지 못합니다. 나는 이를 막을 방법을 모릅니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      40,
+      61,
+      374,
+      101
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     96,
+     101,
+     352,
+     128
+    ],
+    "ko": "“누가 알겠습니까?”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      134,
+      110,
+      282,
+      131
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     134,
+     416,
+     162
+    ],
+    "ko": "“사문 고따마입니다. 그에게 가 보십시오.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      90,
+      139,
+      326,
+      162
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     427,
+     6,
+     781,
+     120
+    ],
+    "ko": "아버지는 서둘러 스승께 갔습니다.\n이번에도 부모는 축복을 받았으나\n아이에게는 아무 말씀이 없으셨습니다.\n부처님께서는 아이의 목숨이\n거의 다했음을 확인해 주셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      427,
+      24,
+      781,
+      85
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     427,
+     122,
+     688,
+     148
+    ],
+    "ko": "“이를 막을 방법은 없습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      427,
+      115,
+      638,
+      138
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     427,
+     148,
+     640,
+     174
+    ],
+    "ko": "“있을 수 있다, 바라문이여.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      427,
+      150,
+      598,
+      171
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     304,
+     0,
+     496,
+     38
+    ],
+    "ko": "처방",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      322,
+      16,
+      478,
+      42
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     38,
+     696,
+     126
+    ],
+    "ko": "1. 집 문 앞에 정자를 세운다.\n2. 한가운데에 긴 걸상을 놓는다.\n3. 그 둘레에 여덟이나 열여섯 자리를 둥글게 마련한다.\n4. 나의 제자들이 이레 동안 끊임없이 보호의 게송(빠릿따)을 읊을 것이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      134,
+      45,
+      666,
+      118
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     227,
+     256,
+     275,
+     302
+    ],
+    "ko": "가운데\n긴 걸상",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "wipe": [
+     [
+      234,
+      266,
+      274,
+      294
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     523,
+     314,
+     574,
+     371
+    ],
+    "ko": "둥글게\n앉은\n비구들",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "wipe": [
+     [
+      522,
+      328,
+      571,
+      357
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     43,
+     38,
+     352,
+     131
+    ],
+    "patch": "fix/Dhammapada/patch/08-08-07.png",
+    "patch_rect": [
+     36,
+     34,
+     352,
+     136
+    ],
+    "whole": true,
+    "align": "left",
+    "em": 22,
+    "ko": "바라문은 자리를 마련했습니다.\n부처님께서 비구들을 보내셨습니다.\n소년을 가운데 작은 걸상에 앉혔습니다.\n보호가 시작되었습니다.",
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     172,
+     19,
+     632,
+     86
+    ],
+    "ko": "이레 밤낮으로 독송은 그치지 않았습니다.\n빠릿따(보호)가 끊임없이 흘러 소년을 에워싸며\n보이지 않는 것들을 막는 요새가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wgrow": 3,
+    "wipe": [
+     [
+      198,
+      21,
+      605,
+      40
+     ],
+     [
+      184,
+      42,
+      621,
+      63
+     ],
+     [
+      272,
+      63,
+      531,
+      85
+     ]
+    ],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     186,
+     371,
+     614,
+     438
+    ],
+    "ko": "마지막 날 밤, 스승께서 몸소 오셨습니다.\n온 우주의 위력 있는 천신들이 스승을 뵈려고 모여들어\n자리를 가득 메우자, 위력이 작은 천신들은 물러나야 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      195,
+      374,
+      605,
+      437
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     14,
+     640,
+     112
+    ],
+    "ko": "약카 아와룻다까는 열두 해 동안 웻사와나 천왕을 섬기고\n이 소년의 목숨을 소원으로 얻어, 서서 기다리고 있었습니다.\n그러나 위력 있는 천신들이 와 있어\n열두 요자나 밖으로 밀려났고, 소년에게 다가갈 수 없었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wgrow": 3,
+    "wipe": [
+     [
+      192,
+      21,
+      608,
+      41
+     ],
+     [
+      184,
+      42,
+      616,
+      62
+     ],
+     [
+      190,
+      63,
+      610,
+      84
+     ],
+     [
+      276,
+      85,
+      523,
+      106
+     ]
+    ],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     384,
+     16,
+     707,
+     107
+    ],
+    "ko": "스승께서는 밤새 보호의 게송을 읊으셨습니다.\n여드레째 날 새벽이 밝았습니다.\n기한이 지났습니다.\n아와룻다까는 빈손으로 떠났습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      386,
+      19,
+      707,
+      107
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     98,
+     5,
+     392,
+     101
+    ],
+    "ko": "사람들이 소년을 스승께 데려왔습니다.\n“오래 살기를!” 부처님께서 말씀하셨습니다.\n“존자시여, 아이는\n얼마나 오래 살겠습니까?”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      101,
+      19,
+      381,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     102,
+     323,
+     131
+    ],
+    "ko": "“백이십 년이다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      178,
+      106,
+      306,
+      128
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     98,
+     136,
+     386,
+     205
+    ],
+    "ko": "그날부터 소년의 이름은\n아유왓다나, 곧\n‘수명이 늘어나는 이’가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      123,
+      138,
+      358,
+      205
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     400,
+     19,
+     710,
+     126
+    ],
+    "ko": "비구들이 놀라워했습니다.\n“저 사람을 보십시오! 이레 안에 죽을\n운명이었는데 지금은 건강하게 지냅니다.\n수명이 늘어난 것은 분명 오로지\n보호의 게송을 읊은 덕분입니다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      398,
+      21,
+      712,
+      128
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     98,
+     19,
+     378,
+     131
+    ],
+    "ko": "스승께서 바로잡아 주셨습니다.\n“비구들이여, 수명만의 문제가 아니다.\n의식 때문만도 아니다.\n장수는 덕 있는 이들을 공경하는 이에게\n저절로 따르는 열매이다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      99,
+      21,
+      374,
+      130
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-08-Dighayu-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     213,
+     286,
+     587,
+     357
+    ],
+    "ko": "예경하기를 몸에 익히고 늘 어른을 공경하는 이에게\n네 가지 법이 늘어나니,\n수명과 아름다움과 행복과 힘이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      243,
+      293,
+      557,
+      350
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     320,
+     356,
+     480,
+     382
+    ],
+    "ko": "(법구경 게송 109)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      336,
+      355,
+      464,
+      374
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

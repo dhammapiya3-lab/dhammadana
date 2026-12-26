@@ -87,3 +87,17 @@
 - 큰 원본(dhp_big.py)은 확인 화면이 와서 못 받으니 시도하지 말 것. 큰 그림 검수는 주 대화가 사이트에 올린 뒤에 함. dhp_con.py(대비 키움)는 모든 쪽을 꼭 볼 것.
 - 표기 더함: ritual 의식(의례 X), empty ritual 헛된 의식, 착한 일(good deed), 천 냥어치의 보시, 밥 한 숟가락(kaṭacchubhikkhā), 견해를 청정하게 함, 불의 제사, 출처: Ancient Buddhist Texts / 벌링게임, 『불교 전설』(Buddhist Legends).
 - 배운 것: 괄호 풀이가 든 긴 줄('웰루와나(대나무 숲)에')은 저절로 꺾여 '숲)에'만 남기 쉬움 → '웰루와나 / (대나무 숲)에 머무실 때'. 대사 둘을 지붕·얼굴 위로 내리지 말고 옆으로 넓혀 줄 수를 줄인다. 같은 연기·배경이 다른 쪽에도 있으면 그 쪽에서 조각을 떠 와 영어 자국을 덮는다(8.6편 3쪽).
+## 이번 묶음(8.8~8.10)에서 함께 쓰는 표기 (2026-12-26)
+- 8.9편과 8.10편은 짜임이 같음(도둑 오백 명이 감동해 출가 → 부처님께 감 → 게송). 같은 영어는 같은 우리말로. 게송 110·111은 문장 틀을 똑같이 맞춤.
+- 게송 109: 예경하기를 몸에 익히고 / 늘 어른을 공경하는 이에게 / 네 가지 법이 늘어나니, / 수명과 아름다움과 행복과 힘이다.
+- 게송 110: 계행이 나쁘고 삼매 없이 / 백 년을 산다 해도, / 계행을 지니고 선정을 닦는 이의 / 하루 삶이 더 낫다.
+- 게송 111: 지혜 없고 삼매 없이 / 백 년을 산다 해도, / 지혜를 지니고 선정을 닦는 이의 / 하루 삶이 더 낫다. (줄은 자리에 맞게, 뜻은 그대로. 주석서 풀이와 대조해 더 바른 것이 있으면 보고)
+- 8.8: Dīghāyu 디가유, Dīghalambika 디가람비까(결집본은 dīghalaṅghika — 이본이니 오류 아님), 고행, 고행자, Paritta 빠릿따, protective texts·protective chanting 보호의 게송, protection 보호, pavilion 정자, bench 긴 걸상, Avaruddhaka 아와룻다까, Yakkha 약카, Vessavaṇa 웻사와나 천왕, boon 소원으로 얻은 것, superior·powerful Devas 위력 있는 천신들, lesser spirits 위력이 작은 천신들, twelve leagues 열두 요자나, Āyuvaḍḍhana 아유왓다나, '오래 살기를!'(dīghāyuko hotu), 백이십 년, the virtuous 덕 있는 이들. 바라문 → 고행자 '존자시여', 바라문 → 부처님 '고따마 존자시여'(그림에 Sir 뿐이면 '존자시여'). 도면 속 손글씨 이름표(Center Bench·Circle of Monks)도 한글로, 화살표·선은 살릴 것.
+- 8.9: Novice Saṅkicca 상낏짜 사미(큰 제목은 ko.json 과 같이 '사미 상낏짜 이야기'), thieves·bandits 도둑, bandit leader·headman 도둑 우두머리(부름말 '우두머리여'), 게송 밖 virtue 계행(문맥이 맞으면 덕), absorption 선정, Mount Sineru 는 dhp_kw.py 로 앞 표기를 찾아 맞춤, princely rank(khattiya) 캇띠야 출신, forest spirit 숲의 신, acacia stump 아카시아 그루터기, Atimuttaka 아띠뭇따까(원전은 Adhimutta — 원작대로 두고 보고), 530 오백서른, 사미 → 비구들 '존자시여/존자들이시여', 도둑 → 사미 '존자시여'. 제목의 따옴표(“The Strike” 등)는 원작대로 두지 말고 다른 쪽 제목과 같게 따옴표 없이. 13쪽 종이에 그려진 옛 글자(데와나가리)는 그림이니 지우지 말 것.
+- 8.10: Elder Khāṇu Koṇḍañña 카누 꼰단냐 장로, Khāṇu(Stump) 카누(그루터기), absorption (Jhana) 선정, meditation subject 명상 주제(dhp_kw.py 로 앞 표기 확인), Amanussa 비인간, lay disciples(부름말 upāsakā) 재가 신자들이여, one gone forth(pabbajita) 출가한 사람, go forth 출가하다, bhikkhu 비구, pupils(antevāsika) 제자, psychic power(ānubhāva) 신통력, analytic knowledges 무애해. 3쪽 원작 영어 글자 깨짐('strength:anth')은 오류로 보고. 13쪽은 로마자 게송뿐이면 덮지 않음.
+- 부처님 → 비구들 '비구들이여, … 이다/하다'체. 부처님을 가리킬 때 Teacher·Master → 스승(높임).
+- 미리보기(800px)에서 한 줄이던 글이 큰 그림에서 꺾일 수 있으니, 상자 폭에 꽉 차는 줄은 미리 하나 더 끊거나 상자를 조금 넓힐 것.
+- **원작 글이 원전과 달라도 고치지 말고 고칠 안만 보고.** 큰 원본(dhp_big.py)은 시도하지 말 것. dhp_con.py(대비 키움)는 모든 쪽을 볼 것.
+- 표기 더함(8.8~8.10): 너럭바위(piṭṭhipāsāṇa), 도둑 우두머리(corajeṭṭhaka), 카누(그루터기) 꼰단냐, 평정, 한뜻으로, 시네루 산, 캇띠야 출신, 장애(hindrances), 존재로 이끄는 것(bhavanetti), 사문 고따마(The Ascetic Gotama), 독송(chanting), 여드레째 날, 정자, 가운데 긴 걸상. 게송 번호는 '(법구경 게송 109)' 꼴로.
+- 사미 이름은 본문에서 늘 '상낏짜 사미' 순서(제목만 '사미 상낏짜 이야기').
+- 배운 것: 첫 줄이 그림 위쪽 끝에 붙지 않게(위에서 20 이상 띄움). '막 한 마을을'처럼 '막'이 뒷말에 붙어 헷갈리는 어순을 피할 것. 연꽃·옛 글자 종이처럼 무늬 위 큰 글자는 획만 지운 조각을 만듦(examples/patch_Dhammapada-08-09-13.py·08-10-14.py).
