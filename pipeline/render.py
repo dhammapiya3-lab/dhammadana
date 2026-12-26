@@ -268,6 +268,10 @@ def render(src_path, boxes):
             continue
         if "wipe" in b and b.get("rect"):  # wipe: 영어를 감싼 네모들(800px 기준)을 한꺼번에 지움. [] = 지우지 않고 글만 rect 에 씀 (2026-12-23, 마하시 16편부터)
             if b["wipe"]: out = wipe(out, b["wipe"], W, b.get("dark", False), b.get("wthr", 22), b.get("wgrow", 2.0), b.get("wcore", 45), b.get("wcut", False))
+            if b.get("wkeep"):  # wkeep: 지우개가 그림까지 건드린 자리를 원본대로 되살림 — 영어가 없는 네모들(800px 기준). 그 쪽의 마지막 wipe 상자에 둘 것 (2026-12-26, 네 권 검수)
+                kk = W / 800; m_ = np.zeros((H, W), np.float32); q_ = max(1, int(round(0.8 * kk)))
+                for r in b["wkeep"]: m_[max(0, round(r[1] * kk)):round(r[3] * kk), max(0, round(r[0] * kk)):round(r[2] * kk)] = 1
+                m_ = cv2.GaussianBlur(m_, (2 * q_ + 1,) * 2, 0)[..., None]; out = np.clip(out * (1 - m_) + img * m_, 0, 255).astype(np.uint8)
             if b["ko"].strip(): layout.append((tuple(round(v * W / 800) for v in b["rect"]), b["ko"], b.get("align", "center"), (b.get("em") or TARGET) * W / 800, b.get("dark", False), None, b.get("fs"), b.get("angle"), b.get("big")))
             continue
         if b.get("rowfill") and b.get("rect"):  # 밝은 판의 어두운 영어를 같은 가로줄의 바탕색으로 메움 — 판 위쪽 그늘처럼 세로로 변하는 바탕이 번지지 않음. rowfill: 글 자리 네모들(800px 기준), angle 이 있으면 rect 가운데를 축으로 기울인 좌표 (2026-12-23, 깨달음 이후)
