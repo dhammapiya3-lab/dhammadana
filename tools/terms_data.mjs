@@ -18,6 +18,12 @@ export function skOf(e) {
     let k = ''; try { k = paliKo(w.toLowerCase()); } catch { }
     if (k && /[가-힣]/.test(k) && !have.has(k.replace(/\s/g, ''))) sk.add(k);
   }
+  // '찟따'를 책들처럼 '찓따'로 쳐도 찾히게 (운영자 요청 2026-12-26 — 화면에는 안 보이는 찾기 말)
+  for (const x of [e.say, e.ko, e.hd, ...(e.forms || []), ...sk]) {
+    if (!x || !x.includes('찟따')) continue;
+    const y = x.replace(/찟따/g, '찓따');
+    if (!have.has(y.replace(/\s/g, ''))) sk.add(y);
+  }
   return [...sk];
 }
 export function termsList(C) {
