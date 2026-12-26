@@ -1,0 +1,806 @@
+[
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     225,
+     54,
+     583,
+     130
+    ],
+    "ko": "꾼달라께시 이야기:\n도둑의 아내에서 아라한으로",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "dark": true,
+    "patch": "fix/Dhammapada/patch/08-03-01.png",
+    "patch_rect": [
+     222,
+     60,
+     588,
+     208
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     235,
+     133,
+     545,
+     202
+    ],
+    "ko": "격정과 배신, 그리고 마침내\n자기를 이긴 승리의 이야기.\n『법구경 주석서』(8.3)에 따름.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "dark": true,
+    "wipe": [],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     0,
+     472,
+     38
+    ],
+    "ko": "누각에서 본 운명의 한순간",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      27,
+      29,
+      458,
+      59
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     36,
+     472,
+     145
+    ],
+    "ko": "부자의 딸은 궁궐 같은 방에서 처형장으로 끌려가는 도둑을\n보았습니다. 묶인 채 매를 맞은 사람이었지만, 그녀의 마음은\n갑작스럽고 치명적인 욕망으로 타올랐습니다. 그녀는 음식을\n거부하며 부모에게 말했습니다. “그를 얻지 못하면 살 까닭이\n없어요. 지금 여기서 죽겠어요.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      27,
+      61,
+      438,
+      117
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     6,
+     448,
+     42
+    ],
+    "ko": "집착의 대가",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      27,
+      29,
+      339,
+      59
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     43,
+     464,
+     131
+    ],
+    "ko": "딸의 슬픔을 견디지 못한 아버지는 큰 뇌물을 주었습니다.\n경비병은 도둑을 풀어 주고 죄 없는 사람을 대신 처형했습니다.\n도둑은 저택으로 와 몸을 씻고 부자의 딸과 혼인했습니다.\n두 사람의 결합은 피를 딛고 시작되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      27,
+      61,
+      424,
+      117
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     1,
+     472,
+     37
+    ],
+    "ko": "신혼의 끝",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      27,
+      29,
+      339,
+      59
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     34,
+     474,
+     165
+    ],
+    "ko": "그녀는 정성껏 그를 섬겼지만, 도둑의 본성은 변하지 않습니다.\n그는 아내를 죽이고, 장신구를 팔아 술집에서 먹기로 했습니다.\n그는 앓는 체하며, 자기를 구해 준 산신에게 한 약속을\n지켜야 한다고 했습니다. “제물을 준비하시오.\n꿀을 넣은 진한 우유죽과\n다섯 가지 꽃으로.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      27,
+      61,
+      432,
+      131
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     464,
+     138,
+     780,
+     176
+    ],
+    "ko": "도둑 절벽의 함정",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      459,
+      144,
+      755,
+      174
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     464,
+     181,
+     780,
+     349
+    ],
+    "ko": "벼랑에 이르자 그는 시종들을 돌려보냈습니다.\n“제물 따위는 필요 없다.” 그가 비웃었습니다.\n“널 죽이고 보석을 뺏으려 여기 데려왔다.”\n\n종이나 어머니가 되겠다고 애원해도\n소용없었습니다. “슬퍼하지 마라.”\n그가 차갑게 말했습니다. “죽을 준비나 해라.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      459,
+      184,
+      760,
+      304
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     464,
+     131,
+     780,
+     173
+    ],
+    "ko": "지혜는 먹는 것이 아니다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      459,
+      144,
+      755,
+      174
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     464,
+     176,
+     780,
+     411
+    ],
+    "ko": "두려움은 냉철한 기지로 바뀌었습니다.\n그녀는 생각했습니다. ‘지혜는 요리해\n먹으라고 있는 것이 아니라,\n잘 살펴보라고 있는 것이다.’\n\n그녀는 그의 비위를 맞추었습니다.\n“서방님은 저희 집안의 금으로 사 온 분이니,\n마지막 인사를 올리게 해 주세요.”\n그녀는 그의 둘레를 돌고,\n앞에서 안고 이어 뒤에서 안았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      459,
+      184,
+      762,
+      322
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     464,
+     138,
+     780,
+     176
+    ],
+    "ko": "추락",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      459,
+      144,
+      595,
+      174
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     464,
+     181,
+     780,
+     392
+    ],
+    "ko": "그가 방심하고 서 있을 때, 그녀는 한 손을\n그의 어깨에, 다른 손을 등에 대고\n그를 허공으로 던졌습니다.\n\n산의 천신이 읊었습니다.\n“모든 일에 남자가\n지혜로운 것은 아니다.\n여자도 지혜로우니,\n곳곳에서 밝게 살핀다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      459,
+      184,
+      760,
+      304
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     464,
+     138,
+     780,
+     176
+    ],
+    "ko": "잠부 나뭇가지 유행자",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      459,
+      144,
+      754,
+      174
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     464,
+     179,
+     780,
+     387
+    ],
+    "ko": "남편을 잃고 사람을 죽인 몸으로는\n집에 돌아갈 수 없었습니다. 그녀는 보석을\n버리고 유행자들의 교단에 들어갔습니다.\n\n천 가지 교리를 통달한 그녀는 잠부디빠를\n두루 다니며 모든 이에게 도전했습니다.\n“감히 나와 논쟁할 이는\n이 나뭇가지를 밟으시오.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      459,
+      184,
+      763,
+      322
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     464,
+     138,
+     780,
+     176
+    ],
+    "ko": "받아들여진 도전",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      459,
+      144,
+      754,
+      174
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     464,
+     181,
+     780,
+     384
+    ],
+    "ko": "사왓티에서 그 도전은 끝났습니다.\n사리뿟따 장로가 마을 아이들에게\n나뭇가지를 밟으라고 일렀습니다.\n\n돌아온 꾼달라께시는 누군가가\n도전을 받아들였음을 알았습니다.\n도시가 술렁였습니다.\n큰 논쟁이 벌어지게 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      459,
+      184,
+      758,
+      304
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     490,
+     138,
+     780,
+     176
+    ],
+    "ko": "천 가지 물음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      459,
+      144,
+      757,
+      174
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     490,
+     179,
+     780,
+     379
+    ],
+    "ko": "그녀는 자기 지식의 전부인\n천 가지 물음을 쏟아 냈습니다.\n장로는 망설임 없이 모두 대답했습니다.\n\n마침내 그녀의 말이 바닥났습니다.\n“그대는 많은 것을 물었습니다.”\n사리뿟따 장로가 말했습니다.\n“이제 나는 단 하나만 묻겠습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      459,
+      184,
+      755,
+      304
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     237,
+     573,
+     277
+    ],
+    "ko": "단 하나의 물음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      312,
+      267,
+      573,
+      299
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     264,
+     280,
+     605,
+     384
+    ],
+    "ko": "“하나란 무엇입니까?” 그녀는 말문이 막혔습니다.\n온갖 논리를 지녔어도 답은 알지 못했습니다.\n장로가 말했습니다. “알고 싶다면\n우리의 길에 들어와야 합니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      245,
+      315,
+      573,
+      384
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     264,
+     389,
+     581,
+     434
+    ],
+    "ko": "(이 물음은 ‘자양분’, 곧 모든 중생이\n음식·조건으로 살아감을 가리킵니다.)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     400,
+     133,
+     739,
+     174
+    ],
+    "ko": "참된 승리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      486,
+      134,
+      651,
+      173
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     392,
+     179,
+     752,
+     355
+    ],
+    "ko": "그녀는 논쟁의 세계를 버리고 통찰의 세계로\n들어가, 꾼달라께시 장로니라 불렸습니다.\n\n며칠 만에 그녀는 무애해와 함께\n아라한과를 얻었습니다. 절벽에서 도둑을\n이겼던 그녀는 이제 자기 마음속의\n번뇌를 이겼습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      398,
+      182,
+      741,
+      317
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     443,
+     99,
+     772,
+     173
+    ],
+    "ko": "부처님의 말씀:\n진리의 힘",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      437,
+      101,
+      736,
+      173
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     443,
+     184,
+     776,
+     352
+    ],
+    "ko": "그녀가 그토록 빨리 귀의한 일을 비구들이\n이야기하자, 부처님께서 설명하셨습니다.\n“뜻 없는 구절로 이루어진 게송을\n백 편 읊는다 해도,\n듣고서 고요해지는\n법의 구절 하나가 더 낫다.”\n(법구경 102)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      437,
+      184,
+      749,
+      347
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     565,
+     24,
+     778,
+     67
+    ],
+    "ko": "가장 뛰어난 싸움",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      558,
+      35,
+      770,
+      67
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     565,
+     70,
+     776,
+     307
+    ],
+    "ko": "부처님께서는 말씀을 이어\n그녀의 지난 승리를 지금의\n해탈과 연결하셨습니다.\n\n“싸움터에서 천 명씩 천 번\n사람들을 이긴다 해도,\n자기 하나를 이기는 이,\n그가 참으로 가장 뛰어난\n승리자이다.”\n(법구경 103)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      555,
+      70,
+      770,
+      197
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-03-Kundalakesi-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     30,
+     560,
+     72
+    ],
+    "ko": "맺음말",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      320,
+      34,
+      480,
+      70
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     184,
+     78,
+     616,
+     179
+    ],
+    "ko": "꾼달라께시의 이야기는 살아남는 데는 기지가 필요하지만\n해탈에는 지혜가 필요하다는 것을 가르쳐 줍니다.\n천 가지 이론을 안다 해도, 평화는 오직\n자기를 이기는 데서 옵니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      211,
+      86,
+      589,
+      170
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

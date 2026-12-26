@@ -1,0 +1,801 @@
+[
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     32,
+     480,
+     77
+    ],
+    "ko": "나무껍질을 입은 사나이",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      37,
+      35,
+      272,
+      77
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     82,
+     570,
+     181
+    ],
+    "ko": "난파에서 홀로 살아남은 한 남자가 숩빠라까 바닷가에 닿았습니다.\n옷이 없던 그는 나무껍질로 몸을 감쌌습니다. 사람들은 그의 극심한\n고행을 보고 거룩한 사람, 곧 아라한으로 받들었습니다. 그의 이름은\n나무껍질 옷을 입은 바히야, 곧 ‘바히야 다루찌리야’가 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      37,
+      80,
+      501,
+      155
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     533,
+     42,
+     780,
+     88
+    ],
+    "ko": "잘못 알려진 성자",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      530,
+      45,
+      762,
+      85
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     533,
+     117,
+     780,
+     402
+    ],
+    "ko": "사람들의 칭송을 믿은 바히야는\n스스로도 이렇게 생각했습니다.\n\n‘나는 혹시 이 세상의\n아라한이나, 아라한과에 이르는\n길에 들어선 이들 가운데\n한 사람이 아닐까?’\n\n그가 받는 이득과 공경은\n그의 겉모습에 달려 있었고,\n그는 그 역할을 계속했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      530,
+      125,
+      778,
+      371
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     21,
+     680,
+     66
+    ],
+    "ko": "다른 세계에서 온 목소리",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      216,
+      22,
+      584,
+      64
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     134,
+     90,
+     416,
+     214
+    ],
+    "ko": "전생의 혈육이었던 한 천신이\n바히야의 착각을 보았습니다.\n벗이 그릇된 견해 속에서 파멸할까\n염려한 천신은 모습을 나타내어\n밤을 가르는 목소리로 말했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      134,
+      94,
+      389,
+      226
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     43,
+     560,
+     90
+    ],
+    "ko": "참된 스승께 가는 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      37,
+      45,
+      469,
+      91
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     120,
+     349,
+     379
+    ],
+    "ko": "“바히야여, 그대는 아라한이\n아니며, 아라한과에 이르는\n길에 들어서지도 않았소.\n\n북쪽에 사왓티라는 도시가 있소.\n그곳에 세존이시며 아라한이시며\n정등각자이신 분께서\n머물고 계신다오.\n그분께서 아라한과의 진리를\n가르치신다오.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      37,
+      122,
+      338,
+      376
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     552,
+     21,
+     780,
+     90
+    ],
+    "ko": "하룻밤에 달려간\n백이십 요자나",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      517,
+      22,
+      774,
+      85
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     93,
+     107,
+     376,
+     250
+    ],
+    "ko": "뼛속까지 흔들린 바히야는\n곧바로 숩빠라까를 떠났습니다.\n백이십 요자나의 길을\n천신의 힘과 마음속 큰 동요에\n떠밀려 단 하룻밤에 갔습니다.\n멈추지도 쉬지도 않았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      90,
+      133,
+      318,
+      198
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     30,
+     560,
+     75
+    ],
+    "ko": "사왓티에서의 만남",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      37,
+      32,
+      406,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     477,
+     139,
+     780,
+     347
+    ],
+    "ko": "새벽에 도착한 바히야는 탁발하시는\n부처님을 뵈었습니다. 벅찬 마음에\n그는 부처님의 발아래 엎드렸습니다.\n\n그가 간청했습니다. “세존이시여,\n저에게 담마를 설해 주십시오.\n그것이 오래도록 저의 이익과\n구원에 도움이 되게 하십시오.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      472,
+      146,
+      766,
+      338
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     552,
+     29,
+     780,
+     78
+    ],
+    "ko": "알맞지 않은 때",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      461,
+      29,
+      763,
+      78
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     101,
+     331,
+     389
+    ],
+    "ko": "스승께서는 그를 물리치셨습니다.\n“바히야여, 알맞은 때가 아니다.\n나는 탁발하러 집들 사이에\n들어와 있다.”\n두 번째에도 거절하셨습니다.\n\n부처님께서는 바히야의 마음이\n기쁨으로 너무 들뜨고 몸은\n먼 길에 너무 지쳐, 아직 담마를\n이해할 수 없음을 보셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      37,
+      104,
+      317,
+      384
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     592,
+     32,
+     780,
+     77
+    ],
+    "ko": "괴로움의 끝",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      437,
+      32,
+      763,
+      78
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     429,
+     99,
+     776,
+     387
+    ],
+    "ko": "바히야가 세 번째로 간청하자,\n스승께서는 걸음을 멈추고 가르치셨습니다.\n\n“그러므로 바히야여, 이렇게 배워야 한다.\n볼 때는 봄만 있어야 하고,\n들을 때는 들음만 있어야 하며,\n생각할 때는 생각함만 있어야 한다.\n\n그대가 여기에 없으므로, 그대는\n이 세상에도, 저 세상에도, 그 사이에도 없다.\n이것만이 괴로움의 끝이다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      426,
+      104,
+      765,
+      384
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     544,
+     38,
+     780,
+     83
+    ],
+    "ko": "한순간의 해탈",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      389,
+      40,
+      763,
+      83
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     112,
+     349,
+     392
+    ],
+    "ko": "이 말씀을 듣는 동안\n바히야의 마음은 순식간에\n깨끗해졌습니다. 그는 모든\n번뇌를 떨쳐 버리고 무애해와\n함께 아라한과를 얻었습니다.\n그는 곧바로 스승께 출가하여\n비구가 되기를 청했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      37,
+      114,
+      339,
+      389
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     35,
+     768,
+     82
+    ],
+    "ko": "발우와 가사, 그리고 갑작스러운 죽음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      37,
+      37,
+      498,
+      82
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     520,
+     117,
+     780,
+     398
+    ],
+    "ko": "부처님께서는 바히야에게\n먼저 발우와 가사를\n구하라고 하셨습니다.\n\n바히야가 그것을 찾고 있을 때,\n암소의 모습을 한 약키니가\n그를 들이받아\n목숨을 빼앗았습니다.\n이미 해탈을 이루었기에,\n그의 마지막 숨은\n평화로웠습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      515,
+      128,
+      765,
+      390
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     38,
+     512,
+     85
+    ],
+    "ko": "빨리 깨닫는 이 가운데 으뜸",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      37,
+      40,
+      477,
+      86
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     538,
+     19,
+     780,
+     214
+    ],
+    "ko": "바히야의 시신을 보신\n부처님께서는 제자들에게\n유해 위에 탑을 세우라고\n이르셨습니다. 그러고는\n대중에게 선언하셨습니다.\n\n“비구들이여, 진리를 빨리 깨닫는\n나의 제자들 가운데 으뜸은\n바히야 다루찌리야이다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      534,
+      43,
+      760,
+      200
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     24,
+     720,
+     69
+    ],
+    "ko": "그토록 적은 말씀으로 어떻게?",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      37,
+      26,
+      475,
+      69
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     365,
+     768,
+     443
+    ],
+    "ko": "비구들은 의아했습니다. “세존이시여, 바히야는 세존께서 길거리에 서서 설하신 가르침으로\n아라한과를 얻었습니다. 그 법문은 매우 짧지 않았습니까?\n그토록 적게 듣고서 어떻게 그런 특별한 경지를 이룰 수 있었습니까?”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      42,
+      373,
+      760,
+      438
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     40,
+     680,
+     85
+    ],
+    "ko": "게송 한 구절",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      258,
+      43,
+      541,
+      83
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     67,
+     157,
+     320,
+     293
+    ],
+    "ko": "스승께서 대답하셨습니다.\n“비구들이여, 나의 담마를\n적다거나 많다고 재지 마라.\n진리를 담은\n게송 한 구절이 더 낫다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      66,
+      163,
+      307,
+      270
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     38,
+     680,
+     85
+    ],
+    "ko": "듣고서 고요해지는 구절",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      144,
+      42,
+      656,
+      83
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     184,
+     600,
+     320
+    ],
+    "ko": "뜻 없는 구절로 이루어진\n게송이 천이라 해도,\n듣고서 고요해지는\n게송 한 구절이 더 낫다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      195,
+      192,
+      605,
+      312
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-02-Bahiya-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     38,
+     680,
+     83
+    ],
+    "ko": "준비된 구도자",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      213,
+      42,
+      587,
+      82
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     326,
+     744,
+     408
+    ],
+    "ko": "바히야의 여정이 곧 그의 준비였습니다. 평생의 정진, 깨어진 착각,\n간절하고 한결같은 구도가 그를 준비시켰습니다. 때가 오자\n게송 하나만으로 괴로움을 끄고 궁극의 평화를 실현했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      64,
+      331,
+      739,
+      402
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
