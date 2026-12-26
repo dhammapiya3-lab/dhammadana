@@ -294,16 +294,23 @@
     chGo(); addEventListener('hashchange', chGo);
   }
   // 🔊 한국어 소리 — 기기에 든 한국어 음성으로 (운영자 요청 2026-12-19, 「법문집으로 배우는 한국어」). 음성 읽기를 못 하는 기기면 단추를 숨긴 채 둠
+  // 소리가 나지 않으면(한국어 음성이 없는 기기) 까닭을 한 줄로 알림 (이용자 의견 2026-12-26)
+  let sayN = 0, noVT = 0, noVE = null;
+  const noVoiceMsg = () => { if (!LRT.rd_novoice) return; if (!noVE) { noVE = document.createElement('div'); noVE.className = 'my-toast'; noVE.setAttribute('role', 'status'); document.documentElement.append(noVE); } document.querySelectorAll('.my-toast.on').forEach(x => x.classList.remove('on')); noVE.textContent = LRT.rd_novoice; noVE.classList.add('on'); clearTimeout(noVT); noVT = setTimeout(() => noVE.classList.remove('on'), 9000); };
+  const sayKo = t => {
+    const ss = window.speechSynthesis, my = ++sayN; ss.cancel(); const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) return noVoiceMsg();
+    const u = new SpeechSynthesisUtterance(t), t0 = performance.now(); u.lang = 'ko-KR'; u.rate = 0.85; if (v) u.voice = v;
+    u.onend = () => { if (my === sayN && performance.now() - t0 < 80) noVoiceMsg(); }; u.onerror = e => { if (my === sayN && !/^(canceled|interrupted)$/.test(e.error || '')) noVoiceMsg(); };
+    ss.speak(u);
+  };
   const says = document.querySelectorAll('.tl-say');
   if (says.length && 'speechSynthesis' in window) {
-    const speak = t => { const ss = window.speechSynthesis; ss.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.85; const v = ss.getVoices().find(x => /^ko/i.test(x.lang)); if (v) u.voice = v; ss.speak(u); };
-    says.forEach(b => { b.hidden = false; b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); speak(b.dataset.say); }); });
+    says.forEach(b => { b.hidden = false; b.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); sayKo(b.dataset.say); }); });
   }
   // 「경전으로 배우는 한국어」 과 화면의 🔊 (kmbook.js .km-say) — 교재를 화면에서 다시 그려도 되게 문서 전체에서 받음 (운영자 요청 2026-12-20)
   if ('speechSynthesis' in window) {
     document.documentElement.classList.add('can-say');
-    const speakK = t => { const ss = window.speechSynthesis; ss.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'ko-KR'; u.rate = 0.85; const v = ss.getVoices().find(x => /^ko/i.test(x.lang)); if (v) u.voice = v; ss.speak(u); };
-    document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.km-say'); if (!b) return; e.preventDefault(); e.stopPropagation(); speakK(b.dataset.say.replace(/\n/g, ' ')); });
+    document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.km-say'); if (!b) return; e.preventDefault(); e.stopPropagation(); sayKo(b.dataset.say.replace(/\n/g, ' ')); });
   }
   // ── 이어서 배우기 (운영자 요청 2026-12-24) ── 다섯 곳(법문집·경전으로 배우는 한국어, 한국어 강의·교재, 책 읽기) 화면의 <main data-lr> 가 교재·과 이름을 알려 줌.
   // 적는 때: 화면을 만진 뒤(넘기기·누르기·키) 1.2초, 또는 새로 연 화면에 5초 넘게 있을 때, 화면을 떠날 때. 주소 끝 ?r=1 로 열면 적어 둔 곳으로.
@@ -724,11 +731,11 @@
       };
       const say = auto => {
         const p = Q[qi], my = ++seq; if (!p) return fin();
-        const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { toast(LRT.rd_novoice); return shut(); }
+        const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { noVoiceMsg(); return shut(); }
         const u = utt = new SpeechSynthesisUtterance(p.t); u.lang = 'ko-KR'; u.rate = +rate(); if (v) u.voice = v;
-        let ok = false; const t0 = performance.now(), blocked = () => { pause(); toast(LRT.rd_press); }; u.onstart = () => { ok = true; };
+        let ok = false; const t0 = performance.now(), blocked = () => { pause(); if (auto || v) toast(LRT.rd_press); else noVoiceMsg(); }; u.onstart = () => { ok = true; };
         u.onend = () => { if (my !== seq) return; if (!ok && performance.now() - t0 < 80) return blocked(); qi++; say(); };   // 소리를 막은 브라우저는 오류 없이 바로 '끝남'만 알림 — 줄줄이 넘어가지 않게
-        u.onerror = e => { if (my !== seq || /^(canceled|interrupted)$/.test(e.error || '')) return; if (/language|voice/.test(e.error || '')) toast(LRT.rd_novoice); if (e.error === 'not-allowed') blocked(); else pause(); };
+        u.onerror = e => { if (my !== seq || /^(canceled|interrupted)$/.test(e.error || '')) return; if (/language|voice|synthesis/.test(e.error || '')) noVoiceMsg(); if (e.error === 'not-allowed') blocked(); else pause(); };
         if (auto) setTimeout(() => { if (!ok && my === seq) blocked(); }, 2500);
         mark(p.r); follow(p.r, auto); ss.speak(u);
       };
