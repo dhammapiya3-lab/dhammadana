@@ -1,42 +1,29 @@
-받아 둔 원본 484장을 보관함에 넣음
+받아 둔 원본 720장을 보관함에 넣음
 새 그림책: 올린 그림 0 장
 R2 에 올림: 53 개 / 한글판 이야기 667 편
 글로 보기: 667 이야기
-사이트에 냄 (1번째)
+사이트: 바뀐 것 없음
 도중 저장: 바뀐 것 없음
-그릴 이야기 1편, 30편씩
-Dhammapada 08-03 15 장
+그릴 이야기 4편, 30편씩
+Dhammapada 08-05 13 장
+Dhammapada 08-06 10 장
+Dhammapada 08-07 13 장
+Dipa-Ma 04-To-the-Edge-and-Beyond 12 장
 자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 83 개 / 한글판 이야기 667 편
-공개 주소 확인: 200 663292바이트
-글로 보기: 667 이야기
+R2 에 올림: 149 개 / 한글판 이야기 670 편
+공개 주소 확인: 200 419234바이트
+글로 보기: 670 이야기
 사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 1/1편
-== 묶음 끝: 1/1편, 4분 지남
-이야기 Dhammapada/08-03 {'pdf': 10146009, 'zip': 9862155, 'n': 15}
-책 Dhammapada {'pdf': 652229695, 'pdfs': 86510815, 'zip': 651600179, 'stories': 84, 'n': 1167}
-내려받기 파일: 2 묶음 새로 만듦
-글로 보기: 667 이야기
+도중 저장함 (1번째): 작업 기록: 그림 4/4편
+== 묶음 끝: 4/4편, 4분 지남
+이야기 Dhammapada/08-05 {'pdf': 8840351, 'zip': 8552086, 'n': 13}
+이야기 Dhammapada/08-06 {'pdf': 7456888, 'zip': 7175394, 'n': 10}
+이야기 Dhammapada/08-07 {'pdf': 8799632, 'zip': 8513699, 'n': 13}
+책 Dhammapada {'pdf': 676483564, 'pdfs': 89712946, 'zip': 675843355, 'stories': 87, 'n': 1203}
+이야기 Dipa-Ma/04-To-the-Edge-and-Beyond {'pdf': 17301283, 'zip': 17031635, 'n': 12}
+책 Dipa-Ma {'pdf': 204550036, 'pdfs': 18339930, 'zip': 204245073, 'stories': 13, 'n': 152}
+내려받기 파일: 6 묶음 새로 만듦
+글로 보기: 670 이야기
 사이트에 냄 (1번째)
 도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 16분 지남. 그리기 실패 0편
-18-Verses-2
-08-Light-of-Asia
-04-Kalavaliya-the-Treasurer
-34-Woodpecker
-20-The-Brahmin-Soma
-29-30-Escape-from-Samsara
-13-11
-08-Last-Years
-5-The-Complete-Emancipation-of-the-Elders
-22-Vasabha-to-Mahasena
-SL-11-The-Great-Shrine
-08-10-Three-Countries
-050-The-Kings-Stratagem
-21-Passing
-10-Nakulapitu
-39-Relics-Transformed
-12-A-Life-Expired
-13-The-Legacy-Continues
-10-Equanimity
-22-Nature-Lessons
+== 내려받기 파일 끝: 19분 지남. 그리기 실패 0편
