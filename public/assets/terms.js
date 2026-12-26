@@ -104,6 +104,68 @@
     if (window.ddTermsTbChanged) window.ddTermsTbChanged();
   }
 
+  /* ── 전체 복사 · 공유 · 업데이트한 날 (운영자 요청 2026-12-26) ──
+     전체 복사: 접어 둔 칸까지 설명 전부를 글로(함께 보기는 이름만), 끝에 업데이트한 날·출처·주소. 공유: 용어 + 쉬운 설명 + 주소.
+     주소는 번호(#t12)가 아니라 id(#id=) — 번호는 사전을 올릴 때마다 바뀔 수 있음. 다른 사이트(그림책)에서는 단추를 보이지 않음(B) */
+  const dayKo = d => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(d || ''); return m ? `${m[1]}년 ${+m[2]}월 ${+m[3]}일` : ''; };
+  const linkOf = e => 'https://dhammadana.kr/terms/#id=' + encodeURIComponent(e.id);
+  const headTxt = e => `${e.hd || e.ko}${e.gl ? `(${e.gl})` : ''}` + (e.pali || e.orig ? ` — ${[e.orig, e.pali && (e.orig ? '빠알리 어원 ' : '') + e.pali + (e.say ? ` (${e.say})` : '')].filter(Boolean).join(' · ')}` : '');
+  function textOf(e) {
+    const fl = e.fl || {}, out = [], uq = t => String(t || '').replace(/^"|"$/g, '');
+    const sec = (h, L) => { L = L.filter(Boolean); if (L.length) out.push(`[${h}]\n${L.join('\n')}`); };
+    const bs = b => [`“${uq(b.t)}”`, b.pi, b.src && `— ${b.src}`].filter(Boolean).join('\n');
+    const gap = L => L.map((x, i) => (i ? '\n' : '') + x);   // 근거끼리는 한 줄 띄움
+    out.push([headTxt(e), e.kind,
+      (e.forms || []).length && `책 속 표기: ${e.forms.map(f => fl[f] || f).join(' · ')}${e.n ? ` — 도서관 책 ${num(e.n)}회${e.nb ? ` · ${e.nb}권` : ''}` : ''}`,
+      (e.alt || []).length && `참고 번역어: ${e.alt.join(' · ')}`, (e.tlf || []).length && `책 속 음역: ${e.tlf.join(' · ')}`,
+      (e.sbe || []).length && `원작 영어 그림책의 번역어: ${e.sbe.join(' · ')}`, (e.pv || []).length && `다른 빠알리 표기: ${e.pv.join(' · ')}`,
+      ...(e.homl || []).map(h => `같은 표기, 다른 원어 — ‘${h.w}’: ${h.all.map(x => `${h.w}${x.no} ${x.pali}${x.id === e.id ? ' (이 용어)' : x.ko && x.ko !== h.w ? ` · ${x.ko}` : ''}`).join(' / ')}`)].filter(Boolean).join('\n'));
+    if (e.easy) out.push(e.easy);
+    (e.img || []).forEach(m => { const c = [m.cap, m.credit].filter(Boolean).join(' — '); if (c) out.push(`[그림] ${c}`); });
+    sec('낱말 뜻', [e.word]);
+    if (e.modern) { sec(`원전 근거 없음 — ${/^(후대 (인물|문헌)|테라와다 밖 문헌)$/.test(e.kind || '') ? e.kind : '현대 이름'}${(e.bk || []).length ? ' · 도서관 책 속 설명' : ''}`, (e.bk || []).length ? gap(e.bk.map(bs)) : ['빠알리 원전에는 나오지 않습니다.']); sec('관련 빠알리 원전 (6차 결집본 — 이 이름 자체는 없음)', gap((e.basis || []).map(bs))); }
+    else sec('기준 문헌 (빠알리 원전 — 6차 결집본)', gap((e.basis || []).map(bs)));
+    sec('비슷한 빠알리 말과 다른 점', gap(Object.entries(e.pvn || {}).map(([w, x]) => [`${w} — ${x.note}`, ...(x.basis || []).map(bs)].join('\n'))));
+    const more = e.more || [];
+    sec(`더 자세히 — 뜻이 ${more.length}가지`, more.map((m, i) => [`${i + 1}. ${m}`, (e.more_src || [])[i] && e.more_src[i].length && `   근거: ${e.more_src[i].join(' / ')}`, (e.more_ref || [])[i] && `   참고: ${e.more_ref[i]}`].filter(Boolean).join('\n')));
+    sec('미얀마 글자 빠알리 표기', [(e.mp || []).map(x => Array.isArray(x) ? x[0] : x).join(' · ')]);
+    sec('원서의 영어·미얀마어 낱말 (숫자는 짝지은 문장 수)', (e.oeq || []).map(([f, en, my]) => `${fl[f] || f}: ${[...en.map(x => `${x[0]} ${num(x[1])}`), ...my.map(x => `${x[0]}${x[3] && x[2] ? ` (${x[3]})` : ''} ${num(x[1])}`)].join(' · ')}`));
+    sec('참고 자료', (e.ref || []).map(r => `· ${r}`));
+    sec('함께 보기', [(e.see || []).map(s => s.label).join(' · ')]);
+    out.push([e.upd && `마지막 업데이트: ${dayKo(e.upd)}`, '출처: 법보시 도서관 불교 용어 사전 (CC BY-NC-SA 4.0)', linkOf(e)].filter(Boolean).join('\n'));
+    return out.join('\n\n');
+  }
+  const shareTxt = e => `${headTxt(e)}\n\n${e.easy || ''}\n\n— 법보시 도서관 불교 용어 사전`;
+  function copyT(t, msg) {
+    const no = () => H.toast('복사하지 못했습니다. 글을 길게 눌러 직접 복사해 주세요');
+    const old = () => { const f = document.activeElement, ta = document.createElement('textarea'); ta.value = t; ta.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); if (f && f.focus) f.focus({ preventScroll: true }); ok ? H.toast(msg) : no(); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(() => H.toast(msg), old); else old();
+  }
+  const entOf = async id => { await load(); const x = BYID.get(id); if (!x) throw new Error('gone'); return getE(x.i); };
+  const copyAll = id => entOf(id).then(e => copyT(textOf(e), `‘${e.hd || e.ko}’ 설명 전체를 복사했습니다`)).catch(() => H.toast('용어 설명을 불러오지 못했습니다'));
+  function shareBox(btn) {
+    const card = btn.closest('.t-card'), old = card.querySelector(':scope > .t-share');
+    if (old) { old.remove(); btn.setAttribute('aria-expanded', 'false'); return; }
+    const d = document.createElement('div'); d.className = 't-share'; d.setAttribute('role', 'group'); d.setAttribute('aria-label', '용어 설명 공유하기');
+    d.innerHTML = `<div class="share-btns">${navigator.share ? '<button type="button" class="sh-main" data-tsh="app">📱 카카오톡·문자 등 앱으로 보내기</button>' : ''}${[['kakao', '카카오톡'], ['band', '네이버 밴드'], ['x', 'X(트위터)'], ['fb', '페이스북'], ['mail', '이메일'], ['link', '주소만 복사']].map(([k, v]) => `<button type="button" data-tsh="${k}">${v}</button>`).join('')}</div><p class="muted small">용어와 쉬운 설명, 이 설명으로 바로 오는 주소를 보냅니다.</p>`;
+    d.addEventListener('keydown', ev => { if (ev.key === 'Escape') { ev.stopPropagation(); shareBox(btn); btn.focus(); } });
+    card.querySelector(':scope > .t-head').after(d); btn.setAttribute('aria-expanded', 'true'); if (H.kakaoPre) H.kakaoPre();
+    d.querySelector('button').focus({ preventScroll: true }); d.scrollIntoView({ block: 'nearest' });
+  }
+  async function shareTo(k, id) {
+    let e; try { e = await entOf(id); } catch (x) { H.toast('용어 설명을 불러오지 못했습니다'); return; }
+    const url = linkOf(e), t = shareTxt(e), full = `${t}\n${url}`, open = u => window.open(u, '_blank', 'noopener,width=620,height=640');
+    const cut = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
+    if (k === 'app' || (k === 'kakao' && navigator.share && matchMedia('(pointer: coarse)').matches)) { try { await navigator.share({ title: `${e.hd || e.ko} — 불교 용어 사전`, text: t, url }); } catch (x) {} return; }
+    if (k === 'kakao') { if (H.kakao && H.kakao(cut(t, 200), url, '용어 설명 보기')) { if (t.length > 200) H.toast('카카오톡은 200자까지만 보낼 수 있어 앞부분만 보냈습니다. 나머지는 주소를 누르면 볼 수 있습니다'); return; } copyT(full, '복사했습니다. 카카오톡 대화창에 붙여넣기(Ctrl+V) 하세요'); return; }
+    if (k === 'band') return open(`https://band.us/plugin/share?body=${encodeURIComponent(full)}&route=${encodeURIComponent('dhammadana.kr')}`);
+    if (k === 'x') return open(`https://x.com/intent/post?text=${encodeURIComponent(cut(`${headTxt(e)}\n\n${e.easy || ''}`, 120))}&url=${encodeURIComponent(url)}`);
+    if (k === 'fb') { copyT(full, '글과 주소를 복사했습니다. 페이스북 글쓰기 칸에 붙여넣기 하세요'); return open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`); }
+    if (k === 'mail') { location.href = `mailto:?subject=${encodeURIComponent(`‘${e.hd || e.ko}’ — 불교 용어 사전`)}&body=${encodeURIComponent(full)}`; return; }
+    if (k === 'copy') return copyT(full, '쉬운 설명과 주소를 복사했습니다. 보낼 곳에 붙여넣기 하세요');
+    if (k === 'link') copyT(url, '이 설명의 주소를 복사했습니다');
+  }
+
   /* ── 카드 ── */
   function card(e, lv = 0) {
     const L = lang(e), fl = e.fl || {};
@@ -119,15 +181,16 @@
     const oeq = e.oeq && e.oeq.length ? `<details class="t-more t-oeq"><summary>원서의 영어·미얀마어 낱말 — 표기 ${e.oeq.length}가지</summary><p class="t-msrc">원서 대조가 있는 책과 본문에 원문이 함께 실린 책에서 이 표기가 든 한국어 문장과 짝지은 원서 문장에 함께 나온 낱말입니다. 숫자는 짝지은 문장 수, 기울인 글씨는 원서에 그대로 쓴 빠알리어입니다.</p><ul>${e.oeq.map(([f, en, my]) => `<li><b>${esc(fl[f] || f)}</b>${en.length ? ` <span class="t-ol">영어</span> ${en.map(x => `<span class="t-ow${x[2] ? ' t-opi' : ''}" lang="${x[2] ? 'pi' : 'en'}">${esc(x[0])}</span><span class="t-on">${x[1].toLocaleString()}</span>`).join(' · ')}` : ''}${my.length ? ` <span class="t-ol">미얀마어</span> ${my.map(x => `<span class="t-ow" lang="my">${esc(x[0])}</span>${x[3] && x[2] ? ` <span class="t-on" lang="pi">(${esc(x[3])})</span>` : ''}<span class="t-on">${x[1].toLocaleString()}</span>`).join(' · ')}` : ''}</li>`).join('')}</ul></details>` : '';
     const ref = e.ref && e.ref.length ? `<div class="t-sec"><h4>참고 자료</h4><ul class="t-ref">${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul></div>` : '';
     const see = e.see && e.see.length && lv < 3 ? `<div class="t-sec"><h4>함께 보기 <span class="muted small">— 누르면 바로 아래에 펼쳐집니다</span></h4><div class="t-see">${e.see.map(s => `<button type="button" aria-expanded="false" data-tsee="${esc(s.id || '')}">${esc(s.label)}</button>`).join('')}</div><div class="t-subs"></div></div>` : '';
+    const upd = dayKo(e.upd) ? `<p class="t-upd"${B ? ' style="font-size:12px"' : ''}>마지막 업데이트: <time datetime="${esc(e.upd)}">${dayKo(e.upd)}</time></p>` : '';
     const H4 = lv ? 'h4' : 'h3';
-    return `<article class="t-card" data-tid="${esc(e.id)}"><div class="t-head"><${H4} class="t-hd" tabindex="-1">${esc(e.hd || e.ko)}${e.gl ? `<span class="t-gl">(${esc(e.gl)})</span>` : ''}${e.kind ? `<span class="t-kind">${esc(e.kind)}</span>` : ''}</${H4}><button type="button" class="t-tbm" data-tbm="${esc(e.id)}" aria-pressed="${tbHas(e.id)}" aria-label="${esc(e.hd || e.ko)} 용어 책갈피">${tbHas(e.id) ? '★ 책갈피됨' : '☆ 책갈피'}</button></div>
+    return `<article class="t-card" data-tid="${esc(e.id)}"><div class="t-head"><${H4} class="t-hd" tabindex="-1">${esc(e.hd || e.ko)}${e.gl ? `<span class="t-gl">(${esc(e.gl)})</span>` : ''}${e.kind ? `<span class="t-kind">${esc(e.kind)}</span>` : ''}</${H4}><div class="t-acts"><button type="button" class="t-tbm" data-tbm="${esc(e.id)}" aria-pressed="${tbHas(e.id)}" aria-label="${esc(e.hd || e.ko)} 용어 책갈피">${tbHas(e.id) ? '★ 책갈피됨' : '☆ 책갈피'}</button>${B ? '' : `<button type="button" class="t-act" data-tcopy="${esc(e.id)}" aria-label="전체 복사, ${esc(e.hd || e.ko)} 설명">📋 전체 복사</button><button type="button" class="t-act" data-tshare="${esc(e.id)}" aria-expanded="false" aria-label="공유, ${esc(e.hd || e.ko)} 설명">📤 공유</button>`}</div></div>
 <div class="t-pl">${e.orig ? `<span lang="${L}">${esc(e.orig)}</span>${e.pali ? ' · 빠알리 어원 ' : ''}` : ''}${e.pali ? `<span class="pi" lang="pi" aria-hidden="true">${esc(e.pali)}</span> <span class="sr">빠알리어 </span>${e.say ? `<span class="muted">(${esc(e.say)})</span>` : ''}` : ''}</div>
 <div class="t-forms muted">책 속 표기: ${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ')}${e.n ? ` — 도서관 책 ${num(e.n)}회${e.nb ? ` · ${e.nb}권` : ''}` : ''}</div>${e.alt && e.alt.length ? `<div class="t-alt muted">참고 번역어: ${e.alt.map(esc).join(' · ')}</div>` : ''}${e.tlf && e.tlf.length ? `<div class="t-tlf muted">책 속 음역: ${e.tlf.map(esc).join(' · ')}</div>` : ''}${e.sbe && e.sbe.length ? `<div class="t-sbe muted">원작 영어 그림책의 번역어: <span lang="en">${e.sbe.map(esc).join(' · ')}</span></div>` : ''}${e.pv && e.pv.length ? `<div class="t-pv muted">다른 빠알리 표기: <span class="pi">${e.pv.map(x => P(x)).join(' · ')}</span></div>` : ''}${hom}
 <p class="t-easy">${P(e.easy)}</p>
 ${(e.img || []).map(m => `<figure class="t-fig"><a href="${esc(U(m.src))}" target="_blank" rel="noopener"><img src="${esc(U(m.src))}" alt="${esc(m.alt || '')}" loading="lazy"${m.w ? ` width="${m.w}" height="${m.h}"` : ''}></a><figcaption>${m.cap ? `<span class="t-fcap">${P(m.cap)}</span>` : ''}${m.credit ? `<span class="t-fcr">${P(m.credit)}</span>` : ''}</figcaption></figure>`).join('')}
 ${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${P(e.word)}</div></div>` : ''}
 ${e.modern ? `<div class="t-sec"><h4>원전 근거 없음 <span class="muted small">— ${esc(/^(후대 (인물|문헌)|테라와다 밖 문헌)$/.test(e.kind || '') ? e.kind : '현대 이름')}${(e.bk || []).length ? ' · 도서관 책 속 설명' : ''}</span></h4><div class="t-basis">${(e.bk || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(b.t)}</q></p><p class="t-src"><cite>${esc(b.src)}</cite></p></div>`).join('')}</div></div>${(e.basis || []).length ? `<div class="t-sec"><h4>관련 빠알리 원전 <span class="muted small">(6차 결집본 — 이 이름 자체는 없음)</span></h4><div class="t-basis">${basis}</div></div>` : ''}` : `<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>`}${pvn ? `<div class="t-sec"><h4>비슷한 빠알리 말과 다른 점</h4><div class="t-basis">${pvn}</div></div>` : ''}
-${more}${mpl}${oeq}${ref}${see}</article>`;
+${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
   }
   const cardFor = (i, lv) => Promise.all([getE(i), H.lex().catch(() => {})]).then(([e]) => card(e, lv));
 
@@ -173,6 +236,9 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
     const go = ev.target.closest('[data-tgo]');
     if (go) { ev.preventDefault(); const box = go.closest('.t-pop') || document, el = box.querySelector('#tc-' + go.dataset.tgo); if (el) { el.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); el.focus({ preventScroll: true }); } return; }
     const tb = ev.target.closest('[data-tbm]'); if (tb) { ev.preventDefault(); tbToggle(tb.dataset.tbm); return; }
+    const cp = ev.target.closest('[data-tcopy]'); if (cp) { ev.preventDefault(); copyAll(cp.dataset.tcopy); return; }
+    const sh = ev.target.closest('[data-tshare]'); if (sh) { ev.preventDefault(); shareBox(sh); return; }
+    const st = ev.target.closest('[data-tsh]'); if (st) { ev.preventDefault(); shareTo(st.dataset.tsh, st.closest('.t-card').dataset.tid); return; }
     const sb = ev.target.closest('[data-tsee]');
     if (sb) {
       ev.preventDefault(); const sec = sb.closest('.t-sec'), subs = sec.querySelector('.t-subs'), id = sb.dataset.tsee;
@@ -410,5 +476,5 @@ ${more}${mpl}${oeq}${ref}${see}</article>`;
   }
   const listFor = ids => load().then(() => ids.map(id => BYID.get(id)).filter(Boolean));
 
-  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, searchDesc, listFor, card, fold, srcSay, getE };
+  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, searchDesc, listFor, card, fold, srcSay, getE, copyAll, shareTo, dayKo };
 })();

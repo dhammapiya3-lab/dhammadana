@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { paliKo } from '../public/assets/aiprompt.js';
+import { readDates, dateOf, kstDay } from './terms_dates.mjs';
 // 빠알리 낱말(표제·다른 빠알리 표기·다른 점 칸의 말)마다 음역 규칙(aiprompt.js paliKo)대로 만든 한글 소리 — 찾기에만 씀
 // (운영자 요청 2026-12-19 '나라까라고 찾아도 찾을 수 있어야지' — 화면 찾기·MCP 모두)
 export function skOf(e) {
@@ -36,6 +37,8 @@ export function writeTermsData({ OUT, C }) {
   const ids = new Set(L.map(e => e.id)); for (const k of Object.keys(SO)) if (!k.startsWith('_') && !ids.has(k)) console.warn(`[용어 사전] terms-searchonly.json: '${k}' 는 없는 용어 id`);
   const own = new Map(); L.forEach((e, i) => { for (const f of [...(e.forms || []), String(e.ko || '').split(' · ')[0]]) if (f && !own.has(f)) own.set(f, i); });
   const nnOf = new Map(); for (const [f, a] of Object.entries(NN)) { if (f.startsWith('_')) continue; const i = own.get(f); if (i == null) { console.warn(`[용어 사전] terms-notnext.json: '${f}' 는 어느 용어의 표기도 아님`); continue; } (nnOf.get(i) || nnOf.set(i, {}).get(i))[f] = a; }
+  // 용어마다 설명이 마지막으로 바뀐 날(upd) — content/terms-dates.json, 아직 적히지 않은 고침은 오늘 (운영자 요청 2026-12-26, tools/terms_dates.mjs)
+  const DT = readDates(C('terms-dates.json')), today = kstDay(Date.now());
   const idx = L.map((e, i) => {
     const o = { i, id: e.id, hd: e.hd || e.ko, ko: e.ko, pali: e.pali, say: e.say, forms: e.forms || [] };
     if (nnOf.has(i)) o.nn = nnOf.get(i);
@@ -58,7 +61,7 @@ export function writeTermsData({ OUT, C }) {
     if (e.sbe && e.sbe.length) { const en = new Map(o.en || []); for (const w of e.sbe) if (!en.has(w)) en.set(w, 0); o.en = [...en]; }
     // 미얀마 글자로 적은 빠알리 표기(mp) — 미얀마어로 찾기에 넣음, 횟수 없음 (운영자 요청 2026-12-19)
     if (e.mp && e.mp.length) o.mp = e.mp.map(x => Array.isArray(x) ? x[0] : x);
-    fs.writeFileSync(path.join(ed, i + '.json'), JSON.stringify({ ...e, i, ...(SB[e.id] ? { sb: 1 } : {}) }));
+    fs.writeFileSync(path.join(ed, i + '.json'), JSON.stringify({ ...e, i, upd: dateOf(DT, e, today), ...(SB[e.id] ? { sb: 1 } : {}) }));
     return o;
   });
   const s = JSON.stringify(idx); fs.writeFileSync(path.join(dir, 'idx.json'), s);

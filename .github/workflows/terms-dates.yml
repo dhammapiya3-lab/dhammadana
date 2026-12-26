@@ -1,0 +1,30 @@
+# 불교 용어 사전 — 용어마다 '마지막 업데이트' 날 (운영자 요청 2026-12-26)
+# content/terms.json 이 main 에 올라오면 tools/terms_dates.mjs 가 설명이 실제로 바뀐 용어만 content/terms-dates.json 에 날짜를 새로 적어 올림.
+# 책 속 표기·횟수처럼 설명이 아닌 값만 바뀌었으면 아무것도 올리지 않음. 손으로 돌리기: Actions → terms-dates → Run workflow.
+name: terms-dates
+on:
+  push:
+    branches: [main]
+    paths: [content/terms.json, tools/terms_dates.mjs]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: terms-dates, cancel-in-progress: false }
+jobs:
+  dates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: 바뀐 용어의 날짜 적기
+        run: node tools/terms_dates.mjs
+      - name: 바뀐 파일 올리기
+        run: |
+          git config user.name "terms-dates-bot"; git config user.email "actions@users.noreply.github.com"
+          git add content/terms-dates.json
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git commit -q -m "용어 사전: 설명이 바뀐 용어의 업데이트 날짜 적음 ($(TZ=Asia/Seoul date +%F))"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

@@ -1976,6 +1976,15 @@ html.tts-dim:is(.mode-night,.mode-bnight,.mode-contrast) #reader .reflow:has(.sp
 .t-hd{flex:1;margin:4px 0 2px;font-size:21px;color:var(--robe);font-family:var(--serif);word-break:keep-all}
 h4.t-hd{font-size:18px}
 .t-kind{font-size:12px;font-weight:500;color:var(--ink-soft);border:1px solid var(--line);border-radius:10px;padding:1px 7px;margin-left:8px;vertical-align:middle;font-family:var(--sans)}
+.t-acts{flex:none;display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.t-act{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:3px 11px;font:inherit;font-size:13px;cursor:pointer;margin-top:6px}
+.t-act[aria-expanded="true"]{border-color:var(--robe);color:var(--robe)}
+/* 휴대폰·좁은 칸: 책갈피·전체 복사·공유는 제목 아랫줄에 (운영자 요청 2026-12-26) */
+@media (max-width:700px){.t-head{flex-direction:column;gap:2px}.t-acts{justify-content:flex-start;margin-bottom:6px}}
+.t-share{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 12px 4px;margin:10px 0}
+.t-share p{margin:8px 0}
+html.t-pop-open .toast{z-index:130}
+.t-card .t-upd{font-size:12px;color:var(--ink-soft);margin:14px 0 0;text-align:right}
 .t-tbm{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:3px 11px;font-size:13px;cursor:pointer;margin-top:6px}
 .t-tbm[aria-pressed="true"]{border-color:var(--robe);color:var(--robe)}
 .t-card .pi,.t-list b.pi,.sr-terms [lang=pi],.tm-list [lang=pi]{font-family:'Noto Serif',var(--serif);font-style:italic}
