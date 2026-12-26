@@ -1,0 +1,578 @@
+[
+ {
+  "img": "images/06-Higher-Ordination-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      262,
+      172,
+      540,
+      276
+     ]
+    ],
+    "rect": [
+     262,
+     172,
+     540,
+     276
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     256,
+     142,
+     544,
+     300
+    ],
+    "ko": "제6장\n구족계: 1947년\n반떼 지의 삶",
+    "align": "center",
+    "em": 25,
+    "fs": 26.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      268,
+      350,
+      398
+     ]
+    ],
+    "rect": [
+     56,
+     268,
+     350,
+     398
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     46,
+     258,
+     358,
+     321
+    ],
+    "ko": "열아홉 살 반떼는 처음 은사였던\n수마나띳사 존자에게 구족계 안내장을 손수\n가져다드렸습니다.",
+    "align": "left",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     46,
+     321,
+     358,
+     403
+    ],
+    "ko": "안내장에 지금 스승이 ‘주지’로 적힌 것을\n본 수마나띳사 존자는 버럭 화를 내며,\n당장 본부로 가서 의식을 취소시키겠다고\n으름장을 놓았습니다.",
+    "align": "left",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      468,
+      42,
+      758,
+      160
+     ]
+    ],
+    "rect": [
+     468,
+     42,
+     758,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     460,
+     27,
+     760,
+     172
+    ],
+    "ko": "구족계 전날 밤, 말란데니야 사람들은\n사원에서 큰 행렬과 환영 잔치를\n열었습니다. 취소하겠다는 으름장에도\n마을 사람들은 따뜻한 밤공기 속에\n모여, 북을 치고 횃불 아래 함께\n걸으며 어린 사미를 기렸습니다.",
+    "align": "left",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      448,
+      326,
+      774,
+      432
+     ]
+    ],
+    "rect": [
+     448,
+     326,
+     774,
+     432
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     322,
+     784,
+     435
+    ],
+    "ko": "캔디의 시마(결계) 본부에서 수마나띳사 존자는\n정식으로 이의를 제기했습니다. 배우지 못했고\n윗스님들이 두려웠던 반떼의 스승은 물러서서,\n명부에 ‘거주 스님’으로만 서명했습니다.\n지켜보던 반떼는 분하고도 무력했습니다.",
+    "align": "left",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      82,
+      352,
+      718,
+      416
+     ]
+    ],
+    "rect": [
+     82,
+     352,
+     718,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     343,
+     728,
+     420
+    ],
+    "ko": "의식 몇 시간 전, 윗스님 두 분이 반떼에게 온통 흰옷을 입히고 왕관 같은 머리\n장식을 씌웠습니다. 집이 가난했기에 준비는 소박했습니다. 코끼리도 춤추는\n사람들도 없이, 고요히 가라앉은 방의 정적뿐이었습니다.",
+    "align": "center",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      44,
+      50,
+      342,
+      204
+     ]
+    ],
+    "rect": [
+     44,
+     50,
+     342,
+     204
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     39,
+     350,
+     210
+    ],
+    "ko": "반떼는 엄격한 서열에 따라\n꾸띠(오두막)마다 찾아다니며,\n참석한 큰스님 스무 분을 뵈었습니다.\n문 앞에서마다 구장 열매와 담배,\n비누, 나뭇가지 칫솔을 담은 쟁반을\n올렸습니다. 이 의례에 한 시간이\n걸렸습니다.",
+    "align": "left",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      308,
+      404,
+      418
+     ]
+    ],
+    "rect": [
+     58,
+     308,
+     404,
+     418
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     52,
+     297,
+     408,
+     420
+    ],
+    "ko": "혹시 어긴 계가 있다면 깨끗이 씻고\n새로 시작하도록, 반떼는 다시 사미계를\n받았습니다. 흰옷을 벗고 샛노란 새 천을\n두르니, 먼 옛날 왕자의 삶을 버리고 떠난\n싯닷타가 떠올랐습니다.",
+    "align": "left",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-08-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/06-08.png",
+    "patch_rect": [
+     376,
+     6,
+     680,
+     190
+    ],
+    "rect": [
+     376,
+     6,
+     680,
+     190
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     404,
+     24,
+     656,
+     167
+    ],
+    "ko": "여섯 시, 밧줄 하나가 강당을\n갈랐습니다. 한쪽은 이야기하는\n손님 수백 명과 노는 아이들로\n시끌벅적하고, 다른 쪽에는 스님들이\n고요히 앉아 있었습니다. 지직거리는\n놋쇠 기름등이 칠 벗겨진 나무 단 위의\n큰 불상을 일렁일렁 비추었습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      196,
+      350,
+      614,
+      418
+     ]
+    ],
+    "rect": [
+     196,
+     350,
+     614,
+     418
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     341,
+     618,
+     422
+    ],
+    "ko": "가장 어린 사미 반떼는 엄하고 지친 시험관과 마주 앉았습니다.\n『담마빠다(법구경)』를 외워 보라고 하자, 숨을 깊이 들이쉬고\n눈을 감은 채 사진 같은 기억력에 기댔습니다. 여덟 게송을 쉬지\n않고 외우자, 시험관이 마침내 멈추게 했습니다.",
+    "align": "left",
+    "em": 14.25,
+    "fs": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      58,
+      350,
+      174
+     ]
+    ],
+    "rect": [
+     50,
+     58,
+     350,
+     174
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     44,
+     45,
+     360,
+     180
+    ],
+    "ko": "시험에 합격한 반떼는 종단의 가장 높은\n스님 앞에 무릎을 꿇고 세 번 바닥에 머리를\n댔습니다. 그리고 예부터 내려오는 정해진\n물음에 답했습니다. 전염병이 없는지, 나라\n법을 어기고 달아난 이는 아닌지, 귀신이\n아닌 사람인지를 확인하는 물음이었습니다.",
+    "align": "left",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      450,
+      320,
+      762,
+      414
+     ]
+    ],
+    "rect": [
+     450,
+     320,
+     762,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     309,
+     768,
+     421
+    ],
+    "ko": "새 발우를 끈에 달아 목에 묵직하게 걸고,\n사미들은 앉아서 들었습니다. 두 스님이\n이제부터 지켜야 할 계율을 가르치며, 가사와\n음식, 거처와 약에 집착하지 않는 마음을\n기르라고 거듭 일렀습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      458,
+      44,
+      752,
+      132
+     ]
+    ],
+    "rect": [
+     458,
+     44,
+     752,
+     132
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     450,
+     33,
+     758,
+     134
+    ],
+    "ko": "재가자들이 갓 구족계를 받은 스님들의 긴 줄\n앞을 지나며 선물을 올렸습니다. 기쁨이 오가는\n자리였습니다. 많은 마을 사람이 울면서\n바닥에 엎드려 절하고 비구들 앞에 보시물을\n놓았습니다. 서로 베푸는 오랜 전통이었습니다.",
+    "align": "left",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/06-Higher-Ordination-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      126,
+      304,
+      670,
+      406
+     ]
+    ],
+    "rect": [
+     126,
+     304,
+     670,
+     406
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     118,
+     293,
+     682,
+     326
+    ],
+    "ko": "쌓인 선물 사이에 앉아 반떼는 어머니를 생각했습니다.",
+    "align": "center",
+    "em": 19.5,
+    "fs": 20.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     118,
+     327,
+     682,
+     412
+    ],
+    "ko": "어머니는 허리를 다쳐, 마을에서 14킬로미터 남짓한 길을 걸어올\n수 없었습니다. 말없이 앞을 바라보며, 막내아들이 마침내 비구가\n되는 모습을 어머니가 여기서 보실 수 있었으면 하고 바랐습니다.",
+    "align": "center",
+    "em": 19.5,
+    "fs": 20.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

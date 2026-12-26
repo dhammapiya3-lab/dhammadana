@@ -33,7 +33,7 @@ def P(r,t,ko,em=21,a='l',dark=False,gap=.45,**k):
         if all(L) and em*1.05*1.25*sum(map(len,L))+(len(ps)-1)*em*gap<=h: break
         em-=.25
     if em<16: print('작음',em,ko[:20])
-    H=em*1.05*1.25*sum(map(len,L))+(len(ps)-1)*em*gap; y=(t[1]+t[3])/2-H/2; rs=r if isinstance(r[0],(list,tuple)) else [r]
+    H=em*1.05*1.25*sum(map(len,L))+(len(ps)-1)*em*gap; y=(t[1]+t[3])/2-H/2; rs=[] if not r else r if isinstance(r[0],(list,tuple)) else [r]
     out=[EK(list(q),dark=dark,**k) for q in rs]
     for l in L:
         hh=em*1.05*1.25*len(l); f=FR([t[0],y,t[2],y+hh],'\n'.join(l),em,dark=dark); f['align']=_A[a]; out.append(f); y+=hh+em*gap
@@ -41,3 +41,7 @@ def P(r,t,ko,em=21,a='l',dark=False,gap=.45,**k):
 def TT(r,t,ko,em,a='c',dark=False,**k):
     f=FR(list(t),ko,em,dark=dark); f['align']=_A[a]; return [EK(list(r),dark=dark,**k),f]
 def go(SID,T,**k): _p.go(SID,{n:[b for x in v for b in (x if isinstance(x,list) else [x])] for n,v in T.items()},**k)
+def PB(sid,n,R):
+    """patch_bg.py 로 만든 조각을 덧댐(영어는 조각 안에서 이미 지워짐). R=조각 자리"""
+    return dict(patch=f'fix/Bhante-G/patch/{sid}-{n:02d}.png',patch_rect=list(R),rect=list(R),ko=' ',align='center')
+def PT(t,ko,em=18,**k): return P([],t,ko,em,**k)

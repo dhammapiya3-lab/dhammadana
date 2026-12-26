@@ -1,0 +1,488 @@
+[
+ {
+  "img": "images/09-Missionary-Monk-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      298,
+      46,
+      596,
+      104
+     ]
+    ],
+    "rect": [
+     298,
+     46,
+     596,
+     104
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     300,
+     40,
+     606,
+     103
+    ],
+    "ko": "반떼 지는 약깔라 사원에서 이백 명 가까운 어린\n학생들 앞에 앉았습니다. 일요일마다 계율의\n기초와 팔정도, 부처님의 생애를 가르쳤습니다.",
+    "align": "center",
+    "em": 14.25,
+    "fs": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      48,
+      54,
+      314,
+      164
+     ]
+    ],
+    "rect": [
+     48,
+     54,
+     314,
+     164
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     46,
+     52,
+     334,
+     161
+    ],
+    "ko": "께빌리띠고다에서 반떼 지와 형제는 빌려\n온 책상과 의자, 칠판을 사원 지붕 아래에\n놓았습니다. 새 영어 학교의 간판도\n그렸습니다. 곧 근처 가난한 집 아이들\n스무 명이 와서 빈자리를 채웠습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      53,
+      52,
+      382,
+      73
+     ],
+     [
+      53,
+      73,
+      382,
+      138
+     ],
+     [
+      53,
+      140,
+      346,
+      160
+     ]
+    ],
+    "rect": [
+     53,
+     52,
+     382,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "wcore": 70,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     60,
+     41,
+     394,
+     168
+    ],
+    "ko": "반떼 지는 위디야세카라 삐리웨나 기숙사에 앉아\n조용히 가사를 깁고 있었습니다. 문밖 복도에서\n두 스님이 걸음을 멈추고, 콜롬보의 불교 전법\n학교에 자리가 났다는 이야기를 나누었습니다.\n그 말을 들은 반떼 지는 바늘을 떨어뜨리고\n나가서 빈자리에 관해 물었습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      418,
+      52,
+      702,
+      182
+     ]
+    ],
+    "rect": [
+     418,
+     52,
+     702,
+     182
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     412,
+     43,
+     704,
+     184
+    ],
+    "ko": "바로 이튿날, 반떼 지는 전법 학교\n교장 빠라와헤라 와지라냐나 존자\n앞에 서서 입학을 청했습니다. 교장은\n지금 학생들이 이미 3년 과정의 절반을\n마쳤다며, 따라잡으려면 쉼 없이\n공부해야 한다고 일러 주었습니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      178,
+      34,
+      626,
+      106
+     ]
+    ],
+    "rect": [
+     178,
+     34,
+     626,
+     106
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     172,
+     18,
+     636,
+     111
+    ],
+    "ko": "반떼 지는 빠알리 문헌과 불교 철학, 힌디어, 영어, 타밀어에\n파묻혔습니다. 교실에는 동남아시아 여러 나라에서 온 스님들이\n함께 있었습니다. 그는 나중에 국제 불교 학생회를 만들어\n함께 영어 회화를 익혔습니다.",
+    "align": "center",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      176,
+      36,
+      624,
+      108
+     ]
+    ],
+    "rect": [
+     176,
+     36,
+     624,
+     108
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     160,
+     22,
+     640,
+     113
+    ],
+    "ko": "어느 보름날, 반떼 지는 스님 열세 분과 함께 후누삐띠야의 150년 된\n포살당으로 걸어갔습니다. 벽돌과 기와로 지은 건물은 호수 속 나무\n기둥 위에 서 있었습니다. 마을 아이들이 도둑이 마룻널을 훔쳐\n갔다고 알려 주었지만, 윗스님은 계속 걸으라고 했습니다.",
+    "align": "center",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      178,
+      34,
+      622,
+      106
+     ]
+    ],
+    "rect": [
+     178,
+     34,
+     622,
+     106
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     22,
+     630,
+     115
+    ],
+    "ko": "포살당 안은 마루가 절반이나 없었습니다. 뻥 뚫린 물 위를 피해\n열네 스님은 모두 한쪽으로 몰려 앉았습니다. 스님들은 출가\n생활의 규칙을 외우기 시작했습니다. 그때 갑자기, 낡은 마룻널\n아래에서 우지끈하는 큰 소리가 울렸습니다.",
+    "align": "center",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      209,
+      36,
+      596,
+      69
+     ],
+     [
+      210,
+      70,
+      592,
+      86
+     ],
+     [
+      244,
+      87,
+      556,
+      108
+     ]
+    ],
+    "rect": [
+     209,
+     36,
+     596,
+     108
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcore": 70,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     196,
+     22,
+     606,
+     115
+    ],
+    "ko": "마루가 꺼졌습니다. 오래된 건물이 무너지면서 스님들은\n호수로 굴러떨어졌습니다. 반떼 지는 낮은 벽돌 벽을\n넘으려 했지만, 기와지붕이 덮치는 바람에 몸이 반쯤\n빠져나온 채 깔렸습니다. 갈비뼈가 부러졌습니다.",
+    "align": "center",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      342,
+      34,
+      756,
+      106
+     ]
+    ],
+    "rect": [
+     342,
+     34,
+     756,
+     106
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     336,
+     25,
+     774,
+     165
+    ],
+    "ko": "구조하는 이들이 헤엄쳐 와서 스님들을 물가로\n끌어냈습니다. 반떼 지는 심장 가까이에서 부러진\n갈비뼈를 받치려고 몸통을 붕대로 단단히 감고\n병원에서 밤을 보냈습니다. 이튿날 퇴원했지만,\n가슴은 몇 주 동안 욱신거렸습니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-10-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/09-10.png",
+    "patch_rect": [
+     0,
+     328,
+     330,
+     450
+    ],
+    "rect": [
+     0,
+     328,
+     330,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     20,
+     349,
+     298,
+     438
+    ],
+    "ko": "마지막 시험에 합격한 반떼 지는 교장과 마주\n앉아 나라 밖 전법지를 받게 되었습니다. 교장은\n탄자니아를 권했습니다. 아프리카로 갈 마음의\n준비가 안 된 반떼 지는 인도로 가면 안 되느냐고\n물었습니다. 교장은 고개를 끄덕였습니다.",
+    "align": "left",
+    "em": 12.75,
+    "fs": 13.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/09-Missionary-Monk-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      220,
+      84,
+      582,
+      156
+     ]
+    ],
+    "rect": [
+     220,
+     84,
+     582,
+     156
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     196,
+     68,
+     604,
+     165
+    ],
+    "ko": "반떼 지는 인도양을 건너는 35킬로미터 뱃길에\n올랐습니다. 실론을 뒤로하고 바다 너머 인도 쪽을\n바라보았습니다. 고국을 떠나기는 처음이었습니다.\n이렇게 곳곳을 다니며 전법하는 삶이 시작되었습니다.",
+    "align": "center",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

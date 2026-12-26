@@ -1,0 +1,532 @@
+[
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      246,
+      10,
+      554,
+      46
+     ],
+     [
+      526,
+      114,
+      744,
+      158
+     ],
+     [
+      526,
+      174,
+      762,
+      236
+     ],
+     [
+      526,
+      250,
+      768,
+      332
+     ]
+    ],
+    "rect": [
+     246,
+     10,
+     768,
+     332
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     240,
+     2,
+     560,
+     43
+    ],
+    "ko": "바다를 건너 인도로",
+    "align": "center",
+    "em": 24,
+    "fs": 25.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     90,
+     784,
+     169
+    ],
+    "ko": "실론을 떠나려면, 스님은 여권을\n받을 때 부유한 후원자가\n있어야 했습니다.",
+    "align": "left",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     169,
+     784,
+     248
+    ],
+    "ko": "약깔라 사원의 짠다조띠 존자는\n여비를 모으도록 편지 칠백 통을\n인쇄하라고 일러 주었습니다.",
+    "align": "left",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     248,
+     784,
+     351
+    ],
+    "ko": "어머니의 1루피, 아버지의 5루피,\n누이의 2루피. 이런 작은\n보시로 앞길에 쓸 200루피가\n모였습니다.",
+    "align": "left",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      72,
+      344,
+      724,
+      416
+     ]
+    ],
+    "rect": [
+     72,
+     344,
+     724,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     60,
+     336,
+     740,
+     417
+    ],
+    "ko": "1955년 1월 15일, 여정이 시작되었습니다. 가족은 아무도 130킬로미터 가까운 길을\n배웅하러 오지 못했지만, 은사가 콜롬보 역까지 함께 타고 와 주었습니다. 헤어진\n뒤 반떼는 새로운 삶으로 들어서려는 마음에 부풀어 홀로 기차에 올랐습니다.",
+    "align": "center",
+    "em": 18.5,
+    "fs": 19.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      84,
+      342,
+      716,
+      410
+     ]
+    ],
+    "rect": [
+     84,
+     342,
+     716,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     70,
+     332,
+     730,
+     413
+    ],
+    "ko": "순례자들과 함께 밤 기차를 타고 실론 북쪽 끝 딸라이만나르에 닿았습니다.\n거기서 연락선으로 갈아타고 35킬로미터 바닷길에 올랐습니다. 큰 배는\n처음이었습니다. 바다를 바라보며 인도로 건너가는 동안, 두려움은 없었습니다.",
+    "align": "center",
+    "em": 18.75,
+    "fs": 19.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      54,
+      396,
+      196
+     ]
+    ],
+    "rect": [
+     58,
+     54,
+     396,
+     196
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     54,
+     40,
+     396,
+     203
+    ],
+    "ko": "배는 만다빰에 닿았습니다. 나무 한 그루\n없이 마른 모래뿐인, 햇볕에 달구어진\n사막이었습니다. 다시 기차에 올라\n바나나잎에 싼 단밥을 먹었습니다. 창밖으로\n잎을 던지자, 굶주린 거지들이 달려와 마지막\n밥알까지 핥았습니다. 실론의 마을보다 훨씬\n지독한 가난이었습니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      558,
+      82,
+      752,
+      216
+     ],
+     [
+      548,
+      236,
+      762,
+      372
+     ]
+    ],
+    "rect": [
+     548,
+     82,
+     762,
+     372
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     540,
+     56,
+     776,
+     222
+    ],
+    "ko": "동해안의 마드라스에\n닿은 그는 한 주 동안\n쉬었습니다. 바뚜왕갈라\n지나난다 장로가 마중\n나와 타밀어로 반겨\n주었습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     540,
+     223,
+     776,
+     389
+    ],
+    "ko": "그는 근처 사원들과\n신지학회를 찾아다니며\n조용한 나날을\n보냈습니다. 그렇게\n인도를 익힌 뒤, 맡은 곳인\n산치로 떠났습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      236,
+      44,
+      634,
+      138
+     ]
+    ],
+    "rect": [
+     236,
+     44,
+     634,
+     138
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     232,
+     32,
+     664,
+     145
+    ],
+    "ko": "인도 땅을 절반쯤 가로질러 스물네 시간을 달린 끝에,\n그는 자정 무렵 산치에 내렸습니다. 승강장이 없어 맨땅을\n밟았습니다. 기차가 칠흑 같은 어둠 속으로 사라지자,\n힌디어를 쓰는 역장이 다가왔습니다. 그는 서툰 영어로, 언덕\n위 사원을 밤에 찾아가기는 너무 위험하다고 말렸습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      352,
+      752,
+      424
+     ]
+    ],
+    "rect": [
+     50,
+     352,
+     752,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     340,
+     750,
+     427
+    ],
+    "ko": "평생을 더운 실론에서 산 젊은이에게 인도 중부의 겨울은 충격이었습니다.\n그는 마드라스 스님들이 준 얇은 침낭을 역의 시멘트 바닥에 폈습니다.\n잠을 이루지 못한 채, 뼛속까지 시린 추위에 난생처음 떨며 밤을 새웠습니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      32,
+      316,
+      360,
+      414
+     ]
+    ],
+    "rect": [
+     32,
+     316,
+     360,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     30,
+     306,
+     360,
+     419
+    ],
+    "ko": "날이 밝자 역장은 짐을 들어 줄 짐꾼을 붙여\n주었습니다. 둘은 1.5킬로미터쯤 걸은 뒤,\n큰 언덕을 삼십 분 동안 오르기 시작했습니다.\n가파르고 구불구불한 흙길을 따라, 새로 맡은\n곳을 향해 한 걸음 한 걸음 올라갔습니다.",
+    "align": "left",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      438,
+      56,
+      766,
+      158
+     ]
+    ],
+    "rect": [
+     438,
+     56,
+     766,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     432,
+     39,
+     778,
+     178
+    ],
+    "ko": "언덕 꼭대기에 사원이 있었습니다. 둘레에는\n1미터쯤 되는 돌담이 있고, 군데군데 콘크리트\n기둥이 섰습니다. 기둥마다 장식 우산을 닮은\n둥근 판이 얹혀 있었습니다. 멋진 모자이크\n마당을 지나, 그는 매끈한 테라조 바닥이 깔린,\n창 없는 서늘한 법당으로 들어갔습니다.",
+    "align": "left",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/10-Crossing-the-Ocean-to-India-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      290,
+      8,
+      512,
+      32
+     ],
+     [
+      78,
+      374,
+      728,
+      436
+     ]
+    ],
+    "rect": [
+     78,
+     8,
+     728,
+     436
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     280,
+     2,
+     520,
+     31
+    ],
+    "ko": "수채화 여행자의 일기",
+    "align": "center",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     60,
+     365,
+     740,
+     436
+    ],
+    "ko": "법당 저 끝에 흰 석회암 부처님이 명상에 든 모습으로 앉아 계셨고, 발치에는 촛불 하나가 타고\n있었습니다. 앞으로 다섯 해 동안, 부처님의 두 상수제자의 사리를 모시려고 세운 이곳에서\n빤냐띳사 존자를 돕게 되었습니다. 전법의 삶이 시작되자 그의 마음은 행복으로 벅찼습니다.",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,694 @@
+[
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      26,
+      364,
+      370,
+      434
+     ]
+    ],
+    "rect": [
+     26,
+     364,
+     370,
+     434
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     20,
+     347,
+     382,
+     440
+    ],
+    "ko": "날마다 명상하자, 이레 독송으로 다친 반떼의 마음이\n나았습니다. 두 해 동안의 심한 기억 상실, 그 악몽도 마침내\n사라졌습니다. 1949년, 맑아진 정신으로 다시 공부해 여덟\n과목의 상급 학교 졸업 시험에 합격했습니다. 몇 달 전만 해도\n한 낱말도 떠올리지 못하던 그가 다시 글을 읽고 있었습니다.",
+    "align": "left",
+    "em": 13.25,
+    "fs": 13.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      42,
+      42,
+      256,
+      180
+     ]
+    ],
+    "rect": [
+     42,
+     42,
+     256,
+     180
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     31,
+     272,
+     115
+    ],
+    "ko": "배우려는 열의가 뜻밖의 말썽을\n불렀습니다. 산스끄리뜨어보다\n영어 점수가 높게 나오자, 교장\n스님이 그를 불렀습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     115,
+     272,
+     238
+    ],
+    "ko": "나이 든 스님의 얼굴은\n엄했습니다. 부처님의 가르침은\n2500년 동안 영어가 아니라\n빠알리어와 산스끄리뜨어로\n보존되어 왔다며, 공부의 방향을\n바꾸라고 일렀습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      612,
+      220,
+      774,
+      408
+     ]
+    ],
+    "rect": [
+     612,
+     220,
+     774,
+     408
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     610,
+     97,
+     774,
+     281
+    ],
+    "ko": "1950년, 반떼는 이름\n높은 위디야란까라\n삐리웨나에 들어갔지만\n기숙사비를 낼 수\n없었습니다. 이 사원\n저 사원을 떠돌다가,\n켈라니야 강가의 한\n사원에서 지내도 좋다는\n허락을 받았습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     610,
+     281,
+     774,
+     406
+    ],
+    "ko": "마을 탁발에서는 얻는\n것이 아주 적었습니다.\n맨밥만 들고 돌아와\n소금을 조금 치고\n말없이 먹는 날이\n많았습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      504,
+      314,
+      774,
+      424
+     ]
+    ],
+    "rect": [
+     504,
+     314,
+     774,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     490,
+     298,
+     790,
+     443
+    ],
+    "ko": "대학은 날마다 오가기에 멀었습니다.\n오후마다 사원에 사는 지나다사가\n작은 나룻배로 반떼를 건네주었습니다.\n반떼는 강물을 보며 부처님의 가르침을\n떠올렸습니다. 담마는 거센 강을 건너려고\n엮은 뗏목과 같아서, 저 언덕에 닿으면 두고\n가야 한다는 말씀이었습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      526,
+      28,
+      766,
+      128
+     ]
+    ],
+    "rect": [
+     526,
+     28,
+     766,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     516,
+     8,
+     794,
+     66
+    ],
+    "ko": "주말이면 반떼는 약깔라 마을에 가서 일요\n학교를 가르쳤습니다. 마을 사람들은 불교\n옛이야기를 들으러 열심히 모였습니다.",
+    "align": "left",
+    "em": 13.5,
+    "fs": 14.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     516,
+     67,
+     794,
+     143
+    ],
+    "ko": "그가 가장 좋아한 것은 부처님이 전생에\n자비로운 원숭이였던 이야기였습니다. 밀림의\n깊은 우물에서 길 잃은 이를 애써 구했지만,\n바로 그 사람에게 머리를 맞았습니다.",
+    "align": "left",
+    "em": 13.5,
+    "fs": 14.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      42,
+      314,
+      286,
+      406
+     ]
+    ],
+    "rect": [
+     42,
+     314,
+     286,
+     406
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     32,
+     296,
+     306,
+     417
+    ],
+    "ko": "어느 보름날 저녁, 법문을 마친\n반떼에게 지나다사가 다가왔습니다.\n몹시 가난했지만 보시를 하고 싶었던\n그는 작은 손전등을 올렸습니다.\n반떼는 소박한 선물을 받으면서도, 그것이\n얼마나 빨리 필요해질지 알지 못했습니다.",
+    "align": "left",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      36,
+      32,
+      306,
+      124
+     ]
+    ],
+    "rect": [
+     36,
+     32,
+     306,
+     124
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     28,
+     18,
+     318,
+     137
+    ],
+    "ko": "뜻깊은 날이었습니다. 반떼는 대학의 새\n식당에서 스승들과 학우들, 재가자 수백\n명에게 법문했습니다. 해탈을 향해 서둘러\n힘써야 한다고 말했습니다. 질문과 토론은\n밤늦도록 이어졌습니다. 모두 돌아가니\n자정이 가까웠고, 반떼는 막차를 놓쳤습니다.",
+    "align": "left",
+    "em": 14.25,
+    "fs": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      454,
+      26,
+      750,
+      116
+     ]
+    ],
+    "rect": [
+     454,
+     26,
+     750,
+     116
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     12,
+     786,
+     87
+    ],
+    "ko": "반떼는 비를 맞으며 10킬로미터 가까이 걸어 강가에\n닿았습니다. 새벽 두 시, 강물은 불어나 세차게 흘렀습니다.\n지나다사의 손전등을 강 건너로 비추며 그의 이름을\n불렀습니다.",
+    "align": "left",
+    "em": 13.25,
+    "fs": 13.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     87,
+     786,
+     145
+    ],
+    "ko": "한참 만에 건너편에 나타난 지나다사는 잠을 깨운 데\n화가 나, 밤새 시내에서 흥청거렸느냐며 캄캄한 강 너머로\n욕을 퍼부었습니다.",
+    "align": "left",
+    "em": 13.25,
+    "fs": 13.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      34,
+      312,
+      318,
+      420
+     ]
+    ],
+    "rect": [
+     34,
+     312,
+     318,
+     420
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     24,
+     300,
+     340,
+     435
+    ],
+    "ko": "지나다사는 반떼의 사과를 들으려 하지\n않았습니다. 큰 소리로 욕하며 노를 떠밀고는\n저으라고 했습니다. 노를 저어 본 적 없는\n반떼의 노가 거센 물살에 닿자마자 배가 크게\n기울었습니다. 물에 빠졌던 옛 기억에 반떼는\n얼어붙었습니다. 지나다사는 노를 도로 빼앗아,\n투덜대며 무서운 두 시간 동안 물살과 싸웠습니다.",
+    "align": "left",
+    "em": 14.0,
+    "fs": 14.7,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      500,
+      140,
+      752,
+      222
+     ],
+     [
+      500,
+      234,
+      754,
+      302
+     ]
+    ],
+    "rect": [
+     500,
+     140,
+     754,
+     302
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     496,
+     95,
+     764,
+     237
+    ],
+    "ko": "두 시간밖에 자지 못한 반떼는\n책을 꾸려 강가로 갔습니다.\n지나다사에게 떠나겠다고 말하고,\n물이 몹시 무섭다는 것과 모진\n욕설에 마음이 아팠다는 것을\n털어놓았습니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     496,
+     237,
+     764,
+     334
+    ],
+    "ko": "지나다사는 울음을 터뜨리며\n머물러 달라고 빌었지만, 반떼의\n뜻은 굳었습니다. 강을 건너지\n않아도 되는 거처가 필요했습니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-11-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/08-11.png",
+    "patch_rect": [
+     96,
+     330,
+     520,
+     450
+    ],
+    "rect": [
+     96,
+     330,
+     520,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     148,
+     348,
+     470,
+     433
+    ],
+    "ko": "그는 대학에서 13킬로미터쯤 떨어진, 비어 있고 냄새나는\n꾸띠(오두막)에서 박쥐 쉰 마리와 함께 살았습니다.\n버스비가 없어 저녁마다 그 길을 걸어왔습니다. 밤늦게 석유\n등불 아래서 공부하면, 이웃 상인 앨버트가 하인을 보내\n문틈으로 따뜻한 차 한 잔을 건네주었습니다.",
+    "align": "left",
+    "em": 12.25,
+    "fs": 12.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      44,
+      366,
+      158
+     ]
+    ],
+    "rect": [
+     46,
+     44,
+     366,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     44,
+     33,
+     420,
+     166
+    ],
+    "ko": "앨버트의 너그러운 도움은 곧 말썽이 되었습니다.\n상인이 반떼를 칭찬하자, 그 지역 사원의 주지는 젊은\n학생이 자기 사원을 빼앗으려 한다고 의심했습니다.\n제자를 보내 반떼를 당장 내쫓았습니다. 반떼는 다른\n빈 오두막으로 옮겼지만, 한 달 뒤 그 주지의 입김으로\n또 쫓겨났습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-13-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/08-13.png",
+    "patch_rect": [
+     516,
+     254,
+     800,
+     450
+    ],
+    "rect": [
+     516,
+     254,
+     800,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     546,
+     285,
+     778,
+     420
+    ],
+    "ko": "큰길 근처에서 세 번째 거처를 찾았습니다.\n부유한 여인이 대학 스님들을 위해 마련한\n집이었습니다. 다시 법문을 시작하자 마을\n사람들이 물 끓일 화로도 주었습니다.\n그러나 그 주지의 손길은 여기까지\n뻗쳤습니다. 다른 이들이 써야 한다며\n나가라고 했습니다. 졸업까지 여섯 달만 더\n있게 해 달라고 빌었지만 거절당했습니다.",
+    "align": "left",
+    "em": 12.25,
+    "fs": 12.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/08-The-Struggle-to-Stay-in-School-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      262,
+      48,
+      588,
+      134
+     ],
+     [
+      312,
+      134,
+      570,
+      188
+     ]
+    ],
+    "rect": [
+     262,
+     48,
+     588,
+     188
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     290,
+     23,
+     640,
+     133
+    ],
+    "ko": "약깔라 사원으로 물러난 반떼는 끝없는 거처\n걱정에 짓눌렸습니다. 늘 교과서를 빌리고\n시험료로 낼 동전을 구걸하는 일이 몹시\n부끄러웠습니다. 마지막 시험을 치르려면\n15루피가 필요했지만, 그 돈이 없었습니다.",
+    "align": "center",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     290,
+     133,
+     640,
+     202
+    ],
+    "ko": "지치고 가난에 쪼들린 반떼는 1952년,\n졸업을 코앞에 두고 책을 책상에 남긴 채 학교를\n그만두었습니다.",
+    "align": "center",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
