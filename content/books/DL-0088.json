@@ -30,7 +30,24 @@
   ],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "The Way to the Happiness of Peace",
+      "by": "Sayādaw U Paṇḍita",
+      "edition": "제1부 원서 (영어 원서 1권) · Inward Path Publisher, Penang, Malaysia · An Inward Journey Book IJ002/97/05 · First Edition 1997 · Second Edition 1998 · Third Edition 2001 (BPS, The Wheel Publication No. 441/442) · This Revised Edition 2005 · ISBN 983-9439-01-4 · compiled by Venerable Sujiva, edited by Bodhisāra and Sumangalo · 스캔 PDF 117쪽, 글자층 없음",
+      "url": "https://panditarama.org/index.php/dhamma-media/e-book/english",
+      "note": "스캔 PDF 라 글자를 쪽 그림에서 옮겨 적음(AI 필사·검수). 원서 뒷부분의 Appamāda (Heedfulness)와 Guidance for Yogis at Interview(57쪽부터)는 한국어판에 없어 넣지 않음. '영어 원서 1권 N쪽'은 책에 인쇄된 쪽 번호(PDF 쪽 − 8)"
+    },
+    {
+      "lang": "en",
+      "title": "Effort, Heedfulness & the Yogi",
+      "by": "Sayādaw U Paṇḍita",
+      "edition": "제2부 원서 (영어 원서 2권) · Inward Path, Penang, Malaysia · An Inward Journey Book IJ066/02 · 2,000 copies, Kathina 2002 · New Layout & Design, Kathina 2004 · ISBN 983-9439-65-0 · 스캔 PDF 54쪽, 글자층 없음",
+      "url": "https://panditarama.org/index.php/dhamma-media/e-book/english",
+      "note": "스캔 PDF 라 글자를 쪽 그림에서 옮겨 적음(AI 필사·검수). '영어 원서 2권 N쪽'은 책에 인쇄된 쪽 번호(PDF 쪽 − 5)"
+    }
+  ],
   "originals": [],
   "braille": [],
   "series": "",
