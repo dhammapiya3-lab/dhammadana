@@ -2,24 +2,31 @@
 새 그림책: 올린 그림 0 장
 R2 에 올림: 53 개 / 한글판 이야기 670 편
 글로 보기: 670 이야기
-사이트에 냄 (1번째)
+사이트: 바뀐 것 없음
 도중 저장: 바뀐 것 없음
-그릴 이야기 2편, 30편씩
-Dhammapada 08-07 13 장
-Dipa-Ma 04-To-the-Edge-and-Beyond 12 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 103 개 / 한글판 이야기 670 편
-공개 주소 확인: 200 639089바이트
+그릴 이야기 0편, 30편씩
+내려받기 파일: 0 묶음 새로 만듦
 글로 보기: 670 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 2/2편
-== 묶음 끝: 2/2편, 3분 지남
-이야기 Dhammapada/08-07 {'pdf': 8798168, 'zip': 8512234, 'n': 13}
-책 Dhammapada {'pdf': 676482098, 'pdfs': 89712625, 'zip': 675841890, 'stories': 87, 'n': 1203}
-이야기 Dipa-Ma/04-To-the-Edge-and-Beyond {'pdf': 17307515, 'zip': 17037867, 'n': 12}
-책 Dipa-Ma {'pdf': 204556269, 'pdfs': 18341142, 'zip': 204251305, 'stories': 13, 'n': 152}
-내려받기 파일: 4 묶음 새로 만듦
-글로 보기: 670 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 16분 지남. 그리기 실패 0편
+사이트: 바뀐 것 없음
+도중 저장: 바뀐 것 없음
+== 내려받기 파일 끝: 1분 지남. 그리기 실패 0편
+18-Verses-2
+08-Light-of-Asia
+04-Kalavaliya-the-Treasurer
+34-Woodpecker
+20-The-Brahmin-Soma
+29-30-Escape-from-Samsara
+13-11
+08-Last-Years
+5-The-Complete-Emancipation-of-the-Elders
+22-Vasabha-to-Mahasena
+SL-11-The-Great-Shrine
+08-10-Three-Countries
+050-The-Kings-Stratagem
+21-Passing
+10-Nakulapitu
+39-Relics-Transformed
+12-A-Life-Expired
+13-The-Legacy-Continues
+10-Equanimity
+22-Nature-Lessons
