@@ -504,6 +504,38 @@
 "pdf": 22119134,
 "zip": 21848175
 },
+"Bhante-G": {
+"n": 64,
+"pdf": 67630023,
+"pdfs": 6474093,
+"stories": 5,
+"zip": 67346686
+},
+"Bhante-G/01-Small-Treasure": {
+"n": 11,
+"pdf": 12470267,
+"zip": 12198561
+},
+"Bhante-G/02-The-Homeless-Life": {
+"n": 15,
+"pdf": 15438107,
+"zip": 15163549
+},
+"Bhante-G/03-Escape": {
+"n": 14,
+"pdf": 15138506,
+"zip": 14866241
+},
+"Bhante-G/04-A-Monk-Once-Again": {
+"n": 14,
+"pdf": 15197627,
+"zip": 14922677
+},
+"Bhante-G/05-Monks-School": {
+"n": 10,
+"pdf": 10468409,
+"zip": 10196647
+},
 "Dhammapada": {
 "n": 1167,
 "pdf": 652227112,
@@ -3205,10 +3237,10 @@
 },
 "Vinaya-Stories": {
 "n": 706,
-"pdf": 825149918,
-"pdfs": 83091113,
+"pdf": 825154576,
+"pdfs": 83091634,
 "stories": 40,
-"zip": 824640203
+"zip": 824644861
 },
 "Vinaya-Stories/00-Veranja": {
 "n": 37,
@@ -3367,8 +3399,8 @@
 },
 "Vinaya-Stories/31-Seniority": {
 "n": 11,
-"pdf": 13878019,
-"zip": 13615756
+"pdf": 13878858,
+"zip": 13616594
 },
 "Vinaya-Stories/32-Schism": {
 "n": 62,
@@ -3407,8 +3439,8 @@
 },
 "Vinaya-Stories/39-Second-Council": {
 "n": 39,
-"pdf": 48539030,
-"zip": 48267118
+"pdf": 48542850,
+"zip": 48270938
 },
 "Way-Beyond": {
 "n": 223,
