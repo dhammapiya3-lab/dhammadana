@@ -3811,6 +3811,14 @@ function parApply() {
     }
   }
   Ds.forEach((D, li) => { const ln = PAR_LN[D.lang] || D.lang; parOnly(D, li, elOf, two, t => boldMark(esc(t)).replace(/\[\^([^\]\s]+)\]/g, (m, n) => ofnSupHtml(D, ln, n)).replace(/\n/g, '<br>'), o => esc(orPgLab(ln, o, D))); });   // 짝 없는 원서 글도 빠짐없이 (2026-12-23)
+  // 여러 원서를 나란히 볼 때 이 장에 짝이 하나도 없는 원서의 칸은 비워 두지 않고 없앰 — 넓은 화면만, 안내 줄(par-miss)은 그대로 (DL-0086 첫째 글에 영어가 없음, 2026-12-26)
+  if (two && multi && !rf.querySelector('.r-toc')) {
+    const boxes = [...rf.children].filter(e => /^\d+$/.test(e.style.gridColumn)), used = [...new Set(boxes.map(e => +e.style.gridColumn))].sort((a, b) => a - b);
+    if (used.length && used.length < Ds.length) {
+      boxes.forEach(e => { e.style.gridColumn = String(2 + used.indexOf(+e.style.gridColumn)); });
+      rf.style.gridTemplateColumns = `repeat(${1 + used.length}, minmax(0,1fr))`; rf.style.maxWidth = `calc(${R.mw}em * ${1 + used.length} + ${3 * used.length}em)`;
+    }
+  }
   Ds.forEach(D => parFig(D, rf));
   ulDom(rf);   // 원서 글에 그은 밑줄 (2026-12-05)
   if (R.parMode === 'sent') ulKo(rf, true);   // 문장마다 보기의 한국어 문장 줄에도 밑줄 (2026-12-17)
