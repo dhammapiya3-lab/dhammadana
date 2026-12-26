@@ -2228,3 +2228,6 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 .vh{margin-top:12px;font-size:15px;line-height:1.6}.vh summary{cursor:pointer;padding:6px 0}.vh ol{margin:8px 0;padding-left:1.5em;list-style:decimal}
 /* 책 소개의 미얀마어 원서 제목 — 미얀마 글꼴로 바로 세워(기울이면 읽기 어려움) (운영자 요청 DL-0086 원서 제목, 2026-12-26) */
 .detail .orig .my-t{font-style:normal;margin-right:4px}
+/* 『의도』 DL-0090 글 끝의 작은 법륜 — 인쇄본처럼 작게 */
+.r-fig .fig-btn img[src*="DL-0090-wheel"]{border:0;border-radius:50%}
+.r-fig .fig-btn img[src*="DL-0090-wheel-s"]{width:40px}
