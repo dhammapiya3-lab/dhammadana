@@ -916,7 +916,7 @@ if (COURSES.length) put('courses/index.html', layout({ title: '추천 코스', n
 for (const b of BOOKS) {
   const e = curEd(b), f = formats(b), t = teacherById(b.teacher), tr = bookTrad(b);
   const prov = providerById(b.provider);
-  const same = LIB().filter(x => x !== b && b.teacher && x.teacher === b.teacher);
+  const same = LIB().filter(x => x !== b && b.teacher && tIds(x).includes(b.teacher));  // 공동 스승(co_teachers)으로 든 책도 (운영자 요청, 2026-12-26)
   const perms = (e.permissions || []).map(permById).filter(Boolean);
   const permLabel = e.permission_status === 'pending' ? '대기 중' : e.permission_status === 'public' ? '공개 배포됨' : e.permission_status === 'confirmed' || perms.length ? '허락 확인됨' : '';
   const pubEds = (b.editions || []);
