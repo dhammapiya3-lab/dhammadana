@@ -25,7 +25,7 @@ const putJ = (env, key, v) => env.PAPER.put(key, JSON.stringify(v), { httpMetada
 const booksOf = r => r.books && r.books.length ? r.books : (r.book ? [{ id: r.book, title: r.bookTitle, qty: r.qty }] : []);
 const summary = r => booksOf(r).map(x => `『${x.title}』 ${x.qty}권`).join(', ');
 // 공개 목록: 책 제목만 (권수는 신청한 분·관리자만)
-const pub = r => ({ v: 4, id: r.id, no: r.no || 0, at: r.created, who: mask(r.name), book: booksOf(r).map(x => `『${x.title}』`).join(', '), title: r.title || '', date: r.created.slice(0, 10), status: r.status, edited: !!r.updated, replies: (r.replies || []).length });
+const pub = r => ({ v: 4, id: r.id, no: r.no || 0, at: r.created, who: mask(r.name), book: booksOf(r).map(x => `『${x.title}』`).join(', '), title: r.title || '', date: r.created.slice(0, 10), status: r.status, sentAt: r.sentAt || '', edited: !!r.updated, replies: (r.replies || []).length });
 async function saveIndex(env, list) { await putJ(env, 'index.json', list.sort((a, b) => (b.no || 0) - (a.no || 0) || String(b.at || '').localeCompare(String(a.at || '')) || b.id.localeCompare(a.id))); }
 async function upsertIndex(env, r) { const l = (await getJ(env, 'index.json', [])).filter(x => x.id !== r.id); l.push(pub(r)); await saveIndex(env, l); }
 async function dropIndex(env, id) { await saveIndex(env, (await getJ(env, 'index.json', [])).filter(x => x.id !== id)); }
@@ -74,11 +74,14 @@ async function bookList(request) {
 }
 async function purge(env) {
   const l = await getJ(env, 'index.json', []); const now = Date.now(); const keep = [];
+  let fixed = false;
   for (const x of l) {
+    // 발송 날짜가 목록에서 빠진 글(예전에 발송 뒤 신청자 댓글이 달린 글)은 신청 글에서 되찾음
+    if (x.status === 'sent' && !x.sentAt) { const r = await getJ(env, `req/${x.id}.json`, null); if (r && r.sentAt) { x.sentAt = r.sentAt; fixed = true; } }
     if (x.status === 'sent' && x.sentAt && now - Date.parse(x.sentAt + '+09:00') > KEEP_DAYS * 86400e3) { await env.PAPER.delete(`req/${x.id}.json`); continue; }
     keep.push(x);
   }
-  if (keep.length !== l.length) await saveIndex(env, keep);
+  if (fixed || keep.length !== l.length) await saveIndex(env, keep);
 }
 
 export async function onRequestGet({ request, env }) {
