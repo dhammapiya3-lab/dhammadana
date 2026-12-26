@@ -4,12 +4,72 @@ R2 에 올림: 53 개 / 한글판 이야기 685 편
 글로 보기: 685 이야기
 사이트: 바뀐 것 없음
 도중 저장: 바뀐 것 없음
-그릴 이야기 0편, 30편씩
-내려받기 파일: 0 묶음 새로 만듦
+그릴 이야기 25편, 30편씩
+Foremost-Laymen 05-Mahanama 14 장
+Foremost-Laymen 08-Surambattha 15 장
+Foremost-Laymen 10-Nakulapitu 10 장
+Foremost-Laywomen 01-Sujata 15 장
+Foremost-Laywomen 02-Visakha 44 장
+Foremost-Laywomen 03-04-Khujjuttara-Samavati 40 장
+Jatakamala 02-Sibi 15 장
+Jatakamala 03-Gruel 15 장
+Jatakamala 04-Guild 15 장
+Jatakamala 05-Avisahya 13 장
+Jatakamala 11-Sakra 15 장
+Jatakamala 12-Brahman 15 장
+Jatakamala 14-Suparaga 15 장
+Jatakamala 15-Fish 15 장
+Jatakamala 16-Quail 13 장
+Jatakamala 17-Jar 15 장
+Jatakamala 18-Childless 14 장
+Jatakamala 21-Cuddabodhi 13 장
+Jatakamala 23-Mahabodhi 15 장
+Jatakamala 26-Ruru 15 장
+Jatakamala 27-Great-Monkey 15 장
+Jatakamala 28-Ksantivadin 15 장
+Jatakamala 29-Brahmaloka 15 장
+Jatakamala 33-Buffalo 15 장
+Jatakamala 34-Woodpecker 15 장
+자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
+R2 에 올림: 885 개 / 한글판 이야기 685 편
+공개 주소 확인: 200 1430691바이트
 글로 보기: 685 이야기
-사이트: 바뀐 것 없음
-도중 저장: 바뀐 것 없음
-== 내려받기 파일 끝: 1분 지남. 그리기 실패 0편
+사이트에 냄 (1번째)
+도중 저장함 (1번째): 작업 기록: 그림 25/25편
+== 묶음 끝: 25/25편, 26분 지남
+이야기 Foremost-Laymen/05-Mahanama {'pdf': 19934121, 'zip': 19656788, 'n': 14}
+이야기 Foremost-Laymen/08-Surambattha {'pdf': 19198813, 'zip': 18925198, 'n': 15}
+이야기 Foremost-Laymen/10-Nakulapitu {'pdf': 12945162, 'zip': 12673015, 'n': 10}
+책 Foremost-Laymen {'pdf': 236774999, 'pdfs': 24569283, 'zip': 236460362, 'stories': 10, 'n': 157}
+이야기 Foremost-Laywomen/01-Sujata {'pdf': 22330531, 'zip': 22051537, 'n': 15}
+이야기 Foremost-Laywomen/02-Visakha {'pdf': 188061541, 'zip': 187767161, 'n': 44}
+이야기 Foremost-Laywomen/03-04-Khujjuttara-Samavati {'pdf': 154646798, 'zip': 153796656, 'n': 40}
+책 Foremost-Laywomen {'pdf': 468367340, 'pdfs': 27030799, 'zip': 468050801, 'stories': 9, 'n': 175}
+이야기 Jatakamala/02-Sibi {'pdf': 14952143, 'zip': 14676433, 'n': 15}
+이야기 Jatakamala/03-Gruel {'pdf': 14277094, 'zip': 13999997, 'n': 15}
+이야기 Jatakamala/04-Guild {'pdf': 13649764, 'zip': 13366851, 'n': 15}
+이야기 Jatakamala/05-Avisahya {'pdf': 13677191, 'zip': 13390993, 'n': 13}
+이야기 Jatakamala/11-Sakra {'pdf': 17033764, 'zip': 16760677, 'n': 15}
+이야기 Jatakamala/12-Brahman {'pdf': 11752702, 'zip': 11475493, 'n': 15}
+이야기 Jatakamala/14-Suparaga {'pdf': 15004622, 'zip': 14727371, 'n': 15}
+이야기 Jatakamala/15-Fish {'pdf': 15270161, 'zip': 14995410, 'n': 15}
+이야기 Jatakamala/16-Quail {'pdf': 13862367, 'zip': 13583687, 'n': 13}
+이야기 Jatakamala/17-Jar {'pdf': 17040900, 'zip': 16763493, 'n': 15}
+이야기 Jatakamala/18-Childless {'pdf': 11729227, 'zip': 11448442, 'n': 14}
+이야기 Jatakamala/21-Cuddabodhi {'pdf': 11104815, 'zip': 10829238, 'n': 13}
+이야기 Jatakamala/23-Mahabodhi {'pdf': 15643009, 'zip': 15365837, 'n': 15}
+이야기 Jatakamala/26-Ruru {'pdf': 17731026, 'zip': 17453932, 'n': 15}
+이야기 Jatakamala/27-Great-Monkey {'pdf': 15950763, 'zip': 15664239, 'n': 15}
+이야기 Jatakamala/28-Ksantivadin {'pdf': 17731048, 'zip': 17453367, 'n': 15}
+이야기 Jatakamala/29-Brahmaloka {'pdf': 14580929, 'zip': 14296591, 'n': 15}
+이야기 Jatakamala/33-Buffalo {'pdf': 14720840, 'zip': 14445338, 'n': 15}
+이야기 Jatakamala/34-Woodpecker {'pdf': 15861656, 'zip': 15584236, 'n': 15}
+책 Jatakamala {'pdf': 486613142, 'pdfs': 46602103, 'zip': 486172101, 'stories': 34, 'n': 500}
+내려받기 파일: 28 묶음 새로 만듦
+글로 보기: 685 이야기
+사이트에 냄 (1번째)
+도중 저장함 (1번째): 작업 기록: 내려받기 파일
+== 내려받기 파일 끝: 48분 지남. 그리기 실패 0편
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
@@ -30,3 +90,4 @@ SL-11-The-Great-Shrine
 13-The-Legacy-Continues
 10-Equanimity
 22-Nature-Lessons
+rm: cannot remove 'review/.git': Directory not empty
