@@ -1,7 +1,7 @@
 """지운 그림(/tmp/cl)에서 영어 줄 가까이에 남은 작은 조각(점·꼬리) 찾기 → /tmp/sp.jpg"""
 import sys; sys.argv=['x']; exec(open('panel.py').read().split("if __name__=='__main__':")[0])
 C=[]
-for f in sorted(glob.glob(f'{SB}/ko/{B}/*.json')):
+for f in sorted(set(glob.glob(f'{SB}/ko/{B}/*.json'))-set(glob.glob(f'{SB}/ko/{B}/3[19]*.json'))):
     sid=os.path.basename(f)[:-5]
     for n,p in enumerate(json.load(open(f)),1):
         fc=f'/tmp/cl/{sid}/{n:02d}.jpg'

@@ -58,3 +58,13 @@ Foremost-Nuns 를 다듬은 것. **글이 판 없이 그림(수채화) 위에 �
 Jatakamala 를 복사한 것(기준 커밋 2306b7a, 작업 폴더 /home/claude/vs). 원본이 보관함에 31·39편만 있어 도구의 파일 찾기를 `3[19]*.json` 으로 좁혀 돌렸음 → 저장소 판은 `*.json` 그대로이니 있는 편에 맞게 바꿀 것.
 - 돌판에 글이 새겨진 책이라 영어 인식이 가끔 한두 글자를 놓침 → R 에 영어 줄마다 네모(위로 넉넉히). 판 테두리에 닿는 곳만 `b=CUT`(wcut), 넓은 네모에 CUT 을 쓰면 테두리가 깎임. 그늘 위 글은 획만 메운 조각(`patch31.py`).
 - **올리기 전에 `up.py 편이름:쪽:x0,y0,x1,y1 …` 로 2645px 로 늘려 그려 볼 것** — 1600px 미리보기에서 지워진 이름표 영어(39편 11쪽)가 진짜 큰 그림에서는 그대로 남았음. 테두리에 바짝 붙은 작은 이름표는 지우개(wipe) 말고 획만 메운 조각(`patch39.py`, 크기와 상관없음). 올린 뒤에는 `live.py` 로 올라간 큰 그림에서 남은 영어를 찾음.
+
+### 율장 이야기 나머지 38편 656쪽 (2026-12-26)
+원본은 운영자가 받은 책 PDF 두 개(309+398쪽 = 표지 1 + 그림 706)에서 `pdfimages -j`. 400MB 넘는 파일은 나누어 받음(.dat 조각을 cat 으로 이음). 원본은 storybooks-orig 가지에 60장씩 나누어 올림(`pushorig.sh`).
+**다음 색 덮개 책도 이 폴더를 복사해 쓸 것.** 순서: pdfmap → pdfsetup → mkbase → words(16분) → words2(8분) → **inkw.py** → run.sh → finish.py(20분, 뒤에서) → patchz.py → zfix.py → place.py → 검사(left3 → x3sheet, dmg, chk1, six15).
+- `inkw.py`: 글자 인식 대신 판 바탕에 둘러싸인 먹색 획을 찾아 글줄 네모를 만듦(→ /tmp/w/fl3.json). 인식이 놓친 낱말이 거의 없어짐
+- `finish.py`(+`mp.py` 손으로 정한 쪽): 글 자리·줄바꿈·크기를 함께 찾음(테두리·그림에 걸리지 않는 곳). 입력 snap/cur(새 배치)·snap/old(`OLD=1 bash run.sh`). `reflow` 가 제목과 문장을 나누는데 가끔 틀림 → 제목 목록은 place.py 의 TI
+- `patchz.py 편-쪽…`(+`zopt.py`): **네모째 지우면 그림(손·잎·테두리)이 뭉개지는 쪽은 글자 획만 골라 메운 조각**으로. z=더 지울 자리, no=건드리지 않을 자리, y=no 안에서도 지울 자리, poly=휘어진 글자 자리, abs=이보다 어두운 것만, light=밝은 글자. 둥근 고리 위 글자는 `ring16.py`(극좌표)
+- `dmg.py`: 글자가 아닌 그림이 지워진 곳을 원본|지운 뒤로 보여 줌(/tmp/dmg_N.jpg). 결과 dmg.json 을 zopt 의 no 로 되먹이면(`_auto`) 대부분 되살아남. `left3.py`+`x3sheet.py`: 남은 영어 조각 모아 보기
+- `place.py`: 판 안을 직접 잰 자리(P: 가운데x,y,폭,높이), 이름표(LB), 줄까지 정한 글(KO), 조금 옮기기(DY). **rect 높이가 줄 수×크기×1.25 보다 작으면 render 가 글씨를 줄이므로** 끝에서 넉넉히 키움
+- 되살릴 자료: data/fl3.json·x3.json → /tmp/w, data/f2 → snap/f2 → `zfix.py; place.py`

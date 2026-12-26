@@ -11,7 +11,7 @@ def go(a):
         R+=[(f'{sid[:2]}-{n}',[int(v)//2 for v in s[i,:4]]) for i in range(1,q)]
     return R
 if __name__=='__main__':
-    J=[(os.path.basename(f)[:-5],n+1) for f in sorted(glob.glob(f'/home/claude/sb/ko/{B}/*.json')) for n in range(len(json.load(open(f))))]
+    J=[(os.path.basename(f)[:-5],n+1) for f in sorted(set(glob.glob(f'/home/claude/sb/ko/{B}/*.json'))-set(glob.glob(f'/home/claude/sb/ko/{B}/3[19]*.json'))) for n in range(len(json.load(open(f))))]
     with Pool(2) as P:
         for r in P.imap(go,J):
             for x in r: print(*x)

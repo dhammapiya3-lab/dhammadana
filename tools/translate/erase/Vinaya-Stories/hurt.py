@@ -2,7 +2,7 @@
 import json,glob,os,cv2,numpy as np,sys
 sys.argv=['x']; exec(open('panel.py').read().split("if __name__=='__main__':")[0])
 C=[]
-for f in sorted(glob.glob(f'{SB}/ko/{B}/*.json')):
+for f in sorted(set(glob.glob(f'{SB}/ko/{B}/*.json'))-set(glob.glob(f'{SB}/ko/{B}/3[19]*.json'))):
     sid=os.path.basename(f)[:-5]
     for n,p in enumerate(json.load(open(f)),1):
         c=f'/tmp/cl/{sid}/{n:02d}.jpg'

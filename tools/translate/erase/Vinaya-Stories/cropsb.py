@@ -1,7 +1,7 @@
 """python3 crops.py [편-쪽…] → /tmp/cb/N.jpg : 다 그린 그림(/tmp/fd)에서 글판만 크게"""
 import sys,json,glob,os,cv2,numpy as np
 os.system('rm -rf /tmp/cb; mkdir -p /tmp/cb'); C=[]
-for f in sorted(glob.glob('/home/claude/sb/ko/Vinaya-Stories/*.json')):
+for f in sorted(set(glob.glob('/home/claude/sb/ko/Vinaya-Stories/*.json'))-set(glob.glob('/home/claude/sb/ko/Vinaya-Stories/3[19]*.json'))):
     sid=os.path.basename(f)[:-5]
     for n,p in enumerate(json.load(open(f)),1):
         if len(sys.argv)>1 and f'{sid[:2]}-{n}' not in sys.argv[1:]: continue

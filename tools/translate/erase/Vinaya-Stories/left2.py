@@ -26,7 +26,7 @@ def go(a):
                 if (np.abs(ed-ink).sum(1)>70).mean()>.85: out.append(('조각',k,'',[x0+x,y0+y,x0+x+w,y0+y+h]))
     return out
 if __name__=='__main__':
-    J=[(os.path.basename(f)[:-5],n,p) for f in sorted(glob.glob(f'{SB}/ko/{B}/*.json')) for n,p in enumerate(json.load(open(f)),1)]
+    J=[(os.path.basename(f)[:-5],n,p) for f in sorted(set(glob.glob(f'{SB}/ko/{B}/*.json'))-set(glob.glob(f'{SB}/ko/{B}/3[19]*.json'))) for n,p in enumerate(json.load(open(f)),1)]
     if av: J=[j for j in J if f'{j[0][:2]}-{j[1]}' in av]
     with Pool(2) as P: R=[x for r in P.imap(go,J,chunksize=3) for x in r]
     S={}

@@ -29,7 +29,7 @@ def go(a):
     # 작은 점: 글자색으로 남은 조각
     return r
 if __name__=='__main__':
-    J=[(os.path.basename(f)[:-5],n,p) for f in sorted(glob.glob(f'/home/claude/sb/ko/{B}/*.json')) for n,p in enumerate(json.load(open(f)),1)]
+    J=[(os.path.basename(f)[:-5],n,p) for f in sorted(set(glob.glob(f'/home/claude/sb/ko/{B}/*.json'))-set(glob.glob(f'/home/claude/sb/ko/{B}/3[19]*.json'))) for n,p in enumerate(json.load(open(f)),1)]
     if len(sys.argv)>1: J=[j for j in J if f'{j[0][:2]}-{j[1]}' in sys.argv[1:]]
     with Pool(2) as P:
         for r in P.imap(go,J,chunksize=3):

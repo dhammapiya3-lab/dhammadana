@@ -94,7 +94,7 @@ def lay(text,w,h,cap,lo=11.5,eh=None):
         if best is None or s<best[0]: best=(s,size,'\n'.join(L))
         if size<cap-4.2 and best: break
     return best and best[1:]
-WD=json.load(open('/tmp/w/fl2.json'))
+WD=json.load(open('/tmp/w/fl3.json'))
 def lines(ws):
     L=[]
     for q in sorted(ws,key=lambda q:q[1]+q[3]):
@@ -153,15 +153,16 @@ def grow(im,L,r,ws):
 def one(a):
     sid,n,p=a; im=cv2.imread(f'{REV}/{sid}/{n:02d}.jpg'); out=[]; bx=p['boxes']; mm=[MAN.get((sid[:2],n,i),{}) for i in range(len(bx))]
     Q=[list(map(int,m.get('p') or panel(im,b['rect'],b.get('dark',False)))) for m,b in zip(mm,bx)]
+    P0=[panel(im,b['rect'],b.get('dark',False)) if not m.get('p') else None for m,b in zip(mm,bx)]
     W=[[] for _ in bx]
     for w in WD[f'{sid[:2]}-{n}']:
         cx,cy=(w[0]+w[2])/2,(w[1]+w[3])/2; o=[(max(b['rect'][0]-cx,cx-b['rect'][2],0)+max(b['rect'][1]-cy,cy-b['rect'][3],0),i) for i,b in enumerate(bx)]; o=min(o,default=(99,0))
-        if o[0]<10 and w[3]-w[1]<36: W[o[1]].append(w)
-    voc=vocab(sid,n); inv=lambda q:len(re.sub('[^A-Za-zā-ṿ]','',q[4]))>1 and re.sub('[^A-Za-zā-ṿṁ]','',q[4]).lower() in voc
+        if o[0]<18 and w[3]-w[1]<44: W[o[1]].append(w)
+    voc=vocab(sid,n); inv_=lambda q:inv(q[4],voc)
     for i,w in enumerate(W):
         if not w: continue
         r=bx[i]['rect']; hs=sorted(q[3]-q[1] for q in w); hm=hs[len(hs)//2]
-        W[i]=[q for q in w if q[3]-q[1]<2.1*hm and q[1]>r[1]-3 and q[3]<r[3]+4 and q[0]>r[0]-5 and q[2]<r[2]+6 or inv(q) and .5*hm<q[3]-q[1]<1.75*hm and q[1]>r[1]-16 and q[3]<r[3]+16 and q[2]>r[0]-20 and q[0]<r[2]+20]
+        W[i]=[q for q in w if q[3]-q[1]<2.1*hm and q[1]>r[1]-3 and q[3]<r[3]+4 and q[0]>r[0]-5 and q[2]<r[2]+6 or inv_(q) and .5*hm<q[3]-q[1]<1.75*hm and q[1]>r[1]-22 and q[3]<r[3]+22 and q[2]>r[0]-30 and q[0]<r[2]+30]
     # 제목+본문이 이어진 상자: 글자 높이로 영어 줄을 제목/본문으로 다시 나눔
     AW=WD[f'{sid[:2]}-{n}']
     for i in range(len(bx)-1):
@@ -181,7 +182,7 @@ def one(a):
     W=[linesv(w,voc) or w for w in W]
     LN=[lines(w) for w in W]; LT=[light(im,w) if w else b.get('dark',False) for w,b in zip(W,bx)]
     for i in range(len(bx)):
-        if LN[i] and not mm[i].get('R') and not mm[i].get('nogrow'):
+        if LN[i] and not mm[i].get('R') and mm[i].get('grow'):
             o=grow(im,LN[i],bx[i]['rect'],W[i]); oth=[l for j in range(len(bx)) if j!=i for l in LN[j]]
             o=[q for q in o if not any(q[0]<l[2] and l[0]<q[2] and q[1]+3<l[3] and l[1]<q[3]-3 for l in oth)]
             if o: GR.append((f'{sid[:2]}-{n}:{i}',[[round(v) for v in q] for q in o])); LN[i]=LN[i]+o
@@ -214,6 +215,10 @@ def one(a):
     for i in range(len(bx)):
         me=MEAS.get(f'{sid[:2]}-{n}:{i}'); l=LN[i]
         EB.append([min(t[0] for t in l)+3,min(t[1] for t in l)+2.5,max(t[2] for t in l)-4,max(t[3] for t in l)-3] if l else (me['E'] if me else list(bx[i]['rect'])))
+    def okp(i):
+        q=P0[i]; e=(MEAS.get(f'{sid[:2]}-{n}:{i}') or {}).get('E') or EB[i]
+        return bool(q) and not os.environ.get('OLD') and not mm[i].get('nop0') and q!=list(bx[i]['rect']) and e[0]>q[0]-6 and e[1]>q[1]-6 and e[2]<q[2]+6 and e[3]<q[3]+6
+    OK0=[okp(i) for i in range(len(bx))]
     EW=[e[2]-e[0] for e in EB]; EH=[e[3]-e[1] for e in EB]; xh={}; NB={}; TP=[]; KI={}
     for i in range(len(bx)-1):
         j=i+1
@@ -238,6 +243,18 @@ def one(a):
             w,h=q[2]-q[0]-2*e-6.4,q[3]-q[1]-3-2*vv; w=max(w,min(EW[i]-4,q[2]-q[0]-6)); h=max(h,xh[i]) if xh.get(i,0)==99 else xh.get(i,h); t=lay(ko,w,h,cap,eh=EH[i]) if not m.get('raw') else (cap,ko)
             if t and (v is None or t[0]>v[0]+.3): v=t; use=(e,vv)
             if v and v[0]>=15.8: break
+        intp=any(i in t for t in TP)
+        if OK0[i] and not m.get('raw') and not m.get('p') and not intp:
+            z=P0[i]; cx,cy=(q[0]+q[2])/2,(q[1]+q[3])/2; best=None
+            for mg,(x0_,x1_) in ((8,(max(q[0],z[0]),min(q[2],z[2]))),(8,(z[0],z[2])),(4,(z[0],z[2]))):
+                w,h=x1_-x0_-2*mg-6,z[3]-z[1]-(8 if mg==8 else 3); t=lay(ko,w,h,cap,eh=EH[i]) if w>30 and h>14 else None
+                if t and (best is None or t[0]>best[0][0]+.5): best=(t,x0_,x1_,mg)
+                if best and best[0][0]>=15.4: break
+            if best and (best[0][0]>=(v[0] if v else 0)-.5 or (q[1]<z[1] or q[3]>z[3])):
+                v,x0_,x1_,mg=best; H_=(v[1].count('\n')+1)*v[0]*1.25+4; W_=max(width(v[0],t) for t in v[1].split('\n'))+16
+                if m.get('align',b['align'])!='left': cx=min(max(cx,z[0]+W_/2-3),z[2]-W_/2+3); q=[int(cx-W_/2),q[1],int(cx+W_/2)+1,q[3]]
+                else: q=[max(q[0],z[0]+2),q[1],z[2],q[3]]
+                cy=min(max(cy,z[1]+H_/2+1),z[3]-H_/2-1); q=[q[0],int(cy-H_/2),q[2],int(cy+H_/2)+1]; use=(0,0)
         ex=max(0,-use[1]) if v else 0
         up=round(.16*(v[0] if v else 12)); nb={'rect':[q[0],max(0,q[1]-ex-up),q[2],q[3]+ex-up],'ko':v[1] if v else ko,'align':m.get('align',b['align']),'em':b.get('em',18),'shape':'box','manual':True,'fs':round(float(v[0]),1) if v else 11}
         R=[[max(0,t) for t in r] for r in (m.get('R') or [[P[i][0]+1,P[i][1]+1,P[i][2]-1,P[i][3]-1]])]
@@ -258,7 +275,7 @@ def one(a):
         if len(r)>4: e.update(wcut=True,wcore=60,wthr=30)
         out.append((e,q,99))
     for i,j in TP:
-        a,c=NB[i],NB[j]; hh=lambda b:(b['ko'].count('\n')+1)*b['fs']*1.25; ea,ec=EB[i],EB[j]; me=MEAS.get(f'{sid[:2]}-{n}:{j}'); P1=me['P'][3] if me else ec[3]
+        a,c=NB[i],NB[j]; hh=lambda b:(b['ko'].count('\n')+1)*b['fs']*1.25; ea,ec=EB[i],EB[j]; me=MEAS.get(f'{sid[:2]}-{n}:{j}'); P1=(P0[j][3]+2) if OK0[j] else (me['P'][3] if me else ec[3]); TT=(P0[i][1]+3 if OK0[i] else 8)
         if a['align']=='center' and c['align']=='center':
             cx=mm[j].get('cx') or (min(ea[0],ec[0])+max(ea[2],ec[2]))/2; wa=max(width(a['fs'],t) for t in a['ko'].split('\n')); wc=max(width(c['fs'],t) for t in c['ko'].split('\n')); xa=xc=cx
         else: xa=xc=None
@@ -266,10 +283,10 @@ def one(a):
         yc=max(yc,ec[1]+hc/2-2) if hc>EH[j] else yc
         s=ha/2+hc/2+g-(yc-ya)
         if s>0:
-            lim=min(im.shape[0]-7,max(ec[3]+2,min(P1-4,ec[3]+30))); r=min(s,max(0,lim-(yc+hc/2))); yc+=r; s-=r
-        if s>0: r=min(s,12,max(0,ya-ha/2-8)); ya-=r; s-=r
+            lim=min(im.shape[0]-7,max(ec[3]+2,min(P1-4,ec[3]+(60 if OK0[j] else 30)))); r=min(s,max(0,lim-(yc+hc/2))); yc+=r; s-=r
+        if s>0: r=min(s,12,max(0,ya-ha/2-TT)); ya-=r; s-=r
         ov=yc+hc/2-(im.shape[0]-6)
-        if ov>0: yc-=ov; r=min(ov,16,max(0,ya-ha/2-8)); ya-=r; s+=ov-r
+        if ov>0: yc-=ov; r=min(ov,16,max(0,ya-ha/2-TT)); ya-=r; s+=ov-r
         if s>3: print('겹침',f'{sid[:2]}-{n}',i,j,round(s),c['fs'],a['fs'])
         if xa is not None and not mm[i].get('ct'):
             own=(ea[0]+ea[2])/2; t=lambda x:art(im,[x-wa/2,ya-ha/2+3,x+wa/2,ya+ha/2-3],ea)
@@ -288,6 +305,8 @@ def one(a):
         if m>.05 or y>im.shape[0]-3: print('그림에 닿음',f'{sid[:2]}-{n}:{i}',round(m,2),'아래로 넘침' if y>im.shape[0]-3 else '')
     return sid,n,p['img'],out,[KI.get(id(x[0])) for x in out]
 GR=[]
+def inv(t,voc):
+    return any(len(z)>1 and z in voc for z in [re.sub('[^A-Za-zā-ṿṁ]','',t).lower()]+[re.sub('[^a-zā-ṿṁ]','',s) for s in re.split('[-—–/’]',t.lower())])
 def vocab(sid,n,c={}):
     if sid not in c: c[sid]=json.load(open(f'{SB}/data/ocr/{B}/{sid}.json'))
     t=json.dumps(c[sid][n-1],ensure_ascii=False).lower(); return set(re.findall('[a-zā-ṿṁ]+',t))
@@ -301,7 +320,7 @@ def linesv(ws,voc):
         else: G.append([c,h,[q]])
     out=[]
     for c,h,w in G:
-        good=[q for q in w if len(re.sub('[^A-Za-zā-ṿ]','',q[4]))>1 and re.sub('[^A-Za-zā-ṿṁ]','',q[4]).lower() in voc]
+        good=[q for q in w if inv(q[4],voc)]
         if not good: continue
         x0,x1=min(q[0] for q in good),max(q[2] for q in good); hs=np.median([q[3]-q[1] for q in good])
         good=[q for q in good if q[3]-q[1]<1.55*hs] or good; w=[q for q in w if q in good or (x0-60<q[0] and q[2]<x1+60 and .4*hs<q[3]-q[1]<1.5*hs)]
@@ -321,7 +340,7 @@ if os.path.exists('/home/claude/vs/man.py'): exec(open('/home/claude/vs/man.py')
 if __name__=='__main__':
     from multiprocessing import Pool
     J=[]
-    for f in sorted(glob.glob(f'{SB}/ko/{B}/*.json')):
+    for f in sorted(set(glob.glob(f'{SB}/ko/{B}/*.json'))-set(glob.glob(f'{SB}/ko/{B}/3[19]*.json'))):
         sid=os.path.basename(f)[:-5]; d=json.load(open(f'/home/claude/vs/base/{sid}.json'))
         J+=[(sid,n,p) for n,p in enumerate(d,1)]
     with Pool(2) as P: R=P.map(one,J,chunksize=4)

@@ -35,7 +35,7 @@ def go(a):
         R[k+f':{i}']={'E':[round(float(v),1) for v in E],'P':[cx_-hw,cy_-hh,cx_+hw,cy_+hh],'big':bool(hw>=(E[2]-E[0])/2-4 and hh>=(E[3]-E[1])/2-4)}
     return R
 if __name__=='__main__':
-    J=[(os.path.basename(f)[:-5],n,p) for f in sorted(glob.glob(f'/home/claude/sb/ko/{B}/*.json')) for n,p in enumerate(json.load(open(f)),1)]; D={}
+    J=[(os.path.basename(f)[:-5],n,p) for f in sorted(set(glob.glob(f'/home/claude/sb/ko/{B}/*.json'))-set(glob.glob(f'/home/claude/sb/ko/{B}/3[19]*.json'))) for n,p in enumerate(json.load(open(f)),1)]; D={}
     with Pool(2) as P:
         for r in P.imap(go,J,chunksize=3): D.update(r)
     json.dump(D,open('/tmp/w/meas.json','w')); print(len(D)); print([(k,v['E'],v['P']) for k,v in D.items() if not v['big']])

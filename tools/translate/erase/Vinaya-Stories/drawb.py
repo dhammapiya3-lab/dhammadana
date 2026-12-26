@@ -11,7 +11,7 @@ def go(a):
     return [(f'{sid[:2]}-{n}',x['texts']) for x,b in zip(render.drawn,p['boxes']) if '\n'.join(x['texts'])!=b['ko']]
 if __name__=='__main__':
     J=[]
-    for f in sorted(glob.glob(f'/home/claude/sb/ko/{B}/*.json')):
+    for f in sorted(set(glob.glob(f'/home/claude/sb/ko/{B}/*.json'))-set(glob.glob(f'/home/claude/sb/ko/{B}/3[19]*.json'))):
         sid=os.path.basename(f)[:-5]
         for n,p in enumerate(json.load(open(f)),1):
             if len(sys.argv)<2 or f'{sid[:2]}-{n}' in sys.argv[1:] or sid[:2] in sys.argv[1:]: J.append((sid,n,p))
