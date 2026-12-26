@@ -365,3 +365,7 @@ h4.t-hd{font-size:21px}
 .titles .bmeta{flex-direction:row;align-items:center;gap:10px;padding:7px 2px;min-height:40px}
 .titles .bmeta h3{flex:1;font-size:16px}
 .titles .bmeta .tn{display:block;font-size:13px;color:var(--ink-soft);white-space:nowrap}
+
+/* 소리 안내 상자: 기기별 음성 설치 순서 (2026-12-26) */
+.sv-nosound{max-height:calc(100vh - 40px);overflow:auto;box-sizing:border-box}.vh-b{display:flex;gap:8px;flex-wrap:wrap}
+.vh{margin-top:12px;font-size:15px;line-height:1.6}.vh summary{cursor:pointer;padding:6px 0}.vh ol{margin:8px 0;padding-left:1.5em;list-style:decimal}

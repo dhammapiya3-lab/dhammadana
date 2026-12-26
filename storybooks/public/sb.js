@@ -548,13 +548,39 @@
     if (bad || (n >= 5 && performance.now() - hush.t < n * 18 / Math.max(1, u.rate))) hush.n++; else if (n >= 5) hush.n = 0;
     if (hush.n < 2) return false; hush.n = 0; return true;
   };
+  // 목소리가 없을 때 기기에 맞는 단추와 설치 순서 (운영자 요청, 2026-12-26). 사이트가 음성을 직접 설치할 수는 없어, 윈도우에서만 설정 화면·엣지를 열어 주고 다른 기기는 순서를 글로 보임
+  const voiceHelp = en => {
+    const ua = navigator.userAgent, L = en ? '영어' : '한국어', E = en ? 'English' : 'Korean';
+    const os = /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1) ? 'ios' : /Windows/i.test(ua) ? 'win' : /Macintosh/i.test(ua) ? 'mac' : /CrOS/i.test(ua) ? '' : /Linux|X11/i.test(ua) ? 'linux' : '';
+    const S = {
+      win: ['윈도우', 'Windows', ['위의 「음성 설정 열기」를 누르고, 브라우저가 물으면 열기를 허용합니다.', '「음성 관리」에서 「음성 추가」를 누릅니다.', `「${L}」를 골라 추가합니다.`, '설치가 끝나면 브라우저를 완전히 껐다가 다시 켭니다.'],
+        ['Press “Open speech settings” above and allow the browser to open it.', 'Under “Manage voices”, choose “Add voices”.', `Select ${E} and add it.`, 'When it has installed, close the browser completely and open it again.']],
+      android: ['안드로이드 휴대폰', 'Android', ['휴대폰 「설정」을 열고 「텍스트 음성 변환」을 찾습니다.', '「Google 음성 인식 및 합성」 옆 톱니바퀴를 누릅니다.', `「음성 데이터 설치」에서 「${L}」를 내려받습니다.`, '브라우저를 껐다가 다시 켭니다.'],
+        ['Open Settings and search for “Text-to-speech”.', 'Tap the gear next to “Speech Recognition & Synthesis” by Google.', `Choose “Install voice data” and download ${E}.`, 'Close the browser and open it again.']],
+      ios: ['아이폰·아이패드', 'iPhone and iPad', ['「설정」에서 「손쉬운 사용」을 엽니다.', '「읽기 및 말하기」(또는 「말하기 콘텐츠」)에서 「음성」을 누릅니다.', `「${L}」를 골라 목소리를 내려받습니다.`, '브라우저를 껐다가 다시 켭니다.'],
+        ['Open Settings, then Accessibility.', 'Open “Read & Speak” (or “Spoken Content”), then “Voices”.', `Choose ${E} and download a voice.`, 'Close the browser and open it again.']],
+      mac: ['맥', 'Mac', ['「시스템 설정」에서 「손쉬운 사용」을 엽니다.', '「읽기 및 말하기」(또는 「말하기 콘텐츠」)에서 「시스템 음성」 옆 단추를 누릅니다.', `「${L}」 목소리를 내려받습니다.`, '브라우저를 껐다가 다시 켭니다.'],
+        ['Open System Settings, then Accessibility.', 'Open “Read & Speak” (or “Spoken Content”) and press the button next to “System voice”.', `Download a voice for ${E}.`, 'Close the browser and open it again.']],
+      linux: ['리눅스', 'Linux', ['가장 쉬운 방법은 구글 크롬(Google Chrome)으로 여는 것입니다. 크로미엄(Chromium)에는 이 목소리가 없습니다.', '다른 브라우저를 쓰시려면 speech-dispatcher 와 espeak-ng 꾸러미를 설치하고 브라우저를 다시 켭니다. 목소리는 기계음에 가깝습니다.'],
+        ['The easiest way is to open this page in Google Chrome. Chromium does not include these voices.', 'For other browsers, install the speech-dispatcher and espeak-ng packages and restart the browser. The voice will sound robotic.']],
+    }[os];
+    if (!S) return { btns: '', steps: '', wire() {} };
+    const b = (id, ko, eng) => `<button type="button" class="btn" data-vh="${id}">${ko} <span lang="en">${eng}</span></button>`;
+    const ol = a => '<ol>' + a.map(x => `<li>${x}</li>`).join('') + '</ol>';
+    return {
+      btns: os === 'win' ? (/Edg\//.test(ua) ? '' : b('edge', '엣지로 열기', 'Open in Edge')) + b('set', '음성 설정 열기', 'Open speech settings') : '',
+      steps: `<details class="vh"><summary>${S[0]}에서 ${L} 음성 설치하는 순서 <span lang="en">How to install a voice on ${S[1]}</span></summary>${ol(S[2])}<div lang="en">${ol(S[3])}</div></details>`,
+      wire(d) { const g = (k, u) => { const x = d.querySelector(`[data-vh="${k}"]`); if (x) x.onclick = () => { location.href = u(); }; }; g('edge', () => 'microsoft-edge:' + location.href); g('set', () => 'ms-settings:speech'); }
+    };
+  };
   const noSound = en => {
     document.querySelector('.sv-nosound')?.remove();
     const has = speechSynthesis.getVoices().some(v => (en ? /^en/i : /^ko/i).test(v.lang)), d = document.createElement('div'); d.className = 'sv-nosound'; d.setAttribute('role', 'alert');
+    const h = has ? null : voiceHelp(en);
     const ko = '<p lang="ko"><b>소리가 나지 않아 듣기를 멈췄습니다.</b><br>' + (has ? '인터넷 연결을 확인하시거나, 듣기 설정에서 다른 목소리로 바꿔 보세요.' : `이 브라우저나 기기에 ${en ? '영어' : '한국어'} 목소리가 없는 것 같습니다. 컴퓨터에서는 크롬이나 엣지로 열어 보세요. 또는 기기 설정에서 ${en ? '영어' : '한국어'} 음성을 설치하고 브라우저를 다시 켜 주세요.`) + '</p>';
     const eng = '<p lang="en"><b>Reading stopped because no sound was produced.</b><br>' + (has ? 'Check your internet connection, or choose another voice in the listening settings.' : `This browser or device does not seem to have ${en ? 'an English' : 'a Korean'} voice. Please try Chrome or Edge, or install ${en ? 'an English' : 'a Korean'} voice in your system settings and restart the browser.`) + '</p>';
-    d.innerHTML = (en ? eng + ko : ko + eng) + '<button type="button">닫기 <span lang="en">Close</span></button>';
-    (document.fullscreenElement || document.body).append(d); d.querySelector('button').onclick = () => d.remove();
+    d.innerHTML = (en ? eng + ko : ko + eng) + `<div class="vh-b">${h ? h.btns : ''}<button type="button" class="vh-x">닫기 <span lang="en">Close</span></button></div>${h ? h.steps : ''}`;
+    (document.fullscreenElement || document.body).append(d); d.querySelector('.vh-x').onclick = () => d.remove(); if (h) h.wire(d);
   };
   const vPage = i => {
     if (!V.on) return;
