@@ -1,0 +1,508 @@
+[
+ {
+  "img": "images/18-Coming-to-America-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     633,
+     221
+    ],
+    "bbox": [
+     1673,
+     493,
+     2638,
+     1481
+    ],
+    "shape": "bubble",
+    "en": "an one Pe NY In 1968, before departing for America, Bhante prepared for pilgrimage to Ceylon’s holiest sites. His mother, now severely crippled and leaning on rope strung along the wall by his late father, could not withstand the long ride. She remained at home while relatives and friends gathered to rent bus for the journey.",
+    "conf": 31
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Coming-to-America-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "pilgrimage",
+   "felt",
+   "like",
+   "joyous",
+   "picnic.",
+   "The",
+   "group",
+   "decorated",
+   "their",
+   "rented",
+   "bus",
+   "with",
+   "coconut",
+   "flowers",
+   "and",
+   "sang",
+   "songs",
+   "they",
+   "traveled",
+   "across",
+   "the",
+   "country.",
+   "Every",
+   "often,",
+   "the",
+   "driver",
+   "stopped",
+   "the",
+   "bus,",
+   "and",
+   "the",
+   "travelers",
+   "stepped",
+   "out",
+   "sit",
+   "under",
+   "shade",
+   "trees,",
+   "sharing",
+   "the",
+   "food",
+   "they",
+   "had",
+   "brought",
+   "with",
+   "them."
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     140,
+     351
+    ],
+    "bbox": [
+     420,
+     1084,
+     2222,
+     1415
+    ],
+    "shape": "box",
+    "en": "In Kandy, they arrived at the Temple of the Tooth, where reife of the Buddha is enshrined. Bhante stood before the historic temple, taking in the grand facade. According to Sri Lankan history, generations of kings had promised to protect this sacred ous knowing that honoring the Rake was essential to their rule.",
+    "conf": 31
+   }
+  ],
+  "loose": [
+   "iif"
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     553,
+     49
+    ],
+    "bbox": [
+     1382,
+     3,
+     2113,
+     1207
+    ],
+    "shape": "bubble",
+    "en": "In Colombo, two visa interviews. required medical began, the doctor recognized Bhante. monk had visited his morning alms warmly wished him",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "visited",
+   "the",
+   "Embassy",
+   "for",
+   "MEDICAL",
+   "MEDICAL",
+   "Afterward,",
+   "reported",
+   "for",
+   "exam.",
+   "the",
+   "examination",
+   "looked",
+   "closely",
+   "and",
+   "suddenly",
+   "Years",
+   "earlier,",
+   "the",
+   "young",
+   "parents’",
+   "house",
+   "rounds.",
+   "Amazed,",
+   "the",
+   "doctor",
+   "luck.",
+   "CHARTS"
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Booking",
+   "flexible",
+   "global",
+   "flight,",
+   "Bhante",
+   "stopped",
+   "Rome.",
+   "embassy",
+   "driver",
+   "dropped",
+   "him",
+   "hotel.",
+   "Leaving",
+   "his",
+   "luggage",
+   "behind,",
+   "immediately",
+   "boarded",
+   "Vatican",
+   "tour",
+   "bus.",
+   "When",
+   "the",
+   "guide",
+   "asked",
+   "for",
+   "tickets,",
+   "Bhante",
+   "searched",
+   "his",
+   "robes.",
+   "had",
+   "lost",
+   "his",
+   "ticket",
+   "and",
+   "realized",
+   "had",
+   "never",
+   "looked",
+   "the",
+   "name",
+   "his",
+   "hotel."
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Unable",
+   "locate",
+   "his",
+   "hotel",
+   "after",
+   "the",
+   "tour,",
+   "Bhante",
+   "was",
+   "dropped",
+   "off",
+   "the",
+   "city",
+   "center.",
+   "For",
+   "several",
+   "hours,",
+   "wandered",
+   "the",
+   "chilly,",
+   "rainy",
+   "streets",
+   "Rome.",
+   "stepped",
+   "into",
+   "shops,",
+   "clubs,",
+   "and",
+   "bars,",
+   "asking",
+   "everyone",
+   "met",
+   "they",
+   "knew",
+   "where",
+   "the",
+   "Ceylonese",
+   "embassy",
+   "was.",
+   "received",
+   "only",
+   "quizzical",
+   "looks",
+   "response."
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     567,
+     105
+    ],
+    "bbox": [
+     1769,
+     3,
+     2539,
+     1194
+    ],
+    "shape": "box",
+    "en": "At half-past ten, Bhante walked into gas station. He asked the attendant for the Ceylonese embassy. Miraculously, the attendant understood. He went his office and emerged holding tax-exemption letter from the embassy, complete with the address and phone number. An hour later, Bhante was safely back in his room.",
+    "conf": 91
+   }
+  ],
+  "loose": [
+   "into"
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Arriving",
+   "Brussels",
+   "without",
+   "contacts,",
+   "Bhante",
+   "found",
+   "Sinhalese",
+   "name",
+   "the",
+   "airport",
+   "telephone",
+   "book.",
+   "called",
+   "the",
+   "number,",
+   "and",
+   "the",
+   "family",
+   "picked",
+   "him",
+   "up.",
+   "They",
+   "took",
+   "him",
+   "for",
+   "several",
+   "days,",
+   "walking",
+   "together",
+   "across",
+   "the",
+   "rolling",
+   "green",
+   "landscape",
+   "Waterloo,",
+   "the",
+   "infamous",
+   "battlefield",
+   "where",
+   "Napoleon",
+   "met",
+   "his",
+   "fate."
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     465,
+     37
+    ],
+    "bbox": [
+     1518,
+     106,
+     2496,
+     433
+    ],
+    "shape": "box",
+    "en": "While staying in England, Bhante took side trip to Stratford- upon-Avon. As he explored the town, an American couple struck up conversation. ation. Hearing he was moving to America, the husband suggested he would need to change his clothes. The wife disagreed, praising the courage required to continue wearing the traditional monastic robes.",
+    "conf": 81
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Coming-to-America-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     648,
+     169
+    ],
+    "bbox": [
+     2023,
+     496,
+     2638,
+     942
+    ],
+    "shape": "box",
+    "en": "ont wearing his simple crange cloth. The robes guided his interactions as he traveled, shaping his conduct, speech, and mindfulness. He kept the vibrant cloth draped over his shoulder, constant physical anchor as he moved through foreign cities and crowded airports toward his final destination in New York.",
+    "conf": 40
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/18-Coming-to-America-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "From",
+   "Amsterdam,",
+   "Bhante",
+   "caught",
+   "his",
+   "final",
+   "flight",
+   "New",
+   "York",
+   "City.",
+   "September",
+   "18,",
+   "1968,",
+   "landed",
+   "John",
+   "Kennedy",
+   "Airport.",
+   "followed",
+   "the",
+   "other",
+   "passengers",
+   "off",
+   "the",
+   "plane,",
+   "carrying",
+   "his",
+   "luggage",
+   "through",
+   "immigration",
+   "and",
+   "customs",
+   "into",
+   "massive",
+   "arrival",
+   "hall."
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "There",
+   "was",
+   "one",
+   "there",
+   "meet",
+   "him.",
+   "Standing",
+   "alone",
+   "the",
+   "vast,",
+   "echoing",
+   "terminal,",
+   "Bhante",
+   "looked",
+   "out",
+   "the",
+   "moving",
+   "crowds.",
+   "With",
+   "his",
+   "luggage",
+   "hand,",
+   "stepped",
+   "forward",
+   "his",
+   "own,",
+   "ready",
+   "begin",
+   "his",
+   "life",
+   "the",
+   "country",
+   "that",
+   "was",
+   "become",
+   "his",
+   "new",
+   "home."
+  ]
+ }
+]

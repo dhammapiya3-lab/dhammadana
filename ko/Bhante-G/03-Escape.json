@@ -1,0 +1,710 @@
+[
+ {
+  "img": "images/03-Escape-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      36,
+      36,
+      350,
+      74
+     ],
+     [
+      36,
+      74,
+      350,
+      146
+     ]
+    ],
+    "rect": [
+     36,
+     36,
+     350,
+     146
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     17,
+     396,
+     63
+    ],
+    "ko": "욱꾸반다는 스승의 학대를 피해 사원에서 달아나\n부모님 집으로 왔습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     64,
+     396,
+     170
+    ],
+    "ko": "이튿날 오후, 소눗따라 존자가 찾아왔습니다.\n2분 동안 방 안에는 침묵만 흘렀습니다.\n부모님은 아들을 바라보지 못했습니다.\n마침내 아버지가 고개를 끄덕이며, 돌아가야 한다고\n나지막이 말했습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      488,
+      42,
+      760,
+      156
+     ]
+    ],
+    "rect": [
+     488,
+     42,
+     760,
+     156
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     484,
+     31,
+     782,
+     178
+    ],
+    "ko": "사원에서는 매질이 이어졌습니다.\n어느 날 오후, 소눗따라 존자는 불단 방의\n발우가 비워지지 않은 것을 보았습니다.\n부엌 계단을 내려가던 욱꾸반다에게\n무거운 발우가 날아와 이마를 정통으로\n때렸습니다. 어린 스님은 피를 흘리며\n쓰러졌고, 흉터는 평생 남았습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      488,
+      42,
+      762,
+      156
+     ]
+    ],
+    "rect": [
+     488,
+     42,
+     762,
+     156
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     492,
+     26,
+     786,
+     177
+    ],
+    "ko": "열다섯 살 욱꾸반다는 공양을 올리는\n아름다운 마을 소녀를 눈여겨보았습니다.\n둘은 비밀 신호를 정했습니다. 해 질 녘\n그가 두레박을 돌우물에 크게 부딪치면,\n소녀는 물동이를 비우고 달려왔습니다.\n둘은 마을 소문과 감옥 같은 사원 생활을\n두고 오래 소곤거렸습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      464,
+      40,
+      754,
+      178
+     ]
+    ],
+    "rect": [
+     464,
+     40,
+     754,
+     178
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     466,
+     11,
+     786,
+     96
+    ],
+    "ko": "소눗따라 존자가 결국 만남을 알아차리고\n소녀를 쫓아냈습니다. 불만이 뿌리내린\n욱꾸반다는 새로 온 사원 소년 구나와르데나와\n계획을 꾸몄습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     466,
+     97,
+     786,
+     182
+    ],
+    "ko": "스승이 코를 고는 한밤중, 그는 가사를 벗고\n사롱과 셔츠를 입었습니다. 두 소년은 불을\n켜지 않은 초를 쥐고 뒷문으로 소리 없이\n빠져나갔습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      464,
+      38,
+      756,
+      164
+     ]
+    ],
+    "rect": [
+     464,
+     38,
+     756,
+     164
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     460,
+     27,
+     780,
+     174
+    ],
+    "ko": "어둠 속에서 논을 달려 큰길에 나온\n둘은 그만 전시 통행금지에 걸렸습니다.\n등불을 든 경찰 두 명이 막아섰습니다.\n깎은 머리를 가리고 허리띠 없는 사롱을 묶느라\n손수건을 두른 욱꾸반다는, 어머니 장례에\n가는 버스를 놓쳤다고 얼른 둘러댔습니다.\n경찰은 둘을 보내 주었습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      462,
+      38,
+      754,
+      148
+     ]
+    ],
+    "rect": [
+     462,
+     38,
+     754,
+     148
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     460,
+     25,
+     780,
+     94
+    ],
+    "ko": "둘은 밤새 18킬로미터쯤을 걸어\n꾸루네갈라에 갔습니다. 동틀 무렵, 길가에서\n빈 순례자 쉼터를 찾았습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     460,
+     95,
+     780,
+     164
+    ],
+    "ko": "허름한 짚 지붕과 흙바닥도 고마웠습니다.\n스승의 손이 닿지 않는 곳에서, 둘은 바닥에\n눕자마자 잠들었습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      458,
+      46,
+      754,
+      132
+     ]
+    ],
+    "rect": [
+     458,
+     46,
+     754,
+     132
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     384,
+     33,
+     780,
+     142
+    ],
+    "ko": "잠에서 깬 둘은 무작정 걸었습니다. 고무 농장에서 바나나\n농장으로, 풍경은 끊임없이 바뀌었습니다. 털 빠진 떠돌이\n개들이 어슬렁거리고 야생 원숭이가 나무를 탔습니다.\n소달구지와, 길손들이 차와 말린 생선과 싸구려 비디\n담배를 사는 작은 흙집들도 지나쳤습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      492,
+      36,
+      788,
+      154
+     ],
+     [
+      560,
+      150,
+      562,
+      152
+     ]
+    ],
+    "rect": [
+     492,
+     36,
+     788,
+     154
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     484,
+     11,
+     792,
+     140
+    ],
+    "ko": "야자 잎 위에서 자다 모래파리에 뒤덮여 깬\n둘은 우물에서 씻고 나뭇가지 끝을 풀어\n이를 닦았습니다. 눈썰미 좋은 스님이\n욱꾸반다의 깎은 머리를 알아보고, 다시\n출가시켜 주고 구나와르데나에게는 군용\n비행장 일자리를 주겠다고 했습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     546,
+     139,
+     792,
+     206
+    ],
+    "ko": "그러나 모질던 옛 스승이 떠오른\n구나와르데나는 거절했고, 둘은\n계속 걸었습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      432,
+      22,
+      732,
+      118
+     ]
+    ],
+    "rect": [
+     432,
+     22,
+     732,
+     118
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     412,
+     17,
+     742,
+     140
+    ],
+    "ko": "민간 업자의 제안을 받아들인 둘에게 맡겨진\n것은 고된 막일이었습니다. 하루 50센트에\n뙤약볕 아래 마른 개울 바닥에서 무거운 모래를\n대바구니에 퍼 담았습니다. 이레 내내 하루 열두\n시간씩 일하고, 밤에는 밀림 나무에 맨 마대\n그물침대에서 잤습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      510,
+      20,
+      770,
+      130
+     ]
+    ],
+    "rect": [
+     510,
+     20,
+     770,
+     130
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     498,
+     14,
+     786,
+     145
+    ],
+    "ko": "모기가 들끓는 밀림에서 구나와르데나가\n말라리아에 걸려 고열에 시달렸습니다.\n욱꾸반다는 벗을 돌보게 이틀만 쉬게 해\n달라고 빌었지만, 주인은 일하든지 아주\n떠나든지 하라며 거절했습니다. 둘은\n얼마 안 되는 품삯을 받아 떠났습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      570,
+      26,
+      774,
+      128
+     ]
+    ],
+    "rect": [
+     570,
+     26,
+     774,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     560,
+     7,
+     790,
+     168
+    ],
+    "ko": "둘은 떠돌이가 되었습니다.\n몇 주나 씻지 못해 옷은\n더러워졌고, 길가 움막에서 자며\n다른 거지들이 나누어 주는 것이면\n무엇이든 먹었습니다. 낮에는 먼지\n이는 길가에 하릴없이 앉아 있고,\n밤에는 거지들의 우스개와 노래로\n시간을 보냈습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      90,
+      84,
+      316,
+      208
+     ]
+    ],
+    "rect": [
+     90,
+     84,
+     316,
+     208
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     53,
+     346,
+     240
+    ],
+    "ko": "구나와르데나의 열은 서서히\n내렸지만, 또 불행이 닥쳤습니다.\n어느 날 아침 욱꾸반다가 극심한\n통증과 열로 깨어 보니, 허벅지에\n크게 부어오른 붉은 자국이\n있었습니다. 상처를 살핀 나이 든\n거지가 암담한 소식을 전했습니다.\n뱀에게 물린 자국이었습니다.",
+    "align": "left",
+    "em": 17,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      478,
+      50,
+      718,
+      102
+     ],
+     [
+      478,
+      102,
+      718,
+      166
+     ]
+    ],
+    "rect": [
+     478,
+     50,
+     718,
+     166
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     464,
+     18,
+     752,
+     106
+    ],
+    "ko": "욱꾸반다는 간신히 일어나 절뚝이며\n움막을 나왔습니다. 곧 낯선 사람을\n만났고, 구나와르데나는 금세 그와\n즐겁게 어울렸습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     464,
+     107,
+     752,
+     195
+    ],
+    "ko": "다친 벗이 짐스러워진 그는 낯선 이와\n먼저 가겠다고 태연히 말했습니다.\n도와 달라고 애타게 빌어도 벗은 그냥\n가 버렸습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/03-Escape-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      90,
+      48,
+      324,
+      100
+     ],
+     [
+      90,
+      102,
+      326,
+      158
+     ]
+    ],
+    "rect": [
+     90,
+     48,
+     326,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     18,
+     350,
+     106
+    ],
+    "ko": "욱꾸반다는 흙바닥에 주저앉아\n울었습니다. 가사를 버렸고, 밀림을\n견뎠고, 벗을 돌보려고 일자리마저\n내놓은 그였습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     78,
+     107,
+     350,
+     195
+    ],
+    "ko": "이제 뱀에 물려 걷지도 못한 채\n흙길에 버려진 그에게는 길동무도,\n집도, 돈도, 먹을 것도 없었습니다.\n완전히 혼자였습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

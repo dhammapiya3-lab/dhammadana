@@ -1,0 +1,730 @@
+[
+ {
+  "img": "images/02-The-Homeless-Life-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      392,
+      110,
+      718,
+      276
+     ]
+    ],
+    "rect": [
+     392,
+     110,
+     718,
+     276
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     388,
+     97,
+     718,
+     280
+    ],
+    "ko": "어린 소년이 스님을 흉내 내어 흰\n천을 몸에 두릅니다. 숲 그늘에 앉아,\n말 없는 나무들을 청중이라 여깁니다.\n사원에서 외운 빠알리 게송으로 법을\n설하고, 눈을 감고 명상하는 시늉도\n합니다. 마음 깊은 곳의 그리움이\n소년을 이끕니다.",
+    "align": "center",
+    "em": 19.0,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      68,
+      362,
+      158
+     ],
+     [
+      58,
+      170,
+      374,
+      218
+     ]
+    ],
+    "rect": [
+     58,
+     68,
+     374,
+     218
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     60,
+     66,
+     378,
+     167
+    ],
+    "ko": "길 떠나는 아들을 위해 어머니가 특별한\n우유밥을 짓습니다. 소년이 이 전통\n음식을 먹는 동안, 어머니와 누이들과\n형의 뺨에 눈물이 흘러내립니다.",
+    "align": "left",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     60,
+     167,
+     378,
+     221
+    ],
+    "ko": "새하얀 사롱과 셔츠를 입은 소년은\n어머니 앞 모래 위에 무릎을 꿇습니다.",
+    "align": "left",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      184,
+      312,
+      622,
+      416
+     ]
+    ],
+    "rect": [
+     184,
+     312,
+     622,
+     416
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     301,
+     626,
+     426
+    ],
+    "ko": "소년은 아버지와 먼지 이는 길을 몇 시간이나 걸어,\n코코넛 농장에 있는 꼬신나 사원에 늦게야 닿습니다.\n꽃나무와 구장나무에 둘러싸인 탁 트인 마당에서\n아버지는 아들을 주지 스님께 소개합니다. 두 시간 뒤,\n아버지는 지친 소년을 두고 떠납니다.",
+    "align": "left",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      418,
+      52,
+      762,
+      196
+     ]
+    ],
+    "rect": [
+     418,
+     52,
+     762,
+     196
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     422,
+     42,
+     756,
+     199
+    ],
+    "ko": "사원 생활은 쉴 새 없는 일의 연속입니다.\n마당을 쓸고, 물을 긷고, 떨어진 코코넛을\n모읍니다. 어느 날 바깥 부엌에서 무거운\n솥을 씻는데, 곁에서 나이 많은 사원 소년\n둘이 심하게 다투기 시작합니다. 날아온 돌이\n소년의 손목을 때리고, 금세 부어오르자\n아버지가 다시 찾아옵니다.",
+    "align": "left",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      162,
+      42,
+      646,
+      124
+     ]
+    ],
+    "rect": [
+     162,
+     42,
+     646,
+     124
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     164,
+     31,
+     642,
+     126
+    ],
+    "ko": "몇 달이 지나도 출가하고 싶은 마음은 식지 않습니다.\n소년은 아버지, 매형과 함께 두 번째 길을 떠납니다.\n논과 작은 개울, 고무 농장 사이로 난 오솔길을 걷고 또 걸어,\n마침내 가시철조망을 두른 사원에 이릅니다.",
+    "align": "center",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      420,
+      50,
+      760,
+      200
+     ]
+    ],
+    "rect": [
+     420,
+     50,
+     760,
+     200
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     41,
+     752,
+     202
+    ],
+    "ko": "스리 위자야라마 사원 문 앞에서 개들이\n짖으며 이들이 온 것을 알립니다. 세 사람은\n흙바닥에서 소눗따라 존자께 무릎을\n꿇습니다. 눈매가 날카롭고 이가 구장 물로\n붉게 물든 주지 스님입니다. 가족이 떠나자\n사무치는 외로움이 밀려오고, 소년은 시멘트\n바닥의 낡은 자리에서 몇 시간이나 웁니다.",
+    "align": "left",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      44,
+      334,
+      656,
+      420
+     ]
+    ],
+    "rect": [
+     44,
+     334,
+     656,
+     420
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     325,
+     654,
+     422
+    ],
+    "ko": "희미한 등잔불 곁에서 소년은 산스끄리뜨 게송을 외웁니다.\n스승은 책을 보고 읽지 못하게 불꽃을 낮춥니다. 틀리면 느닷없이 손찌검으로\n발음을 바로잡습니다. 그래도 소년은 빨리 배워, 마당을 쓸면서 부처님을\n찬탄하는 게송을 외웁니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      170,
+      32,
+      640,
+      134
+     ]
+    ],
+    "rect": [
+     170,
+     32,
+     640,
+     134
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     172,
+     33,
+     638,
+     126
+    ],
+    "ko": "좋은 날을 골라, 스무 명의 스님이 찾아와 마루에 모입니다.\n소년은 다시 흰옷을 입고 은사이신 큰스님 앞에 무릎을\n꿇습니다. 몸의 부분들에 대한 명상 구절을 따라 외우는 동안,\n장로는 첫 머리카락을 잘라 소년이 펼친 손바닥에 떨어뜨립니다.",
+    "align": "center",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      54,
+      70,
+      360,
+      152
+     ],
+     [
+      54,
+      160,
+      368,
+      328
+     ]
+    ],
+    "rect": [
+     54,
+     70,
+     368,
+     328
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     73,
+     366,
+     159
+    ],
+    "ko": "이제 구나라따나라는 이름의\n사미가 된 소년은 짙은 주황색\n가사를 입습니다.",
+    "align": "left",
+    "em": 19.75,
+    "fs": 20.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     160,
+     366,
+     324
+    ],
+    "ko": "출가하고 두 주 뒤, 어머니가\n찾아옵니다. 어머니는 바닥에\n깨끗한 수건을 펴고 힘겹게 무릎을\n꿇어 어린 스님의 발에 이마를\n댑니다. 그러고는 절대로 가사를\n벗지 말아 달라고 애원합니다.",
+    "align": "left",
+    "em": 19.75,
+    "fs": 20.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      416,
+      38,
+      768,
+      156
+     ]
+    ],
+    "rect": [
+     416,
+     38,
+     768,
+     156
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     420,
+     29,
+     764,
+     158
+    ],
+    "ko": "아침 아홉 시 반이면 사미는 맨발로 마을을\n돌며 탁발합니다. 목에는 무거운 쇠 발우가 걸려\n있습니다. 작은 소년은 우산을 들고, 사납게\n달려드는 굶주린 개들을 막아 보려 합니다.\n먼지 속에서 비틀거리다 김 나는 밥을 쏟을\n때도 많습니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      48,
+      46,
+      378,
+      188
+     ]
+    ],
+    "rect": [
+     48,
+     46,
+     378,
+     188
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     39,
+     380,
+     137
+    ],
+    "ko": "하루 일과는 빈틈없고 고됩니다. 아침 여섯\n시면 소눗따라 존자께 아침 공양을\n올립니다. 존자는 의자에 앉아, 곁에 놓은\n접시로 사원의 개들에게 먹이를 줍니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     137,
+     380,
+     190
+    ],
+    "ko": "어린 사미는 그 곁 바닥에 앉아, 하루 한\n끼뿐인 밥을 낮은 상에서 서둘러 먹습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      178,
+      314,
+      634,
+      420
+     ]
+    ],
+    "rect": [
+     178,
+     314,
+     634,
+     420
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     174,
+     303,
+     642,
+     426
+    ],
+    "ko": "벗어날 길을 찾던 사미는 나이 많은 소년들과 어울려\n주지 스님의 담배를 훔칩니다. 담뱃잎을 신문지 조각에\n말아 몰래 피웁니다. 어느 날 오후, 부엌에서 작은 담배를\n피우고 있는데 주지 스님이 목욕 물통을 들고 나타나\n어린 사미를 붙잡습니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      342,
+      314,
+      766,
+      422
+     ]
+    ],
+    "rect": [
+     342,
+     314,
+     766,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     340,
+     305,
+     772,
+     424
+    ],
+    "ko": "떨어진 오렌지 하나로 끝내 일이 터집니다. 나무에 던진\n돌 소리에 낮잠을 깬 주지 스님은 몹시 화를 내며 어린\n사미를 탓합니다. 사미가 진짜 범인에게 화를 내며\n따지자, 주지 스님은 빗자루를 움켜쥐고 사미가 쓰러질\n때까지 때리고 또 때립니다.",
+    "align": "center",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      74,
+      314,
+      186
+     ],
+     [
+      58,
+      196,
+      314,
+      372
+     ]
+    ],
+    "rect": [
+     58,
+     74,
+     314,
+     372
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     82,
+     322,
+     201
+    ],
+    "ko": "그날 오후, 다른 이들이\n뒷간을 파러 사원 뒤로\n가자 사미는 조용히 안으로\n돌아옵니다.",
+    "align": "left",
+    "em": 21,
+    "fs": 22.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     201,
+     322,
+     265
+    ],
+    "ko": "어둑한 방에 빠알리 책을\n내던집니다.",
+    "align": "left",
+    "em": 21,
+    "fs": 22.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     266,
+     322,
+     357
+    ],
+    "ko": "조금도 아쉬워하지 않고\n짙은 주황색 가사를 벗고,\n수수한 흰 셔츠를 입습니다.",
+    "align": "left",
+    "em": 21,
+    "fs": 22.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/02-The-Homeless-Life-15-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      74,
+      744,
+      160
+     ]
+    ],
+    "rect": [
+     58,
+     74,
+     744,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     58,
+     71,
+     744,
+     154
+    ],
+    "ko": "가슴 벅찬 기쁨이 차오르는 가운데, 소년은 사원 앞문을 살그머니 빠져나옵니다.\n대나무로 덮은 가시철조망 문을 조심조심 지나 단단히 다져진 흙길로 나섭니다.\n집 없는 삶을 뒤로하고, 다시 자유로운 소년이 되어 걸어갑니다.",
+    "align": "left",
+    "em": 19.25,
+    "fs": 20.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,378 @@
+[
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     89,
+     303
+    ],
+    "bbox": [
+     179,
+     909,
+     1160,
+     1339
+    ],
+    "shape": "box",
+    "en": "By the summer of 1956, Bhante actively plotted his escape from Sanchi. Though he loved the temple, he could no longer endure the mistreatment from the head monk. When eminent visiting monks offered to sponsor him in Malaysia, and the Society's secretary suggested post in Calcutta, Bhante finally saw his chance to leave, provided he could renew his expiring passport.",
+    "conf": 72
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     396,
+     106
+    ],
+    "bbox": [
+     1118,
+     271,
+     1904,
+     850
+    ],
+    "shape": "bubble",
+    "en": "Securing new passport required sponsor. After doctor refused, lawyer agreed to sign the paperwork, provided Bhante join him on pilgrimage. Together they traveled to New Delhi Inside the high commissioner's office, Bhante confronted the official who had ignored his letters for seven months. Guided by the lawyer’s whispered advice to remain patient, Bhante secured the sour-faced commissioner’s promise to send the passport.",
+    "conf": 57
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Their",
+   "pilgrimage",
+   "began",
+   "northern",
+   "India",
+   "Kushinagar,",
+   "the",
+   "site",
+   "where",
+   "the",
+   "Buddha",
+   "passed",
+   "away.",
+   "Overwhelmed",
+   "with",
+   "joy",
+   "stand",
+   "such",
+   "sacred",
+   "place,",
+   "Bhante",
+   "walked",
+   "the",
+   "grounds",
+   "with",
+   "the",
+   "solitary,",
+   "friendly",
+   "elderly",
+   "monk",
+   "who",
+   "lived",
+   "there.",
+   "Together,",
+   "they",
+   "softly",
+   "recited",
+   "passages",
+   "from",
+   "the",
+   "Mahaparinibbana",
+   "Sutta,",
+   "recounting",
+   "the",
+   "Buddha’s",
+   "final",
+   "words",
+   "his",
+   "followers."
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Crossing",
+   "into",
+   "Nepal,",
+   "they",
+   "arrived",
+   "Lumbini,",
+   "the",
+   "birthplace.",
+   "The",
+   "sacred",
+   "grounds",
+   "were",
+   "unkempt,",
+   "with",
+   "thick,",
+   "overgrown",
+   "grass",
+   "and",
+   "cows",
+   "roaming",
+   "freely",
+   "past",
+   "ancient",
+   "stone",
+   "pillar.",
+   "Inside",
+   "cramped",
+   "stone",
+   "hut",
+   "marking",
+   "the",
+   "exact",
+   "site",
+   "the",
+   "birth,",
+   "Bhante",
+   "sat",
+   "meditating",
+   "before",
+   "engraving",
+   "Queen",
+   "Mahamaya,",
+   "surrounded",
+   "dense",
+   "pile",
+   "fresh",
+   "flowers,",
+   "lit",
+   "candles,",
+   "and",
+   "burning",
+   "incense.",
+   "ibs",
+   "Buddha’s"
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "The",
+   "journey",
+   "continued",
+   "Sarnath,",
+   "where",
+   "the",
+   "Buddha",
+   "delivered",
+   "his",
+   "first",
+   "sermon.",
+   "Walking",
+   "among",
+   "the",
+   "quiet",
+   "groves",
+   "mango",
+   "and",
+   "teak",
+   "trees",
+   "the",
+   "Deer",
+   "Park,",
+   "Bhante",
+   "ran",
+   "into",
+   "friend",
+   "from",
+   "the",
+   "Mahabodhi",
+   "Society.",
+   "The",
+   "friend",
+   "delivered",
+   "troubling",
+   "news:",
+   "registered",
+   "letter",
+   "regarding",
+   "Bhante’s",
+   "university",
+   "application",
+   "had",
+   "arrived",
+   "from",
+   "Benares,",
+   "but",
+   "had",
+   "been",
+   "mistakenly",
+   "handed",
+   "over",
+   "another",
+   "monk",
+   "with",
+   "the",
+   "same",
+   "name."
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     430,
+     280
+    ],
+    "bbox": [
+     1260,
+     889,
+     2546,
+     1385
+    ],
+    "shape": "box",
+    "en": "Bhante immediately traveled to the temple in Benares to track down the monk who had intercepted his mail. It was the same monk who had previously lied to him and refused to share textbooks. Smirking in his doorway, the monk claimed he hadn’t read the letter closely and had dropped it in the mail, though he taunted that Bhante’s university application might have been rejected.",
+    "conf": 92
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     88,
+     44
+    ],
+    "bbox": [
+     109,
+     3,
+     1316,
+     889
+    ],
+    "shape": "bubble",
+    "en": "Unable to get the truth from the deceit monk, Bhante sought help from Venerable Saddhatissa, professor at the university. Together they tracked down the missing letter’s contents. Bhante had indeed been rejected. He had simply forgotten to sign the photograph he submitted with his paperwork, voiding the entire application. With only five days left until the final deadline, Venerable Saddhatissa urged him to submit new application immediately.",
+    "conf": 33
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     270,
+     47
+    ],
+    "bbox": [
+     668,
+     109,
+     1805,
+     717
+    ],
+    "shape": "box",
+    "en": "frantic rush ensued. Bhante begged photographer to hurry his new pictures, then scoured the campus late into the night just to find spare application form. Sitting down to fill it out, he hit complete dead end. The very first line required the money order number from his original application fee—a detail he could not possibly remember. Defeated by bureaucracy, his university plans were completely derailed.",
+    "conf": 91
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     58,
+     281
+    ],
+    "bbox": [
+     3,
+     572,
+     1709,
+     1481
+    ],
+    "shape": "bubble",
+    "en": "Seeking to ease his profound disappointment, Bhante traveled onward to Bodhgaya. Approaching the immense, spreading canopy of the Great Bodhi Tree, he stepped into an atmosphere thick with the musky smoke of incense. Earthen lamps sputtered at the base of the massive trunk, illuminating piles of fresh fruit and flowers. Saffron cloths draped the ancient bark as Tibetan monks and nuns te made full prostrations nearby. aa ie pi",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     209,
+     121
+    ],
+    "bbox": [
+     50,
+     284,
+     1815,
+     1012
+    ],
+    "shape": "bubble",
+    "en": "‘Sitting in the immense shadow of the tree where the Buddha achieved enlightenment, Bhante felt completely reborn. An upsurge of devotion and happiness washed away the bureaucratic frustrations of the past months. Amidst the continuous chanting of passing pilgrims, he sensed the powerful presence of the Buddha making his final push into liberation, almost hearing the ancient voice calling the earth to witness his right to attain eniightenment.",
+    "conf": 81
+   }
+  ],
+  "loose": []
+ }
+]

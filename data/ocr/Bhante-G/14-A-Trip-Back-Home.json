@@ -1,0 +1,477 @@
+[
+ {
+  "img": "images/14-A-Trip-Back-Home-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Trip",
+   "Back",
+   "Home",
+   "1957"
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     670,
+     98
+    ],
+    "bbox": [
+     2176,
+     261,
+     2367,
+     499
+    ],
+    "shape": "bubble",
+    "en": "ise",
+    "conf": 69
+   },
+   {
+    "seed": [
+     60,
+     298
+    ],
+    "bbox": [
+     3,
+     589,
+     1475,
+     1465
+    ],
+    "shape": "bubble",
+    "en": "aie Venerable Pannatissa demanded the manuscript. To leave in peace, Bhante handed over his handwritten work on the Sanchi gateways. Carrying only single suitcase, he walked down the hill for the last time. He did not look back.",
+    "conf": 36
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Arriving",
+   "New",
+   "Delhi,",
+   "Bhante",
+   "settled",
+   "into",
+   "small",
+   "temple",
+   "Reading",
+   "Road.",
+   "shared",
+   "the",
+   "quiet",
+   "space",
+   "with",
+   "Bengali",
+   "monk",
+   "who",
+   "spoke",
+   "fluent",
+   "Sinhalese.",
+   "Soon,",
+   "his",
+   "monthly",
+   "stipend",
+   "from",
+   "Calcutta",
+   "arrived,",
+   "secured",
+   "the",
+   "Mahabodhi",
+   "general",
+   "secretary.",
+   "Society’s"
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     88,
+     64
+    ],
+    "bbox": [
+     17,
+     3,
+     1898,
+     840
+    ],
+    "shape": "bubble",
+    "en": "Gg Every Sunday, Bhante traveled to the outskirts of the city to teach. He sat with the Untouchable communities who had recuently converted to Buddhism, delivering Dhamma talks in their meeting halls and 2 historical sites where the Buddha once spoke. flys ae 1 irl int pa coe Tiel ul",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "secular",
+   "education,",
+   "Bhante",
+   "attended",
+   "Das",
+   "Gupta",
+   "College.",
+   "The",
+   "principal",
+   "waived",
+   "his",
+   "tuition",
+   "fees.",
+   "sat",
+   "classes",
+   "learning",
+   "English,",
+   "though",
+   "his",
+   "time",
+   "spent",
+   "Untouchable",
+   "neighborhoods",
+   "led",
+   "other",
+   "students",
+   "mistake",
+   "his",
+   "background,",
+   "and",
+   "they",
+   "whispered",
+   "harsh",
+   "words",
+   "passed.",
+   "Seeking"
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "letter",
+   "arrived",
+   "from",
+   "Ceylon:",
+   "his",
+   "father",
+   "was",
+   "ill.",
+   "Desperate",
+   "return",
+   "and",
+   "chant",
+   "for",
+   "him,",
+   "Bhante",
+   "waited",
+   "for",
+   "train",
+   "ticket",
+   "that",
+   "never",
+   "came.",
+   "the",
+   "last",
+   "moment,",
+   "another",
+   "monk",
+   "offered",
+   "him",
+   "pass.",
+   "With",
+   "three",
+   "rupees",
+   "left,",
+   "Bhante",
+   "hired",
+   "tricycle",
+   "taxi",
+   "the",
+   "station."
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "His",
+   "open",
+   "ticket",
+   "allowed",
+   "him",
+   "stop",
+   "along",
+   "the",
+   "route.",
+   "rested",
+   "small",
+   "temples",
+   "and",
+   "walked",
+   "through",
+   "the",
+   "magnificent",
+   "Buddhist",
+   "caves",
+   "Ajanta",
+   "and",
+   "Allora.",
+   "stood",
+   "the",
+   "cool",
+   "stone",
+   "carved",
+   "halls,",
+   "looking",
+   "the",
+   "ancient",
+   "figures",
+   "before",
+   "continuing",
+   "Bombay."
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Bombay,",
+   "stranded",
+   "without",
+   "money,",
+   "joined",
+   "group",
+   "Sinhalese",
+   "pilgrims",
+   "their",
+   "train",
+   "compartment.",
+   "That",
+   "night,",
+   "keep",
+   "his",
+   "travel",
+   "documents",
+   "safe,",
+   "Bhante",
+   "slept",
+   "with",
+   "his",
+   "briefcase",
+   "tucked",
+   "tightly",
+   "beneath",
+   "his",
+   "pillow.",
+   "the",
+   "dark,",
+   "someone",
+   "slipped",
+   "away."
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     449,
+     43
+    ],
+    "bbox": [
+     1104,
+     66,
+     2576,
+     992
+    ],
+    "shape": "bubble",
+    "en": "Without his emergency certificate, crossing the border seemed impossible. Standing before the Indian immigration officer at Mandapam, Bhante explained the theft. The officer listened, believed his story, and handed him special clearance letter for the crossing. owen Ww",
+    "conf": 37
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "they",
+   "prepared",
+   "make",
+   "the",
+   "final",
+   "journey",
+   "back",
+   "Ceylon,",
+   "the",
+   "pilgrims",
+   "felt",
+   "deeply",
+   "sorry",
+   "about",
+   "the",
+   "stolen",
+   "briefcase.",
+   "Without",
+   "making",
+   "scene,",
+   "they",
+   "secretly",
+   "slid",
+   "collection",
+   "money",
+   "into",
+   "Bhante’s",
+   "shoulder",
+   "bag",
+   "help",
+   "him",
+   "his",
+   "way."
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Getting",
+   "down",
+   "Kurunegala",
+   "dawn,",
+   "Bhante",
+   "found",
+   "one",
+   "waiting.",
+   "Using",
+   "the",
+   "pilgrims’",
+   "money,",
+   "hired",
+   "taxi",
+   "far",
+   "the",
+   "road",
+   "went.",
+   "Then,",
+   "walked",
+   "the",
+   "rest",
+   "the",
+   "way,",
+   "stepping",
+   "through",
+   "the",
+   "exact",
+   "same",
+   "rice",
+   "paddies",
+   "had",
+   "sneaked",
+   "across",
+   "years",
+   "ago",
+   "runaway",
+   "boy.",
+   "th,"
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-12-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "ata",
+   "silent",
+   "the",
+   "courtyard,",
+   "looking",
+   "iae",
+   "his",
+   "teacher",
+   "walked",
+   "through",
+   "hante",
+   "bowed",
+   "his",
+   "feet.",
+   "have",
+   "just",
+   "been",
+   "your",
+   "family’s",
+   "house",
+   "teacher",
+   "said.",
+   "died",
+   "last",
+   "nigh",
+   "“Your",
+   "father",
+   "arrived",
+   "rou"
+  ]
+ }
+]

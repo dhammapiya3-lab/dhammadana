@@ -1,0 +1,421 @@
+[
+ {
+  "img": "images/26-No-Price-Tag-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     413,
+     38
+    ],
+    "bbox": [
+     757,
+     89,
+     2562,
+     906
+    ],
+    "shape": "bubble",
+    "en": "Accepting invitations across the Americas, Europe, Australia, and Asia, he embraced the journey. He walked quietly through bustling international terminals, his bright robes quiet contrast to the rushing crowds, traveling ever farther to share the Dhamma with growing audiences around the world. ii",
+    "conf": 51
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/26-No-Price-Tag-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "After",
+   "retreats,",
+   "listeners",
+   "often",
+   "Bhante",
+   "shake",
+   "his",
+   "hand",
+   "offer",
+   "gratitude.",
+   "Bound",
+   "strict",
+   "Theravada",
+   "monastic",
+   "rules,",
+   "could",
+   "not",
+   "touch",
+   "women.",
+   "Instead,",
+   "would",
+   "pause,",
+   "gently",
+   "fold",
+   "his",
+   "palms",
+   "together",
+   "before",
+   "his",
+   "chest,",
+   "and",
+   "smile",
+   "warmly,",
+   "explaining",
+   "this",
+   "was",
+   "the",
+   "traditional",
+   "Buddhist",
+   "expression",
+   "deep",
+   "respect.",
+   "approached",
+   "hug"
+  ]
+ },
+ {
+  "img": "images/26-No-Price-Tag-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     412,
+     343
+    ],
+    "bbox": [
+     575,
+     1028,
+     2090,
+     1408
+    ],
+    "shape": "bubble",
+    "en": "sig ee Bhante helped cultivate sanctuary of quiet discipline. Built with donations hall featured massive seven-hundred-pound Buddha statue resting upon high",
+    "conf": 30
+   }
+  ],
+  "loose": [
+   "the",
+   "Bhavana",
+   "Thai",
+   "supporters,",
+   "the",
+   "serene",
+   "meditation",
+   "altar.",
+   "Soft",
+   "daylight",
+   "filtered",
+   "through",
+   "contemplation."
+  ]
+ },
+ {
+  "img": "images/26-No-Price-Tag-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "1988,",
+   "Bhante",
+   "tradition",
+   "during",
+   "retrea",
+   "ts.",
+   "Laypeople",
+   "entirely",
+   "bright",
+   "white",
+   "clothing",
+   "stepped",
+   "forward",
+   "formally",
+   "take",
+   "the",
+   "Eight",
+   "Lifetime",
+   "Precepts.",
+   "Bhante",
+   "guided",
+   "them",
+   "through",
+   "the",
+   "solemn",
+   "ceremony,",
+   "granting",
+   "each",
+   "person",
+   "Pali",
+   "name",
+   "and",
+   "handwritten",
+   "certificate",
+   "weave",
+   "the",
+   "Dhamma",
+   "into",
+   "their",
+   "daily",
+   "lives.",
+   "began",
+   "new"
+  ]
+ },
+ {
+  "img": "images/26-No-Price-Tag-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     175,
+     372
+    ],
+    "bbox": [
+     572,
+     817,
+     2086,
+     1408
+    ],
+    "shape": "bubble",
+    "en": "oe the center operate entirely on dana, or one, There were no price tags, Instead, simple wooden donation box sat quietly in the dining hall.",
+    "conf": 33
+   }
+  ],
+  "loose": [
+   "Bhante",
+   "insisted",
+   "dues,",
+   "admission",
+   "fees",
+   "for",
+   "the",
+   "Visitors",
+   "decided",
+   "for",
+   "themselves",
+   "kindness."
+  ]
+ },
+ {
+  "img": "images/26-No-Price-Tag-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "the",
+   "early",
+   "days,",
+   "single",
+   "door",
+   "separated",
+   "two",
+   "distinct",
+   "cultures.",
+   "the",
+   "meditation",
+   "hall,",
+   "Westerners",
+   "sat",
+   "silently",
+   "their",
+   "cushions",
+   "with",
+   "closed",
+   "eyes.",
+   "Just",
+   "next",
+   "door",
+   "the",
+   "kitchen,",
+   "Sinhalese",
+   "and",
+   "Thai",
+   "families",
+   "chatted",
+   "boisterously,",
+   "preparing",
+   "massive",
+   "meals.",
+   "Over",
+   "time,",
+   "both",
+   "groups",
+   "learned",
+   "comfortably",
+   "share",
+   "the",
+   "space",
+   "and",
+   "appreciate",
+   "each",
+   "other."
+  ]
+ },
+ {
+  "img": "images/26-No-Price-Tag-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     85,
+     357
+    ],
+    "bbox": [
+     245,
+     956,
+     2400,
+     1382
+    ],
+    "shape": "bubble",
+    "en": "As civil war raged in Sri Lanka, Bhante spoke to group in Ottawa. He taught that the precept to abstain from killing was unconditional. Taking life was never justified, he explained, not even to oneself",
+    "conf": 90
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/26-No-Price-Tag-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     97,
+     357
+    ],
+    "bbox": [
+     245,
+     956,
+     2400,
+     1385
+    ],
+    "shape": "bubble",
+    "en": "visiting St. Louis, Bhante and four other monks took midday walk in local park. police pulled up beside them. An officer stepped out and launched into thorough interrogation, investigating of",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "suddenly",
+   "their"
+  ]
+ },
+ {
+  "img": "images/26-No-Price-Tag-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Traveling",
+   "with",
+   "dark",
+   "skin",
+   "and",
+   "voluminous",
+   "robes",
+   "often",
+   "drew",
+   "scrutiny",
+   "from",
+   "airport",
+   "security.",
+   "Denver,",
+   "officer",
+   "refused",
+   "believe",
+   "the",
+   "white",
+   "powder",
+   "Bhante’s",
+   "carry-on",
+   "was",
+   "simply",
+   "salt",
+   "for",
+   "gargling.",
+   "She",
+   "summoned",
+   "the",
+   "police",
+   "and",
+   "drug",
+   "expert,",
+   "causing",
+   "Bhante",
+   "wait",
+   "patiently",
+   "for",
+   "eight",
+   "hours",
+   "for",
+   "his",
+   "flight."
+  ]
+ },
+ {
+  "img": "images/26-No-Price-Tag-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     137,
+     335
+    ],
+    "bbox": [
+     357,
+     836,
+     2288,
+     1283
+    ],
+    "shape": "bubble",
+    "en": "Arriving at Dulles airport, customs officers pounced, certain Bhante was smuggling contraband. Rather than staying quiet as he once did, Bhante firmly asserted that he had warm smile,",
+    "conf": 93
+   }
+  ],
+  "loose": [
+   "weary",
+   "and",
+   "simply",
+   "stood",
+   "there,",
+   "quietly",
+   "beaming",
+   "metta",
+   "their",
+   "direction."
+  ]
+ }
+]

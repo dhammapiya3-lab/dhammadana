@@ -1,0 +1,416 @@
+[
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-01-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     208,
+     46
+    ],
+    "bbox": [
+     456,
+     79,
+     2218,
+     794
+    ],
+    "shape": "bubble",
+    "en": "Bhavana: Taking Root in the Forest The physical making of woodland monastery.",
+    "conf": 95
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-02-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     229,
+     35
+    ],
+    "bbox": [
+     655,
+     33,
+     2080,
+     1084
+    ],
+    "shape": "bubble",
+    "en": "In the quiet mountain valley, only the wooden skeleton of long, narrow building rose among the trees. Bhante stepped onto the new property, breathing in the forest air. Here, far from temple politics and city bureaucracy, he envisioned sanctuary where monks, nuns, and laypeople could stroll deep in meditation. it af",
+    "conf": 53
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-03-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     486,
+     287
+    ],
+    "bbox": [
+     1088,
+     830,
+     2556,
+     1392
+    ],
+    "shape": "bubble",
+    "en": "ft vie The early days required hard, physical living. Inside the unfinished shell, simple two-burner gas cooker served as the kitchen. Every day, Bhante walked up the mountain slope to bubbling springhead, Wr hauling heavy buckets of water back through the woods by hand. Despite the meager accommodations, he felt profoundly happy.",
+    "conf": 62
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-04-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Bhante",
+   "was",
+   "soon",
+   "joined",
+   "Venerable",
+   "Rahula,",
+   "young",
+   "American",
+   "monk",
+   "who",
+   "moved",
+   "into",
+   "the",
+   "partially",
+   "completed",
+   "building.",
+   "clear",
+   "space",
+   "for",
+   "vegetable",
+   "garden,",
+   "Rahula",
+   "hauled",
+   "countless",
+   "heavy",
+   "rocks",
+   "from",
+   "the",
+   "rugged",
+   "mountain",
+   "soil.",
+   "When",
+   "Bhante",
+   "returned",
+   "weeks",
+   "later,",
+   "found",
+   "Rahula",
+   "had",
+   "transformed",
+   "the",
+   "scattered",
+   "stones",
+   "into",
+   "handsome",
+   "retaining",
+   "wall."
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-05-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     427,
+     46
+    ],
+    "bbox": [
+     827,
+     79,
+     2486,
+     1124
+    ],
+    "shape": "bubble",
+    "en": "Volunteers gathered over weekend to build forty wooden roof trusses, capping the building with beautiful Bed. dark red shingles. But when the county inspector arrived, he shook his head, warning it would cave in under snow. Lacking funds, Bhante waited months to raise money for reinforcing lumber to satisfy the inspector. “aN Ay Af hog im",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-06-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Not",
+   "everyone",
+   "welcomed",
+   "the",
+   "new",
+   "monastery.",
+   "Bhante",
+   "and",
+   "his",
+   "friend",
+   "Matt",
+   "stood",
+   "the",
+   "property",
+   "line",
+   "introduce",
+   "themselves",
+   "their",
+   "closest",
+   "neighbor.",
+   "They",
+   "offered",
+   "warm",
+   "invitation",
+   "meditate.",
+   "The",
+   "man",
+   "stood",
+   "stiff",
+   "and",
+   "stern,",
+   "snapping",
+   "back",
+   "angrily.",
+   "Soon",
+   "after,",
+   "the",
+   "monastery’s",
+   "mailbox",
+   "was",
+   "repeatedly",
+   "vandalized,",
+   "shot",
+   "with",
+   "holes,",
+   "and",
+   "destroyed."
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-07-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "Even",
+   "before",
+   "the",
+   "buildings",
+   "were",
+   "finished,",
+   "Bhante",
+   "hosted",
+   "meditation",
+   "retreats",
+   "outside",
+   "under",
+   "the",
+   "trees.",
+   "The",
+   "next-door",
+   "neighbors",
+   "retaliated",
+   "with",
+   "endless",
+   "harassment.",
+   "They",
+   "fired",
+   "rifles",
+   "into",
+   "the",
+   "air,",
+   "shouted",
+   "obscenities,",
+   "let",
+   "dogs",
+   "howl,",
+   "and",
+   "banged",
+   "drums.",
+   "Bhante",
+   "and",
+   "the",
+   "meditators",
+   "never",
+   "complained,",
+   "continuing",
+   "sit",
+   "peacefully",
+   "the",
+   "forest",
+   "amidst",
+   "the",
+   "noise."
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-08-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     476,
+     91
+    ],
+    "bbox": [
+     1303,
+     96,
+     2414,
+     1028
+    ],
+    "shape": "bubble",
+    "en": "As the monastery grew, Bhante needed to establish sacred boundary, or sima, for monastic ceremonies. He traveled to local stone quarry with Matt. Walking among the massive rocks, Bhante carefully instructed the stonecutter to carve eight specific stones, each standing two-and-a-half feet high, to mark the sacred enclosure. Pei,",
+    "conf": 46
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-09-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     114,
+     58
+    ],
+    "bbox": [
+     89,
+     96,
+     1260,
+     641
+    ],
+    "shape": "bubble",
+    "en": "Thirty-five monks from across the world gathered on plywood platform in the forest. senior monk walked with great pomp from one carved stone to the next in circle, formally recognizing the boundary. Bhante watched as the ancient, holy perimeter was established right outside his small wooden hut.",
+    "conf": 93
+   }
+  ],
+  "loose": []
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-10-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [],
+  "loose": [
+   "That",
+   "afternoon,",
+   "inside",
+   "the",
+   "newly",
+   "boundary,",
+   "Bhante",
+   "performed",
+   "his",
+   "first",
+   "ordinations.",
+   "bestowed",
+   "robes",
+   "upon",
+   "his",
+   "old",
+   "friend",
+   "Matt",
+   "and",
+   "two",
+   "others.",
+   "also",
+   "ordained",
+   "young",
+   "woman",
+   "Sister",
+   "Sama.",
+   "Despite",
+   "murmurs",
+   "opposition,",
+   "Bhante",
+   "firmly",
+   "believed",
+   "women",
+   "deserved",
+   "place",
+   "the",
+   "order,",
+   "and",
+   "proudly",
+   "welcomed",
+   "her.",
+   "consecrated",
+   "That",
+   "also"
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-11-Original.jpg",
+  "size": [
+   2645,
+   1488
+  ],
+  "ref": 800,
+  "boxes": [
+   {
+    "seed": [
+     415,
+     63
+    ],
+    "bbox": [
+     1134,
+     96,
+     2552,
+     1028
+    ],
+    "shape": "bubble",
+    "en": "aa With electricity humming, plumbing installed, and the first log kutis standing in the woods, the Bhavana Society was alive. Bhante walked the wooded paths, looking upon his first resident monks and nuns. His dream of peaceful forest monastery, filled with practitioners meditating among the trees, had finally taken root. bil qe Pas",
+    "conf": 32
+   }
+  ],
+  "loose": []
+ }
+]

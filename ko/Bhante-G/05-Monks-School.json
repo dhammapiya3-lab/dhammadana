@@ -1,0 +1,594 @@
+[
+ {
+  "img": "images/05-Monks-School-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      446,
+      48,
+      752,
+      94
+     ],
+     [
+      446,
+      94,
+      752,
+      148
+     ]
+    ],
+    "rect": [
+     446,
+     48,
+     752,
+     148
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     428,
+     17,
+     792,
+     107
+    ],
+    "ko": "반떼는 흙 강둑에서 물을 토하며 정신을\n차렸습니다. 곁에는 옷을 입은 채 뛰어들어 그를\n강바닥에서 끌어 올린, 가까운 찻집 남자가 무릎을\n꿇고 있었습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     428,
+     107,
+     792,
+     176
+    ],
+    "ko": "함께 헤엄치던 어린 스님은 허둥대다 가사를\n잃어버리고, 알몸으로 허리까지 오는 물에\n서 있었습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      124,
+      84,
+      304,
+      228
+     ]
+    ],
+    "rect": [
+     124,
+     84,
+     304,
+     228
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     116,
+     50,
+     304,
+     249
+    ],
+    "ko": "감빠하의 승가 학교에 온\n반떼는 쉰 목소리를 감기\n탓으로 둘러댔습니다.\n이튿날, 웨양고다 역에서\n빠져 죽을 뻔한 십대라며\n실론 으뜸 신문 첫 면에\n사진이 실렸습니다.\n학우들은 두고두고\n놀렸습니다.",
+    "align": "left",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Bhante-G/patch/05-02.png",
+    "patch_rect": [
+     545,
+     350,
+     628,
+     398
+    ],
+    "rect": [
+     545,
+     350,
+     628,
+     398
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     543,
+     358,
+     627,
+     390
+    ],
+    "ko": "웨양고다 역 물속에서\n죽을 뻔한 십대 소년",
+    "align": "center",
+    "em": 7.2,
+    "fs": 7.6,
+    "dark": false,
+    "angle": 20,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      48,
+      46,
+      338,
+      174
+     ]
+    ],
+    "rect": [
+     48,
+     46,
+     338,
+     174
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     38,
+     400,
+     85
+    ],
+    "ko": "기숙사비 5루피를 낼 수 없던 반떼는 버려진\n흙바닥 헛간으로 들어갔습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     86,
+     400,
+     133
+    ],
+    "ko": "마대와 대나무 막대, 밧줄을 주워 모아 엉성한\n문과 창 가리개를 만들었습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     134,
+     400,
+     181
+    ],
+    "ko": "코코넛 기름을 태우는 토기 등불 하나뿐이었지만,\n난생처음 가져 본 꾸띠(오두막)에 마냥 기뻤습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      324,
+      450,
+      422
+     ]
+    ],
+    "rect": [
+     58,
+     324,
+     450,
+     422
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     303,
+     470,
+     424
+    ],
+    "ko": "꾸띠에 앉아 있던 반떼는 자신에게 사진 같은\n기억력이 있음을 알았습니다. 두꺼운 책도 10분이면\n읽고, 쪽마다 그림처럼 마음에 새겨진 듯 모두\n기억했습니다. 벗들에게 시험해 보라며, 쪽 번호와\n문장 부호까지 그대로 외웠습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      534,
+      120,
+      766,
+      334
+     ]
+    ],
+    "rect": [
+     534,
+     120,
+     766,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     532,
+     95,
+     772,
+     198
+    ],
+    "ko": "교장 스님은 반떼를 조수\n겸 학교 회계로 뽑았습니다.\n그는 보시받은 가사와 약을\n정리하고 나누어 주었습니다.",
+    "align": "left",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     532,
+     199,
+     772,
+     350
+    ],
+    "ko": "특권을 즐기던 그에게는\n버릇이 하나 생겼습니다.\n학우들의 약점과 잘못을\n낱낱이 적어 교장\n스님께 자꾸만 보고하는\n것이었습니다.",
+    "align": "left",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      50,
+      352,
+      110
+     ],
+     [
+      50,
+      110,
+      352,
+      176
+     ]
+    ],
+    "rect": [
+     50,
+     50,
+     352,
+     176
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     34,
+     424,
+     109
+    ],
+    "ko": "어느 보름날, 반떼는 준비 없이 법문을 하기로\n했습니다. 외워 둔 세 쪽짜리 경을 10분 만에\n읊고 나서, 5분 동안 두서없이 횡설수설했습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     110,
+     424,
+     185
+    ],
+    "ko": "망친 법문이 부끄러웠던 그는 앞으로는\n『담마빠다(법구경)』의 게송과 이야기로 꼼꼼히\n준비하기로 마음먹었습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      214,
+      40,
+      582,
+      114
+     ]
+    ],
+    "rect": [
+     214,
+     40,
+     582,
+     114
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     196,
+     26,
+     604,
+     123
+    ],
+    "ko": "담배를 끊은 반떼는 구장을 씹기 시작했습니다.\n밤마다 한 시간씩 우스갯소리로 다른 학생들을\n웃겼습니다. 엄하지만 온화한 교장 스님까지도 공연이\n끝나면 그의 방에 들러 함께 구장을 즐기곤 했습니다.",
+    "align": "center",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      374,
+      50,
+      656,
+      182
+     ]
+    ],
+    "rect": [
+     374,
+     50,
+     656,
+     182
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     366,
+     28,
+     650,
+     203
+    ],
+    "ko": "나이 많은 스님이 반떼에게 굳이 머리를\n깎아 달라고 했습니다. 반떼는 뒤에\n서서 비누 거품을 칠한 머리에 면도칼을\n댔습니다. 살갗이 2센티미터 넘게\n들리고 피가 흘렀습니다. 반떼가 겁에\n질려 떨며 거듭 사죄하는 사이,\n다른 스님이 찬물과 약초 연고를 들고\n달려왔습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      40,
+      72,
+      204,
+      152
+     ],
+     [
+      40,
+      160,
+      214,
+      260
+     ],
+     [
+      40,
+      268,
+      204,
+      350
+     ]
+    ],
+    "rect": [
+     40,
+     72,
+     214,
+     350
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     36,
+     51,
+     220,
+     126
+    ],
+    "ko": "여러 언어를 빨리\n익힌 상으로, 반떼는\n기숙사로 옮겼습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     36,
+     126,
+     220,
+     270
+    ],
+    "ko": "어느 날, 빌려 온 영어\n교과서가 두 동강 나\n있었습니다. 시샘한 방\n동료가 찢은 것입니다.\n반떼는 물어 줄 책값\n걱정에 울었습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     36,
+     270,
+     220,
+     368
+    ],
+    "ko": "며칠 뒤 방 동료가\n털어놓았고, 둘은\n앙금을 풀고 좋은 벗이\n되었습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/05-Monks-School-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      38,
+      48,
+      370,
+      164
+     ]
+    ],
+    "rect": [
+     38,
+     48,
+     370,
+     164
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     42,
+     38,
+     430,
+     167
+    ],
+    "ko": "구족계 날짜는 1947년 6월 25일로\n정해졌습니다. 이제 곧 사미의 십계 대신 비구의\n227계를 받게 됩니다. 반떼는 그날을 손꼽아\n기다렸습니다. 그러나 승가의 복잡한 정치가\n의식에 긴 그림자를 드리우고 있었습니다.",
+    "align": "left",
+    "em": 18.5,
+    "fs": 19.4,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
