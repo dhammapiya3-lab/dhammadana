@@ -1,0 +1,178 @@
+{
+  "id": "DL-0090",
+  "title": "의도",
+  "subtitle": "업의 법칙에 관한 안내서",
+  "cover": "/uploads/20261226_224354.png",
+  "byline": "우 실라난다 사야도",
+  "translator": "박찬경, 최광용 옮김",
+  "translator_my": "",
+  "teacher": "silananda",
+  "co_teachers": [],
+  "country": [
+    "미얀마"
+  ],
+  "trad_set": [
+    "mahasi"
+  ],
+  "trad_none": false,
+  "provider": "panditarama",
+  "press": false,
+  "provider_chip": false,
+  "partner_chips": [],
+  "paper": "",
+  "paper_url": "",
+  "stores": [],
+  "videos": [],
+  "book_type": "법문집",
+  "original_title": "Volition : An Introduction to the Law of KAMMA",
+  "original_language": [
+    "영어"
+  ],
+  "content_languages": [],
+  "original_source": "",
+  "parallel_editions": [],
+  "originals": [],
+  "braille": [],
+  "series": "",
+  "main": [],
+  "topics": [
+    "업과 윤회"
+  ],
+  "description": "“비구들이여, 여래가 업이라고 부르는 것은 바로 의도(volition)이다.”\n\n업의 보편적 의미는 ‘행위(action)’ 또는 ‘행실(doing)’이지만 엄밀한 표현으로써 업은 ‘의도(volition)’ 혹은 ‘의지(will)’를 의미합니다. 당신이 무엇인가를 할 때 그 배후에는 의도가 있고, 의도라는 정신적 노력을 바로 업이라고 부릅니다. \n\n부처님께서는, 어떤 사람이 의도를 가지게 되었을 때 비로소 몸과 언어와 마음을 통해서 행동한다고 설명하셨습니다. 당신이 무엇을 하던 간에, 어떤 종류의 업, 정신적 노력, 의지, 그리고 의도는 함께하게 됩니다. 의도는 마음과 함께 일어나는 52가지 마음 상태 중 하나입니다.\n\n만약 당신이 업이라고 하는 용어와 친숙하지 않다면, 1984년부터 1988년까지 미국에서 위빳싸나 수행과 아비담마(Abhidhamma 논장論藏)를 배운 제자들에게 잘 알려져 있는, 미얀마 불교 수행승 우 실라난다 사야도(Sayadaw U Sīlānanda)가 설한 법문 '의도(Volition)-업의 법칙에 관한 안내서’라는 작은 책자가 당신에게 도움을 줄 수 있을 것입니다.",
+  "author_intro": "우 실라난다 사야도\nSayadaw U Sīlānanda\n\n사야도께서는 1947년에 불교 승려가 되셨습니다. 스님께서는 두 개의 법사 자격(담마짜리야Dhammācariya)을 갖고 계시며, 아띠톡다욘 빨리 대학(Atithokdayone Pāḷi University)에서 가르쳐 오셨고, 미얀마 만달레이의 예술과학 대학(University of Art and Sciences)에서 동양학 학부의 외부 시험관을 지내셨습니다. 사야도께서는 삼장三藏 빨리-미얀마어 사전(Comprehensive Tipiṭaka Pāḷi-Burmese Dictionary)의 주 편집자이셨으며, 1954년에 이루어진 6차 불교 결집에서 빨리경전과 주석서, 복주석서의 최종 편집자 중 한 분이셨습니다.\n\n사야도께서는 미얀마어로 기술된 7권의 불교 교학 서적과 1990년 출판된 『네 가지 알아차림의 확립』이라는 영문 서적의 저자이십니다.",
+  "translator_intro": "",
+  "translator_intro_title": "",
+  "contents": "서문 4\n업의 법칙 8\n질문과 답변 34\n업의 법칙에 대한 이해 40\n업의 분류 49",
+  "editions": [
+    {
+      "label": "초판 1쇄",
+      "label_display": "",
+      "current": false,
+      "public": false,
+      "page_count": 60,
+      "published": "2006년 3월",
+      "publisher_print": "빤디따라마 위빳싸나 명상센터",
+      "publisher_print_show": "",
+      "isbn": "",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_more": [],
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [],
+      "collection": "",
+      "collected": "",
+      "permission_status": "",
+      "notice": "",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    },
+    {
+      "label": "초판 2쇄",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 60,
+      "published": "2006년 9월",
+      "publisher_print": "빤디따라마 위빳싸나 명상센터",
+      "publisher_print_show": "",
+      "isbn": "",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_more": [],
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "https://cafe.naver.com/panditarama/1421",
+          "checked": "2026년 12월 26일",
+          "archive": ""
+        }
+      ],
+      "collection": "빤디따라마 카페",
+      "collected": "",
+      "permission_status": "confirmed",
+      "notice": "* 법보시 게시를 허락해주신 빤디따라마(아야 마나삐까님)에 감사드립니다.\n\n* 온라인으로 읽기: 오타 및 빠알리어 표기(빤디따라마에서 정한 표기)를 교정하였습니다.",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    }
+  ],
+  "audiobook": null,
+  "license": "CC BY-NC-ND",
+  "added": "2026-12-26",
+  "order": null,
+  "hidden": false,
+  "no_copy": false,
+  "hide_update": false
+}
