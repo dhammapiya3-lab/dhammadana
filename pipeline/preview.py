@@ -12,12 +12,15 @@ for sf, st in cat["books"][slug]["stories"].items():
     sid = sf.rsplit(".", 1)[0]
     for n, it in enumerate([i for i in st["items"] if "img" in i], 1):
         c = os.path.join("cache/orig", slug, it["img"])
+        if slug in BIG and not os.path.exists(c):  # 큰 원본은 보관함에 있는 것만 — 원작 사이트에 새로 요청하지 않음 (2026-12-26)
+            print("보관함에 없음:", it["img"], flush=True); continue
         try:
             if not os.path.exists(c):
                 os.makedirs(os.path.dirname(c), exist_ok=True); open(c, "wb").write(get(BASE + slug + "/" + it["img"]))
             try:
                 im = Image.open(c).convert("RGB")
             except Exception:
+                if slug in BIG: print("보관함 그림이 깨짐:", it["img"], flush=True); continue
                 open(c, "wb").write(get(BASE + slug + "/" + it["img"]))
                 im = Image.open(c).convert("RGB")
         except Exception as e:
