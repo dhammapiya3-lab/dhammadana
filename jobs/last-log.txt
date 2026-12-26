@@ -2,122 +2,21 @@
 새 그림책: 올린 그림 0 장
 R2 에 올림: 53 개 / 한글판 이야기 679 편
 글로 보기: 679 이야기
-사이트에 냄 (1번째)
+사이트: 바뀐 것 없음
 도중 저장: 바뀐 것 없음
-그릴 이야기 38편, 30편씩
-Vinaya-Stories 00-Veranja 37 장
-Vinaya-Stories 01-Intercourse 27 장
-Vinaya-Stories 02-Theft 14 장
-Vinaya-Stories 03-Killing 15 장
-Vinaya-Stories 04-False-Claims 11 장
-Vinaya-Stories 05-Uposatha 20 장
-Vinaya-Stories 06-Rains 12 장
-Vinaya-Stories 07-Invitation 15 장
-Vinaya-Stories 08-Allowances 14 장
-Vinaya-Stories 09-Luxury 12 장
-Vinaya-Stories 10-Meat 15 장
-Vinaya-Stories 11-Sacrifices 10 장
-Vinaya-Stories 12-Kathina 11 장
-Vinaya-Stories 13-Jivaka 47 장
-Vinaya-Stories 14-Robes 11 장
-Vinaya-Stories 15-Visakha 15 장
+그릴 이야기 1편, 30편씩
 Vinaya-Stories 16-Sick 10 장
-Vinaya-Stories 17-Reconciliation 12 장
-Vinaya-Stories 18-Kosambi 15 장
-Vinaya-Stories 19-Dighavu 15 장
-Vinaya-Stories 20-Bamboo-Park 13 장
-Vinaya-Stories 21-Palileyyaka 10 장
-Vinaya-Stories 22-Banishment 11 장
-Vinaya-Stories 23-Reconciliation 14 장
-Vinaya-Stories 24-Suspension 11 장
-Vinaya-Stories 25-Views 15 장
-Vinaya-Stories 26-Innocence 14 장
-Vinaya-Stories 27-Supernormal-Powers 13 장
-Vinaya-Stories 28-Overturning-the-Bowl 10 장
-Vinaya-Stories 29-Dwellings 15 장
 자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 981 개 / 한글판 이야기 679 편
-공개 주소 확인: 200 1243869바이트
+R2 에 올림: 73 개 / 한글판 이야기 679 편
+공개 주소 확인: 200 1201418바이트
 글로 보기: 679 이야기
 사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 30/38편
-== 묶음 끝: 30/38편, 18분 지남
-Vinaya-Stories 30-Anathapindika 11 장
-Vinaya-Stories 32-Schism 62 장
-Vinaya-Stories 33-Pindapata 14 장
-Vinaya-Stories 34-Pupils-Duties 13 장
-Vinaya-Stories 35-Preceptors-Duties 12 장
-Vinaya-Stories 36-Patimokkha 14 장
-Vinaya-Stories 37-Bhikkhuni-Ordination 25 장
-Vinaya-Stories 38-First-Council 41 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 437 개 / 한글판 이야기 679 편
-공개 주소 확인: 200 1414985바이트
-글로 보기: 679 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 38/38편
-== 묶음 끝: 38/38편, 26분 지남
-이야기 Vinaya-Stories/00-Veranja {'pdf': 39994785, 'zip': 39724952, 'n': 37}
-이야기 Vinaya-Stories/01-Intercourse {'pdf': 31705798, 'zip': 31435377, 'n': 27}
-이야기 Vinaya-Stories/02-Theft {'pdf': 17002835, 'zip': 16736913, 'n': 14}
-이야기 Vinaya-Stories/03-Killing {'pdf': 18155705, 'zip': 17889440, 'n': 15}
-이야기 Vinaya-Stories/04-False-Claims {'pdf': 14333801, 'zip': 14063329, 'n': 11}
-이야기 Vinaya-Stories/05-Uposatha {'pdf': 25680655, 'zip': 25414942, 'n': 20}
-이야기 Vinaya-Stories/06-Rains {'pdf': 14962733, 'zip': 14706999, 'n': 12}
-이야기 Vinaya-Stories/07-Invitation {'pdf': 17898064, 'zip': 17641835, 'n': 15}
-이야기 Vinaya-Stories/08-Allowances {'pdf': 17560981, 'zip': 17291051, 'n': 14}
-이야기 Vinaya-Stories/09-Luxury {'pdf': 15804565, 'zip': 15541428, 'n': 12}
-이야기 Vinaya-Stories/10-Meat {'pdf': 18887156, 'zip': 18620774, 'n': 15}
-이야기 Vinaya-Stories/11-Sacrifices {'pdf': 12181534, 'zip': 11923531, 'n': 10}
-이야기 Vinaya-Stories/12-Kathina {'pdf': 13843076, 'zip': 13587568, 'n': 11}
-이야기 Vinaya-Stories/13-Jivaka {'pdf': 58555381, 'zip': 58281392, 'n': 47}
-이야기 Vinaya-Stories/14-Robes {'pdf': 14225263, 'zip': 13962745, 'n': 11}
-이야기 Vinaya-Stories/15-Visakha {'pdf': 18885283, 'zip': 18616992, 'n': 15}
-이야기 Vinaya-Stories/16-Sick {'pdf': 12104775, 'zip': 11843670, 'n': 10}
-이야기 Vinaya-Stories/17-Reconciliation {'pdf': 14786081, 'zip': 14531403, 'n': 12}
-이야기 Vinaya-Stories/18-Kosambi {'pdf': 18782228, 'zip': 18520012, 'n': 15}
-이야기 Vinaya-Stories/19-Dighavu {'pdf': 18764392, 'zip': 18503582, 'n': 15}
-이야기 Vinaya-Stories/20-Bamboo-Park {'pdf': 16123516, 'zip': 15860192, 'n': 13}
-이야기 Vinaya-Stories/21-Palileyyaka {'pdf': 12111803, 'zip': 11847304, 'n': 10}
-이야기 Vinaya-Stories/22-Banishment {'pdf': 15386204, 'zip': 15127762, 'n': 11}
-이야기 Vinaya-Stories/23-Reconciliation {'pdf': 16912741, 'zip': 16648337, 'n': 14}
-이야기 Vinaya-Stories/24-Suspension {'pdf': 12436497, 'zip': 12177038, 'n': 11}
-이야기 Vinaya-Stories/25-Views {'pdf': 18701124, 'zip': 18439625, 'n': 15}
-이야기 Vinaya-Stories/26-Innocence {'pdf': 17870670, 'zip': 17609864, 'n': 14}
-이야기 Vinaya-Stories/27-Supernormal-Powers {'pdf': 15616667, 'zip': 15354848, 'n': 13}
-이야기 Vinaya-Stories/28-Overturning-the-Bowl {'pdf': 13159692, 'zip': 12899575, 'n': 10}
-이야기 Vinaya-Stories/29-Dwellings {'pdf': 18144844, 'zip': 17879672, 'n': 15}
-이야기 Vinaya-Stories/30-Anathapindika {'pdf': 14065596, 'zip': 13798568, 'n': 11}
-이야기 Vinaya-Stories/32-Schism {'pdf': 77207706, 'zip': 76918574, 'n': 62}
-이야기 Vinaya-Stories/33-Pindapata {'pdf': 17714656, 'zip': 17454400, 'n': 14}
-이야기 Vinaya-Stories/34-Pupils-Duties {'pdf': 15427931, 'zip': 15160612, 'n': 13}
-이야기 Vinaya-Stories/35-Preceptors-Duties {'pdf': 14719990, 'zip': 14452885, 'n': 12}
-이야기 Vinaya-Stories/36-Patimokkha {'pdf': 18260256, 'zip': 17997289, 'n': 14}
-이야기 Vinaya-Stories/37-Bhikkhuni-Ordination {'pdf': 29774686, 'zip': 29509581, 'n': 25}
-이야기 Vinaya-Stories/38-First-Council {'pdf': 47944154, 'zip': 47672295, 'n': 41}
-책 Vinaya-Stories {'pdf': 858046319, 'pdfs': 84359309, 'zip': 857536574, 'stories': 40, 'n': 706}
-내려받기 파일: 39 묶음 새로 만듦
+도중 저장함 (1번째): 작업 기록: 그림 1/1편
+== 묶음 끝: 1/1편, 3분 지남
+이야기 Vinaya-Stories/16-Sick {'pdf': 12102913, 'zip': 11841808, 'n': 10}
+책 Vinaya-Stories {'pdf': 858044459, 'pdfs': 84359193, 'zip': 857534712, 'stories': 40, 'n': 706}
+내려받기 파일: 2 묶음 새로 만듦
 글로 보기: 679 이야기
 사이트에 냄 (1번째)
 도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 43분 지남. 그리기 실패 0편
-18-Verses-2
-08-Light-of-Asia
-04-Kalavaliya-the-Treasurer
-34-Woodpecker
-20-The-Brahmin-Soma
-29-30-Escape-from-Samsara
-13-11
-08-Last-Years
-5-The-Complete-Emancipation-of-the-Elders
-22-Vasabha-to-Mahasena
-SL-11-The-Great-Shrine
-08-10-Three-Countries
-050-The-Kings-Stratagem
-21-Passing
-10-Nakulapitu
-39-Relics-Transformed
-12-A-Life-Expired
-13-The-Legacy-Continues
-10-Equanimity
-22-Nature-Lessons
+== 내려받기 파일 끝: 11분 지남. 그리기 실패 0편
