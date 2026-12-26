@@ -54,7 +54,7 @@
       "title": "Paving the Way — Guidance for Yogis at Interview",
       "by": "Sayādaw U Paṇḍitābhivaṁsa (Vajirāvudhā 옮김)",
       "edition": "둘째 글 영어판 · 2013년 5월 2,000부, Inward Path Publisher(말레이시아 페낭) 조판·인쇄, Paṇḍitārāma Publication · 스캔 PDF 63쪽, 글자층 없음",
-      "url": "",
+      "url": "https://panditarama.org/index.php/dhamma-media/e-book/english",
       "note": "이 책의 둘째 글 '수행 보고 방법 길라잡이'와 같은 법문의 영어 번역본. 첫째 글 '위빳싸나 수행 방법 안내'는 이 영어책에 없음. 스캔 PDF 라 글자를 쪽 그림에서 옮겨 적음(AI 필사·검수). '영어 원서 N쪽'은 책에 인쇄된 쪽 번호(PDF 쪽 − 3)"
     }
   ],
@@ -78,7 +78,10 @@
     {
       "lang": "영어",
       "mode": "file",
-      "url": "orig/DL-0086/DL-0086_원서_영어.pdf"
+      "url": "orig/DL-0086/DL-0086_원서_영어.pdf",
+      "sources": [
+        "https://panditarama.org/index.php/dhamma-media/e-book/english"
+      ]
     }
   ],
   "braille": [],

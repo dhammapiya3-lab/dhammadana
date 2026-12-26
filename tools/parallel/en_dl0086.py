@@ -4,7 +4,7 @@
 Paving the Way — Guidance for Yogis at Interview (Sayādaw U Paṇḍitābhivaṁsa, Vajirāvudhā 옮김, Inward Path Publisher, Penang, 2013년 5월)
 스캔 PDF 63쪽, 글자층 없음, PDF 쪽 = 인쇄 쪽 + 3 — 쪽 그림을 보며 옮겨 적음: tools/parallel/dl0086_en/<PDF 쪽>.md
   '@ 쪽' 인쇄 쪽(비면 번호 없는 쪽) · 빈 줄 = 문단 · '+' = 앞 쪽 문단에 이어짐 · '# '·'## ' 제목 · '* ' 손으로만 짝짓는 글(속표지·서명)
-  인쇄본 오식은 그대로(Mahasi(3쪽) · not according one’s wishes(46쪽) · use time one’s time(51쪽) · Don’ add(뒤표지) · thīti · patisamvedī …).
+  인쇄본 오식은 그대로(Mahasi(3쪽) · use time one’s time(51쪽) · thīti · patisamvedī …).
   넣지 않은 쪽: 앞표지(1)·판권(3)·보시자 명단과 추모(55~57)·메모(58~62). 기울임·검은 상자 꾸밈은 뺌(상자 글은 ● 줄로).
   python3 tools/parallel/en_dl0086.py → tools/out/parallel/DL-0086.en.paras.json
 """
