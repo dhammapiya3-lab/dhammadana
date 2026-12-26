@@ -994,6 +994,26 @@
       427.0
      ]
     ]
+   },
+   {
+    "rect": [
+     524,
+     315,
+     560,
+     333
+    ],
+    "ko": "왕국",
+    "cover": [
+     236,
+     218,
+     176
+    ],
+    "align": "center",
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
    }
   ]
  },
