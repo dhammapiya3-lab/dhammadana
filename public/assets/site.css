@@ -2210,3 +2210,6 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 :root:is(.mode-night,.mode-contrast) .simple-ui .s-sbt .s-sbd.speaking{background:#ffe9a8;color:#17120c}
 /* 밤·고대비 모드 목록의 둘째·셋째 칸 글이 검은 바탕에 짙은 회색으로 보이던 것 — 줄이 .s-a 로 한 번 더 감싸여 위 규칙(.s-row>*)이 닿지 않았음 (2026-12-24) */
 :root:is(.mode-night,.mode-contrast) .simple-ui .s-row .s-c:not(.s-c1){color:#fff}
+/* 용어 설명: 설명 글의 문단 나눔이 보이게, 미얀마 글자는 사이트 글꼴로(글꼴 없는 기기에서 깨짐) — 2026-12-25 */
+.t-easy,.s-term .t-para{white-space:pre-line}
+.t-pop,.t-pop .t-card,.t-card [lang=my],.s-term,.s-term [lang=my]{font-family:'DD Noto Myanmar',var(--sans)}
