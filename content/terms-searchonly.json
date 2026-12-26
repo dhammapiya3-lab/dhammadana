@@ -50,8 +50,7 @@
   "mingunsayadaw": [
     "မင်းကွန်းတိပိဋကဆရာတော်",
     "ဝိစိတ္တသာရာဘိဝံသ",
-    "위찟따사라비왐사",
-    "위찟따사라비왕사"
+    "위찟따사라비왐사"
   ],
   "manusīha": [
     "Manussīha",
@@ -716,11 +715,30 @@
     "Ekottarikāgama",
     "Ekottara Agama"
   ],
-  "abhivamsa": [
-    "아비왐사"
+  "jantāghara": [
+    "잔따가라",
+    "Jantāghara"
   ],
-  "mahagandhayonsayadaw": [
-    "자나까비왕사",
-    "아신 자나까비왕사"
+  "medāḷupa": [
+    "메달루빠",
+    "Medāḷupa",
+    "Medaḷumpa"
+  ],
+  "kokanadapāsāda": [
+    "Kokanada"
+  ],
+  "thūpārāma": [
+    "Thūpārāma",
+    "투파라마"
+  ],
+  "lohapāsāda": [
+    "Lohapāsāda",
+    "청동 궁전"
+  ],
+  "cāla": [
+    "짤라"
+  ],
+  "upacāla": [
+    "우빠짤라"
   ]
 }
