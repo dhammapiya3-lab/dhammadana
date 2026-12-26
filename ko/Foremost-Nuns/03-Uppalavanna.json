@@ -1110,7 +1110,7 @@
      330,
      127
     ],
-    "ko": "1. 업(kamma)",
+    "ko": " ",
     "align": "center",
     "em": 22,
     "shape": "box",
@@ -1127,10 +1127,26 @@
    },
    {
     "rect": [
+     185,
+     88,
+     330,
+     127
+    ],
+    "ko": "1. 업(kamma)",
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "fs": 22.0,
+    "wipe": [],
+    "dark": true
+   },
+   {
+    "rect": [
      497,
-     95,
+     83,
      593,
-     150
+     138
     ],
     "ko": "2. 마음",
     "align": "center",
@@ -1154,7 +1170,7 @@
      327,
      344
     ],
-    "ko": "3. 온도",
+    "ko": " ",
     "align": "center",
     "em": 22,
     "shape": "box",
@@ -1171,12 +1187,28 @@
    },
    {
     "rect": [
+     199,
+     304,
+     327,
+     344
+    ],
+    "ko": "3. 온도",
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "fs": 22.0,
+    "wipe": [],
+    "dark": true
+   },
+   {
+    "rect": [
      491,
      303,
      603,
      341
     ],
-    "ko": "4. 음식",
+    "ko": " ",
     "align": "center",
     "em": 22,
     "shape": "box",
@@ -1190,6 +1222,22 @@
       345
      ]
     ]
+   },
+   {
+    "rect": [
+     491,
+     303,
+     603,
+     341
+    ],
+    "ko": "4. 음식",
+    "align": "center",
+    "em": 22,
+    "shape": "box",
+    "manual": true,
+    "fs": 22.0,
+    "wipe": [],
+    "dark": true
    },
    {
     "rect": [
