@@ -1,0 +1,589 @@
+[
+ {
+  "img": "images/Dhp-a-07-10-Woman-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     96,
+     355,
+     704,
+     402
+    ],
+    "ko": "지혜로운 이가 즐거움을 찾는 곳",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 44,
+    "wipe": [
+     [
+      157,
+      357,
+      646,
+      400
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     402,
+     720,
+     434
+    ],
+    "ko": "법구경 주석서에서 전하는, 평화의 본질을 일러 주는 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      64,
+      402,
+      734,
+      432
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     496,
+     99,
+     776,
+     259
+    ],
+    "ko": "어떤 비구가 스승께\n명상 주제를 받고,\n홀로 머물 곳을\n찾았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      490,
+      102,
+      762,
+      262
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     496,
+     261,
+     776,
+     371
+    ],
+    "ko": "그는 사람들에게 거의 잊힌\n황폐한 동산으로 가서\n수행에 온 힘을 기울였습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      490,
+      267,
+      752,
+      360
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     365,
+     720,
+     446
+    ],
+    "ko": "버려진 동산의 고요 속에서 비구는 깊이 명상에 들었습니다.\n바깥세상은 멀어지고, 마음을 모으는 대상만 남았습니다.\n숲은 그의 안식처였습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      83,
+      370,
+      718,
+      449
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     91,
+     397,
+     189
+    ],
+    "ko": "한편, 한 기녀가 어떤 남자와\n만나기로 약속했습니다.\n그러나 남자는 오지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      50,
+      93,
+      387,
+      190
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     210,
+     397,
+     307
+    ],
+    "ko": "헛되이 길만 바라보던 여인은\n실망하여 정처 없이\n이리저리 걸었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      50,
+      213,
+      387,
+      304
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     320,
+     397,
+     390
+    ],
+    "ko": "그 발걸음은 바로 그 동산으로\n이어졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      50,
+      323,
+      387,
+      387
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     90,
+     392,
+     162
+    ],
+    "ko": "그곳에서 여인은 고요히 앉아 있는\n비구를 보았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      58,
+      93,
+      374,
+      160
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     210,
+     392,
+     278
+    ],
+    "ko": "다른 사람이 아무도 없는 것을 보고\n여인은 이렇게 생각했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      58,
+      213,
+      374,
+      277
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     290,
+     392,
+     358
+    ],
+    "ko": "‘여기 남자가 있구나.\n이 사람의 마음을 어지럽혀야지.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      58,
+      293,
+      374,
+      357
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     64,
+     373,
+     736,
+     446
+    ],
+    "ko": "여인은 비구 앞에 서서 자태를 드러내 보이기 시작했습니다.\n아래옷을 풀었다가 다시 입고, 머리를 풀었다가 다시 묶었습니다.\n손뼉을 치며 웃어, 고요한 동산을 세속의 매력으로 가득 채웠습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      69,
+      376,
+      730,
+      445
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     374,
+     720,
+     446
+    ],
+    "ko": "장로의 마음이 크게 흔들렸습니다. 그 흔들림은 온몸에 가득 퍼졌습니다.\n집중이 깨어진 장로는 ‘이것이 대체 무슨 일인가?’ 하고 생각했습니다.\n숲은 더 이상 안식처가 아니었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      96,
+      379,
+      704,
+      449
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     64,
+     376,
+     736,
+     448
+    ],
+    "ko": "제따와나의 거처에서 스승께서는 그 비구의 수행이 어떠한지 살피셨습니다.\n여인과 그 행동을 보시고, 그것이 장로의 마음을 어지럽히고 있음을 아셨습니다.\n스승께서는 비구의 힘겨운 싸움을 모르지 않으셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      72,
+      378,
+      728,
+      446
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     88,
+     373,
+     712,
+     446
+    ],
+    "ko": "스승께서는 향실에 앉으신 채 당신의 빛나는 모습을 보내셨습니다.\n그 환한 모습이 동산에 나타나시니,\n갈등의 자리에 지혜가 몸을 이루어 들어온 듯했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      90,
+      378,
+      710,
+      446
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     88,
+     354,
+     712,
+     434
+    ],
+    "patch": "fix/Dhammapada/patch/07-10-10.png",
+    "patch_rect": [
+     90,
+     350,
+     706,
+     446
+    ],
+    "whole": true,
+    "align": "center",
+    "em": 21,
+    "dark": true,
+    "ko": "빛나는 모습이 말씀하셨습니다. “비구들이여, 욕망을 좇는 이들이\n머무는 곳에는 즐거움이 없다. 그러나 애욕을 떠난 이들이\n머무는 곳, 그곳은 즐거움으로 가득하다.”",
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     245,
+     720,
+     341
+    ],
+    "ko": "숲은 즐거운 곳이나 사람들은 그곳에서 즐거워하지 않는다.\n애욕을 떠난 이들은 그곳을 즐거워하리니,\n감각적 욕망을 찾지 않기 때문이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "wipe": [
+     [
+      117,
+      248,
+      683,
+      334
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     240,
+     403,
+     560,
+     432
+    ],
+    "ko": "(법구경 게송 99)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      301,
+      405,
+      499,
+      430
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     64,
+     354,
+     736,
+     434
+    ],
+    "patch": "fix/Dhammapada/patch/07-10-12.png",
+    "patch_rect": [
+     56,
+     350,
+     744,
+     446
+    ],
+    "whole": true,
+    "align": "center",
+    "em": 21,
+    "dark": true,
+    "ko": "게송이 끝나자 장로의 이해는 완전해졌습니다. 앉은 그대로 장로는\n깨달음의 가장 높은 단계인 아라한과를 무애해와 함께 얻었습니다.\n마음속의 혼란은 꺼졌습니다.",
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     357,
+     720,
+     446
+    ],
+    "ko": "숲은 즐거운 곳이나 사람들은 그곳에서 즐거워하지 않는다.\n애욕을 떠난 이들은 그곳을 즐거워하리니,\n감각적 욕망을 찾지 않기 때문이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "wipe": [
+     [
+      117,
+      360,
+      683,
+      445
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-07-10-Woman-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     126,
+     656,
+     213
+    ],
+    "patch": "fix/Dhammapada/patch/07-10-14.png",
+    "patch_rect": [
+     110,
+     96,
+     692,
+     330
+    ],
+    "whole": true,
+    "align": "center",
+    "em": 42,
+    "dark": true,
+    "ko": "숲은 변하지 않는다.\n즐거움은 마음에 있다.",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     144,
+     218,
+     656,
+     306
+    ],
+    "ko": "숲은 변하지 않습니다. 즐거움은 마음에 있습니다.\n감각적 욕망을 찾는 이에게 홀로 있음은 지루함입니다.\n애욕을 떠난 이에게는 똑같은 홀로 있음이 최상의 즐거움입니다.\n평화는 장소가 아니라 바라보는 방식입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

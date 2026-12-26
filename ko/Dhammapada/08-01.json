@@ -1,0 +1,814 @@
+[
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     45,
+     416,
+     130
+    ],
+    "ko": "평생 사람을 죽인 이가\n천상의 보답을 받았다고?",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      38,
+      46,
+      358,
+      130
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     149,
+     400,
+     416
+    ],
+    "ko": "쉰다섯 해 동안 사형 집행인으로 일한\n사람이 죽자, 부처님의 제자들은 그의 운명에\n놀랐습니다. 수천 명을 죽게 한 사람이 어떻게\n행복한 도솔천에 태어날 수 있을까요?\n폭력에 물든 삶이었지만, 그 끝은 천상이었습니다.\n\n그의 어두운 과거와 빛나는 태어남을 하나로\n이해할 수 없었던 비구들은 스승께 여쭈었습니다.\n\n이것은 단 한 번의 만남이 한 사람의 업의 흐름을\n어떻게 바꾸었는지에 관한 이야기입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      38,
+      152,
+      382,
+      406
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     27,
+     680,
+     74
+    ],
+    "ko": "도적들마저 물리친 사람",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      184,
+      30,
+      616,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     83,
+     768,
+     179
+    ],
+    "ko": "그의 이름은 전하지 않지만, 생김새로 알려져 있었습니다. 구릿빛 이빨에 황갈색 피부,\n온몸은 흉터투성이였습니다. 그는 도적 오백 명의 무리에 들어가려 했으나 거절당했습니다.\n도적 두목은 그의 성품이 지나치게 잔인하여, 자기 가족에게도 상상할 수 없는 폭력을\n저지를 사람임을 알아보았습니다. 무법자들에게도 그의 잔혹함은 너무나 지나쳤습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      53,
+      85,
+      747,
+      174
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     299,
+     768,
+     344
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "wipe": [
+     [
+      232,
+      301,
+      568,
+      339
+     ],
+     [
+      43,
+      354,
+      757,
+      440
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     298,
+     680,
+     339
+    ],
+    "ko": "망나니의 거래",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     347,
+     768,
+     442
+    ],
+    "ko": "왕의 신하들이 도적들을 붙잡았을 때, 제 목숨을 구할 수 있는데도 망나니로 나서는 이가 없었습니다.\n시민들은 그 일을 맡을 사람을 찾다가 흉터투성이의 구리 이빨 사내에게 물었고, 그만이 승낙했습니다.\n목숨과 큰 보상을 받는 대가로 그는 옛 동료 499명을 모두 처형했습니다.\n피로 다진 터 위에서 그의 망나니 일이 이렇게 시작되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     34,
+     448,
+     77
+    ],
+    "ko": "칼과 함께한 쉰다섯 해",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      38,
+      37,
+      331,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     78,
+     384,
+     274
+    ],
+    "ko": "시민들은 그를 평생 사형 집행인으로 삼았습니다.\n쉰다섯 해 동안 그는 사방에서 끌려온 도적\n수천 명에게 마지막 심판이었습니다. 그의 삶은\n날이면 날마다 죽이는 일이었습니다.\n헤아릴 수 없는 목숨의 무게가\n어깨에 내려앉았고, 늙어\n손에 힘이 빠질 때까지\n그는 그 짐을 지고\n살았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      38,
+      96,
+      333,
+      194
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     488,
+     35,
+     776,
+     75
+    ],
+    "ko": "무너진 평생의 일",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      518,
+      38,
+      762,
+      74
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     490,
+     83,
+     780,
+     261
+    ],
+    "ko": "늙어서 내리치는 힘이 약해지자, 그는\n겪지 않아도 될 고통을 주게 되었습니다.\n시민들은 그를 내쳤고, 실속만 따지는\n그 냉혹함은 바로 그를 닮아 있었습니다.\n그가 받던 네 가지 필수품인 헌 옷, 좋은\n우유죽, 재스민 꽃, 향도 빼앗겼습니다.\n자리에서 쫓겨나 홀로 남은 그에게는\n자신이 저지른 폭력의 기억뿐이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      531,
+      94,
+      762,
+      224
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     318,
+     680,
+     355
+    ],
+    "ko": "“지혜는 무르익은 마음을 찾는다”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      264,
+      325,
+      557,
+      354
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     357,
+     768,
+     445
+    ],
+    "ko": "자리에서 물러난 바로 그날, 그가 소박한 우유죽을 먹으려고 앉았을 때 사리뿟따 장로는\n깊은 선정에서 나왔습니다. 장로는 세상을 살피다 예전의 망나니를 보고, 능숙한 가르침이\n그의 운명을 바꿀 수 있음을 알았습니다. 지혜와 연민의 화신인 장로는\n발우를 들고 그의 집 문 앞에 모습을 나타냈습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      40,
+      358,
+      760,
+      442
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     474,
+     240,
+     780,
+     274
+    ],
+    "ko": "“뜻밖의 공양”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      523,
+      274,
+      762,
+      302
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     477,
+     274,
+     780,
+     444
+    ],
+    "ko": "문 앞에 선 고귀한 장로를 보자 망나니의\n마음은 기쁨으로 가득 찼습니다. 쉰다섯 해\n동안 목숨을 빼앗아 온 그에게 이제 베풀\n기회가 온 것입니다. 그는 곧바로 사리뿟따\n장로를 안으로 모시고, 망설임 없이 자기의\n귀한 우유죽을 장로의 발우에 부었습니다.\n소박한 행위였지만, 평생 악덕을 쌓은 끝에\n처음으로 심은 공덕의 씨앗이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      470,
+      326,
+      762,
+      429
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     317,
+     680,
+     355
+    ],
+    "ko": "“마음을 열어 준 물음”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      245,
+      323,
+      573,
+      352
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     355,
+     776,
+     445
+    ],
+    "ko": "사리뿟따 장로가 법문을 시작했지만, 망나니는 지난날의 기억에 시달려 마음을 모을 수 없었습니다.\n이를 본 장로가 능숙하게 물었습니다. “스스로 원해서 한 일입니까, 다른 이가 시켜서 한 일입니까?”\n“왕이 저에게 시켰습니다.” “그렇다면 그대가 무슨 잘못을 했습니까?”\n연민으로 달리 보게 해 준 이 말에 죄책감이 가라앉아, 그의 마음은 고요해지고 받아들일 준비가 되었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      37,
+      357,
+      763,
+      442
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     405,
+     243,
+     780,
+     280
+    ],
+    "ko": "“갑작스러운 죽음, 천상의 태어남”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      453,
+      274,
+      762,
+      302
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     408,
+     283,
+     784,
+     437
+    ],
+    "ko": "장로의 말에 마음이 가라앉은 그는 담마를 들으며\n마음이 부드러워졌습니다. 돌아가는 사리뿟따 장로를\n얼마쯤 배웅하고 발길을 돌렸는데, 돌아오는 길에\n암소의 모습을 한 사나운 약키니가 들이받아\n그 자리에서 그를 죽였습니다. 그의 마지막 의식은\n담마의 평화로 가득했습니다. 그는 죽어서 곧바로\n기쁨과 만족의 세계인 도솔천에 태어났습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      437,
+      326,
+      762,
+      429
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     69,
+     24,
+     552,
+     62
+    ],
+    "ko": "“부처님의 설명”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      250,
+      37,
+      550,
+      69
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     62,
+     555,
+     197
+    ],
+    "ko": "설법당에서 비구들이 논의했습니다. “세존이시여, 무슨 말씀이십니까?\n그토록 오래 죽여 온 이가 신으로 태어났다는 말씀이십니까?”\n특유의 육계를 지닌 모습으로 그려진 스승께서 그렇다고 하셨습니다.\n“그렇다, 비구들이여. 그의 마지막 순간을 얕보지 마라.\n그는 위대한 좋은 벗을 얻었다. 사리뿟따가 설하는 담마를 듣고\n이로움을 얻어, 천상에 태어나게 하는 지혜를 얻었다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      66,
+      72,
+      550,
+      176
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     74,
+     106,
+     472,
+     149
+    ],
+    "ko": "망나니를 위한 게송",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      67,
+      109,
+      427,
+      147
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     75,
+     160,
+     448,
+     216
+    ],
+    "ko": "부처님께서는 이 사람의 변화를\n게송 하나에 담아 읊으셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      67,
+      163,
+      405,
+      213
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     85,
+     230,
+     456,
+     336
+    ],
+    "ko": "잘 설해진 말씀을 듣고\n도시의 망나니는\n수순하는 인내를 얻어\n천상에 가서 기뻐한다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      75,
+      232,
+      435,
+      326
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     32,
+     680,
+     77
+    ],
+    "ko": "적은가, 많은가?",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      285,
+      35,
+      515,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     64,
+     78,
+     736,
+     211
+    ],
+    "ko": "비구들은 여전히 의아했습니다. “세존이시여, 평생 지은 그토록 많은 잘못에 비하면\n짧은 법문은 너무 적어 보입니다. 그가 어떻게 그런 성취를 얻었습니까?”\n\n부처님께서 대답하셨습니다. “비구들이여, 내가 설한 담마를 적다거나 많다고\n재지 마라. 뜻을 지닌 한마디 말이 바탕이 된다.”\n그러고는 모두에게 중요한 가르침을 설하려 하셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      104,
+      83,
+      690,
+      200
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     21,
+     680,
+     64
+    ],
+    "ko": "뜻 있는 한마디",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 38,
+    "wipe": [
+     [
+      269,
+      24,
+      531,
+      62
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     326,
+     752,
+     387
+    ],
+    "ko": "뜻 없는 구절로 이루어진 말이 천 마디라 해도,\n듣고서 고요해지는 뜻 있는 한 구절이 더 낫다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      61,
+      330,
+      741,
+      386
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     240,
+     397,
+     560,
+     429
+    ],
+    "ko": "— 법구경 게송 100",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      269,
+      400,
+      531,
+      427
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-01-Copper-Tooth-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     413,
+     40,
+     780,
+     83
+    ],
+    "ko": "단 한 순간의 힘",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      406,
+      45,
+      752,
+      82
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     414,
+     85,
+     780,
+     261
+    ],
+    "ko": "망나니의 이야기는 깊은 진리를 보여 줍니다.\n과거가 현재를 완전히 지배하지는 못합니다.\n죽는 순간의 마음 상태는 더없이 중요합니다.\n소박한 베풂과 연민의 행위로 받아들일\n준비가 된 마음이 뜻 있는 가르침을\n단 한 번이라도 들으면, 그것은 평생의\n어둠보다 더 큰 무게를 지니고\n좋은 곳에 태어나는 길을 밝힐 수 있습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      406,
+      91,
+      757,
+      253
+     ]
+    ],
+    "wgrow": 3,
+    "dark": true,
+    "wthr": 40,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
