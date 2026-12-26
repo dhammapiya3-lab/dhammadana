@@ -1,0 +1,620 @@
+[
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     22,
+     680,
+     72
+    ],
+    "ko": "불의 제사와 참된 공경",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      126,
+      32,
+      674,
+      72
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     72,
+     600,
+     106
+    ],
+    "ko": "사리뿟따 장로의 조카 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      234,
+      74,
+      566,
+      99
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     240,
+     106,
+     560,
+     134
+    ],
+    "ko": "(법구경 게송 107)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      296,
+      100,
+      504,
+      125
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     184,
+     134,
+     616,
+     190
+    ],
+    "ko": "스승께서 웰루와나에 머무실 때,\n한 바라문의 그릇된 제사를 두고 가르침을 주셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17.5,
+    "wipe": [
+     [
+      200,
+      138,
+      611,
+      182
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     18,
+     480,
+     61
+    ],
+    "ko": "백 년의 의식",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      45,
+      37,
+      357,
+      69
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     59,
+     528,
+     147
+    ],
+    "ko": "사리뿟따 장로의 조카는 옛 방식을 믿는 바라문이었습니다.\n그는 말했습니다. “저는 달마다 짐승을 한 마리씩 죽여\n제사의 불을 섬깁니다.” 그는 이것이 큰 공덕의 길이라\n믿으며 부지런히 이 일을 해 왔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      45,
+      70,
+      502,
+      125
+     ],
+     [
+      92,
+      122,
+      144,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     19,
+     480,
+     59
+    ],
+    "ko": "외삼촌의 물음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      45,
+      37,
+      296,
+      70
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     57,
+     552,
+     126
+    ],
+    "ko": "사리뿟따 장로가 조카에게 가서 물었습니다. “바라문이여,\n착한 일을 하나라도 합니까?” 조카가 불을 가리키며 대답했습니다.\n“예, 존자시여.” “무엇을 위해 그렇게 합니까?” 장로가 물었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      45,
+      71,
+      538,
+      124
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     508,
+     62,
+     554,
+     94
+    ],
+    "patch_rect": [
+     508,
+     62,
+     554,
+     94
+    ],
+    "patch": "fix/Dhammapada/patch/08-06-03.png",
+    "ko": " ",
+    "em": 16,
+    "whole": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     18,
+     480,
+     61
+    ],
+    "ko": "범천의 세계로 가는 길",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      45,
+      37,
+      298,
+      70
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     59,
+     528,
+     147
+    ],
+    "ko": "조카는 왜 이토록 정성을 들이는지 설명했습니다.\n“이것이 범천의 세계로 가는 길이라고 합니다.”\n“누가 그렇게 말했습니까?” 사리뿟따 장로가 물었습니다.\n“저의 스승들께서 말씀하셨습니다, 존자시여.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      45,
+      71,
+      354,
+      142
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     19,
+     480,
+     61
+    ],
+    "ko": "함께 가자는 권유",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      45,
+      37,
+      229,
+      70
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     58,
+     520,
+     146
+    ],
+    "ko": "사리뿟따 장로가 단호하게 바로잡아 주었습니다.\n“그대도 그대의 스승들도 범천의 세계로 가는 길을 알지 못합니다.\n자, 스승께 갑시다.”\n외삼촌을 믿은 바라문은 부처님을 찾아뵙기로 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      45,
+      71,
+      482,
+      142
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     9,
+     560,
+     46
+    ],
+    "ko": "부처님을 뵙다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      320,
+      29,
+      480,
+      61
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     80,
+     42,
+     720,
+     128
+    ],
+    "ko": "사리뿟따 장로가 조카를 소개했습니다. “세존이시여, 이 사람에게\n범천의 세계로 가는 길을 말씀해 주십시오.” 스승께서 물으셨습니다.\n“바라문이여, 그대가 그렇게 한다는 것이 사실인가?” “그렇습니다, 고따마 존자시여.”\n조카는 오랫동안 불의 제사를 지내 왔다고 시인했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      93,
+      61,
+      698,
+      125
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     240,
+     16,
+     560,
+     54
+    ],
+    "ko": "공덕의 무게",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      288,
+      29,
+      512,
+      59
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     99,
+     60,
+     704,
+     125
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "wipe": [
+     [
+      99,
+      60,
+      704,
+      125
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     78,
+     76,
+     262,
+     134
+    ],
+    "patch_rect": [
+     78,
+     76,
+     262,
+     134
+    ],
+    "patch": "fix/Dhammapada/patch/08-06-07.png",
+    "ko": " ",
+    "em": 16,
+    "whole": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "rect": [
+     88,
+     53,
+     712,
+     123
+    ],
+    "ko": "부처님께서 제사의 참된 값어치를 밝혀 주셨습니다.\n“바라문이여, 그대가 이렇게 백 년 동안 제사의 불을 섬긴다 해도, 그 공덕은\n나의 제자에게 단 한순간 올린 공경의 값어치에도 미치지 못한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     280,
+     24,
+     520,
+     67
+    ],
+    "ko": "게송",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      315,
+      27,
+      485,
+      66
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     26,
+     536,
+     69
+    ],
+    "ko": "게송의 뜻",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      293,
+      29,
+      507,
+      67
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     184,
+     70,
+     616,
+     253
+    ],
+    "ko": "어떤 사람이 숲에서\n백 년 동안 불을 섬긴다 해도,\n자기를 닦은 한 사람을\n잠깐이라도 공경한다면,\n그 공경이 더 낫다,\n백 년 동안 올린 제사보다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      206,
+      74,
+      594,
+      248
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-06-Sariputtas-Nephew-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     264,
+     26,
+     536,
+     67
+    ],
+    "ko": "결실",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 36,
+    "wipe": [
+     [
+      298,
+      29,
+      502,
+      67
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     128,
+     69,
+     672,
+     227
+    ],
+    "ko": "가르침이 바라문의 마음을 울렸습니다.\n게송이 끝났을 때, 그는 헛된 의식과\n참된 공경의 차이를 깨닫고\n수다원과(Sotāpanna)에 이르렀습니다.\n그 자리에 있던 다른 많은 이들 또한\n도를 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      136,
+      74,
+      661,
+      221
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

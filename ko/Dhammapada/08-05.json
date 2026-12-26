@@ -1,0 +1,499 @@
+[
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     94,
+     61,
+     707,
+     133
+    ],
+    "ko": "한순간의 가치",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 48,
+    "wipe": [
+     [
+      94,
+      67,
+      707,
+      130
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     144,
+     362,
+     656,
+     432
+    ],
+    "ko": "사리뿟따 장로의 외삼촌 바라문 이야기\n(법구경 게송 106)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      160,
+      363,
+      640,
+      424
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     387,
+     13,
+     669,
+     64
+    ],
+    "ko": "사리뿟따 장로의 외삼촌 바라문은\n달마다 큰 제사를 올렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      426,
+      38,
+      667,
+      77
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     387,
+     61,
+     674,
+     152
+    ],
+    "ko": "그는 니간타 고행자들에게 천 냥어치의\n보시를 했습니다. 이만큼 많이 베풀면\n앞날이 보장되리라 믿고\n정성껏 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "wipe": [
+     [
+      426,
+      80,
+      661,
+      120
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     382,
+     11,
+     672,
+     82
+    ],
+    "ko": "사리뿟따 장로가 외삼촌을\n찾아가 물었습니다. “바라문이여,\n착한 일을 하나라도 하십니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      426,
+      40,
+      674,
+      77
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     382,
+     85,
+     677,
+     131
+    ],
+    "ko": "외삼촌이 대답했습니다. “합니다, 존자시여.\n저는 달마다 천 냥어치의 보시를 합니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      426,
+      80,
+      669,
+      107
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     392,
+     6,
+     774,
+     142
+    ],
+    "ko": "“그렇게 해서 무엇을 얻기를 바라십니까?”\n사리뿟따 장로가 묻자 외삼촌이 대답했습니다.\n“범천의 세계를 얻기를 바랍니다.”\n“그런데 이것이 범천의 세계에 이르는 길입니까?”\n“그렇습니다, 존자시여. 저의 스승들에게 들었습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "wipe": [
+     [
+      426,
+      38,
+      757,
+      122
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     395,
+     18,
+     774,
+     142
+    ],
+    "ko": "사리뿟따 장로가 부드럽게 바로잡아 주었습니다.\n“바라문이여, 그대도 그대의 스승들도 범천의 세계로\n가는 길을 알지 못합니다. 스승께서만 그 길을 아십니다.\n저와 함께 가시지요. 그대에게 말씀해 주시기를\n스승께 청하겠습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      426,
+      38,
+      758,
+      117
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     474,
+     264,
+     752,
+     405
+    ],
+    "ko": "사리뿟따 장로는 부처님을 뵈러\n외삼촌을 웰루와나로 모셔 가\n사정을 말씀드렸습니다.\n“세존이시여, 이 바라문은\n범천의 세계를 바라며 보시합니다.\n부디 그 길을 말씀해 주십시오.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      464,
+      283,
+      728,
+      390
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     382,
+     720,
+     450
+    ],
+    "ko": "스승께서 물으셨습니다. “바라문이여, 그대가 그렇게 한다는 것이 사실인가?”\n바라문이 대답했습니다. “그렇습니다, 고따마 존자시여.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      218,
+      390,
+      602,
+      437
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     56,
+     365,
+     744,
+     443
+    ],
+    "ko": "부처님께서 말씀하셨습니다. “바라문이여, 그대가 이렇게 백 년 동안 보시한다 해도,\n어떤 사람이 믿는 마음으로 단 한순간 나의 제자를 바라보거나\n그에게 밥 한 숟가락을 베푸는 것이 훨씬 더 큰 결실이 있다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      75,
+      368,
+      712,
+      438
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     347,
+     720,
+     446
+    ],
+    "ko": "달마다 천 냥을 들여 백 년 동안 제사를 올린다 해도,\n자기를 닦은 한 사람을 잠깐이라도 공경한다면,\n그 공경이 더 낫다,\n백 년 동안 올린 제사보다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      112,
+      349,
+      693,
+      448
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     80,
+     357,
+     720,
+     413
+    ],
+    "ko": "‘…자기를 닦은 한 사람을 잠깐이라도 공경한다면,\n그 공경이 더 낫다, 백 년 동안 올린 제사보다.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      99,
+      368,
+      701,
+      422
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     410,
+     752,
+     450
+    ],
+    "ko": "분명히 보고 공경하는 한순간이 맹목적으로 행한 백 년보다 더 값집니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      90,
+      425,
+      710,
+      449
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     339,
+     680,
+     392
+    ],
+    "ko": "가르침이 끝나자 외삼촌 바라문은\n수다원과(Sotāpanna)를 얻었습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      152,
+      342,
+      645,
+      395
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     397,
+     680,
+     445
+    ],
+    "ko": "그는 참된 공덕이 보시의 크기가 아니라\n마음의 청정함과 받는 이의 지혜에서 온다는 것을 깨달았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      149,
+      402,
+      648,
+      449
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     96,
+     390,
+     704,
+     445
+    ],
+    "ko": "통찰은 돈으로 살 수 없습니다. 지혜로운 이를 공경하고\n자신의 견해를 청정하게 하여 기르는 것입니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      120,
+      394,
+      680,
+      449
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-05-Sariputtas-Uncle-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     144,
+     74,
+     656,
+     154
+    ],
+    "ko": "“백 년 동안 올린 제사보다\n한순간의 공경이 더 낫다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      163,
+      78,
+      629,
+      150
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

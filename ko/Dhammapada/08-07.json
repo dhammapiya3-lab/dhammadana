@@ -1,0 +1,487 @@
+[
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     232,
+     86,
+     568,
+     142
+    ],
+    "ko": "공덕의 값",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 42,
+    "wipe": [
+     [
+      235,
+      90,
+      565,
+      142
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     216,
+     146,
+     584,
+     197
+    ],
+    "ko": "사리뿟따 장로의 벗 바라문 이야기\n(법구경 게송 108)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      224,
+      147,
+      576,
+      192
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     546,
+     102,
+     781,
+     365
+    ],
+    "ko": "부처님께서 웰루와나\n(대나무 숲)에 머무실 때,\n사리뿟따 장로의\n어린 시절 벗에 얽힌 일을\n말씀하셨습니다.\n두 사람은 서로 다른 삶을\n살았습니다. 한 사람은 출가의\n길을 걷는 비구였고, 한 사람은\n세속의 일에 얽매인\n재가자였습니다. 그래도\n둘의 정은 그대로였습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      541,
+      125,
+      763,
+      342
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     277,
+     27,
+     534,
+     176
+    ],
+    "ko": "사리뿟따 장로가 벗에게 물었습니다.\n“바라문이여, 착한 일을\n하나라도 합니까?”\n“그렇습니다, 존자시여.”\n바라문이 자신 있게 대답했습니다.\n“무슨 일을 합니까?”\n장로가 물었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      275,
+      35,
+      530,
+      165
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     50,
+     42,
+     320,
+     221
+    ],
+    "ko": "“저는 짐승을 죽여 제사를 올립니다.”\n바라문이 말했습니다.\n그 시절에는 이런 의식에\n막대한 돈을 쓰는 풍습이 있었습니다.\n짐승의 피와 제단의 불이\n범천의 세계로 가는 길을\n열어 준다고 믿었기 때문입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      48,
+      51,
+      299,
+      210
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     277,
+     27,
+     552,
+     171
+    ],
+    "ko": "장로는 그를 꾸짖지도,\n그와 다투지도 않고 이렇게 말했습니다.\n“갑시다. 범천의 세계로 가는\n참된 길을 스승께 여쭈어 봅시다.”\n장로는 벗을 부처님 앞으로\n데리고 갔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      275,
+      35,
+      544,
+      165
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     42,
+     11,
+     408,
+     158
+    ],
+    "ko": "사리뿟따 장로가 사정을 말씀드렸습니다.\n“세존이시여, 이 사람에게\n범천의 세계로 가는 길을 말씀해 주십시오.”\n부처님께서 바라문을 바라보셨습니다.\n“그대가 그렇게 한다는 것이 사실인가?”\n“그렇습니다.” 바라문은 자신이 제사에\n힘써 왔음을 인정했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      38,
+      35,
+      396,
+      112
+     ],
+     [
+      38,
+      112,
+      428,
+      166
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     48,
+     11,
+     752,
+     107
+    ],
+    "ko": "“한 해 동안 어떤 보시와 제사를 올린다 해도,”\n부처님께서 이어 말씀하셨습니다. “믿는 마음으로 올곧은 이들에게\n예경하는 이가 얻는 공덕의 사분의 일에도 미치지 못한다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      54,
+      16,
+      746,
+      76
+     ],
+     [
+      214,
+      76,
+      590,
+      106
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     216,
+     237,
+     584,
+     357
+    ],
+    "ko": "복을 바라는 이가 이 세상에서 한 해 동안\n어떤 보시와 제사를 올린다 해도,\n그 모두가 사분의 일에도 미치지 못한다.\n올곧은 이들에게 예경하는 것이 더 낫다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      235,
+      240,
+      565,
+      352
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     24,
+     760,
+     62
+    ],
+    "ko": "“복을 바라는 이가 한 해 동안 어떤 보시와 제사를 올린다 해도…”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      53,
+      27,
+      747,
+      61
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     144,
+     66,
+     656,
+     117
+    ],
+    "ko": "앞날의 이익을 얻으려고 큰 노력과 오랜 시간,\n막대한 재물을 들이더라도 그 방식부터 잘못되어 있습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      171,
+      64,
+      624,
+      114
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     176,
+     22,
+     624,
+     91
+    ],
+    "ko": "‘…그 모두가 사분의 일에도 미치지 못한다.\n올곧은 이들에게 예경하는 것이 더 낫다.’",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "wipe": [
+     [
+      195,
+      24,
+      602,
+      91
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     160,
+     96,
+     640,
+     146
+    ],
+    "ko": "곧은 길을 걷는 이들을 한순간이라도 진심으로 공경하는 것이\n한 해 동안의 헛된 의식보다 낫습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      178,
+      94,
+      622,
+      144
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     404,
+     117,
+     740,
+     349
+    ],
+    "ko": "게송이 끝나자 쓸모없는 의식이라는\n무거운 짐이 바라문에게서\n떨어져 나갔습니다.\n그는 공덕이 짐승을 죽이는 데\n들인 값이 아니라, 마음의 됨됨이와\n공경하는 대상에 달려 있음을\n깨달았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      413,
+      120,
+      730,
+      346
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     120,
+     42,
+     680,
+     126
+    ],
+    "ko": "가르침이 끝나자 바라문은 수다원과를 얻었습니다.\n모인 이들 가운데 다른 많은 이도 높은 깨달음의 경지에 이르렀습니다.\n범천의 세계로 가는 참된 길이 이제 분명해졌습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 22,
+    "wipe": [
+     [
+      136,
+      45,
+      664,
+      123
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-07-Sariputtas-Brahmin-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     192,
+     83,
+     608,
+     133
+    ],
+    "ko": "법구경 게송 108",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 40,
+    "wipe": [
+     [
+      205,
+      86,
+      598,
+      133
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     104,
+     136,
+     696,
+     162
+    ],
+    "ko": "출처: Ancient Buddhist Texts / 벌링게임, 『불교 전설』(Buddhist Legends)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      197,
+      134,
+      605,
+      157
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
