@@ -4,39 +4,59 @@ R2 에 올림: 53 개 / 한글판 이야기 654 편
 사이트에 냄 (1번째)
 도중 저장: 바뀐 것 없음
 그릴 이야기 1편, 30편씩
-검수 Sasanavamsa/02-Sri-Lanka 02번 그림 상자7 [작음] 글자 크기 12 (원래 26)
-Sasanavamsa 02-Sri-Lanka 15 장
-자동 검수: 문제 의심 1 곳 (이번 작업에서 지금까지)
-R2 에 올림: 83 개 / 한글판 이야기 654 편
-공개 주소 확인: 200 1401873바이트
+Mahasi 08-U-Thwin 10 장
+자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
+R2 에 올림: 73 개 / 한글판 이야기 654 편
+공개 주소 확인: 200 1162410바이트
 글로 보기: 654 이야기
 사이트에 냄 (1번째)
 도중 저장함 (1번째): 작업 기록: 그림 1/1편
 == 묶음 끝: 1/1편, 2분 지남
-이야기 Sasanavamsa/02-Sri-Lanka {'pdf': 20074289, 'zip': 19815408, 'n': 15}
-책 Sasanavamsa {'pdf': 177263798, 'pdfs': 17678386, 'zip': 176961110, 'stories': 11, 'n': 155}
+이야기 Mahasi/08-U-Thwin {'pdf': 10759970, 'zip': 10491762, 'n': 10}
+책 Mahasi {'pdf': 295299912, 'pdfs': 30205885, 'zip': 294961157, 'stories': 21, 'n': 243}
 내려받기 파일: 2 묶음 새로 만듦
 글로 보기: 654 이야기
 사이트에 냄 (1번째)
 도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 5분 지남. 그리기 실패 0편
+== 내려받기 파일 끝: 7분 지남. 그리기 실패 0편
+Way-Beyond: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="SA+xGOn'
 18-Verses-2
+Light-of-Asia: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="+TTZb9r'
 08-Light-of-Asia
+Four-Rich-Men: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="D+C6JAJ'
 04-Kalavaliya-the-Treasurer
+Jatakamala: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="HsuBIIf'
 34-Woodpecker
+Rasavahini: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="QK9e2M4'
 20-The-Brahmin-Soma
+Manimekhalai: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="m+kvXVO'
 29-30-Escape-from-Samsara
+Dhammapada: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="KQxHtyD'
 13-11
+Asoka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="NL4G8jT'
 08-Last-Years
+Sanghamitta: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="wmob542'
 5-The-Complete-Emancipation-of-the-Elders
+Dipavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="V7pzcUV'
 22-Vasabha-to-Mahasena
+Thupavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="2AtA9LF'
 SL-11-The-Great-Shrine
+Sasanavamsa: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="a9W9cNS'
 08-10-Three-Countries
+Jataka: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="pbqhtnH'
 050-The-Kings-Stratagem
+Mahasi: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="TRILh6s'
 21-Passing
+Foremost-Laymen: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="oMunzIa'
 10-Nakulapitu
+Ajahn-Mun: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="i90Exnu'
 39-Relics-Transformed
+Ajahn-Chah: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="8amVBiA'
 12-A-Life-Expired
+Dipa-Ma: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="cqzBexa'
 13-The-Legacy-Continues
+Perfections: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="CsE0YFi'
 10-Equanimity
+Ajahn-Lee: 첫 그림 주소가 그림이 아님 — 상태 200, 종류 text/html, 앞부분 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n  <meta charset="utf8">\n  <meta name="viewport" content="width=device-width,initial-scale=1.0">\n  <script nonce="fx+94kw'
 22-Nature-Lessons
+rm: cannot remove 'review/.git': Directory not empty
