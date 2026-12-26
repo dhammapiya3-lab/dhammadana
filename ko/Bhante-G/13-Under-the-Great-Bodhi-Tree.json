@@ -1,0 +1,500 @@
+[
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-01-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-01.png",
+    "patch_rect": [
+     50,
+     208,
+     396,
+     412
+    ],
+    "rect": [
+     50,
+     208,
+     396,
+     412
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     218,
+     380,
+     398
+    ],
+    "ko": "1956년 여름, 반떼는 산치를 떠날 길을\n열심히 찾고 있었습니다. 사원은 좋았지만\n주지 스님의 모진 대우를 더는 견딜\n수 없었습니다. 찾아온 큰스님들이\n말레이시아로 초청하겠다 하고 협회\n사무총장이 콜카타 자리를 권하자, 드디어\n떠날 기회가 보였습니다. 다만 기한이 다 된\n여권을 새로 받아야 했습니다.",
+    "align": "left",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-02-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-02.png",
+    "patch_rect": [
+     318,
+     12,
+     672,
+     246
+    ],
+    "rect": [
+     318,
+     12,
+     672,
+     246
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     332,
+     19,
+     660,
+     105
+    ],
+    "ko": "새 여권에는 보증인이 필요했습니다.\n의사가 거절한 뒤, 한 변호사가 함께\n순례하는 조건으로 서명해 주기로 했습니다.\n둘은 뉴델리로 갔습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     332,
+     106,
+     660,
+     212
+    ],
+    "ko": "고등판무관실에서 반떼는 일곱 달 동안\n편지를 무시한 관리와 마주했습니다.\n참으라는 변호사의 귀엣말을 따른 끝에,\n뚱한 얼굴의 판무관에게서 여권을 보내겠다는\n약속을 받아 냈습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-03-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-03.png",
+    "patch_rect": [
+     100,
+     18,
+     702,
+     162
+    ],
+    "rect": [
+     100,
+     18,
+     702,
+     162
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     115,
+     25,
+     687,
+     148
+    ],
+    "ko": "순례는 부처님께서 완전한 열반에 드신 인도 북부 꾸시나라에서\n시작되었습니다. 이토록 거룩한 곳에 섰다는 기쁨에 벅찬 반떼는,\n그곳에 홀로 사는 다정한 노스님과 함께 경내를 거닐었습니다. 두 스님은\n부처님께서 제자들에게 남기신 마지막 말씀을 전하는 「마하빠리닙바나\n숫따(대반열반경)」의 구절을 나직이 외웠습니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-04-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-04.png",
+    "patch_rect": [
+     364,
+     262,
+     780,
+     434
+    ],
+    "rect": [
+     364,
+     262,
+     780,
+     434
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     379,
+     271,
+     765,
+     420
+    ],
+    "ko": "국경을 넘어 네팔로 들어간 두 사람은 부처님께서\n태어나신 룸비니에 닿았습니다. 성지는 돌보지\n않아 풀이 무성했고, 소들이 옛 돌기둥 곁을\n마음대로 돌아다녔습니다. 탄생하신 바로 그 자리의\n비좁은 돌집 안에서, 반떼는 수북한 생화와 촛불,\n타는 향에 둘러싸여 마하마야 왕비의 조각 앞에\n앉아 명상했습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-05-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-05.png",
+    "patch_rect": [
+     384,
+     26,
+     780,
+     194
+    ],
+    "rect": [
+     384,
+     26,
+     780,
+     194
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     399,
+     45,
+     765,
+     170
+    ],
+    "ko": "여정은 부처님께서 처음 설법하신 사르나트로\n이어졌습니다. 사슴동산의 고요한 망고나무와\n티크나무 숲을 거닐던 반떼는 마하보디 협회의 벗을\n만났습니다. 벗은 걱정스러운 소식을 전했습니다.\n대학 지원에 관한 등기 편지가 바라나시에서 왔는데,\n이름이 같은 다른 스님에게 잘못 전해졌다고 했습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      396,
+      282,
+      760,
+      406
+     ]
+    ],
+    "rect": [
+     396,
+     282,
+     760,
+     406
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     392,
+     274,
+     760,
+     409
+    ],
+    "ko": "반떼는 곧장 바라나시의 사원으로 가서 편지를\n가로챈 스님을 찾았습니다. 전에 거짓말을 하며\n교재를 빌려주지 않은 바로 그 스님이었습니다.\n그는 문간에서 비웃으며, 편지를 자세히 읽지 않고\n우체통에 넣었다고 했습니다. 그러면서 반떼의 대학\n지원이 떨어졌을지도 모른다고 약을 올렸습니다.",
+    "align": "left",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-07-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-07.png",
+    "patch_rect": [
+     22,
+     14,
+     416,
+     246
+    ],
+    "rect": [
+     22,
+     14,
+     416,
+     246
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     37,
+     27,
+     401,
+     101
+    ],
+    "ko": "거짓말하는 스님에게서 사실을 들을 수 없자,\n반떼는 대학 교수인 삿다띳사 존자에게\n도움을 청했습니다.",
+    "align": "left",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     37,
+     101,
+     401,
+     174
+    ],
+    "ko": "둘은 사라진 편지의 내용을 알아냈습니다.\n정말로 불합격이었습니다. 서류와 함께 낸 사진에\n서명을 잊어 지원이 모두 무효가 된 것입니다.",
+    "align": "left",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     37,
+     175,
+     401,
+     225
+    ],
+    "ko": "마감까지는 겨우 닷새, 삿다띳사 존자는 당장 새\n지원서를 내라고 재촉했습니다.",
+    "align": "left",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-08-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-08.png",
+    "patch_rect": [
+     136,
+     18,
+     562,
+     223
+    ],
+    "rect": [
+     136,
+     18,
+     562,
+     223
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     151,
+     26,
+     547,
+     94
+    ],
+    "ko": "정신없이 바빠졌습니다. 반떼는 사진사에게 새 사진을\n서둘러 달라고 부탁하고, 남는 지원서 한 장을 구하려고\n밤늦도록 교정을 뒤졌습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     151,
+     94,
+     547,
+     162
+    ],
+    "ko": "그런데 지원서를 쓰려고 앉자 앞이 꽉 막혔습니다.\n첫 줄부터 처음에 낸 지원료의 우편환 번호를 적으라고\n했는데, 도저히 기억할 수 없었습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     151,
+     162,
+     547,
+     210
+    ],
+    "ko": "까다로운 절차에 막혀, 대학에 가려던 계획은\n무너졌습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-09-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-09.png",
+    "patch_rect": [
+     22,
+     222,
+     356,
+     418
+    ],
+    "rect": [
+     22,
+     222,
+     356,
+     418
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     37,
+     231,
+     341,
+     404
+    ],
+    "ko": "깊은 실망을 달래려고 반떼는 보드가야로\n갔습니다. 거대하게 가지를 펼친 큰\n보리수에 다가가자 짙은 향 연기가\n감돌았습니다. 굵은 줄기 밑에서는 흙\n등잔이 타닥거리며 수북한 과일과 꽃을\n비추었습니다. 오래된 나무껍질에는 주황빛\n천이 둘려 있었고, 가까이에서 티베트\n스님들이 온몸을 땅에 대고 절했습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/13-Under-the-Great-Bodhi-Tree-10-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/13-10.png",
+    "patch_rect": [
+     152,
+     54,
+     596,
+     283
+    ],
+    "rect": [
+     152,
+     54,
+     596,
+     283
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     63,
+     581,
+     165
+    ],
+    "ko": "부처님께서 깨달음을 이루신 나무의 드넓은 그늘에\n앉자, 반떼는 완전히 새로 태어난 듯했습니다.\n솟구치는 신심과 행복이 지난 몇 달 동안 관청 일로\n겪은 답답함을 씻어 주었습니다.",
+    "align": "left",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     167,
+     165,
+     581,
+     267
+    ],
+    "ko": "지나는 순례자들의 끊임없는 독송 속에서, 그는\n해탈을 향해 마지막 힘을 다하시는 부처님을 생생히\n느꼈습니다. 깨달음을 얻을 자격을 증명해 달라고\n대지를 부르시는 옛 음성이 들리는 듯했습니다.",
+    "align": "left",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

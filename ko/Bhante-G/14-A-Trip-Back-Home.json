@@ -1,0 +1,608 @@
+[
+ {
+  "img": "images/14-A-Trip-Back-Home-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      416,
+      104,
+      690,
+      144
+     ]
+    ],
+    "rect": [
+     416,
+     104,
+     690,
+     144
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     380,
+     88,
+     730,
+     152
+    ],
+    "ko": "고향으로 가는 길 1957",
+    "align": "center",
+    "em": 30,
+    "fs": 31.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      300,
+      336,
+      364
+     ],
+     [
+      58,
+      372,
+      336,
+      418
+     ]
+    ],
+    "rect": [
+     58,
+     300,
+     336,
+     418
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     26,
+     281,
+     376,
+     382
+    ],
+    "ko": "빤냐띳사 존자는 원고를 내놓으라고\n했습니다. 평온히 떠나려고 반떼는\n산치 탑문에 관해 손으로 쓴 글을\n넘겨주었습니다.",
+    "align": "center",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     26,
+     382,
+     376,
+     436
+    ],
+    "ko": "가방 하나만 들고, 그는 마지막으로 언덕을\n걸어 내려갔습니다. 뒤돌아보지 않았습니다.",
+    "align": "center",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      460,
+      80,
+      706,
+      164
+     ],
+     [
+      486,
+      168,
+      680,
+      252
+     ]
+    ],
+    "rect": [
+     460,
+     80,
+     706,
+     252
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     51,
+     712,
+     173
+    ],
+    "ko": "뉴델리에 온 반떼는 리딩 로드의\n작은 사원에 자리를 잡고,\n싱할라어를 유창하게 하는 벵골\n스님과 조용한 그곳을 함께\n썼습니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     174,
+     712,
+     250
+    ],
+    "ko": "얼마 뒤, 마하보디 협회\n사무총장이 마련해 준 다달의\n생활비가 콜카타에서 왔습니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      20,
+      64,
+      358,
+      168
+     ]
+    ],
+    "rect": [
+     20,
+     64,
+     358,
+     168
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     20,
+     49,
+     364,
+     174
+    ],
+    "ko": "일요일마다 반떼는 가르침을 전하러\n도시 변두리로 갔습니다. 얼마 전 불교로\n개종한 불가촉천민들과 함께 앉아, 마을\n회관과 부처님께서 설법하셨던 유적지에서\n법문했습니다.",
+    "align": "center",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      464,
+      300,
+      754,
+      420
+     ]
+    ],
+    "rect": [
+     464,
+     300,
+     754,
+     420
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     454,
+     282,
+     774,
+     441
+    ],
+    "ko": "일반 학문을 배우려고 반떼는 다스 굽타\n대학에 다녔습니다. 학장은 수업료를\n면제해 주었습니다. 그는 교실에 앉아\n영어를 배웠지만, 불가촉천민 동네에서\n지내는 탓에 다른 학생들은 그의 출신을\n오해했고, 그가 지나가면 모진 말을\n수군거렸습니다.",
+    "align": "left",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      420,
+      38,
+      732,
+      132
+     ]
+    ],
+    "rect": [
+     420,
+     38,
+     732,
+     132
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     390,
+     23,
+     742,
+     136
+    ],
+    "ko": "실론에서 아버지가 편찮으시다는 편지가\n왔습니다. 어서 돌아가 독송해 드리고 싶었지만,\n기다리는 기차표는 오지 않았습니다. 막판에 다른\n스님이 승차권을 내주었습니다. 반떼는 남은\n3루피로 자전거 인력거를 불러 역으로 갔습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-07-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/14-07.png",
+    "patch_rect": [
+     14,
+     236,
+     400,
+     450
+    ],
+    "rect": [
+     14,
+     236,
+     400,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     280,
+     352,
+     413
+    ],
+    "ko": "도중에 내릴 수 있는 표여서, 그는 작은\n사원들에서 쉬고 웅장한 아잔타와\n엘로라 불교 석굴을 걸었습니다.\n돌을 깎아 만든 서늘한 법당에 서서\n옛 조각상들을 바라본 뒤, 뭄바이로\n길을 이었습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      74,
+      72,
+      334,
+      154
+     ],
+     [
+      100,
+      162,
+      308,
+      184
+     ]
+    ],
+    "rect": [
+     74,
+     72,
+     334,
+     184
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     52,
+     43,
+     372,
+     141
+    ],
+    "ko": "뭄바이에서 돈이 없어 발이 묶인 그는\n싱할라 순례자들의 기차 칸에 함께\n탔습니다. 그날 밤 여행 서류를 지키려고,\n서류 가방을 베개 밑에 꼭 끼고 잤습니다.",
+    "align": "center",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     52,
+     141,
+     372,
+     194
+    ],
+    "ko": "어둠 속에서, 누군가 그것을 슬쩍\n빼 갔습니다.",
+    "align": "center",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      430,
+      46,
+      768,
+      128
+     ]
+    ],
+    "rect": [
+     430,
+     46,
+     768,
+     128
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     372,
+     25,
+     768,
+     92
+    ],
+    "ko": "임시 여행 증명서가 없으니 국경을 넘기란 불가능해\n보였습니다. 반떼는 만다빰의 인도 출입국 관리에게\n도둑맞은 일을 설명했습니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     90,
+     702,
+     137
+    ],
+    "ko": "관리는 귀담아듣고 믿어 주며, 특별\n도항 허가서를 써 주었습니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      134,
+      318,
+      372,
+      418
+     ]
+    ],
+    "rect": [
+     134,
+     318,
+     372,
+     418
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     122,
+     298,
+     380,
+     429
+    ],
+    "ko": "실론으로 돌아가는 마지막 길을\n준비할 때, 순례자들은 도둑맞은\n서류 가방을 몹시 안타까워했습니다.\n그들은 티 내지 않고, 가는 길에\n보태라며 모은 돈을 반떼의\n어깨가방에 몰래 넣어 주었습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      448,
+      44,
+      758,
+      130
+     ]
+    ],
+    "rect": [
+     448,
+     44,
+     758,
+     130
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     404,
+     26,
+     764,
+     147
+    ],
+    "ko": "새벽에 꾸루네갈라에 내리니 마중 나온 사람은\n없었습니다. 순례자들이 준 돈으로 택시를 타고\n찻길이 끝나는 데까지 갔습니다. 거기서부터는\n걸었습니다. 오래전 달아나던 소년 시절에 몰래\n가로질렀던 바로 그 논길이었습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/14-A-Trip-Back-Home-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      454,
+      44,
+      776,
+      108
+     ],
+     [
+      454,
+      122,
+      714,
+      172
+     ]
+    ],
+    "rect": [
+     454,
+     44,
+     776,
+     172
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     428,
+     26,
+     770,
+     117
+    ],
+    "ko": "사원은 고요했습니다. 마당의 신도들은\n그를 곁눈질하며 불안하게 수군거렸습니다.\n마침내 은사가 사원 문으로 걸어 들어왔고,\n반떼는 그 발아래 절했습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     428,
+     118,
+     770,
+     166
+    ],
+    "ko": "“방금 자네 집에 다녀오는 길이네.” 은사가\n말했습니다. “아버지께서 어젯밤에 돌아가셨네.”",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

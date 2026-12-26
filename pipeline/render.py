@@ -268,11 +268,11 @@ def render(src_path, boxes):
             continue
         if "wipe" in b and b.get("rect"):  # wipe: 영어를 감싼 네모들(800px 기준)을 한꺼번에 지움. [] = 지우지 않고 글만 rect 에 씀 (2026-12-23, 마하시 16편부터)
             if b["wipe"]: out = wipe(out, b["wipe"], W, b.get("dark", False), b.get("wthr", 22), b.get("wgrow", 2.0), b.get("wcore", 45), b.get("wcut", False))
-            if b["ko"].strip(): layout.append((tuple(round(v * W / 800) for v in b["rect"]), b["ko"], b.get("align", "center"), (b.get("em") or TARGET) * W / 800, b.get("dark", False), None, b.get("fs"), b.get("angle")))
+            if b["ko"].strip(): layout.append((tuple(round(v * W / 800) for v in b["rect"]), b["ko"], b.get("align", "center"), (b.get("em") or TARGET) * W / 800, b.get("dark", False), None, b.get("fs"), b.get("angle"), b.get("big")))
             continue
         if b.get("rowfill") and b.get("rect"):  # 밝은 판의 어두운 영어를 같은 가로줄의 바탕색으로 메움 — 판 위쪽 그늘처럼 세로로 변하는 바탕이 번지지 않음. rowfill: 글 자리 네모들(800px 기준), angle 이 있으면 rect 가운데를 축으로 기울인 좌표 (2026-12-23, 깨달음 이후)
             out = row_fill(out, b["rowfill"], b["rect"], b.get("angle"), W, b.get("rthr", 12), b.get("rvert", False), b.get("rwide", False))
-            layout.append((tuple(round(v * W / 800) for v in b["rect"]), b["ko"], b.get("align", "center"), (b.get("em") or TARGET) * W / 800, b.get("dark", False), None, b.get("fs"), b.get("angle")))
+            layout.append((tuple(round(v * W / 800) for v in b["rect"]), b["ko"], b.get("align", "center"), (b.get("em") or TARGET) * W / 800, b.get("dark", False), None, b.get("fs"), b.get("angle"), b.get("big")))
             continue
         if b.get("rect"):  # 직접 정한 네모(ellipse 면 타원) — 800px 기준. 상자가 그림으로 새는 곳에 씀
             kk = W / 800
@@ -481,7 +481,7 @@ def render(src_path, boxes):
                 kl_ = {s_: 18 for s_ in "tblr"} if kl_ is True else kl_; kk_ = W / 800
                 ins_ = {s_: max(0, kl_.get(s_, 0) - 5) * kk_ for s_ in "tblr"}  # 얕은 선은 글 여백(pad) 안이라 그대로
                 tb = (tb[0] + int(ins_["l"]), tb[1] + int(ins_["t"]), tb[2] - int(ins_["r"]), tb[3] - int(ins_["b"]))
-            layout.append((tb, b["ko"], b.get("align", "center"), em, dark, None, b.get("fs"), b.get("angle"))); continue  # fs: 글자 크기 상한(800px 기준, 16 아래로도 됨 — 글이 판 가장자리에 닿을 때). angle: 글을 rect 가운데를 축으로 기울임(도, 왼쪽 아래→오른쪽 위가 +) (2026-12-23, 깨달음 이후 36-38편 14쪽 비탈 판)
+            layout.append((tb, b["ko"], b.get("align", "center"), em, dark, None, b.get("fs"), b.get("angle"), b.get("big"))); continue  # fs: 글자 크기 상한(800px 기준, 16 아래로도 됨 — 글이 판 가장자리에 닿을 때). angle: 글을 rect 가운데를 축으로 기울임(도, 왼쪽 아래→오른쪽 위가 +) (2026-12-23, 깨달음 이후 36-38편 14쪽 비탈 판)
         layout.append((inner_rect(full, tb), b["ko"], b.get("align", "left" if b.get("shape") == "box" else "center"), em, dark,
                        solid(full) if not b.get("cover") else None, b.get("max")))  # max: 이 상자 글자 상한(800px 기준)  # 말풍선 모양(구멍 메움): 글줄이 안에 드는지 그릴 때 확인
     scale = 2 if W < 1600 else 1
@@ -499,6 +499,8 @@ def render(src_path, boxes):
         # 글자 크기 목표 16 (800px 기준, 운영자 결정 2026-11-21) — 자리가 모자라면 fit 이 알아서 줄임
         cap = min(cap, max(10, int(max(em or 0, TARGET * W / 800) * scale * 1.05)))
         if mx: cap = min(cap, max(10, int(mx * W / 800 * scale)))
+        big_ = it[8] if len(it) > 8 else None  # big=[크기(800px 기준), [r,g,b]]: 원작 제목이 아주 클 때만 — 상한 33 을 넘겨 크게, 원작 글자 색으로 (2026-12-26, 반떼 지 11편 1쪽)
+        if big_: cap = int(big_[0] * W / 800 * scale)
         f, lines, lh = fit(d, ko, X1 - X0, Y1 - Y0, cap)
         if shp is not None and not mx:  # max 를 정한 상자는 자동으로 줄이지 않음. 글줄 끝이 말풍선 테두리에 닿으면 한 단계씩 줄임 (2026-11-21, 글자 16 목표로 키운 뒤 생긴 일)
             dist_ = cv2.distanceTransform(shp.astype(np.uint8), cv2.DIST_L2, 3); mg_ = max(3.0, W * 0.004)
@@ -533,7 +535,7 @@ def render(src_path, boxes):
             for a, g in f.runs(l):
                 dy = (f.ko.getmetrics()[0] - g.getmetrics()[0]) if g is not f.ko else 0
                 sw_ = int(round(dark * scale * W / 800)) if (type(dark) in (int, float) and dark > 1) else 0  # dark 에 숫자(2·3)를 주면 밝은 글자 둘레에 그만큼 어두운 테두리 (2026-12-19, 사사나왕사 05 13쪽: 밝은 달 위 글)
-                dt_.text((xx, y + dy), a, font=g, fill=(245, 240, 230) if dark else INK, **({"stroke_width": sw_, "stroke_fill": (60, 30, 15)} if sw_ else {}))
+                dt_.text((xx, y + dy), a, font=g, fill=tuple(big_[1]) if big_ else (245, 240, 230) if dark else INK, **({"stroke_width": sw_, "stroke_fill": (60, 30, 15)} if sw_ else {}))
                 xx += d.textlength(a, font=g)
             drawn[-1].setdefault("lines", []).append((x / scale, (y + lh * .15) / scale, (x + lw) / scale, (y + lh * .85) / scale))
             y += lh
