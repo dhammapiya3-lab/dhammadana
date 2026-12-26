@@ -384,7 +384,7 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
         if (f && !keys.some(hit)) continue;
         // 자주 나오는 순(운영자 요청 2026-12-15): 용어 하나에 한 줄 — 도서관 책에 나온 횟수·책 수
         if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; if (mode === 'k') rows.push([e.hd, (e.pali || e.orig || '') + c, e.i, '', e.n || 0]); else if (e.pali) rows.push([e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
-        if (mode === 'k') { const fs = e.forms || [], inF = fs.includes(e.ko), pl = [e.pali, e.orig].filter(Boolean).join(' · '); /* 표제어가 책 속 표기에 없으면(땀바빤니 디빠·외도의 교단처럼 자체 표제어, 운영자 요청 2026-12-20) 표제어 줄을 따로 */ if (!inF && (!f || hit(e.ko) || hit(e.hd))) rows.push([e.hd, pl, e.i, '']); for (const k of fs) rows.push([(e.fl || {})[k] || k, (inF && k === fs[0] ? '' : '→ ' + e.hd + ' · ') + pl, e.i, '']); }
+        if (mode === 'k') { const fs = e.forms || [], inF = fs.includes(e.ko), pl = [e.pali, e.orig].filter(Boolean).join(' · '); /* 표제어가 책 속 표기에 없으면(땀바빤니 디빠·외도의 교단처럼 자체 표제어, 운영자 요청 2026-12-20) 표제어 줄을 따로. 책 속 표기가 하나도 없는 용어는 원어·찾기 전용 표기로 찾아도 표제어 줄을 (2026-12-26) */ if (!inF && (!f || !fs.length || hit(e.ko) || hit(e.hd))) rows.push([e.hd, pl, e.i, '']); for (const k of fs) rows.push([(e.fl || {})[k] || k, (inF && k === fs[0] ? '' : '→ ' + e.hd + ' · ') + pl, e.i, '']); }
         else if (e.pali) rows.push([e.pali, (e.forms || []).join(' · '), e.i, 'pi']);
       }
       const all = letter ? rows.filter(r => first(r[0]) === letter) : rows;
