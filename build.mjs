@@ -22,7 +22,7 @@ import crypto from 'node:crypto';
 const ver = f => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public', f))).digest('hex').slice(0, 8);
 const V = { css: ver('assets/site.css'), js: ver('assets/app.js') };
 // 불교 용어 사전 판 표시 — 화면 모듈(terms.js)과 자료(content/terms.json)가 바뀌면 바뀜 → <body data-tv>, app.js 가 terms.js?v= 로 받음
-V.terms = fs.existsSync(C('terms.json')) ? crypto.createHash('md5').update(fs.readFileSync(C('terms.json'))).update(fs.readFileSync(path.join(ROOT, 'public/assets/terms.js'))).digest('hex').slice(0, 8) : '';
+V.terms = fs.existsSync(C('terms.json')) ? crypto.createHash('md5').update(fs.readFileSync(C('terms.json'))).update(fs.existsSync(C('terms-dates.json')) ? fs.readFileSync(C('terms-dates.json')) : '').update(fs.readFileSync(path.join(ROOT, 'public/assets/terms.js'))).digest('hex').slice(0, 8) : '';
 
 /* ---------- 자료 읽기 ---------- */
 function readMd(file) {
@@ -568,7 +568,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
 <script>try{var u=new URLSearchParams(location.search).get('ui');if(u==='normal'||u==='simple')localStorage.setItem('dd-ui',JSON.stringify(u));else if(${simple ? `JSON.parse(localStorage.getItem('dd-ui')||'""')==='simple'&&!(function(){try{var r=new URL(document.referrer);return r.origin===location.origin&&!/^\\/(simple|read)\\//.test(r.pathname)}catch(e){return false}})()` : 'false'})location.replace(${JSON.stringify(simple)})}catch(e){}</script>
 <script>try{var m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m!=='auto')document.documentElement.classList.add('mode-'+m);if(m==='bday')document.documentElement.classList.add('mode-day');if(m==='bnight')document.documentElement.classList.add('mode-night');var f=JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(f>0)document.documentElement.classList.add('sfs-'+f)}catch(e){}</script>
 </head>
-<body data-page="${page}" data-simple="${esc(simple || '/simple/')}"${V.terms ? ` data-tv="${V.terms}"` : ''}>
+<body data-page="${page}" data-simple="${esc(simple || '/simple/')}"${V.terms ? ` data-tv="${V.terms}" data-kk="${esc(S.kakao_js_key || '')}"` : ''}>
 <a class="skip" href="#app">본문으로 건너뛰기</a>
 <header class="site"><a class="skip" href="${esc(simple || '/simple/')}?ui=simple" data-ui="simple" id="uiSimple">시각장애인용 단순 모드로 보기</a><div class="wrap">
   <div class="head-row">
@@ -943,7 +943,7 @@ for (const b of BOOKS) {
   <div><div class="cover-box${wideCover(b.cover) ? ' wide' : ''}"${wideCover(b.cover) ? ` style="aspect-ratio:${Math.round(wideCover(b.cover).w / 2)}/${wideCover(b.cover).h}"` : ''}>${b.cover ? `<img class="cover-img" src="${esc(b.cover)}" alt="${esc(b.title)} 표지"${whAttr(b.cover)}>` : `<div class="cover-ph big">${esc(b.title)}</div>`}</div></div>
   <div class="d-body"><div class="d-head"><div class="crumb"><a href="/library/">법보시 도서관</a>${['예불집', '사전'].includes(b.book_type) ? ` › <a href="/library/?btype=${encodeURIComponent(b.book_type)}">${esc(b.book_type === '예불집' ? '예불 독송집' : b.book_type)}</a>` : b.book_type === '경전' && (b.main || [])[0] ? ` › <a href="/library/?main=${encodeURIComponent(b.main[0])}">${esc(b.main[0])}</a>` : tr ? ` › ${tradCrumb(b)}${t ? ` › <a href="/teacher/${t.id}/">${esc(t.name)}</a>` : ''}` : t ? ` › <a href="/teacher/${t.id}/">${esc(t.name)}</a>` : ''}</div>
     ${b.series ? `<div class="small muted">${esc(b.series)}</div>` : ''}
-    <h1>${esc(b.title)}</h1>${b.subtitle ? `<div class="orig" style="font-style:normal">${esc(b.subtitle)}</div>` : ''}${b.original_title || langsOf(b).length ? `<div class="orig">${esc(b.original_title || '')}${langsOf(b).length ? `<span class="lang-tag${b.original_title ? '' : ' solo'}">${esc(langsOf(b).join('·'))} 원서</span>` : ''}</div>` : ''}
+    <h1>${esc(b.title)}</h1>${b.subtitle ? `<div class="orig" style="font-style:normal">${esc(b.subtitle)}</div>` : ''}${b.original_title || langsOf(b).length ? `<div class="orig">${/[\u1000-\u109f]/.test(b.original_title || '') ? `<span class="my-t" lang="my">${esc(b.original_title)}</span>` : esc(b.original_title || '')}${langsOf(b).length ? `<span class="lang-tag${b.original_title ? '' : ' solo'}">${esc(langsOf(b).join('·'))} 원서</span>` : ''}</div>` : ''}
     <div class="people">${peopleLinks(b, b.byline, 'by')}${b.translator ? ' | ' + peopleLinks(b, b.translator, 'tr') : ''}</div>
     ${pubsOf(b).length ? `<div class="people publ">${pubsOf(b).map(x => `<a href="${pubHref(x.key)}">${esc(x.show || x.name)}</a>${pubsOf(b).length > 1 ? (x.kinds.includes('종이책') ? ' 출간' : ' 전자책' + ((curEd(b) || {}).ebook_note ? `(${esc(curEd(b).ebook_note)})` : '')) : ' 출간'}`).join(' · ')}</div>` : ''}
     ${pl ? `<div style="margin:2px 0 8px"><a class="small" href="/dhammatalk/?pl=${pl.id}">▶ ${esc(t.name)}의 법문 바로 듣기</a></div>` : ''}

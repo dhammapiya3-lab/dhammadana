@@ -2087,14 +2087,15 @@ function bindReader() {
 }
 // 카카오톡 공유 (카카오 JavaScript SDK, 설정의 kakao_js_key)
 let kakaoP = null;
+const KK = () => (R && R.kakao) || document.body.dataset.kk || '';   // 읽기 화면 밖(용어 사전)에서는 <body data-kk>
 function kakaoReady() {
   if (kakaoP) return kakaoP;
   kakaoP = new Promise(res => {
-    if (window.Kakao) { try { if (!Kakao.isInitialized()) Kakao.init(R.kakao); } catch (e) {} return res(); }
+    if (window.Kakao) { try { if (!Kakao.isInitialized()) Kakao.init(KK()); } catch (e) {} return res(); }
     const sc = document.createElement('script');
     sc.src = 'https://t1.kakaocdn.net/kakao_js_sdk/2.8.4/kakao.min.js';
     sc.integrity = 'sha384-BGX7Wb16GmRFagri4bLJV2DgipVZaU2AI812GZtHtHzzDQJnfHasDXN5houxv45w'; sc.crossOrigin = 'anonymous';
-    sc.onload = () => { try { Kakao.init(R.kakao); } catch (e) {} res(); }; sc.onerror = () => res();
+    sc.onload = () => { try { Kakao.init(KK()); } catch (e) {} res(); }; sc.onerror = () => res();
     document.head.appendChild(sc);
   });
   return kakaoP;
@@ -3810,6 +3811,14 @@ function parApply() {
     }
   }
   Ds.forEach((D, li) => { const ln = PAR_LN[D.lang] || D.lang; parOnly(D, li, elOf, two, t => boldMark(esc(t)).replace(/\[\^([^\]\s]+)\]/g, (m, n) => ofnSupHtml(D, ln, n)).replace(/\n/g, '<br>'), o => esc(orPgLab(ln, o, D))); });   // 짝 없는 원서 글도 빠짐없이 (2026-12-23)
+  // 여러 원서를 나란히 볼 때 이 장에 짝이 하나도 없는 원서의 칸은 비워 두지 않고 없앰 — 넓은 화면만, 안내 줄(par-miss)은 그대로 (DL-0086 첫째 글에 영어가 없음, 2026-12-26)
+  if (two && multi && !rf.querySelector('.r-toc')) {
+    const boxes = [...rf.children].filter(e => /^\d+$/.test(e.style.gridColumn)), used = [...new Set(boxes.map(e => +e.style.gridColumn))].sort((a, b) => a - b);
+    if (used.length && used.length < Ds.length) {
+      boxes.forEach(e => { e.style.gridColumn = String(2 + used.indexOf(+e.style.gridColumn)); });
+      rf.style.gridTemplateColumns = `repeat(${1 + used.length}, minmax(0,1fr))`; rf.style.maxWidth = `calc(${R.mw}em * ${1 + used.length} + ${3 * used.length}em)`;
+    }
+  }
   Ds.forEach(D => parFig(D, rf));
   ulDom(rf);   // 원서 글에 그은 밑줄 (2026-12-05)
   if (R.parMode === 'sent') ulKo(rf, true);   // 문장마다 보기의 한국어 문장 줄에도 밑줄 (2026-12-17)
@@ -4901,7 +4910,7 @@ async function initSimpleTerm() {
   const tbBtn = on => `<span aria-hidden="true">${on ? '★' : '☆'} </span>용어 책갈피${on ? '<span aria-hidden="true"> (넣음)</span>' : ''}`;
   const L = e.kind === '미얀마어' ? 'my' : e.kind === '태국어' ? 'th' : '';
   box.innerHTML = `<p class="s-sub">빠알리어 <span lang="pi" aria-hidden="true">${esc(e.pali)}</span>${e.say ? ` (${esc(e.say)})` : ''}${e.orig ? ` · ${esc(e.kind || '')} <span${L ? ` lang="${L}"` : ''}>${esc(e.orig)}</span>` : ''}</p>
-<p><button type="button" class="s-btn" id="sTbmBtn" aria-pressed="${tb()}">${tbBtn(tb())}</button></p>
+<p><button type="button" class="s-btn" id="sTbmBtn" aria-pressed="${tb()}">${tbBtn(tb())}</button> <button type="button" class="s-btn" id="sTcopy">전체 복사</button> <button type="button" class="s-btn" id="sTshare">공유</button></p>
 <h2>쉬운 설명</h2><p class="t-para">${P(e.easy)}</p>
 ${e.word ? `<h2>낱말 뜻</h2><p>${P(e.word)}</p>` : ''}
 <h2>책 속 표기</h2><p>${(e.forms || []).map(f => esc(fl[f] || f)).join(' · ') || '—'}</p>${e.n ? `<p>도서관 책 ${num(e.nb || 0)}권에 ${num(e.n)}번 나옵니다.</p>` : ''}
@@ -4909,6 +4918,7 @@ ${(e.homl || []).map(h => `<h2>같은 표기 ‘${esc(h.w)}’, 다른 원어</h
 ${(e.basis || []).length ? `<h2>기준 문헌 (빠알리 원전 — 6차 결집본)</h2>${e.basis.map(b => `<div class="s-tbasis"><p>${P(String(b.t).replace(/^"|"$/g, ''))}</p>${b.pi ? `<p class="s-sub">${P(b.pi)}</p>` : ''}<p class="s-sub">출처: ${S(b.src)}</p></div>`).join('')}` : ''}
 ${e.more && e.more.length ? `<h2>더 자세히 — 뜻이 ${e.more.length}가지</h2><ol>${e.more.map((m, k) => `<li>${P(m)}${e.more_src && e.more_src[k] && e.more_src[k].length ? `<br><span class="s-sub">근거: ${e.more_src[k].map(S).join(' / ')}</span>` : ''}${e.more_ref && e.more_ref[k] ? `<br><span class="s-sub">참고: ${P(e.more_ref[k])}</span>` : ''}</li>`).join('')}</ol>` : ''}
 ${e.ref && e.ref.length ? `<h2>참고 자료</h2><ul>${e.ref.map(r => `<li>${P(r)}</li>`).join('')}</ul>` : ''}
+${T.dayKo(e.upd) ? `<p class="s-sub">마지막 업데이트: ${T.dayKo(e.upd)}</p>` : ''}
 ${e.see && e.see.length ? `<h2>함께 보기</h2><ul>${e.see.map(s => `<li>${s.id && have.has(s.id) ? lk(s.id, esc(s.label)) : `${esc(s.label)} <span class="s-sub">(아직 쓰지 않은 말)</span>`}</li>`).join('')}</ul>` : ''}
 <p class="s-sub">이 사전은 빠알리 원전 자료와 미얀마 삼장 사전을 바탕으로 클로드 AI가 정리했습니다.</p>
 <p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로</a> · <a class="s-link" href="/simple/terms/find/">🔍 용어 찾기</a></p>`;
@@ -4916,6 +4926,8 @@ ${e.see && e.see.length ? `<h2>함께 보기</h2><ul>${e.see.map(s => `<li>${s.i
   document.title = document.title.replace(/^용어 설명/, hd);
   const cur = $('.s-path [aria-current]'); if (cur) cur.textContent = hd;
   const tog = $('.s-tog a[data-ui]'); if (tog) tog.setAttribute('href', `/terms/?ui=normal#t${i}`);
+  $('#sTcopy').onclick = () => T.copyAll(e.id);
+  $('#sTshare').onclick = () => T.shareTo(navigator.share ? 'app' : 'copy', e.id);   // 기기의 공유 화면, 없으면 글과 주소를 복사
   $('#sTbmBtn').onclick = () => {
     let Lb = store.get('tbm', []); if (!Array.isArray(Lb)) Lb = []; const on = !Lb.some(x => x.id === e.id);
     Lb = on ? [...Lb, { id: e.id, at: Date.now() }] : Lb.filter(x => x.id !== e.id); store.set('tbm', Lb);
@@ -5368,7 +5380,7 @@ function aiCtx(text, node, orig) {
 }
 let aiLoad = null;
 /* ---------- 불교 용어 사전 (운영자 요청 2026-12-07, 공개 2026-12-14) — 화면은 public/assets/terms.js(처음 쓸 때만 받음) ---------- */
-function termsPre() { if (!TV) return Promise.reject(); return termsLoad || (termsLoad = new Promise((res, rej) => { if (window.ddTerms) return res(window.ddTerms); const sc = document.createElement('script'); sc.src = '/assets/terms.js?v=' + TV; sc.onload = () => { window.ddTerms.init({ store, toast, lat: latMark, lex: loadLex }); res(window.ddTerms); }; sc.onerror = () => { termsLoad = null; rej(); }; document.head.appendChild(sc); })); }
+function termsPre() { if (!TV) return Promise.reject(); return termsLoad || (termsLoad = new Promise((res, rej) => { if (window.ddTerms) return res(window.ddTerms); const sc = document.createElement('script'); sc.src = '/assets/terms.js?v=' + TV; sc.onload = () => { window.ddTerms.init({ store, toast, lat: latMark, lex: loadLex, kakaoPre: () => { if (KK()) kakaoReady(); }, kakao: (text, url, buttonTitle) => { try { if (!(window.Kakao && Kakao.isInitialized && Kakao.isInitialized())) return false; Kakao.Share.sendDefault({ objectType: 'text', text, link: { mobileWebUrl: url, webUrl: url }, buttonTitle }); return true; } catch (e) { return false; } } }); res(window.ddTerms); }; sc.onerror = () => { termsLoad = null; rej(); }; document.head.appendChild(sc); })); }
 // 읽기 화면에서 용어집을 켰을 때 용어를 누르면 설명 — 위 메뉴를 숨기거나 보이게 하지 않음(tapOk 에서 .tg 를 뺌)
 document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('#rBody span.tg'); if (!t || String(window.getSelection() || '').trim()) return; e.stopPropagation(); termsPre().then(T => T.openId(+t.dataset.ti, t, t.dataset.tw || t.textContent)); }, true);
 function aiPre() { return aiLoad || (aiLoad = new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = '/assets/aitr.js?v=20261208d'; sc.onload = res; sc.onerror = () => { aiLoad = null; rej(); }; document.head.appendChild(sc); })); }

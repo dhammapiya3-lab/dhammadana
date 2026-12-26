@@ -7,7 +7,7 @@ from collections import Counter
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../..')
 NP = lambda t: re.sub(r'\s*무단 전재 및 무단 복제를 금합니다\.', '', t)   # 교정이 아님 — 견주기 전에 뺌
 get = lambda c: NP(json.loads(subprocess.check_output(['git', '-C', R, 'show', f'{c}:content/texts/DL-0088.json']))['body'])
-C = ['62975ab5', '4136f184', 'fd2c44fe', '5bb4a2bb', '5a0941f3', '2ef2e5cb', 'ed920b30', 'd202bb94', '24e29964']   # 첫 줄 = 교정 전
+C = ['62975ab5', '4136f184', 'fd2c44fe', '5bb4a2bb', '5a0941f3', '2ef2e5cb', 'ed920b30', 'd202bb94', '24e29964', '9cf15dea']   # 첫 줄 = 교정 전
 O = get(C[0]); tok = lambda s: re.findall(r'[A-Za-zÀ-ɏḀ-ỿ]+|[가-힣]|\s|.', s, re.S)
 cur = [(c, i, i + 1) for i, c in enumerate(O)]; ED = []
 for a, b in zip(C, C[1:]):

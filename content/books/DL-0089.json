@@ -1,0 +1,130 @@
+{
+  "id": "DL-0089",
+  "title": "한여름에 내린 비",
+  "subtitle": "",
+  "cover": "/covers/DL-0089.png",
+  "byline": "빤디따라마 쉐따웅곤 사야도 아신 빤디따비왐사 지음",
+  "translator": "우석구, 김지연, 욷따라 옮김",
+  "translator_my": "",
+  "teacher": "pandita",
+  "co_teachers": [],
+  "country": [
+    "미얀마"
+  ],
+  "trad_set": [
+    "mahasi"
+  ],
+  "trad_none": false,
+  "provider": "panditarama",
+  "press": false,
+  "provider_chip": false,
+  "partner_chips": [],
+  "paper": "",
+  "paper_url": "",
+  "stores": [],
+  "videos": [],
+  "book_type": "잠언집",
+  "original_title": "Raindrops in Hot Summer",
+  "original_language": [
+    "영어"
+  ],
+  "content_languages": [],
+  "original_source": "",
+  "parallel_editions": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0089/DL-0089_원서_영어.pdf"
+    }
+  ],
+  "braille": [],
+  "series": "",
+  "main": [],
+  "topics": [
+    "보시",
+    "5계·10선업도",
+    "수행을 돕는 법들",
+    "재가자의 삶",
+    "공덕행"
+  ],
+  "description": "미얀마어로 출판된 원본에서 사야도의 말씀은 크게 서론, 보시, 계율, 수행으로 나뉩니다. 이 번역본에서는 주제의 제목을 표시하지 않았으나 말씀의 순서를 그대로 따르고 있어서 원본과 쉽게 대조해 볼 수 있습니다. 우리는 또한 불교 문화 과정을 부록으로 첨부했는데，이는 사야도께서 종종 언급하시는 불교 문화 활동에 관한 정보를 더 많이 제공하기 위한 것입니다.\n\n마지막으로 여러분이 이 『한여름에 내린 비』를 읽고 수행을 하신 후 마음이 평온해지고 깨끗해질 뿐만 아니라 소중한 소나기가 내린 후에 사막의 꽃들이 피어나듯 여러분들도 불법 속에서 피어나길 진심으로 기원합니다.",
+  "author_intro": "**아신 빤디따비왐사(1921\\~2016) – 법맥을 잇는 대선사**\n\n아신 빤디따비왐사(U Pandita Sayādaw)는 마하시 큰스님의 상수제자로 엄격하고도 자애로운 수행 지도로 명망을 얻었습니다. 그는 단순히 이론적인 가르침만을 전한 것이 아니라 깊이 있는 면담과 세심한 지도로 개개인의 수행 상태에 맞는 조언과 지도를 아끼지 않았습니다.\n\n그의 가르침은 마하시 큰스님의 사상과 수행법을 가장 잘 이어받아 보존한 것으로 알려져 있으며 실질적인 수행 경험을 바탕으로 수행자들이 겪는 어려움과 장애를 극복하도록 돕는 구체적인 방법을 제시했습니다. 그는 늘 수행자들과 깊은 대화를 나누며 그들의 마음 상태를 정확히 파악하고 그에 맞는 조언과 수행법을 안내했습니다.\n\n아신 빤디따비왐사는 수많은 법문을 통해 위빳싸나의 본질을 전했으며 그의 저서 「In This very Life」는 지금도 많은 수행자에게 깊은 깨달음의 영감을 주고 있습니다. 그의 법맥은 오늘날 ‘빤디따라마 근본불교 수행센터’에서 이어지며 수행자들이 삶 속에서 진리를 체험하고 깨달음에 이를 수 있는 길을 인도하고 있습니다.",
+  "translator_intro": "",
+  "translator_intro_title": "",
+  "contents": "우 빤디따 사야도 4-5\n감사의 말 6-8\n서문 9-12\n직업, 일상의 문제부터, 아이들 교육, 삶, 출가자, 스승, 포교, 보시, 자애, 명상, 올바른 자세, 도덕성, 불교 문화에 걸쳐 다양한 주제를 다루고 있는 우 빤디따 사야도의 말씀 1-155\n불교 문화 교육 안내 부록 157\n역자 후기 163\n보시하신 분들 164-165",
+  "editions": [
+    {
+      "label": "초판",
+      "label_display": "",
+      "current": true,
+      "public": true,
+      "page_count": 179,
+      "published": "2006년 4월",
+      "publisher_print": "빤디따라마 위빳싸나 명상센터",
+      "publisher_print_show": "",
+      "isbn": "",
+      "published_ebook": "",
+      "publisher_ebook": "",
+      "ebook_note": "",
+      "isbn_ebook": "",
+      "changes": "",
+      "hide_update": false,
+      "pdf": {
+        "site": "",
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0089/DL-0089_초판.pdf"
+      },
+      "pdf_more": [],
+      "pdf_print": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "pdf_cover": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "epub": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "hwp": {
+        "mode": "none",
+        "url": "",
+        "site": "",
+        "created": ""
+      },
+      "reader": false,
+      "sources": [
+        {
+          "file": "pdf",
+          "url": "https://cafe.naver.com/panditarama/1423",
+          "checked": "2026년 12월 26일",
+          "archive": ""
+        }
+      ],
+      "collection": "빤디따라마 카페",
+      "collected": "",
+      "permission_status": "confirmed",
+      "notice": "* 법보시 게시를 허락해주신 빤디따라마(아야 마나삐까님)에 감사드립니다.\n\n* 온라인으로 읽기: 오타 및 빠알리어 표기(빤디따라마에서 정한 표기)를 교정하였습니다.",
+      "permission_note": "",
+      "permission_image": "",
+      "permissions": [],
+      "note": ""
+    }
+  ],
+  "audiobook": null,
+  "license": "CC BY-NC-ND",
+  "added": "2026-12-26",
+  "order": null,
+  "hidden": false,
+  "no_copy": false,
+  "hide_update": false
+}
