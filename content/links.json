@@ -262,43 +262,43 @@
           "name": "담마리더",
           "url": "https://dhammareader.com/",
           "note": "빠알리·한문·티베트 세 대장경의 원문과 한국어 번역을 회원 가입 없이 무료로 보는 곳 (AI 번역)",
-          "lang": "여러 나라 말 번역 (AI 번역)"
+          "lang": "여러 나라 말 번역"
         },
         {
           "name": "OpenTipitaka",
           "url": "https://www.opentipitaka.org/ko",
           "note": "빠알리 삼장 원문과 여러 나라 말 번역을 문단마다 나란히 보고, 찾기·사전·음성 듣기를 쓰는 곳 (AI 번역)",
-          "lang": "여러 나라 말 번역 (AI 번역)"
+          "lang": "여러 나라 말 번역"
         },
         {
           "name": "초기불교 경전 총서",
           "url": "https://early-buddhist-library.letitbe4884.workers.dev/",
           "note": "빠알리 니까야·율장·논장·청정도론과 한문 아함경·율장을 원문·직역·현대어로 함께 읽는 무료 디지털 도서관 · 니까야와 아함경의 대응 경전을 이어 봄 · 빠알리는 6차 결집본, 한문은 CBETA 저본 (AI 번역 후 사람이 검토, 현대어는 '검토 전' 표시가 붙은 곳이 많음)",
-          "lang": "여러 나라 말 번역 (AI 번역)"
+          "lang": "여러 나라 말 번역"
         },
         {
           "name": "E-Piṭaka",
           "url": "https://epitaka.org/ko/",
           "note": "6차 결집본 빠알리 삼장을 문장마다 한국어 등 여러 나라 말 번역과 함께 보는 곳 (AI 번역)",
-          "lang": "여러 나라 말 번역 (AI 번역)"
+          "lang": "여러 나라 말 번역"
         },
         {
           "name": "TipiṭakaPali.org",
           "url": "https://tipitakapali.org/",
           "note": "6차 결집본 빠알리 삼장 전체 원문과 찾기, 디지털 빠알리 사전(DPD), 여러 나라 말 번역 (AI 번역)",
-          "lang": "여러 나라 말 번역 (AI 번역)"
+          "lang": "여러 나라 말 번역"
         },
         {
           "name": "PaliVerse",
           "url": "https://www.paliverse.org/",
           "note": "빠알리 삼장과 주석서·복주석서를 빠알리 원문과 영어 번역으로 나란히 보는 곳 · 문단마다 주석서에 바탕한 풀이, 빠알리 낱말을 누르면 뜻·문법, 질문하면 경전에서 찾아 답하는 'Ask PaliVerse', 경 이름·PTS 번호로 찾기 · 그리스의 비영리 단체 Centre for Study and Practice of Theravada 운영 (AI 번역, 영어)",
-          "lang": "여러 나라 말 번역 (AI 번역)"
+          "lang": "여러 나라 말 번역"
         },
         {
           "name": "Dharmamitra 번역기",
           "url": "https://dharmamitra.org/ko/translate",
           "note": "빠알리어·산스끄리뜨어·티베트어·한문 불교 원문을 여러 나라 말로 옮겨 보는 AI 번역 도구 · UC 버클리 AI 연구소, 일본 도호쿠 대학, 짜드라 재단의 공동 사업 (AI 번역)",
-          "lang": "여러 나라 말 번역 (AI 번역)"
+          "lang": "여러 나라 말 번역"
         },
         {
           "name": "WikiPāli",
@@ -317,6 +317,12 @@
           "url": "https://www.sariputta.com/",
           "note": "인도네시아 불교 사이트 · 빠알리 삼장과 주석서·복주서를 로마자·태국·미얀마·싱할라 문자와 인도네시아어·영어·중국어 등으로 보는 곳, 법구경·빠릿따(호경) 모음과 휴대폰 앱도 있음",
           "lang": "인도네시아어"
+        },
+        {
+          "name": "Tipitaka.lk",
+          "url": "https://tipitaka.lk/",
+          "note": "스리랑카 붓다 자얀띠 판 빠알리 삼장과 싱할라어 번역, 6차 결집본 주석서와 싱할라어 번역을 함께 보는 곳 · 쪽 번호를 누르면 인쇄본 스캔 쪽을 볼 수 있고, 찾기와 인터넷 없이 쓰는 앱(안드로이드·아이폰·윈도·맥)도 있음",
+          "lang": "싱할라어"
         },
         {
           "name": "Digital Pāḷi Dictionary (DPD)",
