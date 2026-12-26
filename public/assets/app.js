@@ -923,7 +923,7 @@ async function initBook() {
   const m = $('#tocMount'); if (!m) return;
   try {
     const man = await manifest(m.dataset.manifest);
-    if (man.toc && man.toc.length) m.innerHTML = `<ol class="toc">${man.toc.map(t => `<li class="${/^\s/.test(t.title) ? 'sub' : ''}"><a href="/read/${m.dataset.book}/${t.page}?view=text">${t.bold ? `<b>${boxNum(esc((t.list || t.title).trim()))}</b>` : boxNum(esc((t.list || t.title).trim()))}</a><span>${esc(t.label || '')}</span></li>`).join('')}</ol><p class="small muted" style="margin-top:8px">목차를 누르면 그 장을 읽을 수 있습니다.</p>`;
+    if (man.toc && man.toc.length) m.innerHTML = `<ol class="toc">${man.toc.map((t, j) => `<li class="${/^\s/.test(t.title) ? 'sub' : ''}"><a href="/read/${m.dataset.book}/${t.page}?view=text&t=${j}">${t.bold ? `<b>${boxNum(esc((t.list || t.title).trim()))}</b>` : boxNum(esc((t.list || t.title).trim()))}</a><span>${esc(t.label || '')}</span></li>`).join('')}</ol><p class="small muted" style="margin-top:8px">목차를 누르면 그 장을 읽을 수 있습니다.</p>`;
   } catch (e) {}
 }
 
@@ -978,6 +978,7 @@ async function initReaderPage() {
       if (R.parMode === 'off') { R.parMode = 'para'; store.set('par-' + R.id, 'para'); }
       (async () => { try { await parLoad(); } catch (e) { return; } renderReader(); R.findTerms = R.hl; setTimeout(() => { if (R.findAt) R.findAt(R.i + 1, k, oi, null, ol); }, 300); })(); }
     else if (q.has('ul')) { const k = q.get('ul'); history.replaceState(history.state, '', location.pathname); ulHide(); setTimeout(() => ulOpen(k), 400); }   // 내 서재 밑줄 '…에서 보기' → 그 밑줄 문단으로 (2026-12-17)
+    else if (q.has('t') && R.toc[+q.get('t')]) { const j = +q.get('t'); history.replaceState(history.state, '', location.pathname); tocOpen(j); }   // 책 소개 목차 → 그 제목 자리로, 읽던 자리보다 먼저 (2026-12-25)
     else if (q.has('s')) { const k = +q.get('s') || 0; history.replaceState(history.state, '', location.pathname); setTimeout(() => linkAt(`#rBody p[data-pg="${R.i + 1}"][data-s="${k}"]`), 400); }
     // 사이트 전체 검색의 본문 결과(?hl=…) → 그 쪽 첫머리가 아니라 찾은 말이 처음 나오는 문단을 화면 가운데에 (운영자 요청, 2026-12-21 '검색 결과를 누르면 그 검색어가 있는 화면이 안 나옴')
     else if (q.has('hl') && want && R.hl.length) setTimeout(() => {
@@ -1370,12 +1371,29 @@ function tocTarget(t) {
     for (const pg of [t.page, t.page + 1]) {
       const ps = [...$$(`#rBody p[data-pg="${pg}"]`)].filter(vis);
       const tx = e => { const c = e.cloneNode(true); c.querySelectorAll('.fn-ref').forEach(x => x.remove()); return c.textContent; };  // 소제목 가운데 각주 번호는 빼고 비교 ('쌍신변[^231]의 신통…', DL-0024)
-      const e = ps.find(e => e.classList.contains('sub-h') && nk(tx(e)).startsWith(want)) || ps.find(e => e.textContent.length < 160 && nk(tx(e)).startsWith(want));
+      const full = nk(t.title), e = ps.find(e => e.classList.contains('sub-h') && nk(tx(e)) === full) || ps.find(e => e.classList.contains('sub-h') && nk(tx(e)).startsWith(want)) || ps.find(e => e.textContent.length < 160 && nk(tx(e)).startsWith(want));
       if (e) return e;
     }
     const e = $(`#rBody p[data-pg="${t.page}"][data-s="${paraIdx(t)}"]`);
     return vis(e) ? e : $('#pm-' + t.page);
   }
+}
+// 목차에서 누른 제목을 화면 가운데에 — 책 소개 목차(?t=목차 줄 번호)와 읽기 화면 목차 창이 함께 씀 (운영자 요청, 2026-12-25
+//   '목차를 누르면 해당 부분이 화면 가운데 잘 보여야': 전에는 책 소개 목차가 쪽 번호만 넘겨 그 쪽 첫머리(또는 읽던 자리)가 열렸음)
+function tocPin(j, again) {
+  const t = R && R.view === 'text' && R.toc[j]; if (!t || !/^\s/.test(t.title)) return null;
+  if (!again) R.tocT = { j, t: Date.now() };
+  const e = tocTarget(t), p = e && $('#reader') && $('#reader')._pin; if (!p) return null;
+  p(e, true);
+  $$('#rBody .resume-at').forEach(x => x.classList.remove('resume-at'));
+  if (!e.classList.contains('pmark')) { e.classList.add('resume-at'); setTimeout(() => e.classList.remove('resume-at'), 4000); }
+  return e;
+}
+function tocOpen(j) {
+  const t = R.toc[j]; if (!t || R.view !== 'text') return;
+  try { POS.user = true; POS.until = 0; } catch (e) {}   // 다른 기기의 읽던 자리가 들어와도 끌려가지 않게
+  if (!/^\s/.test(t.title)) { const ci = chapters().findIndex(c => c.title === t.title.trim() && c.from === t.page); if (ci >= 0) go(t.page, ci); const b = $('#rBody'); if (b) b.scrollTop = 0; return; }
+  const e = tocPin(j); if (e) { e.setAttribute('tabindex', '-1'); try { e.focus({ preventScroll: true }); } catch (x) {} }
 }
 const chHasSubs = n => { const c = chapters()[Math.max(0, chapterOf(n))]; return !!c && (R.toc.some(t => /^\s/.test(t.title) && t.page >= c.from && t.page <= c.to) || R.pages.slice(c.from - 1, c.to).some(p => /^## |^\*\*[^*\n]{2,40}\*\*$/m.test(p.text || ''))); };
 function tocFor(n) { let cur = null; for (const t of R.toc) if (t.page <= n) cur = t; return cur; }
@@ -1526,6 +1544,7 @@ function renderReader() {
   if (TV && R.view === 'text' && store.get('tgl', 0)) termsPre().then(T => { const rf = $('#rBody .reflow'); if (rf) T.mark(rf); }).catch(() => {});   // 불교 용어 사전 켜기 — 용어를 span.tg 로 (2026-12-14)
   sprAlign(); if (R && R.ly && spreadOn()) $$('#rBody .spr img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { clearTimeout(sprAlignT); sprAlignT = setTimeout(sprAlign, 100); }, { once: true }); });
   if (R.view === 'text') { const c = chapters()[Math.max(0, chapterOf(n))]; const pm = $('#pm-' + n); if (pm && n !== c.from) pm.scrollIntoView({ block: 'start' }); else $('#rBody').scrollTop = 0; }
+  if (R.tocT && Date.now() - R.tocT.t < 20000) tocPin(R.tocT.j, true);   // 원서 대조 자료가 늦게 와서 다시 그려져도 목차에서 누른 제목으로 (2026-12-25)
   if (R.ulT && Date.now() - R.ulT.t < 20000) { if (!ulShown) document.documentElement.classList.add('ul-wait'); ulGo(R.ulT.k, true); }   // 한 번 보인 뒤에는 다시 가리지 않음 — 원서 자료가 와서 다시 그릴 때 화면이 새로 고침처럼 깜빡이던 것 (2026-12-19)   // 그리자마자 같은 틀에서 밑줄 자리로 — 다른 곳이 한 번 비쳤다가 옮겨 가는 깜빡임이 없게 (2026-12-19)   // 밑줄로 찾아온 뒤 원서 대조 자료가 늦게 와서 화면을 다시 그려도 그 밑줄 자리로 (2026-12-17)
   // 다음 쪽 그림 미리 받기
   const nx = R.pages[R.i + 1]; if (nx && nx.img && R.view === 'page') { const im = new Image(); im.src = nx.img; }
@@ -1535,7 +1554,7 @@ function renderReader() {
   saveHistory(n);
   history.replaceState(history.state, '', `/read/${R.id}/${n}` + location.search);
 }
-function go(n, ci) { if (!R) return; if (R.ttsLocked) { toast('듣기가 잠겨 있습니다. 🔒 잠김 단추를 눌러 풀어 주세요'); return; } if (AB.on) AB.detached = true; /* 직접 다른 곳으로 가면 오디오북 따라가기를 멈춤 (📍 로 다시) */ R.chForce = ci == null || isNaN(ci) ? null : ci; R.i = Math.max(0, Math.min(R.pages.length - 1, n - 1)); stopSpeak(); renderReader(); if (R.view === 'page') $('#rBody').scrollTop = 0; }
+function go(n, ci) { if (!R) return; if (R.ttsLocked) { toast('듣기가 잠겨 있습니다. 🔒 잠김 단추를 눌러 풀어 주세요'); return; } R.tocT = null; if (AB.on) AB.detached = true; /* 직접 다른 곳으로 가면 오디오북 따라가기를 멈춤 (📍 로 다시) */ R.chForce = ci == null || isNaN(ci) ? null : ci; R.i = Math.max(0, Math.min(R.pages.length - 1, n - 1)); stopSpeak(); renderReader(); if (R.view === 'page') $('#rBody').scrollTop = 0; }
 // 휴대폰·태블릿(손가락 화면)은 가로로 눕혀 넓어져도(양쪽으로 보기 등) 같은 방식으로 메뉴를 숨김 (운영자 요청, 2026-11-14)
 // 사이트 글자 크게(가가)·큰글씨 모드는 body 에 zoom 을 줌 — 그때 getBoundingClientRect 는 zoom 곱한 값, scrollTop·offsetHeight 는 곱하기 전 값이라
 // 화면 자리를 스크롤 자리로 바꿀 때 이 값으로 나눔 (› 가 소제목 위로 지나쳐 보통 문단에 멈추던 것 — 운영자 요청 2026-12-14)
@@ -1552,16 +1571,18 @@ function bindReader() {
   // 소제목으로 옮긴 뒤 위쪽 그림이 늦게 받아져 글이 밀리면(사진·구분선 자리에 멈춘 것처럼 보임) 몇 초 동안 소제목 자리를 다시 맞춤 (운영자 요청, 2026-11-10)
   // 위 메뉴가 떠 있으면(글 위에 겹쳐 보임) 그 높이만큼 아래에 소제목이 오게 — 메뉴에 가려 사진·구분선에 멈춘 것처럼 보이지 않게
   const navOff = () => { const t = $('.r-top', el), hb = $('.hl-bar', el); return 8 + (t && !el.classList.contains('chrome-off') ? t.offsetHeight : 0) + (hb ? hb.offsetHeight : 0); };  // 찾은 말 표시 띠 아래로도 (2026-12-08)
-  const pin = e => {
+  // mid: 목차에서 누른 제목은 메뉴 바로 아래가 아니라 화면 가운데에 (운영자 요청, 2026-12-25)
+  const pin = (e, mid) => {
     const body = $('#rBody'); if (!body || !e) return;
-    const place = () => { body.scrollTop = Math.max(0, (e.getBoundingClientRect().top - body.getBoundingClientRect().top) / zf(body) + body.scrollTop - navOff()); };
+    const off = () => mid ? Math.max(navOff(), (body.clientHeight - e.getBoundingClientRect().height / zf(body)) / 2) : navOff();
+    const place = () => { body.scrollTop = Math.max(0, (e.getBoundingClientRect().top - body.getBoundingClientRect().top) / zf(body) + body.scrollTop - off()); };
     place(); const until = Date.now() + 6000; R.pinEl = e; R.lastPin = e;
     // 그림이 늦게 받아지거나 글꼴(한글 글꼴은 필요한 글자 묶음을 나중에 받음)이 바뀌어 글 높이가 달라지면 소제목 자리를 다시 맞춤.
     // 읽는 분이 직접 넘기면(휠·터치·스크롤 막대·키보드) 그만 — stop
     const fix = () => { if (R && R.pinEl === e && Date.now() < until) place(); };
     $$('#rBody img').forEach(im => { if (!im.complete) im.addEventListener('load', fix, { once: true }); });
     // 처음 2초는 화면을 그릴 때마다 자리를 다시 확인(글꼴·그림으로 글이 밀리는 것을 바로 따라잡음)
-    const t0 = Date.now(); const tick = () => { if (!R || R.pinEl !== e || Date.now() - t0 > 2000) return; const want = Math.max(0, (e.getBoundingClientRect().top - body.getBoundingClientRect().top) / zf(body) + body.scrollTop - navOff()); if (Math.abs(want - body.scrollTop) > 2) body.scrollTop = want; requestAnimationFrame(tick); };
+    const t0 = Date.now(); const tick = () => { if (!R || R.pinEl !== e || Date.now() - t0 > 2000) return; const want = Math.max(0, (e.getBoundingClientRect().top - body.getBoundingClientRect().top) / zf(body) + body.scrollTop - off()); if (Math.abs(want - body.scrollTop) > 2) body.scrollTop = want; requestAnimationFrame(tick); };
     requestAnimationFrame(tick);
     let ro = null; const box = e.closest('.reflow') || body.firstElementChild;
     if (window.ResizeObserver && box) { ro = new ResizeObserver(fix); ro.observe(box); setTimeout(() => ro && ro.disconnect(), 6000); }
@@ -1890,8 +1911,7 @@ function bindReader() {
   panelA11y(el);
   // 목차 창의 소제목 줄은 그 쪽 처음이 아니라 소제목 자리로 — 원서 대조를 켜면 한 쪽이 길어져 앞 소제목 글에 멈추던 것 (운영자 알림, 2026-12-07 『초전법륜경』 휴대폰)
   $$('[data-go]', el).forEach(b => b.onclick = () => { go(+b.dataset.go, b.dataset.ci != null ? +b.dataset.ci : null);
-    const t = b.dataset.tj != null && R && R.view === 'text' ? R.toc[+b.dataset.tj] : null, e = t && tocTarget(t);
-    const p = e && $('#reader') && $('#reader')._pin; if (p) p(e);
+    if (b.dataset.tj != null) tocPin(+b.dataset.tj);
     if (b.dataset.ulk) setTimeout(() => ulOpen(b.dataset.ulk), 60); });   // 이 책의 밑줄 → 그 밑줄 자리로 (2026-12-17)
   // 목차 창의 그림·표 줄: 그 쪽으로 가서 그림·표에 커서 (2026-11-19)
   $$('[data-fgo]', el).forEach(b => b.onclick = () => { const pg = +b.dataset.fgo, k = +b.dataset.fk; go(pg); const land = () => { const t = $(`#rBody [data-pg="${pg}"][data-s="${k}"]`); if (!t) return; t.scrollIntoView({ block: 'start' }); const nav = $('.r-top'); if (nav && !$('#reader').classList.contains('chrome-off')) $('#rBody').scrollTop -= nav.offsetHeight + 8; t.classList.add('found'); setTimeout(() => t.classList.remove('found'), 1600); const f = $('button, a', t) || t; if (!f.matches('button,a')) f.tabIndex = -1; try { f.focus({ preventScroll: true }); } catch (e) {} }; setTimeout(land, 80); setTimeout(() => { if (!$('#rBody') || !$('#rBody').contains(document.activeElement)) land(); }, 450); });  // 쪽을 그린 뒤 한 번 더(장 바꾸기·자리 맞추기로 다시 그려 커서가 사라지면)
@@ -5405,7 +5425,7 @@ function posGo(v, msg) {
   step(); if (msg) toast(msg);
 }
 // 화면을 만졌는지 · 넘기다 멈추면 저장
-['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(t => addEventListener(t, e => { if (!R || !e.target.closest || !e.target.closest('#reader')) return; if (R.ulT && Date.now() - R.ulT.t > 300) R.ulT = null; POS.user = true; POS.until = 0; cancelAnimationFrame(POS.raf); }, { passive: true, capture: true }));
+['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(t => addEventListener(t, e => { if (!R || !e.target.closest || !e.target.closest('#reader')) return; if (R.ulT && Date.now() - R.ulT.t > 300) R.ulT = null; if (R.tocT) R.tocT = null; POS.user = true; POS.until = 0; cancelAnimationFrame(POS.raf); }, { passive: true, capture: true }));
 addEventListener('scroll', e => { if (!R || !e.target || e.target.id !== 'rBody') return; clearTimeout(POS.t); POS.t = setTimeout(posSave, 1200); }, { passive: true, capture: true });
 // 떠날 때·화면을 끌 때는 기다리지 않고 바로 적어서 보냄
 const posFlush = () => { if (!R || !POS.user) return; clearTimeout(POS.t); const u = POS.until; POS.until = 0; posSave(); POS.until = u; if (ACC.token && syncTimer) { clearTimeout(syncTimer); syncTimer = null; syncNow(); } };
