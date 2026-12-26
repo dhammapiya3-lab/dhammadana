@@ -347,6 +347,27 @@
     "wgrow": 3,
     "shape": "box",
     "manual": true
+   },
+   {
+    "rect": [
+     180,
+     416,
+     620,
+     450
+    ],
+    "patch": "fix/Dhammapada/patch/07-09-10.png",
+    "patch_rect": [
+     180,
+     416,
+     620,
+     450
+    ],
+    "whole": true,
+    "em": 16,
+    "ko": " ",
+    "shape": "box",
+    "align": "center",
+    "manual": true
    }
   ]
  },
