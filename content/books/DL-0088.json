@@ -48,7 +48,26 @@
       "note": "스캔 PDF 라 글자를 쪽 그림에서 옮겨 적음(AI 필사·검수). '영어 원서 2권 N쪽'은 책에 인쇄된 쪽 번호(PDF 쪽 − 5)"
     }
   ],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0088/DL-0088_원서_영어_610755038-The-Way-to-the-Happiness-of-Peace-Sayadaw-U-Pandit.pdf",
+      "name": "610755038-The-Way-to-the-Happiness-of-Peace-Sayadaw-U-Pandita"
+    },
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0088/DL-0088_원서_영어_Effort,_Heedfulness_&_the_Yogi.pdf",
+      "name": "Effort, Heedfulness & the Yogi"
+    },
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0088/DL-0088_원서_영어_The_Way_to_the_Happiness_of_Peace.pdf",
+      "name": "The Way to the Happiness of Peace"
+    }
+  ],
   "braille": [],
   "series": "",
   "main": [],
