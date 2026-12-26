@@ -160,6 +160,26 @@
     "manual": true
    },
    {
+    "patch": "fix/Dipa-Ma/patch/04-03.png",
+    "patch_rect": [
+     174,
+     146,
+     226,
+     196
+    ],
+    "rect": [
+     174,
+     146,
+     226,
+     196
+    ],
+    "ko": " ",
+    "align": "center",
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
     "wipe": [],
     "rect": [
      222,
