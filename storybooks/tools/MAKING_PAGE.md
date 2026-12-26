@@ -17,7 +17,7 @@ storybooks.dhammadana.kr 책 화면의 **'이 그림책을 만든 방법 · 프�
 | 경우 | 언제 | 하는 일 | 지금 책 |
 |---|---|---|---|
 | **가. 원작 안내 그대로** | 원작 안내의 예시 책 자체 | `After-Awakening.html` (안내 번역, 아난다조띠 스님, CC BY-SA 4.0) | After-Awakening |
-| **나. 원작 안내 + 이 책 프롬프트 1개** | 운영자가 그 책의 프롬프트를 줌 (가장 흔함) | 스펙 파일 → `making_page.py new` | Jataka, Rasavahini, Way-Beyond, Pannasa, Jatakamala, Dhammapada, Dipavamsa, Manimekhalai, Light-of-Asia, Sanghamitta, Thupavamsa, Sasanavamsa, Asoka |
+| **나. 원작 안내 + 이 책 프롬프트 1개** | 운영자가 그 책의 프롬프트를 줌 (가장 흔함) | 스펙 파일 → `making_page.py new` | Jataka, Rasavahini, Way-Beyond, Pannasa, Jatakamala, Dhammapada, Dipavamsa, Manimekhalai, Light-of-Asia, Sanghamitta, Thupavamsa, Sasanavamsa, Asoka, Perfections, Mahasi, Ajahn-Lee, Dipa-Ma, Ajahn-Mun, Ajahn-Chah |
 | **다. 원작 안내 + 프롬프트 여러 개** | 이야기를 여러 부분으로 나눠 만든 책 (첫 프롬프트 + 이어지는 프롬프트 2/2 …) | 스펙에 `note`(왜 그림이 많은지) + `prompt` 묶음 여러 개 | Foremost-Laywomen |
 | **라. 다른 책 쪽을 그대로** | 운영자가 "○○ 쪽을 그대로 써" | `making_page.py copy <원본> <새 책>` | The-Great-Emancipation·Vinaya-Stories ← After-Awakening / Foremost-Monks·Nuns·Laymen·Four-Rich-Men ← Foremost-Laywomen |
 | **마. 우리가 새로 그린 책** | 새로 그린 자따까(New-Jataka) | 우리 지침·프롬프트 전부 공개, 편마다 더함 — **jataka-picturebook-upload 스킬**의 `make_making.py` (STORIES 에 줄 추가 → `New-Jataka.html`) | New-Jataka |
@@ -59,6 +59,12 @@ storybooks.dhammadana.kr 책 화면의 **'이 그림책을 만든 방법 · 프�
      | Make the slides like Myanmar Temple Painting style. | 슬라이드를 미얀마 사원 그림 양식처럼 만들 것. |
      | Make the slides like Kalamkari Textile Painting from Andhra, using their distinctive colors and borders. | 슬라이드를 안드라 지방의 칼람카리 천 그림(손으로 그리고 물들인 인도 직물 그림)처럼, 그 특유의 색과 테두리를 써서 만들 것. |
      | Always add a border to the slide and keep text and text boxes away from the edges. | 슬라이드마다 늘 테두리를 두르고, 글과 글 상자는 가장자리에서 떨어뜨려 둘 것. |
+     | Always add a border to the slide, around 8% of canvas size, and keep text and text boxes away from the edges. | 슬라이드마다 늘 화면 크기의 8% 안팎으로 테두리를 두르고, 글과 글 상자는 가장자리에서 떨어뜨려 둘 것. |
+     | Keep the text a little large and easily readable on mobiles. | 글자는 조금 크게, 휴대폰에서도 쉽게 읽을 수 있게 할 것. |
+     | Monks should dress like Theravāda monks, with shaved, uncovered heads, ochre robes. | 비구는 테라와다 비구처럼 입힐 것 — 머리를 깎아 가리지 않고, 황토색 가사. |
+     | Nuns should look like Thai Mae Chee in white robes. | 여성 출가자는 흰옷을 입은 태국의 매치 모습으로 그릴 것. |
+     | Focus of the biographical details, not on schematics. | 도식이 아니라 생애의 구체적인 이야기에 초점을 맞출 것. |
+     | Make the slides like Pattachitra painting with Bright Colours, using their distinctive colors. | 슬라이드를 밝은 색의 파타치트라 그림(인도 오디샤 지방의 전통 그림)처럼, 그 그림 특유의 색을 써서 만들 것. |
      | Add a border and keep text away from the edges. | 테두리를 두르고, 글은 가장자리에서 떨어뜨려 둘 것. |
 
      원문의 'uṣṇiṣa'(i 위 줄 없음)는 프롬프트에서는 그대로 두고, 풀이에서는 바른 표기 uṣṇīṣa 로 쓴다. 맞춰 볼 때는 `making_page.py spec <책>` 으로 책마다 풀이를 뽑아 같은 문장끼리 비교한다.
