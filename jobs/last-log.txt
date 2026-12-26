@@ -1,34 +1,33 @@
-새 그림책 올림: New-Jataka/037-Tittira-en 35 장
-새 그림책 올림: New-Jataka/037-Tittira 35 장
-새 그림책: 올린 그림 70 장
-R2 에 올림: 53 개 / 한글판 이야기 656 편
-글로 보기: 656 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 새로 그린 그림책
-그릴 이야기 4편, 30편씩
-Dhammapada 07-09 15 장
-Dhammapada 07-10 14 장
-Dhammapada 08-01 14 장
-Jatakamala 23-Mahabodhi 15 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 169 개 / 한글판 이야기 659 편
-공개 주소 확인: 200 676260바이트
+새 그림책: 올린 그림 0 장
+R2 에 올림: 53 개 / 한글판 이야기 659 편
 글로 보기: 659 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 4/4편
-== 묶음 끝: 4/4편, 6분 지남
-이야기 Dhammapada/07-09 {'pdf': 9767633, 'zip': 9482304, 'n': 15}
-이야기 Dhammapada/07-10 {'pdf': 8922787, 'zip': 8647831, 'n': 14}
-이야기 Dhammapada/08-01 {'pdf': 8329291, 'zip': 8051259, 'n': 14}
-책 Dhammapada {'pdf': 628148915, 'pdfs': 83382401, 'zip': 627531443, 'stories': 81, 'n': 1128}
-이야기 Jatakamala/23-Mahabodhi {'pdf': 15643050, 'zip': 15365878, 'n': 15}
-책 Jatakamala {'pdf': 486612938, 'pdfs': 46602046, 'zip': 486171897, 'stories': 34, 'n': 500}
-이야기 New-Jataka/037-Tittira {'pdf': 26747442, 'zip': 26564838, 'n': 35}
-책 New-Jataka {'pdf': 881524924, 'pdfs': 155259554, 'zip': 881061632, 'stories': 37, 'n': 1093}
-이야기 New-Jataka/037-Tittira-en {'pdf': 26736829, 'zip': 26534475, 'n': 35}
-책 New-Jataka-en {'pdf': 881060062, 'pdfs': 156368987, 'zip': 880556408, 'stories': 37, 'n': 1093}
-내려받기 파일: 10 묶음 새로 만듦
+사이트: 바뀐 것 없음
+도중 저장: 바뀐 것 없음
+그릴 이야기 0편, 30편씩
+내려받기 파일: 0 묶음 새로 만듦
 글로 보기: 659 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 59분 지남. 그리기 실패 0편
+사이트: 바뀐 것 없음
+도중 저장: 바뀐 것 없음
+== 내려받기 파일 끝: 0분 지남. 그리기 실패 0편
+18-Verses-2
+08-Light-of-Asia
+04-Kalavaliya-the-Treasurer
+34-Woodpecker
+20-The-Brahmin-Soma
+29-30-Escape-from-Samsara
+13-11
+08-Last-Years
+5-The-Complete-Emancipation-of-the-Elders
+22-Vasabha-to-Mahasena
+SL-11-The-Great-Shrine
+08-10-Three-Countries
+050-The-Kings-Stratagem
+21-Passing
+10-Nakulapitu
+39-Relics-Transformed
+12-A-Life-Expired
+13-The-Legacy-Continues
+10-Equanimity
+22-Nature-Lessons
+39-Second-Council
+13-Singalakamata
