@@ -119,10 +119,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0090/DL-0090_초판2쇄.pdf"
       },
       "pdf_more": [],
       "pdf_print": {
