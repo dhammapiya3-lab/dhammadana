@@ -961,3 +961,8 @@ html.rd-full .rbar{transition:transform .2s}
 html.rd-hide .rbar{transform:translateY(-105%)}
 @media (prefers-reduced-motion:reduce){html.rd-full .rbar{transition:none}}
 @media (min-width:601px){.rbar .rb-tools{gap:7px}.rb-tools button[data-rp=find] span{display:none}.rbar .rb-tools>button{padding-left:9px;padding-right:9px}}
+
+/* 소리 안내 창: 기기별 단추·음성 설치 순서 (2026-12-26) */
+.my-nv{position:fixed;left:12px;right:12px;bottom:24px;z-index:90;max-width:540px;max-height:calc(100vh - 48px);overflow:auto;box-sizing:border-box;margin:0 auto;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.25);font:15.5px/1.9 var(--my)}
+.my-nv p{margin:0 0 12px}.my-nv .btn{min-height:44px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer}.my-nv summary{cursor:pointer;padding:8px 0}.my-nv details{margin-top:8px}.my-nv ol{margin:4px 0;padding-left:1.6em}
+@media print{.my-nv{display:none!important}}

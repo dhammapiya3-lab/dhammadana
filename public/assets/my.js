@@ -295,8 +295,20 @@
   }
   // 🔊 한국어 소리 — 기기에 든 한국어 음성으로 (운영자 요청 2026-12-19, 「법문집으로 배우는 한국어」). 음성 읽기를 못 하는 기기면 단추를 숨긴 채 둠
   // 소리가 나지 않으면(한국어 음성이 없는 기기) 까닭을 한 줄로 알림 (이용자 의견 2026-12-26)
-  let sayN = 0, noVT = 0, noVE = null;
-  const noVoiceMsg = () => { if (!LRT.rd_novoice) return; if (!noVE) { noVE = document.createElement('div'); noVE.className = 'my-toast'; noVE.setAttribute('role', 'status'); document.documentElement.append(noVE); } document.querySelectorAll('.my-toast.on').forEach(x => x.classList.remove('on')); noVE.textContent = LRT.rd_novoice; noVE.classList.add('on'); clearTimeout(noVT); noVT = setTimeout(() => noVE.classList.remove('on'), 9000); };
+  // 안내 창에 기기에 맞는 단추·설치 순서 (운영자 요청 2026-12-26 — 한국어 도서관 app.js voiceHelp 와 짝, 글은 미얀마어로만)
+  let sayN = 0, noVE = null;
+  const noVoiceMsg = () => {
+    if (!LRT.rd_novoice) return; if (noVE) noVE.remove(); document.querySelectorAll('.my-toast.on').forEach(x => x.classList.remove('on'));
+    const ua = navigator.userAgent, has = speechSynthesis.getVoices().some(x => /^ko/i.test(x.lang)), back = document.activeElement;
+    const os = /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1) ? 'ios' : /Windows/i.test(ua) ? 'win' : /Macintosh/i.test(ua) ? 'mac' : /CrOS/i.test(ua) ? '' : /Linux|X11/i.test(ua) ? 'linux' : '';
+    const mk = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt) x.textContent = txt; return x; }, d = noVE = mk('div', 'my-nv'), bs = mk('div', 'btns');
+    const btn = (k, f) => { const x = mk('button', 'btn', LRT[k]); x.type = 'button'; x.onclick = f; bs.append(x); };
+    d.setAttribute('role', 'alert'); d.append(mk('p', '', has ? LRT.rd_nv_net : LRT.rd_novoice), bs);
+    if (!has && os === 'win') { if (!/Edg\//.test(ua)) btn('rd_nv_edge', () => { location.href = 'microsoft-edge:' + location.href; }); btn('rd_nv_set', () => { location.href = 'ms-settings:speech'; }); }
+    btn('rd_nv_x', () => { d.remove(); noVE = null; if (back && back.focus) back.focus(); });
+    if (!has && os) { const t = mk('details'), ol = mk('ol'); LRT['rd_nv_' + os].split('|').forEach(x => ol.append(mk('li', '', x))); t.append(mk('summary', '', LRT.rd_nv_how + ' (' + { win: 'Windows', android: 'Android', ios: 'iPhone · iPad', mac: 'Mac', linux: 'Linux' }[os] + ')'), ol); d.append(t); }
+    document.body.append(d);
+  };
   const sayKo = t => {
     const ss = window.speechSynthesis, my = ++sayN; ss.cancel(); const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) return noVoiceMsg();
     const u = new SpeechSynthesisUtterance(t), t0 = performance.now(); u.lang = 'ko-KR'; u.rate = 0.85; if (v) u.voice = v;
@@ -729,12 +741,13 @@
         const nx = cont() && !n && chap.querySelector('.chnav a[rel="next"]'); halt(); show(); mark(null);
         if (nx) location.href = nx.getAttribute('href') + '?say=1';   // 다음 장으로 — 브라우저가 저절로 소리 내는 것을 막으면 ▶ 를 한 번 누르게
       };
+      let quiet = 0;   // 사람이 들을 수 없게 빨리(한 글자 0.018초 아래) 끝난 문장이 두 번 이어지면 소리 없음으로 보고 멈춤 (2026-12-26, app.js TOO_FAST 와 같음)
       const say = auto => {
         const p = Q[qi], my = ++seq; if (!p) return fin();
         const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { noVoiceMsg(); return shut(); }
         const u = utt = new SpeechSynthesisUtterance(p.t); u.lang = 'ko-KR'; u.rate = +rate(); if (v) u.voice = v;
         let ok = false; const t0 = performance.now(), blocked = () => { pause(); if (auto || v) toast(LRT.rd_press); else noVoiceMsg(); }; u.onstart = () => { ok = true; };
-        u.onend = () => { if (my !== seq) return; if (!ok && performance.now() - t0 < 80) return blocked(); qi++; say(); };   // 소리를 막은 브라우저는 오류 없이 바로 '끝남'만 알림 — 줄줄이 넘어가지 않게
+        u.onend = () => { if (my !== seq) return; if (!ok && performance.now() - t0 < 80) return blocked(); const n = (p.t.match(/[\p{L}\p{N}]/gu) || []).length; if (n >= 5) { quiet = performance.now() - t0 < n * 18 / Math.max(1, u.rate) ? quiet + 1 : 0; if (quiet >= 2) { quiet = 0; pause(); return noVoiceMsg(); } } qi++; say(); };   // 소리를 막은 브라우저는 오류 없이 바로 '끝남'만 알림 — 줄줄이 넘어가지 않게
         u.onerror = e => { if (my !== seq || /^(canceled|interrupted)$/.test(e.error || '')) return; if (/language|voice|synthesis/.test(e.error || '')) noVoiceMsg(); if (e.error === 'not-allowed') blocked(); else pause(); };
         if (auto) setTimeout(() => { if (!ok && my === seq) blocked(); }, 2500);
         mark(p.r); follow(p.r, auto); ss.speak(u);

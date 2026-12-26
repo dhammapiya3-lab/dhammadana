@@ -2213,3 +2213,7 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 /* 용어 설명: 설명 글의 문단 나눔이 보이게, 미얀마 글자는 사이트 글꼴로(글꼴 없는 기기에서 깨짐) — 2026-12-25 */
 .t-easy,.s-term .t-para{white-space:pre-line}
 .t-pop,.t-pop .t-card,.t-card [lang=my],.s-term,.s-term [lang=my]{font-family:'DD Noto Myanmar',var(--sans)}
+
+/* 소리 안내 상자: 기기별 음성 설치 순서 (2026-12-26) */
+.nv-box{max-height:calc(100vh - 110px);overflow:auto}
+.vh{margin-top:12px;font-size:15px;line-height:1.6}.vh summary{cursor:pointer;padding:6px 0}.vh ol{margin:8px 0;padding-left:1.5em;list-style:decimal}
