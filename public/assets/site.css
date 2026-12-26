@@ -2231,3 +2231,7 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 /* 『의도』 DL-0090 글 끝의 작은 법륜 — 인쇄본처럼 작게 */
 .r-fig .fig-btn img[src*="DL-0090-wheel"]{border:0;border-radius:50%}
 .r-fig .fig-btn img[src*="DL-0090-wheel-s"]{width:40px}
+/* 『한여름에 내린 비』(DL-0089) 본문 삽화·센터 로고: 인쇄본처럼 작게 (2026-12-26) */
+.r-fig .fig-btn img[src*="DL-0089-"]{max-height:190px;border:0}
+.r-fig .fig-btn img[src*="DL-0089-logo"]{max-height:84px;margin-top:1.6em}
+.r-fig .fig-btn img[src*="DL-0089-sayadaw"]{max-height:46vh}
