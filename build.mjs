@@ -22,7 +22,7 @@ import crypto from 'node:crypto';
 const ver = f => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public', f))).digest('hex').slice(0, 8);
 const V = { css: ver('assets/site.css'), js: ver('assets/app.js') };
 // 불교 용어 사전 판 표시 — 화면 모듈(terms.js)과 자료(content/terms.json)가 바뀌면 바뀜 → <body data-tv>, app.js 가 terms.js?v= 로 받음
-V.terms = fs.existsSync(C('terms.json')) ? crypto.createHash('md5').update(fs.readFileSync(C('terms.json'))).update(fs.readFileSync(path.join(ROOT, 'public/assets/terms.js'))).digest('hex').slice(0, 8) : '';
+V.terms = fs.existsSync(C('terms.json')) ? crypto.createHash('md5').update(fs.readFileSync(C('terms.json'))).update(fs.existsSync(C('terms-dates.json')) ? fs.readFileSync(C('terms-dates.json')) : '').update(fs.readFileSync(path.join(ROOT, 'public/assets/terms.js'))).digest('hex').slice(0, 8) : '';
 
 /* ---------- 자료 읽기 ---------- */
 function readMd(file) {
@@ -568,7 +568,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
 <script>try{var u=new URLSearchParams(location.search).get('ui');if(u==='normal'||u==='simple')localStorage.setItem('dd-ui',JSON.stringify(u));else if(${simple ? `JSON.parse(localStorage.getItem('dd-ui')||'""')==='simple'&&!(function(){try{var r=new URL(document.referrer);return r.origin===location.origin&&!/^\\/(simple|read)\\//.test(r.pathname)}catch(e){return false}})()` : 'false'})location.replace(${JSON.stringify(simple)})}catch(e){}</script>
 <script>try{var m=localStorage.getItem('dd-mode');m=m?JSON.parse(m):'auto';if(m!=='auto')document.documentElement.classList.add('mode-'+m);if(m==='bday')document.documentElement.classList.add('mode-day');if(m==='bnight')document.documentElement.classList.add('mode-night');var f=JSON.parse(localStorage.getItem('dd-sitefs')||'0');if(f>0)document.documentElement.classList.add('sfs-'+f)}catch(e){}</script>
 </head>
-<body data-page="${page}" data-simple="${esc(simple || '/simple/')}"${V.terms ? ` data-tv="${V.terms}"` : ''}>
+<body data-page="${page}" data-simple="${esc(simple || '/simple/')}"${V.terms ? ` data-tv="${V.terms}" data-kk="${esc(S.kakao_js_key || '')}"` : ''}>
 <a class="skip" href="#app">본문으로 건너뛰기</a>
 <header class="site"><a class="skip" href="${esc(simple || '/simple/')}?ui=simple" data-ui="simple" id="uiSimple">시각장애인용 단순 모드로 보기</a><div class="wrap">
   <div class="head-row">
