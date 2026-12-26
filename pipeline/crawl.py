@@ -18,13 +18,14 @@ class Links(HTMLParser):
 
 
 def get(url):
+    url = urllib.parse.quote(url, safe=":/%?=&#~")  # 주소에 빈칸이 있는 쪽(반떼 지 10편, 2026-12-26)
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
 
 def local_path(url):
-    p = urllib.parse.urlparse(url).path
+    p = urllib.parse.unquote(urllib.parse.urlparse(url).path).replace(" ", "-")  # 빈칸은 - 로 (parse.py 와 같게)
     if p.endswith("/") or p == "":
         p += "index.htm"
     return os.path.join(OUT, p.lstrip("/"))

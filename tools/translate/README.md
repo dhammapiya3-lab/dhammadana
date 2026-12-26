@@ -73,3 +73,7 @@ render.py 새 선택(상자에 넣을 때만): `smooth: N`(둘레 색을 넓게 
 - `review/dhp_con.py 이야기 쪽,쪽,… 나올그림.jpg` (2026-12-24, 법구경 6.2~6.4) — 밝은 바탕의 대비를 크게 키워 원본(왼쪽)·한글판(오른쪽)을 나란히: 지운 자리의 옅은 얼룩 찾기.
 - `review/stain.py 책 원본폴더 한글폴더` (2026-12-26) — 글을 지운 자리에 원본에 없던 얼룩이 생겼는지 바탕색끼리 견줘 찾음(/tmp/stain_책_N.jpg). `review/con.py 나올그림.jpg 책 편-쪽 …` — 대비를 3배로 키워 원본(왼쪽)·한글판(오른쪽)을 나란히. 얼룩처럼 보여도 원본에 있던 번짐일 수 있으니(자따까말라 12편) 고치기 전에 꼭 견줄 것.
 - 원작 사이트가 PDF 대신 'One moment, please' 화면을 보내면 다시 받지 말고, `jobs/review_big.txt`·`jobs/review_stories.txt` 에 책 이름을 적어 올림 → 자동 작업이 **보관함에 있는 원본만으로** storybooks-review 가지에 800px, `_big/<책>/` 에 1600px 을 만듦(원작 사이트에 새로 요청하지 않음).
+
+## 반떼 지 자서전 (Bhante-G, 2026-12-26)
+- `examples/common_bg.py`: `P(지우는 네모(들), 글 쓰는 네모, 줄바꿈 없는 글, em, a='l'|'c', dark)` — 가장 큰 글씨와 고른 줄바꿈을 저절로 정함(문단은 `\n`, 붙일 말은 `_`). 좌표는 800px 그림 그대로. 보기 `Bhante-G-01~05.py`. 큰 원본으로 보기: `review/orig_all.py Bhante-G 01 …`.
+- 원본 그림: 원작 사이트가 확인 화면을 보내 운영자가 책 PDF 를 직접 받아 줌 → `pdfimages -j` 로 꺼내 cache/orig 에 둠. 자동 작업은 `storybooks-orig` 가지에서 받음(jobs/run.sh). **새 편을 올릴 때는 그 편의 원본을 storybooks-orig 에 먼저 올리고(앞 묶음은 빼도 됨 — 보관함에 남음) 번역을 올릴 것.**

@@ -36027,6 +36027,10 @@
      "label": "09 Missionary Monk"
     },
     {
+     "story": "10-Crossing-the-Ocean-to-India.htm",
+     "label": "10 Crossing the Ocean to India"
+    },
+    {
      "story": "11-The-Relics-and-the-Dalai-Lama.htm",
      "label": "11 The Relics and the Dalai Lama"
     },
@@ -36526,6 +36530,45 @@
        "img": "images/09-Missionary-Monk-11-Original.jpg"
       }
      ]
+    },
+    "10-Crossing-the-Ocean-to-India.htm": {
+     "file": "10-Crossing-the-Ocean-to-India.htm",
+     "title": "10 Crossing the Ocean to India",
+     "summary": "high-definition creative commons posters depicting Crossing the Ocean to India from The Autobiography of Bhante G. together with further information.",
+     "intro": "",
+     "items": [
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-01-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-02-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-03-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-04-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-05-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-06-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-07-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-08-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-09-Original.jpg"
+      },
+      {
+       "img": "images/10-Crossing-the-Ocean-to-India-10-Original.jpg"
+      }
+     ],
+     "src": "10 Crossing the Ocean to India.htm"
     },
     "11-The-Relics-and-the-Dalai-Lama.htm": {
      "file": "11-The-Relics-and-the-Dalai-Lama.htm",

@@ -56,6 +56,12 @@ PY
   (cd /tmp/qa && git add -A && git -c user.name=storybooks-bot -c user.email=actions@users.noreply.github.com commit -qm "검수용 한글 그림 [skip ci]" && git push -q -f "$REPO" storybooks-qa) || true
 }
 
+# 운영자가 직접 받아 준 원본 그림(storybooks-orig 가지, 2026-12-26 반떼 지)을 보관함에 넣음 — 원작 사이트가 확인 화면을 보내는 책은 여기서만 받음
+rm -rf /tmp/orig
+if git clone -q --depth 1 -b storybooks-orig "$REPO" /tmp/orig 2>/dev/null; then
+  rm -rf /tmp/orig/.git; mkdir -p cache/orig; cp -r /tmp/orig/. cache/orig/; echo "받아 둔 원본 $(find /tmp/orig -name '*.jpg' | wc -l)장을 보관함에 넣음"; rm -rf /tmp/orig
+fi
+
 # ① 새로 그린 그림책 (new/) — 바뀐 이야기만. 표지도 함께
 timeout 300 python3 pipeline/covers.py || echo "표지 받기 실패 — 다음 작업 때 다시"   # 새 책의 빠진 표지만 받음 (2026-12-24)
 python3 pipeline/new_books.py

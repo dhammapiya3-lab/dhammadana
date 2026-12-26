@@ -76,12 +76,13 @@ def book(slug):
         if e[0] == "h":
             toc.append({"h": e[2], "level": e[1]})
         elif e[0] == "a":
-            href = e[1]
+            href = e[1]; raw = href
+            if not href.lower().endswith(".pdf"): href = href.replace("%20", " ").replace(" ", "-")  # 주소의 빈칸 → - (crawl.py 와 같게)
             if href.startswith(("http", "../", "#")) or href in seen: continue
             if href.lower().endswith(".pdf"):
                 toc.append({"pdf": href, "label": e[2]}); seen.add(href)
             elif href.lower().endswith((".htm", ".html")) and os.path.exists(f"{M}/{slug}/{href}"):
-                toc.append({"story": href, "label": e[2]}); seen.add(href)
+                toc.append({"story": href, "label": e[2], **({"src": raw} if raw != href else {})}); seen.add(href)
     b["toc"] = toc
     return b
 
@@ -116,6 +117,7 @@ def main():
             for t in b["toc"]:
                 if "story" in t:
                     st = story(bk["slug"], t["story"])
+                    if "src" in t: st["src"] = t.pop("src")  # 원작 쪽의 진짜 주소(빈칸이 든 것)
                     n_img += sum(1 for i in st["items"] if "img" in i)
                     b["stories"][t["story"]] = st
             out["books"][bk["slug"]] = b
