@@ -10,13 +10,13 @@ full=cv2.imread(F); z=full.shape[1]/800; C=(float(cx*z),float(cy*z)); R=int(200*
 P=cv2.warpPolar(full,(R,N),C,R,cv2.WARP_POLAR_LINEAR+cv2.INTER_LINEAR).astype(np.float32)
 from patchz_mask import mask
 M=mask(full.shape,z); PM=cv2.warpPolar(M,(R,N),C,R,cv2.WARP_POLAR_LINEAR+cv2.INTER_NEAREST)>0
-P=np.roll(P,N//4+N//2,0); PM=np.roll(PM,N//4+N//2,0); Q=P.copy(); S=cv2.blur(P,(1,9)); a=np.arange(N)
+P=np.roll(P,N//2,0); PM=np.roll(PM,N//2,0); Q=P.copy(); S=cv2.blur(P,(1,9)); a=np.arange(N)
 for i in range(R):
     b=PM[:,i]
     if b.any() and (~b).sum()>50:
         k=~cv2.dilate(b.astype(np.uint8),np.ones((9,1),np.uint8)).ravel().astype(bool)
         for c in range(3): Q[b,i,c]=np.interp(a[b],a[k],S[k,i,c])
-Q=np.roll(Q,-(N//4+N//2),0); n=np.random.default_rng(1).normal(0,3,Q.shape[:2]).astype(np.float32); Q+=cv2.GaussianBlur(n,(0,0),.8)[...,None]*1.5
+Q=np.roll(Q,-(N//2),0); n=np.random.default_rng(1).normal(0,3,Q.shape[:2]).astype(np.float32); Q+=cv2.GaussianBlur(n,(0,0),.8)[...,None]*1.5
 back=cv2.warpPolar(Q,(full.shape[1],full.shape[0]),C,R,cv2.WARP_POLAR_LINEAR+cv2.WARP_INVERSE_MAP+cv2.INTER_LINEAR)
 W=cv2.GaussianBlur(M.astype(np.float32),(0,0),1.5)[...,None]; o=np.clip(full*(1-W)+back*W,0,255).astype(np.uint8)
 x0,y0,x1,y1=[int(round(v*z)) for v in r]; s=o[y0:y1,x0:x1]; old=cv2.imread(D); old=cv2.resize(old,(s.shape[1],s.shape[0])); q=int((375-r[0])*z); s[:,:q]=old[:,:q]; cv2.imwrite(D,s,[1,95]); cv2.imwrite('/tmp/a.jpg',cv2.resize(s,None,fx=.6,fy=.6,interpolation=cv2.INTER_AREA))

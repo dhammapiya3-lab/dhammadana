@@ -13,7 +13,9 @@ def go(a):
         if len(w)>2 and (w.lower() in voc or float(t['conf'])>80): r.append(f"{sid[:2]}-{n} {w} {t['conf'][:2]} @{int(t['left'])//2},{int(t['top'])//2}")
     return r
 if __name__=='__main__':
-    J=[(s,n) for s,k in (('31-Seniority',11),('39-Second-Council',39)) for n in range(1,k+1)]
+    ST=json.load(open('/tmp/w/stories.json')) if os.path.exists('/tmp/w/stories.json') else [os.path.basename(f)[:-5] for f in sorted(glob.glob(S+'ko/Vinaya-Stories/*.json')) if os.path.basename(f)[:2] not in('31','39')]
+    J=[(s,n) for s in ST for n in range(1,len(json.load(open(f'{S}ko/Vinaya-Stories/{s}.json')))+1)]
     with Pool(2) as P:
-        for r in P.imap(go,J):
-            for x in r: print(x)
+        for r in P.imap(go,J,chunksize=2):
+            for x in r: print(x,flush=True)
+    print('끝',len(J))
