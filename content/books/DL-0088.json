@@ -4,7 +4,7 @@
   "subtitle": "",
   "cover": "/uploads/20261225_041454.png",
   "byline": "빤디따라마 쉐따웅꼰 사야도지 법문",
-  "translator": "아야 마나삐까 옮김",
+  "translator": "아야 마나삐까, 수따지와, 욷따라, 이종희 옮김",
   "translator_my": "",
   "teacher": "pandita",
   "co_teachers": [],
@@ -51,21 +51,27 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "610755038-The-Way-to-the-Happiness-of-Peace-Sayadaw-U-Pandita",
       "mode": "file",
       "url": "orig/DL-0088/DL-0088_원서_영어_610755038-The-Way-to-the-Happiness-of-Peace-Sayadaw-U-Pandit.pdf",
-      "name": "610755038-The-Way-to-the-Happiness-of-Peace-Sayadaw-U-Pandita"
+      "site": "",
+      "sources": []
     },
     {
       "lang": "영어",
+      "name": "Effort, Heedfulness & the Yogi",
       "mode": "file",
       "url": "orig/DL-0088/DL-0088_원서_영어_Effort,_Heedfulness_&_the_Yogi.pdf",
-      "name": "Effort, Heedfulness & the Yogi"
+      "site": "",
+      "sources": []
     },
     {
       "lang": "영어",
+      "name": "The Way to the Happiness of Peace",
       "mode": "file",
       "url": "orig/DL-0088/DL-0088_원서_영어_The_Way_to_the_Happiness_of_Peace.pdf",
-      "name": "The Way to the Happiness of Peace"
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
