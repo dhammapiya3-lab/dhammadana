@@ -12,7 +12,11 @@
     "သီးလုံး ဆရာတော်",
     "아신 짠디마",
     "အရှင်စန္ဒိမာ",
-    "Ashin Candimā"
+    "Ashin Candimā",
+    "짠디마",
+    "짠디말랑까라",
+    "စန္ဒိမာ",
+    "Candimā"
   ],
   "mingunjetavan": [
     "밍군 제따운 사야도",
@@ -26,7 +30,10 @@
     "U Nārada",
     "Ashin Nārada",
     "묘흘라 스님",
-    "မြို့လှဘုန်းကြီး"
+    "မြို့လှဘုန်းကြီး",
+    "마웅 따뵤",
+    "မောင်သာဗျော်",
+    "Mingun Jetavan Sayadaw"
   ],
   "aletawyasayadaw": [
     "우 민주따",
@@ -51,7 +58,14 @@
     "မင်းကွန်းတိပိဋကဆရာတော်",
     "ဝိစိတ္တသာရာဘိဝံသ",
     "위찟따사라비왐사",
-    "위찟따사라비왕사"
+    "위찟따사라",
+    "위찟따사라비왕사",
+    "아신 위찟따사라비왕사",
+    "우 위찟따사라비왕사",
+    "ဝိစိတ္တသာရ",
+    "ဦးဝိစိတ္တသာရာဘိဝံသ",
+    "Vicittasārābhivaṃsa",
+    "Mingun Sayadaw"
   ],
   "manusīha": [
     "Manussīha",
@@ -485,7 +499,17 @@
     "짜뚜빠빠따냐나"
   ],
   "mahasisayadaw": [
-    "소바나 존자"
+    "소바나 존자",
+    "소바나",
+    "아신 소바나",
+    "우 소바나",
+    "သောဘန",
+    "ဦးသောဘန",
+    "အရှင်သောဘန",
+    "Sobhana",
+    "U Sobhana",
+    "Mahasi Sayadaw",
+    "မဟာစည်ဆရာတော်"
   ],
   "sudhammatthera": [
     "Sudhamma",
@@ -500,31 +524,73 @@
     "아잔 문",
     "Ajahn Mun",
     "Bhūridatta",
-    "부리닷따"
+    "부리닷따",
+    "부리닷또",
+    "아잔 만 부리닷또",
+    "ภูริทตฺโต",
+    "มั่น ภูริทตฺโต",
+    "หลวงปู่มั่น",
+    "Bhūridatto"
   ],
   "ajahnchah": [
     "Ajahn Chah",
-    "아잔 차 스님"
+    "아잔 차 스님",
+    "수밧도",
+    "아잔 차 수밧도",
+    "수밧다",
+    "ชา สุภทฺโท",
+    "สุภทฺโท",
+    "หลวงพ่อชา",
+    "หลวงปู่ชา",
+    "Subhaddo"
   ],
   "ajahnlee": [
-    "Ajahn Lee"
+    "Ajahn Lee",
+    "담마다로",
+    "아잔 리 담마다로",
+    "담마다라",
+    "찰리 나리웡",
+    "ลี ธมฺมธโร",
+    "ธมฺมธโร",
+    "ท่านพ่อลี",
+    "Dhammadharo",
+    "Dhammadhara"
   ],
   "ajahnsao": [
     "Ajahn Sao",
-    "깐따실로"
+    "깐따실로",
+    "깐따실라",
+    "아잔 사오 깐따실로",
+    "เสาร์ กนฺตสีโล",
+    "กนฺตสีโล",
+    "หลวงปู่เสาร์",
+    "Kantasīlo",
+    "Kantasīla"
   ],
   "ajahnmahabua": [
     "아잔 마하부와",
     "Ajahn Maha Bua",
-    "루앙따 마하부와"
+    "루앙따 마하부와",
+    "냐나삼빤노",
+    "아짠 마하 부와 냐나삼빤노",
+    "냐나삼빤나",
+    "บัว ญาณสมฺปนฺโน",
+    "ญาณสมฺปนฺโน",
+    "หลวงตามหาบัว",
+    "หลวงตาบัว",
+    "Ñāṇasampanno"
   ],
   "dipama": [
     "Dipa Ma",
     "나니 발라 바루아",
-    "빛의 어머니"
+    "빛의 어머니",
+    "Nani Bala Barua",
+    "디빠마"
   ],
   "munindra": [
-    "Munindra"
+    "Munindra",
+    "아나가리까 무닌드라",
+    "Anagarika Munindra"
   ],
   "watnongpahpong": [
     "왓 농 빠퐁",
@@ -742,11 +808,148 @@
   "upacāla": [
     "우빠짤라"
   ],
-  "abhivamsa": [
-    "아비왐사"
+  "ledisayadaw": [
+    "냐나다자",
+    "우 냐나다자",
+    "아신 냐나다자",
+    "ဉာဏဓဇ",
+    "ဦးဉာဏဓဇ",
+    "အရှင်ဉာဏဓဇ",
+    "Ñāṇadhaja",
+    "Ledi Sayadaw",
+    "လယ်တီဆရာတော်",
+    "လယ်တီဆရာတော်ဘုရားကြီး"
   ],
   "mahagandhayonsayadaw": [
     "자나까비왕사",
-    "아신 자나까비왕사"
+    "아신 자나까비왕사",
+    "자나까비왐사",
+    "우 자나까비왕사",
+    "ဇနက",
+    "ဇနကာဘိဝံသ",
+    "အရှင်ဇနကာဘိဝံသ",
+    "Janaka",
+    "Janakābhivaṃsa",
+    "Mahagandhayon Sayadaw",
+    "မဟာဂန္ဓာရုံဆရာတော်"
+  ],
+  "mahagandhayon": [
+    "မဟာဂန္ဓာရုံ",
+    "မဟာဂန္ဓာရုံကျောင်း",
+    "Mahagandhayon",
+    "마하간다라마"
+  ],
+  "mogoksayadaw": [
+    "위말라",
+    "우 위말라",
+    "아신 위말라",
+    "ဝိမလ",
+    "ဦးဝိမလ",
+    "အရှင်ဝိမလ",
+    "U Vimala",
+    "Vimala",
+    "Mogok Sayadaw",
+    "မိုးကုတ်ဆရာတော်"
+  ],
+  "paauksayadaw": [
+    "아찐나",
+    "우 아찐나",
+    "아신 아찐나",
+    "အာစိဏ္ဏ",
+    "ဘဒ္ဒန္တအာစိဏ္ဏ",
+    "ဦးအာစိဏ္ဏ",
+    "U Āciṇṇa",
+    "Āciṇṇa",
+    "Pa-Auk Sayadaw",
+    "Pa-Auk Tawya Sayadaw",
+    "ဖားအောက်တောရဆရာတော်",
+    "ဖားအောက်ဆရာတော်"
+  ],
+  "upanditasayadaw": [
+    "빤디따비왕사",
+    "빤디따비왐사",
+    "아신 빤디따비왕사",
+    "빤디따라마 사야도",
+    "ပဏ္ဍိတ",
+    "ဦးပဏ္ဍိတ",
+    "Paṇḍitābhivaṃsa",
+    "U Pandita",
+    "Sayadaw U Pandita",
+    "ပဏ္ဍိတာရာမဆရာတော်",
+    "ရွှေတောင်ကုန်းဆရာတော်"
+  ],
+  "shweoominsayadaw": [
+    "꼬살라 사야도",
+    "밧단따 꼬살라",
+    "아신 꼬살라",
+    "ကောသလ္လ",
+    "အရှင်ကောသလ္လ",
+    "Kosalla",
+    "Bhaddanta Kosala",
+    "Shwe Oo Min Sayadaw",
+    "ရွှေဥမင်ဆရာတော်"
+  ],
+  "sirisumangala": [
+    "힉까두웨 수망갈라",
+    "수망갈라 스님",
+    "හික්කඩුවේ ශ්‍රී සුමංගල",
+    "සුමංගල",
+    "Hikkaduwe Sri Sumangala",
+    "Hikkaduve Siri Sumangala",
+    "Sumaṅgala"
+  ],
+  "dharmapala": [
+    "시리 데와밋따 담마빨라",
+    "스리 데와밋따 담마빨라",
+    "데와밋따 담마빨라",
+    "데이비드 헤와위따르네",
+    "අනගාරික ධර්මපාල",
+    "සිරි දේවමිත්ත ධම්මපාල",
+    "Anagarika Dharmapala",
+    "Siri Devamitta Dhammapāla",
+    "Sri Devamitta Dhammapala"
+  ],
+  "sātaccakiriyatā": [
+    "아싸따따끼리야",
+    "asatata-kiriya",
+    "사땃짜끼리야따"
+  ],
+  "aṭṭhitakiriyatā": [
+    "아낟티따끼리야",
+    "anaṭṭhita-kiriya",
+    "anaṭṭhitakiriyatā",
+    "앗티따끼리야따"
+  ],
+  "anolīnavuttitā": [
+    "올리나욷띠따",
+    "olīna-vuttitā",
+    "아놀리나웃띠따"
+  ],
+  "anikkhittachandatā": [
+    "최선을 다하려고 노력하는 의도",
+    "앞으로 나아가고자 하는 의지",
+    "anikkhitta-chandatā",
+    "아닉킷따찬다따"
+  ],
+  "anikkhittadhuratā": [
+    "닉킫따두라따",
+    "nikkhitta-dhuratā",
+    "아닉킷따두라따"
+  ],
+  "sampatticakka": [
+    "사륜",
+    "네 가지 바퀴",
+    "cakkasutta",
+    "삼빳띠짝까"
+  ],
+  "abhayadāna": [
+    "무외시",
+    "두려움 없는 보시",
+    "abhaya-dāna",
+    "아바야다나"
+  ],
+  "cittātherī": [
+    "Gitta",
+    "찟따 테리"
   ]
 }
