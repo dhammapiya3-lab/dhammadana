@@ -435,13 +435,12 @@
     "shape": "box",
     "manual": true,
     "fs": 15.5,
-    "wipe": [
-     [
-      237,
-      145,
-      299,
-      163
-     ]
+    "patch": "fix/Vinaya-Stories/patch/39-Second-Council-11-0.jpg",
+    "patch_rect": [
+     224,
+     136,
+     312,
+     172
     ]
    },
    {
@@ -457,13 +456,12 @@
     "shape": "box",
     "manual": true,
     "fs": 15.5,
-    "wipe": [
-     [
-      322,
-      175,
-      384,
-      193
-     ]
+    "patch": "fix/Vinaya-Stories/patch/39-Second-Council-11-1.jpg",
+    "patch_rect": [
+     309,
+     166,
+     397,
+     202
     ]
    },
    {
@@ -479,13 +477,12 @@
     "shape": "box",
     "manual": true,
     "fs": 15.5,
-    "wipe": [
-     [
-      404,
-      206,
-      466,
-      224
-     ]
+    "patch": "fix/Vinaya-Stories/patch/39-Second-Council-11-2.jpg",
+    "patch_rect": [
+     391,
+     197,
+     479,
+     233
     ]
    },
    {
@@ -501,17 +498,13 @@
     "shape": "box",
     "manual": true,
     "fs": 15.5,
-    "wipe": [
-     [
-      485,
-      233,
-      549,
-      253
-     ]
-    ],
-    "wcut": true,
-    "wcore": 60,
-    "wthr": 30
+    "patch": "fix/Vinaya-Stories/patch/39-Second-Council-11-3.jpg",
+    "patch_rect": [
+     473,
+     225,
+     561,
+     261
+    ]
    },
    {
     "rect": [
@@ -526,13 +519,12 @@
     "shape": "box",
     "manual": true,
     "fs": 14.0,
-    "wipe": [
-     [
-      569,
-      210,
-      631,
-      228
-     ]
+    "patch": "fix/Vinaya-Stories/patch/39-Second-Council-11-4.jpg",
+    "patch_rect": [
+     556,
+     201,
+     644,
+     237
     ]
    },
    {
@@ -548,13 +540,12 @@
     "shape": "box",
     "manual": true,
     "fs": 15.5,
-    "wipe": [
-     [
-      650,
-      181,
-      712,
-      199
-     ]
+    "patch": "fix/Vinaya-Stories/patch/39-Second-Council-11-5.jpg",
+    "patch_rect": [
+     637,
+     172,
+     725,
+     208
     ]
    },
    {
@@ -586,9 +577,9 @@
   "boxes": [
    {
     "rect": [
-     180,
-     68,
-     622,
+     187,
+     76,
+     616,
      134
     ],
     "ko": "한 제자의 거룩한 독송이 끝난 뒤 야사가 레와따에게 정식으로 물었습니다.\n그는 웨살리 비구들의 열 가지 부정한 관행을 차례로 내놓으며,\n뿔에 소금을 넣어 두거나 금을 받는 일 같은 것이 허락되는지 물었습니다.",
@@ -596,25 +587,25 @@
     "em": 14,
     "shape": "box",
     "manual": true,
-    "fs": 13.8,
+    "fs": 13.4,
     "wipe": [
      [
-      190.83333333333334,
-      73.08333333333334,
-      613.2500000000001,
-      103.33333333333334
+      193,
+      79,
+      611,
+      97
      ],
      [
-      184.5,
-      94.0,
-      620.0,
-      120.5
+      186,
+      97,
+      618,
+      115
      ],
      [
-      181.66666666666666,
-      111.0,
-      622.0,
-      137.5
+      184,
+      113,
+      620,
+      133
      ]
     ]
    }
