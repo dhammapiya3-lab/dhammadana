@@ -184,7 +184,7 @@ for (const slug of Object.keys(CAT.books).filter(b => PUB.has(b))) {
   <div class="sv-bar"><span class="sv-count">1 / ${n}</span><button class="sv-auto" aria-pressed="false">▶ 자동<span class="lg"> 넘김</span></button><button class="sv-save" aria-pressed="false" title="작은 그림으로 보아 휴대폰 데이터를 아낍니다"><span class="lg">데이터 </span>절약</button><button class="sv-full">⛶ 전체<span class="lg"> 화면</span></button>${TEXTS[key] ? '<button class="sv-say" aria-pressed="false" title="글을 소리 내어 읽어 주고, 다 읽으면 다음 그림으로 넘어갑니다 (전체 화면에서도)">🔊 듣기</button>' : ''}${TEXTS[key] ? '<button class="sv-txt" title="그림 아래에 글을 큰 글씨로 함께 보여 줍니다">글<span class="lg">과 함께 보기</span></button>' : ''}<button class="sv-mark" aria-pressed="false" title="이 그림을 책갈피에 넣어 내 서재에서 모아 봅니다">☆<span class="lg"> 책갈피</span></button><a class="sv-dl" href="#" title="지금 보는 그림을 원본 크기로 내려받습니다" data-name="${esc(fname(`${b.title} - ${ST(s)}`))}">⬇<span class="lg"> 이 그림</span></a></div></div>
   <div class="sv-thumbs">${imgs.map((x, j) => `<button data-i="${j}"><img src="${S.img_base}/${key}/s/${x}.jpg${vq}" alt="${j + 1}쪽" loading="lazy"></button>`).join('')}</div>`
       : B.own ? `<div class="notyet"><p>이 이야기의 그림은 지금 새로 그리고 있습니다. 완성되는 대로 올립니다.</p></div>`
-      : `<div class="notyet"><p>이 이야기의 그림은 아직 우리말로 옮기는 중입니다.</p><p><a class="btn" href="${S.orig_url}${slug}/${s.file}">${U.en_link} ↗</a></p></div>`;
+      : `<div class="notyet"><p>이 이야기의 그림은 아직 우리말로 옮기는 중입니다.</p><p><a class="btn" href="${S.orig_url}${slug}/${encodeURI(s.src || s.file)}">${U.en_link} ↗</a></p></div>`;
     // 아래 이전·다음 이야기 링크는 늘 1쪽부터(#p1) — 전에 보다 만 쪽에서 열려 엉뚱한 중간 그림이 나왔음 (운영자 알림, 2026-12-25). 이어 읽기는 차례·내 서재에서
     put(`${key}/index.html`, layout({ title: `${ST(s)} — ${b.title}`, page: 'story', desc: k.intro || s.intro, body: `<div class="wrap story">
   <nav class="crumb"><a href="/">${U.home}</a> › <a href="/${slug}/">${esc(b.title)}</a></nav>
@@ -195,7 +195,7 @@ for (const slug of Object.keys(CAT.books).filter(b => PUB.has(b))) {
     : `<p class="dl-row story-dl"><span class="muted">이 이야기 내려받기</span><a class="btn" href="${dlUrl(`${key}.pdf`, `${b.title} - ${ST(s)}.pdf`)}">PDF <small>${mb(DL[key].pdf)}</small></a><a class="btn" href="${dlUrl(`${key}.zip`, `${b.title} - ${ST(s)} (그림 파일).zip`)}">그림 파일 ZIP <small>${mb(DL[key].zip)}</small></a></p>`) : ''}
   <div class="prose"${lang === 'en' ? ' lang="en"' : ''}>${k.intro ? paras(k.intro) : (s.intro ? `<p lang="en" class="muted">${esc(s.intro)}</p>` : '')}</div>
   <nav class="pn">${prev ? `<a href="${href(prev)}#p1">← ${esc(ST(prev))}</a>` : '<span></span>'}${next ? `<a href="${href(next)}#p1">${esc(ST(next))} →</a>` : '<span></span>'}</nav>
-  ${B.own ? '' : `<p class="orig"><a href="${S.orig_url}${slug}/${s.file}">${U.en_link} ↗</a></p>`}</div>` }));
+  ${B.own ? '' : `<p class="orig"><a href="${S.orig_url}${slug}/${encodeURI(s.src || s.file)}">${U.en_link} ↗</a></p>`}</div>` }));
     }
   });
 }
