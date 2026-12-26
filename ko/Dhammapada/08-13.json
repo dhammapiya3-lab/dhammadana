@@ -1,0 +1,855 @@
+[
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     90,
+     352,
+     181
+    ],
+    "ko": "겨자씨와 등불",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      29,
+      90,
+      333,
+      181
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     200,
+     352,
+     243
+    ],
+    "ko": "끼사 고따미 이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      29,
+      206,
+      296,
+      243
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     251,
+     368,
+     400
+    ],
+    "ko": "슬픔을 겪고 불가능한 것을 찾아다니다\n마침내 불사를 깨달은 이야기입니다.\n북적이는 사왓티 거리에서\n고요한 포살당에 이르기까지,\n궁극의 진리로 나아간\n한 어머니의 길을 따라갑니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      29,
+      251,
+      349,
+      355
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     512,
+     32,
+     792,
+     70
+    ],
+    "ko": "부자의 숯",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      520,
+      40,
+      787,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     507,
+     72,
+     795,
+     262
+    ],
+    "ko": "사왓티에서 사억의 재산을 가진\n부자가 그 재산이 숯으로 변한 것을\n보았습니다. 슬픔에 몸져누웠던 그는\n벗의 조언대로 가게에 나가 앉았습니다.\n가난한 끼사 고따미가 숯에 손을 대자\n숯은 곧바로 ‘누런 금’으로 되돌아왔고,\n그녀의 공덕을 알아본 부자는\n그녀를 아들과 혼인시키고\n재산을 맡겼습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      520,
+      77,
+      787,
+      198
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     504,
+     22,
+     776,
+     61
+    ],
+    "ko": "기쁨의 덧없음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      520,
+      42,
+      787,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     504,
+     62,
+     776,
+     202
+    ],
+    "ko": "고따미는 아들을 낳아 집안에서\n자리를 굳혔습니다. 그러나 아이는\n막 걸을 나이에 죽었습니다.\n죽음을 본 적이 없던 그녀는\n받아들일 수 없어, 주검을 태우지\n못하게 하고 혼잣말했습니다.\n“내 아들의 약을 찾아야겠다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      525,
+      77,
+      781,
+      181
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     522,
+     19,
+     784,
+     58
+    ],
+    "ko": "약을 찾아서",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      560,
+      40,
+      757,
+      75
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     518,
+     59,
+     787,
+     224
+    ],
+    "ko": "그녀는 죽은 아이를 허리에 안고\n집집마다 다니며 물었습니다.\n“제 아들을 낫게 할 약을 아십니까?”\n이웃들이 대답했습니다. “여인이여,\n죽은 아이의 약을 찾아 집집마다\n다니다니 완전히 정신이 나갔군요.”\n그래도 고칠 사람을 꼭 찾으리라\n믿으며 그녀는 그치지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      530,
+      77,
+      786,
+      197
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     306,
+     100,
+     680,
+     146
+    ],
+    "ko": " ",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     309,
+     94,
+     688,
+     136
+    ],
+    "ko": "현명한 사람의 연민",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     312,
+     144,
+     720,
+     258
+    ],
+    "ko": "한 현명한 사람이 그녀의 모습을 보고 생각했습니다.\n‘죽음을 본 적이 없구나. 내가 도와야겠다.’\n그가 말했습니다.\n“여인이여, 나는 아이를 낫게 할 약을 모릅니다.\n그러나 스승께서는 아십니다. 가서 여쭈어 보십시오.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      307,
+      152,
+      672,
+      256
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     312,
+     270,
+     656,
+     318
+    ],
+    "ko": "희망을 품은 그녀는 약을 여쭈려고\n부처님께 발걸음을 돌렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      306,
+      270,
+      632,
+      293
+     ],
+     [
+      306,
+      290,
+      440,
+      314
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     318,
+     29,
+     592,
+     70
+    ],
+    "ko": "처방",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      314,
+      58,
+      533,
+      103
+     ],
+     [
+      531,
+      69,
+      582,
+      103
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     318,
+     72,
+     704,
+     237
+    ],
+    "ko": "고따미는 스승께 예경하고\n약을 아시는지 여쭈었습니다.\n스승께서 대답하셨습니다. “그렇다, 알고 있다.\n흰 겨자씨를 한 꼬집 가져오너라.”\n그녀가 기꺼이 그러겠다고 하자\n스승께서는 중요한 조건을 덧붙이셨습니다.\n“아들이든 딸이든 그 누구든\n죽은 사람이 없는 집에서 얻어 와야 한다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      314,
+      108,
+      696,
+      187
+     ],
+     [
+      314,
+      185,
+      626,
+      206
+     ],
+     [
+      314,
+      204,
+      462,
+      228
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     98,
+     284,
+     362,
+     430
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "wipe": [
+     [
+      98,
+      285,
+      350,
+      355
+     ],
+     [
+      98,
+      362,
+      242,
+      386
+     ],
+     [
+      98,
+      390,
+      360,
+      429
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     124,
+     285,
+     362,
+     428
+    ],
+    "ko": " ",
+    "cover": [
+     255,
+     255,
+     255
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     102,
+     214,
+     392,
+     251
+    ],
+    "ko": "“산 사람은 적습니다”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      98,
+      221,
+      336,
+      259
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     102,
+     253,
+     395,
+     355
+    ],
+    "ko": "바로 첫 집에서 겨자씨를 내주었습니다.\n그러나 “이 집에서 아들이나 딸이\n죽은 적이 있습니까?” 하고 묻자,\n그들이 대답했습니다.\n“산 사람은 적고 죽은 사람이 많습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     102,
+     360,
+     392,
+     386
+    ],
+    "ko": "그녀는 겨자씨를 돌려주었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     102,
+     390,
+     392,
+     435
+    ],
+    "ko": "집집마다 대답은 같았습니다.\n죽음이 닿지 않은 집안은 없었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     27,
+     85,
+     392,
+     136
+    ],
+    "ko": "누구나 겪는 법칙",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "patch": "fix/Dhammapada/patch/08-13-08.png",
+    "patch_rect": [
+     14,
+     74,
+     430,
+     374
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     147,
+     432,
+     221
+    ],
+    "ko": "저녁 무렵 그녀는 깨달았습니다.\n“내가 버거운 일을 떠맡았구나.\n아이를 잃은 사람은 나만이 아니구나.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     237,
+     416,
+     363
+    ],
+    "ko": "어머니의 사랑으로 여리던 마음은\n무상의 진리로 굳건해졌습니다.\n그녀는 아이를 숲에 내려놓았습니다.\n죽음의 왕이 성난 홍수처럼\n모든 존재를 휩쓸어 감을 이해한 것입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     443,
+     83,
+     760,
+     130
+    ],
+    "ko": "승가에 들다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      437,
+      83,
+      755,
+      130
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     443,
+     163,
+     768,
+     218
+    ],
+    "ko": "그녀는 빈손이지만\n지혜로워져 스승께 돌아왔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      438,
+      168,
+      693,
+      218
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     443,
+     238,
+     768,
+     293
+    ],
+    "ko": "그녀는 법을 듣고\n수다원과에 머물게 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      438,
+      232,
+      754,
+      304
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     443,
+     314,
+     768,
+     397
+    ],
+    "ko": "그녀는 출가를 청하여\n구족계를 받고, 끼사 고따미 장로니로\n알려지게 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      438,
+      322,
+      754,
+      394
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     27,
+     43,
+     448,
+     93
+    ],
+    "ko": "등불 명상",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "patch": "fix/Dhammapada/patch/08-13-10.png",
+    "patch_rect": [
+     14,
+     32,
+     460,
+     410
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     112,
+     400,
+     392
+    ],
+    "ko": "어느 날 그녀는 포살당에 등불을 켜고\n불꽃을 지켜보았습니다.\n“어떤 불꽃은 타오르고\n어떤 불꽃은 꺼지는구나.\n이 세상의 살아 있는 존재들도\n이와 같아서,\n어떤 이는 타오르고\n어떤 이는 꺼진다.\n열반에 이른 이들만이\n더는 보이지 않는다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     27,
+     43,
+     392,
+     90
+    ],
+    "ko": "빛나는 모습",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "patch": "fix/Dhammapada/patch/08-13-11.png",
+    "patch_rect": [
+     14,
+     32,
+     410,
+     406
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     27,
+     104,
+     392,
+     392
+    ],
+    "ko": "스승께서는 향실에 앉으신 채\n당신의 빛나는 모습을 보내셨습니다.\n그리고 그녀에게 말씀하시어\n통찰이 옳음을 확인해 주셨습니다.\n“열반을 보지 못하고\n백 년을 사는 이들의 삶보다,\n한순간을 살더라도\n열반을 보는 이의 삶이\n더 낫다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-13-Kisa-Gotami-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     37,
+     538,
+     86
+    ],
+    "ko": "불사의 게송",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "patch": "fix/Dhammapada/patch/08-13-12.png",
+    "patch_rect": [
+     20,
+     26,
+     556,
+     346
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     109,
+     408,
+     166
+    ],
+    "ko": "부처님께서 이 게송을 읊으셨습니다.\n(법구경 게송 114)",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     216,
+     400,
+     347
+    ],
+    "ko": "불사의 경지를 보지 못하고\n백 년을 산다 해도,\n불사의 경지를 보는 이의\n하루 삶이 더 낫다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 25,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
