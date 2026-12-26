@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""python3 xlsx.py rows.json 결과.xlsx [docs.md] — 시트: 고친 곳 · 검토해볼 부분 · 묶음별 합계 (만든 뒤 recalc). docs.md 는 같은 내용의 Docs 용 표"""
+"""python3 xlsx.py rows.json 결과.xlsx [docs.md] — 시트: 고친 곳 · 검토해볼 부분 · 검토할 부분 (원서와 다름) · 묶음별 합계 (만든 뒤 recalc). docs.md 는 같은 내용의 Docs 용 표"""
 import json, sys
 from openpyxl import Workbook
 from openpyxl.cell.rich_text import CellRichText, TextBlock
@@ -28,9 +28,28 @@ R = [x for c in CATS for x in R if x['cat'] == c]
 CHECK = [
  ('62쪽', ('숙달된 ', '인격의 도야로써', ' 수행자는'), '‘인격을 닦음으로써’라는 뜻이라 문장이 통합니다. 고치지 않고 두었습니다.', '그대로 두기를 추천'),
  ('91쪽', ('또한 ', '적절할 때', ', 스승은 수행자가 성취한 지혜들에 대해'), '‘적절한 때에’라는 뜻이라 문장이 통합니다. 고치지 않고 두었습니다.', '그대로 두기를 추천')]
+# 영어 원서와 뜻이 다른 곳 (운영자 요청 2026-12-26 — 본문은 고치지 않고 따로 구분해 넣음). '*…*' 는 빨간 글자
+CHECK2 = [
+ ('63쪽', '명상 수행은 실제로 선과 악이라는 내부적 힘들 간의 싸움입니다. 대부분의 사람들은 악한 힘에 *관대합니다*.', 'Meditation is actually a battle between the inner forces of good and evil. Most people are *at the mercy of* the evil forces. — 1권 47쪽 (PDF 55쪽)', '명상은 실제로 선과 악이라는 내면의 힘들 사이의 싸움이다. 대부분의 사람들은 악한 힘에 *휘둘린다*.', '악한 힘에 휘둘립니다'),
+ ('77쪽', '2002년 *8월* 15일', '*September* 15, 2002 — 2권 PDF 5쪽', '2002년 *9월* 15일', '2002년 9월 15일'),
+ ('100쪽', '순간 순간 일어나는 모든 대상을 정확하게 주시하고 아는 능력이 곧 *바른 집중*입니다. *바른 집중*이 있다면 불선한 것들(akusala)이 일어날 수 없습니다.', 'The ability to note and know precisely whatever object arises from moment to moment is *Right Mindfulness* (sammā-sati). With *right mindfulness*, unwholesomeness (akusala) cannot arise. — 2권 25쪽 (PDF 30쪽)', '순간순간 일어나는 어떤 대상이든 정확하게 주시하고 아는 능력이 *바른 알아차림*(sammā-sati)이다. *바른 알아차림*이 있으면 불선(akusala)이 일어날 수 없다.', '바른 알아차림입니다. 바른 알아차림이 있다면')]
+H2 = '검토할 부분 — 영어 원서와 뜻이 다른 곳 (3곳, 본문은 아직 그대로)'
+I2 = '한국어판과 영어 원서를 대조하다 찾은 곳입니다. 고친 곳 수에는 들어 있지 않습니다. 원서 1권은 The Way to the Happiness of Peace, 2권은 Effort, Heedfulness & the Yogi 이고, 원서 번역은 AI가 옮긴 글입니다.'
+def sheet2(wb, at):
+    d = wb.create_sheet('검토할 부분 (원서와 다름)', at); d['A1'] = H2; d['A1'].font = T; d['A2'] = I2; d['A3'] = '빨간 글자가 살펴볼 곳입니다. ‘고친다면’은 제안이고, 정하신 내용은 노란 칸에 적으시면 됩니다.'
+    for a in ('A2', 'A3'): d[a].font = F
+    for j, v in enumerate(['번호', '책 쪽', 'PDF 쪽', '지금 글', '영어 원서', '원서 번역', '고친다면 (제안)', '정한 내용'], 1):
+        x = d.cell(5, j, v); x.font = B; x.fill = H; x.alignment = W
+    fn = InlineFont(rFont='Arial', sz=10); rd = InlineFont(rFont='Arial', sz=10, color='FFC00000', b=True)
+    for r, (p, a, e2, t, fix) in enumerate(CHECK2, 6):
+        rich = [CellRichText(*[TextBlock(rd if i % 2 else fn, y) for i, y in enumerate(v.split('*')) if y]) for v in (a, e2, t)]
+        for j, v in enumerate([r - 5, p, f'{int(p[:-1]) + 1}쪽', *rich, fix, None], 1):
+            x = d.cell(r, j, v); x.font = F; x.alignment = W
+        d.cell(r, 8).fill = Y; d.row_dimensions[r].height = 16 + 14 * (len(e2) // 36)
+    for a, w in zip('ABCDEFGH', [6, 9, 9, 42, 44, 42, 26, 24]): d.column_dimensions[a].width = w
 TITLE = '『평화로운 행복으로 가는 길』(DL-0088) 최종 교정 목록'
 N1 = '온라인으로 읽기 본문의 교정 전 글과 지금 글을 견주어 실제로 고친 곳만 모았습니다 (2026-12-26). 쪽은 인쇄된 책 쪽이고 PDF 쪽은 한 쪽 뒤입니다.'
-N2 = '바로 붙은 낱말을 함께 고친 곳은 한 줄로 묶었고, 찾기 쉽게 앞뒤 낱말도 적었습니다. 아직 고치지 않은 곳은 ‘검토해볼 부분’에 있습니다.'
+N2 = '바로 붙은 낱말을 함께 고친 곳은 한 줄로 묶었고, 찾기 쉽게 앞뒤 낱말도 적었습니다. 아직 고치지 않은 곳은 ‘검토해볼 부분’과 ‘검토할 부분 (원서와 다름)’에 있습니다.'
 F = Font(name='Arial', size=10); B = Font(name='Arial', size=10, bold=True); T = Font(name='Arial', size=13, bold=True)
 H = PatternFill('solid', start_color='E8EEF7'); Y = PatternFill('solid', start_color='FFF6DC'); W = Alignment(vertical='top', wrap_text=True)
 wb = Workbook(); ws = wb.active; ws.title = '고친 곳'
@@ -55,6 +74,7 @@ for k, (p, (a, m, z), why, fix) in enumerate(CHECK, 1):
     c.cell(r, 4).value = CellRichText(TextBlock(fn, a), TextBlock(rd, m), TextBlock(fn, z)); c.cell(r, 7).fill = Y
     c.row_dimensions[r].height = 32
 for a, w in zip('ABCDEFG', [6, 9, 9, 48, 52, 24, 26]): c.column_dimensions[a].width = w
+sheet2(wb, 2)
 s = wb.create_sheet('묶음별 합계'); s['A1'] = '묶음별 고친 곳 수'; s['A1'].font = T; s.append(['묶음', '고친 곳 수'])
 for x in s[2]: x.font = B; x.fill = H
 for k, n in enumerate(CATS, 3): s.append([n, f"=COUNTIF('고친 곳'!$B$6:$B${last},A{k})"])
@@ -72,5 +92,7 @@ if len(sys.argv) > 3:
         o.append('')
     o += ['## 검토해볼 부분 (본문은 아직 그대로)', '', '| 번호 | 책 쪽 | 지금 글 | 살펴볼 점 | 고친다면 (제안) |', '|---|---|---|---|---|']
     o += [f"| {i} | {p} | {a}**{m}**{z} | {w} | {f} |" for i, (p, (a, m, z), w, f) in enumerate(CHECK, 1)]
+    o += ['', '## ' + H2, '', I2, '', '| 번호 | 책 쪽 | 지금 글 | 영어 원서 | 원서 번역 | 고친다면 (제안) |', '|---|---|---|---|---|---|']
+    o += [f"| {i} | {' | '.join(x).replace('*', '**')} |" for i, x in enumerate(CHECK2, 1)]
     open(sys.argv[3], 'w').write('\n'.join(o) + '\n')
 from collections import Counter; print(len(R), Counter(x['cat'] for x in R))
