@@ -1,0 +1,744 @@
+[
+ {
+  "img": "images/07-The-Final-Cure-Meditation-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      64,
+      60,
+      284,
+      113
+     ],
+     [
+      64,
+      116,
+      284,
+      184
+     ]
+    ],
+    "rect": [
+     64,
+     60,
+     284,
+     184
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     54,
+     48,
+     312,
+     112
+    ],
+    "ko": "갓 비구가 된 반떼는 열의를 보이고\n싶어, 이레 동안 이어지는 독송\n의식에서 차례를 잇달아 맡았습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     54,
+     113,
+     312,
+     177
+    ],
+    "ko": "요란한 사원 북소리에 묻히지 않으려고\n벗과 함께 목청껏 외쳤습니다.\n며칠 동안 잠도 자지 않았습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      526,
+      110,
+      726,
+      242
+     ],
+     [
+      526,
+      254,
+      718,
+      314
+     ]
+    ],
+    "rect": [
+     526,
+     110,
+     726,
+     314
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     84,
+     782,
+     277
+    ],
+    "ko": "이레가 끝날 무렵, 반떼는\n몸이 완전히 무너졌습니다.\n사진 같던 기억력은 깡그리\n사라졌습니다. 싱할라어,\n산스끄리뜨어, 타밀어,\n영어 글자를 더는 알아볼 수\n없었습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     277,
+     782,
+     338
+    ],
+    "ko": "교과서를 펼쳐도 한 글자도\n알 수 없었습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      526,
+      110,
+      736,
+      260
+     ],
+     [
+      526,
+      272,
+      684,
+      314
+     ]
+    ],
+    "rect": [
+     526,
+     110,
+     736,
+     314
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     79,
+     782,
+     272
+    ],
+    "ko": "시험에 떨어져 학교를\n떠나게 된 반떼는 나을\n길을 찾아 자기 사원으로\n돌아왔습니다. 아침마다\n스승이 풀로 만든 전통 약\n반죽을 이마에 정성껏 발라\n주었습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     522,
+     272,
+     782,
+     333
+    ],
+    "ko": "한 달이 지났지만 기억은\n돌아오지 않았습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      530,
+      108,
+      750,
+      320
+     ]
+    ],
+    "rect": [
+     530,
+     108,
+     750,
+     320
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     524,
+     94,
+     748,
+     214
+    ],
+    "ko": "한 낱말을 읽기도 힘겨웠던\n반떼는 머리 가죽 밑으로\n벌레가 기어다니는 것만\n같았습니다. 그 고통에\n절망했습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     524,
+     215,
+     748,
+     335
+    ],
+    "ko": "괴로움을 끝내고 싶은\n마음에, 독이 있는 물건을\n남몰래 모아 상자에 감추기\n시작했습니다. 다행히 벗들이\n상자를 찾아내 버렸습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      442,
+      22,
+      768,
+      76
+     ],
+     [
+      442,
+      88,
+      760,
+      142
+     ]
+    ],
+    "rect": [
+     442,
+     22,
+     768,
+     142
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     438,
+     10,
+     786,
+     77
+    ],
+    "ko": "간절히 낫고 싶었던 반떼는 아유르베다 의사를\n찾아갔습니다. 돈이 없었지만, 친절한 의사는\n값비싼 약 기름을 거저 주었습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     438,
+     78,
+     786,
+     145
+    ],
+    "ko": "반떼는 의사가 일러 준 대로 기름을 머리에 바르고,\n냄새를 들이마시고, 몇 방울 마셨습니다.\n코는 시원하게 뚫렸지만 기억력은 그대로였습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      436,
+      46,
+      752,
+      188
+     ]
+    ],
+    "rect": [
+     436,
+     46,
+     752,
+     188
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     35,
+     766,
+     218
+    ],
+    "ko": "반떼에게 나쁜 귀신이 씌었다고\n믿은 부모님은 집으로 퇴마사를\n불렀습니다. 남자는 반떼의 머리\n위로 레몬과 가위를 들었습니다.\n지어낸 듯 낯선 말로 주문을 외우며\n레몬을 자르자, 즙이 반떼에게 뚝뚝\n떨어졌습니다.",
+    "align": "left",
+    "em": 19.0,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      466,
+      42,
+      750,
+      142
+     ]
+    ],
+    "rect": [
+     466,
+     42,
+     750,
+     142
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     458,
+     25,
+     768,
+     170
+    ],
+    "ko": "두 번째 퇴마사는 많은 무리를 이끌고\n왔습니다. 그들은 밤에 반떼를 작은\n헛간으로 데려가 진흙상 앞에 앉혔습니다.\n구장을 씹으며 알아들을 수 없는 소리를\n뒤섞어 외우고, 타오르는 횃불에 향을\n뿌렸습니다. 새벽이 되자 진흙상의 머리에\n못을 박았습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      472,
+      110,
+      764,
+      296
+     ],
+     [
+      480,
+      298,
+      714,
+      354
+     ]
+    ],
+    "rect": [
+     472,
+     110,
+     764,
+     354
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     476,
+     78,
+     776,
+     297
+    ],
+    "ko": "퇴마 의식도 소용이 없자, 스승은\n마지막 방법을 써 보았습니다.\n실론에 전해 오는 부적을\n반떼의 목에 걸어 준 것입니다.\n「라따나 숫따(보배경)」의\n게송을 새겨 돌돌 만 구리\n대롱으로, 나쁜 귀신을 막아\n준다고 했습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     476,
+     298,
+     776,
+     358
+    ],
+    "ko": "다른 치료와 마찬가지로 아무\n효과가 없었습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      36,
+      92,
+      272,
+      138
+     ],
+     [
+      36,
+      150,
+      228,
+      194
+     ],
+     [
+      36,
+      206,
+      236,
+      252
+     ],
+     [
+      36,
+      262,
+      244,
+      352
+     ]
+    ],
+    "rect": [
+     36,
+     92,
+     272,
+     352
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     59,
+     274,
+     147
+    ],
+    "ko": "더는 어찌할 수 없게 된\n반떼는 명상을 해 보기로\n했습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     147,
+     274,
+     208
+    ],
+    "ko": "벗들에게 말하자 웃음을\n터뜨렸습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     209,
+     274,
+     296
+    ],
+    "ko": "그 시절에는 실제로\n명상하는 스님이 아주\n드물었습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     296,
+     274,
+     384
+    ],
+    "ko": "벗들은 어리석다며,\n명상은 노인들이나 하는\n수행이라고 우겼습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      120,
+      292,
+      164
+     ],
+     [
+      50,
+      174,
+      288,
+      236
+     ],
+     [
+      50,
+      254,
+      294,
+      336
+     ]
+    ],
+    "rect": [
+     50,
+     120,
+     294,
+     336
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     96,
+     334,
+     183
+    ],
+    "ko": "반떼는 비웃음을 아랑곳하지\n않고 남몰래 명상을\n시작했습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     184,
+     334,
+     271
+    ],
+    "ko": "불당의 어두운 구석에서 틈틈이\n홀로 앉아 마음을 가라앉히려고\n애썼습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     272,
+     334,
+     359
+    ],
+    "ko": "벗들과 사원의 이름을 떠올린\n다음, 고요히 흐르는 숨과 몸의\n느낌을 그저 지켜보았습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/07-The-Final-Cure-Meditation-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      120,
+      284,
+      164
+     ],
+     [
+      50,
+      174,
+      292,
+      238
+     ],
+     [
+      50,
+      254,
+      304,
+      334
+     ]
+    ],
+    "rect": [
+     50,
+     120,
+     304,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     75,
+     312,
+     158
+    ],
+    "ko": "지켜보는 수행은 차츰\n마음에 깊은 평온을\n가져다주었습니다.",
+    "align": "left",
+    "em": 19.0,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     158,
+     312,
+     241
+    ],
+    "ko": "두어 달 꾸준히 닦자,\n책 속의 글자와 숫자가 다시\n또렷해졌습니다.",
+    "align": "left",
+    "em": 19.0,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     241,
+     312,
+     374
+    ],
+    "ko": "마침내 그는 읽고 기억할 수\n있었습니다. 온갖 기름과\n주문과 부적이 해내지 못한\n치유를 명상이 가져다준\n것입니다.",
+    "align": "left",
+    "em": 19.0,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
