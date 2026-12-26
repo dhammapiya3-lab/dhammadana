@@ -540,6 +540,22 @@
     try { V.data = await (await fetch('/t/' + sv.dataset.key + '.json')).json(); V.key = sv.dataset.key; return true; } catch (e) { V.data = null; return false; }
   };
   const vEn = () => /-en$/.test(sv.dataset.key || '');
+  // 소리 없이 끝난 문장 알아채기 (2026-12-26 — 외국 이용자 의견: 파이어폭스·Helium 에서 문장만 빠르게 지나가고 소리가 없음)
+  // 목소리가 없는 브라우저는 읽지 않고 곧바로 '끝'이나 오류를 보냄 → 두 번 이어지면 멈추고 까닭을 알림. 사람이 들을 수 없는 빠르기(한 글자 0.018초 아래)만 소리 없음으로 봄
+  const hush = { n: 0, t: 0 };
+  const hushed = (u, bad) => {
+    const n = (u.text.match(/[\p{L}\p{N}]/gu) || []).length;
+    if (bad || (n >= 5 && performance.now() - hush.t < n * 18 / Math.max(1, u.rate))) hush.n++; else if (n >= 5) hush.n = 0;
+    if (hush.n < 2) return false; hush.n = 0; return true;
+  };
+  const noSound = en => {
+    document.querySelector('.sv-nosound')?.remove();
+    const has = speechSynthesis.getVoices().some(v => (en ? /^en/i : /^ko/i).test(v.lang)), d = document.createElement('div'); d.className = 'sv-nosound'; d.setAttribute('role', 'alert');
+    const ko = '<p lang="ko"><b>소리가 나지 않아 듣기를 멈췄습니다.</b><br>' + (has ? '인터넷 연결을 확인하시거나, 듣기 설정에서 다른 목소리로 바꿔 보세요.' : `이 브라우저나 기기에 ${en ? '영어' : '한국어'} 목소리가 없는 것 같습니다. 컴퓨터에서는 크롬이나 엣지로 열어 보세요. 또는 기기 설정에서 ${en ? '영어' : '한국어'} 음성을 설치하고 브라우저를 다시 켜 주세요.`) + '</p>';
+    const eng = '<p lang="en"><b>Reading stopped because no sound was produced.</b><br>' + (has ? 'Check your internet connection, or choose another voice in the listening settings.' : `This browser or device does not seem to have ${en ? 'an English' : 'a Korean'} voice. Please try Chrome or Edge, or install ${en ? 'an English' : 'a Korean'} voice in your system settings and restart the browser.`) + '</p>';
+    d.innerHTML = (en ? eng + ko : ko + eng) + '<button type="button">닫기 <span lang="en">Close</span></button>';
+    (document.fullscreenElement || document.body).append(d); d.querySelector('button').onclick = () => d.remove();
+  };
   const vPage = i => {
     if (!V.on) return;
     clearTimeout(V.t); try { speechSynthesis.cancel(); } catch (e) {}
@@ -570,8 +586,9 @@
     u.rate = o.rate; u.pitch = o.pitch; u.volume = o.vol;
     if (vEn()) { u.lang = 'en-US'; const ev = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang)); const v = ev.find(v => /google|natural|neural|online/i.test(v.name)) || ev[0]; if (v) u.voice = v; }
     else { u.lang = 'ko-KR'; const v = koVoice(); if (v) u.voice = v; }
-    u.onend = () => vNext(i);
-    u.onerror = e => { if (e.error !== 'interrupted' && e.error !== 'canceled') vNext(i); };
+    const done = bad => { if (!V.on || V.i !== i) return; if (hushed(u, bad)) { vStop(); noSound(vEn()); } else vNext(i); };
+    u.onend = () => done(); u.onerror = e => { if (e.error !== 'interrupted' && e.error !== 'canceled') done(true); };
+    hush.t = performance.now();
     speechSynthesis.speak(u);
   };
   if (sayBtn) sayBtn.onclick = async () => {
@@ -709,8 +726,9 @@ const PALI = (() => {
     if (!T.q.length) { setTimeout(() => T.on && sayPage(T.i + 1), topt().gap * 1000); return; }
     const u = new SpeechSynthesisUtterance(T.q.shift());
     const o = topt(); u.lang = 'ko-KR'; u.rate = o.rate; u.pitch = o.pitch; u.volume = o.vol; const v = koVoice(); if (v) u.voice = v;
-    u.onend = () => sayNext();
-    u.onerror = e => { if (e.error !== 'interrupted' && e.error !== 'canceled') sayNext(); };
+    const done = bad => { if (!T.on) return; if (hushed(u, bad)) { sayStop(); noSound(false); } else sayNext(); };
+    u.onend = () => done(); u.onerror = e => { if (e.error !== 'interrupted' && e.error !== 'canceled') done(true); };
+    hush.t = performance.now();
     speechSynthesis.speak(u);
   };
   const sayStart = i => {
@@ -802,7 +820,9 @@ const PALI = (() => {
         if (!('speechSynthesis' in window)) return tmsg('이 브라우저에서는 듣기를 쓸 수 없습니다.');
         const was = T.on; if (was) sayStop();
         speechSynthesis.cancel(); const o = topt(), u = new SpeechSynthesisUtterance('안녕하세요. 붓다담마 그림책을 읽어 드리겠습니다.');
-        u.lang = 'ko-KR'; u.rate = o.rate; u.pitch = o.pitch; u.volume = o.vol; const v = koVoice(); if (v) u.voice = v; speechSynthesis.speak(u);
+        u.lang = 'ko-KR'; u.rate = o.rate; u.pitch = o.pitch; u.volume = o.vol; const v = koVoice(); if (v) u.voice = v;
+        const t0 = performance.now(); u.onend = () => { if (performance.now() - t0 < 300) noSound(false); }; u.onerror = e => { if (e.error !== 'interrupted' && e.error !== 'canceled') noSound(false); };
+        speechSynthesis.speak(u);
       };
       panel.querySelector('.sp-reset').onclick = () => { tset({ ...TDEF }); drawPanel(); };
       panel.querySelector('.sp-close').onclick = () => setBtn.onclick();

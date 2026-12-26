@@ -224,6 +224,7 @@ body.sb-text .sv, body.sb-text .sv-thumbs{display:none}
 
 /* 그림 책갈피 (운영자 요청, 2026-11-21) */
 .sv-bar .sv-mark[aria-pressed="true"]{background:#d9a21b;border-color:#d9a21b;color:#1f1b18}
+.sv-nosound{position:fixed;left:12px;right:12px;bottom:24px;z-index:1000;max-width:560px;margin:0 auto;padding:16px;border-radius:14px;border:1px solid #e3d3b8;background:#fff8ec;color:#3a2a1c;font-size:16px;line-height:1.6;box-shadow:0 10px 30px rgba(0,0,0,.25)}.sv-nosound p{margin:0 0 10px}.sv-nosound button{min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid #8a5a35;background:#fff;color:#3a2a1c;font:inherit;cursor:pointer}
 .sv-toast{position:absolute;left:50%;bottom:64px;transform:translateX(-50%);background:#1f1b18e6;color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;z-index:9;pointer-events:none}
 #marksWrap{margin-top:34px}#marksWrap h2{font-size:20px;margin:0 0 4px}
 .mk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:12px}
