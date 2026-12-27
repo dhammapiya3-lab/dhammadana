@@ -1,0 +1,547 @@
+[
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      77,
+      366,
+      725,
+      435
+     ]
+    ],
+    "rect": [
+     77,
+     366,
+     725,
+     435
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     70,
+     362,
+     736,
+     433
+    ],
+    "ko": "1996년 3월, 구나라따나 존자는 노르웨이와 스웨덴, 프랑스에서 가르치는 동안 북아메리카의\n수석 상가나야까 자리를 맡아 달라는 전화를 거듭 받습니다. 캘리포니아에 사는 더 연로한\n스님이 자신보다 그 영예에 어울린다고 여긴 그는, 그때마다 정중하지만 단호하게 사양합니다.",
+    "align": "center",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      96,
+      372,
+      708,
+      435
+     ]
+    ],
+    "rect": [
+     96,
+     372,
+     708,
+     435
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     361,
+     742,
+     438
+    ],
+    "ko": "바와나 협회의 고요한 숲으로 돌아온 그에게, 한 방문 스님이 스리랑카 위원회의 편지를\n직접 건넵니다. 자리를 받아들이면 친척과 벗들이 크게 기뻐하리라는 것을 깨닫고,\n그는 마침내 뜻을 굽힙니다. 스리랑카에는 증서를 받으러 단 하루만 들를 생각입니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      120,
+      372,
+      681,
+      436
+     ]
+    ],
+    "rect": [
+     120,
+     372,
+     681,
+     436
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     361,
+     742,
+     438
+    ],
+    "ko": "시얌 종파의 본부가 있는 캔디에 도착하며, 그는 짧고 조용한 방문이 되리라 여깁니다.\n그런데 승합차에서 내린 그는 깜짝 놀랍니다. 친척과 옛 벗 2백 명이 그를 맞으려고\n기다리고 있습니다. 40년 동안 보지 못한 얼굴들입니다.",
+    "align": "center",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      79,
+      342,
+      729,
+      417
+     ]
+    ],
+    "rect": [
+     79,
+     342,
+     729,
+     417
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     72,
+     336,
+     738,
+     421
+    ],
+    "ko": "여동생 시따가 마련한 성대한 점심 공양이 끝나자, 뜻밖에도 빠하무네\n사원에서 그를 부릅니다. 고요하고 그늘진 방 안에서 그는 따뜻한 차 한 잔을\n대접받고, 곧 있을 의식에 입을 새 주황색 가사 한 벌을 받습니다.",
+    "align": "center",
+    "em": 19.5,
+    "fs": 20.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      75,
+      342,
+      727,
+      440
+     ]
+    ],
+    "rect": [
+     75,
+     342,
+     727,
+     440
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     62,
+     348,
+     744,
+     425
+    ],
+    "ko": "밖으로 나오니 4백 미터나 되는 웅장한 행렬이 기다리고 있습니다. 그는 맨 앞으로\n안내받아 커다란 환영 현수막 뒤에서 걷습니다. 전통 춤꾼과 북 치는 이들, 소라고둥을\n부는 악사들, 환호하는 아이들, 정부 관리들이 그 뒤를 따라 말왓따 사원으로 향합니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     298,
+     225,
+     373,
+     251
+    ],
+    "ko": "반떼 지",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      87,
+      342,
+      730,
+      440
+     ]
+    ],
+    "rect": [
+     87,
+     342,
+     730,
+     440
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     347,
+     742,
+     426
+    ],
+    "ko": "사람들로 가득한 시마(결계) 안, 찌는 듯한 공기에 꽃향기와 짙은 향 연기가 무겁게\n배어 있습니다. 더위에 땀을 뻘뻘 흘리며, 반떼는 바닥에 무릎을 꿇고 종단의 가장\n높은 스님께 공양 쟁반을 올립니다. 그 스님은 불상 옆 방석에 앉아 있습니다.",
+    "align": "center",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      93,
+      342,
+      709,
+      441
+     ]
+    ],
+    "rect": [
+     93,
+     342,
+     709,
+     441
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     84,
+     337,
+     716,
+     436
+    ],
+    "ko": "그는 여든여덟 살의 스승 빠라와헤라 빤냐난다 존자에게 다가갑니다.\n스승들 가운데 아직 살아 계셔서 이 자리에 오신 분은 이분뿐입니다.\n쟁반을 내밀며 절하던 반떼는 노스승의 눈에 눈물이 차오르는 것을 봅니다.\n그의 눈에도 금세 눈물이 고입니다.",
+    "align": "center",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      79,
+      391,
+      722,
+      435
+     ]
+    ],
+    "rect": [
+     79,
+     391,
+     722,
+     435
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     48,
+     386,
+     752,
+     435
+    ],
+    "ko": "의식이 끝나고 증서가 싱할라어와 영어로 낭독된 뒤, 그는 차를 타고 불치사로 갑니다. 고요한 신심의\n시간, 그는 부처님의 사리를 친견하고 싱그럽고 향기로운 꽃을 수북이 담은 은쟁반을 올립니다.",
+    "align": "center",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      85,
+      342,
+      717,
+      441
+     ]
+    ],
+    "rect": [
+     85,
+     342,
+     717,
+     441
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     76,
+     346,
+     722,
+     427
+    ],
+    "ko": "환영회가 며칠이나 이어지는 가운데, 그는 처음 출가한 말란데니야의 사원을\n찾습니다. 행렬 속에서 어릴 적의 늙은 학교 선생님이 움직이는 차 옆을 끝까지\n함께 걷습니다. 문틀을 붙잡고, 열린 창문 너머로 그에게 말을 건넵니다.",
+    "align": "center",
+    "em": 18.75,
+    "fs": 19.7,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Bhante-G/patch/27-09.png",
+    "patch_rect": [
+     716,
+     420,
+     800,
+     450
+    ],
+    "rect": [
+     716,
+     420,
+     800,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "patch_edge": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      59,
+      46,
+      420,
+      186
+     ]
+    ],
+    "rect": [
+     59,
+     46,
+     420,
+     186
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     52,
+     35,
+     424,
+     184
+    ],
+    "ko": "캔디 근처의 한 사원에서 그는 밤새 말없이\n앉아 있습니다. 스님 열두 명이 오직 그를\n축원하려고 숫따를 독송합니다. 바로 그\n숫따들을 평생 독송하며 다른 이들을 축원해\n온 그에게, 그저 앉아 축원을 받는 일은\n낯설고도 절로 겸손해지는 경험입니다.",
+    "align": "left",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      88,
+      342,
+      713,
+      441
+     ]
+    ],
+    "rect": [
+     88,
+     342,
+     713,
+     441
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     76,
+     345,
+     724,
+     428
+    ],
+    "ko": "마지막 환영회는 어린 시절을 보낸 헤네폴라 마을에서 열립니다. 사원의 법당\n안, 여든세 살 노인이 사람들 앞에 섭니다. 그는 목멘 소리로, 손으로 빚은\n투박한 벽돌을 가리키며 75년 전 이 법당을 어떻게 지었는지 들려줍니다.",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/27-Chief-Sangha-Nayaka-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      103,
+      342,
+      699,
+      441
+     ]
+    ],
+    "rect": [
+     103,
+     342,
+     699,
+     441
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     86,
+     347,
+     724,
+     426
+    ],
+    "ko": "노인은 이 법당을 지은 사람이 바로 반떼의 아버지였음을 마을 사람들에게\n일깨웁니다. 그 말을 들은 수석 상가나야까는 무겁고 오랜 전통의 굳셈을 보이려\n애쓰지만, 눈앞이 흐려집니다. 그도 결국, 고향에 돌아온 한 아들일 뿐입니다.",
+    "align": "center",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
