@@ -25,6 +25,7 @@ from left_dec import LN
 for i,(g,pp,a,b,why) in LN:
     n='앞 '+pp[1:] if pp[0]=='앞' else pp
     R.append(('오타·맞춤법' if i<=26 else '어색한 글·부호',n+'쪽',str(pg(pp)),cl(a),cl(b),why,W+f'ask2/{i:03d}.png',pg(pp)))
+R.append(('원서와 뜻이 다른 곳','앞 10쪽','11','땅과 먼지 층 사이에 갇혀 있는 연기가','땅과 먼지 층 사이에 갇혀 있는 열기가','영어 원서 viii쪽 (PDF 7쪽)은 “With the heat trapped between the ground and the layer of dust above”로 ‘열기(heat)’임. 바로 다음 문장도 ‘이 열기는’으로 받음. 미얀마어 원서에는 이 서문이 없음',W+'ask2/h1.png',11))
 R.sort(key=lambda r:r[-1]); R=[r[:-1] for r in R]
 wb=openpyxl.Workbook(); w=wb.active; w.title='고친 곳'
 w.append(['번호','구분','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','인쇄본 그림'])
