@@ -12,6 +12,7 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export function textbookPages({ layout, T, UI, esc, MYD, src = 'content/my-textbook.json' }) {
   let ANS = {}; try { ANS = JSON.parse(fs.readFileSync(path.join(root, 'content/my-textbook-answers.json'), 'utf8')); } catch (e) {}
+  const EN = /^content\/en-/.test(src);
   const f = path.join(root, src);
   if (!fs.existsSync(f)) return {};
   const D = JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -65,7 +66,8 @@ export function textbookPages({ layout, T, UI, esc, MYD, src = 'content/my-textb
     const parseOpts = t => { const o = []; let m; t = t.trim(); while (t && (m = t.match(optRe))) { o.push(`${m[1]}) ${m[2]}`); t = t.slice(m[0].length).trim(); } return t ? null : o; };
     const start = () => { if (!run) { ex++; idx = 0; grp = `${ci}-s${n}-${ex}`; G = { book: bk.slug, title: bk.title_ko || bk.title || bk.slug, ch: ci, sec: h2t, instr, media, grp, items: [] }; CHOICES.push(G); } run = true; };
     const grpHtml = (no, opts, cls, q, dq) => {
-      start(); const i = idx++, a = (ANSB[grp] || [])[i] || '';
+      start(); const i = idx++; let a = (ANSB[grp] || [])[i] || '';
+      if (EN && /[\u1000-\u109f]/.test(a)) a = a.split('|').map(v => { const m = v.match(/^(\d+\)|[a-e]\.|[①-④])/); return m && opts.find(o => o.startsWith(m[1])) || v; }).join('|'), ANSB[grp][i] = a; // 영어 교재: 미얀마어 보기로 적힌 정답을 같은 번호의 영어 보기로
       G.items.push({ i, no, q: q || dq || '', opts });
       return `<div class="tb-ch${cls ? ' ' + cls : ''}" role="radiogroup" aria-label="${esc(no)}" data-grp="${grp}" data-i="${i}"${a ? ` data-ans="${esc(a)}"` : ''}>${cls === 'tb-ch-v' || cls === 'tb-ch-pos' ? '' : `<span class="m">${esc(no)}</span>`}${q ? `<span class="q" lang="ko">${inl(q)}</span><span class="tb-opts">` : ''}${opts.map(o => `<button type="button" class="tb-opt" role="radio" aria-checked="false"${/[가-힣]/.test(o) ? ' lang="ko"' : ''}>${inl(o)}</button>`).join('')}${q ? '</span>' : ''}</div>`;
     };
@@ -80,7 +82,7 @@ export function textbookPages({ layout, T, UI, esc, MYD, src = 'content/my-textb
       // 맞아요 / 틀려요
       if ((m = t.match(/^(\d+)\. (.+?) — 맞아요 \/ 틀려요$/))) { at.set(bi, grpHtml(m[1] + '.', ['맞아요', '틀려요'], 'tb-tf', m[2])); continue; }
       // 듣고 동그라미(0과)·종류가 다른 낱말: '1) 이 / 아', '1) 자다 많다 없다 크다'
-      if (/Listen and circle/.test(h2t) && /^\d+\) [가-힣]+( \/ | )[가-힣]+( [가-힣]+)*$/.test(t) || /စကားလုံးကို ဝိုင်း/.test(instr) && /^\d+\) \S/.test(t) && /[가-힣]/.test(t) && !/[_(]/.test(t)) {
+      if (/Listen and circle/.test(h2t) && /^\d+\) [가-힣]+( \/ | )[가-힣]+( [가-힣]+)*$/.test(t) || /စကားလုံးကို ဝိုင်း|Circle the word that/.test(instr) && /^\d+\) \S/.test(t) && /[가-힣]/.test(t) && !/[_(]/.test(t)) {
         m = t.match(/^(\d+)\) (.+)$/);
         at.set(bi, grpHtml(m[1] + ')', m[2].split(/ \/ /.test(m[2]) ? ' / ' : ' ')));
         continue;
@@ -187,7 +189,7 @@ export function textbookPages({ layout, T, UI, esc, MYD, src = 'content/my-textb
             if (wi < 0 && fill(r, ri, ci) || wi < 0 && ri > 0 && ci === 0 && !r.some(S) && d[0].some(S)) {
               const h = S(d[0][ci]);
               const an = ri > 0 && ci > 0 ? ansOf(ri, ci) : '';
-              return h.length <= 6 ? `<td class="tb-trc sm"><div class="tb-tr" data-g=""${an ? ` data-ans="${an}"` : ''}></div></td>` : `<td><input type="text" class="tb-blank tb-blank-c" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></td>`;
+              return h.length <= 6 && !(EN && h === 'Answer') ? `<td class="tb-trc sm"><div class="tb-tr" data-g=""${an ? ` data-ans="${an}"` : ''}></div></td>` : `<td><input type="text" class="tb-blank tb-blank-c" autocomplete="off" autocapitalize="off" spellcheck="false" lang="ko"></td>`;
             }
             return `<td>${inl(x)}</td>`;
           };
@@ -211,6 +213,7 @@ export function textbookPages({ layout, T, UI, esc, MYD, src = 'content/my-textb
 <dt>${T('tb_src')}</dt><dd><a href="${esc(bk.source)}" rel="noopener">${esc(bk.source)} ↗</a></dd></dl>
 <p class="muted small">${T('tb_changed')}</p></section>`;
     chs.forEach((c, ci) => {
+      if (EN) { const L = CHOICES.length; choiceMap(c.blocks, ci, bk); CHOICES.length = L; } // 영어 보기로 정답을 먼저 바꿔 둠
       const nav = `<nav class="chnav" aria-label="${T('tb_toc')}">${ci > 0 ? `<a href="/my/textbook/${bk.slug}/${ci - 1}/" rel="prev">‹ ${T('prev_lesson')}</a>` : '<span></span>'}<a href="/my/textbook/#${bk.slug}">${T('tb_toc')}</a>${ci < chs.length - 1 ? `<a href="/my/textbook/${bk.slug}/${ci + 1}/" rel="next">${T('next_lesson')} ›</a>` : '<span></span>'}</nav>`;
       const opts = chs.map((x, i) => `<option value="/my/textbook/${bk.slug}/${i}/"${i === ci ? ' selected' : ''}>${esc(x.title.replace(/\*\*/g, ''))}</option>`).join('');
       const pv = ci > 0 ? `<a class="tb-step" href="/my/textbook/${bk.slug}/${ci - 1}/" rel="prev" aria-label="${T('prev_lesson')}">‹</a>` : '<span class="tb-step off" aria-hidden="true">‹</span>';
@@ -220,7 +223,7 @@ export function textbookPages({ layout, T, UI, esc, MYD, src = 'content/my-textb
 <p class="lec-crumb"><a href="/my/textbook/">${T('ko_textbook')}</a> › <a href="/my/textbook/#${bk.slug}" lang="${bk.lang_title || 'en'}">${esc(bk.title)}</a></p>
 ${sel}
 <h1 class="tb-h">${inl(c.title)}</h1>
-<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}" data-wm-lab="${esc(UI.tb_wm.my)}" data-wm-mix="${esc(UI.tb_wm_mix.my)}" data-wm-pen="${esc(UI.tb_wm_pen.my)}" data-wm-key="${esc(UI.tb_wm_key.my)}" data-qwm="${esc(UI.tb_qwm.my)}" data-qwm-pen="${esc(UI.tb_qwm_pen.my)}" data-qwm-key="${esc(UI.tb_qwm_key.my)}" data-ck="${esc(UI.tb_check.my)}" data-ck-hide="${esc(UI.tb_check_hide.my)}" data-ck-ans="${esc(UI.tb_check_ans.my)}" data-ck-score="${esc(UI.tb_check_score.my)}" data-ck-pen="${esc(UI.tb_check_pen.my)}"${ANS[bk.slug] ? ` data-ans="${esc(JSON.stringify({ ...ANS[bk.slug], _blanks: undefined }))}"` : ''} data-ck-ex="${esc(UI.tb_check_ex.my)}" data-ck-none="${esc(UI.tb_check_none.my)}">
+<article class="tb-body" data-tr-hint="${esc(UI.tb_tr_hint.my)}" data-tr-clear="${esc(UI.tb_tr_clear.my)}" data-tr-lab="${esc(UI.tb_tr_lab.my)}" data-m-close="${esc(UI.tb_close_m.my)}" data-bl-lab="${esc(UI.tb_blank_lab.my)}" data-bl-hint="${esc(UI.tb_blank_hint.my)}" data-wm-lab="${esc(UI.tb_wm.my)}" data-wm-mix="${esc(UI.tb_wm_mix.my)}" data-wm-pen="${esc(UI.tb_wm_pen.my)}" data-wm-key="${esc(UI.tb_wm_key.my)}" data-qwm="${esc(UI.tb_qwm.my)}" data-qwm-pen="${esc(UI.tb_qwm_pen.my)}" data-qwm-key="${esc(UI.tb_qwm_key.my)}" data-ck="${esc(UI.tb_check.my)}" data-ck-hide="${esc(UI.tb_check_hide.my)}" data-ck-ans="${esc(UI.tb_check_ans.my)}" data-ck-score="${esc(UI.tb_check_score.my)}" data-ck-pen="${esc(UI.tb_check_pen.my)}"${ANS[bk.slug] ? ` data-ans="${esc(JSON.stringify(EN ? Object.fromEntries(Object.entries(ANS[bk.slug]).filter(([k]) => k.startsWith(ci + '-'))) : { ...ANS[bk.slug], _blanks: undefined }))}"` : ''} data-ck-ex="${esc(UI.tb_check_ex.my)}" data-ck-none="${esc(UI.tb_check_none.my)}">
 ${blankAns(render(c, ci), bk.slug, ci)}
 </article>
 ${nav}

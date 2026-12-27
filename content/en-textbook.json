@@ -1,1 +1,133 @@
-{"books":[]}
+{
+ "note": "영어 화면 '한국어 배우기'(/en/textbook/) 교재 목록 — 원고 tools/en_textbook/*_en.md → python3 tools/en_textbook/build.py",
+ "books": [
+  {
+   "slug": "beginning-korean-1",
+   "data": "content/en-textbooks/beginning-korean-1.json",
+   "title": "Beginning Korean 1",
+   "title_ko": "그림과 함께 배우는 초급 한국어 1",
+   "title_my": "Beginning Korean 1",
+   "by": "Sang-Seok Yoon · Joung-A Park · Jeehae Yoo — University of Iowa (2022)",
+   "desc_my": "Start from zero: learn Hangeul, the Korean alphabet, in Lesson 0, then follow the college students Lisa, Siwoo, Mei and Chris through six lessons (1–6). Conversations, vocabulary, grammar, exercises, reading, listening files and lecture videos cover introductions, numbers, daily life, time and dates.",
+   "license": "CC BY-NC-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "source": "https://iro.uiowa.edu/esploro/outputs/textbook/Beginning-Korean-1/9984266053302771",
+   "orig": "Sang-Seok Yoon, Joung-A Park, Jeehae Yoo, *Beginning Korean 1* (그림과 함께 배우는 초급 한국어 1). University of Iowa, 2022. https://doi.org/10.25820/work.006180",
+   "files": [
+    {
+     "kind": "PDF",
+     "url": "/en-textbook/Beginning_Korean_1_web_edition.pdf",
+     "name": "Beginning Korean 1 (web edition).pdf"
+    },
+    {
+     "kind": "DOCX",
+     "url": "/en-textbook/Beginning_Korean_1_web_edition.docx",
+     "name": "Beginning Korean 1 (web edition).docx"
+    },
+    {
+     "kind": "TXT",
+     "url": "/en-textbook/Beginning_Korean_1_web_edition.txt",
+     "name": "Beginning Korean 1 (web edition).txt"
+    }
+   ],
+   "orig_license": "CC BY-NC 4.0",
+   "orig_license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+   "slug": "beginning-korean-2",
+   "data": "content/en-textbooks/beginning-korean-2.json",
+   "title": "Beginning Korean 2",
+   "title_ko": "그림과 함께 배우는 초급 한국어 2",
+   "title_my": "Beginning Korean 2",
+   "by": "Sang-Seok Yoon · Joung-A Park · Jeehae Yoo — University of Iowa (2024)",
+   "desc_my": "The second book (Lessons 7–12) continues the story: vacation plans, asking the way, meeting a professor, the convenience store, sightseeing in Seoul and visiting a friend’s home — with vocabulary, grammar, exercises, reading, listening files and lecture videos.",
+   "license": "CC BY-NC-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "source": "https://iro.uiowa.edu/esploro/outputs/textbook/Beginning-Korean-2/9984572928902771",
+   "orig": "Sang-Seok Yoon, Joung-A Park, Jeehae Yoo, *Beginning Korean 2* (그림과 함께 배우는 초급 한국어 2). University of Iowa, 2024. https://doi.org/10.25820/work.007028",
+   "files": [
+    {
+     "kind": "PDF",
+     "url": "/en-textbook/Beginning_Korean_2_web_edition.pdf",
+     "name": "Beginning Korean 2 (web edition).pdf"
+    },
+    {
+     "kind": "DOCX",
+     "url": "/en-textbook/Beginning_Korean_2_web_edition.docx",
+     "name": "Beginning Korean 2 (web edition).docx"
+    },
+    {
+     "kind": "TXT",
+     "url": "/en-textbook/Beginning_Korean_2_web_edition.txt",
+     "name": "Beginning Korean 2 (web edition).txt"
+    }
+   ],
+   "orig_license": "CC BY-NC 4.0",
+   "orig_license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+   "slug": "one-bite",
+   "data": "content/en-textbooks/one-bite.json",
+   "title": "Korean in One Bite",
+   "title_ko": "한입에 쏙, 말과 맛으로 배우는 한국어",
+   "title_my": "Korean in One Bite",
+   "by": "Kyuin Kim · Hyunjung Lee — University of Sheffield (2025)",
+   "desc_my": "Learn basic Korean through Korean food: 18 short units, each with a conversation, vocabulary, grammar points, practice and a cultural tip.",
+   "license": "CC BY-NC-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "source": "https://open.umn.edu/opentextbooks/textbooks/1973",
+   "orig": "Kyuin Kim, Hyunjung Lee, *Korean in One Bite: Language and Food Together*. © 2025 University of Sheffield.",
+   "files": [
+    {
+     "kind": "PDF",
+     "url": "/en-textbook/Korean_in_One_Bite_web_edition.pdf",
+     "name": "Korean in One Bite (web edition).pdf"
+    },
+    {
+     "kind": "DOCX",
+     "url": "/en-textbook/Korean_in_One_Bite_web_edition.docx",
+     "name": "Korean in One Bite (web edition).docx"
+    },
+    {
+     "kind": "TXT",
+     "url": "/en-textbook/Korean_in_One_Bite_web_edition.txt",
+     "name": "Korean in One Bite (web edition).txt"
+    }
+   ],
+   "orig_license": "CC BY-NC-SA 4.0",
+   "orig_license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  {
+   "slug": "folktales",
+   "data": "content/en-textbooks/folktales.json",
+   "title": "Korean Through Folktales",
+   "title_ko": "전래동화로 배우는 한국어",
+   "title_my": "Korean Through Folktales",
+   "by": "KyungAh Yoon — Portland State University Library (2017)",
+   "desc_my": "Read four Korean folktales — 흥부와 놀부, 콩쥐와 팥쥐, 심청전, 단군신화 — at three levels each, and study their vocabulary, grammar and culture. For learners who already know the basics.",
+   "license": "CC BY-NC-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "source": "https://pdxscholar.library.pdx.edu/pdxopen/11",
+   "orig": "KyungAh Yoon, *Korean Through Folktales*. Portland State University Library (PDXOpen), 2017.",
+   "files": [
+    {
+     "kind": "PDF",
+     "url": "/en-textbook/Korean_Through_Folktales_web_edition.pdf",
+     "name": "Korean Through Folktales (web edition).pdf"
+    },
+    {
+     "kind": "DOCX",
+     "url": "/en-textbook/Korean_Through_Folktales_web_edition.docx",
+     "name": "Korean Through Folktales (web edition).docx"
+    },
+    {
+     "kind": "TXT",
+     "url": "/en-textbook/Korean_Through_Folktales_web_edition.txt",
+     "name": "Korean Through Folktales (web edition).txt"
+    }
+   ],
+   "orig_license": "CC BY-NC 4.0",
+   "orig_license_url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  }
+ ]
+}
