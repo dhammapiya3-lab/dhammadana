@@ -1,38 +1,33 @@
-받아 둔 원본 834장을 보관함에 넣음
-새 그림책: 올린 그림 0 장
+받아 둔 원본 1035장을 보관함에 넣음
+새 그림책 올림: New-Jataka/016-Tipallatthamiga-en 39 장
+새 그림책 올림: New-Jataka/016-Tipallatthamiga 39 장
+새 그림책 올림: New-Jataka/017-Maluta-en 18 장
+새 그림책 올림: New-Jataka/017-Maluta 18 장
+새 그림책 올림: New-Jataka/018-Matakabhatta-en 28 장
+새 그림책 올림: New-Jataka/018-Matakabhatta 28 장
+새 그림책 올림: New-Jataka/019-Ayacitabhatta-en 23 장
+새 그림책 올림: New-Jataka/019-Ayacitabhatta 23 장
+새 그림책: 올린 그림 216 장
 R2 에 올림: 53 개 / 한글판 이야기 685 편
 글로 보기: 685 이야기
-사이트: 바뀐 것 없음
-도중 저장: 바뀐 것 없음
-그릴 이야기 7편, 30편씩
-Foremost-Laywomen 03-04-Khujjuttara-Samavati 40 장
-Jatakamala 03-Gruel 15 장
-Jatakamala 15-Fish 15 장
-Jatakamala 21-Cuddabodhi 13 장
-Jatakamala 23-Mahabodhi 15 장
-Jatakamala 29-Brahmaloka 15 장
-Jatakamala 33-Buffalo 15 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 309 개 / 한글판 이야기 685 편
-공개 주소 확인: 200 4168771바이트
-글로 보기: 685 이야기
 사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 7/7편
-== 묶음 끝: 7/7편, 11분 지남
-이야기 Foremost-Laywomen/03-04-Khujjuttara-Samavati {'pdf': 154645781, 'zip': 153795639, 'n': 40}
-책 Foremost-Laywomen {'pdf': 468366323, 'pdfs': 27030820, 'zip': 468049784, 'stories': 9, 'n': 175}
-이야기 Jatakamala/03-Gruel {'pdf': 14277364, 'zip': 14000267, 'n': 15}
-이야기 Jatakamala/15-Fish {'pdf': 15270107, 'zip': 14995356, 'n': 15}
-이야기 Jatakamala/21-Cuddabodhi {'pdf': 11104740, 'zip': 10829163, 'n': 13}
-이야기 Jatakamala/23-Mahabodhi {'pdf': 15643105, 'zip': 15365933, 'n': 15}
-이야기 Jatakamala/29-Brahmaloka {'pdf': 14578865, 'zip': 14294527, 'n': 15}
-이야기 Jatakamala/33-Buffalo {'pdf': 14720985, 'zip': 14445483, 'n': 15}
-책 Jatakamala {'pdf': 486611461, 'pdfs': 46602223, 'zip': 486170419, 'stories': 34, 'n': 500}
-내려받기 파일: 9 묶음 새로 만듦
+도중 저장함 (1번째): 작업 기록: 새로 그린 그림책
+그릴 이야기 0편, 30편씩
+이야기 New-Jataka/016-Tipallatthamiga {'pdf': 31023581, 'zip': 30834227, 'n': 39}
+이야기 New-Jataka/017-Maluta {'pdf': 14762136, 'zip': 14586931, 'n': 18}
+이야기 New-Jataka/018-Matakabhatta {'pdf': 22425195, 'zip': 22243981, 'n': 28}
+이야기 New-Jataka/019-Ayacitabhatta {'pdf': 19244403, 'zip': 19064093, 'n': 23}
+책 New-Jataka {'pdf': 881014930, 'pdfs': 155264696, 'zip': 880551642, 'stories': 37, 'n': 1093}
+이야기 New-Jataka/016-Tipallatthamiga-en {'pdf': 30998317, 'zip': 30794024, 'n': 39}
+이야기 New-Jataka/017-Maluta-en {'pdf': 14735589, 'zip': 14540754, 'n': 18}
+이야기 New-Jataka/018-Matakabhatta-en {'pdf': 22380666, 'zip': 22181560, 'n': 28}
+이야기 New-Jataka/019-Ayacitabhatta-en {'pdf': 19244279, 'zip': 19046179, 'n': 23}
+책 New-Jataka-en {'pdf': 880552205, 'pdfs': 156374807, 'zip': 880048558, 'stories': 37, 'n': 1093}
+내려받기 파일: 10 묶음 새로 만듦
 글로 보기: 685 이야기
 사이트에 냄 (1번째)
 도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 25분 지남. 그리기 실패 0편
+== 내려받기 파일 끝: 55분 지남. 그리기 실패 0편
 18-Verses-2
 08-Light-of-Asia
 04-Kalavaliya-the-Treasurer
