@@ -43,8 +43,10 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
       "url": "orig/DL-0090/DL-0090_원서_영어.pdf",
+      "site": "",
       "sources": [
         "https://www.buddhistelibrary.org/en/albums/asst/ebook/volition.pdf"
       ]
@@ -137,10 +139,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0090/DL-0090_초판2쇄.pdf"
+        "url": "pdf/DL-0090/DL-0090_초판2쇄.pdf",
+        "site": "",
+        "created": "2026년 12월 27일"
       },
       "pdf_more": [],
       "pdf_print": {
