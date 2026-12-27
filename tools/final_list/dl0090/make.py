@@ -10,7 +10,7 @@ O = json.loads(subprocess.check_output(['git', '-C', R, 'show', '46d875de:conten
 N = json.load(open(R + '/content/texts/DL-0090.json'))['body'].split('\n'); assert len(O) == len(N)
 F = [x for x in json.load(open(R + '/tools/dl0090_fixes.json'))]
 CATS = ['오자·맞춤법', '빠알리어 한글 표기', '로마자', '띄어쓰기', '로마자와 뜻 사이 띄움']
-PALI = '꾸살라|빠싸|팟사|옷타|빤자드|아로바|마로바|챡까|쩨따시|빔비사|나시까|도사|아호시|삼사라|빨리|따눙'
+PALI = '요니소|꾸살라|빠싸|팟사|옷타|빤자드|아로바|마로바|챡까|쩨따시|빔비사|나시까|도사|아호시|삼사라|빨리|따눙'
 def cat(x):
     a, b = x['a'], x['b']
     if a.startswith('°°') and a.replace('°°', '').replace(' ', '') == b.replace('°°', '').replace(' ', ''): return CATS[4]
