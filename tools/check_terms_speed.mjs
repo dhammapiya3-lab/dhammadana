@@ -1,5 +1,6 @@
 // 용어 사전 표제어 누르기 빠르기 검사 (운영자 요청 2026-12-27 '표제어를 눌렀을 때 로딩 속도를 더 빠르게')
 // 서버 답이 0.45초 걸리는 것처럼 흉내 내어(실제 사이트에서 잰 값), 누른 뒤 설명이 보일 때까지 걸린 시간을 잼 — 컴퓨터·휴대폰 크기.
+// 찾기 칸에 글자를 넣을 때 멈칫하지 않는지, 글 속 용어도 미리 받는지도 봄 (운영자 요청 2026-12-27 '검색할 때도 무거운 느낌').
 // 쓰는 법: npm run build → node tools/check_terms_speed.mjs [dist 폴더]   (playwright 가 있어야 함)
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { createRequire } from 'node:module'; import { execSync } from 'node:child_process';
 const need = m => { try { return createRequire(import.meta.url)(m); } catch { return createRequire(path.join(execSync('npm root -g').toString().trim(), 'x.js'))(m); } };
@@ -32,6 +33,14 @@ for (const [name, opt] of [['컴퓨터', { viewport: { width: 1280, height: 860 
   }
   await pg.click('#tList li:nth-child(3) a'); await pg.waitForTimeout(2500);
   say(await pg.evaluate(() => !document.querySelector('[data-lat]')), `${name} 한글 소리 자리가 모두 채워짐`);
+  // 글 속 용어(책 읽기·그림책): 화면에 보이면 미리 받아, 마우스를 올리지 않고 바로 눌러도 빨리 열림
+  const mk = await pg.evaluate(async () => { document.querySelector('#termPop .t-x')?.click(); const d = document.createElement('p'); d.id = 'mkT'; d.textContent = '사성제와 팔정도를 배우고 위빳사나 수행을 합니다.'; document.querySelector('.terms-page').prepend(d); scrollTo(0, 0); await window.ddTerms.mark(d); await new Promise(r => setTimeout(r, 1800)); const t = d.querySelector('span.tg'); if (!t) return 9999; const t0 = performance.now(); await window.ddTerms.getE(+t.dataset.ti); return Math.round(performance.now() - t0); });
+  say(mk <= LIMIT, `${name} 글 속 용어: ${mk}ms`);
+  // 찾기 칸에 글자를 넣을 때: 느린 휴대폰(CPU 4배 느리게)에서 글자 하나마다 화면이 멈추는 시간
+  const cdp = await cx.newCDPSession(pg); await cdp.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+  await pg.focus('#tq'); await pg.waitForTimeout(3000);
+  const ty = await pg.evaluate(async () => { const q = document.querySelector('#tq'), o = []; for (const v of ['ㅇ', '위', '위빠', '위빳사나', 's', 'sa', 'sat', 'sati', '업']) { q.value = v; const t = performance.now(); q.dispatchEvent(new Event('input', { bubbles: true })); o.push(Math.round(performance.now() - t)); await new Promise(r => setTimeout(r, 400)); } return o; });
+  say(Math.max(...ty) <= LIMIT, `${name} 찾기 글자마다: ${ty.join(' · ')}ms`);
   say(!errs.length, `${name} 화면 오류 없음${errs.length ? ' — ' + errs[0] : ''}`); await cx.close();
 }
 await br.close(); srv.close(); console.log(bad ? `고칠 곳 ${bad}` : '모두 통과'); process.exit(bad ? 1 : 0);
