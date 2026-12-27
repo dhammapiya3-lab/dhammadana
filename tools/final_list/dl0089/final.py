@@ -21,6 +21,10 @@ for i,(g,pp,a,b,why) in N:
 
 from pali import PN,PW
 for i,(g,pp,a,b,why) in PN: R.append(('빠알리어 표기',pp+'쪽',str(pg(pp)),cl(a),cl(b),PW[i],W+f'ask2/{i:03d}.png',pg(pp)))
+from left_dec import LN
+for i,(g,pp,a,b,why) in LN:
+    n='앞 '+pp[1:] if pp[0]=='앞' else pp
+    R.append(('오타·맞춤법' if i<=26 else '어색한 글·부호',n+'쪽',str(pg(pp)),cl(a),cl(b),why,W+f'ask2/{i:03d}.png',pg(pp)))
 R.sort(key=lambda r:r[-1]); R=[r[:-1] for r in R]
 wb=openpyxl.Workbook(); w=wb.active; w.title='고친 곳'
 w.append(['번호','구분','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','인쇄본 그림'])
