@@ -6,7 +6,7 @@ def src(k): return f'er/{k}.png' if os.path.exists(f'er/{k}.png') else f'base/{k
 BOX=json.load(open('box.json')) if os.path.exists('box.json') else {}   # k:{'in':[[x0,y0,x1,y1]..], 'out':[..]} 1920 기준
 WHOLE={'001_23'}
 NOCORNER={k for k in open('nocorner.txt').read().split()}
-INNER={'001_24','001_25'}
+INNER=set()
 def do(k,th=20):
   I=cv2.imread(src(k));H,W=I.shape[:2];G=cv2.imread(f'gem/{k}.jpg');G,_=dewm_nb3.fix(G)
   if k in WHOLE: return whole(k,I,G)
@@ -29,6 +29,7 @@ def do(k,th=20):
   for q,x in enumerate(cs):
     if h[0][q][3]>=0 and cv2.contourArea(x)<2500:cv2.drawContours(m,[x],-1,1,-1)
   if k not in NOCORNER: m[940:1046,1775:1888]=1   # 모서리는 별을 지운 새 그림으로(원본의 별도 함께 사라짐)
+  for x0,y0,x1,y1 in b.get('add',[]):m[y0:y1,x0:x1]=1   # 꼭 새 그림으로 바꿀 자리
   # 원본 크기로
   o=cv2.SIFT_create(9000);A=cv2.GaussianBlur(cv2.resize(m,(W,H),interpolation=1).astype(np.float32),(0,0),4)[...,None]
   # 색 차이는 둘레에 맞춰 조금씩
