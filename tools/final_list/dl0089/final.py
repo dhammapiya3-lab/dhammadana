@@ -31,7 +31,6 @@ E={ # 고친 근거: 고치기 전 글의 한 부분 → 원서 문장·AI 번�
 '갇혀 있는 연기가':'영어 원서 viii쪽 (PDF 7쪽), 편집자 서문:\n“With the heat trapped between the ground and the layer of dust above, it is stifling in Myanmar during summer.”\n번역(AI): 땅과 그 위의 먼지 층 사이에 갇힌 열기로 여름의 미얀마는 숨이 막힌다.\n\n앞뒤 글: 한국어판도 바로 다음 문장에서 “이 열기는 찌는 듯하며”로 받음.\n미얀마어 원서: 이 서문이 없어 견줄 글이 없음.',
 '환속하지 않는 이를':'영어 원서 159쪽 (PDF 172쪽), 불교 문화 코스 안내 Aims c):\n“…benefactors of the Sāsana (referring to those who disrobe at the end of the course).”\n번역(AI): 불법에 이익을 줄 사람(코스가 끝나고 환속하는 이들을 말함)\n\n앞뒤 글: 바로 위 2)가 코스 뒤에도 출가자로 남는 사람(those who choose to remain in the robes)이므로, 3)은 환속하는 사람이어야 짝이 맞음.\n미얀마어 원서: 이 안내가 없어 견줄 글이 없음.',
 '나뭇가지가 꺾이거나':'영어 원서 64쪽 (PDF 76쪽)의 마지막 문장:\n“So, yogis’ Morality becomes as shiny as polished wood.”\n번역(AI): 그래서 수행자의 계는 윤을 낸 나무처럼 빛나게 된다.\n\n이 문장 뒤에 나뭇가지 글이 없음.',
-'내던져 있어서':'영어 원서 vii쪽 (PDF 6쪽):\n“…stripped of fresh green leaves which are now parched dry and strewn on the ground”\n번역(AI): 푸른 잎이 떨어져 나가, 그 잎들은 이제 바싹 말라 땅에 흩어져 있다.',
 }
 R.sort(key=lambda r:r[-1]); R=[r[:-1] for r in R]
 wb=openpyxl.Workbook(); w=wb.active; w.title='고친 곳'
