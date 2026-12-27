@@ -43,8 +43,8 @@
       "title": "The Happiness of a Beautiful Mind",
       "by": "Dīpaṅkara Therī",
       "edition": "The Very Quiet Studio, Singapore · First Edition 2014 · E-Book Second Edition 2017 · Copyright © 2014 by Dīpaṅkara Therī · ISBN 978-981-11-3367-1 (EBook) · PDF 278쪽",
-      "url": "",
-      "note": "PDF 쪽 = 인쇄 쪽 + 14. 한국어판은 원서의 문장을 다듬고 문단을 묶어 옮겼으며, 소제목은 대부분 새로 붙임. 원서 7장(질문과 답)은 한국어판의 마지막 장으로, 1·2·3장 끝의 질문은 그 장의 앞머리로 옮겨져 있음. 원서의 사진첩(223~242쪽)과 판권 면은 넣지 않음. 원서 PDF 6쪽에 무료로 내려받는 곳으로 brahmavihari.org 가 적혀 있음."
+      "url": "http://brahmavihari.org",
+      "note": "PDF 쪽 = 인쇄 쪽 + 14. 한국어판은 원서의 문장을 다듬고 문단을 묶어 옮겼으며, 소제목은 대부분 새로 붙임. 원서 7장(질문과 답)은 한국어판의 마지막 장으로, 1·2·3장 끝의 질문은 그 장의 앞머리로 옮겨져 있음. 원서의 사진첩(223~242쪽)과 판권 면은 넣지 않음."
     }
   ],
   "originals": [
@@ -54,7 +54,9 @@
       "mode": "file",
       "url": "orig/DL-0091/DL-0091_원서_영어.pdf",
       "site": "",
-      "sources": []
+      "sources": [
+        "http://brahmavihari.org"
+      ]
     }
   ],
   "braille": [],
