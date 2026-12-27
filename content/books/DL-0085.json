@@ -130,10 +130,10 @@
       },
       "pdf_more": [],
       "pdf_print": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0085/DL-0085_초판2쇄_인쇄용.pdf"
       },
       "pdf_cover": {
         "mode": "none",
