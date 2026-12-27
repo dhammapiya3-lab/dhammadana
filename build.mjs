@@ -916,7 +916,9 @@ if (COURSES.length) put('courses/index.html', layout({ title: '추천 코스', n
 for (const b of BOOKS) {
   const e = curEd(b), f = formats(b), t = teacherById(b.teacher), tr = bookTrad(b);
   const prov = providerById(b.provider);
-  const same = LIB().filter(x => x !== b && b.teacher && tIds(x).includes(b.teacher));  // 공동 스승(co_teachers)으로 든 책도 (운영자 요청, 2026-12-26)
+  // '○○의 다른 책' — 스승, 공동 스승(co_teachers) 차례로 한 칸씩 (운영자 요청, 2026-12-26·27)
+  const sameBy = tIds(b).map(id => ({ t: teacherById(id), l: LIB().filter(x => x !== b && tIds(x).includes(id)) })).filter(x => x.t && x.l.length)
+    .reduce((r, x) => { const d = r.find(y => y.l.length === x.l.length && y.l.every((z, k) => z === x.l[k])); if (d) d.n += '·' + x.t.name; else r.push({ n: x.t.name, l: x.l }); return r; }, []);  // 책이 똑같으면 이름을 나란히 한 칸으로
   const perms = (e.permissions || []).map(permById).filter(Boolean);
   const permLabel = e.permission_status === 'pending' ? '대기 중' : e.permission_status === 'public' ? '공개 배포됨' : e.permission_status === 'confirmed' || perms.length ? '허락 확인됨' : '';
   const pubEds = (b.editions || []);
@@ -978,7 +980,7 @@ for (const b of BOOKS) {
       ${edTables}
       <p class="small muted" style="margin-top:10px">새 판이 올라오면 이전 판은 보관되고, 최신판만 내려받기와 온라인 읽기에 나옵니다.</p>
     </div></details>
-    ${same.length ? `<h2 class="h-sub">${esc(t.name)}의 다른 책</h2>${cardList(same)}` : ''}
+    ${sameBy.map(x => `<h2 class="h-sub">${esc(x.n)}의 다른 책</h2>${cardList(x.l)}`).join('')}
   </div></div></div>`
   }));
   if (e.reader) put(`read/${b.id}/index.html`, layout({
