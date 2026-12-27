@@ -38,6 +38,14 @@
       "edition": "Words of Advice from Sayadaw U Pandita · Malaysian Buddhist Meditation Centre, Penang, Malaysia · © 1994 · compiled by Thāmane Kyaw, translated from Myanmar by U Kyaw Kyaw, edited by Araññavāsī, illustrated by Hor Tuck Loon · 스캔 PDF 181쪽, 글자층 없음",
       "url": "",
       "note": "스캔 PDF 라 글자를 쪽 그림에서 옮겨 적음(AI 필사·검수). 미얀마어 법어집의 영어 번역본으로, 한국어판은 이 책을 옮긴 뒤 미얀마어 원본과 대조하며 다듬은 것이라 영어와 조금 다른 곳이 있음. 한국어판의 ‘우 빤디따 사야도’ 소개 글은 이 책 뒤표지의 글. 본문 1~155쪽은 두 책의 쪽 번호가 같음"
+    },
+    {
+      "lang": "my",
+      "title": "ပဏ္ဍိတာရာမ ရွှေတောင်ကုန်း သာသနာ့ရိပ်သာ ကျေးဇူးရှင်ဆရာတော်၏ အဆိုအမိန့်များ",
+      "by": "ပဏ္ဍိတာရာမ ရွှေတောင်ကုန်း ဆရာတော် ဦးပဏ္ဍိတ (သာမဏေကျော် စုစည်း)",
+      "edition": "미얀마어·영어 합본 · 2014년 12월 1쇄 2,000부 · ပဏ္ဍိတာရာမ ရွှေတောင်ကုန်းသာသနာ့ရိပ်သာ ထေရဝါဒဗုဒ္ဓသာသနာပြန့်ပွားရေးအဖွဲ့(양곤) 펴냄 · စီစဉ်သူ ဒေါ်ဂန္ဓသောဘာ · 스캔 PDF 178쪽, 글자층 없음",
+      "url": "https://panditarama.org/index.php/dhamma-media/e-book/myanmar",
+      "note": "영어 원서 『Raindrops in Hot Summer』의 바탕이 된 미얀마어 법어집에 영어 번역을 함께 실은 책. 미얀마어판은 이 합본 전에 세 번 인쇄되었다고 머리말에 적혀 있음. 스캔 PDF 라 미얀마어 글자를 쪽 그림에서 옮겨 적음(AI 필사·검수). '미얀마어 원서 N쪽'은 책에 인쇄된 쪽 번호(PDF 쪽 − 18)"
     }
   ],
   "originals": [
@@ -49,7 +57,10 @@
     {
       "lang": "미얀마어",
       "mode": "file",
-      "url": "orig/DL-0089/DL-0089_원서_미얀마어.pdf"
+      "url": "orig/DL-0089/DL-0089_원서_미얀마어.pdf",
+      "sources": [
+        "https://panditarama.org/index.php/dhamma-media/e-book/myanmar"
+      ]
     }
   ],
   "braille": [],

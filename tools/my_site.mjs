@@ -391,7 +391,8 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
   for (const c of chapters) {
     // 장 이름 = 그 장 첫 원서 제목 (짝 자료의 제목 먼저 — 넣은 문단(책 제목 줄 등)은 짝 자료 제목이 없을 때만)
     const h = c.blocks.filter(b => !b.x).flatMap(b => b.my).find(o => o.k === 'h' && o.t) || c.blocks.flatMap(b => b.my).find(o => o.k === 'h' && o.t);
-    c.my_t = c.only ? '' : c.my_t0 || (h ? h.t.replace(/\s*\n\s*/g, ' ') : '');
+    // 짧은 말씀 여럿이 한 장인 책은 첫 말씀 제목이 장 이름이 되지 않게 my-extra 의 ch_my {본문 장 순번(0부터): 미얀마어 장 이름} (DL-0089, 2026-12-27)
+    c.my_t = c.only ? '' : c.my_t0 || (extra && extra.ch_my || {})[c.ch] || (h ? h.t.replace(/\s*\n\s*/g, ' ') : '');
     delete c.my_t0;
   }
   return chapters;
