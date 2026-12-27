@@ -18,13 +18,16 @@ R=[(KIND.get(r[0],'빠알리어 표기'),*r,int(r[1].split(',')[0])) for r in R]
 cl=lambda t:re.sub(r'\[\^(\d+)\]',r'(각주 \1)',t)
 for i,(g,pp,a,b,why) in N:
     ns=pp.split(); R.append(('띄어쓰기',', '.join('앞 '+n[1:] if n[0]=='앞' else n for n in ns)+'쪽',', '.join(str(pg(n)) for n in ns),cl(a),cl(b),why or WHY[a],W+f'ask2/{i:03d}.png',pg(ns[0])))
+
+from pali import PN,PW
+for i,(g,pp,a,b,why) in PN: R.append(('빠알리어 표기',pp+'쪽',str(pg(pp)),cl(a),cl(b),PW[i],W+f'ask2/{i:03d}.png',pg(pp)))
 R.sort(key=lambda r:r[-1]); R=[r[:-1] for r in R]
 wb=openpyxl.Workbook(); w=wb.active; w.title='고친 곳'
 w.append(['번호','구분','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','인쇄본 그림'])
 for i,r in enumerate(R,1):
     w.append([i,*r[:6],'']); g=Image(r[6]); k=700/g.width; g.width=700; g.height=int(g.height*k); w.add_image(g,f'H{i+1}'); w.row_dimensions[i+1].height=min(405,max(g.height*.75+8,75))
 v=wb.create_sheet('검토할 부분'); v.append(['쪽','PDF 쪽','지금 글 (그대로 둠)','검토할 꼴','빠알리어','까닭'])
-v.append(['139쪽 본문, 각주 32','154','빳삳디-수카','빳싿디-쑤카','passaddhi-sukha','『빠릳따』는 ‘빳싿디’로 적음. ‘수카’는 『평화로운 행복으로 가는 길』에서 ‘쑤카’로 정한 것과 다름'])
+v.append(['139쪽 본문, 각주 32','154','빳싿디-수카','빳싿디-쑤카','passaddhi-sukha','앞말은 ‘빳삳디’에서 ‘빳싿디’로 고침. ‘수카’는 『평화로운 행복으로 가는 길』에서 정한 ‘쑤카’와 다름'])
 v.append(['139쪽 본문','154','산띠수카','산띠쑤카 (또는 산띠-쑤카)','santi-sukha','『평화로운 행복으로 가는 길』은 ‘산띠쑤카’로 정함. 이 책 같은 쪽의 다른 두 말은 줄표를 넣어 적음'])
 th=Side(style='thin',color='CCCCCC')
 for s,wd in((w,(6,14,16,10,38,34,54,101)),(v,(22,9,24,26,20,64))):
