@@ -55,3 +55,4 @@ python3 tools/parallel/repair.py DL-0073 en --write
 python3 tools/parallel/fix_heads.py DL-0073 en --write   # repair 가 소제목끼리 짝지은 곳(오문 인식과정)의 제목·본문을 다시 나눔
 python3 tools/parallel/mark_verse.py DL-0073 en --write
 python3 tools/parallel/pdf_pages.py DL-0073 en --write
+python3 tools/parallel/fix_dl0073_p209.py   # 표가 있는 PDF 209쪽 본문 두 줄

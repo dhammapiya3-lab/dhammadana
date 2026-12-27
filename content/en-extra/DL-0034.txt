@@ -1,0 +1,2987 @@
+@@ PDF 73 | 52
+
+![5a: Death and Rebirth](/en-fig/DL-0034-p73.webp)
+
+@@ PDF 167 | 146
+
+![5b: The Five-Door Process (pañca∙dvāra∙vīthi) (eye/ear/nose/tongue/body-door process: example is eye-door process.)](/en-fig/DL-0034-p167.webp)
+
+@@ PDF 169 | 148
+
+![5c: The Mind-Door Process (Mano∙Dvāra∙Vīthi) (with colour object as example)](/en-fig/DL-0034-p169.webp)
+
+@@ PDF 199 | 178
+
+![5d: The Jhāna-Attainment Process (Jhāna∙Samāpatti∙Vīthi)](/en-fig/DL-0034-p199.webp)
+
+@@ PDF 359 | 338
+
+![5e: The Path Process (Magga∙Vīthi)](/en-fig/DL-0034-p359.webp)
+
+@@ PDF 361 | 340
+
+![The Reviewing Knowledges](/en-fig/DL-0034-p361.webp)
+
+=== 약어 · 출처 표기 | Bibliographical Abbreviations and Source References
+@@ PDF 402 | 381
+
+# Bibliographical Abbreviations etc.
+
+(Used in Source References)[^989]
+
+A. Aṅguttara∙Nikāya (Numerical Collection)
+AA. Aṅguttara∙Nikāya-Aṭṭhakathā[^990] (― Commentary)
+AbS. Abhidhammattha∙Saṅgaho (Abhidhamma Compendium)
+Ap. Apadāna∙Pāḷi (Narrative Text)
+ApA. Apadāna∙Aṭṭhakathā (― Commentary)
+AṬ. Aṅguttara∙Nikāya Tīkā (Numerical Collection Subcommentary)
+CMA. A Comprehensive Manual of Abhidhamma[^991]
+D. Dīgha∙Nikāya (Long Collection)
+DA. Dīgha∙Nikāya∙Aṭṭhakathā (― Commentary)
+DAṬ. Dīgha∙Nikāya-Abhinava∙Ṭīkā (– Newest Subcommentary)
+DD. The Dispeller of Delusion[^992]
+DhP. Dhamma∙Pada (Dhamma Word)
+DhPA. Dhamma∙Pada∙Aṭṭhakathā (― Commentary)
+DhS. Dhamma∙Saṅgaṇī (Dhamma Compendium)
+DhSA. Dhamma∙Saṅgaṇī∙Aṭṭhakathā (― Commentary)
+DhSṬ. Dhamma∙Saṅgaṇī∙Mūla∙Tīkā (― Root Sub∙commentary)
+E. The Expositor[^993]
+Iti. Iti∙Vuttaka∙Pāḷi (Thus It Was Said Text)
+J. Jātaka∙Pāḷi (Jātaka Text)
+JA. Jātaka∙ Aṭṭhakathā (― Commentary)
+KhP. Khuddaka∙Pāṭha∙Pāḷi (Minor Reading)
+KhPA. Khuddaka∙Pāṭha∙Aṭṭhakathā (― Commentary)
+M. Majjhima∙Nikāya (Middle Collection)
+MA. Majjhima∙Nikāya∙Aṭṭhakathā (― Commentary)
+MiP. Milinda∙Pañha∙Pāḷi (Milinda Question Text)
+MR. The Minor Readings[^994]
+MṬ. Majjhima∙Nikāya∙Tīkā (― Sub∙commentary)
+P. Paṭṭhāna∙Pāḷi (Causal Relations)
+PaD. Param∙Attha∙Dīpanī[^995] (Manuals of Ultmate Reality)
+PD. Path of Discrimination[^996]
+
+[^989]: For details on the source references, and examples, see next section.
+
+[^990]: The Pali titles for the commentaries are: AA = Manoratha∙Pūraṇi ; DA = Su∙Maṅgala∙Vilāsinī ; DhSA = Aṭṭha∙Sālinī ; MA = Papañca∙Sūdanī ; SA = Sārattha∙Ppakāsinī ; VbhA = Sa∙Mmoha∙Vinodanī
+
+[^991]: CMA: English translation of Abhidhammattha∙Saṅgaha edited and with notes by Bhikkhu Bodhi, Buddhist Publication Society, Kandy, Sri Lanka.
+
+[^992]: DD: English translation of Vibhaṅga-Āṭṭhakathā by Bhikkhu Ñāṇamoli, Pali Text Society, Oxford, England.
+
+[^993]: Exp: English translation of Dhamma∙Saṅgaṇī∙Āṭṭhakathā by Professor Pe Maung Tin M.A., Pali Text Society, London, England.
+
+[^994]: MR: English translation of Khuddaka∙Pāṭha-Aṭṭhakathā by Bhikkhu Ñāṇamoli, Pali Text Society, Oxford, England.
+
+[^995]: PaD: 'manual' by the Most Venerable Ledi Sayadaw (1846-1923). References are to paragraph number in the edition on the Chaṭṭha Saṅgāyana CD-ROM :see footnote 1000, p.385.
+
+[^996]: PD: English translation of Paṭisambhidā∙Magga by Bhikkhu Ñāṇamoli, Pali Text Society, Oxford, England.
+
+@@ PDF 403 | 382
+
+PED. The Pali Text Society's Pali∙English Dictionary[^997]
+PP. Path of Purification[^998]
+PsM. Paṭisambhidā∙Magga (Discrimination Path)
+S. Saṁyutta∙Nikāya (Connected Collection)
+SA. Saṁyutta∙Nikāya∙Aṭṭhakathā (― Commentary)
+SuN. Sutta∙Nipāta (Sutta Book)
+TG. Thera∙Gāthā∙Pāḷi (Elder's∙Verses∙Text)
+TGA. Thera∙Gāthā∙Aṭṭhakathā (― Commentary)
+TīG. Therī∙Gāthā∙Pāḷi (Elderess's∙Verses∙Text)
+U. Udāna (Inspiration)
+Vbh. Vibhaṅga (Analysis)
+VbhA. Vibhaṅga∙Aṭṭhakathā (― Commentary)
+VbhṬ. Vibhaṅga∙Ṭīkā[^999] (― Sub∙commentary)
+Vin.Cv. Vinaya Cūḷa∙Vagga (Monastic Rule: Small Chapter)
+Vin.Mv. Vinaya Mahā∙Vagga (Monastic Rule: Great Chapter)
+Vin.Pāc. Vinaya Pācittiya∙Pāḷi (―: Expiable Text)
+Vin.Pār. Vinaya Pārājika∙Pāḷi (―: Defeat Text)
+VsM. Visuddhi∙Magga (Purification Path: Commentary)
+VsMṬ. Visuddhi∙Magga∙Mahā∙Ṭīkā (― Great Sub∙commentary)
+
+[^997]: PED: by T.W.Rhys Davids, F.B.A., D.Sc., Ph.D., LL.D. D.Litt., and William Stede Ph.D., Pali Text Society, Oxford, England.
+
+[^998]: PP: English translation of Visuddhi∙Magga by Bhikkhu Ñāṇamoli, Buddhist Publication Society, Kandy, Sri Lanka.
+
+[^999]: The Pali titles for the sub-commentaries are: VbhTi = Mūla∙Tīkā ; VsMṬ = Param∙Attha Mañjūsā
+
+@@ PDF 404 | 383
+
+# Source References
+
+The source references are according to the standard divisions in the Pali:[^1000]
+
+Nikāya • Vagga • Saṁyutta • Vagga • Sutta
+(Collection • Book • Section • Chapter • Sutta)
+
+For example:[^1001]
+
+![S.III.I.x.7 · M.III.iv.5 · DhP.ii.1 · VsM.xvii.587 (PP.xvii.43)](/en-fig/DL-0034-p404.webp)
+
+[^1000]: All source references are according to the Chaṭṭha Saṅgāyana CD-ROM, Version 3.0, Vipassana Research Institute, Dhamma Giri, Igatpuri-422 403, India.
+
+[^1001]: Please note also references to section numbers in VsM(Visuddhi∙Magga), and DhSA (Dhammasaṅgaṇī-Āṭṭhakathā ), the last examples.
+
+@@ PDF 405 | 384
+
+![DhSA.I.i.1 (E.135)](/en-fig/DL-0034-p405.webp)
+
+=== 찾아보기 | Index
+
+@@ PDF 406 | 385
+
+# Index
+
+The main headings are in bold script. For the main discussion of a subject, reference is made only to the first page: the discussion may therefore continue onto the next page or more.
+
+The many sutta references in the endnotes are not referred to in the index, as such endnotes may be found under the related subject. For example, the index entry 'abandonment(pahāna), -discipline, five types' refers to an analysis of abandonment as (1) substitution (with five examples), (2) suppression, (3) eradication, (4) subsiding, and (5) escape. It has been taken from DhSA.iii.1007 (E.451-456), and MA.I.i.1'Mūla∙Pariyāya∙Suttaṁ' ('The Root-Theme Sutta'). Included in that listing are references to eight endnotes that quote pertinent sutta passages.
+
+Abbreviations
+• (fnote123) = footnote 123
+• (enote231) = endnote 231
+• tbl = table
+• qtn = quotation
+
+# A
+
+a∙vijjā. see 'ignorance'
+abandonment(pahāna)
+ -discipline, five types, 9
+abortion. (see also 'killing')
+ abstinence fm, roots of, 125
+ livelihood, abortion as, 120
+  kamma sign, 53
+ materialist view &, 130
+ roots of desire for, 120
+absorption. (see 'jhāna')
+abstinence(viratī). (see also
+ 'morality')
+ arbitrary, 79
+ inferior, defin./discuss., 79
+ joy, &, 80, 81
+ occasional, 71
+ Path, because of, 72
+ precepts, because of, 71
+ roots of, 131, 132, 133, 134,
+ 135
+ selective, 79
+ three, 71
+ three occasions for, 71
+ training precepts, 72, 73
+achievement(sampatti)
+ beyond present control, 226
+ defin./discuss., 210
+ disables kamma, 211
+  simile, 222
+ enables kamma, 228
+  simile, 232
+ means(payoga∙), supreme, 219
+ within present control, 226
+action. (see also 'kamma')
+ denied, 126, 135, 171
+
+ doctrine of, 126, 171
+ kamma, =, 3, 15, 30, 42, 128,
+ 308
+  defin./discuss., 128
+ kamma, ≠, 338, 339
+ power of, 156
+ results, 308
+ unwholesome, 294
+ wholesome, 297
+  defin./discuss., 226
+ wrong, eradicated, 79
+Action(Kammanta),
+Right(Sammā∙). (see also
+ 'morality')
+ arising of Noble Factor, 337
+ definition, 72
+adultery. (see also 'sexual
+ misconduct')
+ defin./discuss. (fnote353), 121
+ effect on human life, 314
+ resultant rebirth, 182
+aggregates(khandha)
+ beyond control, 320
+ birth of, 346
+ burden, =, 320
+ cause of, 187
+ cessation of
+  knowing&seeing, 110
+ characteristics of, 89
+  defin./discuss., 319
+ clinging-(upādāna∙)
+  defin./discuss., 91
+   materiality-, 92
+   mentality-, 105
+  definition(qtn), 91
+  knowledge of, 92
+  object of insight, 91
+  past&future, 109
+
+  variety of, 32
+  why 'clinging', 14
+ dangerous, appear as, 328
+ delight in, 320
+ disenchanted with, why, 327,
+ 343
+ enchanted with, why, 330
+ equanimity towards, 330
+ fearsome, appear as, 327, 328
+ Four Noble Truths, &, 40
+ how not to regard, 319
+ how to regard(qtn), 320
+ immaterial world, in, 176
+ insight-meditation on, 331
+ Māra, =, 320
+ Parinibbāna, aggregates-
+  defin./discuss., 345, 349
+ release fm(qtn), 19, 351
+ seeing according to reality
+  prerequisites for, 88
+ self-related, as
+  analysis, 11, 29
+  three ways(qtn), 29
+  twenty ways(qtn), 10
+ suffering, =, 319
+ teaching of = lion's roar, 39
+ understanding, requisites for, 40
+ void, =, 331
+ anger
+ effect, human rebirth(qtn), 270
+ non-anger
+  effect, human rebirth(qtn), 273
+  resultant rebirth(qtn), 273
+ result of during life, 193
+ resultant rebirth(qtn), 270
+animal
+ animal-, escape
+
+@@ PDF 407 | 386
+
+  at world destruction, 4
+  Noble One, 18
+ consciousness of, 51
+ rebirth as. (see also 'elephant',
+ 'failure', 'destination', 'kamma,
+ unwholesome')
+  again&again, 153
+  destination sign, 53
+ sufferings of
+  counteracted, 192
+  intensified, maintained,
+   prolonged, 152
+ variety of
+  appearance, 31
+  fantastic, 31
+  species, 31
+  why, 31
+ world, escape fm
+  almost impossible, 51
+Arahant
+ abiding, constant, 57
+ consciousness, knowledge-
+ dissociated, 57
+ defin./discuss., 338
+ description of(qtn), 154
+ destination?, 351
+ duty of, 345
+ emulating, 74
+ expired lamp, as(qtn), 352
+ feelings of, 345
+ happiness&pain of, 169
+ harming/killing an Arahant
+  resultant rebirth, 170, 202
+ lotus, as(qtn), 352
+ Māra, &, 201
+ no mental suffering, 345
+ non-trainee, 17, 338
+ Parinibbāna. (see 'Parinibbāna')
+ Path Knowledge(∙Magga∙Ñāṇa)
+  abstinence by, 134, 135
+  ceased, all defilements, 345,
+   348
+  destroyed, all defilements, 56,
+   196, 336, 338, 341
+  destroyed, roots, 119
+  no more rebirth, 79
+  prerequisites for, 118
+  purification by, 339
+  rebirth-kammas lapse, 219, 338
+  subsequent consciousnesses, 57
+ Path&Fruition
+ Knowledge(Magga∙Phala),, =
+ perfection, 160
+ reborn, nowhere(qtn), 351
+ released fm
+  five aggregates(qtn), 351
+
+  suffering, 19
+ The Buddha, 343
+ things unable to do, 338
+ volition of, 42, 57, 119, 338,
+ 345, 348
+Arahantship
+ cessation of causes, 110
+ desire for, 56, 81
+ destruction of the taints, 290
+ highest benefit of all, 298
+ liberated fm defilements, 336
+ offerer/non-offerer, of, 317
+ only in teaching of Fully
+ Enlightened Buddhas, 344
+ permanent happiness, 300
+ prerequisites for, 56, 262
+ release fm rebirth, 35
+ standard past practice, 286, 299
+ supporting cause for, 34, 282
+ supreme means achievement,
+ 219
+ ultimate happiness, 344
+ w/four discriminations, 262
+ why Buddhas arise, 344
+ascetic, harming
+ resultant rebirth, 202
+attention(manasikāra)
+ unwise(ayoniso)
+  daily life, in, 67
+  unwholesome kamma &, 149
+ wise(yoniso)
+  morality, & bhikkhu's, 75
+  wholesome kamma &, 149
+ awareness. (see also
+ 'consciousness')
+ pure, 350
+ unconditioned, 350
+ unformed, 350
+āyatana. see 'bases'
+Āyuvaḍḍhana Kumāra
+ life span prolonged, 264
+
+# B
+
+Bāhiya, ascetic
+ cause of death, 272
+ swift understanding, 195
+beauty
+ cause of, 193
+ disables kamma, 212
+ enables kamma, 229
+ frustrated, 190
+ how to achieve, 278
+ way to(qtn), 273
+
+beer. see 'liquor'
+bhavaṅga. see 'consciousness,
+ life-continuum'
+bhikkhu
+ bad, resultant rebirth, 182
+ five hundred, suicide/murder,
+ 198
+ one thousand → Arahants, 284
+ three → low devas, 191, 205
+biology
+ events determined by, 172
+birth
+ high, frustrated, 190
+ high, way to(qtn), 292, 293
+ low, way to(qtn), 289
+ place, suitable, 141
+ place, unsuitable, 143, 144
+ spontaneous
+  existent (view), 135
+  non-existent (view), 126, 173
+Bodhisatta
+ elephant king, 312
+ faith of, 374
+ grudging wife, &, 312
+ hermit, dissatisfied, 80
+ jhānas, learned, 82, 176
+ jhānas, teaches, 82
+ Kāḷadevila the hermit, &, 176
+ king of Bārāṇasī, 288
+ parents of, 177
+ past Buddhas, under, 365
+ patience, teacher of, 202
+ precepts, teaches, 73
+ teachers of, 82, 176
+Brahma
+ Arahantship, attains, 337, 338
+ creator of universe, etc., 51
+ male, only (fnote123), 45
+ rebirth, cause of. (see 'jhāna')
+ rebirth, next, 51
+Brahmā Sahampati
+ rebirth of choice, 177
+brahma∙vihāra. see 'divine
+ abidings'
+Buddha, The. (see also
+ 'Bodhisatta', 'Dispensation', and
+ 'Tathāgata')
+ accused of unchastity, 311
+  cause, 311
+ almsround, hindered on, 295
+ Arahant, 343
+ displays psychic powers, 283
+ elephant look, 202
+  not cause of result, 202
+ goes into seclusion, 199
+ happiness&pain of, 169
+ His past teachers, &, 176
+
+@@ PDF 408 | 387
+
+ injured, 153, 346
+ King Ajātasattu visits, 144
+ Knowledge of Kamma&Result,
+ 39
+ Parinibbāna, 346
+ past life, 213
+ present result of offering to,
+ 192
+ seeing, see the Dhamma(qtn),
+ 7
+ smile of, 192, 296
+  not cause of result, 296
+ Supreme Good Friend, 215, 216
+ teaching of, in brief(qtn), 338
+ treats Ven.Pūtigatta, 266
+ visits Jambuka, 310
+ visits Uruvela Kassapa, 283
+ volition of, 42
+butcher
+ resultant rebirth, 162, 181
+
+# C
+
+cetanā. see 'volition'
+Chaddanta
+ elephant king, 312
+characteristic(lakkhaṇa)
+ impermanence (anicca)
+  definition, 89
+ impermanence(anicca)
+  defin./discuss., 319
+  mentality-materiality, 111
+ non-self(an∙atta)
+  defin./discuss., 320
+  definition, 89
+  mentality-materiality, 111
+ suffering(dukkha)
+  defin.discuss., 320
+  definition, 89
+  mentality-materiality, 111
+characteristics(lakkhaṇa),
+three(ti∙), 279, (see also
+ 'characteristic', 'knowledge,
+ insight', 'meditation, insight')
+ consciousness, of, 351
+ contemplating, 266, 276, 330
+  again&again, 334
+ definition, 111
+ five aggregates, of, 89, 321,
+ 333
+ formations, of all, 318
+ groupings, of all
+  knowledge of, 326
+ knowing&seeing, 8
+ materiality, of(qtn), 319
+ need to know&see, 92
+ not seeing, 15, 30
+
+ Ciñcamāṇavikā
+ accuses The Buddha of
+ unchastity, 311
+circumstance
+ events determined by, 172
+clinging(upādāna), variety of,
+ 301
+cognition, description, 107
+concentration(samādhi). (see
+ also 'attainment', 'jhāna',
+ 'meditation')
+ access-(upacāra∙)
+  4-elements meditation, &, 95
+  defin./discuss., 83
+  definition, 104
+  light of wisdom, 84
+  w/4-elements meditation, 104
+ eight types, 175
+ mastery of, 175
+ means to power(iddhi∙pāda), 175
+ one-pointedness, =, 82
+ purifies morality, 263
+ suppresses defilements, 263
+ undeveloped, dangers of, 115
+ why develop(qtn), 88
+Concentration(Samādhi),
+Right(Sammā∙)
+ jhāna, =, 83, 140
+ mind purification, =, 227
+conduct(caraṇa). (see also
+ 'knowledge &')
+ definition, 138
+ insufficient, result of, 142
+ knowledge(vijjā∙), &
+  defin./discuss., 137
+  summary, 227, 261, 298
+ resultant rebirth, human, 141
+conduct(carita)
+ bad(du∙), im-/possible
+  result(qtn), 43
+  resultant rebirth(qtn), 50
+ disables kamma, 217, 224
+ enables kamma, 221, 231
+ good(su∙), im-/possible
+  result(qtn), 43, 219
+  resultant rebirth(qtn), 118
+conscience(hiri)
+ definition, 139
+  & discussion of Eng. term, 373
+consciencelessness(a-hiri)
+ definition (enote68), 233
+consciousness(citta). (see
+ also 'consciousness(viññāṇa)')
+ analysing, 108
+ Arahant, of, 57
+ 'bare', 106
+ Brahma worlds, in, 51
+
+ consciousness moment
+ (citta∙kkhaṇa), three stages, 53,
+ 147, 149, 179, 341
+ decease(cuti∙), 53
+  Arahant's, 346, 349
+  description, 348
+  object of, 348
+ delusion-rooted(moha∙mūla)
+  defin./discuss., 50
+ deva worlds, in, 51
+ eye-, ear-, nose-, etc.
+  resultant thing, 44
+ greed-rooted(lobha∙mūla)
+  defin./discuss., 48
+ hatred-rooted(dosa∙mūla)
+  defin./discuss., 49
+ human world, in, 51
+ impossible things re, 350
+ impulsion( javana∙)
+  during one kamma, 155
+  exalted(mahaggata), 156
+  kamma consciousness, =, 348
+  kamma, &, 41
+  quality of, 46
+  supramundane, 334
+   (tbl 3d), 335
+ life-continuum(bhavaṅga∙)
+  description, 348
+  function, 44
+  knowing&seeing, 106
+  mistaken for Nibbāna, 115
+  object of, 348
+  resultant thing, =, 44
+  subconscious&(fnote306), 107
+  three types, 53
+ lower realms, in, 51
+ mentality, =, 106
+ 'migrating', 142
+ never alone, 106, 346, 350
+ object, w/out, 350
+ perversion(vipallāsā), of, 330
+ process-separated(vīthi∙mutta)
+  defin./discuss., 53
+ rebirth-linking(paṭisandhi∙)
+  aggregates, & other, 187, 347
+  arises exactly when, 55, 348
+  Brahma/immaterial being (tbl
+   1d), 180
+  cause of, 15
+  defin./discuss., 346
+  function, 53
+  human, & ignorance/craving,
+   118
+  immaterial, 347
+  inferior/superior wholesome
+   cause &
+
+@@ PDF 409 | 388
+
+   defin./discuss., 62
+  knowing&seeing, 91
+  materiality arising with, 98
+  object of, 53, 346
+  resultant thing, =, 44
+  roots, wholesome
+   (tbl 1c), 65
+   double, 64
+   triple-, 65
+  sensual/fine-material, 347
+  unrooted, wholesome
+   (tbl 1b), 64
+   discussion, 63
+  unwholesome
+   (tbl 1a), 54
+  unwholesome kamma, of, 50
+  wholesome kamma, of, 118
+ resultant(vipāka∙), 187
+  (tbl 1), 46
+  definition, 44
+  fine-/immaterial sphere (tbl
+   1d), 180
+  roots of (tbl 1f), 62
+  sensual-sphere
+   rooted (tbl 1c), 65
+  supramundane (tbl 1e), 343
+  unrooted, wholesome (tbl 1b),
+   64
+  unwholesome (tbl 1a), 54
+ series. (see 'process, mental-')
+ stream of, 348
+ types, eighty-one, 3
+ types, main six, 106
+ unconditioned, 350
+ unwholesome(akusala∙)
+  defin./discuss., 46
+  definition, 46
+  types, three main, 46
+ w/in snap of fingers, 41, 145,
+ 154, 160, 203, 319
+ wholesome(kusala∙)
+  defin./discuss., 56
+  definition, 46
+  types, two main, 57
+consciousness(viññāṇa). (see
+ also 'consciousness(citta) ')
+ established(patiṭṭhita), 345, 348
+  causes destroyed, 349
+  causes of, 348
+  main discussion, 346
+ kamma , definition, 348
+ mentality, =, 106
+ 'migrating', 108
+ permanent, 351
+ pure, 350
+ 'pure', 108
+
+ self, &, 11
+ unconditioned, 350
+ unestablished(appatiṭṭhita), 201,
+ 350, 351, 352
+  main discussion, 349
+ unformed, 350
+courtesan,avenging, 272
+covetousness
+ abstinence fm
+  description(qtn), 135
+  resultant rebirth(qtn), 136
+  roots of, 135
+ description(qtn), 124
+ resultant rebirth(qtn), 127
+ roots of, 124
+craving(taṇhā)
+ basis of resolution, 275
+ cause of kamma, 15
+ cause of rebirth, 1
+ consumed, 35
+ existence-(bhava∙), latent, 55
+ grasping, &, 30
+ happy rebirth, &, 118
+ ignorance, &, 3
+ insight knowledge, &, 140
+ kammic potency, &, 1, 3
+ manifestation, 15
+ unwholesome roots, &, 55
+ variety of, 31, 301
+Cūḷasubbhaddā
+ grudging elephant, 312
+
+# D
+
+dāna. (see 'offering')
+death. (see also 'decease')
+ rebirth, & (tbl 5a), 51
+ seeing one's own past, 109
+decease. (see 'consciousness,
+ decease', and also 'death')
+defilements(kilesa)
+ ten- (fnote126), 47
+delusion(moha). (see also
+ 'consciousness, delusion-rooted',
+ 'ignorance')
+ compactness, of
+  cause of identity view, 95, 107
+  how to overcome, 95, 107
+ defin./discuss., 47, 50
+ ignorance, =, 47
+ non-delusion(a∙moha)
+  defin./discuss., 58
+  knowledge(ñāṇa), =, 56
+demon Nanda
+ strikes Ven. Sāriputta, 265
+
+dependent origination
+ (paṭicca∙samuppāda)
+ basic formula, 40
+ causes&results, 109
+ driving force of, 40
+ Eng. term, discussion, 373
+ factors of, 109
+ knowing&seeing
+  discussion, 109
+ principle of identity, &, 203
+ Second Noble Truth, =, 40
+ workings of kamma, =, 40
+destination
+ bad, forty causes, 127
+ bad, ten causes, 127
+ bad, thirty causes, 127
+ bad, twenty causes, 127
+ good, forty causes, 137
+ good, ten causes, 136
+ good, thirty causes, 137
+ good, twenty causes, 137
+destruction of world. see
+ 'world, destruction'
+deva
+ Arahantship, at, 345
+ Arahantship, attains, 337
+ develops jhāna, 4
+ earth-deva, 4
+ intervenes&protects, 277, 311
+ life span, 74, 156
+ listens to Dhamma, 264
+ lotus, in a, 315
+ nutriment, 103
+ offers food, 288
+ pays homage, 290, 310
+ pleasures, 51
+ rebirth
+  again&again, 153, 229, 269,
+   315
+  cause of. (see 'kamma,
+   wholesome')
+  destination sign, 53, 182, 196
+  inclination towards, 191, 206
+  kamma of, 51
+  kamma supplanted, 194, 202
+  -linking consciousness of
+   beautiful high, 65
+   lower, 64
+  next rebirth, 51
+ spoilt, 194
+ world
+  consciousness in, 51
+  happiness in, 156
+  legend only, 77
+  metaphor only, 77
+
+@@ PDF 410 | 389
+
+Deva Gopaka
+ three bhikkhus, &, 205
+devotee(upāsikā/upāsaka)
+ kamma sign, 53
+ livelihood of, 73
+ morality of, 72
+ outcast-, dirty-, vile-, 73
+Dhamma
+ listening to, resultant rebirth,
+ 183
+ of Buddhas, most superior-, 183
+Dhammika, the householder
+ deva destination-sign, 182
+dhātu. see 'elements'
+Dīghanakha
+ gave up wrong view, 174
+Disciple, educated, Noble
+ defin./discuss., 17
+  'Noble', 16
+ definition(qtn), 16
+ dispassionate, liberated,
+ etc.(qtn), 344
+ five aggregates
+  &(qtn), 18
+  disenchanted w/(qtn), 327, 343
+  released fm(qtn), 19, 344, 351
+ released fm suffering, 344
+  (qtn), 351
+discipline(vinaya)
+ abandonment-, five types, 9
+ restraint-, five types, 8
+discriminations(paṭisambhidā)
+ four, definition (fnote683), 262
+Dispensation(Sāsana)
+ Buddha's, very rare, 143
+disrespect
+ elders/betters, for
+  cause of, 296
+  description(qtn), 289
+  effect, human rebirth(qtn), 289
+  result fm, 272
+  resultant rebirth(qtn), 289
+divine abiding(Brahma∙vihāra)
+ basis for Arahantship, 276
+ basis for insight meditation, 201
+ compassion, no ill-will, 135
+ four, 4
+  defin./discuss., 267
+  practised by Wheel-Turning
+   King, 213
+  purify conduct, 267
+  results of, 267, 270, 279
+  suppress anger, etc., 201
+  sutta refs., 364
+ loving-kindness(mettā)
+  kamma with, 33
+  no ill-will, 135
+
+  temperament of, 33
+  Ven. Subhūti, 276
+doctrine(vāda)
+ non-/existence(qtn), 173
+doer, the
+ delusion of, 108
+dukkha. see 'suffering'
+
+# E
+
+earth
+ destroyed(qtn), 5
+effort(padhāna)
+ definition, 140
+elders/betters
+ definition, 264, 289
+ disrespect for
+  cause of, 296
+  description(qtn), 289
+  effect, human rebirth(qtn), 289
+  result fm, 272
+  resultant rebirth(qtn), 289
+ respect for
+  description(qtn), 292
+  effect, human rebirth(qtn), 292
+  resultant rebirth(qtn), 292
+  results fm, 264
+elements(dhātu), four(catu∙)
+ meditation(∙kammaṭṭhāna), 2, 83,
+ 94
+  sutta refs, 364
+  why necessary, 104
+  with/-out jhāna, 104
+ twelve characteristics, 95
+elephant. (see also
+ 'Chaddanta', 'Cūḷasubbhadā')
+ cause of comfort(qtn), 187
+ cause of rebirth(qtn), 187
+energy(vīriya)
+ definition, 140
+envy. (see also 'jealousy')
+ covetousness, &, 125
+ deva world, in, 51, 194
+ human rebirth, effect on(qtn),
+ 279
+ non-envy. (see also
+ 'sympathetic joy(mūdita) ')
+  result of during life, 193
+  resultant rebirth(qtn), 282
+ result of during life, 193
+ resultant rebirth,(qtn), 279
+ society, in, 279
+ temperament of, 33
+euthanasia
+ roots of request for/consent to,
+ 120
+
+executioner
+ resultant rebirth, 218
+existence(bhavo),
+constituent(vokāra∙),
+ defin./discuss.
+ five(pañca∙), 347
+ four(catu∙), 347
+ single(eka∙), 347
+eye. (see also 'translucency')
+ Buddha-eye, 199
+ Dhamma-eye, 174
+ divine-eye, 101, 159, 161, 181,
+ 268, 274
+ existent/non-existent, 94, 322
+ wisdom-eye, 14, 30, 321
+
+# F
+
+failure(vipatti)
+ defin./discuss., 210
+ disables kamma, 223
+  simile, 232
+ enables kamma, 220
+  simile, 222
+ how to avoid, 225
+faith(saddhā)
+ definition, 139
+ Eng. term, discussion, 374
+ loss of, 116
+ objects of, 33
+ offering &, 33, 69, 70, 158
+ temperament of, 33
+ unshakeable, 336
+fate
+ events determined by, 172, 207
+feeling(vedanā)
+ Arahant, of, 345
+ defin./discuss.
+  far/near, 325
+  gross/subtle, 324
+  inferior/superior, 325
+  internal/external, 324
+  past/future/present, 324
+ insight meditation on
+  description of(qtn), 331
+ self, &, 10
+ suffering, =, 320
+five-door process. see
+ 'process, five-door'
+food, moderation in(bhojane
+ mattaññutā)
+ definition, 139
+formations(saṅkhāra)
+ self, &, 10
+friend
+ bad, influence of, 87, 116, 117
+ good
+
+@@ PDF 411 | 390
+
+  Arahants depend on, 215
+  influence of, 79, 87, 198, 217
+  supreme, 215
+ good&bad, discussion, 212
+ happiness/safety in, 331
+ self &, 332
+Fruition Knowledge. (see
+ 'Knowledge, Fruition')
+
+# G
+
+Gavesī
+ good leader, 216
+ghost
+ mansion-, dog &:, 188
+ sufferings of, counteracted, 192
+ghost, Nandaka
+ fatalist, 207
+god
+ controls causality, 126
+ creator of universe, etc., 51
+good, ordinary person
+ definition (fnote58), 16
+Gosāla, Makkhali
+ rootlessness view, 172
+greed(lobha). (see also
+ 'consciousness, greed-rooted')
+ defin./discuss., 48
+ for existence, destroyed, 338
+ morality &, 76
+ non-greed(a∙lobha)
+  defin./discuss., 57
+  morality &, 76
+ sensual- (lust), destroyed, 337
+
+# H
+
+happiness(sukha)
+ ultimate(parama), 344
+harsh speech
+ abstinence fm
+  description(qtn), 133
+  resultant rebirth(qtn), 136
+  roots of, 133
+ axe inside mouth, =, 272, 310
+ description(qtn), 123
+ result within life, 128
+ resultant rebirth(qtn), 127
+ roots of, 123
+hatred(dosa). (see also
+ 'consciousness, hatred-rooted')
+ defin./discuss., 49
+ destroyed, 55, 337
+ morality &, 76
+ non-hatred(a∙dosa)
+  defin./discuss., 57
+  morality &, 76
+
+health
+ good, way to(qtn), 267
+ poor. (see 'sickness')
+hell
+ being, appearance, 202
+ beings, innumerable, 222
+ consciousness in, 51
+ escape fm
+  almost impossible, 51, 162, 222
+  Arahant's, 161
+  at world destruction, 4, 173
+   no escape even then, 173
+  Noble One, 18, 219
+ legend only, 77
+ life span, 155, 161, 162, 173,
+ 181, 202, 222
+  extended, 153, 204
+  reduced, 174, 191
+ metaphor only, 77
+ rebirth in. (see also 'failure',
+ 'destination', 'kamma,
+ unwholesome')
+  again&again, 153, 162, 222,
+   260
+  destination sign, 53
+  unintervenable, 144, 151, 170
+ sufferings
+  intensified, maintained,
+   prolonged, 153, 204
+ world-interstice, 4, 173
+human being
+ Arahantship, at, 345
+ deterioration of life, 214
+ happiness counteracted, 192
+ health frustrated, 190
+ inferior
+  cause(qtn), 258
+  seven types(qtn), 257
+ plane of, 154
+ rebirth
+  again&again, 153
+  cause of, 73
+  kamma of, 51, 118
+  -linking consciousness of
+   congenitally blind, etc., 63
+   high-born, beautiful, wise, 65
+   low-born, dull, 64
+   many variations, 65
+  next rebirth, 51
+  three things, arising of, 186
+ superior
+  cause(qtn), 258
+  seven types(qtn), 257
+hunter
+ bhikkhu son, &, 196
+
+ hunting
+ resultant rebirth, 198
+
+# I
+
+identity, principle of
+ defin./discuss., 203
+ignorance(avijjā). (see also
+ 'delusion')
+ basis of resolution, 275
+ cause of
+  kamma, 15, 30
+  rebirth, 1, 2, 3, 4
+  volitional formations, 40, 109
+ cessation of, 110
+ craving &, 3
+ defin./discuss.(qtn), 2
+ destroyed, 338
+ grasping, &, 30
+ happy rebirth, &, 118
+ hindrance, =, 55
+ identity view, &, 30
+ kammic potency, &, 1, 3
+ manifestation, 2, 15, 275
+ perverted understanding, 330
+ root of kamma, 209
+ sees only conventional truth, 47
+ unwholesome roots, &, 55
+ variety of, 301
+ wrong view, &, 275
+ill-will
+ abstinence fm
+  description(qtn), 135
+  roots of, 135
+ description(qtn), 125
+ factors for, 129
+ resultant rebirth(qtn), 127
+ roots of, 125
+impermanence(anicca). see
+ 'characteristic, impermanence'
+inferior(omaka)
+ defin./discuss
+  insight meditation, 114
+  morality, 72, 79
+  offering, 69
+  samatha meditation, 85
+  wholesome kamma, 60
+ wholesome kamma
+  resultant roots, & (tbl 1f), 62
+influence
+ cause of, 193
+ no influence, cause of, 193
+ way to much(qtn), 282
+ way to none(qtn), 279
+inquiring
+ effect, human rebirth(qtn), 297
+ not inquiring
+
+@@ PDF 412 | 391
+
+  effect, human rebirth(qtn), 294
+  resultant rebirth(qtn), 294
+ resultant rebirth(qtn), 297
+ insight(vipassanā). see
+ 'meditation, insight', 'knowledge,
+ insight'
+ instruction
+ progressive, 183
+
+# J
+
+jealousy. (see also 'envy')
+ resultant rebirth, 310
+ temperament of, 33
+jhāna. (see also 'attainment',
+ 'concentration', 'meditation',
+ 'process')
+ 4-/5-fold, defin./discuss., 83
+ 4-elements meditation, &, 104
+ absorption, =, 82
+ Bodhisatta, learned by, 82, 176
+ consciousness, 85
+  exalted(mahaggata), =, 156
+  resultant (tbl 1d), 180
+ duration of, 156
+ eight types, 82
+  eight attainments, =, 82
+ exalted kamma, =, 175
+ factors(∙aṅga), 84
+ fine-material(rūpa∙), four types,
+ 82
+ higher-mind training, =, 76
+ immaterial(arūpa∙), four types,
+ 82
+ insight-basis, 87, 274, 276
+  definition, 86
+  unique to Buddha's Disp., 82,
+   114
+ light of wisdom, &, 84, 140
+ lost, 177, 195
+ mastery of, 175
+ means to power(iddhi∙pāda), &,
+ discussion, 175
+ mental phenomena at the
+ arising of (tbl 3c), 85
+ mistaken, 86
+ outside Buddha's Disp.
+  for psychic powers, 82
+  for rebirth, 82
+ pride, &, 87
+ resultant rebirth, 4, 176, 217,
+ 338
+  choice, of, 175, 177
+  outside Buddha's Disp., 176,
+   177
+ Right Concentration, =, 83, 140
+ Right View. (see 'View, Right')
+
+ suppresses defilements, 263,
+ 335
+ weighty kamma
+  defin./discuss., 175
+  prerequisite for, 175
+ while standing, 276
+ wisdom. (see 'wisdom, jhāna')
+joy, sympathetic(mūdita)
+ effect, human rebirth(qtn), 282
+ resultant rebirth(qtn), 282
+
+# K
+
+Kāḷadevila, unhappy
+ examines Bodhisatta, 176
+Kālāma, Āḷāra
+ Bodhisatta, taught jhāna to, 82,
+ 176
+ Dhamma, could not learn the,
+ 176
+ resultant rebirth, 176
+kalāpa, rūpa
+ analysing, 3, 95, 96
+ conception, at, 98, 187
+ concepts, =, 95
+ continuity compactness, &, 96
+ defin./discuss., 96
+ gestation, during, 98, 187
+ origin. (see 'materiality, origin')
+ seeing, 3, 95
+ why analyse, 95
+kamma
+ accomplished(katattā)
+  defin./discuss., 185
+  unwholesome
+   resultant rebirth, 185
+ continued production of, 47
+ course of(∙patha)
+  defin./discuss., 128
+  ten unwholesome, 119
+   defin./discuss., 119
+   resultant rebirth, 127
+   summary, 185
+  ten wholesome, 119
+   defin./discuss., 130
+   resultant rebirth, 136
+   summary, 185, 226
+ definition, 42
+ exalted(mahaggata∙). (see
+ 'jhāna')
+ fantastic result of
+  understanding, 156, 160
+ frustrating(upapīlaka∙)
+  defin./discuss., 190
+
+ function of effect. (see 'kamma:
+ frustrating-, productive-,
+ reinforcing-, interceptive-')
+  four categories, 186
+ future, 169
+  two workings of, 167
+ habitual(āciṇṇa∙)
+  defin./discuss., 181
+  unwholesome, 181
+  wholesome, 182
+ indefinitely-
+ effective(aparāpariya∙vedanīya)
+  adventitious, 347
+  again&again, 162, 260
+  defin./discuss., 153
+  increases effect of other
+   kamma, 153
+  kamma, during one, 155
+ interceptive(upaghātaka∙)
+  defin./discuss., 194
+ lapsed(ahosi), 204
+  achievement/failure, &, 157
+  Arahantship, at, 161, 196, 338,
+   345
+  defin./discuss., 154
+  jhāna-, 206
+  Non-Return, at, 338
+  Parinibbāna, at, 154, 219
+  present, 166
+  Stream Entry, at, 273, 337
+ law of(niyāma), 42
+ mundane, 318
+ near-death(āsanna∙)
+  defin./discuss., 182
+  morality, &, 263
+ order of effect. (see 'kamma:
+ accomplished-, habitual-, -near-
+ death, weighty-')
+  four categories, 170
+ other-moment. (see 'kammic
+ potency')
+ painting a picture, similar to,
+ 309
+ past, 169
+  six workings of, 162
+ present, 169
+  four workings of, 166
+ presently-effective
+ (diṭṭha∙dhamma∙vedanīya∙)
+  conditions for result, 157
+  defin./discuss., 151
+  lapsed, 154
+  one kamma, during, 155
+  Path Knowledge, of, 334
+  unwholesome(qtn), 161
+  unwholesome, weighty, 174
+
+@@ PDF 413 | 392
+
+ productive( janaka∙kamma)
+  defin./discuss., 186
+  result, at rebirth, 186
+  result, within life, 186
+ reinforcing(upatthambhaka∙)
+  defin./discuss., 189
+ result of. (see also 'result',
+ 'resultant')
+  existent (view), 135
+  non-existent (view), 126, 173
+ subsequently-
+ effective(upapajja∙vedanīya∙). (see
+ also 'kamma, weighty')
+  defin./discuss., 151
+  kamma, during one, 155
+  lapsed, 154
+ supramundane, 318
+ time of effect. (see 'kamma:
+ indefinitely-, presently-, and -
+ subsequently-effective, and
+ lapsed-')
+  four categories, 145
+ twelve categories. (see 'kamma:
+ function-, order-, time of effect')
+  summary, 207
+ unintervenable(ān∙antariya∙). (see
+ 'kamma, weighty,
+ unwholesome')
+ unwholesome(akusala∙). (see
+ also individual acts: killing,
+ theft, etc.)
+  defin./discuss., 46, 47
+  im-/possible
+   result(qtn), 43
+   resultant rebirth(qtn), 50
+  principle of opposition, 259
+  roots of(mūla), 46
+  un-/prompted(a∙/sasaṅkhārika)
+   defin./discuss., 47
+ weighty(garuka∙)
+  defin./discuss., 170
+  unwholesome, 173
+   defin./discuss., 170
+   obstruction, 174
+   persistent wrong view, 171, (see
+     also 'view, wrong')
+   resultant rebirth, 144, 170
+   unintervenable, 170
+   weightiest, 173
+  wholesome. (see also 'power,
+   means to')
+   defin./discuss., 175
+   prerequisite for, 175, 180
+   resultant rebirth, 176
+
+ wholesome(kusala∙). (see also
+ individual acts: killing,
+ abstinence fm; offering, etc.)
+  defin./discuss., 46
+  definition, 261
+  im-/possible
+   result(qtn), 43, 219
+   resultant rebirth(qtn), 118
+  inferior/superior
+   defin./discuss., 60
+  principle of similarity, 262
+  resultant rebirth, 118
+  un-/prompted(a∙/sasaṅkhārika)
+   defin./discuss., 60
+ workings of kamma
+  disciple's knowledge of, 40
+  seen as dangerous, 329
+kamma∙vipāka. see 'kamma,
+ result of '
+kammic potency(kamma∙satti)
+ actions possess, when, 3
+ analysis of term, 375
+ cause of rebirth, 3
+  certain species, into, 31
+  hell, in, 4
+ cessation of, 110, 339, 345,
+ 346, 348
+ consciousness associated with
+  fantastic variety of, 32
+ definition, 1
+ destruction of, 335
+ discussion (fnote5), 1
+ enables volition's maturing, 334
+ insight knowledge, of, 33
+ jhāna, of, 4
+ kamma, =, 41
+ produces
+  rebirth, 15
+  renewed existence, 30
+ products of, 334
+ result, when produced, 275
+ wrong view, of grasping a, 173
+Kassapa, Pūraṇa
+ inefficacy view, 172
+Kesakambali, Ajita
+ non-existence view, 173
+ khandha. see 'aggregates'
+Khujjuttarā, slave-woman
+ cause of low birth, 191
+killing
+ abstinence fm, 72, 79
+  description(qtn), 130
+  resultant rebirth(qtn), 136
+  roots of, 131
+  selective, 76
+ description(qtn), 119
+
+ effect, human rebirth(qtn), 258
+ effect, present life, 190
+ five factors for, 128
+ livelihood, killing as, 125, 155,
+ 161, 181, 196, 198
+  destination sign, 196
+  interceptive kamma, 199
+  kamma sign, 53, 181
+  near-death kamma, as, 53
+ materialist view &, 130
+ not killing
+  effect, human rebirth(qtn), 261
+  resultant rebirth(qtn), 261
+ result within life, 127
+ resultant rebirth(qtn), 127, 258
+ roots of killing, 119
+  abortion, 120
+  butcher, fisherman, etc., 120
+  doctor, 120
+  euthanasia, 120
+  farmer, 120
+  householder, 120
+  soldier, 120
+King
+ Ajātasattu
+  faith
+   future result, 191
+   gains, 174, 191, 216, 223
+   present result, 174
+  Jīvaka Komārabhacca, &, 216
+  kills father
+   cause, 144
+   effect on pāramī, 144, 174, 194
+   present result, 174
+  Ven. Devadatta, &, 216
+  wholesome kamma disabled,
+   223
+ Baka, & ugly wife, 271
+ Bimbisāra
+  attached to deva life, 191
+  forgets promise, 276
+ Chaddanta, elephant king, 312
+ Kalābu, kills ascetic, 202
+ Pasenadi
+  Aṅgulimāla, &, 161
+  Mallikā, &, 192
+  understanding of Dhamma, 142
+ Wheel-Turning
+  main discussion, 213
+  teaches eight attainments, 82
+  teaches five precepts, 73
+  time of, 212
+king/ruler
+ effect of conduct, 214
+knower, the
+ delusion of, 108
+
+@@ PDF 414 | 393
+
+knowledge(ñāṇa). (see also
+ individual knowledges under
+ 'Knowledge', and 'meditation,
+ insight')
+ decides quality of wholesome
+ kamma, 61
+ defin./discuss., 58
+ dissociated/associated. (see
+ 'consciousness')
+ five types of, 58
+ im-/possible, of, 44
+ insight-(vipassanā∙)
+  defin./discuss., 59
+  mistaken, 115
+  mundane, definition, 89
+  objects of, discussion, 91
+  purifies virtue, 263
+  resultant rebirth, 140, 211, 218
+  sixteen, 111
+  suppresses defilements, 263
+ insufficient, 116
+ mundane, definition, 58, 89
+ non-delusion(a∙moha), =, 56
+ supramundane
+  definition, 59
+  outside Buddha's Disp., 59
+ wrong(micchā), 115
+Knowledge(Ñāṇa). (see also
+ 'knowledge', 'view', 'View, Right',
+ 'Wisdom, Right')
+ Arise&Perish Contemplation
+ (Udaya∙Bbay∙Ānupassanā∙)
+  defin./discuss., 112, 326
+ Birth-Recollection, 312
+ Cause-Apprehending
+ (Paccaya∙Pariggaha∙)
+  defin./discuss., 91, 111
+  discerns past&future lives, 79
+  knows&sees workings of
+   kamma, 41, 79
+ Change-of-Lineage(Gotrabhu∙)
+  arises, when it, 113
+ Comprehension(Sammasana∙)
+  defin./discuss., 325
+  quotation, 321
+ Conformity(Anuloma)
+  defin/discuss, 113
+ Danger-Contemplation
+ (Ādīnava∙Ānupassanā∙)
+  arises, how it, 328
+  defin./discuss., 112
+  definition, 327
+ Disenchantment-Contemplation
+ (Nibbid∙Ānupassanā∙)
+  arises, how it, 329
+  defin./discuss., 112
+
+  definition, 327
+  quotation, 327, 343
+ Dissolution-Contemplation
+ (Bhaṅg∙Ānupassanā∙)
+  defin./discuss., 112, 326
+  similes, 327
+ Fearsomeness-
+ Appearance(Bhayat∙Upaṭṭhāna∙)
+  arises, how it, 328
+  defin./discuss., 112
+  definition, 327
+  metaphor, 328
+  simile, 328
+ Formations-Equanimity
+ (Saṅkhār∙Upekkhā∙)
+  arises, how it, 334
+  close to Stream Entry, 183, 330,
+   341
+  defin./discuss., 113
+  definition, 330
+  highest mundane insight
+   knowledge, 330
+  prerequisites for, 141
+  resultant rebirth, 218
+  similes, 333, 334
+ Fruition-(Phala∙). (see also
+ 'Arahant', 'Non-Return', 'Once-
+ Return', 'Stream Entry',
+ 'Wisdom, Fruition')
+  definition, 59, 89
+  quotation, 344
+  result of Path Knowledge, 334
+  supramundane, why, 113
+ Kamma
+  &Result(Kamma∙Vipāka∙), of
+   only Buddha's, 39
+   second Tathāgata Power, 39
+  -Ownership(Kamma∙Ssakata∙)
+   basic Right View, 66
+   definition, 59
+   outside Buddha's Disp., 66
+   quotation, 258
+   reflection on, 78
+ Mentality-Materiality Definition
+ (Nāma∙Rūpa∙Pariccheda∙)
+  attained, how, 109
+  defin./discuss., 90, 109, 111
+  definition, 88, 92
+ Path&Fruition(Magga∙Phala∙).
+ (see also 'Knowledge, Path')
+  defin./discuss., 334
+  mistaken, 116
+  prerequisites for, 137, 141
+  table&details, 340
+ Path(Magga∙). (see also
+ 'Arahant', 'Non-Return', 'Once-
+
+ Return', 'Stream Entry',
+ 'Wisdom, Path')
+  arising of, 78
+  definition, 59, 89
+  destroys
+   defilements, 89, 335
+   fetters, 336
+   hindrances, 336
+   kammic potency, 334
+  natural abstinence, leads to, 71
+  prerequisites for, 215
+  presently effective kamma, 334
+  quotation, 344
+  supramundane, why, 113
+  unique, why, 334
+  unwholesome rebirth-kammas
+   lapse, 219
+ Reflection-Contemplation
+ (Paṭisaṅkh∙Ānupassanā∙)
+  defin./discuss., 113
+  definition, 330
+ Release-Longing
+ (Muñcitu∙Kamyatā∙)
+  defin./discuss., 112
+  definition, 330
+ Reviewing(Paccavekkhaṇa∙)
+  arises, when it, 113
+  defin./discuss., 341
+  quotation, 344
+  table&details, 341
+knowledge(vijjā)
+ conduct(∙caraṇa), &
+  balanced, need be, 141
+  defin./discuss., 137
+  insufficient, 144
+  summary, 227, 261, 298
+ definition, 111, 141
+ eyes, =, 141
+ insufficient, result of, 141
+knows, that which
+ delusion of, 108
+
+# L
+
+latency(anusayā)
+ insight knowledge, &, 140
+ lust-for-existence as, 55
+ mundane liberation, &, 335
+ seven types (fnote145), 55
+law(niyāma)
+ kamma, law of, 42
+ mind, law of the, 53, 147, 149,
+ 179, 341
+ nature, law of, 4
+learning, great
+ defin./discuss., 139
+
+@@ PDF 415 | 394
+
+ leper, Suppabuddha the
+ cause of death, 272
+ cause of leprosy, 271
+ present pāramī, 271
+liberation(vimutti)
+ mind-, not temporary, 344
+ mind-, temporary, 335
+ mundane, 335
+ supramundane, 344
+ wrong(micchā∙), 115
+life continuum. see
+ 'consciousness, life-continuum'
+life span
+ causes for increase, 264
+ deva worlds, in, 74
+ frustrated, 190
+ hell, in, 155, 161, 173, 181, 222
+ human lifespan
+  10 yrs, 214
+  100,000 yrs, 263, 286, 299
+  336,000 yrs, 213
+  long, 262
+  long, way to(qtn), 261
+  many thousand yrs, 266
+  short, way to(qtn), 258
+ long, causes, 267
+lion's roar. see 'Tathāgata'
+liquor,
+beer&wine(sūrā∙meraya∙majja)
+ abstinence fm, 72, 74
+ analysis of term, 372
+ effect, present life, 190
+ Noble Disciple, &, 79
+ result within life, 128
+ resultant rebirth, 73
+ Stream Enterer, &, 337
+livelihood(ājīva). (see also
+ 'Livelihood, Right')
+ killing as livelihood, 155, 161,
+ 181, 196, 198
+  destination sign, 196
+  roots of, 120
+ purification(∙pārisuddhi)
+  bhikkhu's, definition, 75
+ wrong(micchā∙). (see also
+ 'livelihood, killing as livelihood')
+  bhikkhu's, 75
+   resultant rebirth, 182
+  eradicated, 79
+  successful in, 188
+  trades of, 72
+Livelihood(Ājīva),
+Right(Sammā∙), 73, (see also
+ 'livelihood')
+ arising of Noble Factor, 337
+ definition, 71, 72
+ trades of, 72
+
+ undertaking, 196
+ unsuccessful in, 188
+loving-kindness(mettā). see
+ 'divine abiding'
+lying
+ abstinence fm
+  description(qtn), 132
+  resultant rebirth(qtn), 136
+  roots of, 132
+ description(qtn), 122
+ effect, present life, 190
+ result within life, 127
+ resultant rebirth(qtn), 127
+ roots of, 122
+
+# M
+
+Mahādhana, profligate
+ wasted opportunity, 143
+ wholesome kamma disabled, 225
+Mahāpaduma, Pacceka-
+Buddha-to-be
+ past pāramī, 314
+Māra
+ Dūsī, harasses bhikkhus, 200
+ five aggregates, =, 320
+materialist view. see 'view,
+ materialist'
+materiality(rūpa). (see also
+ Knowledge, Mentality-Materiality
+ Definition)
+ -aggregate, definition, 92
+ clusters. (see 'rūpa-kalāpa')
+ defin./discuss.
+  compactness(ghana), 95
+  consciousness-born, 98
+  far/near, 323
+  gross/subtle, 322
+  inferior/superior, 323
+  internal/external, 322
+  nutriment-born, 102
+  origin, four types, 97
+  past/future/present, 321
+  temperature-born, 100
+  un-/concrete, 93
+ derived(upādāya∙)
+  defin./discuss.
+   concrete, 93
+   twenty-four, 93
+   unconcrete, 94
+ Eng. term, discussion, 375
+ great essentials(mahā∙bhūtā)
+  four, definition, 93
+ insight meditation
+  description of(qtn), 331
+ kamma-born
+  defin./discuss., 97
+
+  during life, 187
+  eighteen types, 45
+  new being, of, 187
+ light of wisdom, materiality of,
+ 101
+ meditation(∙kammaṭṭhāna), 2
+ nimitta, materiality of, 101
+ past/future/present
+  insight &, 322
+ self, &, 10
+ twenty-eight types
+  (tbl 4), 105
+ ultimate(paramattha∙)
+  defin./discuss., 92, 96
+  knowing&seeing
+   discussion, 94
+  object of insight, 88
+  twenty-eight types, 3
+ unconcrete, insight &, 105
+means achievement. see
+ 'achievement, means'
+ meditation(bhāvanā)
+ boredom/distraction, &, 87,
+ 116, 117
+ conceit, &, 85, 114
+ Deathless, to attain the, 86, 114
+ effect, present life, 190
+ faith in the training, &, 86, 87,
+ 116, 117
+ fashionable, 86, 114
+ giving it up, 87, 116
+ insight-(vipassanā∙). (see also
+ 'knowledge, insight')
+  based on divine abidings, 201
+  based on loving-kindness jhāna,
+   275
+  carelessness, &, 116
+  concentration, &, 114, 117
+  conceptual reality, on, 114
+  corruptions(upakkilesa)
+   knowledge about, 116, 117
+   list, 116, 243
+  defin./discuss., 88, 111
+  dependent origination, &, 115,
+   117
+  developing, 111
+  five aggregates, on, 332
+  giving it up, 116
+  inferior, defin./discuss., 114
+  jhāna for, 82
+  mentality-materiality knowledge,
+   &, 114, 117
+  mundane, 88
+  not easy, 90
+  objects of, 59, 90, 104
+   discussion, 90
+
+@@ PDF 416 | 395
+
+  pain, on, 114
+  preparatory work for, 111
+  present, on only, 115
+  roots, &, 116, 117
+  simile for, 331
+  successful, 115
+  superior, defin./discuss., 117
+  supports samatha, 275
+  supramundane, 89
+  training in two things, 227
+  two types, 88
+  unconcrete materiality &, 105
+  unique to Buddha's Disp., 83,
+   114, 175
+  walking, on, 100
+  wandering mind, on, 114
+  workings of kamma, &, 41
+ liberation, mundane, 335
+ light of wisdom, &, 101
+ morality, &, 86, 87, 114, 117
+ near-death kamma, as, 53
+ oneself, to find, 86, 114
+ patience/respect, &, 86, 87,
+ 116, 117
+ perseverance, &, 87, 117
+ prerequisites for success, 137
+ pride, &, 87, 116
+ results of, 270, 279
+ roots, &, 87
+ samatha. (see also 'attainment',
+ 'concentration', 'jhāna')
+  defin./discuss., 82
+  definition, 227
+  for insight, 86, 87
+   unique to Buddha's Disp., 114
+  for rebirth, 86
+  forty subjects, 83
+   sutta refs., 363
+  inferior, defin./discuss., 85
+  superior, defin./discuss., 87
+  supports insight, 275
+ scepticism, &, 86, 116
+ two types, 82
+ wrong, 86, 114
+ wrong view, &, 115
+meditation(kammaṭṭhāna)
+ four elements. (see
+ 'elements(dhātu), four')
+mental factors(cetasika)
+ analysing, 3, 108
+ beautiful-, 106
+ consciousness, &, 319, 347, 348
+ fifty-two, 106
+ mentality, =, 106
+ miscellaneous, six, 106
+ of consciousness
+
+  delusion-rooted, 50
+  greed-rooted, 48
+  hatred-rooted, 49
+  resultant, 45, 187
+ rebirth-linking-, 187
+ universals, seven, 106
+ unwholesome, 106
+mental process(citta∙vīthi). see
+ 'process, mental'
+mentality(nāma). (see also
+ 'Knowledge, Mentality-
+ Materiality Definition')
+ defin./discuss., 105, 106
+  compactness(ghana), 107
+ depends on materiality, 3
+ Eng. term, discussion, 375
+ meditation(∙kammaṭṭhāna), 3
+ ultimate(paramattha∙)
+  analysing, 3
+  description, 107
+  knowing&seeing, 106
+  object of insight, 88
+merit-work base
+ (puñña∙kiriya∙vatthu). (see also
+ 'offering', 'morality', 'meditation')
+ supramundane, 117
+ three, summary, 226, 261, 298
+metaphor
+ affliction, 328
+ axe inside mouth(qtn), 272
+ black/white (enote282), 355
+ bull's stance(qtn), 39, 44, 209
+ burden, 320
+ danger, 328
+ dart, 328
+ disease, 328
+ fires, eleven, 328
+ heartwood (enote285), 356
+ lion's roar(qtn), 39, 44, 209
+ Māra, 320
+ misery, 328
+ seed(qtn), 154
+ tumour, 328
+ mind
+ unconditioned, 350
+ unformed, 350
+mind(citta)
+ at death, 183, 184
+ before/after
+  abstinence, 79, 80
+  insight, 114, 117
+  jhāna, 85, 87
+  offering, 69, 70
+ defiled, for a long time, 30
+ divine abidings, &, 267
+ fantastic, 31
+  how, 32
+
+ higher-, training, 76
+ knowing&seeing, 106
+ liberation, not temporary, 344
+ liberation, temporary, 335
+ offering, &, 158
+ purification(∙visuddhi), 227
+ retreats,retracts,&recoils, 333
+ unconditioned, 115
+ wandering, insight on, 114
+ workings of, 41
+mind-door process. see
+ 'process, mind-door'
+mindfulness(sati)
+ definition, 139
+miserly Brahmin Todeyya
+ resultant rebirth, 285
+morality(sīla). (see also
+ 'abstinence', 'precepts')
+ action, &, 72
+ arbitrary, 72
+ basis of meditation, 279
+ bhikkhu's
+  defin./discuss., 75
+  purpose of, 76
+  result of, 76
+ conceit, &, 77, 80
+ defin./discuss., 71
+ definition, basic, 72
+ deterioration of, 214
+ effect, present life, 190
+ highest, 75
+ historical results of, 214
+ inferior, defin./discuss., 79
+ insight knowledge, &, 263
+ knowledge-associated, 78
+ knowledge-dissociated, 76
+ livelihood, &, 72
+ loving-kindness, &, 76
+ near-death kamma, as, 263
+ no morality
+  present results of, 78
+  resultant rebirth, 78
+  results of, 214
+ Noble One, of, 78
+ only late in life, 79
+ only on retreat, 79
+ present results of, 78
+ resultant rebirth, 183, 270
+ roots of, 76, 78, 79, 80, 81
+ selective, 76
+ speech, &, 72
+ superior, defin./discuss., 80
+ superior, most, 81
+ training, as, 72
+ when difficult to do, 77
+ wrong view, &, 77
+
+@@ PDF 417 | 396
+
+mother&father. (see also
+ 'parents')
+ happiness/safety in, 331
+ killing
+  example, 259
+  resultant rebirth, 144, 170
+ non-existent (view), 126, 173
+
+# N
+
+nāma. see 'mentality'
+nāma∙rūpa. see 'mentality',
+ 'materiality'
+near-death
+process(maraṇ∙āsanna∙vīthi). see
+ 'process, near-death'
+Nibbāna
+ attainment of
+  offering, &, 33
+  table&details, 340
+ bliss of, 293
+ consciousness &, 350, 351
+ description/discussion, 350
+ element(∙dhātu), discussion, 345
+ final, = Parinibbāna, 110
+ Fruition, object of, 59
+ knowing&seeing, 89
+ Noble Truth of Cessation of
+ Suffering, =, 90
+ Path, object of, 59, 90, 118, 334
+ rebirth-linking consciousness,
+ not object of (enote 82), 235
+ safety&happiness, =, 329
+ State of Peace, =, 329
+ supramundane knowledge,
+ object of, 59, 89
+ undesirable for whom, 331
+ workings of kamma, no, 329
+Noble Individual(Ariya∙Puggala).
+ (see also 'Disciple')
+ defin./discuss., 16
+Non-Return Path Know-
+ledge(An∙Āgāmi∙Magga∙Ñāṇa). (see
+ also 'Non-Returner')
+ abstinence by, 133, 135
+ disables many kammas, 218
+ fetters, which destroyed, 337
+ no more sensual-world rebirth,
+ 79, 337, 338
+ resultant rebirth, 218
+Non-Returner(An∙Āgāmi). (see
+ also 'Non-Return')
+ defin./discuss., 337
+ duty of, 338
+ next rebirth, 338
+ remaining ignorance, 55
+ things unable to do, 337
+ time left, 338
+
+ why name, 337
+non-self(an∙atta). see
+ 'characteristic, non-self '
+
+# O
+
+offering(dāna)
+ anger/impatience/etc., &, 32
+ attachment, &, 67
+ Buddha, to The, 192
+ cause of, 301
+ conceit, &, 33, 67
+ deep faith, &, 33
+ delusion, &, 33
+ effect, deva rebirth, 317
+ effect, human rebirth, 317
+  (qtn), 286
+ effect, present life, 190, 213
+ example to emulate, 268
+ existent (view), 135
+ faith in kamma, &, 69, 70, 158
+ habitual, kamma of, 156
+ inferior, defin./discuss., 69
+ insight knowledge, &, 263
+ kamma of, 204
+ knowledge-associated, 66, 69
+ knowledge-dissociated, 66, 67
+  example, 70
+ loving-kindness, &, 33, 67
+ lust, &, 32
+ manner, &, 69, 70
+ medicine-, results of, 270
+ morality, &, 69, 71, 158
+ near-death kamma, as, 53, 183
+ non-existent (view), 126, 173
+ not offering
+  defin./discuss., 285
+  effect, human rebirth(qtn), 285
+  result of during life, 193
+  resultant rebirth(qtn), 284
+ object offered, &, 69, 71, 158
+ offerer's mind, &, 69, 71, 158
+ offerer's wish, &, 69, 71
+ present result, discussion, 157
+ receiver, &, 69, 71, 158
+ regret, &, 34
+ resultant rebirth, 34, 182, 183
+  (qtn), 286
+ results of, 193, 207
+ roots of, 66, 68, 69, 70, 71
+ subsequent thoughts, &, 34, 69,
+ 70
+ superior, defin./discuss., 70
+ understanding, &, 33
+ wrong view, &, 67
+
+Once Returner (Sakad∙Āgāmi).
+ (see also 'Once-Return')
+ defin./discuss., 337
+ duty of, 337
+ time left, 337
+Once-Return Path
+Knowledge
+ (Sakad∙Āgāmi∙Magga∙Ñāṇa). (see also
+ 'Once Returner')
+ fetters weakened, 337
+
+# P
+
+Pañcapāpī, ugly
+ w/divine touch, 271
+paramattha∙sacca. see 'truth,
+ ultimate'
+pāramī
+ alone, not enough for Path, 215
+ excuse for negligence, 87, 116
+ intercepted, 144, 194, 223, 281
+  (qtn), 174
+ motivation for offering, 268
+ prerequisite for success, 56
+ prevent immature death, 269
+ standard, for Arahantship, 299
+ ten (fnote146), 56
+ very powerful, 195
+parents. (see also
+ 'mother&father')
+ disrespect for, cause of, 214
+ right kind of, 141
+ wrong kind of, 143
+Parinibbāna
+ aggregates Parinibbāna, 349
+  Buddha's, The, 346
+  defin./discuss., 345
+ all kammas lapse, 154, 219
+ consciousness unestablished,
+ 201
+ defilements Parinibbāna, 348
+  Buddha's, The, 346
+  defin./discuss., 345
+ end of rebirth, 119
+ 'enter into', 351
+ seeing one's own, 91, 109, 111,
+ 326
+parsimony
+ past cause, 34
+Path Process(Magga∙Vīthi). see
+ 'process, Path'
+Path(Magga)
+ Knowledge(∙Ñāṇa). (see
+ 'Knowledge, Path')
+ Noble Eightfold(Ariya∙Aṭṭhaṅgika∙).
+ (see also 'Knowledge, Path')
+  arising of, 78, 336
+  knowing&seeing, 90
+
+@@ PDF 418 | 397
+
+  practice, conditions for(qtn),
+   213
+paṭicca∙samuppāda. see
+ 'dependent origination'
+perception(saññā)
+ self, &, 10
+person, uneducated. see
+ 'uneducated ordinary person'
+perversions(vipallāsa)
+ defin./discuss., 330
+phenomena, mental
+ (nāma∙dhamma)
+ of consciousness
+  delusion-rooted (tbl 2c), 50
+  exalted (tbl 3c), 85
+  greed-rooted (tbl 2a), 48
+  hatred-rooted (tbl 2b), 49
+  knowledge-associated (tbl 3b),
+   69
+  knowledge-dissociated (tbl 3a),
+   67
+  supramundane (tbl 3d), 335
+ of mental process
+  five-door, 147
+  mind-door, 150
+plane
+ frustrated, of birth, 190
+possessiveness
+ (see also 'stinginess'), 285
+ defin./discuss., 376
+ deva world, in, 51
+ discussion of Eng. term, 376
+ five kinds of, 376
+ how to remove, 285
+potency. see 'kammic potency'
+poverty
+ cause of, 193
+ way to(qtn), 285
+powers, psychic(abh∙iñña)
+ six (fnote239), 82
+prattle
+ abstinence fm
+  description(qtn), 133
+  resultant rebirth(qtn), 136
+  roots of, 134
+  ten types of useful talk, 134
+ description(qtn), 123
+ effect, present life, 190
+ low talk,, = ten types of, 123
+ result within life, 128
+ resultant rebirth(qtn), 127
+ roots of, 123
+precepts. (see also
+ 'abstinence', 'morality')
+ cultural, just, 77
+ effect, present life, 213
+ eight, 74
+
+ five, 72
+  bad rebirth, prevent, 73
+ for bhikkhu, 75
+ Noble Individual, &, 16
+ old-fashioned, 79
+ outside Buddhas' Disp., 73, 74,
+ 75
+ resultant rebirth, 73, 74
+ Stream Enterer, &, 81
+ ten, 74
+ undertaking, 71, 79
+  superior, 81
+ Uposatha-, 74
+ why teach them, 73
+pride
+ effect, human rebirth(qtn), 289
+ non-pride
+  effect, human rebirth(qtn), 292
+  resultant rebirth(qtn), 292
+ resultant rebirth(qtn), 289
+Prince Suppabuddha
+ proud&stubborn, 295
+Princess Sumanā, 316
+ ordains late, 317
+process(vīthi)
+ five-door(pañca∙dvāra∙)
+  description, 155
+  table&details, 146
+ jhāna-attainment( jhāna∙
+ samāpatti∙)
+  first in one life, 156
+  procedure of, 179, 341
+  table&details, 178
+ mental-(citta∙)
+  analysing, 107
+  description, 348
+  during one action, 203
+  final in one life, 53
+   discussion, 53
+  first in one life, 118
+   discussion, 54
+  kamma of, 41
+  sensual-sphere kamma, of, 156
+  series in cognition, 149
+  w/in snap of fingers, 41, 145,
+   154, 160, 203
+ mind-door(mano∙dvāra∙)
+  description, 41, 145, 155
+  during offering, 204
+  table&details, 148
+ near-death(maraṇ∙āsanna∙)
+  table&details, 51
+ Path(Magga∙)
+  table&details, 340
+profligate
+ resultant rebirth, 143, 225
+
+prompted kamma(sasaṅkhārika).
+ (see 'kamma,
+ unwholesome/wholesome')
+protective chants
+ benefits fm, 264
+Pukkusāti
+ cause of death, 272
+ reborn in Pure Abodes, 217
+Puṇṇa
+ field of gold, &, 159
+puthu∙jjana. see 'uneducated
+ ordinary person'
+
+# Q
+
+Queen
+ Mallikā
+  present result of offering, 192
+  rebirth in hell, 182
+ Sāmāvatī, burned to death, 198
+
+# R
+
+Rāmaputta, Uddaka
+ Bodhisatta, taught jhāna to, 82,
+ 176
+ Dhamma, could not learn the,
+ 176
+ resultant rebirth, 176
+reality, according to
+ (yathā∙bhūta). (see also 'truth')
+ aggregates
+  contemplating-, 331
+  how to be regarded-, 320, 325
+  knowing&seeing-, 89
+  understanding-, 88
+ beings-, 302
+ existent-
+  eye, 94
+  things, 47, 59
+ Four Noble Truths-, 89
+ materiality-, 322
+ non-existent-
+  eye, 94
+  things, 2, 47, 59
+ reality, according
+ to(yathā∙bhūta)
+ existent-
+  things, 2
+rebirth. (see also 'deva,
+ human, hell, etc..')
+ death, & (tbl 5a), 51
+ disables kamma, 211, 223
+ enables kamma, 220, 228
+ goal of Dhamma, &, 137
+ ignorance/craving, &, 118
+ -linking consciousness. (see
+ 'consciousness, rebirth-linking')
+
+@@ PDF 419 | 398
+
+ round of. (see 'rebirth, round of ')
+ seeing one's own, 109
+ three things, arising of, 186
+rebirth, round of(saṁsāra)
+ beginning inconceivable, 156,
+ 162
+ causes, 275, 283
+ description(qtn), 1
+ no fear of, 77
+ release fm, 35
+  no release fm, 14, 16, 30
+ rushing on/running about, 2, 4,
+ 5
+  defin./discuss., 1, 348
+  definition, 346
+  reasons why, 5
+Refuge(Saraṇa), Triple(Ti∙)
+ broken, when, 73
+ defiled, when (fnote205), 73
+ superior undertaking of, 81
+resentment
+ how to overcome, 313
+respect
+ elders/betters, for
+  description(qtn), 292
+  effect, human rebirth(qtn), 292
+  results fm, 264
+restraint(saṁvara)
+ discipline(∙vinaya), five types, 8
+result(vipāka). (see also
+ 'resultant')
+ existent (view), 135
+ fm unwholesome kamma
+  within life, 127
+ non-existent (view), 126, 173
+ pleasant
+  impossible cause of(qtn), 43
+  possible cause of(qtn), 43, 219
+ unpleasant
+  impossible cause of(qtn), 43,
+   219
+  possible cause of(qtn), 43
+resultant(vipāka). (see also
+ 'result')
+ consciousness(∙citta). (see
+ 'consciousness, resultant')
+ dhammas, 44
+ mentality(∙nāma), definition, 44
+ mentality-materiality
+  dangerous, appear, 328
+ unwholesome, discussion, 50
+revenge
+ results of desire for, 313
+
+Right View, Right Action,
+etc.. see 'View, Right', 'Action,
+ Right', etc.
+roots(hetu). see 'consciousness,
+ rebirth-linking'
+roots(mūla)
+ unwholesome(akusala), 46
+ wholesome(kusala). (see
+ knowledge,
+ dissociated/associated')
+rūpa. see 'materiality'
+rūpa∙kalāpa, 319
+
+# S
+
+sammuti∙sacca. see 'truth,
+ conventional'
+saṁsāra. see 'rebirth, round of '
+Sangha
+ schism, resultant rebirth, 170
+scepticism(vicikicchā)
+ definition, 50
+ destroyed, 336
+ dispelled, when, 156
+ faith alternating with, 374
+ insight meditation, &, 116
+ samatha meditation, &, 86
+schism. see 'Sangha, schism'
+scholar Saccaka
+ cannot accept Dhamma, 142
+sexual misconduct, 121
+ abstinence fm
+  description(qtn), 131
+  resultant rebirth(qtn), 136
+  roots of, 132
+ defin./discuss. (fnote353), 121
+ description(qtn), 121
+ effect, present life, 190
+ result within life, 127
+ resultant rebirth(qtn), 127
+ roots of, 121
+shame(ottappa)
+ definition, 139, 373
+  & discussion of Eng. term, 376
+shamelessness(an-otappa)
+ definition (enote68), 233
+sickness
+ way to, 143
+ way to(qtn), 265
+simile
+ arrow, 194
+ banana tree, trunk of, 332
+ Brahma, 212
+ bubble, water-, 327, 331
+ candle, 351
+  light/flame, 11
+ clog, 14, 30
+ divorced man, 333
+
+ dog, clog-bound, 21
+  (enote38), 24
+  (qtn), 5
+ drop of water on lotus leaf, 334
+ dust, fine, 327
+ excrement (enote156), 245
+ executed sons, 328
+ eyes, 141
+ eye-sight
+  good, 143
+  poor, 141
+ feather on fire, 334, 355
+ feet, 141
+ fire (enote323), 361
+ flower/smell, 11
+ foam, lump of, 331
+ footprint (enote31), 24
+ ghee/oil, 5
+ governor bad, 222
+ grains of soil/planet earth
+ (enote79), 235
+ illusion, magician's, 332
+ lamp(qtn), 154
+ lamp, expired(qtn), 352
+ limbs, deformed, 143
+ lotus(qtn), 352
+ lute (fnote56), 15
+ mango tree, 375
+ minister wronged, 232
+ mirage, 332
+ nimb fruit, 43
+ painter(qtn), 308
+ pits, charcoal-, 328
+ post/pillar, 14, 30
+ pottery, 327
+ river, 348
+ rope, 14, 30
+ ruby in box, 11
+ seed to tree, 203
+ sinew on fire, 334, 355
+ sugar cane, 43
+ tree/shadow, 11
+ turtle, blind (enote78), 235
+ yoke (enote78), 235
+Sineru, Mount
+ destroyed(qtn), 5
+slander
+ abstinence fm
+  description(qtn), 133
+  resultant rebirth(qtn), 136
+  roots of, 133
+ description(qtn), 122
+ result within life, 128
+ resultant rebirth(qtn), 127
+ roots of, 122
+
+@@ PDF 420 | 399
+
+sphere(āvacara). (see also
+ 'world')
+ sensual(kām∙), discussion, 154
+ three, consciousness
+ established in, 347
+stinginess. (see also
+ 'possessiveness')
+ past cause, 34
+ result of during life, 193
+Stream Enterer(Sot∙Āpannā).
+ (see also 'Stream Entry')
+ defin./discuss., 336
+ duty of, 337
+ faith unshakeable, 336
+ rebirth next, 337
+ things unable to do, 337
+ time left, 337
+Stream-Entry Path Know-
+ledge(Sot∙Āpatti∙Magga∙Ñāṇa). (see
+ also 'Stream Enterer')
+ abstinence by, 131, 132
+ arising of Noble 8-fold Path, 336
+ fetters, which destroyed, 336
+ morality by, 79
+ no more bad rebirth, 79, 337
+ Right View by, 136
+ Right View certain, 81
+ wrong view, never again, 335
+stupidity
+ bad destination, &, 294
+ cause of, 294
+ way to(qtn), 294
+suffering(dukkha). (see also
+ 'characteristic', 'Truth of, Noble')
+ delight in, 320
+ release fm, 19
+ self, as, 320
+suns, seven, 4
+superior(ukkaṭṭha)
+ defin./discuss
+  insight meditation, 117
+  morality, 72, 78, 80
+  offering, 68, 70, 158
+  samatha meditation, 87
+  wholesome kamma, 60
+ wholesome kamma
+  resultant roots, & (tbl 1f), 62
+Suppavāsa
+ very long pregnancy, 287
+  cause of, 288
+
+# T
+
+taints(āsava)
+ destruction of, 290
+ liberated fm, 336
+
+Tambadāṭhika, the
+executioner
+ cause of death, 272
+ failure→achievement, 218
+ happy rebirth, 183
+ unwholesome kammas disabled,
+ 211
+taṇhā. see 'craving'
+Tathāgata. (see also 'Buddha,
+ The')
+ bull's stance(qtn), 39, 44, 209
+ lion's roar, 39
+  (qtn), 39, 44, 209
+ lotus, as(qtn), 352
+ Power
+  first(qtn), 44, 219
+  second(qtn), 39, 209
+  second, discussion, 210
+teachers
+ looking up to many, 6
+temperament
+ variety of, cause, 32
+theft
+ abstinence fm
+  description(qtn), 131
+  resultant rebirth(qtn), 136
+  roots of, 131
+ description(qtn), 120
+ effect, present life, 190
+ result within life, 127
+ resultant rebirth(qtn), 127
+ roots of, 120
+time
+ disables kamma, 212, 224
+ enables kamma, 221, 229
+tormenting
+ not tormenting
+  effect,human rebirth(qtn), 267
+  resultant rebirth(qtn), 266
+ tormenting
+  effect,human rebirth(qtn), 265
+  resultant rebirth(qtn), 265
+trade. see 'livelihood'
+trainee(sekha)
+ definition, 16
+ educated, Noble Disciple
+  defin./discuss., 17
+ non-trainee(a∙sekha), 17, 338
+ Stream Enterer, 337
+translucency(pasāda)
+ eye-, 322
+ five types, 45, 94
+True Men(Sa∙Ppurisa)
+ defin./discuss., 10
+truth(sacca). (see also 'reality')
+ conventional(sammuti∙), 2, 47,
+ 309, 317, 320
+
+  not object of insight, 59
+  seeing&believing, 58
+ ultimate(paramattha∙), 309, 317
+  existent thing, 2
+  Four Noble Truths, 89
+  jhāna to see, 83
+  not seeing, 14, 47, 58
+  object of insight, 59
+  workings of kamma, 154
+Truth(Sacca) of, Noble(Ariya∙)
+ Cessation of Suffering
+ (Dukkha∙Nirodha)
+  consciousness, &, 351
+  five aggregates &, 40, 90
+  object of insight, 89
+  Path Leading to (∙Gāminī
+   Paṭipadā)
+   Noble Eightfold Path, =, 90
+ Four
+  knowing&seeing, 89
+  knowledge of, = Right
+   View(qtn), 228
+  Path knows, 228
+  purpose of teaching, 344
+  unique to Buddha's Disp., 137
+ Origin of Suffering
+ (Dukkha∙Samudaya)
+  conditions for understanding,
+   109
+  dependent origination, =, 40
+  five aggregates &, 40, 90
+  insight w/out knowledge of, 115
+  object of insight, 89
+ Suffering(Dukkha)
+  conditions for understanding,
+   108
+  consciousness &, 351
+  five aggregates &, 40, 90
+  object of insight, 88
+
+# U
+
+ugliness
+ cause of, 193
+ disables kamma, 223
+ enables kamma, 221
+ way to(qtn), 271
+uneducated ordinary
+person. (see also 'good,
+ ordinary person')
+ analysis
+  'does not see Noble Ones', 7
+  'is in the Noble Dhamma'
+   'undisciplined', 8
+   'unskilled', 8
+  'ordinary', 6, 7
+
+@@ PDF 421 | 400
+
+  quotation, 7
+  'True Men', &, 10
+  'uneducated', 6
+ five aggregates
+  not released fm(qtn), 14
+ happiness of, 331
+ knowledge/conduct, &, 141
+ Nibbāna undesirable, why, 331
+ not released fm
+  suffering(qtn), 14
+ similar to painter(qtn), 308
+unprompted
+kamma(asaṅkhārika). (see
+ 'kamma,
+ unwholesome/wholesome')
+unwholesome kamma. see
+ 'kamma, unwholesome'
+
+# V
+
+Venerable
+ Ānanda
+  going forth, 291
+  long life, 262
+  reflection on Noble Friend, 212
+  Ven. Mahākoṭṭhika, &, 299
+ Aṅgulimāla, former bandit, 161,
+ 196, 218
+ Aññāsikoṇḍañña, dependent on
+ The Buddha, 215
+ Anuruddha
+  divine eye, 101
+  going forth, 291, 293
+  long life, 262
+ Bākula
+  long life, 262
+  morality purified, 267
+  past pāramī, 267
+  swallowed by fish, 269
+ Bhaddiya
+  going forth, 291
+  high birth, cause of, 292
+  'Oh, what happiness!', 293
+  past pāramī, 292
+ Cakkhupāla, loses eyesight, 197
+ Cūḷasudhamma
+  invisible to king, 231
+ Devadatta
+  future Arahantship, 153, 195
+  loses jhānas, 177, 195
+  makes schism, 153
+  tries to kill Buddha, 152
+ Jambuka
+  past pāramī, 310
+  reviles Arahant, 309
+  The Buddha visits, 310
+ Ledī Sayadaw, 204
+
+ Losaka Tissa
+  envious, 279
+  final meal, 281
+  never enough food, 280
+  past pāramī, 280
+  present pāramī, 280
+ Mahākaccāna
+  golden complexion, 277
+  past pāramī, 277
+ Mahākoṭṭhika
+  great wisdom, 298
+  past pāramī, 298
+ Mahāmoggallāna
+  death of, 197, 260
+  dependent on good friend, 215
+  divine eye, 181
+  Parinibbāna, 197, 260
+  past pāramī, 260
+  past parricide, 259
+  psychic powers, 197, 260
+ Mahāsoṇa
+  time failure→ achievement, 229
+ Pañcasīla Samādāniya
+  past pāramī, 262
+  precepts kept perfectly, 262
+  unwholesome kammas disabled,
+   228
+ Pūtigatta
+  past cruelty to birds, 266
+ Sāriputta
+  dependent on good friend, 215
+  hungry Losaka Tissa, &, 280
+  praises Ven. Mahākoṭṭhika, 299
+  Puṇṇa, &, 159
+  struck by demon, 265
+  Tambadāṭhika, &, 183, 218
+  Ven. Mahākoṭṭhika, &, 299
+  Ven. Sīvali, &, 287
+ Sāti, cannot understand
+ Dhamma, 142
+ Sīvali
+  chief in recv. gifts, 286
+  past pāramī, 286
+  very long gestation, 287
+   cause of, 288
+ Subhūti
+  almsround practice, 276
+  beautiful, 273
+  devas protect practice, 277
+  past pāramī, 273
+ Sunīta
+  scavenger, former, 289
+  The Buddha goes to, 290
+ Upāli
+  barber, former, 290
+  low birth, cause of, 291
+
+  past pāramī, 290
+ Uruvela Kassapa
+  former fire-ascetic, 283
+  past pāramī, 282
+ Vakkali, regret, 7
+ Vattabbaka Nigrodha
+  time failure→ achievement, 230
+vicikicchā. see 'scepticism'
+view(diṭṭhi). (see also 'View,
+ Right')
+ covetousness &, 125
+ harsh speech &, 123
+ identity-(sakkāya∙)
+  about five aggregates, why, 95
+  about materiality, why, 95
+  about mentality, why, 107
+  cause of
+   inefficacy view, 172
+   kamma, 15, 30
+   non-existence view, 173
+   rootlessness view, 172
+   views denying kamma etc., 14
+  destruction of, 13
+  manifestation of
+   annihilation view, 12
+   eternity view, 13
+  practical example, 15
+  result of(qtn), 14
+  three types
+   analysis, 29
+  twenty types
+   analysis/similes, 11
+   quotation, 10
+   summary, 12
+ ill-wll &, 125
+ killing &, 120
+ lying &, 122
+ materialist, 130
+  (qtn), 173
+  abortion &, 130
+  drinking beer&wine, etc., 130
+  killing &, 130
+  lies &, 130
+  reasoning/logic based on, 130
+  sexual misconduct &, 130
+ nihilistic (fnote48), 12
+ prattle &, 124
+ sexual misconduct &, 122
+ slander &, 123
+ stealing &, 120
+ wrong(micchā∙)
+  accomplished, factors for, 129
+  annihilation view(qtn), 12
+  basic, description(qtn), 126
+  conduct based on, 130
+  denying kamma, etc., 14
+
+@@ PDF 422 | 401
+
+  eternity view, 171
+   quotation, 13
+  fatalism, 207
+  inefficacy view(qtn), 172
+  morality &, 130
+  non-existence view(qtn), 173
+  not leading to hell, 171
+  persistent, 4
+  reasoning based on, 129
+  resultant rebirth, 4, 130, 170,
+   171, 207
+   (qtn), 127
+  rootlessness view(qtn), 172
+  roots of, 126
+  weighty kamma, as, 171
+View(Diṭṭhi), Right(Sammā∙). (see
+ also 'knowledge', 'Knowledge,
+ Right', 'view', 'wisdom'):
+ attainment of, 227
+ basic, 58, 66, 173
+  description(qtn), 135
+ certain, 81, 136
+ decides quality of wholesome
+ kamma, 61
+ defin./discuss.
+  insight(vipassanā∙), 114
+  jhāna( jhāna∙), 85
+ definition(qtn), 228
+ disables unwholesome actions,
+ 136
+ faith, based on, 66, 136
+ five types, 58
+ government based on, 213
+ insight knowledge, =, 275
+ knowledge, based on, 136
+ knows Right/wrong, 136
+ resultant rebirth(qtn), 136
+ roots of, 136
+ training in, 227
+ uncertain, 81, 136
+
+voidness(suññatta)
+ aggregates, =, 331
+ contemplating(qtn), 331, 333
+ defin./discuss., 331
+ self & other, of, 332
+ similes, 331
+ world, =, 332
+volition(cetanā)
+ conclusive, 128, 186, 258, 262
+ definition, 46
+ functional, 42, 57, 119, 345,
+ 348
+ kamma, =, 41, 42, 145, 155
+ preceding/succeeding, 61, 186,
+ 258, 262
+ two types, 42
+ unwholesome, 47
+
+# W
+
+wakefulness, devotion to (
+ jāgariy∙ānuyoga)
+ definition, 139
+wealth
+ cause of, 193
+ way to(qtn), 286
+wholesome kamma. see
+ 'kamma, wholesome'
+wife
+ ten types (enote157), 245
+wine. see 'liquor'
+wisdom(paññā). (see also
+ 'Knowledge', 'view', 'View,
+ Right', 'Wisdom, Right')
+ decides quality of wholesome
+ kamma, 61
+ defin./discuss.
+  insight-(vipassanā∙), 59, 114
+ definition, 140
+  Fruition-(Phala∙), 59
+  jhāna-( jhāna∙), 59, 85
+
+  Kamma-
+   Ownership(Kamma∙Ssakata∙),
+   59
+  mundane, 58
+  Path(Magga∙), 59
+  supramundane, 59
+ higher-, training, 76
+ insight-(vipassanā∙), = Right
+ Wisdom, 320
+ knowledge(vijjā), =, 137
+ light of(∙āloka), 84, 86
+  discussion, 88
+  origin, 101
+  w/access concentration, 84
+  w/jhāna, 84
+ training, 339
+ way to great(qtn), 297
+Wisdom(Paññā), Right(Sammā∙)
+ aggregates to be regarded with,
+ 320
+world. (see also 'sphere')
+ aggregates at rebirth
+  fine-material, in, 177
+  immaterial, in, 176, 347
+  impercipient, in, 347
+  sensual/fine-material, in, 347
+ cessation of, definition, 350
+ definition, 332, 333
+ destruction of, 173
+  discussion, 3
+ how to look on(qtn), 333
+ running about w/in, 1, 346, 348
+ rushing on fm one to another, 1,
+ 346, 348
+ this/other
+  existent (view), 135
+  non-existent (view), 126, 173
+ understanding of, perverted,
+ 330
+world-interstice hell. see
+ 'hell, world-interstice'

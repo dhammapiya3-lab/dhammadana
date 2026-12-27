@@ -17,3 +17,11 @@ body{line-height:1.7}
 /* 문장마다: 미얀마어 화면과 같이 영어 문장 바로 아래 한국어 (my.css 그대로, 운영자 요청 2026-12-27) */
 .rd-pl button{flex:none}
 @media (max-width:480px){.rd-pl{flex-wrap:wrap;justify-content:center;width:max-content;border-radius:26px;gap:4px;padding:6px 10px}.rd-pl .w{font-size:13.5px;padding:0 10px}html.has-rdpl .my-toast{bottom:130px}html.has-rdpl .chap{padding-bottom:140px}}
+
+/* 원서의 표·도표 (content/en-extra — 누르면 크게, 2026-12-28) */
+.en-fig{font-size:.9em;color:var(--muted,#6b5f52);overflow-x:auto}
+.en-fig img{display:block;width:100%;min-width:560px;max-width:980px;height:auto;background:#fff;border:1px solid #d8cfc2;margin:0 0 6px}
+.en-fig{clear:both}
+.blk:has(.en-fig){display:block}
+.blk:has(.en-fig) .my{width:100%;max-width:none}
+.blk:has(.en-fig) .opg{float:none;display:block;text-align:right;margin:0 0 4px}

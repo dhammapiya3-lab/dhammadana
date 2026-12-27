@@ -69,6 +69,42 @@ export function fillGaps(par, text) {
   return { joined, added };
 }
 
+// 영어 화면은 영어 원서가 기준 — 지침 (운영자 요청 2026-12-28): 한국어 짝이 없는 글도 모두, 인쇄된 순서대로.
+//   ① 짝 자료의 원서 문단을 PDF 쪽 차례로(각주는 붙어 있던 문단 뒤 그대로) ② 짝 자료에 없는 원서 쪽(판권·머리말·표·찾아보기 등)을 content/en-extra/<ID>.txt 에서 읽어 인쇄 자리에 끼움.
+//   짝 자료 파일은 그대로 — 여기서 번호를 다시 매긴 사본만 씀. 형식은 docs/guides/en-site.md
+export function readExtra(txt) {
+  const runs = []; let at = null, sec = null;
+  for (const b of txt.replace(/\r/g, '').split(/\n(?=@@ |=== )|\n{2,}/).map(x => x.trimEnd()).filter(x => x.trim())) {
+    let m = b.match(/^=== (.*?) \| (.*)$/); if (m) { sec = { ko_t: m[1], my_t: m[2] }; continue; }
+    m = b.match(/^@@ PDF (\d+)(?: \| ([^|]*?))?(?: \| (.*))?$/); if (m) { at = { pdf: +m[1], pg: m[2] || 'p' + m[1], before: m[3] || '' }; continue; }
+    if (/^(@@|===)/.test(b) || !at) throw new Error('en-extra: 읽지 못하는 줄 — ' + b.slice(0, 60));
+    const o = { pg: at.pg, pdf: at.pdf, before: at.before, x: true };
+    if ((m = b.match(/^!\[(.*)\]\((\S+)\)$/))) Object.assign(o, { k: 'img', t: m[1], src: m[2] });
+    else if (/^# /.test(b)) Object.assign(o, { k: 'h', t: b.slice(2) }); else if (/^% /.test(b)) Object.assign(o, { k: 'toc', t: b.slice(2) });
+    else Object.assign(o, { k: /^\[\^[^\]]*\]:/.test(b) ? 'fn' : 'p', t: b });
+    if (sec) { o.sec = sec; sec = null; }
+    runs.push(o);
+  }
+  return runs;
+}
+export function printOrder(par, extra) {
+  const isFn = o => o.k === 'fn' || /^\[\^[^\]]*\]:/.test(o.t || ''), units = [];
+  par.orig.forEach((o, i) => { if (isFn(o) && units.length) units[units.length - 1].os.push(i); else units.push({ pdf: o.pdf, os: [i] }); });
+  let p = 0; units.forEach((u, n) => { u.n = n; if (typeof u.pdf === 'number') p = u.pdf; else u.pdf = p; });
+  units.sort((a, b) => a.pdf - b.pdf || a.n - b.n);
+  const list = units.flatMap(u => u.os.map((i, j) => ({ i, pdf: j ? null : u.pdf })));
+  for (const e of extra) {
+    let q = e.before ? list.findIndex(x => x.i != null && par.orig[x.i].t.startsWith(e.before)) : list.findIndex(x => x.i != null && x.pdf != null && x.pdf > e.pdf);
+    if (q < 0) { if (e.before) throw new Error('en-extra: 끼울 자리를 찾지 못함 — ' + e.before); q = list.length; }
+    list.splice(q, 0, { e });
+  }
+  const to = {}; list.forEach((x, n) => { if (x.i != null) to[x.i] = n; });
+  const secs = []; let cur = null;
+  const orig = list.map((x, n) => { if (!x.e) { cur = null; return par.orig[x.i]; } if (x.e.sec) secs.push(cur = { ...x.e.sec, a: n, b: n }); else if (cur) cur.b = n; return x.e; });
+  const mv = r => (r || []).map(o => to[o]);
+  return { par: { ...par, orig, groups: par.groups.map(g => ({ ...g, or: mv(g.or), s: (g.s || []).map(s => ({ ...s, or: (s.or || []).map(([o, a, e]) => [to[o], a, e]), ko: (s.ko || []).map(r => [...r]) })) })) }, secs };
+}
+
 export function enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS = {}, AUDIO = {} }) {
   const MYUI = J('content/my-ui.json'), EN = J('content/en-ui.json'), SITE = J('content/en-site.json');
   // UI.<열쇠>.my = 영어 — 함께 쓰는 부품이 .my 를 읽음. 영어가 없는 열쇠를 쓰면 빌드가 멈춤
@@ -82,8 +118,9 @@ export function enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS = {}, AUDIO = {}
   for (const e of SITE.books) {
     const b = BOOKS.find(x => x.id === e.id);
     if (!b || b.hidden || !TEXTS[e.id] || !has(`content/parallel/${e.id}.en.json`)) { console.warn('영어 화면: 건너뜀(숨김이거나 자료 없음) ' + e.id); continue; }
-    const par = J(`content/parallel/${e.id}.en.json`), pe = (b.parallel_editions || []).find(x => x.lang === 'en') || {};
-    if (e.open) fillGaps(par, TEXTS[e.id]);
+    let par = J(`content/parallel/${e.id}.en.json`); const pe = (b.parallel_editions || []).find(x => x.lang === 'en') || {};
+    let secs = [];
+    if (e.open) { ({ par, secs } = printOrder(par, has(`content/en-extra/${e.id}.txt`) ? readExtra(rd(`content/en-extra/${e.id}.txt`)) : [])); fillGaps(par, TEXTS[e.id]); }
     // 한국어판이 장 순서를 바꾼 책은 영어 원서의 장을 en-site.json chapters [[그 장 첫 원서 제목(문단 첫머리), 한국어 이름, 영어 장 이름(적지 않으면 그 장 첫 원서 제목)], …] 으로 정함 (DL-0091 — 한국어 장으로 나누면 맨 끝으로 옮긴 장 뒤가 모두 한 장이 됨, 2026-12-28)
     let xt = null;
     if (e.chapters) {
@@ -91,6 +128,7 @@ export function enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS = {}, AUDIO = {}
       for (const [t] of e.chapters) { const i = par.orig.findIndex((o, n) => n >= at && o.k !== 'toc' && o.t.replace(/\s+/g, ' ').startsWith(t)); if (i < 0) throw new Error(`영어 화면 ${e.id}: 장 첫머리 '${t}' 를 찾지 못함`); st.push(i); at = i + 1; }
       xt = { front_or: st.map((x, i) => [i ? x : 0, i + 1 < st.length ? st[i + 1] - 1 : par.orig.length - 1]), front: e.chapters.map(([, k, m]) => ({ ko_t: k || '', my_t: m || '' })) };
     }
+    if (!xt && secs.length) xt = { front_or: secs.map(x => [x.a, x.b]), front: secs };
     const chapters = e.open ? myBook(e.id, par, TEXTS[e.id], xt, null, { order: par.orig.map((x, i) => i) }, { clean }) : [];
     const cover = b.cover && has('public' + decodeURI(b.cover)) ? encodeURI(decodeURI(b.cover)) : has(`public/covers/${b.id}.jpg`) ? `/covers/${b.id}.jpg` : '';
     list.push({ e, b, par, pe, chapters, cover, title: pe.title || par.title, by: String(pe.by || par.by || '').replace(/\s*\([^()]*[가-힣][^()]*\)/g, '') });
@@ -199,7 +237,7 @@ ${L ? `<section class="km-lic" aria-labelledby="bkLic"><h2 id="bkLic">${T('bk_li
           mark = `<span class="opg">${esc(none && pdf ? `PDF p. ${pdf}` : EN.orig_page.replace('{n}', pgs[0]) + (pdf ? ` (PDF p. ${pdf})` : ''))}</span>`;
         }
         if (pgs.length) { let pi = 0; bl.my.forEach(o => { if (o.k !== 'h' && o.k !== 'sep') pi++; const p = o.pg == null ? '' : String(o.pg); if (p && p !== lastPg) RT.pg.push([p, i, bi, Math.max(0, pi - 1)]); if (p) lastPg = p; }); lastPg = pgs[pgs.length - 1]; curPg = pgs[0]; }
-        const pH = o => o.k === 'h' ? `<h3 class="mh">${br(o.t)}</h3>` : o.k === 'sep' ? '<p class="sep" aria-hidden="true">❋</p>' : o.fn ? `<p class="fn"><span class="fnl">${T('footnote')} ${esc(fnNo(o.no || ''))}</span> ${br(o.t)}</p>` : `<p${o.v || /^(pv|hv|q)$/.test(o.k) ? ' class="en-v"' : ''}>${br(o.t)}</p>`;
+        const pH = o => o.k === 'img' ? `<p class="en-fig"><a href="${esc(o.src)}" target="_blank" rel="noopener"><img src="${esc(o.src)}" alt="${esc(o.t)}" loading="lazy"></a>${br(o.t)}</p>` : o.k === 'h' ? `<h3 class="mh">${br(o.t)}</h3>` : o.k === 'sep' ? '<p class="sep" aria-hidden="true">❋</p>' : o.fn ? `<p class="fn"><span class="fnl">${T('footnote')} ${esc(fnNo(o.no || ''))}</span> ${br(o.t)}</p>` : `<p${o.v || /^(pv|hv|q)$/.test(o.k) ? ' class="en-v"' : ''}>${br(o.t)}</p>`;
         let hi = 0; bl.my.forEach(o => { if (o.k === 'h' && o.t) RT.h.push([i, bi, hi++, noMark(o.t).replace(/\s+/g, ' ').slice(0, 120), '']); });
         const myH = bl.my.filter(o => o.t || o.k === 'sep').map(pH).join('');
         const onlyH = bl.my.length && bl.my.every(o => o.k === 'h');
