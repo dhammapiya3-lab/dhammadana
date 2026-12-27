@@ -23,8 +23,15 @@
     .replace(/([MV])(\d+)\.(\d{3,4})(?:~(\d{3,4}))?/g, (m, ed, v, a, b) => `${ed === 'M' ? '미얀마 판' : 'VRI 판'} ${+v ? +v + '권 ' : ''}${+a}쪽${b ? `부터 ${+b}쪽` : ''}`)
     .replace(/§\s?(\d+)(?:[-–](\d+))?/g, (m, a, b) => { if (!b) return `${a}번 문단`; if (b.length < a.length) b = a.slice(0, a.length - b.length) + b; return `${a}번부터 ${b}번 문단`; })
     .replace(/\s+·\s+/g, ', ').replace(/(쪽|문단) (?=(?:미얀마|VRI) 판|\d+번)/g, '$1, ');
-  const srcHtml = t => `<span aria-hidden="true">${esc(t)}</span><span class="sr">${H.lat(esc(srcSay(t)))}</span>`;
-  const P = t => H.lat(esc(t));   // 화면은 그대로, 로마자 빠알리어는 낭독기에 한글 소리(단순 화면 용어 설명과 같게)
+  const srcHtml = t => `<span aria-hidden="true">${esc(t)}</span><span class="sr">${P(srcSay(t))}</span>`;
+  /* 카드를 빨리 열기 (운영자 요청 2026-12-27 '표제어를 눌렀을 때 더 빠르게'): 한글 소리에 쓰는 낱말 목록(2.8MB)을 기다리지 않고 설명을 먼저 보임.
+     목록이 아직 없으면 자리만 표시해(data-lat) 두었다가, 카드가 보인 뒤 목록을 받아 그 자리를 채움(latFill) — 다 채운 모양은 예전과 같음. */
+  let LEXOK = false, lexP = null;
+  const P = t => LEXOK || !/[A-Za-z]/.test(String(t ?? '')) ? H.lat(esc(t)) : `<span data-lat>${esc(t)}</span>`;
+  const latFill = () => setTimeout(() => (lexP || (lexP = Promise.resolve(H.lex()).catch(() => {}))).then(() => {
+    LEXOK = true; document.querySelectorAll('[data-lat]').forEach(x => { const d = document.createElement('template'); d.innerHTML = H.lat(esc(x.textContent)); x.replaceWith(d.content); });
+  }), 60);
+  // P: 화면은 그대로, 로마자 빠알리어는 낭독기에 한글 소리(단순 화면 용어 설명과 같게)
   let IDX = null, BYID = null, FORMS = null, idxP = null;
   const full = new Map();
   let H = { store: null, toast: m => {}, sync: () => {}, lat: h => h, lex: () => Promise.resolve() };   // lat·lex: app.js 의 latMark·loadLex — 글 속 로마자 빠알리어를 낭독기에 한글 소리로 (2026-12-15)
@@ -192,7 +199,35 @@ ${e.word ? `<div class="t-sec"><h4>낱말 뜻</h4><div>${P(e.word)}</div></div>`
 ${e.modern ? `<div class="t-sec"><h4>원전 근거 없음 <span class="muted small">— ${esc(/^(후대 (인물|문헌)|테라와다 밖 문헌)$/.test(e.kind || '') ? e.kind : '현대 이름')}${(e.bk || []).length ? ' · 도서관 책 속 설명' : ''}</span></h4><div class="t-basis">${(e.bk || []).map(b => `<div class="t-b1"><p class="t-q"><q>${P(b.t)}</q></p><p class="t-src"><cite>${esc(b.src)}</cite></p></div>`).join('')}</div></div>${(e.basis || []).length ? `<div class="t-sec"><h4>관련 빠알리 원전 <span class="muted small">(6차 결집본 — 이 이름 자체는 없음)</span></h4><div class="t-basis">${basis}</div></div>` : ''}` : `<div class="t-sec"><h4>기준 문헌 <span class="muted small">(빠알리 원전 — 6차 결집본)</span></h4><div class="t-basis">${basis}</div></div>`}${pvn ? `<div class="t-sec"><h4>비슷한 빠알리 말과 다른 점</h4><div class="t-basis">${pvn}</div></div>` : ''}
 ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
   }
-  const cardFor = (i, lv) => Promise.all([getE(i), H.lex().catch(() => {})]).then(([e]) => card(e, lv));
+  const cardFor = (i, lv) => getE(i).then(e => { (e.see || []).forEach(x => pre(x.id)); return card(e, lv); });   // 함께 보기도 미리 받아 둠
+  /* ── 누르기 전에 미리 받기 (운영자 요청 2026-12-27) ──
+     설명 파일 하나(약 2KB)를 누른 뒤에 받으면 서버까지 다녀오는 0.5초쯤을 늘 기다림 → 화면에 보이는 표제어와 마우스·손가락·커서가 간 용어를 먼저 받아 둠.
+     '데이터 절약'을 켠 기기에서는 하지 않음. 한 번에 6개씩만. */
+  const SAVE = !!(navigator.connection && navigator.connection.saveData), preQ = []; let preN = 0;
+  const preRun = () => { while (preN < 6 && preQ.length) { const i = preQ.shift(); if (full.has(i)) continue; preN++; getE(i).catch(() => {}).then(() => { preN--; preRun(); }); } };
+  // first: 마우스·손가락이 간 것은 줄을 서지 않고 바로
+  function pre(key, first) {
+    if (SAVE || !IDX) return; const x = typeof key === 'number' ? IDX[key] : BYID.get(key); if (!x || full.has(x.i)) return;
+    if (first) getE(x.i).catch(() => {}); else if (!preQ.includes(x.i)) { preQ.push(x.i); preRun(); }
+  }
+  const preEv = ev => {
+    const t = ev.target.closest && ev.target.closest('[data-ti],[data-tsee],[data-tgo]'); if (!t) return;
+    if (t.dataset.ti) pre(+t.dataset.ti, true); else pre(t.dataset.tsee || t.dataset.tgo, true);
+  };
+  ['pointerover', 'pointerdown', 'focusin'].forEach(k => document.addEventListener(k, preEv, { passive: true }));
+  // 목록에서 화면에 0.15초 넘게 보인 표제어 (빨리 넘기는 동안에는 받지 않음)
+  let seeIO = null; const seeT = new Map();
+  function preSeen(root) {
+    if (SAVE || !('IntersectionObserver' in window)) return;
+    if (!seeIO) seeIO = new IntersectionObserver(L => L.forEach(x => {
+      const a = x.target; clearTimeout(seeT.get(a)); seeT.delete(a);
+      if (x.isIntersecting) seeT.set(a, setTimeout(() => { seeT.delete(a); if (a.isConnected) { seeIO.unobserve(a); pre(+a.dataset.ti); } }, 150));
+    }), { rootMargin: '400px 0px', scrollMargin: '300px 0px' });   // scrollMargin: 스스로 넘기는 목록 상자 안의 바로 다음 줄들까지. 휴대폰은 안내 글 아래에 목록이 있어, 내려오기 조금 전부터
+    root.querySelectorAll('a[data-ti]').forEach(a => seeIO.observe(a));
+  }
+  // 읽기 화면에서 글을 고르면(누르기 전) 목록과 그 글 속 용어를 미리 받음
+  let preTT = 0;
+  const preText = t => { if (SAVE) return; clearTimeout(preTT); preTT = setTimeout(() => load().then(() => find(String(t || '').slice(0, 600).replace(/\s+/g, ' ').trim()).slice(0, 12).forEach(h => pre(h[1]))).catch(() => {}), 250); };
 
   /* ── 설명 창(아래에서 올라오는 창) ── */
   let pop, popB, back = null;
@@ -205,7 +240,7 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
     pop.addEventListener('keydown', ev => { if (ev.key === 'Escape') { ev.stopPropagation(); close(); } });
   }
   function show(title, html) {
-    ensurePop(); pop.querySelector('#tpT').textContent = title; popB.innerHTML = html; pop.classList.add('on'); popB.scrollTop = 0;
+    ensurePop(); pop.querySelector('#tpT').textContent = title; popB.innerHTML = html; pop.classList.add('on'); popB.scrollTop = 0; latFill();
     document.documentElement.classList.add('t-pop-open');
     setTimeout(() => pop.querySelector('#tpT').focus({ preventScroll: true }), 30);
   }
@@ -249,7 +284,7 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
       subs.appendChild(d); sb.setAttribute('aria-expanded', 'true');
       try { await load(); const x = BYID.get(id); d.innerHTML = x ? await cardFor(x.i, lv + 1) : `<p class="muted">‘${esc(sb.textContent)}’ — 아직 쓰지 않은 말입니다.</p>`; }
       catch (e) { d.innerHTML = '<p class="muted">불러오지 못했습니다.</p>'; }
-      const h = d.querySelector('.t-hd'); if (h) h.focus({ preventScroll: true }); d.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
+      latFill(); const h = d.querySelector('.t-hd'); if (h) h.focus({ preventScroll: true }); d.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' });
       return;
     }
     const hb = ev.target.closest('[data-tgo]'); if (hb) { ev.preventDefault(); openId(hb.dataset.tgo, hb); }
@@ -396,7 +431,7 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
       else all.sort((a, b) => a[0].localeCompare(b[0], LOC));
       const np = Math.max(1, Math.ceil(all.length / PER)); if (page > np) page = np;
       const shown = all.slice((page - 1) * PER, page * PER);
-      list.innerHTML = shown.map(r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ` lang="${r[3]}"` : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`).join('') || '<li class="muted">찾은 용어가 없습니다.</li>';
+      list.innerHTML = shown.map(r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ` lang="${r[3]}"` : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`).join('') || '<li class="muted">찾은 용어가 없습니다.</li>'; preSeen(list);
       const where = np > 1 ? ` · ${num((page - 1) * PER + 1)}~${num((page - 1) * PER + shown.length)}번째 (${page} / ${np}쪽)` : '';
       const WN = { e: '영어 낱말', m: '미얀마어 낱말' }[mode];
       cnt.textContent = (WN ? `${f ? '찾은 ' : letter ? `첫 글자 ‘${letter}’ ` : ''}${WN} ${num(all.length)}개 · 원서 대조·원문이 실린 책에서 모음${freq ? ' · 자주 나오는 순' : ''}` : freq ? `${f ? '찾은 용어' : letter ? `첫 글자 ‘${letter}’ 용어` : '용어'} ${num(all.length)}개 · 책에 자주 나오는 순` : f ? `찾은 표기 ${num(all.length)}개` : letter ? `첫 글자 ‘${letter}’ 표기 ${num(all.length)}개` : `용어 ${num(IDX.length)}개 · 표기 ${num(all.length)}개`) + where;
@@ -425,7 +460,7 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
       desc.hidden = false;
       desc.innerHTML = `<h2 class="t-desc-h">용어 설명에서 찾은 곳 <span class="muted small">${num(hits.length)}개 용어</span></h2><ul class="t-list t-desc">` +
         hits.slice(0, descMore).map(h => `<li><a href="#t${h[0].i}" data-ti="${h[0].i}"><b>${esc(h[0].hd)}</b><span>${esc(h[0].pali)}</span><small>${mark(h)}</small></a></li>`).join('') + '</ul>' +
-        (hits.length > descMore ? `<p><button type="button" class="btn small" id="tDescMore">${num(hits.length - descMore)}개 더 보기</button></p>` : '');
+        (hits.length > descMore ? `<p><button type="button" class="btn small" id="tDescMore">${num(hits.length - descMore)}개 더 보기</button></p>` : ''); preSeen(desc);
     };
     if (desc) {
       desc.addEventListener('click', ev => {
@@ -476,5 +511,5 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
   }
   const listFor = ids => load().then(() => ids.map(id => BYID.get(id)).filter(Boolean));
 
-  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, openText, openId, close, isOpen, mark, unmark, initPage, search, searchDesc, listFor, card, fold, srcSay, getE, copyAll, shareTo, dayKo };
+  window.ddTerms = { init(h) { H = { ...H, ...h }; }, load, find, preText, openText, openId, close, isOpen, mark, unmark, initPage, search, searchDesc, listFor, card, fold, srcSay, getE, copyAll, shareTo, dayKo };
 })();
