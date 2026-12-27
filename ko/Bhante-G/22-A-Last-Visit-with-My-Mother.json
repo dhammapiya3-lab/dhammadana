@@ -1,0 +1,544 @@
+[
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      90,
+      329,
+      712,
+      414
+     ]
+    ],
+    "rect": [
+     90,
+     329,
+     712,
+     414
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     92,
+     324,
+     708,
+     417
+    ],
+    "ko": "1976년 9월, 반떼는 워싱턴 불교 위하라로 돌아왔습니다. 이사들은 그가 싱할라\n공동체를 먼저 돌보지 않고 베트남 난민을 돕느라 시간을 썼다며 따졌습니다.\n반떼는 그들 앞에 차분히 섰습니다. 스님으로서 부처님과 담마와 승가를 위해\n일하므로, 어려움에 놓인 사람을 가려서 도울 수는 없다고 설명했습니다.",
+    "align": "center",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      86,
+      280,
+      352
+     ]
+    ],
+    "rect": [
+     46,
+     86,
+     280,
+     352
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     54,
+     288,
+     107
+    ],
+    "ko": "몇 달 뒤, 반떼는 책상에 앉아\n누이의 편지를 읽었습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     107,
+     288,
+     250
+    ],
+    "ko": "그 안에 어머니가 쓴 얇은 쪽지가\n들어 있었습니다. 겨우 몇 줄을\n적는 데 일주일이 걸렸다고\n했습니다. 글씨에는 힘이\n없었습니다. 쇠약해진 손에는\n펜조차 무거웠습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     251,
+     288,
+     280
+    ],
+    "ko": "‘너를 볼 수 있으면 좋으련만.’",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     281,
+     288,
+     379
+    ],
+    "ko": "어머니가 세상을 떠나실\n날이 가까웠음을 안 반떼는\n스리랑카행 비행기를\n예약했습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-03-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/22-03.png",
+    "patch_rect": [
+     396,
+     268,
+     800,
+     450
+    ],
+    "rect": [
+     396,
+     268,
+     800,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     446,
+     297,
+     792,
+     442
+    ],
+    "ko": "12월, 반떼는 팬암 747기의 창가에 앉았습니다.\n호놀룰루를 지나 한 시간쯤 뒤, 창밖으로 엔진에서\n치솟는 불길이 보였습니다. 비행기가 되돌아가는\n동안 승객들은 울고, 성호를 긋고, 성경을\n폈습니다. 그 소란 속에서 반떼는 고요히 앉아\n두려움에 대한 부처님의 가르침을 되새기고, 살면서\n쌓은 공덕에 평온함을 느꼈습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      46,
+      36,
+      318,
+      146
+     ],
+     [
+      46,
+      150,
+      250,
+      240
+     ],
+     [
+      46,
+      268,
+      231,
+      300
+     ]
+    ],
+    "rect": [
+     46,
+     36,
+     318,
+     300
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     15,
+     300,
+     144
+    ],
+    "ko": "비행기는 덜컹거리며 호놀룰루에\n내렸습니다. 소방차들이 활주로를\n에워싸고 기체에 짙은 거품을\n뿌렸습니다. 승객들은 비상구로\n몰렸고, 반떼도 탈출용 미끄럼틀로\n뛰어내렸습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     158,
+     258,
+     243
+    ],
+    "ko": "위험한 가운데서도 가사가\n부풀어 펄럭이자 잠깐 기쁨이\n스쳤습니다. 어릴 때 미끄럼틀을\n타 본 적이 없었습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     265,
+     258,
+     292
+    ],
+    "ko": "땅에 닿자마자 달렸습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      574,
+      36,
+      774,
+      334
+     ]
+    ],
+    "rect": [
+     574,
+     36,
+     774,
+     334
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     578,
+     26,
+     794,
+     223
+    ],
+    "ko": "비상 착륙으로\n일정이 늦어져,\n반떼는 싱가포르와\n말레이시아에서 일주일씩\n머물렀습니다. 벗들이 FM\n라디오와 무선 마이크,\n슬라이드 영사기를\n보시했습니다.",
+    "align": "left",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     578,
+     223,
+     794,
+     397
+    ],
+    "ko": "반떼는 방에서 세계를\n다니며 찍은 사원, 높은\n빌딩, 풍경 슬라이드\n5백 장을 꼼꼼히 골라\n정리했습니다. 어머니를\n깜짝 놀라게 해 드리려고\n모두 챙겨 넣었습니다.",
+    "align": "left",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      34,
+      290,
+      330,
+      424
+     ]
+    ],
+    "rect": [
+     34,
+     290,
+     330,
+     424
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     28,
+     293,
+     366,
+     426
+    ],
+    "ko": "스리랑카의 누이 집에서는 이웃집에서 전깃줄을\n이어 와 영사기를 켰습니다. 밤 열 시부터 새벽\n두 시까지 반떼는 마이크를 들고 여행 이야기를\n들려주었습니다. 여든여섯 살 어머니는 어두운\n방에서 넋을 잃고 바라보았습니다. 벽에 비치는\n그림을 따라 두 눈이 환하게 빛났습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      156,
+      18,
+      644,
+      112
+     ]
+    ],
+    "rect": [
+     156,
+     18,
+     644,
+     112
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     140,
+     7,
+     660,
+     120
+    ],
+    "ko": "이튿날 반떼가 만난 의사는 어머니의 심장이 언제 멈출지 모른다고\n했습니다. 반떼는 어머니가 제대로 보살핌을 받으시도록,\n캔디의 요양원으로 옮길 채비를 하는 누이와 조카를 거들었습니다.\n그는 차 곁에 서서 마지막으로 어머니를 바라본 뒤, 작별 인사를\n하고 콜롬보로 떠났습니다.",
+    "align": "center",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      514,
+      88,
+      756,
+      326
+     ]
+    ],
+    "rect": [
+     514,
+     88,
+     756,
+     326
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     492,
+     65,
+     776,
+     286
+    ],
+    "ko": "콜롬보에서 반떼는 전화기를 꼭\n쥐었습니다. 수화기 너머에서\n조카가 울고 있었습니다. 요양원이\n어머니를 받아 주지 않았던\n것입니다. 급히 병원으로 달려가는\n동안, 어머니는 굳이 뒷자리에\n꼿꼿이 앉아 아픔에 신음하셨다고\n했습니다. 차가 멈추었을 때는 이미\n아무 소리도 없었습니다.",
+    "align": "left",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     492,
+     286,
+     776,
+     317
+    ],
+    "ko": "어머니는 돌아가신 것입니다.",
+    "align": "left",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      50,
+      370,
+      756,
+      436
+     ]
+    ],
+    "rect": [
+     50,
+     370,
+     756,
+     436
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     40,
+     368,
+     766,
+     435
+    ],
+    "ko": "살아 있는 단 하나의 아들로서 반떼는 어머니의 다비를 준비했습니다. 묘지에서 스님들이 장작더미 곁에 서서\n옛 게송을 독송했습니다. 반떼는 앞으로 나가 찾아온 이들에게 감사의 말을 전했습니다. 쓰라리고 무거운\n아픔이 가슴을 찔렀습니다. 불길을 바라보는 동안, 평생 닦은 출가자의 수행마저 잠시 슬픔에 가려졌습니다.",
+    "align": "center",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/22-A-Last-Visit-with-My-Mother-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      451,
+      34,
+      765,
+      160
+     ]
+    ],
+    "rect": [
+     451,
+     34,
+     765,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     436,
+     16,
+     784,
+     171
+    ],
+    "ko": "여러 해 뒤, 반떼는 텍사스 댈러스에서 열린 종교\n간 회의의 연단에 섰습니다. 감사에 대해 말해\n달라는 부탁을 받고 어머니를 기리려 했습니다.\n그런데 입을 열어도 말이 나오지 않았습니다.\n그는 무너지듯 흐느꼈습니다. 끝없이 사랑해\n주신 어머니를 그리며 우는 반떼를, 청중은\n말없이 존경 어린 마음으로 지켜보았습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

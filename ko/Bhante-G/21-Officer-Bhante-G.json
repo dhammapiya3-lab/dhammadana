@@ -1,0 +1,596 @@
+[
+ {
+  "img": "images/21-Officer-Bhante-G-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      44,
+      360,
+      378,
+      436
+     ],
+     [
+      448,
+      360,
+      752,
+      436
+     ]
+    ],
+    "rect": [
+     44,
+     360,
+     752,
+     436
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     26,
+     352,
+     394,
+     443
+    ],
+    "ko": "반떼 지는 워싱턴 위하라에서 잔디 깎기, 요리,\n배관 수리 같은 낯선 일들을 떠맡게 되었습니다.\n그런데 철물점과 식료품점에 갈 때마다 신도의 차를\n얻어 타다 보니, 차츰 껄끄러운 일이 생겼습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     422,
+     349,
+     780,
+     444
+    ],
+    "ko": "늘 태워 주던 한 방문객이 운전사 노릇에\n지치자, 그의 남자 친구가 엉뚱하지만 쓸모 있는\n해결책을 내놓았습니다. 스님에게 운전을 가르쳐\n드리겠다는 것이었습니다.",
+    "align": "left",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-02-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/21-02.png",
+    "patch_rect": [
+     404,
+     264,
+     770,
+     450
+    ],
+    "rect": [
+     404,
+     264,
+     770,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     294,
+     728,
+     431
+    ],
+    "ko": "대형 닷지로 복잡한 워싱턴 거리에서 운전을\n익히던 반떼 지는, 비스듬한 교차로에서\n속도를 줄이지 않고 왼쪽으로 돌다가\n서 있던 파란 사브를 들이받았습니다.\n사브 앞이 우그러지고 라디에이터에서\n물이 솟았습니다. 경찰은 무면허 스님에게\n25달러 벌금을 매겼습니다.",
+    "align": "left",
+    "em": 14.25,
+    "fs": 15.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      450,
+      305,
+      742,
+      428
+     ]
+    ],
+    "rect": [
+     450,
+     305,
+     742,
+     428
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     438,
+     289,
+     788,
+     436
+    ],
+    "ko": "사고가 났는데도 선생은 끈기 있게 가르쳤습니다.\n반떼 지는 몇 주 연습하고 정식 교습도 한 번 받은\n뒤 운전 시험을 치렀습니다. 첫 시험은 큰 트럭에\n가려 빨간 신호등을 못 보는 바람에 떨어졌고,\n두 번째에 합격했습니다. 위하라는 차를 살 형편이\n못 되었지만, 그는 이제 어엿한 미국 운전면허\n소지자였습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      449,
+      26,
+      742,
+      162
+     ]
+    ],
+    "rect": [
+     449,
+     26,
+     742,
+     162
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     438,
+     14,
+     788,
+     165
+    ],
+    "ko": "1975년 5월, 국무부가 플로리다의 베트남 난민\n캠프에서 일할 불교 교목을 구했습니다. 경험도\n없고 베트남어도 프랑스어도 몰랐지만, 반떼 지는\n하겠다고 했습니다. 위하라 회원 존 가지스에게\n통역으로 함께 가 달라고 부탁했습니다.\n앤드루스 공군 기지에서 간염 주사를 맞은 두\n사람은 에글린으로 가는 군용기에 올랐습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      34,
+      254,
+      344,
+      428
+     ]
+    ],
+    "rect": [
+     34,
+     254,
+     344,
+     428
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     22,
+     249,
+     358,
+     430
+    ],
+    "ko": "도착한 첫날 오후, 난민을 가득 태운 비행기가\n내렸습니다. 남자와 여자, 아이들이 누더기를\n걸치고 거의 빈손으로 계단을 내려왔습니다.\n많은 이가 울거나, 전쟁과 이별의 충격에\n넋이 나가 있었습니다. 그런데 활주로에 선\n반떼 지의 낯익은 가사를 보자 얼굴빛이\n달라졌습니다. 지친 얼굴로 미소 짓는 이도,\n눈물을 터뜨리며 절하는 이도 있었습니다.",
+    "align": "left",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "patch": "fix/Bhante-G/patch/21-05.png",
+    "patch_rect": [
+     356,
+     210,
+     444,
+     240
+    ],
+    "rect": [
+     356,
+     210,
+     444,
+     240
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     164,
+     103,
+     234,
+     129
+    ],
+    "ko": "미 공군",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      206,
+      84,
+      476,
+      168
+     ],
+     [
+      236,
+      166,
+      476,
+      194
+     ],
+     [
+      228,
+      192,
+      462,
+      213
+     ],
+     [
+      222,
+      212,
+      438,
+      231
+     ],
+     [
+      222,
+      230,
+      396,
+      284
+     ]
+    ],
+    "rect": [
+     206,
+     84,
+     476,
+     284
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     214,
+     67,
+     478,
+     174
+    ],
+    "ko": "예배는 큰 천막에서 열렸습니다.\n어느 날 오후, 열성적인 개신교 목사가\n아이들 서른 명을 몰아넣고 세례\n의식을 읊기 시작했습니다. 반떼 지는\n급히 달려가 의식을 멈추게 했습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     238,
+     181,
+     434,
+     288
+    ],
+    "ko": "그러고는 기지 안 국무부\n사무소로 곧장 가서 이 일을\n알렸습니다. 강제 개종을\n금하는 엄한 지시가 캠프\n전체에 내려졌습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      594,
+      94,
+      792,
+      340
+     ]
+    ],
+    "rect": [
+     594,
+     94,
+     792,
+     340
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     584,
+     28,
+     794,
+     218
+    ],
+    "ko": "난민들은 전통 빠알리\n독송을 몰랐습니다. 한\n어린 소년이 베트남 불자의\n말로 인사한 뒤, 반떼 지는\n소년의 부모에게서\n베트남어 독송집을 빌려\n기지 인쇄소에서 2천 부를\n찍었습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     584,
+     218,
+     794,
+     338
+    ],
+    "ko": "예배가 달라졌습니다.\n베트남 노인이 새 책자로\n독송을 이끌고, 반떼 지의\n영어 법문을 통역해\n주었습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      424,
+      128,
+      732,
+      318
+     ]
+    ],
+    "rect": [
+     424,
+     128,
+     732,
+     318
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     416,
+     113,
+     730,
+     328
+    ],
+    "ko": "후원자가 되어 줄 사람들에게 전화하는\n것도 그의 일이었습니다. 하루는 세\n남자가 캠프에 와서 십 대 소녀 셋의\n후원 서류에 서명하고, 소녀들을\n정문 밖으로 데려가려 했습니다.\n위험을 알아챈 반떼 지는 곧바로 나서서\n막았습니다. 소녀들을 책임질 베트남\n어른이 함께 가야만 후원을 받을 수\n있다고 못 박았습니다.",
+    "align": "left",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      594,
+      94,
+      798,
+      340
+     ]
+    ],
+    "rect": [
+     594,
+     94,
+     798,
+     340
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     576,
+     40,
+     794,
+     403
+    ],
+    "ko": "젊은 난민 한 쌍이 불교식\n결혼식을 부탁했습니다.\n스님이 혼인을 주관할\n수는 없지만 축원은 할 수\n있습니다. 반떼 지는 전통\n숫따를 독송하고, 두\n사람에게 물을 뿌리고,\n손목에 주황색 축원\n실을 매어 주었습니다.\n지역의 자원봉사자가\n웨딩드레스와 반지,\n케이크를 마련했습니다.\n곧 캠프에 결혼 바람이\n불어, 반떼 지는 하루에 세\n번씩 축원을 했습니다.",
+    "align": "left",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      430,
+      44,
+      756,
+      202
+     ]
+    ],
+    "rect": [
+     430,
+     44,
+     756,
+     202
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "rect": [
+     749,
+     82,
+     762,
+     110
+    ],
+    "ko": " ",
+    "cover": [
+     243,
+     236,
+     217
+    ],
+    "align": "center",
+    "whole": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     426,
+     37,
+     758,
+     212
+    ],
+    "ko": "캠프에 있는 동안 그는 워싱턴에 전화해\n위하라의 사정을 살폈습니다. 한번은\n통화하다가, 사원에 혼자 남은 삐야난다\n존자가 바로 다음 날 실론으로 떠난다는\n것을 알았습니다. 깜짝 놀란 반떼 지가\n기다려 달라고 애원했지만, 전화기 너머는\n조용해졌습니다. 그는 돌아갈 때까지 빈자리를\n메워 줄 방문 스님들을 서둘러 구했습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/21-Officer-Bhante-G-11-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/21-11.png",
+    "patch_rect": [
+     368,
+     24,
+     764,
+     210
+    ],
+    "rect": [
+     368,
+     24,
+     764,
+     210
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     384,
+     36,
+     748,
+     193
+    ],
+    "ko": "8월 말, 국무부는 허리케인 철이 오기 전에\n캠프를 서둘러 거두었습니다. 베트남 난민 만\n명은 후원자에게나 더 안전한 곳으로 옮겨\n갔습니다. 상처 입은 이들을 보살피고, 영어를\n가르치고, 군 기지에서 부대끼며 보낸 넉 달.\n반떼 지는 짐을 꾸려 워싱턴으로 돌아갔습니다.\n그곳에는 골칫거리가 기다리고 있었습니다.",
+    "align": "left",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

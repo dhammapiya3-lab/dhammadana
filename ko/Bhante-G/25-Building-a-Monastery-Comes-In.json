@@ -1,0 +1,528 @@
+[
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      204,
+      42,
+      598,
+      108
+     ],
+     [
+      204,
+      80,
+      598,
+      108
+     ]
+    ],
+    "rect": [
+     204,
+     42,
+     598,
+     108
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     204,
+     28,
+     598,
+     79
+    ],
+    "ko": "바와나 — 숲에 뿌리내리다",
+    "align": "center",
+    "em": 30,
+    "fs": 31.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     204,
+     74,
+     598,
+     109
+    ],
+    "ko": "숲속 승원을 짓기까지",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-02-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/25-02.png",
+    "patch_rect": [
+     176,
+     0,
+     628,
+     146
+    ],
+    "rect": [
+     176,
+     0,
+     628,
+     146
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     216,
+     12,
+     588,
+     121
+    ],
+    "ko": "고요한 산골짜기, 길고 좁은 건물의 나무 뼈대만\n숲속에 솟아 있었습니다. 새 땅에 선 반떼는 숲\n내음을 들이마셨습니다. 사원의 알력과 도시의\n번거로움에서 먼 이곳에, 비구와 비구니와 재가자가\n깊이 명상하며 거닐 도량을 그려 보았습니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-03-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/25-03.png",
+    "patch_rect": [
+     340,
+     284,
+     786,
+     450
+    ],
+    "rect": [
+     340,
+     284,
+     786,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     388,
+     312,
+     748,
+     421
+    ],
+    "ko": "처음에는 몸이 고된 나날이었습니다. 다 짓지 못한\n건물 안에서 화구 두 개짜리 가스버너가 부엌 노릇을\n했습니다. 반떼는 날마다 산비탈의 샘터까지 올라가,\n무거운 물통을 손수 들고 숲길을 돌아왔습니다.\n사는 형편은 변변찮았지만 더없이 행복했습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      302,
+      88,
+      589,
+      190
+     ],
+     [
+      302,
+      188,
+      568,
+      206
+     ]
+    ],
+    "rect": [
+     302,
+     88,
+     589,
+     206
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     304,
+     82,
+     590,
+     207
+    ],
+    "ko": "곧 젊은 미국인 스님 라훌라 존자가 덜\n지은 건물로 옮겨 와 함께 살았습니다.\n라훌라 존자는 텃밭 자리를 만들려고 거친\n산흙에서 무거운 돌을 수없이 날랐습니다.\n몇 주 뒤 돌아온 반떼는, 흩어져 있던\n돌들이 멋진 축대가 된 것을 보았습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-05-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/25-05.png",
+    "patch_rect": [
+     372,
+     6,
+     784,
+     190
+    ],
+    "rect": [
+     372,
+     6,
+     784,
+     190
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     412,
+     28,
+     748,
+     161
+    ],
+    "ko": "자원봉사자들이 주말에 모여 나무 지붕틀\n마흔 개를 짜고, 아름다운 검붉은 지붕널을\n얹었습니다. 그런데 군청 검사관이 와서 고개를\n젓더니, 눈이 쌓이면 무너진다고 했습니다.\n돈이 없던 반떼는 여러 달 기금을 모아 보강할\n목재를 마련해야 했습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      540,
+      30,
+      756,
+      226
+     ]
+    ],
+    "rect": [
+     540,
+     30,
+     756,
+     226
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     548,
+     18,
+     758,
+     239
+    ],
+    "ko": "누구나 새 승원을 반긴 것은\n아니었습니다. 반떼와 벗\n매슈는 땅의 경계에 서서 가장\n가까운 이웃에게 인사하고,\n함께 명상하자고 따뜻이\n권했습니다. 남자는 굳은\n얼굴로 뻣뻣이 서서 성난\n말로 쏘아붙였습니다.\n얼마 뒤 승원 우편함은 거듭\n망가지고, 총알구멍이 나고,\n부서졌습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      204,
+      343,
+      764,
+      424
+     ]
+    ],
+    "rect": [
+     204,
+     343,
+     764,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     208,
+     333,
+     782,
+     432
+    ],
+    "ko": "건물이 다 되기도 전에 반떼는 바깥 나무 아래에서 집중 수행을\n열었습니다. 이웃들은 끝없이 괴롭혔습니다. 허공에 총을 쏘고, 욕설을\n퍼붓고, 개들이 짖어 대게 하고, 북을 두드렸습니다. 반떼와 수행자들은\n한마디 불평 없이, 그 소란 속에서도 숲에 평화로이 앉아 있었습니다.",
+    "align": "left",
+    "em": 17.5,
+    "fs": 18.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      451,
+      86,
+      688,
+      212
+     ]
+    ],
+    "rect": [
+     451,
+     86,
+     688,
+     212
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     69,
+     690,
+     238
+    ],
+    "ko": "승원이 커지자 승가의 의식을 치를\n신성한 구역, 곧 시마(결계)를\n정해야 했습니다. 반떼는 매슈와\n함께 가까운 채석장을 찾았습니다.\n거대한 바위 사이를 거닐며, 구역을\n표시할 75센티미터쯤 되는 돌 여덟\n개를 깎아 달라고 석공에게 꼼꼼히\n일렀습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      94,
+      56,
+      334,
+      119
+     ],
+     [
+      100,
+      117,
+      328,
+      135
+     ],
+     [
+      98,
+      133,
+      306,
+      149
+     ],
+     [
+      106,
+      147,
+      290,
+      163
+     ],
+     [
+      148,
+      161,
+      254,
+      180
+     ],
+     [
+      200,
+      100,
+      204,
+      104
+     ]
+    ],
+    "rect": [
+     94,
+     56,
+     334,
+     180
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     57,
+     44,
+     341,
+     186
+    ],
+    "ko": "세계의 스님 서른다섯 분이\n숲속 합판 단에 모였습니다.\n한 윗스님이 장엄하게 돌에서 돌로\n빙 돌며 시마(결계)를 공식으로\n정했습니다. 반떼는 작은 나무 오두막\n바로 밖에 신성한 옛 구역이\n서는 것을 지켜보았습니다.",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-10-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/25-10.png",
+    "patch_rect": [
+     390,
+     30,
+     756,
+     276
+    ],
+    "rect": [
+     390,
+     30,
+     756,
+     276
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     444,
+     67,
+     706,
+     168
+    ],
+    "ko": "그날 오후, 새로 정한 시마(결계) 안에서\n반떼는 처음으로 계를 주었습니다.\n오랜 벗 매슈와 다른 두 사람에게\n가사를 내리고, 한 젊은 여성도\n‘사마’라는 이름으로 출가시켰습니다.",
+    "align": "left",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     444,
+     169,
+     706,
+     232
+    ],
+    "ko": "수군대는 반대에도, 반떼는 승가에\n여성의 자리가 있어야 한다고 굳게 믿고\n자랑스럽게 맞아들였습니다.",
+    "align": "left",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/25-Building-a-Monastery-Comes-In-11-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/25-11.png",
+    "patch_rect": [
+     404,
+     30,
+     772,
+     190
+    ],
+    "rect": [
+     404,
+     30,
+     772,
+     190
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     446,
+     35,
+     760,
+     156
+    ],
+    "ko": "전기가 들어오고 수도가 놓이고 첫 통나무\n꾸띠들이 숲에 서자, 바와나 협회는 살아\n숨 쉬었습니다. 반떼는 숲길을 거닐며 첫\n거주 비구와 비구니들을 바라보았습니다.\n나무 사이에서 수행자들이 명상하는 평화로운\n숲속 승원의 꿈이, 드디어 뿌리내렸습니다.",
+    "align": "left",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
