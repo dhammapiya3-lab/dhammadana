@@ -30,7 +30,16 @@
   ],
   "content_languages": [],
   "original_source": "",
-  "parallel_editions": [],
+  "parallel_editions": [
+    {
+      "lang": "en",
+      "title": "Volition — An Introduction to the Law of Kamma",
+      "by": "Sayadaw U Sīlānanda",
+      "edition": "An Inward Journey Book (IJ015/98) · Published by Inward Path Publisher, Penang, Malaysia · First Edition 1990, The Dhammacakkha Meditation Center, USA · This Second Edition 1999 · ISBN 983-9439-20-0 · edited by Anthony Billings & Maung Tin-Wa, transcription by Pat McMahan · BuddhaNet PDF 44쪽",
+      "url": "",
+      "note": "PDF 쪽 = 인쇄 쪽 + 2. 원서의 앞표지·판권 면, 사진과 시가 있는 5쪽(PDF 7쪽), 출판사의 다른 책 안내(38쪽(PDF 40쪽)부터)는 한국어판에 없어 넣지 않음."
+    }
+  ],
   "originals": [
     {
       "lang": "영어",
