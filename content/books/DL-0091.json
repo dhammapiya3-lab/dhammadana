@@ -39,8 +39,11 @@
   "originals": [
     {
       "lang": "영어",
+      "name": "",
       "mode": "file",
-      "url": "orig/DL-0091/DL-0091_원서_영어.pdf"
+      "url": "orig/DL-0091/DL-0091_원서_영어.pdf",
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
@@ -68,7 +71,7 @@
       "published": "2017년 10월 25일",
       "publisher_print": "도서출판 한길",
       "publisher_print_show": "",
-      "isbn": "",
+      "isbn": "978-89-87859-34-7",
       "published_ebook": "",
       "publisher_ebook": "",
       "ebook_note": "",
@@ -76,10 +79,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0091/DL-0091_초판.pdf"
+        "url": "pdf/DL-0091/DL-0091_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_more": [],
       "pdf_print": {
