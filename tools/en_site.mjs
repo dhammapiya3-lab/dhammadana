@@ -84,12 +84,12 @@ export function enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS = {}, AUDIO = {}
     if (!b || b.hidden || !TEXTS[e.id] || !has(`content/parallel/${e.id}.en.json`)) { console.warn('영어 화면: 건너뜀(숨김이거나 자료 없음) ' + e.id); continue; }
     const par = J(`content/parallel/${e.id}.en.json`), pe = (b.parallel_editions || []).find(x => x.lang === 'en') || {};
     if (e.open) fillGaps(par, TEXTS[e.id]);
-    // 한국어판이 장 순서를 바꾼 책은 영어 원서의 장을 en-site.json chapters [[그 장 첫 원서 제목(문단 첫머리), 한국어 이름], …] 으로 정함 (DL-0091 — 한국어 장으로 나누면 맨 끝으로 옮긴 장 뒤가 모두 한 장이 됨, 2026-12-28)
+    // 한국어판이 장 순서를 바꾼 책은 영어 원서의 장을 en-site.json chapters [[그 장 첫 원서 제목(문단 첫머리), 한국어 이름, 영어 장 이름(적지 않으면 그 장 첫 원서 제목)], …] 으로 정함 (DL-0091 — 한국어 장으로 나누면 맨 끝으로 옮긴 장 뒤가 모두 한 장이 됨, 2026-12-28)
     let xt = null;
     if (e.chapters) {
       const st = []; let at = 0;
       for (const [t] of e.chapters) { const i = par.orig.findIndex((o, n) => n >= at && o.k !== 'toc' && o.t.replace(/\s+/g, ' ').startsWith(t)); if (i < 0) throw new Error(`영어 화면 ${e.id}: 장 첫머리 '${t}' 를 찾지 못함`); st.push(i); at = i + 1; }
-      xt = { front_or: st.map((x, i) => [i ? x : 0, i + 1 < st.length ? st[i + 1] - 1 : par.orig.length - 1]), front: e.chapters.map(([, k]) => ({ ko_t: k || '' })) };
+      xt = { front_or: st.map((x, i) => [i ? x : 0, i + 1 < st.length ? st[i + 1] - 1 : par.orig.length - 1]), front: e.chapters.map(([, k, m]) => ({ ko_t: k || '', my_t: m || '' })) };
     }
     const chapters = e.open ? myBook(e.id, par, TEXTS[e.id], xt, null, { order: par.orig.map((x, i) => i) }, { clean }) : [];
     const cover = b.cover && has('public' + decodeURI(b.cover)) ? encodeURI(decodeURI(b.cover)) : has(`public/covers/${b.id}.jpg`) ? `/covers/${b.id}.jpg` : '';

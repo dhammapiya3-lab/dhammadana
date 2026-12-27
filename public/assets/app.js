@@ -3589,11 +3589,11 @@ function parBal(t, a, b) {
   }
   return x;
 }
-// 한국어와 짝지은 글이 없는 원서 글도 빠짐없이 (운영자 요청, 2026-12-23 — 운영자가 정한 책만(PAR_ALL): 아래 PAR_ALL 19권. DL-0031·0032·0078·0079 와 나머지 책은 그대로): 짝 자료(content/parallel)는 그대로 두고 화면에서만 자리를 정함.
+// 한국어와 짝지은 글이 없는 원서 글도 빠짐없이 (운영자 요청, 2026-12-23 — 운영자가 정한 책만(PAR_ALL): 아래 PAR_ALL. 새로 원서 대조를 넣는 책은 처음부터 더함(운영자 지침 2026-12-28). DL-0031·0032·0078·0079 와 나머지 책은 그대로): 짝 자료(content/parallel)는 그대로 두고 화면에서만 자리를 정함.
 //   runs: 짝 없는 원서 문단 묶음 {is:[문단 번호…], g:묶음 번호, before} — 원서 차례로 바로 앞 짝 있는 문단의 묶음 뒤(끝에 붙은 원서 제목은 다음 묶음 앞).
 //   s: '문장마다' 보기에서 문장 짝 밖에 남은 원서 글을 제자리에 더한 문장 줄 {묶음 번호: [줄…]}. 각주(fn)는 번호를 누르면 보이고 구분 줄(sep)은 글이 아니라 뺌.
 //   build.mjs 가 전체 검색 자료를 만들 때 이 함수를 그대로 불러 씀(이름·모양을 바꾸면 빌드가 멈춤). 검사 tools/check_par_all.py
-const PAR_ALL = ['DL-0001', 'DL-0015', 'DL-0016', 'DL-0023', 'DL-0024', 'DL-0025', 'DL-0030', 'DL-0034', 'DL-0037', 'DL-0040', 'DL-0044', 'DL-0045', 'DL-0046', 'DL-0048', 'DL-0055', 'DL-0064', 'DL-0066', 'DL-0073', 'DL-0084'];
+const PAR_ALL = ['DL-0001', 'DL-0015', 'DL-0016', 'DL-0023', 'DL-0024', 'DL-0025', 'DL-0030', 'DL-0034', 'DL-0037', 'DL-0040', 'DL-0044', 'DL-0045', 'DL-0046', 'DL-0048', 'DL-0055', 'DL-0064', 'DL-0066', 'DL-0073', 'DL-0084', 'DL-0091'];
 function parX(D) {
   if (D._x) return D._x;
   if (!PAR_ALL.includes(D.book)) return { runs: [], at: {}, s: {}, big: false };
@@ -3605,7 +3605,7 @@ function parX(D) {
   });
   used.forEach(i => onlyS.delete(i));   // 문장 짝에만 있는 원서 문단 — '문장마다'에는 나오므로 '문단 나란히'에서만 따로 보임 (r.para)
   if (!Object.keys(own).length) D.groups.forEach((g, gi) => { if (g.ko.length) (g.or || []).forEach(i => { if (!(i in own)) own[i] = gi; }); });
-  const skip = o => !o || !o.t || o.k === 'fn' || o.k === 'sep';
+  const skip = o => !o || !o.t || o.k === 'fn' || o.k === 'sep' || (o.k === 'h' && /^[A-Z]$/.test(o.t.trim()));   // 용어 풀이의 가나다 머리글자(A·B·C)도 뺌 — 한국어 용어 풀이는 차례가 달라 흩어짐 (DL-0091)
   const push = (is, g, before) => { if (is.length && g != null) { runs.push({ is, g, before, para: onlyS.has(is[0]) }); is.forEach(i => { at[i] = g; }); } };
   let last = null, li = -1;
   for (let i = 0; i < O.length; i++) {

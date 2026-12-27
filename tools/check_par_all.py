@@ -38,7 +38,7 @@ with sync_playwright() as p:
                     miss = []
                     for i, o in enumerate(O):
                         t = L(o['t'])
-                        if not t or o.get('k') in ('fn', 'sep') or (i in tocs and i not in got[l]): continue
+                        if not t or (o.get('k') == 'h' and re.fullmatch(r'\s*[A-Z]\s*', o['t'])) or o.get('k') in ('fn', 'sep') or (i in tocs and i not in got[l]): continue
                         h = got[l].get(i)
                         if not h: miss.append((i, 'whole', o['t'][:60])); continue
                         if any(t in x for x in h): continue
