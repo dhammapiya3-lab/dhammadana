@@ -11,18 +11,26 @@ R=[('앞 1, 앞 3, 앞 4, 157쪽','2, 4, 5, 172','빤디따라마 슈에따웅�
 ('131쪽','146','슈에다곤 탑','쉐다곤 탑','‘쉐따웅꼰’과 같은 방식으로 맞춤. 『평화로운 행복으로 가는 길』도 ‘쉐다곤’',W+'ask2/107.png'),
 ('163쪽','178','싸두, 싸두, 싸두','사두, 사두, 사두','앞 8쪽의 ‘사두! 사두! 사두!’와 같게 맞춤',W+'ask2/108.png'),
 ('165쪽','180','이찬솔님, 이예솔님 (두 번)','이찬솔님, 이예솔님 (한 번)','보시자 명단에 두 분이 두 번 인쇄됨. 한글 파일에는 한 번. 뒤에 다시 나온 줄을 뺌',W+'ask2/100.png')]
+import sys,re
+sys.path.insert(0,'/home/claude/w'); from spc import N,WHY,pg
+KIND={'앞 1, 앞 3, 앞 4, 157쪽':'이름 표기','131쪽':'이름 표기','54쪽':'되풀이된 글','64쪽':'되풀이된 글','165쪽':'되풀이된 글'}
+R=[(KIND.get(r[0],'빠알리어 표기'),*r,int(r[1].split(',')[0])) for r in R]
+cl=lambda t:re.sub(r'\[\^(\d+)\]',r'(각주 \1)',t)
+for i,(g,pp,a,b,why) in N:
+    ns=pp.split(); R.append(('띄어쓰기',', '.join('앞 '+n[1:] if n[0]=='앞' else n for n in ns)+'쪽',', '.join(str(pg(n)) for n in ns),cl(a),cl(b),why or WHY[a],W+f'ask2/{i:03d}.png',pg(ns[0])))
+R.sort(key=lambda r:r[-1]); R=[r[:-1] for r in R]
 wb=openpyxl.Workbook(); w=wb.active; w.title='고친 곳'
-w.append(['번호','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','인쇄본 그림'])
+w.append(['번호','구분','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','인쇄본 그림'])
 for i,r in enumerate(R,1):
-    w.append([i,*r[:5],'']); g=Image(r[5]); k=700/g.width; g.width=700; g.height=int(g.height*k); w.add_image(g,f'G{i+1}'); w.row_dimensions[i+1].height=min(405,max(g.height*.75+8,75))
+    w.append([i,*r[:6],'']); g=Image(r[6]); k=700/g.width; g.width=700; g.height=int(g.height*k); w.add_image(g,f'H{i+1}'); w.row_dimensions[i+1].height=min(405,max(g.height*.75+8,75))
 v=wb.create_sheet('검토할 부분'); v.append(['쪽','PDF 쪽','지금 글 (그대로 둠)','검토할 꼴','빠알리어','까닭'])
 v.append(['139쪽 본문, 각주 32','154','빳삳디-수카','빳싿디-쑤카','passaddhi-sukha','『빠릳따』는 ‘빳싿디’로 적음. ‘수카’는 『평화로운 행복으로 가는 길』에서 ‘쑤카’로 정한 것과 다름'])
 v.append(['139쪽 본문','154','산띠수카','산띠쑤카 (또는 산띠-쑤카)','santi-sukha','『평화로운 행복으로 가는 길』은 ‘산띠쑤카’로 정함. 이 책 같은 쪽의 다른 두 말은 줄표를 넣어 적음'])
 th=Side(style='thin',color='CCCCCC')
-for s,wd in((w,(6,16,10,42,36,58,101)),(v,(22,9,24,26,20,64))):
-    for k,x in zip('ABCDEFG',wd): s.column_dimensions[k].width=x
+for s,wd in((w,(6,14,16,10,38,34,54,101)),(v,(22,9,24,26,20,64))):
+    for k,x in zip('ABCDEFGH',wd): s.column_dimensions[k].width=x
     for r in s.iter_rows():
         for c in r: c.alignment=Alignment(wrap_text=True,vertical='center'); c.border=Border(th,th,th,th); c.font=Font(name='맑은 고딕',size=11,bold=c.row==1)
     for c in s[1]: c.fill=PatternFill('solid',fgColor='F1E6D2')
-    s.row_dimensions[1].height=24; s.freeze_panes='A2'; s.page_setup.orientation='landscape'; s.page_setup.fitToWidth=1; s.page_setup.fitToHeight=0; s.sheet_properties.pageSetUpPr=openpyxl.worksheet.properties.PageSetupProperties(fitToPage=True)
-wb.save('/mnt/user-data/outputs/한여름에 내린 비_최종 교정 목록.xlsx')
+    s.row_dimensions[1].height=24; s.freeze_panes='A2'; s.auto_filter.ref=s.dimensions if s is w else None; s.page_setup.orientation='landscape'; s.page_setup.fitToWidth=1; s.page_setup.fitToHeight=0; s.sheet_properties.pageSetUpPr=openpyxl.worksheet.properties.PageSetupProperties(fitToPage=True)
+print(len(R)); wb.save('/mnt/user-data/outputs/한여름에 내린 비_최종 교정 목록.xlsx')
