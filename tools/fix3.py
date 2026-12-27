@@ -25,5 +25,5 @@ paste(a,cv2.imread('g/c0306R.jpg'),1650,190,800,450,(.42,.38,.72,.99),3)
 cv2.imwrite('out/03-06.jpg',a,[1,95])
 a=cv2.imread('out/03-06.jpg');M=np.zeros(a.shape[:2],np.uint8)
 cv2.fillPoly(M,[np.int32([[1950+x/5,600+y/5] for x,y in((150,165),(200,150),(312,158),(312,215),(290,275),(262,290),(240,328),(205,325),(165,290),(142,235))])],255)
-b=cv2.inpaint(a,M,6,cv2.INPAINT_TELEA);s=cv2.GaussianBlur(b,(0,0),2.5);f=cv2.GaussianBlur(M,(0,0),1).astype(np.float32)[...,None]/255
+b=cv2.inpaint(a,M,6,cv2.INPAINT_TELEA);col=np.median(a[640:655,2025:2050].reshape(-1,3),0);yy=np.arange(a.shape[0])[:,None,None];s=np.clip(col*(1.04-0.006*np.clip(yy-632,0,40)),0,255)*np.ones((1,a.shape[1],1));f=cv2.GaussianBlur(cv2.dilate(M,np.ones((3,3),np.uint8)),(0,0),1.6).astype(np.float32)[...,None]/255
 a=(s*f+b*(1-f)).astype(np.uint8);cv2.imwrite('out/03-06.jpg',a,[1,95])
