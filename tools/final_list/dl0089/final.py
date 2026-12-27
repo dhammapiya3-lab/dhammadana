@@ -25,18 +25,25 @@ from left_dec import LN
 for i,(g,pp,a,b,why) in LN:
     n='앞 '+pp[1:] if pp[0]=='앞' else pp
     R.append(('오타·맞춤법' if i<=26 else '어색한 글·부호',n+'쪽',str(pg(pp)),cl(a),cl(b),why,W+f'ask2/{i:03d}.png',pg(pp)))
-R.append(('원서와 뜻이 다른 곳','앞 10쪽','11','땅과 먼지 층 사이에 갇혀 있는 연기가','땅과 먼지 층 사이에 갇혀 있는 열기가','영어 원서 viii쪽 (PDF 7쪽)은 “With the heat trapped between the ground and the layer of dust above”로 ‘열기(heat)’임. 바로 다음 문장도 ‘이 열기는’으로 받음. 미얀마어 원서에는 이 서문이 없음',W+'ask2/h1.png',11))
+R.append(('번역','앞 10쪽','11','땅과 먼지 층 사이에 갇혀 있는 연기가','땅과 먼지 층 사이에 갇혀 있는 열기가','영어 원서의 heat(열기)가 ‘연기’로 옮겨져 있어 원서에 맞춤',W+'ask2/h1.png',11))
+R.append(('번역','158쪽','173','코스 후에 환속하지 않는 이를 의미','코스 후에 환속하는 이를 의미','영어 원서와 반대의 뜻으로 옮겨져 있어 원서에 맞춤',W+'ask2/h2.png',173))
+E={ # 고친 근거: 고치기 전 글의 한 부분 → 원서 문장·AI 번역·앞뒤 글
+'갇혀 있는 연기가':'영어 원서 viii쪽 (PDF 7쪽), 편집자 서문:\n“With the heat trapped between the ground and the layer of dust above, it is stifling in Myanmar during summer.”\n번역(AI): 땅과 그 위의 먼지 층 사이에 갇힌 열기로 여름의 미얀마는 숨이 막힌다.\n\n앞뒤 글: 한국어판도 바로 다음 문장에서 “이 열기는 찌는 듯하며”로 받음.\n미얀마어 원서: 이 서문이 없어 견줄 글이 없음.',
+'환속하지 않는 이를':'영어 원서 159쪽 (PDF 172쪽), 불교 문화 코스 안내 Aims c):\n“…benefactors of the Sāsana (referring to those who disrobe at the end of the course).”\n번역(AI): 불법에 이익을 줄 사람(코스가 끝나고 환속하는 이들을 말함)\n\n앞뒤 글: 바로 위 2)가 코스 뒤에도 출가자로 남는 사람(those who choose to remain in the robes)이므로, 3)은 환속하는 사람이어야 짝이 맞음.\n미얀마어 원서: 이 안내가 없어 견줄 글이 없음.',
+'나뭇가지가 꺾이거나':'영어 원서 64쪽 (PDF 76쪽)의 마지막 문장:\n“So, yogis’ Morality becomes as shiny as polished wood.”\n번역(AI): 그래서 수행자의 계는 윤을 낸 나무처럼 빛나게 된다.\n\n이 문장 뒤에 나뭇가지 글이 없음.',
+'내던져 있어서':'영어 원서 vii쪽 (PDF 6쪽):\n“…stripped of fresh green leaves which are now parched dry and strewn on the ground”\n번역(AI): 푸른 잎이 떨어져 나가, 그 잎들은 이제 바싹 말라 땅에 흩어져 있다.',
+}
 R.sort(key=lambda r:r[-1]); R=[r[:-1] for r in R]
 wb=openpyxl.Workbook(); w=wb.active; w.title='고친 곳'
-w.append(['번호','구분','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','인쇄본 그림'])
+w.append(['번호','구분','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','고친 근거 (원서 문장과 번역)','인쇄본 그림'])
 for i,r in enumerate(R,1):
-    w.append([i,*r[:6],'']); g=Image(r[6]); k=700/g.width; g.width=700; g.height=int(g.height*k); w.add_image(g,f'H{i+1}'); w.row_dimensions[i+1].height=min(405,max(g.height*.75+8,75))
+    w.append([i,*r[:6],next((v for k,v in E.items() if k in r[3]),''),'']); g=Image(r[6]); k=700/g.width; g.width=700; g.height=int(g.height*k); w.add_image(g,f'I{i+1}'); w.row_dimensions[i+1].height=min(405,max(g.height*.75+8,75))
 v=wb.create_sheet('검토할 부분'); v.append(['쪽','PDF 쪽','지금 글 (그대로 둠)','검토할 꼴','빠알리어','까닭'])
 v.append(['139쪽 본문, 각주 32','154','빳싿디-수카','빳싿디-쑤카','passaddhi-sukha','앞말은 ‘빳삳디’에서 ‘빳싿디’로 고침. ‘수카’는 『평화로운 행복으로 가는 길』에서 정한 ‘쑤카’와 다름'])
 v.append(['139쪽 본문','154','산띠수카','산띠쑤카 (또는 산띠-쑤카)','santi-sukha','『평화로운 행복으로 가는 길』은 ‘산띠쑤카’로 정함. 이 책 같은 쪽의 다른 두 말은 줄표를 넣어 적음'])
 th=Side(style='thin',color='CCCCCC')
-for s,wd in((w,(6,14,16,10,38,34,54,101)),(v,(22,9,24,26,20,64))):
-    for k,x in zip('ABCDEFGH',wd): s.column_dimensions[k].width=x
+for s,wd in((w,(6,14,16,10,38,34,44,62,101)),(v,(22,9,24,26,20,64))):
+    for k,x in zip('ABCDEFGHI',wd): s.column_dimensions[k].width=x
     for r in s.iter_rows():
         for c in r: c.alignment=Alignment(wrap_text=True,vertical='center'); c.border=Border(th,th,th,th); c.font=Font(name='맑은 고딕',size=11,bold=c.row==1)
     for c in s[1]: c.fill=PatternFill('solid',fgColor='F1E6D2')
