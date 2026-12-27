@@ -46,15 +46,26 @@
       F.sort((a, b) => b[0].length - a[0].length); FORMS = F; return L;
     }).catch(e => { idxP = null; throw e; }));
   }
+  /* 찾기를 가볍게 (운영자 요청 2026-12-27 '용어를 검색할 때 무거운 느낌'): 용어마다 찾을 말(표기·원어·음역 …)을 한 번만 다듬어 한 줄로 이어 둠.
+     전에는 글자를 넣을 때마다 용어 3천여 개의 모든 표기를 다시 다듬어(fold) 견주었음. SEP 는 다듬어도 남는 글자라 두 표기에 걸쳐 찾아지지 않음 */
+  const SEP = '\u0001', KEYS = new Map(), KEYSP = new Map();
+  const keysOf = e => [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), ...(e.sx || []), e.say || '', ...(e.sk || [])];
+  const line = (M, e, L) => { let v = M.get(e); if (v == null) M.set(e, v = SEP + fold(L().join(SEP)) + SEP); return v; };
+  const keyLine = e => line(KEYS, e, () => keysOf(e));   // 사이트 검색·단순 화면
+  const keyLineP = e => line(KEYSP, e, () => [...keysOf(e), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0]), ...(e.mp || [])]);   // /terms/ 쪽
   // 설명 글 찾기 (운영자 요청 2026-12-17): 찾기 칸에 글을 넣으면 txt.json 을 한 번 받아, 표제어·표기 결과 아래에 '용어 설명에서 찾은 곳'을 따로 보임
   let TXT = null, txtP = null;
-  const loadTxt = () => txtP || (txtP = fetch(B + '/terms/txt.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(L => { TXT = L.map(t => [t, fold(t)]); return TXT; }).catch(e => { txtP = null; throw e; }));
+  const loadTxt = () => txtP || (txtP = fetch(B + '/terms/txt.json' + (V ? '?v=' + V : '')).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(async L => {
+    const o = []; let t0 = performance.now();   // 설명 글 2MB 를 한 번에 다듬으면 화면이 멈칫하므로 조금씩 나눠서 [글, 다듬은 글, 소문자 글]
+    for (const t of L) { o.push(t ? [t, fold(t), t.toLowerCase()] : null); if (performance.now() - t0 > 12) { await new Promise(r => setTimeout(r)); t0 = performance.now(); } }
+    return (TXT = o);
+  }).catch(e => { txtP = null; throw e; }));
   // 설명 글에서 찾은 용어 [[항목, 앞뒤 글], …] — 책에 많이 나온 용어 먼저 (/terms/ 와 사이트 검색이 함께 씀)
   const descHits = (raw, f, seen) => {
-    const hits = [];
+    const hits = [], low = raw.toLowerCase();
     for (const e of IDX) {
       const T = TXT[e.i]; if (!T || seen.has(e.i)) continue;
-      let k = T[0].indexOf(raw); if (k < 0) k = T[0].toLowerCase().indexOf(raw.toLowerCase());
+      let k = T[0].indexOf(raw); if (k < 0) k = T[2].indexOf(low);
       if (k < 0 && !T[1].includes(f)) continue;
       const st = Math.max(0, k - 30), line = T[0].slice(st, Math.max(k, 0) + raw.length + 50).replace(/\n/g, ' ');
       hits.push([e, (st ? '…' : '') + line + '…']);
@@ -216,14 +227,20 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
   };
   ['pointerover', 'pointerdown', 'focusin'].forEach(k => document.addEventListener(k, preEv, { passive: true }));
   // 목록에서 화면에 0.15초 넘게 보인 표제어 (빨리 넘기는 동안에는 받지 않음)
-  let seeIO = null; const seeT = new Map();
-  function preSeen(root) {
+  const seeIO = new Map(), seeT = new Map();
+  // more: 앞에 지켜보던 것에 더함(글 속 용어·목록 뒷부분). 아니면 그 자리를 새로 그린 것이므로 앞 목록은 그만 지켜봄
+  function preSeen(root, sel = 'a[data-ti]', more = false) {
     if (SAVE || !('IntersectionObserver' in window)) return;
-    if (!seeIO) seeIO = new IntersectionObserver(L => L.forEach(x => {
-      const a = x.target; clearTimeout(seeT.get(a)); seeT.delete(a);
-      if (x.isIntersecting) seeT.set(a, setTimeout(() => { seeT.delete(a); if (a.isConnected) { seeIO.unobserve(a); pre(+a.dataset.ti); } }, 150));
-    }), { rootMargin: '400px 0px', scrollMargin: '300px 0px' });   // scrollMargin: 스스로 넘기는 목록 상자 안의 바로 다음 줄들까지. 휴대폰은 안내 글 아래에 목록이 있어, 내려오기 조금 전부터
-    root.querySelectorAll('a[data-ti]').forEach(a => seeIO.observe(a));
+    let io = seeIO.get(more ? sel : root);
+    if (io && !more) { io.disconnect(); io = null; seeT.forEach((t, a) => { if (!a.isConnected) { clearTimeout(t); seeT.delete(a); } }); }
+    if (!io) {
+      const me = io = new IntersectionObserver(L => L.forEach(x => {
+        const a = x.target; clearTimeout(seeT.get(a)); seeT.delete(a);
+        if (x.isIntersecting) seeT.set(a, setTimeout(() => { seeT.delete(a); if (a.isConnected) { me.unobserve(a); pre(+a.dataset.ti); } }, 150));
+      }), { rootMargin: '400px 0px', scrollMargin: '300px 0px' });   // scrollMargin: 스스로 넘기는 목록 상자 안의 바로 다음 줄들까지. 휴대폰은 안내 글 아래에 목록이 있어, 내려오기 조금 전부터
+      seeIO.set(more ? sel : root, io);
+    }
+    (Array.isArray(root) ? root : root.querySelectorAll(sel)).forEach(a => io.observe(a));
   }
   // 읽기 화면에서 글을 고르면(누르기 전) 목록과 그 글 속 용어를 미리 받음
   let preTT = 0;
@@ -314,6 +331,7 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
   }
   async function mark(root) {
     await load(); if (!root) return 0;
+    setTimeout(() => preSeen(root, 'span.tg', true));   // 화면에 보이는 글 속 용어도 누르기 전에 미리 받음 — 휴대폰은 마우스가 먼저 가지 않으므로 (2026-12-27)
     let cnt = ixMark(root);
     for (const nodes of runsOf(root)) {
       const t = nodes.map(x => x.nodeValue).join('');
@@ -397,41 +415,53 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
       const L = { k: KO, p: PI, e: EN, m: MY }[mode], LN = { k: '', p: 'pi', e: 'en', m: 'my' }[mode];
       abc.innerHTML = `<span class="t-abc-h">${{ k: '번역어 첫 글자', p: '빠알리어 첫 글자', e: '영어 낱말 첫 글자', m: '미얀마어 낱말 첫 글자' }[mode]}</span>` + ['', ...L].map(x => `<button type="button" data-l="${x}" aria-pressed="${x === letter}"${LN && x ? ` lang="${LN}"` : ''}>${x || '전체'}</button>`).join('');
     };
-    abc.addEventListener('click', ev => { const b = ev.target.closest('button[data-l]'); if (!b) return; letter = b.dataset.l; if (letter) q.value = ''; page = 1; drawAbc(); draw(true); });
-    const draw = (jump) => {
-      const f = fold(q.value), qm = isMy(q.value) ? mf(q.value) : '', rows = [];
-      const hit = k => qm ? mf(k).includes(qm) : fold(k).includes(f);
-      if (f && letter) { letter = ''; drawAbc(); }
+    abc.addEventListener('click', ev => { const b = ev.target.closest('button[data-l]'); if (!b) return; letter = b.dataset.l; if (letter) last = q.value = ''; page = 1; drawAbc(); draw(true); });
+    // 줄 [보일 말, 둘째 줄, 항목, 글꼴, 숫자, 표제어 줄인지]은 고른 목록마다 한 번만 만들어 차례대로 세워 두고(BASE_ROWS), 찾을 때는 거르기만 함 — 거른 뒤에도 차례는 그대로
+    const BASE_ROWS = {}, F1 = new Map(), LOC = { k: 'ko', p: 'en', e: 'en', m: 'my' };
+    const f1 = t => { let v = F1.get(t); if (v == null) F1.set(t, v = fold(t)); return v; };
+    const baseRows = () => {
+      const key = mode + (freq ? 'f' : ''); if (BASE_ROWS[key]) return BASE_ROWS[key];
+      const rows = [];
       for (const e of IDX) {
         // 영어로·미얀마어로: 낱말마다 한 줄 (같은 낱말이 여러 용어에 있으면 용어마다) — 숫자는 짝지은 원서 문장 수
         if (mode === 'e' || mode === 'm') {
-          for (const w of (mode === 'e' ? e.en : e.my) || []) {
-            if (f && !hit(w[0])) continue;
-            rows.push([w[0], `${w[2] ? '(' + w[2] + ') ' : ''}→ ${e.hd} · ${e.pali} · ${w[1] ? '원서 ' + num(w[1]) + '문장' : '원작 영어 그림책'}`, e.i, mode === 'e' ? 'en' : 'my', w[1]]);
-          }
-          if (mode === 'm') for (const w of e.mp || []) {
-            if ((e.my || []).some(x => x[0] === w) || (f && !hit(w))) continue;
-            rows.push([w, `→ ${e.hd} · ${e.pali} · 빠알리 표기`, e.i, 'my', 0]);
-          }
+          for (const w of (mode === 'e' ? e.en : e.my) || []) rows.push([w[0], `${w[2] ? '(' + w[2] + ') ' : ''}→ ${e.hd} · ${e.pali} · ${w[1] ? '원서 ' + num(w[1]) + '문장' : '원작 영어 그림책'}`, e.i, mode === 'e' ? 'en' : 'my', w[1]]);
+          if (mode === 'm') for (const w of e.mp || []) if (!(e.my || []).some(x => x[0] === w)) rows.push([w, `→ ${e.hd} · ${e.pali} · 빠알리 표기`, e.i, 'my', 0]);
           continue;
         }
-        const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), ...(e.sx || []), e.say || '', ...(e.sk || []), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.en || []).map(x => x[0]), ...(e.my || []).map(x => x[0]), ...(e.mp || [])];
-        if (f && !keys.some(hit)) continue;
         // 자주 나오는 순(운영자 요청 2026-12-15): 용어 하나에 한 줄 — 도서관 책에 나온 횟수·책 수
         if (freq) { const c = e.n ? ` · 책에 ${num(e.n)}번${e.nb ? ` (${num(e.nb)}권)` : ''}` : ''; if (mode === 'k') rows.push([e.hd, (e.pali || e.orig || '') + c, e.i, '', e.n || 0]); else if (e.pali) rows.push([e.pali, e.hd + c, e.i, 'pi', e.n || 0]); continue; }
-        if (mode === 'k') { const fs = e.forms || [], inF = fs.includes(e.ko), pl = [e.pali, e.orig].filter(Boolean).join(' · '); /* 표제어가 책 속 표기에 없으면(땀바빤니 디빠·외도의 교단처럼 자체 표제어, 운영자 요청 2026-12-20) 표제어 줄을 따로. 책 속 표기가 하나도 없는 용어는 원어·찾기 전용 표기로 찾아도 표제어 줄을 (2026-12-26) */ if (!inF && (!f || !fs.length || hit(e.ko) || hit(e.hd))) rows.push([e.hd, pl, e.i, '']); for (const k of fs) rows.push([(e.fl || {})[k] || k, (inF && k === fs[0] ? '' : '→ ' + e.hd + ' · ') + pl, e.i, '']); }
+        if (mode === 'k') { const fs = e.forms || [], inF = fs.includes(e.ko), pl = [e.pali, e.orig].filter(Boolean).join(' · '); /* 표제어가 책 속 표기에 없으면(땀바빤니 디빠·외도의 교단처럼 자체 표제어, 운영자 요청 2026-12-20) 표제어 줄을 따로. 책 속 표기가 하나도 없는 용어는 원어·찾기 전용 표기로 찾아도 표제어 줄을 (2026-12-26) */ if (!inF) rows.push([e.hd, pl, e.i, '', 0, fs.length ? e : null]); for (const k of fs) rows.push([(e.fl || {})[k] || k, (inF && k === fs[0] ? '' : '→ ' + e.hd + ' · ') + pl, e.i, '']); }
         else if (e.pali) rows.push([e.pali, (e.forms || []).join(' · '), e.i, 'pi']);
       }
-      const all = letter ? rows.filter(r => first(r[0]) === letter) : rows;
-      const LOC = { k: 'ko', p: 'en', e: 'en', m: 'my' }[mode];
-      const main = r => /^→ /.test(r[1]) ? 1 : 0;   // 대표 표기 줄 먼저
-      const st = r => (qm ? mf(r[0]).startsWith(qm) : fold(r[0]).startsWith(f)) ? 0 : 1;
-      if (freq) all.sort((a, b) => b[4] - a[4] || a[0].localeCompare(b[0], LOC));
-      else if (f) all.sort((a, b) => st(a) - st(b) || main(a) - main(b) || a[0].localeCompare(b[0], LOC));
-      else all.sort((a, b) => a[0].localeCompare(b[0], LOC));
+      const col = new Intl.Collator(LOC[mode]).compare;
+      rows.sort(freq ? (a, b) => b[4] - a[4] || col(a[0], b[0]) : (a, b) => col(a[0], b[0]));
+      return (BASE_ROWS[key] = rows);
+    };
+    const MYL = new Map(), myLine = e => { let v = MYL.get(e); if (v == null) MYL.set(e, v = [...keysOf(e), ...Object.values(e.fl || {}), ...(e.pub || []), ...(e.my || []).map(x => x[0]), ...(e.mp || [])].filter(isMy).map(mf).join(SEP)); return v; };
+    const FIRST = 60; let restT = 0, descT = 0;
+    const draw = (jump, typing) => {
+      clearTimeout(restT); clearTimeout(descT);
+      const f = fold(q.value), qm = isMy(q.value) ? mf(q.value) : '';
+      const hit = k => qm ? mf(k).includes(qm) : f1(k).includes(f);
+      if (f && letter) { letter = ''; drawAbc(); }
+      let all = baseRows();
+      if (f && (mode === 'e' || mode === 'm')) all = all.filter(r => hit(r[0]));
+      else if (f) {
+        const ok = new Set(); for (const e of IDX) if (qm ? myLine(e).includes(qm) : keyLineP(e).includes(f)) ok.add(e.i);
+        all = all.filter(r => ok.has(r[2]) && (!r[5] || hit(r[5].ko) || hit(r[5].hd)));   // r[5]: 책 속 표기가 따로 있는 용어의 표제어 줄
+      }
+      if (letter) all = all.filter(r => first(r[0]) === letter);
+      if (f && !freq) {   // 찾은 말로 시작하는 줄 먼저, 그 안에서 대표 표기 줄 먼저 — 나머지는 세워 둔 차례 그대로
+        const g = [[], [], [], []]; for (const r of all) g[((qm ? mf(r[0]).startsWith(qm) : f1(r[0]).startsWith(f)) ? 0 : 2) + (/^→ /.test(r[1]) ? 1 : 0)].push(r);
+        all = [].concat(...g);
+      }
       const np = Math.max(1, Math.ceil(all.length / PER)); if (page > np) page = np;
       const shown = all.slice((page - 1) * PER, page * PER);
-      list.innerHTML = shown.map(r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ` lang="${r[3]}"` : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`).join('') || '<li class="muted">찾은 용어가 없습니다.</li>'; preSeen(list);
+      const rowH = r => `<li><a href="#t${r[2]}" data-ti="${r[2]}"><b class="${r[3]}"${r[3] ? ` lang="${r[3]}"` : ''}>${esc(r[0])}</b><span>${esc(r[1])}</span></a></li>`;
+      // 처음 60줄(화면에 보이는 것보다 많음)을 먼저 그리고 나머지는 글자 넣기가 멈춘 뒤에
+      list.innerHTML = shown.slice(0, FIRST).map(rowH).join('') || '<li class="muted">찾은 용어가 없습니다.</li>'; preQ.length = 0; preSeen(list);   // 아직 받지 않은 지난 결과는 버림 — 글자마다 쌓이지 않게
+      if (shown.length > FIRST) restT = setTimeout(() => { const n = list.children.length; list.insertAdjacentHTML('beforeend', shown.slice(FIRST).map(rowH).join('')); preSeen([...list.children].slice(n).map(x => x.firstChild), 'a[data-ti]', true); }, typing ? 200 : 0);
       const where = np > 1 ? ` · ${num((page - 1) * PER + 1)}~${num((page - 1) * PER + shown.length)}번째 (${page} / ${np}쪽)` : '';
       const WN = { e: '영어 낱말', m: '미얀마어 낱말' }[mode];
       cnt.textContent = (WN ? `${f ? '찾은 ' : letter ? `첫 글자 ‘${letter}’ ` : ''}${WN} ${num(all.length)}개 · 원서 대조·원문이 실린 책에서 모음${freq ? ' · 자주 나오는 순' : ''}` : freq ? `${f ? '찾은 용어' : letter ? `첫 글자 ‘${letter}’ 용어` : '용어'} ${num(all.length)}개 · 책에 자주 나오는 순` : f ? `찾은 표기 ${num(all.length)}개` : letter ? `첫 글자 ‘${letter}’ 표기 ${num(all.length)}개` : `용어 ${num(IDX.length)}개 · 표기 ${num(all.length)}개`) + where;
@@ -444,16 +474,17 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
         h += `<button type="button" data-p="${page + 1}"${page === np ? ' disabled' : ''}>다음 ›</button>`;
         pg.innerHTML = h;
       }
-      drawDesc(f, qm, new Set(all.map(r => r[2])));
+      const dd = () => drawDesc(f, qm, new Set(all.map(r => r[2])));
+      redesc = dd; if (typing) descT = setTimeout(dd, 200); else dd();   // 설명 글에서 찾기는 글자 넣기가 멈춘 뒤에
       if (jump) { list.scrollTop = 0; }
     };
     // 용어 설명에서 찾은 곳 — 위 목록에 이미 나온 용어는 빼고, 설명 글 속 찾은 말 앞뒤를 보임 (번역어로·빠알리어로 찾을 때)
     const desc = document.getElementById('tDesc');
-    let descMore = 30;
+    let descMore = 30, redesc = () => {};
     const drawDesc = (f, qm, seen) => {
       if (!desc) return;
       if (!f || qm || (mode !== 'k' && mode !== 'p') || [...q.value.trim()].length < 2) { desc.hidden = true; desc.innerHTML = ''; return; }
-      if (!TXT) { desc.hidden = false; desc.innerHTML = '<p class="muted small">용어 설명에서도 찾는 중…</p>'; loadTxt().then(() => draw()).catch(() => { desc.innerHTML = '<p class="muted small">용어 설명은 찾지 못했습니다(인터넷 연결을 확인해 주세요).</p>'; }); return; }
+      if (!TXT) { desc.hidden = false; desc.innerHTML = '<p class="muted small">용어 설명에서도 찾는 중…</p>'; loadTxt().then(() => redesc()).catch(() => { desc.innerHTML = '<p class="muted small">용어 설명은 찾지 못했습니다(인터넷 연결을 확인해 주세요).</p>'; }); return; }
       const raw = q.value.trim(), hits = descHits(raw, f, seen);
       if (!hits.length) { desc.hidden = false; desc.innerHTML = `<h2 class="t-desc-h">용어 설명에서 찾은 곳</h2><p class="muted small">다른 용어의 설명 글에서는 찾지 못했습니다.</p>`; return; }
       const mark = h => { const t = h[1], k = t.toLowerCase().indexOf(raw.toLowerCase()); return k < 0 ? esc(t) : esc(t.slice(0, k)) + '<mark>' + esc(t.substr(k, raw.length)) + '</mark>' + esc(t.slice(k + raw.length)); };
@@ -464,7 +495,7 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
     };
     if (desc) {
       desc.addEventListener('click', ev => {
-        if (ev.target.id === 'tDescMore') { const n = descMore; descMore += 50; draw(); const li = desc.querySelectorAll('li a')[n]; li && li.focus(); return; }
+        if (ev.target.id === 'tDescMore') { const n = descMore; descMore += 50; redesc(); const li = desc.querySelectorAll('li a')[n]; li && li.focus(); return; }
         const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, a);
       });
     }
@@ -485,7 +516,13 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
     // 컴퓨터·휴대폰 같은 단추 (운영자 요청 2026-12-16) — '가나다순'은 고른 목록 안에서 글자 차례(빠알리 a b c, 영어 ABC, 미얀마어 က ခ ဂ)
     if (sa && sf) { sa.onclick = () => setSort(false); sf.onclick = () => setSort(true); }
     const qs = new URLSearchParams(location.search).get('q'); if (qs) q.value = qs;
-    q.addEventListener('input', () => { page = 1; descMore = 30; draw(true); });
+    let last = q.value;
+    q.addEventListener('input', () => { if (q.value === last) return; last = q.value; page = 1; descMore = 30; draw(true, true); });
+    // 찾기 칸을 누르면 설명 글 자료를 미리 받고, 찾을 말도 쉬는 틈에 다듬어 둠 — 첫 글자부터 가볍게
+    q.addEventListener('focus', () => {
+      if (!SAVE) loadTxt().catch(() => {});
+      let i = 0; const step = () => { const t0 = performance.now(); while (i < IDX.length && performance.now() - t0 < 12) keyLineP(IDX[i++]); if (i < IDX.length) setTimeout(step); }; step();
+    }, { once: true });
     list.addEventListener('click', ev => { const a = ev.target.closest('a[data-ti]'); if (!a) return; ev.preventDefault(); history.replaceState(null, '', '#t' + a.dataset.ti); showOne(+a.dataset.ti, a); });
     const fromHash = () => { const m = location.hash.match(/^#t(\d+)$/) || location.hash.match(/^#id=(.+)$/); if (!m) return; const i = /^\d+$/.test(m[1]) ? +m[1] : (BYID.get(decodeURIComponent(m[1])) || {}).i; if (i != null) showOne(i); };
     window.addEventListener('hashchange', fromHash);
@@ -497,8 +534,7 @@ ${more}${mpl}${oeq}${ref}${upd}${see}</article>`;
     await load(); const f = fold(qs); if (!f) return [];
     const out = [];
     for (const e of IDX) {
-      const keys = [e.ko, e.hd, e.pali, e.id, e.orig || '', ...(e.forms || []), ...(e.prev || []), ...(e.alt || []), ...(e.pv || []), ...(e.tlf || []), ...(e.sx || []), e.say || '', ...(e.sk || [])];
-      let sc = 9; for (const k of keys) { const fk = fold(k); if (fk === f) { sc = 0; break; } if (fk.startsWith(f)) sc = Math.min(sc, 1); else if (fk.includes(f)) sc = Math.min(sc, 2); }
+      const L = keyLine(e), sc = !L.includes(f) ? 9 : L.includes(SEP + f + SEP) ? 0 : L.includes(SEP + f) ? 1 : 2;
       if (sc < 9) out.push([sc, e]);
     }
     out.sort((a, b) => a[0] - b[0] || (b[1].n || 0) - (a[1].n || 0));
