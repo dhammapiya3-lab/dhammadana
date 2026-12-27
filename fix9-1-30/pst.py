@@ -1,11 +1,14 @@
 # 제미나이가 고친 그림에서 실제로 바뀐 곳만 원본(이마 표시 지운 것)에 옮겨 붙임
 import cv2,json,numpy as np,sys,os
 from warp import warp
+sys.path.insert(0,'/home/claude/jataka_new');import dewm_nb3,dewm3
 def src(k): return f'er/{k}.png' if os.path.exists(f'er/{k}.png') else f'base/{k}.png'
 BOX=json.load(open('box.json')) if os.path.exists('box.json') else {}   # k:{'in':[[x0,y0,x1,y1]..], 'out':[..]} 1920 기준
 WHOLE={'001_23'}
+NOCORNER={k for k in open('nocorner.txt').read().split()}
+INNER={'001_24','001_25'}
 def do(k,th=20):
-  I=cv2.imread(src(k));H,W=I.shape[:2];G=cv2.imread(f'gem/{k}.jpg')
+  I=cv2.imread(src(k));H,W=I.shape[:2];G=cv2.imread(f'gem/{k}.jpg');G,_=dewm_nb3.fix(G)
   if k in WHOLE: return whole(k,I,G)
   C=cv2.resize(I,(1920,1080),interpolation=cv2.INTER_AREA if W>1920 else cv2.INTER_CUBIC);w,n,s,r=warp(G,C)
   c=cv2.GaussianBlur(C,(0,0),3.5).astype(np.float32);g=cv2.GaussianBlur(w,(0,0),3.5).astype(np.float32)
@@ -15,7 +18,7 @@ def do(k,th=20):
     for x0,y0,x1,y1 in b['in']:z[y0:y1,x0:x1]=1
   else: z[40:1040,40:1880]=1
   for x0,y0,x1,y1 in b.get('out',[]):z[y0:y1,x0:x1]=0
-  z[945:1080,1780:1920]=0
+  if k in NOCORNER: z[930:1046,1775:1888]=0
   m=((d>b.get('th',th))&(z>0)).astype(np.uint8);m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((25,25),np.uint8))
   nn,lab,st,_=cv2.connectedComponentsWithStats(m);mn=b.get('min',350)
   for t in range(1,nn):
@@ -25,12 +28,15 @@ def do(k,th=20):
   cs,h=cv2.findContours(m,cv2.RETR_CCOMP,2)
   for q,x in enumerate(cs):
     if h[0][q][3]>=0 and cv2.contourArea(x)<2500:cv2.drawContours(m,[x],-1,1,-1)
+  if k not in NOCORNER: m[940:1046,1775:1888]=1   # 모서리는 별을 지운 새 그림으로(원본의 별도 함께 사라짐)
   # 원본 크기로
   o=cv2.SIFT_create(9000);A=cv2.GaussianBlur(cv2.resize(m,(W,H),interpolation=1).astype(np.float32),(0,0),4)[...,None]
   # 색 차이는 둘레에 맞춰 조금씩
   w2=np.clip(w+off,0,255).astype(np.uint8);w2=cv2.resize(w2,(W,H),interpolation=cv2.INTER_CUBIC if W>1920 else cv2.INTER_AREA).astype(np.float32)
   if W>1920:
-    P=warpfull(G,I);w2=P+off if P is not None else w2
+    P=warpfull(G,I);
+    if k in INNER: P=np.clip(P,0,255).astype(np.uint8);dewm3.main(P);P=P.astype(np.float32)
+    w2=P+off
   R=np.clip(I*(1-A)+w2*A,0,255).round().astype(np.uint8)
   return R,m,(n,s,round(r,2),off.round(1).tolist(),round(m.mean()*100,1))
 def warpfull(G,I):
