@@ -2028,7 +2028,7 @@ function bindReader() {
     if (!(para && body.contains(para)) && !(head && body.contains(head)) && !(orig && body.contains(orig))) { pop.classList.remove('show'); return; }
     pop.classList.toggle('on-head', !!head); pop.classList.toggle('on-orig', !!orig);
     pop.classList.toggle('ai-on', aiTextOk(s.toString()));
-    if (pop.classList.contains('ai-on')) aiPre(); if (TV) termsPre().catch(() => {});   // 단추가 보이면 도우미·용어집을 미리 받아 둠(누를 때 빨리)
+    if (pop.classList.contains('ai-on')) aiPre(); if (TV) { const t = s.toString(); termsPre().then(T => T.preText(t)).catch(() => {}); }   // 단추가 보이면 도우미·용어집을 미리 받아 둠(누를 때 빨리)
     pop._ai = aiCtx(s.toString(), node, orig);
     const z = bodyZoom(), r = s.getRangeAt(0).getBoundingClientRect(), pw = (pop.offsetWidth || 240) * z, ph = 46 * z;
     pop.style.left = Math.max(8, Math.min(window.innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) / z + 'px';
@@ -4894,6 +4894,7 @@ async function initSimpleTerm() {
   const box = $('#sTerm'); if (!box) return;
   const sp = new URLSearchParams(location.search), here = location.search;
   const fail = m => { box.innerHTML = `<p>${m}</p><p><a class="s-link" href="/simple/terms/">◀ 용어 사전으로</a></p>`; sH1Focus(); };
+  loadLex();   // 소리 낱말 목록은 용어 자료와 함께 받기 시작 (차례로 받으면 그만큼 늦음, 2026-12-27)
   let T, e;
   try { T = await termsPre(); await T.load(); } catch (x) { fail('용어 사전을 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.'); return; }
   let i = sp.get('i');

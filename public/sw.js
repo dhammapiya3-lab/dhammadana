@@ -44,6 +44,16 @@ self.addEventListener('fetch', e => {
     }));
     return;
   }
+  if (/^\/terms\/.+\.json$/.test(url.pathname) && /^\?v=\w/.test(url.search)) { // 용어 사전 자료: 이 판에서 한 번 받은 것은 기기에 저장한 것을 바로 씀 (2026-12-27 '표제어를 눌렀을 때 더 빠르게'). 판마다 창고가 따로라 새 판이 오면 옛 판을 통째로 지움
+    const TC = 'dd-terms-' + url.search.slice(3), key = url.origin + url.pathname;
+    e.respondWith((async () => {
+      const isNew = !(await caches.has(TC)), c = await caches.open(TC), hit = await c.match(key); if (hit) return hit;
+      if (isNew) e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('dd-terms-') && k !== TC).map(k => caches.delete(k)))));
+      try { const r = await fetch(req); if (r.ok) e.waitUntil(c.put(key, r.clone()).catch(() => {})); return r; }
+      catch (err) { const old = await (await caches.open(CACHE)).match(key, { ignoreSearch: true }); if (old) return old; throw err; }
+    })());
+    return;
+  }
   if (url.pathname.startsWith('/assets/') && url.search) { // 버전이 붙은 디자인·동작 파일: 저장해 둔 것을 먼저
     e.respondWith(caches.open(CACHE).then(async c => (await c.match(keyOf(url))) || fetch(req).then(r => { if (r.ok) c.put(keyOf(url), r.clone()); return r; })));
     return;
