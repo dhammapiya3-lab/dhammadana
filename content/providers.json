@@ -412,6 +412,27 @@
         "오솔길"
       ],
       "image": "/uploads/partner-osolgil.jpg"
+    },
+    {
+      "id": "bonginsa",
+      "name": "봉인사",
+      "kind": "승원·사원",
+      "urls": [
+        "http://www.bonginsa.net/"
+      ],
+      "partner": true,
+      "note": "남양주 · bonginsa.net",
+      "aliases": [
+        "남양주 봉인사"
+      ]
+    },
+    {
+      "id": "hangil",
+      "name": "도서출판 한길",
+      "kind": "출판사",
+      "urls": [],
+      "partner": false,
+      "note": ""
     }
   ]
 }
