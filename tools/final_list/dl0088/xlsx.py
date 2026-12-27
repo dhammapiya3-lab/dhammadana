@@ -19,6 +19,8 @@ k = 0   # GRP·WHY 번호는 2026-12-26 첫 목록(115곳) 차례
 for x in R:
     if set(x['src']) <= {'ed920b30', '9cf15dea'}:
         x['cat'], x['why'] = NEW.get(x['page'], ('오자·빠진 글자', '인쇄본 오자')); x['pdf'] = str(int(re.sub(r'\D', '', x['page'])) + 1) + '쪽'; continue
+    if set(x['src']) == {'436424a8'}:   # 2026-12-27 운영자 요청 8곳
+        x['cat'], x['why'] = '빠알리어 한글 표기', DEF['빠알리어 한글 표기']; x['pdf'] = str(int(re.sub(r'\D', '', x['page'])) + 1) + '쪽'; continue
     if set(x['src']) <= {'d202bb94', '24e29964'}:
         x['cat'], x['why'] = '띄어쓰기·부호', '쉼표 빠짐' if x['page'] == '120쪽' else '띄어쓰기'; x['pdf'] = str(int(re.sub(r'\D', '', x['page'])) + 1) + '쪽'; continue
     k += 1
@@ -48,7 +50,7 @@ def sheet2(wb, at):
         d.cell(r, 8).fill = Y; d.row_dimensions[r].height = 16 + 14 * (len(e2) // 36)
     for a, w in zip('ABCDEFGH', [6, 9, 9, 42, 44, 42, 26, 24]): d.column_dimensions[a].width = w
 TITLE = '『평화로운 행복으로 가는 길』(DL-0088) 최종 교정 목록'
-N1 = '온라인으로 읽기 본문의 교정 전 글과 지금 글을 견주어 실제로 고친 곳만 모았습니다 (2026-12-26). 쪽은 인쇄된 책 쪽이고 PDF 쪽은 한 쪽 뒤입니다.'
+N1 = '온라인으로 읽기 본문의 교정 전 글과 지금 글을 견주어 실제로 고친 곳만 모았습니다 (2026-12-27). 쪽은 인쇄된 책 쪽이고 PDF 쪽은 한 쪽 뒤입니다.'
 N2 = '바로 붙은 낱말을 함께 고친 곳은 한 줄로 묶었고, 찾기 쉽게 앞뒤 낱말도 적었습니다. 아직 고치지 않은 곳은 ‘검토해볼 부분’과 ‘검토할 부분 (원서와 다름)’에 있습니다.'
 F = Font(name='Arial', size=10); B = Font(name='Arial', size=10, bold=True); T = Font(name='Arial', size=13, bold=True)
 H = PatternFill('solid', start_color='E8EEF7'); Y = PatternFill('solid', start_color='FFF6DC'); W = Alignment(vertical='top', wrap_text=True)
