@@ -15,10 +15,12 @@
     "paauk"
   ],
   "trad_none": false,
-  "provider": "amumaldeul",
+  "provider": "hangil",
   "press": false,
   "provider_chip": false,
-  "partner_chips": [],
+  "partner_chips": [
+    "bonginsa"
+  ],
   "paper": "",
   "paper_url": "",
   "stores": [
