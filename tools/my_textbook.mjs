@@ -237,7 +237,7 @@ ${credit}
   const cards = D.books.map(bk => `<section class="tb-card" id="${bk.slug}" aria-labelledby="h-${bk.slug}">
 <h2 id="h-${bk.slug}"><span lang="${bk.lang_title || 'en'}">${esc(bk.title)}</span></h2>
 ${bk.title_ko ? `<p class="tb-ko" lang="ko">${esc(bk.title_ko)}</p>` : ''}
-<p class="tb-sub">${inl(bk.title_my)}</p>
+${bk.title_my && bk.title_my !== bk.title ? `<p class="tb-sub">${inl(bk.title_my)}</p>` : ''}
 <p class="muted">${inl(bk.by)}</p>
 <p>${inl(bk.desc_my)}</p>
 <p class="btns"><a class="btn pri" href="/my/textbook/${bk.slug}/0/">📖 ${T('tb_read')}</a>${bk._files}</p>

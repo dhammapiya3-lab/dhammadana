@@ -2,7 +2,7 @@
 :root{--my:'Noto Sans',system-ui,-apple-system,'Segoe UI','Noto Sans KR',sans-serif}
 body{line-height:1.7}
 .my p,.srow .sm{line-height:var(--lh,1.7)}
-.bk-t{line-height:1.4}.bk-by,.bk-ko{line-height:1.5}
+.bk-t{line-height:1.4;overflow-wrap:anywhere;hyphens:auto}.bk-by,.bk-ko{line-height:1.5}
 .btn{font-family:inherit}
 .en-v{border-left:3px solid var(--robe);padding-left:12px}
 .kn{font-size:.68em;color:var(--robe);line-height:0}
