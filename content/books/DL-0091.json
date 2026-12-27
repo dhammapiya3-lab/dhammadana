@@ -36,7 +36,13 @@
   "content_languages": [],
   "original_source": "",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "영어",
+      "mode": "file",
+      "url": "orig/DL-0091/DL-0091_원서_영어.pdf"
+    }
+  ],
   "braille": [],
   "series": "",
   "main": [],
