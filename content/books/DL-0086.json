@@ -122,10 +122,10 @@
       },
       "pdf_more": [],
       "pdf_print": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0086/DL-0086_초판_인쇄용.pdf"
       },
       "pdf_cover": {
         "mode": "none",
