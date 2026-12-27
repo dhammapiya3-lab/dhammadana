@@ -1,0 +1,28 @@
+import openpyxl,cv2
+from openpyxl.drawing.image import Image
+from openpyxl.styles import Font,Alignment,PatternFill,Border,Side
+W='/home/claude/w/'
+R=[('앞 1, 앞 3, 앞 4, 157쪽','2, 4, 5, 172','빤디따라마 슈에따웅곤 사야도','빤디따라마 쉐따웅꼰 사야도','사야도 이름을 다른 빤디따라마 책(『수행방법 길라잡이』, 『담마짝까』, 『평화로운 행복으로 가는 길』)의 표기와 같게 맞춤. 책 소개의 지은이 이름도 ‘쉐따웅곤’에서 ‘쉐따웅꼰’으로 함께 고침',W+'ask2/106.png'),
+('13쪽 각주 8','28','kilesa(낄레사)','kilesa(낄레싸)','빠알리어 kilesa의 한글 표기를 『평화로운 행복으로 가는 길』에서 정한 ‘낄레싸’와 같게 맞춤',W+'ask2/n13.png'),
+('54쪽','69','히리옫땁빠(hiri-ottappa) hiri-ottappa(히리옫땁빠)라는','히리옫땁빠(hiri-ottappa)라는','같은 말이 두 번 잇달아 인쇄됨. 한글 파일에는 하나만 있어 하나를 뺌',W+'ask2/098.png'),
+('64쪽 본문, 각주 23','79','varitta sila (2곳)','vāritta sīla','빠알리어 장음 부호가 빠져 있음. 영어 원서 64쪽 본문과 각주 21의 표기대로 고침',W+'ask2/029.png'),
+('64쪽 본문, 각주 24','79','caritta sila (2곳)','cāritta sīla','빠알리어 장음 부호가 빠져 있음. 영어 원서 64쪽 본문과 각주 22의 표기대로 고침',W+'ask2/030.png'),
+('64쪽','79','“…윤기 있게 빛나게 됩니다.” 뒤에 다음 글이 더 있음:\n나뭇가지가 꺾이거나 시들어 버린다면 그 나무는 열매 맺을 수 없고 성장할 수 없습니다. 이와 마찬가지로 계율의 나뭇가지가 꺾이고 시들어 버린다면 도(道)와 과(果)의 열매를 맺을 수 없고 그것을 발전시킬 수 없습니다.','“…수행자의 계율은 광택제까지 칠한 나무처럼 윤기 있게 빛나게 됩니다.”로 끝남','영어 원서에 맞춤. 영어 원서 64쪽 ‘Polished Wood Shines Better’는 “as shiny as polished wood”로 끝나고 나뭇가지 글이 없음. 이 글은 영어 원서 62쪽 ‘Withered Trees Can’t Fruit’의 끝부분으로, 한국어판도 62쪽에 똑같은 글이 있음. 64쪽에 잘못 한 번 더 인쇄된 것으로 보고 뺌. 한글 파일에도 62쪽에만 있음. 62쪽 글은 그대로 둠','/mnt/user-data/outputs/62쪽 64쪽 영어 원서 대조.png'),
+('131쪽','146','슈에다곤 탑','쉐다곤 탑','‘쉐따웅꼰’과 같은 방식으로 맞춤. 『평화로운 행복으로 가는 길』도 ‘쉐다곤’',W+'ask2/107.png'),
+('163쪽','178','싸두, 싸두, 싸두','사두, 사두, 사두','앞 8쪽의 ‘사두! 사두! 사두!’와 같게 맞춤',W+'ask2/108.png'),
+('165쪽','180','이찬솔님, 이예솔님 (두 번)','이찬솔님, 이예솔님 (한 번)','보시자 명단에 두 분이 두 번 인쇄됨. 한글 파일에는 한 번. 뒤에 다시 나온 줄을 뺌',W+'ask2/100.png')]
+wb=openpyxl.Workbook(); w=wb.active; w.title='고친 곳'
+w.append(['번호','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','인쇄본 그림'])
+for i,r in enumerate(R,1):
+    w.append([i,*r[:5],'']); g=Image(r[5]); k=700/g.width; g.width=700; g.height=int(g.height*k); w.add_image(g,f'G{i+1}'); w.row_dimensions[i+1].height=min(405,max(g.height*.75+8,75))
+v=wb.create_sheet('검토할 부분'); v.append(['쪽','PDF 쪽','지금 글 (그대로 둠)','검토할 꼴','빠알리어','까닭'])
+v.append(['139쪽 본문, 각주 32','154','빳삳디-수카','빳싿디-쑤카','passaddhi-sukha','『빠릳따』는 ‘빳싿디’로 적음. ‘수카’는 『평화로운 행복으로 가는 길』에서 ‘쑤카’로 정한 것과 다름'])
+v.append(['139쪽 본문','154','산띠수카','산띠쑤카 (또는 산띠-쑤카)','santi-sukha','『평화로운 행복으로 가는 길』은 ‘산띠쑤카’로 정함. 이 책 같은 쪽의 다른 두 말은 줄표를 넣어 적음'])
+th=Side(style='thin',color='CCCCCC')
+for s,wd in((w,(6,16,10,42,36,58,101)),(v,(22,9,24,26,20,64))):
+    for k,x in zip('ABCDEFG',wd): s.column_dimensions[k].width=x
+    for r in s.iter_rows():
+        for c in r: c.alignment=Alignment(wrap_text=True,vertical='center'); c.border=Border(th,th,th,th); c.font=Font(name='맑은 고딕',size=11,bold=c.row==1)
+    for c in s[1]: c.fill=PatternFill('solid',fgColor='F1E6D2')
+    s.row_dimensions[1].height=24; s.freeze_panes='A2'; s.page_setup.orientation='landscape'; s.page_setup.fitToWidth=1; s.page_setup.fitToHeight=0; s.sheet_properties.pageSetUpPr=openpyxl.worksheet.properties.PageSetupProperties(fitToPage=True)
+wb.save('/mnt/user-data/outputs/한여름에 내린 비_최종 교정 목록.xlsx')
