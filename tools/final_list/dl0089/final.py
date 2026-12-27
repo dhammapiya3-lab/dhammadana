@@ -37,11 +37,13 @@ wb=openpyxl.Workbook(); w=wb.active; w.title='고친 곳'
 w.append(['번호','구분','쪽','PDF 쪽','고치기 전','고친 뒤','고친 이유','고친 근거 (원서 문장과 번역)','인쇄본 그림'])
 for i,r in enumerate(R,1):
     w.append([i,*r[:6],next((v for k,v in E.items() if k in r[3]),''),'']); g=Image(r[6]); k=700/g.width; g.width=700; g.height=int(g.height*k); w.add_image(g,f'I{i+1}'); w.row_dimensions[i+1].height=min(405,max(g.height*.75+8,75))
-v=wb.create_sheet('검토할 부분'); v.append(['쪽','PDF 쪽','지금 글 (그대로 둠)','검토할 꼴','빠알리어','까닭'])
+v=wb.create_sheet('검토할 부분'); v.append(['쪽','PDF 쪽','지금 글 (그대로 둠)','검토할 꼴','원어','까닭','근거 (원서 문장과 번역)','인쇄본 그림'])
 v.append(['139쪽 본문, 각주 32','154','빳싿디-수카','빳싿디-쑤카','passaddhi-sukha','앞말은 ‘빳삳디’에서 ‘빳싿디’로 고침. ‘수카’는 『평화로운 행복으로 가는 길』에서 정한 ‘쑤카’와 다름'])
 v.append(['139쪽 본문','154','산띠수카','산띠쑤카 (또는 산띠-쑤카)','santi-sukha','『평화로운 행복으로 가는 길』은 ‘산띠쑤카’로 정함. 이 책 같은 쪽의 다른 두 말은 줄표를 넣어 적음'])
+v.append(['162쪽','177','보시로 모든 참가자에게','성적에 따라 모든 참가자에게','according to merit','영어 원서와 뜻이 다름. merit는 불교 글에서 ‘공덕’으로도 쓰여 ‘보시로’로 옮긴 듯하나(짐작), 여기서는 시험 뒤 상품을 주는 이야기라 ‘성적’의 뜻으로 보임. 운영자 결정으로 본문은 그대로 두고 검토할 부분으로 남김 (2026-12-27)','영어 원서 163쪽 (PDF 176쪽):\n“Prizes, however, are given according to merit to all participants, even to those poor novices who did not manage to pass a single test.”\n번역(AI): 그러나 상품은 시험을 하나도 통과하지 못한 사미들까지 포함해 모든 참가자에게 성적에 따라 준다.\n\n같은 낱말의 다른 자리: 영어 원서 159쪽 (PDF 172쪽)의 “by age and merit”를 한국어판은 “나이와 성적에 따라”로 옮김.\n미얀마어 원서: 이 안내가 없어 견줄 글이 없음.'])
+v.row_dimensions[2].height=v.row_dimensions[3].height=60; g=Image(W+'ask2/h3.png'); g.height=int(g.height*700/g.width); g.width=700; v.add_image(g,f'H{v.max_row}'); v.row_dimensions[v.max_row].height=g.height*.75+8
 th=Side(style='thin',color='CCCCCC')
-for s,wd in((w,(6,14,16,10,38,34,44,62,101)),(v,(22,9,24,26,20,64))):
+for s,wd in((w,(6,14,16,10,38,34,44,62,101)),(v,(22,9,24,26,20,50,62,101))):
     for k,x in zip('ABCDEFGHI',wd): s.column_dimensions[k].width=x
     for r in s.iter_rows():
         for c in r: c.alignment=Alignment(wrap_text=True,vertical='center'); c.border=Border(th,th,th,th); c.font=Font(name='맑은 고딕',size=11,bold=c.row==1)
