@@ -1,0 +1,737 @@
+[
+ {
+  "img": "images/20-Mistaken-for-a-Woman-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      331,
+      58,
+      768,
+      164
+     ],
+     [
+      360,
+      166,
+      768,
+      248
+     ]
+    ],
+    "rect": [
+     331,
+     58,
+     768,
+     248
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     336,
+     45,
+     780,
+     164
+    ],
+    "ko": "1960년대 말, 반떼는 빠듯한 살림으로 워싱턴\n위하라를 꾸렸습니다. 보시함과 가정 방문으로\n들어온 적은 보시금을 모아, 다달이 갚을\n집값을 한 장 한 장 세었습니다.",
+    "align": "left",
+    "em": 21,
+    "fs": 22.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     336,
+     165,
+     780,
+     256
+    ],
+    "ko": "꾸준히 이어진 명상 수업과 예불로 모임은\n조금씩 커졌고, 낡은 건물의 큰 수리도 마침내\n끝났습니다.",
+    "align": "left",
+    "em": 21,
+    "fs": 22.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      186,
+      39,
+      582,
+      120
+     ]
+    ],
+    "rect": [
+     186,
+     39,
+     582,
+     120
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     170,
+     25,
+     598,
+     130
+    ],
+    "ko": "봄의 웨삭 달이면 위하라의 모습이 달라졌습니다. 흰옷을 입은\n사람들이 대나무와 얇은 종이로 만든 등을 달고 채식\n음식을 차려, 부처님의 탄생과 깨달음과 열반을 기렸습니다.\n10월에는 재가자들이 다시 모여, 새 가사와 생필품을 법당\n바닥에 쌓아 놓고 정식으로 보시했습니다.",
+    "align": "center",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-03-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/20-03.png",
+    "patch_rect": [
+     400,
+     238,
+     800,
+     450
+    ],
+    "rect": [
+     400,
+     238,
+     800,
+     450
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     446,
+     258,
+     772,
+     348
+    ],
+    "ko": "장 본 것을 한 아름 안고 돌아오던 반떼가\n세차하는 남자 곁을 지났습니다. 개가 크게\n짖으며 달려들자, 남자는 개를 꾸짖었습니다.\n“점잖은 부인을 귀찮게 하지 마!”",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     446,
+     348,
+     772,
+     417
+    ],
+    "ko": "키 160센티미터에 머리를 깎고 가사를 두른\n반떼는 이런 일에 익숙해졌습니다. 우체부가\n“부인”이라고 부르는 것도 그랬습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      442,
+      36,
+      776,
+      132
+     ]
+    ],
+    "rect": [
+     442,
+     36,
+     776,
+     132
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     17,
+     786,
+     130
+    ],
+    "ko": "1969년 2월 어느 오후, 한 남자가 아기 침대를 들고\n위하라 도서실에 와서, 아기가 자는 동안 조용히\n불교 책을 읽었습니다. 아메리칸 대학교 철학 교수\n데이비드 로디어 박사임을 안 반떼는 다가가, 평생\n어렵게 배움을 이어 온 이야기를 들려주었습니다.",
+    "align": "center",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      434,
+      34,
+      768,
+      134
+     ]
+    ],
+    "rect": [
+     434,
+     34,
+     768,
+     134
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     20,
+     784,
+     153
+    ],
+    "ko": "로디어 박사는 날마다 위하라로 와서 반떼를\n차에 태워 아메리칸 대학교로 데려갔습니다.\n철학 강의를 청강하고 영어를 다듬게 하려는\n것이었습니다. 몇 달 동안 반떼는 대학 강의실에\n앉아, 정식으로 학문을 배우는 것에 깊이\n감사했습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      434,
+      34,
+      746,
+      168
+     ]
+    ],
+    "rect": [
+     434,
+     34,
+     746,
+     168
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     424,
+     24,
+     770,
+     187
+    ],
+    "ko": "왼쪽 콩팥의 날카로운 통증이 끝내 다시\n찾아왔습니다. 비뇨기과 의사는 또 다른 콩팥\n결석을 찾아냈고, 곧바로 수술해야 했습니다.\n반떼는 열흘 동안 병원 침대에서 쉬었습니다.\n다행히 단체 보험과 한 위하라 회원의\n너그러운 보시로 치료비를 모두 낼 수\n있었습니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      457,
+      35,
+      744,
+      136
+     ]
+    ],
+    "rect": [
+     457,
+     35,
+     744,
+     136
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     20,
+     774,
+     157
+    ],
+    "ko": "1971년 마흔세 살에 반떼는 아메리칸 대학교\n신입생으로 정식 입학했습니다. 위하라 일을\n하며 학기마다 두 과목을 들었고, 다달이\n받는 적은 식비를 아껴 학비를 냈습니다.\n공부하는 틈틈이 북아메리카를 두루 다니며,\n마이애미에서 뉴펀들랜드까지 강연했습니다.",
+    "align": "left",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      457,
+      34,
+      746,
+      134
+     ]
+    ],
+    "rect": [
+     457,
+     34,
+     746,
+     134
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     22,
+     770,
+     155
+    ],
+    "ko": "새 명상 수업을 이끌려고 대학 예배당에\n일찍 온 반떼는, 문을 열고 처참한 광경을\n보았습니다. 누군가 방 안의 푹신한 명상\n방석을 모조리 칼로 찢어 놓았습니다.\n하얀 케이폭 솜이 마룻바닥에 눈처럼 흩날려\n있었습니다.",
+    "align": "center",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      460,
+      84,
+      652,
+      122
+     ],
+     [
+      452,
+      126,
+      660,
+      178
+     ],
+     [
+      466,
+      182,
+      646,
+      234
+     ]
+    ],
+    "rect": [
+     452,
+     84,
+     660,
+     234
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     436,
+     53,
+     678,
+     122
+    ],
+    "ko": "위하라의 새 편지지가 필요해,\n반떼는 동네 인쇄소를\n찾았습니다.",
+    "align": "center",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     436,
+     122,
+     678,
+     212
+    ],
+    "ko": "주인은 로고를 흘끗 보더니\n소리쳤습니다. “나가시오!\n불교라는 말이 들어간 일은\n하지 않겠소.”",
+    "align": "center",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     436,
+     212,
+     678,
+     260
+    ],
+    "ko": "가게를 나온 반떼는 미국의 종교\n차별을 처음으로 맛보았습니다.",
+    "align": "center",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     214,
+     234,
+     274,
+     260
+    ],
+    "ko": "위하라",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      476,
+      69,
+      718,
+      108
+     ],
+     [
+      454,
+      112,
+      742,
+      178
+     ],
+     [
+      462,
+      182,
+      732,
+      221
+     ]
+    ],
+    "rect": [
+     454,
+     69,
+     742,
+     221
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     42,
+     752,
+     94
+    ],
+    "ko": "1973년, 대학은 반떼를 첫 불교 교목으로\n임명했습니다.",
+    "align": "center",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     94,
+     752,
+     191
+    ],
+    "ko": "대학 신문에 새 직책이 알려지고 얼마 뒤,\n총장은 어째서 “이교도”에게 그 자리를\n주었느냐고 따지는 성난 편지를\n받았습니다.",
+    "align": "center",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     191,
+     752,
+     243
+    ],
+    "ko": "반발이 있었지만, 반떼는 대학에서\n날마다 하던 일을 이어 갔습니다.",
+    "align": "center",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     356,
+     186,
+     434,
+     212
+    ],
+    "ko": "대학 신문",
+    "align": "center",
+    "em": 13,
+    "fs": 13.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      73,
+      54,
+      354,
+      182
+     ]
+    ],
+    "rect": [
+     73,
+     54,
+     354,
+     182
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     40,
+     370,
+     185
+    ],
+    "ko": "뉴욕주 북부의 선교사 교육원에 초청받은\n반떼 앞에서, 나이 든 목사가 일어나 예수가\n부처님보다 뛰어나다고 단언했습니다.\n스님들은 세상에 아무 보탬이 안 되는 거지일\n뿐이라고도 했습니다. 그 적대감에 한 젊은\n학생이 울음을 터뜨렸습니다. 반떼는 말없이\n들으며 대답을 준비했습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      74,
+      38,
+      356,
+      94
+     ],
+     [
+      432,
+      168,
+      748,
+      238
+     ]
+    ],
+    "rect": [
+     74,
+     38,
+     748,
+     238
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     50,
+     17,
+     470,
+     92
+    ],
+    "ko": "반떼는 목사에게 말했습니다. 부처님께서는 하루에\n두 시간만 주무시며, 45년 동안 쉬지 않고 사람들을\n가르치셨다고 했습니다.",
+    "align": "left",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     420,
+     146,
+     780,
+     249
+    ],
+    "ko": "또 스님들은 검소하게 살며, 누구에게도\n짐이 되지 않도록 음식을 조금씩만 받는다고\n했습니다. 그리고 그 보답으로 사람들에게\n마음의 양식을 나누어 준다고 했습니다.",
+    "align": "left",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/20-Mistaken-for-a-Woman-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      430,
+      60,
+      696,
+      123
+     ],
+     [
+      430,
+      119,
+      660,
+      182
+     ]
+    ],
+    "rect": [
+     430,
+     60,
+     696,
+     182
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     404,
+     36,
+     662,
+     239
+    ],
+    "ko": "베트남 전쟁 무렵 여러 대학을\n다니며, 반떼는 분신한 베트남\n스님들에 관한 질문을 받았습니다.\n그는 불교가 스스로 목숨을\n끊는 일을 엄격히 금한다고\n설명했습니다. 그 스님들의 행동은,\n모일 권리마저 무자비하게 억누른\n정부에 맞선 절박한 정치적\n행위였다고 했습니다.",
+    "align": "left",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

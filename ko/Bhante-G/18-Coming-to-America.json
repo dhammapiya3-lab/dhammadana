@@ -1,0 +1,584 @@
+[
+ {
+  "img": "images/18-Coming-to-America-01-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/18-01.png",
+    "patch_rect": [
+     526,
+     230,
+     790,
+     438
+    ],
+    "rect": [
+     526,
+     230,
+     790,
+     438
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     538,
+     236,
+     780,
+     427
+    ],
+    "ko": "1968년 미국으로 떠나기 전,\n반떼는 실론의 가장 거룩한\n성지들을 순례하기로 했습니다.\n어머니는 이제 거동이 몹시 불편해,\n돌아가신 아버지가 벽을 따라 매어\n둔 밧줄에 의지했습니다. 먼 길을\n견딜 수 없는 어머니는 집에 남고,\n친척과 벗들이 모여 버스를\n빌렸습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-02-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/18-02.png",
+    "patch_rect": [
+     466,
+     12,
+     788,
+     178
+    ],
+    "rect": [
+     466,
+     12,
+     788,
+     178
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     478,
+     17,
+     776,
+     166
+    ],
+    "ko": "순례는 즐거운 소풍 같았습니다.\n사람들은 빌린 버스를 야자 꽃으로\n꾸미고, 노래를 부르며 온 나라를\n다녔습니다. 이따금 운전사가 버스를\n세우면, 다들 내려 나무 그늘에 앉아\n싸 온 음식을 나누어 먹었습니다.",
+    "align": "center",
+    "em": 18.0,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      136,
+      342,
+      666,
+      426
+     ]
+    ],
+    "rect": [
+     136,
+     342,
+     666,
+     426
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     134,
+     335,
+     668,
+     426
+    ],
+    "ko": "캔디에서 그들은 부처님의 치아 사리를 모신 불치사에 닿았습니다.\n반떼는 유서 깊은 사원 앞에 서서 웅장한 모습을 바라보았습니다. 스리랑카\n역사에 따르면, 대대로 왕들은 이 성지를 지키겠다고 맹세했습니다.\n사리를 공경해야 나라를 다스릴 수 있음을 알았기 때문입니다.",
+    "align": "center",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      548,
+      48,
+      764,
+      172
+     ]
+    ],
+    "rect": [
+     548,
+     48,
+     764,
+     172
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     552,
+     14,
+     798,
+     205
+    ],
+    "ko": "콜롬보에서 반떼는 미국 대사관을\n찾아 비자 면접을 두 번 보고,\n건강 검진을 받으러 갔습니다.\n검진을 시작하던 의사가 찬찬히\n보더니 문득 그를 알아보았습니다.\n여러 해 전 젊은 반떼가 아침 탁발\n때 의사의 부모님 댁에 온 적이\n있었습니다. 놀란 의사는 행운을\n빈다며 따뜻이 인사했습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     56,
+     24,
+     140,
+     50
+    ],
+    "ko": "의학 도표",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      568,
+      104,
+      775,
+      234
+     ],
+     [
+      568,
+      238,
+      776,
+      344
+     ]
+    ],
+    "rect": [
+     568,
+     104,
+     776,
+     344
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     562,
+     80,
+     792,
+     221
+    ],
+    "ko": "도중에 자유로이 내릴 수 있는\n세계 일주 비행기표로 반떼는\n로마에 들렀습니다. 대사관\n운전사가 호텔에 내려 주자,\n짐을 두고 곧바로 바티칸\n관광버스에 올랐습니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     562,
+     222,
+     792,
+     363
+    ],
+    "ko": "안내원이 표를 보여 달라고\n하자 반떼는 가사를\n뒤졌습니다. 표를 잃어버린\n데다, 호텔 이름을 한 번도\n보지 않았다는 것을 그제야\n깨달았습니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      500,
+      136,
+      752,
+      294
+     ]
+    ],
+    "rect": [
+     500,
+     136,
+     752,
+     294
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     488,
+     108,
+     772,
+     317
+    ],
+    "ko": "관광이 끝나고도 호텔을 찾을 수\n없어, 반떼는 도심에 내렸습니다.\n비 내리는 쌀쌀한 로마 거리를\n몇 시간이나 헤맸습니다. 가게와\n클럽과 술집에 들어가, 만나는\n사람마다 실론 대사관이 어디인지\n물었습니다. 돌아오는 것은\n어리둥절한 눈길뿐이었습니다.",
+    "align": "left",
+    "em": 19,
+    "fs": 19.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     98,
+     138,
+     146,
+     164
+    ],
+    "ko": "식당",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      568,
+      105,
+      792,
+      294
+     ],
+     [
+      568,
+      300,
+      770,
+      344
+     ]
+    ],
+    "rect": [
+     568,
+     105,
+     792,
+     344
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     560,
+     81,
+     794,
+     283
+    ],
+    "ko": "밤 열 시 반, 반떼는 주유소로\n들어가 직원에게 실론 대사관을\n물었습니다. 놀랍게도 직원은\n말을 알아들었습니다.\n그는 사무실에 들어가,\n대사관이 보낸 세금 면제\n편지를 들고 나왔습니다.\n주소와 전화번호까지 적혀\n있었습니다.",
+    "align": "left",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     560,
+     284,
+     794,
+     334
+    ],
+    "ko": "한 시간 뒤, 반떼는 무사히\n방으로 돌아왔습니다.",
+    "align": "left",
+    "em": 16.5,
+    "fs": 17.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      466,
+      48,
+      760,
+      150
+     ]
+    ],
+    "rect": [
+     466,
+     48,
+     760,
+     150
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     430,
+     31,
+     780,
+     158
+    ],
+    "ko": "아는 이 하나 없이 브뤼셀에 온 반떼는 공항\n전화번호부에서 싱할라 이름을 하나 찾았습니다.\n전화를 걸자 그 가족이 데리러 왔고, 며칠 동안 집에\n머물게 해 주었습니다. 함께 푸른 언덕이 물결치는\n워털루도 거닐었습니다. 나폴레옹이 무너진,\n이름난 옛 싸움터였습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-09-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/18-09.png",
+    "patch_rect": [
+     436,
+     10,
+     788,
+     160
+    ],
+    "rect": [
+     436,
+     10,
+     788,
+     160
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     452,
+     21,
+     772,
+     144
+    ],
+    "ko": "영국에 머물 때 반떼는 스트랫퍼드어폰에이번에\n들렀습니다. 거리를 둘러보는데 한 미국인\n부부가 말을 걸었습니다. 미국으로 간다는 말에\n남편은 옷을 바꿔 입어야 할 것이라고 했습니다.\n아내는 생각이 달랐습니다. 스님들의 전통\n가사를 계속 입는 용기가 훌륭하다고 했습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-10-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/18-10.png",
+    "patch_rect": [
+     600,
+     88,
+     800,
+     354
+    ],
+    "rect": [
+     600,
+     88,
+     800,
+     354
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     612,
+     95,
+     790,
+     342
+    ],
+    "ko": "반떼는 변함없이\n소박한 주황빛 가사를\n입었습니다. 가사는\n여행길의 만남을 이끌고,\n행동과 말과 마음챙김을\n다듬어 주었습니다.\n낯선 도시와 붐비는\n공항을 지나 마지막\n목적지 뉴욕으로 가는\n동안, 어깨에 두른\n가사는 늘 마음을 잡아\n주는 닻이었습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      79,
+      158,
+      312,
+      288
+     ]
+    ],
+    "rect": [
+     79,
+     158,
+     312,
+     288
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     74,
+     147,
+     318,
+     296
+    ],
+    "ko": "반떼는 암스테르담에서 뉴욕으로\n가는 마지막 비행기를 탔습니다.\n1968년 9월 18일 오후 두 시,\n존 F. 케네디 공항에 내렸습니다.\n다른 승객들을 따라 짐을 들고,\n출입국 심사대와 세관을 지나\n거대한 도착장으로 들어섰습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/18-Coming-to-America-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      48,
+      38,
+      338,
+      116
+     ]
+    ],
+    "rect": [
+     48,
+     38,
+     338,
+     116
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     34,
+     14,
+     376,
+     147
+    ],
+    "ko": "마중 나온 사람은 아무도 없었습니다.\n소리가 울리는 드넓은 공항에 홀로 서서,\n반떼는 오가는 사람들을 바라보았습니다.\n짐을 손에 들고, 그는 혼자 앞으로 걸어\n나갔습니다. 새 고향이 될 나라에서 삶을 시작할\n준비가 되어 있었습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

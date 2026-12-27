@@ -1,0 +1,618 @@
+[
+ {
+  "img": "images/19-Manual-Labor-Missionary-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      460,
+      176,
+      654,
+      362
+     ]
+    ],
+    "rect": [
+     460,
+     176,
+     654,
+     362
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     444,
+     151,
+     666,
+     386
+    ],
+    "ko": "1968년, 케네디 공항에\n내린 반떼가 가진\n것이라곤 중국 사원의\n명함 한 장뿐이었습니다.\n그는 공중전화를 찾아\n수화기를 들고 동전 구멍을\n바라보았습니다. 지폐밖에 없던\n그는 45분 동안 번호를 돌리고\n또 돌렸습니다. 10센트 동전을\n넣으라고 되풀이하는 녹음\n소리를 알아듣지 못했습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     108,
+     96,
+     190,
+     122
+    ],
+    "ko": "공중전화",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      318,
+      344,
+      404
+     ]
+    ],
+    "rect": [
+     45,
+     318,
+     344,
+     404
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     36,
+     293,
+     352,
+     422
+    ],
+    "ko": "전화를 포기하고 그는 안내 창구로 갔습니다.\n있는 힘껏 영어로, 젊은 여인에게 전화 쓰는\n법을 물었습니다. 여인은 대답 없이 넋을\n잃고 바라보기만 했습니다. 머리를 깎고\n밝은 주황색 가사를 두른 작은 남자.\n퀸스에서 그런 사람은 본 적이 없었습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     582,
+     88,
+     634,
+     114
+    ],
+    "ko": "출발",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     691,
+     83,
+     751,
+     113
+    ],
+    "ko": "출발",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      446,
+      34,
+      762,
+      121
+     ]
+    ],
+    "rect": [
+     446,
+     34,
+     762,
+     121
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     412,
+     21,
+     784,
+     132
+    ],
+    "ko": "밖으로 나온 반떼는 택시 타는 곳의 긴 줄에\n섰습니다. 기사들은 줄줄이 태우기를 거절했습니다.\n마침내 한 사람이 태워 주었지만, 브롱크스로 간다는\n말을 듣자 브레이크를 콱 밟았습니다. 그러고는\n반떼를 내리게 해, 어두운 길가에 두고 떠났습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      45,
+      318,
+      370,
+      405
+     ]
+    ],
+    "rect": [
+     45,
+     318,
+     370,
+     405
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     36,
+     296,
+     378,
+     429
+    ],
+    "ko": "밤 열 시 반, 드디어 한 기사가 태워 주었습니다.\n브롱크스의 사원은 캄캄했지만, 초인종을\n누르자 현관 등이 켜졌습니다. 중국인 스님이\n문을 열었습니다. 반떼의 가사를 알아본 그는\n말없이 맞아들여, 김이 나는 녹차 한 잔과\n잠자리를 내주었습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      35,
+      34,
+      358,
+      147
+     ]
+    ],
+    "rect": [
+     35,
+     34,
+     358,
+     147
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     32,
+     27,
+     374,
+     160
+    ],
+    "ko": "그 뒤 며칠 동안 마사 센트너라는 미국인 불자가\n맨해튼을 안내해 주었습니다. 자유의 여신상과\n엠파이어 스테이트 빌딩도 찾았습니다.\n도시의 엄청난 크기, 귀가 먹먹한 소음, 끝없는\n북적임에 반떼는 압도되었습니다. 조용한 고향\n마을 헤네폴라와는 딴 세상이었습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      452,
+      304,
+      770,
+      410
+     ]
+    ],
+    "rect": [
+     452,
+     304,
+     770,
+     410
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     436,
+     288,
+     784,
+     423
+    ],
+    "ko": "9월 26일, 반떼는 여정의 마지막으로 워싱턴\nD.C.까지 날아갔습니다. 내셔널 공항의 상쾌한\n공기 속으로 내려서자, 딕웰라 삐야난다\n존자와 젊은 미국인 후원자 마이클 롬이 맞아\n주었습니다. 드디어 미국의 첫 테라와다 불교\n사원에 온 것입니다.",
+    "align": "left",
+    "em": 16.25,
+    "fs": 17.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      466,
+      34,
+      771,
+      160
+     ]
+    ],
+    "rect": [
+     466,
+     34,
+     771,
+     160
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     472,
+     4,
+     796,
+     159
+    ],
+    "ko": "16번가의 새집은 옛 태국 대사관이었습니다.\n커다란 벽돌 건물은 폐허나 다름없었습니다.\n마당은 밀림처럼 우거지고 창문은 깨져\n있었습니다. 눅눅한 벽에서는 벽지가 말려\n일어나고, 지하실 천장의 회벽은 위태롭게\n처졌습니다. 샤워기를 틀면 물이 천장으로\n곧장 솟구쳤습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      27,
+      336,
+      300,
+      364
+     ],
+     [
+      27,
+      362,
+      390,
+      428
+     ]
+    ],
+    "rect": [
+     27,
+     336,
+     390,
+     428
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     24,
+     295,
+     388,
+     436
+    ],
+    "ko": "나이가 훨씬 많은 삐야난다 존자는 반떼에게\n수리를 맡겼습니다. 공사 경험이 전혀 없던\n반떼는 1.5킬로미터쯤 떨어진 가까운 철물점까지\n걸어가 이것저것 물었습니다. 그리고 목재를\n사서, 가사 차림으로 무거운 널빤지를 메고\n거리를 지나 손수 사원까지 날랐습니다.",
+    "align": "left",
+    "em": 17.0,
+    "fs": 17.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     384,
+     50,
+     450,
+     76
+    ],
+    "ko": "철물점",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      154,
+      114,
+      388,
+      252
+     ]
+    ],
+    "rect": [
+     154,
+     114,
+     388,
+     252
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     136,
+     101,
+     392,
+     266
+    ],
+    "ko": "아래층에서 그는 벽을 헐어 큰 법당을\n만들었습니다. 망치질과 끌질을 하고,\n나무 기둥으로 뼈대를 세우고,\n단열재를 불어 넣었습니다. 마스크도\n없이 먼지와 회벽 가루를 들이마시며,\n허물어져 가는 침실 여덟 개짜리 집을\n살 만하게 고쳤습니다. 그 먼지 탓에\n평생 알레르기를 앓게 되었습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      484,
+      46,
+      760,
+      158
+     ]
+    ],
+    "rect": [
+     484,
+     46,
+     760,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     474,
+     36,
+     784,
+     165
+    ],
+    "ko": "날마다 거리로 탁발을 나가면 잡혀갈 수도\n있어, 반떼는 요리를 혼자 익혀야 했습니다.\n하루는 새벽에 시작해 밤늦게야 끝났습니다.\n잔디를 깎고, 장을 보고, 다달이 소식지를\n손으로 찍어 냈습니다. 지칠 대로 지친\n몸으로도 온 힘을 집 고치는 데 쏟았습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     694,
+     216,
+     760,
+     242
+    ],
+    "ko": "소식지",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      166,
+      350,
+      528,
+      440
+     ]
+    ],
+    "rect": [
+     166,
+     350,
+     528,
+     440
+    ],
+    "ko": " ",
+    "dark": true,
+    "wcore": 70,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     128,
+     341,
+     560,
+     442
+    ],
+    "ko": "10월의 마지막 날 저녁, 초인종이 울렸습니다.\n문을 여니 무서운 탈을 쓴 아이들이 “과자를 안 주면 장난칠\n거예요!” 외쳤습니다. 도시의 강도를 조심하라는 말을 들었던 그는,\n조마조마하며 보시받은 과자 상자를 가져와 나누어 주었습니다.\n꼬마 괴물들이 과자를 받아 달아나자 마음이 놓였습니다.",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/19-Manual-Labor-Missionary-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      43,
+      45,
+      334,
+      158
+     ]
+    ],
+    "rect": [
+     43,
+     45,
+     334,
+     158
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     37,
+     340,
+     162
+    ],
+    "ko": "12월 반떼의 마흔한 번째 생일에, 태국\n정부와의 오랜 협상이 끝났습니다. 건물\n매매는 3만 3천 달러에 마무리되었습니다.\n풀이 우거지고 허물어진 벽돌집이 이제\n정식으로 ‘워싱턴 불교 위하라’가 되었습니다.\n미국에서의 새 삶이 참으로 시작되었습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

@@ -45,3 +45,6 @@ def PB(sid,n,R):
     """patch_bg.py 로 만든 조각을 덧댐(영어는 조각 안에서 이미 지워짐). R=조각 자리"""
     return dict(patch=f'fix/Bhante-G/patch/{sid}-{n:02d}.png',patch_rect=list(R),rect=list(R),ko=' ',align='center')
 def PT(t,ko,em=18,**k): return P([],t,ko,em,**k)
+def LB(r,ko,em=13,cover=(250,246,232)):
+    """그림에 그려 넣은 영어 간판 곁의 작은 한글 이름표(영어는 지우지 않음)"""
+    return C(list(r),ko,cover=list(cover),whole=True,em=em,label=True,dark=False)
