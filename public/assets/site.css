@@ -2235,3 +2235,9 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 .r-fig .fig-btn img[src*="DL-0089-"]{max-height:270px;border:0}
 .r-fig .fig-btn img[src*="DL-0089-logo"]{max-height:84px;margin-top:1.6em}
 .r-fig .fig-btn img[src*="DL-0089-sayadaw"]{max-height:46vh}
+
+/* 『아름다운 마음의 행복』(DL-0091) — 낱말 옆 작은 금색 풀이(°°…°°, pli_small)를 인쇄본처럼: 색이 없으면 '사마타집중와'처럼 이어진 낱말로 보임 (2026-12-28) */
+#reader[data-book="DL-0091"] .reflow.plis .pli{font-size:.78em;color:#8A6A32;margin:0 .12em}
+:root[data-theme="dark"] #reader[data-book="DL-0091"] .reflow.plis .pli, :root.mode-night #reader[data-book="DL-0091"] .reflow.plis .pli{color:#C9A46A}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not(.mode-day) #reader[data-book="DL-0091"] .reflow.plis .pli{color:#C9A46A}}
+:root.mode-mono #reader[data-book="DL-0091"] .reflow.plis .pli, :root.mode-contrast #reader[data-book="DL-0091"] .reflow.plis .pli{color:inherit}
