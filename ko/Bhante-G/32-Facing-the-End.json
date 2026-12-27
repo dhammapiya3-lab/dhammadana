@@ -1,0 +1,542 @@
+[
+ {
+  "img": "images/32-Facing-the-End-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      121,
+      24,
+      682,
+      114
+     ]
+    ],
+    "rect": [
+     121,
+     24,
+     682,
+     114
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     6,
+     698,
+     113
+    ],
+    "ko": "여든 살 생일 아침, 반떼는 밤늦게까지 이어진 법문 길에 지쳐 현관\n마루에 앉아 있습니다. 성대한 잔치가 시작되기도 전에 그는 정신을\n잃고 긴 의자에서 미끄러집니다. 구급차가 백 크릭 로드에 늘어선 차\n수백 대를 지나 그를 싣고 갑니다. 잔치는 그가 없는 채로 열립니다.",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      211,
+      70,
+      539,
+      177
+     ]
+    ],
+    "rect": [
+     211,
+     70,
+     539,
+     177
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     206,
+     54,
+     540,
+     183
+    ],
+    "ko": "5년 뒤, 신도들은 해마다 여는 까티나 가사\n공양에 맞추어 또 한 번 큰 생일 모임을\n준비합니다. 이번에도 반떼는 그 자리에\n없습니다. 조카 집의 조용한 방에서 심장 수술을\n받은 몸을 천천히 추스르고 있습니다. 지난번 큰\n생일처럼, 잔치는 그가 없는 채로 이어집니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      212,
+      64,
+      522,
+      172
+     ]
+    ],
+    "rect": [
+     212,
+     64,
+     522,
+     172
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     204,
+     52,
+     530,
+     181
+    ],
+    "ko": "날마다 하는 산책은 점점 느리고 짧아집니다.\n어느 오후 백 크릭 로드를 걷던 그는, 다가오는\n트럭에 오른손을 들어 인사합니다. 트럭의 바깥\n거울이 손바닥을 세게 치고 지나가며 손가락이\n뒤로 꺾입니다. 얼얼한 손을 주무르며, 이제\n차가 드문 샛길로만 걷기로 합니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      88,
+      250,
+      388,
+      383
+     ]
+    ],
+    "rect": [
+     88,
+     250,
+     388,
+     383
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     84,
+     249,
+     388,
+     382
+    ],
+    "ko": "유당 불내증 진단을 받고 날마다 심장약을\n많이 먹는 반떼는 음식을 조심스럽게\n살핍니다. 재가 신도들이 기름이나\n유제품을 듬뿍 넣은 맛난 음식을\n가져오면, 공양은 발우에 받되 약해지는\n몸을 지키려고 아주 조금만 먹습니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      81,
+      41,
+      278,
+      145
+     ]
+    ],
+    "rect": [
+     81,
+     41,
+     278,
+     145
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     9,
+     414,
+     94
+    ],
+    "ko": "2016년 스리랑카에 갔다가 반떼는 폐렴에 걸립니다.\n2주 동안 콜롬보의 병원에 누워 끊임없이 기침하고,\n팔다리를 움직일 힘도 없습니다. 고용된 간병인이\n씻기고, 먹이고, 면도해 줍니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     66,
+     92,
+     290,
+     141
+    ],
+    "ko": "걱정하던 고국의 신도들은 그의\n부고 글을 쓰기 시작합니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      39,
+      40,
+      313,
+      200
+     ]
+    ],
+    "rect": [
+     39,
+     40,
+     313,
+     200
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     29,
+     316,
+     224
+    ],
+    "ko": "마침내 미국으로 돌아올 만큼\n기운을 차린 반떼는, 이제 먼\n길은 전혀 다니지 않기로 합니다.\n붐비는 공항도, 식사가 흐트러지는\n것도 너무 힘겨워졌습니다.\n이제 그는 자기 방에 머물며,\n포살일마다 스카이프로 먼 곳의\n비구니들에게 법문합니다.",
+    "align": "left",
+    "em": 17.75,
+    "fs": 18.6,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      465,
+      323,
+      756,
+      424
+     ]
+    ],
+    "rect": [
+     465,
+     323,
+     756,
+     424
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     460,
+     302,
+     766,
+     435
+    ],
+    "ko": "자신이 없어도 바와나 협회가 잘\n돌아가도록 준비하며, 그는 한 걸음 물러나\n봅니다. 집중 수행은 젊은 거주 스님들이\n이끌게 합니다. 자신은 첫날 밤에 계를\n주고 마지막에 마무리할 때만 나타나고,\n나머지 가르침은 다음 세대에 맡깁니다.",
+    "align": "left",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      194,
+      48,
+      607,
+      70
+     ],
+     [
+      196,
+      68,
+      605,
+      91
+     ],
+     [
+      214,
+      89,
+      587,
+      112
+     ],
+     [
+      196,
+      110,
+      606,
+      133
+     ],
+     [
+      254,
+      130,
+      547,
+      154
+     ]
+    ],
+    "rect": [
+     194,
+     48,
+     607,
+     154
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "inp": [
+     [
+      194,
+      108,
+      228,
+      136
+     ]
+    ],
+    "rect": [
+     194,
+     108,
+     228,
+     136
+    ],
+    "ko": " ",
+    "ithr": 98,
+    "icore": 0,
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     186,
+     31,
+     616,
+     164
+    ],
+    "ko": "그는 승원을 넓히지 않기로 하고, 오직 자발적인\n보시로만 꾸리며 분수에 맞게 쓰라고 이사회에\n이릅니다. 나무 건물들을 바라보며, 꼭 예순 명이\n머물 수 있는 지금의 크기에 만족합니다. 새 숙소는\n짓지 않고, 있는 것을 조용히 돌볼 뿐입니다.",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      527,
+      146,
+      759,
+      185
+     ],
+     [
+      531,
+      188,
+      755,
+      242
+     ],
+     [
+      535,
+      245,
+      751,
+      299
+     ]
+    ],
+    "rect": [
+     527,
+     146,
+     759,
+     299
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     520,
+     124,
+     766,
+     179
+    ],
+    "ko": "한때 알던 수천 명이 세상을\n떠나, 꿈처럼 스러져 갔습니다.",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     520,
+     179,
+     766,
+     234
+    ],
+    "ko": "한밤중에 깨면 몸이\n찌릿하거나 욱신거립니다.",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     520,
+     235,
+     766,
+     313
+    ],
+    "ko": "그는 어둠 속에 누워,\n끊임없이 바뀌는 몸의 변화와\n호흡에 온 마음을 기울입니다.",
+    "align": "center",
+    "em": 18,
+    "fs": 18.9,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/32-Facing-the-End-10-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/32-10.png",
+    "patch_rect": [
+     80,
+     0,
+     360,
+     226
+    ],
+    "rect": [
+     80,
+     0,
+     360,
+     226
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     20,
+     332,
+     116
+    ],
+    "ko": "그는 책상 앞에 고요히 앉아,\n아침부터 저녁까지 꽃 한\n송이가 시드는 것을 지켜봅니다.\n옛날 시계가 쉼 없이 째깍거리는\n소리를 듣습니다.",
+    "align": "left",
+    "em": 13.75,
+    "fs": 14.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     117,
+     332,
+     195
+    ],
+    "ko": "온갖 느낌과 생각이 끊임없이 오가는\n것에 익숙해지며, 그는 세상에\n온 그대로 떠나기를 기다립니다.\n아무 계획도, 초대도 없이.",
+    "align": "left",
+    "em": 13.75,
+    "fs": 14.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

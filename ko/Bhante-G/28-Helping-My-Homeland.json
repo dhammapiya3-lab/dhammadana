@@ -1,0 +1,571 @@
+[
+ {
+  "img": "images/28-Helping-My-Homeland-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      473,
+      176,
+      697,
+      275
+     ]
+    ],
+    "rect": [
+     473,
+     176,
+     697,
+     275
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     474,
+     82,
+     738,
+     327
+    ],
+    "ko": "2004년 말, 엄청난 지진\n해일이 스리랑카 해안을\n덮쳤습니다. 멀리 미국에서\n반떼 지는 비극적인 소식을\n지켜보았습니다. 갑자기 닥친\n고국의 크나큰 고통에 마음이\n움직인 그는, 온 세계에서\n쏟아지는 연민을 어떻게 하면\n오래가는 도움으로 이을 수\n있을지 조용히 생각했습니다.",
+    "align": "left",
+    "em": 18,
+    "fs": 18.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      127,
+      86,
+      355,
+      161
+     ]
+    ],
+    "rect": [
+     127,
+     86,
+     355,
+     161
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     70,
+     51,
+     384,
+     174
+    ],
+    "ko": "얼마 뒤 반떼는 여러 종교 지도자들에게\n둘러싸여, 전국에 방송되는 텔레비전의 밝은\n조명 아래 앉았습니다. 진행자는 이토록\n참혹한 비극 속에서 믿음이란 무엇이냐고 거듭\n물었습니다. 반떼는 불자는 진리와 실상을 가장\n깊이 믿는다고 차분히 대답했습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      47,
+      40,
+      321,
+      81
+     ],
+     [
+      47,
+      82,
+      342,
+      165
+     ]
+    ],
+    "rect": [
+     47,
+     40,
+     342,
+     165
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     9,
+     350,
+     54
+    ],
+    "ko": "회의가 있어 스리랑카로 돌아간 반떼의 손에,\n한 신도가 보시금을 쥐여 주었습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     38,
+     55,
+     350,
+     158
+    ],
+    "ko": "콜롬보의 붐비는 거리에 서서 그는 재난\n구호로 쏟아지는 수백만의 돈을 떠올렸습니다.\n그리고 더 오래되고 조용한 비극, 해일이 오기\n훨씬 전부터 시골 마을을 괴롭혀 온 깊고\n끈질긴 가난을 생각했습니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-04-Original.jpg",
+  "boxes": [
+   {
+    "patch": "fix/Bhante-G/patch/28-04.png",
+    "patch_rect": [
+     430,
+     10,
+     790,
+     184
+    ],
+    "rect": [
+     430,
+     10,
+     790,
+     184
+    ],
+    "ko": " ",
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     466,
+     23,
+     752,
+     162
+    ],
+    "ko": "그는 시골 가족들을 떠올렸습니다.\n언젠가 본 어린 형제는 셔츠 한 장,\n바지 한 벌, 연필 한 자루를 함께 쓰며\n번갈아 학교에 다녔습니다. 하루는\n형이 가고, 다음 날은 동생이 공책을\n지우고 같은 옷을 입고 갔습니다.",
+    "align": "center",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      463,
+      109,
+      757,
+      234
+     ],
+     [
+      465,
+      250,
+      755,
+      352
+     ]
+    ],
+    "rect": [
+     463,
+     109,
+     757,
+     352
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     462,
+     98,
+     762,
+     238
+    ],
+    "ko": "돕기로 마음먹은 반떼는 믿을\n만한 싱할라 벗들을 모았습니다.\n그들은 함께 콜롬보의 한\n은행으로 걸어 들어가, 만 달러를\n맡겨 새 장학 재단을 세웠습니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     462,
+     238,
+     762,
+     351
+    ],
+    "ko": "변호사를 두고, 헌신적인\n자원봉사 이사들을 꾸려\n운영비를 한 푼도 떼지 않고\n기금을 관리하게 했습니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      485,
+      132,
+      749,
+      353
+     ]
+    ],
+    "rect": [
+     485,
+     132,
+     749,
+     353
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     484,
+     133,
+     752,
+     344
+    ],
+    "ko": "이사들은 반떼가 어린 시절을 보낸\n시골 마을들을 찾아갔습니다.\n마을 사원의 오래된 나무 그늘\n아래, 주지 스님이 형편이 어려운\n가족들을 불러 위원들을 만나게\n했습니다. 그들은 집집의 사정을\n꼼꼼히 살펴, 학교에 계속\n다니려면 도움이 가장 필요한\n아이들을 찾았습니다.",
+    "align": "center",
+    "em": 17.25,
+    "fs": 18.1,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      485,
+      108,
+      747,
+      353
+     ]
+    ],
+    "rect": [
+     485,
+     108,
+     747,
+     353
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     484,
+     103,
+     752,
+     348
+    ],
+    "ko": "뽑힌 가족마다 자원봉사자가\n어머니와 함께 마을 은행에\n가서, 어머니 이름으로\n계좌를 열었습니다.\n다달이 콜롬보에서 2천\n루피가 들어왔습니다.\n덕분에 어머니는 직접 돈을\n찾아, 아이들에게 꼭 필요한\n학용품을 살 수 있었습니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     70,
+     146,
+     150,
+     172
+    ],
+    "ko": "마을 은행",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      28,
+      228,
+      373,
+      423
+     ]
+    ],
+    "rect": [
+     28,
+     228,
+     373,
+     423
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     26,
+     230,
+     366,
+     413
+    ],
+    "ko": "수천 킬로미터 떨어진 미국의 고요한\n숲에서, 반떼는 바와나 협회에 들어오는\n보시금을 모았습니다. 몇천 달러가 모일\n때마다 콜롬보로 곧장 부쳤습니다.\n중간에 거치는 사람은 없었습니다.\n원금은 그대로 두고 이자만 써서,\n한 푼도 빠짐없이 아이들에게 갔습니다.",
+    "align": "center",
+    "em": 19.0,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      232,
+      278,
+      568,
+      302
+     ],
+     [
+      127,
+      298,
+      669,
+      420
+     ]
+    ],
+    "rect": [
+     127,
+     278,
+     669,
+     420
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     118,
+     273,
+     666,
+     410
+    ],
+    "ko": "30년에 걸친 민족 전쟁의 상처를 아물게 하려고,\n반떼는 이사들을 이끌어 기금을 넓혔습니다. 싱할라 어린이는\n타밀어를, 타밀 어린이는 싱할라어를 배우기 시작했습니다.\n아이들은 말하기 대회에 모여 서로의 언어로 말하며 장학금을\n받고, 두 공동체 사이의 골을 메워 갔습니다.",
+    "align": "center",
+    "em": 19.5,
+    "fs": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      58,
+      94,
+      325,
+      363
+     ]
+    ],
+    "rect": [
+     58,
+     94,
+     325,
+     363
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     84,
+     326,
+     224
+    ],
+    "ko": "여러 해가 흘렀습니다.\n반떼는 서재에 조용히\n앉아 장학생들의 편지를\n읽었습니다. 읽다 보면 눈물이\n고일 때가 많았습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     225,
+     326,
+     365
+    ],
+    "ko": "한때 가난에 갇혀 있던\n젊은이들이, 이제 대학에\n다닌다고, 재단 덕분에 삶이\n완전히 바뀌었다고 적어\n보냈습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/28-Helping-My-Homeland-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      56,
+      94,
+      322,
+      222
+     ],
+     [
+      56,
+      220,
+      352,
+      362
+     ]
+    ],
+    "rect": [
+     56,
+     94,
+     352,
+     362
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     125,
+     346,
+     212
+    ],
+    "ko": "갓 첫 학위를 마친 한 청년이\n반떼를 찾아와, 대학원 진학에\n대해 조언을 구했습니다.",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     56,
+     213,
+     346,
+     326
+    ],
+    "ko": "반떼는 미소 지으며, 세상을 더\n넓게 보려면 영어를 배우라고\n일러 주었습니다. “그것이 그대의\n앞날로 이어지는 복도라네.”",
+    "align": "left",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

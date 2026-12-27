@@ -1,0 +1,685 @@
+[
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      90,
+      36,
+      719,
+      159
+     ]
+    ],
+    "rect": [
+     90,
+     36,
+     719,
+     159
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     80,
+     24,
+     726,
+     164
+    ],
+    "ko": "2012년 5월, 반떼는 명상 집중 수행을 이끌러 토론토로 갔습니다.\n둘째 날, 그는 짠드라보디 존자와 위지따 존자에게 오후 산책을 함께\n가자고 했습니다. 온타리오호까지 5킬로미터쯤 걸은 뒤, 세 스님은\n호숫가의 가파른 언덕을 오르기 시작했습니다. 꼭대기가 가까워질 무렵,\n반떼는 갑자기 가슴이 타는 듯 몹시 아팠습니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      99,
+      300,
+      713,
+      409
+     ]
+    ],
+    "rect": [
+     99,
+     300,
+     713,
+     409
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     90,
+     279,
+     722,
+     334
+    ],
+    "ko": "타는 듯한 느낌은 견딜 수 없는 아픔으로 심해졌습니다. 땀을 비 오듯 흘리며\n숨을 헐떡이던 반떼는 풀밭에 누워 위지따 존자의 무릎에 머리를 기댔습니다.",
+    "align": "center",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     90,
+     335,
+     722,
+     414
+    ],
+    "ko": "아름다운 봄날이었지만 주차장은 멀었고, 산책로는 콘크리트 벽으로\n막혀 차가 들어올 수 없었습니다. 위험을 알아챈 짠드라보디 존자는\n급히 911에 전화했습니다.",
+    "align": "center",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      448,
+      48,
+      770,
+      221
+     ]
+    ],
+    "rect": [
+     448,
+     48,
+     770,
+     221
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     444,
+     39,
+     774,
+     220
+    ],
+    "ko": "반떼가 땅에 누워 있을 때, 자전거를 탄\n사람이 나타났습니다. 낡은 자전거를\n모는 한 젊은이가, 신문지와 빈 병,\n주운 연장을 높이 쌓은 덜컹거리는\n나무 수레를 끌고 있었습니다.\n어려움에 빠진 스님들을 본 그는 언덕\n꼭대기에서 바로 자전거를 세웠습니다.",
+    "align": "center",
+    "em": 18.75,
+    "fs": 19.7,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      440,
+      48,
+      768,
+      221
+     ]
+    ],
+    "rect": [
+     440,
+     48,
+     768,
+     221
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     440,
+     38,
+     772,
+     221
+    ],
+    "ko": "젊은이는 말 한마디 없이 나무\n수레에서 무거운 짐을 서둘러 내려\n자리를 만들었습니다. 스님들이 반떼를\n부축해 태웠습니다. 반떼를 덜컹거리는\n수레에 눕힌 채 그들은 주차장을 향해\n언덕을 내달렸고, 짠드라보디 존자는\n곁에서 다급히 함께 달렸습니다.",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      447,
+      48,
+      769,
+      292
+     ]
+    ],
+    "rect": [
+     447,
+     48,
+     769,
+     292
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     444,
+     50,
+     772,
+     277
+    ],
+    "ko": "구급대원들이 주차장에서 그들을\n맞았습니다. 반떼는 동맥이 95퍼센트나\n막혀 스텐트를 넣어야 했습니다. 퇴원한\n뒤, 신도들은 공원을 뒤져 은인을\n찾아냈습니다. 재활용품을 모아 가족을\n먹여 살리는 스물일곱 살 청년, 아샤드\n아하메드였습니다. 반떼는 아샤드와\n가족을 사원으로 불러 점심을 대접하고,\n정성껏 모은 돈을 건넸습니다.",
+    "align": "center",
+    "em": 18.5,
+    "fs": 19.4,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      451,
+      48,
+      769,
+      289
+     ]
+    ],
+    "rect": [
+     451,
+     48,
+     769,
+     289
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     446,
+     34,
+     774,
+     293
+    ],
+    "ko": "여든네 살에 큰 고비를 넘긴 뒤,\n의사들은 반떼에게 소금을 덜\n먹으라고 했습니다. 그런데 승원의\n요리사가 그 말을 잘못 알아듣고\n‘소금을 적게’를 ‘소금 없이’로 바꾸어\n버렸습니다. 두 달 동안 소금이 전혀\n없는 음식을 견디던 반떼는 점점\n약해졌습니다. 팔다리가 떨리고,\n정신이 아득해지는 어지럼증이\n이어졌습니다.",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      453,
+      46,
+      771,
+      293
+     ]
+    ],
+    "rect": [
+     453,
+     46,
+     771,
+     293
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     450,
+     47,
+     774,
+     280
+    ],
+    "ko": "7월 집중 수행 때, 방문한 한 정신과\n의사가 반떼의 나트륨 수치가 위험할\n만큼 낮은 것을 알아냈고, 반떼는\n닷새 동안 입원했습니다. 돌아와서도\n몸은 낫지 않았습니다. 8월 7일,\n늘 하던 오후 산책에 나섰지만 승원\n진입로를 내려가기도 힘들었습니다.\n침대로 돌아온 그는 무언가 크게\n잘못되었음을 깨달았습니다.",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      453,
+      48,
+      771,
+      293
+     ]
+    ],
+    "rect": [
+     453,
+     48,
+     771,
+     293
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     450,
+     34,
+     776,
+     293
+    ],
+    "ko": "존스 홉킨스 병원으로 옮겨진\n반떼에게 의사들은 심장 혈관 두\n곳의 우회 수술을 잡았습니다.\n가슴이 몹시 아파 와, 수술은 하루\n앞당겨졌습니다. 마취과 의사가\n동의서를 들고 오자 반떼는 차분히\n미소 지었습니다. “제가 수술\n중에 죽더라도 걱정하지 마세요.\n저는 준비가 되었습니다. 1947년부터\n죽음에 대해 명상해 왔거든요.”",
+    "align": "center",
+    "em": 19,
+    "fs": 19.9,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      467,
+      48,
+      769,
+      293
+     ]
+    ],
+    "rect": [
+     467,
+     48,
+     769,
+     293
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     462,
+     56,
+     774,
+     275
+    ],
+    "ko": "이튿날 아침 중환자실에서 정신이\n든 반떼는 눈을 뜨자 놀라운\n광경을 보았습니다. 간호사 네 명이\n침대 네 귀퉁이에 앉아 있었습니다.\n그가 깨어난 것을 보자마자 모두\n손뼉을 치기 시작했습니다. 수술\n뒤의 위험한 고비를 넘기고 살아난\n것을 축하하는 박수였습니다.",
+    "align": "center",
+    "em": 20,
+    "fs": 21.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      449,
+      48,
+      787,
+      316
+     ]
+    ],
+    "rect": [
+     449,
+     48,
+     787,
+     316
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "inp": [
+     [
+      453,
+      243,
+      467,
+      263
+     ]
+    ],
+    "rect": [
+     453,
+     243,
+     467,
+     263
+    ],
+    "ko": " ",
+    "ithr": 120,
+    "align": "center",
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     456,
+     42,
+     788,
+     307
+    ],
+    "ko": "승원으로 돌아가기에는 너무\n약해진 반떼는 메릴랜드에 있는\n조카 우빨리의 집에서 두 달 동안\n몸을 추슬렀습니다. 우빨리와 아내\n수밋트라는 필요한 모든 것을\n보살폈습니다. 몸을 씻겨 드리고,\n혈압과 맥박을 살피고, 끊임없이\n찾아오는 손님들에게 음식을\n대접했습니다. 반떼는 속으로 조카를\n보살로 여겼습니다.",
+    "align": "center",
+    "em": 19.5,
+    "fs": 20.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      123,
+      27,
+      695,
+      117
+     ]
+    ],
+    "rect": [
+     123,
+     27,
+     695,
+     117
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     120,
+     13,
+     700,
+     116
+    ],
+    "ko": "10월 31일, 마침내 기운을 차린 반떼는 조카의 집을 떠났습니다.\n밤낮없이 보살핌을 받은 두 달 동안 깊은 정이 들었습니다.\n반떼가 조심조심 문을 나서자, 우빨리와 수밋트라는 문간에 함께 서서\n떠나는 그를 바라보며 울었습니다.",
+    "align": "left",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      89,
+      289,
+      423,
+      369
+     ],
+     [
+      89,
+      372,
+      453,
+      437
+     ]
+    ],
+    "rect": [
+     89,
+     289,
+     453,
+     437
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     280,
+     448,
+     369
+    ],
+    "ko": "몸을 추스르는 동안, 반떼는 가까운 요양원에\n있는 큰누이 딩기리암마를 자주 찾아갔습니다.\n백네 살인 누이는 어린 시절부터 그에게 어머니나\n다름없었습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     88,
+     369,
+     448,
+     436
+    ],
+    "ko": "누이의 귀가 어두워져, 반떼는 전자 확성기로\n말했습니다. 그의 싱할라어 법문은 요양원 전체에\n크게 울려 퍼졌습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-13-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      448,
+      85,
+      703,
+      105
+     ],
+     [
+      448,
+      104,
+      697,
+      124
+     ],
+     [
+      448,
+      124,
+      722,
+      144
+     ],
+     [
+      448,
+      143,
+      692,
+      163
+     ],
+     [
+      448,
+      163,
+      691,
+      183
+     ],
+     [
+      448,
+      182,
+      697,
+      202
+     ],
+     [
+      448,
+      201,
+      677,
+      221
+     ]
+    ],
+    "rect": [
+     448,
+     85,
+     722,
+     221
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     446,
+     75,
+     738,
+     224
+    ],
+    "ko": "2013년 초 어느 몹시 추운 겨울날,\n딩기리암마의 몸이 갑자기 나빠졌습니다.\n누이는 요양원에서 베세즈다의 병원으로\n옮겨진 뒤, 얼마 되지 않아 백네 살로\n세상을 떠났습니다. 이로써 반떼의\n부모님과 여섯 형제자매는 모두\n떠났습니다.",
+    "align": "left",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/30-Saved-By-a-Man-on-a-Bicycle-14-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      456,
+      157,
+      754,
+      297
+     ]
+    ],
+    "rect": [
+     456,
+     157,
+     754,
+     297
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     462,
+     131,
+     758,
+     314
+    ],
+    "ko": "이제 여든다섯 살, 반떼는 가족 가운데\n홀로 남았습니다. 수십 년 전 어머니가\n돌아가셨을 때는 무거운 슬픔이 그를\n덮쳤습니다. 그러나 평생의 명상으로\n굳건해진 지금은 딩기리암마의 죽음을\n슬픔 없이 맞았습니다. 그는 승원에\n고요히 앉아, 슬픔이 아니라 깊고\n흔들림 없는 평화를 느꼈습니다.",
+    "align": "left",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

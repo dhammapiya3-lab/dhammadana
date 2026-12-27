@@ -243,7 +243,10 @@ def render(src_path, boxes):
             assert pt_ is not None, f"덧댈 그림 없음: {b['patch']}"
             pt_ = cv2.resize(pt_, (px1 - px0, py1 - py0), interpolation=cv2.INTER_AREA if pt_.shape[1] > px1 - px0 else cv2.INTER_CUBIC)
             f_ = max(3, int(5 * kk)); m_ = np.zeros((py1 - py0, px1 - px0), np.float32); m_[f_:-f_, f_:-f_] = 1  # 가장자리는 부드럽게 섞음
-            m_ = cv2.GaussianBlur(m_, (f_ | 1, f_ | 1), 0)[..., None]
+            if b.get("patch_edge"):  # 조각이 그림 끝(오른쪽·아래)에 닿으면 그쪽은 섞지 않고 끝까지 덮음 (2026-12-28, 반떼 지 27편 9쪽)
+                if px1 >= W: m_[f_:-f_, -f_:] = 1
+                if py1 >= H: m_[-f_:] = m_[-f_ - 1]
+            m_ = cv2.GaussianBlur(m_, (f_ | 1, f_ | 1), 0, borderType=cv2.BORDER_REPLICATE if b.get("patch_edge") else cv2.BORDER_DEFAULT)[..., None]
             out[py0:py1, px0:px1] = np.clip(out[py0:py1, px0:px1] * (1 - m_) + pt_ * m_, 0, 255).astype(np.uint8)
             layout.append((tuple(round(v * kk) for v in b["rect"]), b["ko"], b.get("align", "center"), b.get("em", TARGET) * kk, b.get("dark", False), None, b.get("fs")))
             continue

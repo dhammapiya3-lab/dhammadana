@@ -1,0 +1,549 @@
+[
+ {
+  "img": "images/31-Coincidence-or-Kamma-01-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      199,
+      54,
+      600,
+      137
+     ]
+    ],
+    "rect": [
+     199,
+     54,
+     600,
+     137
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     190,
+     39,
+     606,
+     142
+    ],
+    "ko": "아흔 살의 반떼는 고요한 숲을 바라보며 앉아\n있습니다. 지나온 아홉 번의 십 년은 뜻밖의 만남과\n갑작스러운 재회, 아찔한 위기로 가득했습니다.\n그는 굽이굽이 펼쳐진 긴 삶을 돌아봅니다.",
+    "align": "center",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-02-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      242,
+      142,
+      582,
+      226
+     ]
+    ],
+    "rect": [
+     242,
+     142,
+     582,
+     226
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     234,
+     124,
+     588,
+     233
+    ],
+    "ko": "겨우 일곱 살 때, 소년은 열대의 야자나무 아래\n맨발로 서서 마을 사원을 바라보았습니다.\n어떤 삶인지 아직 알지 못했지만, 출가하고 싶고\n영어를 배우고 싶다는 조용하고 흔들림 없는\n바람이 어린 마음에 영영 자리 잡았습니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-03-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      106,
+      140,
+      400,
+      244
+     ]
+    ],
+    "rect": [
+     106,
+     140,
+     400,
+     244
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     104,
+     125,
+     404,
+     250
+    ],
+    "ko": "매사추세츠의 수행처 ‘포레스트 레퓨지’의\n숲길을 걷다가 갑자기 재채기가 났습니다.\n며칠 전에 잃어버린 손수건이 몹시\n아쉬웠습니다. 그런데 눈을 떠 보니, 바로\n그 손수건이 몇 걸음 앞 길바닥에 가지런히\n놓여 있었습니다.",
+    "align": "center",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-04-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      122,
+      140,
+      424,
+      244
+     ]
+    ],
+    "rect": [
+     122,
+     140,
+     424,
+     244
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     118,
+     116,
+     424,
+     249
+    ],
+    "ko": "어린 조카와 병원 창밖을 내다보던 반떼는\n아래쪽의 빈 콘크리트 바닥을 가리키며\n비상 착륙장 같다고 했습니다. 조카는\n헬리콥터가 온 적이 없다고 우겼습니다.\n바로 그 순간, 커다란 헬리콥터가 하늘에서\n내려와 앉았습니다.",
+    "align": "center",
+    "em": 16.0,
+    "fs": 16.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-05-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      118,
+      140,
+      430,
+      244
+     ]
+    ],
+    "rect": [
+     118,
+     140,
+     430,
+     244
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     116,
+     127,
+     430,
+     248
+    ],
+    "ko": "독일의 조용한 농촌을 거닐던 반떼는 호숫가의\n네모난 콘크리트 바닥을 보고 헬리콥터\n착륙장인가 보다고 했습니다. 함께 걷던 그곳\n사람은 그럴 까닭이 없다고 했습니다. 그 순간\n헬리콥터가 나타나 머리 위에서 요란하게\n맴돌더니, 그 바닥에 내려앉았습니다.",
+    "align": "center",
+    "em": 14.5,
+    "fs": 15.2,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-06-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      449,
+      130,
+      713,
+      294
+     ]
+    ],
+    "rect": [
+     449,
+     130,
+     713,
+     294
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     448,
+     121,
+     734,
+     296
+    ],
+    "ko": "오후 산책을 마치고 승원\n사무실로 돌아오던 반떼는 우뚝\n멈추어 섰습니다. 문 바로 앞에\n존 페디코드가 서 있었습니다. 새\n책을 도와줄 옛 편집자를 찾았으면\n하고 막 바라던 참이었습니다.\n소식이 끊긴 지 25년 만이었습니다.",
+    "align": "left",
+    "em": 18.25,
+    "fs": 19.2,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-07-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      220,
+      72,
+      530,
+      174
+     ]
+    ],
+    "rect": [
+     220,
+     72,
+     530,
+     174
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     214,
+     64,
+     538,
+     171
+    ],
+    "ko": "승원 사무실을 맡길 해리 힐을 찾는 일은 이미\n완전히 포기한 뒤였습니다. 이메일과 서류,\n연락처를 샅샅이 뒤져도 소용이 없었습니다.\n바로 이튿날 아침, 사무장이 방으로 뛰어 들어와\n해리가 느닷없이 전화했다고 알렸습니다.",
+    "align": "left",
+    "em": 15.25,
+    "fs": 16.0,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-08-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      500,
+      140,
+      776,
+      198
+     ],
+     [
+      500,
+      204,
+      778,
+      282
+     ]
+    ],
+    "rect": [
+     500,
+     140,
+     778,
+     282
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     498,
+     119,
+     784,
+     188
+    ],
+    "ko": "스위스에서 디지털 녹음기가 고장 나\n답답해진 반떼는, 대체 어떻게 고칠까\n생각하며 밖으로 나갔습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     498,
+     188,
+     784,
+     298
+    ],
+    "ko": "바로 그때 현관 계단을 올라오는 사람은\n로런스였습니다. 다름 아닌 그 녹음기를\n보시한 애리조나 사람이었습니다.\n로런스는 5분도 안 되어 녹음기를\n고쳤습니다.",
+    "align": "left",
+    "em": 15.75,
+    "fs": 16.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-09-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      379,
+      64,
+      685,
+      165
+     ]
+    ],
+    "rect": [
+     379,
+     64,
+     685,
+     165
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     374,
+     61,
+     694,
+     164
+    ],
+    "ko": "백 크릭 로드를 걷는데 갑자기 나무 사이로\n우지끈하는 소리가 울렸습니다. 거대하고 무거운\n가지가 줄기에서 찢겨 나와 땅으로 떨어지며 그의\n모자챙을 거칠게 스쳤습니다. 2~3센티미터만 더\n앞에 있었더라면 목숨을 잃었을 것입니다.",
+    "align": "left",
+    "em": 14.75,
+    "fs": 15.5,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-10-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      54,
+      262,
+      340,
+      392
+     ]
+    ],
+    "rect": [
+     54,
+     262,
+     340,
+     392
+    ],
+    "ko": " ",
+    "dark": false,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     52,
+     266,
+     346,
+     411
+    ],
+    "ko": "구불구불한 길은 얼어붙는 비로\n미끄러웠습니다. 갑자기 트럭 한 대가\n미끄러지며 그에게 곧장 달려들었습니다.\n피할 곳이 없던 반떼는 이제 삶이 끝났다고\n여겼습니다. 트럭은 겨우 30센티미터 앞에서\n거칠게 멈추었습니다. 반떼는 고요히 숨\n쉬며 손을 뻗어 보닛을 만졌습니다.",
+    "align": "left",
+    "em": 15.0,
+    "fs": 15.8,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-11-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      444,
+      37,
+      759,
+      116
+     ]
+    ],
+    "rect": [
+     444,
+     37,
+     759,
+     116
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     438,
+     24,
+     766,
+     133
+    ],
+    "ko": "어스름한 저녁, 내려온 철길 차단기 사이에\n차가 갇혔습니다. 운전사는 뒤 차단기에\n닿을 때까지 8센티미터쯤 차를 물렸습니다.\n거대한 급행열차가 앞 범퍼를 아슬아슬하게\n스쳐 지나가자, 온 차가 나뭇잎처럼 떨렸습니다.",
+    "align": "center",
+    "em": 15.5,
+    "fs": 16.3,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     276,
+     150,
+     344,
+     176
+    ],
+    "ko": "암트랙",
+    "cover": [
+     250,
+     246,
+     232
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 13,
+    "label": true,
+    "dark": false,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/31-Coincidence-or-Kamma-12-Original.jpg",
+  "boxes": [
+   {
+    "wipe": [
+     [
+      289,
+      37,
+      616,
+      116
+     ]
+    ],
+    "rect": [
+     289,
+     37,
+     616,
+     116
+    ],
+    "ko": " ",
+    "dark": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "wipe": [],
+    "rect": [
+     272,
+     23,
+     640,
+     140
+    ],
+    "ko": "열차는 철길 너머로 사라지고 차단기가 천천히\n올라갔습니다. 갑작스럽고 거칠게 스쳐 간 죽음은\n고요한 저녁 공기 속으로 스러졌습니다. 다친 데\n없이 지금 이 순간에 깊이 깨어 있는 반떼는,\n마음챙겨 한 걸음 한 걸음 여정을 이어 갔습니다.",
+    "align": "center",
+    "em": 16.75,
+    "fs": 17.6,
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
