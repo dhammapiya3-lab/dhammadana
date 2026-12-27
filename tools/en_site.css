@@ -14,11 +14,6 @@ body{line-height:1.7}
 .en-tbs a:hover b{text-decoration:underline}
 .en-tbs b{font-size:18px}
 .en-tbs [lang=ko]{color:var(--robe)}
-/* 문장마다: 영어 | 한국어 나란히 */
-@media (min-width:800px){
-  .m-sent .srow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px;align-items:start}
-  .m-sent .srow .sm,.m-sent .srow>.mh{grid-column:1;margin:0}
-  .m-sent .srow .sk{grid-column:2;margin:0}
-  .no-ko.m-sent .srow{display:block}
-  .m-sent .opg{float:none;display:block;text-align:right;margin:0}
-}
+/* 문장마다: 미얀마어 화면과 같이 영어 문장 바로 아래 한국어 (my.css 그대로, 운영자 요청 2026-12-27) */
+.rd-pl button{flex:none}
+@media (max-width:480px){.rd-pl{flex-wrap:wrap;justify-content:center;width:max-content;border-radius:26px;gap:4px;padding:6px 10px}.rd-pl .w{font-size:13.5px;padding:0 10px}html.has-rdpl .my-toast{bottom:130px}html.has-rdpl .chap{padding-bottom:140px}}

@@ -296,17 +296,18 @@
   // 🔊 한국어 소리 — 기기에 든 한국어 음성으로 (운영자 요청 2026-12-19, 「법문집으로 배우는 한국어」). 음성 읽기를 못 하는 기기면 단추를 숨긴 채 둠
   // 소리가 나지 않으면(한국어 음성이 없는 기기) 까닭을 한 줄로 알림 (이용자 의견 2026-12-26)
   // 안내 창에 기기에 맞는 단추·설치 순서 (운영자 요청 2026-12-26 — 한국어 도서관 app.js voiceHelp 와 짝, 글은 미얀마어로만)
+  const SAYEN = false;   // 영어 화면(en.js)에서만 true — 영어 원문도 읽음 (운영자 요청 2026-12-27)
   let sayN = 0, noVE = null;
-  const noVoiceMsg = () => {
+  const noVoiceMsg = en => {
     if (!LRT.rd_novoice) return; if (noVE) noVE.remove(); document.querySelectorAll('.my-toast.on').forEach(x => x.classList.remove('on'));
-    const ua = navigator.userAgent, has = speechSynthesis.getVoices().some(x => /^ko/i.test(x.lang)), back = document.activeElement;
+    const ua = navigator.userAgent, has = speechSynthesis.getVoices().some(x => (en ? /^en/i : /^ko/i).test(x.lang)), W = t => en ? t.replace(/Korean/g, 'English') : t, back = document.activeElement;
     const os = /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1) ? 'ios' : /Windows/i.test(ua) ? 'win' : /Macintosh/i.test(ua) ? 'mac' : /CrOS/i.test(ua) ? '' : /Linux|X11/i.test(ua) ? 'linux' : '';
     const mk = (tag, cls, txt) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt) x.textContent = txt; return x; }, d = noVE = mk('div', 'my-nv'), bs = mk('div', 'btns');
     const btn = (k, f) => { const x = mk('button', 'btn', LRT[k]); x.type = 'button'; x.onclick = f; bs.append(x); };
-    d.setAttribute('role', 'alert'); d.append(mk('p', '', has ? LRT.rd_nv_net : LRT.rd_novoice), bs);
+    d.setAttribute('role', 'alert'); d.append(mk('p', '', W(has ? LRT.rd_nv_net : LRT.rd_novoice)), bs);
     if (!has && os === 'win') { if (!/Edg\//.test(ua)) btn('rd_nv_edge', () => { location.href = 'microsoft-edge:' + location.href; }); btn('rd_nv_set', () => { location.href = 'ms-settings:speech'; }); }
     btn('rd_nv_x', () => { d.remove(); noVE = null; if (back && back.focus) back.focus(); });
-    if (!has && os) { const t = mk('details'), ol = mk('ol'); LRT['rd_nv_' + os].split('|').forEach(x => ol.append(mk('li', '', x))); t.append(mk('summary', '', LRT.rd_nv_how + ' (' + { win: 'Windows', android: 'Android', ios: 'iPhone · iPad', mac: 'Mac', linux: 'Linux' }[os] + ')'), ol); d.append(t); }
+    if (!has && os) { const t = mk('details'), ol = mk('ol'); LRT['rd_nv_' + os].split('|').forEach(x => ol.append(mk('li', '', W(x)))); t.append(mk('summary', '', W(LRT.rd_nv_how) + ' (' + { win: 'Windows', android: 'Android', ios: 'iPhone · iPad', mac: 'Mac', linux: 'Linux' }[os] + ')'), ol); d.append(t); }
     document.body.append(d);
   };
   const sayKo = t => {
@@ -480,13 +481,13 @@
     const pick = () => {   // 고른 곳 → 처음 고른 말의 글만, 문단 묶음마다
       const S = getSelection(); if (!S || S.isCollapsed || !S.rangeCount) return null;
       const R = S.getRangeAt(0); if (!chap.contains(R.commonAncestorContainer) && !R.intersectsNode(chap)) return null;
-      const seen = new Map(); let l = null, sent = null, k = null;   // k = 고른 글 가운데 처음 나오는 한국어 자리 (미얀마어부터 골랐어도)
+      const seen = new Map(); let l = null, sent = null, k = null, k1 = null;   // k = 고른 글 가운데 처음 나오는 한국어 자리 (미얀마어부터 골랐어도)
       const w = document.createTreeWalker(chap, NodeFilter.SHOW_TEXT); let n;
       while ((n = w.nextNode())) {
         if (!R.intersectsNode(n)) continue;
         const p = n.parentElement, b = p.closest('.blk'); if (!b || p.closest(SKIP) || !p.getClientRects().length) continue;
         let a = n === R.startContainer ? R.startOffset : 0, z = n === R.endContainer ? R.endOffset : n.length; while (a < z && WS.test(n.data[a])) a++; while (z > a && WS.test(n.data[z - 1])) z--; if (z <= a) continue;
-        const L = langOf(p); if (!k && L === 'ko' && /[가-힣]/.test(p.closest('p,td,.sk')?.textContent || '')) k = [n, a]; if (l == null) { l = L; sent = !!p.closest('.sents'); } if (L !== l) continue;
+        const L = langOf(p); if (!k && L === 'ko' && /[가-힣]/.test(p.closest('p,td,.sk')?.textContent || '')) k = [n, a]; if (!k1) k1 = [n, a]; if (l == null) { l = L; sent = !!p.closest('.sents'); } if (L !== l) continue;
         const q = seen.get(b); if (q) q.end = [n, z]; else seen.set(b, { start: [n, a], end: [n, z], sent: !!p.closest('.sents') });
       }
       if (!seen.size) return null;
@@ -505,12 +506,12 @@
         let o = ''; for (let k = a; k < z; k++) { const [n, i2] = st.at[k], pv = k > a && st.at[k - 1]; if (pv && (pv[0] === n ? WS.test(n.data[i2 - 1]) && i2 - pv[1] > 1 && /\s/.test(n.data.slice(pv[1] + 1, i2)) : /\s$/.test(pv[0].data) && pv[1] < pv[0].length - 1 || /^\s/.test(n.data) || pv[0].parentElement.closest('p,h3') !== n.parentElement.closest('p,h3') || (n.previousSibling && n.previousSibling.nodeName === 'BR'))) o += ' '; o += n.data[i2]; }
         text.push(o);
       });
-      return g.length ? { l, g, k, t: text.join(' '), r: R.getBoundingClientRect() } : null;
+      return g.length ? { l, g, k, k1, t: text.join(' '), r: R.getBoundingClientRect() } : null;
     };
     const touch = matchMedia('(pointer: coarse)').matches;
     const onSel = () => {
       const p = pick(); if (!p) { if (Date.now() > hold) { pop.hidden = true; sel = null; } return; }
-      sel = p; ['t', 'a'].forEach(x => { pop.querySelector('[data-p="' + x + '"]').hidden = !(p.k && hear[x]); }); pop.hidden = false;
+      sel = p; ['t', 'a'].forEach(x => { pop.querySelector('[data-p="' + x + '"]').hidden = !((SAYEN && x === 't' ? p.k1 : p.k) && hear[x]); }); pop.hidden = false;
       const pw = pop.offsetWidth, ph = pop.offsetHeight, r = p.r; let y = touch ? r.bottom + 14 : r.top - ph - 8;   // 휴대폰은 위에 기기 복사 메뉴가 뜨므로 아래에
       if (y < 60) y = r.bottom + 14; if (y > innerHeight - ph - 12) y = Math.max(60, Math.min(r.top - ph - 50, innerHeight - ph - 12));
       pop.style.left = Math.max(8, Math.min(innerWidth - pw - 8, r.left + r.width / 2 - pw / 2)) + 'px'; pop.style.top = y + 'px';
@@ -521,7 +522,7 @@
     pop.addEventListener('click', e => {
       const b = e.target.closest('[data-p]'), p = sel; if (!b || !p) return; hold = 0; pop.hidden = true; sel = null;
       try { getSelection().removeAllRanges(); } catch (x) {}
-      if (hear[b.dataset.p]) { hear[b.dataset.p](p.k[0], p.k[1]); return; }
+      if (hear[b.dataset.p]) { hear[b.dataset.p](...(SAYEN && b.dataset.p === 't' ? p.k1 : p.k)); return; }
       if (b.dataset.p === 'c') { copyT(p); return; }
       if (b.dataset.p === 's') { share(p); return; }
       const r = { k: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), id: book, u: path, l: p.l, g: p.g, t: p.t, m: '', b: LR.t, s: LR.s, ts: Date.now() };
@@ -699,73 +700,83 @@
     // 🔊 한국어 소리 — 위 막대 🔊(화면 맨 위부터)와 고른 글 창 '여기부터 듣기'(hear.t). 기기의 한국어 음성으로 **이어서** 읽고, 듣는 문단(.rd-now)·문장(CSS.highlights 'rd-sent')을 표시하며 화면이 따라감 (운영자 요청 2026-12-25)
     // 아래 재생 막대(#rdPl): 앞·멈춤·다음, 이어서/하나만(dd-my-scont), 빠르기(dd-my-srate).
     let au = null; const sayAll = rd.querySelector('.rb-say');
-    if (!('speechSynthesis' in window) || !chap.querySelector('.ko')) { if (sayAll) sayAll.remove(); } else {
+    if (!('speechSynthesis' in window) || !(SAYEN || chap.querySelector('.ko'))) { if (sayAll) sayAll.remove(); } else {
       const ss = speechSynthesis, RATES = ['0.7', '0.85', '1', '1.2']; ss.getVoices();
       let el = null, Q = [], qi = 0, seq = 0, playing = false, utt = null, handT = 0, wake = null;
-      const cont = () => get('dd-my-scont') !== '0', rate = () => RATES.includes(get('dd-my-srate')) ? get('dd-my-srate') : '0.85';
+      const cont = () => get('dd-my-scont') !== '0', isEn = e => SAYEN && !!e && langOf(e) !== 'ko', rk = () => isEn(el) ? 'dd-my-erate' : 'dd-my-srate', rate = () => RATES.includes(get(rk())) ? get(rk()) : isEn(el) ? '1' : '0.85';
+      // 읽을 말 (영어 화면만): en 영어 · ko 한국어 · both 영어 다음 한국어 — 이 기기에 기억. 번역본에만 있는 장은 늘 한국어
+      const mode = () => !SAYEN || chap.classList.contains('only') ? 'ko' : ['ko', 'both'].includes(get('dd-my-slang')) ? get('dd-my-slang') : 'en', okL = e => mode() === 'both' || (mode() === 'en') === isEn(e);
+      // 영어 글: 아포스트로피는 살리고, 빠알리어 부호는 떼어 읽음(목소리가 부호를 건너뛰거나 글자 이름으로 읽지 않게)
+      const cleanE = t => t.replace(/[ñÑ]/g, 'ny').replace(/nyny/g, 'ny').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[‘’]/g, "'").replace(/(^|[^\p{L}\p{N}])'+|'+(?=[^\p{L}\p{N}]|$)/gu, '$1').replace(/[“”"()\[\]•*※❋_]/g, ' ').replace(/\s+([,.;:?!])/g, '$1').replace(/\s+/g, ' ').trim();
       const clean = t => t.replace(/[(\[（][^()\[\]（）가-힣]*[)\]）]/g, ' ').replace(/[“”‘’"'『』「」※•*]/g, ' ').replace(/\s+/g, ' ').trim();   // 한글이 없는 괄호 풀이(로마자·한자)는 읽지 않음
       // 문단·문장 줄 → [{읽을 글, 그 자리(Range)}] — 문장마다, 긴 문장은 쉼표에서 나눔(크롬이 긴 글을 중간에 멈춤)
       const parts = e => {
+        const en = isEn(e), M1 = en ? 130 : 90, M2 = en ? 260 : 180, ABB = /(?:^|[\s(])(?:[A-Z]|Mr|Mrs|Ms|Dr|St|Ven|Rev|vs|No|pp?|e\.g|i\.e|cf|Vol)\.$/;
         const tw = document.createTreeWalker(e, 5, { acceptNode: n => n.nodeType === 1 ? (n.matches('sup,button,.fnl') ? 2 : n.tagName === 'BR' ? 1 : 3) : 1 }), at = []; let s = '';
         for (let n; (n = tw.nextNode());) { if (n.nodeType === 1) { s += '\n'; at.push([null, 0]); } else for (let i = 0; i < n.data.length; i++) { s += n.data[i]; at.push([n, i]); } }
         const cut = []; let b = 0, d = 0;
         for (let i = 0; i < s.length; i++) {
           const c = s[i]; if (/[(\[（]/.test(c)) d++; else if (/[)\]）]/.test(c)) d = Math.max(0, d - 1);
           const len = i + 1 - b, end = i + 1 >= s.length || /\s/.test(s[i + 1]);
-          if (end && ((!d && /[.?!…。][”’"')\]」』]*$/.test(s.slice(Math.max(b, i - 3), i + 1)) && len > 4) || (len > 90 && !d && c === ',') || len > 180)) { cut.push([b, i + 1]); b = i + 1; }
+          if (end && ((!d && /[.?!…。][”’"')\]」』]*$/.test(s.slice(Math.max(b, i - 3), i + 1)) && len > 4 && !(en && ABB.test(s.slice(b, i + 1)))) || (len > M1 && !d && (c === ',' || (en && /[;:–—]/.test(c)))) || len > M2)) { cut.push([b, i + 1]); b = i + 1; }
         }
         if (b < s.length) cut.push([b, s.length]);
-        return cut.map(([x, y]) => { while (x < y && (/\s/.test(s[x]) || !at[x][0])) x++; while (y > x && (/\s/.test(s[y - 1]) || !at[y - 1][0])) y--; const t = clean(s.slice(x, y)); if (!/[가-힣a-z0-9]/i.test(t)) return null; const r = document.createRange(); r.setStart(at[x][0], at[x][1]); r.setEnd(at[y - 1][0], at[y - 1][1] + 1); return { t, r }; }).filter(Boolean);
+        return cut.map(([x, y]) => { while (x < y && (/\s/.test(s[x]) || !at[x][0])) x++; while (y > x && (/\s/.test(s[y - 1]) || !at[y - 1][0])) y--; const t = (en ? cleanE : clean)(s.slice(x, y)); if (!/[가-힣a-z0-9]/i.test(t)) return null; const r = document.createRange(); r.setStart(at[x][0], at[x][1]); r.setEnd(at[y - 1][0], at[y - 1][1] + 1); return { t, r }; }).filter(Boolean);
       };
       const mark = r => { try { if (window.Highlight && CSS.highlights) { if (r) CSS.highlights.set('rd-sent', new Highlight(r)); else CSS.highlights.delete('rd-sent'); } } catch (e) {} };
       const pl = document.createElement('div'); pl.className = 'rd-pl'; pl.id = 'rdPl'; pl.hidden = true; pl.setAttribute('role', 'group'); pl.setAttribute('aria-label', LRT.rd_say);
-      pl.innerHTML = '<button type="button" data-k="prev" aria-label="' + lrE(LRT.rd_sprev) + '">⏮&#xFE0E;</button><button type="button" data-k="pp" class="pp"></button><button type="button" data-k="next" aria-label="' + lrE(LRT.rd_snext) + '">⏭&#xFE0E;</button><button type="button" data-k="cont" class="w"></button><button type="button" data-k="rate" class="w"></button><button type="button" data-k="x" aria-label="' + lrE(LRT.ul_close) + '">✕</button>'; H.append(pl);
+      pl.innerHTML = '<button type="button" data-k="prev" aria-label="' + lrE(LRT.rd_sprev) + '">⏮&#xFE0E;</button><button type="button" data-k="pp" class="pp"></button><button type="button" data-k="next" aria-label="' + lrE(LRT.rd_snext) + '">⏭&#xFE0E;</button>' + (SAYEN ? '<button type="button" data-k="lang" class="w"></button>' : '') + '<button type="button" data-k="cont" class="w"></button><button type="button" data-k="rate" class="w"></button><button type="button" data-k="x" aria-label="' + lrE(LRT.ul_close) + '">✕</button>'; H.append(pl);
       const K = k => pl.querySelector('[data-k="' + k + '"]');
       const lockOn = () => { if (playing && cont() && navigator.wakeLock && !wake) navigator.wakeLock.request('screen').then(w => { wake = w; w.addEventListener('release', () => { wake = null; }); if (!playing) w.release(); }, () => {}); }, lockOff = () => { if (wake) wake.release().catch(() => {}); };
       const show = () => {
         pl.hidden = !el; H.classList.toggle('has-rdpl', !!el);
         K('pp').textContent = playing ? '❚❚' : '▶\uFE0E'; K('pp').setAttribute('aria-label', playing ? LRT.rd_stop : LRT.rd_say);
-        K('cont').textContent = cont() ? LRT.rd_cont : LRT.rd_one; K('rate').textContent = lrMd(rate()) + '×'; K('rate').setAttribute('aria-label', LRT.rd_rate + ' ' + lrMd(rate()));
+        K('cont').textContent = cont() ? LRT.rd_cont : LRT.rd_one; if (SAYEN) { K('lang').textContent = LRT['rd_l_' + mode()]; K('lang').setAttribute('aria-label', LRT.rd_l_h + ': ' + LRT['rd_l_' + mode()]); K('lang').hidden = chap.classList.contains('only'); } K('rate').textContent = (SAYEN && mode() === 'both' ? (isEn(el) ? 'EN ' : 'KO ') : '') + lrMd(rate()) + '×'; K('rate').setAttribute('aria-label', LRT.rd_rate + ' ' + lrMd(rate()));
         chap.querySelectorAll('.rd-now').forEach(e => { if (e !== el) e.classList.remove('rd-now'); }); if (el) el.classList.add('rd-now');
         if (sayAll) { sayAll.classList.toggle('on', playing); sayAll.setAttribute('aria-pressed', String(playing)); }
         if (playing) lockOn(); else lockOff();
       };
       const halt = () => { seq++; ss.cancel(); playing = false; }, pause = () => { if (playing) { halt(); show(); } }, shut = () => { halt(); el = null; mark(null); show(); };
-      const ALL = [...chap.querySelectorAll('.ko > p, .sk')].filter(e => /[가-힣]/.test(e.textContent)), list = () => ALL.filter(visE);
-      const step = d => { const L = ALL, i = L.indexOf(el); for (let j = i + d; j >= 0 && j < L.length; j += d) if (visE(L[j])) return L[j]; return null; };
+      const ALL = [...chap.querySelectorAll('.ko > p, .sk' + (SAYEN ? ',.my > p:not(.tr-l):not(.sep),.my > h3,.sm,.sents .mh,.sents > p:not(.sep)' : ''))].filter(e => (isEn(e) ? /[a-z0-9]/i : /[가-힣]/).test(e.textContent)), use = e => visE(e) && okL(e), list = () => ALL.filter(use);
+      const step = d => { const L = ALL, i = L.indexOf(el); for (let j = i + d; j >= 0 && j < L.length; j += d) if (use(L[j])) return L[j]; return null; };
       // 읽는 문장이 막대에 가리거나 화면 밖이면 옮김 — 직접 넘긴 뒤 8초는 그대로 둠(한국어 도서관 오디오북과 같음)
       ['wheel', 'touchmove'].forEach(n => addEventListener(n, e => { if (!(e.target.closest && e.target.closest('.rd-pl'))) handT = Date.now(); }, { passive: true })); addEventListener('keydown', e => { if (/^(Arrow(Up|Down)|Page(Up|Down)|Home|End)$/.test(e.key)) handT = Date.now(); });
       const follow = (r, now) => { if (!now && Date.now() - handT < 8000) return; const a = r.getBoundingClientRect(), t = bar.getBoundingClientRect().bottom, b = innerHeight - pl.offsetHeight - 24; if (!a.height || (a.top >= t + 6 && a.bottom <= b)) return; scrollBy({ top: a.top - t - Math.min(90, (b - t) / 4), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth' }); };
       const fin = () => {   // 한 문단·문장 줄을 다 읽음
-        const n = cont() && step(1); if (n) return play(n, 0);
+        const n1 = step(1), n = (cont() || (SAYEN && mode() === 'both' && isEn(el) && n1 && !isEn(n1))) && n1; if (n) return play(n, 0);   // '하나씩'이어도 영어 다음 한국어 짝은 함께
         const nx = cont() && !n && chap.querySelector('.chnav a[rel="next"]'); halt(); show(); mark(null);
         if (nx) location.href = nx.getAttribute('href') + '?say=1';   // 다음 장으로 — 브라우저가 저절로 소리 내는 것을 막으면 ▶ 를 한 번 누르게
       };
       let quiet = 0;   // 사람이 들을 수 없게 빨리(한 글자 0.018초 아래) 끝난 문장이 두 번 이어지면 소리 없음으로 보고 멈춤 (2026-12-26, app.js TOO_FAST 와 같음)
       const say = auto => {
         const p = Q[qi], my = ++seq; if (!p) return fin();
-        const vs = ss.getVoices(), v = vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { noVoiceMsg(); return shut(); }
-        const u = utt = new SpeechSynthesisUtterance(p.t); u.lang = 'ko-KR'; u.rate = +rate(); if (v) u.voice = v;
-        let ok = false; const t0 = performance.now(), blocked = () => { pause(); if (auto || v) toast(LRT.rd_press); else noVoiceMsg(); }; u.onstart = () => { ok = true; };
-        u.onend = () => { if (my !== seq) return; if (!ok && performance.now() - t0 < 80) return blocked(); const n = (p.t.match(/[\p{L}\p{N}]/gu) || []).length; if (n >= 5) { quiet = performance.now() - t0 < n * 18 / Math.max(1, u.rate) ? quiet + 1 : 0; if (quiet >= 2) { quiet = 0; pause(); return noVoiceMsg(); } } qi++; say(); };   // 소리를 막은 브라우저는 오류 없이 바로 '끝남'만 알림 — 줄줄이 넘어가지 않게
-        u.onerror = e => { if (my !== seq || /^(canceled|interrupted)$/.test(e.error || '')) return; if (/language|voice|synthesis/.test(e.error || '')) noVoiceMsg(); if (e.error === 'not-allowed') blocked(); else pause(); };
+        const en = isEn(el), vs = ss.getVoices(), v = en ? vs.find(x => x.default && /^en/i.test(x.lang)) || vs.find(x => /^en[-_]US/i.test(x.lang)) || vs.find(x => /^en/i.test(x.lang)) : vs.find(x => /^ko/i.test(x.lang)); if (vs.length && !v) { noVoiceMsg(en); return shut(); }
+        const u = utt = new SpeechSynthesisUtterance(p.t); u.lang = en ? 'en-US' : 'ko-KR'; u.rate = +rate(); if (v) u.voice = v;
+        let ok = false; const t0 = performance.now(), blocked = () => { pause(); if (auto || v) toast(LRT.rd_press); else noVoiceMsg(en); }; u.onstart = () => { ok = true; };
+        u.onend = () => { if (my !== seq) return; if (!ok && performance.now() - t0 < 80) return blocked(); const n = (p.t.match(/[\p{L}\p{N}]/gu) || []).length; if (n >= 5) { quiet = performance.now() - t0 < n * (en ? 9 : 18) / Math.max(1, u.rate) ? quiet + 1 : 0; if (quiet >= 2) { quiet = 0; pause(); return noVoiceMsg(en); } } qi++; say(); };   // 소리를 막은 브라우저는 오류 없이 바로 '끝남'만 알림 — 줄줄이 넘어가지 않게
+        u.onerror = e => { if (my !== seq || /^(canceled|interrupted)$/.test(e.error || '')) return; if (/language|voice|synthesis/.test(e.error || '')) noVoiceMsg(en); if (e.error === 'not-allowed') blocked(); else pause(); };
         if (auto) setTimeout(() => { if (!ok && my === seq) blocked(); }, 2500);
         mark(p.r); follow(p.r, auto); ss.speak(u);
       };
       const play = (e, i, auto) => { seq++; ss.cancel(); if (au) { au.pause(); rd.dispatchEvent(new Event('rd-tts')); } if (e !== el || !Q.length) { el = e; Q = parts(e); } qi = i || 0; if (!Q.length) { playing = true; return fin(); } playing = true; show(); say(auto); };
       const fromTop = auto => {   // 화면 맨 위에 보이는 한국어부터
-        if (!list().length) { const c = document.getElementById('showKo'); if (c && !c.checked) c.click(); }
+        if (mode() !== 'en' && !list().length) { const c = document.getElementById('showKo'); if (c && !c.checked) c.click(); }
         const L = list(), y = bar.getBoundingClientRect().bottom + 4, e = L.find(x => x.getBoundingClientRect().bottom > y + 12) || L[L.length - 1]; if (e) play(e, 0, auto);
       };
-      hear.t = (n, o) => {   // 고른 글이 든 문장부터 (표 안처럼 읽지 않는 곳이면 바로 다음 문단부터)
+      hear.t = (n, o) => {   if (SAYEN && mode() !== 'both') set('dd-my-slang', isEn(n.parentElement) ? 'en' : 'ko');   // 고른 글이 든 문장부터 (표 안처럼 읽지 않는 곳이면 바로 다음 문단부터)
         const L = list(), e = L.find(x => x.contains(n)) || L.find(x => n.compareDocumentPosition(x) & 4); if (!e) return; handT = 0;
         const P = parts(e), j = e.contains(n) ? P.findIndex(p => p.r.comparePoint(n, o) <= 0 && !(p.r.endContainer === n && p.r.endOffset === o)) : 0; el = null; play(e, Math.max(0, j)); };
-      if (sayAll) sayAll.addEventListener('click', () => { handT = 0; rpShut(false); if (!get('dd-my-shint')) { set('dd-my-shint', '1'); toast(LRT.rd_from_tip); } if (playing) pause(); else if (el && visE(el) && Q[qi]) { const r = el.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) play(el, qi); else fromTop(); } else fromTop(); });
+      if (sayAll) sayAll.addEventListener('click', () => { handT = 0; rpShut(false); if (!get('dd-my-shint')) { set('dd-my-shint', '1'); toast(LRT.rd_from_tip); } if (playing) pause(); else if (el && use(el) && Q[qi]) { const r = el.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) play(el, qi); else fromTop(); } else fromTop(); });
       pl.addEventListener('click', e => {
         const b = e.target.closest('[data-k]'), k = b && b.dataset.k; if (!k) return; if (k !== 'cont' && k !== 'rate') handT = 0;
-        if (k === 'x') return shut(); if (k === 'pp') return playing ? pause() : visE(el) ? play(el, Q[qi] ? qi : 0) : fromTop();
+        if (k === 'lang') {   // 말을 바꾸면 읽던 문장의 짝부터
+          const was = playing; halt(); set('dd-my-slang', { en: 'ko', ko: 'both', both: 'en' }[mode()]); if (mode() !== 'en' && !ALL.some(e => !isEn(e) && visE(e))) { const c = document.getElementById('showKo'); if (c && !c.checked) c.click(); }
+          const e2 = use(el) ? el : isEn(el) ? step(1) || step(-1) : step(-1) || step(1); if (e2 !== el) { el = e2; Q = e2 ? parts(e2) : []; qi = 0; } else qi = Math.min(qi, Math.max(0, Q.length - 1));
+          if (!el) return shut(); return was ? play(el, qi) : (mark(Q[qi] && Q[qi].r), show());
+        }
+        if (k === 'x') return shut(); if (k === 'pp') return playing ? pause() : use(el) ? play(el, Q[qi] ? qi : 0) : fromTop();
         if (k === 'cont') { set('dd-my-scont', cont() ? '0' : '1'); return show(); }
-        if (k === 'rate') { set('dd-my-srate', RATES[(RATES.indexOf(rate()) + 1) % RATES.length]); return playing ? play(el, qi) : show(); }
+        if (k === 'rate') { set(rk(), RATES[(RATES.indexOf(rate()) + 1) % RATES.length]); return playing ? play(el, qi) : show(); }
         if (k === 'next') { if (Q[qi + 1]) return play(el, qi + 1); const n = step(1); return n ? play(n, 0) : undefined; }
         if (k === 'prev') { if (qi > 0) return play(el, Math.min(qi, Q.length) - 1); const n = step(-1); if (n) { play(n, 0); if (Q.length > 1) play(n, Q.length - 1); } else play(el, 0); }
       });

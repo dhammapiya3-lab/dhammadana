@@ -26,6 +26,7 @@ export function enJs() {
   s = s.replace(/(['"`^(|])my-(col-|ul|bm|pos-)/g, '$1en-$2');
   rep("'အတွဲ '", "'Vol. '"); rep("+ '။ ' +", "+ '. ' +"); rep('>က−<', '>A−<'); rep('>က+<', '>A+<');
   rep('✓ မှန်ပါသည်', '✓ Correct'); rep('✗ မှားသည် — အဖြေ: ', '✗ Not quite — answer: '); rep(".join('၊ ')", ".join(', ')");
+  rep('const SAYEN = false;', 'const SAYEN = true;');   // 영어 원문도 듣기 (운영자 요청 2026-12-27)
   // 처음 값은 문장마다 (운영자 요청 2026-12-27 '영어 원서와 한국어 문장을 나란히')
   rep("vmSet(get('dd-en-vm') === 'sent' ? 'sent' : 'para')", "vmSet(get('dd-en-vm') === 'para' ? 'para' : 'sent')");
   return '// 저절로 만든 파일 — public/assets/my.js 를 tools/en_site.mjs 가 영어 화면용으로 바꾼 것. 여기서 고치지 말 것.\n' + s;
@@ -38,7 +39,7 @@ const clean = t => {
   return { fn: !!m, no: m ? m[1] : '', t: String(t || '').replace(/^\[\^[^\]]*\]:\s?/, '').replace(/\[\^([^\]]*)\]/g, '\u0002$1\u0003').replace(/\*\*/g, '').trim() };
 };
 const fnNo = n => String(n).replace(/^p\d+-(?=\d+$)/, '').replace(/^\*\d+$/, '*');
-const br = s => esc(s).replace(/\n/g, '<br>').replace(/\u0002([^\u0003]*)\u0003/g, (m, n) => `<sup class="kn">${fnNo(n)}</sup>`).replace(/[\u0002\u0003]/g, '');
+const br = s => esc(s).replace(/__(?!_)/g, '').replace(/\n/g, '<br>').replace(/\u0002([^\u0003]*)\u0003/g, (m, n) => `<sup class="kn">${fnNo(n)}</sup>`).replace(/[\u0002\u0003]/g, '');
 const same = (a, b) => noMark(a || '').replace(/[\s.:]+/g, '').toLowerCase() === noMark(b || '').replace(/[\s.:]+/g, '').toLowerCase();
 
 // 문장 짝이 덮지 않은 글을 채움 — 문장 보기를 모든 묶음에서 쓰려고 (짝 자료 파일은 그대로, 영어 화면에서만).
@@ -91,7 +92,7 @@ export function enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS = {}, AUDIO = {}
   const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['textbook', '/my/textbook/', 'ko_textbook']];
   const navOf = c => /tb-page/.test(c) ? 'textbook' : /mine|srch/.test(c) ? '' : c === 'home' ? 'home' : 'books';
   const srchForm = (cls) => `<form class="srch-form ${cls}" action="/my/search/" method="get" role="search"><label class="sr" for="${cls}-q">${T('search_ph')}</label><input type="search" id="${cls}-q" name="q" placeholder="${T('search_ph')}" autocomplete="off" enterkeyhint="search"><button type="submit" class="btn pri">${T('search_btn')}</button></form>`;
-  const LRK = ['lr_go', 'lr_read', 'lr_last', 'lr_sent', 'lr_empty', 'lec_memo_pg', 'mn_del', 'rd_novoice', 'mn_ul_empty', 'mn_bm_empty', ...Object.keys(EN).filter(k => /^(rd_nv_)/.test(k))];
+  const LRK = ['lr_go', 'lr_read', 'lr_last', 'lr_sent', 'lr_empty', 'lec_memo_pg', 'mn_del', 'rd_novoice', 'mn_ul_empty', 'mn_bm_empty', ...Object.keys(EN).filter(k => /^rd_(nv|l)_/.test(k))];
   const RDK = Object.keys(EN).filter(k => /^(ul_|bm_|rd_|search_)/.test(k)).concat(['my_notes', 'contents', 'font_size', 'smaller', 'bigger', 'orig_page']);
   const layout = ({ title, body, desc = '', cls = '', lr = null, lrb = '' }) => `<!DOCTYPE html>
 <html lang="en">
