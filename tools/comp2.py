@@ -1,0 +1,19 @@
+import cv2,sys,numpy as np
+sys.path.insert(0,'/home/claude/jataka_new'); import dewm_nb3
+C={'01-01':[.19,.085,.81,.672],'01-05':[.23,.09,.77,.755],'01-06':[.52,.33,.96,.925],'01-07':[.062,.10,.938,.695],'01-09':[.068,.10,.932,.70],'07-01':[.035,.09,.968,.778],'cover':[.036,.10,.966,.775]}
+def go(p,o,g,r,sig=7):
+    n=cv2.imread(g);n,_=dewm_nb3.fix(n);H,W=o.shape[:2]
+    n=cv2.resize(n,(W,H),interpolation=cv2.INTER_AREA);s=min(1,1320/W)
+    a,b=[cv2.cvtColor(cv2.resize(x,None,fx=s,fy=s),6) for x in(o,n)]
+    d=cv2.SIFT_create(6000);k1,d1=d.detectAndCompute(a,None);k2,d2=d.detectAndCompute(b,None)
+    m=[x for x,y in cv2.BFMatcher().knnMatch(d2,d1,k=2) if x.distance<.72*y.distance]
+    A,inl=cv2.estimateAffine2D(np.float32([k2[x.queryIdx].pt for x in m]),np.float32([k1[x.trainIdx].pt for x in m]),ransacReprojThreshold=2)
+    A[:,2]/=s;print(p,int(inl.sum()),len(m),np.round(A,4).tolist())
+    n=cv2.warpAffine(n,A,(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+    M=np.zeros((H,W),np.uint8);x0,y0,x1,y1=[int(v*q) for v,q in zip(r,(W,H,W,H))];M[y0:y1,x0:x1]=255
+    f=cv2.GaussianBlur(M,(0,0),sig).astype(np.float32)[...,None]/255
+    out=(n*f+o*(1-f)).astype(np.uint8);cv2.imwrite(f'out/{p}.jpg',out,[1,95]);return out
+if __name__=='__main__':
+    for p in sys.argv[1:]:
+        if p=='cover': go(p,cv2.imread('/mnt/user-data/uploads/1c64b54c-image.jpg'),'g/m0701.jpg',C[p],2)
+        else: go(p,cv2.imread(f'k/{p}.jpg'),f'g/m{p.replace("-","")}.jpg',C[p])
