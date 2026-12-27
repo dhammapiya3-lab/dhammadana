@@ -584,7 +584,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
         <div class="mode-pop" id="fsPop" role="menu"><button data-sfs="0">글자 보통</button><button data-sfs="1" style="font-size:16px">글자 크게</button><button data-sfs="2" style="font-size:18px">글자 아주 크게</button></div></div>
     </div>
     <div class="mode-menu lang-menu"><button class="icon-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langPop" aria-label="Language 언어 선택"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span class="lang-l">Language</span><span aria-hidden="true">▾</span></button>
-      <div class="mode-pop" id="langPop"><span class="on" aria-current="true">한국어 <span aria-hidden="true">✓</span></span><a href="/my/" lang="my" hreflang="my">မြန်မာ<span class="sr" lang="ko"> (미얀마어 도서관)</span></a></div></div>
+      <div class="mode-pop" id="langPop"><span class="on" aria-current="true">한국어 <span aria-hidden="true">✓</span></span><a href="/en/" lang="en" hreflang="en">English</a><a href="/my/" lang="my" hreflang="my">မြန်မာ<span class="sr" lang="ko"> (미얀마어 도서관)</span></a></div></div>
   </div>
   <nav class="main" aria-label="주 메뉴">${NAV.map(([h, l, k]) => `<a href="${h}" data-nav="${k}"${k === nav ? ' class="on" aria-current="page"' : ''}>${l}${/^https?:/.test(h) ? '<span class="ext" aria-hidden="true"> ↗</span><span class="sr"> (다른 사이트)</span>' : ''}</a>`).join('')}</nav>
 </div></header>
@@ -1520,6 +1520,8 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
 // 미얀마어 화면 /my/ (운영자 요청, 2026-12-17) — tools/my_site.mjs
 const MYDL = {};  // 미얀마어 화면에서 받는 파일 이름 {책: {orig_my|orig_en|pdf: 이름}} — downloads.json 의 my
 { const { myPages, kmFetch } = await import('./tools/my_site.mjs'); const KM = await kmFetch(); for (const [p, h] of Object.entries(myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS, MYDL, AUDIO, safeName }))) put(p, h); }
+// 영어 화면 /en/ (운영자 요청, 2026-12-27) — tools/en_site.mjs, 지침 docs/guides/en-site.md
+{ const { enPages } = await import('./tools/en_site.mjs'); for (const [p, h] of Object.entries(enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS, AUDIO }))) put(p, h); }
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(path.join(ROOT, 'public'), OUT, { recursive: true });
 // 대표 주소(canonical): 같은 화면이 여러 주소(?pub=… 같은 찾아보기 주소, 끝의 / 유무, pages.dev 주소 등)로 열려도
@@ -1543,7 +1545,7 @@ for (const [p, html] of Object.entries(pages)) {
   // 미얀마어 화면만 따로 모은 사이트맵 — Search Console 에서 미얀마어 쪽이 얼마나 등록됐는지 따로 보려고 (운영자 요청 2026-12-21)
   const myUrls = urls.filter(u => u.startsWith(SITE + '/my/'));
   fs.writeFileSync(path.join(OUT, 'sitemap-my.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${myUrls.map(u => `  <url><loc>${xe(encodeURI(u))}</loc></url>`).join('\n')}\n</urlset>\n`);
-  fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /account/\nDisallow: /mynotes/\nDisallow: /study/\nDisallow: /archive/\nDisallow: /download/\nDisallow: /search/\nDisallow: /my/search/\nDisallow: /my/account/\nDisallow: /my/mynotes/\nDisallow: /mcp\nDisallow: /mcp/\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/sitemap-my.xml\n`);
+  fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/\nDisallow: /account/\nDisallow: /mynotes/\nDisallow: /study/\nDisallow: /archive/\nDisallow: /download/\nDisallow: /search/\nDisallow: /my/search/\nDisallow: /my/account/\nDisallow: /my/mynotes/\nDisallow: /en/search/\nDisallow: /en/account/\nDisallow: /en/mynotes/\nDisallow: /mcp\nDisallow: /mcp/\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/sitemap-my.xml\n`);
 }
 // 검색·내 서재·읽기에 쓰는 자료
 const site = {

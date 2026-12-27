@@ -16,7 +16,7 @@ import { searchIndex, SEARCH_CATS } from './my_search.mjs';
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const app = fs.readFileSync(path.join(root, 'public/assets/app.js'), 'utf8');
 const line = re => { const m = app.match(re); if (!m) throw new Error('app.js 에서 찾지 못함: ' + re); return m[0]; };
-const { paras, unB } = new Function([line(/^const paras = .*$/m), line(/^const unB = .*$/m), 'return { paras, unB };'].join('\n'))();
+export const { paras, unB } = new Function([line(/^const paras = .*$/m), line(/^const unB = .*$/m), 'return { paras, unB };'].join('\n'))();
 
 // 「경전으로 배우는 한국어」 — 빠알리어 공부 사이트가 배포 때마다 다시 만드는 TXT·index.json 을 빌드 때 받아 미리 그림.
 // 화면(my.js)은 열 때 index.json 을 다시 받아 판이 바뀌었으면 TXT 를 받아 다시 그림(원본이 바뀌면 저절로 새 내용).
@@ -50,7 +50,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const MYD = s => String(s).replace(/[0-9]/g, d => '၀၁၂၃၄၅၆၇၈၉'[d]);
 
 // 한국어 번역 문단 → 화면 글 (꾸밈 표시만 뺌)
-function koClean(t) {
+export function koClean(t) {
   let s = String(t || '');
   const toc = /^%% /.test(s);
   s = s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[\^[^\]]*\]:\s?/g, '').replace(/\[\^([^\]]*)\]/g, '\u0002$1\u0003');
@@ -72,7 +72,7 @@ const brT = s => br(s).replace(/\u0002(?:p\d+-(?=\d+\u0003))?([^\u0003]*)\u0003/
 // 한국어 문단 자리 '쪽 순번:문단 순번' — 오디오북이 지금 듣는 문단을 찾는 데 씀 (운영자 요청 2026-12-25)
 // 여러 문단이 이어지거나 문단 일부만 든 줄은 [열쇠, 글자 a, 글자 b] — data-h 'a-b'(그 문단 글자·숫자만 센 자리, content/audio-sents 와 같은 셈)로 듣는 문장을 찾음
 const kAt = k => { if (!k || !k.length) return ''; const L = [].concat(k).map(x => Array.isArray(x) ? x : [x]); return ` data-k="${L.map(x => x[0]).join(' ')}"${L.some(x => x.length > 1) ? ` data-h="${L.map(x => x[1] + '-' + x[2]).join(' ')}"` : ''}`; };
-const letN = s => (noMark(koClean(s)).match(/[\p{L}\p{N}]/gu) || []).length;
+export const letN = s => (noMark(koClean(s)).match(/[\p{L}\p{N}]/gu) || []).length;
 const brP = (t, k) => ((h, a) => a ? h.replace(/^<(p|table)/, '<$1' + a) : h)(/^\s*\|/.test(t) && t.split('\n').every(l => /^\s*\|/.test(l)) ? `<table class="tr-tb">${t.split('\n').filter(l => !/^\s*\|[\s:|-]+$/.test(l)).map(l => `<tr>${l.trim().replace(/^\||\|$/g, '').split('|').map(x => `<td>${brT(x.trim())}</td>`).join('')}</tr>`).join('')}</table>` : `<p>${brT(t)}</p>`, kAt(k));
 // 원서 쪽 이름 '1권 28' → 'အတွဲ ၁ — ၂၈' (미얀마어 화면에 한글 '권'이 보이지 않게)
 const pgMy = s => MYD(String(s).replace(/^(\d+)권\s*/, 'အတွဲ $1 — '));
@@ -89,7 +89,8 @@ export function orderOf(id) {
   if (!fs.existsSync(f)) throw new Error(`${id}: content/my-order/${id}.json 이 없음 — python3 tools/parallel/my_order.py ${id}`);
   return JSON.parse(fs.readFileSync(f, 'utf8'));
 }
-export function myBook(id, par, text, extra = null, en = null, printed = null) {
+export function myBook(id, par, text, extra = null, en = null, printed = null, opt = {}) {
+  const mClean = opt.clean || myClean;   // 영어 화면(tools/en_site.mjs)은 영어 원서 다듬기를 줌
   const pages = text.pages;
   const ko = key => { const [p, j] = String(key).split(':').map(Number); const pg = pages[p - 1]; if (!pg) return ''; return paras(pg.text)[j] ?? ''; };
   // 종이책 쪽 끝에서 나뉜 문단은 여기(원서 차례 화면, 쪽 표시 없음)서는 한 문단으로 — 텍스트 JSON cont {쪽 순번: 이음 글자} 이 있는 책만 (DL-0086, 2026-12-24)
@@ -266,7 +267,7 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
     const left = (key, t) => { const r = cov[key] || []; let l = ''; for (let i = 0; i < t.length; i++) if (!r.some(([a, e]) => i >= a && i < e)) l += t[i]; return l; };
     // 원서: 구분 줄(sep)·각주는 문장 짝 밖이라 덮지 않아도 됨(문장 보기에서 그 묶음 끝에 그대로 보임) — 그 밖의 문단(제목 포함)은 모두 덮여야 함
     const covered = () => {
-      for (const o of b.my) { if (o >= par.orig.length) return false; const t = (par.orig[o] || {}).t || ''; if (par.orig[o].k === 'sep' || /^\[\^/.test(t)) continue; if (nsp(myClean(left('o' + o, t)).t)) return false; }
+      for (const o of b.my) { if (o >= par.orig.length) return false; const t = (par.orig[o] || {}).t || ''; if (par.orig[o].k === 'sep' || /^\[\^/.test(t)) continue; if (nsp(noMark(mClean(left('o' + o, t)).t))) return false; }
       return true;
     };
     if (!covered()) return null;
@@ -287,7 +288,7 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
     for (const r of runs) {
       if (r.sb !== me) continue;
       if (!legacy) r.ps = r.ps.filter(({ o, a, e }) => { const q = shown[o] = shown[o] || []; const d = q.some(([a2, e2]) => a2 <= a && e <= e2); q.push([a, e]); return !d; });
-      const my = r.ps.map(({ o, a, e }) => fixT(o, myClean(((par.orig[o] || {}).t || '').slice(a, e)).t)).filter(Boolean).join(' ');
+      const my = r.ps.map(({ o, a, e }) => fixT(o, mClean(((par.orig[o] || {}).t || '').slice(a, e)).t)).filter(Boolean).join(' ');
       const own = best[r.i] === r, kt = own ? koT(r.i) : '';
       if (my || kt) rows.push([my, kt, r.ps.length > 0 && r.ps.every(p => (par.orig[p.o] || {}).k === 'h'), 0, 0, own ? xs[r.i].ko || [] : []]);
       if (own) (after[r.i] || []).forEach(koRow);
@@ -385,7 +386,7 @@ export function myBook(id, par, text, extra = null, en = null, printed = null) {
     const fr = typeof b.ch === 'string' && !tch ? (extra.front || [])[+b.ch.slice(1)] || {} : null;
     if (!c || c.ch !== b.ch) chapters.push(c = { ch: b.ch, only: tch ? b.ch.slice(1) : '', ko_t: tch ? (b.ch === 'tko' ? '한국어 번역본에만 있는 글' : '영어 번역본에만 있는 글') : fr ? fr.ko_t || '' : (top[b.ch] || {}).title || '', my_t0: fr ? fr.my_t || '' : '', blocks: [] });
     const talk = en || b.extra || b.tr ? null : sentRows(b.tb || b, true), sents = b.extra || b.tr ? null : sentRows(b);
-    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = myClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn, oi: o }; }), ...(j => ({ ko: j.map(x => x.t), kk: j.map(x => x.k.length > 1 ? x.k.map(q => [q, 0, letN(ko(q))]) : x.k) }))(joinCont(b.ko)), sents, talk, fnc: b.fnc, en: b.en || [], x: !!b.extra, nk: b.nk, ne: b.ne, nk2: b.nk2, ne2: b.ne2,
+    c.blocks.push({ o: b.my[0], my: b.my.map(o => { const m = mClean(O[o].t); return { ...O[o], ...m, t: fixT(o, m.t), fn: m.fn || !!O[o].fn, oi: o }; }), ...(j => ({ ko: j.map(x => x.t), kk: j.map(x => x.k.length > 1 ? x.k.map(q => [q, 0, letN(ko(q))]) : x.k) }))(joinCont(b.ko)), sents, talk, fnc: b.fnc, en: b.en || [], x: !!b.extra, nk: b.nk, ne: b.ne, nk2: b.nk2, ne2: b.ne2,
       ...(b.tr ? { tr: b.tr, sec: b.sec || '', items: b.ko.map(k => { const r = ko(k), m = r.match(/^\s*\[\^([^\]]*)\]:/); return { k, h: /^\s*#{1,6} /.test(r), fn: m ? m[1] : '', t: koClean(r) }; }).filter(x => x.t) } : {}) });
   }
   for (const c of chapters) {

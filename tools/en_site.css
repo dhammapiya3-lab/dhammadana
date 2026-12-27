@@ -1,0 +1,24 @@
+/* ===== 영어 화면(/en/)만 — my.css 뒤에 붙음 (tools/en_site.mjs) ===== */
+:root{--my:'Noto Sans',system-ui,-apple-system,'Segoe UI','Noto Sans KR',sans-serif}
+body{line-height:1.7}
+.my p,.srow .sm{line-height:var(--lh,1.7)}
+.bk-t{line-height:1.4}.bk-by,.bk-ko{line-height:1.5}
+.btn{font-family:inherit}
+.en-v{border-left:3px solid var(--robe);padding-left:12px}
+.kn{font-size:.68em;color:var(--robe);line-height:0}
+.bk-wait{display:inline-block;margin-top:6px;font-size:12px;color:var(--ink-soft);border:1px solid var(--line);border-radius:999px;padding:1px 9px}
+.bk-shut-h{margin-top:40px}
+.en-wait{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--paper)}
+.en-tbs{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.en-tbs a{display:grid;gap:5px;height:100%;box-sizing:border-box;padding:18px;border:1px solid var(--line);border-radius:12px;color:inherit;text-decoration:none}
+.en-tbs a:hover b{text-decoration:underline}
+.en-tbs b{font-size:18px}
+.en-tbs [lang=ko]{color:var(--robe)}
+/* 문장마다: 영어 | 한국어 나란히 */
+@media (min-width:800px){
+  .m-sent .srow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:32px;align-items:start}
+  .m-sent .srow .sm,.m-sent .srow>.mh{grid-column:1;margin:0}
+  .m-sent .srow .sk{grid-column:2;margin:0}
+  .no-ko.m-sent .srow{display:block}
+  .m-sent .opg{float:none;display:block;text-align:right;margin:0}
+}

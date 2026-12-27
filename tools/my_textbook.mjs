@@ -10,9 +10,9 @@ import { fileURLToPath } from 'url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-export function textbookPages({ layout, T, UI, esc, MYD }) {
+export function textbookPages({ layout, T, UI, esc, MYD, src = 'content/my-textbook.json' }) {
   let ANS = {}; try { ANS = JSON.parse(fs.readFileSync(path.join(root, 'content/my-textbook-answers.json'), 'utf8')); } catch (e) {}
-  const f = path.join(root, 'content/my-textbook.json');
+  const f = path.join(root, src);
   if (!fs.existsSync(f)) return {};
   const D = JSON.parse(fs.readFileSync(f, 'utf8'));
   const pages = {};

@@ -1,0 +1,131 @@
+{
+ "_note": "영어 화면(/en/) 책 목록. open:true = 영어 본문을 보임(원서에 적힌 이용 조건으로 확인), false = 책 소개·출처만(허락 확인 전). terms = 원서에 적힌 조건을 우리말로 옮기지 않고 영어로 간추린 것. 전체를 대조할 수 있는 책만 넣음(운영자 요청 2026-12-27) — 뺀 책과 까닭은 excluded. 운영자 결정 2026-12-27: CC·퍼블릭 도메인과 원서에 무료 배포(free distribution) 문구가 있는 책까지만 넣음 — 그 문구를 못 찾아 뺀 책은 excluded_terms (허락을 받으면 books 에 더함).",
+ "books": [
+  {
+   "id": "DL-0011",
+   "open": true,
+   "terms": "Copyright © Ashin Tejaniya 2011. “This is a gift of Dhamma and must not be sold.” Published with permission for free distribution by Auspicious Affinity (May 2012)."
+  },
+  {
+   "id": "DL-0014",
+   "open": true,
+   "terms": "Copyright © Ashin Tejaniya 2008. “This is a gift of Dhamma and must not be sold.” Published with permission for free distribution by Auspicious Affinity (May 2010)."
+  },
+  {
+   "id": "DL-0013",
+   "open": true,
+   "terms": "Copyright © Ashin Tejaniya 2006. “This is a gift of Dhamma and must not be sold.” Published with permission for free distribution by Auspicious Affinity (September 2011)."
+  },
+  {
+   "id": "DL-0020",
+   "open": true,
+   "terms": "BPS: may be republished and redistributed in any medium, free and unrestricted, with BPS acknowledged."
+  },
+  {
+   "id": "DL-0029",
+   "open": true,
+   "terms": "BPS: may be republished and redistributed in any medium, free and unrestricted, with BPS acknowledged."
+  },
+  {
+   "id": "DL-0019",
+   "open": true,
+   "terms": "BPS: may be republished and redistributed in any medium, free and unrestricted."
+  },
+  {
+   "id": "DL-0062",
+   "open": true,
+   "terms": "BPS: may be republished and redistributed in any medium, free and unrestricted, with BPS acknowledged."
+  },
+  {
+   "id": "DL-0063",
+   "open": true,
+   "terms": "BPS: may be republished and redistributed in any medium, free and unrestricted."
+  },
+  {
+   "id": "DL-0065",
+   "open": true,
+   "terms": "BPS: may be republished and redistributed in any medium, free and unrestricted."
+  },
+  {
+   "id": "DL-0012",
+   "open": true,
+   "terms": "Creative Commons BY-NC-SA 4.0 (Chanmyay Yeiktha)."
+  },
+  {
+   "id": "DL-0006",
+   "open": true,
+   "terms": "Free distribution only: may be reprinted and redistributed in any medium, without any fee and with the book’s own notice included."
+  },
+  {
+   "id": "DL-0034",
+   "open": true,
+   "terms": "Published as a gift, in the public domain; may be reproduced without the author’s permission."
+  },
+  {
+   "id": "DL-0073",
+   "open": true,
+   "terms": "A gift in the public domain; may be reproduced without the author’s permission."
+  },
+  {
+   "id": "DL-0023",
+   "open": true,
+   "terms": "Public domain (Ancient Buddhist Texts)."
+  },
+  {
+   "id": "DL-0024",
+   "open": true,
+   "terms": "Public domain (Ancient Buddhist Texts)."
+  },
+  {
+   "id": "DL-0044",
+   "open": true,
+   "terms": "The original is marked “for free distribution” (April 2004)."
+  },
+  {
+   "id": "DL-0045",
+   "open": true,
+   "terms": "Published for free distribution (Buddhist Hermitage, Lunas, Kedah; revised edition, November 2006)."
+  },
+  {
+   "id": "DL-0048",
+   "open": true,
+   "terms": "The original is marked “Published for free distribution” (Sukhi Hotu Sdn Bhd, Malaysia, 1998)."
+  },
+  {
+   "id": "DL-0064",
+   "open": true,
+   "terms": "Copyright © 1999 Buddhist Publication Society. Marked “for free distribution with kind permission from BPS, Sri Lanka” (Inward Path, Penang)."
+  },
+  {
+   "id": "DL-0080",
+   "open": true,
+   "terms": "Copyright © 1987 Buddhist Publication Society. May be copied and redistributed only free of charge; derivative works must credit the source and carry the full licence: https://accesstoinsight.org/lib/authors/soma/wheel008.html"
+  },
+  {
+   "id": "DL-0090",
+   "open": true,
+   "terms": "Copyright © 1999 Sayadaw U Silananda. Reprinted with his permission by Inward Path Publisher, Penang, and made available for free distribution."
+  }
+ ],
+ "excluded": {
+  "DL-0078": "위나야 I — 편역(영어 문장 70%만 짝)",
+  "DL-0079": "위나야 II — 편역(88%)",
+  "DL-0031": "예경독송집 — 영어 원서의 절반만 대조(48%)",
+  "DL-0032": "빠릿따 독송예경문 — 절반만 대조(47%)",
+  "DL-0025": "법구경 이야기 3 — 줄여 옮긴 이야기가 있어 89%",
+  "DL-0040": "아짠 문 — 90%, 긴 빈 곳 11",
+  "DL-0037": "사아리뿟따 이야기 — 93%, 짜임을 바꾸고 빠진 절이 있음",
+  "DL-0084": "다르마빨라 — 편역",
+  "DL-0022": "붓다의 깨달음 — 맛지마 니까야 152경 가운데 26경을 고름",
+  "DL-0086": "첫째 글은 영어 원서가 없음",
+  "DL-0088": "영어 원서 1권의 뒤쪽 두 글이 한국어판에 없음"
+ },
+ "excluded_terms": {
+  "DL-0015": "붓다의 말씀 — 대조한 전자판 PDF 에 무료 배포·이용 허락 문구가 없음",
+  "DL-0030": "붓다의 일생 — 원서에 All rights reserved, 서면 허락 없이 복제 금지",
+  "DL-0046": "어디서 와서 어디로 가는가 — 영어 판권 면에 무료 배포 문구가 없음",
+  "DL-0055": "마하시 사야도의 12연기 — © 2013 Bhikkhu Pesala, 무료 배포 문구 없음(aimwell.org 는 펴내려면 저작권자 허락을 받으라고 함)",
+  "DL-0066": "초보자를 위한 아나빠나사띠 — gift of Dhamma 라고만 있고 무료 배포·복제 허락 문구가 없음",
+  "DL-0081": "염신경 — 무료 배포 문구를 확인하지 못함"
+ }
+}
