@@ -85,7 +85,7 @@ export function enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS = {}, AUDIO = {}
     if (e.open) fillGaps(par, TEXTS[e.id]);
     const chapters = e.open ? myBook(e.id, par, TEXTS[e.id], null, null, { order: par.orig.map((x, i) => i) }, { clean }) : [];
     const cover = b.cover && has('public' + decodeURI(b.cover)) ? encodeURI(decodeURI(b.cover)) : has(`public/covers/${b.id}.jpg`) ? `/covers/${b.id}.jpg` : '';
-    list.push({ e, b, par, pe, chapters, cover, title: pe.title || par.title, by: pe.by || par.by || '' });
+    list.push({ e, b, par, pe, chapters, cover, title: pe.title || par.title, by: String(pe.by || par.by || '').replace(/\s*\([^()]*[가-힣][^()]*\)/g, '') });
   }
   const WHEEL = '<svg class="brand-mark" width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
   const NAVS = [['home', '/my/', 'home'], ['books', '/my/#books', 'books'], ['textbook', '/my/textbook/', 'ko_textbook']];

@@ -110,6 +110,11 @@
    "id": "DL-0089",
    "open": true,
    "terms": "© Copyright 1994. “Published for free distribution by Malaysian Buddhist Meditation Centre”, Penang, Malaysia."
+  },
+  {
+   "id": "DL-0066",
+   "open": true,
+   "terms": "Published by the Taiwan Bhāvanā Society of Theravāda Buddhasāsana, 2019. The original states: “This book is a gift of Dhamma.”"
   }
  ],
  "excluded": {
@@ -130,7 +135,6 @@
   "DL-0030": "붓다의 일생 — 원서에 All rights reserved, 서면 허락 없이 복제 금지",
   "DL-0046": "어디서 와서 어디로 가는가 — 영어 판권 면에 무료 배포 문구가 없음",
   "DL-0055": "마하시 사야도의 12연기 — © 2013 Bhikkhu Pesala, 무료 배포 문구 없음(aimwell.org 는 펴내려면 저작권자 허락을 받으라고 함)",
-  "DL-0066": "초보자를 위한 아나빠나사띠 — gift of Dhamma 라고만 있고 무료 배포·복제 허락 문구가 없음",
   "DL-0081": "염신경 — 무료 배포 문구를 확인하지 못함"
  }
 }
