@@ -9,10 +9,11 @@ R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../..')
 O = json.loads(subprocess.check_output(['git', '-C', R, 'show', '46d875de:content/texts/DL-0090.json']))['body'].split('\n')
 N = json.load(open(R + '/content/texts/DL-0090.json'))['body'].split('\n'); assert len(O) == len(N)
 F = [x for x in json.load(open(R + '/tools/dl0090_fixes.json'))]
-CATS = ['오자·맞춤법', '빠알리어 한글 표기', '로마자', '띄어쓰기', '로마자와 뜻 사이 띄움']
+CATS = ['오자·맞춤법', '빠알리어 한글 표기', '로마자', '띄어쓰기', '로마자와 뜻 사이 띄움', '영어 원서와 견주어 고친 곳']
 PALI = '요니소|꾸살라|빠싸|팟사|옷타|빤자드|아로바|마로바|챡까|쩨따시|빔비사|나시까|도사|아호시|삼사라|빨리|따눙'
 def cat(x):
     a, b = x['a'], x['b']
+    if '영어 원서' in x['g']: return CATS[5]
     if a.startswith('°°') and a.replace('°°', '').replace(' ', '') == b.replace('°°', '').replace(' ', ''): return CATS[4]
     if a.replace(' ', '') == b.replace(' ', ''): return CATS[3]
     if re.search(PALI, a): return CATS[1]
@@ -41,7 +42,6 @@ rows.sort(key=lambda r: (CATS.index(r[0]), r[1]))
 HW = [['앞표지', '사단법인 빠디따라마', '사단법인 빤디따라마'], ['37쪽', '때만이업의', '때만이 업의'], ['54쪽', '있으면이', '있으면 이']]
 # 검토한 부분 — 영어 원서와 뜻이 다른 곳 (운영자 요청 2026-12-27: 고치지 않고 따로 넣음, 고친 곳 수에 안 들어감). '*…*' 는 빨간 글자, 원서 번역은 AI
 CHECK = [
- (1, '편집 : Anthony Billings & Maung Tin-Wa / *번역* : Pat McMahan', 'iii쪽 (PDF 3쪽)', '*transcription* by Pat McMahan', 'Pat McMahan *녹취*', '‘번역’이 아니라 ‘녹취’(말을 글로 옮겨 적음)입니다.', '녹취 : Pat McMahan'),
  (29, '잘못된 견해라는 것은 어떤 것이 영원하고 만족스러운 것이며 존재는 *영혼이나 자아自我의 소유 안에 있다*는 믿음을 갖는 것입니다.', '19쪽 (PDF 21쪽)', 'Wrong view is having the belief that things are permanent, satisfactory, and one *is in possession of a soul or self*.', '잘못된 견해란 모든 것이 영원하고 만족스러우며, 사람이 *영혼이나 자아를 가지고 있다*고 믿는 것이다.', '‘영혼이나 자아를 가지고 있다’는 뜻입니다.', '영혼이나 자아自我를 가지고 있다는'),
  (32, '이러한 확신과 이해를 통해서 사람들은 가치 있는 행위를 행하게 되고, 그리고 만약 *업을 이해하고 그로 인해 얻어지는 정신적 결과로* 이러한 공덕행이 이루어진다면 그것은 최상의 공덕행이 됩니다.', '21쪽 (PDF 23쪽)', 'With this belief and knowledge, one does meritorious deeds, and these meritorious deeds are the best meritorious deeds if they are done *with knowledge of kamma and its results in mind*.', '이러한 믿음과 앎으로 사람들은 공덕행을 하며, *업과 그 결과에 대한 앎을 마음에 두고* 한다면 그것은 최상의 공덕행이다.', '‘업과 그 결과를 알고 마음에 두고’라는 뜻입니다. ‘정신적 결과’라는 말은 원서에 없습니다.', '업과 그 결과를 알고 마음에 두면서'),
  (32, '만약 당신이 가치 있는 행위를 하면서 업을 *이해하기 바란다면*, 당신의 행위는 집착 없음ㆍ성냄 없음ㆍ어리석음 없음이라는 세 가지 선한 뿌리와', '21쪽 (PDF 23쪽)', 'If you *invoke the knowledge of kamma* when you do meritorious deeds, then your deeds are said to have three wholesome roots, which are non-attachment, non-anger, and non-delusion.', '공덕행을 할 때 *업에 대한 앎을 떠올린다면*, 그 행위는 집착 없음·성냄 없음·어리석음 없음이라는 세 가지 선한 뿌리를 지닌다고 말한다.', '‘업에 대한 앎을 떠올린다면’이라는 뜻입니다. 바로 앞 줄의 다음 문장이고, 33쪽으로 이어집니다.', '업에 대한 앎을 떠올린다면'),
@@ -51,7 +51,7 @@ CHECK = [
 f = lambda **k: Font(name='Arial', size=k.pop('size', 10), **k); W = Alignment(vertical='top', wrap_text=True); H = PatternFill('solid', start_color='E8EEF7')
 wb = Workbook(); ws = wb.active; ws.title = '고친 곳'
 ws['A1'] = '『의도』(DL-0090) 최종 교정 목록'; ws['A1'].font = f(size=13, bold=True)
-ws['A2'] = f'실제로 고친 {len(rows)}곳입니다 (2026-12-27, 사이트 본문과 한글 파일에 똑같이 고침). 책 쪽은 인쇄된 번호이고 PDF 쪽은 한 쪽 뒤입니다. 한글 파일에서만 고친 3곳은 따로 시트에 있습니다. 고치지 않고 둔 6곳은 ‘검토한 부분’ 시트에 있습니다.'; ws['A2'].font = f()
+ws['A2'] = f'실제로 고친 {len(rows)}곳입니다 (2026-12-27, 사이트 본문과 한글 파일에 똑같이 고침). 책 쪽은 인쇄된 번호이고 PDF 쪽은 한 쪽 뒤입니다. 한글 파일에서만 고친 3곳은 따로 시트에 있습니다. 고치지 않고 둔 {len(CHECK)}곳은 ‘검토한 부분’ 시트에 있습니다.'; ws['A2'].font = f()
 ws.append([]); ws.append(['번호', '묶음', '책 쪽', 'PDF 쪽', '고치기 전', '고친 뒤', '앞뒤 글 (고친 뒤)'])
 for k, r in enumerate(rows, 1): ws.append([k, r[0], f'{r[1]}쪽', f'{r[1]+1}쪽', r[2], r[3], r[5]])
 last = ws.max_row
