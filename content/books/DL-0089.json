@@ -36,7 +36,7 @@
       "title": "Raindrops in Hot Summer",
       "by": "Sayadaw U Pandita",
       "edition": "Words of Advice from Sayadaw U Pandita · Malaysian Buddhist Meditation Centre, Penang, Malaysia · © 1994 · compiled by Thāmane Kyaw, translated from Myanmar by U Kyaw Kyaw, edited by Araññavāsī, illustrated by Hor Tuck Loon · 스캔 PDF 181쪽, 글자층 없음",
-      "url": "",
+      "url": "https://panditarama.org/index.php/dhamma-media/e-book/english",
       "note": "스캔 PDF 라 글자를 쪽 그림에서 옮겨 적음(AI 필사·검수). 미얀마어 법어집의 영어 번역본으로, 한국어판은 이 책을 옮긴 뒤 미얀마어 원본과 대조하며 다듬은 것이라 영어와 조금 다른 곳이 있음. 한국어판의 ‘우 빤디따 사야도’ 소개 글은 이 책 뒤표지의 글. 본문 1~155쪽은 두 책의 쪽 번호가 같음"
     },
     {
@@ -52,7 +52,10 @@
     {
       "lang": "영어",
       "mode": "file",
-      "url": "orig/DL-0089/DL-0089_원서_영어.pdf"
+      "url": "orig/DL-0089/DL-0089_원서_영어.pdf",
+      "sources": [
+        "https://panditarama.org/index.php/dhamma-media/e-book/english"
+      ]
     },
     {
       "lang": "미얀마어",
