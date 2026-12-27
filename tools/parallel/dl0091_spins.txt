@@ -1,0 +1,14 @@
+# DL-0091 손으로 정한 문장 짝 (한국어 문장 첫머리=원서 문장 첫머리)
+ㆍ다나보시=1. dāna or generosity
+ㆍ실라지계=2. sīla or morality
+ㆍ넥캄마출리=3. nekkhamma or renunciation
+ㆍ빤냐지혜=4. paññā or wisdom
+ㆍ위리야정진=5. viriya or effort
+ㆍ삿짜진실=6. sacca or truthfulness
+ㆍ멧따자애=7. mettā or loving-kindness
+ㆍ아딧타나=8. adhiṭṭhāna or determination
+ㆍ칸띠=9. khanti or patience
+ㆍ우뻭카=10. upekkhā or equanimity
+· 숫따경장=(a) Sutta
+· 위나야율장=(b) Vinaya
+· 아비담마논장=(c) Abhidhamma

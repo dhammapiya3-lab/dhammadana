@@ -31,6 +31,8 @@ ap.add_argument('--move', action='append', default=[], help='한국어판이 원
 ap.add_argument('--base', type=float, default=0.0, help='짝짓기 점수에서 뺄 바탕 뜻 비슷함 — 미얀마어처럼 관계없는 문장도 뜻 비슷함이 높게 나오는 말에서, 줄여 옮긴 곳을 억지로 짝짓지 않고 건너뛰게 (DL-0001: 0.25)')
 ap.add_argument('--my-comma', action='store_true', help="미얀마어 원서의 말끝(…တယ်၊ …ဘူး၊ 등) 뒤 '၊' 에서도 문장을 나눔 — 법문을 받아 적은 책은 '။' 대신 '၊' 로 말을 이어 적어 한 문단이 한 문장이 됨 (DL-0001)")
 ap.add_argument('--en-abbr', default='', help="원서 문장을 이 줄임말 뒤에서는 나누지 않음(정규식 '|' 로) — 예 DL-0084 'Col|Mme|St|Prof|Rev' (Col. Olcott·Mme. Blavatsky·St. Thomas)")
+ap.add_argument('--en-low', default='', help="소문자 빠알리어로 시작하는 원서 문장도 나눔(정규식 '|' 로) — 예 DL-0091 'saddhā|mettā|nimitta' ('… The Buddha. saddhā is very …'). i.e.·e.g. 뒤는 그대로 나누지 않음")
+ap.add_argument('--h-strict', action='store_true', help='한국어 소제목(##)은 원서 제목(h)하고만, 본문은 본문하고만 짝지음 — 같은 자리의 소제목은 뜻이 달라도(한국어판이 소제목을 새로 지은 책) 짝지음(바탕 점수 --base + 0.3) (DL-0091)')
 ap.add_argument('--en-semi', action='store_true', help="원서 문장을 쌍반점(;) 뒤에서도 나눔 — 보디 스님 니까야 번역처럼 되풀이 구절을 ; 로 길게 이은 원서를 한국어판이 여러 문장으로 옮긴 곳 (DL-0022)")
 ap.add_argument('--en-drop', action='append', default=[], help='한국어판에 없는 원서 문장(정규식, 문장 첫머리부터)은 짝짓기에서 빼고 원서만 있는 줄로 둠 — 예 MN10 의 선반공 비유 (DL-0022)')
 ap.add_argument('--ko-join', action='store_true', help='쪽이 넘어가며 한국어 문장이 두 문단으로 갈라진 곳(앞 문단이 문장 끝 부호 없이 끝남)은 한 문장으로 짝지음 (DL-0022)')
@@ -169,7 +171,7 @@ def __sents(t, lang):
         if lang == 'en' and m.group(0) != '\n':
             # 'e.g. ' 'i.e. ' 'Mr. ' 'U. ' 같은 약어 뒤나 다음 글자가 소문자면 나누지 않음
             nx = t[m.end():m.end() + 1]
-            if not (re.search(r'\betc\.$', t[a:m.start() + 1].strip()) and re.match(r'(These|This|That|Those|The|And|But|So|Thus|It|We|One|In|If|When|Such|Then|They|He|She|There|Here|Why|How|What|Again|Also|For|As|With|Now|Let)\b', t[m.end():m.end() + 6])) and re.search(r'\b(e\.g|i\.e|etc|Mr|Mrs|Dr|cf|vs|No|Nos|v|vv|pp|p|ed|Trans|vols|Ven|Vens)\.$', t[a:m.start() + 1].strip()) or (nx and nx.islower() and not re.match(r'([ivx]{1,4}|[a-h])\) ', t[m.end():m.end() + 6]) and not (m.group(0).endswith('\n') and re.match(r'[a-h]\) ', t[m.end():m.end() + 4]))): continue   # 'ii) …' 로마 숫자 항목은 소문자여도 새 문장 (DL-0034)
+            if not (re.search(r'\betc\.$', t[a:m.start() + 1].strip()) and re.match(r'(These|This|That|Those|The|And|But|So|Thus|It|We|One|In|If|When|Such|Then|They|He|She|There|Here|Why|How|What|Again|Also|For|As|With|Now|Let)\b', t[m.end():m.end() + 6])) and re.search(r'\b(e\.g|i\.e|etc|Mr|Mrs|Dr|cf|vs|No|Nos|v|vv|pp|p|ed|Trans|vols|Ven|Vens)\.$', t[a:m.start() + 1].strip()) or (nx and nx.islower() and not (A.en_low and re.match(r'(?:' + A.en_low + r')\b', t[m.end():m.end() + 24])) and not re.match(r'([ivx]{1,4}|[a-h])\) ', t[m.end():m.end() + 6]) and not (m.group(0).endswith('\n') and re.match(r'[a-h]\) ', t[m.end():m.end() + 4]))): continue   # 'ii) …' 로마 숫자 항목은 소문자여도 새 문장 (DL-0034)
             # 경전·책 약어('B. Dict.' 'Vis. M.' 'S. XXII.' 'Dhp.' 'Comm.') 뒤, 생략 점('. . .')에서는 나누지 않음 (DL-0015)
             if re.search(r'(?:^|[\s(])(?:[A-Z]|B|Vis|Dict|Comm|Dhp|Snp|Ud|Fund|Vol|ff|lit|Cf|[IVX]+|Vin|Mv|Cv|Iti|Dh|Sn|Thag|Thig|Khp|Comy|Ch|Sv|Pārā|Pāc|Sangh)\.$', t[a:m.start() + 1].strip()) and not re.search(r'[a-z]{3}\.$', t[a:m.start() + 1].strip()[-5:]) or nx == '.': continue
             if re.search(r'(?:^|[\s(])(?:[A-Z]\.){2,3}$', t[a:m.start() + 1].strip()): continue
@@ -199,7 +201,7 @@ for i, p in enumerate(KO_DP):
         tx = plain(p['t'][a:b]).strip()
         if not tx: continue
         if A.ko_join and n_ == 0 and KS and KS[-1][0] == i - 1 and KO_DP[i - 1]['key'].split(':')[0] != p['key'].split(':')[0] \
-           and not re.search(r'[.?!。…”’"\')\]]$', KS[-1][3]) and not re.match(r'(## |%% |\^\^ |:: |>> )', p['t']) and not re.match(r'(## |%% |\^\^ |:: |>> )', KO_DP[i - 1]['t']):
+           and not re.search(r'[.?!。…”’"\')\]]$', KS[-1][3]) and not re.match(r'(## |%% |\^\^ |:: |>> |[ㆍ·•] ?)', p['t']) and not re.match(r'(## |%% |\^\^ |:: |>> )', KO_DP[i - 1]['t']):
             q = KS[-1]; KS[-1] = (q[0], q[1], q[2], q[3] + ' ' + tx, q[4] + [(i, a, b)]); continue   # 쪽이 넘어가며 갈라진 문장은 앞 문장에
         KS.append((i, a, b, tx, []))
 ORDER = list(range(len(ORIG))); MOVED = {}
@@ -364,6 +366,11 @@ def _mixh(i0, i1, j0, j1):
     return (i1 - i0 > 1 and len(set(KH[i0:i1])) > 1) or (j1 - j0 > 1 and len(set(EH[j0:j1])) > 1)
 def _sim(i0, i1, j0, j1):
     if _mixh(i0, i1, j0, j1): return -1.0
+    if A.h_strict and i1 > i0 and j1 > j0:
+        kh = KO_DP[KS[i0][0]]['t'].startswith(('## ', '^^ ')); eh = ORIG[ES[j0][0]]['k'] == 'h'
+        if kh != eh: return -1.0
+        if kh and not (SPIN or NOK or NOE): return max(A.base + 0.3, float(KE[i0:i1].mean(0) @ EE[j0:j1].mean(0)))
+        if kh and not any(i in SPIN or i in NOK for i in range(i0, i1)) and not any(j in SPINR or j in NOE for j in range(j0, j1)): return max(A.base + 0.3, float(KE[i0:i1].mean(0) @ EE[j0:j1].mean(0)))
     if _SEG and i1 > i0 and j1 > j0 and len({KSg[i0], KSg[i1 - 1], ESg[j0], ESg[j1 - 1]}) > 1: return -1.0
     a = cK[i1] - cK[i0]; b = cE[j1] - cE[j0]
     return float(a @ b / (np.linalg.norm(a) * np.linalg.norm(b) + 1e-9))

@@ -330,7 +330,24 @@
    ""
   ]
  ],
- "DL-0048.en": [["역주", ""], ["옮긴이의 말", ""], ["덧붙이는 글", ""], ["초전법륜경 원문", ""]],
+ "DL-0048.en": [
+  [
+   "역주",
+   ""
+  ],
+  [
+   "옮긴이의 말",
+   ""
+  ],
+  [
+   "덧붙이는 글",
+   ""
+  ],
+  [
+   "초전법륜경 원문",
+   ""
+  ]
+ ],
  "DL-0048": [
   [
    "역주",
@@ -1127,6 +1144,76 @@
   [
    "법보시 공덕",
    ""
+  ]
+ ],
+ "DL-0091": [
+  [
+   "출간팀의 글",
+   "Note"
+  ],
+  [
+   "감사의 글",
+   "Acknowledgements"
+  ],
+  [
+   "디빵까라 스님에 대하여",
+   "About the Author"
+  ],
+  [
+   "옮긴이의 글",
+   ""
+  ],
+  [
+   "신심은 마음의 리더",
+   "Chapter 1 Faith I"
+  ],
+  [
+   "마음의 좋은 친구들",
+   "Chapter 2 Faith II"
+  ],
+  [
+   "자애",
+   "Chapter 3 Loving-kindness"
+  ],
+  [
+   "베풂",
+   "Chapter 4 Generosity & Gratitude"
+  ],
+  [
+   "열 가지 해로운 마음",
+   "Chapter 5 The Ten Defilements"
+  ],
+  [
+   "내면의 행복",
+   "Chapter 6 Happiness Within"
+  ],
+  [
+   "4대 수행",
+   "Chapter 8 Four Elements"
+  ],
+  [
+   "부처님께서 가르치신 것",
+   "Chapter 9 What The Buddha Taught"
+  ],
+  [
+   "질문과 답",
+   ""
+  ],
+  [
+   "용어 설명",
+   "Pāli Glossary"
+  ],
+  [
+   "공덕의 공유",
+   ""
+  ],
+  [
+   "빨리어",
+   "Puññānumodanā"
+  ],
+  [
+   "우리말",
+   "Sharing of Merits (English Translation)"
   ]
  ]
 }
