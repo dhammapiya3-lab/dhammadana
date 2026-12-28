@@ -1958,7 +1958,7 @@ function bindReader() {
   $$('[data-parm]', el).forEach(b => b.onclick = async () => {
     const m = b.dataset.parm;
     if (m !== 'off' && !parSel().every(l => R.parDs[l])) { try { toast('원서를 불러오는 중입니다…'); await parLoad(); } catch (e) { toast('원서를 불러오지 못했습니다'); return; } }
-    R.parMode = m; store.set('par-' + R.id, m); renderReader();
+    const at = parAt(); R.parMode = m; store.set('par-' + R.id, m); parKeep(at);   // 읽던 글이 그 자리에 그대로 (2026-12-29)
   });
   // 대조본 고르기 — 여러 원서 함께 (운영자 요청, 2026-11-28): 하나는 늘 남김
   $$('[data-parl]', el).forEach(b => b.onclick = async () => {
@@ -1967,7 +1967,7 @@ function bindReader() {
     nx = R.par.filter(x => nx.includes(x)); store.set('parl-' + R.id, nx);
     if (R.parMode === 'off') R.parMode = 'para', store.set('par-' + R.id, 'para');
     try { toast('원서를 불러오는 중입니다…'); await parLoad(); } catch (e) { toast('원서를 불러오지 못했습니다'); return; }
-    renderReader(); reopen('p-par'); toast('대조본: ' + nx.map(x => PAR_LN[x] || x).join(' · '));
+    parKeep(parAt()); reopen('p-par'); toast('대조본: ' + nx.map(x => PAR_LN[x] || x).join(' · '));
   });
   const spB = $('#rSpread', el); if (spB) spB.onclick = async () => { const hb = $('#sprBar.pc'); if (hb) { R.sprBarOff = true; hb.remove(); } if (R.spread && !spreadWide()) { spreadRotate(); return; }  // 세로 화면에서 이미 켜져 있으면 가로로만 돌림
     R.spread = !R.spread; store.set('rspread2-' + R.id, R.spread);
@@ -3577,7 +3577,7 @@ async function parLoad() {
   for (const l of parSel()) if (!R.parDs[l]) { const id = R.id; R.parPs[l] = R.parPs[l] || fetch('/parallel/' + id + '.' + l + '.json').then(r => r.json()).catch(e => { if (R) delete R.parPs[l]; throw e; }); const d = await R.parPs[l]; if (R) R.parDs[l] = d; }
   R.parD = R.parDs[parSel()[0]]; return R.parD;
 }
-async function parEnsure() { if (R && R.par.length && R.parMode !== 'off' && !parSel().every(l => R.parDs && R.parDs[l])) { try { await parLoad(); renderReader(); } catch (e) { R.parMode = 'off'; } } }
+async function parEnsure() { if (R && R.par.length && R.parMode !== 'off' && !parSel().every(l => R.parDs && R.parDs[l])) { try { await parLoad(); if (POS.user && !R.ulT && !R.tocT) parKeep(parAt()); else renderReader(); } catch (e) { R.parMode = 'off'; } } }
 // 문장마다 보기: 문장 조각이 굵게·기울임 표시(** °° == §§ @@)의 가운데에서 시작하거나 끝나면 조각 안에서 짝을 맞춤
 //   (DL-0029 앗사지 게송: 문단 전체를 감싼 '**…**' 가 첫 줄·끝 줄 조각에만 한쪽씩 남아 '**' 가 글자로 보이던 것, 2026-11-21)
 function parBal(t, a, b) {
@@ -5462,6 +5462,66 @@ function posGo(v, msg) {
     POS.raf = requestAnimationFrame(step);
   };
   step(); if (msg) toast(msg);
+}
+// ── 원서 대조를 켜고 끄고 바꿔도 읽던 글이 그 자리에 (운영자 알림, 2026-12-29 '원서대조 기능을 켜면 원래 읽던 곳에서 다른 곳으로 바뀜') ──
+//   renderReader 는 화면을 새로 그린 뒤 그 쪽(장) 첫머리로 보내므로, 그리기 전에 메뉴 아래 처음 보이는 한국어 글자를 기억했다가(parAt)
+//   그린 뒤 그 글자를 같은 높이에 놓음(parKeep). '문장마다'는 숨은 문단 대신 문장 줄에서 같은 글자를 찾음. 검사 tools/check_par_keep.py
+const parSkip = '.tl-or,.par-or,.par-pg,.par-note';
+const parTx = el => { const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, n => n.parentElement.closest(parSkip) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT), ns = []; let t = ''; for (let n; (n = w.nextNode());) { ns.push([n, t.length]); t += n.data; } return { ns, t }; };
+// 글 안 k번째 글자의 화면 자리 (빈칸·숨은 글자면 그다음 보이는 글자)
+function parChar(x, k) {
+  const r = document.createRange();
+  for (const [n, a] of x.ns) for (let i = Math.max(0, k - a); i < n.data.length; i++) { r.setStart(n, i); r.setEnd(n, i + 1); const q = r.getBoundingClientRect(); if (q.height && q.width) return q; if (i > k - a + 40) break; }
+  return null;
+}
+// 문단의 문장 줄마다 문단 글 안에서 시작하는 자리 [{x 줄 글, at}] — 되풀이 글이 많은 경전도 맞게 앞에서부터 차례로
+function parRows(p, s, full) {
+  let at = 0;
+  return psRows(p, s).map(e => { const x = parTx(e.querySelector('.ps-k')); let i = full.indexOf(x.t, at); if (i < 0) i = full.indexOf(x.t.slice(0, 12), at); const o = { e, x, at: i < 0 ? at : i }; if (i >= 0) at = i + x.t.length; return o; });
+}
+const parTop = b => { const t = $('#reader .r-top'), y = b.getBoundingClientRect().top; return Math.max(y, t && !$('#reader').classList.contains('chrome-off') ? t.getBoundingClientRect().bottom : y) + 4; };
+function parAt() {
+  const b = $('#rBody'); if (!R || R.view !== 'text' || !b || b.scrollTop < 4) return null;
+  const y = parTop(b), low = b.getBoundingClientRect().bottom - 40; let hit = null, x = null, lo = 0, q = null;
+  for (const e of posCands()) {   // 메뉴 아래 온전히 보이는 첫 글자 (반쯤 가린 줄은 건너뜀)
+    const t = e.dataset.k ? e.querySelector('.ps-k') : e, r = t && t.getBoundingClientRect(); if (!r || !r.height) continue;
+    if (r.bottom <= y) { hit = e; continue; }
+    if (hit && r.top > low) break;
+    const tx = parTx(t); let i = 0, hi = Math.max(0, tx.t.length - 1);
+    while (i < hi) { const m = (i + hi) >> 1, c = parChar(tx, m); if (c && c.top < y - 4) i = m + 1; else hi = m; }
+    hit = e; x = tx; lo = i; q = parChar(tx, i); if (q && q.top >= y - 4) break;
+  }
+  if (!hit) return null;
+  const row = hit.dataset.k ? hit : null; if (!x) { x = parTx(row ? row.querySelector('.ps-k') : hit); lo = Math.max(0, x.t.length - 1); q = parChar(x, lo); }
+  const d = Math.max(0, (q || hit.getBoundingClientRect()).top - y);
+  if (!row) return { p: +hit.dataset.pg, s: +hit.dataset.s, k: lo, d };
+  for (const key of row.dataset.k.split(/\s+/).filter(Boolean)) {   // 여러 문단에 걸친 문장 줄이면 그 글자가 든 문단
+    const [p, s] = key.split(':').map(Number), h = $(`#rBody .reflow [data-pg="${p}"][data-s="${s}"]`); if (!h) continue;
+    const full = parTx(h).t, me = parRows(p, s, full).find(o => o.e === row);
+    for (const L of [24, 12, 6, 3]) { const sn = x.t.slice(lo, lo + L); if (!sn.trim()) continue; let i = full.indexOf(sn, me ? me.at : 0); if (i < 0) i = full.indexOf(sn); if (i >= 0) return { p, s, k: i, d }; }
+  }
+  const [p, s] = row.dataset.k.split(/\s+/)[0].split(':').map(Number); return { p, s, k: 0, d };
+}
+function parFind(v) {
+  const e = $(`#rBody .reflow [data-pg="${v.p}"][data-s="${v.s}"]`); if (!e) return null;
+  const x = parTx(e); if (e.getClientRects().length) return parChar(x, v.k) || e.getBoundingClientRect();
+  let o = null; for (const r of parRows(v.p, v.s, x.t)) if (!o || r.at <= v.k) o = r;
+  if (!o) return null;
+  let k = v.k - o.at; const tail = !o.e.dataset.k.startsWith(v.p + ':' + v.s + ' ') && o.e.dataset.k !== v.p + ':' + v.s;   // 앞 쪽 문단에서 이어진 문장이면 줄 끝쪽에서 찾음
+  for (const L of [24, 12, 6, 3]) { const sn = x.t.slice(v.k, v.k + L), i = !sn.trim() ? -1 : tail ? o.x.t.lastIndexOf(sn) : o.x.t.indexOf(sn, Math.max(0, k - 3)); if (i >= 0) { k = i; break; } }
+  return parChar(o.x, Math.max(0, Math.min(k, o.x.t.length - 1))) || o.e.getBoundingClientRect();
+}
+function parKeep(v) {
+  if (v) { R.pinEl = null; if (!R.speaking && chapterOf(v.p) === chapterOf(R.i + 1)) R.i = v.p - 1; }   // 읽던 쪽 기록도 장 첫머리로 돌아가지 않게
+  renderReader(); if (!v) return;
+  cancelAnimationFrame(POS.raf); const end = POS.until = Date.now() + 3000;   // 글꼴·그림·문장 줄 높이가 늦게 정해져 밀려도 다시 맞춤 — 직접 넘기면 그만
+  const step = () => {
+    const b = $('#rBody'); if (!b || !R || POS.until !== end) return;
+    if (Date.now() > end) { POS.until = 0; posSave(); return; }
+    const q = parFind(v); if (q) { const d = q.top - parTop(b) - v.d; if (Math.abs(d) > 2) b.scrollTop += d / zf(b); }
+    POS.raf = requestAnimationFrame(step);
+  };
+  step();
 }
 // 화면을 만졌는지 · 넘기다 멈추면 저장
 ['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(t => addEventListener(t, e => { if (!R || !e.target.closest || !e.target.closest('#reader')) return; if (R.ulT && Date.now() - R.ulT.t > 300) R.ulT = null; if (R.tocT) R.tocT = null; POS.user = true; POS.until = 0; cancelAnimationFrame(POS.raf); }, { passive: true, capture: true }));
