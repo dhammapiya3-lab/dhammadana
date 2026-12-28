@@ -56,3 +56,4 @@ python3 tools/parallel/fix_heads.py DL-0073 en --write   # repair 가 소제목�
 python3 tools/parallel/mark_verse.py DL-0073 en --write
 python3 tools/parallel/pdf_pages.py DL-0073 en --write
 python3 tools/parallel/fix_dl0073_p209.py   # 표가 있는 PDF 209쪽 본문 두 줄
+python3 tools/parallel/fix_dl0073_contacts.py   # 부록 2 개인 이름·전화번호·이메일을 뺌 (운영자 결정 2026-12-28)

@@ -249,7 +249,7 @@ export function myBook(id, par, text, extra = null, en = null, printed = null, o
     for (const b of blocks) { if (before.has(b)) nb.push(mk(before.get(b), b)); nb.push(b); if (afterB.has(b)) nb.push(mk(afterB.get(b), b)); }
     blocks.length = 0; blocks.push(...nb);
     const only = all.filter(x => !okCh.has(x.c) && hasText(x.t)), byC = new Map(); only.forEach(x => { if (!byC.has(x.c)) byC.set(x.c, []); byC.get(x.c).push(x); });
-    // 영어 화면(opt.koIn) — 지침 (운영자 요청 2026-12-28): 한국어에만 있는 장도 책 끝으로 빼지 않고 한국어 책의 원래 자리에 'Only in the Korean translation' 표시와 함께.
+    // 영어·미얀마어 화면(opt.koIn) — 지침 (운영자 요청 2026-12-28): 한국어에만 있는 장도 책 끝으로 빼지 않고 한국어 책의 원래 자리에 'Only in the Korean translation' 표시와 함께.
     // 바로 앞 짝 있는 장의 마지막 글 뒤(이어지는 짝 없는 영어 문장은 지나서), 앞에 짝 있는 장이 없으면 첫 짝 앞, 뒤에 없으면(역자 후기·판권 등) 마지막 짝이 있는 장의 끝.
     // 장과 장 사이에 놓이는 긴 글(3,000자 넘게 — 해제·부록·미주)은 그 자리에 따로 한 장으로.
     if (opt.koIn && byC.size && blocks.some(b => (b.ko || []).length)) {
@@ -446,7 +446,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
     const langs = [].concat(b.original_language || []);
     const ef = path.join(root, 'content/parallel', b.id + '.en.json');
     const en = !langs.includes('미얀마어') && langs.includes('영어') && fs.existsSync(ef) ? JSON.parse(fs.readFileSync(ef, 'utf8')) : null;
-    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null, en, orderOf(b.id));
+    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null, en, orderOf(b.id), { koIn: true });
     if (!chapters.length) continue;
     const cover = b.cover && fs.existsSync(path.join(root, 'public', decodeURI(b.cover))) ? encodeURI(decodeURI(b.cover)) : fs.existsSync(path.join(root, 'public/covers', b.id + '.jpg')) ? `/covers/${b.id}.jpg` : '';
     const orig = (b.originals || []).find(o => o.lang === '미얀마어' && o.mode === 'file' && o.url);
@@ -617,7 +617,7 @@ ${nav}
   for (const x of list) {
     const figF = path.join(root, 'content/my-fig', x.b.id + '.json'), FIGS = fs.existsSync(figF) ? JSON.parse(fs.readFileSync(figF, 'utf8')).figs : [];
     const { b, par, chapters, en } = x, id = b.id, n = chapters.length;
-    const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(chT(c))}</span>${c.ko_t ? `<span class="tk" lang="ko">${esc(c.ko_t.trim())}</span>` : ''}</a></li>`).join('')}</ol>`;
+    const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${MYD(i + 1)}</span><span class="tt">${esc(chT(c))}</span>${c.ko_t ? `<span class="tk" lang="ko">${esc(c.ko_t.trim() + (c.only === 'ko' ? (n => n ? ' — ' + n : '')(c.blocks.map(q => q.sec).filter(Boolean).join(' · ')) : ''))}</span>` : ''}</a></li>`).join('')}</ol>`;
     // 미얀마어 화면에서 받는 파일은 미얀마어 이름으로 (운영자 요청 2026-12-20) — downloads.json 의 my 이름, 주소 끝 ?l=my 일 때만 씀
     //   원서: '<원서 제목>.pdf', 한국어 번역본: '<원서 제목>_ကိုရီးယားဘာသာပြန်[_날짜].pdf', 영어 번역본: '<원서 제목>_အင်္ဂလိပ်ဘာသာပြန်.pdf'
     if (formats) formats(b);  // 한국어 번역본 PDF 의 downloads 항목을 먼저 만들어 둠 (이름은 MYDL 에 따로 — build.mjs 가 downloads.json 을 쓸 때 my 로 합침)
