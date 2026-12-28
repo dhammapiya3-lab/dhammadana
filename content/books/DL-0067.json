@@ -5,6 +5,7 @@
   "cover": "/uploads/표지(낱장).jpg",
   "byline": "마하간다용 사야도",
   "translator": "담마삐야, Gemini AI",
+  "translator_my": "",
   "teacher": "mahagandhayon",
   "co_teachers": [],
   "country": [
@@ -38,8 +39,11 @@
   "originals": [
     {
       "lang": "미얀마어",
+      "name": "",
       "mode": "file",
-      "url": "orig/DL-0067/DL-0067_원서_미얀마어.pdf"
+      "url": "orig/DL-0067/DL-0067_원서_미얀마어.pdf",
+      "site": "",
+      "sources": []
     }
   ],
   "braille": [],
@@ -68,7 +72,7 @@
       "published_ebook": "2026년 12월 7일",
       "publisher_ebook": "我無말들",
       "ebook_note": "",
-      "isbn_ebook": "979-11-99407-66-4",
+      "isbn_ebook": "979-11-994076-6-4",
       "changes": "",
       "hide_update": false,
       "pdf": {
@@ -77,6 +81,7 @@
         "site": "",
         "created": ""
       },
+      "pdf_more": [],
       "pdf_print": {
         "mode": "none",
         "url": "",
