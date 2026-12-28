@@ -76,10 +76,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0067/DL-0067_초판.pdf"
+        "url": "pdf/DL-0067/DL-0067_초판.pdf",
+        "site": "",
+        "created": "2026년 12월 29일"
       },
       "pdf_more": [],
       "pdf_print": {
@@ -95,10 +95,10 @@
         "created": ""
       },
       "epub": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "epub/DL-0067/DL-0067_초판.epub"
+        "url": "epub/DL-0067/DL-0067_초판.epub",
+        "site": "",
+        "created": "2026년 12월 29일"
       },
       "hwp": {
         "mode": "none",
