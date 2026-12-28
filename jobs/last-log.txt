@@ -1,89 +1,26 @@
 받아 둔 원본 1035장을 보관함에 넣음
-새 그림책 올림: New-Jataka/012-Nigrodhamiga-en 27 장
-새 그림책 올림: New-Jataka/012-Nigrodhamiga 27 장
-새 그림책 올림: New-Jataka/021-Kurungamiga-en 20 장
-새 그림책 올림: New-Jataka/021-Kurungamiga 20 장
-새 그림책 올림: New-Jataka/022-Kukkura-en 39 장
-새 그림책 올림: New-Jataka/022-Kukkura 39 장
-새 그림책 올림: New-Jataka/023-Bhojajaniya-en 37 장
-새 그림책 올림: New-Jataka/023-Bhojajaniya 37 장
-새 그림책 올림: New-Jataka/024-Ajanna-en 28 장
-새 그림책 올림: New-Jataka/024-Ajanna 28 장
-새 그림책 올림: New-Jataka/025-Tittha-en 33 장
-새 그림책 올림: New-Jataka/025-Tittha 33 장
-새 그림책: 올린 그림 368 장
-R2 에 올림: 53 개 / 한글판 이야기 685 편
-글로 보기: 685 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 새로 그린 그림책
-그릴 이야기 21편, 30편씩
-Bhante-G 11-The-Relics-and-the-Dalai-Lama 11 장
-Bhante-G 16-Malaysia 14 장
-Bhante-G 17-An-Invitation-to-the-West 12 장
-Bhante-G 18-Coming-to-America 12 장
-Bhante-G 19-Manual-Labor-Missionary 12 장
-Bhante-G 20-Mistaken-for-a-Woman 13 장
-Bhante-G 21-Officer-Bhante-G 11 장
-Bhante-G 22-A-Last-Visit-with-My-Mother 10 장
-Bhante-G 23-Are-You-Mister-Gunaratana 12 장
-Bhante-G 24-Breaking-Free 15 장
-Bhante-G 25-Building-a-Monastery-Comes-In 11 장
-Bhante-G 26-No-Price-Tag 10 장
-Bhante-G 27-Chief-Sangha-Nayaka 12 장
-Bhante-G 28-Helping-My-Homeland 11 장
-Bhante-G 29-Battles 10 장
-Bhante-G 30-Saved-By-a-Man-on-a-Bicycle 14 장
-Bhante-G 31-Coincidence-or-Kamma 12 장
-Bhante-G 32-Facing-the-End 10 장
-Foremost-Nuns 01-Maha-Pajapati-Gotami 30 장
-Foremost-Nuns 05-Dhammadinna 22 장
-Foremost-Nuns 13-Singalakamata 13 장
-자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
-R2 에 올림: 607 개 / 한글판 이야기 702 편
-공개 주소 확인: 200 713512바이트
+새 그림책: 올린 그림 0 장
+R2 에 올림: 53 개 / 한글판 이야기 702 편
 글로 보기: 702 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 21/21편
-== 묶음 끝: 21/21편, 32분 지남
-이야기 Bhante-G/11-The-Relics-and-the-Dalai-Lama {'pdf': 11599499, 'zip': 11323652, 'n': 11}
-이야기 Bhante-G/16-Malaysia {'pdf': 15326418, 'zip': 15052594, 'n': 14}
-이야기 Bhante-G/17-An-Invitation-to-the-West {'pdf': 12639601, 'zip': 12363296, 'n': 12}
-이야기 Bhante-G/18-Coming-to-America {'pdf': 13249194, 'zip': 12978172, 'n': 12}
-이야기 Bhante-G/19-Manual-Labor-Missionary {'pdf': 12598432, 'zip': 12322560, 'n': 12}
-이야기 Bhante-G/20-Mistaken-for-a-Woman {'pdf': 12984806, 'zip': 12708542, 'n': 13}
-이야기 Bhante-G/21-Officer-Bhante-G {'pdf': 11925755, 'zip': 11652547, 'n': 11}
-이야기 Bhante-G/22-A-Last-Visit-with-My-Mother {'pdf': 9897146, 'zip': 9618632, 'n': 10}
-이야기 Bhante-G/23-Are-You-Mister-Gunaratana {'pdf': 12848136, 'zip': 12569835, 'n': 12}
-이야기 Bhante-G/24-Breaking-Free {'pdf': 14972024, 'zip': 14692071, 'n': 15}
-이야기 Bhante-G/25-Building-a-Monastery-Comes-In {'pdf': 12801478, 'zip': 12526332, 'n': 11}
-이야기 Bhante-G/26-No-Price-Tag {'pdf': 10121550, 'zip': 9843308, 'n': 10}
-이야기 Bhante-G/27-Chief-Sangha-Nayaka {'pdf': 12838248, 'zip': 12555946, 'n': 12}
-이야기 Bhante-G/28-Helping-My-Homeland {'pdf': 10741215, 'zip': 10467969, 'n': 11}
-이야기 Bhante-G/29-Battles {'pdf': 12014226, 'zip': 11743485, 'n': 10}
-이야기 Bhante-G/30-Saved-By-a-Man-on-a-Bicycle {'pdf': 14732285, 'zip': 14449210, 'n': 14}
-이야기 Bhante-G/31-Coincidence-or-Kamma {'pdf': 13917540, 'zip': 13641469, 'n': 12}
-이야기 Bhante-G/32-Facing-the-End {'pdf': 10097510, 'zip': 9823311, 'n': 10}
-책 Bhante-G {'pdf': 397520209, 'pdfs': 37838107, 'zip': 397121174, 'stories': 32, 'n': 379}
-이야기 Foremost-Nuns/01-Maha-Pajapati-Gotami {'pdf': 43660374, 'zip': 43380326, 'n': 30}
-이야기 Foremost-Nuns/05-Dhammadinna {'pdf': 30018988, 'zip': 29748658, 'n': 22}
-이야기 Foremost-Nuns/13-Singalakamata {'pdf': 18940103, 'zip': 18669519, 'n': 13}
-책 Foremost-Nuns {'pdf': 396865713, 'pdfs': 41124050, 'zip': 396513028, 'stories': 13, 'n': 283}
-이야기 New-Jataka/012-Nigrodhamiga {'pdf': 22968549, 'zip': 22784835, 'n': 27}
-이야기 New-Jataka/021-Kurungamiga {'pdf': 17206233, 'zip': 17025938, 'n': 20}
-이야기 New-Jataka/022-Kukkura {'pdf': 31066190, 'zip': 30880606, 'n': 39}
-이야기 New-Jataka/023-Bhojajaniya {'pdf': 29398071, 'zip': 29208810, 'n': 37}
-이야기 New-Jataka/024-Ajanna {'pdf': 21987981, 'zip': 21803865, 'n': 28}
-이야기 New-Jataka/025-Tittha {'pdf': 25512519, 'zip': 25327753, 'n': 33}
-책 New-Jataka {'pdf': 881277512, 'pdfs': 155259064, 'zip': 880814227, 'stories': 37, 'n': 1093}
-이야기 New-Jataka/012-Nigrodhamiga-en {'pdf': 23122073, 'zip': 22922131, 'n': 27}
-이야기 New-Jataka/021-Kurungamiga-en {'pdf': 17225254, 'zip': 17028979, 'n': 20}
-이야기 New-Jataka/022-Kukkura-en {'pdf': 31037360, 'zip': 30833243, 'n': 39}
-이야기 New-Jataka/023-Bhojajaniya-en {'pdf': 29306147, 'zip': 29102232, 'n': 37}
-이야기 New-Jataka/024-Ajanna-en {'pdf': 21943899, 'zip': 21745061, 'n': 28}
-이야기 New-Jataka/025-Tittha-en {'pdf': 25442834, 'zip': 25242066, 'n': 33}
-책 New-Jataka-en {'pdf': 880805410, 'pdfs': 156369311, 'zip': 880301764, 'stories': 37, 'n': 1093}
-내려받기 파일: 37 묶음 새로 만듦
+사이트: 바뀐 것 없음
+도중 저장: 바뀐 것 없음
+그릴 이야기 0편, 30편씩
+내려받기 파일: 0 묶음 새로 만듦
 글로 보기: 702 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 75분 지남. 그리기 실패 0편
+사이트: 바뀐 것 없음
+도중 저장: 바뀐 것 없음
+== 내려받기 파일 끝: 1분 지남. 그리기 실패 0편
+18-Verses-2
+08-Light-of-Asia
+04-Kalavaliya-the-Treasurer
+34-Woodpecker
+20-The-Brahmin-Soma
+29-30-Escape-from-Samsara
+13-11
+08-Last-Years
+5-The-Complete-Emancipation-of-the-Elders
+22-Vasabha-to-Mahasena
+SL-11-The-Great-Shrine
+08-10-Three-Countries
+050-The-Kings-Stratagem
+21-Passing
