@@ -25,6 +25,23 @@ def go(p,o,g,r,sig=7):
         a0,b0,a1,b1=[int(v*q) for v,q in zip(z,(W,H,W,H))];M[b0:b1,a0:a1]=0
     f=cv2.GaussianBlur(M,(0,0),sig).astype(np.float32)[...,None]/255
     out=(n*f+o*(1-f)).astype(np.uint8);cv2.imwrite(f'out/{p}.jpg',out,[1,95]);return out
+# 4편: 네모 여러 개(MULTI)만 바꿈
+C.update({f'04-{i:02d}':[0,0,0,0] for i in range(1,12)})
+MULTI.update({'04-01':[[.30,.135,.70,.725]],'04-02':[[.43,.03,.575,.302],[.43,.36,.575,.622],[.43,.67,.575,.945]],'04-03':[[.318,.03,.50,.86]],'04-04':[[.23,.10,.80,.775]],'04-05':[[.15,.10,.41,.88]],'04-06':[[.41,.31,.60,.60]],'04-07':[[.03,0,.47,.62]],'04-08':[[.20,.28,.48,.72]],'04-09':[[.53,.07,.71,.765]],'04-10':[[.16,.59,.30,.95]],'04-11':[[.04,.45,.40,.765],[.04,.765,.155,.93]]})
+KEEP.update({'04-07':[[.205,.045,.60,.24]]})
+# 부분 그림(16:9 로 자른 것) 다시 붙이기: detail(바탕, 부분 그림, (x,y,w,h), [바꿀 네모(부분 안 비율)])
+def detail(base,g,xywh,boxes,sig=3):
+    x,y,w,h=xywh;o=base[y:y+h,x:x+w].copy();n=cv2.imread(g);n,_=dewm_nb3.fix(n)
+    S=1600/w;O=cv2.resize(o,(1600,900));N=cv2.resize(n,(1600,900),interpolation=cv2.INTER_AREA)
+    d=cv2.SIFT_create(6000);k1,d1=d.detectAndCompute(cv2.cvtColor(O,6),None);k2,d2=d.detectAndCompute(cv2.cvtColor(N,6),None)
+    m=[a for a,b in cv2.BFMatcher().knnMatch(d2,d1,k=2) if a.distance<.72*b.distance]
+    A,inl=cv2.estimateAffine2D(np.float32([k2[a.queryIdx].pt for a in m]),np.float32([k1[a.trainIdx].pt for a in m]),ransacReprojThreshold=2)
+    print(g,int(inl.sum()),len(m),np.round(A,3).tolist())
+    N=cv2.resize(cv2.warpAffine(N,A,(1600,900),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE),(w,h),interpolation=cv2.INTER_AREA)
+    M=np.zeros((h,w),np.uint8)
+    for a,b,c,e in boxes:M[int(b*h):int(e*h),int(a*w):int(c*w)]=255
+    f=cv2.GaussianBlur(M,(0,0),sig).astype(np.float32)[...,None]/255
+    base[y:y+h,x:x+w]=(N*f+o*(1-f)).astype(np.uint8);return base
 if __name__=='__main__':
     for p in sys.argv[1:]:
         if p=='cover': go(p,cv2.imread('/mnt/user-data/uploads/1c64b54c-image.jpg'),'g/m0701.jpg',C[p],2)
