@@ -56,4 +56,22 @@ for b in json.load(open('content/en-site.json'))['books']:
     miss_x=xm; bad+=xm
     bad+=len(miss)+diff+order
     print(i,'장',len(fs),'영어 문단',len(O),'빠짐',len(miss),miss[:3],'순서 어긋남',order,'더한 원서 쪽 글',len(X),'(문제',f'{miss_x})','묶음',blk,'문장 보기',f'{sent/max(pk,1):.0%} (짝 있는 묶음 가운데)','두 보기 다름',diff)
+# 한국어 번역에만 있는 글(지침 2026-12-28): 한국어 본문 문단이 모두 있는지, 짝 없는 묶음마다 'Only in the Korean translation' 표시(장 제목이나 묶음 첫 줄)가 있는지, 한국어 장이 한국어 책 차례대로 놓였는지
+LB=json.load(open('content/en-ui.json'));K=lambda s:re.sub(r'[^가-힣]','',s)
+for b in json.load(open('content/en-site.json'))['books']:
+    if not b['open']: continue
+    i=b['id'];T=json.load(open(f'dist/texts/{i}.json'));ko='';nolab=0;secs=[]
+    for f in sorted(glob.glob(f'dist/en/read/{i}/*/index.html'),key=lambda p:int(p.split('/')[-2])):
+        h=open(f).read();a=h[h.index('<article'):h.index('</article>')];h1=html.unescape(re.sub(r'<[^>]+>','',re.search(r'<h1.*?</h1>',a,re.S)[0]))
+        ko+=K(txt(a));secs+=[html.unescape(x) for x in re.findall(r'<h2 class="tr-sec" lang="ko">(.*?)</h2>',a)]
+        for m in re.findall(r'<div class="blk tr tr-ko".*?<div class="ko"',a,re.S): nolab+=not(LB['tr_none'] in m or LB['tr_note'] in m or LB['tr_only_ko'] in h1)
+    lost=[]
+    for n,pg in enumerate(T['pages'],1):
+        for q in re.split(r'\n\s*\n',pg['text']):
+            if q.startswith(('![','|')) or '[^' in q or re.match(r'\s*#* *역주\s*$',q): continue
+            k=K(q)
+            if len(k)>12 and k not in ko: lost.append((n,q[:40]))
+    tt=[x['title'].strip() for x in T.get('toc',[]) if not x['title'].startswith(' ')];ps=[tt.index(s) for s in secs if s in tt];back=sum(1 for u,v in zip(ps,ps[1:]) if v<u)
+    bad+=nolab+len(lost)
+    print(i,'한국어에만 있는 장',len(secs),'표시 없음',nolab,'한국어 문단 빠짐',len(lost),lost[:3],'한국어 차례와 다른 곳(영어 원서가 순서를 달리한 곳)',back)
 print('확인할 곳',bad)

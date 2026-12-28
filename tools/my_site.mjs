@@ -249,6 +249,36 @@ export function myBook(id, par, text, extra = null, en = null, printed = null, o
     for (const b of blocks) { if (before.has(b)) nb.push(mk(before.get(b), b)); nb.push(b); if (afterB.has(b)) nb.push(mk(afterB.get(b), b)); }
     blocks.length = 0; blocks.push(...nb);
     const only = all.filter(x => !okCh.has(x.c) && hasText(x.t)), byC = new Map(); only.forEach(x => { if (!byC.has(x.c)) byC.set(x.c, []); byC.get(x.c).push(x); });
+    // 영어 화면(opt.koIn) — 지침 (운영자 요청 2026-12-28): 한국어에만 있는 장도 책 끝으로 빼지 않고 한국어 책의 원래 자리에 'Only in the Korean translation' 표시와 함께.
+    // 바로 앞 짝 있는 장의 마지막 글 뒤(이어지는 짝 없는 영어 문장은 지나서), 앞에 짝 있는 장이 없으면 첫 짝 앞, 뒤에 없으면(역자 후기·판권 등) 마지막 짝이 있는 장의 끝.
+    // 장과 장 사이에 놓이는 긴 글(3,000자 넘게 — 해제·부록·미주)은 그 자리에 따로 한 장으로.
+    if (opt.koIn && byC.size && blocks.some(b => (b.ko || []).length)) {
+      const at = {}; blocks.forEach(b => (b.ko || []).forEach(k => { if (!(k in at)) at[k] = b; }));
+      const own = all.filter(x => at[x.k] && !isKfn(x.t)), wk = blocks.filter(b => (b.ko || []).length), runs = new Map();
+      const endOf = b => { let i = blocks.indexOf(b); while (blocks[i + 1] && blocks[i + 1].ch === b.ch) i++; return i + 1; };
+      const spot = c => {   // blocks 의 몇째 앞에 놓을지
+        const pv = own.filter(x => x.c < c).pop();
+        if (!pv) return blocks.indexOf(wk[0]);
+        if (!own.some(x => x.c > c)) return endOf(wk[wk.length - 1]);
+        const nc = own.find(x => x.c > c).c;
+        let i = blocks.indexOf(at[pv.k]) + 1;
+        while (blocks[i] && blocks[i].ch === blocks[i - 1].ch && (blocks[i].tr || (O[blocks[i].my[0]].k !== 'h' && !(blocks[i].ko || []).some(k => chOf(+k.split(':')[0]) === nc)))) i++;   // 순서를 바꿔 옮긴 짝(판권 면 등)도 지나감
+        return i;
+      };
+      for (const [c, xs] of byC) { const i = spot(c); if (!runs.has(i)) runs.set(i, []); runs.get(i).push({ xs, sec: ((top[c] || {}).title || '').trim() }); }
+      if (tail.length) { const i = endOf(wk[wk.length - 1]); if (!runs.has(i)) runs.set(i, []); runs.get(i).push({ xs: tail.slice() }); }
+      const nb2 = [];
+      for (let i = 0; i <= blocks.length; i++) {
+        const r = runs.get(i);
+        if (r) {
+          const edge = !blocks[i - 1] || !blocks[i] || blocks[i - 1].ch !== blocks[i].ch, long = r.reduce((n, q) => n + q.xs.reduce((m, x) => m + koClean(x.t).length, 0), 0) > 3000;
+          const host = i === blocks.indexOf(wk[0]) ? wk[0] : blocks[i - 1];
+          r.forEach(q => nb2.push({ ...mk(q.xs, edge && long ? { ch: 'tko' } : host), sec: q.sec }));
+        }
+        if (blocks[i]) nb2.push(blocks[i]);
+      }
+      blocks.length = 0; blocks.push(...nb2); byC.clear(); tail.length = 0;
+    }
     for (const [c, xs] of byC) blocks.push({ ch: 'tko', my: [], ko: xs.map(x => x.k), gs: [], tr: 'ko', sec: ((top[c] || {}).title || '').trim() });
     if (tail.length) blocks.push({ ch: 'tko', my: [], ko: tail.map(x => x.k), gs: [], tr: 'ko' });
   }

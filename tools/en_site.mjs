@@ -129,7 +129,7 @@ export function enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS = {}, AUDIO = {}
       xt = { front_or: st.map((x, i) => [i ? x : 0, i + 1 < st.length ? st[i + 1] - 1 : par.orig.length - 1]), front: e.chapters.map(([, k, m]) => ({ ko_t: k || '', my_t: m || '' })) };
     }
     if (!xt && secs.length) xt = { front_or: secs.map(x => [x.a, x.b]), front: secs };
-    const chapters = e.open ? myBook(e.id, par, TEXTS[e.id], xt, null, { order: par.orig.map((x, i) => i) }, { clean }) : [];
+    const chapters = e.open ? myBook(e.id, par, TEXTS[e.id], xt, null, { order: par.orig.map((x, i) => i) }, { clean, koIn: true }) : [];
     const cover = b.cover && has('public' + decodeURI(b.cover)) ? encodeURI(decodeURI(b.cover)) : has(`public/covers/${b.id}.jpg`) ? `/covers/${b.id}.jpg` : '';
     list.push({ e, b, par, pe, chapters, cover, title: pe.title || par.title, by: String(pe.by || par.by || '').replace(/\s*\([^()]*[가-힣][^()]*\)/g, '') });
   }
@@ -192,12 +192,13 @@ ${TBK.length ? `<section class="wrap sec" id="learn"><h2>${T('ko_textbook')}</h2
       let t = noMark(c.my_t || '').replace(/\s+/g, ' ').trim();
       if (!t && c.only !== 'ko') { const p = c.blocks.flatMap(q => q.my).find(o => o.t); t = p ? noMark(p.t).split(/\s+/).slice(0, 8).join(' ') + '…' : ''; }
       c.en_t = c.only === 'ko' ? EN.tr_only_ko : t || (c.ko_t || '').trim();
+      if (c.only === 'ko') c.ko_s = c.blocks.map(q => q.sec).filter(Boolean).join(' · ');   // 그 자리에 든 한국어 글 이름 — 차례에 작게
     });
     const enF = (b.originals || []).some(o => o.lang === '영어' && o.mode === 'file' && o.url);
     const urls = [...new Set([...(b.parallel_editions || []).filter(q => q.lang === 'en').map(q => q.url), ...(b.originals || []).filter(o => o.lang === '영어').flatMap(o => [].concat(o.sources || [], o.source || []))].filter(Boolean))];
     const L = LIC[String(b.license || '').trim()];
     const pdf = (formats ? formats(b) : []).find(f => f.k === 'PDF');
-    const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${i + 1}</span><span class="tt">${esc(c.en_t)}</span>${c.ko_t && c.only !== 'ko' ? `<span class="tk" lang="ko">${esc(c.ko_t.trim())}</span>` : ''}</a></li>`).join('')}</ol>`;
+    const toc = `<ol class="toc">${chapters.map((c, i) => `<li><a href="/my/read/${id}/${i + 1}/"><span class="tn">${i + 1}</span><span class="tt">${esc(c.en_t)}</span>${(c.only === 'ko' ? c.ko_s : c.ko_t) ? `<span class="tk" lang="ko">${esc((c.only === 'ko' ? c.ko_s : c.ko_t).trim())}</span>` : ''}</a></li>`).join('')}</ol>`;
     // 판본 글(edition)에는 우리말 설명이 섞여 있어 한글이 든 조각은 뺌
     const ed = String(pe.edition || '').split(' · ').filter(s => !/[가-힣]/.test(s)).join(' · ');
     pages[`my/book/${id}/index.html`] = layout({ title: x.title, desc: `${x.title} — ${x.by}`, lrb: `book-${id}`, body: `<div class="wrap book">
