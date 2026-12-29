@@ -615,7 +615,7 @@ html.mode-night .tb-ch.tb-tf,html.mode-bnight .tb-ch.tb-tf{border-color:#3a332a}
 .km-sko{font-weight:700;font-size:1.08em;word-break:keep-all}
 .km-srom{color:#7A4A2A;font-size:.92em;font-family:"Noto Sans",system-ui,sans-serif;overflow-wrap:anywhere}
 .km-srom .k{color:var(--ink-soft);font-size:.8em;margin-right:4px}
-.km-srom b.cd,.km-wr b.cd{color:#C0392B;font-weight:400}
+.km-srom b.cd,.km-wr b.cd{font-weight:400;text-decoration:underline;text-underline-offset:.15em}
 .km-sub{margin:10px 0 4px;font-size:.9em;color:var(--robe)}
 .km-nis{display:flex;flex-wrap:wrap;gap:6px}
 .km-nis .ch{display:inline-flex;flex-direction:column;border:1px solid var(--line);border-radius:6px;padding:3px 8px;background:var(--paper-2)}
@@ -633,8 +633,7 @@ html.mode-night .tb-ch.tb-tf,html.mode-bnight .tb-ch.tb-tf{border-color:#3a332a}
 .km-st{border:1px solid #E8C66A;background:var(--card);border-radius:8px;padding:8px 12px;margin:8px 0}
 html.mode-night .km-srom,html.mode-night .km-wr{color:#E0B08A}
 html.mode-contrast .km-srom,html.mode-contrast .km-wr,html.mode-contrast .km-star{color:var(--ink)}
-html.mode-night .km-srom b.cd,html.mode-night .km-wr b.cd{color:#FF8A7A}
-@media (prefers-color-scheme: dark){html:not(.mode-day):not(.mode-mono) .km-srom,html:not(.mode-day):not(.mode-mono) .km-wr{color:#E0B08A}html:not(.mode-day):not(.mode-mono) b.cd{color:#FF8A7A}}
+@media (prefers-color-scheme: dark){html:not(.mode-day):not(.mode-mono) .km-srom,html:not(.mode-day):not(.mode-mono) .km-wr{color:#E0B08A}}
 
 /* 「경전으로 배우는 한국어」 🔊 — 음성을 읽을 수 있는 기기에서만 보임 (my.js can-say, 2026-12-20) */
 .km-say{display:none;border:1px solid var(--line);background:var(--card);border-radius:999px;font-size:13px;line-height:1;min-height:28px;min-width:32px;padding:0 6px;margin-left:4px;cursor:pointer;vertical-align:middle;color:inherit}

@@ -173,7 +173,7 @@
     }
     return out.filter(Boolean);
   };
-  // 로마자 발음: 음절 끝 받침을 빨간 글자로 (PDF 와 같게)
+  // 로마자 발음: 음절 끝 받침에 밑줄 (PDF 와 같게 — 운영자 결정 2026-12-30, 예전에는 빨간 글자)
   const romH = r => esc(r).split(' ').map(w => w.split('-').map(y => { const m = y.match(/^(.*?[aeiouy])(ng|[kntlmp])$/); return m ? `${m[1]}<b class="cd">${m[2]}</b>` : y; }).join('-')).join(' ');
   const SUB = (ko, my) => `<h4 class="km-sub"><span lang="ko">${ko}</span> · ${my}</h4>`;
 
