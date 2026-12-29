@@ -514,9 +514,9 @@ ${cls.includes('km') ? `<script src="/assets/kmbook.js?v=${AV('kmbook.js')}" def
     ['korean-myanmar-full', 'ed_full', 0, '', [1, 13]],
     ['korean-myanmar-chant', 'ed_chant', 1, '├─', [1, 8]],
     ['korean-myanmar-read', 'ed_read', 1, '└─', [9, 13]],
-    ['korean-myanmar-read-no-mn10', 'ed_read_no_mn10', 2, '└─', [9, 10, 11, 13]],
+    ['korean-myanmar-read-no-mn10', 'ed_read_no_mn10', 2, '└─', [9, 12]],   // 대념처경이 맨 끝 13과 (2026-12-29 차례 바꿈)
   ];
-  // 과 번호 보기: [처음, 끝] 두 개면 '1~8', 그 밖엔 '9·10·11·13' — 미얀마 숫자 + 한국어
+  // 과 번호 보기: [처음, 끝] 두 개면 '1~8', 그 밖엔 '9·10·12' — 미얀마 숫자 + 한국어
   const kmRange = nos => { const my = nos.length === 2 ? `${MYD(nos[0])}–${MYD(nos[1])}` : nos.map(MYD).join('·'), ko = nos.length === 2 ? `${nos[0]}~${nos[1]}과` : nos.join('·') + '과';
     return `(${T('km_lessons_word')} ${my} · <span lang="ko" class="nw">${ko}</span>)`; };
   // 받기 단추 — 단추에는 PDF·Word·TXT 만(미얀마어 '내려받기'가 붙으면 한 줄에 못 들어감), 낭독기용 이름은 aria-label 로 (운영자 요청 2026-12-20 가안)

@@ -80,7 +80,16 @@
   let hlGo = null, EN = {};   // hlGo(찾은 말, 줄 첫머리, 문단 묶음) — 찾은 말 표시(맨 아래), EN 영어 불교 용어 → 빠알리어
   // 「법문집으로 배우는 한국어」 문장 수집(☆)·단어장(＋) — 이 기기 localStorage dd-my-col-s · dd-my-col-w, 내 서재(/my/mynotes/)에서 모아 봄 (운영자 요청 2026-12-17)
   const COLK = { s: 'dd-my-col-s', w: 'dd-my-col-w', m: 'dd-my-col-m' }; // m: 한국어 강의 공부 메모
-  const colGet = t => { try { return JSON.parse(get(COLK[t]) || '[]'); } catch (e) { return []; } };
+  // 「경전으로 배우는 한국어」 12과·13과 차례를 맞바꿈 (운영자 결정 2026-12-29 — 12과 불타오름 경, 13과 대념처경): 그 전에 모은 문장·낱말과 '배우던 곳'은
+  // 예전 과 번호로 적혀 있으므로, 적힌 경 이름을 보고 읽을 때 바른 과로 고침(이름과 번호가 이미 맞으면 그대로)
+  const kmNo = (x, u, nm, no) => {
+    const m = x && String(x[u] || '').match(/^\/my\/learn\/(12|13)\//); if (!m) return x;
+    const s = String(x[nm] || ''), want = s.includes('မဟာသတိပဋ္ဌာန') ? '13' : s.includes('အာဒိတ္တ') ? '12' : m[1];
+    if (want === m[1]) return x;
+    const my = { 12: '၁၂', 13: '၁၃' };
+    return { ...x, [u]: x[u].replace('/learn/' + m[1] + '/', '/learn/' + want + '/'), [no]: String(x[no] || '').replace(no === 'p' ? /^၁[၂၃]/ : /၁[၂၃](?=။ )/, my[want]) };
+  };
+  const colGet = t => { try { return JSON.parse(get(COLK[t]) || '[]').map(x => kmNo(x, 'url', 'src', 'src')); } catch (e) { return []; } };
   const redraws = [];   // 다른 기기에서 기록이 들어오면 다시 그릴 것들
   const colSet = (t, a) => { set(COLK[t], JSON.stringify(a)); syncMark('my-col-' + t); };
   const colKey = x => x.my + '\u0001' + x.ko;
@@ -93,7 +102,7 @@
   // 이어서 배우기 — 교재마다 마지막으로 보던 곳 dd-my-pos-<교재>(서버 my-pos-<교재>), 교재마다 나중에 배운 쪽이 이김. 지우면 null
   const PK = 'dd-my-pos-';
   const posKeys = () => { const a = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(PK)) a.push(k.slice(3)); } } catch (e) {} return a; };
-  const posGet = k => { try { return JSON.parse(get(PK + k) || 'null'); } catch (e) { return null; } };
+  const posGet = k => { try { return kmNo(JSON.parse(get(PK + k) || 'null'), 'u', 's', 'p'); } catch (e) { return null; } };
   const posAll = pre => posKeys().map(k => posGet(k.slice(7))).filter(x => x && x.k && x.u && x.k.startsWith(pre || '')).sort((a, b) => (b.ts || 0) - (a.ts || 0));
   const posSet = (k, v) => { set(PK + k, JSON.stringify(v)); syncMark('my-pos-' + k, v ? 15000 : 2000); };
   let lrFlush = () => {};
