@@ -1,0 +1,1 @@
+cd /home/claude/pn; rm -f autocut.json; bash run.sh > /tmp/w/run.log 2>&1; python3 autocut.py > /tmp/w/ac.log 2>&1; bash run.sh > /tmp/w/run.log 2>&1; python3 drawb.py > /tmp/w/draw.log 2>&1; rm -f /tmp/w/x3.json; python3 left3.py > /tmp/w/l3.log 2>&1; echo done >> /tmp/w/l3.log

@@ -157,11 +157,11 @@ def one(a):
     W=[[] for _ in bx]
     for w in WD[f'{sid[:2]}-{n}']:
         cx,cy=(w[0]+w[2])/2,(w[1]+w[3])/2; o=[(max(b['rect'][0]-cx,cx-b['rect'][2],0)+max(b['rect'][1]-cy,cy-b['rect'][3],0),i) for i,b in enumerate(bx)]; o=min(o,default=(99,0))
-        if o[0]<18 and w[3]-w[1]<44: W[o[1]].append(w)
+        if o[0]<18 and w[3]-w[1]<62: W[o[1]].append(w)
     voc=vocab(sid,n); inv_=lambda q:inv(q[4],voc)
     for i,w in enumerate(W):
         if not w: continue
-        r=bx[i]['rect']; hs=sorted(q[3]-q[1] for q in w); hm=hs[len(hs)//2]
+        r=bx[i]['rect']; hs=sorted(h for q in w for h in [q[3]-q[1]]*max(1,int((q[2]-q[0])/12))); hm=hs[len(hs)//2]
         W[i]=[q for q in w if q[3]-q[1]<2.1*hm and q[1]>r[1]-3 and q[3]<r[3]+4 and q[0]>r[0]-5 and q[2]<r[2]+6 or inv_(q) and .5*hm<q[3]-q[1]<1.75*hm and q[1]>r[1]-22 and q[3]<r[3]+22 and q[2]>r[0]-30 and q[0]<r[2]+30]
     # 제목+본문이 이어진 상자: 글자 높이로 영어 줄을 제목/본문으로 다시 나눔
     AW=WD[f'{sid[:2]}-{n}']
@@ -169,7 +169,7 @@ def one(a):
         j=i+1; A,C=bx[i]['rect'],bx[j]['rect']
         if bx[i].get('em',18)<bx[j].get('em',18)+3 or C[1]-A[3]>14 or C[1]<A[1] or min(A[2],C[2])-max(A[0],C[0])<.5*min(A[2]-A[0],C[2]-C[0]) or mm[i].get('p') or mm[j].get('p') or mm[i].get('nosp'): continue
         x0,y0,x1,y1=min(A[0],C[0])-14,A[1]-14,max(A[2],C[2])+14,C[3]+16
-        w=[q for q in AW if q[0]>x0 and q[2]<x1 and q[1]>y0 and q[3]<y1 and 4<q[3]-q[1]<44 and len(re.sub('[^A-Za-z]','',q[4]))>1]
+        w=[q for q in AW if q[0]>x0 and q[2]<x1 and q[1]>y0 and q[3]<y1 and 4<q[3]-q[1]<62 and len(re.sub('[^A-Za-z]','',q[4]))>1]
         L=[]
         for q in sorted(w,key=lambda q:q[1]+q[3]):
             c=(q[1]+q[3])/2
@@ -180,7 +180,7 @@ def one(a):
         cw=[np.median([(q[2]-q[0])/len(q[4]) for q in l[2]]) for l in L]; md=np.median(cw[1:] if len(cw)<4 else cw[2:]); k=mm[i].get('nl') or (2 if len(L)>3 and cw[1]>1.17*md and cw[0]>1.17*md else 1)
         W[i]=[q for l in L[:k] for q in l[2]]; W[j]=[q for l in L[k:] for q in l[2]]
     W=[linesv(w,voc) or w for w in W]
-    LN=[lines(w) for w in W]; LT=[light(im,w) if w else b.get('dark',False) for w,b in zip(W,bx)]
+    LN=[lines(w) for w in W]; LT=[b.get('dark')is True or (light(im,w) if w else False) for w,b in zip(W,bx)]
     for i in range(len(bx)):
         if LN[i] and not mm[i].get('R') and mm[i].get('grow'):
             o=grow(im,LN[i],bx[i]['rect'],W[i]); oth=[l for j in range(len(bx)) if j!=i for l in LN[j]]
@@ -263,6 +263,7 @@ def one(a):
         if m.get('dark',LT[i]): nb['dark']=True
         if m.get('light',LT[i]): nb['wipe']=R   # 어두운 판의 밝은 영어
         else: nb['wipe']=R
+        if AC.get(f'{sid[:2]}-{n}:{i}') and not m.get('b'): nb.update(AC[f'{sid[:2]}-{n}:{i}'])
         nb.update(m.get('b',{}))
         for z in [z for z,t in nb.items() if t is None]: nb.pop(z)
         for e in m.get('pre',[]): out.append((e,r0,99))
@@ -336,6 +337,7 @@ def join(k,t):
     if k in TITLE: return L[0]+'\n'+' '.join(L[1:])
     return t
 MAN={}
+AC=json.load(open('/home/claude/pn/autocut.json')) if os.path.exists('/home/claude/pn/autocut.json') else {}
 EXTRA=json.load(open('/home/claude/pn/extra.json')) if os.path.exists('/home/claude/pn/extra.json') else {}
 KEEPS=json.load(open('/home/claude/pn/keep.json')) if os.path.exists('/home/claude/pn/keep.json') else {}
 MEAS=json.load(open('/tmp/w/meas.json')) if os.path.exists('/tmp/w/meas.json') else {}
