@@ -672,11 +672,11 @@
 "zip": 9823311
 },
 "Dhammapada": {
-"n": 1287,
-"pdf": 734332951,
-"pdfs": 97152814,
-"stories": 93,
-"zip": 733664954
+"n": 1329,
+"pdf": 757388072,
+"pdfs": 100577930,
+"stories": 96,
+"zip": 756706819
 },
 "Dhammapada/01-01": {
 "n": 15,
@@ -1143,6 +1143,21 @@
 "pdf": 8270494,
 "zip": 7995540
 },
+"Dhammapada/08-14": {
+"n": 13,
+"pdf": 8848307,
+"zip": 8568639
+},
+"Dhammapada/09-01": {
+"n": 15,
+"pdf": 8487277,
+"zip": 8203377
+},
+"Dhammapada/09-02": {
+"n": 14,
+"pdf": 6546445,
+"zip": 6267845
+},
 "Dipa-Ma": {
 "n": 152,
 "pdf": 204556269,
@@ -1217,10 +1232,10 @@
 },
 "Dipavamsa": {
 "n": 283,
-"pdf": 295458934,
-"pdfs": 33518904,
+"pdf": 295459328,
+"pdfs": 33518878,
 "stories": 22,
-"zip": 295114609
+"zip": 295115003
 },
 "Dipavamsa/01-Buddhas-Subjection-of-the-Yakkhas": {
 "n": 15,
@@ -1239,8 +1254,8 @@
 },
 "Dipavamsa/04-The-First-and-Second-Councils": {
 "n": 12,
-"pdf": 12472955,
-"zip": 12213598
+"pdf": 12473349,
+"zip": 12213992
 },
 "Dipavamsa/05-The-Schools-of-the-Teachers": {
 "n": 12,
@@ -1443,10 +1458,10 @@
 },
 "Foremost-Monks": {
 "n": 802,
-"pdf": 1147419312,
-"pdfs": 119196147,
+"pdf": 1147419396,
+"pdfs": 119196126,
 "stories": 38,
-"zip": 1146876454
+"zip": 1146876538
 },
 "Foremost-Monks/01-Kondanna": {
 "n": 38,
@@ -1455,8 +1470,8 @@
 },
 "Foremost-Monks/02-03-Sariputta-Moggallana": {
 "n": 57,
-"pdf": 85965487,
-"zip": 85668865
+"pdf": 85965571,
+"zip": 85668949
 },
 "Foremost-Monks/04-Maha-Kassapa": {
 "n": 41,
@@ -1906,20 +1921,20 @@
 },
 "Jatakamala": {
 "n": 500,
-"pdf": 486611471,
-"pdfs": 46602223,
+"pdf": 486612914,
+"pdfs": 46602586,
 "stories": 34,
-"zip": 486170429
+"zip": 486171873
 },
 "Jatakamala/01-Tigress": {
 "n": 15,
-"pdf": 14511346,
-"zip": 14233914
+"pdf": 14511920,
+"zip": 14234488
 },
 "Jatakamala/02-Sibi": {
 "n": 15,
-"pdf": 14952143,
-"zip": 14676433
+"pdf": 14952865,
+"zip": 14677155
 },
 "Jatakamala/03-Gruel": {
 "n": 15,
@@ -1948,8 +1963,8 @@
 },
 "Jatakamala/08-Maitribala": {
 "n": 15,
-"pdf": 13739370,
-"zip": 13457930
+"pdf": 13739518,
+"zip": 13458078
 },
 "Jatakamala/09-Visvantara": {
 "n": 15,
