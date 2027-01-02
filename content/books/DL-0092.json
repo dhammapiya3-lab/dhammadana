@@ -162,7 +162,7 @@
         "site": "",
         "created": ""
       },
-      "reader": false,
+      "reader": true,
       "sources": [],
       "collection": "자체 수집(저자 허락)",
       "collected": "",
