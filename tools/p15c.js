@@ -1,0 +1,12 @@
+const fs=require('fs');global.window=global;global.document={};window.fetch=()=>{};(0,eval)(fs.readFileSync('gemini_page.js','utf8'));const P={};
+P.h1506={f:['robe.jpg','h1506.jpg'],h:H_ROBE.replace('and for its colour',''),t:"the robes of the FOUR small ORANGE-RED monks behind: each is one single large unsewn cloth wrapped close round the neck and covering BOTH shoulders and arms, no sleeves, no bare shoulder; their colour STAYS bright saffron orange-red (about #D9501E). The tall monk in dark maroon stays exactly as he is."};
+P.h1508={f:['robe.jpg','h1508.jpg'],h:H_ROBE,t:"the robe of the meditating monk. Now it looks like a shirt with long sleeves and a collar. Make it one single large UNSEWN cloth, wrapped round the neck and over BOTH shoulders and arms, falling in long loose folds from the shoulders over the forearms to the lap; the folded hands come out from under its front edge. NO sleeves, NO cuffs, NO collar. Same deep dark maroon. Face, closed eyes, hands, feet, seat and background stay."};
+fs.writeFileSync('up/p15c.json',JSON.stringify({P}));
+const G=['face_young.jpg','gl37.jpg'];
+const pal=(s)=>`the hands of the monk seated at the front ${s}: now one hand is raised alone with the palm out and the other lies open in his lap. Instead he joins BOTH palms together in front of his chest in respect, exactly like the monk next to him; nothing lies in his lap but the folds of the robe. His face, the red ribbon, his dark maroon robe and all others stay.`;
+P.h1611L={f:['h1611L.jpg'],h:H_DETAIL,t:pal('LEFT')};
+P.h1611R={f:['h1611R.jpg'],h:H_DETAIL,t:pal('RIGHT')};
+P.h1606={f:[...G,'h1606.jpg'],h:YF2('FORTY-NINE'),t:"NO lines beside the mouth. The young monk in orange and the background stay."};
+P.h1514={f:[...G,'h1514.jpg'],h:YF2('FIFTY'),t:"Turned to the right as now, a faint kind smile."};
+P.h1511={f:[...G,'h1511.jpg'],h:YF2('FIFTY'),t:"He bows, seen half from the side, looking down, as now. Casket, light and pillars stay."};
+fs.writeFileSync('up/p15c.json',JSON.stringify({P}));
