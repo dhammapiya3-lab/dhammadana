@@ -661,6 +661,38 @@
       "lay": true
     },
     {
+      "id": "ledi-sayadaw",
+      "name": "레디 사야도",
+      "roman": "Ledi Sayadaw",
+      "aliases": [],
+      "country": [
+        "미얀마"
+      ],
+      "tradition": "ledi-sayadaw",
+      "bio": "",
+      "photo": "",
+      "rank": 186
+    },
+    {
+      "id": "vipassana-paragu",
+      "name": "위빳사나빠라구 사야지",
+      "roman": "Vipassanā Pāragū Sayagyi",
+      "aliases": [
+        "위빳사나 빠라구 사야지",
+        "위빳사나빠라구",
+        "위빳사나 빠라구",
+        "위빠사나 빠라구"
+      ],
+      "country": [
+        "미얀마"
+      ],
+      "tradition": "ledi-sayadaw",
+      "lay": true,
+      "bio": "",
+      "photo": "",
+      "rank": 187
+    },
+    {
       "id": "sila",
       "name": "우 실라 사야도",
       "roman": "Sayadaw U Sīla",
