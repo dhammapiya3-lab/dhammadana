@@ -9,8 +9,10 @@
   up                  ask.json {장:"바꿀 것(영어)"} -> up/장.jpg, up/prompts.json, 한 번에 넣을 묶음 목록
   ug ZIP              제미나이 결과 zip -> gem/
   paste OUT 장…       바뀐 곳만 원본에 옮겨 붙임 -> new/ , 앞뒤 비교 OUT0.jpg… (일치점이 적으면 '다시 그릴 것')
-  fin                 new/ -> er/ 순으로 골라 한국어·영어 완성본 out_new/NNN, NNN-en
-box.json(있으면): {"장":{"in":[[x0,y0,x1,y1]],"out":[[…]],"th":20,"min":350}}  whole.txt: 구도를 바꿔 통째로 쓰는 장"""
+  cut                 작은 사람·물건만 고치기: crops.json {"c01":["007_17",x,y,너비,"바꿀 것(영어)"]} (1920 기준, 16:9) -> up/c01.jpg, up/prompts.json
+  cpaste OUT c01…     gem/c01.jpg 를 제자리에 붙임 -> new/ (처음 상태는 new0/ 에 남아 여러 번 돌려도 됨), 앞뒤 OUT0.jpg…
+  fin                 z2/(faces.py 가 이마 표시를 지운 것) -> new/ -> er/ 순으로 골라 한국어·영어 완성본 out_new/NNN, NNN-en
+box.json(있으면): {"장":{"in":[[x0,y0,x1,y1]],"out":[[…]],"add":[[꼭 새 그림으로 바꿀 자리]],"th":20,"min":350}}  whole.txt: 구도를 바꿔 통째로 쓰는 장"""
 import sys,os,re,json,glob,zipfile,subprocess,cv2,numpy as np
 T='/home/claude/jataka_new/';S=os.environ.get('SITEPIC','/home/claude/dhammadana/new/New-Jataka/');sys.path.insert(0,T)
 KEEP="Edit the attached picture. Keep EVERYTHING else exactly as it is — same composition, same framing, same positions and poses, same faces, same ink-and-watercolour style, same colours and light. Change ONLY this: "
@@ -130,7 +132,7 @@ def up():
 def ug(z):
   os.makedirs('gem',exist_ok=True);q=zipfile.ZipFile(z);L=[]
   for i in q.infolist():
-    assert re.fullmatch(r'\d{3}_\d\d\.jpg',i.filename);open('gem/'+i.filename,'wb').write(q.read(i));L.append(i.filename[:6])
+    assert re.fullmatch(r'(\d{3}_\d\d|c\d\d)\.jpg',i.filename);open('gem/'+i.filename,'wb').write(q.read(i));L.append(i.filename[:-4])
   print(*L)
 def fit(G,I):
   H,W=I.shape[:2];a,b=[cv2.resize(cv2.cvtColor(x,6),(1920,1080),interpolation=3) for x in(G,I)];o=cv2.SIFT_create(9000);k1,d1=o.detectAndCompute(a,None);k2,d2=o.detectAndCompute(b,None)
@@ -138,9 +140,9 @@ def fit(G,I):
   if len(g)<8:return None,0
   M,s=cv2.findHomography(np.float32([k1[x.queryIdx].pt for x in g]),np.float32([k2[x.trainIdx].pt for x in g]),cv2.RANSAC,3.)
   return (None,0) if M is None else (np.diag([W/1920,H/1080,1])@M@np.diag([1920/G.shape[1],1080/G.shape[0],1]),int(s.sum()))
-def paste1(k):
+def paste1(k,SRC=None):
   import dewm_nb3
-  I=rd(src(k));H,W=I.shape[:2];G=rd(f'gem/{k}.jpg')
+  I=rd(SRC or src(k));H,W=I.shape[:2];G=rd(f'gem/{k}.jpg')
   if G.shape[1]==2688:G,_=dewm_nb3.fix(G)            # 제미나이가 새로 찍은 별
   if os.path.exists('whole.txt') and k in open('whole.txt').read().split():return cv2.resize(G,(W,H),interpolation=2),np.ones((1080,1920),np.uint8),-1
   M,n=fit(G,I)
@@ -157,6 +159,7 @@ def paste1(k):
   m=cv2.dilate(m,cv2.getStructuringElement(2,(17,17)))*z;cs,h=cv2.findContours(m,cv2.RETR_CCOMP,2)
   for q,x in enumerate(cs):
     if h[0][q][3]>=0 and cv2.contourArea(x)<2500:cv2.drawContours(m,[x],-1,1,-1)
+  for x0,y0,x1,y1 in b.get('add',[]):m[y0:y1,x0:x1]=1
   A=cv2.GaussianBlur(cv2.resize(m,(W,H),interpolation=1).astype(np.float32),(0,0),4)[...,None];return np.clip(I*(1-A)+(w+off)*A,0,255).round().astype(np.uint8),m,n
 def paste(out,K):
   os.makedirs('new',exist_ok=True);t=[];bad=[]
@@ -170,16 +173,43 @@ def paste(out,K):
     cs,_=cv2.findContours(cv2.resize(m,(960,540),interpolation=0),0,2);cv2.drawContours(a,cs,-1,(0,255,0),1);cv2.putText(a,k,(8,30),0,1,(0,0,255),2);t.append(np.hstack([a,b]))
   for i in range(0,len(t),3):cv2.imwrite(f'{out}{i//3}.jpg',np.vstack(t[i:i+3]),[1,85])
   if bad:print('다시 그릴 것:',*bad)
+def best(k):
+  for d in('new','er','base','raw'):
+    for e in('png','jpg'):
+      if os.path.exists(f'{d}/{k}.{e}'):return f'{d}/{k}.{e}'
+  sys.exit(k+' 원본 없음')
+def cbox(I,x,y,w):f=I.shape[1]/1920;return round(y*f),round((y+w*9/16)*f),round(x*f),round((x+w)*f)
+def cut():
+  os.makedirs('up',exist_ok=True);os.makedirs('new0',exist_ok=True);P={};C=json.load(open('crops.json'))
+  for c,(k,x,y,w,t) in C.items():
+    assert x+w<=1835 and y+w*9/16<=1000,(c,'그림 밖으로 나감')
+    f=f'new0/{k}.png'
+    if not os.path.exists(f):cv2.imwrite(f,rd(best(k)),P1)
+    I=rd(best(k));a,b,l,r=cbox(I,x,y,w);cv2.imwrite(f'up/{c}.jpg',cv2.resize(I[a:b,l:r],(1600,900),interpolation=2),[1,90]);P[c]=KEEP+t+END
+  json.dump(P,open('up/prompts.json','w'));print(len(P),'조각. up/prompts.json 과 up/c*.jpg 를 넣을 것(한 번에 3.6MB 까지)')
+def cpaste(out,K):
+  C=json.load(open('crops.json'));os.makedirs('crp',exist_ok=True);os.makedirs('new',exist_ok=True);t=[]
+  for c in K:
+    k,x,y,w,_=C[c];I=rd(f'new0/{k}.png')
+    for c2,(k2,x2,y2,w2,_) in C.items():       # 겹치는 조각이 있으면 먼저 붙인 것 위에
+      if k2==k and c2<c and os.path.exists(f'crp/{c2}.png'):a,b,l,r=cbox(I,x2,y2,w2);I[a:b,l:r]=rd(f'crp/{c2}.png')
+    a,b,l,r=cbox(I,x,y,w);o=I[a:b,l:r].copy();cv2.imwrite('crp/_.png',o);R,m,n=paste1(c,'crp/_.png')
+    if R is None:print(c,k,f'일치점 {n}: 다시 그릴 것');continue
+    cv2.imwrite(f'crp/{c}.png',R,P1);I[a:b,l:r]=R
+    for c2,(k2,x2,y2,w2,_) in C.items():
+      if k2==k and c2>c and os.path.exists(f'crp/{c2}.png'):a2,b2,l2,r2=cbox(I,x2,y2,w2);I[a2:b2,l2:r2]=rd(f'crp/{c2}.png')
+    cv2.imwrite(f'new/{k}.png',I,P1);print(c,k,'일치점',n,flush=True);t.append(np.hstack([cv2.resize(z,(960,540),interpolation=2) for z in(o,R)]));cv2.putText(t[-1],f'{c} {k}',(8,30),0,1,(0,0,255),2)
+  for i in range(0,len(t),3):cv2.imwrite(f'{out}{i//3}.jpg',np.vstack(t[i:i+3]),[1,85])
 def fin():
-  ask=set(rjs('ask.json',{}));mk=set(rjs('marks.json',{}));K=sorted(ask|mk);wait=[k for k in ask if not os.path.exists(f'new/{k}.png')];R=os.getcwd()
+  ask=set(rjs('ask.json',{}));mk=set(rjs('marks.json',{}));z2={f[:6] for f in os.listdir('z2')} if os.path.isdir('z2') else set();nw={f[:6] for f in os.listdir('new')} if os.path.isdir('new') else set();K=sorted(ask|mk|z2|nw);wait=[k for k in ask if k not in nw];R=os.getcwd()
   for no,L in stories([k for k in K if k not in wait]).items():
     os.makedirs(f's_new/{no}',exist_ok=True)
     for m in L:
-      k=f'{no}_{m}';cv2.imwrite(f's_new/{no}/scene_{m}.png',rd(f'new/{k}.png' if k in ask else f'er/{k}.png'),P1)
+      k=f'{no}_{m}';cv2.imwrite(f's_new/{no}/scene_{m}.png',rd(f'z2/{k}.png' if k in z2 else f'new/{k}.png' if k in nw else f'er/{k}.png'),P1)
     for en in(0,1):compose(no,L,f'{R}/s_new/{no}',f'{R}/out_new/{no}'+('-en' if en else ''),en)
     print(no,len(L),*L,flush=True)
   print('아직',len(wait),*sorted(wait))
 if __name__=='__main__':
   c,a=(sys.argv[1] if len(sys.argv)>1 else ''),sys.argv[2:]
-  F={'raw':lambda:raw(a),'base':lambda:base(a),'sheet':lambda:sheet(a[0],a[1:]),'zoom':lambda:zoom(a[0],a[1:]),'marks':marks,'up':up,'ug':lambda:ug(a[0]),'paste':lambda:paste(a[0],a[1:]),'fin':fin}
+  F={'raw':lambda:raw(a),'base':lambda:base(a),'sheet':lambda:sheet(a[0],a[1:]),'zoom':lambda:zoom(a[0],a[1:]),'marks':marks,'up':up,'ug':lambda:ug(a[0]),'paste':lambda:paste(a[0],a[1:]),'cut':cut,'cpaste':lambda:cpaste(a[0],a[1:]),'fin':fin}
   F[c]() if c in F else print(__doc__)
