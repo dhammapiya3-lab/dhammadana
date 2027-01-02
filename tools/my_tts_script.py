@@ -7,7 +7,12 @@ from bs4 import BeautifulSoup
 MY = re.compile('[\u1000-\u109f]')
 LET = re.compile('[\u1000-\u103f\u1050-\u109f]')
 def sents(t):
-    return [x for x in re.split(r'(?<=။)(?![”’)\]])\s*|(?<=။[”’)\]])\s*|(?<=[a-zA-Z][.?!])\s+', t) if x.strip()]
+    o = []                                             # 항목 번호만 있는 조각('၁။')은 바로 뒤 문장과 함께 읽음 (2027-01-02 DL-0086)
+    for x in re.split(r'(?<=။)(?![”’)\]])\s*|(?<=။[”’)\]])\s*|(?<=[a-zA-Z][.?!])\s+', t):
+        if not x.strip(): continue
+        if o and re.fullmatch(r'[(\[]?[၀-၉]+[)\]]?။\s*', o[-1]): o[-1] = o[-1].strip() + ' ' + x
+        else: o.append(x)
+    return o
 def main(ID):
     chs = []; skipped = []
     for d in sorted(glob.glob(f'dist/my/read/{ID}/*/'), key=lambda p: int(p.rstrip('/').split('/')[-1])):
