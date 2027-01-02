@@ -12,6 +12,7 @@
 | 새 이야기 | 앞 이야기 `make.py`를 복사해 인물표·장면만 바꿈, `captions_NNN.json`·`en/captions_NNN_en.json`, `story_NNN.json`(제목·소개, `story_033.json`을 본보기로) |
 | 제미나이 페이지 | `gemini/page.js`(짧은 판)만 붙여 넣음 → `__build` → `__run(1,N)` → `__grabN('jN',[번호],N)` → `__sheet(키들,3)`로 화면에서 먼저 봄 → `__zipJ(키들,'jN_a.zip')`. 탭을 닫지 않으면 다시 넣지 않아도 됨. **페이지를 새로 열었을 때는 `(0,eval)(localStorage.__pagejs)` 한 줄이면 됨**(2026-12-24에 page.js를 그 크롬에 저장해 둠; 안 되면 page.js를 붙여 넣기 — 2026-12-24 저녁에는 제미나이 페이지의 Trusted Types 보안 설정에 막혀 붙여 넣어야 했음) |
 | 다듬기·합성·미리보기 | `python3 finish.py NNN-이름 [장…]` (표식 지우기, `dots.json` 이마 점, 이야기만의 손질은 `hook.py`) |
+| 이마 표시 찾기(새 이야기·올린 이야기 모두) | `picfix/faces.py` (scan → pick·add, 새 이야기는 그다음 finish.py) |
 | **별 표식 검사** | `python3 starcheck.py NNN-이름/out NNN-이름/out_en --sheet /tmp/star.jpg` — `finish.py` 끝에 저절로 돌고, `push.sh`는 의심이 있으면 올리지 않음. 묶음 그림은 꼭 눈으로도 봄 |
 | **이미 올린 그림 고치기** | `picfix/picfix.py` 와 `picfix/gemini_fix.js` (`picfix/README.md` 를 먼저 볼 것) — 2026-12-28 |
 | 묶음 보기 | `python3 sheet.py 'NNN-이름/scene_%02d.jpg' /tmp/a.jpg 3 1 2 3 …` |

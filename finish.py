@@ -8,6 +8,8 @@ import dewm15,dots,dewm_nb3
 d=sys.argv[1].rstrip('/'); no=d[:3]; P=T+d+'/'
 ko=json.load(open(f'{T}captions_{no}.json')); en=json.load(open(f'{T}en/captions_{no}_en.json')); N=len(ko); assert len(en)==N,'한·영 해설 장 수가 다름'
 D=next((json.load(open(f)) for f in glob.glob(P+'dots*.json')),{})
+M2=json.load(open(P+'marks2.json')) if os.path.exists(P+'marks2.json') else []
+if M2: sys.path.insert(0,T+'picfix'); import faces
 hook=None
 if os.path.exists(P+'hook.py'): sys.path.insert(0,P); import hook
 done=[]
@@ -19,6 +21,8 @@ for n in [int(a) for a in sys.argv[2:]] or range(1,N+1):
     else: dewm15.main2(im)
     r=[dots.dot(im,x,y,r=k) for x,y,k in D.get(str(n),[])]
     if hook: im=hook.fix(n,im)
+    L=[m for m in M2 if m[0]==f'{no}_{n:02d}']   # picfix/faces.py 로 찾은 이마 표시
+    if L: faces.apply(im,L)
     cv2.imwrite(P+f'scene_{n:02d}.png',im); cv2.imwrite(P+f'scene_{n:02d}.jpg',im,[1,92]); done.append(str(n))
     if r: print(n,'이마 점',r)
 for cap,out,font in ((f'captions_{no}.json','out',None),(f'en/captions_{no}_en.json','out_en',T+'fonts/LiberationSerif-Regular.ttf')):
