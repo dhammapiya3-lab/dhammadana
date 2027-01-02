@@ -53,7 +53,7 @@ def pen(a,b):
     if e[-1] in '은는이가도와과만': return p+.6
     return p+3
 def width(s,t): return Fonts(200).width(DR,t)/200*s
-def lay(text,w,h,cap,lo=11.5,eh=None):
+def lay(text,w,h,cap,lo=11.5,eh=None,fw=3.2):
     """(크기, 줄바꿈 넣은 글)"""
     W1=Fonts(200); wd=lambda t:W1.width(DR,t)/200
     paras=text.split('\n'); best=None
@@ -90,9 +90,9 @@ def lay(text,w,h,cap,lo=11.5,eh=None):
                     if u+k<=mx and (u+k not in nx or c0+c1<nx[u+k][0]): nx[u+k]=(c0+c1,L0+L1)
             cur=nx
         if not cur: continue
-        xl=(eh/(size*1.25)+.5) if eh else 99; c,L=min(((c+2.6*max(0,u-xl),L) for u,(c,L) in cur.items()),key=lambda t:t[0]); s=c+(cap-size)*2.2+max(0,16-size)*3.2
+        xl=(eh/(size*1.25)+.5) if eh else 99; c,L=min(((c+2.6*max(0,u-xl),L) for u,(c,L) in cur.items()),key=lambda t:t[0]); s=c+(cap-size)*2.2+max(0,16-size)*fw
         if best is None or s<best[0]: best=(s,size,'\n'.join(L))
-        if size<cap-4.2 and best: break
+        if size<cap-(4.2 if fw<4 else 1e9 if not best else best[1]*0+cap-best[1]+1.3) and best: break
     return best and best[1:]
 WD=json.load(open('/tmp/w/fl3.json'))
 def lines(ws):
@@ -240,7 +240,7 @@ def one(a):
             else: hw=max(min(cx-q[0],q[2]-cx),(l2-l0)/2+4); q=[int(cx-hw),q[1],int(cx+hw),q[3]]
         cap=m.get('cap',max(16.6,min(b.get('em',18),30))); v=None
         for e,vv in ([(m.get('m',10),m.get('v',3))]+([] if 'm' in m or 'v' in m else [(7,1),(4,0)])):
-            w,h=q[2]-q[0]-2*e-6.4,q[3]-q[1]-3-2*vv; w=max(w,min(EW[i]-4,q[2]-q[0]-6)); h=max(h,xh[i]) if xh.get(i,0)==99 else xh.get(i,h); t=lay(ko,w,h,cap,eh=EH[i]) if not m.get('raw') else (cap,ko)
+            w,h=q[2]-q[0]-2*e-6.4,q[3]-q[1]-3-2*vv; w=max(w,min(EW[i]-4,q[2]-q[0]-6)); h=max(h,xh[i]) if xh.get(i,0)==99 else xh.get(i,h); t=lay(ko,w,h,cap,eh=EH[i],fw=m.get('fw',3.2)) if not m.get('raw') else (cap,ko)
             if t and (v is None or t[0]>v[0]+.3): v=t; use=(e,vv)
             if v and v[0]>=15.8: break
         intp=any(i in t for t in TP)
