@@ -1,0 +1,5 @@
+const fs=require('fs');global.window=global;global.document={};window.fetch=()=>{};
+const src=fs.readFileSync('gemini_page.js','utf8');(0,eval)(src);
+const RULES_="HANDS: Theravāda monks do not make mudras: no fingertip circle, no raised palm, no arm reaching down over the knee, no symbolic gesture, for anyone in the picture. Hands rest naturally as described below.\nROBES: EVERY Burmese monk in the picture wears exactly the same robe colour: DEEP DARK MAROON, a dark brownish wine red, folds nearly brown-black. NOT mauve, NOT lilac, NOT pink, NOT purple. Heads completely shaved, no mark on the forehead. Nuns in pink stay in PINK with the right shoulder and arm covered by a pink long-sleeved blouse; lay people in white stay in WHITE.\nKEEP EXACTLY: the Burmese temple-mural style of the page with its ink outlines, mineral colours and fine detail; its framing, border, background, sky, clouds, rocks, trees, lay people, text panels, and every figure's position and size. Other monks keep their own different faces. No new lettering or objects.\n\nTHIS PAGE: ";
+const M=['approved.jpg'],G=['face_young.jpg','gl37.jpg'];
+const P={};
