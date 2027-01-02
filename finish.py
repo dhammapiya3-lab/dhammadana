@@ -36,3 +36,4 @@ print('미리보기',(len(have)+19)//20,'장')
 # 별 표식 검사 (운영자 요청, 2026-12-24): 완성본에 제미나이 ✦ 나 모서리 자국이 남으면 알림. star_*.jpg 는 꼭 눈으로 볼 것
 for out in ('out','out_en'):
     r=subprocess.run(['python3',T+'starcheck.py',P+out,'--sheet',P+f'star_{out}.jpg'],capture_output=True,text=True); print(out,r.stdout.strip() or r.stderr[-300:])
+print('다음: 이마 표시를 도구로 찾기 → cd',P,'&& python3 ../picfix/faces.py scan',no,'(지침 7장. 이것을 하기 전에는 검수가 끝난 것이 아님)')

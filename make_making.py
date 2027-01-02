@@ -164,6 +164,7 @@ for title, pali, sp, kp, ep in STORIES:
     n = len(d['scenes'])
     A(f'<h3>{E(title)} <small lang="en">· {E(pali)} · {n}장</small></h3>')
     A('<p><b>머리말</b> (모든 장면 앞에)</p>' + pre(d['header']))
+    if d.get('rules'): A('<p><b>옛 인도 옷·물건 규칙</b> (모든 장면 끝에)</p>' + pre(d['rules']))
     A('<p><b>인물 설정</b> (장면에 나오는 인물만 골라 “Characters in this picture:” 뒤에 붙임)</p>' +
       pre('\n'.join(f'{k} = {v}' for k, v in d['cast'].items())))
     A('<div class="mk-scenes">')

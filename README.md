@@ -9,8 +9,9 @@
 | 때 | 명령 |
 |---|---|
 | 새 대화 시작 | `git clone -q --depth 1 -b jataka-tools <주소> /tmp/jt && bash /tmp/jt/start.sh` (도구·글꼴·사이트 저장소까지 한 번에) |
-| 새 이야기 | 앞 이야기 `make.py`를 복사해 인물표·장면만 바꿈, `captions_NNN.json`·`en/captions_NNN_en.json`, `story_NNN.json`(제목·소개, `story_033.json`을 본보기로) |
+| 새 이야기 | **`make_template.py`를 `NNN-이름/make.py`로 복사**(39번부터. 앞 이야기 것을 복사하지 않음 — 옛 옷 낱말이 따라옴). `save()`가 셔츠·조끼·갑옷·유리 등불·발우 빠뜨림을 그리기 전에 찾아 멈춤. 모든 장면 끝에는 `gemini/rules.txt`(옛 인도 옷·물건·빈 이마)가 저절로 붙음, `captions_NNN.json`·`en/captions_NNN_en.json`, `story_NNN.json`(제목·소개, `story_033.json`을 본보기로) |
 | 제미나이 페이지 | `gemini/page.js`(짧은 판)만 붙여 넣음 → `__build` → `__run(1,N)` → `__grabN('jN',[번호],N)` → `__sheet(키들,3)`로 화면에서 먼저 봄 → `__zipJ(키들,'jN_a.zip')`. 탭을 닫지 않으면 다시 넣지 않아도 됨. **페이지를 새로 열었을 때는 `(0,eval)(localStorage.__pagejs)` 한 줄이면 됨**(2026-12-24에 page.js를 그 크롬에 저장해 둠; 안 되면 page.js를 붙여 넣기 — 2026-12-24 저녁에는 제미나이 페이지의 Trusted Types 보안 설정에 막혀 붙여 넣어야 했음) |
+| 첫 세 장 시험 | `__run(1,3)`만 먼저 그려 이마·옷·뒤쪽 사람을 크게 보고, 괜찮으면 나머지를 그림 |
 | 다듬기·합성·미리보기 | `python3 finish.py NNN-이름 [장…]` (표식 지우기, `dots.json` 이마 점, 이야기만의 손질은 `hook.py`) |
 | 이마 표시 찾기(새 이야기·올린 이야기 모두) | `picfix/faces.py` (scan → pick·add, 새 이야기는 그다음 finish.py) |
 | **별 표식 검사** | `python3 starcheck.py NNN-이름/out NNN-이름/out_en --sheet /tmp/star.jpg` — `finish.py` 끝에 저절로 돌고, `push.sh`는 의심이 있으면 올리지 않음. 묶음 그림은 꼭 눈으로도 봄 |
