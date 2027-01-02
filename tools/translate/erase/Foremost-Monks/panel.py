@@ -275,6 +275,7 @@ def one(a):
         q=[max(0,r[0]-5),max(0,r[1]-3),min(800,r[2]+5),min(im.shape[0],r[3]+4)]; e={'rect':q,'ko':' ','align':'center','em':12,'shape':'box','manual':True,'wipe':[q],'dark':dk}
         if len(r)>4: e.update(wcut=True,wcore=60,wthr=30)
         out.append((e,q,99))
+    if KEEPS.get(f'{sid[:2]}-{n}'): out.append(({'rect':[0,0,2,2],'ko':' ','align':'center','em':12,'shape':'box','manual':True,'wipe':[],'wkeep':KEEPS[f'{sid[:2]}-{n}']},[0,0,2,2],99))
     for i,j in TP:
         a,c=NB[i],NB[j]; hh=lambda b:(b['ko'].count('\n')+1)*b['fs']*1.25; ea,ec=EB[i],EB[j]; me=MEAS.get(f'{sid[:2]}-{n}:{j}'); P1=(P0[j][3]+2) if OK0[j] else (me['P'][3] if me else ec[3]); TT=(P0[i][1]+3 if OK0[i] else 8)
         if a['align']=='center' and c['align']=='center':
@@ -336,6 +337,7 @@ def join(k,t):
     return t
 MAN={}
 EXTRA=json.load(open('/home/claude/fm/extra.json')) if os.path.exists('/home/claude/fm/extra.json') else {}
+KEEPS=json.load(open('/home/claude/fm/keep.json')) if os.path.exists('/home/claude/fm/keep.json') else {}
 MEAS=json.load(open('/tmp/w/meas.json')) if os.path.exists('/tmp/w/meas.json') else {}
 if os.path.exists('/home/claude/fm/man.py'): exec(open('/home/claude/fm/man.py').read())
 if __name__=='__main__':
