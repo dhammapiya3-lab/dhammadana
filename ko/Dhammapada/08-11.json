@@ -1,0 +1,793 @@
+[
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     430,
+     82,
+     760,
+     116
+    ],
+    "ko": "무거운 마음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      424,
+      96,
+      768,
+      314
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     434,
+     124,
+     764,
+     232
+    ],
+    "ko": "사왓티의 한 훌륭한 집안 아들이\n스승의 법을 듣고 출가했습니다.\n그러나 시간이 지나자\n출가 생활이 즐겁지 않았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     452,
+     272,
+     768,
+     366
+    ],
+    "ko": "‘나 같은 집안의 아들이\n재가로 돌아가는 것은 옳지 않다.\n출가한 채로 죽는 편이 낫다.’",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      450,
+      320,
+      762,
+      388
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     105,
+     318,
+     139
+    ],
+    "ko": "항아리 속의 뱀",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     52,
+     151,
+     318,
+     357
+    ],
+    "ko": "어느 날 아침 비구들이\n불 피우는 방에서 뱀을 보고\n항아리에 담아\n내다 놓으러 갔습니다.\n\n삶을 끝내고 싶을 만큼 괴로웠던\n그 비구가 말했습니다.\n“도반들이여, 제가\n내다 놓겠습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     94,
+     318,
+     128
+    ],
+    "ko": "물지 않은 뱀",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     52,
+     140,
+     318,
+     368
+    ],
+    "ko": "뱀은 끝내 그를 물지 않았습니다.\n그는 집뱀이라 여기고 놓아준 뒤\n승원으로 돌아왔습니다.\n\n비구들이 말했습니다.\n“도반이여, 목을 크게 펴고\n쉭쉭거려 저희가 겨우 잡은\n독사였습니다.”\n\n그 까닭은 아무도 알지 못했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     138,
+     318,
+     172
+    ],
+    "ko": "홀로 나무 아래로",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     52,
+     184,
+     318,
+     323
+    ],
+    "ko": "어느 날 이발사가 승원에 와서\n비구들의 머리를 깎았습니다.\n\n그의 괴로움은 그대로였습니다.\n삶을 끝내려는 마음을 품고\n그는 홀로 나무 아래로 갔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     156,
+     318,
+     190
+    ],
+    "ko": "돌이켜 보다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     76,
+     202,
+     318,
+     306
+    ],
+    "ko": "그때 그는 멈추어,\n구족계를 받은 날부터\n지켜 온 자신의 계행을\n돌이켜 보았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     118,
+     318,
+     152
+    ],
+    "ko": "티 없는 보름달처럼",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     66,
+     164,
+     318,
+     344
+    ],
+    "ko": "그의 계행은\n티 없는 보름달처럼,\n잘 씻은 보석처럼\n깨끗했습니다.\n\n이를 보는 그의 온몸에\n희열이 퍼졌습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     290,
+     300,
+     490,
+     408
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 10,
+    "wipe": [],
+    "wgrow": 3,
+    "patch": "fix/Dhammapada/patch/08-11-07.png",
+    "patch_rect": [
+     290,
+     300,
+     490,
+     408
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     98,
+     340,
+     134
+    ],
+    "ko": "아라한이 되다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      38,
+      104,
+      346,
+      274
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     144,
+     340,
+     256
+    ],
+    "ko": "그는 희열을 가라앉히고\n위빳사나를 닦아, 그 자리에서\n무애해와 함께 아라한과를 얻고\n승원으로 돌아왔습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     318,
+     420,
+     388
+    ],
+    "ko": "“지혜의 칼로\n모든 번뇌를 끊었습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 24,
+    "wipe": [
+     [
+      38,
+      316,
+      300,
+      402
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     503,
+     212,
+     556,
+     252
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 10,
+    "wipe": [],
+    "wgrow": 3,
+    "patch": "fix/Dhammapada/patch/08-11-08.png",
+    "patch_rect": [
+     503,
+     212,
+     556,
+     252
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     44,
+     94,
+     320,
+     128
+    ],
+    "ko": "돌아온 비구",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      48,
+      80,
+      322,
+      390
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     52,
+     140,
+     320,
+     368
+    ],
+    "ko": "그가 비구들에게 말했습니다.\n“저는 이제 스스로 목숨을\n끊을 수 없는 사람이 되었습니다.”\n\n비구들은 믿지 않았습니다.\n“이 비구는 사실이 아닌 것으로\n깨달음을 말합니다.”\n\n그들은 세존께\n이 일을 말씀드렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     44,
+     105,
+     322,
+     139
+    ],
+    "ko": "부처님의 확인",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      44,
+      80,
+      324,
+      394
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     52,
+     151,
+     322,
+     357
+    ],
+    "ko": "“비구들이여, 번뇌가 다한 이는\n스스로 자기 목숨을 끊지 않는다.”\n\n비구들이 여쭈었습니다.\n“이렇게 아라한이 될 바탕을\n갖춘 이가 왜 출가 생활을\n괴로워했습니까?\n그 뱀은 왜 그를\n물지 않았습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     300,
+     150,
+     412
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 10,
+    "wipe": [],
+    "wgrow": 3,
+    "patch": "fix/Dhammapada/patch/08-11-10.png",
+    "patch_rect": [
+     40,
+     300,
+     150,
+     412
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     123,
+     384,
+     157
+    ],
+    "ko": "전생의 까닭 1: 뱀",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      46,
+      84,
+      380,
+      400
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     68,
+     169,
+     384,
+     339
+    ],
+    "ko": "“그 뱀은 이 비구의 세 번째 앞 생에서\n그의 종이었다. 그래서 옛 주인의 몸을\n감히 물지 못한 것이다.”\n\n이때부터 그는 삽빠다사, 곧\n‘뱀을 종으로 두었던 이’라고\n불렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     300,
+     150,
+     412
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 10,
+    "wipe": [],
+    "wgrow": 3,
+    "patch": "fix/Dhammapada/patch/08-11-11.png",
+    "patch_rect": [
+     40,
+     300,
+     150,
+     412
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     82,
+     388,
+     116
+    ],
+    "ko": "전생의 까닭 2: 괴로움",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      46,
+      84,
+      388,
+      402
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     66,
+     128,
+     388,
+     379
+    ],
+    "ko": "깟사빠 부처님 때 그의 벗 비구가\n출가 생활에 싫증을 냈습니다.\n그는 처음에는 벗을 말렸으나,\n벗의 필수품이 탐나\n재가 생활이 좋다고 거듭 말했습니다.\n\n벗을 싫증 나게 한 그 업으로 이번 생에\n그도 출가 생활이 괴로웠습니다.\n\n그러나 그때 이만 년 동안 닦은 수행이\n아라한이 될 바탕이 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     142,
+     162,
+     368,
+     196
+    ],
+    "ko": "한순간의 힘",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      140,
+      168,
+      370,
+      268
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     150,
+     194,
+     372,
+     268
+    ],
+    "ko": "“세존이시여, 그토록 짧은\n순간에 아라한도가\n일어날 수 있습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 16,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     510,
+     172,
+     690,
+     288
+    ],
+    "ko": "“그렇다, 비구들이여.\n힘써 정진하는\n비구에게는 든 발이\n땅에 닿기도 전에\n아라한도가 일어난다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 16,
+    "wipe": [
+     [
+      514,
+      182,
+      686,
+      288
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     100,
+     410,
+     284,
+     444
+    ],
+    "ko": "게으른 백 년",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      112,
+      410,
+      274,
+      446
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     500,
+     410,
+     714,
+     444
+    ],
+    "ko": "정진하는 한순간",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      516,
+      410,
+      700,
+      446
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-11-Sappadasa-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     70,
+     650,
+     112
+    ],
+    "ko": "법구경 게송 112",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      160,
+      76,
+      648,
+      148
+     ]
+    ],
+    "wgrow": 3,
+    "color": [
+     150,
+     82,
+     40
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     140,
+     124,
+     660,
+     262
+    ],
+    "ko": "게으르고 정진이 모자란 채\n백 년을 산다 해도,\n굳세게 정진하는 이의\n하루 삶이 더 낫다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      150,
+      148,
+      652,
+      258
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
