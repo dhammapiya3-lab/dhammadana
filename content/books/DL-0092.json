@@ -39,7 +39,13 @@
   "content_languages": [],
   "original_source": "",
   "parallel_editions": [],
-  "originals": [],
+  "originals": [
+    {
+      "lang": "미얀마어",
+      "mode": "file",
+      "url": "orig/DL-0092/DL-0092_원서_미얀마어.pdf"
+    }
+  ],
   "braille": [],
   "series": "",
   "main": [
