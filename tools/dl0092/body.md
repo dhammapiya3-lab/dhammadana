@@ -94,15 +94,15 @@
 --삽반나랑 시완다나(Chabbaṇṇāraṇ sivandanā) 게송 | 165
 --6가지 광명을 나투는 모습 | 168
 -5. 아자빨라 삿따하(Ajapāla sattāha)에 지내시는 모습 | 171
---홍홍가(Hoṇhuṇka)의 질문과 연관된 게송을 읊으시다 | 172
+--홍홍가(Huṁhuṅka)의 질문과 연관된 게송을 읊으시다 | 172
 -6. 무짤린다 삿다하(Mucalinda sattāha) | 174
 --무짤린다 용왕이 보호하다 | 175
 --무짤린다 용왕과 연관된 게송을 읊으시다 | 175
 -7. 라사야다나 삿따하(Rājāyatana sattāha) | 176
 --옥깔라빠(Ukkalāpa)라는 곳 | 178
 --따뿌싸와 발리까들이 부처님께 오다 | 180
---싸두마하라사 4천왕이 발우 4개를 올리다 | 182
---따뿌까와 발리까가 2귀의 계를 받다 | 183
+--싸뚜마하라사 4천왕이 발우 4개를 올리다 | 182
+--따뿌싸와 발리까가 2귀의 계를 받다 | 183
 --부처님의 생각하심 | 184
 --깨달아 얻은 진리 4가지들 | 184
 --깊음이 지나쳐서 | 185
@@ -129,7 +129,7 @@
 -8. 도의 진리(Magga saccā)가 생기도록 노력함 | 222
 -9. 생각해야 할 법의 핵심 | 222
 -10. 꼰단냐가 특별한 법을 얻음 | 223
--11. 법안을 얻은 꼰단냐(Aññāsi koṭaññā)라고 부르게 되다 | 223
+-11. 법안을 얻은 꼰단냐(Aññāsi koṇḍañña)라고 부르게 되다 | 223
 -12. 꼰단냐의 9가지 종류의 보시 | 224
 -13. 수받다의 마지막 보시 | 225
 
@@ -237,7 +237,7 @@
 --4. 생각의 구성(Sankhra), 의도를 11가지로 구분하는 모습 | 378
 --5. 마음 인식 작용(Viññāṇa)을 11가지로 구분하여 관찰하는 모습 | 378
 --업, 업의 결과를 알면 연기법을 안다 | 380
---마음을 관찰하는 수행(Cittānupassnā)으로 아는 모습 | 380
+--마음을 관찰하는 수행(Cittānupassanā)으로 아는 모습 | 380
 ~
 -**제8장**
 --고통을 보게 되면 닙빈다 냐나에 이르게 된다 | 386
@@ -270,7 +270,7 @@
 ![#연꽃](/uploads/DL-0092-lotus.jpg)
 
 :: 나모 다싸 바가와또 아라하또 삼마 삼붓다싸
-Namo tassa bhagavāto arahato sammā sambuddhassa
+Namo tassa bhagavato arahato sammā sambuddhassa
 
 :: 모든 번뇌로부터 떠나시고, 스스로 바른 깨달음을 이루신
 거룩하신 부처님께 예배합니다.
@@ -292,7 +292,7 @@ Yaṁ taṁ nibbānapāpakaṁ
 Sahampatti nāmakena
 
 **마하브라흐매나 야씨또**
-Mahābrahamena yācīto
+Mahābrahamena yācito
 
 **싸뚜쌋짱 빠까새인또**
 Catusaccaṁ pakāsento
@@ -348,7 +348,7 @@ Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati
 isipatane migadāye
 
 **따뜨라 코 바가와 삔싸왓기예 빅쿠 아만대띠**
-Iatatra kho bhagavā pañcavaggīye bhikkhū āmantesi
+Tatra kho bhagavā pañcavaggiye bhikkhū āmantesi
 
 <<< 21 >>>
 마하 까싸빠 테라이시여!
@@ -436,7 +436,7 @@ abhiññāya sambodhāya nibbānāya saṁvattati
 
 <<< 26 >>>
 **까따마 싸 싸 빅카왜 맛시마 빠띠빠다**
-Katamā ca sā bhikkhave majjhimā phṭipadā
+Katamā ca sā bhikkhave majjhimā paṭipadā
 
 **따타가때나 아비삼붓다 —**
 Tathāgatena abhisambuddhā
@@ -448,7 +448,7 @@ Cakkhukaraṇī ñāṇakaraṇī upasamāya
 Abhiññāya sambodhāya nibbānāya saṁvattati
 
 **아야매와 아리요 아틴기꼬 맥고**
-Ayameva ariyo aṭtiṅgiko maggo
+Ayameva ariyo aṭṭhaṅgiko maggo
 
 **때야티이당 —**
 Seyathidaṁ
@@ -516,7 +516,7 @@ abhiññāya sambodhāya nibbānāya saṁvattati
 Idaṁ kho pana bhikkhave dukkhaṁ ariyasaccaṁ
 
 **자띠삐 둑카 자라삐 둑카 비야디삐 둑코**
-Jāṭipi dukkhā jarāpi dukkhā byādhipi dukkho
+Jātipi dukkhā jarāpi dukkhā byādhipi dukkho
 
 **마라낭삐 둑캉……**
 Maraṇaṁpi dukkhaṁ
@@ -526,10 +526,10 @@ appiyehi sampayogo hopi dhkkho piyehi vippayogo hopi
 dukkho
 
 **얌삐창 나 라바띠 땅삐 둑캉**
-yampiicchaṁ na labhati taṁpi dukkhaṁ
+yampicchaṁ na labhati taṁpi dukkhaṁ
 
 **상키때나 삔수빠다 내칸다 둑카**
-saṁkhittena pañcupādā nakkhandhā dukkhā
+saṁkhittena pañcupādānakkhandhā dukkhā
 
 <<< 31 >>>
 빅쿠들이여!
@@ -557,7 +557,7 @@ Idaṁ kho pana bhikkhave dukkhasamudayaṁ ariyasaccaṁ
 Yā-yaṁ taṇhā ponobbhavikā nandīrāga sahagatā
 
 **따뜨라 따뜨라아비난디니**
-tattarā tattarābhinandinī
+tatratatrābhinandinī
 
 **새야티당 —**
 Seyyathidaṁ
@@ -582,13 +582,13 @@ __아리야 성인들이 아는 진리__라 한다.
 ## 6. 고의 소멸의 진리(Nirodha saccā)
 
 **이당 코 빠나 빅카왜 둑카니로당 아리야띳쌍 —**
-Idaṁ kho pana bhikkhave dukkhanirodhaṁ ariyasaccāṁ
+Idaṁ kho pana bhikkhave dukkhanirodhaṁ ariyasaccaṁ
 
 **요 따싸예와 딴나야 아새사 위라가니로도**
 yo tassāyāva taṇhāya asesa virāganirodho
 
 **싸고 빠띠니쌋꼬 목띠 아나리요**
-cāgo paṭinissaggo mutti anāliyo
+cāgo paṭinissaggo mutti anālayo
 
 <<< 35 >>>
 빅쿠들이여!
@@ -612,7 +612,7 @@ Idaṁ kho pana bhikkhave dukkhanirodhagāminī
 paṭipadā ariyasaccaṁ
 
 **아야매와 아리요 아틴기꼬 맥고**
-Ayameva ariyo aṭṭhingiko maggo
+Ayameva ariyo aṭṭhaṅgiko maggo
 
 **새야티당 —**
 Seyathidaṁ
@@ -624,7 +624,7 @@ Sammādiṭṭhi sammāsankappo sammāvācā
 sammākammanto sammāājīvo sammāvāyāmo
 
 **삼마삿띠 삼마사마디**
-sammāsati sammāsammādhi
+sammāsati sammāsamādhi
 
 <<< 37 >>>
 빅쿠들이여!
@@ -900,7 +900,7 @@ paññā udapādi vijjā udapādi āloko udapādi
 ## ② 고통이 소멸한 진리에 ‘하는 일의 지혜(Kiccā ñāṇa)’
 
 **‘땅 코 빠니당 둑카니로당 아리아띳쌍**
-‘Taṁ kho panidaṁ dukkhanirodhaṁ ariyasaccāṁ
+‘Taṁ kho panidaṁ dukkhanirodhaṁ ariyasaccaṁ
 
 **띳씨까따반’띠 매 빅카왜 —**
 sacchikātabban’ti me bhikkhave
@@ -992,7 +992,7 @@ paññā udapādi vijjā udapādi āloko udapādi
 ‘Idaṁ dukkhanirodha gāminī
 
 **빠따빠다 아리아띳싼’띠 매 빅카왜 —**
-paṭipadā ariyasaccān’ti me bhikkhave
+paṭipadā ariyasaccan’ti me bhikkhave
 
 **뽁배 아나노쑤때수 담매수**
 pubbe ananussutesu dhammesu
@@ -1085,7 +1085,7 @@ paññā udapādi vijjā udapādi āloko udapādi
 ## 12. 전에는 (부처님께서)부처님이 되신 것을 긍정하지 않는 모습
 
 **야와끼완싸 매 빅카왜 —**
-Yāvakivañca me bhikkhave
+Yāvakīvañca me bhikkhave
 
 **이매수 싸뚜수 아리야띳쌔뚜 애웡 띠빠리왓땅**
 imesu catūsu ariyasaccesu evaṁ tiparivaṭṭaṁ
@@ -1103,10 +1103,10 @@ neva tāvāhaṁ bhikkhave sadevake
 loke samārake sabrahmake sassamaṇa
 
 **비한마니야 빠사야 사대와마노싸야**
-brahmaṇiyā paiāya sadevamanussāya
+brāhmaṇiyā pajāya sadevamanussāya
 
 **‘아녹따랑 삼마 삼보대인 아비삼볻도’띠 빳싼냐때인**
-‘anuttaraṁ sammāsambodheiṇ abhisambuddho’ti
+‘anuttaraṁ sammāsambodhiṁ abhisambuddho’ti
 paccaññāsin
 
 <<< 63 >>>
@@ -1126,7 +1126,7 @@ paccaññāsin
 수행자와 브라흐마나와 함께 하는 사목띠(Sammuti)라는 천왕과
 나머지 사람들과 중생 세계(Satta loka)에서,
 같음이 없는 아라한 도의 지혜(Sammā sambodhi ñāṇa)와
-삽빈뉴따 냐나(Sabbiññuta ñāṇa)[^12]를
+삽빈뉴따 냐나(Sabbaññuta ñāṇa)[^12]를
 확철하게 깨달았다고 인정하여 받아들이지 않았었다.
 
 [^12]: 모르는 것이 없이 모든 것을 아는 지혜
@@ -1141,7 +1141,7 @@ Yatoca kho me bhikkhave imesu catūsu
 ariyasaccesu evaṁ tiparivaṭṭaṁ dvādasākāraṁ
 
 **야타부땅 냐나다싸낭 수위숟당 아호시**
-yathābhūtaṁ ñāṇadāssānaṁ suvisuddhaṁ ahosi
+yathābhūtaṁ ñāṇadassanaṁ suvisuddhaṁ ahosi
 
 **아타항 빅카왜 —**
 Athāhaṁ bhikkhave
@@ -1153,7 +1153,7 @@ sadevake loke samārake sabrahamake
 sasāmaṇa brāhamaṇiyā pajāya sadevamanussāya
 
 **‘아녹따랑 삼마삼보대인 아비삼볻도’띠 빳싼냐때인**
-‘Anuttaraṁ sammāsambodheiṇ abhisambuddho’ti
+‘Anuttaraṁ sammāsambodhiṁ abhisambuddho’ti
 paccaññāsiṇ
 
 <<< 65 >>>
@@ -1173,18 +1173,18 @@ paccaññāsiṇ
 수행자와 브라흐마나와
 사목띠(Sammuti) 왕과 함께 나머지 모든 중생 세계에
 같음이 없는 아라한 도의 지혜(Sammā sambodhi ñāṇa)[^13]와
-삽빈뉴따 냐나(Sabbiññuta ñāṇa)[^14]를
+삽빈뉴따 냐나(Sabbaññuta ñāṇa)[^14]를
 확철하게 깨달았다고 허락하였다.
 
 [^13]: 아라한 도의 지혜(Sammā sambodhi ñāṇa) : 모든 번뇌가 소멸한 지혜.
 
-[^14]: 삽빈뉴따 냐나(Sabbiññuta ñāṇa) : 모든 것을 다 아는 지혜.
+[^14]: 삽빈뉴따 냐나(Sabbaññuta ñāṇa) : 모든 것을 다 아는 지혜.
 
 <<< 66 >>>
 ## 14. 다시 돌아보는 지혜(Paccavekkhaṇā ñāṇa)로 아는 모습
 
 **냐닌싸 빠나 매 다싸낭 우다빠디**
-Ñāṇañca pana me dassānaṁ udapādi
+Ñāṇañca pana me dassanaṁ udapādi
 
 **‘아꼭빠 매 위목띠 아야 만띠마 자띠**
 Akuppā me vimutti aya mantimā jāti
@@ -1196,7 +1196,7 @@ Natthi dāni punabbhavo’ti
 Idamavoca bhagavā attamana pañcavaggiyā bhikkhū
 
 **바가와또 바시땅 아비난돈띠**
-Bhagavato bhasitaṁ abhinandunti
+Bhagavato bhāsitaṁ abhinandunti
 
 <<< 67 >>>
 나에게 깨달음이 생겼음을 아는 지혜
@@ -1217,13 +1217,13 @@ Bhagavato bhasitaṁ abhinandunti
 [^15]: 다시 돌아보고 깨달았음을 생각하는 회광반조의 지혜
 
 <<< 68 >>>
-## 15. 꼰단냐 테라(Koṇṭañña tera) 소따빠나가 되는 모습[^16]
+## 15. 꼰단냐 테라(Koṇḍañña tera) 소따빠나가 되는 모습[^16]
 
 **이마사매인 싸 빠나 왜야까라나사매인 빤냐마내**
 Imasamiṁ ca pana veyyākarañasamiṁ bhaññamāne
 
 **아야사마또 꼰띤냐싸 위라쌍 위따말랑**
-āyasamato kāṇṭaññssā virajaṁ vītamalaṁ
+āyasamato koṇḍaññassa virajaṁ vītamalaṁ
 
 **담마쌔콩 우다빠디 ‘양 깨인씨 사무다야 담망**
 Dhammacakkhuṁ udapādi ‘yaṁkiñci samudaya dhammaṁ
@@ -1290,7 +1290,7 @@ Brāhamuna vā kenaci vā lokasamin’ti
 ②
 
 **봉마낭 대와낭 삳당 수또아**
-Bhummānaṁ devānaṁ saddaṁ sutva
+Bhummānaṁ devānaṁ saddaṁ sutvā
 
 **싸뚜마하라지까 대와 삳다 마노싸왜쏭**
 cātumahārājikā dev sadda manussāvesuṁ
@@ -1392,7 +1392,7 @@ __욕계 3번째 하늘 야마__ 천인들의 소리를 들었다.
 ⑤
 
 **야마낭 대와낭 삳당 수또아**
-Yāmānaṁ devanaṁ saddaṁ sutvā
+Yāmānaṁ devānaṁ saddaṁ sutvā
 
 **뚜시따 대와 삳다 마노싸왜쏭**
 tusitā devā sadda manussāvesuṁ
@@ -1425,7 +1425,7 @@ __욕계 4번째 하늘 뚜시따__ 천인들의 소리를 들었다.
 ⑥
 
 **뚜시따낭 대와낭 삳당 수또아**
-Tusitānaṁ devanaṁ saddaṁ sutvā
+Tusitānaṁ devānaṁ saddaṁ sutvā
 
 **내이마나라띠 대와 삳다 마노싸왜쏭**
 nimmānaratī devā sadda manussāvesuṁ
@@ -1458,7 +1458,7 @@ __욕계 5번째 하늘 내이마나라띠__ 천인들의 소리를 들었다.
 ⑦
 
 **내이마나라띠낭 대와낭 삳당 수또아**
-Nimmānaratīnaṁ devanaṁ saddaṁ sutvā
+Nimmānaratīnaṁ devānaṁ saddaṁ sutvā
 
 **빠라내이미따 와사왓띠 대와 삳다 마노싸왜쏭**
 Paranimmita vasavattī devā sadda manussāvesuṁ
@@ -1490,7 +1490,7 @@ __욕계 6번째 빠라내이미따__ 천인들이 함성을 질러서 칭송하
 ⑧
 
 **빠라내이미따 와사왓띠낭 대와낭 삳당 수또아**
-Paranimmita vasavattīnaṁ devanaṁ saddaṁ sutvā
+Paranimmita vasavattīnaṁ devānaṁ saddaṁ sutvā
 
 **브라하마까이까 대와 삳다 마노싸왜쏭**
 Brāhamakāyikā devā sadda manussāvesuṁ
@@ -1511,7 +1511,7 @@ brahamunā vā kenaci vā lokasamin’ti
 Itiha tena khaṇena tena layena
 
 **때나 무후때나 야와 비한마로까 삳도 압복깃씨띠**
-tena muhuttena yāva brāhamalokā saddo abbhuggcchati
+tena muhuttena yāva brāhamalokā saddo abbhuggacchati
 
 <<< 85 >>>
 빠라니미따 와사와띠(Paranimmita vasavatti) 천인들 다음에
@@ -1533,7 +1533,7 @@ __브라흐마(색계)천인__들이 함성을 질러서 칭송하였다.
 ## 17. 일만 세계가 진동하는 모습
 
 **아인싸 다따따하씨 로까다뚜 상깜삐**
-Yañca dasasahassi lokdhātu sankampi
+Yañca dasasahassi lokadhātu sankampi
 
 **삼빠깜삐 삼빠왜디**
 Sampakampi sampavedhi
@@ -1541,7 +1541,7 @@ Sampakampi sampavedhi
 ## 18. 광명이 생기는 모습
 
 **아빠마노 싸 우라로 오바소 로깨 빠뚜라호시**
-Appamāṇo ca uḷaro obhāso loke pāturahosi
+Appamāṇo ca uḷāro obhāso loke pāturahosi
 
 **아때이깜마 대와낭 대와누바완띠**
 atikkamma devānaṁ devānubhāvanti
@@ -1560,19 +1560,19 @@ atikkamma devānaṁ devānubhāvanti
 ## 19. 부처님께서 기쁨의 게송을 읊으시는 모습
 
 **아타 코 바가와 이망 우다낭 우다내시**
-Atha kho bhagavā imaṁ udanaṁ udanesi
+Atha kho bhagavā imaṁ udānaṁ udānesi
 
 **‘인냐띠 와따 보 꼰띤뇨**
-‘Aññāsi vata bho koṇṭañño
+‘Aññāsi vata bho koṇḍañño
 
 **인냐띠 와따 보 꼰띤뇨’띠**
-Aññāsi vata bho koṇṭañño’ti
+Aññāsi vata bho koṇḍañño’ti
 
 **이띠히당 아야사마또 꼰띤냐싸**
-Itihidaṁ āyasamato koṇṭaññāsā
+Itihidaṁ āyasamato koṇḍaññassa
 
 **‘인냐띠 꼰띤뇨’ 뚜에와 나망 아호시띠**
-‘Aññāsi koṇṭañño’ tveva nāmaṁ ahosīti
+‘Aññāsi koṇḍañño’ tveva nāmaṁ ahosīti
 
 <<< 89 >>>
 그 때 거룩하신 부처님께서 기쁨의 말씀을 설하셨다.
@@ -1592,22 +1592,22 @@ Itihidaṁ āyasamato koṇṭaññāsā
 ## 20. 법안(法眼)을 얻은 꼰단냐가 빅쿠가 되기를 청하는 모습
 
 **아타 코 아야사마 ‘인냐띠 꼰띤뇨’**
-Atha kho āyasamā ‘aññāsi koṇṭañño’
+Atha kho āyasamā ‘aññāsi koṇḍañño’
 
 **대이타담모 빠따담모 위디따담모**
 Diṭṭhadhammo pattadhammo viditadammo
 
 **빠리요가타담모 때이나 위찌깨이쏘**
-Paeiyogāṭṭhadhammo tiṇṇa vicikiccho
+Pariyogāḷhadhammo tiṇṇa vicikiccho
 
 **위가따까탕까또 왜사랏사빠또**
-Vigatabhathaṁkato vesārajjāppātto
+Vigatakathaṁkatho vesārajjappatto
 
 **아빠라빳싸요 사투사사내 바가완땅 애따다오싸 —**
 Aparappaccayo satthusāsane bhagavantaṁ etadavoca
 
 **‘라배야항 반때 바가와또 산띠깨 빠빠상**
-‘Llabheyyāhaṁ bhante bhagavato santike pabbajjaṁ
+‘Labheyyāhaṁ bhante bhagavato santike pabbajjaṁ
 
 **라배양 우빠삼빠단’띠**
 Labheyyaṁ upasampadan’ti
@@ -1657,9 +1657,9 @@ Dammacakka ppavattana suttaṁ Magalathaya vohlakkhantu
 
 [^19]: 위의 도(Magga) : 아래 도(道)는 수다원 과(果). 위의 도는 사다함, 아나함, 아라한의 도(道)이다.
 
-[^20]: 애히 빅쿠(善哉 比丘, Ehi Bhikkhu) : 부처님께서 ‘애히 빅쿠(오너라. 빅쿠여!)’라고 하시면 그 자리에서 저절로 일순간에 삭발이 되고 가사가 입혀지며 발우를 어깨에 매고 빅쿠 필수품 8가지가 저절로 갖추어져서 법납 60년이 된 마하 테라의 모습으로 바뀐다. 이 애히 빅쿠가 될 수 있는 복력은 참으로 크며 ① 금생에 아라한이 될 사람. ② 전생에 가사나 발우를 보시한 적이 있어야 한다.
+[^20]: 애히 빅쿠(善哉 比丘, Ehi Bhikkhu) : 부처님께서 ‘애히 빅쿠(오너라. 빅쿠여!)’라고 하시면 그 자리에서 저절로 일순간에 삭발이 되고 가사가 입혀지며 발우를 어깨에 메고 빅쿠 필수품 8가지가 저절로 갖추어져서 법납 60년이 된 마하 테라의 모습으로 바뀐다. 이 애히 빅쿠가 될 수 있는 복력은 참으로 크며 ① 금생에 아라한이 될 사람. ② 전생에 가사나 발우를 보시한 적이 있어야 한다.
 
-[^21]: 이 『초전법륜경』은 『위니 마하 왓가(Vini mahā vagga) 빠알리』 『산욕따(Saṁyuttta) 빠알리』3권,『빠띠삼비다 막가(Paṭisambhidā magga) 빠알리』에서 볼 수 있다.
+[^21]: 이 『초전법륜경』은 『위니 마하 왓가(Vini mahā vagga) 빠알리』 『산욕따(Saṁyutta) 빠알리』3권,『빠띠삼비다 막가(Paṭisambhidā magga) 빠알리』에서 볼 수 있다.
 
 <<< 94 >>>
 :: **무 아 경**
@@ -1669,7 +1669,7 @@ Dammacakka ppavattana suttaṁ Magalathaya vohlakkhantu
 ![#연꽃](/uploads/DL-0092-lotus.jpg)
 
 :: 나모 다싸 바가와또 아라하또 삼마 삼붓다싸
-Namo tassa bhagavāto arahato sammā sambuddhassa
+Namo tassa bhagavato arahato sammā sambuddhassa
 
 :: 모든 번뇌로부터 떠나시고, 스스로 바른 깨달음을 이루신
 거룩하신 부처님께 예배합니다.
@@ -1705,7 +1705,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 Evaṁ me sutaṁ
 
 **애깡 사마양 바가와 바라나시양 위하라띠**
-Ekaṁ samayaṁ bhagavā bārāṇsiyaṁ viharati
+Ekaṁ samayaṁ bhagavā bārāṇasiyaṁ viharati
 
 **이시빠따내 미가다예**
 Isipatane migadāye
@@ -1717,7 +1717,7 @@ tatra kho bhagavā pañcavaggiye bhikkhū
 āmantesi bhikkhavoti bhadanteti te bhikkhū
 
 **바가와또 빠짜또똥 바가와 애따다오싸 —**
-bhagavāto paccassosuṁ bhagavā etadavoca
+bhagavato paccassosuṁ bhagavā etadavoca
 
 <<< 97 >>>
 저 ‘아난다’는 이렇게 들어서 기억하고 있습니다.
@@ -1934,7 +1934,7 @@ Na ca labbhati sankhāresu
 Viññāṇaṁ anattā
 
 **윈냐닌싸 싸 히당 빅카왜 아따 아바위싸**
-Viññaṇaca ca hidaṁ bhikkhave attā abhavissā
+Viññāṇañca hidaṁ bhikkhave attā abhavissā
 
 **나이당 윈냐낭 아바다야 상왓때야**
 Nayidaṁ viññāṇaṁ ābādhāya saṁvatteyya
@@ -1991,13 +1991,13 @@ Rūpaṁ niccaṁ vā aniccaṁ vāti
 Aniccaṁ bhante
 
 **양 빠나 닛쌍 둑캉 와 땅 수캉 와띠**
-Yaṁ panā niccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
+Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
 
 **두캉 반때 —**
 Dukkhaṁ bhante
 
 **양 빠나 닛쌍 두캉 위빠리나마 담망**
-Yaṁ panā niccaṁ dukkhaṁ vipariṇāma dhammaṁ
+Yaṁ panāniccaṁ dukkhaṁ vipariṇāma dhammaṁ
 
 **깔랑 누땅 사마누빠씨똥**
 Kallaṁ nutaṁ samanupassituṁ
@@ -2035,13 +2035,13 @@ Vedanā niccā vā aniccā vāti
 Aniccaṁ bhante
 
 **양 빠나 닛쌍 둑캉 와 땅 수캉 와띠**
-Yaṁ panā niccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
+Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
 
 **두캉 반때 —**
 Dukkhaṁ bhante
 
 **양 빠나 닛쌍 두캉 위빠리나마 담망**
-Yaṁ panā niccaṁ dukkhaṁ vipariṇāma dhammaṁ
+Yaṁ panāniccaṁ dukkhaṁ vipariṇāma dhammaṁ
 
 **깔랑 누땅 사마누빠씨똥**
 Kallaṁ nutaṁ samanupassituṁ
@@ -2076,13 +2076,13 @@ Saññā niccā vā aniccā vāti
 Aniccaṁ bhante
 
 **양 빠나 닛쌍 둑캉 와 땅 수캉 와띠**
-Yaṁ panā niccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
+Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
 
 **두캉 반때 —**
 Dukkhaṁ bhante
 
 **양 빠나 닛쌍 두캉 위빠리나마 담망**
-Yaṁ panā niccaṁ dukkhaṁ vipariṇāma dhammaṁ
+Yaṁ panāniccaṁ dukkhaṁ vipariṇāma dhammaṁ
 
 **깔랑 누땅 사마누빠씨똥**
 Kallaṁ nu taṁ samanupassituṁ
@@ -2117,13 +2117,13 @@ Sankhārā niccā vā aniccā vāti
 Aniccaṁ bhante
 
 **양 빠나 닛쌍 둑캉 와 땅 수캉 와띠**
-Yaṁ panā niccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
+Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
 
 **둑캉 반때 —**
 Dukkhaṁ bhante
 
 **양 빠나 닛쌍 두캉 위빠리나마 담망**
-Yaṁ panā niccaṁ dukkhaṁ vipariṇāma dhammaṁ
+Yaṁ panāniccaṁ dukkhaṁ vipariṇāma dhammaṁ
 
 **깔랑 누땅 사마누빠씨똥**
 Kallaṁ nu taṁ samanupassituṁ
@@ -2152,19 +2152,19 @@ No hetaṁ bhante
 ## (10) 인식 작용이 영원한가, 영원하지 않는가?(Viññāṇā aniccā)
 
 **윈냐낭 니싸 와 아니싸 와띠**
-Viññāṇāṁ niccā vā aniccā vāti
+Viññāṇaṁ niccā vā aniccā vāti
 
 **아닛쌍 반때 —**
 Aniccaṁ bhante
 
 **양 빠나 닛쌍 둑캉 와 땅 수캉 와띠**
-Yaṁ panā niccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
+Yaṁ panāniccaṁ dukkhaṁ vā taṁ sukhaṁ vāti
 
 **둑캉 반때 —**
 Dukkhaṁ bhante
 
 **양 빠나 닛쌍 두캉 위빠리나마 담망**
-Yaṁ panā niccaṁ dukkhaṁ vipariṇāma dhammaṁ
+Yaṁ panāniccaṁ dukkhaṁ vipariṇāma dhammaṁ
 
 **깔랑 누땅 사마누빠씨똥**
 Kallaṁ nutaṁ samanupassituṁ
@@ -2385,10 +2385,10 @@ Saññāyapi nibbindati sankharesupi nibbindati
 Viññāṇā samimpi nibbindati nibbindaṁ virajjati
 
 **위라가 위목싸띠 위목따사매인**
-varaga vimuccti vimuttasamiṁ
+varaga vimuccati vimuttasamiṁ
 
 **위목따미띠 냐낭 호띠**
-vimuttamīti ñaṇaṁ hoti
+vimuttamīti ñāṇaṁ hoti
 
 **키나 자띠, 우시땅 비한마 싸리양**
 khīṇā jāti vusitaṁ brahama cariyaṁ
@@ -2426,7 +2426,7 @@ Imasamiṁ ca pana veyyā karaṇa samiṁ bhaññamāne
 pañcavaggiyānaṁ bhikkhūnaṁ anupādāya
 
 **아사왜히 쌔이따니 위목새인 수띠 —**
-āsavehi cittāni vimucciṁ sūti
+āsavehi cittāni vimucciṁsūti
 
 **아낟다 랙칸나 숟땅 니티땅**
 Anatta Lakkhaṇa suttaṁ niṭṭhitaṁ
@@ -2501,9 +2501,9 @@ Anatta Lakkhaṇa suttaṁ niṭṭhitaṁ
 <<< 135 >>>
 ## 4성제의 진리를 알아야만 ‘나(Atta)’에 대한 집착이 무너진다.
 
-삼마 삼붓다(Smmā sambuddha) 부처님께서는 빳째까 부처님보다 지혜의 힘이 좋으시다. 삼마 삼붓다께서는 스스로 4성제의 진리를 확철하게 깨달아서 아셨으며, 다른 이들에게도 4가지 성스러운 진리를 알도록 가르쳐 보여 주신다.
+삼마 삼붓다(Sammā sambuddha) 부처님께서는 빳째까 부처님보다 지혜의 힘이 좋으시다. 삼마 삼붓다께서는 스스로 4성제의 진리를 확철하게 깨달아서 아셨으며, 다른 이들에게도 4가지 성스러운 진리를 알도록 가르쳐 보여 주신다.
 
-그래서 삼마 삼붓다, 무상 정등 정각, 모든 것을 다 아시는 지혜, 삽빈뉴따 냐나(Sabbiññuta ñāṇa)를 깨달아서 다섯 수행자와 색계, 무색계 천인들에게 성스러운 진리 4가지 법을 설하셨다.
+그래서 삼마 삼붓다, 무상 정등 정각, 모든 것을 다 아시는 지혜, 삽빈뉴따 냐나(Sabbaññuta ñāṇa)를 깨달아서 다섯 수행자와 색계, 무색계 천인들에게 성스러운 진리 4가지 법을 설하셨다.
 
 4가지 진리들을 설해놓은 경전이 『초전 법륜경(담마쌔까 빠와따나 숟다 Dhammacakka pavattana sutta)』이라는 이름으로 분명하게 있다.
 
@@ -2511,7 +2511,7 @@ Anatta Lakkhaṇa suttaṁ niṭṭhitaṁ
 
 그 법회에 참석한 다섯 수행자 가운데 ‘꼰단냐’가 처음으로 성인의 위치인 ‘소따빠나(Ariyā sotapana) -첫 번째 도의 지위’에 이르렀다.
 
-이 첫 번째 도의 지위에 이르러 의심(Vicikicchā)과 아견의 집착(Skkāyadiṭṭhi)이 무너진 그 꼰단냐에게도 “내가 했다. 내가 들었다.”라는 집착(Asamimāna)은 남아 있었다. 와빠(Vappa) 등 4사람들은 한 가지 법도 얻지 못했다.
+이 첫 번째 도의 지위에 이르러 의심(Vicikicchā)과 아견의 집착(Sakkāyadiṭṭhi)이 무너진 그 꼰단냐에게도 “내가 했다. 내가 들었다.”라는 집착(Asmimāna)은 남아 있었다. 와빠(Vappa) 등 4사람들은 한 가지 법도 얻지 못했다.
 
 <<< 136 >>>
 ## 『해마와따 숟따(Hemavata sutta)』
@@ -2522,16 +2522,16 @@ Anatta Lakkhaṇa suttaṁ niṭṭhitaṁ
 
 ## 그들도 특별한 법을 얻었다
 
-꼰단냐에게도 번뇌(Asamimana)가 남아 있었으며 와빠 등 4사람들은 어느 한 가지 법도 얻은 것이 없었기 때문에, 법의 수레바퀴를 돌리신 부처님께서는 그들에게 위빠싸나(Vipāssanā) 법을 관찰하도록 노력하게 하셨다. 이렇게 수행하여서 후보름 초하루(16일) 날에는 와빠(Vappa)가, 후보름 초이틀(17일)에는 받디야(Bhaddhiya)가, 3일째 되는 날에는 마하나마(Mahānāma)가 4일째 되는 날에는 아싸지(Assāji)가 4가지 진리를 확실하게 깨달아서 소따빠나, 첫 번째 성인의 위치가 되었으며 ‘나’에 대한 집착들이 무너지게 되었다.
+꼰단냐에게도 번뇌(Asamimana)가 남아 있었으며 와빠 등 4사람들은 어느 한 가지 법도 얻은 것이 없었기 때문에, 법의 수레바퀴를 돌리신 부처님께서는 그들에게 위빠싸나(Vipassanā) 법을 관찰하도록 노력하게 하셨다. 이렇게 수행하여서 후보름 초하루(16일) 날에는 와빠(Vappa)가, 후보름 초이틀(17일)에는 받디야(Bhaddhiya)가, 3일째 되는 날에는 마하나마(Mahānāma)가 4일째 되는 날에는 아싸지(Assaji)가 4가지 진리를 확실하게 깨달아서 소따빠나, 첫 번째 성인의 위치가 되었으며 ‘나’에 대한 집착들이 무너지게 되었다.
 
-6월 20일, 후보름 초닷새 날 부처님께서는 소따빠나 성인이 된 다섯 수행자들을 모두 모이게 하시고 그들에게 『무아경(Anattalkkhaṇa sutta)』을 설하셨다. 그 날이 6월 후보름 초닷새로 목요일이 된다.
+6월 20일, 후보름 초닷새 날 부처님께서는 소따빠나 성인이 된 다섯 수행자들을 모두 모이게 하시고 그들에게 『무아경(Anattalakkhaṇa sutta)』을 설하셨다. 그 날이 6월 후보름 초닷새로 목요일이 된다.
 
 <<< 137 >>>
 그 『무아경』법문을 들은 5수행자들이 번뇌가 다한 아라한이 되어서 남은 교만과 집착이 남김없이 모두 무너졌다. 『무아경』에는 ‘나, 나의 생명’이라는 ‘나(Atta)’에 대한 집착을 고집하는 견해가 그릇되었음을 분명하게 있는 그대로 보여서 설해놓으셨다.
 
 ## 관찰하는 방법이 들어있지 않다
 
-『무아경』의 가르침이 긴 것이 아니다. 그 경전에는 『마하 사띠빠타나 숟다(Mahā satipaṭṭhana sutta)』의 가르침처럼 관찰, 노력하는 방법이 들어있지 않다. 담마의 성품(Dhamma sabhāva)을 그대로 설해놓으셨다. 위빠싸나 관찰하는 방법을 체계적으로 익히지 않은 이들은 스스로의 눈으로 그 경전에 설해놓은 ‘나’의 집착이 무너져 내려서 무아(Anatta)가 분명하게 드러나도록 볼 수 있는 데까지 관찰하기가 매우 어렵다.
+『무아경』의 가르침이 긴 것이 아니다. 그 경전에는 『마하 사띠빠타나 숟다(Mahā satipaṭṭhāna sutta)』의 가르침처럼 관찰, 노력하는 방법이 들어있지 않다. 담마의 성품(Dhamma sabhāva)을 그대로 설해놓으셨다. 위빠싸나 관찰하는 방법을 체계적으로 익히지 않은 이들은 스스로의 눈으로 그 경전에 설해놓은 ‘나’의 집착이 무너져 내려서 무아(Anatta)가 분명하게 드러나도록 볼 수 있는 데까지 관찰하기가 매우 어렵다.
 
 그러나 그 때는 부처님께서 직접 법을 설하는 사람(Dhamma desaka)이셨고, 법을 듣는 사람(Dhamma savana)도 다섯 수행자들로 특별한 사람들이었기 때문에 무아(Anatta)가 드러나도록 분명하게 볼 수 있었다.
 
@@ -2593,12 +2593,12 @@ Anatta Lakkhaṇa suttaṁ niṭṭhitaṁ
 
 ## 가벼이 생각지 말아야 한다
 
-실제 법(Paramattha)이 되는 ‘아비담마(Abhidhamma)’만을 존중하는 이들은 경전 가르침이라고 하면 가벼이 생각하고 그르다고까지 생각한다. 그러나 부처님 가르침에 모든 것을 다 아시는 지혜(삽빈뉴따 냐나 Sabbiññuta ñāṇa)로만 설하셨기 때문에 설사 쉽더라도 보통 사람들의 지혜로 생각하고 이해할 만큼 쉬운 것이 아니다.
+실제 법(Paramattha)이 되는 ‘아비담마(Abhidhamma)’만을 존중하는 이들은 경전 가르침이라고 하면 가벼이 생각하고 그르다고까지 생각한다. 그러나 부처님 가르침에 모든 것을 다 아시는 지혜(삽빈뉴따 냐나 Sabbaññuta ñāṇa)로만 설하셨기 때문에 설사 쉽더라도 보통 사람들의 지혜로 생각하고 이해할 만큼 쉬운 것이 아니다.
 
 이 『무아경』을 『아비담마』의 성품과 함께 단어의 성품으로 오는 실제 성품만을 주장하는 이들의 지혜로도 “이 말은 아비담마에서 오는 말, 이 말은 경전(Sutta)에서 오는 말……”하고 자세히 구분해서 알고 관찰할 수 없어 멍청하니 두 손을 내리기도 한다.
 
 <<< 142 >>>
-실제 성품과 말(단어)의 성품을 구분할 수 있어야 사실대로 바르게 알 수 있다. 『아비담마』의 가르침에는 볼 때 · 들을 때 · 냄새 맡을 때 · 맛을 알 때, 고통(Dukkha)은 없다, 행복(Sukkhā)도 없다, 평등한 느낌(Upekkā vedanā)만 있다고 말해놓았다. 그러나 경전 가르침(Suttana desana)에는 볼 때와 들을 때 등 6부분 전부에서 행복과 고통 등 세 가지 느낌을 모두 관찰해야 한다고 설해놓았다.
+실제 성품과 말(단어)의 성품을 구분할 수 있어야 사실대로 바르게 알 수 있다. 『아비담마』의 가르침에는 볼 때 · 들을 때 · 냄새 맡을 때 · 맛을 알 때, 고통(Dukkha)은 없다, 행복(Sukha)도 없다, 평등한 느낌(Upekkā vedanā)만 있다고 말해놓았다. 그러나 경전 가르침(Suttana desana)에는 볼 때와 들을 때 등 6부분 전부에서 행복과 고통 등 세 가지 느낌을 모두 관찰해야 한다고 설해놓았다.
 
 이 한 종류에 『아비담마』와 『숟다나』두 군데 말한 것과 반대되지 않도록 취하는 것은 몹시 어렵다. 위에 말한 실제만 주장하는 이들이 가벼이 생각하는 경전 가르침 가운데 이러한 종류의 어려움도 있다. 이런 어려움을 마하시 사야도께서 이 『무아경 - 아나따 락칸나 숟다』법문에 그 두 곳과 반대되지 않도록 깨끗하게 설명해서 들어내 놓은 것을 볼 수 있을 것이다.
 
@@ -2651,7 +2651,7 @@ Anatta Lakkhaṇa suttaṁ niṭṭhitaṁ
 
 그 마웅찌가 내생의 애착이 끊어졌다고 하더라도 그의 아내는 내생의 애착이 끊어지지 아니하여서, 나이가 된 어린 아들을 위해 사미 수계식 준비를 하려고 할 때 마웅찌는 말했다.
 
-“나는 다음 생을 위해서 아무 것도 할 필요가 없다. 당신이 수계식 후원자가 되고 싶으면 당신대로 하시오. 다만 한 가지, 계를 받으러 갈 때 수계 후원자가 발우를 어깨에 매고 부채를 잡고 절로 가는 것을 나는 할 수가 없으니 알아서 하시오.”
+“나는 다음 생을 위해서 아무 것도 할 필요가 없다. 당신이 수계식 후원자가 되고 싶으면 당신대로 하시오. 다만 한 가지, 계를 받으러 갈 때 수계 후원자가 발우를 어깨에 메고 부채를 잡고 절로 가는 것을 나는 할 수가 없으니 알아서 하시오.”
 
 그러자 그의 부인이 말했다.
 
@@ -2683,7 +2683,7 @@ Anatta Lakkhaṇa suttaṁ niṭṭhitaṁ
 ![#연꽃](/uploads/DL-0092-lotus.jpg)
 
 :: 나모 다싸 바가와또 아라하또 삼마 삼붓다싸
-Namo tassa bhagavāto arahato sammā sambuddhassa
+Namo tassa bhagavato arahato sammā sambuddhassa
 
 :: 모든 번뇌로부터 떠나시고, 스스로 바른 깨달음을 이루신
 거룩하신 부처님께 예배합니다.
@@ -2752,7 +2752,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 2545년 전 오늘 이 시간에 처음으로 법의 수레바퀴를 굴려서 첫 법문을 설하는 시간을 마음속으로 생각하라.
 
-다시 그 생각에서 나와서 부처님이 되시고 45년을 지나서 닙바나에 드신 다음 햇수로 (2500 + 45) 2545년 전, 과거 그 날을 돌이켜서 생각하면 이시빠따나의 미가다와나 숲에서 일만 우주의 천인과 색계, 무색계의 브라흐마 천인들을 거느리고 모든 것을 다 아시는 지혜-삽빈뉴따 냐나(Sabbiññuta ñāṇa)를 얻으신 거룩하신 부처님께서 『초전 법륜경』의 법을 설하시는 모습을 떠올려야 할 것이다.
+다시 그 생각에서 나와서 부처님이 되시고 45년을 지나서 닙바나에 드신 다음 햇수로 (2500 + 45) 2545년 전, 과거 그 날을 돌이켜서 생각하면 이시빠따나의 미가다와나 숲에서 일만 우주의 천인과 색계, 무색계의 브라흐마 천인들을 거느리고 모든 것을 다 아시는 지혜-삽빈뉴따 냐나(Sabbaññuta ñāṇa)를 얻으신 거룩하신 부처님께서 『초전 법륜경』의 법을 설하시는 모습을 떠올려야 할 것이다.
 
 모든 것을 아시는 삽빈뉴따 지혜를 얻으신 부처님께서 『초전 법륜경』을 설하시는 은혜와 공덕을 생각해서 존경할 수 있는 예경문 『마하나매까라(Mahā nama kkāra)』 책에 앞에 외워 보인 서원의 게송을 보여놓았다. 그래서 이 『담마쌔까 빠와따나 숟다(Dhammacakka ppavattana sutta)』를 오늘 설하리라.『초전 법륜경』을 설한 날에 『초전 법륜경』을 들으시기를…….
 
@@ -2822,7 +2822,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 - 통곡, 고통, 가슴이 터지는 슬픔으로 인해서 윤회가 생긴다.
 
 소까 빠리대와 둑카도마나수바야싸 삼바완띠
-(soka parideva dkkhadomanassupāyāssā sambhavanti)
+(soka parideva dukkhadomanassupāyāsā sambhavanti)
 애와매따싸 깨왈라싸 둑카 칸다사 사무다요 호띠
 (Evametassā kevalassa dukkha kkhandhassā samudayo hoti)
 이렇게 차례대로 인연 결과법을 생각하셨다.
@@ -2855,7 +2855,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 ⑫ 자라 마라낭(jāti nirodha jāra maraṇaṁ)
 
 ⑬ 소까 빠리대와 둑카도마나수바야싸 니룩산띠
-(soka parideva dkkhadomanassupāyāssā nirujjhanti)
+(soka parideva dukkhadomanassupāyāsā nirujjhanti)
 
 ⑭ 애와매따싸 깨왈라싸 둑카 칸다싸 니로도 호띠
 (Evametassā kevalassa dukkha kkhandhassā nirodho hoti)
@@ -2879,7 +2879,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 이렇게 12연기법을 차례로, 거꾸로 생각하셨다. 부처님께서 생각하시는 법이 많이 있지만 어째서 이 빠띠싸 사무빠다 - 연기법을 삽빈뉴따 부처님께서 생각하셨는가 하면 원인이 있다.
 
-부처님께서 마하와지라 위빠싸나(Mahāvajira vipassanā) 수행을 하실 때 제자들의 위빠싸나와 같지 않았다. 삽빈뉴따 위빠싸나(Sabbiñuta vapassanā) 수행하실 때 무상정각, 아라한 도의 지혜(Samma sambpdhi arahata magañāṇa) 삽빈뉴따 냐나를 얻기 위해 마하보디 보리수 아래에서 위빠싸나 수행하실 때 무더기(Khandhā)로 수행하셨는가?
+부처님께서 마하와지라 위빠싸나(Mahāvajira vipassanā) 수행을 하실 때 제자들의 위빠싸나와 같지 않았다. 삽빈뉴따 위빠싸나(Sabbaññuta vipassanā) 수행하실 때 무상정각, 아라한 도의 지혜(Samma sambpdhi arahata magañāṇa) 삽빈뉴따 냐나를 얻기 위해 마하보디 보리수 아래에서 위빠싸나 수행하실 때 무더기(Khandhā)로 수행하셨는가?
 
 마음이 머무는 곳(Āyatana)으로 수행하셨는가? 성품(Dhātu)으로 수행하셨는가? 진리(Saccā)로 수행하셨는가? 인드리(Indri)로 수행하셨는가?
 
@@ -2943,8 +2943,8 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 ## 부처님께서 처음으로 깨달음의 게송을 읊으시다
 
 “야다 하왜 빠뚜바완띠 담마(Yadā have pātubhavanti dhammā)
-아따삐노 자야또 비한마나싸(Ātāpino jhyāyato brahāmaṇssa)
-아타싸 깐카 와빠얀띠 삽바(Athassa kaṇkhā vapayanti sabbā)
+아따삐노 자야또 비한마나싸(Ātāpino jhāyato brāhmaṇassa)
+아타싸 깐카 와빠얀띠 삽바(Athassa kaṅkhā vapayanti sabbā)
 야또 빠사나띠 사해뚜 담마(Yato pajānāti sahetu dhamma)”
 
 기쁨에 넘쳐서 환희로움이 넘쳐서, 부처님의 금구(金口)로 흘러나온 기쁨의 노래 소리였다. 무슨 뜻이었던가?
@@ -2968,7 +2968,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 16가지 모든 의심이 사라졌다.
 
-연기(Paṭicca samuppaāda)법을 3가지 특성(무상, 고, 무아)으로 얹어서
+연기(Paṭicca samuppāda)법을 3가지 특성(무상, 고, 무아)으로 얹어서
 사실대로 바르게 깨달았다면 깨달음의 원인이 되는 37가지 법들이
 이 수행자에게 분명하게 생겼을 것이다. 그렇게 되면
 
@@ -2986,15 +2986,15 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 [^26]: 락칸누빠(Lakkhaṇūpa) : 무상, 고, 무아의 3가지 특성으로 관찰하는 수행.
 
 <<< 159 >>>
-16가지 의심[^27]이 떨어져 나갔을 때 첫 번째 게송을 초저녁에 읊으셨다. 이것으로 크게 만족하여 그 날 밤의 중간 부분에 ‘아윗짜빳짜야 상카라 상카라 빳자야 윈냐낭’ 등의 인연결과법을 차례로 생각하셨다.
+16가지 의심[^27]이 떨어져 나갔을 때 첫 번째 게송을 초저녁에 읊으셨다. 이것으로 크게 만족하여 그 날 밤의 중간 부분에 ‘아윗짜빳짜야 상카라 상카라 빳짜야 윈냐낭’ 등의 인연결과법을 차례로 생각하셨다.
 
 그 밤의 중간 부분이 다해갈 때 크게 기뻐하는 그 분의 입에서 참지 못하고 다시 두 번째 기쁨의 게송이 흘러나왔다.
 
 ## 2번째 오도송
 
 “야다 하왜 빠뚜바완띠 담마(Yadā have pātubhavanti dhammā)
-아따삐노 자야또 비한마나싸(Ātāpino jhyāyato brahāmaṇssa)
-아타싸 깐카 와빠얀띠 삽바(Athassa kaṇkhā vapayanti sabbā)
+아따삐노 자야또 비한마나싸(Ātāpino jhāyato brāhmaṇassa)
+아타싸 깐카 와빠얀띠 삽바(Athassa kaṅkhā vapayanti sabbā)
 야또 카양 빳짜야낭 아왜디(Yato khayaṁ paccayānaṁ avedi)”
 
 “오! 무지 등의 원인이 되는 법과 함께
@@ -3050,9 +3050,9 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 ## 3번째 오도송
 
 “야다 하왜 빠뚜 바완띠 담마(Yadā have pātubhavanti dhammā)
-아따삐노 자야또 비한마나싸(Ātāpino jhyāyato brahāmaṇssa)
+아따삐노 자야또 비한마나싸(Ātāpino jhāyato brāhmaṇassa)
 위두빠양 띠티띠 마라새낭(Vīdhūpayaṁ tiṭhīti mārasenaṁ)
-수리요와 오바사야 만달리캉(Sūrlyova obhāsaya mantalikkhaṁ)”
+수리요와 오바사야 만달리캉(Sūriyova obhāsayamantalikkhaṁ)”
 “심하게 노력 수행하는 대수행자에게
 깨달음의 조건 보디 빼끼야 법이 드러났다.
 그때 밝은 해가 솟아나서 어둠이 사라졌다.
@@ -3070,16 +3070,16 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 <<< 162 >>>
 두 번째는 천안통(대바쌔쿠 냐나 Dibbacakkhu ñāṇa 天眼通), 천인의 눈처럼 모든 것을 보는 지혜를 얻었다. 중생들의 임종(臨終) 마음, 입태(入胎) 마음까지 보고 들을 수 있다. 이 천안통의 지혜를 하룻밤을 3등분한 한 밤중에 얻었다.
 
-세 번째로는 누진통(아사왜카야 냐나 Āsavakkhaya ñāṇa 漏盡通)과 모든 번뇌를 남김없이 제거한 아라한 과의 지혜를 얻자, 모든 것을 다 아는 지혜, 삽빈뉴따 냐나(Sabbiññuta ñāṇā) 동시에 얻게 되었다.
+세 번째로는 누진통(아사왜카야 냐나 Āsavakkhaya ñāṇa 漏盡通)과 모든 번뇌를 남김없이 제거한 아라한 과의 지혜를 얻자, 모든 것을 다 아는 지혜, 삽빈뉴따 냐나(Sabbaññuta ñāṇā) 동시에 얻게 되었다.
 
 마지막 먼동이 트는 새벽녘에 완전한 무상 정각자(無上正覺者), 삼마 삼붓다가 되었다.
 
 현재 미얀마에서 불상을 처음 모시고 하는 의식(우리의 점안식과 같다) 때 항상 독송하는 게송 역시 부처님의 오도송이다. 이 게송은 부처님께서 성도(成道)하시고 마음속으로 읊으신 기쁨의 노래라고 한다.
 
 “아내까자띠 삼사랑 삼사웨이땅 아니비땅
-(Anekjāti saṁsāraṁ sadhāvissaṁ anibbisaṁ)
+(Anekajāti saṁsāraṁ sandhāvissaṁ anibbisaṁ)
 가하까라깡 까왜산또 둑카자띠 뿌나뿌낭”
-(Gahakārakaṁ gavesanto dukkhājāti punapphunaṁ)
+(Gahakārakaṁ gavesanto dukkhājāti punappunaṁ)
 
 “태어남이 무엇인가를 모르고 윤회에 얽매일 때
 많은 태어남을 따라 집을 짓는 자를 찾아 헤매었으나
@@ -3088,9 +3088,9 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 <<< 163 >>>
 “까하까라까 대이토띠 뿌나깨항 나 까하띠
-(Gahakāraka diṭṭhosi punagehaṁ na kāhāsi)
+(Gahakāraka diṭṭhosi punagehaṁ na kāhasi)
 삽바 때 파두까 바까 가하꾸땅 위띤카땅
-(Sabbā te phasukā bhagga gahakūṭham visinkhataṁ)
+(Sabbā te phāsukā bhaggā gahakūṭaṁ visaṅkhataṁ)
 위띤카라가땅 쌔이땅 딴하낭 카야 맛자가”
 (Visankhāragataṁ cittan taṇhānaṁ khaya majjhaga)
 
@@ -3111,7 +3111,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 부처님께서 자리에서 일어나시지 않자 더러의 천인과 브라흐마나 천인들은 부처님께서 해야 하는 법들이 남았는가? 하는 의심이 생겼다. 마하 보리수 아래에서 일어나지 않으셨으므로 의심이 생겼다.
 
 <<< 164 >>>
-그러한 천인들과 브라흐마 천인들을 위해서 부처님께서는 ‘야마까 빠띠하리야(Yamaka paṭīhariya)’로 부르는 물과 불을 쌍으로 보이는 신통을 7일째 되는 날에 보여주셨다.
+그러한 천인들과 브라흐마 천인들을 위해서 부처님께서는 ‘야마까 빠띠하리야(Yamaka pāṭihāriya)’로 부르는 물과 불을 쌍으로 보이는 신통을 7일째 되는 날에 보여주셨다.
 
 ## 2. 아니미사 삿따하(Animisa sattāha)로 지내심
 
@@ -3128,7 +3128,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 3번째 과(果)의 선정의 행복을 7주야 내내 경행으로 지내신 다음, 4번째는 마하 보리수에서 서북쪽 60자 거리에 있는 ‘야다나가라’라는 천인들이 지어서 보시한 보배로 만들어진 궁전에서 『아비담마(Abhidhamma)』라는 법의 보배를 생각하셨다. 그래서 ‘야다나가라 삿따하’로 부른다.
 
 <<< 165 >>>
-여기에서 『담마상가니』빠알리를 생각하실 때 삽빈뉴따 황금의 지혜가 노닐 만큼 심장과 피가 모두 깨끗해지지 않았다. 『위빈가(Vibhāṇga)』를 생각할 때 역시 그와 같다.『다뚜 까타』 『뽁갈라 빤냐따』 『까타왓투』 『야마까』까지 아비담마 6권을 생각할 때 삽빈뉴따 황금의 지혜와 법의 성품과 지혜가 노닐 만큼 피가 깨끗해지지 않았다.
+여기에서 『담마상가니』빠알리를 생각하실 때 삽빈뉴따 황금의 지혜가 노닐 만큼 심장과 피가 모두 깨끗해지지 않았다. 『위빈가(Vibhaṅga)』를 생각할 때 역시 그와 같다.『다뚜 까타』 『뽁갈라 빤냐따』 『까타왓투』 『야마까』까지 아비담마 6권을 생각할 때 삽빈뉴따 황금의 지혜와 법의 성품과 지혜가 노닐 만큼 피가 깨끗해지지 않았다.
 
 7번째가 되는 『아난다나야 사만다빠타나 아비담마(Anantanaya samantapaṭṭhāna abhidamma)』를 생각하실 때가 되자 거룩하신 부처님의 피들이 모두 완전히 깨끗해졌다. 피가 모두 완전하게 깨끗하여져서 부처님의 몸(Rūpakāya)에서 6가지 찬란한 광명이 빛을 발하였다.
 
@@ -3138,15 +3138,15 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 그러나 더욱 좋은 것은 법문하시는 스님(Dhammakathika)들이 사용한다. 그 중에 외우기 가장 좋은 한 게송을 잘 외우시고는 한다.
 
-마지막 ‘야다나가라 삿따하’에서 『아비담마』7권 가운데 『빠타나 대사나(Paṭṭhānā desanā)』를 생각하시는 부처님의 몸에서 붉은 색(Nīla), 노란색(Pīta), 감청색(Rohita), 흰색(Odata), 검붉은 색(Mañceṭṭha), 번쩍이는 빛(Pabhassāra)이라고 하는 6가지 광명이 찬란하게 광명을 발하는 것을 여러분의 마음으로 생각하기를…….
+마지막 ‘야다나가라 삿따하’에서 『아비담마』7권 가운데 『빠타나 대사나(Paṭṭhānā desanā)』를 생각하시는 부처님의 몸에서 붉은 색(Nīla), 노란색(Pīta), 감청색(Rohita), 흰색(Odata), 검붉은 색(Mañjeṭṭha), 번쩍이는 빛(Pabhassāra)이라고 하는 6가지 광명이 찬란하게 광명을 발하는 것을 여러분의 마음으로 생각하기를…….
 
 <<< 166 >>>
 사야도께서 지으신 빠알리 게송을 외울터이니 이 소리를 들으면서 마음으로는 부처님 공덕(붓다누싸띠)을 가슴속에 생각하라.
 
 “삿따삿따하 맛지미(Satasattāha majjhami)
-나토 요 삿따 삼마띠(Aātho yo satta sammasi).
+나토 요 삿따 삼마띠(Nātho yo satta sammasi).
 빠토아 사만따빠타낭(Patvā samanta paṭṭhānaṇ)
-오까상 라바때 따다(Okāsaṇ labhate tada)”
+오까상 라바때 따다(Okāsaṁ labhate tada)”
 
 “3종류 사람들의 의지처가 되시는 거룩하고 높으신 부처님!
 7처에서 7주야씩 『아비담마』7권들을 생각하셨다.
@@ -3185,7 +3185,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 “그러한 기회를 얻었을 때
 미세한 입자와 같이 미묘하고 부드러운
 그 빠타나(Paṭṭhanā) 법을 생각하시는
-브리흐만 천인, 천인과 사람, 3계의 사람들을
+브라흐만 천인, 천인과 사람, 3계의 사람들을
 깨끗하고 아름다운 마음으로 가르칠 수 있으시는
 부처님의 피가 깨끗하고 맑게 빛나서
 원래의 크기로 18자 높이와 넓이로
@@ -3200,9 +3200,9 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 ## 6가지 광명을 나투는 모습
 
-“닐라요 닐라타내히(Nīlāyo nilaṭṭhānehi)
+“닐라요 닐라타내히(Nīlāyo nīlaṭṭhānehi)
 삐또다다 싸 로히따(pītodātā ca lohita)
-따마 따마 뚜 만쌔타(tamhā tamhā eu mañceṭṭhā)
+따마 따마 뚜 만쌔타(tamhā tamhā tu mañjeṭṭhā)
 니키매인수 빠바싸라(nikkhamiṇsū pabhassārā)”
 
 “머리카락, 검은 눈동자라고 하는 검어야 할 곳에
@@ -3269,10 +3269,10 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 오늘까지 그 광명들이 빛을 발하여서, 이르는 곳마다 곳곳의 빛들이 넘치고 그 곳의 빛들이 휘황하게 뿌려지는 모습을 생각하라. 이렇게 광명의 기틀이 되는 삽빈뉴따 부처님께 예경 올립시다.
 
 <<< 171 >>>
-“이띠 삽반나랑시따(Īti chabbaṇṇaraṇsittā)
+“이띠 삽반나랑시따(Īti chabbaṇṇaraṁsitā)
 인기라소띠 나마소(Angīrasoti nāmaso)
 로깨 빠타따구낭 땅(Loke patthaṭaguṇaṇ taṁ)
-완대 붇당 나마시양(Vande buddhaṇ namassiyaṇ)”
+완대 붇당 나마시양(Vande buddhaṁ namassiyaṁ)”
 
 “여러 가지 방법으로 6가지 색깔이 있는 광명이 있으므로
 넘치는 특별한 공덕을 얻어서 3계에 널리 퍼진 유명함으로
@@ -3297,7 +3297,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 무엇 때문에 아자빨라라고 부르는가? (염소 목장의) 염소 치는 이들이 와서 지내기 때문에 그렇게 불렀다. 다른 한편으로는 배딘(점치는 것)을 말하지 못하는 브라만들이 와서 지내기 때문에 그렇게 불렀다. 또 정오 무렵의 뜨거운 햇빛을 피해서 오는 염소들을 보호해주므로 아자빨라라고 부른다.
 
-## 홍홍가(Hoṇhuṇka)의 질문과 연관된 게송을 읊으시다
+## 홍홍가(Huṁhuṅka)의 질문과 연관된 게송을 읊으시다
 
 이 아자빨라 보리수 아래서 5번째 7주야를 부처님께서 과의 선정 행복으로 시간을 보내시는 어느 날, 홍홍가로 부르는 브라만이 왔다. 그의 태생은 브라만이다.
 
@@ -3318,11 +3318,11 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 담마와 이렇게 멀고 먼 이에게 질문의 깊은 면만을 쉽게 대충 설하실 수도 없고, 그렇다고 대충 설할 그런 법의 성격도 아니었다. 이렇게 되었을 때 법을 이해 못할 그 홍홍가를 법을 듣는 이로 여기지 않고 부처님 스스로 게송을 읊으시는 모습으로 금구를 여셨다.
 
-“요 비한마노 바히따빠빠담마(Yo bryāhamaṇo bāhitapāpadhamma)
-니 홍홍고 니까싸오 야따도(Ni houṇhouṇko nikassāvo yatato)
-왜단따우 우시따 비한마싸리야(Vedantavu vusita brayāhamacariya)
-담매나 소 비한마와당 와대야(Dhammena so bryahamavādaṇ vadeyya)
-야수싸다 나티 꾸힌씨 로깨(Yassussaādā natthi kuhiñci loke)”
+“요 비한마노 바히따빠빠담마(Yo brāhmaṇo bāhitapāpadhamma)
+니 홍홍고 니까싸오 야따도(Ni huṁhuṅko nikkasāvo yatatto)
+왜단따우 우시따 비한마싸리야(Vedantavu vusitabrahmacariyo)
+담매나 소 비한마와당 와대야(Dhammena so brahmavādaṁ vadeyya)
+야수싸다 나티 꾸힌씨 로깨(Yassussadā natthi kuhiñci loke)”
 
 “어느 브라만이든지 나쁜 불선업을 짓지 않는다.
 브라만이라고 불리는 그 홍홍가처럼
@@ -3378,9 +3378,9 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 그래서 시간이 이르지 않은 무짤린다 용왕에게도 법을 설하시지 않고 부처님 앞에 젊은이 모습으로 합장 올리고 서 있는 그에게 게송으로 말씀하셨다.
 
-“수카 위왜꼬 뚜타싸(Sukhā viveko tuṭṭhāssā)
-수따담마싸 야싸또(Sutadhammassā yassāto)
-아비아빳쌍 수캉 로깨(Abyapajjaṇ sakhaṁ loke)
+“수카 위왜꼬 뚜타싸(Sukhā viveko tuṭṭhassa)
+수따담마싸 야싸또(Sutadhammassa passato)
+아비아빳쌍 수캉 로깨(Abyāpajjaṁ sukhaṁ loke)
 빠나부때수 상야모(Pāṇabhūtesu saṁyamo)”
 
 “크게 집착함(Upadhi) 4가지(4생)가 없어야 실제의 닙바나이다.
@@ -3399,8 +3399,8 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 <<< 177 >>>
 “수카 위라가따 로깨(Sukhā virāgata loke)
 까마낭 사마띠까모(Kāmānaṁ samatikkamo)
-아따미마나싸 요 위나요(Asamimānassa yo vinayo)
-애웡 왜 빠라망 수캉(Etaṇ ve paramaṇ sukhaṁ)”
+아따미마나싸 요 위나요(Asmimānassa yo vinayo)
+애웡 왜 빠라망 수캉(Etaṁ ve paramaṁ sukhaṁ)”
 
 “중생 세계에 탐심 없음을
 오욕락의 대상, 깜마의 일들을 벗어나는 것이라고 한다.
@@ -3439,7 +3439,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 빠리닙바나에 드신 삽빈뉴따 부처님께
 마음을 고르게 두면 고르게 이익을 얻을 수 있다.”
 
-그래서 위에 말한 부처님 족적이거나 지극한 예배 공경의 대상이다. 양곤에 있는 슈에띠공(쉐다공) 황금 대탑처럼 따뿌싸와 발리까들이 사는 곳이 옥갈라빠라는 곳을 어떻게 말하든지 자기의 마음속에 부처님의 성발(聖髮)에서 감청색의 광명을 나투는 모습, 그 감청 색깔 머리카락의 주인이신 삽빈뉴 부처님의 모습에 마음을 보내서 부처님의 공덕을 생각하면 자기의 이익을 얻는 것은 같다.
+그래서 위에 말한 부처님 족적이거나 지극한 예배 공경의 대상이다. 양곤에 있는 슈에띠공(쉐다공) 황금 대탑처럼 따뿌싸와 발리까들이 사는 곳이 옥깔라빠라는 곳을 어떻게 말하든지 자기의 마음속에 부처님의 성발(聖髮)에서 감청색의 광명을 나투는 모습, 그 감청 색깔 머리카락의 주인이신 삽빈뉴 부처님의 모습에 마음을 보내서 부처님의 공덕을 생각하면 자기의 이익을 얻는 것은 같다.
 
 이리 저리 다투지 말라.
 
@@ -3546,7 +3546,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 닦아야 할 습성(Cariya)들을 수행하고
 스스로 사얀부 냐나(Sayambhū ñāṇa)로 확철하게
 고통(Dukkha), 고통의 원인(Samudaya),
-고통의 소멸(Nirodha), 고통의 소명에 이르는 길(Magga)이라는
+고통의 소멸(Nirodha), 고통의 소멸에 이르는 길(Magga)이라는
 4가지 진리를 자세하고 깊게
 부분 부분 구분하여 확실하게 깨달아 얻었다.”
 
@@ -3599,7 +3599,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 ## 제도할 중생들이 무척 적다
 
-제도할 수 없는 이들이 많이 있다. 무엇과 같은가 하면, 부처님께서 지혜의 눈을 펴서 중생 세계를 살펴보신 『나카시카 숟다(Nakhasī kha sutta)』라는 경전에 나타나 있다. 그 『나카시카 숟따』라는 경전에서는 무엇을 보이는가?
+제도할 수 없는 이들이 많이 있다. 무엇과 같은가 하면, 부처님께서 지혜의 눈을 펴서 중생 세계를 살펴보신 『나카시카 숟다(Nakhasikhā sutta)』라는 경전에 나타나 있다. 그 『나카시카 숟따』라는 경전에서는 무엇을 보이는가?
 
 어느 한 때 부처님께서 손톱 끝에 아주 조금의 흙을 얹어놓으시고 비구들을 부르신 다음 말씀하셨다.
 
@@ -3674,7 +3674,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 그렇게 생각하실 때 지난 4아승지 겁, 십만 개의 우주가 생기고 사라지기 이전 수매다 선인이었을 때의 서원이 떠올랐다.
 
-“붇도 보대양(Buddho dodheyyaṁ)
+“붇도 보대양(Buddho bodheyyaṁ)
 목또 모새양(Motto moceyyaṁ)
 띤노 따래양(Tiṇṇo tāreyyaṁ)”
 “나 스스로 4가지 진리를 깨달으면 중생들에게도 알게 하리라.
@@ -3700,15 +3700,15 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 ‘한다’라는 이 소리는 빠알리로 매우 피곤하고 기운이 없어서 겨우 힘을 모으는 소리이다. 매우매우 기운이 없어서 겨우 힘을 모아서
 
 <<< 193 >>>
-잊어버림 없는 알아차림을 기우리는 법(아빠마다 Appamāda)을 마지막으로 설하신 부처님!
+잊어버림 없는 알아차림을 기울이는 법(아빠마다 Appamāda)을 마지막으로 설하신 부처님!
 
 지금 사실 법을 설하실 시간이 이르지 않아서 설하시지 않는 것이지, 법을 설하지 않으려는 생각이 생긴 것은 아니다. 옆에서 본다고 할 것 같으면 부처님께서 법을 설하시기 전의 모습을 다른 편들이 그릇 생각한 정도일 뿐이다.
 
-이렇게 생각하신 부처님께서는 법을 설하시려는 노력이 없는 쪽으로 마음이 기우러졌다. 지금 현재법을 설하시려는 노력함이 없는 것은 무엇인가 하면 조건이 갖추어지지 않았으므로, 시간이 이르지 않았으므로 시간이 되기 전 법을 설하지 않는 것뿐이다.
+이렇게 생각하신 부처님께서는 법을 설하시려는 노력이 없는 쪽으로 마음이 기울어졌다. 지금 현재법을 설하시려는 노력함이 없는 것은 무엇인가 하면 조건이 갖추어지지 않았으므로, 시간이 이르지 않았으므로 시간이 되기 전 법을 설하지 않는 것뿐이다.
 
 이렇게 법을 설하실 때가 이르기 전에는 절대로 법을 설하지 않는다. 그러나 다른 한편에서 생각해보면 부처님께서 법을 설하시지 않을 것이라고 생각한다. 법을 설하시려는 생각이 없다고 생각하는, 그들의 한쪽만 보는 시각에 따라서 보면 삼마 삼붓다 부처님께서는 법을 설하시지 않는다고 생각하기에 이른다.
 
-『주석서(Aṭṭhakakthā)』와 『소초(Ṭīkā)』에서도 이렇게 해석한다. 이렇게 한편에서만 생각하므로 부처님께서 법을 설하시지 않는다고 생각하는 상황에 이르게 된다.『밀린다 빤하』에서 밀린다 왕이 나가세나 마하테라께 여쭌 대로 무엇이라고 했는가?
+『주석서(Aṭṭhakathā)』와 『소초(Ṭīkā)』에서도 이렇게 해석한다. 이렇게 한편에서만 생각하므로 부처님께서 법을 설하시지 않는다고 생각하는 상황에 이르게 된다.『밀린다 빤하』에서 밀린다 왕이 나가세나 마하테라께 여쭌 대로 무엇이라고 했는가?
 
 부처님께서 생각하시는 모습의 글을 읽으면 부처님께서 법을 설하지 않을 것으로 생각하는 상태에 이른다. 사실은 원인과 조건이 갖추어지지 않았기 때문에 현재 금방 법을 설하려는 노력을 하지 않는다는 것이지 언제나 법을 설하지 않겠다는 것은 아니다..
 
@@ -3746,7 +3746,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 “빠뚜라호시 마가대수 뽁배(Pāturahoti magadhesu pubbe)
 담모 아숟도 사마래히쌔인띠도(Dhammo asuddho samalehicintito)
 아빠뿌래땅 아마따사 도와랑(Apāpuretaṁ amatassa dvāraṁ)
-수난뚜 담망 위말래나나 복당(Suṇantu dhammaṁ vimalenāna bu ddhaṁ)”
+수난뚜 담망 위말래나나 복당(Suṇantu dhammaṁ vimalenānubuddhaṁ)”
 
 [^28]: 빠라또 고사(Parato ghosa) : 다른 이에게 법을 들을 수 있는 조건이 없다. 무너지다.
 
@@ -3789,7 +3789,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 『위니 마하왓가(Vini mahāvagga)』 빠알리에는 3차례 청을 드렸다고 하였다.『물라 빤나사(Mūlapaṇṇāsa)』등의 빠알리에서도 3차례 청을 드렸다고 하였다.『마하빠다나 숟다(Mahāpadāna sutta)』에는 한 번 청을 드렸다고 하였다. 그러나 법을 존중하기 위해서 3번 청한 것으로 생각하라.
 
-3차례 청을 드렸을 때 삽빈뉴따 부처님께서 설법하실 바깥 조건이 갖추어진 것이다. 부처님께 생긴 대연민심이라는 안의 조건과 브라흐마 천인이 법을 설하기를 청하는 바깥 조건, 이렇게 법을 설할 안과 바깥의 2가지 조건이 갖추어지자 부처님의 안목(佛眼)이라 부르는 아싸야누싸야 냐나(Āssayanussaya ñāṇa)가 생겨났다.
+3차례 청을 드렸을 때 삽빈뉴따 부처님께서 설법하실 바깥 조건이 갖추어진 것이다. 부처님께 생긴 대연민심이라는 안의 조건과 브라흐마 천인이 법을 설하기를 청하는 바깥 조건, 이렇게 법을 설할 안과 바깥의 2가지 조건이 갖추어지자 부처님의 안목(佛眼)이라 부르는 아싸야누싸야 냐나(Āsayānusaya ñāṇa)가 생겨났다.
 
 중생들의 능력(Āssaya), 중생들이 좋아하는 것을 아시는 지혜(Anussaya
 
@@ -3801,9 +3801,9 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 세상의 비유로 무엇인가 하면,
 빠두마 연꽃이 피는 연못 둑에서 그 꽃을 바라보는 이가
 
-① 어떤 것은 물위로 드러나 있는 연꽃 봉오리들(Uggahaṭitaññū)
+① 어떤 것은 물위로 드러나 있는 연꽃 봉오리들(Ugghaṭitaññū)
 
-② 어떤 것은 수면 가까이에 이른 연꽃 봉오리들(Vipiñcitaññū)
+② 어떤 것은 수면 가까이에 이른 연꽃 봉오리들(Vipañcitaññū)
 
 ③ 어떤 것은 뿌리 근처에 겨우 봉오리만 맺은 연꽃 봉오리들(Neyya)
 
@@ -3882,7 +3882,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 <<< 203 >>>
 다시 3계의 윤회 속으로 업에 따라 돌고 돌아야 하는 것이다. 그래서 부처님께서 ‘크게 잃었구나.’하고 생각하신 것이다.
 
-“그렇다면 라마(Rāma)의 아들 우다까(Udaka) 수행자 역시 지혜가 있으며 영리한 이다. 뛰어난(Tṭhānūppattika) 지혜가 구족한 이다. 나 여래가 라마의 아들 우다까에게 먼저 법을 설하면 좋을 것이다. 그는 내가 설하는 법을 빠른 시간 안에 깨달을 사람이다.”
+“그렇다면 라마(Rāma)의 아들 우다까(Udaka) 수행자 역시 지혜가 있으며 영리한 이다. 뛰어난(Ṭhānuppattika) 지혜가 구족한 이다. 나 여래가 라마의 아들 우다까에게 먼저 법을 설하면 좋을 것이다. 그는 내가 설하는 법을 빠른 시간 안에 깨달을 사람이다.”
 
 이렇게 다시 생각하시자 전과 같이 몸을 보이지 않는 곁에 있던 천인이 여쭈었다.
 
@@ -3892,7 +3892,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 그 천인의 말을 믿기 전에 먼저 생각하셨다. 우다까의 미래를…….
 
-‘오늘 초저녁에 명을 마친 우다까는 지금 무색게 4선정천(Nevasaññānasaññā yatana)에 도착했다. 앞의 알라라처럼.’ 부처님은 마음속으로 ‘우다까 역시 크게 잃었다.’라고 생각하셨다.
+‘오늘 초저녁에 명을 마친 우다까는 지금 무색계 4선정천(Nevasaññānasaññā yatana)에 도착했다. 앞의 알라라처럼.’ 부처님은 마음속으로 ‘우다까 역시 크게 잃었다.’라고 생각하셨다.
 
 이렇게 생각하신 다음 다시 ‘누구에게 이 깊은 법을 먼저 설해야 하는가?’라고 생각하셨다.
 
@@ -4001,7 +4001,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 부처님의 복력으로(그들이 환영하지 않겠다고 약속을 했지만), 부처님께서 가까이 오시자 저마다 누구랄 것 없이 서로 먼저 일어나서 환영을 하고, 발우와 가사를 받아들고, 발 씻을 물을 준비해 드리고 앉을 자리를 펴 드렸다.
 
-그러다 서로의 얼굴을 쳐다보고 각기 조금 전의 약속을 어기게 된 상황에 고개를 돌리고 말았다 누구랄 것 없이 한꺼번에 똑같이 져버리게 된 약속이 부끄러웠던 것이다.
+그러다 서로의 얼굴을 쳐다보고 각기 조금 전의 약속을 어기게 된 상황에 고개를 돌리고 말았다. 누구랄 것 없이 한꺼번에 똑같이 져버리게 된 약속이 부끄러웠던 것이다.
 
 모두 자리에 앉자 다섯 수행자들이 말했다.
 
@@ -4139,7 +4139,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 <<< 216 >>>
 - __삼마 사마디(Sammā samādhi)__, 바른 선정이란 무엇인가?
 
-초기 선정(Ukkattha), 깊은 선정(Pariccheda)으로 초선정, 2선정, 3선정, 4선정들을 위에 있는 바른 선정이라고 부른다.
+초기 선정(Ukkaṭṭha), 깊은 선정(Pariccheda)으로 초선정, 2선정, 3선정, 4선정들을 위에 있는 바른 선정이라고 부른다.
 
 바른 견해가 되도록 해야 한다. 바른 생각이 되도록 할 때에 오직 유일한 가르침인 바른 선정(Samādhi)으로 부른다. 사마타 위빠싸나를 수행할 때 생기는 마음이 오직 하나로 머무는 것을 바른 선정이라고 해야 한다.”
 
@@ -4187,7 +4187,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 부처님께서 그 진리 4가지에 각각 ‘진리의 지혜, 진리가 하는 일의 지혜, 그 진리가 행하는 지혜’라고 하는 3가지씩의 지혜가 생겨서 모두 12가지 상태의 지혜라고 하는 빳짜왜칸나 냐나(다시 돌아보는 지혜)가 구족되기 전에는 삼마 삼붓다, 내가 부처님이 되었다고 허락하시지 않았다.
 
-이 12가지 빳짜왜칸나 지혜를 부분 부분 자세하게 구분하고 나서 삼마 삼붓다(Sammā sambuddha), 삽빈뉴따(Sabbiññuta)-(모든 것을 두터운 지혜로 다 아는 지혜를 갖추신 분) 부처님이 되셨음을 허락하셨다.
+이 12가지 빳짜왜칸나 지혜를 부분 부분 자세하게 구분하고 나서 삼마 삼붓다(Sammā sambuddha), 삽빈뉴따(Sabbaññuta)-(모든 것을 두터운 지혜로 다 아는 지혜를 갖추신 분) 부처님이 되셨음을 허락하셨다.
 
 <<< 218 >>>
 지금 하는 말은 중도(Majjhima paṭipata)라고 하는 것의 도의 조건 8가지를 말한다. 그러면 부처님께서 제자들에게 중도, ‘도의 조건 8가지를 따르고 싶으면 같은 시간에 2가지 일을 해야 하는가.’라는 질문이 생길 것이다.
@@ -4214,7 +4214,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 태어남을 여러분들이 행복으로 생각하고 고통으로 생각하지 않는다. 사실은 고통이다. 입태해서 지내는 것, 어느 입태(入胎)를 막론하고 행복함이란 없다.
 
-지금 소원하여 바라는 것이 천상에 태어나기를 원한다. 브리흐마 천에 태어나기를 원한다. 화신으로 태어나기를 원한다. 그곳의 입태 역시 죽어야 하는 결과를 가져온다.
+지금 소원하여 바라는 것이 천상에 태어나기를 원한다. 브라흐마 천에 태어나기를 원한다. 화신으로 태어나기를 원한다. 그곳의 입태 역시 죽어야 하는 결과를 가져온다.
 
 입태를 잘못 생각하여 행복한 것으로 생각한다. 고통을 고통으로 생각하지 않는다. 사실은 고통임을 알도록, 고통이로구나 하고 생각하고, 알고, 관찰하여 마음속에서 보도록 노력해야 한다. 지혜가 생겨나도록 보아야 한다.
 
@@ -4270,7 +4270,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 부처님께서 직접 진리 4가지의 하나 하나에서 진리의 지혜(Saccā ñāṇa), 진리가 하는 일의 지혜(Kicca ñāṇa), 깨달았음을 아는 지혜(Kata ñāṇa), 이렇게 3가지씩의 지혜, 모두 12가지 지혜를 얻었다.
 
-12가지 지혜로 안목이 깨끗해지기 전에 나 여래가 삽빈뉴따 붓다(Sabbiññuta buddha)가 되었다고 허락하지 않았다. 이 지혜가 깨끗해진 다음 삼마 삼붓다가 되었음을 허락하시고 이렇게 말씀하신 것이다.
+12가지 지혜로 안목이 깨끗해지기 전에 나 여래가 삽빈뉴따 붓다(Sabbaññuta buddha)가 되었다고 허락하지 않았다. 이 지혜가 깨끗해진 다음 삼마 삼붓다가 되었음을 허락하시고 이렇게 말씀하신 것이다.
 
 <<< 223 >>>
 ## 꼰단냐가 특별한 법을 얻음
@@ -4279,14 +4279,14 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 그렇게 가르침의 지혜가 빛을 발하자 지상의 신들에서부터 싸뚜마하라사 천, 따와때인사 천, 야마 천, 뚜시따 천, 니이마나라띠 천, 빠리니미따 와사와띠, 욕계 6천에서 위의 무색계 브라흐마 천까지 칭송하는 소리가 울려 퍼졌다.
 
-그 다음, 부처님께서 일만 우주(Cakavaḷā)까지 들릴 만큼 꼰단냐를 위해서 게송을 읊으셨다.
+그 다음, 부처님께서 일만 우주(Cakkavāḷa)까지 들릴 만큼 꼰단냐를 위해서 게송을 읊으셨다.
 
-“오! 여러분, 꼰단냐가 4가지 진리를 깨달았구나(Aññāsi koṇṭaññā).
-오! 여러분, 꼰단냐가 4가지 진리를 깨달았구나(Aññāsi koṇṭaññā).”
+“오! 여러분, 꼰단냐가 4가지 진리를 깨달았구나(Aññāsi koṇḍañña).
+오! 여러분, 꼰단냐가 4가지 진리를 깨달았구나(Aññāsi koṇḍañña).”
 
 일만 우주에 울려 퍼지도록 크게 읊으셨던 것이다. 법안(法眼)을 얻어서 소따빠나가 된 것을 축하하신 것이다.
 
-## 법안을 얻은 꼰단냐(Aññāsi koṇṭaññā)라고 부르게 되다
+## 법안을 얻은 꼰단냐(Aññāsi koṇḍañña)라고 부르게 되다
 
 이렇게 부처님께서 금구를 열어서 칭송하신 다음부터 꼰단냐를 ‘인냐시 꼰단냐’로 불렀다. 왜냐하면 나무토막과 같다고 하는 카누 꼰단냐도 있었기 때문에 여기서의 꼰단냐와 구별하기 위해서 법안을 얻은 꼰단냐로 알도록 하신 것이다. 이 부처님 교단에서 가장 먼저 제도 받은 사람이다.
 
@@ -4360,7 +4360,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 
 실제 수행을 하려면 둑카 삿짜(苦諦)와 사무다야 삿짜(集諦), 이 두 가지뿐이다. 이 두 가지를 이러한 방법으로 수행해야 한다. 이것이 해야 할 수행이다. 이 해야 할 수행을 바르고 정확하게 하지 않고, 첫 번째 계단도 밟지 않고 저 위쪽 9번째 계단에 이르고 싶다고 원해도 도착할 수 없다. 보통 사다리나 계단이라면 더러 건너뛸 수 있다고 말하지만 수행하는 일, 진리를 수행하는 곳에서는 사실대로 바르고 정확하게 차례차례 단계를 밟아야만 위로 올라갈 수 있다.
 
-이렇게 수행하는 일을 바르게 걷고자 하면 꼰단냐(Koṇṭañña), 와빠(Vappa), 받디야(Bhaddiya), 마하나마(Mahānāma), 아싸지(Asāji) 마하테라들처럼, 목표로 하는 도의 지혜, 과의 지혜, 닙바나라는 것으로, 닙바나라는 황금의 나라에 건너 갈 수 있는 것이다.
+이렇게 수행하는 일을 바르게 걷고자 하면 꼰단냐(Koṇḍañña), 와빠(Vappa), 받디야(Bhaddiya), 마하나마(Mahānāma), 아싸지(Assaji) 마하테라들처럼, 목표로 하는 도의 지혜, 과의 지혜, 닙바나라는 것으로, 닙바나라는 황금의 나라에 건너 갈 수 있는 것이다.
 
 <<< 228 >>>
 ## 마지막 발원
@@ -4388,7 +4388,7 @@ sacca) 위에 소멸의 진리(Nirodha sacca)가 되는 닙바나를 본다. 3~4
 ![#연꽃](/uploads/DL-0092-lotus.jpg)
 
 :: 나모 다싸 바가와또 아라하또 삼마 삼붓다싸
-Namo tassa bhagavāto arahato sammā sambuddhassa
+Namo tassa bhagavato arahato sammā sambuddhassa
 
 :: 모든 번뇌로부터 떠나시고, 스스로 바른 깨달음을 이루신
 거룩하신 부처님께 예배합니다.
@@ -4443,7 +4443,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 <<< 234 >>>
 주의를 주었었다.
 
-지금 말한 대로 다섯 수행자 모두 소따빠나가 된 다음 부처님의 교단 안에 비구가 되었을 때인 6월 20일날, 이 『무아경』의 담마를 설하셨던 것을 주석서(Aṭṭhākathā)에 보여 놓았다.
+지금 말한 대로 다섯 수행자 모두 소따빠나가 된 다음 부처님의 교단 안에 비구가 되었을 때인 6월 20일날, 이 『무아경』의 담마를 설하셨던 것을 주석서(Aṭṭhakathā)에 보여 놓았다.
 
 여기서 ‘어느 때’라고 한 것은 ‘『초전 법륜경』을 설한 다음 5일째가 되는 6월 20일 날, 부처님께서 바라나시 근처 사슴 동산이라는 숲에 머무셨다.’라고 하는 말이다.
 
@@ -4501,7 +4501,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 몸이 자기에게 속한 ‘나’일 것 같으면 몸이 자기를 괴롭게 하지 말아야 할 것이다. 몸이 자기를 어떻게 괴롭히는가 하면 몸이란 매우 견고하지 못해서 튼튼하게 머물지 못하고 늙어져서 괴롭힌다.
 
-몸이 없으면 백발이 되는 것, 치아가 빠지고 허리가 굽고, 귀가 멀 고, 눈이 흐리고, 주름이 지고, 멍청해지는 것이 생길 것인가? 생기지 않는다. 백발이 되는 것은 몸이 있기 때문에 생긴다. 몸이 있으면 생기는 고통들로 이 몸이 괴롭힌다.
+몸이 없으면 백발이 되는 것, 치아가 빠지고 허리가 굽고, 귀가 멀고, 눈이 흐리고, 주름이 지고, 멍청해지는 것이 생길 것인가? 생기지 않는다. 백발이 되는 것은 몸이 있기 때문에 생긴다. 몸이 있으면 생기는 고통들로 이 몸이 괴롭힌다.
 
 몸이 없으면 눈이 아프고, 귀가 쑤시고, 치통이 생기고, 허리가 아프고, 열이 나고, 시리고, 몸이 무겁고, 가렵고, 종기, 피부병, 위장병, 당뇨, 피를 토하고 설사하는 등 여러 가지 종류의 고통이 생기지 않는다. 몸이 없으면 생기지 않는다. 몸이 있어야만 몸에 의지해서 생긴다.
 
@@ -4516,7 +4516,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 이러한 몸이 각자의 ‘유아(有我)’일 것 같으면 지금 말한 대로 늙고 병들고, 죽음들로 괴롭히지 않는가 하고 생각해 볼일이다. 그렇다. 괴롭힌다는 것은 자기가 아닌 다른 이들만을 괴롭힌다. 스스로를 괴롭히거나 불이익이 되도록 하는 법은 없다. 원하지 않는다. 그래서 몸이 자기 안의 ‘나’일 것 같으면 늙음 등으로 변해서 괴롭히지 않아야 할 것이다.
 
-그러나 늙기 전에도, 병들기 전에도, 죽기 전에도 언제나 여러 가지 고통으로 몸이 괴롭히고 있다. 어떻게 인가하면 병이 없고 나이 어리지만 앉고, 서고, 걸어가는 것 등 한 가지 자세로 오래 있을 수 없다. 자주자주 바꾸어 주어야 한다. 이러한 것은 스스로 직접 조사해 볼 수 있다. 앉았거나 누웠거나 자기 원하는 대로 지내 보라. 움직이거나 자세를
+그러나 늙기 전에도, 병들기 전에도, 죽기 전에도 언제나 여러 가지 고통으로 몸이 괴롭히고 있다. 어떻게인가 하면 병이 없고 나이 어리지만 앉고, 서고, 걸어가는 것 등 한 가지 자세로 오래 있을 수 없다. 자주자주 바꾸어 주어야 한다. 이러한 것은 스스로 직접 조사해 볼 수 있다. 앉았거나 누웠거나 자기 원하는 대로 지내 보라. 움직이거나 자세를
 
 <<< 239 >>>
 바꾸지 않고 얼마만큼 오래 버틸 수 있는가?
@@ -4753,7 +4753,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 앉아서 수행할 때는 앉아 있는 모습을 깊이 주시하면서 ‘앉음, 앉음’하고 이렇게 관찰해도 된다. ‘앉음’ 한 종류만 관찰하기가 쉬워져서 노력의 힘이 줄어든다고 생각되면 한 곳의 ‘앉음 닿음, 앉음 닿음’으로 관찰해도 된다. 그러나 배의 불룩해지고 꺼지는 것이 더욱 관찰하기가 선명하다.
 
 <<< 252 >>>
-그래서 배가 불룩해졌을 때 ‘일어남’, 불룩했던 것이 꺼졌을 때 ‘사라짐’으로 관찰하면 빼가 불룩해지고, 단단해지고, 당겨지고, 줄어들고 움직이는 것들을 분명하게 알 수 있다. 이러한 것들이 바람 성분의 특성과 하는 일, 드러난 것들이다.
+그래서 배가 불룩해졌을 때 ‘일어남’, 불룩했던 것이 꺼졌을 때 ‘사라짐’으로 관찰하면 배가 불룩해지고, 단단해지고, 당겨지고, 줄어들고 움직이는 것들을 분명하게 알 수 있다. 이러한 것들이 바람 성분의 특성과 하는 일, 드러난 것들이다.
 
 그래서 이러한 것들을 관찰해서 아는 것을 “몸과 마음의 성품들을 그 특성과 하는 일 등으로 거두어서 알아야 한다.”라고 하는 『위숟디 막가』에 설한 것과 같음을 알아야 한다.
 
@@ -4785,7 +4785,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 이렇게 ‘일어남, 사라짐, 앉음, 닿음, 굽힘, 폄’ 등으로 몸의 동작을 관찰하면 자기 스스로의 지혜로 알게 된다.
 
-“나에게 있는 몸이 ‘나의 몸, 나이다.’라고 생각하지만 그가 괴롭히기 때문에 ‘나의 것도 아니고, 나도 아니다. 원하는 대로 될 수도 없고 다스릴 수도 없다.’ 나라는 것이 존재한다고 생각했던 것이 참으로 잘 못 되었구나! 원하는 대로 될 수도 없고 다스릴 수도 없는 무아의 성품일 뿐이다.”라고 자기 스스로의 지혜로 알아지게 된다.
+“나에게 있는 몸이 ‘나의 몸, 나이다.’라고 생각하지만 그가 괴롭히기 때문에 ‘나의 것도 아니고, 나도 아니다. 원하는 대로 될 수도 없고 다스릴 수도 없다.’ 나라는 것이 존재한다고 생각했던 것이 참으로 잘못 되었구나! 원하는 대로 될 수도 없고 다스릴 수도 없는 무아의 성품일 뿐이다.”라고 자기 스스로의 지혜로 알아지게 된다.
 
 이것이 무아를 관찰하는 수행(아나따누빠싸나)의 지혜이다. 몸이 ‘나’라고 생각하는 것에 알아야 할 것과 관계되어서 말해야 할 것은 모두 말했다. 그것을 다시 축소하면,
 
@@ -4993,7 +4993,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 관찰하는 수행 초기의 요기에게 아프고, 저리고, 가려움 등 몸의 고통스러운 느낌들을 만나기도 한다. 가끔은 마음이 상하고, 두렵고 혐오스러움
 
-[^41]: 요기(Yogi): 일반적으로 수행자를 일컬는다. 빠알리 뜻으로는 담마와 함께 하는 사람이다.
+[^41]: 요기(Yogi): 일반적으로 수행자를 일컫는다. 빠알리 뜻으로는 담마와 함께 하는 사람이다.
 
 <<< 269 >>>
 등 마음의 고통스러운 느낌도 만날 것이다. 이렇게 만나게 되는 고통스러운 느낌도 관찰해야 한다. 이 고통스러운 느낌이 생기는 동안에는 ‘행복하다, 좋다.’라고 하는 느낌, 수카 왜다나가 없다. 이러한 것을 알아야 한다. 가끔은 몸에 특별하게 행복함을 만나게 된다.
@@ -5082,7 +5082,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 “저기를 보아라. 숲 속의 사자와 같은 모습으로 오는 저 우빠띠싸와 꼴리따, 저 두 사람은 나의 첫 번째 가는 제자들이다. 너희들은 가서 마중을 하여라.”
 
-그 두 사람과 제자 500명은 부처님께 제자로서 받아줄 것을 청하였다, 부처님께서 “애타 빅카오(Etha bhikkho)-잘 오너라 비구여!…….” 등으로 부르자 모두 ‘애히 비구’가 되었다. 그 자리에서 삭발이 되고 가사를 입고 발우를 어깨에 맨 채 법랍 60년이 된 마하테라의 모습처럼 점잖고 의젓하게 서 있었다.
+그 두 사람과 제자 500명은 부처님께 제자로서 받아줄 것을 청하였다, 부처님께서 “애타 빅카오(Etha bhikkho)-잘 오너라 비구여!…….” 등으로 부르자 모두 ‘애히 비구’가 되었다. 그 자리에서 삭발이 되고 가사를 입고 발우를 어깨에 멘 채 법랍 60년이 된 마하테라의 모습처럼 점잖고 의젓하게 서 있었다.
 
 그 때부터 우빠띠싸를 마하 사리뿌뜨라 테라, 꼴리따를 마하 목갈라나 테라로 불렀다. 이렇게 부처님 교단에서 비구가 된 다음 계속 수행을 하여서 마하 목갈라나 테라는 7일 안에 아라한이 되었다.
 
@@ -5097,7 +5097,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 <<< 275 >>>
 ## 『디가나카 숟따(Dīghanakha Sutta)』
 
-그 날, 그 시간에 부처님께서는 기사꾸따(Giccgakuṭa 한역으로는 기축산) 산에 있는 수까라카따(Sūkarakhata) 동굴에 계셨다. 마하 사리뿌뜨라는 부처님 뒤에 서서 부채질을 해 드리고 있었다. 그 때 디가나카가 부처님께 가까이 와서 기쁜 소리로 인사말을 여쭌 다음 이렇게 질문을 하였다.
+그 날, 그 시간에 부처님께서는 기사꾸따(Gijjhakūṭa 한역으로는 기축산) 산에 있는 수까라카따(Sūkarakhata) 동굴에 계셨다. 마하 사리뿌뜨라는 부처님 뒤에 서서 부채질을 해 드리고 있었다. 그 때 디가나카가 부처님께 가까이 와서 기쁜 소리로 인사말을 여쭌 다음 이렇게 질문을 하였다.
 
 “수행자 고따마시여! 저는 모두를 좋아하지 않는다고 이렇게 생각합니다.”
 
@@ -5198,7 +5198,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 나쁘다고 느끼는 느낌, 둑카 왜다나가 있다.
 좋지도 나쁘지도 않다고 느끼는 우빼카 왜다나가 있다.
 
-좋은 느낌이 생길 때는 나쁜 느낌이 없다. 중간인 느낌도 없다. 나쁜 느낌이 생길 때도 나머지 2가지 느낌이 없다. 중간인 느낌이 생길 때도 나머지 느낌 2가지가 없다. 이렇게 한 가지씩만 생기기 때문에 영원하지 않다고 알아야 한다(Sakhatā).”
+좋은 느낌이 생길 때는 나쁜 느낌이 없다. 중간인 느낌도 없다. 나쁜 느낌이 생길 때도 나머지 2가지 느낌이 없다. 중간인 느낌이 생길 때도 나머지 느낌 2가지가 없다. 이렇게 한 가지씩만 생기기 때문에 영원하지 않다고 알아야 한다(Saṅkhatā).”
 
 그에 관계된 원인이 모여서 만들어주기 때문에 생긴다(Paṭicca samuppannā). 그에 관계된 원인을 의지해서 생긴다고 알아야 한다. 이것이 생기는 중의 느낌을 관찰해서 아는 모습을 보인 것이다. 그래서 생기는 중의 몸과 마음을 관찰하면 원인 결과법(Paṭicca samuppāda) 역시 알 수 있는
 
@@ -5239,7 +5239,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 <<< 283 >>>
 이해해야 한다. 이렇게 혐오하는 지혜(닙빈다 냐나)가 생긴 다음 성스러운 도의 지혜(Magga ñāṇā), 과의 지혜(Phala ñāṇa), 다시 돌아보는 지혜
 
-(Paccavakkhaña ñāṇa)들이 생기는 모습도 계속해서 보이리라.
+(Paccavekkhaṇa ñāṇa)들이 생기는 모습도 계속해서 보이리라.
 
 혐오하여서 도와 과의 지혜가 생긴다. 혐오하기 때문에 탐착함이 사라진다. 성스러운 도의 지혜가 생겨난다. 탐착함이 사라지기 때문에, 도의 지혜 때문에 벗어난다. 벗어나서 아라하따 팔라(아라한 과)가 생긴다. 벗어난 나의 마음이 벗어났다고 아는 지혜가 생긴다.
 
@@ -5287,9 +5287,9 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 이 제자들의 모임(Sāvaka sannipāta)[^44]은 4가지 조건이 있다.
 
-① 마가나카따(Māghanakkhata)[^45]와 함께 하는 인도 음력 1월 보름.
+① 마가나카따(Māghanakkhatta)[^45]와 함께 하는 인도 음력 1월 보름.
 
-[^44]: 사와까 산니빠다(Sāvāka sannipāta) : 부처님 제자들의 모임이라는 것은 부처님마다 이렇게 4가지 특수한 복력과 지혜가 갖추어진 제자들이 어느 누구의 초청도 없이 스스로의 지혜로 일시에 모여서 모임을 갖는 거룩하고 특별한 행사이다.
+[^44]: 사와까 산니빠다(Sāvaka sannipāta) : 부처님 제자들의 모임이라는 것은 부처님마다 이렇게 4가지 특수한 복력과 지혜가 갖추어진 제자들이 어느 누구의 초청도 없이 스스로의 지혜로 일시에 모여서 모임을 갖는 거룩하고 특별한 행사이다.
 
 [^45]: 마가나카따는 점성술로 보는 길일의 하나이다.
 
@@ -5338,14 +5338,14 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 “비구들이여!
 이 생각하고 기억함-산냐가 각자의 안에 존재하는 나일 것 같으면 그러면 이 생각하고 기억함이 괴롭힘이 없어야 할 것이다. 그밖에 ‘나의 생각이여, 이렇게 좋게 되어지고 이렇게 나쁘게 되지는 말아지이다.’라고 계획하고 미리 준비할 수 있어야 할 것이다.
 
-이 기억함 산냐가 나일 것 같으면 이 기억함이 고통스럽게 괴롭히지 않을 것이다. 그렇다 자기가 자기를 괴롭게 해야할 이유가 없다.
+이 기억함 산냐가 나일 것 같으면 이 기억함이 고통스럽게 괴롭히지 않을 것이다. 그렇다. 자기가 자기를 괴롭게 해야할 이유가 없다.
 
 그 다음 좋은 기억함만 생기고 나쁜 생각은 생기지 말라고 시킬 수 있어야 할 것이다. 생각함이 ‘나’일 것 같으면 자기의 원하는 대로 되어야 할 것이다. 그러나 생각함 산냐가 자기에게 괴로움을 주고 자기가 원하는 대로 되어주지 않는다. 그래서 나가 아님을 알게 하는 것이다. 이렇게 자세하고 정확하고 바르게 그 원인을 보여주려고 계속 설하리라.
 
 “비구들이여!
 사실 생각-산냐는 무아이다.
 
-나가 아니다. 그렇게 나가 아니기 때문에 생각함 산냐가 과롭히는 것이 생긴다. 생각함 산냐는 좋은 면에서 보면 좋은 것도 있다. 알아야 할 것을 기억하는 것은 좋은 것이다. 세간 지혜, 출세간 지혜들을 배울 때 생각하는 지혜가 좋은 것은 이 산냐의 능력이다. 이 좋은 생각은 자기에게 도움이 된다. 이익이 많게 된다.
+나가 아니다. 그렇게 나가 아니기 때문에 생각함 산냐가 괴롭히는 것이 생긴다. 생각함 산냐는 좋은 면에서 보면 좋은 것도 있다. 알아야 할 것을 기억하는 것은 좋은 것이다. 세간 지혜, 출세간 지혜들을 배울 때 생각하는 지혜가 좋은 것은 이 산냐의 능력이다. 이 좋은 생각은 자기에게 도움이 된다. 이익이 많게 된다.
 
 <<< 289 >>>
 그러나 마음이 상하고 혐오스럽고 두려움 등 나쁜 것을 생각하는 산냐는 자기를 고통스럽게 해서 괴롭힌다.
@@ -5405,7 +5405,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 삿띠 빠타나의 기억함이란 생기는 그 순간의 몸과 마음들을 그 성품의 특징대로 생기고 사라지는 무상, 고, 무아의 상태로 알도록 알아차림의 지혜로 깊이 주시해서 관찰하여 아는 것이다. 모습의 상태로 기억해서 집착하는 것이 아니다.
 
-그러나 삿띠(Sati)라는 빠알리어가 잊지 않고 기억한다는 뜻이 있다. 사랙칸나(Sallakkhhaṇā)라는 구절은 잘 기억함이란 뜻이 있다. 이 빠알리어가 ‘적당하게 생기는 순간 순간 몸과 마음을 기억한다.’라고 말한다.
+그러나 삿띠(Sati)라는 빠알리어가 잊지 않고 기억한다는 뜻이 있다. 사랙칸나(Sallakkhaṇā)라는 구절은 잘 기억함이란 뜻이 있다. 이 빠알리어가 ‘적당하게 생기는 순간 순간 몸과 마음을 기억한다.’라고 말한다.
 
 자세히 말하자면 생기는 순간의 몸과 마음을 사실대로 알도록 관찰해서 기억함이다. 관찰함이라고 말해야 한다.
 
@@ -5430,7 +5430,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 뒤의 뒤의 마음도 앞의 앞의 마음 때문에 생기는 결과 상카라들이다.
 
 <<< 294 >>>
-이 업(Kamma), 마음(Citta), 날씨(Utu). 영양분(Āhāra) 등의 원인 때문에 몸과 마음들이 그에 괸계 되는 것들을 생기게 하기 때문에 상카라라고 한다. 원인을 만들어 주는 법이라고 할 수 있다.
+이 업(Kamma), 마음(Citta), 날씨(Utu). 영양분(Āhāra) 등의 원인 때문에 몸과 마음들이 그에 관계 되는 것들을 생기게 하기 때문에 상카라라고 한다. 원인을 만들어 주는 법이라고 할 수 있다.
 
 “모든 상카라가 영원하지 않고 무상하다. 모든 상카라가 고통이다.”라고 설하셨다.
 
@@ -5486,14 +5486,14 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 “아닙니다, 그렇지 않습니다. 스승님.”
 
-사실은 자기들이 가지고 있는 몸과 마음 상카라들을 무상; 고, 무아로 알아서 혐오하는 지혜(Nibbidā ñāṇa)가 생기도록 설하신 것이다. 이것을 자세히 기억해야 한다.
+사실은 자기들이 가지고 있는 몸과 마음 상카라들을 무상, 고, 무아로 알아서 혐오하는 지혜(Nibbidā ñāṇa)가 생기도록 설하신 것이다. 이것을 자세히 기억해야 한다.
 
 <<< 297 >>>
 ## 여기에서 필요한 상카라
 
 상카라라는 말과 연결되어서 바르고 그른 것을 구분하는 것을 설명하다가 앞의 말과 연결이 제법 멀어지고 말았다. 이 업(Kamma), 마음(Citta), 날씨(Utu), 영양분(Āhāra)들 때문에 생기는 상카라들이 지금 이 경전에서 말하는 상카라가 아직 아니다.
 
-여기서 말하는 상카라는 오온 가운데 상카랙칸다(Sakhrakkhadhā)라고 하는 상카라이다. 이것이 행할 수 있는 상카라들이다. 이 상카라들을 『칸다왓가 산욕따(khandha vagga saṁyutta)』빠알리에,
+여기서 말하는 상카라는 오온 가운데 상카랙칸다(Saṅkhārakkhandhā)라고 하는 상카라이다. 이것이 행할 수 있는 상카라들이다. 이 상카라들을 『칸다왓가 산욕따(khandha vagga saṁyutta)』빠알리에,
 
 “비구들이여! 몸의 느낌 등을 행하게 하며,
 몸, 입, 마음의 행동을 하게 한다.
@@ -5537,7 +5537,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 상카라들이 충동 준비하는 의도(Cetanā)가 되고 우두머리 주장이 되는 ‘마음을 도와주는 기능(Cetasīka)’[^47]들이다. 이 째따시까 25가지 가운데 느낌, 생각 외의 째따시까이다. 경전(Sutta) 가르침으로 우두머리가 되는 의도를 상카라로 드러내서 설해 놓으셨다.
 
-아비담마 가르침으로 닿음(觸,, Phassa), 적당하게 생각함(Manasikara),
+아비담마 가르침으로 닿음(觸, Phassa), 적당하게 생각함(Manasikara),
 
 [^47]: 째따시카(Cetasika) : 마음을 도와주는 기능. 오온에서는 수(受), 상(想), 행(行)이 여기에 해당된다. 그러나 아비담마에서는 마음이 생길 때마다 따라 생기는 기능을 말한다. 마음의 특성은 백지와 같아서 아는 작용만 하고 이 마음을 도와주는 기능들이 마음에 붙어서 갖가지로 채색하고 물들이도록 자극하고 충동한다고 한다.
 
@@ -5625,7 +5625,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 이것이 상카라들이 ‘나’가 아니기 때문에 괴롭히는 것이다.
 
 <<< 305 >>>
-불성업 상카라가 생기지 말고 선업 상카라가 생기라고 계획 준비시킬 수도 없다. 이러한 것들을 요기 수행자들이 분명하게 만날 것이다. 수행자들의 업, 관찰함, 위빠싸나 상카라들을 생기게 하고 싶어질 것이다. 그러나 관찰 수행하는 중에 많은 생각들이 떠오르는 것을 수행 초기에 볼 수 있다.
+불선업 상카라가 생기지 말고 선업 상카라가 생기라고 계획 준비시킬 수도 없다. 이러한 것들을 요기 수행자들이 분명하게 만날 것이다. 수행자들의 업, 관찰함, 위빠싸나 상카라들을 생기게 하고 싶어질 것이다. 그러나 관찰 수행하는 중에 많은 생각들이 떠오르는 것을 수행 초기에 볼 수 있다.
 
 탐심이 우두머리가 되어서 ‘저렇게 하면 좋을 것인가? 이렇게 하면 좋을 것인가?’하고 요란하게 생각한다. 화냄과 교만들이 주체가 되어서 생각하는 것도 생긴다.
 
@@ -5721,7 +5721,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 <<< 312 >>>
 닿음만 만나야 한다. 이것은 병이 든 사람에게 더욱 분명하다. 더러는 죽을 만큼 괴로워서 신음하는 고통도 받는다. 이것 역시 사람 세상보다 4악처가 더욱 나쁘다.
 
-사람들이 언제나 즐겁고 행복하게 편안히 살고 싶어한다. 그러나 조건에 따라서 마음 상하고, 괴롭고, 슬픈 일도 적지 않다. 어떤 이들은 인생을 마음의 고통으로 괴로워하며 살아간다. 이렇게 마음들을 괴롭게 하는 것은 마음의 인식 작용(Mana vaññāṇa)이라고 하는 것이 마음을 괴롭히는 것이다. 마음의 인식 작용 또한 마음이 원하는 대로 되지 않는다.
+사람들이 언제나 즐겁고 행복하게 편안히 살고 싶어한다. 그러나 조건에 따라서 마음 상하고, 괴롭고, 슬픈 일도 적지 않다. 어떤 이들은 인생을 마음의 고통으로 괴로워하며 살아간다. 이렇게 마음들을 괴롭게 하는 것은 마음의 인식 작용(Mana viññāṇa)이라고 하는 것이 마음을 괴롭히는 것이다. 마음의 인식 작용 또한 마음이 원하는 대로 되지 않는다.
 
 지금 말한 대로 마음의 인식 작용이 괴롭히고 자기가 원하는 대로 되지 않으며, 그 스스로의 조건에 따라서 생겨난다. 다스릴 수 없고 통제할 수 없는 성품이다. 어떻게인가 하면 좋은 것만 보기를 원하지만 아름다운 대상만을 볼 수는 없다. 나쁜 것을 보고 싶지 않지만 그렇게 되지 않는다. 그와 같이 냄새 맡고, 닿고 아는 것에도 마찬가지이다. 원하는 대로 되지 않고, 그 스스로의 조건에 따라서 생겨날 뿐이다.
 
@@ -5736,7 +5736,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 의지할 몸과 대상이 있어야 생각하는 마음이 생겨나는 것을 스스로의 지혜로 알아서 언제나 머무는 ‘나’라는 것이 없다고 알아야 한다.
 
-몸과 입, 마음의 모든 것을 내가 한다고 생각하는 것이 ‘까라까 아따’이다. 마음을 사실대로 관찰할 수 없는 이들이 이 3가지 사견으로 집착한 다. 다른 무더기들 보다 이 마음 무더기가 더욱 집착할 수 있는 특징이 있다. 현대 세상에서도 이 나라고 집착하는 것을 마음이라고들 생각한다. 느낌이나 생각 상카라라고는 잘 말하지 않는다.
+몸과 입, 마음의 모든 것을 내가 한다고 생각하는 것이 ‘까라까 아따’이다. 마음을 사실대로 관찰할 수 없는 이들이 이 3가지 사견으로 집착한다. 다른 무더기들 보다 이 마음 무더기가 더욱 집착할 수 있는 특징이 있다. 현대 세상에서도 이 나라고 집착하는 것을 마음이라고들 생각한다. 느낌이나 생각 상카라라고는 잘 말하지 않는다.
 
 마음이 느끼고 생각하고 모든 것을 주관한다고들 말한다. 부처님 당시에도 싸띠라는 수행자가 이 마음을 ‘나’라고 생각 집착하는 유아견(Attadiṭṭhi)이 되었던 적이 있다.
 
@@ -5796,7 +5796,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 ## 바른 법
 
-## (1) 삽바빠바싸 아까라낭(Sabbapāpassa akaraṁ)
+## (1) 삽바빠바싸 아까라낭(Sabbapāpassa akaraṇaṁ)
 
 나쁜 불선업을 짓지 않는 것이다.
 
@@ -5819,14 +5819,14 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 이 사마디를 기초로 해서 위빠싸나 관찰 수행하는 것이 좋다. 이 사마타 사마디를 얻도록 노력하지 않더라도 위빠싸나 순간 사마디(Khanika samādhi)를 얻도록 노력해야 한다. 이 위빠싸나 사마디를 얻으면 위빠싸나 지혜가 차례대로 커져서 성스러운 도과(道果)에 이를 수 있다.
 
-부처님의 기르침에 위빠싸나 사마디와 위빠싸나 지혜라고 하는 위빠싸나 선업을 키우는 일이 가장 중요하다. 왜냐하면 위빠싸나가 포함되지 않고 성스러운 도와 과를 얻을 수 없기 때문이다. 그래서 성스러운 도의 선업을 구족하도록 위빠싸나 선업을 키워야 한다. 어느 선업이든지
+부처님의 가르침에 위빠싸나 사마디와 위빠싸나 지혜라고 하는 위빠싸나 선업을 키우는 일이 가장 중요하다. 왜냐하면 위빠싸나가 포함되지 않고 성스러운 도와 과를 얻을 수 없기 때문이다. 그래서 성스러운 도의 선업을 구족하도록 위빠싸나 선업을 키워야 한다. 어느 선업이든지
 
 <<< 318 >>>
 버리지 말아야 한다. 단, 먼저 해야 할 것을 선택하는 것이 지혜로운 사람들이 하는 일이다. 그러나 모든 선업을 구족하도록 갖추어야 하는 것이 부처님의 두 번째 가르침이다.
 
 이 부처님의 첫 번째와 두 번째의 가르침과 반대로 말하는 것들을 요즈음에 들을 수 있다. 그 모습이, “불선업 번뇌라는 것이 언제나 있는 것은 아니다. 지금 없는 불선업 번뇌들을 빼어버리도록 노력할 필요는 없다. 계정혜 선업도 애써서 지을 필요가 없다. 하는 것은 모두가 고통이다.”라고 말하는 것들은 부처님 말씀과 반대가 되는 것임을 기억해야 한다.
 
-## (3) 사찌따 빠리요다빠낭(Sacittapariyodāpanaṁ)
+## (3) 사찌따 빠리요다빠낭(Sacittapariyodapanaṁ)
 
 자기의 마음을 깨끗이 하는 것이 그 하나다.
 
@@ -5892,7 +5892,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 ⑥ 마음과 대상을 의지해서 인식 작용이 생기면 마음 인식 작용
 (意識, Mano viññāṇa)으로 부른다.
 
-비유로 장작을 의지해서 타는 불을 장작불이라고 한다. 대나무를, 풀을, 소똥을, 쓰레기를 의지해서 타는 불을 각각 대나무 불…… 등으로 부른다. 이 싸띠 빅구로 인해서 설하신 경전에서 인연으로 인해서 결과가 생기는 법(Paṭicca samuppāda)을 넓게 볼 수 있다. 여기에서 다 말할 수 없어서 이 비유만 조금 말하리라.”
+비유로 장작을 의지해서 타는 불을 장작불이라고 한다. 대나무를, 풀을, 소똥을, 쓰레기를 의지해서 타는 불을 각각 대나무 불…… 등으로 부른다. 이 싸띠 빅쿠로 인해서 설하신 경전에서 인연으로 인해서 결과가 생기는 법(Paṭicca samuppāda)을 넓게 볼 수 있다. 여기에서 다 말할 수 없어서 이 비유만 조금 말하리라.”
 
 ## 불이 태우는 재료에 따라서 불의 이름이 다르듯이
 
@@ -5939,7 +5939,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 ‘왜다까 아따(Vedaka atta)’.
 
-지금 『무아경』에 말해 놓은 5가지 무더기 오온(五蘊)이 ‘나’가 아닌 것을 갖추어 말했다. 이 오온과 관계되어서 비유로 견문을 넓히기 위해서 『칸다 왓가 산욕따(Khandha vagga saṁyutta)』 빠알리에 『피에나빼인뚜빠마 숟다(Pheṇapiñṭūpama sutta)』의 게송들을 드러내 보이리라.
+지금 『무아경』에 말해 놓은 5가지 무더기 오온(五蘊)이 ‘나’가 아닌 것을 갖추어 말했다. 이 오온과 관계되어서 비유로 견문을 넓히기 위해서 『칸다 왓가 산욕따(Khandha vagga saṁyutta)』 빠알리에 『피에나빼인뚜빠마 숟다(Pheṇapiṇḍūpama sutta)』의 게송들을 드러내 보이리라.
 
 ① 몸(Rupa)이란 물거품과 같다.
 
@@ -5962,7 +5962,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 지혜로 자세히 살펴보면 이 몸이 물거품처럼 알맹이나 핵심이라고 할 것이 아무 것도 없다. 머리카락, 털, 손톱, 발톱, 치아, 피부, 살, 힘줄, 뼈 등 32가지 혐오스러운 무더기일 뿐이다. 그 가운데서도 자세히 나누어 볼 것 같으면 눈으로 볼 수 없을 만큼 아주 작은 세포들이 모여서 구성된 무더기들이다.
 
-비유로 모래 무더기가 작은 모래들이 모여서 된 무더기일 뿐이듯이 이 몸도 그와 같다. 쌀가루, 밀가루 작은 알갱이들을 물로 반죽해 덩어리로 뭉쳐서 그것을 사람 모양으로 만들어서 점점 크진 것과 같다. 그러나 그것은 애초 한 덩어리가 아니다. 그 가루들이 모여서 뭉쳐 서 머물고 있는 것과 같다.
+비유로 모래 무더기가 작은 모래들이 모여서 된 무더기일 뿐이듯이 이 몸도 그와 같다. 쌀가루, 밀가루 작은 알갱이들을 물로 반죽해 덩어리로 뭉쳐서 그것을 사람 모양으로 만들어서 점점 커진 것과 같다. 그러나 그것은 애초 한 덩어리가 아니다. 그 가루들이 모여서 뭉쳐 서 머물고 있는 것과 같다.
 
 이처럼 사람들의 몸도 한 덩어리로 만들어진 것이 아니다. 작은 세포들이
 
@@ -5979,7 +5979,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 그와 같이 코를 빼어버린다면 무슨 냄새도 맡을 수 없다. 몸이란 것을 빼어버린다면 어떠한 것도 닿지 않아서 알 수 없게 된다. 이것이 지금 눈으로 볼 수 있는 사람 몸의 구성 사실이다.
 
-이렇게 소용되는 몸의 부분 부분을 모아 조립되어서 사람 모양으로 된 것이다. 이러한 작을 부분 부분의 세포를 빼어버린다면 이 몸이란
+이렇게 소용되는 몸의 부분 부분을 모아 조립되어서 사람 모양으로 된 것이다. 이러한 작은 부분 부분의 세포를 빼어버린다면 이 몸이란
 
 <<< 326 >>>
 아무 것에도 쓸모 없이 된다. 사람 모양이라는 모습조차 없어지게 된다. 앞에 말한 몸의 세포가루들을 각각 나누어서 던져버리면 사람 모습이란 있을 수 없게 된다. 작은 가루, 가루가 될 뿐이다.
@@ -5988,14 +5988,14 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 이 몸을 스스로의 지혜로 관찰해보면 분명하게 드러나는 것부터 시작해서 관찰해야 한다. 걸어가는 동안에는 걸어가는 몸, 밀고 당기고 움직이는 몸이 가장 분명하다.
 
-그래서 깃산도와 기싸미띠 빠사나띠(Gcchantovā gcchāmīti pājānāti)라고 하는 삿띠 빠타나 가르침대로 걸어가면 들어서 앞으로 놓음 등으로 관찰한다. 서 있는 동안은 ‘서 있음’으로 관찰해야 한다. 앉았을 때는 ‘앉음 앉음’, ‘닿음, 일어남, 사라짐’으로 관찰해야 한다. 보고 냄새 맡고 팔다리를 움직이는 굽히고 펴는 것, 움직임, 자세를 바꾸는 것 등을 관찰해야 한다.
+그래서 깃산도와 기싸미띠 빠사나띠(Gacchanto vā gacchāmīti pajānāti)라고 하는 삿띠 빠타나 가르침대로 걸어가면 들어서 앞으로 놓음 등으로 관찰한다. 서 있는 동안은 ‘서 있음’으로 관찰해야 한다. 앉았을 때는 ‘앉음 앉음’, ‘닿음, 일어남, 사라짐’으로 관찰해야 한다. 보고 냄새 맡고 팔다리를 움직이는 굽히고 펴는 것, 움직임, 자세를 바꾸는 것 등을 관찰해야 한다.
 
 이렇게 관찰해서 사마디의 힘이 좋아지면 ‘간다’는 것은 가려는 마음과 움직이는 물질의 성품이다. ‘서고 앉음’ 역시 서고 앉으려는 마음과 움직이는 몸의 차례이다. 굽히고 펴고, 자세 바꾸는 것 역시 굽히고 펴고 자세를 바꾸려는 마음과 움직이는 물질의 성품이다. 보는 것도 보아서 아는 마음과 보이는 모양뿐이다. 냄새라는 것도 냄새 맡아서 아는 마음과 냄새 물질뿐인 것 등으로 알고 이해하는 것이다.
 
 그 스스로의 조건에 따라서 생겨나고 사라지는 성품뿐이다 라고 아는 것이다. 팔, 다리, 몸, 머리 등 모양으로 생각하지 않는다.
 
 <<< 327 >>>
-새로 새로 생겼다가 사라지는 몸의 동작의 성품만이 드러난다. 이때 자기의 몸이 물거품과 같다고 하는 것을 자기 스스로의 지혜로 분명하게 볼 수 있다. 이렇게 보기 때문에 요기 수행자가 몸이 영원하지 않다라는 무상(Anīcca)을 안다.
+새로 새로 생겼다가 사라지는 몸의 동작의 성품만이 드러난다. 이때 자기의 몸이 물거품과 같다고 하는 것을 자기 스스로의 지혜로 분명하게 볼 수 있다. 이렇게 보기 때문에 요기 수행자가 몸이 영원하지 않다라는 무상(Anicca)을 안다.
 
 잠시도 멈추지 않고 생기고 사라져서 두려워할 고통(Dukkha)으로 안다. 자기의 원하는 대로 되지 않고 다스리지도 통제도 할 수 없다는 것, 그 스스로의 조건에 따라서 생겼다가 사라지므로 ‘나’가 아닌 ‘무아’, 자기 안의 ‘나’가 아니다. 다스릴 수 없는 무아의 성품만이라고 안다.
 
@@ -6074,7 +6074,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 보는 것 등을 생각하는 것(Manasakara)도 상카라이다. 대상에 마음을 고요하게 머물러서 깊이 주시하는 것(Ekaggatā), 선정(Samādhi)도 상카라이다.
 
 <<< 332 >>>
-거친 생각(Vitakā), 미세한 생각(Vicāra) 역시 상카라이다. 노력함(Vīriya) 역시 상카라이다.
+거친 생각(Vitakka), 미세한 생각(Vicāra) 역시 상카라이다. 노력함(Vīriya) 역시 상카라이다.
 
 탐심, 화냄, 무지, 교만, 사견, 의심 역시 상카라이다. 무탐, 무진(성내지 않음), 지혜, 신심, 알아차림, 자비, 연민심, 다른 이의 행운을 따라서 기뻐함 역시 상카라이다. 몸의 태도, 입의 태도, 마음의 태도 등을 행하는 의도 역시 이 상카라가 우두머리이다.
 
@@ -6124,11 +6124,11 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 <<< 335 >>>
 보는 것뿐이다. 여자, 남자 등의 명칭을 대상으로 하지 않는다. 이 보는 마음이 사라져 갈 때 대상을 받아서 대상으로 하는 마음이 생긴다.
 
-③ 빠알리로 싼빠띠 자나(Samoaṭicchana) -받아들이는 마음이라고 한다. 이 마음이 사라지고
+③ 빠알리로 싼빠띠 자나(Sampaṭicchana) -받아들이는 마음이라고 한다. 이 마음이 사라지고
 
-④ 대상을 깊이 주시하는 마음이 생긴다. 이것을 빠알리로 싼띠라나(Sanṭiraṇa)라고 부른다. 이 마음이 사라지고
+④ 대상을 깊이 주시하는 마음이 생긴다. 이것을 빠알리로 싼띠라나(Santīraṇa)라고 부른다. 이 마음이 사라지고
 
-⑤ 좋고 나쁜 것을 결정하는 마음이 생긴다. 오탑바나(Oṭṭhabbana), 오토(Ouṭṭho)라고 한다. 이 마음이 사라지고
+⑤ 좋고 나쁜 것을 결정하는 마음이 생긴다. 오탑바나(Voṭṭhabbana), 오토(Voṭṭho)라고 한다. 이 마음이 사라지고
 
 ⑥ 매우 빠른 속도로 대상으로 하는 마음(Jo citta, 7개), 좋고 나쁜 상황에 따라서 그에 대응하는 마음이다. 마지막 ‘소 마음’이 사라지고 이 ‘소 마음’을 돌아보아서
 
@@ -6136,10 +6136,10 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 (1) 바완가(Bhavanga, 잠자는 마음 3개) 차례로 보고 나서 그리고 받아들인다. 바완가에서 일어나서 생각하는 마음(Āvajjana citta)
 보아서 아는 마음(Cakkhu viññāṇa)
-받아들이는 마음(Samoaṭicchana)
+받아들이는 마음(Sampaṭicchana)
 
-(2) 깊이 주시 조사(Sanṭiraṇa)
-결정(Oṭṭhabbana), 소 마음(Jo citta) 7개,
+(2) 깊이 주시 조사(Santīraṇa)
+결정(Voṭṭhabbana), 소 마음(Jo citta) 7개,
 2개의 따다란마나(Tadāraṁṁana citta)
 
 (3) 사물을 보면서 생기는 마음 차례로 기억하라.
@@ -6226,7 +6226,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 생기고 사라짐이 끝이 없어서 고통스러워라!
 무아로 생각하라. 틀림없는 일”
 
-지금 말한 대로 『피에나빼인뚜빠마 숟다(Peṇapiṇṭūpama sutta)』에서처럼 관찰해야 한다.
+지금 말한 대로 『피에나빼인뚜빠마 숟다(Pheṇapiṇḍūpama sutta)』에서처럼 관찰해야 한다.
 
 몸(Rūpa), 느낌(Vedanā), 생각(Saññā), 생각의 구성(Sankhra), 인식 작용(viññāṇa)이라고 하는 오온이 영원하지도 튼튼하지도 않고, 알맹이도 없다. 행복하고 좋은 알맹이도 없고, 자기가 원하는 대로 할 수 있고 다스릴 수 있는 알맹이가 없기 때문에 ‘나’가 아니다. 무아의 성품뿐이라고 하는 것이 분명하게 드러난다. 이렇게 분명한 모습을 말하여 마치다.
 
@@ -6250,7 +6250,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 <<< 341 >>>
 법을 얻을 수 없다. 그래서 무아의 특징을 다른 사람들에게 설할 수 있는 것은 오로지 부처님만의 능력이 된다.
 
-이 교단 바깥의 어느 누구도 설명할 수 있는 구역이 아니다. 무아의 특징(Anatta lakkhañā)이란 이처럼 선명하지 않아서 알기 어려운 상황이 된다. 이렇게 선명하지 않고 알기 어렵기 때문에 부처님조차도 이 무아의 특징을 설하실 때에 무상의 성품이나 고통의 성품, 아니면 이 2가지의 도움을 받아서 설하여 보여 주신다고 해석하여 놓았다.
+이 교단 바깥의 어느 누구도 설명할 수 있는 구역이 아니다. 무아의 특징(Anatta lakkhaṇa)이란 이처럼 선명하지 않아서 알기 어려운 상황이 된다. 이렇게 선명하지 않고 알기 어렵기 때문에 부처님조차도 이 무아의 특징을 설하실 때에 무상의 성품이나 고통의 성품, 아니면 이 2가지의 도움을 받아서 설하여 보여 주신다고 해석하여 놓았다.
 
 위의 말 가운데 이 교단 바깥에서 무상과 고통이 분명하다고 하는 것은 명칭으로 무상(Paññatta), 명칭으로 고통(Paññatta dukkha)들로써 무아를 알게 하지 못하기 때문이다. 실재 무상(Paramata anicca), 실재 고통(Paramata dukkha)만이 무아를 알게 할 수 있기 때문인 것을 옛 소초(Mulaṭikā)에 스승님이 거듭 보여놓았다.
 
@@ -6281,7 +6281,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 이렇게 알도록 볼 때마다 관찰하는 것이다. 이렇게 보는 곳에 허기지게 갈망하는 딴나가 생긴다. 그 딴나도 좋아함, 탐착함으로 관찰해야 한다.
 
-그와 같이 들을 때마다, 볼 때마다, 냄새 맡을 때마다, 먹어서 알 때마다, 닿을 때마다, 생각해서 알 때마다, 귀가 소리를 아는 등 6가지 법들을 알아진다. 이렇게 관찰해서 아는 요기에게 눈으로 모양을 보고 아는 것 등이 생겨난다. 그렇게 순간 순간 생가고 사라지는 것을 스스로의 지혜로 알게 된다.
+그와 같이 들을 때마다, 볼 때마다, 냄새 맡을 때마다, 먹어서 알 때마다, 닿을 때마다, 생각해서 알 때마다, 귀가 소리를 아는 등 6가지 법들을 알아진다. 이렇게 관찰해서 아는 요기에게 눈으로 모양을 보고 아는 것 등이 생겨난다. 그렇게 순간 순간 생기고 사라지는 것을 스스로의 지혜로 알게 된다.
 
 “그전에는 언제나 머물고 있는 내가 있다고 생각했다. 지금 관찰해보니 잠시도 멈추지 않고 생기고 사라지는 성품만 보게 된다. ‘나’라는 것은 없다.” 이렇게 알게 된다.
 
@@ -6308,7 +6308,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 “관찰할 때마다 원하는 대로 되지 않는 것,
 보아서 다스릴 수가 없는 것을
 ‘나’가 아니라고 아는 지혜가
-아나따누빠싸나 냐나(Anattānupassana ṅāṇa)”
+아나따누빠싸나 냐나(Anattānupassana ñāṇa)”
 
 ## 둑카(Dukkha)로 무아(Anatta)를 보이는 모습
 
@@ -6409,7 +6409,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 부처님께서 2번째에도 그와 같이 거듭해서 질문하셨다. 그 때에도 입을 다물고 가만히 있었다. 그러자 다시 질문하지 않고 주의를 주는 말씀을 하셨다.
 
 “앗끼왜사나 종족에서 태어난 삿짜까여!
-지금은 대답을 할 때이다. 대답하지 않고 그냥 가만히 있을 때가 아니다. 다타가따(Tathagata)라고 부르는 붇다가 3번째 물었을 때 대답하지
+지금은 대답을 할 때이다. 대답하지 않고 그냥 가만히 있을 때가 아니다. 따타가따(Tathagata)라고 부르는 붇다가 3번째 물었을 때 대답하지
 
 <<< 350 >>>
 않고 있으면 그 사람의 머리가 일곱 조각으로 갈라진다.”
@@ -6480,7 +6480,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 그 때 삿짜까는 아무 소리도 할 수 없이 기가 죽어서 불편한 마음으로 어깨와 고개를 잔뜩 수그리고 앉아있었다. 그러자 그의 제자 릭차위 왕자 가운데 독무카라는 이가 비유 한 가지를 들어 보이기를 부처님께 허락을 청했다.
 
 “부처님!
-어느 마을과 멀지도 가깝지도 않는 곳에 연못이 하나가 있습니다. 그 곳에 까까따라고 하는 게 한 마리가 살고 있었습니다. 그 마을의 아이들이 그 곳에 왔다가 게를 보고 건져다가 언덕 위에 올려놓자 그의 팔다리를 되는 대로 힘껏 버둥거렸습니다. 그렇게 팔 다리를 쳐들고 버둥거릴 때마다 아이들이 나뭇가지로 두들겨서 부러뜨렸습니다, 그래서 그 게는 다시 연못으로 돌아갈 수가 없게 되었습니다.
+어느 마을과 멀지도 가깝지도 않는 곳에 연못이 하나가 있습니다. 그 곳에 까까따라고 하는 게 한 마리가 살고 있었습니다. 그 마을의 아이들이 그 곳에 왔다가 게를 보고 건져다가 언덕 위에 올려놓자 그의 팔다리를 되는 대로 힘껏 버둥거렸습니다. 그렇게 팔 다리를 쳐들고 버둥거릴 때마다 아이들이 나뭇가지로 두들겨서 부러뜨렸습니다. 그래서 그 게는 다시 연못으로 돌아갈 수가 없게 되었습니다.
 
 그처럼 삿짜까 스승의 사견, 사견의 가시, 사견의 행동들을 부처님께서 모조리 잘라 부수었습니다. 이제는 삿짜까가 부처님께 사상 경쟁을 하러 올 일이 없습니다. 부처님.”
 
@@ -6552,7 +6552,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 “영원하지 않습니다. 스님.”
 
-“이렇게 영원하지 않는 것을 직접 보아서 이해하는 지혜를 진짜 아닛짜누빠싸나 냐나(Aniccānupassnā ñāṇa)라 한다. 이렇게 일어나고 사라지는 것이 영원하지 않다고 이해하는 것을 위빠싸나 지혜 10가지 가운데 그 처음의 바르게 보는 지혜, ① __삼마사나 냐나(Ammasa na ñāṇa)__이다.
+“이렇게 영원하지 않는 것을 직접 보아서 이해하는 지혜를 진짜 아닛짜누빠싸나 냐나(Aniccānupassanā ñāṇa)라 한다. 이렇게 일어나고 사라지는 것이 영원하지 않다고 이해하는 것을 위빠싸나 지혜 10가지 가운데 그 처음의 바르게 보는 지혜, ① __삼마사나 냐나(Ammasa na ñāṇa)__이다.
 
 이 지혜는 일어남과 사라짐의 몸과 마음의 처음과 끝 부분만 알게 된다. 중간 부분은 아직 보지 못한다. 이것은 완전한 현재의 생기고 사라지는 것을 보는 무상의 성품을 보는 것이다.
 
@@ -6618,9 +6618,9 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 그것은 매우 중요한 일이다.
 
-이것을 부분 부분, 자세하게 구분해서 알면 고의 특성과 무아의 특성들도 알게 된다. 없다가 생겨나고 생겨나서는 곳 사라지는 것이 무상의 특성이다.
+이것을 부분 부분, 자세하게 구분해서 알면 고의 특성과 무아의 특성들도 알게 된다. 없다가 생겨나고 생겨나서는 곧 사라지는 것이 무상의 특성이다.
 
-하늘에 떠 있던 구름에서 없던 번갯불이 생겨나고 생겼다가는 순간에 사라지는 것과 같다. 이러한 것들을 자기 스스로의 지혜로 아는 것을 무상을 아는 지혜(Aniccānupassnā ñāṇa)라고 한다.
+하늘에 떠 있던 구름에서 없던 번갯불이 생겨나고 생겼다가는 순간에 사라지는 것과 같다. 이러한 것들을 자기 스스로의 지혜로 아는 것을 무상을 아는 지혜(Aniccānupassanā ñāṇa)라고 한다.
 
 ## 고통 2가지
 
@@ -6719,7 +6719,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 이 느낌에 대해서도 앞에서 이미 말할만큼 하였다.
 
-이 느낌이 행복한 느낌과 고통스러운 느낌, 행복하지도 고통스럽지도 않는 중간 느낌의 3종류가 있다. 이 느낌들을 일반 사람들이 언제나 있는 ‘나’라고 집착하는 것을 니와시 아따(Navāsī atta), 왜다까 아따(Vedaka atta)라고 한다.
+이 느낌이 행복한 느낌과 고통스러운 느낌, 행복하지도 고통스럽지도 않는 중간 느낌의 3종류가 있다. 이 느낌들을 일반 사람들이 언제나 있는 ‘나’라고 집착하는 것을 니와시 아따(Nivāsī atta), 왜다까 아따(Vedaka atta)라고 한다.
 
 몸 안에 언제나 존재하는 ‘나’가 있다고 생각하거나, 어미 뱃속에 입태하고서부터 죽을 때까지, 죽은 다음에도 존재한다고 생각하는 것이 ‘니와시 아따’이다. 몸과 마음에 느끼는 것이 ‘나’라고 생각하여서 내가 행복하고 내가 고통스럽다고 생각하는 것이 ‘왜다까 아따’이다.
 
@@ -6797,7 +6797,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 행하고 노력한다는 것은 몸과 입, 마음의 동작이 되도록 노력하는 성품이다. 의도(Cetanā) 등 50가지, 마음을 도와주는 기능(Cetasīka)이 되는 것을 앞부분에서 이미 말했었다. 이 상카라가 매우 넓다. 가고, 서고, 앉고, 눕고, 굽히고, 펴고 하는 등의 모든 움직임을 이 상카라가 충동하여서 생긴다.
 
-그러나 일반 사람들이 내가 한다고 생각한다. 일어남 사라짐을 끊임없이 관찰하고 있는 수행자에게는 몸과 마음의 동작들이 하나, 하나가 모두 따로 따로 생겼다가 순간 순간 사라지 것을 보게 된다.
+그러나 일반 사람들이 내가 한다고 생각한다. 일어남 사라짐을 끊임없이 관찰하고 있는 수행자에게는 몸과 마음의 동작들이 하나, 하나가 모두 따로 따로 생겼다가 순간 순간 사라지는 것을 보게 된다.
 
 어느 한 가지 일이 생기면 원하는 탐심이 생기고, 원하는 대로 얻지 못하면 화가 나게 된다. 그 화냄으로 인하여 어리석은 마음이 생겨서 하지 말아야 좋을 허물을 짓게 되는 것도 관찰하여 보아서 미리 막을 수 있게 된다.
 
@@ -6851,7 +6851,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 그러나 위빠싸나 관찰하는 제자들은 자기 몸에만 관찰하고 다른 것들은 자기 몸에 비유해서 짐작으로 구분해서 알 수 있다고 『우빠리빤나사(Uparipaṇṇāsa) 아누빠다 숟다(Anupada sutta)』의 주석서와 소초에 자세히 보여놓았다.
 
-그래서 자기의 몸과 마음을 자시 스스로의 지혜로 사실대로 알도록 관찰하는 것이 필요하다. 과거 몸이나 미래의 몸을 관찰해서 짐작으로 사실대로 알기는 어렵다. 왜냐하면 사람들이 보고들을 때 ‘나, 너, 남자, 여자’ 등으로 명칭에 집착하기 때문이다.
+그래서 자기의 몸과 마음을 자신 스스로의 지혜로 사실대로 알도록 관찰하는 것이 필요하다. 과거 몸이나 미래의 몸을 관찰해서 짐작으로 사실대로 알기는 어렵다. 왜냐하면 사람들이 보고들을 때 ‘나, 너, 남자, 여자’ 등으로 명칭에 집착하기 때문이다.
 
 ## 현재 생기는 중의 것을 시작해서 관찰해야 한다
 
@@ -6870,9 +6870,9 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 ## 소따빠나들에게 무아를 보도록 가르치는 이유
 
-여기에서 ‘소따빠나가 된 5비구들에게 아견을 빼어버리도록 설한 것은 무엇 때문인가?’라는 질문이 생길 것이다. 왜냐하면 소따빠나에게 나(아따)라고 집착하는 사견의 그릇됨(Diṭṭhi vippallāsa), 생각의 그릇됨(Saññā vippallāsa), 마음의 그릇됨(Citta vippallāsa)이 없다고 『위숟디 막가』에 보여 놓았다.
+여기에서 ‘소따빠나가 된 5비구들에게 아견을 빼어버리도록 설한 것은 무엇 때문인가?’라는 질문이 생길 것이다. 왜냐하면 소따빠나에게 나(아따)라고 집착하는 사견의 그릇됨(Diṭṭhi vipallāsa), 생각의 그릇됨(Saññā vipallāsa), 마음의 그릇됨(Citta vipallāsa)이 없다고 『위숟디 막가』에 보여 놓았다.
 
-이 3가지 아견이 모두 없는데 ‘무슨 집착을 빼어버리라고, 무아라고 관찰해야 하는가.’라는 생각이 생길 것이다. 이 책의 첫 번째 부분에 아견과 비슷한 아사미 마나(Asamimāna, 나라는 교만)를 빼어버리기 위해서 5비구들에게 이 무아경을 설한 것을 설하셨다는 것을 보여주었다.
+이 3가지 아견이 모두 없는데 ‘무슨 집착을 빼어버리라고, 무아라고 관찰해야 하는가.’라는 생각이 생길 것이다. 이 책의 첫 번째 부분에 아견과 비슷한 아사미 마나(Asmimāna, 나라는 교만)를 빼어버리기 위해서 5비구들에게 이 무아경을 설한 것을 설하셨다는 것을 보여주었다.
 
 그 중의 하나가 소따빠나에게 3가지 아견의 집착이 없는 것도 사실이다. 그러나 관찰하지 않고 그냥 지낼 때에도 모든 6문의 대상에 전에
 
@@ -6977,7 +6977,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 <<< 380 >>>
 ## 업, 업의 결과를 알면 연기법을 안다
 
-이렇게 알아야 업(業) 때문에 새로운 마음이 생기는 것을 아는 ‘업(Kamm vaṭṭa), 업의 결과(Vipāka vaṭṭā)로 연기법(Paṭiccasamuppāda)을 알게 된다. 그래서 『위숟디 막가』에 이렇게 보여놓았다.
+이렇게 알아야 업(業) 때문에 새로운 마음이 생기는 것을 아는 ‘업(Kamma vaṭṭa), 업의 결과(Vipāka vaṭṭā)로 연기법(Paṭiccasamuppāda)을 알게 된다. 그래서 『위숟디 막가』에 이렇게 보여놓았다.
 
 “행위자가 없고 받는 이도 없다. 원인 결과만이 끊임없이 생긴다. 업과 업의 결과로 몸과 마음의 원인이 되는 것을 구분하여 알아서 앞, 뒤, 현재의 3가지 시간에 나라는 것이 어디에 생기겠는가?
 의심을 빼어버린 요기가 임종과 입태를 사실대로 본다.”
@@ -6986,7 +6986,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 마음을 알게 되면 마음과 함께 생기는 마음을 도와주는 기능(Cetasika), 마음이 의지하는 몸(Rupa)도 이해하게 된다. 그래서 『위숟디 막가』에 “과거, 미래, 현재의 모든 것을 알게 되었다.”라고 보였다.
 
-## 마음을 관찰 수행하는 방법(Cittānupassnā)으로 아는 모습
+## 마음을 관찰 수행하는 방법(Cittānupassanā)으로 아는 모습
 
 일어남, 사라짐하고 관찰하다가 보면 원하는 탐심의 마음이 나타난다. ‘탐심 탐심’하고 관찰하면 곧 사라진다. 이것이 마음을 관찰하는 찌따누빠싸나를 키우는 방법이다.
 
@@ -7117,7 +7117,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 『빠띠삼비다 막가』와 『위숟디 막가』에 이 닙빈다 냐나를
 
-바야 냐나(Bhaya ñāṇa), 아디나와 냐나(Ādinava ñāṇa), 닙빈다 냐나(Nibbinda ñāṇa), 몽씨뚜까미아다 냐나(Muñcitukamyatā ñāṇa), 빠띠상카 냐나(Paṭisankhā ñāṇa), 상카루빼카 냐나(Sankhrupekkha ñāṇa), 오타나가미니 위빠싸나 냐나(Oṭṭhānagāmini vipassanā ñāṇa)로 지혜 7가지로 나누어서 넓게 보여 놓았다. 여기서 닙빈다 냐나까지 보였으니 나머지 지혜가 생기는 모습을 계속하여 보일 것이다.
+바야 냐나(Bhaya ñāṇa), 아디나와 냐나(Ādīnava ñāṇa), 닙빈다 냐나(Nibbinda ñāṇa), 몽씨뚜까미아다 냐나(Muñcitukamyatā ñāṇa), 빠띠상카 냐나(Paṭisankhā ñāṇa), 상카루빼카 냐나(Saṅkhārupekkhā ñāṇa), 오타나가미니 위빠싸나 냐나(Vuṭṭhānagāmini vipassanā ñāṇa)로 지혜 7가지로 나누어서 넓게 보여 놓았다. 여기서 닙빈다 냐나까지 보였으니 나머지 지혜가 생기는 모습을 계속하여 보일 것이다.
 
 <<< 389 >>>
 ## 닙바나를 원하는 가짜와 진짜
@@ -7136,7 +7136,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 라고 기쁨의 게송을 읊으시자 랄루다이라는 비구가
 
 “사리뿌뜨라 마하테라님,
-닙바나는 느낌이 없어서 아무 것도 느낄 수 없지 않습니까?.
+닙바나는 느낌이 없어서 아무 것도 느낄 수 없지 않습니까?
 그런데 아무 것도 느낄 것이 없는 닙바나에 무엇이 행복하다는 말입니까?”
 
 이렇게 질문하였다.
@@ -7199,7 +7199,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 “오래도록 관찰해서 머문다.
 
 <<< 393 >>>
-오래 될수록 더운 섬세해진다.
+오래 될수록 더욱 섬세해진다.
 
 관찰하는 대상이 다른 곳으로 가지 않는
 상카라의 특별한 공덕이다.”
@@ -7225,7 +7225,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 
 ## 오타나가미니 위빠싸나가 되는 모습
 
-이 6가지 공덕이 갖추어진 상카루빼카 냐나가 성숙해지면 매우 빠르고 특별하게 알아차려진다. 힘껏 달려가는 것과 같다. 이러한 특별한 알아차림을 __오타나가미니 위빠싸나(Oṭṭhānagāmini vipassnā)__로 부른다. 오타라는 것은 일어남이라는 뜻이 있다.
+이 6가지 공덕이 갖추어진 상카루빼카 냐나가 성숙해지면 매우 빠르고 특별하게 알아차려진다. 힘껏 달려가는 것과 같다. 이러한 특별한 알아차림을 __오타나가미니 위빠싸나(Vuṭṭhānagāmini vipassnā)__로 부른다. 오타라는 것은 일어남이라는 뜻이 있다.
 
 한 자리에서 일어나는 것이다. 위빠싸나 지혜가 보고, 듣고, 닿고, 느끼고, 생각해서 아는 것의 몸과 마음의 빠른 흐름의 속도인 것을 관찰해서 안다. 그 몸과 마음의 빠른 흐름(Pavatta) 위에서 존재한다. 그 몸과 마음의 흐름에서 지내다가 성스러운 도의 지혜가 생길 때 생기고 사라지는 몸과 마음이 없는 곳으로 간다는 뜻이다.
 
@@ -7236,7 +7236,7 @@ __‘빠라마타 아따’__라는 것은 중생들과 함께 이 세상을 만
 <<< 395 >>>
 일어나서 도(道)로 가는 위빠싸나라고 한다.
 
-이 오타나가미니 위빠싸나가 그 순간에 드러나는 6문으로 들어오는 어느 한 가지를 관찰해서 생긴다. 빠르게 사라지는 것을 보아서 영원하지 않는 것으로, 고통으로, 무아로 알아진다. 숫자로는 적으면 2~3번 정도 생긴다. 많으면 4~5십 번도 생긴다.
+이 오타나가미니 위빠싸나가 그 순간에 드러나는 6문으로 들어오는 어느 한 가지를 관찰해서 생긴다. 빠르게 사라지는 것을 보아서 영원하지 않는 것으로, 고통으로, 무아로 알아진다. 숫자로는 적으면 2~3번 정도 생긴다. 많으면 40~50 번도 생긴다.
 
 경전의 말대로라면 이 오타나가미니의 마지막에 __빠리깜마(미리 하는 일),__ __우빠싸(도의 근처), 아누로마(도의 직전)__로 부르는 관찰하는 마음 3가지가 끝났을 때 몸과 마음의 모든 상카라가 소멸한 닙바나에 향하는 깜마 꾸살라(욕계 선업 마음)의 특별한 소(Jo) 마음이 한 번 생긴다.
 
