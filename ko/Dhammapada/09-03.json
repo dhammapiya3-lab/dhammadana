@@ -1,0 +1,742 @@
+[
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     548,
+     56,
+     780,
+     104
+    ],
+    "ko": "천녀 라자 이야기",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      552,
+      42,
+      776,
+      118
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     26,
+     226,
+     232,
+     440
+    ],
+    "ko": "라자가하의 소박한\n들판에서 삼십삼천까지,\n라자의 여정은\n단 한 번의 믿음의\n행위가 지닌 깊은\n무게를 보여 줍니다.\n공덕과 감사, 그리고\n헌신과 집착 없음 사이의\n섬세한 균형을 담은\n이야기입니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      26,
+      306,
+      232,
+      424
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     450,
+     60,
+     780,
+     102
+    ],
+    "ko": "삡팔리 동굴에서 살펴보다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      450,
+      94,
+      756,
+      130
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     450,
+     104,
+     786,
+     278
+    ],
+    "ko": "이레 동안 깊은 선정에 들었던\n마하깟사빠 장로는 천안으로 세상을 살폈습니다.\n자신의 필요가 아니라 보시하는 이의 이익을 위해\n보시할 사람을 찾은 것입니다.\n장로는 벼 이삭을 볶는 논지기 여인을 보았습니다.\n그녀에게 믿음이 있음을 보고 장로는 알았습니다.\n“저 여인은 나를 도울 것이고,\n풍성한 과보를 받을 것이다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      450,
+      138,
+      762,
+      230
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     32,
+     20,
+     340,
+     62
+    ],
+    "ko": "볶은 쌀을 보시하다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      32,
+      36,
+      312,
+      70
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     64,
+     352,
+     200
+    ],
+    "ko": "장로를 보자 라자의 마음은 기쁨으로 찼습니다.\n그녀는 장로의 발우에 볶은 쌀을 붓고\n오체투지로 절했습니다. 그 서원은 소박하면서도\n깊었습니다. “존자시여, 존자께서 보신 법을\n저도 함께 얻게 되기를 바랍니다.” 장로는\n“그렇게 되기를.” 하고 축원했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      32,
+      76,
+      340,
+      170
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     96,
+     26,
+     706,
+     146
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "patch": "fix/Dhammapada/patch/09-03-04.png",
+    "patch_rect": [
+     96,
+     26,
+     706,
+     146
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     150,
+     22,
+     650,
+     66
+    ],
+    "ko": "갑작스러운 떠남",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     90,
+     66,
+     710,
+     142
+    ],
+    "ko": "올린 공양을 떠올리며 돌아가던 라자는 독사에게 물려 그 자리에서\n쓰러져 숨을 거두었습니다. 그러나 자신의 보시에 마음을 모은 채 믿는 마음으로\n죽었기에, 그녀의 의식은 어둠 속에 머물지 않았습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     26,
+     48,
+     390,
+     96
+    ],
+    "ko": "황금빛 속에서 깨어나다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      24,
+      62,
+      332,
+      106
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     26,
+     110,
+     392,
+     410
+    ],
+    "ko": "그녀는 잠에서 깨어난 사람처럼\n천상의 황금 궁전에서 일어났습니다.\n이제 그녀는 몸집이 매우 큰\n천녀가 되어, 다른 천녀 천 명의\n시중을 받았습니다.\n궁전 문에는 황금 낟알이 가득한\n황금 그릇이 걸려 있었습니다.\n예전에 지은 공덕을 보여 주는\n빛나는 상징이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      24,
+      120,
+      350,
+      402
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     26,
+     50,
+     390,
+     98
+    ],
+    "ko": "굳은 다짐",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      24,
+      62,
+      282,
+      104
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     26,
+     106,
+     400,
+     408
+    ],
+    "ko": "‘어떤 공덕을 지어\n이 영광을 얻었을까?’\n그녀는 그것이 그저 볶은 쌀을\n올린 일이었음을 깨달았습니다.\n‘작은 일로 이런 영광을 얻었으니,\n방일해서는 안 되겠다.’\n그녀는 땅으로 돌아가 장로께\n크고 작은 시중을 들어 자신의\n구원을 확실히 하기로 다짐했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      24,
+      122,
+      394,
+      402
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     56,
+     792,
+     350
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "patch": "fix/Dhammapada/patch/09-03-07.png",
+    "patch_rect": [
+     448,
+     56,
+     792,
+     350
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     62,
+     784,
+     108
+    ],
+    "ko": "보이지 않는 시중",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     116,
+     784,
+     344
+    ],
+    "ko": "이른 아침 그녀는 내려왔습니다.\n황금 빗자루로 장로의 방을 쓸고\n마실 물을 차려 놓았습니다.\n이틀 동안 장로는 누군가\n시중든 것을 알아차렸지만,\n젊은 비구나 사미가 한 일이라고\n여겼습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     56,
+     792,
+     420
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "patch": "fix/Dhammapada/patch/09-03-08.png",
+    "patch_rect": [
+     448,
+     56,
+     792,
+     420
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     62,
+     784,
+     108
+    ],
+    "ko": "모습이 드러나다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     116,
+     784,
+     378
+    ],
+    "ko": "사흘째 되는 날, 비질하는 소리를\n들은 장로는 열쇠 구멍으로\n내다보았습니다.\n빛나는 모습이 보였습니다.\n“비질하는 이는 누구시오?”\n“존자시여, 저는 존자의\n여자 제자인 천녀 라자입니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     56,
+     800,
+     440
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "patch": "fix/Dhammapada/patch/09-03-09.png",
+    "patch_rect": [
+     448,
+     56,
+     800,
+     440
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     62,
+     784,
+     108
+    ],
+    "ko": "허락되지 않은 시중",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     458,
+     112,
+     786,
+     428
+    ],
+    "ko": "그녀는 다시 태어난 일과\n고마움을 말했습니다.\n그러나 장로는 단호했습니다.\n“부디 이곳을 떠나시오.\n시중은 마음 쓰지 마시오.”\n“존자시여, 저를 파멸시키지 마십시오.\n제 구원을 확실히 하게 해 주십시오.”\n천녀가 자신을 시중든다고 알려져\n사람들 입에 오르내릴까 염려하여\n장로는 거절했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     340,
+     323,
+     620,
+     359
+    ],
+    "ko": "손가락을 튕기다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 27,
+    "wipe": [
+     [
+      352,
+      352,
+      560,
+      384
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     340,
+     354,
+     786,
+     444
+    ],
+    "ko": "“그대는 분수를 모르는구려.” 장로가 업신여기며 손가락을\n튕기자, 라자는 감히 머물지 못하고 공중으로 솟아올랐습니다.\n“존자시여, 제가 얻은 성취를 헛되게 하지 마십시오!”\n그녀는 하늘에 선 채 목 놓아 울었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      352,
+      382,
+      770,
+      436
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     56,
+     800,
+     440
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "patch": "fix/Dhammapada/patch/09-03-11.png",
+    "patch_rect": [
+     448,
+     56,
+     800,
+     440
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     62,
+     790,
+     108
+    ],
+    "ko": "스승께서 나서시다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     478,
+     116,
+     794,
+     396
+    ],
+    "ko": "제따와나에 계신 부처님께서\n그녀의 탄식을 들으셨습니다.\n빛나는 모습을 보내시어\n그녀와 마주 앉으셨습니다.\n“천녀여, 자신을 단속하는 것은\n참으로 깟사빠의 의무이다.\n그러나 공덕을 구하는 이들에게\n선행은 이 세상과 다음 세상에서\n행복을 가져다준다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     500,
+     86,
+     732,
+     132
+    ],
+    "ko": "법구경 게송 118",
+    "cover": [
+     41,
+     53,
+     69
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 27,
+    "dark": true,
+    "big": [
+     27,
+     [
+      255,
+      122,
+      30
+     ]
+    ],
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     450,
+     248,
+     786,
+     376
+    ],
+    "ko": "사람이 공덕을 지었다면\n그것을 거듭거듭 해야 하리.\n거기에 마음을 두어야 하리.\n공덕이 쌓이는 것은 행복이다.",
+    "cover": [
+     41,
+     53,
+     69
+    ],
+    "align": "center",
+    "whole": true,
+    "em": 23,
+    "dark": true,
+    "big": [
+     23,
+     [
+      255,
+      122,
+      30
+     ]
+    ],
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-03-Devadhita-Laja-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     446,
+     4,
+     800,
+     446
+    ],
+    "ko": " ",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "patch": "fix/Dhammapada/patch/09-03-13.png",
+    "patch_rect": [
+     446,
+     4,
+     800,
+     446
+    ],
+    "patch_edge": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     474,
+     62,
+     786,
+     108
+    ],
+    "ko": "수다원과를 얻다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     474,
+     118,
+     786,
+     330
+    ],
+    "ko": "가르침이 끝나자,\n한 줌의 쌀로 헌신을 시작했던\n천녀 라자는 수다원과에\n이르렀습니다.\n감사와 의무 사이의 긴장은\n법의 평화 속에서 풀렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "wipe": [],
+    "dark": true,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

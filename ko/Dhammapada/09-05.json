@@ -1,0 +1,1023 @@
+[
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     62,
+     600,
+     151
+    ],
+    "ko": "물항아리는\n한 방울 한 방울 차오른다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 32,
+    "big": [
+     32,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      240,
+      88,
+      560,
+      160
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     200,
+     148,
+     600,
+     202
+    ],
+    "ko": "필수품을 아끼지 않은 비구 이야기\n(법구경 게송 121)",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "big": [
+     18,
+     [
+      124,
+      16,
+      32
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     262,
+     143,
+     544,
+     216
+    ],
+    "ko": "부처님께서 제따와나 승원에\n머무실 때, 자기 물건을 돌보려\n하지 않는 한 비구를 보셨습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      40,
+      26,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      264,
+      174,
+      540,
+      274
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     207,
+     544,
+     279
+    ],
+    "ko": "그 비구는 늘 침상과 의자를\n밖에 내놓아, 햇볕과\n몰려오는 비를 맞게 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      120,
+      24,
+      24
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     43,
+     52,
+     470,
+     89
+    ],
+    "ko": "바뀌는 날씨와 벌레에 시달린 끝에,",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "big": [
+     22,
+     [
+      40,
+      26,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      40,
+      60,
+      324,
+      138
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     43,
+     80,
+     470,
+     143
+    ],
+    "ko": "그의 필수품은 머지않아\n삭아 부서지고 말았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "big": [
+     22,
+     [
+      120,
+      24,
+      24
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     33,
+     54,
+     246,
+     148
+    ],
+    "ko": "다른 비구들이 물었습니다.\n“도반이여, 그대의 물건은\n잘 치워 두어야\n하지 않습니까?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      30,
+      74,
+      217,
+      156
+     ],
+     [
+      30,
+      172,
+      208,
+      292
+     ],
+     [
+      30,
+      308,
+      194,
+      352
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     33,
+     151,
+     246,
+     181
+    ],
+    "ko": "그가 대답했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     33,
+     172,
+     246,
+     309
+    ],
+    "ko": "“도반들이여, 제가\n저지른 것은 작은\n허물일 뿐입니다.\n마음 쓰거나\n화낼 만한 일이\n아닙니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      124,
+      16,
+      32
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     33,
+     312,
+     246,
+     363
+    ],
+    "ko": "그리고 그는 계속해서\n소홀히 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     33,
+     68,
+     246,
+     145
+    ],
+    "ko": "그의 태도가 걱정된\n비구들은 스승께\n이 일을 알려 드렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "big": [
+     18,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      30,
+      74,
+      234,
+      138
+     ],
+     [
+      30,
+      154,
+      192,
+      274
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     33,
+     152,
+     246,
+     228
+    ],
+    "ko": "부처님께서는\n그 비구를 불러\n바로 물으셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "big": [
+     18,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     33,
+     219,
+     246,
+     295
+    ],
+    "ko": "“비구여, 그대가\n이와 같이 한다는 것이\n사실인가?”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "big": [
+     18,
+     [
+      124,
+      16,
+      32
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     33,
+     62,
+     214,
+     113
+    ],
+    "ko": "부처님께도 그 비구는\n이렇게 대답했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      30,
+      74,
+      198,
+      216
+     ],
+     [
+      30,
+      230,
+      198,
+      296
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     33,
+     104,
+     214,
+     241
+    ],
+    "ko": "“세존이시여,\n제가 저지른 것은\n작은 허물일 뿐입니다.\n마음 쓰거나\n화낼 만한 일이\n아닙니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      124,
+      16,
+      32
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     33,
+     246,
+     214,
+     297
+    ],
+    "ko": "그는 자기 행동을\n거의 개의치 않았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "big": [
+     17,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     31,
+     114,
+     326,
+     152
+    ],
+    "ko": "스승께서 대답하셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "big": [
+     23,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      28,
+      130,
+      290,
+      328
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     31,
+     143,
+     326,
+     353
+    ],
+    "ko": "“비구들은 결코\n이런 생각으로\n행동해서는 안 된다.\n악한 행위를 두고 ‘이것은\n하찮은 것이다’ 하며\n작은 일로 여겨서는\n결코 안 된다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "big": [
+     23,
+     [
+      124,
+      16,
+      32
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     50,
+     420,
+     138
+    ],
+    "ko": "“주둥이를 덮지 않은 물항아리가\n한데에 놓여 있고 비가 내릴 때,\n한 방울로는 가득 차지 않는다 …”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "big": [
+     21,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      42,
+      60,
+      318,
+      164
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     52,
+     420,
+     113
+    ],
+    "ko": "“… 그러나 비가 거듭거듭 내리면\n주둥이까지 가득 찬다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "big": [
+     21,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      42,
+      60,
+      308,
+      114
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     50,
+     420,
+     138
+    ],
+    "ko": "“이와 같이 악을 짓는 사람은\n조금씩 조금씩\n커다란 악의 무더기를 쌓는다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "big": [
+     21,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      42,
+      60,
+      286,
+      164
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-11-Original.jpg",
+  "boxes": []
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     54,
+     320,
+     194
+    ],
+    "ko": "‘그것은 내게\n오지 않으리라’ 하며\n악을 가볍게 여기지 말라.\n물방울이 떨어져\n물항아리도 가득 차나니,",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "big": [
+     21,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      42,
+      62,
+      306,
+      214
+     ],
+     [
+      42,
+      240,
+      296,
+      318
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     203,
+     320,
+     291
+    ],
+    "ko": "어리석은 이는\n조금씩 조금씩 쌓아\n악으로 가득 찬다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "big": [
+     21,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     45,
+     52,
+     260,
+     199
+    ],
+    "ko": "이 가르침을 듣고\n모인 이들 가운데\n많은 이가\n수다원과에\n이르렀습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "big": [
+     22,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      42,
+      60,
+      230,
+      216
+     ],
+     [
+      42,
+      240,
+      170,
+      316
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     45,
+     210,
+     260,
+     301
+    ],
+    "ko": "그 비구는\n자기 잘못을\n깨달았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 22,
+    "big": [
+     22,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     164,
+     48,
+     300,
+     80
+    ],
+    "ko": " ",
+    "inp": [
+     [
+      164,
+      48,
+      300,
+      80
+     ]
+    ],
+    "ithr": 130,
+    "icore": 0,
+    "igrow": 3,
+    "whole": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "rect": [
+     164,
+     80,
+     268,
+     111
+    ],
+    "ko": " ",
+    "inp": [
+     [
+      164,
+      80,
+      268,
+      111
+     ]
+    ],
+    "ithr": 100,
+    "icore": 0,
+    "igrow": 3,
+    "whole": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "rect": [
+     262,
+     48,
+     636,
+     80
+    ],
+    "ko": " ",
+    "inp": [
+     [
+      262,
+      48,
+      636,
+      80
+     ]
+    ],
+    "ithr": 140,
+    "icore": 0,
+    "igrow": 3,
+    "whole": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "rect": [
+     236,
+     80,
+     636,
+     111
+    ],
+    "ko": " ",
+    "inp": [
+     [
+      236,
+      80,
+      636,
+      111
+     ]
+    ],
+    "ithr": 130,
+    "icore": 0,
+    "igrow": 3,
+    "whole": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "rect": [
+     256,
+     111,
+     574,
+     146
+    ],
+    "ko": " ",
+    "inp": [
+     [
+      256,
+      111,
+      574,
+      146
+     ]
+    ],
+    "ithr": 145,
+    "icore": 0,
+    "igrow": 3,
+    "whole": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   },
+   {
+    "rect": [
+     120,
+     42,
+     690,
+     130
+    ],
+    "ko": "그 뒤 스승께서 새로운 계율(학습계목)을 정하셨습니다.\n“한데에 침상을 펴 놓고 치우지 않는 이는\n누구든 잘못을 범하는 것이다.”",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "big": [
+     21,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-05-Bhikkhu-Unrestrained-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     43,
+     74,
+     440,
+     118
+    ],
+    "ko": "작은 것을 얕보지 마십시오.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "big": [
+     28,
+     [
+      24,
+      20,
+      16
+     ]
+    ],
+    "wipe": [
+     [
+      40,
+      82,
+      382,
+      144
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     43,
+     115,
+     440,
+     147
+    ],
+    "ko": "출처: 『법구경 주석서』 9.5",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "big": [
+     18,
+     [
+      124,
+      16,
+      32
+     ]
+    ],
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

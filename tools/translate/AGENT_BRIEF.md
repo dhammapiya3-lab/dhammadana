@@ -124,3 +124,18 @@
 - mont.py 는 이미 돌려 둠(/tmp/x/<SID>/o*.jpg).
 - 표기 더함(8.14~9.2): 비구니 처소(nunnery — 앞 표기 8곳과 맞춤, '비구니 승원' X), 안주인, 겉옷·아랫옷, 인색한 마음(maccheracitta), 믿는 마음, 네 가지씩의 선물, 차양, 상가디세사(승잔), 랄루다이 장로, 함께 사는 제자. 낱말 pāpa 는 한글로 '빠빠'라 적지 말고 로마자로.
 - 배운 것: 괄호 풀이 앞에서 줄이 끊기지 않게('괴로움 / (dukkha)으로' X). 본문 마지막 줄이 아래 인물의 머리(육계)에 닿으면 마지막 줄이 짧아지게 줄을 다시 끊는다(9.1편 14쪽). 제목이 위쪽 끝에서 18 이상 떨어지는지 볼 것. Dhamma 를 듣다 = '법을 듣다'.
+## 이번 묶음(9.3~9.5)에서 함께 쓰는 표기 (2027-01-03)
+- 원전 M2 = 2권. 부처님 → 제자·재가자 '…이다/하다/하라'체, 해설은 합쇼체. 스님께 '존자시여', 부처님께 '세존이시여'.
+- 게송 118 (117번과 같은 틀): 사람이 공덕을 지었다면 / 그것을 거듭거듭 해야 하리. / 거기에 마음을 두어야 하리. / 공덕이 쌓이는 것은 행복이다.
+- 게송 119: 악한 이도 좋은 일을 본다, / 악이 익기 전까지는. / 그러나 악이 익을 때 / 악한 이는 나쁜 일들을 보게 된다.
+- 게송 120: 선한 이도 나쁜 일을 본다, / 선이 익기 전까지는. / 그러나 선이 익을 때 / 선한 이는 좋은 일들을 보게 된다.
+- 게송 121: ‘그것은 내게 오지 않으리라’ 하며 / 악을 가볍게 여기지 말라. / 물방울이 떨어져 / 물항아리도 가득 차나니, / 어리석은 이는 조금씩 조금씩 쌓아 / 악으로 가득 찬다. (그림의 로마자는 'na maṁ taṁ āgamissati', 6차 결집본은 'na mandaṃ āgamissati' — 이본이니 오류 아님. 첫 낱말 Māppamaññetha / Māvamaññetha 도 이본)
+  (줄은 자리에 맞게, 뜻은 그대로. 게송 번호는 '(법구경 게송 118)' 꼴. 원전과 대조해 더 바른 것이 있으면 보고. 이야기 속에 게송 구절이 인용되면 같은 낱말로)
+- 함께: 제따와나, monastery 승원, merit 공덕, Stream-entry 수다원과, Stream-enterer 수다원, 스승(Teacher·Master), Dhamma 법, 필수품(requisites), wicked(pāpa) 악, monk·bhikkhu 비구.
+- 9.3: Goddess Lāja·Devadhītā 천녀 라자(ko.json 제목과 맞춤), nymphs(accharā)도 천녀이니 겹치지 않게 '다른 천녀 천 명의 시중을 받았습니다'처럼, parched rice(lāja) 볶은 쌀, Realm of the Thirty-Three 삼십삼천('도솔천' X), Pipphali Cave 삡팔리 동굴, 마하깟사빠 장로(Venerable 도 여기서는 '장로'), absorption 선정, divine eye 천안, five limbs 온몸을 다섯 군데 땅에 대는 절(짧게 '오체투지'), “So be it.” “그렇게 되기를.”, celestial mansion(vimāna) 천상의 궁전, major and minor duties(vattapaṭivatta) 크고 작은 시중, golden vessel 황금 그릇, salvation 은 원작대로 '구원'으로 옮기고 원전(sampattiṃ thāvaraṃ 얻은 번영을 굳건히 함)을 고칠 안으로 보고, female disciple(upaṭṭhāyikā) — 원작 낱말대로 옮기고 원전은 보고, keyhole 열쇠 구멍, in contempt(원전에 없음) 은 원작대로 옮기고 보고. 천녀 → 장로 '존자시여, …합니다', 장로 → 천녀 '천녀여, … 하시오'(정중하되 단호하게). 1·5·6쪽은 흰 종이/그림 섞임, 4·7~9·11쪽은 어두운 그림 위 흰 글(뿌연 빛까지 지움), 12쪽은 남색 바탕 주황 글 — 로마자는 덮지 않고 'Dhammapada 118' 과 영어만 바꿈, 글자색은 원작 주황.
+- 9.4: 제목은 ko.json 과 어긋나지 않게(부자와 여신), Anāthapiṇḍika 아나타삔디까, goddess·Devatā 여신, 540 million 오억 사천만, 180 million 일억 팔천만(천만 koṭi × 54·18), great merchant 큰 부자, rice porridge 쌀죽, porridge and vinegar(kaṇājakaṃ bilaṅgadutiyaṃ) 는 원작대로 '죽과 식초'로 옮기고 원전과 다르면 보고, Brahmin Velāma 웰라마 바라문, the Order 승가, fourth gate 넷째 문, Holy Ones 성자들, ascetic Gotama 사문 고따마, Noble Disciple 성스러운 제자, City Guardian 도시의 수호신, Four Great Kings 사대천왕, Sakka King of Devas 천신들의 왕 삭까, ownerless wealth 주인 없는 재물, storehouse 창고. 여신 → 아나타삔디까: 6쪽은 타이르는 말투 '부자여, … 하시오', 11쪽은 공손하게. 아나타삔디까 → 여신 단호한 하오/하라체. 10쪽은 영어가 그림 모양을 따라 굽은 글 — render.py 는 상자마다 `angle`(기울기)을 지원하니(보기 examples/common_pf.py) 줄마다 기울여 원작 모양을 따르거나, 어색하면 물결·금화·인물을 가리지 않게 반듯한 줄로 놓는다. 7쪽 오른쪽 아래 반짝이 표식은 원작에 있는 것이니 손대지 않는다. 14쪽 영어 굵은 글씨는 보통 글씨로. 9·11·12쪽은 테두리 있는 글판 — 테두리를 지우지 말 것.
+- 9.5: 1쪽 큰 제목 '물항아리는 한 방울 한 방울 차오른다', 작은 제목은 ko.json 제목과 맞춤('필수품을 아끼지 않은 비구 이야기'), (법구경 게송 121). bedding and chairs 침상과 의자, “not worth wasting thought or bile over”(na etassa cittaṃ atthi, na pittaṃ) — 그림 영어의 뜻을 자연스럽고 점잖게, 원전과 견줘 보고. 4쪽과 6쪽의 같은 대사는 같은 말로(비구들끼리는 '도반이여/도반들이여', 부처님께는 '세존이시여' 높임). water-vessel·water pot 물항아리, training rule 계율(학습계목), 원작의 두 색 글(검정·진홍)은 색을 살린다. 11쪽은 로마자 게송뿐이니 덮지 않는다. 15쪽 Source: 출처: 『법구경 주석서』 9.5.
+- **원작 글이 원전과 달라도 고치지 말고 고칠 안만 보고.** 큰 원본(dhp_big.py)은 시도하지 말 것. dhp_con.py(대비 키움)는 모든 쪽을 볼 것. 상자 폭에 꽉 차는 줄은 큰 그림에서 꺾일 수 있으니 여유를 둘 것.
+- mont.py 는 이미 돌려 둠(/tmp/x/<SID>/o*.jpg).
+- 표기 더함(9.3~9.5): 논지기 여인(sālikhettapālikā), 크고 작은 시중, 분수를 모르다, 도시의 수호신(nagarapariggāhaka devaputta), 떼인 빚, 악의 무더기(pāparāsi), 한데(ajjhokāsa), 계율(학습계목).
+- 배운 것: '허물일 / 뿐입니다'처럼 매인 말(뿐·수·것)만 다음 줄로 넘기지 말 것 — 자리가 좁으면 앞 줄부터 다시 나눈다. 밝은 가장자리가 있는 초록 판 위 흰 글은 글 뒤 바탕만 부드럽게 어둡게(examples/patch_Dhammapada-09-03.py 의 13쪽).
