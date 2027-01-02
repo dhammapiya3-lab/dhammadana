@@ -132,10 +132,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0092/DL-0092_2판.pdf"
       },
       "pdf_more": [],
       "pdf_print": {
