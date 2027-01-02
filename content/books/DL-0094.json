@@ -2,7 +2,7 @@
   "id": "DL-0094",
   "title": "마하 붓다완사 (I)",
   "subtitle": "부처님의 생애",
-  "cover": "",
+  "cover": "/uploads/20270103_022447.png",
   "byline": "밍곤 사야도 엮음",
   "translator": "범라 편역",
   "translator_my": "",
@@ -67,10 +67,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0094/DL-0094_초판.pdf"
+        "url": "pdf/DL-0094/DL-0094_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_more": [],
       "pdf_print": {
