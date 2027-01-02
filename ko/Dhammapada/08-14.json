@@ -1,0 +1,817 @@
+[
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     74,
+     384,
+     165
+    ],
+    "ko": "바후뿟띠까 장로니\n이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      24,
+      72,
+      379,
+      171
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     173,
+     320,
+     210
+    ],
+    "ko": "법구경 게송 115",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 23,
+    "wipe": [
+     [
+      24,
+      178,
+      307,
+      214
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     214,
+     400,
+     413
+    ],
+    "ko": "사왓티에 바후뿟띠까라는 여인이\n넉넉하고 풍족하게 살고 있었습니다.\n신심 깊은 재가 신자인 그녀는\n크고 번창한 집안의 안주인이었습니다.\n법구경 게송 115의 주석서에 전하는\n이 이야기는 북적이는 집안의 삶에서\n홀로 누리는 아라한과의 맑음에\n이르는 길을 따라갑니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      24,
+      222,
+      381,
+      400
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     160,
+     32,
+     640,
+     82
+    ],
+    "ko": "생기 가득한 집",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      237,
+      34,
+      563,
+      82
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     88,
+     760,
+     170
+    ],
+    "ko": "‘자식이 많은 여인’이라는 이름 그대로 바후뿟띠까는 일곱 아들과 일곱 딸의 어머니였습니다.\n자식들은 자라서 저마다 혼인하고 가정을 이루어 집안을 생기로 채웠습니다.\n남편이 살아 있을 때 가족은 재산과 행복을 함께 나누며 화목하게 번창했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      48,
+      91,
+      752,
+      163
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     448,
+     78,
+     784,
+     128
+    ],
+    "ko": "물려줄 재산의 무게",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      464,
+      74,
+      776,
+      141
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     469,
+     147,
+     781,
+     320
+    ],
+    "ko": "남편이 죽은 뒤에도 바후뿟띠까는\n집안의 재산을 직접 관리했습니다.\n제 몫을 직접 꾸리고 싶었던 아들들은\n거듭 졸랐습니다. “어머니, 이제\n아버지도 안 계신데, 왜 재산을\n따로 지니십니까?\n저희가 모시겠습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      464,
+      155,
+      784,
+      392
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     469,
+     336,
+     781,
+     395
+    ],
+    "ko": "처음에는 따르지 않았지만,\n마침내 자식들을 믿게 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     200,
+     8,
+     600,
+     48
+    ],
+    "ko": "재산을 모두 나누어 주다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 29,
+    "wipe": [
+     [
+      283,
+      18,
+      520,
+      51
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     46,
+     768,
+     123
+    ],
+    "ko": "늙으면 보살핌을 받으리라 믿은 그녀는 큰 결단을 내렸습니다.\n온 재산을 똑같이 갈라 한 몫도 남김없이 자식들에게 나누어 주었습니다.\n자기 몫은 하나도 남기지 않고, 오로지 아들딸이 은혜를 알아주리라 믿고 의지했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      38,
+      52,
+      752,
+      114
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     477,
+     141,
+     781,
+     397
+    ],
+    "ko": "며칠 지나지 않아 반기는 마음은\n식었습니다. 맏아들 집에 가자\n며느리가 말했습니다. “저희에게\n두 몫이라도 주셔서 저희 집에만\n오십니까?” 다른 아들딸 집에서도\n쌀쌀하기는 마찬가지였습니다.\n맏이부터 막내까지 그녀를\n업신여겼고, 그녀는 재산을 준\n자식들에게 짐이 된 듯했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      470,
+      155,
+      778,
+      389
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     477,
+     99,
+     781,
+     141
+    ],
+    "ko": "세상을 뒤로하고",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      467,
+      102,
+      774,
+      139
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     477,
+     150,
+     781,
+     354
+    ],
+    "ko": "세속의 집착이 낳은 냉혹한\n현실 앞에서 그녀는 생각했습니다.\n‘왜 이들과 더 살아야 하는가?’\n그녀는 자신을 저버리지 않을\n의지처를 찾기로 마음먹었습니다.\n가족을 뒤로하고\n비구니 처소로 가서\n출가를 청했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      470,
+      155,
+      768,
+      344
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     482,
+     90,
+     768,
+     134
+    ],
+    "ko": "가사를 입다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      477,
+      91,
+      744,
+      136
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     482,
+     139,
+     781,
+     379
+    ],
+    "ko": "구족계를 받은 그녀는\n바후뿟띠까 장로니로\n알려지게 되었습니다.\n이제 그녀는 부유한 집안의\n안주인이 아니라, 오직 한 가지에\n전념하는 비구니였습니다.\n늙어서 출가했기에\n남은 시간이 얼마 없다는 것을\n잘 알고 있었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      477,
+      144,
+      763,
+      371
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     482,
+     72,
+     776,
+     117
+    ],
+    "ko": "시간의 절박함",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      475,
+      75,
+      774,
+      115
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     482,
+     149,
+     781,
+     374
+    ],
+    "ko": "‘나는 방일하지 않아야 한다.’\n그녀는 스스로 다짐했습니다.\n얼마 남지 않은 시간을 헛되이\n보내지 않으려고, 온밤을\n수행으로 보내기로 했습니다.\n세상이 잠든 동안 그녀는\n아래층 테라스를 오가며\n경행했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      477,
+      155,
+      765,
+      368
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     482,
+     74,
+     776,
+     149
+    ],
+    "ko": "어둠 속에서\n손끝에 의지하여",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 31,
+    "wipe": [
+     [
+      477,
+      77,
+      726,
+      149
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     482,
+     155,
+     781,
+     376
+    ],
+    "ko": "몸은 쇠약하고\n밤은 어두웠습니다.\n어둠 속에서 나무나 다른 것에\n머리를 부딪칠까 염려한 그녀는\n기둥과 나무에 손을 대고\n걸음을 옮겼습니다.\n어둠 속에서도 그녀의 마음은\n법에 머물러 있었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      477,
+      155,
+      770,
+      370
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     74,
+     320,
+     117
+    ],
+    "ko": "빛나는 모습",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      21,
+      77,
+      307,
+      117
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     139,
+     322,
+     419
+    ],
+    "ko": "스승께서는 향실에서 그녀의\n정진을 아시고 당신의 빛나는\n모습을 보내셨습니다. 마치\n마주 앉으신 듯 나타나시어\n그녀의 처지에 꼭 맞게\n말씀하셨습니다.\n“바후뿟띠까여,\n법을 보지 못하고\n백 년을 산다 해도,\n법을 보며 한순간을\n사는 것이 더 낫다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      27,
+      155,
+      317,
+      416
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     216,
+     120,
+     584,
+     166
+    ],
+    "ko": "법구경 게송 115",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      222,
+      120,
+      578,
+      168
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     216,
+     237,
+     584,
+     339
+    ],
+    "ko": "가장 높은 법을 보지 못하고\n백 년을 산다 해도,\n가장 높은 법을 보는 이의\n하루 삶이 더 낫다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      197,
+      250,
+      600,
+      317
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     88,
+     312,
+     138
+    ],
+    "ko": "깨달음",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      64,
+      88,
+      270,
+      142
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     154,
+     322,
+     251
+    ],
+    "ko": "게송이 끝나자\n바후뿟띠까 장로니는\n아라한과에 머물게 되었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      27,
+      157,
+      314,
+      253
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     30,
+     269,
+     322,
+     371
+    ],
+    "ko": "무애해를 얻은 그녀는\n두고 떠나온 재산보다\n훨씬 더 큰 재산을 찾았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      27,
+      272,
+      315,
+      370
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-08-14-Bahuputtika-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     30,
+     88,
+     376,
+     131
+    ],
+    "ko": "길을 되새기며",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      26,
+      90,
+      371,
+      133
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     147,
+     376,
+     178
+    ],
+    "ko": "• 집착은 믿을 것이 못 된다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      32,
+      158,
+      344,
+      405
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     178,
+     384,
+     230
+    ],
+    "ko": "가족과 재산에 의지했지만 바후뿟띠까는\n참된 안전을 얻지 못했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     235,
+     376,
+     266
+    ],
+    "ko": "• 정진에는 나이가 없다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     266,
+     384,
+     318
+    ],
+    "ko": "나이가 많았어도 그녀의 정진은\n방일하게 보낸 한평생보다 힘찼습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     32,
+     323,
+     376,
+     354
+    ],
+    "ko": "• 통찰의 가치",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     48,
+     354,
+     384,
+     406
+    ],
+    "ko": "진리를 보는 한순간은\n눈먼 채 보낸 백 년보다 값집니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

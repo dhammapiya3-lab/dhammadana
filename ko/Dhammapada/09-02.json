@@ -1,0 +1,770 @@
+[
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     68,
+     342,
+     732,
+     384
+    ],
+    "ko": "제따와나 승원의 불만족한 비구",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      68,
+      358,
+      732,
+      400
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     24,
+     388,
+     776,
+     442
+    ],
+    "ko": "법구경 게송 117에 얽힌 일을 살펴보는 이야기입니다. 스승께서 제따와나 승원에 머무실 때의 일로,\n세이야사까 장로가 청정범행의 서약을 지키려 애쓰며 겪은 어려움을 다룹니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      34,
+      406,
+      768,
+      446
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     450,
+     124,
+     764,
+     162
+    ],
+    "ko": "깊은 불만족",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      444,
+      126,
+      764,
+      164
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     450,
+     174,
+     772,
+     346
+    ],
+    "ko": "세이야사까 장로는 랄루다이 장로와\n함께 사는 제자였습니다.\n세이야사까는 청정범행에 깊은\n불만족을 느껴, 수행에서 평화도\n만족도 찾기 어려웠습니다.\n그는 이런 약한 마음을 벗에게\n털어놓고 이끌어 주기를 청했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      444,
+      172,
+      770,
+      344
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     502,
+     62,
+     776,
+     108
+    ],
+    "ko": "벗의 그릇된 조언",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      496,
+      40,
+      730,
+      170
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     502,
+     132,
+     778,
+     400
+    ],
+    "ko": "랄루다이는 절제를 권하기는커녕,\n불만족을 다스리는 ‘치료법’이라며\n세이야사까를 부추겨 첫 번째\n상가디세사(승잔) 계율을\n어기게 했습니다.\n이 계율은 일부러 정액을\n내는 것을 금하는 조항입니다.\n\n세이야사까는 이 해로운 조언을\n따랐습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      496,
+      184,
+      778,
+      392
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     39,
+     50,
+     380,
+     140
+    ],
+    "ko": "습관으로\n굳어 가는 잘못",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      34,
+      48,
+      372,
+      142
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     39,
+     160,
+     400,
+     400
+    ],
+    "ko": "한 번 계율을 어긴 세이야사까는\n되풀이되는 굴레에 갇히고\n말았습니다. 그 뒤로 불만족이\n일어날 때마다 같은 계율을\n거듭거듭 어겼고,\n청정범행을 지키지 못했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      34,
+      162,
+      382,
+      408
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     96,
+     38,
+     704,
+     80
+    ],
+    "ko": "향실로 부르시다",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      96,
+      40,
+      704,
+      82
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     50,
+     92,
+     750,
+     182
+    ],
+    "ko": "세이야사까의 행동을 전해 들으신 스승께서는 그 비구를 불러\n당신 앞에 오게 하셨습니다. 세이야사까는 홀로 지내던 처소를 나와\n부처님 앞에서 자기 행위의 진실을 마주해야 했습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      60,
+      94,
+      736,
+      180
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     444,
+     56,
+     770,
+     102
+    ],
+    "ko": "진실을 마주하다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      420,
+      56,
+      770,
+      102
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     444,
+     140,
+     772,
+     384
+    ],
+    "ko": "그가 이르자 부처님께서\n바로 물으셨습니다.\n“그대가 이러이러한 행동을\n한다는 것이 사실인가?”\n세이야사까는 자기 행동을\n숨기지 않고 정직하게\n대답했습니다.\n“그렇습니다, 세존이시여.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      442,
+      160,
+      770,
+      378
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     40,
+     52,
+     392,
+     98
+    ],
+    "ko": "스승의 꾸짖음",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      36,
+      56,
+      392,
+      102
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     140,
+     396,
+     424
+    ],
+    "ko": "스승께서 말씀하셨습니다.\n“미혹한 사람이여, 어찌하여\n그대의 신분에 걸맞지 않게\n그토록 무거운 잘못을\n저질렀는가?”\n부처님께서는 절제하지 못한\n그를 꾸짖으시고, 앞으로 계율을\n엄격히 지키라고 단호히\n이르셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      36,
+      160,
+      422,
+      440
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     392,
+     192,
+     428,
+     314
+    ],
+    "ko": " ",
+    "patch": "fix/Dhammapada/patch/09-02-07.png",
+    "patch_rect": [
+     388,
+     188,
+     432,
+     318
+    ],
+    "whole": true,
+    "shape": "box",
+    "align": "center",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     428,
+     50,
+     776,
+     92
+    ],
+    "ko": "피할 수 없는 괴로움",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      386,
+      48,
+      780,
+      94
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     428,
+     186,
+     778,
+     372
+    ],
+    "ko": "부처님께서는 그런 행동에는\n반드시 결과가 따른다고\n설명하셨습니다.\n이 행동은 이 세상과 다음 세상\n모두에서 피할 수 없이\n괴로움(dukkha)으로 이어진다고\n일깨우셨습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      424,
+      190,
+      780,
+      370
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     204,
+     92,
+     596,
+     136
+    ],
+    "ko": "법구경 게송 117",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 34,
+    "wipe": [
+     [
+      204,
+      92,
+      596,
+      136
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     176,
+     254,
+     626,
+     374
+    ],
+    "ko": "사람이 악을 지었더라도\n그것을 거듭거듭 하지 말라.\n거기에 마음을 두지 말라.\n악이 쌓이는 것은 괴로움이다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 21,
+    "wipe": [
+     [
+      167,
+      260,
+      638,
+      345
+     ],
+     [
+      256,
+      345,
+      546,
+      376
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     37,
+     62,
+     380,
+     140
+    ],
+    "ko": "해로운 행위임을\n알아차리기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      32,
+      60,
+      300,
+      144
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     37,
+     162,
+     388,
+     402
+    ],
+    "ko": "“사람이 악을 지었더라도 …”\n이 가르침은 잘못이 일어날 수\n있음을 인정합니다. 그러나\n그 행위를 하찮게 넘기지 말고\n‘pāpa’, 곧 악하고\n해로운 것임을 분명히\n알아차려야 합니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      32,
+      166,
+      362,
+      404
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     436,
+     60,
+     776,
+     138
+    ],
+    "ko": "되풀이되는\n굴레를 끊다",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 32,
+    "wipe": [
+     [
+      430,
+      60,
+      736,
+      140
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     436,
+     160,
+     778,
+     404
+    ],
+    "ko": "“… 그것을 거듭거듭 하지 말라.\n거기에 마음을 두지 말라.”\n위험은 습관이 되는 데 있습니다.\n마음이 잘못에서 즐거움을 찾거나\n그것을 되풀이하려는 의도를\n품게 두어서는 안 됩니다.\n그 굴레를 곧바로 멈추어야 합니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      430,
+      166,
+      796,
+      406
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     132,
+     320,
+     668,
+     360
+    ],
+    "ko": "쌓여 가는 결과",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      132,
+      322,
+      652,
+      364
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     40,
+     362,
+     760,
+     442
+    ],
+    "ko": "“… 악이 쌓이는 것은 괴로움이다.”\n해로운 행위가 쌓이면(uccayo) 괴로움의 짐이 점점 커집니다.\n그것은 거듭 쌓이며 마음을 짓누릅니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      34,
+      366,
+      770,
+      448
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     150,
+     290,
+     650,
+     330
+    ],
+    "ko": "가르침의 결실",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 33,
+    "wipe": [
+     [
+      184,
+      300,
+      476,
+      332
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     90,
+     334,
+     710,
+     416
+    ],
+    "ko": "부처님의 가르침은 세이야사까만을 위한 것이 아니었습니다.\n가르침이 끝나자 모인 이들 가운데 많은 이가\n수다원과(Sotāpanna)와 그 밖의 깨달음의 단계에 이르렀습니다.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      118,
+      338,
+      714,
+      408
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-02-Seyyasaka-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     446,
+     175,
+     776,
+     209
+    ],
+    "ko": "습관에 맞서 마음을 지키기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 29,
+    "wipe": [
+     [
+      426,
+      196,
+      740,
+      226
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     446,
+     209,
+     780,
+     342
+    ],
+    "ko": "세이야사까 장로의 이야기는 시대를 넘어\n일깨워 줍니다. 불만족은 그릇된 선택으로\n이어질 수 있고, 그릇된 선택은 금세 습관이\n될 수 있습니다. 참된 자유는 탐닉이 아니라,\n괴로움이 쌓이지 않게 막아 주는\n마음챙김 있는 절제에 있습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      426,
+      226,
+      782,
+      316
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]

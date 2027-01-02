@@ -1,0 +1,936 @@
+[
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-01-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     72,
+     420,
+     126
+    ],
+    "ko": "바라문의 승리",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 42,
+    "wipe": [
+     [
+      26,
+      72,
+      444,
+      126
+     ]
+    ],
+    "wgrow": 3,
+    "fs": 42,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     158,
+     330,
+     196
+    ],
+    "ko": "쭐라 에까사따까 이야기",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 26,
+    "wipe": [
+     [
+      26,
+      154,
+      258,
+      234
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     370,
+     250,
+     422
+    ],
+    "ko": "『법구경 주석서』\n게송 116 이야기를 바탕으로",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      26,
+      374,
+      226,
+      420
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-02-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     106,
+     345,
+     146
+    ],
+    "ko": "가난 속에 함께 나눈 삶",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      26,
+      108,
+      342,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     152,
+     345,
+     366
+    ],
+    "ko": "사왓티에 쭐라 에까사따까,\n곧 ‘겉옷이 하나뿐인\n작은 이’가 살았습니다.\n그와 아내에게는 아랫옷이\n하나씩 있었고, 겉옷은 둘이\n함께 쓰는 하나뿐이었습니다.\n한 사람이 밖에 나갈 때마다\n다른 사람은 집에 남아\n숨어 있어야 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      156,
+      342,
+      336
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-03-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     106,
+     340,
+     146
+    ],
+    "ko": "낮의 시간과 밤의 시간",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      26,
+      108,
+      340,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     152,
+     338,
+     340
+    ],
+    "ko": "승원에서 법문이 있다는 소식이 왔지만\n두 사람은 함께 갈 수 없었습니다.\n“저는 낮에 가겠습니다.”\n아내가 말했습니다.\n바라문은 법을 듣기 위해\n해가 지기를 기다렸다가\n어둠 속에 길을 나서기로 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      156,
+      334,
+      336
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-04-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     106,
+     340,
+     146
+    ],
+    "ko": "보시하려는 마음의 불씨",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      26,
+      108,
+      326,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     152,
+     360,
+     362
+    ],
+    "ko": "스승 앞에 앉자 다섯 가지 희열이\n바라문의 온몸에 퍼졌습니다.\n하나뿐인 옷을 부처님께 올리고 싶은\n마음이 강하게 일어났습니다.\n그러나 곧바로\n두려운 생각이 뒤따랐습니다.\n이 옷을 드리고 나면 자신도 아내도\n다시는 집을 나설 수 없을 것이었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      156,
+      360,
+      362
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-05-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     106,
+     330,
+     146
+    ],
+    "ko": "밤의 첫 무렵",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      26,
+      108,
+      226,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     152,
+     335,
+     372
+    ],
+    "ko": "천 가지 인색한 마음이 일어나\n하나의 믿는 마음을 묶으려 했습니다.\n“이것을 드리면 우리에게는\n아무것도 남지 않는다.”\n그는 속으로 말했습니다.\n자신을 지키려는 마음과 신심이\n맞붙어 싸웠습니다.\n밤의 첫 무렵이 지나도록\n그는 옷을 붙들고 있었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      156,
+      334,
+      358
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-06-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     106,
+     330,
+     146
+    ],
+    "ko": "밤의 가운데 무렵",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      26,
+      108,
+      258,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     152,
+     335,
+     318
+    ],
+    "ko": "“드리겠다! 아니, 드리지 않겠다!”\n마음속 싸움은 거세게 이어졌습니다.\n인색함이 믿는 마음을 밀어냈습니다.\n밤의 가운데 무렵도 지나갔지만,\n여전히 두려움이 그의 손을\n움직이지 못하게 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      156,
+      310,
+      310
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-07-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     106,
+     330,
+     146
+    ],
+    "ko": "밤의 마지막 무렵",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      26,
+      108,
+      230,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     152,
+     335,
+     362
+    ],
+    "ko": "마지막 무렵이 시작되자\n그는 생각했습니다.\n“이 인색한 마음이 커진다면\n나는 결코 괴로움에서\n고개를 들지 못하리라.”\n그는 천 가지 인색한 마음을 부수고\n하나뿐인 옷을 스승의\n발 앞에 올렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      156,
+      324,
+      358
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-08-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     106,
+     330,
+     146
+    ],
+    "ko": "이상한 함성",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      26,
+      108,
+      276,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     152,
+     335,
+     342
+    ],
+    "ko": "벅찬 안도감에 휩싸인 바라문은\n세 번 외쳤습니다.\n“내가 이겼다! 내가 이겼다!”\n그 외침을 들은 빠세나디 왕은\n가난한 사람이 도대체 어떤 적을\n물리쳤을까 궁금해하며\n신하들을 보내 알아보게 했습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      156,
+      334,
+      362
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-09-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     106,
+     330,
+     146
+    ],
+    "ko": "왕의 선물",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 28,
+    "wipe": [
+     [
+      26,
+      108,
+      216,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     152,
+     335,
+     362
+    ],
+    "ko": "바라문이 ‘인색함’이라는 적을\n물리쳤다는 것을 알고, 왕은 그에게\n옷 한 벌을 주었습니다.\n바라문은 곧바로 그 옷을\n부처님께 올렸습니다.\n왕은 선물을 곱절로 늘려\n두 벌, 네 벌, 여덟 벌,\n그리고 열여섯 벌을 주었습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      156,
+      324,
+      384
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-10-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     22,
+     24,
+     330,
+     58
+    ],
+    "ko": "내려놓음이라는 재산",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      20,
+      27,
+      272,
+      58
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     22,
+     60,
+     332,
+     168
+    ],
+    "ko": "마침내 왕은 옷 서른두 벌을 주었습니다.\n모두 거절하는 것처럼 보이지 않으려고\n바라문은 자기 몫 한 벌과\n아내 몫 한 벌만 받고, 나머지\n서른 벌은 여래께 올렸습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      20,
+      60,
+      324,
+      112
+     ],
+     [
+      20,
+      108,
+      278,
+      130
+     ],
+     [
+      20,
+      128,
+      112,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-11-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     28,
+     262,
+     330,
+     300
+    ],
+    "ko": "두 개의 차양",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 30,
+    "wipe": [
+     [
+      26,
+      264,
+      264,
+      300
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     28,
+     302,
+     385,
+     436
+    ],
+    "ko": "왕은 또 천 냥 값어치의 비싼 담요 두 장을\n주었습니다. 바라문은 생각했습니다.\n“나는 이것을 걸칠 만한 사람이 못 된다.”\n그는 담요로 차양을 만들어,\n하나는 부처님의 방에 달고, 하나는\n자기 집에 오는 비구들을 위해 달았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      26,
+      310,
+      370,
+      410
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-12-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     16,
+     24,
+     290,
+     58
+    ],
+    "ko": "네 가지씩의 선물",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      14,
+      28,
+      182,
+      58
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     16,
+     58,
+     298,
+     184
+    ],
+    "ko": "바라문의 믿음이 자신과 같음을 알아본\n빠세나디 왕은 ‘네 가지씩의 선물’을 내려,\n코끼리에서 마을까지 온갖 귀한 것을\n넷씩 주었습니다.\n옷이 하나뿐이던 사람이 이제\n모든 것을 가졌습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      14,
+      60,
+      288,
+      146
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-13-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     22,
+     24,
+     330,
+     58
+    ],
+    "ko": "비구들의 감탄",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      20,
+      27,
+      224,
+      56
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     22,
+     60,
+     360,
+     150
+    ],
+    "ko": "그 뒤 비구들이 감탄했습니다.\n“참으로 놀랍습니다! 그 일을 하자마자\n보상이 왔습니다. 그가 보시하자마자\n그 과보가 그에게 주어졌습니다.”",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      20,
+      58,
+      350,
+      138
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-14-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     22,
+     20,
+     330,
+     53
+    ],
+    "ko": "망설임의 대가",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      20,
+      27,
+      234,
+      57
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     22,
+     54,
+     412,
+     160
+    ],
+    "ko": "스승께서 그들의 말을 바로잡으셨습니다. “그가 받은\n보상은 사실 작은 것이다.” 밤의 첫 무렵에 드렸다면\n‘열여섯 가지씩의 선물’을, 가운데 무렵에는 ‘여덟 가지씩의\n선물’을 받았을 것입니다. 마지막 무렵까지 기다렸기에\n‘네 가지씩의 선물’만 받았습니다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 17,
+    "wipe": [
+     [
+      20,
+      58,
+      390,
+      142
+     ],
+     [
+      20,
+      138,
+      304,
+      156
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     420,
+     120,
+     526,
+     149
+    ],
+    "ko": "첫 무렵",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      422,
+      122,
+      526,
+      148
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     414,
+     249,
+     538,
+     278
+    ],
+    "ko": "가운데 무렵",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      414,
+      250,
+      538,
+      278
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     640,
+     368,
+     756,
+     397
+    ],
+    "ko": "마지막 무렵",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 20,
+    "wipe": [
+     [
+      648,
+      370,
+      748,
+      396
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ },
+ {
+  "img": "images/Dhp-a-09-01-Ekasataka-15-Original.jpg",
+  "boxes": [
+   {
+    "rect": [
+     20,
+     24,
+     330,
+     58
+    ],
+    "ko": "법구경 게송 116",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 25,
+    "wipe": [
+     [
+      16,
+      27,
+      252,
+      58
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     22,
+     58,
+     330,
+     152
+    ],
+    "ko": "착한 일은 서둘러 하고,\n악에서 마음을 막아야 하리.\n공덕을 더디게 짓는 이의\n마음은 악을 즐기기 때문이다.",
+    "cover": null,
+    "align": "left",
+    "whole": true,
+    "em": 18,
+    "wipe": [
+     [
+      20,
+      58,
+      292,
+      140
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   },
+   {
+    "rect": [
+     150,
+     408,
+     776,
+     442
+    ],
+    "ko": "더디게 지은 공덕은 과보도 더디게 가져온다. 그러므로 곧바로 행하라.",
+    "cover": null,
+    "align": "center",
+    "whole": true,
+    "em": 19,
+    "wipe": [
+     [
+      160,
+      410,
+      786,
+      440
+     ]
+    ],
+    "wgrow": 3,
+    "shape": "box",
+    "manual": true
+   }
+  ]
+ }
+]
