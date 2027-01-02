@@ -341,7 +341,7 @@ AC=json.load(open('/home/claude/pn/autocut.json')) if os.path.exists('/home/clau
 EXTRA=json.load(open('/home/claude/pn/extra.json')) if os.path.exists('/home/claude/pn/extra.json') else {}
 KEEPS=json.load(open('/home/claude/pn/keep.json')) if os.path.exists('/home/claude/pn/keep.json') else {}
 MEAS=json.load(open('/tmp/w/meas.json')) if os.path.exists('/tmp/w/meas.json') else {}
-if os.path.exists('/home/claude/pn/man.py'): exec(open('/home/claude/pn/man.py').read())
+if os.path.exists('/home/claude/pn/man.py'): exec(open('/home/claude/pn/man.py').read()); AUTOPL()
 if __name__=='__main__':
     from multiprocessing import Pool
     J=[]
