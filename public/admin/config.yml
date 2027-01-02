@@ -34,7 +34,7 @@ collections:
     slug: "{{fields.id}}"
     create: true
     summary: "{{id}} · {{title}}"
-    sortable_fields: [id, title, added]
+    sortable_fields: { fields: [id, title, added], default: { field: id, direction: descending } }
     fields:
       - { name: id, label: 자료번호, hint: "DL-0008 처럼 차례대로 붙입니다. 한 번 정하면 바꾸지 마세요.", pattern: ['^DL-\d{4}$', 'DL-0000 꼴로 적어 주세요'] }
       - { name: title, label: 제목 }
