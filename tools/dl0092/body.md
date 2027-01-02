@@ -89,9 +89,9 @@
 %% --2번째 오도송(悟道頌) | 159
 --3번째 오도송(悟道頌) | 161
 -2. 아니미사 삿따하(Animisa sattāha)로 지내심 | 164
--3. 싼까마 삿따하(Caṇkama sattāha)지내시다 | 164
+-3. 싼까마 삿따하(Caṅkama sattāha)지내시다 | 164
 -4. 야다나가라 삿따하(Yatanāghara sattāha)에서 지내심 | 164
---삽반나랑 시완다나(Chabbaṇṇāraṇ sivandanā) 게송 | 165
+--삽반나랑 시완다나(Chabbaṇṇaraṁsi vandanā) 게송 | 165
 --6가지 광명을 나투는 모습 | 168
 -5. 아자빨라 삿따하(Ajapāla sattāha)에 지내시는 모습 | 171
 --홍홍가(Huṁhuṅka)의 질문과 연관된 게송을 읊으시다 | 172
@@ -1154,7 +1154,7 @@ sasāmaṇa brāhamaṇiyā pajāya sadevamanussāya
 
 **‘아녹따랑 삼마삼보대인 아비삼볻도’띠 빳싼냐때인**
 ‘Anuttaraṁ sammāsambodhiṁ abhisambuddho’ti
-paccaññāsiṇ
+paccaññāsiṁ
 
 <<< 65 >>>
 빅쿠들이여!
@@ -3119,7 +3119,7 @@ Namo tassa bhagavato arahato sammā sambuddhassa
 
 이 ‘아니미사 삿따하’ 역시 과(果)의 선정의 행복을 끊임없이 즐기면서 과의 선정에서 지내셨다. ‘아니미따 삿따하’를 후대에 ‘아니미따 새디’라는 탑으로 마하 보리수 근처에 세워놓았다.
 
-## 3. 싼까마 삿따하(Caṇkama sattāha)로 지내시다
+## 3. 싼까마 삿따하(Caṅkama sattāha)로 지내시다
 
 ‘아니미따 삿따하’의 7일을 지내신 다음 7일은 마하 보리수와 2번째 7처 선정 장소인 ‘아니미따 삿다하’의 언덕 사이를 동서로 가고 오는 경행을 하시며 보냈다. 이 7주야를 ‘싼까마 삿따하’로 부른다. 이 ‘싼까마 삿따하’ 역시 7일 내내 경행하는 시간으로 과(果)의 선정 행복으로 지내셨다.
 
@@ -3132,7 +3132,7 @@ Namo tassa bhagavato arahato sammā sambuddhassa
 
 7번째가 되는 『아난다나야 사만다빠타나 아비담마(Anantanaya samantapaṭṭhāna abhidamma)』를 생각하실 때가 되자 거룩하신 부처님의 피들이 모두 완전히 깨끗해졌다. 피가 모두 완전하게 깨끗하여져서 부처님의 몸(Rūpakāya)에서 6가지 찬란한 광명이 빛을 발하였다.
 
-## 삽반나랑 시완다나(Chabbaṇṇāraṇ sivandanā) 게송
+## 삽반나랑 시완다나(Chabbaṇṇaraṁsi vandanā) 게송
 
 이렇게 광명이 찬란하게 빛나는 것을 마하 위숟다라 사야도께서 ‘삽반나랑 시완다나’ 게송이라고 하는 6가지 광명으로 부처님께 예경드리는 예불문으로 완성하였다.
 
@@ -3145,7 +3145,7 @@ Namo tassa bhagavato arahato sammā sambuddhassa
 
 “삿따삿따하 맛지미(Satasattāha majjhami)
 나토 요 삿따 삼마띠(Nātho yo satta sammasi).
-빠토아 사만따빠타낭(Patvā samanta paṭṭhānaṇ)
+빠토아 사만따빠타낭(Patvā samanta paṭṭhānaṁ)
 오까상 라바때 따다(Okāsaṁ labhate tada)”
 
 “3종류 사람들의 의지처가 되시는 거룩하고 높으신 부처님!
@@ -3161,8 +3161,8 @@ Namo tassa bhagavato arahato sammā sambuddhassa
 비교할 것 없는 깊고 높고 미묘한 삽빈뉴따 황금의 지혜가
 기꺼이 노니는 것을 얻으셨다네.”
 
-“요자나낭 삿따야모(Yojanānaṇ satāyāmo)
-빤짜 띠미리삔가로(Pañca timirapiṇgalo).
+“요자나낭 삿따야모(Yojanānaṁ satāyāmo)
+빤짜 띠미리삔가로(Pañca timirapiṅgalo).
 낄로까상 사무대와(Kīḷokāsaṁ samuddeva)
 감비례 라바대 야타(Gambhīre labhate yathā)”
 
@@ -3177,9 +3177,9 @@ Namo tassa bhagavato arahato sammā sambuddhassa
 삽빈뉴따 부처님의 높으신 황금의 지혜가
 기꺼이 노닐 곳을 얻었다네.”
 
-“삼마산따싸 땅 담마(Sammāsantassā taṇ dhamma)
+“삼마산따싸 땅 담마(Sammāsantassā taṁ dhamma)
 따다 삿투 사리라띠(Tadā satthu sarīratī)
-땅땅 다완띠 삽반나(Taṇ taṇ dhāvanti chabbaṇṇā)
+땅땅 다완띠 삽반나(Taṁ taṁ dhāvanti chabbaṇṇā)
 로히따디빠시다나(Lohitādīpasīdanā)”
 
 “그러한 기회를 얻었을 때
@@ -3203,7 +3203,7 @@ Namo tassa bhagavato arahato sammā sambuddhassa
 “닐라요 닐라타내히(Nīlāyo nīlaṭṭhānehi)
 삐또다다 싸 로히따(pītodātā ca lohita)
 따마 따마 뚜 만쌔타(tamhā tamhā tu mañjeṭṭhā)
-니키매인수 빠바싸라(nikkhamiṇsū pabhassārā)”
+니키매인수 빠바싸라(nikkhamiṁsū pabhassārā)”
 
 “머리카락, 검은 눈동자라고 하는 검어야 할 곳에
 둥글게 퍼져있는 붉은 연꽃의 수술처럼
@@ -3271,7 +3271,7 @@ Namo tassa bhagavato arahato sammā sambuddhassa
 <<< 171 >>>
 “이띠 삽반나랑시따(Īti chabbaṇṇaraṁsitā)
 인기라소띠 나마소(Angīrasoti nāmaso)
-로깨 빠타따구낭 땅(Loke patthaṭaguṇaṇ taṁ)
+로깨 빠타따구낭 땅(Loke patthaṭaguṇaṁ taṁ)
 완대 붇당 나마시양(Vande buddhaṁ namassiyaṁ)”
 
 “여러 가지 방법으로 6가지 색깔이 있는 광명이 있으므로
