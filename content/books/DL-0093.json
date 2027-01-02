@@ -6,7 +6,7 @@
   "byline": "위빠싸나빠라구 사야지",
   "translator": "사문 범라 편역",
   "translator_my": "",
-  "teacher": "",
+  "teacher": "vipassana-paragu",
   "co_teachers": [],
   "country": [
     "미얀마"
@@ -66,10 +66,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "site": "",
-        "created": "",
         "mode": "file",
-        "url": "pdf/DL-0093/DL-0093_초판.pdf"
+        "url": "pdf/DL-0093/DL-0093_초판.pdf",
+        "site": "",
+        "created": ""
       },
       "pdf_more": [],
       "pdf_print": {
