@@ -433,6 +433,14 @@
       "urls": [],
       "partner": false,
       "note": ""
+    },
+    {
+      "id": "vipassana-books",
+      "name": "위빠싸나 출판사",
+      "kind": "출판사",
+      "urls": [],
+      "partner": false,
+      "note": ""
     }
   ]
 }

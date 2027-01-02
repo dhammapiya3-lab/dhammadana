@@ -136,6 +136,22 @@
       "rank": 220
     },
     {
+      "id": "mingun",
+      "name": "밍군 삼장법사 사야도",
+      "roman": "Mingun Tipiṭakadhara Sayadaw",
+      "aliases": [
+        "삼장법사 밍군 사야도",
+        "밍군 삼장법사"
+      ],
+      "country": [
+        "미얀마"
+      ],
+      "tradition": "myanmar-etc",
+      "bio": "",
+      "photo": "",
+      "rank": 225
+    },
+    {
       "id": "nyanatiloka",
       "name": "냐나띨로까 스님",
       "roman": "Ñāṇatiloka",
