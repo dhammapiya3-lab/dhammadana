@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """DL-0092 미얀마어 원서 대조 — 손으로 정한 짝(hand_DL-0092.my.tsv)으로 짝 자료의 묶음·문장 짝을 다시 만든다.
-   자동 짝짓기(LaBSE)는 게송·낱말 풀이(닛사야)·목록에서 어긋나서, 한국어 1,451·미얀마어 1,644 문장(줄)을 모두 읽고 정했다.
+   자동 짝짓기(LaBSE)는 게송·낱말 풀이(닛사야)·목록에서 어긋나서, 한국어 1,456·미얀마어 1,644 문장(줄)을 모두 읽고 정했다.
    글자는 바꾸지 않고 자리만. --units 는 번호 붙은 글 목록, --table 은 지금 짝 표를 tools/out/parallel/DL-0092.my.hand.txt 로."""
 import json, re, sys
 R = __file__.rsplit('/tools/', 1)[0] if '/tools/' in __file__ else '.'
@@ -24,7 +24,7 @@ def spl(t, rx):
 KU = [(k, a, z) for k, p in KP if 146 <= int(k.split(':')[0]) <= 228 and not p.startswith('![') for a, z in spl(p, r'(?:[.?!…]+(?:\[\^\d+\])?[”’)』」]*(?=\s)|\n)')]
 MU = [(o, a, z) for o, p in enumerate(E) for a, z in spl(p['t'], r'(?:(?:တယ်|ဖူး|ဘူး|တာ|ပြီ|မယ်|လား|တုန်း|လဲ)၊|[။?]+[”’)]*(?=\s|$)|\n|။(?=\S))')]
 KT = dict(KP)
-if (len(KU), len(MU)) != (1451, 1644): sys.exit(f'문장 수가 바뀌었습니다: {len(KU)}, {len(MU)} (1451, 1644 이어야 함) — 본문이나 원서 글이 바뀌었으면 손 짝 번호를 다시 맞추세요')
+if (len(KU), len(MU)) != (1456, 1644): sys.exit(f'문장 수가 바뀌었습니다: {len(KU)}, {len(MU)} (1456, 1644 이어야 함) — 본문이나 원서 글이 바뀌었으면 손 짝 번호를 다시 맞추세요')
 kt = lambda i: KT[KU[i][0]][KU[i][1]:KU[i][2]]
 mt = lambda i: E[MU[i][0]]['t'][MU[i][1]:MU[i][2]]
 if '--units' in sys.argv:
