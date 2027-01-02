@@ -545,7 +545,7 @@ ${kmLic()}
   // 첫 화면
   // '🎧 အသံစာအုပ်'(오디오북) 표시 — 미얀마어 음성 mp3 가 올라간 책(MYAU)만, 책 카드·책 소개 (운영자 요청 2027-01-02)
   const auTag = id => (MYAU[id] || []).length ? `<span class="bk-au"><span aria-hidden="true">🎧</span> ${T('bk_audio')}</span>` : '';
-  const card = x => `<li class="bk"><a href="/my/book/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}${auTag(x.b.id)}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span></a></li>`;
+  const card = x => `<li class="bk"><a href="/my/book/${x.b.id}/">${x.cover ? `<img src="${x.cover}" alt="" loading="lazy" width="150" height="212">` : '<span class="nocover"></span>'}<span class="bk-t">${esc(x.par.title)}</span><span class="bk-by">${esc(x.par.by || '')}</span><span class="bk-ko" lang="ko">${esc(x.b.title)}</span>${auTag(x.b.id)}</a></li>`;
   pages['my/index.html'] = layout({ title: '', cls: 'home', body: `<section class="hero"><div class="wrap"><h1>${T('site_name')}</h1><p>${T('tagline')}</p>${srchForm('hero-srch')}</div></section>
 <section class="wrap sec" id="books"><h2>${T('books_head')}</h2><p class="muted">${T('books_note')} · ${T('book_count', list.length)}</p>
 <ul class="bk-grid">${list.map(card).join('')}</ul></section>
