@@ -9,7 +9,7 @@ git('fetch', '-q', 'origin', '+my-tts:refs/remotes/origin/my-tts')
 size = {l.split('\t')[1]: int(l.split()[3]) for l in git('ls-tree', '-rl', REF, B + '/').decode().splitlines()}
 S = json.load(open(f'content/my-tts/{B}.script.json', encoding='utf8')); ch = []; PS = {}; bad = 0
 for c in S['ch']:
-    f = f"{B}/{c['n']:02d}"
+    f = f"{B}/{c.get('f', c['n']):02d}"
     if f + '.json' not in size: print(c['n'], '소리 없음 — 건너뜀'); continue
     o = json.loads(git('show', f'{REF}:{f}.json'))
     if o['hash'] != c['hash'] or [(q['b'], q['p']) for q in o['ps']] != [(q['b'], q['p']) for q in c['ps']]: sys.exit(f"{c['n']}장: 원고와 소리가 다름 — 소리를 다시 만들 것")
@@ -23,7 +23,7 @@ for c in S['ch']:
             else: bad += 1; s[-1][1] += ' ' + t          # 시각이 없는 문장은 앞 문장에 이음
             at += len(t) + 1
         L.append([q['b'], q['p'], round(a['t'], 2), round(a['d'], 2), s])
-    PS[c['n']] = L; ch.append({'n': c['n'], 'title': c['title'], 'dur': round(o['dur']), 'size': size[f + '.mp3'], 'hash': c['hash']})
+    PS[c['n']] = L; ch.append({'n': c['n'], **({'f': c['f']} if 'f' in c else {}), 'title': c['title'], 'dur': round(o['dur']), 'size': size[f + '.mp3'], 'hash': c['hash']})
 os.makedirs('content/my-audio', exist_ok=True); p = f'content/my-audio/{B}.json'; old = json.load(open(p, encoding='utf8')) if os.path.exists(p) else {}
 was = {x['n']: x['hash'] for x in old.get('ch', [])}; up = {k: v for k, v in old.get('up', {}).items() if any(str(x['n']) == k and was.get(x['n']) == x['hash'] for x in ch)}   # 소리가 바뀐 장은 다시 올려야 함
 json.dump({'book': B, 'voice': 'Azure my-MM-NilarNeural', 'ch': ch, 'up': up}, open(p, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))

@@ -1525,7 +1525,7 @@ const MYAU = {};
 if (fs.existsSync(C('my-audio'))) for (const f of fs.readdirSync(C('my-audio')).filter(f => /^DL-\d{4}\.json$/.test(f))) {
   const a = JSON.parse(fs.readFileSync(C('my-audio/' + f), 'utf8')), ps = JSON.parse(fs.readFileSync(C('my-audio/' + a.book + '.ps.json'), 'utf8'));
   const ch = (await Promise.all(a.ch.map(async c => {
-    const nn = String(c.n).padStart(2, '0'), u = fileUrl(`audio-my/${a.book}/${nn}.mp3`), v = (a.up || {})[c.n];
+    const nn = String(c.f || c.n).padStart(2, '0'), u = fileUrl(`audio-my/${a.book}/${nn}.mp3`), v = (a.up || {})[c.n];
     if (process.env.DD_MYAU) return { ...c, url: process.env.DD_MYAU + `/${a.book}/${nn}.mp3`, ps: ps[c.n] };   // 로컬 시험: 소리 폴더 주소
     if (!v) return null;
     try { const ac = new AbortController(), to = setTimeout(() => ac.abort(), 10000), r = await fetch(`${u}?v=${c.size}-${v}`, { method: 'HEAD', signal: ac.signal }); clearTimeout(to); if (r.ok) return { ...c, url: `${u}?v=${c.size}-${v}`, ps: ps[c.n] }; } catch (e) {}
@@ -1638,6 +1638,6 @@ await import('./tools/mcp_data.mjs').then(m => m.writeMcpData({ OUT, S, BOOKS, T
 await import('./tools/app_catalog.mjs').then(m => m.writeCatalog({ OUT, C, S, BOOKS, TEXTS, PARALLEL, AUDIO, HEADS, LICENSES: LIC_URL, fileUrl, curEd, hasText, formats, teacherById, PAGES, dlName, langsOf }));
 // 관리자 화면이 예전 설정(config.yml)을 기억하지 않도록 바뀔 때마다 주소 끝에 표시를 붙입니다.
 { const ai = path.join(OUT, 'admin', 'index.html'); if (fs.existsSync(ai)) fs.writeFileSync(ai, fs.readFileSync(ai, 'utf8').replace('/admin/config.yml"', `/admin/config.yml?v=${ver('admin/config.yml')}"`)); }
-fs.writeFileSync(path.join(OUT, '_redirects'), `/read/:id/:page /read/:id/ 200\n`);
+fs.writeFileSync(path.join(OUT, '_redirects'), `/my/read/DL-0005/4/ /my/read/DL-0005/3/ 302\n/my/read/DL-0005/4 /my/read/DL-0005/3/ 302\n/read/:id/:page /read/:id/ 200\n`);
 console.log(`[팟빵·RSS] ${PLAYLISTS.map(p => p.name + ' ' + p.list.length + '개, 재생목록 ' + (p.subs.length - 1) + '개').join(' / ')}`);
 console.log(`만든 페이지 ${Object.keys(pages).length}개, 책 ${BOOKS.length}권, 법문 모음 ${PLAYLISTS.length}개`);

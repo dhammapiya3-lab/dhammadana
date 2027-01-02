@@ -99,7 +99,9 @@ export function myBook(id, par, text, extra = null, en = null, printed = null, o
   const chOf = p => { let c = -1; top.forEach((x, i) => { if (x.page <= p) c = i; }); return Math.max(0, c); };
   const gOf = {}; par.groups.forEach((g, gi) => (g.or || []).forEach(o => { if (!(o in gOf)) gOf[o] = gi; }));
   const done = new Set(), blocks = [];
+  // 첫 한국어 짝보다 앞에 놓인 원서 문단(머리말 제목 등)은 그 첫 짝의 장으로 — 빈 장이 따로 생기지 않게 (미얀마어 화면만 opt.lead, 운영자 요청 2027-01-02 DL-0005 'အမှာစာ')
   let cur = 0;
+  if (opt.lead) for (let i = 0; i < par.orig.length; i++) { const kp = ((par.groups[gOf[i]] || {}).ko || []).map(k => +String(k).split(':')[0]).filter(Boolean); if (kp.length) { cur = chOf(Math.min(...kp)); break; } }
   for (let i = 0; i < par.orig.length; i++) {
     if (done.has(i)) continue;
     const gi = gOf[i];
@@ -446,7 +448,7 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
     const langs = [].concat(b.original_language || []);
     const ef = path.join(root, 'content/parallel', b.id + '.en.json');
     const en = !langs.includes('미얀마어') && langs.includes('영어') && fs.existsSync(ef) ? JSON.parse(fs.readFileSync(ef, 'utf8')) : null;
-    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null, en, orderOf(b.id), { koIn: true });
+    const chapters = myBook(b.id, par, TEXTS[b.id], fs.existsSync(xf) ? JSON.parse(fs.readFileSync(xf, 'utf8')) : null, en, orderOf(b.id), { koIn: true, lead: true });
     if (!chapters.length) continue;
     const cover = b.cover && fs.existsSync(path.join(root, 'public', decodeURI(b.cover))) ? encodeURI(decodeURI(b.cover)) : fs.existsSync(path.join(root, 'public/covers', b.id + '.jpg')) ? `/covers/${b.id}.jpg` : '';
     const orig = (b.originals || []).find(o => o.lang === '미얀마어' && o.mode === 'file' && o.url);

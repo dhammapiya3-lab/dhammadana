@@ -34,7 +34,7 @@ def main():
     s = json.load(open(f'content/my-tts/{a.id}.script.json', encoding='utf8')); os.makedirs(a.out, exist_ok=True); used = 0
     only = {int(x) for x in str(a.ch).split(',') if x.strip()}
     for c in s['ch']:
-        f = f"{a.out}/{c['n']:02d}"
+        f = f"{a.out}/{c.get('f', c['n']):02d}"
         if only and c['n'] not in only: continue
         if os.path.exists(f + '.json') and os.path.exists(f + '.mp3') and json.load(open(f + '.json'))['hash'] == c['hash']: print(c['n'], '이미 있음'); continue
         if used + c['chars'] > a.max: print(c['n'], '이번에 쓸 글자 수를 넘어 멈춤'); break

@@ -89,6 +89,12 @@
     const my = { 12: '၁၂', 13: '၁၃' };
     return { ...x, [u]: x[u].replace('/learn/' + m[1] + '/', '/learn/' + want + '/'), [no]: String(x[no] || '').replace(no === 'p' ? /^၁[၂၃]/ : /၁[၂၃](?=။ )/, my[want]) };
   };
+  // 『생각할 거리를 드립니다』(DL-0005) 빈 첫 장을 없애 장 번호가 하나씩 당겨짐 (운영자 요청 2027-01-02) — 그 전에 적힌 밑줄·책갈피·'배우던 곳'은 적힌 장 이름(s)을 보고 읽을 때 바른 장으로
+  const bkNo = x => {
+    const m = x && String(x.u || '').match(/^\/my\/read\/DL-0005\/(\d)\//), w = m && { '머리말': 1, 'အမှာစာ': 1, 'သိစရာ တွေးစရာ': 2, '본문': 3 }[x.s];
+    if (!w || (+m[1] === w && x.s !== '머리말')) return x;
+    return { ...x, u: '/my/read/DL-0005/' + w + '/', ...(x.s === '머리말' ? { s: 'အမှာစာ' } : {}), ...(x.p ? { p: '၁၂၃'[w - 1] + ' / ၃' } : {}) };
+  };
   const colGet = t => { try { return JSON.parse(get(COLK[t]) || '[]').map(x => kmNo(x, 'url', 'src', 'src')); } catch (e) { return []; } };
   const redraws = [];   // 다른 기기에서 기록이 들어오면 다시 그릴 것들
   const colSet = (t, a) => { set(COLK[t], JSON.stringify(a)); syncMark('my-col-' + t); };
@@ -102,7 +108,7 @@
   // 이어서 배우기 — 교재마다 마지막으로 보던 곳 dd-my-pos-<교재>(서버 my-pos-<교재>), 교재마다 나중에 배운 쪽이 이김. 지우면 null
   const PK = 'dd-my-pos-';
   const posKeys = () => { const a = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(PK)) a.push(k.slice(3)); } } catch (e) {} return a; };
-  const posGet = k => { try { return kmNo(JSON.parse(get(PK + k) || 'null'), 'u', 's', 'p'); } catch (e) { return null; } };
+  const posGet = k => { try { return bkNo(kmNo(JSON.parse(get(PK + k) || 'null'), 'u', 's', 'p')); } catch (e) { return null; } };
   const posAll = pre => posKeys().map(k => posGet(k.slice(7))).filter(x => x && x.k && x.u && x.k.startsWith(pre || '')).sort((a, b) => (b.ts || 0) - (a.ts || 0));
   const posSet = (k, v) => { set(PK + k, JSON.stringify(v)); syncMark('my-pos-' + k, v ? 15000 : 2000); };
   let lrFlush = () => {};
@@ -110,7 +116,7 @@
   // 하나하나 열쇠 k 와 고친 때 ts 가 있고 지운 것은 {k, d:1, ts} 로 남겨, 두 기기에서 따로 그은 것이 서로 지워지지 않게 하나씩 합침(markMerge)
   const MK = ['my-ul', 'my-bm'];
   const markRaw = k => { try { const a = JSON.parse(get('dd-' + k) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } };
-  const markGet = k => markRaw(k).filter(x => x && !x.d);
+  const markGet = k => markRaw(k).filter(x => x && !x.d).map(bkNo);
   const markPut = (k, x) => { set('dd-' + k, JSON.stringify([x, ...markRaw(k).filter(y => y.k !== x.k)])); syncMark(k); };
   const markDel = (k, id) => markPut(k, { k: id, d: 1, ts: Date.now() });
   const markMerge = (a, b) => {
