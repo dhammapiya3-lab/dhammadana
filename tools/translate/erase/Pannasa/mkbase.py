@@ -27,7 +27,7 @@ for f in sorted(glob.glob(f'{SB}/ko/{B}/*.json')):
                     NO.append((f'{s[:2]}-{n}',i,b.pop('rs'),b['rect'],b['ko'][:14]))
             b.setdefault('align','center'); b.setdefault('em',16)
         p['boxes']=[b for b in p['boxes'] if b['ko'].strip()]
-    for p_ in d:   # 운영자가 정한 표기 (2027-01-02): 산 이름은 수미산, 끄샤뜨리야는 캇띠야
-        for b_ in p_['boxes']: b_['ko']=b_['ko'].replace('수메루 산','수미산').replace('시네루 산','수미산').replace('끄샤뜨리야','캇띠야')
+    for p_ in d:   # 운영자가 정한 표기 (2027-01-02): 산 이름은 원작(Sineru)대로 시네루 산, 끄샤뜨리야는 캇띠야
+        for b_ in p_['boxes']: b_['ko']=b_['ko'].replace('수메루 산','시네루 산').replace('수미산','시네루 산').replace('끄샤뜨리야','캇띠야')
     json.dump(d,open(f'/home/claude/pn/base/{s}','w'),ensure_ascii=False,indent=1)
 import collections; print(collections.Counter(x[2][:4] for x in NO)); [print(*x) for x in NO if x[2]!='ocr']
