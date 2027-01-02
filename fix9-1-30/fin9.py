@@ -5,12 +5,14 @@ from lists import ALL
 from pr import P as P1
 from pr2 import P as P2
 A2=json.load(open('all2.json'));GEMS=set(P1)|set(P2)
+Z2=sorted(f[:6] for f in os.listdir('z2')) if os.path.isdir('z2') else []   # 2차로 이마 표시를 지운 장
 def srcof(k):
+  if os.path.exists(f'z2/{k}.png'):return f'z2/{k}.png'
   if os.path.exists(f'new/{k}.png'):return f'new/{k}.png'
   if k in GEMS:return None
   return f'er/{k}.png' if os.path.exists(f'er/{k}.png') else ''
 if __name__=='__main__':
-  K=sorted(set(ALL)|GEMS|set(A2));wait=[k for k in K if srcof(k) is None];print('고칠 것 없음',[k for k in K if srcof(k)=='']);print(len(K),'대기',len(wait))
+  K=sorted(set(ALL)|GEMS|set(A2)|set(Z2));wait=[k for k in K if srcof(k) is None];print('고칠 것 없음',[k for k in K if srcof(k)=='']);print(len(K),'대기',len(wait))
   only=sys.argv[1:]
   for no in sorted({k[:3] for k in K}):
     if only and no not in only:continue

@@ -50,6 +50,7 @@ for n,V in sorted(SH.items()):
     im=Image.fromarray(p[:,:,::-1]);ImageDraw.Draw(im).text((8,3),f'{int(k[4:])}장',font=F,fill=(107,32,24));t.append(np.array(im)[:,:,::-1])
   while len(t)%4:t.append(np.full_like(t[0],255))
   s=np.vstack([np.hstack(t[i:i+4]) for i in range(0,len(t),4)]);cv2.imwrite(O+f'img/mark_{n:03d}.jpg',s,[1,86]);MKP.append((n,s.shape,sorted({int(v[0][4:]) for v in V})))
+cntall=len({v[0] for V in SH.values() for v in V}|{m[0] for m in json.load(open('marks2.json'))})
 e=html.escape
 def im(f,alt,w=960,h=540):return f'<img src="img/{f}" width="{w}" height="{h}" loading="lazy" alt="{e(alt)}">'
 h='''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>자따까 그림 고침과 26~30번 해설 미리보기</title>
@@ -67,7 +68,7 @@ article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;
 figure{margin:0 0 22px}.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}figcaption{font-size:15px;padding-top:6px}.m{background:#fff}
 @media(max-width:700px){article,.ba{grid-template-columns:minmax(0,1fr);gap:10px}h1{font-size:28px}}
 </style></head><body>'''
-h+=f'<header><h1>자따까 그림 고침과 26~30번 해설 미리보기</h1><p>새로 그려 고친 그림 {len(done)}장, 이마 표시를 지운 그림 {cnt}장, 26~30번 그림 해설 146장입니다. 아직 사이트에는 올리지 않았습니다.'+(f' 새로 그려 고칠 그림이 {len(wait)}장 더 남아 있고, 되는 대로 이 쪽에 더합니다.' if wait else '')+'</p></header>'
+h+=f'<header><h1>자따까 그림 고침과 26~30번 해설 미리보기</h1><p>새로 그려 고친 그림 {len(done)}장, 이마 표시를 지운 그림 {cntall}장, 26~30번 그림 해설 146장입니다. 아직 사이트에는 올리지 않았습니다.'+(f' 새로 그려 고칠 그림이 {len(wait)}장 더 남아 있고, 되는 대로 이 쪽에 더합니다.' if wait else '')+'</p></header>'
 h+='<nav><a href="#look">고친 그림</a><a href="#mark">이마 표시</a>'+''.join(f'<a href="#j{int(k[:3])}">{int(k[:3])}번</a>' for k in T)+'</nav><main>'
 h+=f'<section id="look"><h2>새로 그려 고친 그림 <small>{len(done)}장</small></h2><p>왼쪽이 고치기 전, 오른쪽이 고친 뒤입니다(휴대폰에서는 위가 고치기 전). 영어판도 똑같이 고쳤습니다.</p>'
 for n in sorted({int(k[:3]) for k in done}):
@@ -80,6 +81,10 @@ if wait:
   h+='<h3 class="g">아직 남은 그림</h3><p>'+'<br>'.join(f'{n}번: '+', '.join(str(int(k[4:])) for k in wait if int(k[:3])==n)+'장' for n in sorted({int(k[:3]) for k in wait}))+'</p>'
 h+=f'</section><section id="mark"><h2>이마 표시를 지운 그림 <small>{cnt}장</small></h2><p>얼굴만 크게 본 것입니다. 둘씩 짝지어 왼쪽이 고치기 전, 오른쪽이 지운 뒤입니다.</p>'
 for n,s,L in MKP:h+=f'<h3 class="g">{n}번 {NM[n]}</h3>'+im(f'mark_{n:03d}.jpg',f'{n}번 {", ".join(map(str,L))}장 이마 표시를 지우기 전과 뒤',s[1],s[0]).replace('<img','<img class="m"')
+M2=json.load(open('marks2.json'));K2=sorted({m[0] for m in M2})
+h+=f'<h3 class="g">2027년 1월 2일에 더 찾아 지운 곳 <small>{len(K2)}장</small></h3><p>얼굴을 하나씩 찾아 다시 훑어 보니 작은 표시가 더 남아 있었습니다. 이름표 001_30은 1번 30장입니다.</p>'
+for j in(0,1):
+  a=cv2.imread(f'aq{j}.jpg');cv2.imwrite(O+f'img/mark2_{j}.jpg',a,[1,86]);h+=im(f'mark2_{j}.jpg','더 찾은 이마 표시를 지우기 전과 뒤',a.shape[1],a.shape[0]).replace('<img','<img class="m"')
 h+='</section>'
 for k,t in T.items():
   n=int(k[:3]);a=json.load(open(f'/home/claude/scene/{k}.json'));c=json.load(open(f'/home/claude/jataka_new/captions_{k[:3]}.json'))
@@ -99,6 +104,6 @@ for a in range(0,len(FR),N):
   while len(g)<N:g.append(np.full_like(g[0],255))
   cv2.imwrite(O+f'st{a//N:02d}.jpg',np.vstack(g),[1,78])
 h=re.sub(r'data-i="(\d+)"',lambda m:f'style="background-image:url(st{int(m[1])//N:02d}.jpg);background-position:0 {int(m[1])%N*100/(N-1):.4f}%"',h)
-h=h.replace('</style>','.p{aspect-ratio:16/9;background-size:100% 2000%;background-repeat:no-repeat}</style>').replace('src="img/mark_','src="mark_')
-for f in glob.glob(O+'img/mark_*.jpg'):os.replace(f,O+os.path.basename(f))
+h=h.replace('</style>','.p{aspect-ratio:16/9;background-size:100% 2000%;background-repeat:no-repeat}</style>').replace('src="img/mark','src="mark')
+for f in glob.glob(O+'img/mark*.jpg'):os.replace(f,O+os.path.basename(f))
 open(O+'index.html','w').write(h+'</main></body></html>');print(len(done),len(wait),cnt)
