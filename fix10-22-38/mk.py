@@ -1,6 +1,6 @@
 import json
 B="bare-chested with one plain unstitched white cotton cloth draped over the left shoulder, and a white dhoti"
-G="a white cotton turban, a plain white cloth wrapped round the chest leaving arms and shoulders bare, a red cloth sash and a white dhoti, with the same spear or shield as now"
+G="the SAME turban in the SAME colour as now, one plain unstitched white cloth draped over the left shoulder leaving the right shoulder and both arms bare, a red cloth sash and a white dhoti, with the same spear or shield as now"
 K0="Keep every person, every face, every turban, the number of people, all poses and the women exactly as they are. Change nothing else."
 def V(who="every man and boy"): return f"{who} in this picture who wears a sewn shirt, T-shirt, tunic, vest or sleeves by mistake, including the small figures far behind. Each of them is now {B}; boys are bare-chested with only a short white waist cloth. NO sleeves, NO collars and NO buttons on any man or boy. {K0}"
 def S(who="every soldier and guard"): return f"{who} in this picture who wears a sewn shirt, sleeves, vest, tank top or metal or leather body armour by mistake, including the small ones far behind. Each of them now wears {G}. {K0}"
