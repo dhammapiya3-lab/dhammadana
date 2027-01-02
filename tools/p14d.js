@@ -1,0 +1,5 @@
+const fs=require('fs');global.window=global;global.document={};window.fetch=()=>{};(0,eval)(fs.readFileSync('gemini_page.js','utf8'));
+const P={};
+P.f1304={f:['robe.jpg','f1304.jpg'],h:H_ROBE,t:"the robe of the BIG monk in the middle is broken at the height of his hands: the cloth over both forearms is cut off and blurred there, and looks like sleeves. Repair it: one single large UNSEWN cloth falls from the shoulders over both arms in long loose folds and hangs down on both sides well BELOW the hands, to about the knees, with a clean ink outline; the two folded hands come out from under its open front edge. NO sleeves, NO cuffs, no blurred or cut edges. Same deep dark maroon, same hands. All the other monks, rocks, sky and frame stay."};
+P.f1403={f:['f1403.jpg'],h:H_DETAIL,t:"remove the orange carved pointed ornament above the monk's head, in the middle of the tree trunk, and the faint smudged line under it. In its place there is only plain brown TREE TRUNK with the same bark lines, joining the branches above naturally. The monk, leaves, branches and sky stay exactly as they are."};
+fs.writeFileSync('up/p_fix.json',JSON.stringify({P}));
