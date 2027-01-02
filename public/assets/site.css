@@ -2241,3 +2241,11 @@ html.ul-wait #rBody::before{content:'밑줄 자리를 찾는 중…';position:ab
 :root[data-theme="dark"] #reader[data-book="DL-0091"] .reflow.plis .pli, :root.mode-night #reader[data-book="DL-0091"] .reflow.plis .pli{color:#C9A46A}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not(.mode-day) #reader[data-book="DL-0091"] .reflow.plis .pli{color:#C9A46A}}
 :root.mode-mono #reader[data-book="DL-0091"] .reflow.plis .pli, :root.mode-contrast #reader[data-book="DL-0091"] .reflow.plis .pli{color:inherit}
+/* 책갈피 리본 — 책갈피한 문단 왼쪽 (이용자 의견, 2027-01-02) · 내 서재 차례 고르기 */
+#rBody .bm-at{position:relative}
+#rBody .bm-at::after{content:"";position:absolute;left:-30px;top:.1em;width:17px;height:30px;background:var(--robe);clip-path:polygon(0 0,100% 0,100% 100%,50% 74%,0 100%);pointer-events:none}
+#rBody .ps.bm-at{content-visibility:visible}
+#rBody .pmark.nolabel.bm-at{overflow:visible}
+@media (max-width:700px){#rBody .bm-at::after{left:-14px;width:11px;height:24px}}
+#rNotes{text-decoration:none;color:inherit}
+.n-sort{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0 4px}
