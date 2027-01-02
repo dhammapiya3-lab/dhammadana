@@ -980,6 +980,27 @@
     "manual": true,
     "fs": 15.6,
     "wipe": []
+   },
+   {
+    "rect": [
+     764,
+     440,
+     798,
+     449
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "patch": "fix/Foremost-Monks/patch/27-17.jpg",
+    "patch_rect": [
+     731.5,
+     403.5,
+     800,
+     450.06
+    ],
+    "patch_edge": true
    }
   ]
  },
