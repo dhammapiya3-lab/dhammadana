@@ -2,17 +2,46 @@
 새 그림책: 올린 그림 0 장
 R2 에 올림: 53 개 / 한글판 이야기 703 편
 글로 보기: 703 이야기
-사이트: 바뀐 것 없음
+사이트에 냄 (1번째)
 도중 저장: 바뀐 것 없음
-그릴 이야기 0편, 30편씩
-내려받기 파일: 0 묶음 새로 만듦
-글로 보기: 703 이야기
-사이트: 바뀐 것 없음
-도중 저장: 바뀐 것 없음
-== 내려받기 파일 끝: 2분 지남. 그리기 실패 0편
-18-Verses-2
-08-Light-of-Asia
-04-Kalavaliya-the-Treasurer
-34-Woodpecker
-20-The-Brahmin-Soma
-::warning::미리보기가 시간 안에 끝나지 않아 이번에는 건너뜀
+그릴 이야기 8편, 30편씩
+Dhammapada 08-14 13 장
+Dhammapada 09-01 15 장
+Dhammapada 09-02 14 장
+Dipavamsa 04-The-First-and-Second-Councils 12 장
+Foremost-Monks 02-03-Sariputta-Moggallana 57 장
+Jatakamala 01-Tigress 15 장
+Jatakamala 02-Sibi 15 장
+Jatakamala 08-Maitribala 15 장
+자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
+R2 에 올림: 365 개 / 한글판 이야기 706 편
+공개 주소 확인: 200 653850바이트
+글로 보기: 706 이야기
+사이트에 냄 (1번째)
+도중 저장함 (1번째): 작업 기록: 그림 8/8편
+== 묶음 끝: 8/8편, 13분 지남
+이야기 Dhammapada/08-14 {'pdf': 8848307, 'zip': 8568639, 'n': 13}
+이야기 Dhammapada/09-01 {'pdf': 8487277, 'zip': 8203377, 'n': 15}
+이야기 Dhammapada/09-02 {'pdf': 6546445, 'zip': 6267845, 'n': 14}
+책 Dhammapada {'pdf': 757388072, 'pdfs': 100577930, 'zip': 756706819, 'stories': 96, 'n': 1329}
+이야기 Dipavamsa/04-The-First-and-Second-Councils {'pdf': 12473349, 'zip': 12213992, 'n': 12}
+책 Dipavamsa {'pdf': 295459328, 'pdfs': 33518878, 'zip': 295115003, 'stories': 22, 'n': 283}
+이야기 Foremost-Monks/02-03-Sariputta-Moggallana {'pdf': 85965571, 'zip': 85668949, 'n': 57}
+책 Foremost-Monks {'pdf': 1147419396, 'pdfs': 119196126, 'zip': 1146876538, 'stories': 38, 'n': 802}
+이야기 Jatakamala/01-Tigress {'pdf': 14511920, 'zip': 14234488, 'n': 15}
+이야기 Jatakamala/02-Sibi {'pdf': 14952865, 'zip': 14677155, 'n': 15}
+이야기 Jatakamala/08-Maitribala {'pdf': 13739518, 'zip': 13458078, 'n': 15}
+책 Jatakamala {'pdf': 486612914, 'pdfs': 46602586, 'zip': 486171873, 'stories': 34, 'n': 500}
+내려받기 파일: 12 묶음 새로 만듦
+글로 보기: 706 이야기
+To https://github.com/dhammapiya3-lab/dhammadana
+ ! [rejected]        storybooks -> storybooks (fetch first)
+error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+사이트에 냄 (2번째)
+도중 저장함 (1번째): 작업 기록: 내려받기 파일
+== 내려받기 파일 끝: 71분 지남. 그리기 실패 0편
