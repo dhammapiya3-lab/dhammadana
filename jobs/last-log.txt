@@ -4,184 +4,77 @@ R2 에 올림: 53 개 / 한글판 이야기 702 편
 글로 보기: 702 이야기
 사이트에 냄 (1번째)
 도중 저장: 바뀐 것 없음
-그릴 이야기 67편, 30편씩
-Foremost-Laymen 01-Tapussa-and-Bhallika 14 장
-Foremost-Laymen 02-Anathapindika 24 장
-Foremost-Laymen 03-Citta 31 장
-Foremost-Laymen 05-Mahanama 14 장
-Foremost-Laymen 06-Ugga 15 장
-Foremost-Laymen 07-Uggata 13 장
-Foremost-Laymen 08-Surambattha 15 장
-Foremost-Laymen 09-Jivaka 11 장
-Foremost-Laymen 10-Nakulapitu 10 장
-Foremost-Laywomen 01-Sujata 15 장
-Foremost-Laywomen 02-Visakha 44 장
-Foremost-Laywomen 03-04-Khujjuttara-Samavati 40 장
-Foremost-Laywomen 05-Uttara-Nandamata 14 장
-검수 Foremost-Laywomen/06-Suppavasa 02번 그림 상자1 [작음] 글자 크기 10 (원래 40)
-검수 Foremost-Laywomen/06-Suppavasa 07번 그림 상자1 [작음] 글자 크기 13 (원래 40)
-검수 Foremost-Laywomen/06-Suppavasa 07번 그림 상자2 [작음] 글자 크기 14 (원래 40)
-Foremost-Laywomen 06-Suppavasa 9 장
-Foremost-Laywomen 07-Suppiya 13 장
-Foremost-Laywomen 08-Katiyani 14 장
-Foremost-Laywomen 09-Nakulamata 14 장
-Foremost-Laywomen 10-Kali 12 장
-Foremost-Monks 01-Kondanna 38 장
-Foremost-Monks 02-03-Sariputta-Moggallana 57 장
-Foremost-Monks 04-Maha-Kassapa 41 장
-Foremost-Monks 05-Anuruddha 53 장
-Foremost-Monks 06-Bhaddiya 15 장
-Foremost-Monks 07-Lakundaka 13 장
-Foremost-Monks 08-Pindola 9 장
-Foremost-Monks 09-Punna 15 장
-Foremost-Monks 10-Kaccana 15 장
-Foremost-Monks 11-12-Panthakas 12 장
-Foremost-Monks 13-Subhuti 13 장
-Foremost-Monks 14-Khadiravaniya-Revata 25 장
-자동 검수: 문제 의심 3 곳 (이번 작업에서 지금까지)
-R2 에 올림: 1309 개 / 한글판 이야기 702 편
-공개 주소 확인: 200 1667857바이트
-글로 보기: 702 이야기
-사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 30/67편
-== 묶음 끝: 30/67편, 75분 지남
-Foremost-Monks 15-Kankha-Revata 13 장
-Foremost-Monks 16-Sona-Kolivisa 18 장
-Foremost-Monks 17-Sona-Kutikanna 26 장
-Foremost-Monks 18-Sivali 15 장
-Foremost-Monks 19-Vakkali 11 장
-Foremost-Monks 20-21-Rahula-Ratthapala 34 장
-Foremost-Monks 22-Kundadhana 15 장
-Foremost-Monks 23-Vangisa 14 장
-Foremost-Monks 24-Upasena-Vangantaputta 15 장
-Foremost-Monks 25-Dabba 15 장
-Foremost-Monks 26-Pilinda-Vaccha 12 장
+그릴 이야기 3편, 30편씩
+Dhammapada 08-11 13 장
 Foremost-Monks 27-Bahiya-Daruciriya 26 장
-Foremost-Monks 28-Kumara-Kassapa 13 장
-Foremost-Monks 29-Maha-Kotthita 12 장
-Foremost-Monks 30-Ananda 34 장
-Foremost-Monks 31-Uruvela-Kassapa 15 장
-Foremost-Monks 32-Kaludayi 12 장
-Foremost-Monks 33-Bakula 28 장
-Foremost-Monks 34-Sobhita 14 장
-Foremost-Monks 35-Upali 15 장
-Foremost-Monks 36-Nandaka 13 장
-Foremost-Monks 37-Nanda 13 장
-Foremost-Monks 38-Maha-Kappina 35 장
-Foremost-Monks 39-Sagata 11 장
-Foremost-Monks 40-Radha 14 장
-Foremost-Monks 41-Mogharaja 53 장
-Foremost-Nuns 01-Maha-Pajapati-Gotami 30 장
-Foremost-Nuns 02-Khema 37 장
-Foremost-Nuns 03-Uppalavanna 37 장
-Foremost-Nuns 04-Patacara 30 장
-자동 검수: 문제 의심 3 곳 (이번 작업에서 지금까지)
-R2 에 올림: 1313 개 / 한글판 이야기 702 편
-공개 주소 확인: 200 1686241바이트
-글로 보기: 702 이야기
+Jatakamala 06-Hare 15 장
+자동 검수: 문제 의심 0 곳 (이번 작업에서 지금까지)
+R2 에 올림: 161 개 / 한글판 이야기 703 편
+공개 주소 확인: 200 575788바이트
+글로 보기: 703 이야기
 사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 60/67편
-== 묶음 끝: 60/67편, 146분 지남
-Foremost-Nuns 05-Dhammadinna 22 장
-Foremost-Nuns 07-Sona 15 장
-Foremost-Nuns 09-Bhadda-Kundalakesa 25 장
-Foremost-Nuns 10-Bhadda-Kapilani 11 장
-Foremost-Nuns 11-Bhadda-Kaccana 13 장
-Foremost-Nuns 12-Kisa-Gotami 23 장
-Pannasa 12-Narajiva 13 장
-자동 검수: 문제 의심 3 곳 (이번 작업에서 지금까지)
-R2 에 올림: 297 개 / 한글판 이야기 702 편
-공개 주소 확인: 200 1644900바이트
-글로 보기: 702 이야기
+도중 저장함 (1번째): 작업 기록: 그림 3/3편
+== 묶음 끝: 3/3편, 5분 지남
+이야기 Dhammapada/08-11 {'pdf': 9268452, 'zip': 8991460, 'n': 13}
+책 Dhammapada {'pdf': 734332951, 'pdfs': 97152814, 'zip': 733664954, 'stories': 93, 'n': 1287}
+이야기 Foremost-Monks/27-Bahiya-Daruciriya {'pdf': 34854607, 'zip': 34578775, 'n': 26}
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 917, in _error_catcher
+    yield
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1042, in _raw_read
+    data = self._fp_read(amt, read1=read1) if not fp_closed else b""
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1025, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+                                                      ~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/http/client.py", line 500, in read
+    s = self._safe_read(self.length)
+  File "/usr/lib/python3.14/http/client.py", line 648, in _safe_read
+    data = self.fp.read(cursize)
+  File "/usr/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/botocore/response.py", line 98, in read
+    chunk = self._raw_stream.read(amt)
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1130, in read
+    data = self._raw_read(amt)
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1041, in _raw_read
+    with self._error_catcher():
+         ~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/usr/lib/python3/dist-packages/urllib3/response.py", line 922, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.") from e  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.ReadTimeoutError: AWSHTTPSConnectionPool(host='301ede1629d0a5702c653c57821af03a.r2.cloudflarestorage.com', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/dhammadana/dhammadana/pipeline/bundles.py", line 136, in <module>
+    b = get(f"{k}/big/{i:02d}.jpg"); big.append(b); zf.writestr(f"{folder}/{i:02d}.jpg", b)
+  File "/home/runner/work/dhammadana/dhammadana/pipeline/bundles.py", line 47, in get
+    cache[key] = s3.get_object(Bucket=BUCKET, Key="storybooks/" + key)["Body"].read()
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/botocore/httpchecksum.py", line 241, in read
+    chunk = super().read(amt=amt)
+  File "/usr/lib/python3/dist-packages/botocore/response.py", line 101, in read
+    raise ReadTimeoutError(endpoint_url=e.url, error=e)
+botocore.exceptions.ReadTimeoutError: Read timeout on endpoint URL: "None"
+내려받기 파일 만들기 실패 — 다음 작업 때 다시
+글로 보기: 703 이야기
 사이트에 냄 (1번째)
-도중 저장함 (1번째): 작업 기록: 그림 67/67편
-== 묶음 끝: 67/67편, 160분 지남
-이야기 Foremost-Laymen/01-Tapussa-and-Bhallika {'pdf': 21311497, 'zip': 21037172, 'n': 14}
-이야기 Foremost-Laymen/02-Anathapindika {'pdf': 37432513, 'zip': 37157122, 'n': 24}
-이야기 Foremost-Laymen/03-Citta {'pdf': 49016241, 'zip': 48737956, 'n': 31}
-이야기 Foremost-Laymen/05-Mahanama {'pdf': 19934150, 'zip': 19656817, 'n': 14}
-이야기 Foremost-Laymen/06-Ugga {'pdf': 22246539, 'zip': 21976380, 'n': 15}
-이야기 Foremost-Laymen/07-Uggata {'pdf': 19906693, 'zip': 19635792, 'n': 13}
-이야기 Foremost-Laymen/08-Surambattha {'pdf': 19198879, 'zip': 18925264, 'n': 15}
-이야기 Foremost-Laymen/09-Jivaka {'pdf': 22105027, 'zip': 21287184, 'n': 11}
-이야기 Foremost-Laymen/10-Nakulapitu {'pdf': 12945281, 'zip': 12673134, 'n': 10}
-책 Foremost-Laymen {'pdf': 236775198, 'pdfs': 24569342, 'zip': 236460561, 'stories': 10, 'n': 157}
-이야기 Foremost-Laywomen/01-Sujata {'pdf': 22330605, 'zip': 22051611, 'n': 15}
-이야기 Foremost-Laywomen/02-Visakha {'pdf': 188061671, 'zip': 187767291, 'n': 44}
-이야기 Foremost-Laywomen/03-04-Khujjuttara-Samavati {'pdf': 154645913, 'zip': 153795771, 'n': 40}
-이야기 Foremost-Laywomen/05-Uttara-Nandamata {'pdf': 21250958, 'zip': 20977940, 'n': 14}
-이야기 Foremost-Laywomen/06-Suppavasa {'pdf': 11792838, 'zip': 11515973, 'n': 9}
-이야기 Foremost-Laywomen/07-Suppiya {'pdf': 18494003, 'zip': 18216853, 'n': 13}
-이야기 Foremost-Laywomen/08-Katiyani {'pdf': 20535838, 'zip': 20254037, 'n': 14}
-이야기 Foremost-Laywomen/09-Nakulamata {'pdf': 17191049, 'zip': 16920322, 'n': 14}
-이야기 Foremost-Laywomen/10-Kali {'pdf': 16818851, 'zip': 16545158, 'n': 12}
-책 Foremost-Laywomen {'pdf': 468367165, 'pdfs': 27030801, 'zip': 468050626, 'stories': 9, 'n': 175}
-이야기 Foremost-Monks/01-Kondanna {'pdf': 62203396, 'zip': 61926487, 'n': 38}
-이야기 Foremost-Monks/02-03-Sariputta-Moggallana {'pdf': 85965487, 'zip': 85668865, 'n': 57}
-이야기 Foremost-Monks/04-Maha-Kassapa {'pdf': 57804625, 'zip': 57525713, 'n': 41}
-이야기 Foremost-Monks/05-Anuruddha {'pdf': 73308175, 'zip': 73026370, 'n': 53}
-이야기 Foremost-Monks/06-Bhaddiya {'pdf': 21046904, 'zip': 20773070, 'n': 15}
-이야기 Foremost-Monks/07-Lakundaka {'pdf': 16932169, 'zip': 16662159, 'n': 13}
-이야기 Foremost-Monks/08-Pindola {'pdf': 10867222, 'zip': 10597247, 'n': 9}
-이야기 Foremost-Monks/09-Punna {'pdf': 21743395, 'zip': 21472373, 'n': 15}
-이야기 Foremost-Monks/10-Kaccana {'pdf': 24067529, 'zip': 23799755, 'n': 15}
-이야기 Foremost-Monks/11-12-Panthakas {'pdf': 14566556, 'zip': 14285932, 'n': 12}
-이야기 Foremost-Monks/13-Subhuti {'pdf': 19414390, 'zip': 19150860, 'n': 13}
-이야기 Foremost-Monks/14-Khadiravaniya-Revata {'pdf': 36775551, 'zip': 36498963, 'n': 25}
-이야기 Foremost-Monks/15-Kankha-Revata {'pdf': 19604392, 'zip': 19337447, 'n': 13}
-이야기 Foremost-Monks/16-Sona-Kolivisa {'pdf': 25578559, 'zip': 25308396, 'n': 18}
-이야기 Foremost-Monks/17-Sona-Kutikanna {'pdf': 38402202, 'zip': 38130355, 'n': 26}
-이야기 Foremost-Monks/18-Sivali {'pdf': 23298084, 'zip': 23033066, 'n': 15}
-이야기 Foremost-Monks/19-Vakkali {'pdf': 12531510, 'zip': 12267396, 'n': 11}
-이야기 Foremost-Monks/20-21-Rahula-Ratthapala {'pdf': 49324576, 'zip': 49039185, 'n': 34}
-이야기 Foremost-Monks/22-Kundadhana {'pdf': 23033413, 'zip': 22767637, 'n': 15}
-이야기 Foremost-Monks/23-Vangisa {'pdf': 19408333, 'zip': 19143357, 'n': 14}
-이야기 Foremost-Monks/24-Upasena-Vangantaputta {'pdf': 22695630, 'zip': 22421300, 'n': 15}
-이야기 Foremost-Monks/25-Dabba {'pdf': 19514267, 'zip': 19244411, 'n': 15}
-이야기 Foremost-Monks/26-Pilinda-Vaccha {'pdf': 19044656, 'zip': 18777104, 'n': 12}
-이야기 Foremost-Monks/27-Bahiya-Daruciriya {'pdf': 34854754, 'zip': 34578922, 'n': 26}
-이야기 Foremost-Monks/28-Kumara-Kassapa {'pdf': 17614347, 'zip': 17345602, 'n': 13}
-이야기 Foremost-Monks/29-Maha-Kotthita {'pdf': 19100827, 'zip': 18833221, 'n': 12}
-이야기 Foremost-Monks/30-Ananda {'pdf': 45575569, 'zip': 45302994, 'n': 34}
-이야기 Foremost-Monks/31-Uruvela-Kassapa {'pdf': 18668239, 'zip': 18396841, 'n': 15}
-이야기 Foremost-Monks/32-Kaludayi {'pdf': 15456923, 'zip': 15191720, 'n': 12}
-이야기 Foremost-Monks/33-Bakula {'pdf': 39011240, 'zip': 38740427, 'n': 28}
-이야기 Foremost-Monks/34-Sobhita {'pdf': 23711585, 'zip': 23447847, 'n': 14}
-이야기 Foremost-Monks/35-Upali {'pdf': 20604704, 'zip': 20339403, 'n': 15}
-이야기 Foremost-Monks/36-Nandaka {'pdf': 20913428, 'zip': 20649131, 'n': 13}
-이야기 Foremost-Monks/37-Nanda {'pdf': 21673560, 'zip': 21411305, 'n': 13}
-이야기 Foremost-Monks/38-Maha-Kappina {'pdf': 47673653, 'zip': 47396960, 'n': 35}
-이야기 Foremost-Monks/39-Sagata {'pdf': 17132896, 'zip': 16869186, 'n': 11}
-이야기 Foremost-Monks/40-Radha {'pdf': 18334317, 'zip': 18071492, 'n': 14}
-이야기 Foremost-Monks/41-Mogharaja {'pdf': 79709351, 'zip': 79428454, 'n': 53}
-책 Foremost-Monks {'pdf': 1147419459, 'pdfs': 119196203, 'zip': 1146876601, 'stories': 38, 'n': 802}
-이야기 Foremost-Nuns/01-Maha-Pajapati-Gotami {'pdf': 43660478, 'zip': 43380430, 'n': 30}
-이야기 Foremost-Nuns/02-Khema {'pdf': 54643915, 'zip': 54369020, 'n': 37}
-이야기 Foremost-Nuns/03-Uppalavanna {'pdf': 50551235, 'zip': 50271053, 'n': 37}
-이야기 Foremost-Nuns/04-Patacara {'pdf': 38070585, 'zip': 37796051, 'n': 30}
-이야기 Foremost-Nuns/05-Dhammadinna {'pdf': 30019092, 'zip': 29748762, 'n': 22}
-이야기 Foremost-Nuns/07-Sona {'pdf': 19028039, 'zip': 18763289, 'n': 15}
-이야기 Foremost-Nuns/09-Bhadda-Kundalakesa {'pdf': 34134993, 'zip': 33857245, 'n': 25}
-이야기 Foremost-Nuns/10-Bhadda-Kapilani {'pdf': 14149116, 'zip': 13880093, 'n': 11}
-이야기 Foremost-Nuns/11-Bhadda-Kaccana {'pdf': 20763078, 'zip': 20494851, 'n': 13}
-이야기 Foremost-Nuns/12-Kisa-Gotami {'pdf': 35958644, 'zip': 35687019, 'n': 23}
-책 Foremost-Nuns {'pdf': 396866145, 'pdfs': 41124151, 'zip': 396513460, 'stories': 13, 'n': 283}
-이야기 Pannasa/12-Narajiva {'pdf': 16072070, 'zip': 15811620, 'n': 13}
-책 Pannasa {'pdf': 1037259002, 'pdfs': 100141564, 'zip': 1036708212, 'stories': 50, 'n': 803}
-내려받기 파일: 72 묶음 새로 만듦
-글로 보기: 702 이야기
-To https://github.com/dhammapiya3-lab/dhammadana
- ! [rejected]        storybooks -> storybooks (fetch first)
-error: failed to push some refs to 'https://github.com/dhammapiya3-lab/dhammadana'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-사이트에 냄 (2번째)
 도중 저장함 (1번째): 작업 기록: 내려받기 파일
-== 내려받기 파일 끝: 244분 지남. 그리기 실패 0편
-18-Verses-2
-08-Light-of-Asia
-04-Kalavaliya-the-Treasurer
-::warning::미리보기가 시간 안에 끝나지 않아 이번에는 건너뜀
+== 내려받기 파일 끝: 50분 지남. 그리기 실패 0편
