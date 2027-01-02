@@ -3,17 +3,38 @@
   "img": "images/04-Maha-Kassapa-01-Original.jpg",
   "boxes": [
    {
-    "ko": "난다 왕 이야기\n마하깟사빠 장로의 전생에 담긴 업과 보시와 출가",
-    "em": 22,
     "rect": [
-     196,
-     346,
-     604,
-     419
+     177,
+     352,
+     627,
+     411
     ],
+    "ko": "난다 왕 이야기\n마하깟사빠 장로의 전생에 담긴 업과 보시와 출가",
     "align": "center",
+    "em": 22,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 21.6,
+    "wipe": [
+     [
+      207.5,
+      344.0,
+      596.5,
+      381.5
+     ],
+     [
+      238.0,
+      380.0,
+      561.5,
+      404.0
+     ],
+     [
+      258.5,
+      399.5,
+      546.0,
+      424.5
+     ]
+    ]
    }
   ]
  },
@@ -21,14 +42,38 @@
   "img": "images/04-Maha-Kassapa-02-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     191,
-     366
+    "rect": [
+     199,
+     363,
+     605,
+     431
     ],
+    "ko": "거친 옷을 입기 싫어한 젊은 난다가 고운 옷을 찾습니다.\n어머니는 “바라나시의 왕이 되기를 바란다”고 축복합니다.\n지난 공덕에 이끌려 난다는 왕실 정원으로 향합니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "Unwilling to wear coarse garments, young Nanda seeks finer clothing His mother offers an auspicious blessing: wish you kingship of Baranast Guided by past merit, Nanda departs for the royal garden",
-    "ko": "거친 옷을 입기 싫어한 젊은 난다가 고운 옷을 찾습니다. 어머니는 “바라나시의 왕이 되기를 바란다”고 축복합니다. 지난 공덕에 이끌려 난다는 왕실 정원으로 향합니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      188.5,
+      368.5,
+      616.0,
+      394.5
+     ],
+     [
+      175.0,
+      390.5,
+      627.5,
+      414.0
+     ],
+     [
+      224.5,
+      410.0,
+      579.0,
+      433.0
+     ]
+    ]
    }
   ]
  },
@@ -36,14 +81,32 @@
   "img": "images/04-Maha-Kassapa-03-Original.jpg",
   "boxes": [
    {
-    "ko": "바라나시 왕이 뒤를 이을 아들 없이 세상을 떠났습니다. 왕실 사제의 인도로 왕의 수레가 동쪽 문을 나서 왕이 될 사람을 찾아 나섭니다. 네 갈래 군대와 풍악이 뒤따릅니다.",
-    "seed": [
-     39,
-     361
+    "rect": [
+     115,
+     356,
+     687,
+     426
     ],
+    "ko": "바라나시 왕이 뒤를 이을 아들 없이 세상을 떠났습니다.\n왕실 사제의 인도로 왕의 수레가 동쪽 문을 나서 왕이 될 사람을 찾아 나섭니다.\n네 갈래 군대와 풍악이 뒤따릅니다.",
     "align": "center",
+    "em": 17.6,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 17.2,
+    "wipe": [
+     [
+      44.5,
+      371.0,
+      758.5,
+      397.0
+     ],
+     [
+      55.5,
+      392.0,
+      747.0,
+      418.0
+     ]
+    ]
    }
   ]
  },
@@ -51,14 +114,32 @@
   "img": "images/04-Maha-Kassapa-04-Original.jpg",
   "boxes": [
    {
-    "ko": "수레가 잠든 난다의 둘레를 돕니다. 발바닥을 살핀 사제는 그가 잠부디빠를 다스릴 만하다고 선언합니다. 잠에서 깬 난다는 빈 왕좌를 받아들이고 선왕의 딸과 함께 즉위합니다.",
-    "seed": [
-     39,
-     363
+    "rect": [
+     38,
+     367,
+     764,
+     413
     ],
+    "ko": "수레가 잠든 난다의 둘레를 돕니다. 발바닥을 살핀 사제는 그가 잠부디빠를 다스릴 만하다고 선언합니다.\n잠에서 깬 난다는 빈 왕좌를 받아들이고 선왕의 딸과 함께 즉위합니다.",
     "align": "center",
+    "em": 16.5,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      43.0,
+      371.0,
+      759.5,
+      396.0
+     ],
+     [
+      82.5,
+      390.5,
+      720.0,
+      415.5
+     ]
+    ]
    }
   ]
  },
@@ -66,14 +147,44 @@
   "img": "images/04-Maha-Kassapa-05-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     359,
-     358
+    "rect": [
+     225,
+     355,
+     577,
+     427
     ],
-    "shape": "box",
-    "en": "King da the Wish-Fulfilling “Fulfilling Trees Rejecting worldly garments, King Nanda tosses water to the four directions Instantly, thirty-two wish-fulfilling trees erupt from the earth. Adorned in divine robes, he ascends the palace to enjoy the fruits of his past Kamma.",
     "ko": "난다 왕과 소원을 이루어 주는 나무\n왕이 세속의 옷을 벗어 두고 사방으로 물을 뿌리자\n소원 나무 32그루가 솟았습니다.\n왕은 하늘 옷을 입고 궁전에 올라 지난 업의 열매를 누립니다.",
-    "align": "center"
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 13.4,
+    "wipe": [
+     [
+      219.0,
+      359.5,
+      582.5,
+      383.5
+     ],
+     [
+      198.5,
+      380.5,
+      603.5,
+      401.5
+     ],
+     [
+      200.5,
+      394.0,
+      602.0,
+      415.0
+     ],
+     [
+      205.5,
+      407.0,
+      596.5,
+      428.0
+     ]
+    ]
    }
   ]
  },
@@ -81,14 +192,38 @@
   "img": "images/04-Maha-Kassapa-06-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     200,
-     362
+    "rect": [
+     166,
+     358,
+     628,
+     420
     ],
+    "ko": "호화로운 세월이 흘렀습니다. 빠두마와띠 왕비가 안타까워하며 아룁니다.\n“전하의 영화는 지난날의 믿음에서 왔지만, 앞날의 행복을 위한 씨앗은\n심지 않으십니다. 새로 짓는 공덕은 참으로 드뭅니다.”",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "Years pass in royal luxury. Queen Padumavati observes with pity. She warns the King: ‘Your luxurious life stems from past faith, but you plant no seeds for future happiness. Rare indeed is new act of merit.",
-    "ko": "호화로운 세월이 흘렀습니다. 빠두마와띠 왕비가 안타까워하며 아룁니다. “전하의 영화는 지난날의 믿음에서 왔지만, 앞날의 행복을 위한 씨앗은 심지 않으십니다. 새로 짓는 공덕은 참으로 드뭅니다.”",
-    "align": "center"
+    "manual": true,
+    "fs": 15.0,
+    "wipe": [
+     [
+      199.0,
+      363.5,
+      597.5,
+      386.5
+     ],
+     [
+      182.5,
+      379.0,
+      612.0,
+      403.0
+     ],
+     [
+      183.0,
+      396.0,
+      613.0,
+      419.0
+     ]
+    ]
    }
   ]
  },
@@ -96,14 +231,44 @@
   "img": "images/04-Maha-Kassapa-07-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     252,
-     357
+    "rect": [
+     228,
+     337,
+     572,
+     413
     ],
-    "shape": "box",
-    "en": "King Nanda Seeks to Give vea Dana Seeking to practice Dana, the King prepares grand offerings. For three days, the Queen invites Arahats from the Eastern, Southern, and Western gates. No one he appears. On the fourth day, she turns to the North.",
     "ko": "보시를 하려는 난다 왕\n왕은 보시를 하려고 큰 공양을 준비했습니다.\n왕비가 사흘 동안 동·남·서쪽 문에서 아라한을 청했지만\n아무도 오지 않아, 나흘째 북쪽을 향했습니다.",
-    "align": "center"
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 14.2,
+    "wipe": [
+     [
+      250.0,
+      342.5,
+      551.0,
+      370.5
+     ],
+     [
+      206.5,
+      365.5,
+      594.0,
+      386.5
+     ],
+     [
+      210.5,
+      379.0,
+      590.0,
+      400.0
+     ],
+     [
+      273.5,
+      392.5,
+      526.5,
+      413.5
+     ]
+    ]
    }
   ]
  },
@@ -111,28 +276,60 @@
   "img": "images/04-Maha-Kassapa-08-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     272,
-     307
+    "rect": [
+     101,
+     299,
+     701,
+     383
     ],
+    "ko": "북쪽 문에서 마하빠두마를 우두머리로 벽지불 500분이 나타납니다.\n왕의 초청을 받아들인 거룩한 분들은 아노땃따 호수에서\n얼굴을 씻고 왕과 왕비 앞에 나타났습니다.",
+    "align": "center",
+    "em": 21.1,
     "shape": "box",
-    "en": "From the northern gate appear five hundred Paccekabuddhas, led by Maha Paduma. Accepting the royal invitation, the noble ones wash their faces at Lake Anotatta and materialize before the King and Queen.",
-    "ko": "북쪽 문에서 마하빠두마를 우두머리로 벽지불 500분이 나타납니다. 왕의 초청을 받아들인 거룩한 분들은 아노땃따 호수에서 얼굴을 씻고 왕과 왕비 앞에 나타났습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 21.1,
+    "wipe": [
+     [
+      78.0,
+      307.0,
+      726.0,
+      336.0
+     ],
+     [
+      82.0,
+      330.5,
+      722.5,
+      359.5
+     ],
+     [
+      148.5,
+      354.0,
+      654.5,
+      383.0
+     ]
+    ]
    },
    {
     "rect": [
-     50,
-     70,
-     420,
-     136
+     139,
+     66,
+     323,
+     108
     ],
     "ko": "벽지불 500분",
-    "cover": true,
+    "align": "center",
     "em": 30,
     "shape": "box",
-    "align": "center",
-    "manual": true
+    "manual": true,
+    "fs": 30.0,
+    "wipe": [
+     [
+      53.0,
+      74.5,
+      408.5,
+      110.0
+     ]
+    ]
    }
   ]
  },
@@ -140,14 +337,38 @@
   "img": "images/04-Maha-Kassapa-09-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     205,
-     369
+    "rect": [
+     221,
+     366,
+     581,
+     428
     ],
+    "ko": "왕과 왕비는 공양을 올리고 머물러 주시기를 청합니다.\n왕실 정원에 거처 500채와 경행로를 짓고,\n고요히 머무시도록 네 가지 필수품을 정성껏 올립니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "The royals offer alms and petition the Paccekabuddhas to remain. They construct five hundred lodgings and meditation paths in the royal garden, dutifully supplying the four requisites to support their silent reflection.",
-    "ko": "왕과 왕비는 공양을 올리고 머물러 주시기를 청합니다. 왕실 정원에 거처 500채와 경행로를 짓고, 고요히 머무시도록 네 가지 필수품을 정성껏 올립니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      182.0,
+      371.5,
+      620.0,
+      393.5
+     ],
+     [
+      203.0,
+      387.5,
+      600.0,
+      410.0
+     ],
+     [
+      232.0,
+      404.0,
+      570.0,
+      426.5
+     ]
+    ]
    }
   ]
  },
@@ -155,14 +376,38 @@
   "img": "images/04-Maha-Kassapa-10-Original.jpg",
   "boxes": [
    {
-    "ko": "변방에 반란이 일어납니다. 난다 왕은 반란을 진압하러 떠나며 빠두마와띠 왕비에게 정원을 맡깁니다. 왕비는 네 가지 필수품을 빠짐없이 올려 벽지불들이 편히 머물게 합니다.",
-    "seed": [
-     400,
-     374
+    "rect": [
+     87,
+     374,
+     709,
+     420
     ],
+    "ko": "변방에 반란이 일어납니다. 난다 왕은 반란을 진압하러 떠나며 빠두마와띠 왕비에게\n정원을 맡깁니다. 왕비는 네 가지 필수품을 빠짐없이 올려 벽지불들이 편히 머물게 합니다.",
     "align": "center",
+    "em": 16.5,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      109.5,
+      370.0,
+      687.5,
+      394.5
+     ],
+     [
+      98.0,
+      388.0,
+      700.0,
+      412.5
+     ],
+     [
+      169.0,
+      406.0,
+      628.0,
+      430.5
+     ]
+    ]
    }
   ]
  },
@@ -171,16 +416,43 @@
   "boxes": [
    {
     "rect": [
-     210,
-     368,
-     594,
+     222,
+     369,
+     579,
      444
     ],
-    "em": 15,
+    "ko": "반열반\n왕이 돌아올 무렵, 마하빠두마는 선정에 들어 나무 등받이에\n기대선 채 반열반에 들고,\n나머지 분들도 조용히 뒤따릅니다.",
     "align": "center",
-    "ko": "반열반\n왕이 돌아올 무렵, 마하빠두마는 선정에 들어 나무 등받이에\n기대선 채 반열반에 들고, 나머지 분들도 조용히 뒤따릅니다.",
+    "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 13.8,
+    "wipe": [
+     [
+      328.5,
+      375.0,
+      476.0,
+      400.0
+     ],
+     [
+      224.0,
+      399.5,
+      579.0,
+      419.0
+     ],
+     [
+      206.5,
+      413.0,
+      596.5,
+      432.5
+     ],
+     [
+      303.5,
+      426.0,
+      497.5,
+      445.5
+     ]
+    ]
    }
   ]
  },
@@ -188,14 +460,50 @@
   "img": "images/04-Maha-Kassapa-12-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     166,
-     284
+    "rect": [
+     58,
+     285,
+     352,
+     387
     ],
+    "ko": "거룩한 분들을 기다리며\n자리와 향을 마련하고 기다리던 왕비가\n시종을 보냅니다. 시종은 나무에\n기댄 마하빠두마를 보고, 차갑게 굳은 발을\n만져 보고서 그분들이 돌아가셨음을 압니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "PREPARING FOR THE HE NOBLE NO ONES Preparing seats and perfumes, the Queen awaits them. She sends servant, who finds Maha Paduma leaning against the wood. Touching his cold, stiff feet, the servant realizes the noble ones have passed.",
-    "ko": "거룩한 분들을 기다리며\n자리와 향을 마련하고 기다리던 왕비가 시종을 보냅니다. 시종은 나무에 기댄 마하빠두마를 보고, 차갑게 굳은 발을 만져 보고서 그분들이 돌아가셨음을 압니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      64.0,
+      293.5,
+      346.5,
+      320.5
+     ],
+     [
+      57.0,
+      320.5,
+      353.5,
+      341.0
+     ],
+     [
+      59.5,
+      334.5,
+      351.5,
+      355.0
+     ],
+     [
+      79.0,
+      347.5,
+      331.0,
+      368.5
+     ],
+     [
+      74.0,
+      362.0,
+      336.0,
+      382.5
+     ]
+    ]
    }
   ]
  },
@@ -204,16 +512,37 @@
   "boxes": [
    {
     "rect": [
-     214,
-     374,
-     588,
-     438
+     225,
+     380,
+     575,
+     426
     ],
-    "em": 17,
-    "align": "center",
     "ko": "왕비는 슬피 웁니다. 백성들이 모여 다비를 치르고,\n왕비는 사리를 거두어 훌륭한 탑을 세웁니다.",
+    "align": "center",
+    "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.2,
+    "wipe": [
+     [
+      229.5,
+      384.0,
+      571.0,
+      404.0
+     ],
+     [
+      220.5,
+      396.5,
+      580.5,
+      417.0
+     ],
+     [
+      258.5,
+      409.0,
+      541.5,
+      429.5
+     ]
+    ]
    }
   ]
  },
@@ -222,16 +551,37 @@
   "boxes": [
    {
     "rect": [
-     220,
-     386,
-     584,
-     444
+     258,
+     376,
+     542,
+     430
     ],
-    "em": 15,
-    "align": "center",
     "ko": "돌아온 왕이 반열반 소식을 듣고 깨닫습니다.\n“이렇게 지혜로운 분들도 죽음을 피하지 못했구나!\n우리가 어찌 죽음에서 벗어나겠는가?”",
+    "align": "center",
+    "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 13.0,
+    "wipe": [
+     [
+      223.5,
+      383.5,
+      579.0,
+      404.0
+     ],
+     [
+      220.0,
+      396.0,
+      580.5,
+      417.0
+     ],
+     [
+      232.0,
+      409.0,
+      568.5,
+      428.5
+     ]
+    ]
    }
   ]
  },
@@ -239,14 +589,44 @@
   "img": "images/04-Maha-Kassapa-15-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     230,
-     368
+    "rect": [
+     174,
+     353,
+     630,
+     422
     ],
+    "ko": "왕은 왕관을 아들에게 물려주고 출가 수행의 길을 택합니다.\n왕비도 뒤를 따릅니다. 재물을 버리고\n해탈을 구한 두 사람은 선정을 닦아 범천의 세계에 태어납니다.",
+    "align": "center",
+    "em": 17.6,
     "shape": "box",
-    "en": "Reno Renouncing uncin the crown rT to his son, the Kine King embraces asceticism. The Queen follows suit. Exchanging material wealth for spiritual liberation, they develop jhana and ascend to the Brahma realms. tis,",
-    "ko": "왕은 왕관을 아들에게 물려주고 출가 수행의 길을 택합니다. 왕비도 뒤를 따릅니다. 재물을 버리고 해탈을 구한 두 사람은 선정을 닦아 범천의 세계에 태어납니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 17.2,
+    "wipe": [
+     [
+      167.0,
+      352.5,
+      638.0,
+      378.0
+     ],
+     [
+      194.5,
+      370.5,
+      607.0,
+      396.0
+     ],
+     [
+      254.5,
+      389.0,
+      547.0,
+      414.5
+     ],
+     [
+      272.5,
+      407.5,
+      531.0,
+      430.0
+     ]
+    ]
    }
   ]
  },
@@ -255,17 +635,31 @@
   "boxes": [
    {
     "rect": [
-     200,
+     91,
      64,
-     604,
-     128
+     711,
+     114
     ],
     "ko": "마지막 생의 출가 수행:\n마하깟사빠와 밧다 까삘라니 이야기",
-    "cover": true,
     "align": "center",
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.2,
+    "wipe": [
+     [
+      237.5,
+      68.5,
+      564.0,
+      91.0
+     ],
+     [
+      205.5,
+      89.5,
+      597.5,
+      116.5
+     ]
+    ]
    }
   ]
  },
@@ -273,14 +667,38 @@
   "img": "images/04-Maha-Kassapa-17-Original.jpg",
   "boxes": [
    {
-    "ko": "부유한 마가다 바라문 집안에서 태어난 뛰어난 두 젊은이가 남몰래 출가를 바랐습니다. 삡팔리는 마하띳타에, 밧다 까삘라니는 사갈라에 살았습니다. 혼인하라는 재촉에 삡팔리는 부모님을 모신 뒤 출가하겠다고 다짐했습니다.",
-    "seed": [
-     61,
-     367
+    "rect": [
+     92,
+     365,
+     704,
+     433
     ],
+    "ko": "부유한 마가다 바라문 집안에서 태어난 뛰어난 두 젊은이가 남몰래 출가를 바랐습니다.\n삡팔리는 마하띳타에, 밧다 까삘라니는 사갈라에 살았습니다.\n혼인하라는 재촉에 삡팔리는 부모님을 모신 뒤 출가하겠다고 다짐했습니다.",
     "align": "center",
+    "em": 17.6,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.8,
+    "wipe": [
+     [
+      57.5,
+      367.0,
+      739.5,
+      393.5
+     ],
+     [
+      59.0,
+      388.5,
+      736.5,
+      415.0
+     ],
+     [
+      109.0,
+      410.0,
+      690.5,
+      436.0
+     ]
+    ]
    }
   ]
  },
@@ -288,14 +706,62 @@
   "img": "images/04-Maha-Kassapa-18-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     468,
-     65
+    "rect": [
+     452,
+     86,
+     754,
+     204
     ],
+    "ko": "혼인하라는 어머니의 재촉을 피하려고\n삡팔리는 붉은 옷을 입힌 훌륭한\n황금 여인상을 만들게 했습니다.\n그리고 이와 똑같이 아름다운 여인을\n찾아야만 재가자로 남겠다고 했습니다.",
+    "align": "center",
+    "em": 19.2,
     "shape": "box",
-    "en": "To deter his mother’s marriage demands, Pippali commissioned magnificent golden statue adorned in red garments. He presented it to her, vowing to remain house- holder only if woman matching its exact beauty was found.",
-    "ko": "혼인하라는 어머니의 재촉을 피하려고 삡팔리는 붉은 옷을 입힌 훌륭한 황금 여인상을 만들게 했습니다. 그리고 이와 똑같이 아름다운 여인을 찾아야만 재가자로 남겠다고 했습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      466.5,
+      67.5,
+      736.5,
+      95.5
+     ],
+     [
+      454.0,
+      90.0,
+      749.5,
+      117.5
+     ],
+     [
+      451.0,
+      112.0,
+      753.0,
+      140.0
+     ],
+     [
+      451.5,
+      134.5,
+      755.0,
+      162.5
+     ],
+     [
+      455.5,
+      157.0,
+      747.5,
+      185.0
+     ],
+     [
+      460.5,
+      179.5,
+      746.5,
+      207.5
+     ],
+     [
+      483.5,
+      202.0,
+      722.0,
+      229.5
+     ]
+    ]
    }
   ]
  },
@@ -303,14 +769,50 @@
   "img": "images/04-Maha-Kassapa-19-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     34,
-     310
+    "rect": [
+     44,
+     305,
+     368,
+     417
     ],
+    "ko": "사갈라의 목욕터에서 밧다의 시녀가\n황금상을 제 아씨로 잘못 알고 때렸습니다.\n사실을 알고 나서 시녀는 밧다의 아름다움이\n천 배나 더해 어두운 방도 환히 밝힌다고\n말했고, 혼사가 정해졌습니다.",
+    "align": "center",
+    "em": 17.1,
     "shape": "box",
-    "en": "At Sagala bathing ford, Bhadda’s attendant mistook the golden statue for her mistress and struck it. Realizing the truth, she declared Bhadda’ beauty was thousand times greater, effortlessly illuminating dark room, thus securing the match.",
-    "ko": "사갈라의 목욕터에서 밧다의 시녀가 황금상을 제 아씨로 잘못 알고 때렸습니다. 사실을 알고 나서 시녀는 밧다의 아름다움이 천 배나 더해 어두운 방도 환히 밝힌다고 말했고, 혼사가 정해졌습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 17.1,
+    "wipe": [
+     [
+      27.0,
+      312.0,
+      344.5,
+      337.5
+     ],
+     [
+      27.5,
+      332.0,
+      354.0,
+      357.5
+     ],
+     [
+      27.5,
+      352.0,
+      386.5,
+      377.5
+     ],
+     [
+      28.0,
+      372.0,
+      367.5,
+      397.5
+     ],
+     [
+      27.5,
+      392.0,
+      376.5,
+      417.5
+     ]
+    ]
    }
   ]
  },
@@ -319,16 +821,43 @@
   "boxes": [
    {
     "rect": [
-     154,
-     320,
-     646,
-     426
+     192,
+     325,
+     610,
+     415
     ],
-    "em": 17,
-    "align": "center",
     "ko": "두 사람 모두 혼인을 바라지 않았습니다. 삡팔리와 밧다는\n몰래 편지를 보내 서로 다른 짝을 찾으라고 했습니다.\n그러나 심부름꾼들이 도중에 편지를 찢어 버리고\n기쁘게 받아들인다는 가짜 편지를 대신 전했습니다.",
+    "align": "center",
+    "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 17.0,
+    "wipe": [
+     [
+      178.5,
+      329.0,
+      625.5,
+      356.5
+     ],
+     [
+      183.5,
+      349.5,
+      620.0,
+      377.0
+     ],
+     [
+      186.5,
+      370.0,
+      616.5,
+      397.5
+     ],
+     [
+      268.0,
+      390.5,
+      534.0,
+      418.0
+     ]
+    ]
    }
   ]
  },
@@ -336,14 +865,45 @@
   "img": "images/04-Maha-Kassapa-21-Original.jpg",
   "boxes": [
    {
-    "ko": "청정의 약속\n억지로 혼인했지만 두 사람은 끝까지 청정하게 지냈습니다. 침상 가운데를 가른 싱싱한 꽃다발 두 개는 끝내 시들지 않았습니다. 집착 없는 맑은 마음의 표시였습니다.",
-    "seed": [
-     210,
-     355
+    "rect": [
+     208,
+     351,
+     592,
+     433
     ],
+    "ko": "청정의 약속\n억지로 혼인했지만 두 사람은 끝까지 청정하게 지냈습니다.\n침상 가운데를 가른 싱싱한 꽃다발 두 개는 끝내\n시들지 않았습니다. 집착 없는 맑은 마음의 표시였습니다.",
     "align": "center",
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.4,
+    "dark": true,
+    "wipe": [
+     [
+      315.5,
+      353.0,
+      485.5,
+      384.5
+     ],
+     [
+      218.5,
+      381.5,
+      583.0,
+      403.5
+     ],
+     [
+      216.5,
+      397.0,
+      585.0,
+      419.5
+     ],
+     [
+      229.0,
+      413.0,
+      571.5,
+      435.0
+     ]
+    ]
    }
   ]
  },
@@ -351,85 +911,142 @@
   "img": "images/04-Maha-Kassapa-22-Original.jpg",
   "boxes": [
    {
-    "ko": "부모님이 돌아가시자 물려받은 재산은 어마어마했습니다. 금 8억 7천만, 마을 열넷, 코끼리 부대 열넷, 물막이 둑 예순. 삡팔리 몸에서 씻겨 나온 금가루만도 날마다 마가다 잔 열두 개를 채웠습니다.",
-    "em": 15,
-    "seed": [
-     15,
-     43
+    "rect": [
+     23,
+     26,
+     781,
+     69
     ],
+    "ko": "부모님이 돌아가시자 물려받은 재산은 어마어마했습니다. 금 8억 7천만, 마을 열넷, 코끼리 부대 열넷, 물막이 둑 예순.\n삡팔리 몸에서 씻겨 나온 금가루만도 날마다 마가다 잔 열두 개를 채웠습니다.",
     "align": "center",
+    "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      12.5,
+      28.0,
+      790.5,
+      53.0
+     ],
+     [
+      7.0,
+      46.5,
+      798.0,
+      72.0
+     ]
+    ]
    },
    {
     "rect": [
-     18,
-     230,
-     292,
-     266
+     100,
+     231,
+     206,
+     252
     ],
     "ko": "산더미 같은 금화",
-    "cover": true,
+    "align": "center",
     "em": 14,
     "shape": "box",
-    "align": "center",
-    "manual": true
+    "manual": true,
+    "fs": 12.6,
+    "wipe": [
+     [
+      77.5,
+      235.5,
+      230.0,
+      255.5
+     ]
+    ]
    },
    {
     "rect": [
-     510,
-     230,
-     782,
-     266
+     617,
+     231,
+     685,
+     252
     ],
     "ko": "물막이 둑",
-    "cover": true,
+    "align": "center",
     "em": 14,
     "shape": "box",
-    "align": "center",
-    "manual": true
+    "manual": true,
+    "fs": 12.6,
+    "wipe": [
+     [
+      581.0,
+      235.5,
+      722.0,
+      255.5
+     ]
+    ]
    },
    {
     "rect": [
-     20,
-     428,
-     290,
-     448
+     115,
+     420,
+     191,
+     441
     ],
     "ko": "코끼리 부대",
-    "cover": true,
+    "align": "center",
     "em": 13,
     "shape": "box",
-    "align": "center",
-    "manual": true
+    "manual": true,
+    "fs": 12.6,
+    "wipe": [
+     [
+      79.0,
+      423.5,
+      228.0,
+      444.0
+     ]
+    ]
    },
    {
     "rect": [
-     300,
-     428,
-     500,
-     448
+     342,
+     420,
+     460,
+     441
     ],
     "ko": "마가다 잔과 금가루",
-    "cover": true,
+    "align": "center",
     "em": 13,
     "shape": "box",
-    "align": "center",
-    "manual": true
+    "manual": true,
+    "fs": 12.6,
+    "wipe": [
+     [
+      302.0,
+      423.5,
+      501.5,
+      444.0
+     ]
+    ]
    },
    {
     "rect": [
-     512,
-     428,
-     780,
-     448
+     611,
+     420,
+     691,
+     441
     ],
     "ko": "마을과 농토",
-    "cover": true,
+    "align": "center",
     "em": 13,
     "shape": "box",
-    "align": "center",
-    "manual": true
+    "manual": true,
+    "fs": 12.6,
+    "wipe": [
+     [
+      584.5,
+      423.5,
+      718.5,
+      444.0
+     ]
+    ]
    }
   ]
  },
@@ -437,15 +1054,45 @@
   "img": "images/04-Maha-Kassapa-23-Original.jpg",
   "boxes": [
    {
-    "ko": "두 사람은 8억 7천만의 재산이 남의 괴로움으로 이루어졌음을 깨달았습니다. 삡팔리는 밭에서 지렁이를 쪼아 먹는 까마귀를, 밧다는 참깨밭에서 벌레를 쪼아 먹는 새를 보았습니다. 큰 재물이 짓는 업의 무게를 더는 견딜 수 없었습니다.",
-    "em": 14,
-    "seed": [
-     580,
-     195
+    "rect": [
+     205,
+     192,
+     600,
+     273
     ],
+    "ko": "두 사람은 8억 7천만의 재산이 남의 괴로움으로 이루어졌음을\n깨달았습니다. 삡팔리는 밭에서 지렁이를 쪼아 먹는 까마귀를,\n밧다는 참깨밭에서 벌레를 쪼아 먹는 새를 보았습니다.\n큰 재물이 짓는 업의 무게를 더는 견딜 수 없었습니다.",
     "align": "center",
+    "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.0,
+    "dark": true,
+    "wipe": [
+     [
+      236.5,
+      194.5,
+      571.5,
+      217.0
+     ],
+     [
+      213.5,
+      212.5,
+      594.5,
+      238.5
+     ],
+     [
+      227.0,
+      230.5,
+      580.0,
+      256.5
+     ],
+     [
+      218.0,
+      249.0,
+      590.0,
+      274.5
+     ]
+    ]
    }
   ]
  },
@@ -454,16 +1101,37 @@
   "boxes": [
    {
     "rect": [
-     52,
-     52,
-     752,
-     152
+     187,
+     49,
+     603,
+     149
     ],
-    "em": 19,
+    "ko": "집에 돌아온 삡팔리는 모든 재산을 밧다에게 맡기고\n출가하겠다고 했습니다.\n밧다는 기뻐하며, 자기도 꼭 그렇게\n하려고 그가 돌아오기만 기다렸다고 대답했습니다.",
     "align": "center",
-    "ko": "집에 돌아온 삡팔리는 모든 재산을 밧다에게 맡기고\n출가하겠다고 했습니다. 밧다는 기뻐하며, 자기도 꼭 그렇게\n하려고 그가 돌아오기만 기다렸다고 대답했습니다.",
+    "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 19.0,
+    "wipe": [
+     [
+      66.5,
+      55.0,
+      738.0,
+      86.5
+     ],
+     [
+      45.0,
+      87.0,
+      729.0,
+      118.0
+     ],
+     [
+      56.5,
+      118.0,
+      745.0,
+      149.0
+     ]
+    ]
    }
   ]
  },
@@ -471,14 +1139,69 @@
   "img": "images/04-Maha-Kassapa-25-Original.jpg",
   "boxes": [
    {
-    "ko": "위대한 출가\n큰 재산을 뒤로하고 두 사람은 머리를 깎고 출가자의 옷을 입고 집 없는 삶으로 나아갔습니다. 그들은 세상의 아라한들을 기리며 출가했습니다.",
-    "seed": [
-     400,
-     356
+    "rect": [
+     237,
+     354,
+     568,
+     436
     ],
+    "ko": "위대한 출가\n큰 재산을 뒤로하고 두 사람은 머리를 깎고\n출가자의 옷을 입고 집 없는 삶으로 나아갔습니다.\n그들은 세상의 아라한들을 기리며 출가했습니다.",
     "align": "center",
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.4,
+    "dark": true,
+    "wipe": [
+     [
+      290.5,
+      358.5,
+      524.0,
+      384.5
+     ],
+     [
+      216.0,
+      386.5,
+      590.0,
+      409.08333333333337
+     ],
+     [
+      214.0,
+      402.0,
+      592.5,
+      424.5
+     ],
+     [
+      305.0,
+      417.5,
+      501.08333333333337,
+      437.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     282,
+     359,
+     302,
+     385
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [
+     [
+      282,
+      359,
+      302,
+      385
+     ]
+    ],
+    "wcut": true,
+    "wcore": 60,
+    "wthr": 35
    }
   ]
  },
@@ -486,16 +1209,44 @@
   "img": "images/04-Maha-Kassapa-26-Original.jpg",
   "boxes": [
    {
-    "ko": "문을 나서는 두 사람을 알아본 하인들이 울며 매달렸습니다. 두 사람은 돌아가지 않고 하인들을 모두 자유롭게 놓아주며, 머리를 감고 종살이를 그만두고 자유롭게 살라고 일렀습니다.",
     "rect": [
-     296,
-     46,
-     774,
-     144
+     293,
+     50,
+     773,
+     124
     ],
+    "ko": "문을 나서는 두 사람을 알아본 하인들이 울며 매달렸습니다.\n두 사람은 돌아가지 않고 하인들을 모두 자유롭게 놓아주며,\n머리를 감고 종살이를 그만두고 자유롭게 살라고 일렀습니다.",
     "align": "center",
+    "em": 19.8,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.6,
+    "wipe": [
+     [
+      317.0,
+      41.5,
+      759.5,
+      69.5
+     ],
+     [
+      306.5,
+      65.0,
+      769.5,
+      93.0
+     ],
+     [
+      287.5,
+      89.0,
+      778.5,
+      116.5
+     ],
+     [
+      287.5,
+      112.5,
+      780.0,
+      138.5
+     ]
+    ]
    }
   ]
  },
@@ -503,16 +1254,45 @@
   "img": "images/04-Maha-Kassapa-27-Original.jpg",
   "boxes": [
    {
-    "ko": "대지를 흔든 이별\n세속의 애정이 남았다는 말이 나지 않도록 두 사람은 영원히 길을 갈랐습니다. 이 지극한 출가에 대지가 울리고 흔들렸습니다.",
     "rect": [
-     220,
-     358,
-     582,
-     432
+     238,
+     354,
+     562,
+     438
     ],
+    "ko": "대지를 흔든 이별\n세속의 애정이 남았다는 말이\n나지 않도록 두 사람은 영원히 길을 갈랐습니다.\n이 지극한 출가에 대지가 울리고 흔들렸습니다.",
     "align": "center",
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.8,
+    "dark": true,
+    "wipe": [
+     [
+      246.5,
+      358.5,
+      553.5,
+      389.0
+     ],
+     [
+      221.5,
+      386.5,
+      579.0,
+      408.5
+     ],
+     [
+      225.0,
+      402.0,
+      576.0,
+      424.0
+     ],
+     [
+      293.0,
+      418.0,
+      507.0,
+      440.0
+     ]
+    ]
    }
   ]
  },
@@ -520,14 +1300,38 @@
   "img": "images/04-Maha-Kassapa-28-Original.jpg",
   "boxes": [
    {
-    "ko": "두 분이 각자의 길을 걷자 대지가 공경하여 흔들렸습니다. 하늘에는 천둥소리가 가득했고, 메루 산과 짝까왈라 산들은 그 덕의 무게를 견디지 못해 솟아올랐습니다.",
-    "seed": [
-     61,
-     365
+    "rect": [
+     125,
+     360,
+     679,
+     433
     ],
+    "ko": "두 분이 각자의 길을 걷자 대지가 공경하여 흔들렸습니다.\n하늘에는 천둥소리가 가득했고,\n메루 산과 짝까왈라 산들은 그 덕의 무게를 견디지 못해 솟아올랐습니다.",
     "align": "center",
+    "em": 20.5,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.1,
+    "wipe": [
+     [
+      74.0,
+      362.5,
+      729.0,
+      390.5
+     ],
+     [
+      65.0,
+      385.5,
+      739.0,
+      414.5
+     ],
+     [
+      112.0,
+      409.0,
+      692.0,
+      437.5
+     ]
+    ]
    }
   ]
  },
@@ -535,14 +1339,32 @@
   "img": "images/04-Maha-Kassapa-29-Original.jpg",
   "boxes": [
    {
-    "seed": [
+    "rect": [
      283,
-     362
+     357,
+     517,
+     425
     ],
-    "shape": "box",
-    "en": "Meeting oN the Buddha: as The Ordination Inat ion of Maha Kassapa",
     "ko": "부처님을 만남:\n마하깟사빠의 구족계",
-    "align": "center"
+    "align": "center",
+    "em": 25.1,
+    "shape": "box",
+    "manual": true,
+    "fs": 25.1,
+    "wipe": [
+     [
+      281.5,
+      364.5,
+      519.0,
+      397.5
+     ],
+     [
+      218.5,
+      393.5,
+      583.0,
+      426.5
+     ]
+    ]
    }
   ]
  },
@@ -550,14 +1372,44 @@
   "img": "images/04-Maha-Kassapa-30-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     266,
-     350
+    "rect": [
+     218,
+     346,
+     582,
+     434
     ],
+    "ko": "부처님께서 대지가 크게 흔들리는 것을 아셨습니다.\n살펴보시고 아셨습니다. “삡팔리와 밧다 까삘라니가\n견줄 데 없는 재산을 버리고 출가한 힘이구나.\n내가 이들을 도와야겠다.”",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "The Buddha sensed the great earth quaking. Reflecting, he knew: ‘It is the power of Pippali and Bhaddakapilani renouncing their incomparable wealth. must do favour to them.’",
-    "ko": "부처님께서 대지가 크게 흔들리는 것을 아셨습니다. 살펴보시고 아셨습니다. “삡팔리와 밧다 까삘라니가 견줄 데 없는 재산을 버리고 출가한 힘이구나. 내가 이들을 도와야겠다.”",
-    "align": "center"
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      265.0,
+      352.5,
+      535.5,
+      375.0
+     ],
+     [
+      248.0,
+      382.5,
+      553.0,
+      405.5
+     ],
+     [
+      233.0,
+      398.5,
+      567.5,
+      421.0
+     ],
+     [
+      316.0,
+      414.0,
+      491.0,
+      436.0
+     ]
+    ]
    }
   ]
  },
@@ -565,14 +1417,50 @@
   "img": "images/04-Maha-Kassapa-31-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     455,
-     324
+    "rect": [
+     435,
+     321,
+     761,
+     423
     ],
+    "ko": "부처님께서 홀로 3마일을 걸어가 기다리셨습니다.\n믿음을 일으키도록 광명을 감추지 않으시고,\n천 개의 해 같은 빛을 내뿜어 숲을 비추시니\n바후뿟따까 니그로다 나무가\n온통 금빛이 되었습니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "Walking three miles iles alone, the Buddha waited. To inspire faith, he did not conceal his splendour. Emanating ingara radiance lance like ke thousand suns, he bathed the forest grove in light, turning the Bahuputtaka banyan tree entirely ire ly golden.",
-    "ko": "부처님께서 홀로 3마일을 걸어가 기다리셨습니다. 믿음을 일으키도록 광명을 감추지 않으시고, 천 개의 해 같은 빛을 내뿜어 숲을 비추시니 바후뿟따까 니그로다 나무가 온통 금빛이 되었습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      454.0,
+      324.5,
+      742.5,
+      347.5
+     ],
+     [
+      446.5,
+      355.5,
+      750.5,
+      378.0
+     ],
+     [
+      464.0,
+      371.0,
+      733.5,
+      394.0
+     ],
+     [
+      454.5,
+      386.5,
+      742.5,
+      409.5
+     ],
+     [
+      470.0,
+      402.0,
+      729.5,
+      425.0
+     ]
+    ]
    }
   ]
  },
@@ -580,14 +1468,56 @@
   "img": "images/04-Maha-Kassapa-32-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     110,
-     66
+    "rect": [
+     65,
+     65,
+     363,
+     173
     ],
+    "ko": "빛나는 스승께 다가간 마하깟사빠 장로는\n깊이 엎드려 세 번 아뢰었습니다.\nSatthā me Bhagavā, sāvakohamasmi.\n(세존께서는 저의 스승이시고,\n저는 제자입니다!)",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "Approaching the radiant teacher, Ven. Maha Kassapa bowed deeply and declared three times: “Satthd me Bhagava, savakoham asmi.” (Exalted Buddha, you are my teacher! Iam am your disciple!)",
-    "ko": "빛나는 스승께 다가간 마하깟사빠 장로는 깊이 엎드려 세 번 아뢰었습니다.\nSatthā me Bhagavā, sāvakohamasmi.\n(세존께서는 저의 스승이시고, 저는 제자입니다!)",
-    "align": "center"
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      109.0,
+      68.5,
+      319.0,
+      92.0
+     ],
+     [
+      95.0,
+      84.0,
+      332.5,
+      107.5
+     ],
+     [
+      144.0,
+      99.0,
+      283.5,
+      119.5
+     ],
+     [
+      89.5,
+      118.5,
+      339.0,
+      142.5
+     ],
+     [
+      96.5,
+      134.5,
+      331.0,
+      158.0
+     ],
+     [
+      150.0,
+      153.0,
+      278.5,
+      176.5
+     ]
+    ]
    }
   ]
  },
@@ -595,14 +1525,44 @@
   "img": "images/04-Maha-Kassapa-34-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     154,
-     359
+    "rect": [
+     159,
+     336,
+     641,
+     427
     ],
+    "ko": "“앉아라, 깟사빠여. 너에게 유산을 주겠다.”\n부처님께서 깊은 가르침 세 가지를 주셨고,\n이를 공손히 받아 지닌 것이 마하깟사빠만의 구족계가 되었습니다.\novāda-paṭiggahaṇa-upasampadā",
+    "align": "center",
+    "em": 17.6,
     "shape": "box",
-    "en": "Be seated, dear son Kassapa, shall give you an inheritance. The Buddha delivered three profound pieces of advice Receiving them respectfully became Maha Kassapa’s unique monastic ordination (ovdda-patiggahana-upasampada).",
-    "ko": "“앉아라, 깟사빠여. 너에게 유산을 주겠다.”\n부처님께서 깊은 가르침 세 가지를 주셨고, 이를 공손히 받아 지닌 것이 마하깟사빠만의 구족계가 되었습니다.\novāda-paṭiggahaṇa-upasampadā",
-    "align": "center"
+    "manual": true,
+    "fs": 17.2,
+    "wipe": [
+     [
+      150.0,
+      339.0,
+      652.0,
+      367.0
+     ],
+     [
+      194.0,
+      363.0,
+      602.5,
+      389.0
+     ],
+     [
+      142.0,
+      383.0,
+      659.0,
+      409.0
+     ],
+     [
+      229.5,
+      403.0,
+      571.0,
+      429.0
+     ]
+    ]
    }
   ]
  },
@@ -610,45 +1570,128 @@
   "img": "images/04-Maha-Kassapa-35-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     57,
-     379
+    "rect": [
+     40,
+     368,
+     237,
+     432
     ],
-    "shape": "box",
-    "en": "1. Conscience Concern: Abandons Brahmin caste pride.",
     "ko": "1. 부끄러움과 두려움:\n바라문 가문의 자만을 버림",
-    "align": "center"
-   },
-   {
-    "seed": [
-     329,
-     375
-    ],
-    "shape": "box",
-    "en": "2. Respectful Listening: Abandons arrogance of high intelligence.",
-    "ko": "2. 공손히 들음:\n뛰어난 지혜의 오만을 버림",
-    "align": "center"
-   },
-   {
-    "seed": [
-     591,
-     380
-    ],
-    "shape": "box",
-    "en": "3. Mindfulness of Body: Abandons vanity over physical beauty.",
-    "ko": "3. 몸에 대한 마음챙김:\n잘생긴 몸의 허영을 버림",
-    "align": "center"
-   },
-   {
-    "ko": "세 가지 가르침",
-    "em": 20,
-    "seed": [
-     295,
-     23
-    ],
     "align": "center",
+    "em": 16.5,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      34.0,
+      370.5,
+      243.0,
+      392.0
+     ],
+     [
+      60.0,
+      389.0,
+      216.5,
+      411.5
+     ],
+     [
+      89.5,
+      409.0,
+      187.0,
+      435.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     341,
+     366,
+     463,
+     432
+    ],
+    "ko": "2. 공손히 들음:\n뛰어난 지혜의\n오만을 버림",
+    "align": "center",
+    "em": 17.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.2,
+    "wipe": [
+     [
+      305.0,
+      370.0,
+      499.5,
+      396.0
+     ],
+     [
+      310.0,
+      389.5,
+      496.0,
+      415.5
+     ],
+     [
+      332.0,
+      409.0,
+      472.0,
+      435.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     565,
+     366,
+     763,
+     432
+    ],
+    "ko": "3. 몸에 대한 마음챙김:\n잘생긴 몸의 허영을 버림",
+    "align": "center",
+    "em": 17.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 17.4,
+    "wipe": [
+     [
+      566.5,
+      369.5,
+      762.5,
+      396.0
+     ],
+     [
+      577.0,
+      389.5,
+      752.0,
+      415.5
+     ],
+     [
+      600.0,
+      409.0,
+      732.0,
+      435.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     340,
+     7,
+     462,
+     35
+    ],
+    "ko": "세 가지 가르침",
+    "align": "center",
+    "em": 20,
+    "shape": "box",
+    "manual": true,
+    "fs": 17.6,
+    "wipe": [
+     [
+      295.0,
+      12.5,
+      508.0,
+      36.0
+     ]
+    ]
    }
   ]
  },
@@ -656,14 +1699,38 @@
   "img": "images/04-Maha-Kassapa-36-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     187,
-     219
+    "rect": [
+     174,
+     208,
+     628,
+     282
     ],
+    "ko": "대인의 32상을 갖추신 부처님께서 앞서 걸으셨습니다.\n일곱 가지 상을 갖춘 마하깟사빠 장로는\n큰 금빛 배를 따르는 작은 금빛 배처럼 바짝 뒤따랐습니다.",
+    "align": "center",
+    "em": 18.7,
     "shape": "box",
-    "en": "Bearing the 32 marks of great being, the Buddha journeyed forward Ven. Maha Kassapa, graceful with seven marks, followed closely behind him like small golden boat trailing grand one",
-    "ko": "대인의 32상을 갖추신 부처님께서 앞서 걸으셨습니다. 일곱 가지 상을 갖춘 마하깟사빠 장로는 큰 금빛 배를 따르는 작은 금빛 배처럼 바짝 뒤따랐습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 18.3,
+    "wipe": [
+     [
+      113.0,
+      214.0,
+      690.0,
+      241.0
+     ],
+     [
+      137.0,
+      235.0,
+      667.5,
+      262.5
+     ],
+     [
+      166.5,
+      256.5,
+      635.5,
+      283.5
+     ]
+    ]
    }
   ]
  },
@@ -671,14 +1738,68 @@
   "img": "images/04-Maha-Kassapa-37-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     543,
-     108
+    "rect": [
+     486,
+     112,
+     728,
+     344
     ],
+    "ko": "길에서 벗어나 쉬시며\n부처님께서 앉고 싶다는\n뜻을 비치셨습니다.\n스승을 위해\n마하깟사빠 장로는\n아주 부드러운 자기\n윗가사를 네 겹으로\n접어 자리로 올렸습니다.",
+    "align": "center",
+    "em": 23.1,
     "shape": "box",
-    "en": "Stepping ing off the path to rest, the Buddha hinted he wished to sit For or the master’s welfare, Ven. Maha Kassapa folded his is exceptionally 10na Il soft upper robe fourfold offering it as royal seat",
-    "ko": "길에서 벗어나 쉬시며 부처님께서 앉고 싶다는 뜻을 비치셨습니다.\n스승을 위해 마하깟사빠 장로는 아주 부드러운 자기 윗가사를 네 겹으로 접어 자리로 올렸습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 22.7,
+    "wipe": [
+     [
+      489.5,
+      110.0,
+      726.5,
+      141.0
+     ],
+     [
+      489.5,
+      139.0,
+      727.0,
+      168.5
+     ],
+     [
+      523.5,
+      168.0,
+      691.0,
+      194.5
+     ],
+     [
+      484.5,
+      207.0,
+      731.5,
+      236.5
+     ],
+     [
+      503.5,
+      236.0,
+      706.0,
+      267.0
+     ],
+     [
+      488.0,
+      265.0,
+      726.5,
+      296.0
+     ],
+     [
+      484.5,
+      294.0,
+      729.5,
+      325.5
+     ],
+     [
+      484.0,
+      323.0,
+      729.5,
+      354.5
+     ]
+    ]
    }
   ]
  },
@@ -686,24 +1807,72 @@
   "img": "images/04-Maha-Kassapa-38-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     458,
-     74
+    "rect": [
+     415,
+     65,
+     741,
+     169
     ],
+    "ko": "왜 가사를 바꾸셨을까요?\n부처님께서는 두 상수제자가 먼저 반열반에\n들 것을 아셨습니다.\n깟사빠가 120년을 살며 제1차 결집을 열어 법이\n5,000년 동안 이어지게 할 것을 내다보셨습니다.",
+    "align": "center",
+    "em": 17.8,
     "shape": "box",
-    "en": "Why exchange robes? The Buddha knew his chief disciples would attain Parinibbana before him. He foresaw Kassapa living 120 years and holding the First Council (Sangayana), ensuring the Dhamma would endure for 5,000 years",
-    "ko": "왜 가사를 바꾸셨을까요? 부처님께서는 두 상수제자가 먼저 반열반에 들 것을 아셨습니다. 깟사빠가 120년을 살며 제1차 결집을 열어 법이 5,000년 동안 이어지게 할 것을 내다보셨습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 15.8,
+    "wipe": [
+     [
+      413.0,
+      68.5,
+      742.0,
+      94.5
+     ],
+     [
+      401.5,
+      88.0,
+      754.0,
+      114.0
+     ],
+     [
+      408.0,
+      108.0,
+      747.5,
+      134.0
+     ],
+     [
+      398.5,
+      127.5,
+      757.5,
+      153.5
+     ],
+     [
+      416.0,
+      147.0,
+      739.0,
+      173.0
+     ]
+    ]
    },
    {
-    "seed": [
-     667,
-     380
+    "rect": [
+     608,
+     377,
+     680,
+     402
     ],
-    "shape": "box",
-    "en": "5,000 Years Car",
     "ko": "5,000년",
-    "align": "center"
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      576.0,
+      377.0,
+      712.5,
+      408.5
+     ]
+    ]
    }
   ]
  },
@@ -712,16 +1881,37 @@
   "boxes": [
    {
     "rect": [
-     150,
-     366,
-     650,
-     438
+     149,
+     368,
+     653,
+     414
     ],
-    "em": 16,
-    "align": "center",
     "ko": "부처님께서 처음 주우실 때 대지가 흔들렸던 낡은 분소의를 내주셨습니다.\n두 분이 가사를 바꾸자 대지가 다시 크게 흔들렸습니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.2,
+    "wipe": [
+     [
+      154.5,
+      361.0,
+      648.5,
+      387.0
+     ],
+     [
+      157.5,
+      382.0,
+      645.5,
+      408.0
+     ],
+     [
+      158.5,
+      402.5,
+      644.0,
+      429.0
+     ]
+    ]
    }
   ]
  },
@@ -729,14 +1919,38 @@
   "img": "images/04-Maha-Kassapa-40-Original.jpg",
   "boxes": [
    {
-    "seed": [
+    "rect": [
      154,
-     383
+     357,
+     650,
+     428
     ],
+    "ko": "가사를 받고도 교만하지 않았습니다.\n깟사빠는 두타행을 닦기로 서원했고, 힘써 정진하여 단 여드레 만에\n네 가지 무애해를 갖춘 아라한이 되었습니다.",
+    "align": "center",
+    "em": 17.6,
     "shape": "box",
-    "en": "Receiving the robe brought no arrogance. Kassapa vowed to practice the austere practices (dhutanga). Through profound effort, he became an Arahat with fourfold analytical knowledge (patisambhida-ndna) in just eight days.",
-    "ko": "가사를 받고도 교만하지 않았습니다. 깟사빠는 두타행을 닦기로 서원했고, 힘써 정진하여 단 여드레 만에 네 가지 무애해를 갖춘 아라한이 되었습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 17.6,
+    "wipe": [
+     [
+      153.0,
+      360.5,
+      650.0,
+      387.5
+     ],
+     [
+      141.5,
+      381.5,
+      664.0,
+      408.0
+     ],
+     [
+      146.0,
+      402.5,
+      657.5,
+      429.0
+     ]
+    ]
    }
   ]
  },
@@ -744,15 +1958,74 @@
   "img": "images/04-Maha-Kassapa-41-Original.jpg",
   "boxes": [
    {
-    "ko": "부처님께서는 그의 지극한 온화함을 늘 칭찬하셨습니다.\n\n“비구들이여, 깟사빠는 달처럼 몸과 말과 생각을 다스려 신도들에게 다가간다. 몸과 말과 마음의 거칢이 조금도 없다.”",
-    "em": 20,
-    "seed": [
-     445,
-     95
+    "rect": [
+     471,
+     117,
+     729,
+     347
     ],
+    "ko": "부처님께서는 그의 지극한\n온화함을 늘 칭찬하셨습니다.\n\n“비구들이여,\n깟사빠는 달처럼\n몸과 말과 생각을 다스려\n신도들에게 다가간다.\n몸과 말과 마음의 거칢이\n조금도 없다.”",
     "align": "center",
+    "em": 20,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 20.0,
+    "wipe": [
+     [
+      488.5,
+      109.5,
+      716.0,
+      141.0
+     ],
+     [
+      504.5,
+      135.5,
+      700.5,
+      167.0
+     ],
+     [
+      543.0,
+      162.0,
+      661.0,
+      193.0
+     ],
+     [
+      473.0,
+      201.5,
+      730.5,
+      231.5
+     ],
+     [
+      476.0,
+      227.5,
+      726.0,
+      257.5
+     ],
+     [
+      466.0,
+      253.0,
+      735.5,
+      283.0
+     ],
+     [
+      470.0,
+      279.0,
+      731.5,
+      309.0
+     ],
+     [
+      484.0,
+      305.0,
+      715.0,
+      335.0
+     ],
+     [
+      513.5,
+      331.0,
+      689.0,
+      361.0
+     ]
+    ]
    }
   ]
  },
@@ -760,17 +2033,37 @@
   "img": "images/04-Maha-Kassapa-42-Original.jpg",
   "boxes": [
    {
-    "shape": "box",
-    "en": "The Buddha declared him foremost (efad-agga): “Monks, among my disciples who practice and teach the excellent ascetic practices (dhutanga) which shake off defilements, 3 Maha Kassapa is the foremost.”",
-    "ko": "부처님께서 그를 으뜸(etadagga)으로 선언하셨습니다. “비구들이여, 번뇌를 털어 내는 두타행을 닦고 가르치는 나의 제자 가운데 마하깟사빠가 으뜸이다.”",
-    "align": "center",
-    "whole": true,
-    "cover": true,
     "rect": [
-     140,
-     362,
-     660,
-     428
+     189,
+     355,
+     615,
+     429
+    ],
+    "ko": "부처님께서 그를 으뜸(etadagga)으로 선언하셨습니다.\n“비구들이여, 번뇌를 털어 내는 두타행을 닦고\n가르치는 나의 제자 가운데 마하깟사빠가 으뜸이다.”",
+    "align": "center",
+    "em": 18.5,
+    "shape": "box",
+    "manual": true,
+    "fs": 18.5,
+    "wipe": [
+     [
+      157.0,
+      361.5,
+      647.5,
+      388.0
+     ],
+     [
+      134.5,
+      382.5,
+      670.0,
+      409.0
+     ],
+     [
+      182.5,
+      403.0,
+      622.0,
+      430.0
+     ]
     ]
    }
   ]

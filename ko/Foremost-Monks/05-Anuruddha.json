@@ -3,14 +3,32 @@
   "img": "images/05-Anuruddha-01-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     252,
-     284
+    "rect": [
+     293,
+     287,
+     509,
+     349
     ],
-    "shape": "box",
-    "en": "The Roots of the Divine IV ine Eye The Life of Venerable ie) car) Anuruddha far)",
     "ko": "하늘눈의 뿌리\n아누룻다 장로의 생애",
-    "align": "center"
+    "align": "center",
+    "em": 22.5,
+    "shape": "box",
+    "manual": true,
+    "fs": 22.5,
+    "wipe": [
+     [
+      250.5,
+      287.0,
+      552.0,
+      319.0
+     ],
+     [
+      238.0,
+      332.0,
+      564.5,
+      357.5
+     ]
+    ]
    }
   ]
  },
@@ -18,14 +36,68 @@
   "img": "images/05-Anuruddha-02-Original.jpg",
   "boxes": [
    {
-    "ko": "10만 겁 전, 이름 없는 한 재가자가 빠두뭇따라 부처님께서 어느 비구를 하늘눈(천안)에서 으뜸이라 선언하시는 것을 들었습니다.\n깊은 서원이 일어났습니다. 나도 미래 부처님 때 이것을 이루리라.",
-    "seed": [
-     457,
-     233
+    "rect": [
+     229,
+     242,
+     451,
+     434
     ],
+    "ko": "10만 겁 전,\n이름 없는 한 재가자가\n빠두뭇따라 부처님께서\n어느 비구를 하늘눈(천안)에서\n으뜸이라 선언하시는 것을\n들었습니다.\n깊은 서원이 일어났습니다.\n나도 미래 부처님 때\n이것을 이루리라.",
     "align": "center",
+    "em": 16.5,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      265.0,
+      248.5,
+      409.5,
+      273.5
+     ],
+     [
+      243.0,
+      270.0,
+      436.5,
+      291.5
+     ],
+     [
+      243.0,
+      292.0,
+      438.0,
+      314.0
+     ],
+     [
+      238.5,
+      314.0,
+      441.0,
+      335.5
+     ],
+     [
+      247.5,
+      336.0,
+      432.0,
+      361.0
+     ],
+     [
+      242.5,
+      363.5,
+      436.5,
+      388.5
+     ],
+     [
+      264.0,
+      391.0,
+      416.5,
+      412.5
+     ],
+     [
+      269.5,
+      413.0,
+      409.5,
+      434.5
+     ]
+    ]
    }
   ]
  },
@@ -33,14 +105,68 @@
   "img": "images/05-Anuruddha-03-Original.jpg",
   "boxes": [
    {
-    "ko": "큰 서원의 씨앗을 심으려고 재가자는 부처님과 승가를 초청했습니다.\n이레 동안 훌륭한 가사와 음식으로 큰 보시를 올렸습니다.",
-    "seed": [
-     219,
-     231
+    "rect": [
+     230,
+     264,
+     454,
+     413
     ],
+    "ko": "큰 서원의 씨앗을 심으려고\n재가자는 부처님과\n승가를 초청했습니다.\n이레 동안\n훌륭한 가사와 음식으로\n큰 보시를 올렸습니다.",
     "align": "center",
+    "em": 19.2,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 19.2,
+    "wipe": [
+     [
+      253.0,
+      247.0,
+      424.0,
+      274.0
+     ],
+     [
+      250.0,
+      270.0,
+      435.0,
+      295.0
+     ],
+     [
+      251.5,
+      292.0,
+      434.0,
+      316.0
+     ],
+     [
+      249.0,
+      314.9166666666667,
+      436.5,
+      339.0
+     ],
+     [
+      238.0,
+      343.0,
+      448.0,
+      369.0
+     ],
+     [
+      242.5,
+      366.0,
+      443.0,
+      393.5
+     ],
+     [
+      246.0,
+      388.5,
+      439.6666666666667,
+      416.0
+     ],
+     [
+      275.5,
+      411.5,
+      410.0,
+      435.0
+     ]
+    ]
    }
   ]
  },
@@ -50,16 +176,48 @@
    {
     "rect": [
      8,
-     18,
-     504,
-     178
+     29,
+     406,
+     163
     ],
     "ko": "그는 무릎 꿇고 참뜻을 아뢰었습니다.\n“세존이시여, 하늘의 영화나\n사람의 즐거움을 바라 올리는 것이 아닙니다.\n미래 부처님의 가르침에서 하늘눈을 지닌\n이 가운데 으뜸이 되기를 바랍니다.”",
-    "cover": true,
     "align": "center",
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      20.0,
+      36.5,
+      349.5,
+      65.0
+     ],
+     [
+      3.5,
+      62.0,
+      411.0,
+      88.5
+     ],
+     [
+      2.5,
+      87.5,
+      398.0,
+      127.0
+     ],
+     [
+      3.5,
+      112.5,
+      397.5,
+      156.0
+     ],
+     [
+      20.0,
+      138.0,
+      342.5,
+      166.0
+     ]
+    ]
    }
   ]
  },
@@ -67,14 +225,44 @@
   "img": "images/05-Anuruddha-05-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     251,
-     66
+    "rect": [
+     188,
+     67,
+     614,
+     163
     ],
+    "ko": "빠두뭇따라 부처님께서 미래를 살피고 예언하셨습니다.\n“10만 겁 뒤에 고따마 부처님께서 오시리라.\n그대는 아누룻다가 되어 하늘눈의 신통을\n지닌 이 가운데 으뜸이 되리라.”",
+    "align": "center",
+    "em": 19.1,
     "shape": "box",
-    "en": "Buddha Padumuttara surveyed the future and prophesied: “In 100,000 aeons, Buddha Gotama will appear. You shall be Anuruddha, the foremost of those ose possessing the psychic power of the divine eye.",
-    "ko": "빠두뭇따라 부처님께서 미래를 살피고 예언하셨습니다. “10만 겁 뒤에 고따마 부처님께서 오시리라. 그대는 아누룻다가 되어 하늘눈의 신통을 지닌 이 가운데 으뜸이 되리라.”",
-    "align": "center"
+    "manual": true,
+    "fs": 18.3,
+    "wipe": [
+     [
+      222.0,
+      68.5,
+      591.5,
+      96.0
+     ],
+     [
+      193.0,
+      93.0,
+      614.5,
+      120.0
+     ],
+     [
+      209.0,
+      116.5,
+      600.5,
+      144.0
+     ],
+     [
+      185.0,
+      140.5,
+      618.0,
+      167.5
+     ]
+    ]
    }
   ]
  },
@@ -82,14 +270,44 @@
   "img": "images/05-Anuruddha-06-Original.jpg",
   "boxes": [
    {
-    "seed": [
+    "rect": [
      212,
-     314
+     310,
+     598,
+     406
     ],
+    "ko": "부처님께서 반열반하신 뒤 재가자는\n큰 금빛 탑을 세웠습니다.\n하늘눈을 얻을 마음을 닦으려고 승가에 길을 묻자\n비구들이 답했습니다. “등불을 보시하십시오.”",
+    "align": "center",
+    "em": 18.5,
     "shape": "box",
-    "en": "After the ane Buddha’s Parinibbana, the householder seholder built massive golden shrine. Seeking to prepare his mind for the divine eye, he asked the Sangha for guidance. The monks replied “The gift of Nal should be given.”",
-    "ko": "부처님께서 반열반하신 뒤 재가자는 큰 금빛 탑을 세웠습니다. 하늘눈을 얻을 마음을 닦으려고 승가에 길을 묻자 비구들이 답했습니다. “등불을 보시하십시오.”",
-    "align": "center"
+    "manual": true,
+    "fs": 18.1,
+    "wipe": [
+     [
+      210.5,
+      316.0,
+      602.5,
+      341.5
+     ],
+     [
+      214.5,
+      337.5,
+      600.0,
+      364.0
+     ],
+     [
+      216.0,
+      359.0,
+      596.0,
+      385.5
+     ],
+     [
+      209.5,
+      379.5,
+      602.5,
+      407.0
+     ]
+    ]
    }
   ]
  },
@@ -97,14 +315,44 @@
   "img": "images/05-Anuruddha-07-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     238,
-     314
+    "rect": [
+     214,
+     313,
+     598,
+     403
     ],
+    "ko": "그는 빛의 바다를 이루었습니다.\n횃불 천 개씩을 단 큰 나무 천 그루, 이어서\n중간 나무 천 그루, 작은 나무 천 그루를 올렸습니다.\n그가 올린 등불은 헤아릴 수 없었습니다.",
+    "align": "center",
+    "em": 19.1,
     "shape": "box",
-    "en": "He manifested an ocean of illumination. He offered 1,000 massive trees bearing 1,000 torches each, followed by 1,000 medium trees, and 1,000 small trees. His gifts of light were innumerable",
-    "ko": "그는 빛의 바다를 이루었습니다. 횃불 천 개씩을 단 큰 나무 천 그루, 이어서 중간 나무 천 그루, 작은 나무 천 그루를 올렸습니다. 그가 올린 등불은 헤아릴 수 없었습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 17.1,
+    "wipe": [
+     [
+      236.0,
+      315.5,
+      576.5,
+      339.0
+     ],
+     [
+      214.5,
+      337.0,
+      598.5,
+      364.5
+     ],
+     [
+      218.0,
+      359.0,
+      595.0,
+      386.0
+     ],
+     [
+      222.5,
+      380.5,
+      590.5,
+      407.5
+     ]
+    ]
    }
   ]
  },
@@ -112,14 +360,38 @@
   "img": "images/05-Anuruddha-08-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     124,
-     127
+    "rect": [
+     150,
+     123,
+     666,
+     199
     ],
+    "ko": "10만 겁이 흘렀습니다. 이 현겁에 그는 바라나시에 태어났습니다.\n깟사빠 부처님께서 반열반하신 뒤 1요자나 크기의 탑을 세우고\n수천 개의 버터기름 등잔으로 둘러쌌습니다.",
+    "align": "center",
+    "em": 19.8,
     "shape": "box",
-    "en": "100,000 aeons passed. In this Fortunate Aeon Bhadda- aha he was reborn in Baranasi. Following Buddha Kassapa’s Parinibbana, he built one-league shrine, surrounding it with thousands of illuminated butter-oil cups.",
-    "ko": "10만 겁이 흘렀습니다. 이 현겁에 그는 바라나시에 태어났습니다. 깟사빠 부처님께서 반열반하신 뒤 1요자나 크기의 탑을 세우고 수천 개의 버터기름 등잔으로 둘러쌌습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 19.0,
+    "wipe": [
+     [
+      122.5,
+      129.0,
+      695.0,
+      156.5
+     ],
+     [
+      123.0,
+      150.5,
+      691.0,
+      178.5
+     ],
+     [
+      149.0,
+      172.5,
+      664.5,
+      200.0
+     ]
+    ]
    }
   ]
  },
@@ -127,14 +399,44 @@
   "img": "images/05-Anuruddha-09-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     243,
-     314
+    "rect": [
+     236,
+     309,
+     572,
+     408
     ],
+    "ko": "자신을 위해서는 심지 천 개에\n불을 켠 금 그릇을 만들었습니다.\n이 불의 관을 머리에 이고 밤새 세 때 동안\n탑을 돌며 큰 공덕을 이어 갔습니다.",
+    "align": "center",
+    "em": 20.4,
     "shape": "box",
-    "en": "For himself, He crafted golden naa with 000 lighted wicks. Balancing this crown of fire he circumambulated the shrine through all three watches of the night, Sustains immense merit.",
-    "ko": "자신을 위해서는 심지 천 개에 불을 켠 금 그릇을 만들었습니다. 이 불의 관을 머리에 이고 밤새 세 때 동안 탑을 돌며 큰 공덕을 이어 갔습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 18.8,
+    "wipe": [
+     [
+      213.0,
+      315.0,
+      597.0,
+      343.0
+     ],
+     [
+      223.5,
+      336.5,
+      586.5,
+      365.0
+     ],
+     [
+      222.0,
+      358.5,
+      588.0,
+      386.5
+     ],
+     [
+      211.5,
+      380.0,
+      597.5,
+      408.0
+     ]
+    ]
    }
   ]
  },
@@ -142,38 +444,82 @@
   "img": "images/05-Anuruddha-10-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     249,
-     21
+    "rect": [
+     322,
+     18,
+     480,
+     60
     ],
-    "shape": "box",
-    "en": "The Architecture of Merit",
     "ko": "공덕의 짜임",
-    "align": "center"
+    "align": "center",
+    "em": 29.4,
+    "shape": "box",
+    "manual": true,
+    "fs": 29.4,
+    "wipe": [
+     [
+      247.5,
+      28.5,
+      555.5,
+      60.0
+     ]
+    ]
    },
    {
-    "shape": "box",
-    "en": "Padumuttara Era: Offered forests of illuminated trees to ignite the aspiration.",
+    "rect": [
+     64,
+     213,
+     376,
+     269
+    ],
     "ko": "빠두뭇따라 부처님 때:\n등불 나무 숲을 올려 서원을 일으킴.",
     "align": "center",
-    "rect": [
-     63,
-     217,
-     378,
-     267
-    ],
-    "whole": true,
-    "cover": true
+    "em": 20.9,
+    "shape": "box",
+    "manual": true,
+    "fs": 20.1,
+    "wipe": [
+     [
+      77.0,
+      218.5,
+      364.5,
+      243.0
+     ],
+     [
+      57.0,
+      240.5,
+      385.0,
+      269.0
+     ]
+    ]
    },
    {
-    "seed": [
-     512,
-     227
+    "rect": [
+     422,
+     215,
+     740,
+     267
     ],
-    "shape": "box",
-    "en": "Kassapa Era: Wore physical crown of 1,000 lights to sustain the merit. it.",
     "ko": "깟사빠 부처님 때:\n등불 천 개의 관을 이고 공덕을 이어 감.",
-    "align": "center"
+    "align": "center",
+    "em": 19.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 18.6,
+    "wipe": [
+     [
+      438.5,
+      218.5,
+      725.0,
+      247.0
+     ],
+     [
+      441.0,
+      240.5,
+      723.0,
+      269.0
+     ]
+    ]
    }
   ]
  },
@@ -181,14 +527,44 @@
   "img": "images/05-Anuruddha-11-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     280,
-     186
+    "rect": [
+     271,
+     209,
+     531,
+     255
     ],
-    "shape": "box",
-    "en": "The Karmic Architecture of Pure Gift The story of Annabhara and the mechanics of immediate merit (punna).",
     "ko": "청정한 보시의 업\n안나바라 이야기와 곧바로 익는 공덕",
-    "align": "center"
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.2,
+    "wipe": [
+     [
+      267.0,
+      189.0,
+      535.5,
+      216.5
+     ],
+     [
+      326.0,
+      215.5,
+      477.5,
+      242.5
+     ],
+     [
+      303.0,
+      244.5,
+      499.5,
+      266.5
+     ],
+     [
+      281.5,
+      260.0,
+      521.5,
+      282.0
+     ]
+    ]
    }
   ]
  },
@@ -196,32 +572,60 @@
   "img": "images/05-Anuruddha-12-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     301,
-     42
+    "rect": [
+     303,
+     38,
+     497,
+     71
     ],
-    "shape": "box",
-    "en": "Two Men in Baranasi",
     "ko": "바라나시의 두 사람",
-    "align": "center"
+    "align": "center",
+    "em": 22.4,
+    "shape": "box",
+    "manual": true,
+    "fs": 22.4,
+    "wipe": [
+     [
+      282.5,
+      43.0,
+      518.0,
+      74.0
+     ]
+    ]
    },
    {
-    "seed": [
-     296,
-     376
-    ],
-    "shape": "box",
-    "en": "Annabhiara lived in poverty, laboring for Sumana, wealthy merchant who gave lavishly at his gates to travelers and beggars.",
-    "ko": "가난하게 살던 안나바라는 부유한 상인 수마나 밑에서 일했습니다. 수마나는 대문 앞에서 나그네와 거지에게 아낌없이 베풀었습니다.",
-    "align": "center",
     "rect": [
-     236,
-     368,
-     552,
-     432
+     261,
+     371,
+     538,
+     428
     ],
-    "whole": true,
-    "cover": true
+    "ko": "가난하게 살던 안나바라는 부유한 상인 수마나\n밑에서 일했습니다. 수마나는 대문 앞에서\n나그네와 거지에게 아낌없이 베풀었습니다.",
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 13.6,
+    "wipe": [
+     [
+      288.0,
+      377.5,
+      513.0,
+      399.0
+     ],
+     [
+      270.0,
+      392.0,
+      531.5,
+      413.0
+     ],
+     [
+      297.5,
+      406.5,
+      503.0,
+      427.5
+     ]
+    ]
    }
   ]
  },
@@ -229,92 +633,180 @@
   "img": "images/05-Anuruddha-13-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     264,
-     42
+    "rect": [
+     338,
+     39,
+     464,
+     73
     ],
-    "shape": "box",
-    "en": "The vo of Giving fe",
     "ko": "보시의 이치",
-    "align": "center"
-   },
-   {
-    "seed": [
-     331,
-     100
-    ],
+    "align": "center",
+    "em": 23.1,
     "shape": "box",
-    "en": "all gifts ua.",
-    "ko": "보시라고 다 같은 공덕은 아닙니다.",
-    "align": "center"
-   },
-   {
-    "seed": [
-     144,
-     296
-    ],
-    "shape": "box",
-    "en": "Lavish Wealth",
-    "ko": "넉넉한 재물",
-    "align": "center"
-   },
-   {
-    "seed": [
-     535,
-     297
-    ],
-    "shape": "box",
-    "en": "Meager ae Meal",
-    "ko": "보잘것없는 한 끼",
-    "align": "center"
-   },
-   {
-    "seed": [
-     120,
-     338
-    ],
-    "shape": "box",
-    "en": "Ordinary Recipients",
-    "ko": "보통의 받는 이",
-    "align": "center"
-   },
-   {
-    "seed": [
-     569,
-     339
-    ],
-    "shape": "box",
-    "en": "Pure Recipient",
-    "ko": "청정한 받는 이",
-    "align": "center"
+    "manual": true,
+    "fs": 23.1,
+    "wipe": [
+     [
+      243.0,
+      44.5,
+      559.5,
+      75.5
+     ]
+    ]
    },
    {
     "rect": [
-     84,
-     378,
-     328,
-     412
+     281,
+     98,
+     518,
+     124
+    ],
+    "ko": "보시라고 다 같은 공덕은 아닙니다.",
+    "align": "center",
+    "em": 16.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      286.5,
+      102.5,
+      516.0,
+      127.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     158,
+     294,
+     256,
+     320
+    ],
+    "ko": "넉넉한 재물",
+    "align": "center",
+    "em": 19.2,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.8,
+    "wipe": [
+     [
+      142.5,
+      298.5,
+      272.5,
+      322.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     527,
+     296,
+     659,
+     322
+    ],
+    "ko": "보잘것없는 한 끼",
+    "align": "center",
+    "em": 19.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      533.5,
+      298.5,
+      653.5,
+      326.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     148,
+     338,
+     266,
+     364
+    ],
+    "ko": "보통의 받는 이",
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      118.5,
+      341.0,
+      296.5,
+      368.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     534,
+     338,
+     652,
+     364
+    ],
+    "ko": "청정한 받는 이",
+    "align": "center",
+    "em": 18.6,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      526.0,
+      341.0,
+      661.5,
+      368.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     158,
+     381,
+     256,
+     406
     ],
     "ko": "칭찬을 바람",
-    "cover": true,
     "align": "center",
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      113.5,
+      383.0,
+      301.5,
+      410.5
+     ]
+    ]
    },
    {
     "rect": [
-     472,
-     378,
-     714,
-     412
+     545,
+     379,
+     641,
+     405
     ],
     "ko": "청정한 의도",
-    "cover": true,
     "align": "center",
     "em": 17,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      526.0,
+      384.0,
+      661.0,
+      407.0
+     ]
+    ]
    }
   ]
  },
@@ -322,24 +814,78 @@
   "img": "images/05-Anuruddha-14-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     582,
-     73
+    "rect": [
+     522,
+     79,
+     699,
+     115
     ],
-    "shape": "bubble",
-    "en": "Emerging from Cessation",
     "ko": "멸진정에서 나옴",
-    "align": "center"
+    "align": "center",
+    "em": 30.4,
+    "shape": "box",
+    "manual": true,
+    "fs": 24.0,
+    "wipe": [
+     [
+      528.5,
+      75.5,
+      694.5,
+      107.5
+     ],
+     [
+      558.0,
+      102.0,
+      665.5,
+      130.5
+     ]
+    ]
    },
    {
-    "seed": [
-     553,
-     178
+    "rect": [
+     512,
+     152,
+     721,
+     258
     ],
+    "ko": "간다마다나 산에서\n우빠릿타 벽지불이\n멸진정에서 나왔습니다.\n가난한 이를 가엾이 여겨\n안나바라 앞에 나타났습니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "At Mount Gandhamadana, Paccekabuddha Uparittha emerged from nirodha-samapatti. Compassionate to the poor, he appeared before Annabhara.",
-    "ko": "간다마다나 산에서 우빠릿타 벽지불이 멸진정에서 나왔습니다. 가난한 이를 가엾이 여겨 안나바라 앞에 나타났습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 16.0,
+    "wipe": [
+     [
+      526.0,
+      162.5,
+      709.0,
+      184.5
+     ],
+     [
+      499.5,
+      180.0,
+      736.0,
+      204.0
+     ],
+     [
+      533.0,
+      197.5,
+      702.0,
+      221.5
+     ],
+     [
+      523.0,
+      215.5,
+      712.0,
+      239.0
+     ],
+     [
+      510.5,
+      233.0,
+      724.0,
+      257.0
+     ]
+    ]
    }
   ]
  },
@@ -348,17 +894,37 @@
   "boxes": [
    {
     "rect": [
-     196,
-     352,
-     604,
-     440
+     211,
+     349,
+     589,
+     423
     ],
     "ko": "가난한 이의 보시\n가난에서 벗어나기를 바라며 안나바라와 아내는\n가진 음식을 모두 벽지불의 발우에 담았습니다.",
-    "cover": true,
     "align": "center",
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      264.0,
+      354.5,
+      536.5,
+      385.5
+     ],
+     [
+      216.5,
+      383.0,
+      584.0,
+      406.0
+     ],
+     [
+      206.0,
+      400.0,
+      594.5,
+      423.0
+     ]
+    ]
    }
   ]
  },
@@ -366,70 +932,126 @@
   "img": "images/05-Anuruddha-16-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     292,
-     51
+    "rect": [
+     249,
+     30,
+     553,
+     92
     ],
+    "ko": "음식의 본래 모습\n벽지불은 드시기 전에 음식을 싫어하여 여기는\n인식을 닦으며 음식의 참모습을 살폈습니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "The Nature of Food Before eating, the Paccekabuddha practiced Ahdre-patikila-sanfd, fa, contemplating food’s true nature.",
-    "ko": "음식의 본래 모습\n벽지불은 드시기 전에 음식을 싫어하여 여기는 인식을 닦으며 음식의 참모습을 살폈습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      290.5,
+      31.0,
+      513.0,
+      59.5
+     ],
+     [
+      281.0,
+      59.0,
+      523.0,
+      81.0
+     ],
+     [
+      247.0,
+      74.5,
+      555.5,
+      96.5
+     ]
+    ]
    },
    {
     "rect": [
-     360,
-     240,
-     440,
-     262
+     378,
+     239,
+     426,
+     264
     ],
     "ko": "구함",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      367.0,
+      242.0,
+      437.5,
+      268.0
+     ]
+    ]
    },
    {
     "rect": [
-     580,
-     322,
-     650,
-     345
+     591,
+     323,
+     639,
+     348
     ],
     "ko": "먹음",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      585.0,
+      325.5,
+      646.0,
+      350.0
+     ]
+    ]
    },
    {
     "rect": [
-     358,
-     392,
-     442,
-     414
+     376,
+     389,
+     425,
+     415
     ],
     "ko": "소화",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      359.5,
+      373.5,
+      443.0,
+      421.0
+     ]
+    ]
    },
    {
     "rect": [
-     146,
+     164,
      322,
-     228,
-     345
+     210,
+     347
     ],
     "ko": "배설",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      146.5,
+      325.5,
+      229.5,
+      346.0
+     ]
+    ]
    }
   ]
  },
@@ -437,14 +1059,60 @@
   "img": "images/05-Anuruddha-17-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     271,
-     393
+    "rect": [
+     231,
+     367,
+     570,
+     435
     ],
+    "ko": "여신이 청정한 보시를 찬탄함\n우빠릿타가 부부를 축복하자, 수마나의 일산에 사는 여신이\n곧바로 가난한 이의 훌륭한 보시를 세 번 찬탄했습니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "Goddess Applauds auds th Uparittha blessed the couple. Instantly, the guardian goddess of Sumana’s umbrella cheered three times for the poor man’s superior gift.",
-    "ko": "여신이 청정한 보시를 찬탄함\n우빠릿타가 부부를 축복하자, 수마나의 일산에 사는 여신이 곧바로 가난한 이의 훌륭한 보시를 세 번 찬탄했습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 13.4,
+    "wipe": [
+     [
+      250.0,
+      373.0,
+      553.0,
+      402.5
+     ],
+     [
+      225.5,
+      401.0,
+      576.0,
+      421.5
+     ],
+     [
+      251.5,
+      414.0,
+      549.5,
+      434.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     0,
+     0,
+     2,
+     2
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [],
+    "wkeep": [
+     [
+      569.5,
+      404.0,
+      579.5,
+      418.0
+     ]
+    ]
    }
   ]
  },
@@ -452,14 +1120,68 @@
   "img": "images/05-Anuruddha-18-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     359,
-     133
+    "rect": [
+     323,
+     123,
+     479,
+     305
     ],
+    "ko": "공덕은 살 수 없음\n시기가 난 수마나는\n금화 천 냥까지 주며\n안나바라의 공덕을\n사려 했습니다.\n안나바라는\n팔기를 거절했지만,\n나누어 달라는\n말에는 망설였습니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "Merit Cannot Be Bought Jealous, Sumana offered up to 1,000 coins to buy Annabhara’s merit. Annabhara refused to sell, but hesitated when asked to share.",
-    "ko": "공덕은 살 수 없음\n시기가 난 수마나는 금화 천 냥까지 주며 안나바라의 공덕을 사려 했습니다. 안나바라는 팔기를 거절했지만, 나누어 달라는 말에는 망설였습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 15.8,
+    "wipe": [
+     [
+      323.5,
+      135.5,
+      480.0,
+      162.0
+     ],
+     [
+      340.0,
+      160.5,
+      463.5,
+      195.0
+     ],
+     [
+      321.5,
+      194.5,
+      482.0,
+      217.0
+     ],
+     [
+      321.5,
+      211.5,
+      482.0,
+      235.0
+     ],
+     [
+      336.0,
+      228.5,
+      466.5,
+      248.5
+     ],
+     [
+      328.0,
+      245.5,
+      475.5,
+      265.5
+     ],
+     [
+      323.0,
+      262.0,
+      480.0,
+      284.0
+     ],
+     [
+      349.5,
+      279.0,
+      454.0,
+      299.5
+     ]
+    ]
    }
   ]
  },
@@ -467,14 +1189,38 @@
   "img": "images/05-Anuruddha-19-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     110,
-     81
+    "rect": [
+     78,
+     73,
+     436,
+     143
     ],
+    "ko": "벽지불께 여쭘\n나누면 자기 공덕이 줄어들까 망설인 안나바라는\n서둘러 우빠릿타께 돌아가 여쭈었습니다.",
+    "align": "center",
+    "em": 17.2,
     "shape": "box",
-    "en": "Seeking the Paccekabuddha’s Counsel Unsure if sharing would diminish his own spiritual reward, An rushed back sas Uparittha for guid ai",
-    "ko": "벽지불께 여쭘\n나누면 자기 공덕이 줄어들까 망설인 안나바라는 서둘러 우빠릿타께 돌아가 여쭈었습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 17.2,
+    "wipe": [
+     [
+      108.5,
+      74.5,
+      405.5,
+      105.5
+     ],
+     [
+      83.0,
+      103.0,
+      431.0,
+      128.5
+     ],
+     [
+      95.0,
+      122.0,
+      418.0,
+      148.0
+     ]
+    ]
    }
   ]
  },
@@ -482,14 +1228,45 @@
   "img": "images/05-Anuruddha-20-Original.jpg",
   "boxes": [
    {
-    "ko": "등불의 비유\n우빠릿타가 일러 주었습니다.\n공덕을 나누면 줄지 않고\n빛처럼 더 많아집니다.",
-    "seed": [
-     149,
-     148
+    "rect": [
+     42,
+     57,
+     254,
+     145
     ],
+    "ko": "등불의 비유\n우빠릿타가 일러 주었습니다.\n공덕을 나누면 줄지 않고\n빛처럼 더 많아집니다.",
     "align": "center",
+    "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "dark": true,
+    "wipe": [
+     [
+      49.0,
+      59.0,
+      247.0,
+      91.5
+     ],
+     [
+      73.0,
+      90.5,
+      223.5,
+      114.0
+     ],
+     [
+      36.5,
+      108.0,
+      260.0,
+      131.5
+     ],
+     [
+      70.5,
+      126.0,
+      226.0,
+      149.5
+     ]
+    ]
    }
   ]
  },
@@ -497,14 +1274,38 @@
   "img": "images/05-Anuruddha-21-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     311,
-     367
+    "rect": [
+     247,
+     348,
+     555,
+     430
     ],
-    "shape": "bubble",
-    "en": "The Augmentation of Merit Annabhara joyfully shared his merit. In return, Sumana gave him 1,000 coins and freed him from his labor.",
-    "ko": "공덕이 늘어남\n안나바라는 기쁘게 공덕을 나누었습니다. 수마나는 답례로 금화 천 냥을 주고 품팔이에서 풀어 주었습니다.",
-    "align": "center"
+    "ko": "공덕이 늘어남\n안나바라는 기쁘게 공덕을 나누었습니다.\n수마나는 답례로 금화 천 냥을 주고\n품팔이에서 풀어 주었습니다.",
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 15.8,
+    "wipe": [
+     [
+      263.5,
+      357.0,
+      539.0,
+      389.5
+     ],
+     [
+      241.5,
+      386.5,
+      560.5,
+      410.0
+     ],
+     [
+      255.5,
+      403.5,
+      546.5,
+      427.0
+     ]
+    ]
    }
   ]
  },
@@ -512,56 +1313,104 @@
   "img": "images/05-Anuruddha-22-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     454,
-     48
+    "rect": [
+     114,
+     60,
+     688,
+     118
     ],
-    "shape": "box",
-    "en": "Dittha-dhamma-vedantya: Same-Day Results Giving to Paccekabuddha emerging from nirodha-samapatti triggers immediate karmic fruition",
     "ko": "그날 바로 받는 과보(diṭṭhadhammavedanīya)\n멸진정에서 나온 벽지불께 올린 보시는 곧바로 열매를 맺습니다.",
-    "align": "center"
+    "align": "center",
+    "em": 21.4,
+    "shape": "box",
+    "manual": true,
+    "fs": 21.4,
+    "wipe": [
+     [
+      96,
+      46,
+      706,
+      82
+     ],
+     [
+      118,
+      82,
+      686,
+      109
+     ],
+     [
+      236,
+      106,
+      566,
+      127
+     ]
+    ]
    },
    {
     "rect": [
-     82,
-     180,
-     218,
-     214
+     125,
+     181,
+     178,
+     211
     ],
     "ko": "아침",
-    "cover": true,
     "align": "center",
     "em": 20,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 20.0,
+    "wipe": [
+     [
+      98.0,
+      183.5,
+      205.0,
+      215.5
+     ]
+    ]
    },
    {
     "rect": [
-     334,
-     180,
-     466,
-     214
+     374,
+     181,
+     428,
+     211
     ],
     "ko": "한낮",
-    "cover": true,
     "align": "center",
     "em": 20,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 20.0,
+    "wipe": [
+     [
+      353.5,
+      182.0,
+      450.5,
+      216.0
+     ]
+    ]
    },
    {
     "rect": [
-     582,
-     180,
-     718,
-     214
+     625,
+     181,
+     677,
+     211
     ],
     "ko": "저녁",
-    "cover": true,
     "align": "center",
     "em": 20,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 20.0,
+    "wipe": [
+     [
+      601.5,
+      183.5,
+      702.0,
+      215.5
+     ]
+    ]
    }
   ]
  },
@@ -569,14 +1418,72 @@
   "img": "images/05-Anuruddha-23-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     137,
-     340
+    "rect": [
+     66,
+     335,
+     328,
+     403
     ],
+    "ko": "왕의 눈길\n수마나가 안나바라를 왕궁에 데려갔습니다.\n그의 공덕에 마음이 끌린 왕은 상인은 제쳐 두고\n안나바라에게 금화 천 냥을 더 내렸습니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "The King’s Gare Sumana brought Annabhara to the palace. Captivated by his merit, the King ignored the merchant and awarded Annabhara ara another 1,000 coins.",
-    "ko": "왕의 눈길\n수마나가 안나바라를 왕궁에 데려갔습니다. 그의 공덕에 마음이 끌린 왕은 상인은 제쳐 두고 안나바라에게 금화 천 냥을 더 내렸습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 12.6,
+    "wipe": [
+     [
+      135.0,
+      337.5,
+      259.0,
+      362.5
+     ],
+     [
+      88.0,
+      356.5,
+      306.0,
+      377.5
+     ],
+     [
+      56.5,
+      370.5,
+      337.5,
+      391.0
+     ],
+     [
+      80.5,
+      384.5,
+      311.0,
+      403.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     0,
+     0,
+     2,
+     2
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [],
+    "wkeep": [
+     [
+      51.5,
+      388.5,
+      63.5,
+      395.5
+     ],
+     [
+      51.5,
+      382.0,
+      62.0,
+      388.5
+     ]
+    ]
    }
   ]
  },
@@ -584,22 +1491,50 @@
   "img": "images/05-Anuruddha-24-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     327,
-     214
-    ],
-    "shape": "bubble",
-    "en": "The Karmic Key When building Annabhara’s house they found jars of gold. But they could only be retrieved in Annabhara’s name.",
-    "ko": "업의 열쇠\n안나바라의 집을 지으려고 땅을 파자 금 항아리가 나왔습니다. 그러나 안나바라의 이름으로만 꺼낼 수 있었습니다.",
-    "align": "center",
     "rect": [
-     297,
-     210,
-     503,
-     294
+     309,
+     206,
+     491,
+     292
     ],
+    "ko": "업의 열쇠\n안나바라의 집을 지으려고 땅을\n파자 금 항아리가 나왔습니다.\n그러나 안나바라의 이름으로만\n꺼낼 수 있었습니다.",
+    "align": "center",
     "em": 14,
-    "whole": true
+    "shape": "box",
+    "manual": true,
+    "fs": 13.0,
+    "wipe": [
+     [
+      325.5,
+      208.5,
+      478.0,
+      237.0
+     ],
+     [
+      301.5,
+      232.5,
+      499.0,
+      253.5
+     ],
+     [
+      308.0,
+      247.0,
+      493.5,
+      268.5
+     ],
+     [
+      326.5,
+      261.5,
+      476.5,
+      283.0
+     ],
+     [
+      342.0,
+      276.5,
+      460.0,
+      295.0
+     ]
+    ]
    }
   ]
  },
@@ -607,74 +1542,142 @@
   "img": "images/05-Anuruddha-25-Original.jpg",
   "boxes": [
    {
-    "shape": "box",
-    "en": "Annabhara’s instant rise to Maha Dhanasetthi required three pillars: recipient emerging from cessation, pure intention, and joyful sha:",
+    "rect": [
+     194,
+     381,
+     604,
+     425
+    ],
     "ko": "안나바라가 단숨에 큰 부호가 된 데에는 세 기둥이 있었습니다.\n멸진정에서 나온 받는 이, 청정한 의도, 기쁘게 나눔.",
     "align": "center",
-    "rect": [
-     180,
-     388,
-     720,
-     434
-    ],
-    "whole": true,
-    "cover": true
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      195.0,
+      387.5,
+      603.5,
+      410.0
+     ],
+     [
+      188.0,
+      404.0,
+      611.5,
+      426.0
+     ]
+    ]
    },
    {
     "rect": [
-     216,
+     305,
      14,
-     580,
-     48
+     495,
+     42
     ],
     "ko": "곧바로 익는 업의 짜임",
-    "cover": true,
     "align": "center",
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 19.0,
+    "wipe": [
+     [
+      235.0,
+      19.0,
+      566.5,
+      43.0
+     ]
+    ]
    },
    {
     "rect": [
-     118,
-     195,
-     150,
-     345
+     124,
+     242,
+     155,
+     300
     ],
     "ko": "멸\n진\n정",
-    "cover": true,
     "align": "center",
-    "em": 15,
+    "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 14.0,
+    "wipe": [
+     [
+      131,
+      222,
+      149,
+      323
+     ]
+    ]
    },
    {
     "rect": [
-     240,
-     195,
-     276,
-     335
+     244,
+     230,
+     275,
+     318
     ],
     "ko": "청\n정\n한\n의\n도",
-    "cover": true,
     "align": "center",
-    "em": 15,
+    "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 13.0,
+    "wipe": [
+     [
+      245,
+      233,
+      274,
+      319
+     ]
+    ]
    },
    {
     "rect": [
      645,
-     215,
-     680,
-     330
+     236,
+     676,
+     312
     ],
     "ko": "기\n쁜\n나\n눔",
-    "cover": true,
     "align": "center",
-    "em": 14,
+    "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 14.0,
+    "wipe": [
+     [
+      646,
+      239,
+      675,
+      313
+     ]
+    ]
+   },
+   {
+    "rect": [
+     0,
+     0,
+     2,
+     2
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [],
+    "wkeep": [
+     [
+      642.0,
+      256.0,
+      651.5,
+      267.0
+     ]
+    ]
    }
   ]
  },
@@ -682,18 +1685,32 @@
   "img": "images/05-Anuruddha-26-Original.jpg",
   "boxes": [
    {
-    "shape": "box",
-    "en": "Anuruddha’s Awakening: The Path to the Divine Eye. The ascetic journey of Sakyan prince from gifted monk to enlightened Arahat.",
+    "rect": [
+     100,
+     317,
+     690,
+     380
+    ],
     "ko": "아누룻다의 깨달음: 하늘눈에 이르는 길\n사꺄족 왕자가 뛰어난 비구를 거쳐 깨달은 아라한이 되기까지",
     "align": "center",
-    "rect": [
-     97,
-     323,
-     710,
-     379
-    ],
-    "whole": true,
-    "cover": true
+    "em": 23.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 23.0,
+    "wipe": [
+     [
+      115.5,
+      326.0,
+      694.5,
+      358.5
+     ],
+     [
+      95.5,
+      357.0,
+      645.0,
+      382.0
+     ]
+    ]
    }
   ]
  },
@@ -702,17 +1719,79 @@
   "boxes": [
    {
     "rect": [
-     492,
-     96,
-     742,
-     346
+     516,
+     112,
+     712,
+     324
     ],
-    "ko": "큰 출가\n아누룻다 왕자는 까삘라왓투를 떠났습니다. 아누삐야 숲에서 다섯 왕자와 함께 이발사 우빨리와 나란히 비구가 되었습니다.\n부처님의 가르침 아래 왕의 권세를 엄격한 수행과 바꾸었습니다.",
-    "cover": true,
+    "ko": "큰 출가\n아누룻다 왕자는\n까삘라왓투를 떠났습니다.\n아누삐야 숲에서\n다섯 왕자와 함께\n이발사 우빨리와\n나란히 비구가 되었습니다.\n부처님의 가르침 아래 왕의\n권세를 엄격한 수행과\n바꾸었습니다.",
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      495.5,
+      102.5,
+      656.5,
+      133.0
+     ],
+     [
+      498.5,
+      132.0,
+      714.5,
+      163.0
+     ],
+     [
+      498.5,
+      169.0,
+      662.5,
+      190.0
+     ],
+     [
+      498.5,
+      189.0,
+      706.0,
+      212.5
+     ],
+     [
+      497.5,
+      208.5,
+      733.0,
+      232.5
+     ],
+     [
+      497.5,
+      228.5,
+      716.5,
+      249.5
+     ],
+     [
+      498.0,
+      248.5,
+      696.5,
+      272.5
+     ],
+     [
+      498.5,
+      279.5,
+      717.0,
+      303.0
+     ],
+     [
+      497.5,
+      299.5,
+      728.5,
+      323.0
+     ],
+     [
+      497.5,
+      319.5,
+      669.5,
+      343.0
+     ]
+    ]
    }
   ]
  },
@@ -721,17 +1800,37 @@
   "boxes": [
    {
     "rect": [
-     90,
-     337,
-     712,
-     404
+     73,
+     335,
+     745,
+     396
     ],
     "ko": "첫 안거 동안 아누룻다 장로는 여덟 가지 증득을 빠르게 익혔습니다.\n하늘눈을 얻어 천 개의 세계를 또렷이 보는 신통을 갖추었습니다.",
-    "cover": true,
     "align": "center",
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      93.0,
+      337.5,
+      726.0,
+      362.0
+     ],
+     [
+      107.0,
+      356.5,
+      712.5,
+      381.0
+     ],
+     [
+      284.5,
+      375.5,
+      534.0,
+      400.0
+     ]
+    ]
    }
   ]
  },
@@ -739,78 +1838,218 @@
   "img": "images/05-Anuruddha-29-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     215,
-     160
+    "rect": [
+     205,
+     157,
+     357,
+     209
     ],
-    "shape": "box",
-    "en": "Claim: Seeing 1,000 universes",
     "ko": "주장:\n천 개의 세계를 봄",
-    "align": "center"
-   },
-   {
-    "seed": [
-     472,
-     160
-    ],
+    "align": "center",
+    "em": 19.8,
     "shape": "box",
-    "en": "Hindrance: Conceit (mana)",
-    "ko": "장애:\n자만",
-    "align": "center"
-   },
-   {
-    "seed": [
-     246,
-     231
-    ],
-    "shape": "box",
-    "en": "Claim: Unflinching effort",
-    "ko": "주장:\n흔들림 없는 정진",
-    "align": "center"
-   },
-   {
-    "seed": [
-     471,
-     230
-    ],
-    "shape": "box",
-    "en": "Hindrance: Restlessness (uddhacca)",
-    "ko": "장애:\n들뜸",
-    "align": "center"
-   },
-   {
-    "seed": [
-     227,
-     325
-    ],
-    "shape": "box",
-    "en": "Claim: Still unliberated",
-    "ko": "주장:\n아직 해탈 못함",
-    "align": "center"
-   },
-   {
-    "seed": [
-     473,
-     313
-    ],
-    "shape": "box",
-    "en": "Hindrance: Doubt (samsaya-kukkucca)",
-    "ko": "장애:\n의심",
-    "align": "center"
+    "manual": true,
+    "fs": 18.6,
+    "wipe": [
+     [
+      213.5,
+      163.0,
+      349.5,
+      191.0
+     ],
+     [
+      207.5,
+      186.0,
+      355.5,
+      211.5
+     ]
+    ]
    },
    {
     "rect": [
-     110,
-     62,
-     690,
-     132
+     499,
+     158,
+     557,
+     210
+    ],
+    "ko": "장애:\n자만",
+    "align": "center",
+    "em": 19.0,
+    "shape": "box",
+    "manual": true,
+    "fs": 19.0,
+    "wipe": [
+     [
+      470.5,
+      163.0,
+      586.0,
+      187.0
+     ],
+     [
+      456.5,
+      185.5,
+      600.5,
+      212.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     205,
+     237,
+     357,
+     291
+    ],
+    "ko": "주장:\n흔들림 없는 정진",
+    "align": "center",
+    "em": 19.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 19.4,
+    "wipe": [
+     [
+      244.0,
+      233.5,
+      318.0,
+      257.5
+     ],
+     [
+      223.5,
+      255.5,
+      340.0,
+      283.5
+     ],
+     [
+      250.0,
+      278.0,
+      313.0,
+      301.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     496,
+     238,
+     556,
+     292
+    ],
+    "ko": "장애:\n들뜸",
+    "align": "center",
+    "em": 19.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 19.8,
+    "wipe": [
+     [
+      468.5,
+      232.0,
+      584.5,
+      256.0
+     ],
+     [
+      466.0,
+      254.5,
+      587.0,
+      278.0
+     ],
+     [
+      474.5,
+      276.5,
+      579.0,
+      304.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     214,
+     320,
+     350,
+     374
+    ],
+    "ko": "주장:\n아직 해탈 못함",
+    "align": "center",
+    "em": 19.5,
+    "shape": "box",
+    "manual": true,
+    "fs": 19.5,
+    "wipe": [
+     [
+      225.5,
+      328.0,
+      338.5,
+      351.5
+     ],
+     [
+      225.0,
+      350.0,
+      339.0,
+      373.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     498,
+     321,
+     557,
+     375
+    ],
+    "ko": "장애:\n의심",
+    "align": "center",
+    "em": 19.8,
+    "shape": "box",
+    "manual": true,
+    "fs": 19.8,
+    "wipe": [
+     [
+      469.5,
+      315.5,
+      585.5,
+      339.0
+     ],
+     [
+      493.5,
+      337.5,
+      562.0,
+      361.0
+     ],
+     [
+      441.0,
+      359.5,
+      614.0,
+      387.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     58,
+     56,
+     742,
+     140
     ],
     "ko": "사리뿟따 장로가 아누룻다의 해탈을\n가로막는 세 가지 장애를 짚어 주었습니다.",
-    "cover": true,
     "align": "center",
     "em": 22,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 22.0,
+    "wipe": [
+     [
+      124.5,
+      66.5,
+      676.5,
+      103.5
+     ],
+     [
+      185.0,
+      100.5,
+      616.0,
+      137.5
+     ]
+    ]
    }
   ]
  },
@@ -819,45 +2058,105 @@
   "boxes": [
    {
     "rect": [
-     178,
-     70,
-     622,
-     112
+     240,
+     72,
+     559,
+     106
     ],
     "ko": "사리뿟따의 조언은 분명했습니다.",
-    "cover": true,
     "align": "center",
     "em": 22,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 22.0,
+    "wipe": [
+     [
+      175.5,
+      74.5,
+      629.0,
+      116.5
+     ]
+    ]
    },
    {
     "rect": [
-     168,
-     112,
-     738,
-     232
+     237,
+     128,
+     466,
+     186
     ],
     "ko": "“자만과 들뜸과 의심,\n이 세 가지를 버리십시오.",
-    "cover": true,
     "align": "center",
     "em": 24,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 21.0,
+    "wipe": [
+     [
+      186.0,
+      130.5,
+      633.5,
+      164.5
+     ],
+     [
+      206.5,
+      161.0,
+      508.0,
+      192.5
+     ],
+     [
+      260.5,
+      191.5,
+      443.0,
+      225.5
+     ]
+    ]
    },
    {
     "rect": [
-     168,
-     226,
-     505,
-     380
+     257,
+     232,
+     450,
+     343
     ],
-    "ko": "이것들에 마음 두지 말고\n죽음 없는 열반으로\n마음을 향하십시오!”",
-    "cover": true,
+    "ko": "이것들에\n마음 두지 말고\n죽음 없는 열반으로\n마음을 향하십시오!”",
     "align": "center",
     "em": 24,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 21.0,
+    "wipe": [
+     [
+      267.0,
+      222.0,
+      513.0,
+      251.0
+     ],
+     [
+      262.0,
+      253.0,
+      434.5,
+      286.5
+     ],
+     [
+      290.5,
+      283.5,
+      455.0,
+      317.0
+     ],
+     [
+      262.0,
+      314.0,
+      437.0,
+      342.5
+     ],
+     [
+      285.0,
+      345.0,
+      419.0,
+      373.5
+     ]
+    ]
    }
   ]
  },
@@ -866,17 +2165,109 @@
   "boxes": [
    {
     "rect": [
-     40,
-     45,
-     245,
-     395
+     43,
+     33,
+     247,
+     393
     ],
-    "ko": "홀로 머물려고 아누룻다 장로는 쩨띠 나라 동쪽 대나무 숲에서 혹독하게 수행했습니다. 보름 동안 잠을 자지 않고 경행을 이어 가다 몸이 다해 쉬게 되었습니다.",
-    "cover": true,
+    "ko": "홀로 머물려고\n아누룻다 장로는 쩨띠\n나라 동쪽 대나무 숲에서\n혹독하게 수행했습니다.\n보름 동안 잠을 자지 않고\n경행을 이어 가다 몸이\n다해 쉬게 되었습니다.",
     "align": "center",
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      48.0,
+      50.5,
+      234.0,
+      79.0
+     ],
+     [
+      49.5,
+      78.5,
+      193.5,
+      107.0
+     ],
+     [
+      49.5,
+      107.0,
+      196.5,
+      141.0
+     ],
+     [
+      49.0,
+      153.5,
+      209.0,
+      178.0
+     ],
+     [
+      49.0,
+      171.0,
+      242.0,
+      195.5
+     ],
+     [
+      49.5,
+      189.0,
+      197.5,
+      213.0
+     ],
+     [
+      49.0,
+      206.5,
+      192.5,
+      227.5
+     ],
+     [
+      49.5,
+      224.0,
+      242.5,
+      245.0
+     ],
+     [
+      49.5,
+      242.5,
+      213.0,
+      267.5
+     ],
+     [
+      49.0,
+      262.0,
+      176.0,
+      287.0
+     ],
+     [
+      49.5,
+      281.5,
+      207.0,
+      306.5
+     ],
+     [
+      49.5,
+      301.0,
+      149.0,
+      322.5
+     ],
+     [
+      49.0,
+      320.5,
+      204.5,
+      345.5
+     ],
+     [
+      48.5,
+      340.0,
+      189.5,
+      361.5
+     ],
+     [
+      48.5,
+      359.5,
+      206.5,
+      381.0
+     ]
+    ]
    }
   ]
  },
@@ -885,31 +2276,113 @@
   "boxes": [
    {
     "rect": [
-     366,
-     228,
-     764,
-     397
+     370,
+     233,
+     652,
+     305
     ],
-    "ko": "대나무 아래 쉬던 중 대인의 일곱 가지 생각이 일어났습니다.\n출세간의 법은 이런 이에게 있습니다.\n1. 바라는 것이 적은 이   5. 마음챙김\n2. 만족하는 이              6. 삼매\n3. 홀로 머무는 이          7. 지혜\n4. 정진하는 이",
-    "cover": true,
-    "align": "center",
+    "ko": "대나무 아래 쉬던 중 대인의\n일곱 가지 생각이 일어났습니다.\n출세간의 법은 이런 이에게 있습니다.",
+    "align": "left",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 17.4,
+    "wipe": [
+     [
+      366.5,
+      234.5,
+      739.0,
+      262.0
+     ],
+     [
+      366.0,
+      257.5,
+      708.5,
+      284.5
+     ],
+     [
+      366.5,
+      285.5,
+      619.5,
+      312.5
+     ],
+     [
+      397.0,
+      311.5,
+      680.5,
+      336.5
+     ],
+     [
+      396.5,
+      331.5,
+      696.0,
+      359.5
+     ],
+     [
+      396.5,
+      352.0,
+      649.5,
+      382.0
+     ],
+     [
+      396.0,
+      372.0,
+      484.5,
+      398.0
+     ]
+    ]
    },
    {
     "rect": [
-     150,
+     393,
+     311,
+     566,
+     400
+    ],
+    "ko": "1. 바라는 것이 적은 이\n2. 만족하는 이\n3. 홀로 머무는 이\n4. 정진하는 이",
+    "align": "left",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": []
+   },
+   {
+    "rect": [
+     587,
+     311,
+     687,
+     379
+    ],
+    "ko": "5. 마음챙김\n6. 삼매\n7. 지혜",
+    "align": "left",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": []
+   },
+   {
+    "rect": [
+     166,
+     281,
      280,
-     296,
-     306
+     307
     ],
     "ko": "아누룻다 장로",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      155.0,
+      286.0,
+      293.0,
+      308.5
+     ]
+    ]
    }
   ]
  },
@@ -918,73 +2391,161 @@
   "boxes": [
    {
     "rect": [
-     182,
+     202,
      161,
-     396,
-     186
+     369,
+     183
     ],
     "ko": "1. 필수품: 받은 것보다 적게",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 13.0,
+    "wipe": [
+     [
+      195.0,
+      165.5,
+      377.0,
+      185.0
+     ]
+    ]
    },
    {
     "rect": [
-     408,
+     442,
      161,
-     622,
-     186
+     585,
+     183
     ],
     "ko": "2. 증득: 깨달음을 감춤",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 13.0,
+    "wipe": [
+     [
+      420.0,
+      165.5,
+      609.5,
+      185.0
+     ]
+    ]
    },
    {
     "rect": [
-     182,
+     208,
      299,
-     396,
-     324
+     363,
+     321
     ],
     "ko": "3. 배움: 깊은 지식을 감춤",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 13.0,
+    "wipe": [
+     [
+      175.5,
+      303.5,
+      398.5,
+      323.0
+     ]
+    ]
    },
    {
     "rect": [
-     408,
+     443,
      299,
-     622,
-     324
+     584,
+     321
     ],
     "ko": "4. 두타행: 수행을 숨김",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 13.0,
+    "wipe": [
+     [
+      423.5,
+      304.0,
+      606.0,
+      323.0
+     ]
+    ]
    },
    {
     "rect": [
-     110,
-     325,
-     722,
-     397
+     253,
+     322,
+     546,
+     348
     ],
-    "ko": "바라는 것이 적음은 네 가지로 드러납니다.\n1. 필수품: 받은 것보다 적게 받음  3. 배움: 깊은 경전 지식을 드러내지 않음\n2. 증득: 깨달음을 드러내지 않음  4. 두타행: 두타행을 남몰래 지킴",
-    "cover": true,
+    "ko": "바라는 것이 적음은 네 가지로 드러납니다.",
     "align": "center",
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.0,
+    "wipe": [
+     [
+      241.5,
+      327.5,
+      558.5,
+      352.0
+     ],
+     [
+      112.0,
+      351.0,
+      723.5,
+      375.0
+     ],
+     [
+      154.5,
+      364.0,
+      740.0,
+      380.5
+     ],
+     [
+      111.0,
+      369.0,
+      697.5,
+      393.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     109,
+     349,
+     339,
+     393
+    ],
+    "ko": "1. 필수품: 받은 것보다 적게 받음\n2. 증득: 깨달음을 드러내지 않음",
+    "align": "left",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "fs": 15.4,
+    "wipe": []
+   },
+   {
+    "rect": [
+     397,
+     349,
+     671,
+     393
+    ],
+    "ko": "3. 배움: 깊은 경전 지식을 드러내지 않음\n4. 두타행: 두타행을 남몰래 지킴",
+    "align": "left",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "fs": 15.4,
+    "wipe": []
    }
   ]
  },
@@ -992,14 +2553,38 @@
   "img": "images/05-Anuruddha-34-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     326,
-     313
+    "rect": [
+     191,
+     310,
+     605,
+     379
     ],
+    "ko": "일곱째 생각에서 지친 아누룻다의 사유가 멈추었습니다.\n제자의 피로를 아신 부처님께서 곧바로 마음으로\n만든 몸으로 나타나 빠진 여덟째 생각을 일러 주셨습니다.",
+    "align": "center",
+    "em": 18.2,
     "shape": "box",
-    "en": "Exhausted after the seventh reflection, Anuruddha’s contemplation stalled. Knowing his disciple’s weariness, the Buddha instantly appeared in his mind-made som body to provide the crucial missing eighth thought.",
-    "ko": "일곱째 생각에서 지친 아누룻다의 사유가 멈추었습니다. 제자의 피로를 아신 부처님께서 곧바로 마음으로 만든 몸으로 나타나 빠진 여덟째 생각을 일러 주셨습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 17.0,
+    "wipe": [
+     [
+      105.0,
+      313.0,
+      692.0,
+      342.5
+     ],
+     [
+      125.5,
+      336.5,
+      672.0,
+      362.5
+     ],
+     [
+      149.5,
+      356.5,
+      647.5,
+      383.0
+     ]
+    ]
    }
   ]
  },
@@ -1008,17 +2593,37 @@
   "boxes": [
    {
     "rect": [
-     58,
-     294,
-     742,
-     398
+     179,
+     309,
+     621,
+     377
     ],
     "ko": "부처님께서 여덟째 생각을 일러 주셨습니다.\n출세간의 법은 열반을 즐기는 이, 갈애와 자만과 그릇된 견해의\n사량 분별(papañca)에서 벗어난 이에게 있습니다.",
-    "cover": true,
     "align": "center",
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      166.5,
+      306.5,
+      634.5,
+      339.0
+     ],
+     [
+      92.0,
+      338.0,
+      709.0,
+      365.0
+     ],
+     [
+      93.0,
+      359.5,
+      707.0,
+      386.5
+     ]
+    ]
    }
   ]
  },
@@ -1027,73 +2632,143 @@
   "boxes": [
    {
     "rect": [
-     118,
-     50,
-     704,
-     114
+     157,
+     60,
+     647,
+     88
     ],
     "ko": "부처님께서 네 가지 성자의 전통을 실천의 틀로 풀어 주셨습니다.",
-    "cover": true,
     "align": "center",
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      148.5,
+      49.5,
+      656.5,
+      79.5
+     ],
+     [
+      136.0,
+      74.5,
+      669.5,
+      106.0
+     ]
+    ]
    },
    {
     "rect": [
-     80,
-     138,
-     240,
-     194
+     128,
+     137,
+     196,
+     187
     ],
     "ko": "가사에\n만족함",
-    "cover": true,
     "align": "center",
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      85.0,
+      140.5,
+      239.0,
+      165.5
+     ],
+     [
+      97.5,
+      165.0,
+      189.0,
+      190.5
+     ]
+    ]
    },
    {
     "rect": [
-     566,
-     140,
-     722,
-     192
+     611,
+     137,
+     679,
+     187
     ],
     "ko": "음식에\n만족함",
-    "cover": true,
     "align": "center",
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      568.0,
+      140.5,
+      722.5,
+      165.5
+     ],
+     [
+      581.0,
+      165.0,
+      664.0,
+      190.5
+     ]
+    ]
    },
    {
     "rect": [
-     80,
-     311,
-     191,
-     366
+     82,
+     269,
+     240,
+     403
     ],
     "ko": "거처에\n만족함",
-    "cover": true,
     "align": "center",
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      85.0,
+      312.0,
+      239.0,
+      337.0
+     ],
+     [
+      97.5,
+      336.5,
+      218.5,
+      366.5
+     ]
+    ]
    },
    {
     "rect": [
-     566,
-     312,
-     702,
-     364
+     600,
+     308,
+     668,
+     358
     ],
     "ko": "수행을\n즐김",
-    "cover": true,
     "align": "center",
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      568.0,
+      311.5,
+      690.5,
+      341.5
+     ],
+     [
+      581.0,
+      336.5,
+      700.5,
+      362.0
+     ]
+    ]
    }
   ]
  },
@@ -1102,17 +2777,37 @@
   "boxes": [
    {
     "rect": [
-     34,
-     304,
-     766,
-     402
+     237,
+     314,
+     563,
+     386
     ],
     "ko": "그 가르침을 다음 안거에 실천하여\n아누룻다 장로는 모든 번뇌를 없애고\n세 가지 명지를 갖춘 아라한이 되었습니다.",
-    "cover": true,
     "align": "center",
     "em": 18,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      132.5,
+      310.5,
+      667.0,
+      349.0
+     ],
+     [
+      127.5,
+      344.5,
+      672.5,
+      372.5
+     ],
+     [
+      145.5,
+      368.0,
+      654.5,
+      395.5
+     ]
+    ]
    }
   ]
  },
@@ -1120,14 +2815,56 @@
   "img": "images/05-Anuruddha-38-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     283,
-     154
+    "rect": [
+     294,
+     148,
+     507,
+     298
     ],
-    "shape": "bubble",
-    "en": "Overjoyed, Ven. Anuruddha uttered solemn verse: The Fortunate One knew my thoughts. He taught me the unconditioned Nibbana. have put it into practice, reaching the goal.",
-    "ko": "기쁨에 찬 아누룻다 장로가 게송을 읊었습니다.\n선서께서 제 마음을 아시고 형성되지 않은 열반을 가르치셨습니다. 저는 그대로 실천하여 목표에 이르렀습니다.",
-    "align": "center"
+    "ko": "기쁨에 찬 아누룻다 장로가\n게송을 읊었습니다.\n선서께서 제 마음을 아시고\n형성되지 않은\n열반을 가르치셨습니다.\n저는 그대로 실천하여 목표에\n이르렀습니다.",
+    "align": "center",
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      281.5,
+      156.5,
+      522.0,
+      183.0
+     ],
+     [
+      299.5,
+      178.0,
+      503.0,
+      201.0
+     ],
+     [
+      271.5,
+      217.5,
+      529.5,
+      239.5
+     ],
+     [
+      291.5,
+      236.0,
+      510.5,
+      258.0
+     ],
+     [
+      284.5,
+      254.0,
+      518.0,
+      276.0
+     ],
+     [
+      330.0,
+      272.0,
+      472.5,
+      295.5
+     ]
+    ]
    }
   ]
  },
@@ -1136,17 +2873,37 @@
   "boxes": [
    {
     "rect": [
-     60,
-     300,
-     740,
-     400
+     129,
+     313,
+     671,
+     389
     ],
     "ko": "제따와나에서 부처님께서 큰 대중을 모으시고\n아누룻다 장로를 하늘눈을 지닌 제자 가운데 으뜸(etadagga)이라고\n공식으로 선언하셨습니다.",
-    "cover": true,
     "align": "center",
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 19.0,
+    "wipe": [
+     [
+      102.0,
+      313.0,
+      699.5,
+      345.0
+     ],
+     [
+      105.0,
+      340.0,
+      697.0,
+      369.5
+     ],
+     [
+      156.5,
+      364.5,
+      644.5,
+      394.5
+     ]
+    ]
    }
   ]
  },
@@ -1155,17 +2912,141 @@
   "boxes": [
    {
     "rect": [
-     345,
-     222,
-     680,
-     402
+     399,
+     237,
+     619,
+     355
     ],
-    "ko": "하늘의 보시\n아누룻다 장로의 가사 만들기",
-    "cover": true,
+    "ko": "하늘의 보시\n아누룻다 장로의\n가사 만들기",
     "align": "center",
     "em": 30,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 30.0,
+    "wipe": [
+     [
+      495.5,
+      248.5,
+      588.5,
+      284.5
+     ],
+     [
+      375.5,
+      331.5,
+      642.5,
+      354.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     434.0,
+     248.0,
+     471.0,
+     284.5
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [
+     [
+      434.0,
+      248.0,
+      471.0,
+      284.5
+     ]
+    ],
+    "dark": false
+   },
+   {
+    "rect": [
+     469.5,
+     248.5,
+     506.5,
+     284.5
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [
+     [
+      469.5,
+      248.5,
+      506.5,
+      284.5
+     ]
+    ],
+    "dark": false
+   },
+   {
+    "rect": [
+     491.0,
+     284.0,
+     587.0,
+     329.0
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [
+     [
+      491.0,
+      284.0,
+      587.0,
+      329.0
+     ]
+    ],
+    "dark": false
+   },
+   {
+    "rect": [
+     439.0,
+     283.5,
+     586.0,
+     328.0
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [
+     [
+      439.0,
+      283.5,
+      586.0,
+      328.0
+     ]
+    ],
+    "dark": false
+   },
+   {
+    "rect": [
+     435.0,
+     249.0,
+     506.0,
+     284.0
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [
+     [
+      435.0,
+      249.0,
+      506.0,
+      284.0
+     ]
+    ],
+    "dark": false
    }
   ]
  },
@@ -1173,14 +3054,101 @@
   "img": "images/05-Anuruddha-41-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     456,
-     102
+    "rect": [
+     421,
+     154,
+     714,
+     202
     ],
+    "ko": "웰루와나에 머물 때 아누룻다 장로는\n소박한 가사를 지을 헌 천을 찾았습니다.",
+    "align": "center",
+    "em": 18,
     "shape": "box",
-    "en": "While staying at Veluvana Rajagaha, Ven. Anuruddha sought discarded rags to make humble robe While residing at the Bamboo Grove (Veluvana) in Rajagaha, Ven. Anuruddha was in need of new robe. Following the monastic tradition of wearing robes made from discarded cloth, he searched dust heaps and cemeteries for suitable rags",
-    "ko": "웰루와나에 머물 때 아누룻다 장로는 소박한 가사를 지을 헌 천을 찾았습니다.\n라자가하의 대나무 숲 웰루와나에 머물 때 장로에게 새 가사가 필요했습니다. 버린 천으로 가사를 짓는 전통에 따라 쓰레기 더미와 묘지에서 천 조각을 찾았습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      437.5,
+      104.5,
+      697.5,
+      135.0
+     ],
+     [
+      438.0,
+      129.5,
+      699.0,
+      160.0
+     ],
+     [
+      419.0,
+      155.0,
+      717.5,
+      185.0
+     ],
+     [
+      491.5,
+      180.5,
+      645.0,
+      206.0
+     ],
+     [
+      435.0,
+      226.0,
+      701.0,
+      250.0
+     ],
+     [
+      421.5,
+      245.0,
+      715.5,
+      269.0
+     ],
+     [
+      421.0,
+      264.5,
+      715.0,
+      288.5
+     ],
+     [
+      437.5,
+      283.5,
+      699.5,
+      307.5
+     ],
+     [
+      451.0,
+      303.0,
+      678.0,
+      326.0
+     ],
+     [
+      420.5,
+      322.0,
+      716.5,
+      345.5
+     ],
+     [
+      513.5,
+      341.5,
+      622.5,
+      365.0
+     ]
+    ]
+   },
+   {
+    "rect": [
+     415,
+     228,
+     720,
+     338
+    ],
+    "ko": "라자가하의 대나무 숲 웰루와나에\n머물 때 장로에게 새 가사가 필요했습니다.\n버린 천으로 가사를 짓는 전통에 따라\n쓰레기 더미와 묘지에서\n천 조각을 찾았습니다.",
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": []
    }
   ]
  },
@@ -1188,14 +3156,38 @@
   "img": "images/05-Anuruddha-42-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     205,
-     359
+    "rect": [
+     202,
+     343,
+     599,
+     436
     ],
+    "ko": "따와띵사의 천신이자\n전생의 아내였던 잘리니가 하늘 옷감을 가져왔습니다.\n장로가 좋은 것은 받지 않을 줄 알기에\n쓰레기 더미에 묻고 끝자락만 내놓았습니다.",
+    "align": "center",
+    "em": 18.4,
     "shape": "box",
-    "en": "Jalini, deity from Tavatimsa and his former wife brought divine cloth. Knowing he wouldn't accept luxury, she hid it in dust heap, exposing only the edges",
-    "ko": "따와띵사의 천신이자 전생의 아내였던 잘리니가 하늘 옷감을 가져왔습니다. 장로가 좋은 것은 받지 않을 줄 알기에 쓰레기 더미에 묻고 끝자락만 내놓았습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 17.4,
+    "wipe": [
+     [
+      203.0,
+      359.0,
+      599.5,
+      387.0
+     ],
+     [
+      174.5,
+      384.0,
+      628.5,
+      410.0
+     ],
+     [
+      201.5,
+      407.0,
+      601.0,
+      433.5
+     ]
+    ]
    }
   ]
  },
@@ -1203,14 +3195,38 @@
   "img": "images/05-Anuruddha-43-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     175,
-     358
+    "rect": [
+     164,
+     355,
+     638,
+     429
     ],
+    "ko": "좋은 헌 천이라 여긴 아누룻다 장로는 그 천을 거두었습니다.\n장로를 돕고자 세존께서 비구 500명과 함께\n오셔서 가사를 꿰매셨습니다.",
+    "align": "center",
+    "em": 18.9,
     "shape": "box",
-    "en": "Believing them to be top-quality rags, Ven. Anuruddha took the cloth. To aid him, the exalted Buddha and 500 monks arrived to stitch the robe",
-    "ko": "좋은 헌 천이라 여긴 아누룻다 장로는 그 천을 거두었습니다. 장로를 돕고자 세존께서 비구 500명과 함께 오셔서 가사를 꿰매셨습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 18.5,
+    "wipe": [
+     [
+      173.5,
+      360.5,
+      630.0,
+      387.5
+     ],
+     [
+      187.5,
+      383.5,
+      614.0,
+      409.0
+     ],
+     [
+      241.5,
+      406.5,
+      561.0,
+      430.0
+     ]
+    ]
    }
   ]
  },
@@ -1218,70 +3234,162 @@
   "img": "images/05-Anuruddha-44-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     384,
-     347
+    "rect": [
+     305,
+     338,
+     492,
+     438
     ],
-    "shape": "box",
-    "en": "sacred collaboration: Kassapa: Seated at the start Sariputta: Seated at the middle Ananda: Seated at the far end The Buddha: Threading the needle",
     "ko": "함께 지은 거룩한 가사:\n• 깟사빠: 맨 앞에 앉음\n• 사리뿟따: 가운데 앉음\n• 아난다: 맨 끝에 앉음\n• 부처님: 바늘에 실을 꿰심",
-    "align": "center"
+    "align": "left",
+    "em": 17.2,
+    "shape": "box",
+    "manual": true,
+    "fs": 15.0,
+    "wipe": [
+     [
+      310.5,
+      345.0,
+      492.0,
+      366.5
+     ],
+     [
+      286.5,
+      363.0,
+      517.5,
+      387.5
+     ],
+     [
+      276.0,
+      380.5,
+      528.0,
+      405.0
+     ],
+     [
+      280.5,
+      396.0,
+      522.5,
+      420.0
+     ],
+     [
+      264.0,
+      416.0,
+      540.0,
+      440.5
+     ]
+    ]
    },
    {
     "rect": [
-     82,
-     300,
-     198,
-     326
+     86,
+     297,
+     177,
+     321
     ],
     "ko": "깟사빠 장로",
-    "cover": true,
     "align": "center",
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.0,
+    "wipe": [
+     [
+      78.5,
+      301.5,
+      187.5,
+      325.0
+     ],
+     [
+      138.5,
+      311.5,
+      202.5,
+      342.5
+     ]
+    ]
    },
    {
     "rect": [
-     256,
-     300,
-     384,
-     326
+     257,
+     297,
+     362,
+     321
     ],
     "ko": "사리뿟따 장로",
-    "cover": true,
     "align": "center",
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.0,
+    "wipe": [
+     [
+      254.0,
+      301.5,
+      388.0,
+      325.0
+     ],
+     [
+      249.5,
+      320.5,
+      374.5,
+      342.5
+     ]
+    ]
    },
    {
     "rect": [
-     438,
-     300,
-     562,
-     326
+     442,
+     297,
+     533,
+     321
     ],
     "ko": "아난다 장로",
-    "cover": true,
     "align": "center",
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.0,
+    "wipe": [
+     [
+      437.0,
+      299.0,
+      540.5,
+      322.0
+     ],
+     [
+      425.5,
+      321.0,
+      514.5,
+      342.5
+     ]
+    ]
    },
    {
     "rect": [
-     622,
-     300,
-     712,
-     326
+     637,
+     297,
+     696,
+     321
     ],
     "ko": "부처님",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 15.0,
+    "wipe": [
+     [
+      633.5,
+      302.0,
+      702.5,
+      323.0
+     ],
+     [
+      600.0,
+      315.5,
+      650.5,
+      342.0
+     ]
+    ]
    }
   ]
  },
@@ -1289,14 +3397,68 @@
   "img": "images/05-Anuruddha-45-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     455,
-     99
+    "rect": [
+     443,
+     94,
+     721,
+     356
     ],
+    "ko": "하늘이 도왔습니다:\n\n잘리니는 사람들에게\n음식을 가져오라고 일렀습니다.\n\n목갈라나 장로는\n잠부 열매를 모았습니다.\n\n삭까는 땅을 고르게 하여 붉은\n칠처럼 빛나게 했습니다.",
+    "align": "center",
+    "em": 21.8,
     "shape": "box",
-    "en": "The heavens assisted: Jalini urged citizens to bring food. Ven. Moggallana gathered Jambu plums. Sakka leveled the ground, making it shine like liquid lac.",
-    "ko": "하늘이 도왔습니다:\n\n잘리니는 사람들에게 음식을 가져오라고 일렀습니다.\n\n목갈라나 장로는 잠부 열매를 모았습니다.\n\n삭까는 땅을 고르게 하여 붉은 칠처럼 빛나게 했습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 20.6,
+    "wipe": [
+     [
+      453.5,
+      101.5,
+      710.0,
+      130.0
+     ],
+     [
+      477.5,
+      150.0,
+      695.5,
+      179.5
+     ],
+     [
+      531.5,
+      173.0,
+      643.5,
+      202.0
+     ],
+     [
+      458.0,
+      217.5,
+      709.5,
+      247.0
+     ],
+     [
+      515.5,
+      240.0,
+      659.0,
+      269.0
+     ],
+     [
+      459.5,
+      285.0,
+      708.5,
+      314.5
+     ],
+     [
+      463.0,
+      307.5,
+      705.5,
+      337.0
+     ],
+     [
+      563.0,
+      330.5,
+      609.0,
+      355.5
+     ]
+    ]
    }
   ]
  },
@@ -1304,14 +3466,56 @@
   "img": "images/05-Anuruddha-46-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     85,
-     84
+    "rect": [
+     81,
+     100,
+     285,
+     198
     ],
+    "ko": "푸짐한 공양\n비구 500명이 과일을\n다 먹지 못했고 밥과\n죽도 넉넉히 남았습니다.",
+    "align": "center",
+    "em": 18.7,
     "shape": "box",
-    "en": "The resulting feast was monumental The 500 monks could not finish the fruit, and leftover rice and gruel were plentiful",
-    "ko": "푸짐한 공양\n비구 500명이 과일을 다 먹지 못했고 밥과 죽도 넉넉히 남았습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 18.7,
+    "wipe": [
+     [
+      84.0,
+      86.5,
+      283.0,
+      117.5
+     ],
+     [
+      88.0,
+      110.0,
+      278.0,
+      135.5
+     ],
+     [
+      91.0,
+      139.5,
+      275.5,
+      162.5
+     ],
+     [
+      87.0,
+      158.5,
+      280.0,
+      183.5
+     ],
+     [
+      91.5,
+      177.0,
+      275.5,
+      203.0
+     ],
+     [
+      119.5,
+      196.0,
+      247.0,
+      222.0
+     ]
+    ]
    }
   ]
  },
@@ -1319,46 +3523,82 @@
   "img": "images/05-Anuruddha-47-Original.jpg",
   "boxes": [
    {
-    "shape": "box",
-    "en": "The Truth: Anuruddha asked for nothing; the abundance was manifested by deity’s power.",
+    "rect": [
+     423,
+     329,
+     729,
+     375
+    ],
     "ko": "사실: 아누룻다는 아무것도 청하지 않았고,\n천신의 힘으로 넉넉해졌다.",
     "align": "center",
-    "rect": [
-     415,
-     328,
-     733,
-     372
-    ],
-    "whole": true,
-    "cover": true
+    "em": 16.5,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      413.5,
+      334.0,
+      739.5,
+      358.0
+     ],
+     [
+      410.5,
+      351.5,
+      742.5,
+      376.0
+     ]
+    ]
    },
    {
     "rect": [
-     68,
-     322,
-     392,
-     374
+     75,
+     329,
+     377,
+     375
     ],
     "ko": "비구들의 생각: 아누룻다가 신도가 많음을\n자랑하려고 지나치게 청했다.",
-    "cover": true,
     "align": "center",
     "em": 14,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      73.5,
+      334.0,
+      380.5,
+      355.5
+     ],
+     [
+      75.0,
+      351.5,
+      378.0,
+      376.0
+     ]
+    ]
    },
    {
     "rect": [
-     152,
-     392,
-     648,
-     446
+     326,
+     399,
+     480,
+     439
     ],
     "ko": "생각과 사실",
-    "cover": true,
     "align": "center",
     "em": 28,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 28.0,
+    "wipe": [
+     [
+      215.5,
+      401.0,
+      590.5,
+      445.5
+     ]
+    ]
    }
   ]
  },
@@ -1366,14 +3606,50 @@
   "img": "images/05-Anuruddha-48-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     495,
-     163
+    "rect": [
+     489,
+     159,
+     701,
+     279
     ],
+    "ko": "부처님께서 밝히셨습니다:\n“아라한은 필수품을\n앞세워 말하지 않는다.\n이 음식은 천신의 힘으로\n생긴 것이다!”",
+    "align": "center",
+    "em": 18.5,
     "shape": "box",
-    "en": "The Buddha clarified: “Arahats never speak with an emphasis on requisites. This food occurred by the power of deity!” bid",
-    "ko": "부처님께서 밝히셨습니다:\n“아라한은 필수품을 앞세워 말하지 않는다. 이 음식은 천신의 힘으로 생긴 것이다!”",
-    "align": "center"
+    "manual": true,
+    "fs": 18.5,
+    "wipe": [
+     [
+      493.0,
+      166.0,
+      698.0,
+      189.5
+     ],
+     [
+      486.0,
+      194.0,
+      705.5,
+      220.0
+     ],
+     [
+      483.5,
+      213.5,
+      707.5,
+      239.5
+     ],
+     [
+      486.5,
+      233.0,
+      704.5,
+      259.5
+     ],
+     [
+      519.5,
+      252.5,
+      672.5,
+      279.0
+     ]
+    ]
    }
   ]
  },
@@ -1382,73 +3658,137 @@
   "boxes": [
    {
     "rect": [
-     96,
+     193,
      72,
-     708,
+     607,
      100
     ],
     "ko": "아라한은 네 가지 번뇌(āsava)를 남김없이 없앱니다",
-    "cover": true,
     "align": "center",
     "em": 19,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 19.0,
+    "wipe": [
+     [
+      91.5,
+      74.5,
+      709.5,
+      105.0
+     ]
+    ]
    },
    {
     "rect": [
-     84,
-     148,
-     220,
-     200
+     91,
+     160,
+     208,
+     186
     ],
     "ko": "1. 감각적 욕망",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      112.5,
+      156.0,
+      190.5,
+      178.0
+     ],
+     [
+      85.0,
+      174.0,
+      217.0,
+      200.5
+     ]
+    ]
    },
    {
     "rect": [
-     594,
-     148,
-     718,
-     200
+     622,
+     162,
+     688,
+     188
     ],
     "ko": "2. 존재",
-    "cover": true,
     "align": "center",
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      614.0,
+      155.5,
+      696.0,
+      177.5
+     ],
+     [
+      593.0,
+      174.0,
+      716.5,
+      200.5
+     ]
+    ]
    },
    {
     "rect": [
-     84,
-     288,
-     218,
-     338
+     88,
+     301,
+     204,
+     327
     ],
     "ko": "3. 그릇된 견해",
-    "cover": true,
     "align": "center",
     "em": 15,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      108.5,
+      295.0,
+      184.5,
+      321.0
+     ],
+     [
+      85.5,
+      314.0,
+      208.5,
+      340.0
+     ]
+    ]
    },
    {
     "rect": [
-     594,
-     288,
-     718,
-     338
+     622,
+     301,
+     688,
+     327
     ],
     "ko": "4. 무명",
-    "cover": true,
     "align": "center",
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      616.5,
+      295.5,
+      694.0,
+      321.0
+     ],
+     [
+      604.5,
+      314.0,
+      706.0,
+      340.0
+     ]
+    ]
    }
   ]
  },
@@ -1456,14 +3796,44 @@
   "img": "images/05-Anuruddha-50-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     289,
-     90
+    "rect": [
+     280,
+     91,
+     528,
+     159
     ],
+    "ko": "갈애(taṇhā)와 그릇된 견해에서\n벗어난 깨달은 마음은 음식이나\n필수품에 조금도 매이지 않습니다.",
+    "align": "center",
+    "em": 16,
     "shape": "box",
-    "en": "Free from tanhd (craving) and ditthi (wrong views), the enlightened mind remains entirely unattached to food or material requisites.",
-    "ko": "갈애(taṇhā)와 그릇된 견해에서 벗어난 깨달은 마음은 음식이나 필수품에 조금도 매이지 않습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      287.5,
+      92.0,
+      522.5,
+      117.5
+     ],
+     [
+      281.0,
+      110.0,
+      528.5,
+      133.5
+     ],
+     [
+      288.5,
+      126.0,
+      522.0,
+      149.5
+     ],
+     [
+      300.5,
+      141.5,
+      508.5,
+      164.5
+     ]
+    ]
    }
   ]
  },
@@ -1472,59 +3842,109 @@
   "boxes": [
    {
     "rect": [
-     244,
-     72,
-     556,
-     104
+     304,
+     66,
+     496,
+     101
     ],
     "ko": "열반은 마지막 귀의처",
-    "cover": true,
     "align": "center",
     "em": 20,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 20.0,
+    "wipe": [
+     [
+      243.0,
+      75.0,
+      559.5,
+      100.0
+     ]
+    ]
    },
    {
     "rect": [
-     310,
-     114,
-     492,
-     162
+     358,
+     122,
+     443,
+     152
     ],
     "ko": "공한 해탈",
-    "cover": true,
     "align": "center",
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      321.5,
+      121.0,
+      470.5,
+      141.5
+     ],
+     [
+      322.0,
+      138.0,
+      479.5,
+      161.0
+     ]
+    ]
    },
    {
     "rect": [
-     94,
-     313,
-     264,
-     363
+     113,
+     322,
+     231,
+     348
     ],
     "ko": "표상 없는 해탈",
-    "cover": true,
     "align": "center",
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      97.5,
+      320.0,
+      247.5,
+      340.0
+     ],
+     [
+      103.5,
+      337.0,
+      241.0,
+      357.5
+     ]
+    ]
    },
    {
     "rect": [
-     526,
-     313,
-     722,
-     363
+     564,
+     322,
+     682,
+     348
     ],
     "ko": "원함 없는 해탈",
-    "cover": true,
     "align": "center",
     "em": 16,
     "shape": "box",
-    "manual": true
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      540.5,
+      320.0,
+      705.5,
+      343.0
+     ],
+     [
+      530.0,
+      337.0,
+      716.0,
+      357.5
+     ]
+    ]
    }
   ]
  },
@@ -1532,14 +3952,108 @@
   "img": "images/05-Anuruddha-52-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     147,
-     309
+    "rect": [
+     172,
+     305,
+     619,
+     380
     ],
-    "shape": "bubble",
-    "en": "‘Just ZS as the track of ae bird 7a in the air is impossible a4 ga Yo to trace, oF the vo path of the vo Arahat into Nibbana iT is untraceable by ordinary minds.” Dhammapada 93 ise)",
     "ko": "“허공에 난 새의 자취를 찾을 수 없듯\n아라한이 열반에 든 길은 범부의 마음으로 찾을 수 없다.”\n— 담마빠다 93",
-    "align": "center"
+    "align": "center",
+    "em": 19.4,
+    "shape": "box",
+    "manual": true,
+    "fs": 18.4,
+    "wipe": [
+     [
+      191.5,
+      281.5,
+      666.0,
+      304.5
+     ],
+     [
+      144.0,
+      311.5,
+      645.5,
+      339.5
+     ],
+     [
+      88.5,
+      333.0,
+      701.0,
+      361.0
+     ],
+     [
+      317.5,
+      359.0,
+      476.5,
+      384.5
+     ]
+    ]
+   },
+   {
+    "rect": [
+     0,
+     0,
+     2,
+     2
+    ],
+    "ko": " ",
+    "align": "center",
+    "em": 12,
+    "shape": "box",
+    "manual": true,
+    "wipe": [],
+    "wkeep": [
+     [
+      244.0,
+      299.5,
+      259.5,
+      308.0
+     ],
+     [
+      261.5,
+      299.5,
+      283.0,
+      308.0
+     ],
+     [
+      356.5,
+      299.5,
+      373.5,
+      308.0
+     ],
+     [
+      380.5,
+      299.5,
+      395.0,
+      308.0
+     ],
+     [
+      394.0,
+      299.5,
+      421.5,
+      308.0
+     ],
+     [
+      421.0,
+      299.5,
+      432.5,
+      308.0
+     ],
+     [
+      433.0,
+      299.5,
+      468.0,
+      308.0
+     ],
+     [
+      86.0,
+      347.5,
+      94.0,
+      358.5
+     ]
+    ]
    }
   ]
  },
@@ -1547,14 +4061,38 @@
   "img": "images/05-Anuruddha-53-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     250,
-     307
+    "rect": [
+     201,
+     315,
+     601,
+     365
     ],
+    "ko": "부처님의 법문이 끝나자\n많은 사람이 수다원과와 여러 깨달음을 얻었습니다.",
+    "align": "center",
+    "em": 18.2,
     "shape": "box",
-    "en": "By the end of the Buddha’s discourse, large multitude attained Stream-entry (Sotapatti-phala) and other spiritual awakenings.",
-    "ko": "부처님의 법문이 끝나자 많은 사람이 수다원과와 여러 깨달음을 얻었습니다.",
-    "align": "center"
+    "manual": true,
+    "fs": 18.2,
+    "wipe": [
+     [
+      248.5,
+      308.0,
+      554.5,
+      335.5
+     ],
+     [
+      169.0,
+      330.0,
+      633.0,
+      357.0
+     ],
+     [
+      270.0,
+      352.0,
+      533.0,
+      378.5
+     ]
+    ]
    }
   ]
  }

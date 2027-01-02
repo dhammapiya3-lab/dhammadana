@@ -3,26 +3,55 @@
   "img": "images/39-Sagata-01-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     307,
-     158
+    "rect": [
+     335,
+     142,
+     465,
+     304
     ],
-    "shape": "box",
-    "en": "Fire, ire Folly, and Awakening visual chronicle of mundane power, the danger of intoxication, and the path to ultimate liberation.",
     "ko": "불과 어리석음,\n그리고 깨달음\n\n세간의 신통과\n술 취함의 위험,\n궁극의 해탈에\n이르는 길",
     "align": "center",
     "em": 20,
-    "rect": [
-     292,
-     130,
-     498,
-     318
-    ],
-    "whole": true,
-    "cover": [
-     246,
-     238,
-     222
+    "shape": "box",
+    "manual": true,
+    "fs": 18.0,
+    "wipe": [
+     [
+      303.0,
+      160.0,
+      498.5,
+      195.0
+     ],
+     [
+      324.0,
+      189.5,
+      476.5,
+      224.5
+     ],
+     [
+      304.5,
+      227.0,
+      496.5,
+      246.0
+     ],
+     [
+      331.0,
+      242.0,
+      471.0,
+      264.0
+     ],
+     [
+      310.0,
+      257.5,
+      491.5,
+      279.0
+     ],
+     [
+      337.0,
+      273.0,
+      464.0,
+      291.5
+     ]
     ]
    }
   ]
@@ -31,15 +60,44 @@
   "img": "images/39-Sagata-02-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     245,
-     324
+    "rect": [
+     159,
+     317,
+     641,
+     426
     ],
-    "shape": "box",
-    "en": "Lifetimes of Preparation Fulfill an Ancient Aspiration Witnessing monk honored for heat element mastery by Buddha Padumuttara, young man aspired to that glory. Reborn later as Sagata, he mastered mundane absorption and supernormal powers.",
-    "ko": "여러 생의 준비가 옛 서원을 이루다\n빠두뭇따라 부처님께서 불 요소에 통달한 비구를 기리시는 것을 보고\n한 젊은이가 그 영광을 서원했습니다. 뒷날 사가따로 다시 태어난 그는\n세간의 선정과 신통에 통달했습니다.",
+    "ko": "여러 생의 준비가 옛 서원을 이루다\n빠두뭇따라 부처님께서 불 요소에 통달한 비구를 기리시는 것을 보고\n한 젊은이가 그 영광을 서원했습니다.\n뒷날 사가따로 다시 태어난 그는\n세간의 선정과 신통에 통달했습니다.",
     "align": "center",
-    "em": 15
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      148.0,
+      326.5,
+      653.0,
+      356.0
+     ],
+     [
+      162.0,
+      356.5,
+      638.0,
+      382.5
+     ],
+     [
+      160.0,
+      377.5,
+      641.0,
+      403.0
+     ],
+     [
+      152.0,
+      398.0,
+      649.0,
+      424.0
+     ]
+    ]
    }
   ]
  },
@@ -47,26 +105,85 @@
   "img": "images/39-Sagata-03-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     532,
-     116
+    "rect": [
+     512,
+     104,
+     708,
+     338
     ],
-    "shape": "box",
-    "en": "Vengeful Serpent Plagues the Ferry Crossing murdered ferryman was reborn as vicious serpent at the mango tree crossing. Holding deep grudge, it unleashed dark powers to cause droughts and unseasonal floods, terrorizing the local villagers.",
     "ko": "복수심에 찬 뱀이\n나루터를 괴롭히다\n\n살해된 뱃사공이\n망고나무 나루의 사나운\n뱀으로 다시 태어났습니다.\n깊은 원한을 품은 뱀은\n어두운 힘으로 가뭄과\n때아닌 홍수를 일으켜\n마을 사람들을 두렵게\n했습니다.",
     "align": "center",
     "em": 16,
-    "rect": [
-     478,
-     80,
-     744,
-     378
-    ],
-    "whole": true,
-    "cover": [
-     246,
-     238,
-     222
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      511.0,
+      100.5,
+      707.0,
+      131.0
+     ],
+     [
+      520.5,
+      124.5,
+      698.5,
+      155.0
+     ],
+     [
+      560.0,
+      149.0,
+      658.5,
+      179.0
+     ],
+     [
+      510.0,
+      181.0,
+      709.5,
+      207.5
+     ],
+     [
+      499.0,
+      201.5,
+      722.0,
+      227.5
+     ],
+     [
+      514.0,
+      221.5,
+      705.5,
+      248.0
+     ],
+     [
+      512.0,
+      242.0,
+      709.0,
+      268.0
+     ],
+     [
+      511.5,
+      262.0,
+      709.0,
+      288.0
+     ],
+     [
+      532.5,
+      282.5,
+      687.0,
+      308.5
+     ],
+     [
+      498.5,
+      302.5,
+      721.5,
+      328.5
+     ],
+     [
+      539.0,
+      322.5,
+      681.0,
+      349.0
+     ]
     ]
    }
   ]
@@ -75,15 +192,44 @@
   "img": "images/39-Sagata-04-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     119,
-     310
+    "rect": [
+     147,
+     314,
+     659,
+     402
     ],
-    "shape": "box",
-    "en": "Sagata Overpowers the Serpent with Superior Heat Sagata entered the serpent’s den in deep meditation. The angry Naga unleashed hot fumes and raging flames. Using his mastery of the heat element, Sagata produced fire of vastly greater intensity, overpowering the beast.",
     "ko": "사가따가 더 센 불로 뱀을 누르다\n사가따는 깊은 선정에 든 채 뱀의 굴로 들어갔습니다. 성난 나가가 뜨거운\n연기와 거센 불길을 내뿜었습니다. 불 요소에 통달한 사가따는\n훨씬 더 센 불을 일으켜 그 짐승을 눌렀습니다.",
     "align": "center",
-    "em": 16
+    "em": 16,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      116.5,
+      312.0,
+      684.0,
+      345.5
+     ],
+     [
+      81.0,
+      343.5,
+      720.5,
+      370.0
+     ],
+     [
+      76.5,
+      364.5,
+      730.5,
+      391.0
+     ],
+     [
+      207.0,
+      385.5,
+      598.0,
+      411.5
+     ]
+    ]
    }
   ]
  },
@@ -91,27 +237,101 @@
   "img": "images/39-Sagata-05-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     521,
-     75
-    ],
-    "shape": "box",
-    "en": "The Tamed Beast Brings Rains and Bountiful Harvests Realizing he was outmatched the Naga surrendered. Sagata directed the serpent to take refuge in the Buddha. The beast became friendly, proper rains returned, and bumper crops were harvested. Sagata’s fame spread instantly.",
-    "ko": "길든 짐승이 비와\n풍년을 가져오다\n\n당할 수 없음을 안 나가는\n항복했습니다. 사가따는\n뱀에게 부처님께 귀의하게\n했습니다. 뱀은 순해지고,\n알맞은 비가 다시 내려\n큰 풍년이 들었습니다.\n사가따의 명성이\n곧바로 퍼졌습니다.",
-    "align": "center",
-    "em": 16,
     "rect": [
-     486,
-     56,
-     742,
-     378
+     537,
+     82,
+     694,
+     138
     ],
-    "whole": true,
-    "cover": [
-     246,
-     238,
-     222
+    "ko": "길든 짐승이 비와\n풍년을 가져오다",
+    "align": "center",
+    "em": 21,
+    "shape": "box",
+    "manual": true,
+    "fs": 20.0,
+    "wipe": [
+     [
+      514.5,
+      78.0,
+      718.5,
+      106.0
+     ],
+     [
+      515.5,
+      106.5,
+      718.0,
+      140.5
+     ],
+     [
+      505.5,
+      134.5,
+      727.5,
+      163.0
+     ],
+     [
+      501.5,
+      178.0,
+      726.0,
+      203.5
+     ],
+     [
+      499.5,
+      197.0,
+      726.5,
+      222.5
+     ],
+     [
+      507.5,
+      216.0,
+      719.5,
+      241.5
+     ],
+     [
+      495.5,
+      235.0,
+      737.5,
+      260.5
+     ],
+     [
+      502.5,
+      254.0,
+      724.5,
+      279.5
+     ],
+     [
+      506.5,
+      273.0,
+      721.0,
+      298.5
+     ],
+     [
+      518.5,
+      292.5,
+      708.5,
+      317.5
+     ],
+     [
+      528.0,
+      311.0,
+      698.5,
+      336.5
+     ]
     ]
+   },
+   {
+    "rect": [
+     517,
+     168,
+     714,
+     344
+    ],
+    "ko": "당할 수 없음을 안 나가는\n항복했습니다. 사가따는\n뱀에게 부처님께 귀의하게\n했습니다. 뱀은 순해지고,\n알맞은 비가 다시 내려\n큰 풍년이 들었습니다.\n사가따의 명성이\n곧바로 퍼졌습니다.",
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "fs": 17,
+    "wipe": []
    }
   ]
  },
@@ -119,27 +339,101 @@
   "img": "images/39-Sagata-06-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     97,
-     75
-    ],
-    "shape": "box",
-    "en": "Worldly Monks Advise Dangerous Offering Grateful Kosambi citizens asked how to honor Sagata. Comfort-seeking monks—the Group-of-Six—intervened. They instructed the simple folk to brew rare, delightful alcoholic drink, clear and red like pigeon's foot.",
-    "ko": "세속적인 비구들이\n위험한 공양을 권하다\n\n고마워하는 꼬삼비 사람들이\n사가따를 어떻게 공경할지\n물었습니다. 편안함을 좇는\n여섯 무리 비구들이 나서서,\n순박한 사람들에게\n비둘기 발처럼 맑고 붉은\n귀한 술을 빚게 했습니다.",
-    "align": "center",
-    "em": 15,
     "rect": [
-     66,
-     56,
-     308,
-     376
+     91,
+     81,
+     288,
+     137
     ],
-    "whole": true,
-    "cover": [
-     246,
-     238,
-     222
+    "ko": "세속적인 비구들이\n위험한 공양을 권하다",
+    "align": "center",
+    "em": 21,
+    "shape": "box",
+    "manual": true,
+    "fs": 20.0,
+    "wipe": [
+     [
+      95.5,
+      78.0,
+      281.0,
+      112.5
+     ],
+     [
+      132.5,
+      106.5,
+      241.5,
+      135.0
+     ],
+     [
+      77.0,
+      134.5,
+      303.5,
+      169.0
+     ],
+     [
+      95.0,
+      179.0,
+      289.0,
+      201.0
+     ],
+     [
+      86.0,
+      197.5,
+      297.5,
+      223.0
+     ],
+     [
+      80.5,
+      216.0,
+      303.5,
+      241.5
+     ],
+     [
+      92.0,
+      234.5,
+      292.0,
+      260.0
+     ],
+     [
+      90.0,
+      253.5,
+      293.5,
+      279.0
+     ],
+     [
+      82.0,
+      272.0,
+      301.0,
+      297.5
+     ],
+     [
+      82.5,
+      291.0,
+      300.5,
+      315.0
+     ],
+     [
+      116.5,
+      309.5,
+      268.0,
+      335.0
+     ]
     ]
+   },
+   {
+    "rect": [
+     83,
+     178,
+     296,
+     331
+    ],
+    "ko": "고마워하는 꼬삼비 사람들이\n사가따를 어떻게 공경할지\n물었습니다. 편안함을 좇는\n여섯 무리 비구들이 나서서,\n순박한 사람들에게\n비둘기 발처럼 맑고 붉은\n귀한 술을 빚게 했습니다.",
+    "align": "center",
+    "em": 18,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.8,
+    "wipe": []
    }
   ]
  },
@@ -147,15 +441,38 @@
   "img": "images/39-Sagata-07-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     147,
-     51
+    "rect": [
+     121,
+     53,
+     683,
+     121
     ],
-    "shape": "box",
-    "en": "Sagata Innocently Accepts the Intoxicating Brew With no monastic rule yet existing against alcohol, Sagata saw no wrong. Wanting to oblige his devoted supporters, he accepted and drank little of the red liquor at every single house.",
     "ko": "사가따가 아무것도 모르고 술을 받다\n아직 술을 금하는 계율이 없었기에 사가따는 허물을 보지 못했습니다.\n정성 어린 신도들의 뜻을 따르려고, 집집마다 붉은 술을 조금씩 받아 마셨습니다.",
     "align": "center",
-    "em": 15
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      145.5,
+      53.0,
+      660.5,
+      86.0
+     ],
+     [
+      90.5,
+      84.0,
+      713.0,
+      109.5
+     ],
+     [
+      87.5,
+      101.0,
+      716.5,
+      127.0
+     ]
+    ]
    }
   ]
  },
@@ -163,26 +480,67 @@
   "img": "images/39-Sagata-08-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     77,
-     240
+    "rect": [
+     63,
+     241,
+     313,
+     381
     ],
-    "shape": "box",
-    "en": "The Master Collapses in Disrespectful Stupor Leaving the city, the great ascetic collapsed, completely overcome by intoxication. Carried back to the monastery, the senseless Sagata turned in his stupor, pointing his feet directly at the Buddha—losing all reverence.",
     "ko": "큰 스승이 공경을 잃고 쓰러지다\n\n도시를 나서던 위대한 수행자는\n술에 완전히 취해 쓰러졌습니다.\n승원으로 업혀 온 사가따는\n정신을 잃은 채 부처님 쪽으로\n발을 뻗으며 모든 공경을 잃었습니다.",
     "align": "center",
     "em": 14,
-    "rect": [
-     52,
-     230,
-     322,
-     396
-    ],
-    "whole": true,
-    "cover": [
-     246,
-     238,
-     222
+    "shape": "box",
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      68.5,
+      243.0,
+      308.5,
+      271.5
+     ],
+     [
+      91.0,
+      265.0,
+      286.5,
+      293.5
+     ],
+     [
+      88.5,
+      293.5,
+      289.5,
+      314.5
+     ],
+     [
+      82.5,
+      307.5,
+      295.0,
+      328.0
+     ],
+     [
+      92.5,
+      321.5,
+      285.0,
+      339.5
+     ],
+     [
+      63.5,
+      335.5,
+      313.5,
+      356.0
+     ],
+     [
+      65.5,
+      349.5,
+      312.0,
+      370.0
+     ],
+     [
+      98.5,
+      363.5,
+      279.5,
+      384.0
+     ]
     ]
    }
   ]
@@ -191,15 +549,38 @@
   "img": "images/39-Sagata-09-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     153,
-     52
+    "rect": [
+     127,
+     45,
+     665,
+     128
     ],
-    "shape": "box",
-    "en": "Intoxication Instantly Destroys Mundane Power The Buddha asked: “Could Sagata, in his present state, vanquish the serpent now?” The monks replied, “No, venerable sir.” Mundane powers are fragile. Intoxication destroys mindfulness, reverence, and spiritual strength in an instant.",
     "ko": "술 취함은 세간의 힘을 한순간에 무너뜨린다\n부처님께서 물으셨습니다. “지금 이 상태의 사가따가 그 뱀을 누를 수 있겠느냐?”\n비구들이 대답했습니다. “아닙니다, 세존이시여.” 세간의 신통은 무너지기 쉽습니다.\n술 취함은 마음챙김과 공경과 영적인 힘을 한순간에 무너뜨립니다.",
     "align": "center",
-    "em": 15
+    "em": 15,
+    "shape": "box",
+    "manual": true,
+    "fs": 15.4,
+    "wipe": [
+     [
+      152.0,
+      54.0,
+      649.5,
+      85.0
+     ],
+     [
+      75.5,
+      84.5,
+      717.5,
+      109.0
+     ],
+     [
+      86.0,
+      102.0,
+      711.0,
+      125.5
+     ]
+    ]
    }
   ]
  },
@@ -207,26 +588,43 @@
   "img": "images/39-Sagata-10-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     174,
-     316
+    "rect": [
+     178,
+     311,
+     622,
+     399
     ],
-    "shape": "box",
-    "en": "The Buddha Establishes the Rule Against Alcohol Declaring co the act improper Qa. and unbecoming, wv vu oO the Buddha Cc co established co uw new wv training rule: Any monastic who consumes alcoholic drink incurs confesable offense. Intoxication destroys faith and ruins spiritual discipline",
     "ko": "부처님께서 술을 금하는 계율을 세우시다\n그 행동이 그릇되고 어울리지 않는다 하시며 새 학습 계율을\n세우셨습니다. 술을 마시는 비구는 참회해야 하는 죄를 짓는다.\n술 취함은 믿음을 무너뜨리고 영적 계율을 망칩니다.",
     "align": "center",
     "em": 15,
-    "rect": [
-     164,
-     304,
-     636,
-     408
-    ],
-    "whole": true,
-    "cover": [
-     246,
-     238,
-     222
+    "shape": "box",
+    "manual": true,
+    "fs": 16.6,
+    "wipe": [
+     [
+      172.5,
+      318.0,
+      628.5,
+      346.5
+     ],
+     [
+      187.5,
+      345.5,
+      614.5,
+      369.0
+     ],
+     [
+      181.0,
+      360.5,
+      619.5,
+      384.0
+     ],
+     [
+      217.0,
+      375.0,
+      582.0,
+      398.5
+     ]
     ]
    }
   ]
@@ -235,26 +633,61 @@
   "img": "images/39-Sagata-11-Original.jpg",
   "boxes": [
    {
-    "seed": [
-     486,
-     268
+    "rect": [
+     482,
+     264,
+     748,
+     396
     ],
-    "shape": "box",
-    "en": "Sagata Attains True Liberation and Foremost Honor Recovering his senses, Sagata was filled with spiritual urgency. He developed deep insight and attained Arahatship. The Buddha later declared him foremost among disciples adept at the heat element absorption, fulfilling his ancient aspiration.",
     "ko": "사가따가 참된 해탈과 으뜸의 영예를 얻다\n\n정신이 든 사가따는 영적인 다급함으로\n깊은 통찰을 닦아 아라한이 되었습니다.\n부처님께서는 그를 불 요소의 선정에 능한\n제자 가운데 으뜸이라 선언하셨으니,\n옛 서원이 이루어졌습니다.",
     "align": "center",
     "em": 14,
-    "rect": [
-     474,
-     256,
-     756,
-     402
-    ],
-    "whole": true,
-    "cover": [
-     246,
-     238,
-     222
+    "shape": "box",
+    "manual": true,
+    "fs": 14.6,
+    "wipe": [
+     [
+      484.5,
+      269.5,
+      747.5,
+      297.0
+     ],
+     [
+      525.5,
+      291.5,
+      706.5,
+      314.5
+     ],
+     [
+      499.5,
+      322.0,
+      732.0,
+      342.0
+     ],
+     [
+      491.5,
+      335.0,
+      739.5,
+      355.0
+     ],
+     [
+      484.5,
+      348.5,
+      746.5,
+      368.5
+     ],
+     [
+      481.5,
+      362.0,
+      749.5,
+      381.5
+     ],
+     [
+      505.5,
+      375.0,
+      725.0,
+      395.0
+     ]
     ]
    }
   ]

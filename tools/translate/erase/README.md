@@ -85,9 +85,12 @@ Jatakamala 를 복사한 것(기준 커밋 2306b7a, 작업 폴더 /home/claude/v
 - 원본은 PDF 를 「PDF 나누기.html」 로 둘로 나눠 받아 cat 으로 이음 → `pdfimages -j` → `map.py`. 올라간 그림은 `get.py`.
 - fxd.py 의 A(영어만 빼고 되살림)는 넓게 잡으면 영어 조각이 딸려 나옴 → 넓은 판은 가장자리만 K 로.
 
-## 으뜸 비구들 (2027-01-02 시작, 38편 802쪽) — `Foremost-Monks/` (작업 중)
+## 으뜸 비구들 (2027-01-02, 38편 802쪽) — `Foremost-Monks/`
 Vinaya-Stories 를 복사한 것(기준 커밋 927a8b6, 작업 폴더 /home/claude/fm). 원본 PDF 세 개는 원작 사이트에서 curl 로 바로 받아짐(306+239+257쪽, 표지 없음, 차례 그대로 짝이 맞음).
-- **이어 하기: `bash tools/translate/erase/Foremost-Monks/restore.sh`** → 작업 폴더·원본·새 배치(ko_wip)를 되살림. ko_wip 은 아직 덜 고친 판이므로 `ko/Foremost-Monks` 를 커밋하지 말 것(올리면 사이트에 나감).
+- **이어 하기: `bash tools/translate/erase/Foremost-Monks/restore.sh`** → 작업 폴더·원본·새 배치(ko_wip)를 되살림. 2027-01-02 저녁에 다 고쳐 올림(ko_wip = 올린 판). run.sh 를 통째로 다시 돌리면 meas 가 다시 재져 자리가 조금 달라질 수 있으니, 몇 쪽만 고칠 때는 `p1.py` 로.
 - `bash run.sh`(5분) → `python3 drawb.py`(4분) → `python3 six.py`. 손으로 정하는 쪽은 `man.py` 에.
 - seed 상자 네모는 `mkbase.py` 가 data/ocr 의 bbox 로 만듦. 새 도구: `addfl.py`(x3sheet 번호 → 낱말로 더함), `leftf.py`·`addx2.py`(글판 안 조각만 추려 지움)
 - 1회차 온쪽 보기에서 고칠 쪽은 `고칠쪽_1회차.txt`.
+- **새 도구(다음 책에도 쓸 것)**: `p1.py 편-쪽…`(그 쪽만 다시 만들고 그림까지, 한 쪽 1초), `v.py 이름 편-쪽…`(원본|새 그림, 눈금), `n.py 이름 편-쪽…`(새 그림 여덟 장씩), `zc.py out 편-쪽:x0,y0,x1,y1 …`(**진짜 큰 원본**으로 확대 대조)
+- man.py 함수: `C`(가운데 x,y 로 글 놓기) `CL`(왼쪽 맞춤) `SP`(한 상자를 여러 덩이로) `X`(네모 지움) `INP`(획만 메움) `KEEP`(원본 되살림) `CLONE`(덧댄 조각) `NEW`(원작의 짧은 영어를 새로 한글로)
+- **`ak.py`·`dm2.py`** = 지우개가 그림을 먹은 작은 곳 찾기(802쪽 1~2분). 그림인 번호만 골라 `keep.json`(편-쪽: 네모)에 넣으면 panel.py 가 되살림. 되살린 네모에 영어 조각이 딸려 나오니 꼭 zc.py 로 다시 볼 것. `patch2210.py` = 둥근 징 위 영어(극좌표)
