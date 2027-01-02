@@ -101,3 +101,6 @@ Foremost-Monks 를 복사한 것(기준 커밋 e23a178, 작업 폴더 /home/clau
 - **이어 하기: `bash tools/translate/erase/Pannasa/restore.sh`** → 원본·새 배치(ko_wip)를 되살림 → `python3 drawb.py`(8분, 뒤에서) → `python3 six.py` → /tmp/ss/NN.jpg 를 모두 봄. 몇 쪽만 고칠 때는 man.py 에 적고 `p1.py 편-쪽…`.
 - 글판 없이 그림 위에 바로 쓴 글이 많음. man.py 는 함수만 남기고 비움. 처음 돌릴 때는 inkw.py 앞에 `cp /tmp/w/fl2.json /tmp/w/fl3.json`.
 - 저장은 `bash save.sh "설명"`(사이트 그대로), 다 끝나고 올릴 때만 `save2.sh`.
+- **2027-01-03**: 0회차 배치에 남은 영어가 많아(획 찾기가 줄을 통째로 놓침) 자동 단계를 고침 → 남은 영어 조각 900 → 40쯤. 새 도구: `ocrbox.py`(상자마다 진짜 큰 원본에서 잘라 글자 인식, 10분) → `fl4.py` → `fl5.py`(글줄로 다듬어 fl3.json) → `run.sh`(7분) → `autocut.py`(지우개가 실제로 지웠는지 재고 상자마다 가장 깨끗한 값을 골라 autocut.json, panel.py 가 읽음) → `p1.py`/`drawb.py` → `left3.py` → `x3sheet.py` → `pick.py` 처럼 글자만 골라 `addfl.py`. **다음 색 덮개 책은 inkw.py 대신 처음부터 이 순서로.** fl5.py 를 다시 돌리면 addfl 로 더한 낱말이 빠지니(addfl.json 에 있음) 조심.
+- 지우개는 1600px 미리보기와 2645px 진짜 그림에서 결과가 다름 → 시험은 늘 full/ 로.
+- 이어 하기: restore.sh → drawb.py(7분) → six.py → `고칠쪽_1회차.txt` 에 적힌 '아직 안 본 장'부터.
