@@ -67,10 +67,10 @@
       "changes": "",
       "hide_update": false,
       "pdf": {
-        "mode": "none",
-        "url": "",
         "site": "",
-        "created": ""
+        "created": "",
+        "mode": "file",
+        "url": "pdf/DL-0094/DL-0094_초판.pdf"
       },
       "pdf_more": [],
       "pdf_print": {
