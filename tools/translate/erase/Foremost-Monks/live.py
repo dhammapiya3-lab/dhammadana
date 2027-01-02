@@ -13,7 +13,7 @@ def go(a):
         if len(w)>2 and (w.lower() in voc or float(t['conf'])>80): r.append(f"{sid[:2]}-{n} {w} {t['conf'][:2]} @{int(t['left'])//2},{int(t['top'])//2}")
     return r
 if __name__=='__main__':
-    ST=json.load(open('/tmp/w/stories.json')) if os.path.exists('/tmp/w/stories.json') else [os.path.basename(f)[:-5] for f in sorted(glob.glob(S+'ko/Foremost-Monks/*.json')) if os.path.basename(f)[:2] not in('31','39')]
+    ST=json.load(open('/tmp/w/stories.json')) if os.path.exists('/tmp/w/stories.json') else [os.path.basename(f)[:-5] for f in sorted(glob.glob(S+'ko/Foremost-Monks/*.json'))]
     J=[(s,n) for s in ST for n in range(1,len(json.load(open(f'{S}ko/Foremost-Monks/{s}.json')))+1)]
     with Pool(2) as P:
         for r in P.imap(go,J,chunksize=2):

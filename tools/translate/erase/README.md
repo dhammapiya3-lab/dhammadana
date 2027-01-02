@@ -94,3 +94,9 @@ Vinaya-Stories 를 복사한 것(기준 커밋 927a8b6, 작업 폴더 /home/clau
 - **새 도구(다음 책에도 쓸 것)**: `p1.py 편-쪽…`(그 쪽만 다시 만들고 그림까지, 한 쪽 1초), `v.py 이름 편-쪽…`(원본|새 그림, 눈금), `n.py 이름 편-쪽…`(새 그림 여덟 장씩), `zc.py out 편-쪽:x0,y0,x1,y1 …`(**진짜 큰 원본**으로 확대 대조)
 - man.py 함수: `C`(가운데 x,y 로 글 놓기) `CL`(왼쪽 맞춤) `SP`(한 상자를 여러 덩이로) `X`(네모 지움) `INP`(획만 메움) `KEEP`(원본 되살림) `CLONE`(덧댄 조각) `NEW`(원작의 짧은 영어를 새로 한글로)
 - **`ak.py`·`dm2.py`** = 지우개가 그림을 먹은 작은 곳 찾기(802쪽 1~2분). 그림인 번호만 골라 `keep.json`(편-쪽: 네모)에 넣으면 panel.py 가 되살림. 되살린 네모에 영어 조각이 딸려 나오니 꼭 zc.py 로 다시 볼 것. `patch2210.py` = 둥근 징 위 영어(극좌표)
+
+## 란나 자따까 (2027-01-02 시작, 50편 803쪽) — `Pannasa/`
+Foremost-Monks 를 복사한 것(기준 커밋 e23a178, 작업 폴더 /home/claude/pn). 원본 PDF 두 개(Pannasa-1·2.pdf, 1.4GB)는 원작 사이트에서 curl 로 바로 받아짐. 386+418쪽 = 803쪽 + 겹친 표지 1장, 32편과 33편은 PDF 안에서 차례가 바뀌어 있음(짝은 data/map.json).
+- **이어 하기: `bash tools/translate/erase/Pannasa/restore.sh`** → 원본·새 배치(ko_wip)를 되살림 → `python3 drawb.py`(8분, 뒤에서) → `python3 six.py` → /tmp/ss/NN.jpg 를 모두 봄. 몇 쪽만 고칠 때는 man.py 에 적고 `p1.py 편-쪽…`.
+- 글판 없이 그림 위에 바로 쓴 글이 많음. man.py 는 함수만 남기고 비움. 처음 돌릴 때는 inkw.py 앞에 `cp /tmp/w/fl2.json /tmp/w/fl3.json`.
+- 저장은 `bash save.sh "설명"`(사이트 그대로), 다 끝나고 올릴 때만 `save2.sh`.
