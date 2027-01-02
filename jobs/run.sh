@@ -106,6 +106,9 @@ echo "== 내려받기 파일 끝: $(( ($(date +%s) - START) / 60 ))분 지남. �
 # 다음 책 글 상자 읽기 + 번역용 800px 미리보기 (jobs/next_books.txt 에 적은 책, 이미 읽은 이야기는 건너뜀)
 if [ -s jobs/next_books.txt ] || [ -s jobs/review_stories.txt ]; then
   mkdir -p review
+  # 시간 제한(PREVIEW_MIN, 기본 30분): 원작 사이트가 그림을 늦게 주면 여기서 몇 시간씩 걸려 다음 작업의 줄을 막았음 (운영자 요청, 2027-01-02).
+  # 시간이 넘으면 만들다 만 미리보기는 올리지 않음 — storybooks-review 가지는 앞의 것이 그대로 남음. 받아 둔 원본은 보관함에 남아 다음에는 더 빨라짐
+  cat > /tmp/preview.sh <<'PV'
   for b in $(cat jobs/next_books.txt 2>/dev/null); do
     python3 pipeline/fetch_ocr.py "$b" | tail -1
     python3 pipeline/preview.py "$b" | tail -1
@@ -113,6 +116,11 @@ if [ -s jobs/next_books.txt ] || [ -s jobs/review_stories.txt ]; then
   # 검수 대화용: 이미 만든 책의 몇 이야기만 원본 미리보기 (한 줄에 "책 이야기.htm …")
   if [ -s jobs/review_stories.txt ]; then
     while read -r b rest; do [ -n "$b" ] && python3 pipeline/preview.py "$b" $rest | tail -1; done < jobs/review_stories.txt
+  fi
+  exit 0
+PV
+  if ! timeout "${PREVIEW_MIN:-30}m" bash /tmp/preview.sh; then
+    echo "::warning::미리보기가 시간 안에 끝나지 않아 이번에는 건너뜀"; rm -rf review; exit 0
   fi
   cd review && git init -q -b storybooks-review && git add -A && git -c user.name=storybooks-bot -c user.email=actions@users.noreply.github.com commit -qm "번역용 미리보기 [skip ci]"
   git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}" storybooks-review
