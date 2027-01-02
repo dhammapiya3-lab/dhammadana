@@ -263,7 +263,8 @@ def one(a):
         if m.get('dark',LT[i]): nb['dark']=True
         if m.get('light',LT[i]): nb['wipe']=R   # 어두운 판의 밝은 영어
         else: nb['wipe']=R
-        if AC.get(f'{sid[:2]}-{n}:{i}') and not m.get('b'): nb.update(AC[f'{sid[:2]}-{n}:{i}'])
+        if m.get('wide'): r_=m['wide']; R=R+[[r_[0]+2,r_[1]+2,r_[2]-2,r_[3]-2]]; nb['wipe']=R
+        if AC.get(f'{sid[:2]}-{n}:{i}') and ('wide' in m or not m.get('b') or set(m['b'])=={'em'}): nb.update(AC[f'{sid[:2]}-{n}:{i}'])
         nb.update(m.get('b',{}))
         for z in [z for z,t in nb.items() if t is None]: nb.pop(z)
         for e in m.get('pre',[]): out.append((e,r0,99))
@@ -341,7 +342,15 @@ AC=json.load(open('/home/claude/pn/autocut.json')) if os.path.exists('/home/clau
 EXTRA=json.load(open('/home/claude/pn/extra.json')) if os.path.exists('/home/claude/pn/extra.json') else {}
 KEEPS=json.load(open('/home/claude/pn/keep.json')) if os.path.exists('/home/claude/pn/keep.json') else {}
 MEAS=json.load(open('/tmp/w/meas.json')) if os.path.exists('/tmp/w/meas.json') else {}
-if os.path.exists('/home/claude/pn/man.py'): exec(open('/home/claude/pn/man.py').read()); AUTOPL()
+if os.path.exists('/home/claude/pn/man.py'): 
+    exec(open('/home/claude/pn/man.py').read())
+    for _k,_v in (json.load(open('/home/claude/pn/refit.json')) if os.path.exists('/home/claude/pn/refit.json') else {}).items():
+        _p,_i=_k.split(':'); _i=int(_i); _m=MAN.get((_p[:2],int(_p[3:]),_i),{})
+        _b=dict(_m.get('b',{}))
+        if not any(z in _m for z in ('p','keep','lab','ko')): (CL(_p,_i,_v['x0'],_v['c'][1],_v['ko'].replace('\n','/'),_v['fs']) if _v['al']=='left' else C(_p,_i,*_v['c'],_v['ko'].replace('\n','/'),_v['fs']))
+        if _b and (_p[:2],int(_p[3:]),_i) in MAN: MAN[(_p[:2],int(_p[3:]),_i)].setdefault('b',{}).update(_b)
+        if _v.get('wide') and 'R' not in _m and _b.get('wipe')!=[]: MAN[(_p[:2],int(_p[3:]),_i)]['wide']=_v['r']
+    AUTOPL()
 if __name__=='__main__':
     from multiprocessing import Pool
     J=[]
