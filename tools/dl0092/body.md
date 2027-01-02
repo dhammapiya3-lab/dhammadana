@@ -3163,7 +3163,7 @@ Namo tassa bhagavāto arahato sammā sambuddhassa
 
 “요자나낭 삿따야모(Yojanānaṇ satāyāmo)
 빤짜 띠미리삔가로(Pañca timirapiṇgalo).
-낄로까양 사무대와(Kīḷīkāsaṇ samuddeva)
+낄로까상 사무대와(Kīḷokāsaṁ samuddeva)
 감비례 라바대 야타(Gambhīre labhate yathā)”
 
 <<< 167 >>>
