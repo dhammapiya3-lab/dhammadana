@@ -2,7 +2,7 @@
 글자가 그림인 스캔 PDF 400쪽(자동 인식 글자층은 틀린 곳이 많음)을 쪽 그림과 대조해 옮겨 적은 원고 tools/dl0092/body.md 를 모음.
 '<<< 인쇄 쪽 >>>' 로 쪽을 나눔('-' 는 쪽 번호 없는 속표지, 399쪽 PDF 는 지은이 소개·판권지 두 화면).
 쪽: PDF 6~126 = 인쇄 + 3, PDF 127~388 = 인쇄 + 1, PDF 389~399 = 인쇄 - 1.
-받은 PDF 에 인쇄 124·125쪽, 388·389쪽이 빠져 있음 — 글을 지어 넣지 않고 p_site 안내만.
+받은 PDF 에 인쇄 124·125쪽, 388·389쪽이 빠져 있어, 이 네 쪽은 운영자가 준 종이책 사진을 보고 옮김 (2027-01-02).
 글자는 인쇄본 그대로(오식도 그대로 — 목록은 docs/books/DL-0092.md).
 쓰는 법: python3 tools/build_dl0092.py → python3 tools/split_chapters.py --write
 넣지 않은 것: 앞뒤 표지, 반표제, 빈 쪽, 머리글·쪽 번호.
@@ -33,9 +33,6 @@ for k, (t, p) in enumerate(TOC):
                 toc.append(x)
 imgs = [{'image': m, 'caption': ''} for m in dict.fromkeys(re.findall(r'!\[[^\]]*\]\((/uploads/[^)]+)\)', body))]
 last = lambda n: pages[order.index(n)][1].split('\n\n[^')[0].split('\n\n')[-1].split('\n')[0][:40]
-site = [{'at': last('123'), 'text': '이 책을 옮겨 적은 PDF 에 124·125쪽이 빠져 있어, 이 두 쪽의 글은 아직 싣지 못했습니다.'},
-        {'at': last('387'), 'text': '이 책을 옮겨 적은 PDF 에 388·389쪽이 빠져 있어, 이 두 쪽의 글은 아직 싣지 못했습니다. 그래서 387쪽 끝 문장이 중간에서 끝납니다.'}]
-out = {'book': 'DL-0092', 'edition': '2판', 'toc': toc, 'images': imgs, 'p_site': site, 'body': body}
+out = {'book': 'DL-0092', 'edition': '2판', 'toc': toc, 'images': imgs, 'body': body}
 json.dump(out, open(os.path.join(HERE, '..', 'content', 'texts', 'DL-0092.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-for s in site: print(body.count('\n\n' + s['at']), s['at'])
 print('쪽', len(pages), '목차', len(toc), '그림', len(imgs), '글자', len(body))
