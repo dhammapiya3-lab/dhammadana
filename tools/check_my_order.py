@@ -6,7 +6,8 @@
  ② 미얀마어 빠짐: 짝 자료 원서 문단 + my-extra 새 문단이 모두 화면에 한 번씩 (원고 대비 빠짐은 my_order.py 가 알림)
  ③ 한국어: 책 본문(content/texts)의 모든 문단이 한 번씩 — 장식(❦·그림)만 있는 줄과 '역주' 칸 이름은 뺌
  ④ 영어: 영어 짝 자료의 모든 문단이 한 번씩 (sep 뺌)
- ⑤ 문단마다 보기와 문장마다 보기의 세 언어 글자가 묶음마다 같은지"""
+ ⑤ 문단마다 보기와 문장마다 보기의 세 언어 글자가 묶음마다 같은지
+ ⑥ 빈 장: 제목만 있고 글이 하나도 없는 장이 없는지 (운영자 지침 2027-01-02)"""
 import bisect, glob, json, os, re, sys, collections
 from lxml import html
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -45,12 +46,13 @@ for b in ids:
     isfn = lambda k: (O[k].startswith('[^') if isinstance(k, int) else seq[int(k[1:])].get('k') == 'fn')
     want = [(T(k), isfn(k)) for k in order]; want = [w for w in want if w[0]]
     n = len(glob.glob(os.path.join(R, f'dist/my/read/{b}/*/index.html')))
-    my, fn, KO, EN, h1, vdiff, KT = [], [], [], [], [], [], []
+    my, fn, KO, EN, h1, vdiff, KT = [], [], [], [], [], [], []; empty = []
     VA, VB = [[collections.Counter() for _ in range(3)] for _ in range(2)]
     for i in range(1, n + 1):
         d = html.parse(os.path.join(R, f'dist/my/read/{b}/{i}/index.html')).getroot()
         h1.append(S(''.join(d.xpath('//h1[contains(@class,"ch-t")]/text()'))))
         KT.append(''.join(d.xpath('//h1/small/text()')))
+        if not any(S(txt([x])) for x in d.xpath('//div[contains(concat(" ",@class," ")," blk ")]')): empty.append(f'빈 장: {i}장 {h1[-1]} · {KT[-1]} — 제목만 있고 글이 없음')
         for blk in d.xpath('//div[contains(concat(" ",@class," ")," blk ")]'):
             M, K, E, Q = (blk.xpath(f'./div[@class="{c}"]') for c in ('my', 'ko', 'en', 'sents'))
             for p in (M[0].xpath('./p|./h3') if M else []):
@@ -63,7 +65,7 @@ for b in ids:
     for nm, a, c in zip(('미얀마어', '한국어', '영어'), VA, VB):   # 나뉜 묶음은 한국어 문단이 놓인 조각이 두 보기에서 다를 수 있어 책 전체로 견줌
         if a != c: vdiff.append((nm, '문단에만', dict((a - c).most_common(8)), '문장에만', dict((c - a).most_common(8))))
     # ①② — 화면 글을 이어 붙인 것이 차례표 글을 이은 것과 같아야 함(장 이름으로 쓴 제목 한 줄은 두 번 나올 수 있음)
-    errs = []
+    errs = empty[:]
     for nm, got, w in (('본문', my, [t for t, f in want if not f]), ('각주', fn, [t for t, f in want if f])):
         g = [x for x in got if x]; gi = 0
         cg, cw = collections.Counter(g), collections.Counter(w)
