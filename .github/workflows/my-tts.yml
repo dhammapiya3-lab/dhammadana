@@ -1,0 +1,33 @@
+# 미얀마어 듣기(Nilar) 소리 파일 만들기 (운영자 요청 2027-01-02)
+# content/my-tts/queue.json 에 적힌 책을 차례로 만들어 my-tts 가지에 올림(사이트에는 저절로 안 올라감 — 검수한 뒤 파일 저장소로).
+# 비밀 값: AZURE_SPEECH_KEY(Azure 음성 서비스 키)·AZURE_SPEECH_REGION(예: koreacentral) — 운영자가 저장소 Settings → Secrets 에 직접 넣음.
+name: my-tts
+on:
+  push: { branches: [main], paths: [content/my-tts/queue.json] }
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: my-tts, cancel-in-progress: false }
+jobs:
+  tts:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: 도구 설치
+        run: pip install -q azure-cognitiveservices-speech && sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libasound2 > /dev/null
+      - name: 만들어 둔 소리 가져오기
+        run: git fetch -q --depth 1 origin my-tts && git worktree add -q -B my-tts out origin/my-tts || (git worktree add -q --detach out && cd out && git checkout -q --orphan my-tts && git rm -rfq . )
+      - name: 소리 만들기
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: |
+          set -o pipefail
+          python3 -c "import json;[print(j['id'],j.get('ch') or '-',j.get('max',480000)) for j in json.load(open('content/my-tts/queue.json'))['jobs']]" > /tmp/jobs
+          : > out/last-run.txt
+          while read -r id ch max; do [ "$ch" = "-" ] && ch=""; python3 tools/my_tts.py "$id" "out/$id" --ch "$ch" --max "$max" 2>&1 | tee -a out/last-run.txt; done < /tmp/jobs
+      - name: 결과 올리기
+        if: always()
+        run: |
+          cd out && git config user.name "my-tts-bot" && git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -q -m "미얀마어 듣기 소리 ($(date +%F))" && git push -q origin my-tts || echo "올릴 것 없음"
