@@ -76,17 +76,21 @@ for b in ids:
         pos = collections.defaultdict(list)
         for j, t in enumerate(w): pos[t].append(j)
         # 같은 글이 여러 번 나오면 나온 차례대로 자리를 주고, 가장 긴 오름차순 사슬 밖의 것이 순서가 다른 곳
-        seen = collections.Counter({t: max(0, cw[t] - cg[t]) for t in cw}); ps = []   # 장 이름으로 올라간 제목은 앞의 것
-        for t in g:
-            if t in pos and seen[t] < len(pos[t]): ps.append((pos[t][seen[t]], t)); seen[t] += 1
-        tail, ti, prev = [], [], [None] * len(ps)
-        for j, (v, t) in enumerate(ps):
-            k = bisect.bisect_left(tail, v)
-            prev[j] = ti[k - 1] if k else None
-            if k == len(tail): tail.append(v); ti.append(j)
-            else: tail[k] = v; ti[k] = j
-        keep = set(); j = ti[-1] if ti else None
-        while j is not None: keep.add(j); j = prev[j]
+        # (장 이름으로 올라간 제목이 같은 제목 가운데 앞의 것인지 뒤의 것인지 모르므로 둘 다 해 보고 어긋난 곳이 적은 쪽 — DL-0092, 2027-01-03)
+        def chain(first):
+            seen = collections.Counter({t: max(0, cw[t] - cg[t]) for t in cw} if first else {}); ps = []
+            for t in g:
+                if t in pos and seen[t] < len(pos[t]): ps.append((pos[t][seen[t]], t)); seen[t] += 1
+            tail, ti, prev = [], [], [None] * len(ps)
+            for j, (v, t) in enumerate(ps):
+                k = bisect.bisect_left(tail, v)
+                prev[j] = ti[k - 1] if k else None
+                if k == len(tail): tail.append(v); ti.append(j)
+                else: tail[k] = v; ti[k] = j
+            keep = set(); j = ti[-1] if ti else None
+            while j is not None: keep.add(j); j = prev[j]
+            return ps, keep
+        ps, keep = min((chain(True), chain(False)), key=lambda r: len(r[0]) - len(r[1]))
         errs += [f'미얀마어 {nm} 순서: {t[:60]}' for j, (v, t) in enumerate(ps) if j not in keep]
     # ③④ — 문단마다 화면에 있는지, 글자 수가 같은지(겹침)
     def cover(nm, ps, G):
@@ -98,6 +102,7 @@ for b in ids:
             else: g2 = g2[:j] + '\0' + g2[j + len(p):]
         for t in sorted({L(x) for x in KT}, key=len, reverse=True):
             if nm == '한국어' and t: g2 = re.sub('(?<=\0)' + re.escape(t) + '(?=\0|$)|^' + re.escape(t) + '(?=\0|$)', '\0', g2)
+        if nm == '한국어': g2 = '\0'.join(x for x in g2.split('\0') if not any(x in L(t) for t in KT if t))   # 본문 두 문단을 이은 장 이름의 남은 조각
         left = g2.replace('\0', '')
         if left: errs.append(f'{nm} 넘침 {len(left)}글자: ' + ' / '.join(x[:30] for x in g2.split('\0') if x)[:200])
         return tot

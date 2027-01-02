@@ -452,7 +452,9 @@ export function myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS = {}, MYD
     if (!chapters.length) continue;
     const cover = b.cover && fs.existsSync(path.join(root, 'public', decodeURI(b.cover))) ? encodeURI(decodeURI(b.cover)) : fs.existsSync(path.join(root, 'public/covers', b.id + '.jpg')) ? `/covers/${b.id}.jpg` : '';
     const orig = (b.originals || []).find(o => o.lang === '미얀마어' && o.mode === 'file' && o.url);
-    list.push({ b, par, chapters, cover, orig, en });
+    // 올린 원서 파일이 대조한 원서와 다른 책이면(이름이 붙어 있고 제목이 다름) 단추와 파일 이름에 그 책 이름 (DL-0092 — 파일은 무아경 법문 원서, 2027-01-03)
+    const origN = orig && String(orig.name || '').trim() !== par.title ? String(orig.name || '').trim() : '';
+    list.push({ b, par, chapters, cover, orig, origN, en });
   }
 
   const WHEEL = '<svg class="brand-mark" width="24" height="24" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="3.2"/><path d="M20 5v30M5 20h30M9.4 9.4l21.2 21.2M30.6 9.4L9.4 30.6"/></g></svg>';
@@ -629,7 +631,7 @@ ${nav}
       const sfx = { orig_my: '', orig_my_zip: '', orig_en: '_' + UI.fn_en.my, pdf: '_' + UI.fn_ko.my };
       for (const [k, s] of Object.entries(sfx)) { const d = D[k]; if (!d) continue;
         const rest = k === 'pdf' && d.name.startsWith(kt) ? d.name.slice(kt.length) : '.' + ((/\.(\w+)$/.exec(d.name) || [, 'pdf'])[1]);
-        (MYDL[id] = MYDL[id] || {})[k] = mt + s + rest; } }
+        (MYDL[id] = MYDL[id] || {})[k] = (k === 'orig_my' && x.origN ? safeName(x.origN) : mt) + s + rest; } }
     const lmy = u => /^\/download\/DL-\d{4}\/(pdf|orig_my|orig_en)$/.test(u) ? u + '?l=my' : u;
     pages[`my/book/${id}/index.html`] = layout({ title: par.title, desc: `${par.title} — ${par.by || ''}`, lrb: `book-${id}`, body: `<div class="wrap book">
 <div class="bk-head">${x.cover ? `<img src="${x.cover}" alt="" width="200" height="283">` : ''}<div>
@@ -639,7 +641,7 @@ ${auTag(id)}
 <dt>${T('korean_translation')}</dt><dd lang="ko">『${esc(b.title)}』</dd>
 ${b.translator ? `<dt>${T('translator')}</dt><dd>${b.translator_my ? `${esc(b.translator_my)} <span class="tk" lang="ko">(${esc(b.translator)})</span>` : `<span lang="ko">${esc(b.translator)}</span>`}</dd>` : ''}
 <dt>${T('contents')}</dt><dd>${T('chapter_count', n)}</dd></dl>
-<p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/${(DOWNLOADS[id] || {}).orig_my_zip ? 'orig_my_zip' : 'orig_my'}?l=my">${T('download_orig')}</a>` : ''}${en && (b.originals || []).some(o => o.lang === '영어' && o.mode === 'file' && /\.pdf$/i.test(o.url || '')) ? `<a class="btn" href="/download/${id}/orig_en?l=my">${T('download_en')}</a>` : ''}${(() => { const f = (formats ? formats(b) : []).find(f => f.k === 'PDF'); return f ? `<a class="btn" href="${esc(lmy(f.url))}"${f.ext ? ' target="_blank" rel="noopener"' : ''}>${T('download_ko_pdf')}${f.ext ? ' ↗' : ''}</a>` : ''; })()}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
+<p class="btns"><a class="btn pri" href="/my/read/${id}/1/">${T('read_start')}</a>${x.orig ? `<a class="btn" href="/download/${id}/${(DOWNLOADS[id] || {}).orig_my_zip ? 'orig_my_zip' : 'orig_my'}?l=my">${T('download_orig')}${x.origN && !(DOWNLOADS[id] || {}).orig_my_zip ? ` — ${esc(x.origN)}` : ''}</a>` : ''}${en && (b.originals || []).some(o => o.lang === '영어' && o.mode === 'file' && /\.pdf$/i.test(o.url || '')) ? `<a class="btn" href="/download/${id}/orig_en?l=my">${T('download_en')}</a>` : ''}${(() => { const f = (formats ? formats(b) : []).find(f => f.k === 'PDF'); return f ? `<a class="btn" href="${esc(lmy(f.url))}"${f.ext ? ' target="_blank" rel="noopener"' : ''}>${T('download_ko_pdf')}${f.ext ? ' ↗' : ''}</a>` : ''; })()}<a class="btn" href="/book/${id}/">${T('korean_page')}</a></p>
 </div></div>
 <h2>${T('contents')}</h2>${toc}
 ${bkNotes(b, en)}</div>` });
