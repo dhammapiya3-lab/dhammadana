@@ -84,3 +84,10 @@ Jatakamala 를 복사한 것(기준 커밋 2306b7a, 작업 폴더 /home/claude/v
 - `zz2.py out.jpg 폴더 '편-쪽:x0,y0,x1,y1' …` 원하는 자리를 원본|지금 크게. 고친 뒤 확인은 폴더를 /tmp/fx/책 으로.
 - 원본은 PDF 를 「PDF 나누기.html」 로 둘로 나눠 받아 cat 으로 이음 → `pdfimages -j` → `map.py`. 올라간 그림은 `get.py`.
 - fxd.py 의 A(영어만 빼고 되살림)는 넓게 잡으면 영어 조각이 딸려 나옴 → 넓은 판은 가장자리만 K 로.
+
+## 으뜸 비구들 (2027-01-02 시작, 38편 802쪽) — `Foremost-Monks/` (작업 중)
+Vinaya-Stories 를 복사한 것(기준 커밋 927a8b6, 작업 폴더 /home/claude/fm). 원본 PDF 세 개는 원작 사이트에서 curl 로 바로 받아짐(306+239+257쪽, 표지 없음, 차례 그대로 짝이 맞음).
+- **이어 하기: `bash tools/translate/erase/Foremost-Monks/restore.sh`** → 작업 폴더·원본·새 배치(ko_wip)를 되살림. ko_wip 은 아직 덜 고친 판이므로 `ko/Foremost-Monks` 를 커밋하지 말 것(올리면 사이트에 나감).
+- `bash run.sh`(5분) → `python3 drawb.py`(4분) → `python3 six.py`. 손으로 정하는 쪽은 `man.py` 에.
+- seed 상자 네모는 `mkbase.py` 가 data/ocr 의 bbox 로 만듦. 새 도구: `addfl.py`(x3sheet 번호 → 낱말로 더함), `leftf.py`·`addx2.py`(글판 안 조각만 추려 지움)
+- 1회차 온쪽 보기에서 고칠 쪽은 `고칠쪽_1회차.txt`.
