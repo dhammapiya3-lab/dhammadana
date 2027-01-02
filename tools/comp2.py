@@ -46,6 +46,8 @@ def detail(base,g,xywh,boxes,sig=3):
     for a,b,c,e in boxes:M[int(b*h):int(e*h),int(a*w):int(c*w)]=255
     f=cv2.GaussianBlur(M,(0,0),sig).astype(np.float32)[...,None]/255
     base[y:y+h,x:x+w]=(N*f+o*(1-f)).astype(np.uint8);return base
+C.update({f"07-{i:02d}":[0,0,0,0] for i in (2,3,4,7)})
+MULTI.update({"07-02":[[.072,.145,.682,.8925]],"07-03":[[.072,.15,.932,.8795]],"07-04":[[.076,.15,.928,.8795]],"07-07":[[.076,.15,.928,.8795]]})
 if __name__=='__main__':
     for p in sys.argv[1:]:
         if p=='cover': go(p,cv2.imread('/mnt/user-data/uploads/1c64b54c-image.jpg'),'g/m0701.jpg',C[p],2)
