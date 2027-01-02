@@ -970,3 +970,7 @@ html.rd-hide .rbar{transform:translateY(-105%)}
 .rb-tools .rb-mau{white-space:nowrap}
 .rb-tools .rb-mau.on{background:var(--robe);border-color:var(--robe);color:#fff}
 html.mode-contrast .rb-tools .rb-mau.on{color:#000}
+/* '🎧 အသံစာအုပ်'(오디오북) 표시 — 미얀마어 음성이 있는 책 카드·책 소개 (운영자 요청 2027-01-02) */
+.bk-au{align-self:flex-start;display:inline-block;margin-top:8px;padding:1px 10px;border:1px solid var(--robe);border-radius:999px;background:var(--robe-soft);color:var(--robe);font-size:13px;font-weight:600;line-height:1.8;white-space:nowrap}
+.bk-au + .bk-t{margin-top:4px}
+.bk-head .bk-au{margin:0 0 8px;font-size:14px}
