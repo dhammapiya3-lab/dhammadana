@@ -807,21 +807,21 @@
       pl.innerHTML = '<button type="button" data-k="prev" aria-label="' + lrE(LRT.rd_sprev) + '">⏮&#xFE0E;</button><button type="button" data-k="pp" class="pp"></button><button type="button" data-k="next" aria-label="' + lrE(LRT.rd_snext) + '">⏭&#xFE0E;</button><button type="button" data-k="go" class="w" hidden>📍 ' + lrE(LRT.rd_au_go) + '</button><button type="button" data-k="rate" class="w"></button><button type="button" data-k="x" aria-label="' + lrE(LRT.ul_close) + '">✕</button>'; H.append(pl);
       const K = k => pl.querySelector('[data-k="' + k + '"]');
       const show = () => { pl.hidden = !on; if (on) H.classList.add('has-rdpl'); const p = !A.paused; K('pp').textContent = p ? '❚❚' : '▶\uFE0E'; K('pp').setAttribute('aria-label', p ? LRT.rd_stop : LRT.rd_my); K('rate').textContent = lrMd(rate()) + '×'; K('rate').setAttribute('aria-label', LRT.rd_rate + ' ' + lrMd(rate())); mb.classList.toggle('on', p); mb.setAttribute('aria-pressed', String(p)); K('go').hidden = n === chNo; };
-      const hl = r => { try { if (window.Highlight && CSS.highlights) { if (r) CSS.highlights.set('rd-sent', new Highlight(r)); else CSS.highlights.delete('rd-sent'); } } catch (e) {} };
+      const hl = L => { try { if (window.Highlight && CSS.highlights) { if (L && L.length) CSS.highlights.set('rd-sent', new Highlight(...L)); else CSS.highlights.delete('rd-sent'); } } catch (e) {} };
       const clear = () => { chap.querySelectorAll('.au-now').forEach(e => e.classList.remove('au-now')); hl(null); };
       const off = () => { if (!on) return; on = false; A.pause(); j = -1; clear(); pl.hidden = true; H.classList.remove('has-rdpl'); show(); };
       // 묶음의 미얀마어 글자마다 화면 자리 → 그 묶음 문장들의 [문장, 처음, 끝]
       const inBlk = b => {
-        const k = blks[b], at = []; if (!k) return [];
-        let E = [...k.querySelectorAll('.my > p:not(.tr-l):not(.sep):not(.fn),.my > h3')].filter(visE); if (!E.length) E = [...k.querySelectorAll('.sents > .srow > .sm,.sents > .srow > .mh')].filter(visE);
-        E.forEach(e => { const w = document.createTreeWalker(e, 5, { acceptNode: x => x.nodeType === 1 ? (x.matches('sup,button,.fnl,.opg') ? 2 : 3) : 1 }); for (let x; (x = w.nextNode());) for (let c = 0; c < x.data.length; c++) if (LT.test(x.data[c])) at.push([x, c, e]); });
+        const k = b < 0 ? chap.querySelector('.ch-t') : blks[b], at = []; if (!k) return [];   // b −1 = 장 제목
+        let E = b < 0 ? [k] : [...k.querySelectorAll('.my > p:not(.tr-l):not(.sep):not(.fn),.my > h3')].filter(visE); if (!E.length) E = [...k.querySelectorAll('.sents > .srow > .sm,.sents > .srow > .mh')].filter(visE);
+        E.forEach(e => { const w = document.createTreeWalker(e, 5, { acceptNode: x => x.nodeType === 1 ? (x.matches('sup,button,.fnl,.opg,.chn,.ch-t small') ? 2 : 3) : 1 }); for (let x; (x = w.nextNode());) for (let c = 0; c < x.data.length; c++) if (LT.test(x.data[c])) at.push([x, c, e]); });
         const z = at.map(([x, c]) => x.data[c]).join(''); let cur = 0;
-        return F.filter(f => f.b === b).map(f => { let i = f.x ? z.indexOf(f.x, cur) : -1; if (i < 0 && f.x) i = z.indexOf(f.x); if (i < 0) return { f }; cur = i + f.x.length; return { f, a: at[i], z: at[cur - 1], E: [...new Set(at.slice(i, cur).map(x => x[2]))] }; });
+        return F.filter(f => f.b === b).map(f => { let i = f.x ? z.indexOf(f.x, cur) : -1; if (i < 0 && f.x) i = z.indexOf(f.x); if (i < 0) return { f }; cur = i + f.x.length; const P = at.slice(i, cur), E = [...new Set(P.map(x => x[2]))]; return { f, E, R: E.map(e => { const q = P.filter(x => x[2] === e); return [q[0], q[q.length - 1]]; }) }; });   // 한 문장이 두 줄에 걸치면 줄마다 따로(사이의 번역은 칠하지 않게)
       };
-      const rng = q => { if (!q || !q.a) return null; const r = document.createRange(); let [x, c] = q.a, [y, d] = q.z; while (c > 0 && /[“‘"'(\[]/.test(x.data[c - 1])) c--; while (d + 1 < y.data.length && !/\s/.test(y.data[d + 1]) && !LT.test(y.data[d + 1])) d++; r.setStart(x, c); r.setEnd(y, d + 1); return r; };
+      const rngs = q => !q || !q.R ? [] : q.R.map(([A0, Z0]) => { const r = document.createRange(); let [x, c] = A0, [y, d] = Z0; while (c > 0 && /[“‘"'(\[]/.test(x.data[c - 1])) c--; while (d + 1 < y.data.length && !/\s/.test(y.data[d + 1]) && !LT.test(y.data[d + 1])) d++; r.setStart(x, c); r.setEnd(y, d + 1); return r; }), rng = q => rngs(q)[0] || null;
       const look = now => {
         if (!on || document.hidden || n !== chNo || j < 0) return; const f = F[j], q = inBlk(f.b).find(x => x.f === f), r = rng(q), E = q && q.E || [blks[f.b]].filter(Boolean);
-        chap.querySelectorAll('.au-now').forEach(e => { if (!E.includes(e)) e.classList.remove('au-now'); }); E.forEach(e => e.classList.add('au-now')); hl(r);
+        chap.querySelectorAll('.au-now').forEach(e => { if (!E.includes(e)) e.classList.remove('au-now'); }); E.forEach(e => e.classList.add('au-now')); hl(rngs(q));
         if (!now && Date.now() - hand < 8000) return; const R = (r || E[0]) && (r || E[0]).getBoundingClientRect(), t = Math.max(0, bar.getBoundingClientRect().bottom), b = innerHeight - pl.offsetHeight - 24; if (!R || !R.height || (R.top >= t + 6 && (R.bottom <= b || R.top < t + (b - t) / 3))) return;
         scrollBy({ top: R.top - t - Math.min(90, (b - t) / 4), behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth' });
       };
@@ -830,7 +830,7 @@
       const src = m => { n = m; const c = CH.find(x => x[0] === m); A.src = c[1]; setR(); if ('mediaSession' in navigator) try { navigator.mediaSession.metadata = new MediaMetadata({ title: LR.t, artist: lrMd(m), album: 'dhammadana.kr' }); } catch (e) {} };
       const at = t => { hand = 0; if (A.getAttribute('src') && A.readyState > 0) { seek = null; A.currentTime = t; } else { if (!A.getAttribute('src')) src(n); seek = t; } j = -1; go(); tick(true); };
       const jump = () => { leaving = true; const t = Math.floor(A.currentTime); A.pause(); location.href = bookU + n + '/?mau=' + t; };
-      const fromTop = () => { const y = bar.getBoundingClientRect().bottom + 8, i0 = Math.max(0, topB()); for (let b = i0; b < blks.length; b++) for (const q of inBlk(b)) { const r = rng(q); if (r && r.getBoundingClientRect().bottom > y + 8) return at(q.f.t - 0.02); } at(0); };
+      const fromTop = () => { const y = bar.getBoundingClientRect().bottom + 8, i0 = topB(); for (let b = i0 > 0 ? i0 : -1; b < blks.length; b++) for (const q of inBlk(b)) { const r = rng(q); if (r && r.getBoundingClientRect().bottom > y + 8) return at(q.f.t - 0.02); } at(0); };
       A.addEventListener('loadedmetadata', () => { if (seek != null) { A.currentTime = Math.max(0, seek); seek = null; } tick(true); });
       A.addEventListener('play', show); A.addEventListener('pause', show); A.addEventListener('seeked', () => tick()); A.addEventListener('timeupdate', () => tick()); setInterval(() => { if (on && !A.paused && !document.hidden) tick(); }, 100);
       A.addEventListener('error', () => { if (on && A.getAttribute('src')) { show(); toast(LRT.rd_au_fail); } });
@@ -838,7 +838,7 @@
         clear(); F = null; getting = null; src(c[0]); seek = null; j = -1; go(); ready().then(() => tick(true), () => {}); });
       const start = f => ready().then(f, () => toast(LRT.rd_au_fail));
       mb.addEventListener('click', () => { rpShut(false); if (!told && !get('dd-my-mai')) { told = true; set('dd-my-mai', '1'); toast(LRT.rd_my_ai); } if (!A.paused) return A.pause(); start(() => { if (on && n === chNo && j >= 0) { const q = inBlk(F[j].b).find(x => x.f === F[j]), r = rng(q); if (r) { const R = r.getBoundingClientRect(); if (R.bottom > 0 && R.top < innerHeight) return go(); } } if (n !== chNo) return go(); fromTop(); }); });
-      hear.y = (x, o) => start(() => { if (n !== chNo) { src(chNo); F = null; getting = null; return start(() => hear.y(x, o)); } const b = blks.indexOf(x.parentElement.closest('.blk')); for (let i = b; i >= 0 && i < blks.length; i++) for (const q of inBlk(i)) { const r = rng(q); if (r && (i > b || (r.comparePoint(x, o) <= 0 && !(r.endContainer === x && r.endOffset === o)))) return at(q.f.t - 0.02); } });
+      hear.y = (x, o) => start(() => { if (n !== chNo) { src(chNo); F = null; getting = null; return start(() => hear.y(x, o)); } const b = blks.indexOf(x.parentElement.closest('.blk')); for (let i = b; i >= 0 && i < blks.length; i++) for (const q of inBlk(i)) { const L = rngs(q); if (L.length && (i > b || L.some(r => r.comparePoint(x, o) <= 0 && !(r.endContainer === x && r.endOffset === o)))) return at(q.f.t - 0.02); } });
       pl.addEventListener('click', e => { const b = e.target.closest('[data-k]'), k = b && b.dataset.k; if (!k) return; if (k === 'x') return off(); if (k === 'go') return jump(); if (k === 'pp') { hand = 0; return A.paused ? go() : A.pause(); }
         if (k === 'rate') { set('dd-my-mrate', MR[(MR.indexOf(rate()) + 1) % MR.length]); setR(); return show(); } if (!F) return; const d = k === 'next' ? j + 1 : A.currentTime - (F[j] || { t: 0 }).t > 2 ? j : j - 1; if (F[d]) at(F[d].t); else if (d < 0) at(0); });
       if ('mediaSession' in navigator) A.addEventListener('play', () => { try { navigator.mediaSession.setActionHandler('previoustrack', () => K('prev').click()); navigator.mediaSession.setActionHandler('nexttrack', () => K('next').click()); } catch (e) {} });
