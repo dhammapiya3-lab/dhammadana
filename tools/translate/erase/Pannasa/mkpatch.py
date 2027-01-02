@@ -9,7 +9,8 @@ def go(t):
     k,i,polys,o=t
     s,n=k.split('-'); im=cv2.imread(glob.glob(f'/home/claude/pn/full/{s}-*/{int(n):02d}.jpg')[0]); r=im.shape[1]/800
     P=[np.array([(q[0],q[1]),(q[2],q[1]),(q[2],q[3]),(q[0],q[3])] if not isinstance(q[0],(list,tuple)) else q,float) for q in polys]
-    A=np.vstack(P); x0,y0,x1,y1=[int(v*r) for v in (max(0,A[:,0].min()-8),max(0,A[:,1].min()-8),min(800,A[:,0].max()+8),min(im.shape[0]/r,A[:,1].max()+8))]; c=im[y0:y1,x0:x1].astype(np.float32); out=c.copy()
+    A=np.vstack(P); x0,y0,x1,y1=[int(v*r) for v in (max(0,A[:,0].min()-8),max(0,A[:,1].min()-8),min(800,A[:,0].max()+8),min(im.shape[0]/r,A[:,1].max()+8))]; c=(im if not o.get('mir') else im[:,::-1] if o['mir']=='h' else im[::-1] if o['mir']=='v' else im[::-1,::-1])[y0:y1,x0:x1].astype(np.float32); out=c.copy()
+    if o.get('mir'): P=[]
     C0,OUT=c,out
     for p in P:
         pd=int(o.get('s',(6,6))[0]*r*3+20); q=p*r-[x0,y0]; a0,b0=np.maximum(0,np.floor(q.min(0)).astype(int)-pd); a1,b1=np.ceil(q.max(0)).astype(int)+pd; c=C0[b0:b1,a0:a1]; out=OUT[b0:b1,a0:a1]
