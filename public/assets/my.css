@@ -965,3 +965,8 @@ html.rd-hide .rbar{transform:translateY(-105%)}
 .my-nv{position:fixed;left:12px;right:12px;bottom:24px;z-index:90;max-width:540px;max-height:calc(100vh - 48px);overflow:auto;box-sizing:border-box;margin:0 auto;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.25);font:15.5px/1.9 var(--my)}
 .my-nv p{margin:0 0 12px}.my-nv .btn{min-height:44px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer}.my-nv summary{cursor:pointer;padding:8px 0}.my-nv details{margin-top:8px}.my-nv ol{margin:4px 0;padding-left:1.6em}
 @media print{.my-nv{display:none!important}}
+
+/* 미얀마어 듣기 (운영자 요청 2027-01-02) */
+.rb-tools .rb-mau{white-space:nowrap}
+.rb-tools .rb-mau.on{background:var(--robe);border-color:var(--robe);color:#fff}
+html.mode-contrast .rb-tools .rb-mau.on{color:#000}

@@ -5,7 +5,7 @@ const KEY_RE = /^(pdf|epub|hwp)\/DL-\d{4}\/[^/\\]{1,120}\.(pdf|epub|hwpx?)$/i;
 const ORIG_RE = /^orig\/DL-\d{4}\/[^/\\]{1,120}\.(pdf|epub|hwpx?|docx?|zip|txt)$/i;  // 원서 파일 (운영자 요청, 2026-11-18)
 const BRL_RE = /^braille\/DL-\d{4}\/[^/\\]{1,120}\.(brf|brl|bbf|dxb|pdf|hwpx?|docx?|zip|txt)$/i;  // 점자 파일 (운영자 요청, 2026-11-19)
 const READER_RE = /^reader\/DL-\d{4}\/[^/\\]{1,40}\/(manifest\.json|(p|big)\/\d{4}\.webp)$/;
-const AUDIO_RE = /^audio\/DL-\d{4}\/\d{2}\.mp3$/;  // 오디오북 장 소리 파일
+const AUDIO_RE = /^audio(-my)?\/DL-\d{4}\/\d{2}\.mp3$/;  // 오디오북 장 소리 파일 · audio-my 는 미얀마어 듣기 (2027-01-02)
 const TALK_RE = /^talk\/[a-z0-9-]{1,40}\/[A-Za-z0-9_-]{1,40}\/[^/\\]{1,120}\.(pdf|hwpx?|docx?|pptx?|xlsx?|zip|txt|jpe?g|png)$/i;  // 법문 강의자료 (운영자 요청, 2026-11-23)
 const okKey = k => KEY_RE.test(k) || ORIG_RE.test(k) || BRL_RE.test(k) || READER_RE.test(k) || AUDIO_RE.test(k) || TALK_RE.test(k);
 const TYPES = { mp3: 'audio/mpeg', pdf: 'application/pdf', epub: 'application/epub+zip', hwp: 'application/x-hwp', hwpx: 'application/hwp+zip', docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', doc: 'application/msword', zip: 'application/zip', txt: 'text/plain; charset=utf-8', pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation', ppt: 'application/vnd.ms-powerpoint', xlsx: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', xls: 'application/vnd.ms-excel', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp', json: 'application/json; charset=utf-8' };

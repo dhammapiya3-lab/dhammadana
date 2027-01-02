@@ -1520,7 +1520,20 @@ function sFolderPage(file, { title, path, up, normal, rows, what = '폴더' }) {
 /* ---------- 쓰기 ---------- */
 // 미얀마어 화면 /my/ (운영자 요청, 2026-12-17) — tools/my_site.mjs
 const MYDL = {};  // 미얀마어 화면에서 받는 파일 이름 {책: {orig_my|orig_en|pdf: 이름}} — downloads.json 의 my
-{ const { myPages, kmFetch } = await import('./tools/my_site.mjs'); const KM = await kmFetch(); for (const [p, h] of Object.entries(myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS, MYDL, AUDIO, safeName }))) put(p, h); }
+// 미얀마어 듣기 (운영자 요청 2027-01-02, Azure Nilar): content/my-audio/<ID>.json — 올린 장(up)이고 파일 저장소에 있는 장만
+const MYAU = {};
+if (fs.existsSync(C('my-audio'))) for (const f of fs.readdirSync(C('my-audio')).filter(f => /^DL-\d{4}\.json$/.test(f))) {
+  const a = JSON.parse(fs.readFileSync(C('my-audio/' + f), 'utf8')), ps = JSON.parse(fs.readFileSync(C('my-audio/' + a.book + '.ps.json'), 'utf8'));
+  const ch = (await Promise.all(a.ch.map(async c => {
+    const nn = String(c.n).padStart(2, '0'), u = fileUrl(`audio-my/${a.book}/${nn}.mp3`), v = (a.up || {})[c.n];
+    if (process.env.DD_MYAU) return { ...c, url: process.env.DD_MYAU + `/${a.book}/${nn}.mp3`, ps: ps[c.n] };   // 로컬 시험: 소리 폴더 주소
+    if (!v) return null;
+    try { const ac = new AbortController(), to = setTimeout(() => ac.abort(), 10000), r = await fetch(`${u}?v=${c.size}-${v}`, { method: 'HEAD', signal: ac.signal }); clearTimeout(to); if (r.ok) return { ...c, url: `${u}?v=${c.size}-${v}`, ps: ps[c.n] }; } catch (e) {}
+    console.warn(`[미얀마어 듣기] ${a.book} ${nn}.mp3 가 파일 저장소에 없음 → 그 장은 단추 숨김`); return null;
+  }))).filter(Boolean);
+  if (ch.length) MYAU[a.book] = ch;
+}
+{ const { myPages, kmFetch } = await import('./tools/my_site.mjs'); const KM = await kmFetch(); for (const [p, h] of Object.entries(myPages({ OUT, BOOKS, TEXTS, S, formats, KM, DOWNLOADS, MYDL, AUDIO, MYAU, safeName }))) put(p, h); }
 // 영어 화면 /en/ (운영자 요청, 2026-12-27) — tools/en_site.mjs, 지침 docs/guides/en-site.md
 { const { enPages } = await import('./tools/en_site.mjs'); for (const [p, h] of Object.entries(enPages({ OUT, BOOKS, TEXTS, formats, DOWNLOADS, AUDIO }))) put(p, h); }
 fs.rmSync(OUT, { recursive: true, force: true });
